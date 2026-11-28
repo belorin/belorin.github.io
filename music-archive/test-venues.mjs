@@ -1,0 +1,13 @@
+import assert from "node:assert/strict";
+import {readFileSync} from "node:fs";
+import {validateVenues,venueConcerts} from "./venues.mjs";
+const c=JSON.parse(readFileSync(new URL("./data/catalog.json",import.meta.url),"utf8"));
+assert.equal(validateVenues(c).linked+c.concerts.filter(x=>!x.venue_ids.length).length,c.concerts.length);
+const g=venueConcerts(c,"gwangju-arts-center");
+assert(g.some(x=>x.venue==="광주문화예술회관 소극장"));
+assert(g.some(x=>x.venue==="전남광주통합특별시예술의전당 대극장"));
+assert.equal(c.concerts.find(x=>x.id==="2026-10-23-nordic-echo").venue_ids[0],"cnu-minjumaru");
+const a=venueConcerts(c,"acc");assert.equal(a.length,new Set(a.map(x=>x.id)).size);
+const bad=structuredClone(c);bad.concerts[0].venue_ids=["bad"];assert.throws(()=>validateVenues(bad),/invalid venue ref/);
+const cycle=structuredClone(c);cycle.venues[0].parent_id=cycle.venues[0].id;assert.throws(()=>validateVenues(cycle),/parent cycle/);
+console.log("Venue registry tests passed");
