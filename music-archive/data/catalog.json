@@ -157,6 +157,27 @@
       "id": "hope-culture-company",
       "name": "희망문화컴퍼니",
       "type": "theatre"
+    },
+    {
+      "id": "theatre-jindallaepine",
+      "name": "극단 진달래피네",
+      "type": "theatre"
+    },
+    {
+      "id": "theatre-simin",
+      "name": "극단 시민",
+      "type": "theatre"
+    },
+    {
+      "id": "theatre-kkachinol",
+      "name": "극단 까치놀",
+      "type": "theatre"
+    },
+    {
+      "id": "project-i-am-koryoin",
+      "name": "나는 고려인이다 공연 출연진",
+      "type": "project_cast",
+      "note": "2021 ACC 공식 출연 명단의 프로젝트 단위 그룹. 고정 단체·개별 소속을 의미하지 않음."
     }
   ],
   "concerts": [
@@ -1287,6 +1308,424 @@
       "source_url": "https://gjart.gwangju.go.kr/ko/cmd.do?bnum=7690&boper=view&opencode=p05074",
       "documentation_note": "공식 일정 확인. 약력상 참여 후보 4명은 별도 후보 장부에만 기록; 해당 제작 출연 명부 미확보.",
       "performance_status": "historical_schedule_unverified"
+    },
+    {
+      "id": "2025-03-flower-1",
+      "date": "2025-03-11",
+      "title": "꽃며느리",
+      "genre": "theatre",
+      "production_id": "2025-03-flower",
+      "session_number": 1,
+      "ensemble_ids": [
+        "theatre-kkachinol"
+      ],
+      "work_ids": [
+        "flower-daughter-in-law"
+      ],
+      "venue": "광산문화예술회관",
+      "conductor": null,
+      "soloists": null,
+      "series_number": "제39회 광주연극제",
+      "source_url": "https://m.artcnt.co.kr/detail/YynMGG/739383",
+      "documentation_note": "폐막 보도에서 개최 확인. 개별 시각·전체 회차 수 및 명부 미확인.",
+      "performance_status": "held_reported",
+      "session_count_unknown": true
+    },
+    {
+      "id": "2025-03-dragon-1",
+      "date": "2025-03-08",
+      "title": "용을 잡는 사람들",
+      "genre": "theatre",
+      "production_id": "2025-03-dragon",
+      "session_number": 1,
+      "ensemble_ids": [
+        "theatre-cheongchun"
+      ],
+      "work_ids": [
+        "dragon-hunters"
+      ],
+      "venue": "광산문화예술회관",
+      "conductor": null,
+      "soloists": null,
+      "series_number": "제39회 광주연극제",
+      "source_url": "https://m.artcnt.co.kr/detail/YynMGG/739383",
+      "documentation_note": "폐막 기사에서 개최 확인. 연출 오설균. 시각·전체 회차 수 및 명부 미확인.",
+      "performance_status": "held_reported",
+      "session_count_unknown": true
+    },
+    {
+      "id": "2025-03-black-noise-1",
+      "date": "2025-03-07",
+      "title": "흑색소음",
+      "genre": "theatre",
+      "production_id": "2025-03-black-noise",
+      "session_number": 1,
+      "ensemble_ids": [
+        "theatre-jindallaepine"
+      ],
+      "work_ids": [
+        "black-noise"
+      ],
+      "venue": "빛고을시민문화관",
+      "conductor": null,
+      "soloists": null,
+      "series_number": "제39회 광주연극제",
+      "source_url": "https://m.artcnt.co.kr/detail/YynMGG/739383",
+      "documentation_note": "폐막 보도에서 개최 및 대상 수상 확인. 작·연출 최민. 인천 본선 2025-07-17은 별도 지역 공연이며 이번 광주 회차에 합산하지 않음. 시각·명부 미확인.",
+      "performance_status": "held_reported",
+      "session_count_unknown": true
+    },
+    {
+      "id": "2025-03-crime-1",
+      "date": "2025-03-05",
+      "title": "죄와 벌",
+      "genre": "theatre",
+      "production_id": "2025-03-crime",
+      "session_number": 1,
+      "ensemble_ids": [
+        "theatre-simin"
+      ],
+      "work_ids": [
+        "crime-punishment"
+      ],
+      "venue": "빛고을시민문화관",
+      "conductor": null,
+      "soloists": null,
+      "series_number": "제39회 광주연극제",
+      "source_url": "https://m.artcnt.co.kr/detail/YynMGG/739383",
+      "documentation_note": "폐막 보도에서 개최 확인. 연출 김민호. 제목이 흔하므로 약력 후보 연결 신뢰도 낮음. 시각·전체 회차 수·명부 미확인.",
+      "performance_status": "held_reported",
+      "session_count_unknown": true
+    },
+    {
+      "id": "2024-10-oscar-1",
+      "date": "2024-10-03",
+      "time": "16:00",
+      "title": "오스카와 장미할머니",
+      "genre": "theatre",
+      "production_id": "2024-10-oscar",
+      "session_number": 1,
+      "ensemble_ids": [
+        "gwangju-city-theatre"
+      ],
+      "work_ids": [
+        "oscar-pink-lady"
+      ],
+      "venue": "광주예술의전당 소극장",
+      "conductor": null,
+      "soloists": null,
+      "duration_minutes": 60,
+      "source_url": "https://gjart.gwangju.go.kr/ko/cmd.do?bnum=8134&boper=view&opencode=p05074",
+      "documentation_note": "공식 일정 및 KOPIS 재제공 출연 명단 5명. 2024년 순회 10/5,7,8 별도 공연은 이번 회차에 합산하지 않음. 2026년 재공연과 캐스트 다름.",
+      "performance_status": "historical_schedule_unverified"
+    },
+    {
+      "id": "2022-04-all-soldiers-1",
+      "date": "2022-04-21",
+      "time": "19:30",
+      "title": "모든 군인은 불쌍하다 — 1회차",
+      "genre": "theatre",
+      "production_id": "2022-04-all-soldiers",
+      "session_number": 1,
+      "ensemble_ids": [
+        "gwangju-city-theatre"
+      ],
+      "work_ids": [
+        "all-soldiers-poor"
+      ],
+      "venue": "광주문화예술회관 소극장",
+      "conductor": null,
+      "soloists": null,
+      "series_number": "제18회",
+      "source_url": "https://gjart.gwangju.go.kr/ko/cmd.do?bnum=5637&boper=view&opencode=p0101",
+      "documentation_note": "공식 일정 4회. 원작 타지역 공연 다수, 광주 제작의 직접 명부 미확보.",
+      "performance_status": "historical_schedule_unverified"
+    },
+    {
+      "id": "2022-04-all-soldiers-2",
+      "date": "2022-04-22",
+      "time": "19:30",
+      "title": "모든 군인은 불쌍하다 — 2회차",
+      "genre": "theatre",
+      "production_id": "2022-04-all-soldiers",
+      "session_number": 2,
+      "ensemble_ids": [
+        "gwangju-city-theatre"
+      ],
+      "work_ids": [
+        "all-soldiers-poor"
+      ],
+      "venue": "광주문화예술회관 소극장",
+      "conductor": null,
+      "soloists": null,
+      "series_number": "제18회",
+      "source_url": "https://gjart.gwangju.go.kr/ko/cmd.do?bnum=5637&boper=view&opencode=p0101",
+      "documentation_note": "공식 일정 4회. 원작 타지역 공연 다수, 광주 제작의 직접 명부 미확보.",
+      "performance_status": "historical_schedule_unverified"
+    },
+    {
+      "id": "2022-04-all-soldiers-3",
+      "date": "2022-04-23",
+      "time": "15:00",
+      "title": "모든 군인은 불쌍하다 — 3회차",
+      "genre": "theatre",
+      "production_id": "2022-04-all-soldiers",
+      "session_number": 3,
+      "ensemble_ids": [
+        "gwangju-city-theatre"
+      ],
+      "work_ids": [
+        "all-soldiers-poor"
+      ],
+      "venue": "광주문화예술회관 소극장",
+      "conductor": null,
+      "soloists": null,
+      "series_number": "제18회",
+      "source_url": "https://gjart.gwangju.go.kr/ko/cmd.do?bnum=5637&boper=view&opencode=p0101",
+      "documentation_note": "공식 일정 4회. 원작 타지역 공연 다수, 광주 제작의 직접 명부 미확보.",
+      "performance_status": "historical_schedule_unverified"
+    },
+    {
+      "id": "2022-04-all-soldiers-4",
+      "date": "2022-04-23",
+      "time": "19:30",
+      "title": "모든 군인은 불쌍하다 — 4회차",
+      "genre": "theatre",
+      "production_id": "2022-04-all-soldiers",
+      "session_number": 4,
+      "ensemble_ids": [
+        "gwangju-city-theatre"
+      ],
+      "work_ids": [
+        "all-soldiers-poor"
+      ],
+      "venue": "광주문화예술회관 소극장",
+      "conductor": null,
+      "soloists": null,
+      "series_number": "제18회",
+      "source_url": "https://gjart.gwangju.go.kr/ko/cmd.do?bnum=5637&boper=view&opencode=p0101",
+      "documentation_note": "공식 일정 4회. 원작 타지역 공연 다수, 광주 제작의 직접 명부 미확보.",
+      "performance_status": "historical_schedule_unverified"
+    },
+    {
+      "id": "2022-03-soon-ae-1",
+      "date": "2022-03-19",
+      "time": "19:30",
+      "title": "순애의 순정이, 없다",
+      "genre": "theatre",
+      "production_id": "2022-03-soon-ae",
+      "session_number": 1,
+      "ensemble_ids": [
+        "theatre-jindallaepine"
+      ],
+      "work_ids": [
+        "soon-ae"
+      ],
+      "venue": "광주문화예술회관 소극장",
+      "conductor": null,
+      "soloists": null,
+      "series_number": "제36회 광주연극제",
+      "source_url": "https://www.newsis.com/view/NISX20220309_0001787381",
+      "documentation_note": "공연 예고 및 극단 채널 일정. 2016년 거창 대학생연극제에서도 동명 공연 출연한 이승학 확인, 2022년 특정 제작 출연은 미확인. 약력 원문 표기 변형 보존.",
+      "performance_status": "historical_schedule_unverified"
+    },
+    {
+      "id": "2021-10-koryoin-1",
+      "date": "2021-10-09",
+      "time": "17:00",
+      "title": "나는 고려인이다",
+      "genre": "theatre",
+      "production_id": "2021-10-koryoin",
+      "session_number": 1,
+      "ensemble_ids": [
+        "project-i-am-koryoin"
+      ],
+      "work_ids": [
+        "i-am-koryoin"
+      ],
+      "venue": "국립아시아문화전당 예술극장 극장2",
+      "conductor": null,
+      "soloists": null,
+      "duration_minutes": 75,
+      "source_url": "https://www.acc.go.kr/main/performance.do?PID=0102&action=Read&bnkey=EM_0000004589",
+      "documentation_note": "ACC 공식 명부의 일반 출연 20명만 전사. 특별출연 4개 항목 별도 보존. 공연 자체는 복합 퍼포먼스이며 출연자의 세부 장르·배역 미확인. 고정 극단 소속 추정 금지. 2017년 초연 이후 반복 제작.",
+      "performance_status": "historical_schedule_unverified"
+    },
+    {
+      "id": "2018-12-home-1",
+      "date": "2018-12-06",
+      "time": "19:30",
+      "title": "나의 살던 고향 — 1회차",
+      "genre": "theatre",
+      "production_id": "2018-12-home",
+      "session_number": 1,
+      "ensemble_ids": [
+        "gwangju-city-theatre"
+      ],
+      "work_ids": [
+        "my-old-home"
+      ],
+      "venue": "광주문화예술회관 소극장",
+      "conductor": null,
+      "soloists": null,
+      "series_number": "제12회",
+      "source_url": "https://gjart.gwangju.go.kr/ko/cmd.do?opencode=p05074&seyear=2018",
+      "documentation_note": "공식 일정 및 2018.11.28 프라임경제 보도. 오디션 선발 배우 22명 중 기사에서 실명 확인된 5명만 부분 명부. 2014·2021 재공연 존재.",
+      "performance_status": "historical_schedule_unverified"
+    },
+    {
+      "id": "2018-12-home-2",
+      "date": "2018-12-07",
+      "time": "19:30",
+      "title": "나의 살던 고향 — 2회차",
+      "genre": "theatre",
+      "production_id": "2018-12-home",
+      "session_number": 2,
+      "ensemble_ids": [
+        "gwangju-city-theatre"
+      ],
+      "work_ids": [
+        "my-old-home"
+      ],
+      "venue": "광주문화예술회관 소극장",
+      "conductor": null,
+      "soloists": null,
+      "series_number": "제12회",
+      "source_url": "https://gjart.gwangju.go.kr/ko/cmd.do?opencode=p05074&seyear=2018",
+      "documentation_note": "공식 일정 및 2018.11.28 프라임경제 보도. 오디션 선발 배우 22명 중 기사에서 실명 확인된 5명만 부분 명부. 2014·2021 재공연 존재.",
+      "performance_status": "historical_schedule_unverified"
+    },
+    {
+      "id": "2018-12-home-3",
+      "date": "2018-12-08",
+      "time": "15:00",
+      "title": "나의 살던 고향 — 3회차",
+      "genre": "theatre",
+      "production_id": "2018-12-home",
+      "session_number": 3,
+      "ensemble_ids": [
+        "gwangju-city-theatre"
+      ],
+      "work_ids": [
+        "my-old-home"
+      ],
+      "venue": "광주문화예술회관 소극장",
+      "conductor": null,
+      "soloists": null,
+      "series_number": "제12회",
+      "source_url": "https://gjart.gwangju.go.kr/ko/cmd.do?opencode=p05074&seyear=2018",
+      "documentation_note": "공식 일정 및 2018.11.28 프라임경제 보도. 오디션 선발 배우 22명 중 기사에서 실명 확인된 5명만 부분 명부. 2014·2021 재공연 존재.",
+      "performance_status": "historical_schedule_unverified"
+    },
+    {
+      "id": "2018-12-home-4",
+      "date": "2018-12-08",
+      "time": "19:30",
+      "title": "나의 살던 고향 — 4회차",
+      "genre": "theatre",
+      "production_id": "2018-12-home",
+      "session_number": 4,
+      "ensemble_ids": [
+        "gwangju-city-theatre"
+      ],
+      "work_ids": [
+        "my-old-home"
+      ],
+      "venue": "광주문화예술회관 소극장",
+      "conductor": null,
+      "soloists": null,
+      "series_number": "제12회",
+      "source_url": "https://gjart.gwangju.go.kr/ko/cmd.do?opencode=p05074&seyear=2018",
+      "documentation_note": "공식 일정 및 2018.11.28 프라임경제 보도. 오디션 선발 배우 22명 중 기사에서 실명 확인된 5명만 부분 명부. 2014·2021 재공연 존재.",
+      "performance_status": "historical_schedule_unverified"
+    },
+    {
+      "id": "2018-09-monkey-1",
+      "date": "2018-09-06",
+      "time": "19:30",
+      "title": "멍키열전 — 1회차",
+      "genre": "theatre",
+      "production_id": "2018-09-monkey",
+      "session_number": 1,
+      "ensemble_ids": [
+        "gwangju-city-theatre"
+      ],
+      "work_ids": [
+        "monkey-tales"
+      ],
+      "venue": "광주문화예술회관 소극장",
+      "conductor": null,
+      "soloists": null,
+      "series_number": "제11회",
+      "source_url": "https://gjart.gwangju.go.kr/ko/cmd.do?opencode=p05074&seyear=2018",
+      "documentation_note": "공식 일정 4회. 정일행 약력의 해당 제목은 기존 전사 재판독 표시 있어 후보 유지.",
+      "performance_status": "historical_schedule_unverified"
+    },
+    {
+      "id": "2018-09-monkey-2",
+      "date": "2018-09-07",
+      "time": "19:30",
+      "title": "멍키열전 — 2회차",
+      "genre": "theatre",
+      "production_id": "2018-09-monkey",
+      "session_number": 2,
+      "ensemble_ids": [
+        "gwangju-city-theatre"
+      ],
+      "work_ids": [
+        "monkey-tales"
+      ],
+      "venue": "광주문화예술회관 소극장",
+      "conductor": null,
+      "soloists": null,
+      "series_number": "제11회",
+      "source_url": "https://gjart.gwangju.go.kr/ko/cmd.do?opencode=p05074&seyear=2018",
+      "documentation_note": "공식 일정 4회. 정일행 약력의 해당 제목은 기존 전사 재판독 표시 있어 후보 유지.",
+      "performance_status": "historical_schedule_unverified"
+    },
+    {
+      "id": "2018-09-monkey-3",
+      "date": "2018-09-08",
+      "time": "16:00",
+      "title": "멍키열전 — 3회차",
+      "genre": "theatre",
+      "production_id": "2018-09-monkey",
+      "session_number": 3,
+      "ensemble_ids": [
+        "gwangju-city-theatre"
+      ],
+      "work_ids": [
+        "monkey-tales"
+      ],
+      "venue": "광주문화예술회관 소극장",
+      "conductor": null,
+      "soloists": null,
+      "series_number": "제11회",
+      "source_url": "https://gjart.gwangju.go.kr/ko/cmd.do?opencode=p05074&seyear=2018",
+      "documentation_note": "공식 일정 4회. 정일행 약력의 해당 제목은 기존 전사 재판독 표시 있어 후보 유지.",
+      "performance_status": "historical_schedule_unverified"
+    },
+    {
+      "id": "2018-09-monkey-4",
+      "date": "2018-09-08",
+      "time": "19:30",
+      "title": "멍키열전 — 4회차",
+      "genre": "theatre",
+      "production_id": "2018-09-monkey",
+      "session_number": 4,
+      "ensemble_ids": [
+        "gwangju-city-theatre"
+      ],
+      "work_ids": [
+        "monkey-tales"
+      ],
+      "venue": "광주문화예술회관 소극장",
+      "conductor": null,
+      "soloists": null,
+      "series_number": "제11회",
+      "source_url": "https://gjart.gwangju.go.kr/ko/cmd.do?opencode=p05074&seyear=2018",
+      "documentation_note": "공식 일정 4회. 정일행 약력의 해당 제목은 기존 전사 재판독 표시 있어 후보 유지.",
+      "performance_status": "historical_schedule_unverified"
     }
   ],
   "works": [
@@ -1381,6 +1820,71 @@
       "author": "박근형",
       "composer": null,
       "genre": "theatre"
+    },
+    {
+      "id": "black-noise",
+      "title": "흑색소음",
+      "author": "최민",
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "dragon-hunters",
+      "title": "용을 잡는 사람들",
+      "author": "김규남",
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "crime-punishment",
+      "title": "죄와 벌",
+      "author": "표도르 도스토옙스키",
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "flower-daughter-in-law",
+      "title": "꽃며느리",
+      "author": "김창일",
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "all-soldiers-poor",
+      "title": "모든 군인은 불쌍하다",
+      "author": "박근형",
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "soon-ae",
+      "title": "순애의 순정이, 없다",
+      "author": null,
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "i-am-koryoin",
+      "title": "나는 고려인이다",
+      "author": null,
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "my-old-home",
+      "title": "나의 살던 고향",
+      "author": "손톤 와일더",
+      "composer": null,
+      "genre": "theatre",
+      "source_work": "우리 읍내",
+      "adapter": "강남진"
+    },
+    {
+      "id": "monkey-tales",
+      "title": "멍키열전",
+      "author": null,
+      "composer": null,
+      "genre": "theatre"
     }
   ],
   "roster_ids": [
@@ -1416,7 +1920,10 @@
     "2026-07-oscar-cast",
     "2026-07-oldman-cast",
     "2025-11-woyzeck-cast",
-    "2025-11-oldman-cast"
+    "2025-11-oldman-cast",
+    "2024-10-oscar-cast",
+    "2021-10-koryoin-cast",
+    "2018-12-home-cast"
   ],
   "persons": [],
   "production_credit_ids": [
@@ -1668,6 +2175,378 @@
               }
             ],
             "note": "공식 일정 확인. 약력상 참여 후보 4명은 별도 후보 장부에만 기록; 해당 제작 출연 명부 미확보."
+          }
+        ]
+      },
+      {
+        "id": "2026-11-29-hamlet-backfill-02",
+        "source_roster_ids": [
+          "gwangju-city-theatre-hamlet",
+          "gwangju-city-theatre-girls",
+          "gwangju-city-theatre-tartuffe"
+        ],
+        "excluded_roster_ids": [
+          "national-theatre-company-korea-frank-and-stein"
+        ],
+        "productions": [
+          {
+            "production_id": "2025-03-flower",
+            "title": "꽃며느리",
+            "schedule_source": "https://m.artcnt.co.kr/detail/YynMGG/739383",
+            "cast_source": null,
+            "roster_id": null,
+            "links": [
+              {
+                "record_id": "gwangju-city-theatre-girls-008",
+                "title": "꽃며느리",
+                "name": "이유진",
+                "status": "candidate",
+                "source_url": "https://m.artcnt.co.kr/detail/YynMGG/739383"
+              }
+            ],
+            "note": "폐막 보도에서 개최 확인. 개별 시각·전체 회차 수 및 명부 미확인."
+          },
+          {
+            "production_id": "2025-03-dragon",
+            "title": "용을 잡는 사람들",
+            "schedule_source": "https://m.artcnt.co.kr/detail/YynMGG/739383",
+            "cast_source": null,
+            "roster_id": null,
+            "links": [
+              {
+                "record_id": "gwangju-city-theatre-hamlet-012",
+                "title": "용을 잡는 사람들",
+                "name": "강현구",
+                "status": "candidate",
+                "source_url": "https://m.artcnt.co.kr/detail/YynMGG/739383"
+              }
+            ],
+            "note": "폐막 기사에서 개최 확인. 연출 오설균. 시각·전체 회차 수 및 명부 미확인."
+          },
+          {
+            "production_id": "2025-03-black-noise",
+            "title": "흑색소음",
+            "schedule_source": "https://m.artcnt.co.kr/detail/YynMGG/739383",
+            "cast_source": null,
+            "roster_id": null,
+            "links": [
+              {
+                "record_id": "gwangju-city-theatre-hamlet-001",
+                "title": "흑색소음",
+                "name": "이승학",
+                "status": "candidate",
+                "source_url": "https://m.artcnt.co.kr/detail/YynMGG/739383"
+              },
+              {
+                "record_id": "gwangju-city-theatre-girls-003",
+                "title": "흑색소음",
+                "name": "김형욱",
+                "status": "candidate",
+                "source_url": "https://m.artcnt.co.kr/detail/YynMGG/739383"
+              },
+              {
+                "record_id": "gwangju-city-theatre-girls-006",
+                "title": "흑색소음",
+                "name": "오창선",
+                "status": "candidate",
+                "source_url": "https://m.artcnt.co.kr/detail/YynMGG/739383"
+              }
+            ],
+            "note": "폐막 보도에서 개최 및 대상 수상 확인. 작·연출 최민. 인천 본선 2025-07-17은 별도 지역 공연이며 이번 광주 회차에 합산하지 않음. 시각·명부 미확인."
+          },
+          {
+            "production_id": "2025-03-crime",
+            "title": "죄와 벌",
+            "schedule_source": "https://m.artcnt.co.kr/detail/YynMGG/739383",
+            "cast_source": null,
+            "roster_id": null,
+            "links": [
+              {
+                "record_id": "gwangju-city-theatre-hamlet-011",
+                "title": "죄와벌",
+                "name": "조홍일",
+                "status": "candidate",
+                "source_url": "https://m.artcnt.co.kr/detail/YynMGG/739383"
+              },
+              {
+                "record_id": "gwangju-city-theatre-hamlet-015",
+                "title": "죄와벌",
+                "name": "김수옥",
+                "status": "candidate",
+                "source_url": "https://m.artcnt.co.kr/detail/YynMGG/739383"
+              },
+              {
+                "record_id": "gwangju-city-theatre-girls-009",
+                "title": "죄와 벌",
+                "name": "이종경",
+                "status": "candidate",
+                "source_url": "https://m.artcnt.co.kr/detail/YynMGG/739383"
+              },
+              {
+                "record_id": "gwangju-city-theatre-tartuffe-004",
+                "title": "죄와 벌",
+                "name": "문창주",
+                "status": "candidate",
+                "source_url": "https://m.artcnt.co.kr/detail/YynMGG/739383"
+              }
+            ],
+            "note": "폐막 보도에서 개최 확인. 연출 김민호. 제목이 흔하므로 약력 후보 연결 신뢰도 낮음. 시각·전체 회차 수·명부 미확인."
+          },
+          {
+            "production_id": "2024-10-oscar",
+            "title": "오스카와 장미할머니",
+            "schedule_source": "https://gjart.gwangju.go.kr/ko/cmd.do?bnum=8134&boper=view&opencode=p05074",
+            "cast_source": "https://yeonmuduck.com/shows/32412",
+            "roster_id": "2024-10-oscar-cast",
+            "links": [
+              {
+                "record_id": "gwangju-city-theatre-hamlet-003",
+                "title": "오스카와 장미할머니",
+                "name": "윤미란",
+                "status": "matching_cast",
+                "source_url": "https://yeonmuduck.com/shows/32412",
+                "target_record_id": "2024-10-oscar-cast-002"
+              },
+              {
+                "record_id": "gwangju-city-theatre-tartuffe-007",
+                "title": "오스카와 장미할머니",
+                "name": "김여름",
+                "status": "matching_cast",
+                "source_url": "https://yeonmuduck.com/shows/32412",
+                "target_record_id": "2024-10-oscar-cast-003"
+              }
+            ],
+            "note": "공식 일정 및 KOPIS 재제공 출연 명단 5명. 2024년 순회 10/5,7,8 별도 공연은 이번 회차에 합산하지 않음. 2026년 재공연과 캐스트 다름."
+          },
+          {
+            "production_id": "2022-04-all-soldiers",
+            "title": "모든 군인은 불쌍하다",
+            "schedule_source": "https://gjart.gwangju.go.kr/ko/cmd.do?bnum=5637&boper=view&opencode=p0101",
+            "cast_source": null,
+            "roster_id": null,
+            "links": [
+              {
+                "record_id": "gwangju-city-theatre-hamlet-006",
+                "title": "모든 군인은 불쌍하다",
+                "name": "이지은",
+                "status": "candidate",
+                "source_url": "https://gjart.gwangju.go.kr/ko/cmd.do?bnum=5637&boper=view&opencode=p0101"
+              },
+              {
+                "record_id": "gwangju-city-theatre-hamlet-007",
+                "title": "모든 군인은 불쌍하다",
+                "name": "이영환",
+                "status": "candidate",
+                "source_url": "https://gjart.gwangju.go.kr/ko/cmd.do?bnum=5637&boper=view&opencode=p0101"
+              },
+              {
+                "record_id": "gwangju-city-theatre-hamlet-013",
+                "title": "모든 군인은 불쌍하다",
+                "name": "채윤정",
+                "status": "candidate",
+                "source_url": "https://gjart.gwangju.go.kr/ko/cmd.do?bnum=5637&boper=view&opencode=p0101"
+              },
+              {
+                "record_id": "gwangju-city-theatre-girls-010",
+                "title": "모든 군인은 불쌍하다",
+                "name": "이지은",
+                "status": "candidate",
+                "source_url": "https://gjart.gwangju.go.kr/ko/cmd.do?bnum=5637&boper=view&opencode=p0101"
+              },
+              {
+                "record_id": "gwangju-city-theatre-tartuffe-003",
+                "title": "모든 군인은 불쌍하다",
+                "name": "이지은",
+                "status": "candidate",
+                "source_url": "https://gjart.gwangju.go.kr/ko/cmd.do?bnum=5637&boper=view&opencode=p0101"
+              },
+              {
+                "record_id": "gwangju-city-theatre-tartuffe-009",
+                "title": "모든 군인은 불쌍하다",
+                "name": "양동진",
+                "status": "candidate",
+                "source_url": "https://gjart.gwangju.go.kr/ko/cmd.do?bnum=5637&boper=view&opencode=p0101"
+              }
+            ],
+            "note": "공식 일정 4회. 원작 타지역 공연 다수, 광주 제작의 직접 명부 미확보."
+          },
+          {
+            "production_id": "2022-03-soon-ae",
+            "title": "순애의 순정이, 없다",
+            "schedule_source": "https://www.newsis.com/view/NISX20220309_0001787381",
+            "cast_source": null,
+            "roster_id": null,
+            "links": [
+              {
+                "record_id": "gwangju-city-theatre-hamlet-001",
+                "title": "순애의 순정은 없다",
+                "name": "이승학",
+                "status": "candidate",
+                "source_url": "https://www.newsis.com/view/NISX20220309_0001787381"
+              },
+              {
+                "record_id": "gwangju-city-theatre-girls-006",
+                "title": "순애의 순정이 없다",
+                "name": "오창선",
+                "status": "candidate",
+                "source_url": "https://www.newsis.com/view/NISX20220309_0001787381"
+              }
+            ],
+            "note": "공연 예고 및 극단 채널 일정. 2016년 거창 대학생연극제에서도 동명 공연 출연한 이승학 확인, 2022년 특정 제작 출연은 미확인. 약력 원문 표기 변형 보존."
+          },
+          {
+            "production_id": "2021-10-koryoin",
+            "title": "나는 고려인이다",
+            "schedule_source": "https://www.acc.go.kr/main/performance.do?PID=0102&action=Read&bnkey=EM_0000004589",
+            "cast_source": "https://www.acc.go.kr/main/performance.do?PID=0102&action=Read&bnkey=EM_0000004589",
+            "roster_id": "2021-10-koryoin-cast",
+            "links": [
+              {
+                "record_id": "gwangju-city-theatre-girls-006",
+                "title": "나는 고려인이다",
+                "name": "오창선",
+                "status": "matching_cast",
+                "source_url": "https://www.acc.go.kr/main/performance.do?PID=0102&action=Read&bnkey=EM_0000004589",
+                "target_record_id": "2021-10-koryoin-cast-020"
+              }
+            ],
+            "note": "ACC 공식 명부의 일반 출연 20명만 전사. 특별출연 4개 항목 별도 보존. 공연 자체는 복합 퍼포먼스이며 출연자의 세부 장르·배역 미확인. 고정 극단 소속 추정 금지. 2017년 초연 이후 반복 제작."
+          },
+          {
+            "production_id": "2018-12-home",
+            "title": "나의 살던 고향",
+            "schedule_source": "https://gjart.gwangju.go.kr/ko/cmd.do?opencode=p05074&seyear=2018",
+            "cast_source": "https://www.newsprime.co.kr/news/article/?no=437900",
+            "roster_id": "2018-12-home-cast",
+            "links": [
+              {
+                "record_id": "gwangju-city-theatre-hamlet-005",
+                "title": "나의 살던 고향",
+                "name": "이명덕",
+                "status": "matching_cast",
+                "source_url": "https://www.newsprime.co.kr/news/article/?no=437900",
+                "target_record_id": "2018-12-home-cast-003"
+              },
+              {
+                "record_id": "gwangju-city-theatre-girls-007",
+                "title": "나의 살던 고향",
+                "name": "이명덕",
+                "status": "matching_cast",
+                "source_url": "https://www.newsprime.co.kr/news/article/?no=437900",
+                "target_record_id": "2018-12-home-cast-003"
+              },
+              {
+                "record_id": "gwangju-city-theatre-hamlet-002",
+                "title": "나의 살던 고향",
+                "name": "최진영",
+                "status": "candidate",
+                "source_url": "https://gjart.gwangju.go.kr/ko/cmd.do?opencode=p05074&seyear=2018"
+              },
+              {
+                "record_id": "gwangju-city-theatre-hamlet-003",
+                "title": "나의 살던 고향",
+                "name": "윤미란",
+                "status": "candidate",
+                "source_url": "https://gjart.gwangju.go.kr/ko/cmd.do?opencode=p05074&seyear=2018"
+              },
+              {
+                "record_id": "gwangju-city-theatre-girls-012",
+                "title": "나의 살던 고향",
+                "name": "정일행",
+                "status": "candidate",
+                "source_url": "https://gjart.gwangju.go.kr/ko/cmd.do?opencode=p05074&seyear=2018"
+              }
+            ],
+            "note": "공식 일정 및 2018.11.28 프라임경제 보도. 오디션 선발 배우 22명 중 기사에서 실명 확인된 5명만 부분 명부. 2014·2021 재공연 존재."
+          },
+          {
+            "production_id": "2018-09-monkey",
+            "title": "멍키열전",
+            "schedule_source": "https://gjart.gwangju.go.kr/ko/cmd.do?opencode=p05074&seyear=2018",
+            "cast_source": null,
+            "roster_id": null,
+            "links": [
+              {
+                "record_id": "gwangju-city-theatre-girls-012",
+                "title": "멍키열전",
+                "name": "정일행",
+                "status": "candidate",
+                "source_url": "https://gjart.gwangju.go.kr/ko/cmd.do?opencode=p05074&seyear=2018"
+              }
+            ],
+            "note": "공식 일정 4회. 정일행 약력의 해당 제목은 기존 전사 재판독 표시 있어 후보 유지."
+          }
+        ],
+        "unresolved_leads": [
+          {
+            "title": "화평시장 CCTV",
+            "start_date": "2023-07-18",
+            "end_date": "2023-07-22",
+            "venue": "예술극장 통",
+            "source_url": "https://nuggets.kr/venues/%EC%98%88%EC%88%A0%EA%B7%B9%EC%9E%A5%20%ED%86%B5",
+            "note": "공연 기간 확인, 제작단체·회차별 일정과 명부 미확인. 극단 청춘 채널에 작품 영상 존재하나 해당 날짜 제작과 연결 미확정.",
+            "links": [
+              {
+                "record_id": "gwangju-city-theatre-hamlet-008",
+                "title": "화평시장cctv",
+                "name": "박영국",
+                "status": "candidate"
+              },
+              {
+                "record_id": "gwangju-city-theatre-girls-005",
+                "title": "화평시장 CCTV",
+                "name": "박영국",
+                "status": "candidate"
+              },
+              {
+                "record_id": "gwangju-city-theatre-girls-015",
+                "title": "화평시장 CCTV",
+                "name": "한중곤",
+                "status": "candidate"
+              }
+            ]
+          },
+          {
+            "title": "나의 살던 고향",
+            "start_date": "2021-11-25",
+            "end_date": "2021-11-27",
+            "ensemble_id": "gwangju-city-theatre",
+            "series_number": "제17회",
+            "venue": "광주문화예술회관 소극장",
+            "source_url": "https://gjart.gwangju.go.kr/ko/cmd.do?bnum=5109&boper=view&opencode=p0101",
+            "note": "공식 일정에 공연 기간은 있으나 회차별 시각·횟수 확인되지 않음. 2014·2018 재공연 존재. 회차 추정 등록 금지.",
+            "links": [
+              {
+                "record_id": "gwangju-city-theatre-hamlet-002",
+                "title": "나의 살던 고향",
+                "name": "최진영",
+                "status": "candidate"
+              },
+              {
+                "record_id": "gwangju-city-theatre-hamlet-003",
+                "title": "나의 살던 고향",
+                "name": "윤미란",
+                "status": "candidate"
+              },
+              {
+                "record_id": "gwangju-city-theatre-hamlet-005",
+                "title": "나의 살던 고향",
+                "name": "이명덕",
+                "status": "candidate"
+              },
+              {
+                "record_id": "gwangju-city-theatre-girls-007",
+                "title": "나의 살던 고향",
+                "name": "이명덕",
+                "status": "candidate"
+              },
+              {
+                "record_id": "gwangju-city-theatre-girls-012",
+                "title": "나의 살던 고향",
+                "name": "정일행",
+                "status": "candidate"
+              }
+            ]
           }
         ]
       }
