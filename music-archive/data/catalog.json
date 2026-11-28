@@ -580,6 +580,36 @@
       "id": "gwangju-city-youth-choir",
       "name": "광주시립소년소녀합창단",
       "type": "musical"
+    },
+    {
+      "id": "mijiae-theatre",
+      "name": "미지愛시어터",
+      "type": "theatre"
+    },
+    {
+      "id": "kazakhstan-korean-theatre",
+      "name": "카자흐스탄공화국 국립 아카데미 고려극장",
+      "type": "theatre"
+    },
+    {
+      "id": "theatre-jayumadang",
+      "name": "자유마당",
+      "type": "theatre"
+    },
+    {
+      "id": "theatre-sori",
+      "name": "극단 소리",
+      "type": "theatre"
+    },
+    {
+      "id": "bubble-dragon",
+      "name": "버블드래곤",
+      "type": "theatre"
+    },
+    {
+      "id": "dream-theatre-gwangju-donggu",
+      "name": "꿈의 극단 광주 동구",
+      "type": "theatre"
     }
   ],
   "concerts": [
@@ -11309,6 +11339,613 @@
       "source_url": "https://www.gjcf.or.kr/resources/img/upload/120/1965yu4vq5l0209.pdf",
       "documentation_note": "2013 광주문화재단 백서 PDF 147~148쪽. 2일간 2회 개최, 출연 30여명, 관객 3,000여명, 유희성 연출. 박윤모 감독 주축으로 참여. 시각 및 전체 명부 미확인. 2014 제작과 별도.",
       "performance_status": "held_reported"
+    },
+    {
+      "id": "2026-peace-wilderness-fish-1",
+      "date": "2026-10-16",
+      "time": "19:30",
+      "title": "황야의 물고기",
+      "genre": "theatre",
+      "production_id": "2026-peace-wilderness-fish",
+      "session_number": 1,
+      "ensemble_ids": [
+        "mijiae-theatre"
+      ],
+      "work_ids": [
+        "2026-peace-wilderness-fish-work"
+      ],
+      "venue": "ACC 예술극장 극장2",
+      "venue_ids": [
+        "acc-theater-2"
+      ],
+      "venue_source": "https://www.acc.go.kr/main/performance.do?PID=0102&action=Read&bnkey=EM_0000010156",
+      "conductor": null,
+      "soloists": null,
+      "series_number": "제22회 광주국제평화연극제",
+      "source_url": "https://www.acc.go.kr/main/performance.do?PID=0102&action=Read&bnkey=EM_0000010156",
+      "documentation_note": "국내 초청 개막작. 작 선욱현, 연출 정상훈. ACC 공식 편성.",
+      "performance_status": "historical_schedule_unverified"
+    },
+    {
+      "id": "2026-peace-heritage-1",
+      "date": "2026-10-18",
+      "time": "16:30",
+      "title": "유산",
+      "genre": "theatre",
+      "production_id": "2026-peace-heritage",
+      "session_number": 1,
+      "ensemble_ids": [
+        "kazakhstan-korean-theatre"
+      ],
+      "work_ids": [
+        "2026-peace-heritage-work"
+      ],
+      "venue": "ACC 예술극장 극장2",
+      "venue_ids": [
+        "acc-theater-2"
+      ],
+      "venue_source": "https://www.acc.go.kr/main/performance.do?PID=0102&action=Read&bnkey=EM_0000010156",
+      "conductor": null,
+      "soloists": null,
+      "series_number": "제22회 광주국제평화연극제",
+      "source_url": "https://www.acc.go.kr/main/performance.do?PID=0102&action=Read&bnkey=EM_0000010156",
+      "documentation_note": "폐막작. 원작 손 라브렌티·리 스타니슬라브, 연출 드미트리 스키르타. 한국어·카자흐어·러시아어.",
+      "performance_status": "historical_schedule_unverified"
+    },
+    {
+      "id": "2026-peace-guns-flowers-1",
+      "date": "2026-10-17",
+      "time": "16:00",
+      "title": "총과 꽃의 춤 — 1회차",
+      "genre": "theatre",
+      "production_id": "2026-peace-guns-flowers",
+      "session_number": 1,
+      "ensemble_ids": [],
+      "work_ids": [
+        "2026-peace-guns-flowers-work"
+      ],
+      "venue": "미로센터 미로극장 2관",
+      "venue_ids": [
+        "miro-theater-2"
+      ],
+      "venue_source": "https://www.culture.go.kr/localperform/amateur/perform/view.do?menuNo=400013&pblprfrSn=3944",
+      "conductor": null,
+      "soloists": null,
+      "series_number": "제22회 광주국제평화연극제",
+      "source_url": "https://www.culture.go.kr/localperform/amateur/perform/view.do?menuNo=400013&pblprfrSn=3944",
+      "documentation_note": "문화포털 편성 제목 미로극장2, 장소 메타데이터 궁동예술극장 상충. 편성 제목 우선, 재확인 필요. 단체·명부 미확보.",
+      "performance_status": "historical_schedule_unverified"
+    },
+    {
+      "id": "2026-peace-guns-flowers-2",
+      "date": "2026-10-18",
+      "time": "14:00",
+      "title": "총과 꽃의 춤 — 2회차",
+      "genre": "theatre",
+      "production_id": "2026-peace-guns-flowers",
+      "session_number": 2,
+      "ensemble_ids": [],
+      "work_ids": [
+        "2026-peace-guns-flowers-work"
+      ],
+      "venue": "미로센터 미로극장 2관",
+      "venue_ids": [
+        "miro-theater-2"
+      ],
+      "venue_source": "https://www.culture.go.kr/localperform/amateur/perform/view.do?menuNo=400013&pblprfrSn=3944",
+      "conductor": null,
+      "soloists": null,
+      "series_number": "제22회 광주국제평화연극제",
+      "source_url": "https://www.culture.go.kr/localperform/amateur/perform/view.do?menuNo=400013&pblprfrSn=3944",
+      "documentation_note": "문화포털 편성 제목 미로극장2, 장소 메타데이터 궁동예술극장 상충. 편성 제목 우선, 재확인 필요. 단체·명부 미확보.",
+      "performance_status": "historical_schedule_unverified"
+    },
+    {
+      "id": "2026-peace-chima-jeogori-1",
+      "date": "2026-10-17",
+      "time": "18:00",
+      "title": "치마저고리 — 1회차",
+      "genre": "theatre",
+      "production_id": "2026-peace-chima-jeogori",
+      "session_number": 1,
+      "ensemble_ids": [],
+      "work_ids": [
+        "2026-peace-chima-jeogori-work"
+      ],
+      "venue": "궁동예술극장",
+      "venue_ids": [],
+      "venue_source": "https://www.culture.go.kr/localperform/amateur/perform/view.do?menuNo=400013&pblprfrSn=3969",
+      "conductor": null,
+      "soloists": null,
+      "series_number": "제22회 광주국제평화연극제",
+      "source_url": "https://www.culture.go.kr/localperform/amateur/perform/view.do?menuNo=400013&pblprfrSn=3969",
+      "documentation_note": "문화포털 장소 궁동예술극장. 물리 공간 동일성 확인 전 미연결. 단체·명부 미확보.",
+      "performance_status": "historical_schedule_unverified"
+    },
+    {
+      "id": "2026-peace-chima-jeogori-2",
+      "date": "2026-10-18",
+      "time": "14:00",
+      "title": "치마저고리 — 2회차",
+      "genre": "theatre",
+      "production_id": "2026-peace-chima-jeogori",
+      "session_number": 2,
+      "ensemble_ids": [],
+      "work_ids": [
+        "2026-peace-chima-jeogori-work"
+      ],
+      "venue": "궁동예술극장",
+      "venue_ids": [],
+      "venue_source": "https://www.culture.go.kr/localperform/amateur/perform/view.do?menuNo=400013&pblprfrSn=3969",
+      "conductor": null,
+      "soloists": null,
+      "series_number": "제22회 광주국제평화연극제",
+      "source_url": "https://www.culture.go.kr/localperform/amateur/perform/view.do?menuNo=400013&pblprfrSn=3969",
+      "documentation_note": "문화포털 장소 궁동예술극장. 물리 공간 동일성 확인 전 미연결. 단체·명부 미확보.",
+      "performance_status": "historical_schedule_unverified"
+    },
+    {
+      "id": "2026-childfest-wolf-1",
+      "date": "2026-10-24",
+      "time": "11:00",
+      "title": "늑대야 친구하자 — 1회차",
+      "genre": "theatre",
+      "production_id": "2026-childfest-wolf",
+      "session_number": 1,
+      "ensemble_ids": [
+        "theatre-jayumadang"
+      ],
+      "work_ids": [
+        "2026-childfest-wolf-work"
+      ],
+      "venue": "ACC 어린이극장",
+      "venue_ids": [
+        "acc-child-theater"
+      ],
+      "venue_source": "https://www.accf.or.kr/main/product/detail/ko/433",
+      "conductor": null,
+      "soloists": null,
+      "series_number": "2026 빛고을 어린이 연극잔치",
+      "source_url": "https://www.accf.or.kr/main/product/detail/ko/433",
+      "documentation_note": "ACC 공식 초청작 편성. 명부 미확보. 주최자 파랑새와 실제 공연단체를 구별.",
+      "performance_status": "historical_schedule_unverified"
+    },
+    {
+      "id": "2026-childfest-wolf-2",
+      "date": "2026-10-24",
+      "time": "15:00",
+      "title": "늑대야 친구하자 — 2회차",
+      "genre": "theatre",
+      "production_id": "2026-childfest-wolf",
+      "session_number": 2,
+      "ensemble_ids": [
+        "theatre-jayumadang"
+      ],
+      "work_ids": [
+        "2026-childfest-wolf-work"
+      ],
+      "venue": "ACC 어린이극장",
+      "venue_ids": [
+        "acc-child-theater"
+      ],
+      "venue_source": "https://www.accf.or.kr/main/product/detail/ko/433",
+      "conductor": null,
+      "soloists": null,
+      "series_number": "2026 빛고을 어린이 연극잔치",
+      "source_url": "https://www.accf.or.kr/main/product/detail/ko/433",
+      "documentation_note": "ACC 공식 초청작 편성. 명부 미확보. 주최자 파랑새와 실제 공연단체를 구별.",
+      "performance_status": "historical_schedule_unverified"
+    },
+    {
+      "id": "2026-childfest-tanti-1",
+      "date": "2026-10-25",
+      "time": "11:00",
+      "title": "용감한 탄티 — 1회차",
+      "genre": "theatre",
+      "production_id": "2026-childfest-tanti",
+      "session_number": 1,
+      "ensemble_ids": [
+        "theatre-parangsae"
+      ],
+      "work_ids": [
+        "2026-childfest-tanti-work"
+      ],
+      "venue": "ACC 어린이극장",
+      "venue_ids": [
+        "acc-child-theater"
+      ],
+      "venue_source": "https://www.accf.or.kr/main/product/detail/ko/433",
+      "conductor": null,
+      "soloists": null,
+      "series_number": "2026 빛고을 어린이 연극잔치",
+      "source_url": "https://www.accf.or.kr/main/product/detail/ko/433",
+      "documentation_note": "ACC 공식 초청작 편성. 명부 미확보. 주최자 파랑새와 실제 공연단체를 구별.",
+      "performance_status": "historical_schedule_unverified"
+    },
+    {
+      "id": "2026-childfest-tanti-2",
+      "date": "2026-10-25",
+      "time": "15:00",
+      "title": "용감한 탄티 — 2회차",
+      "genre": "theatre",
+      "production_id": "2026-childfest-tanti",
+      "session_number": 2,
+      "ensemble_ids": [
+        "theatre-parangsae"
+      ],
+      "work_ids": [
+        "2026-childfest-tanti-work"
+      ],
+      "venue": "ACC 어린이극장",
+      "venue_ids": [
+        "acc-child-theater"
+      ],
+      "venue_source": "https://www.accf.or.kr/main/product/detail/ko/433",
+      "conductor": null,
+      "soloists": null,
+      "series_number": "2026 빛고을 어린이 연극잔치",
+      "source_url": "https://www.accf.or.kr/main/product/detail/ko/433",
+      "documentation_note": "ACC 공식 초청작 편성. 명부 미확보. 주최자 파랑새와 실제 공연단체를 구별.",
+      "performance_status": "historical_schedule_unverified"
+    },
+    {
+      "id": "2026-childfest-frog-1",
+      "date": "2026-10-31",
+      "time": "11:00",
+      "title": "거꾸로 청개구리 — 1회차",
+      "genre": "theatre",
+      "production_id": "2026-childfest-frog",
+      "session_number": 1,
+      "ensemble_ids": [
+        "theatre-sori"
+      ],
+      "work_ids": [
+        "2026-childfest-frog-work"
+      ],
+      "venue": "미로센터 미로극장 1관",
+      "venue_ids": [
+        "miro-theater-1"
+      ],
+      "venue_source": "https://www.accf.or.kr/main/product/detail/ko/433",
+      "conductor": null,
+      "soloists": null,
+      "series_number": "2026 빛고을 어린이 연극잔치",
+      "source_url": "https://www.accf.or.kr/main/product/detail/ko/433",
+      "documentation_note": "ACC 공식 초청작 편성. 명부 미확보. 주최자 파랑새와 실제 공연단체를 구별.",
+      "performance_status": "historical_schedule_unverified"
+    },
+    {
+      "id": "2026-childfest-frog-2",
+      "date": "2026-10-31",
+      "time": "15:00",
+      "title": "거꾸로 청개구리 — 2회차",
+      "genre": "theatre",
+      "production_id": "2026-childfest-frog",
+      "session_number": 2,
+      "ensemble_ids": [
+        "theatre-sori"
+      ],
+      "work_ids": [
+        "2026-childfest-frog-work"
+      ],
+      "venue": "미로센터 미로극장 1관",
+      "venue_ids": [
+        "miro-theater-1"
+      ],
+      "venue_source": "https://www.accf.or.kr/main/product/detail/ko/433",
+      "conductor": null,
+      "soloists": null,
+      "series_number": "2026 빛고을 어린이 연극잔치",
+      "source_url": "https://www.accf.or.kr/main/product/detail/ko/433",
+      "documentation_note": "ACC 공식 초청작 편성. 명부 미확보. 주최자 파랑새와 실제 공연단체를 구별.",
+      "performance_status": "historical_schedule_unverified"
+    },
+    {
+      "id": "2026-childfest-nap-1",
+      "date": "2026-11-01",
+      "time": "11:00",
+      "title": "방울이의 낮잠여행 — 1회차",
+      "genre": "theatre",
+      "production_id": "2026-childfest-nap",
+      "session_number": 1,
+      "ensemble_ids": [
+        "bubble-dragon"
+      ],
+      "work_ids": [
+        "2026-childfest-nap-work"
+      ],
+      "venue": "미로센터 미로극장 1관",
+      "venue_ids": [
+        "miro-theater-1"
+      ],
+      "venue_source": "https://www.accf.or.kr/main/product/detail/ko/433",
+      "conductor": null,
+      "soloists": null,
+      "series_number": "2026 빛고을 어린이 연극잔치",
+      "source_url": "https://www.accf.or.kr/main/product/detail/ko/433",
+      "documentation_note": "ACC 공식 초청작 편성. 명부 미확보. 주최자 파랑새와 실제 공연단체를 구별.",
+      "performance_status": "historical_schedule_unverified"
+    },
+    {
+      "id": "2026-childfest-nap-2",
+      "date": "2026-11-01",
+      "time": "15:00",
+      "title": "방울이의 낮잠여행 — 2회차",
+      "genre": "theatre",
+      "production_id": "2026-childfest-nap",
+      "session_number": 2,
+      "ensemble_ids": [
+        "bubble-dragon"
+      ],
+      "work_ids": [
+        "2026-childfest-nap-work"
+      ],
+      "venue": "미로센터 미로극장 1관",
+      "venue_ids": [
+        "miro-theater-1"
+      ],
+      "venue_source": "https://www.accf.or.kr/main/product/detail/ko/433",
+      "conductor": null,
+      "soloists": null,
+      "series_number": "2026 빛고을 어린이 연극잔치",
+      "source_url": "https://www.accf.or.kr/main/product/detail/ko/433",
+      "documentation_note": "ACC 공식 초청작 편성. 명부 미확보. 주최자 파랑새와 실제 공연단체를 구별.",
+      "performance_status": "historical_schedule_unverified"
+    },
+    {
+      "id": "2026-family-rapunzel-mar-1",
+      "date": "2026-03-28",
+      "time": "11:00",
+      "title": "라푼젤 — 1회차",
+      "genre": "musical",
+      "production_id": "2026-family-rapunzel-mar",
+      "session_number": 1,
+      "ensemble_ids": [],
+      "work_ids": [
+        "2026-family-rapunzel-mar-work"
+      ],
+      "venue": "5·18기념문화센터 민주홀",
+      "venue_ids": [
+        "gwangju-518-democracy-hall"
+      ],
+      "venue_source": "https://m.ticket.yes24.com/Notice/17183",
+      "conductor": null,
+      "soloists": null,
+      "source_url": "https://m.ticket.yes24.com/Notice/17183",
+      "documentation_note": "YES24 주최·주관 좋은사람들, 광주 조이컬쳐 카카오 채널 할인. 제작·출연단체 미확인. 6월 동명 공연과 별개 후보.",
+      "performance_status": "historical_schedule_unverified"
+    },
+    {
+      "id": "2026-family-rapunzel-mar-2",
+      "date": "2026-03-28",
+      "time": "13:00",
+      "title": "라푼젤 — 2회차",
+      "genre": "musical",
+      "production_id": "2026-family-rapunzel-mar",
+      "session_number": 2,
+      "ensemble_ids": [],
+      "work_ids": [
+        "2026-family-rapunzel-mar-work"
+      ],
+      "venue": "5·18기념문화센터 민주홀",
+      "venue_ids": [
+        "gwangju-518-democracy-hall"
+      ],
+      "venue_source": "https://m.ticket.yes24.com/Notice/17183",
+      "conductor": null,
+      "soloists": null,
+      "source_url": "https://m.ticket.yes24.com/Notice/17183",
+      "documentation_note": "YES24 주최·주관 좋은사람들, 광주 조이컬쳐 카카오 채널 할인. 제작·출연단체 미확인. 6월 동명 공연과 별개 후보.",
+      "performance_status": "historical_schedule_unverified"
+    },
+    {
+      "id": "2026-family-rapunzel-mar-3",
+      "date": "2026-03-28",
+      "time": "15:00",
+      "title": "라푼젤 — 3회차",
+      "genre": "musical",
+      "production_id": "2026-family-rapunzel-mar",
+      "session_number": 3,
+      "ensemble_ids": [],
+      "work_ids": [
+        "2026-family-rapunzel-mar-work"
+      ],
+      "venue": "5·18기념문화센터 민주홀",
+      "venue_ids": [
+        "gwangju-518-democracy-hall"
+      ],
+      "venue_source": "https://m.ticket.yes24.com/Notice/17183",
+      "conductor": null,
+      "soloists": null,
+      "source_url": "https://m.ticket.yes24.com/Notice/17183",
+      "documentation_note": "YES24 주최·주관 좋은사람들, 광주 조이컬쳐 카카오 채널 할인. 제작·출연단체 미확인. 6월 동명 공연과 별개 후보.",
+      "performance_status": "historical_schedule_unverified"
+    },
+    {
+      "id": "2026-family-rapunzel-mar-4",
+      "date": "2026-03-29",
+      "time": "11:00",
+      "title": "라푼젤 — 4회차",
+      "genre": "musical",
+      "production_id": "2026-family-rapunzel-mar",
+      "session_number": 4,
+      "ensemble_ids": [],
+      "work_ids": [
+        "2026-family-rapunzel-mar-work"
+      ],
+      "venue": "5·18기념문화센터 민주홀",
+      "venue_ids": [
+        "gwangju-518-democracy-hall"
+      ],
+      "venue_source": "https://m.ticket.yes24.com/Notice/17183",
+      "conductor": null,
+      "soloists": null,
+      "source_url": "https://m.ticket.yes24.com/Notice/17183",
+      "documentation_note": "YES24 주최·주관 좋은사람들, 광주 조이컬쳐 카카오 채널 할인. 제작·출연단체 미확인. 6월 동명 공연과 별개 후보.",
+      "performance_status": "historical_schedule_unverified"
+    },
+    {
+      "id": "2026-family-rapunzel-mar-5",
+      "date": "2026-03-29",
+      "time": "13:00",
+      "title": "라푼젤 — 5회차",
+      "genre": "musical",
+      "production_id": "2026-family-rapunzel-mar",
+      "session_number": 5,
+      "ensemble_ids": [],
+      "work_ids": [
+        "2026-family-rapunzel-mar-work"
+      ],
+      "venue": "5·18기념문화센터 민주홀",
+      "venue_ids": [
+        "gwangju-518-democracy-hall"
+      ],
+      "venue_source": "https://m.ticket.yes24.com/Notice/17183",
+      "conductor": null,
+      "soloists": null,
+      "source_url": "https://m.ticket.yes24.com/Notice/17183",
+      "documentation_note": "YES24 주최·주관 좋은사람들, 광주 조이컬쳐 카카오 채널 할인. 제작·출연단체 미확인. 6월 동명 공연과 별개 후보.",
+      "performance_status": "historical_schedule_unverified"
+    },
+    {
+      "id": "2026-family-rapunzel-mar-6",
+      "date": "2026-03-29",
+      "time": "15:00",
+      "title": "라푼젤 — 6회차",
+      "genre": "musical",
+      "production_id": "2026-family-rapunzel-mar",
+      "session_number": 6,
+      "ensemble_ids": [],
+      "work_ids": [
+        "2026-family-rapunzel-mar-work"
+      ],
+      "venue": "5·18기념문화센터 민주홀",
+      "venue_ids": [
+        "gwangju-518-democracy-hall"
+      ],
+      "venue_source": "https://m.ticket.yes24.com/Notice/17183",
+      "conductor": null,
+      "soloists": null,
+      "source_url": "https://m.ticket.yes24.com/Notice/17183",
+      "documentation_note": "YES24 주최·주관 좋은사람들, 광주 조이컬쳐 카카오 채널 할인. 제작·출연단체 미확인. 6월 동명 공연과 별개 후보.",
+      "performance_status": "historical_schedule_unverified"
+    },
+    {
+      "id": "2026-remi-red-hood-1",
+      "date": "2026-11-26",
+      "title": "빨간 모자",
+      "genre": "musical",
+      "production_id": "2026-remi-red-hood",
+      "session_number": 1,
+      "ensemble_ids": [],
+      "work_ids": [
+        "2026-remi-red-hood-work"
+      ],
+      "venue": "레미어린이극장 [광주수완]",
+      "venue_ids": [
+        "remi-suwan"
+      ],
+      "venue_source": "https://statnorth.kr/culture/performances/PF305130",
+      "conductor": null,
+      "soloists": null,
+      "source_url": "https://statnorth.kr/culture/performances/PF305130",
+      "documentation_note": "PF305130, 11/26~12/27 기간 앵커, 주말·공휴일 12/14/16시. 첫 날짜와 요일표 불일치 가능. 개별 회차 미확정. 단체·명부 및 개별 회차 추가 확인.",
+      "performance_status": "historical_schedule_unverified",
+      "session_count_unknown": true
+    },
+    {
+      "id": "2026-remi-redbean-tiger-1",
+      "date": "2026-10-31",
+      "title": "팥죽할머니와 호랑이",
+      "genre": "musical",
+      "production_id": "2026-remi-redbean-tiger",
+      "session_number": 1,
+      "ensemble_ids": [],
+      "work_ids": [
+        "2026-remi-redbean-tiger-work"
+      ],
+      "venue": "레미어린이극장 [광주수완]",
+      "venue_ids": [
+        "remi-suwan"
+      ],
+      "venue_source": "https://statnorth.kr/culture/performances/PF301780",
+      "conductor": null,
+      "soloists": null,
+      "source_url": "https://statnorth.kr/culture/performances/PF301780",
+      "documentation_note": "PF301780, 10/31~11/22 기간 앵커. 단체·명부 및 개별 회차 추가 확인.",
+      "performance_status": "historical_schedule_unverified",
+      "session_count_unknown": true
+    },
+    {
+      "id": "2026-yeosu-sangsang-rapunzel-1",
+      "date": "2026-10-10",
+      "title": "라푼젤",
+      "genre": "musical",
+      "production_id": "2026-yeosu-sangsang-rapunzel",
+      "session_number": 1,
+      "ensemble_ids": [],
+      "work_ids": [
+        "2026-yeosu-sangsang-rapunzel-work"
+      ],
+      "venue": "상상플레이스 여순광점",
+      "venue_ids": [
+        "sangsang-place-yeosu"
+      ],
+      "venue_source": "https://festival.ttpk.co.kr/performances/month/2026-11/jeonnam/musical",
+      "conductor": null,
+      "soloists": null,
+      "source_url": "https://festival.ttpk.co.kr/performances/month/2026-11/jeonnam/musical",
+      "documentation_note": "10/10~11/8 기간 앵커. 광주 동명 공연과 동일 제작 판단 금지. 단체·명부 및 개별 회차 추가 확인.",
+      "performance_status": "historical_schedule_unverified",
+      "session_count_unknown": true
+    },
+    {
+      "id": "2026-yeosu-sangsang-rudolph-1",
+      "date": "2026-11-14",
+      "title": "루돌프와 쏟아진 동화책",
+      "genre": "musical",
+      "production_id": "2026-yeosu-sangsang-rudolph",
+      "session_number": 1,
+      "ensemble_ids": [],
+      "work_ids": [
+        "2026-yeosu-sangsang-rudolph-work"
+      ],
+      "venue": "상상플레이스 여순광점",
+      "venue_ids": [
+        "sangsang-place-yeosu"
+      ],
+      "venue_source": "https://festival.ttpk.co.kr/performances/month/2026-11/jeonnam/musical",
+      "conductor": null,
+      "soloists": null,
+      "source_url": "https://festival.ttpk.co.kr/performances/month/2026-11/jeonnam/musical",
+      "documentation_note": "11/14~12/27 기간 앵커. 단체·명부 및 개별 회차 추가 확인.",
+      "performance_status": "historical_schedule_unverified",
+      "session_count_unknown": true
+    },
+    {
+      "id": "2026-dream-theatre-we-still-walk-1",
+      "date": "2026-11-22",
+      "time": "16:00",
+      "title": "We Still Walk - 아직 끝나지 않은 발걸음",
+      "genre": "theatre",
+      "production_id": "2026-dream-theatre-we-still-walk",
+      "session_number": 1,
+      "ensemble_ids": [
+        "dream-theatre-gwangju-donggu"
+      ],
+      "work_ids": [
+        "2026-dream-theatre-we-still-walk-work"
+      ],
+      "venue": "ACC 어린이극장",
+      "venue_ids": [
+        "acc-child-theater"
+      ],
+      "venue_source": "https://www.accf.or.kr/main/board/pressrelease-view/1378",
+      "conductor": null,
+      "soloists": null,
+      "source_url": "https://www.accf.or.kr/main/board/pressrelease-view/1378",
+      "documentation_note": "ACC재단 보도자료의 첫 공연 예정. 아동·청소년 창작 교육 사업. 미성년 참여자 명부 미수집.",
+      "performance_status": "historical_schedule_unverified"
     }
   ],
   "works": [
@@ -12543,6 +13180,104 @@
       "author": null,
       "composer": null,
       "genre": "musical"
+    },
+    {
+      "id": "2026-peace-wilderness-fish-work",
+      "title": "황야의 물고기",
+      "author": null,
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "2026-peace-heritage-work",
+      "title": "유산",
+      "author": null,
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "2026-peace-guns-flowers-work",
+      "title": "총과 꽃의 춤",
+      "author": null,
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "2026-peace-chima-jeogori-work",
+      "title": "치마저고리",
+      "author": null,
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "2026-childfest-wolf-work",
+      "title": "늑대야 친구하자",
+      "author": null,
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "2026-childfest-tanti-work",
+      "title": "용감한 탄티",
+      "author": null,
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "2026-childfest-frog-work",
+      "title": "거꾸로 청개구리",
+      "author": null,
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "2026-childfest-nap-work",
+      "title": "방울이의 낮잠여행",
+      "author": null,
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "2026-family-rapunzel-mar-work",
+      "title": "라푼젤",
+      "author": null,
+      "composer": null,
+      "genre": "musical"
+    },
+    {
+      "id": "2026-remi-red-hood-work",
+      "title": "빨간 모자",
+      "author": null,
+      "composer": null,
+      "genre": "musical"
+    },
+    {
+      "id": "2026-remi-redbean-tiger-work",
+      "title": "팥죽할머니와 호랑이",
+      "author": null,
+      "composer": null,
+      "genre": "musical"
+    },
+    {
+      "id": "2026-yeosu-sangsang-rapunzel-work",
+      "title": "라푼젤",
+      "author": null,
+      "composer": null,
+      "genre": "musical"
+    },
+    {
+      "id": "2026-yeosu-sangsang-rudolph-work",
+      "title": "루돌프와 쏟아진 동화책",
+      "author": null,
+      "composer": null,
+      "genre": "musical"
+    },
+    {
+      "id": "2026-dream-theatre-we-still-walk-work",
+      "title": "We Still Walk - 아직 끝나지 않은 발걸음",
+      "author": null,
+      "composer": null,
+      "genre": "theatre"
     }
   ],
   "roster_ids": [
@@ -17779,6 +18514,98 @@
         }
       ],
       "note": "2018년 공연장 표기. 이후 시설 명칭 및 동일 공간 여부 조사 전 별도 ID 유지."
+    },
+    {
+      "id": "miro-theater-1",
+      "name": "미로센터 미로극장 1관",
+      "parent_id": "miro-center",
+      "address": null,
+      "kind": "hall",
+      "latitude": null,
+      "longitude": null,
+      "opened_on": null,
+      "closed_on": null,
+      "seat_capacity": null,
+      "aliases": [
+        "미로센터 미로극장 1관"
+      ],
+      "name_history": [],
+      "sources": [
+        {
+          "url": "https://www.accf.or.kr/main/product/detail/ko/433",
+          "label": "공개 공연 안내",
+          "accessed_on": "2026-11-29"
+        }
+      ]
+    },
+    {
+      "id": "gwangju-518-democracy-hall",
+      "name": "5·18기념문화센터 민주홀",
+      "parent_id": null,
+      "address": null,
+      "kind": "hall",
+      "latitude": null,
+      "longitude": null,
+      "opened_on": null,
+      "closed_on": null,
+      "seat_capacity": null,
+      "aliases": [
+        "5·18기념문화센터 민주홀"
+      ],
+      "name_history": [],
+      "sources": [
+        {
+          "url": "https://m.ticket.yes24.com/Notice/17183",
+          "label": "공개 공연 안내",
+          "accessed_on": "2026-11-29"
+        }
+      ]
+    },
+    {
+      "id": "remi-suwan",
+      "name": "레미어린이극장 [광주수완]",
+      "parent_id": null,
+      "address": "광주 광산구 장신로 98 롯데마트 4층",
+      "kind": "hall",
+      "latitude": null,
+      "longitude": null,
+      "opened_on": null,
+      "closed_on": null,
+      "seat_capacity": null,
+      "aliases": [
+        "레미어린이극장 [광주수완]"
+      ],
+      "name_history": [],
+      "sources": [
+        {
+          "url": "https://www.reomusical.com/",
+          "label": "공개 공연 안내",
+          "accessed_on": "2026-11-29"
+        }
+      ]
+    },
+    {
+      "id": "sangsang-place-yeosu",
+      "name": "상상플레이스 여순광점",
+      "parent_id": null,
+      "address": "여수 웅천 트리마제벨마레 2305호",
+      "kind": "hall",
+      "latitude": null,
+      "longitude": null,
+      "opened_on": null,
+      "closed_on": null,
+      "seat_capacity": null,
+      "aliases": [
+        "상상플레이스 여순광점"
+      ],
+      "name_history": [],
+      "sources": [
+        {
+          "url": "https://festival.ttpk.co.kr/performances/month/2026-11/jeonnam/musical",
+          "label": "공개 공연 안내",
+          "accessed_on": "2026-11-29"
+        }
+      ]
     }
   ]
 }
