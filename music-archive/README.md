@@ -82,3 +82,7 @@ python3 music-archive/export_sqlite.py /tmp/music-archive-new.sqlite
 ## 사용자 협업 — 원본 이미지 판독 보완
 
 웹 상세 이미지/PDF 원본을 AI가 열거나 판독하지 못할 때는 [작업 메모의 사용자 자료 요청 장부](../wiki/gwangju-performance-archive-memo.md#사용자-자료-요청-장부--ai-접근-보완)에 제작 ID·직접 출처·필요한 페이지/필드·실패 이유·상태를 기록한다. 대화 중에는 필요한 확대 캡처를 직접 요청하고 자동 조사에서는 요청을 남긴 후 다른 단서를 진행한다. 사용자 제공 자료는 제작과 일정을 대조한 후 기존 정본에 반영하고 검증 결과/PR과 함께 요청 상태를 갱신한다. 이미 확보한 자료를 재요청하지 않고 원본 이미지는 저장하지 않는다.
+
+## 공연장 레지스트리 (v0.6)
+
+catalog.venues는 공간의 안정 ID와 parent_id, kind, aliases, name_history, address, latitude/longitude, opened_on/closed_on(정밀도 YYYY-MM-DD 또는 YYYY-MM 등 확인된 범위), seat_capacity, sources를 보존한다. concert.venue는 역사적 원문 표기(누락 시 확인된 출처로 보완), venue_ids는 실제 장소 객체 배열이다. 여러 공간을 명시한 공연은 복수 연결하되 상위 공간 집계는 공연 ID 기준 중복 제거한다. 세부 홀이 불명확하면 시설 수준으로만 연결하고 추정하지 않는다. 빈 venue_ids는 미기재 또는 미연결로 허용하며 검증 가능한 공개 공연 출처를 우선 검색하고 venue_source에 기록한다. 신규 장소는 기존 별칭/주소/연혁과 대조한 뒤 안정 ID를 등록한다. 폐관·명칭 변경 시 기존 ID와 공연 표기를 유지한다. 좌표·객석·개폐관 시기 등은 근거가 없으면 null; 현재 수용 규모를 과거에 소급하지 않는다. 공연장 연구실(venues/) 및 SQLite venue, venue_alias, venue_name_history, concert_venue에서 조회한다. validate.mjs와 test-venues.mjs로 참조·별칭·상위 시설 순환 및 다중 공간 집계를 검증한다.

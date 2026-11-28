@@ -13,7 +13,12 @@ def main():
         db.execute("PRAGMA foreign_keys = ON")
         db.executescript("""
         CREATE TABLE ensemble(id TEXT PRIMARY KEY, name TEXT NOT NULL, type TEXT NOT NULL);
+        CREATE TABLE venue(id TEXT PRIMARY KEY, name TEXT NOT NULL, kind TEXT NOT NULL, parent_id TEXT REFERENCES venue(id) DEFERRABLE INITIALLY DEFERRED, address TEXT, latitude REAL, longitude REAL, opened_on TEXT, closed_on TEXT, seat_capacity INTEGER, data_json TEXT NOT NULL);
+        CREATE TABLE venue_alias(venue_id TEXT REFERENCES venue(id), label TEXT NOT NULL UNIQUE, PRIMARY KEY(venue_id,label));
+        CREATE TABLE venue_name_history(venue_id TEXT REFERENCES venue(id), ordinal INTEGER NOT NULL, name TEXT NOT NULL, valid_from TEXT, valid_to TEXT, source_url TEXT, PRIMARY KEY(venue_id,ordinal));
         CREATE TABLE concert(id TEXT PRIMARY KEY, date TEXT NOT NULL, title TEXT NOT NULL, venue TEXT, conductor TEXT, soloists_json TEXT, documentation_note TEXT, ensemble_source TEXT, genre TEXT NOT NULL, performance_time TEXT, production_id TEXT, session_number INTEGER);
+        CREATE TABLE concert_venue(concert_id TEXT REFERENCES concert(id),venue_id TEXT REFERENCES venue(id),source_json TEXT,PRIMARY KEY(concert_id,venue_id));
+        CREATE INDEX concert_venue_venue ON concert_venue(venue_id);
         CREATE TABLE work(id TEXT PRIMARY KEY, composer TEXT, title TEXT);
         CREATE TABLE concert_ensemble(concert_id TEXT REFERENCES concert(id), ensemble_id TEXT REFERENCES ensemble(id), event_label TEXT, PRIMARY KEY(concert_id,ensemble_id));
         CREATE TABLE concert_work(concert_id TEXT REFERENCES concert(id), work_id TEXT REFERENCES work(id), PRIMARY KEY(concert_id,work_id));
@@ -37,6 +42,11 @@ def main():
         """)
         db.executemany("INSERT INTO ensemble VALUES (?,?,?)",[(x["id"],x["name"],x["type"]) for x in c["ensembles"]])
         db.executemany("INSERT INTO concert VALUES (?,?,?,?,?,?,?,?,?,?,?,?)",[(x["id"],x["date"],x["title"],x.get("venue"),x.get("conductor"),json.dumps(x.get("soloists"),ensure_ascii=False),x.get("documentation_note"),x.get("ensemble_source"),x.get("genre","music"),x.get("time"),x.get("production_id"),x.get("session_number")) for x in c["concerts"]])
+        for v in c.get("venues", []):
+            db.execute("INSERT INTO venue VALUES (?,?,?,?,?,?,?,?,?,?,?)",(v["id"],v["name"],v["kind"],v.get("parent_id"),v.get("address"),v.get("latitude"),v.get("longitude"),v.get("opened_on"),v.get("closed_on"),v.get("seat_capacity"),json.dumps(v,ensure_ascii=False)))
+            db.executemany("INSERT INTO venue_alias VALUES (?,?)",[(v["id"],a) for a in v.get("aliases",[])])
+            db.executemany("INSERT INTO venue_name_history VALUES (?,?,?,?,?,?)",[(v["id"],i,h["name"],h.get("from"),h.get("to"),h.get("source_url")) for i,h in enumerate(v.get("name_history",[]))])
+        db.executemany("INSERT INTO concert_venue VALUES (?,?,?)",[(x["id"],v,json.dumps(x.get("venue_source") or {"url":x.get("source_url"),"label":x.get("venue")},ensure_ascii=False)) for x in c["concerts"] for v in x.get("venue_ids",[])])
         db.executemany("INSERT INTO work VALUES (?,?,?)",[(x["id"],x.get("composer"),x["title"]) for x in c["works"]])
         db.executemany("INSERT INTO concert_ensemble VALUES (?,?,?)",[(x["id"],e,x.get("ensemble_labels",{}).get(e)) for x in c["concerts"] for e in x["ensemble_ids"]])
         db.executemany("INSERT INTO concert_work VALUES (?,?)",[(x["id"],w) for x in c["concerts"] for w in x["work_ids"]])
