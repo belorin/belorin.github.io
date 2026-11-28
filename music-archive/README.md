@@ -53,3 +53,28 @@ data/identity-links.json은 사람이 조사·판정한 개별 기록 ID 쌍의 
 ## 경력 사건
 
 catalog.json의 career_events는 날짜·단체·파트·사건 종류·근속 연수·출처·명부 연결 후보를 보존한다. 퇴임 등 사용자 전달 사건은 공개 자료 검증과 구별하고, 실제 출연·정확한 입단일·행정적 효력일을 추정하지 않는다. 기존 명부는 역사적 스냅샷이므로 수정하지 않는다. 웹 경력 사건 섹션 및 SQLite career_event에서 조회할 수 있다.
+
+## 연극 연구실과 역추적 장부 (v0.5)
+
+정본 JSON과 기존 URL·ID는 유지한다. theatre/는 동일한 catalog를 읽는 장르별 연구 화면이며 별도 DB가 아니다. 공연 제작 단위로 일정을 묶고, 약력 근거 장부의 이름 및 작품을 검색한다. 전체 명부 검색은 통합 화면에서 유지한다.
+
+catalog.profile_reverse_index(version 1)의 batches는 조사 회차별 근거 장부다. source_roster_ids에는 사용한 원본 명부, excluded_roster_ids에는 의도적으로 제외한 명부, productions에는 production_id·일정 출처·명부 출처·roster_id·links를 둔다. unresolved_leads에는 기간·출처·후보 관계를 남기며 정확한 회차 수를 모를 때 임의 회차를 추가하지 않는다. 기존 조사 기록의 순서를 변경하지 않고 후속 조사 결과를 새 묶음에 추가한다. 화면/SQLite의 entry ID는 묶음 ID·종류·순번의 파생 키다.
+
+- matching_cast: 원본 약력의 인명·작품명과 특정 제작의 별도 공개 명부에 적힌 이름이 일치. target_record_id로 연결하되 동일인 및 실제 출연 확정은 아니다.
+- candidate: 약력 작품명과 공연 자료의 연결 후보. 정규 명부 및 출연 통계에 합산하지 않는다.
+- chronology_excludes_profile_match: 후보 공연이 약력 작성 시점보다 나중이므로 그 약력의 출처가 될 수 없음.
+
+reverse-index.mjs는 장부를 펼치는 공통 읽기 모듈 및 검증기다. 약력 원문·명부 ID·대상 제작·시점 상한·상태를 검증한다. 제작 기간만 아는 기록과 시각 미확인 일정은 정확한 공연 회차 수와 구별한다. recheck_leads 및 schedule_supplements는 조사 메모이며 자동 인물 연결의 근거로 사용하지 않는다. 기존 catalog의 배치를 유지하여 당장 대규모 마이그레이션하지 않는다.
+
+SQLite에는 profile_work(약력 작품 주장), reverse_entry(제작/기간 후보), reverse_link(상태별 근거), production_summary(확인된 일정 기록 집계)를 추가했다. profile_work는 출연 사실이 아니다. JSON이 정본이며 SQLite는 재생성한다. 명부의 선택 필드 season/concert_id는 누락과 null 모두 처리한다.
+
+### 수집 재개 전 검증
+
+```sh
+node music-archive/validate.mjs
+node music-archive/test-identity.mjs
+node music-archive/test-reverse-index.mjs
+python3 music-archive/export_sqlite.py /tmp/music-archive-new.sqlite
+```
+
+새 데이터는 원문·출처·일정·기록 ID의 검증 후 등록한다. 실제 개최·동일인·전사 검수는 별도 상태로 관리한다. 약력 시점 이전의 제작만 연결 후보로 간주한다. 장기 목표는 제작 객체의 독립, 외부 API 수집 및 중복 검사, 개인 연보와 제작 관계망이다. 별도 서버나 DB 분리는 현재 도입하지 않는다.
