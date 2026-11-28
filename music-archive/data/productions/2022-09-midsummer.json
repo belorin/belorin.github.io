@@ -9,7 +9,7 @@
     "label": "한여름밤의 꿈 전자 프로그램북 · 함께 만드는 이들, 사무국",
     "page": 2,
     "url": "https://gjart.gwangju.go.kr/srv/download?M_FILENUM=18730&M_PACODE=gjartconcert&M_PANUM=6050&M_SYSCODE=gjart&p_oper=files",
-    "note": "PDF 2,12쪽 텍스트 전사. 이미지 대조 실패. 기관 명부는 제작과 분리. 제작진 상세 약력은 다음 검수 대상으로 유보."
+    "note": "PDF 2,12쪽 텍스트 전사. 2026-11-29 사용자 제공 p.2 이미지 대조로 창작진·스태프·협력파트너·기관 명부 39건 일치 확인. p.12의 기관 연출 김지훈은 p.2에 없으므로 별도 근거 유지. 제작진 상세 약력은 미확보."
   },
   "transcription_review": "pending",
   "credits": [
@@ -361,7 +361,13 @@
       "role": "연출",
       "name": "김지훈",
       "entity_type": "person",
-      "person_id": null
+      "person_id": null,
+      "role_source": {
+        "label": "전자 프로그램북 텍스트 전사 p.12",
+        "page": 12,
+        "url": "https://gjart.gwangju.go.kr/srv/download?M_FILENUM=18730&M_PACODE=gjartconcert&M_PANUM=6050&M_SYSCODE=gjart&p_oper=files",
+        "note": "p.2 기관 명부에는 없음. p.12 이미지 검수 보류."
+      }
     },
     {
       "id": "2022-09-midsummer-credit-036",
@@ -412,6 +418,14 @@
       "name": "강주희",
       "entity_type": "person",
       "person_id": null
+    }
+  ],
+  "supplementary_sources": [
+    {
+      "label": "사용자 제공 프로그램북 p.2 화면",
+      "page": 2,
+      "url": "https://gjart.gwangju.go.kr/srv/download?M_FILENUM=18730&M_PACODE=gjartconcert&M_PANUM=6050&M_SYSCODE=gjart&p_oper=files",
+      "note": "기존 전사 39건 시각 대조; 이름·직책 변경 없음. p.12 미검수."
     }
   ]
 }
