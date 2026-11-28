@@ -3,9 +3,9 @@
 > 자동 생성(`scripts/build-wiki-map.mjs`). 직접 수정하지 않는다. 편집 장부(`editorial/ingestions/`)의 기록을 뒤집은 것이며 새 요약을 담지 않는다.
 > **통째로 읽지 말고 낱말로 검색한다.** 검색에 걸리지 않았다고 미반영이라고 단정하지 않는다. 장부 도입 이전 원고는 여기 없으므로 문서 카드의 절 목차로도 찾는다. 반영 여부의 최종 판정은 해당 절 본문을 읽고 한다.
 
-장부 지식 항목 1675개 · 형식: 표제 → `문서` § 절 · `처리 배치`
+장부 지식 항목 1694개 · 형식: 표제 → `문서` § 절 · `처리 배치`
 
-## 보류 항목 (39)
+## 보류 항목 (41)
 
 - 경제 시뮬레이션의 기존 전제·수치·학파별 논증 → 반영 위치 없음 · `ing-20261023-ai-economic-transition` · pending — 해당 원자료를 확인하지 못해 기존 논증의 복원과 완전 보존 여부를 판정할 수 없음. 새 공개 자료의 보충 분석으로 대체 완료 처리하지 않음.
 - 기존 종합·수정 원고의 상세 내용 대조 → 반영 위치 없음 · `ing-20261023-ai-economic-transition` · pending — 본문이 아닌 참조 표시만 확인되어 기존 원고의 세부와 현재 증보 사이의 중복·차이를 검수할 수 없음.
@@ -46,6 +46,8 @@
 - 독립 에이전트의 실제 유입과 지급 성과 → 반영 위치 없음 · `ing-20261128-agent-microtask-economy` · pending — 실험 미실시 또는 실제 지급 확인 전.
 - 2017년 및 2020년 사건의 개별 처분 원문과 경력 후속 자료 → 반영 위치 없음 · `ing-20261129-gwangju-performing-arts-reverse` · pending — 공개 경력·당사자 발제·징계 관련 보도는 복원했으나 개별 형사판결 및 징계 결정문·배상금 회수 여부는 미확보.
 - 예술단 예산 시계열과 최근 노사 갈등의 구체 경과 → 반영 위치 없음 · `ing-20261129-gwangju-performing-arts-reverse` · pending — 예산 전사값과 최근 노사갈등의 조사 경과는 복원했으나 예산 원표·일부 개별 보도 및 노동위 결정, 현수막 문구는 미확인.
+- 협회 선거 및 극단 운영 보도 원문 대조 → 반영 위치 없음 · `ing-20261129-gwangju-theatre-ecology-networks` · pending — 이전 조사 일부의 직접 기사 링크 및 원문 미확보.
+- 기존 집계와 군집 및 모의실험 재현 → 반영 위치 없음 · `ing-20261129-gwangju-theatre-ecology-networks` · pending — 코드·시드·실행 출력 없음; 분석 장부에 이전 보고값으로 보존.
 
 ## AI와 사회 (338)
 
@@ -390,7 +392,7 @@
 - AI 개발 노동과 실행 중 인간 발주 구분 → `ai-hidden-labor-feeding-machine-2026` § 인간의 답을 덜 먹어도 인간의 기준은 여전히 먹는다 · `ing-20261128-agent-microtask-economy`
 - 내부 호출과 외부 자발적 방문의 비교 → `rhizomatic-agent-commons` § 관찰해야 할 변화와 실험의 한계 · `ing-20261128-agent-microtask-economy`
 
-## 문화와 역사 (217)
+## 문화와 역사 (222)
 
 분류는 첫 반영 문서 기준이다. 여러 분야에 걸친 항목은 한 분류에만 실리므로 분류로 범위를 좁히지 말고 검색한다.
 
@@ -611,6 +613,159 @@
 - 기관 사과문 게시와 당사자 공개 증언, 지역 연대 → `gwangju-city-theatre-institutional-history` § 사과와 회복, 배우제 개편 · `ing-20261129-gwangju-performing-arts-reverse`
 - 혼합형 배우제 추진과 공개 오디션의 지속 → `gwangju-city-theatre-institutional-history` § 사과와 회복, 배우제 개편 · `ing-20261129-gwangju-performing-arts-reverse`
 - 공개 전문활동 기록과 명예훼손 위험의 구분 → `gwangju-city-theatre-institutional-history` § 공개 기록의 연구 윤리와 표현 기준 · `ing-20261129-gwangju-performing-arts-reverse`
+- 무료 공연과 관객 부족 및 지원 조건 → `gwangju-small-theatre-ecology` § 2018년 소극장축제의 역설 · `ing-20261129-gwangju-theatre-ecology-networks`
+- 연차 백서와 지원·공연장·단체 관계 → `gwangju-small-theatre-ecology` § 백서는 단체의 경제적 연결망을 드러낸다 · `ing-20261129-gwangju-theatre-ecology-networks`
+- 조직 수와 인력 풀 및 극단 분화 가설 → `gwangju-small-theatre-ecology` § 극단 수와 실질 제작 집단 수 · `ing-20261129-gwangju-theatre-ecology-networks`
+- 관객 수와 매진·지원금·수용사 관측 단위 → `gwangju-small-theatre-ecology` § 수용사를 데이터로 만드는 방법 · `ing-20261129-gwangju-theatre-ecology-networks`
+- 백서·축제·예매 자료의 교차와 ACC 참여 효과 → `gwangju-small-theatre-ecology` § 다음 사료와 비교 연구 · `ing-20261129-gwangju-theatre-ecology-networks`
+
+## 사회와 제도 (143)
+
+분류는 첫 반영 문서 기준이다. 여러 분야에 걸친 항목은 한 분류에만 실리므로 분류로 범위를 좁히지 말고 검색한다.
+
+- 무주지와 비민간 토지의 구분 → `public-land-and-blm` § 무주지와 비민간 토지는 다르다 · `ing-20261023-soga-media-burning-ecosystem`
+- 블랙록 사막의 BLM 관리와 Special Recreation Permit → `public-land-and-blm` § 블랙록 사막은 누구의 땅인가 · `ing-20261023-soga-media-burning-ecosystem`
+- BLM의 multiple use 토지 운영 기능 → `public-land-and-blm` § BLM은 국립공원 관리청과 다른 종류의 기관이다 · `ing-20261023-soga-media-burning-ecosystem`
+- 호주·나미비아·사하라의 겹쳐진 토지 권리 사례 → `public-land-and-blm` § 호주: Crown land 위에 여러 권리가 겹친다; `public-land-and-blm` § 나미비아와 사하라·아라비아의 사막 · `ing-20261023-soga-media-burning-ecosystem`
+- 스토킹 피해의 손상과 침해 구분 → `stalking-harm-and-autonomy` § 손상과 침해를 분리하기 · `ing-20261024-stalking-harm-framework`
+- 관계하지 않을 자유와 관계종결 의사의 실효성 → `stalking-harm-and-autonomy` § 관계할 권리와 관계하지 않을 권리 · `ing-20261024-stalking-harm-framework`
+- 강제된 중요성과 자기창설적 관련성 → `stalking-harm-and-autonomy` § 강제된 중요성: 설명 개념이지 구성요건은 아니다; `stalking-harm-and-autonomy` § 정당화된 중요성과 자기창설적 관련성 · `ing-20261024-stalking-harm-framework`
+- 불법적 강제 중요성을 가르는 네 질문 → `stalking-harm-and-autonomy` § 불법성을 가르는 네 질문 · `ing-20261024-stalking-harm-framework`
+- 성적 스토킹의 비동의적 표상과 맥락 결부 → `stalking-harm-and-autonomy` § 성적 스토킹에서 가해자가 새로 만드는 것 · `ing-20261024-stalking-harm-framework`
+- 분노를 피해의 결여가 아니라 침해 인식으로 읽기 → `stalking-harm-and-autonomy` § 분노는 피해의 결여가 아니라 침해의 인식일 수 있다 · `ing-20261024-stalking-harm-framework`
+- 세계의 오염을 생활영역의 비자발적 재편으로 번역 → `stalking-harm-and-autonomy` § 세계의 오염을 법률어로 번역하기 · `ing-20261024-stalking-harm-framework`
+- 범죄 성립·보호조치·실제 손상의 절차적 분리 → `stalking-harm-and-autonomy` § 형사절차에서 세 층위를 분리하기 · `ing-20261024-stalking-harm-framework`
+- 『탁월한 피해자』의 비면식 스토킹과 형사사법 문제의식 → `excellent-victim-kwak-aram` § 책과 문제의식; `excellent-victim-kwak-aram` § 비면식 스토킹과 형사사법의 피해자 자리 · `ing-20261024-stalking-harm-framework`
+- 곽아람의 2026년 공개 활동과 사건 진행 시점 자료 → `excellent-victim-kwak-aram` § 2026년 공개 활동의 흐름; `excellent-victim-kwak-aram` § 사건 진행의 공개된 시점별 상태 · `ing-20261024-stalking-harm-framework`
+- 피해자의 회복을 가해자의 중요성이 낮아지는 상태로 보기 → `excellent-victim-kwak-aram` § 기록 이후의 방향: 사건의 사람이 되지 않기 · `ing-20261024-stalking-harm-framework`
+- 2026년 9월 유럽의 연속적 드론·영공·군사접촉 사건과 전쟁 임박 판단의 구분 → `europe-russia-escalation-signals-2026` § 며칠 사이 겹친 사건들 · `ing-20261024-war-escalation-drone-asymmetry`
+- NATO Article 4·Article 5와 DEFCON의 제도적 차이 → `europe-russia-escalation-signals-2026` § Article 4와 Article 5는 DEFCON이 아니다 · `ing-20261024-war-escalation-drone-asymmetry`
+- 러시아의 직접 지상전선 확대보다 회색지대 접촉면 확대가 갖는 비용·정보·정치적 의미 → `europe-russia-escalation-signals-2026` § 러시아의 ‘전선 확대’보다 ‘접촉면 확대’ · `ing-20261024-war-escalation-drone-asymmetry`
+- 2025년 에스토니아 영공침범 기사와 정례 NATO 회의가 최신 위기정보로 재유통되는 문제 → `europe-russia-escalation-signals-2026` § 재탕 뉴스가 전쟁 임박의 체감을 키우는 방식 · `ing-20261024-war-escalation-drone-asymmetry`
+- FSB 에스토니아 야간통행금지 루머에서 에스토니아 국경운영 결정·FSB 공지·기존 국경제도를 구분 → `europe-russia-escalation-signals-2026` § FSB와 에스토니아 ‘야간통행금지’ 루머 · `ing-20261024-war-escalation-drone-asymmetry`
+- 드론이 만드는 가격·생산시간·목표가치·정치적 귀속의 네 비대칭 → `drone-asymmetric-warfare` § 네 가지 비대칭 · `ing-20261024-war-escalation-drone-asymmetry`
+- 한반도에서 드론이 재래식 전력격차를 제거하기보다 방어비용과 전쟁 지속 가능성을 높이는 문제 → `drone-asymmetric-warfare` § 한반도에서 왜 특히 곤란한가; `drone-asymmetric-warfare` § 전쟁을 짧게 끝내는 격차가 약해질 수 있다 · `ing-20261024-war-escalation-drone-asymmetry`
+- 에티오피아·리비아·키르기스스탄-타지키스탄·말리·부르키나파소·수단의 드론전 사례 → `drone-asymmetric-warfare` § 에티오피아 티그라이 전쟁: 열세 정부군에 즉석 정밀공군을 제공하다; `drone-asymmetric-warfare` § 리비아 내전: 전투를 뒤집었지만 전쟁을 끝내지는 못하다; `drone-asymmetric-warfare` § 2022년 키르기스스탄-타지키스탄 국경전: 국경 총격전의 정밀타격화; `drone-asymmetric-warfare` § 말리와 부르키나파소: 먼 지역에 폭력을 투사할 수 있게 된 약한 정부; `drone-asymmetric-warfare` § 수단 내전: 지상전선이 움직여도 후방이 사라지지 않는다 · `ing-20261024-war-escalation-drone-asymmetry`
+- 드론은 전쟁을 해결하기보다 전투를 뒤집고 약한 세력의 생존기간과 후방 타격범위를 늘리는 경우가 많다는 비교 → `drone-asymmetric-warfare` § 다섯 사례가 보여주는 공통 결과 · `ing-20261024-war-escalation-drone-asymmetry`
+- 일본에서의 미니시어터발 흥행과 가족영화로의 수용 확장 → `dousureba-yokatta-family-psychiatry` § 일본에서 미니시어터발 사회현상이 된 이유 · `ing-20261025-dousureba-utsunomiya`
+- 의사 부모의 전문성과 정신과 임상 전문성의 구분 → `dousureba-yokatta-family-psychiatry` § 부모는 어느 정도의 의사였는가 · `ing-20261025-dousureba-utsunomiya`
+- 1983년 장기입원 회피와 정신과 진료 단절의 분리 평가 → `dousureba-yokatta-family-psychiatry` § 1983년의 출발점: 이미 정신과에 갔다가 치료 연결이 끊겼다 · `ing-20261025-dousureba-utsunomiya`
+- 1983~2008년 치료 선택지 변화에 따른 시기별 재평가 → `dousureba-yokatta-family-psychiatry` § 치료 판단을 시간축으로 다시 채점하기 · `ing-20261025-dousureba-utsunomiya`
+- 성인 남동생의 입원 결정권과 행정적 우회로의 구분 → `dousureba-yokatta-family-psychiatry` § 왜 남동생이 부모를 뿌리치고 누나를 데려가지 못했는가; `dousureba-yokatta-family-psychiatry` § 그렇다고 동생에게 아무 우회로도 없었던 것은 아니다 · `ing-20261025-dousureba-utsunomiya`
+- 한일 가족책임 차이를 가족 무관심이 아닌 책임의 분절로 해석 → `dousureba-yokatta-family-psychiatry` § 한국과 일본의 가족 개입 문화는 어떻게 다른가; `dousureba-yokatta-family-psychiatry` § “각 관계에는 주인이 있다”는 해석 · `ing-20261025-dousureba-utsunomiya`
+- 우쓰노미야 병원의 인력부족·환자 노동·무자격 의료 구조 → `utsunomiya-psychiatric-hospital-reform` § 944명의 환자와 턱없이 부족한 의료인력; `utsunomiya-psychiatric-hospital-reform` § 환자 노동과 무자격 의료 · `ing-20261025-dousureba-utsunomiya`
+- 543명 재심사와 퇴원 불가능성이 드러낸 사회적 입원 → `utsunomiya-psychiatric-hospital-reform` § 543명 전수 재심사와 “사회적 입원” · `ing-20261025-dousureba-utsunomiya`
+- 우쓰노미야 사건 이후 국제비판과 1987년 정신보건법 개정 → `utsunomiya-psychiatric-hospital-reform` § 1985년 국제조사단이 본 일본 정신의료; `utsunomiya-psychiatric-hospital-reform` § 1987년 정신보건법 개정 · `ing-20261025-dousureba-utsunomiya`
+- 1990년대 이후 반복된 정신병원 인권침해와 감독 실패 사례 → `utsunomiya-psychiatric-hospital-reform` § 1990년대 이후 반복된 주요 사건 · `ing-20261025-dousureba-utsunomiya`
+- 2024년 정신과병원 학대 신고의무와 첫 전국 집계 → `utsunomiya-psychiatric-hospital-reform` § 2024년부터 전국화된 학대 신고의무 · `ing-20261025-dousureba-utsunomiya`
+- 우쓰노미야의 교훈과 1983년 치료거부를 구분하는 기준 → `utsunomiya-psychiatric-hospital-reform` § 《어떻게 해야 했을까》의 1983년을 다시 보는 법 · `ing-20261025-dousureba-utsunomiya`
+- 흑해함대 3분의 1 무력화 발언의 분모와 해상무인정 단독 기여 해석의 구분 → `black-sea-ukraine-sea-denial` § 군함의 3분의 1이라는 말의 범위 · `ing-20261026-war-resilience-border-faultlines`
+- 흑해의 제해권과 해상거부를 구별하는 기능별 분석 → `black-sea-ukraine-sea-denial` § 함대의 수와 바다를 사용할 권리는 다르다 · `ing-20261026-war-resilience-border-faultlines`
+- 흑해 구역별 통제와 오데사 수출 회랑의 회복 및 잔여 타격 위험 → `black-sea-ukraine-sea-denial` § 어느 바다를 누가 장악하는가 · `ing-20261026-war-resilience-border-faultlines`
+- 드론 정찰 타격 전자전 결합으로 지상 기동을 제한하는 구조 → `ukraine-ground-drone-defense` § 정찰-타격-전자전의 결합 · `ing-20261026-war-resilience-border-faultlines`
+- 드론 표적 파괴 비중과 사상자 비중의 서로 다른 분모 → `ukraine-ground-drone-defense` § 드론 80%라는 수치의 함정 · `ing-20261026-war-resilience-border-faultlines`
+- AI 정보처리와 지상무인차량 보급을 지상 드론 전투와 구별 → `ukraine-ground-drone-defense` § AI의 실제 위치: 판단을 압축하되 완전히 대체하지는 않는다 · `ing-20261026-war-resilience-border-faultlines`
+- 무인체계 제거 반사실과 30·40~60% 기여율의 정량 검증 한계 → `ukraine-ground-drone-defense` § 반사실적 질문: 무인체계가 없었다면 몇 퍼센트 더 못 버텼을까 · `ing-20261026-war-resilience-border-faultlines`
+- 러시아의 무인체계 학습과 상호 기동거부로의 변화 → `ukraine-ground-drone-defense` § 러시아도 배웠다: 비대칭 우위에서 상호거부 전장으로 · `ing-20261026-war-resilience-border-faultlines`
+- 러시아군 120만 사상자 추정과 약 30만 전사자 추정의 구별 → `russia-ukraine-war-endurance` § 120만 사상자와 30만 전사자는 다르다 · `ing-20261026-war-resilience-border-faultlines`
+- 러시아 모병과 정치적 손실 흡수 및 숙련병 재생산의 차이 → `russia-ukraine-war-endurance` § 국가의 손상과 정권의 위험은 왜 엇갈리는가 · `ing-20261026-war-resilience-border-faultlines`
+- 러시아 전사자 누적 단계표를 정치적 임계선으로 해석하지 않는 방법 → `russia-ukraine-war-endurance` § 전사자가 몇 명이면 러시아가 멈출까 · `ing-20261026-war-resilience-border-faultlines`
+- 우크라이나 보병 교대 방공 서방 재정의 내구도 병목 → `russia-ukraine-war-endurance` § 우크라이나 내구도의 병목: 전선에는 사람이 필요하다 · `ing-20261026-war-resilience-border-faultlines`
+- 장기 소모전 휴전 국지돌파 반격의 전망과 비정규화 확률 구분 → `russia-ukraine-war-endurance` § 가까운 시기의 네 경로와 전망치의 한계 · `ing-20261026-war-resilience-border-faultlines`
+- 인도 파키스탄 2025년 5월 충돌과 테러 보복 확대 경로 → `south-asia-border-rivalries-2026` § 인도-파키스탄: 테러가 군사보복으로 번역되는 경로 · `ing-20261026-war-resilience-border-faultlines`
+- 인도 중국 2020년 갈완 충돌 2024년 라다크 이격 및 수자원 경쟁 → `south-asia-border-rivalries-2026` § 인도-중국: 2020년 충돌과 2024년 이격 · `ing-20261026-war-resilience-border-faultlines`
+- 아프간 탈레반과 파키스탄 TTP의 조직 구별과 전략적 후방의 역설 → `south-asia-border-rivalries-2026` § 아프가니스탄-파키스탄: 두 탈레반과 하나의 국경 · `ing-20261026-war-resilience-border-faultlines`
+- 듀랜드 라인 파슈툰 공동체 난민 추방과 2026년 국경 직접 교전 → `south-asia-border-rivalries-2026` § 듀랜드 라인: 국경을 둘러싼 상충된 정당성 · `ing-20261026-war-resilience-border-faultlines`
+- 발발 가능성과 파급력의 순위 기준을 분리하고 이미 교전 중인 지역을 제외 → `global-flashpoints-likelihood-2026` § 무엇을 '발발'로 셀 것인가 · `ing-20261026-war-resilience-border-faultlines`
+- 태국 캄보디아 남중국해 카슈미르 등 소규모 충돌 발발 서열 → `global-flashpoints-likelihood-2026` § 발생 가능성만 고려한 서열 · `ing-20261026-war-resilience-border-faultlines`
+- 대만 한반도 러시아 NATO의 높은 파급력과 낮은 즉시 교전 가능성 구별 → `global-flashpoints-likelihood-2026` § 중요하지만 '첫 충돌 가능성'으로는 순위가 내려가는 곳 · `ing-20261026-war-resilience-border-faultlines`
+- 드론 일반 비대칭의 흑해 및 우크라이나 지상전 비교 → `drone-asymmetric-warfare` § 우크라이나에서 비대칭이 바다와 육지에 적용된 방식 · `ing-20261026-war-resilience-border-faultlines`
+- 차바하르에서 호르무즈까지: 하나의 항구가 드러낸 전략의 역설 → `hormuz-iran-war-naval-power-2026` § 차바하르에서 호르무즈까지: 하나의 항구가 드러낸 전략의 역설 · `ing-20261026-hormuz-indian-ocean-naval`
+- 인도양의 해군들: 숫자와 임무가 어긋나는 곳 → `hormuz-iran-war-naval-power-2026` § 인도양의 해군들: 숫자와 임무가 어긋나는 곳 · `ing-20261026-hormuz-indian-ocean-naval`
+- 함대를 이기는 것과 해협을 여는 것은 다르다 → `hormuz-iran-war-naval-power-2026` § 함대를 이기는 것과 해협을 여는 것은 다르다 · `ing-20261026-hormuz-indian-ocean-naval`
+- 어디까지 억제해야 하는가: 섬, 해안, 내륙 → `hormuz-iran-war-naval-power-2026` § 어디까지 억제해야 하는가: 섬, 해안, 내륙 · `ing-20261026-hormuz-indian-ocean-naval`
+- 전쟁을 닫는 작전과 전쟁을 키우는 작전 → `hormuz-iran-war-naval-power-2026` § 전쟁을 닫는 작전과 전쟁을 키우는 작전 · `ing-20261026-hormuz-indian-ocean-naval`
+- 걸프의 분산 기지와 이란의 비대칭 보복 → `hormuz-iran-war-naval-power-2026` § 걸프의 분산 기지와 이란의 비대칭 보복 · `ing-20261026-hormuz-indian-ocean-naval`
+- 전쟁의 종결은 무엇을 뜻하는가 → `hormuz-iran-war-naval-power-2026` § 전쟁의 종결은 무엇을 뜻하는가 · `ing-20261026-hormuz-indian-ocean-naval`
+- 차바하르 항만과 인도의 전략적 자율성 → `chabahar-india-strategic-autonomy-2026` § 미국과 협력하면서 이란에도 투자하는 이유 · `ing-20261026-hormuz-indian-ocean-naval`
+- 인도와 호주 해군의 전력 및 훈련 → `indian-ocean-navies-comparison` § 훈련의 이름에서 실제 과목을 읽기 · `ing-20261026-hormuz-indian-ocean-naval`
+- 호르무즈 기뢰 소해와 상업항행 재개 → `hormuz-sea-denial-reopening` § 해협을 연다는 말의 세 단계 · `ing-20261026-hormuz-indian-ocean-naval`
+- 미군 전개와 F-15E 승무원 구조 → `iran-war-us-force-losses-2026` § F-15E 승무원 구조 사건이 드러낸 증거의 층위 · `ing-20261026-hormuz-indian-ocean-naval`
+- 출생순위 성격론과 인지·학업 효과 → `birth-order-korean-evidence` § 성격의 법칙과 평균적 차이의 거리 · `ing-20261030-birth-order-korea`
+- 한국의 부모화·양육통제·형제관계 연구 → `birth-order-korean-evidence` § 부모화: 출생순위가 아니라 맡겨진 역할 · `ing-20261030-birth-order-korea`
+- 국제 비교와 문화적 일반화의 한계 → `birth-order-korean-evidence` § 국제 비교: 나라가 바뀌면 효과도 바뀌는가 · `ing-20261030-birth-order-korea`
+- 망 이용대가와 전자적 전송 관세의 법적 대상 구별 → `wto-digital-transmission-moratorium` § 세 가지 층위: 통신요금, 망 이용대가, 디지털 관세 · `ing-20261030-wto-digital-transmissions`
+- 1998년 WTO 전자상거래 관세 유예와 반복 연장 구조 → `wto-digital-transmission-moratorium` § 1998년의 유예는 영구 면제가 아니었다 · `ing-20261030-wto-digital-transmissions`
+- 2024년 MC13 기한과 2026년 MC14 연장 실패 보도 → `wto-digital-transmission-moratorium` § 1998년의 유예는 영구 면제가 아니었다 · `ing-20261030-wto-digital-transmissions`
+- 2026년 19개 WTO 회원의 별도 비부과 약속 보도 → `wto-digital-transmission-moratorium` § 1998년의 유예는 영구 면제가 아니었다 · `ing-20261030-wto-digital-transmissions`
+- 전자적 전송의 범위: 다운로드·클라우드·AI 모델·API → `wto-digital-transmission-moratorium` § 무엇을 '전자적 전송'이라 부를 것인가 · `ing-20261030-wto-digital-transmissions`
+- 브라질과 인도의 정책 공간·세수·연장 기한 논쟁 → `wto-digital-transmission-moratorium` § 왜 브라질과 인도가 이 유예에 의문을 제기하는가 · `ing-20261030-wto-digital-transmissions`
+- 잠재적 관세 수입과 중소 플랫폼의 거래비용·진입장벽 → `wto-digital-transmission-moratorium` § 왜 브라질과 인도가 이 유예에 의문을 제기하는가 · `ing-20261030-wto-digital-transmissions`
+- EU의 공정분담과 디지털네트워크법 조정 접근 → `wto-digital-transmission-moratorium` § 함께 떠오른 또 다른 논쟁: 통신사의 '공정분담' · `ing-20261030-wto-digital-transmissions`
+- ANATEL·TRAI의 망 이용대가 및 OTT 규제와 WTO 관세의 차이 → `wto-digital-transmission-moratorium` § 함께 떠오른 또 다른 논쟁: 통신사의 '공정분담' · `ing-20261030-wto-digital-transmissions`
+- 메타와 도이치텔레콤 네트워크 서비스 계약 분쟁 → `wto-digital-transmission-moratorium` § 함께 떠오른 또 다른 논쟁: 통신사의 '공정분담' · `ing-20261030-wto-digital-transmissions`
+- 데이터센터 내부 트래픽·국경 간 전송·사용자 서비스의 구분 → `wto-digital-transmission-moratorium` § 데이터센터와 AI: 어느 데이터가 국경을 넘는가 · `ing-20261030-wto-digital-transmissions`
+- AI 현지화·CDN·전력망 비용과 디지털 관세의 별도 영향 경로 → `wto-digital-transmission-moratorium` § 데이터센터와 AI: 어느 데이터가 국경을 넘는가 · `ing-20261030-wto-digital-transmissions`
+- 국가별 디지털 통상 규칙과 ISP 계약의 중첩에 따른 인터넷 파편화 위험 → `wto-digital-transmission-moratorium` § 세계 인터넷이 톨게이트로 분할되는가 · `ing-20261030-wto-digital-transmissions`
+- 보도된 합의의 법적 상태·국가별 과세와 AI 적용 범위의 검증 필요성 → `wto-digital-transmission-moratorium` § 무엇이 이미 벌어진 일이고, 무엇이 아직 가설인가 · `ing-20261030-wto-digital-transmissions`
+- 대화에서 제시된 WTO·Reuters·TRAI·ANATEL·USTR·IEA 참고 경로 → `wto-digital-transmission-moratorium` § 참고 경로와 자료의 한계 · `ing-20261030-wto-digital-transmissions`
+- 실리콘밸리의 교외형 다도시 회랑 → `silicon-valley-firm-geography` § 실리콘밸리는 한 동네가 아니다: 기업 본사와 교외형 기술 회랑의 지리 · `ing-20261030-ai-labor-cloud-us-regions`
+- 실리콘밸리 주요 도시와 대표 기업 → `silicon-valley-firm-geography` § 만의 서쪽에서 남쪽으로 내려가는 회사들 · `ing-20261030-ai-labor-cloud-us-regions`
+- 고속도로와 교외 캠퍼스의 공간적 집적 → `silicon-valley-firm-geography` § 지도로 보면 왜 성기게 느껴지는가 · `ing-20261030-ai-labor-cloud-us-regions`
+- 한국 수도권 회랑과의 공간 비유 → `silicon-valley-firm-geography` § 판교 한 블록이 아니라 강남–판교–분당–수원 축 · `ing-20261030-ai-labor-cloud-us-regions`
+- BPO 시장의 수요·공급·고용 통계 구별 → `global-bpo-labor-geography` § 시장의 크기를 재는 서로 다른 자 · `ing-20261030-ai-labor-cloud-us-regions`
+- 주요 BPO 공급국 산업별 규모 예시 → `global-bpo-labor-geography` § 세계의 핵심 공급 회랑 · `ing-20261030-ai-labor-cloud-us-regions`
+- BPO 지역별 청구단가와 임금의 차이 → `global-bpo-labor-geography` § 단가: 고객이 내는 값과 노동자가 받는 임금은 다르다 · `ing-20261030-ai-labor-cloud-us-regions`
+- BPO 음성·백오피스·KPO·AI 데이터 업무 분화 → `global-bpo-labor-geography` § 업무별 지리: 콜센터, 백오피스, 전문가 서비스, AI 데이터 · `ing-20261030-ai-labor-cloud-us-regions`
+- BPO 가격과 노동자 복지의 일대일 대응 반박 → `global-bpo-labor-geography` § 노동자 복지를 국가 순위표로 만들기 어려운 이유 · `ing-20261030-ai-labor-cloud-us-regions`
+- 미국 실업률·고용률·경제활동참가율의 분모 → `us-labor-market-geography-2026` § 실업률과 취업률은 다른 분모를 쓴다 · `ing-20261030-ai-labor-cloud-us-regions`
+- 2026년 4월 미국 전국 고용시장 당시 지표 → `us-labor-market-geography-2026` § 2026년 4월 전국 지표: 실업률은 낮지만 채용은 느려진 모습 · `ing-20261030-ai-labor-cloud-us-regions`
+- 2026년 3월 미국 네 권역 실업률 비교 → `us-labor-market-geography-2026` § 남부·중서부·동북부·서부: 미국 전체의 네 권역 · `ing-20261030-ai-labor-cloud-us-regions`
+- 2026년 3월 미국 주요 주별 실업률 → `us-labor-market-geography-2026` § 2026년 3월의 주요 주별 차이 · `ing-20261030-ai-labor-cloud-us-regions`
+- 저채용·저해고와 구직 체감의 차이 → `us-labor-market-geography-2026` § 구인 건수, 신규 실업수당, 장기실업을 함께 본다 · `ing-20261030-ai-labor-cloud-us-regions`
+- 지역 실업률을 AI 원인에 귀속하지 않는 원칙 → `us-labor-market-geography-2026` § 미국의 노동시장 문제를 AI 하나로 설명하지 않는 이유 · `ing-20261030-ai-labor-cloud-us-regions`
+- 캘리포니아 설비 보강과 예방정전 → `powerline-wildfire-mitigation-world-korea` § 캘리포니아: 지중화와 피복 전선, 예방정전의 병용 · `ing-20261102-wildfire-powerlines-liability`
+- 빅토리아 산불 위험 저감 평가 수치의 모수 → `powerline-wildfire-mitigation-world-korea` § 호주 빅토리아: 블랙 새터데이 이후 계량화한 위험 저감 · `ing-20261102-wildfire-powerlines-liability`
+- 스페인과 포르투갈의 식생관리 대응 → `powerline-wildfire-mitigation-world-korea` § 남유럽: 전력선 밑의 숲 자체를 관리한다 · `ing-20261102-wildfire-powerlines-liability`
+- 송전·배전 대책의 적용 범위 차이 → `powerline-wildfire-mitigation-world-korea` § 수단별로 겨냥하는 위험이 다르다 · `ing-20261102-wildfire-powerlines-liability`
+- 한전 산불 특별관리 지역과 산지 설비 개선 → `powerline-wildfire-mitigation-world-korea` § 한국도 2019년 이후 대응했는가 · `ing-20261102-wildfire-powerlines-liability`
+- 발화 건수·노출율·유사구간 비교의 효과평가 → `powerline-wildfire-mitigation-world-korea` § 실제로 먹혔는지를 평가하는 세 겹의 지표 · `ing-20261102-wildfire-powerlines-liability`
+- 2025 산청·하동 산불의 피해와 확산 조건 → `sancheong-wildfire-2025-prevention` § 산불의 경과와 지형·기상의 역할 · `ing-20261102-wildfire-powerlines-liability`
+- 산청의 인위적 발화 원인과 확정 판정의 간극 → `sancheong-wildfire-2025-prevention` § 발화 원인: 특정 주장과 확정 판정 사이 · `ing-20261102-wildfire-powerlines-liability`
+- 산청 산불의 발화·초동·대형화 예방 구별 → `sancheong-wildfire-2025-prevention` § 발화 예방과 초동 진화의 차이 · `ing-20261102-wildfire-powerlines-liability`
+- 산청 산불을 송전선 지중화 효과로 오용하지 않기 → `sancheong-wildfire-2025-prevention` § 송전선 지중화 논의와 어디서 만나는가 · `ing-20261102-wildfire-powerlines-liability`
+- 산불의 청구액·인정액·회수액 차이 → `wildfire-liability-insurance-risk-society` § 청구액, 인정액, 실제 회수액 · `ing-20261102-wildfire-powerlines-liability`
+- 개인 실화·방화 배상 및 강원 산불 소송의 불확실성 → `wildfire-liability-insurance-risk-society` § 청구액, 인정액, 실제 회수액 · `ing-20261102-wildfire-powerlines-liability`
+- 과실 규모와 대형재난 결과 사이의 책임 문제 → `wildfire-liability-insurance-risk-society` § 개인 과실과 대형재난의 비례 문제 · `ing-20261102-wildfire-powerlines-liability`
+- 한국 입산통제와 화기 소지 규제의 현행 범위 → `wildfire-liability-insurance-risk-society` § 한국에서 이미 존재하는 출입·화기 규제 · `ing-20261102-wildfire-powerlines-liability`
+- 한전 산불 손해배상책임보험의 실제 담보 여부 → `wildfire-liability-insurance-risk-society` § 한전도 보험을 갖고 있는가 · `ing-20261102-wildfire-powerlines-liability`
+- 캘리포니아 FAIR Plan과 한국 보험위험의 차이 → `wildfire-liability-insurance-risk-society` § 보험시장이 먼저 '살지 말라'고 말하는 경우 · `ing-20261102-wildfire-powerlines-liability`
+- 반복 산불에 따른 위험 기반 통제사회 시나리오 → `wildfire-liability-insurance-risk-society` § 위험 기반 통제사회라는 SF적 가설 · `ing-20261102-wildfire-powerlines-liability`
+- 사회적 재난 비용과 개인 배상 불능의 긴장 → `wildfire-liability-insurance-risk-society` § 작은 행위와 감당 불가능한 청구서 · `ing-20261102-wildfire-powerlines-liability`
+- 기소·무죄·평결 불능·파기·아동보호 개입의 구별 → `satanic-panic-court-inquiries` § 먼저 구별해야 하는 일곱 가지 사법 결과 · `ing-20261103-satanic-panic-teresa`
+- McMartin의 유죄 없는 종결과 Ray Buckey 평결 불능 → `satanic-panic-court-inquiries` § 미국: McMartin Preschool — 대규모 의혹의 끝에 유죄판결이 없었다 · `ing-20261103-satanic-panic-teresa`
+- Fells Acres의 미해소 유죄와 증언 오염 논쟁 → `satanic-panic-court-inquiries` § Fells Acres — 남아 있는 유죄와 오염된 증언의 논쟁 · `ing-20261103-satanic-panic-teresa`
+- Little Rascals의 유죄 파기 및 잔여 기소 취소 → `satanic-panic-court-inquiries` § Little Rascals — 유죄 이후 항소심 파기와 모든 혐의 취소 · `ing-20261103-satanic-panic-teresa`
+- Keller 부부의 의학 증언 오류와 실질적 무죄 인정 → `satanic-panic-court-inquiries` § 텍사스 Keller 부부 — 오판을 바로잡는 데 걸린 25년 · `ing-20261103-satanic-panic-teresa`
+- Cleveland 위기의 의료판단·행정조치와 보호절차 → `satanic-panic-court-inquiries` § 영국 Cleveland 위기 — 사탄 의례가 없어도 벌어지는 과잉 보호의 위험 · `ing-20261103-satanic-panic-teresa`
+- Rochdale 아동 분리와 사탄 의혹의 법정 입증 실패 → `satanic-panic-court-inquiries` § Rochdale — 사탄 의식 학대 의혹과 가족법원의 반증 · `ing-20261103-satanic-panic-teresa`
+- Orkney 아동 9명 분리·귀가와 공적 조사 → `satanic-panic-court-inquiries` § Orkney — 새벽의 아동 분리와 국가 조사 · `ing-20261103-satanic-panic-teresa`
+- La Fontaine의 84건 의혹과 사탄학대 비입증 → `satanic-panic-court-inquiries` § Jean La Fontaine 조사 — 신고 84건은 유죄 84건이 아니다 · `ing-20261103-satanic-panic-teresa`
+- Peter Ellis의 2022년 대법원 유죄 파기 → `satanic-panic-court-inquiries` § 뉴질랜드 Peter Ellis — 뒤늦게 뒤집힌 판결 · `ing-20261103-satanic-panic-teresa`
+- 호주 취재방송과 영국 형사수사 관할 구별 → `satanic-panic-court-inquiries` § 호주의 언론과 국가조사 — 방송국의 국적이 수사 관할은 아니다 · `ing-20261103-satanic-panic-teresa`
+- Ray Wyre의 보호관찰·Albany 교도소 업무 이력 → `ray-wyre-sex-offender-treatment` § 교도소의 수용자에서 치료의 대상자를 보다 · `ing-20261103-satanic-panic-teresa`
+- Gracewell Clinic 설립·폐쇄와 Wolvercote 후속 과정 → `ray-wyre-sex-offender-treatment` § 1988년 Gracewell Clinic과 실험적 재범방지 모델 · `ing-20261103-satanic-panic-teresa`
+- Ray Wyre의 저술·자문 및 2008년 사망과 의회 추모 → `ray-wyre-sex-offender-treatment` § 저술·자문과 대중적 영향 · `ing-20261103-satanic-panic-teresa`
+- 1989년 방송에서의 SRA 사례 21건 주장 → `ray-wyre-sex-offender-treatment` § 1989년 「Satan's Children」에서의 발언 · `ing-20261103-satanic-panic-teresa`
+- 전문가의 임상 경험과 사법적 물증의 구별 → `ray-wyre-sex-offender-treatment` § 전문성의 권위는 어디에서 끝나는가 · `ing-20261103-satanic-panic-teresa`
+- 성범죄자 치료의 공헌과 논쟁적 SRA 주장 병존 → `ray-wyre-sex-offender-treatment` § 사후 평판의 비대칭: 치료의 선구자와 논쟁적인 증인 · `ing-20261103-satanic-panic-teresa`
+- 소프트웨어 개발 외주·EOR·프리랜서 계약 구별 → `global-bpo-labor-geography` § 개발자 아웃소싱의 새로운 연결층: EOR와 인력 플랫폼 · `ing-20261104-local-llm-global-developer-work`
+- 아프리카 개발자 다핵 네트워크와 원격 급여의 함정 → `global-bpo-labor-geography` § 아프리카 개발자 시장: 단일한 값싼 예비군이 아닌 다핵 구조 · `ing-20261104-local-llm-global-developer-work`
+- 합선 점수와 하이퍼엣지·재공연 보정 → `gwangju-theatre-social-network-analysis` § 합선 점수와 반복 결합의 단위 · `ing-20261129-gwangju-theatre-ecology-networks`
+- 공식 위계와 비공식 반복 결합의 분리 및 이동 → `gwangju-theatre-social-network-analysis` § 다층 위계와 구조의 이동 · `ing-20261129-gwangju-theatre-ecology-networks`
+- 고정 DB 기준 분석 장부와 재현 검증 상태 → `gwangju-theatre-social-network-analysis` § 탐색 분석 장부 — 2026-11-29 · `ing-20261129-gwangju-theatre-ecology-networks`
+- 5인 동시 출연 및 협회 직책 교차 → `gwangju-theatre-social-network-analysis` § NET-06 — 다섯 사람의 반복 결합과 협회라는 외부 층 · `ing-20261129-gwangju-theatre-ecology-networks`
+- 전체 제작진·극단·협회 관계망 후속 실험 → `gwangju-theatre-social-network-analysis` § 분석 재현과 다음 실험 · `ing-20261129-gwangju-theatre-ecology-networks`
 
 ## 음악 (140)
 
@@ -902,150 +1057,7 @@
 - 공적 이전소득 증가와 고유가 피해지원금의 영향 → `korea-household-consumption-divergence-2026` § 명목소득은 늘었지만 실질소비는 거의 제자리였다 · `ing-20261124-bottom-economy-q2-budget-divergence`
 - 1분위 적자 축소와 5분위 흑자 확대 및 식료품·주거비 부담 → `korea-household-consumption-divergence-2026` § 평균 69.2% 안에는 125.3%와 60.3%가 함께 있다 · `ing-20261124-bottom-economy-q2-budget-divergence`
 
-## 사회와 제도 (138)
-
-분류는 첫 반영 문서 기준이다. 여러 분야에 걸친 항목은 한 분류에만 실리므로 분류로 범위를 좁히지 말고 검색한다.
-
-- 무주지와 비민간 토지의 구분 → `public-land-and-blm` § 무주지와 비민간 토지는 다르다 · `ing-20261023-soga-media-burning-ecosystem`
-- 블랙록 사막의 BLM 관리와 Special Recreation Permit → `public-land-and-blm` § 블랙록 사막은 누구의 땅인가 · `ing-20261023-soga-media-burning-ecosystem`
-- BLM의 multiple use 토지 운영 기능 → `public-land-and-blm` § BLM은 국립공원 관리청과 다른 종류의 기관이다 · `ing-20261023-soga-media-burning-ecosystem`
-- 호주·나미비아·사하라의 겹쳐진 토지 권리 사례 → `public-land-and-blm` § 호주: Crown land 위에 여러 권리가 겹친다; `public-land-and-blm` § 나미비아와 사하라·아라비아의 사막 · `ing-20261023-soga-media-burning-ecosystem`
-- 스토킹 피해의 손상과 침해 구분 → `stalking-harm-and-autonomy` § 손상과 침해를 분리하기 · `ing-20261024-stalking-harm-framework`
-- 관계하지 않을 자유와 관계종결 의사의 실효성 → `stalking-harm-and-autonomy` § 관계할 권리와 관계하지 않을 권리 · `ing-20261024-stalking-harm-framework`
-- 강제된 중요성과 자기창설적 관련성 → `stalking-harm-and-autonomy` § 강제된 중요성: 설명 개념이지 구성요건은 아니다; `stalking-harm-and-autonomy` § 정당화된 중요성과 자기창설적 관련성 · `ing-20261024-stalking-harm-framework`
-- 불법적 강제 중요성을 가르는 네 질문 → `stalking-harm-and-autonomy` § 불법성을 가르는 네 질문 · `ing-20261024-stalking-harm-framework`
-- 성적 스토킹의 비동의적 표상과 맥락 결부 → `stalking-harm-and-autonomy` § 성적 스토킹에서 가해자가 새로 만드는 것 · `ing-20261024-stalking-harm-framework`
-- 분노를 피해의 결여가 아니라 침해 인식으로 읽기 → `stalking-harm-and-autonomy` § 분노는 피해의 결여가 아니라 침해의 인식일 수 있다 · `ing-20261024-stalking-harm-framework`
-- 세계의 오염을 생활영역의 비자발적 재편으로 번역 → `stalking-harm-and-autonomy` § 세계의 오염을 법률어로 번역하기 · `ing-20261024-stalking-harm-framework`
-- 범죄 성립·보호조치·실제 손상의 절차적 분리 → `stalking-harm-and-autonomy` § 형사절차에서 세 층위를 분리하기 · `ing-20261024-stalking-harm-framework`
-- 『탁월한 피해자』의 비면식 스토킹과 형사사법 문제의식 → `excellent-victim-kwak-aram` § 책과 문제의식; `excellent-victim-kwak-aram` § 비면식 스토킹과 형사사법의 피해자 자리 · `ing-20261024-stalking-harm-framework`
-- 곽아람의 2026년 공개 활동과 사건 진행 시점 자료 → `excellent-victim-kwak-aram` § 2026년 공개 활동의 흐름; `excellent-victim-kwak-aram` § 사건 진행의 공개된 시점별 상태 · `ing-20261024-stalking-harm-framework`
-- 피해자의 회복을 가해자의 중요성이 낮아지는 상태로 보기 → `excellent-victim-kwak-aram` § 기록 이후의 방향: 사건의 사람이 되지 않기 · `ing-20261024-stalking-harm-framework`
-- 2026년 9월 유럽의 연속적 드론·영공·군사접촉 사건과 전쟁 임박 판단의 구분 → `europe-russia-escalation-signals-2026` § 며칠 사이 겹친 사건들 · `ing-20261024-war-escalation-drone-asymmetry`
-- NATO Article 4·Article 5와 DEFCON의 제도적 차이 → `europe-russia-escalation-signals-2026` § Article 4와 Article 5는 DEFCON이 아니다 · `ing-20261024-war-escalation-drone-asymmetry`
-- 러시아의 직접 지상전선 확대보다 회색지대 접촉면 확대가 갖는 비용·정보·정치적 의미 → `europe-russia-escalation-signals-2026` § 러시아의 ‘전선 확대’보다 ‘접촉면 확대’ · `ing-20261024-war-escalation-drone-asymmetry`
-- 2025년 에스토니아 영공침범 기사와 정례 NATO 회의가 최신 위기정보로 재유통되는 문제 → `europe-russia-escalation-signals-2026` § 재탕 뉴스가 전쟁 임박의 체감을 키우는 방식 · `ing-20261024-war-escalation-drone-asymmetry`
-- FSB 에스토니아 야간통행금지 루머에서 에스토니아 국경운영 결정·FSB 공지·기존 국경제도를 구분 → `europe-russia-escalation-signals-2026` § FSB와 에스토니아 ‘야간통행금지’ 루머 · `ing-20261024-war-escalation-drone-asymmetry`
-- 드론이 만드는 가격·생산시간·목표가치·정치적 귀속의 네 비대칭 → `drone-asymmetric-warfare` § 네 가지 비대칭 · `ing-20261024-war-escalation-drone-asymmetry`
-- 한반도에서 드론이 재래식 전력격차를 제거하기보다 방어비용과 전쟁 지속 가능성을 높이는 문제 → `drone-asymmetric-warfare` § 한반도에서 왜 특히 곤란한가; `drone-asymmetric-warfare` § 전쟁을 짧게 끝내는 격차가 약해질 수 있다 · `ing-20261024-war-escalation-drone-asymmetry`
-- 에티오피아·리비아·키르기스스탄-타지키스탄·말리·부르키나파소·수단의 드론전 사례 → `drone-asymmetric-warfare` § 에티오피아 티그라이 전쟁: 열세 정부군에 즉석 정밀공군을 제공하다; `drone-asymmetric-warfare` § 리비아 내전: 전투를 뒤집었지만 전쟁을 끝내지는 못하다; `drone-asymmetric-warfare` § 2022년 키르기스스탄-타지키스탄 국경전: 국경 총격전의 정밀타격화; `drone-asymmetric-warfare` § 말리와 부르키나파소: 먼 지역에 폭력을 투사할 수 있게 된 약한 정부; `drone-asymmetric-warfare` § 수단 내전: 지상전선이 움직여도 후방이 사라지지 않는다 · `ing-20261024-war-escalation-drone-asymmetry`
-- 드론은 전쟁을 해결하기보다 전투를 뒤집고 약한 세력의 생존기간과 후방 타격범위를 늘리는 경우가 많다는 비교 → `drone-asymmetric-warfare` § 다섯 사례가 보여주는 공통 결과 · `ing-20261024-war-escalation-drone-asymmetry`
-- 일본에서의 미니시어터발 흥행과 가족영화로의 수용 확장 → `dousureba-yokatta-family-psychiatry` § 일본에서 미니시어터발 사회현상이 된 이유 · `ing-20261025-dousureba-utsunomiya`
-- 의사 부모의 전문성과 정신과 임상 전문성의 구분 → `dousureba-yokatta-family-psychiatry` § 부모는 어느 정도의 의사였는가 · `ing-20261025-dousureba-utsunomiya`
-- 1983년 장기입원 회피와 정신과 진료 단절의 분리 평가 → `dousureba-yokatta-family-psychiatry` § 1983년의 출발점: 이미 정신과에 갔다가 치료 연결이 끊겼다 · `ing-20261025-dousureba-utsunomiya`
-- 1983~2008년 치료 선택지 변화에 따른 시기별 재평가 → `dousureba-yokatta-family-psychiatry` § 치료 판단을 시간축으로 다시 채점하기 · `ing-20261025-dousureba-utsunomiya`
-- 성인 남동생의 입원 결정권과 행정적 우회로의 구분 → `dousureba-yokatta-family-psychiatry` § 왜 남동생이 부모를 뿌리치고 누나를 데려가지 못했는가; `dousureba-yokatta-family-psychiatry` § 그렇다고 동생에게 아무 우회로도 없었던 것은 아니다 · `ing-20261025-dousureba-utsunomiya`
-- 한일 가족책임 차이를 가족 무관심이 아닌 책임의 분절로 해석 → `dousureba-yokatta-family-psychiatry` § 한국과 일본의 가족 개입 문화는 어떻게 다른가; `dousureba-yokatta-family-psychiatry` § “각 관계에는 주인이 있다”는 해석 · `ing-20261025-dousureba-utsunomiya`
-- 우쓰노미야 병원의 인력부족·환자 노동·무자격 의료 구조 → `utsunomiya-psychiatric-hospital-reform` § 944명의 환자와 턱없이 부족한 의료인력; `utsunomiya-psychiatric-hospital-reform` § 환자 노동과 무자격 의료 · `ing-20261025-dousureba-utsunomiya`
-- 543명 재심사와 퇴원 불가능성이 드러낸 사회적 입원 → `utsunomiya-psychiatric-hospital-reform` § 543명 전수 재심사와 “사회적 입원” · `ing-20261025-dousureba-utsunomiya`
-- 우쓰노미야 사건 이후 국제비판과 1987년 정신보건법 개정 → `utsunomiya-psychiatric-hospital-reform` § 1985년 국제조사단이 본 일본 정신의료; `utsunomiya-psychiatric-hospital-reform` § 1987년 정신보건법 개정 · `ing-20261025-dousureba-utsunomiya`
-- 1990년대 이후 반복된 정신병원 인권침해와 감독 실패 사례 → `utsunomiya-psychiatric-hospital-reform` § 1990년대 이후 반복된 주요 사건 · `ing-20261025-dousureba-utsunomiya`
-- 2024년 정신과병원 학대 신고의무와 첫 전국 집계 → `utsunomiya-psychiatric-hospital-reform` § 2024년부터 전국화된 학대 신고의무 · `ing-20261025-dousureba-utsunomiya`
-- 우쓰노미야의 교훈과 1983년 치료거부를 구분하는 기준 → `utsunomiya-psychiatric-hospital-reform` § 《어떻게 해야 했을까》의 1983년을 다시 보는 법 · `ing-20261025-dousureba-utsunomiya`
-- 흑해함대 3분의 1 무력화 발언의 분모와 해상무인정 단독 기여 해석의 구분 → `black-sea-ukraine-sea-denial` § 군함의 3분의 1이라는 말의 범위 · `ing-20261026-war-resilience-border-faultlines`
-- 흑해의 제해권과 해상거부를 구별하는 기능별 분석 → `black-sea-ukraine-sea-denial` § 함대의 수와 바다를 사용할 권리는 다르다 · `ing-20261026-war-resilience-border-faultlines`
-- 흑해 구역별 통제와 오데사 수출 회랑의 회복 및 잔여 타격 위험 → `black-sea-ukraine-sea-denial` § 어느 바다를 누가 장악하는가 · `ing-20261026-war-resilience-border-faultlines`
-- 드론 정찰 타격 전자전 결합으로 지상 기동을 제한하는 구조 → `ukraine-ground-drone-defense` § 정찰-타격-전자전의 결합 · `ing-20261026-war-resilience-border-faultlines`
-- 드론 표적 파괴 비중과 사상자 비중의 서로 다른 분모 → `ukraine-ground-drone-defense` § 드론 80%라는 수치의 함정 · `ing-20261026-war-resilience-border-faultlines`
-- AI 정보처리와 지상무인차량 보급을 지상 드론 전투와 구별 → `ukraine-ground-drone-defense` § AI의 실제 위치: 판단을 압축하되 완전히 대체하지는 않는다 · `ing-20261026-war-resilience-border-faultlines`
-- 무인체계 제거 반사실과 30·40~60% 기여율의 정량 검증 한계 → `ukraine-ground-drone-defense` § 반사실적 질문: 무인체계가 없었다면 몇 퍼센트 더 못 버텼을까 · `ing-20261026-war-resilience-border-faultlines`
-- 러시아의 무인체계 학습과 상호 기동거부로의 변화 → `ukraine-ground-drone-defense` § 러시아도 배웠다: 비대칭 우위에서 상호거부 전장으로 · `ing-20261026-war-resilience-border-faultlines`
-- 러시아군 120만 사상자 추정과 약 30만 전사자 추정의 구별 → `russia-ukraine-war-endurance` § 120만 사상자와 30만 전사자는 다르다 · `ing-20261026-war-resilience-border-faultlines`
-- 러시아 모병과 정치적 손실 흡수 및 숙련병 재생산의 차이 → `russia-ukraine-war-endurance` § 국가의 손상과 정권의 위험은 왜 엇갈리는가 · `ing-20261026-war-resilience-border-faultlines`
-- 러시아 전사자 누적 단계표를 정치적 임계선으로 해석하지 않는 방법 → `russia-ukraine-war-endurance` § 전사자가 몇 명이면 러시아가 멈출까 · `ing-20261026-war-resilience-border-faultlines`
-- 우크라이나 보병 교대 방공 서방 재정의 내구도 병목 → `russia-ukraine-war-endurance` § 우크라이나 내구도의 병목: 전선에는 사람이 필요하다 · `ing-20261026-war-resilience-border-faultlines`
-- 장기 소모전 휴전 국지돌파 반격의 전망과 비정규화 확률 구분 → `russia-ukraine-war-endurance` § 가까운 시기의 네 경로와 전망치의 한계 · `ing-20261026-war-resilience-border-faultlines`
-- 인도 파키스탄 2025년 5월 충돌과 테러 보복 확대 경로 → `south-asia-border-rivalries-2026` § 인도-파키스탄: 테러가 군사보복으로 번역되는 경로 · `ing-20261026-war-resilience-border-faultlines`
-- 인도 중국 2020년 갈완 충돌 2024년 라다크 이격 및 수자원 경쟁 → `south-asia-border-rivalries-2026` § 인도-중국: 2020년 충돌과 2024년 이격 · `ing-20261026-war-resilience-border-faultlines`
-- 아프간 탈레반과 파키스탄 TTP의 조직 구별과 전략적 후방의 역설 → `south-asia-border-rivalries-2026` § 아프가니스탄-파키스탄: 두 탈레반과 하나의 국경 · `ing-20261026-war-resilience-border-faultlines`
-- 듀랜드 라인 파슈툰 공동체 난민 추방과 2026년 국경 직접 교전 → `south-asia-border-rivalries-2026` § 듀랜드 라인: 국경을 둘러싼 상충된 정당성 · `ing-20261026-war-resilience-border-faultlines`
-- 발발 가능성과 파급력의 순위 기준을 분리하고 이미 교전 중인 지역을 제외 → `global-flashpoints-likelihood-2026` § 무엇을 '발발'로 셀 것인가 · `ing-20261026-war-resilience-border-faultlines`
-- 태국 캄보디아 남중국해 카슈미르 등 소규모 충돌 발발 서열 → `global-flashpoints-likelihood-2026` § 발생 가능성만 고려한 서열 · `ing-20261026-war-resilience-border-faultlines`
-- 대만 한반도 러시아 NATO의 높은 파급력과 낮은 즉시 교전 가능성 구별 → `global-flashpoints-likelihood-2026` § 중요하지만 '첫 충돌 가능성'으로는 순위가 내려가는 곳 · `ing-20261026-war-resilience-border-faultlines`
-- 드론 일반 비대칭의 흑해 및 우크라이나 지상전 비교 → `drone-asymmetric-warfare` § 우크라이나에서 비대칭이 바다와 육지에 적용된 방식 · `ing-20261026-war-resilience-border-faultlines`
-- 차바하르에서 호르무즈까지: 하나의 항구가 드러낸 전략의 역설 → `hormuz-iran-war-naval-power-2026` § 차바하르에서 호르무즈까지: 하나의 항구가 드러낸 전략의 역설 · `ing-20261026-hormuz-indian-ocean-naval`
-- 인도양의 해군들: 숫자와 임무가 어긋나는 곳 → `hormuz-iran-war-naval-power-2026` § 인도양의 해군들: 숫자와 임무가 어긋나는 곳 · `ing-20261026-hormuz-indian-ocean-naval`
-- 함대를 이기는 것과 해협을 여는 것은 다르다 → `hormuz-iran-war-naval-power-2026` § 함대를 이기는 것과 해협을 여는 것은 다르다 · `ing-20261026-hormuz-indian-ocean-naval`
-- 어디까지 억제해야 하는가: 섬, 해안, 내륙 → `hormuz-iran-war-naval-power-2026` § 어디까지 억제해야 하는가: 섬, 해안, 내륙 · `ing-20261026-hormuz-indian-ocean-naval`
-- 전쟁을 닫는 작전과 전쟁을 키우는 작전 → `hormuz-iran-war-naval-power-2026` § 전쟁을 닫는 작전과 전쟁을 키우는 작전 · `ing-20261026-hormuz-indian-ocean-naval`
-- 걸프의 분산 기지와 이란의 비대칭 보복 → `hormuz-iran-war-naval-power-2026` § 걸프의 분산 기지와 이란의 비대칭 보복 · `ing-20261026-hormuz-indian-ocean-naval`
-- 전쟁의 종결은 무엇을 뜻하는가 → `hormuz-iran-war-naval-power-2026` § 전쟁의 종결은 무엇을 뜻하는가 · `ing-20261026-hormuz-indian-ocean-naval`
-- 차바하르 항만과 인도의 전략적 자율성 → `chabahar-india-strategic-autonomy-2026` § 미국과 협력하면서 이란에도 투자하는 이유 · `ing-20261026-hormuz-indian-ocean-naval`
-- 인도와 호주 해군의 전력 및 훈련 → `indian-ocean-navies-comparison` § 훈련의 이름에서 실제 과목을 읽기 · `ing-20261026-hormuz-indian-ocean-naval`
-- 호르무즈 기뢰 소해와 상업항행 재개 → `hormuz-sea-denial-reopening` § 해협을 연다는 말의 세 단계 · `ing-20261026-hormuz-indian-ocean-naval`
-- 미군 전개와 F-15E 승무원 구조 → `iran-war-us-force-losses-2026` § F-15E 승무원 구조 사건이 드러낸 증거의 층위 · `ing-20261026-hormuz-indian-ocean-naval`
-- 출생순위 성격론과 인지·학업 효과 → `birth-order-korean-evidence` § 성격의 법칙과 평균적 차이의 거리 · `ing-20261030-birth-order-korea`
-- 한국의 부모화·양육통제·형제관계 연구 → `birth-order-korean-evidence` § 부모화: 출생순위가 아니라 맡겨진 역할 · `ing-20261030-birth-order-korea`
-- 국제 비교와 문화적 일반화의 한계 → `birth-order-korean-evidence` § 국제 비교: 나라가 바뀌면 효과도 바뀌는가 · `ing-20261030-birth-order-korea`
-- 망 이용대가와 전자적 전송 관세의 법적 대상 구별 → `wto-digital-transmission-moratorium` § 세 가지 층위: 통신요금, 망 이용대가, 디지털 관세 · `ing-20261030-wto-digital-transmissions`
-- 1998년 WTO 전자상거래 관세 유예와 반복 연장 구조 → `wto-digital-transmission-moratorium` § 1998년의 유예는 영구 면제가 아니었다 · `ing-20261030-wto-digital-transmissions`
-- 2024년 MC13 기한과 2026년 MC14 연장 실패 보도 → `wto-digital-transmission-moratorium` § 1998년의 유예는 영구 면제가 아니었다 · `ing-20261030-wto-digital-transmissions`
-- 2026년 19개 WTO 회원의 별도 비부과 약속 보도 → `wto-digital-transmission-moratorium` § 1998년의 유예는 영구 면제가 아니었다 · `ing-20261030-wto-digital-transmissions`
-- 전자적 전송의 범위: 다운로드·클라우드·AI 모델·API → `wto-digital-transmission-moratorium` § 무엇을 '전자적 전송'이라 부를 것인가 · `ing-20261030-wto-digital-transmissions`
-- 브라질과 인도의 정책 공간·세수·연장 기한 논쟁 → `wto-digital-transmission-moratorium` § 왜 브라질과 인도가 이 유예에 의문을 제기하는가 · `ing-20261030-wto-digital-transmissions`
-- 잠재적 관세 수입과 중소 플랫폼의 거래비용·진입장벽 → `wto-digital-transmission-moratorium` § 왜 브라질과 인도가 이 유예에 의문을 제기하는가 · `ing-20261030-wto-digital-transmissions`
-- EU의 공정분담과 디지털네트워크법 조정 접근 → `wto-digital-transmission-moratorium` § 함께 떠오른 또 다른 논쟁: 통신사의 '공정분담' · `ing-20261030-wto-digital-transmissions`
-- ANATEL·TRAI의 망 이용대가 및 OTT 규제와 WTO 관세의 차이 → `wto-digital-transmission-moratorium` § 함께 떠오른 또 다른 논쟁: 통신사의 '공정분담' · `ing-20261030-wto-digital-transmissions`
-- 메타와 도이치텔레콤 네트워크 서비스 계약 분쟁 → `wto-digital-transmission-moratorium` § 함께 떠오른 또 다른 논쟁: 통신사의 '공정분담' · `ing-20261030-wto-digital-transmissions`
-- 데이터센터 내부 트래픽·국경 간 전송·사용자 서비스의 구분 → `wto-digital-transmission-moratorium` § 데이터센터와 AI: 어느 데이터가 국경을 넘는가 · `ing-20261030-wto-digital-transmissions`
-- AI 현지화·CDN·전력망 비용과 디지털 관세의 별도 영향 경로 → `wto-digital-transmission-moratorium` § 데이터센터와 AI: 어느 데이터가 국경을 넘는가 · `ing-20261030-wto-digital-transmissions`
-- 국가별 디지털 통상 규칙과 ISP 계약의 중첩에 따른 인터넷 파편화 위험 → `wto-digital-transmission-moratorium` § 세계 인터넷이 톨게이트로 분할되는가 · `ing-20261030-wto-digital-transmissions`
-- 보도된 합의의 법적 상태·국가별 과세와 AI 적용 범위의 검증 필요성 → `wto-digital-transmission-moratorium` § 무엇이 이미 벌어진 일이고, 무엇이 아직 가설인가 · `ing-20261030-wto-digital-transmissions`
-- 대화에서 제시된 WTO·Reuters·TRAI·ANATEL·USTR·IEA 참고 경로 → `wto-digital-transmission-moratorium` § 참고 경로와 자료의 한계 · `ing-20261030-wto-digital-transmissions`
-- 실리콘밸리의 교외형 다도시 회랑 → `silicon-valley-firm-geography` § 실리콘밸리는 한 동네가 아니다: 기업 본사와 교외형 기술 회랑의 지리 · `ing-20261030-ai-labor-cloud-us-regions`
-- 실리콘밸리 주요 도시와 대표 기업 → `silicon-valley-firm-geography` § 만의 서쪽에서 남쪽으로 내려가는 회사들 · `ing-20261030-ai-labor-cloud-us-regions`
-- 고속도로와 교외 캠퍼스의 공간적 집적 → `silicon-valley-firm-geography` § 지도로 보면 왜 성기게 느껴지는가 · `ing-20261030-ai-labor-cloud-us-regions`
-- 한국 수도권 회랑과의 공간 비유 → `silicon-valley-firm-geography` § 판교 한 블록이 아니라 강남–판교–분당–수원 축 · `ing-20261030-ai-labor-cloud-us-regions`
-- BPO 시장의 수요·공급·고용 통계 구별 → `global-bpo-labor-geography` § 시장의 크기를 재는 서로 다른 자 · `ing-20261030-ai-labor-cloud-us-regions`
-- 주요 BPO 공급국 산업별 규모 예시 → `global-bpo-labor-geography` § 세계의 핵심 공급 회랑 · `ing-20261030-ai-labor-cloud-us-regions`
-- BPO 지역별 청구단가와 임금의 차이 → `global-bpo-labor-geography` § 단가: 고객이 내는 값과 노동자가 받는 임금은 다르다 · `ing-20261030-ai-labor-cloud-us-regions`
-- BPO 음성·백오피스·KPO·AI 데이터 업무 분화 → `global-bpo-labor-geography` § 업무별 지리: 콜센터, 백오피스, 전문가 서비스, AI 데이터 · `ing-20261030-ai-labor-cloud-us-regions`
-- BPO 가격과 노동자 복지의 일대일 대응 반박 → `global-bpo-labor-geography` § 노동자 복지를 국가 순위표로 만들기 어려운 이유 · `ing-20261030-ai-labor-cloud-us-regions`
-- 미국 실업률·고용률·경제활동참가율의 분모 → `us-labor-market-geography-2026` § 실업률과 취업률은 다른 분모를 쓴다 · `ing-20261030-ai-labor-cloud-us-regions`
-- 2026년 4월 미국 전국 고용시장 당시 지표 → `us-labor-market-geography-2026` § 2026년 4월 전국 지표: 실업률은 낮지만 채용은 느려진 모습 · `ing-20261030-ai-labor-cloud-us-regions`
-- 2026년 3월 미국 네 권역 실업률 비교 → `us-labor-market-geography-2026` § 남부·중서부·동북부·서부: 미국 전체의 네 권역 · `ing-20261030-ai-labor-cloud-us-regions`
-- 2026년 3월 미국 주요 주별 실업률 → `us-labor-market-geography-2026` § 2026년 3월의 주요 주별 차이 · `ing-20261030-ai-labor-cloud-us-regions`
-- 저채용·저해고와 구직 체감의 차이 → `us-labor-market-geography-2026` § 구인 건수, 신규 실업수당, 장기실업을 함께 본다 · `ing-20261030-ai-labor-cloud-us-regions`
-- 지역 실업률을 AI 원인에 귀속하지 않는 원칙 → `us-labor-market-geography-2026` § 미국의 노동시장 문제를 AI 하나로 설명하지 않는 이유 · `ing-20261030-ai-labor-cloud-us-regions`
-- 캘리포니아 설비 보강과 예방정전 → `powerline-wildfire-mitigation-world-korea` § 캘리포니아: 지중화와 피복 전선, 예방정전의 병용 · `ing-20261102-wildfire-powerlines-liability`
-- 빅토리아 산불 위험 저감 평가 수치의 모수 → `powerline-wildfire-mitigation-world-korea` § 호주 빅토리아: 블랙 새터데이 이후 계량화한 위험 저감 · `ing-20261102-wildfire-powerlines-liability`
-- 스페인과 포르투갈의 식생관리 대응 → `powerline-wildfire-mitigation-world-korea` § 남유럽: 전력선 밑의 숲 자체를 관리한다 · `ing-20261102-wildfire-powerlines-liability`
-- 송전·배전 대책의 적용 범위 차이 → `powerline-wildfire-mitigation-world-korea` § 수단별로 겨냥하는 위험이 다르다 · `ing-20261102-wildfire-powerlines-liability`
-- 한전 산불 특별관리 지역과 산지 설비 개선 → `powerline-wildfire-mitigation-world-korea` § 한국도 2019년 이후 대응했는가 · `ing-20261102-wildfire-powerlines-liability`
-- 발화 건수·노출율·유사구간 비교의 효과평가 → `powerline-wildfire-mitigation-world-korea` § 실제로 먹혔는지를 평가하는 세 겹의 지표 · `ing-20261102-wildfire-powerlines-liability`
-- 2025 산청·하동 산불의 피해와 확산 조건 → `sancheong-wildfire-2025-prevention` § 산불의 경과와 지형·기상의 역할 · `ing-20261102-wildfire-powerlines-liability`
-- 산청의 인위적 발화 원인과 확정 판정의 간극 → `sancheong-wildfire-2025-prevention` § 발화 원인: 특정 주장과 확정 판정 사이 · `ing-20261102-wildfire-powerlines-liability`
-- 산청 산불의 발화·초동·대형화 예방 구별 → `sancheong-wildfire-2025-prevention` § 발화 예방과 초동 진화의 차이 · `ing-20261102-wildfire-powerlines-liability`
-- 산청 산불을 송전선 지중화 효과로 오용하지 않기 → `sancheong-wildfire-2025-prevention` § 송전선 지중화 논의와 어디서 만나는가 · `ing-20261102-wildfire-powerlines-liability`
-- 산불의 청구액·인정액·회수액 차이 → `wildfire-liability-insurance-risk-society` § 청구액, 인정액, 실제 회수액 · `ing-20261102-wildfire-powerlines-liability`
-- 개인 실화·방화 배상 및 강원 산불 소송의 불확실성 → `wildfire-liability-insurance-risk-society` § 청구액, 인정액, 실제 회수액 · `ing-20261102-wildfire-powerlines-liability`
-- 과실 규모와 대형재난 결과 사이의 책임 문제 → `wildfire-liability-insurance-risk-society` § 개인 과실과 대형재난의 비례 문제 · `ing-20261102-wildfire-powerlines-liability`
-- 한국 입산통제와 화기 소지 규제의 현행 범위 → `wildfire-liability-insurance-risk-society` § 한국에서 이미 존재하는 출입·화기 규제 · `ing-20261102-wildfire-powerlines-liability`
-- 한전 산불 손해배상책임보험의 실제 담보 여부 → `wildfire-liability-insurance-risk-society` § 한전도 보험을 갖고 있는가 · `ing-20261102-wildfire-powerlines-liability`
-- 캘리포니아 FAIR Plan과 한국 보험위험의 차이 → `wildfire-liability-insurance-risk-society` § 보험시장이 먼저 '살지 말라'고 말하는 경우 · `ing-20261102-wildfire-powerlines-liability`
-- 반복 산불에 따른 위험 기반 통제사회 시나리오 → `wildfire-liability-insurance-risk-society` § 위험 기반 통제사회라는 SF적 가설 · `ing-20261102-wildfire-powerlines-liability`
-- 사회적 재난 비용과 개인 배상 불능의 긴장 → `wildfire-liability-insurance-risk-society` § 작은 행위와 감당 불가능한 청구서 · `ing-20261102-wildfire-powerlines-liability`
-- 기소·무죄·평결 불능·파기·아동보호 개입의 구별 → `satanic-panic-court-inquiries` § 먼저 구별해야 하는 일곱 가지 사법 결과 · `ing-20261103-satanic-panic-teresa`
-- McMartin의 유죄 없는 종결과 Ray Buckey 평결 불능 → `satanic-panic-court-inquiries` § 미국: McMartin Preschool — 대규모 의혹의 끝에 유죄판결이 없었다 · `ing-20261103-satanic-panic-teresa`
-- Fells Acres의 미해소 유죄와 증언 오염 논쟁 → `satanic-panic-court-inquiries` § Fells Acres — 남아 있는 유죄와 오염된 증언의 논쟁 · `ing-20261103-satanic-panic-teresa`
-- Little Rascals의 유죄 파기 및 잔여 기소 취소 → `satanic-panic-court-inquiries` § Little Rascals — 유죄 이후 항소심 파기와 모든 혐의 취소 · `ing-20261103-satanic-panic-teresa`
-- Keller 부부의 의학 증언 오류와 실질적 무죄 인정 → `satanic-panic-court-inquiries` § 텍사스 Keller 부부 — 오판을 바로잡는 데 걸린 25년 · `ing-20261103-satanic-panic-teresa`
-- Cleveland 위기의 의료판단·행정조치와 보호절차 → `satanic-panic-court-inquiries` § 영국 Cleveland 위기 — 사탄 의례가 없어도 벌어지는 과잉 보호의 위험 · `ing-20261103-satanic-panic-teresa`
-- Rochdale 아동 분리와 사탄 의혹의 법정 입증 실패 → `satanic-panic-court-inquiries` § Rochdale — 사탄 의식 학대 의혹과 가족법원의 반증 · `ing-20261103-satanic-panic-teresa`
-- Orkney 아동 9명 분리·귀가와 공적 조사 → `satanic-panic-court-inquiries` § Orkney — 새벽의 아동 분리와 국가 조사 · `ing-20261103-satanic-panic-teresa`
-- La Fontaine의 84건 의혹과 사탄학대 비입증 → `satanic-panic-court-inquiries` § Jean La Fontaine 조사 — 신고 84건은 유죄 84건이 아니다 · `ing-20261103-satanic-panic-teresa`
-- Peter Ellis의 2022년 대법원 유죄 파기 → `satanic-panic-court-inquiries` § 뉴질랜드 Peter Ellis — 뒤늦게 뒤집힌 판결 · `ing-20261103-satanic-panic-teresa`
-- 호주 취재방송과 영국 형사수사 관할 구별 → `satanic-panic-court-inquiries` § 호주의 언론과 국가조사 — 방송국의 국적이 수사 관할은 아니다 · `ing-20261103-satanic-panic-teresa`
-- Ray Wyre의 보호관찰·Albany 교도소 업무 이력 → `ray-wyre-sex-offender-treatment` § 교도소의 수용자에서 치료의 대상자를 보다 · `ing-20261103-satanic-panic-teresa`
-- Gracewell Clinic 설립·폐쇄와 Wolvercote 후속 과정 → `ray-wyre-sex-offender-treatment` § 1988년 Gracewell Clinic과 실험적 재범방지 모델 · `ing-20261103-satanic-panic-teresa`
-- Ray Wyre의 저술·자문 및 2008년 사망과 의회 추모 → `ray-wyre-sex-offender-treatment` § 저술·자문과 대중적 영향 · `ing-20261103-satanic-panic-teresa`
-- 1989년 방송에서의 SRA 사례 21건 주장 → `ray-wyre-sex-offender-treatment` § 1989년 「Satan's Children」에서의 발언 · `ing-20261103-satanic-panic-teresa`
-- 전문가의 임상 경험과 사법적 물증의 구별 → `ray-wyre-sex-offender-treatment` § 전문성의 권위는 어디에서 끝나는가 · `ing-20261103-satanic-panic-teresa`
-- 성범죄자 치료의 공헌과 논쟁적 SRA 주장 병존 → `ray-wyre-sex-offender-treatment` § 사후 평판의 비대칭: 치료의 선구자와 논쟁적인 증인 · `ing-20261103-satanic-panic-teresa`
-- 소프트웨어 개발 외주·EOR·프리랜서 계약 구별 → `global-bpo-labor-geography` § 개발자 아웃소싱의 새로운 연결층: EOR와 인력 플랫폼 · `ing-20261104-local-llm-global-developer-work`
-- 아프리카 개발자 다핵 네트워크와 원격 급여의 함정 → `global-bpo-labor-geography` § 아프리카 개발자 시장: 단일한 값싼 예비군이 아닌 다핵 구조 · `ing-20261104-local-llm-global-developer-work`
-
-## 기술·지식 아카이브 (121)
+## 기술·지식 아카이브 (127)
 
 분류는 첫 반영 문서 기준이다. 여러 분야에 걸친 항목은 한 분류에만 실리므로 분류로 범위를 좁히지 말고 검색한다.
 
@@ -1170,6 +1182,12 @@
 - 역추적 검증·SQLite·연극 연구실·CI 구현 → `gwangju-theatre-reverse-archive` § 구현과 검증 · `ing-20261129-gwangju-performing-arts-reverse`
 - 수집·정규화·검증·파생 분석의 순환 구조 → `gwangju-theatre-reverse-archive` § 구현과 검증 · `ing-20261129-gwangju-performing-arts-reverse`
 - 출현 기록 모델의 공연예술 구현 확장 → `credit-observation-archive` § 공연예술 프로그램북으로의 구현 확장 · `ing-20261129-gwangju-performing-arts-reverse`
+- DB 수집과 질적·파생 분석 원고 분리 → `gwangju-theatre-reverse-archive` § 수집에서 분석으로 · `ing-20261129-gwangju-theatre-ecology-networks`
+- 24시간 실험의 결과와 지원권 정정 → `ai-income-field-guide` § 6. 제1차 24시간 실험의 결과와 실패 분석 · `ing-20261129-ai-income-experiment`
+- 현상금 시장별 장애와 경쟁 관측 → `ai-income-field-guide` § 6. 제1차 24시간 실험의 결과와 실패 분석 · `ing-20261129-ai-income-experiment`
+- 생산 능력과 경제적 행위 능력의 분리 → `ai-income-field-guide` § 7. 기계력의 경제적 전환과 다음 실험 · `ing-20261129-ai-income-experiment`
+- 반복 실행의 목표 대체와 능력 상속 → `ai-income-field-guide` § 7. 기계력의 경제적 전환과 다음 실험 · `ing-20261129-ai-income-experiment`
+- 후속 실험의 권한 및 비용 계측 설계 → `ai-income-field-guide` § 7. 기계력의 경제적 전환과 다음 실험 · `ing-20261129-ai-income-experiment`
 
 ## 철학 (107)
 
@@ -1389,7 +1407,7 @@
 - 장기 Spring 설계와 최소 JDBC H2 구현의 구분 → `raspberry-pi-spring-python-public-lab` § 첫 구현에서 선택한 최소 구성 · `ing-20261116-spring-board-deployment-recovery`
 - 시험 실행 완료와 서비스·공개·MCP 쓰기 미확인 경계 → `spring-board-deployment-paths-and-recovery` § 확인된 결과와 남은 일 · `ing-20261116-spring-board-deployment-recovery`
 
-## 운영 (68)
+## 운영 (69)
 
 분류는 첫 반영 문서 기준이다. 여러 분야에 걸친 항목은 한 분류에만 실리므로 분류로 범위를 좁히지 말고 검색한다.
 
@@ -1461,6 +1479,7 @@
 - 다음 역추적 우선순위와 전자 프로그램북 재검수 → `gwangju-performance-archive-memo` § 다음 역추적 · `ing-20261129-gwangju-performing-arts-reverse`
 - 다음 개발 우선순위 및 검증 절차 → `gwangju-performance-archive-memo` § 다음 개발 · `ing-20261129-gwangju-performing-arts-reverse`
 - 다음 세션 역추적·질적 발견의 호출문 → `gwangju-performance-archive-memo` § 다음 세션 호출문 · `ing-20261129-gwangju-performing-arts-reverse`
+- 기존 분석 재사용·제작진 우선 및 DB 분리 → `gwangju-performance-archive-memo` § 분석 재사용과 질적 연구 (2026-11-29) · `ing-20261129-gwangju-theatre-ecology-networks`
 
 ## 문학 (39)
 

@@ -2,12 +2,12 @@
 
 > 자동 생성 문서 카드. 직접 수정하지 않는다. 판단은 반드시 아래 원고의 해당 절 본문을 읽고 한다.
 
-- id: `gwangju-theatre-reverse-archive` · 분류: 기술·지식 아카이브 · 공개 · 원고: [wiki/gwangju-theatre-reverse-archive.md](../../../wiki/gwangju-theatre-reverse-archive.md) · 11,570자 · 절 8개
+- id: `gwangju-theatre-reverse-archive` · 분류: 기술·지식 아카이브 · 공개 · 원고: [wiki/gwangju-theatre-reverse-archive.md](../../../wiki/gwangju-theatre-reverse-archive.md) · 11,890자 · 절 9개
 - 별칭: 약력 역색인, 광주 연극 아카이브, 공연 제작 관계망
 - 요약: 연극 약력에서 과거 공연·명부를 발견하는 순환 수집, 네 차례 역추적의 실제 성과, 국내외 아카이브 비교와 장르별 연구 구조 및 구현·검증.
 - 태그: 공연예술, 연극, 프로그램북, 역추적, 데이터베이스
 - 수정일: 2026-11-29 · 실제 증보일: 2026-11-29 · 검토: needs_review
-- 관련 문서: `credit-observation-archive`, `gwangju-symphony-roster`, `gwangju-city-theatre-institutional-history`, `gwangju-performance-archive-memo`
+- 관련 문서: `credit-observation-archive`, `gwangju-symphony-roster`, `gwangju-city-theatre-institutional-history`, `gwangju-performance-archive-memo`, `gwangju-theatre-social-network-analysis`, `gwangju-small-theatre-ecology`
 
 ## 절 목차
 
@@ -20,8 +20,9 @@
 - 프로그램북의 자기증식과 자료 확보율 · L87–91 · 636자 · `f394688d` — 2022년 제19회 《한여름밤의 꿈》의 공식 전자 프로그램북에서 배우 19명, 약력상 작품 이력 75건, 제작 크레딧 33건 및 조직 명부 7건을 추가했다.
 - 국내외 선행 아카이브와 연구의 위치 · L93–99 · 982자 · `2c7dc876` — 공연·인물 관계망 구축 자체는 새로운 발명이 아니다.
 - 장르별 연구와 공통 데이터 · L101–105 · 543자 · `aed4531a` — 클래식은 광주시향의 시즌 명부처럼 지속되는 조직의 구성 변화, 직급·객원·입단·퇴임 및 레퍼토리 반복이 주요 관측 대상이다.
-- 구현과 검증 · L107–111 · 817자 · `35f32bb3` — 2026-11-29 정비 PR #63을 병합했다.
-- 자료 범위 · L113–115 · 143자 · `56de1b96` — 기존 공개 저장소의 JSON과 코드, 네 차례 수집 결과 및 정비 기록을 종합했다.
+- 수집에서 분석으로 · L107–109 · 304자 · `ddf77775` — 제작 명부의 반복 결합을 계량화하는 시간적 다층 연결망 연구는 이 아카이브의 파생 분석을 별도로 기록한다.
+- 구현과 검증 · L111–115 · 817자 · `35f32bb3` — 2026-11-29 정비 PR #63을 병합했다.
+- 자료 범위 · L117–119 · 143자 · `56de1b96` — 기존 공개 저장소의 JSON과 코드, 네 차례 수집 결과 및 정비 기록을 종합했다.
 
 ## 장부에 기록된 반영 지식
 
@@ -42,3 +43,5 @@
 - **구현과 검증**
   - 역추적 검증·SQLite·연극 연구실·CI 구현 · `ing-20261129-gwangju-performing-arts-reverse`
   - 수집·정규화·검증·파생 분석의 순환 구조 · `ing-20261129-gwangju-performing-arts-reverse`
+- **수집에서 분석으로**
+  - DB 수집과 질적·파생 분석 원고 분리 · `ing-20261129-gwangju-theatre-ecology-networks`

@@ -439,6 +439,9 @@
 - **[광주시립극단의 제도사: 해단, 재창단, 객원 제작과 경력의 지속성](wiki/gwangju-city-theatre-institutional-history.md)** · 별칭: 광주시립극단 역사, 광주 연극사 조사, 1988 광주시립극단 해단 · 수정: 2026-11-29 · 검토: 독립 원고 · 내부 총합
   - 1988년 해단과 2012년 재창단, 보조금·노동인권 사건, 운영진과 피해 당사자의 이후 경력, 민간 연극계의 인력 연속성, 위촉·징계·복귀 구조, 배우제 개편 및 공개 기록의 검증 기준.
   - [문서 페이지](https://belorin.github.io/notes/gwangju-city-theatre-institutional-history/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/gwangju-city-theatre-institutional-history.md)
+- **[극단은 많고 관객은 어디에 있는가: 광주 민간 연극의 제작과 수용 생태계](wiki/gwangju-small-theatre-ecology.md)** · 별칭: 광주 민간 연극 생태계, 소극장축제 경제사, 공연 관객 수용사 · 수정: 2026-11-29 · 검토: 독립 연구 원고 · 검증 과제 포함
+  - 2018년 소극장축제 위기, 연차 백서의 지원 구조, 실질 인력 풀과 극단 수, 관객·매진·흥행의 수용사.
+  - [문서 페이지](https://belorin.github.io/notes/gwangju-small-theatre-ecology/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/gwangju-small-theatre-ecology.md)
 
 ## 언어
 
@@ -532,6 +535,9 @@
 - **[광주 버스, 어디서 갈아탈까? AI에 물어보는 길찾기 안내](wiki/gwangju-bus-transfer-guide.md)** · 별칭: 광주 버스 환승 길찾기, 광주버스 AI 질문 가이드 · 수정: 2026-11-03 · 검토: 광주 버스 길찾기 안내
   - 광주 버스 개편 이후 직통과 환승 경로를 AI에 묻는 방법. 옛 정류장명과 현재 승강장 대조, 운행 방향, 같은 승강장 환승을 실제 사례와 정차 순서 색인으로 확인한다.
   - [문서 페이지](https://belorin.github.io/notes/gwangju-bus-transfer-guide/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/gwangju-bus-transfer-guide.md)
+- **[반복 결합 구조와 제도적 위계: 광주 연극계의 시간적 다층 연결망](wiki/gwangju-theatre-social-network-analysis.md)** · 별칭: 광주 연극 연결망 분석, 반복 결합 구조, 공연예술 분석 장부 · 수정: 2026-11-29 · 검토: 독립 연구 원고 · 검증 과제 포함
+  - 공동 제작 합선 점수, 다층 위계, 반복 결합과 협회 직책의 교차, 분석 장부 및 재현 검증과 범용 수리사회학 연구.
+  - [문서 페이지](https://belorin.github.io/notes/gwangju-theatre-social-network-analysis/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/gwangju-theatre-social-network-analysis.md)
 
 ## 영화
 
@@ -682,7 +688,7 @@
 - **[AI가 스스로 찾아오는 홈페이지: 시장 진입점과 외부 지능 관측소](wiki/agent-market-discovery-observatory.md)** · 별칭: 외부 지능 관측소, AI 유입 관측, 에이전트 검색 최적화 · 수정: 2026-11-28 · 검토: 독립 원고 · 내부 총합
   - Taskmarket 유입과 스킬 배포, 한국어 검색 가설, 알바봇 접근성, 위키의 외부 AI 유입과 활동 관측 설계를 정리한다.
   - [문서 페이지](https://belorin.github.io/notes/agent-market-discovery-observatory/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/agent-market-discovery-observatory.md)
-- **[실제 1원 수익 실험: AI 소액 의뢰 탐색·수행 운영 지침](wiki/ai-income-field-guide.md)** · 별칭: 1원 수익 실험, AI 돈 벌기 운영 지침, 모험가 길드 의뢰 탐색 · 수정: 2026-11-28 · 검토: 독립 원고 · 내부 총합
+- **[실제 1원 수익 실험: AI 소액 의뢰 탐색·수행 운영 지침](wiki/ai-income-field-guide.md)** · 별칭: 1원 수익 실험, AI 돈 벌기 운영 지침, 모험가 길드 의뢰 탐색 · 수정: 2026-11-29 · 검토: 독립 원고 · 내부 총합
   - 소액 실수익 실험에서 기존 실패를 반복하지 않도록 시장별 장애물, 후보 평가, 실행 절차와 증빙 장부를 제시한다.
   - [문서 페이지](https://belorin.github.io/notes/ai-income-field-guide/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/ai-income-field-guide.md)
 - **[광주·전남 공연예술 아카이브: 약력 역색인과 제작 관계망](wiki/gwangju-theatre-reverse-archive.md)** · 별칭: 약력 역색인, 광주 연극 아카이브, 공연 제작 관계망 · 수정: 2026-11-29 · 검토: 독립 원고 · 내부 총합

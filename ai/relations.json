@@ -15,7 +15,7 @@
     "wiki/manifest.json",
     "wiki/relations.json"
   ],
-  "edge_count": 933,
+  "edge_count": 947,
   "edges": [
     {
       "from": "living-notes",
@@ -5310,6 +5310,18 @@
       "basis": "manifest.related"
     },
     {
+      "from": "gwangju-theatre-reverse-archive",
+      "to": "gwangju-theatre-social-network-analysis",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "gwangju-theatre-reverse-archive",
+      "to": "gwangju-small-theatre-ecology",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
       "from": "gwangju-city-theatre-institutional-history",
       "to": "gwangju-theatre-reverse-archive",
       "type": "related_to",
@@ -5322,6 +5334,18 @@
       "basis": "manifest.related"
     },
     {
+      "from": "gwangju-city-theatre-institutional-history",
+      "to": "gwangju-theatre-social-network-analysis",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "gwangju-city-theatre-institutional-history",
+      "to": "gwangju-small-theatre-ecology",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
       "from": "gwangju-performance-archive-memo",
       "to": "gwangju-theatre-reverse-archive",
       "type": "related_to",
@@ -5330,6 +5354,66 @@
     {
       "from": "gwangju-performance-archive-memo",
       "to": "gwangju-city-theatre-institutional-history",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "gwangju-performance-archive-memo",
+      "to": "gwangju-theatre-social-network-analysis",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "gwangju-performance-archive-memo",
+      "to": "gwangju-small-theatre-ecology",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "gwangju-theatre-social-network-analysis",
+      "to": "gwangju-theatre-reverse-archive",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "gwangju-theatre-social-network-analysis",
+      "to": "gwangju-city-theatre-institutional-history",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "gwangju-theatre-social-network-analysis",
+      "to": "gwangju-performance-archive-memo",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "gwangju-theatre-social-network-analysis",
+      "to": "gwangju-small-theatre-ecology",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "gwangju-small-theatre-ecology",
+      "to": "gwangju-theatre-reverse-archive",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "gwangju-small-theatre-ecology",
+      "to": "gwangju-city-theatre-institutional-history",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "gwangju-small-theatre-ecology",
+      "to": "gwangju-performance-archive-memo",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "gwangju-small-theatre-ecology",
+      "to": "gwangju-theatre-social-network-analysis",
       "type": "related_to",
       "basis": "manifest.related"
     },

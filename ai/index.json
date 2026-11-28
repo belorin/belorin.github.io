@@ -6,7 +6,7 @@
     "wiki/manifest.json",
     "wiki/relations.json"
   ],
-  "document_count": 243,
+  "document_count": 245,
   "documents": [
     {
       "id": "living-notes",
@@ -8467,8 +8467,8 @@
       "published": true,
       "review_state": "needs_review",
       "review_label": "독립 원고 · 내부 총합",
-      "last_updated_on": "2026-11-28",
-      "last_enriched_on": "2026-11-28",
+      "last_updated_on": "2026-11-29",
+      "last_enriched_on": "2026-11-29",
       "last_enriched_note": "explicitly_recorded",
       "related_ids": [
         "ai-microtask-market-2026",
@@ -8507,7 +8507,9 @@
         "credit-observation-archive",
         "gwangju-symphony-roster",
         "gwangju-city-theatre-institutional-history",
-        "gwangju-performance-archive-memo"
+        "gwangju-performance-archive-memo",
+        "gwangju-theatre-social-network-analysis",
+        "gwangju-small-theatre-ecology"
       ],
       "markdown_url": "https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/gwangju-theatre-reverse-archive.md",
       "github_url": "https://github.com/belorin/belorin.github.io/blob/main/wiki/gwangju-theatre-reverse-archive.md",
@@ -8539,7 +8541,9 @@
       "last_enriched_note": "explicitly_recorded",
       "related_ids": [
         "gwangju-theatre-reverse-archive",
-        "gwangju-performance-archive-memo"
+        "gwangju-performance-archive-memo",
+        "gwangju-theatre-social-network-analysis",
+        "gwangju-small-theatre-ecology"
       ],
       "markdown_url": "https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/gwangju-city-theatre-institutional-history.md",
       "github_url": "https://github.com/belorin/belorin.github.io/blob/main/wiki/gwangju-city-theatre-institutional-history.md",
@@ -8569,12 +8573,82 @@
       "last_enriched_note": "explicitly_recorded",
       "related_ids": [
         "gwangju-theatre-reverse-archive",
-        "gwangju-city-theatre-institutional-history"
+        "gwangju-city-theatre-institutional-history",
+        "gwangju-theatre-social-network-analysis",
+        "gwangju-small-theatre-ecology"
       ],
       "markdown_url": "https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/gwangju-performance-archive-memo.md",
       "github_url": "https://github.com/belorin/belorin.github.io/blob/main/wiki/gwangju-performance-archive-memo.md",
       "page_url": "https://belorin.github.io/notes/gwangju-performance-archive-memo/",
       "app_url": "https://belorin.github.io/#gwangju-performance-archive-memo"
+    },
+    {
+      "id": "gwangju-theatre-social-network-analysis",
+      "title": "반복 결합 구조와 제도적 위계: 광주 연극계의 시간적 다층 연결망",
+      "aliases": [
+        "광주 연극 연결망 분석",
+        "반복 결합 구조",
+        "공연예술 분석 장부"
+      ],
+      "category": "사회와 제도",
+      "tags": [
+        "사회연결망",
+        "연극",
+        "수리사회학",
+        "반복 결합",
+        "다층 네트워크"
+      ],
+      "summary": "공동 제작 합선 점수, 다층 위계, 반복 결합과 협회 직책의 교차, 분석 장부 및 재현 검증과 범용 수리사회학 연구.",
+      "published": true,
+      "review_state": "needs_review",
+      "review_label": "독립 연구 원고 · 검증 과제 포함",
+      "last_updated_on": "2026-11-29",
+      "last_enriched_on": "2026-11-29",
+      "last_enriched_note": "explicitly_recorded",
+      "related_ids": [
+        "gwangju-theatre-reverse-archive",
+        "gwangju-city-theatre-institutional-history",
+        "gwangju-performance-archive-memo",
+        "gwangju-small-theatre-ecology"
+      ],
+      "markdown_url": "https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/gwangju-theatre-social-network-analysis.md",
+      "github_url": "https://github.com/belorin/belorin.github.io/blob/main/wiki/gwangju-theatre-social-network-analysis.md",
+      "page_url": "https://belorin.github.io/notes/gwangju-theatre-social-network-analysis/",
+      "app_url": "https://belorin.github.io/#gwangju-theatre-social-network-analysis"
+    },
+    {
+      "id": "gwangju-small-theatre-ecology",
+      "title": "극단은 많고 관객은 어디에 있는가: 광주 민간 연극의 제작과 수용 생태계",
+      "aliases": [
+        "광주 민간 연극 생태계",
+        "소극장축제 경제사",
+        "공연 관객 수용사"
+      ],
+      "category": "문화와 역사",
+      "tags": [
+        "광주",
+        "소극장",
+        "공연 수용사",
+        "극단",
+        "공공지원"
+      ],
+      "summary": "2018년 소극장축제 위기, 연차 백서의 지원 구조, 실질 인력 풀과 극단 수, 관객·매진·흥행의 수용사.",
+      "published": true,
+      "review_state": "needs_review",
+      "review_label": "독립 연구 원고 · 검증 과제 포함",
+      "last_updated_on": "2026-11-29",
+      "last_enriched_on": "2026-11-29",
+      "last_enriched_note": "explicitly_recorded",
+      "related_ids": [
+        "gwangju-theatre-reverse-archive",
+        "gwangju-city-theatre-institutional-history",
+        "gwangju-performance-archive-memo",
+        "gwangju-theatre-social-network-analysis"
+      ],
+      "markdown_url": "https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/gwangju-small-theatre-ecology.md",
+      "github_url": "https://github.com/belorin/belorin.github.io/blob/main/wiki/gwangju-small-theatre-ecology.md",
+      "page_url": "https://belorin.github.io/notes/gwangju-small-theatre-ecology/",
+      "app_url": "https://belorin.github.io/#gwangju-small-theatre-ecology"
     }
   ]
 }
