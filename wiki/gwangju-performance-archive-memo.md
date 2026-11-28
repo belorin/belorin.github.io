@@ -4,7 +4,7 @@
 
 ## 현재 상태
 
-- 정본: `music-archive/data/catalog.json`, `data/rosters/`, `data/productions/`. 330개 일정 기록, 85개 명부, 역추적 장부 19회. 확정 인물 ID 0개.
+- 정본: `music-archive/data/catalog.json`, `data/rosters/`, `data/productions/`. 344개 일정 기록, 85개 명부, 역추적 장부 20회. 확정 인물 ID 0개.
 - [PR #63](https://github.com/belorin/belorin.github.io/pull/63) 병합 완료. 전체 검증·회귀 테스트·SQLite 변환 [CI 성공](https://github.com/belorin/belorin.github.io/actions/runs/46159737957). 공개 페이지 실제 브라우저 확인은 남음.
 - 국립극단 《프랑크 앤 슈타인》은 지역 역추적에서 제외. 2023년 시립극단 《안녕, 프랑켄슈타인》과 혼동하지 않는다.
 
@@ -144,6 +144,14 @@
 - 2020 제23회 [ACC 보도자료](https://www.acc.go.kr/main/board/board.do?PID=0703&action=Read&boardID=REFERECEROOM&idx=789&pageIndex=1&searchText=&searchType=all): ACC 공동주최 개시, 코로나19 지역 예술 지원, 8개 소극장·12작품 공지 중 11작품 확인. 2021 제24회 [뉴시스](https://www.newsis.com/view/NISX20211020_0001620565): 11작품 중 10작품, 대학로소극장축제 광주 협력 공연은 별도 검토. 2022 제25회 [ACC 편성표](https://www.acc.go.kr/main/performance.do?PID=0102&action=Read&bnkey=EM_0000005635)·[티켓링크](https://www.ticketlink.co.kr/bridge/849): 13작품 전부 확보, 10/29 그대는 봄 ‘8:00’ 오전/오후 미확인, 향교품바 장소 및 무용 날짜 상충 기록. 정확한 회차 시각이 없는 기간은 앵커.
 - [국립극단 광주 공연 아카이브](https://archive.ntck.or.kr/front/view/show/S001564) 극동 시베리아 순례길 배우 3명·배역 및 광주 제작/기술/운영 크레딧 81건. 서울 공연과 분리. 조명팀에 김세희·김예성·이종경 등 기존 배우와 같은 이름이 있으나 직능 및 동일인 확정하지 않음. [아름다운 선물](https://www.acc.go.kr/child/performance.do?PID=050102&action=Read&bnkey=EM_0000004244) 이현숙 및 정문희 작·연출, [플레이DB](https://m.playdb.co.kr/Artist/PlayList/42686) 내 아내와 결혼해주세요 장기 공연 6명(축제 회차 실제 출연 미확인). 2022 극단 예전 그대는 봄과 2025 DIC, 2022/2025 예린 오발탄은 별도 제작.
 - 추가 38제작·53일정 기록·10배우 기록·82크레딧·14단체·1장소. 다음은 2019·1998~2017 기사 및 2020~2021 미확보 작품, KOPIS/공식 개별 자료로 회차와 명부 보충. 기존 시립극단 조사 미해결 장부 유지. 로컬 전체 검증 미실행, CI 확인 필요.
+
+## 소극장축제 편입 3차 — 2006·2014~2017 및 보완 (2026-11-29)
+
+- [오마이뉴스 2006-06-02](https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0000335553) 제9회 극단 시민 남편을 죽이는 서른 가지 방법, 궁동예술극장 6/3 16·19시, 6/4 17시, 원작 서미애·연출 정철(당시 대표), 일반 1.2만원·학생 7천원. 기존 미로극장2 공간 ID 유지. 배우 명부 미확보.
+- [매일신문 2016-01-27](https://www.imaeil.com/page/view/2016012700365084525) 극단 청춘과 대구 극단 고도 2013년부터 상호 교류. 2014년 11월 제17회 황소, 지붕 위로 올리기(청춘, 오설균 연출)는 일자 미확인 후보. 2015 제18회 고도 용을 잡는 사람들 예술극장 통 10/13~15([KOPIS 전재 목록](https://nuggets.kr/venues/%EC%98%88%EC%88%A0%EA%B7%B9%EC%9E%A5%20%ED%86%B5)) 기간 앵커. 2025 청춘 제작과 동일 희곡, 별도 제작. [도시철도공사 문화행사 공지](https://www.grtc.co.kr/subway/noticeBoard/board/1/read/10278?page=51&query=) 2015 축제 관람기간 10/13~25, 통·공연일번지·씨디아트홀, 평일20시 토16/19시 일16시 월 휴무, 첨부 이미지 존재하나 상세 접속 타임아웃. 작품별 일정 미확인. 2017 절대사절 7/7~9([KBC](https://news.ikbc.co.kr/article/view/kbc201707060033), KOPIS 전재 목록); [서울 대학로소극장축제 자료](https://ham451887.tistory.com/20454) 청춘, 선욱현 작·오설균 연출·김은미/김경오/현지우 출연은 9월 서울 공연의 명부이므로 7월 광주에 전용하지 않음. 2017 광주 회차 번호는 연차 추정.
+- 2019 및 나머지 1998~2017의 직접 자료는 검색 미확보. 2008 [전북일보 광주 소극장 조사](https://www.jjan.kr/article/20081209291984)는 당시 활동 중인 소극장 3~4개로 관측, 궁동예술극장·민들레·씨디아트홀·문예정터의 역사 단서. 전문은 502로 열리지 않아 검색 색인 범위만 기록. 2019 일반 연극과 대구 대학로소극장축제는 광주 축제 참가 근거 없으면 합산 금지. 초기 자료는 연도별 지역신문 지면, 협회 소장 연보·포스터, 광주문화재단 지원사업 기록으로 전환.
+- [2022 ACC](https://www.acc.go.kr/main/performance.do?PID=0102&action=Read&bnkey=EM_0000005635) 주 편성 13작품과 별도 ‘광주소극장’ 편성 6작품(평화씨, 엄마와 딸들, 택시드리벌, 시작, 살어리랏다, 고스트) 구분 추가. 전문/생활극단 여부 미확인. [문체부](https://www.mcst.go.kr/site/s_culture/culture/cultureView.jsp?pSeq=73303) 2026 도대체 나보고 어쩌라고 기존 기간 앵커를 4회 일정으로 보완, 원 ID 유지.
+- 이번 변경 신규 제작 9개(과거 본축제 3·2022 별도 편성 6), 일정 +14, 단체 +7, 작품 +8, 제작 크레딧 3건. 구조 변경 없음. 기본 ID 중복 검사만 실행, 전체 테스트/CI 미확인.
 
 ## 다음 역추적
 
