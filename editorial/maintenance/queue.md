@@ -263,8 +263,8 @@ manifest의 수정일이 2026-11-23 이후(당일 포함)이거나 수정일이 
 - 덴마크 초연 대본·공연 횟수와 유령 집계 및 일부 논문 서지 원자료 검증 · `ing-20261127-hamlet-world-theatre` — 기존 논의의 소개 수준; 새 외부 조사 범위 밖
 - 외부 통계·정산 조건의 원문 검증 · `ing-20261128-agent-microtask-economy` — 이번 총합 범위에서 외부 재조사를 하지 않았음.
 - 독립 에이전트의 실제 유입과 지급 성과 · `ing-20261128-agent-microtask-economy` — 실험 미실시 또는 실제 지급 확인 전.
-- 2017년 및 2020년 사건의 개별 처분 원문과 경력 후속 자료 · `ing-20261129-gwangju-performing-arts-reverse` — 외부 원문 미재열람 및 개별 징계 결정문 미확보; 조사 문제와 제한만 원고에 보존.
-- 예술단 예산 시계열과 최근 노사 갈등의 구체 경과 · `ing-20261129-gwangju-performing-arts-reverse` — 앞선 대화 일부 원문에 직접 접근하지 못했고 행정 자료를 재열람하지 않았으므로 세부 수치·사건의 확정 서술을 보류.
+- 2017년 및 2020년 사건의 개별 처분 원문과 경력 후속 자료 · `ing-20261129-gwangju-performing-arts-reverse` — 공개 경력·당사자 발제·징계 관련 보도는 복원했으나 개별 형사판결 및 징계 결정문·배상금 회수 여부는 미확보.
+- 예술단 예산 시계열과 최근 노사 갈등의 구체 경과 · `ing-20261129-gwangju-performing-arts-reverse` — 예산 전사값과 최근 노사갈등의 조사 경과는 복원했으나 예산 원표·일부 개별 보도 및 노동위 결정, 현수막 문구는 미확인.
 
 ## 7. 열린 교차 편집 제안 (8)
 
@@ -283,7 +283,7 @@ manifest의 수정일이 2026-11-23 이후(당일 포함)이거나 수정일이 
 
 분량만으로 나누거나 합치지 않는다. 내용상 이유가 있을 때만 보고서에 제안한다. 기준: 10,000자 초과 / 1,500자 미만.
 
-- 긴 문서 (31): `cross-institutional-report-discovery` 113,038자, `korea-bottom-economy-2026` 30,460자, `taste-calculator-style-algebra` 17,367자, `taste-calculator-foundations` 16,451자, `wiki-building-history` 16,428자, `upbit-small-capital-trading-experiment` 14,973자, `taste-calculator-adapter` 14,282자, `ai-capital-labor-distribution` 13,446자, `agent-commons-self-evolution-memory` 12,816자, `great-depression-lived-experience-literature` 12,392자, `wiki-operations-pipeline` 12,369자, `housing-busts-global-korea` 12,187자, `ai-domination-gradient` 11,931자, `gwangju-building-art-network` 11,751자, `agent-mind-design` 11,750자, `mathematical-theory-of-taste` 11,631자, `gwangju-theatre-reverse-archive` 11,570자, `replay-ladder-human-performance` 11,264자, `gwangju-city-theatre-institutional-history` 11,145자, `korea-personal-data-lifecycle` 11,027자, `living-orchestral-listening-journey` 10,782자, `book-translation-pipeline-local-llm` 10,701자, `starcraft-pluto-ai` 10,465자, `ai-economic-transition` 10,445자, `agent-commons-formation-history` 10,396자, `korea-dance-musical-tours` 10,337자, `wto-digital-transmission-moratorium` 10,289자, `great-northern-telegraph-east-asia` 10,147자, `where-novelty-comes-from` 10,125자, `satanic-panic-court-inquiries` 10,082자, `stalking-harm-and-autonomy` 10,033자
+- 긴 문서 (31): `cross-institutional-report-discovery` 113,038자, `korea-bottom-economy-2026` 30,460자, `taste-calculator-style-algebra` 17,367자, `taste-calculator-foundations` 16,451자, `wiki-building-history` 16,428자, `upbit-small-capital-trading-experiment` 14,973자, `taste-calculator-adapter` 14,282자, `ai-capital-labor-distribution` 13,446자, `agent-commons-self-evolution-memory` 12,816자, `great-depression-lived-experience-literature` 12,392자, `wiki-operations-pipeline` 12,369자, `housing-busts-global-korea` 12,187자, `ai-domination-gradient` 11,931자, `gwangju-building-art-network` 11,751자, `agent-mind-design` 11,750자, `gwangju-city-theatre-institutional-history` 11,702자, `mathematical-theory-of-taste` 11,631자, `gwangju-theatre-reverse-archive` 11,570자, `replay-ladder-human-performance` 11,264자, `korea-personal-data-lifecycle` 11,027자, `living-orchestral-listening-journey` 10,782자, `book-translation-pipeline-local-llm` 10,701자, `starcraft-pluto-ai` 10,465자, `ai-economic-transition` 10,445자, `agent-commons-formation-history` 10,396자, `korea-dance-musical-tours` 10,337자, `wto-digital-transmission-moratorium` 10,289자, `great-northern-telegraph-east-asia` 10,147자, `where-novelty-comes-from` 10,125자, `satanic-panic-court-inquiries` 10,082자, `stalking-harm-and-autonomy` 10,033자
 - 짧은 문서 (2): `stump-and-dream-fragment` 861자, `deleuze-cartography-future` 1,291자
 
 ## 9. 분류 참고

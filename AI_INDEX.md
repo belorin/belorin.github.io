@@ -437,7 +437,7 @@
   - 9~10월의 베니스 비엔날레 비평, 관객상 투표 조건과 11월 9일 발표된 폐막 프로그램을 대조해 평가 주체·국가관의 대표성·작가 조직의 지속성을 살핀다.
   - [문서 페이지](https://belorin.github.io/notes/venice-biennale-autumn-criticism-2026/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/venice-biennale-autumn-criticism-2026.md)
 - **[광주시립극단의 제도사: 해단, 재창단, 객원 제작과 경력의 지속성](wiki/gwangju-city-theatre-institutional-history.md)** · 별칭: 광주시립극단 역사, 광주 연극사 조사, 1988 광주시립극단 해단 · 수정: 2026-11-29 · 검토: 독립 원고 · 내부 총합
-  - 1988년 해단의 기록 단서, 2012년 재창단 이후 객원 제작제와 감독 임기, 정기공연 연보, 분쟁 이후 경력을 관측하는 연구 문제.
+  - 1988년 해단과 2012년 재창단, 2017년 보조금 사건, 2020년 전우치 노동인권 사건의 구체 경과, 당시 운영진의 후속 직책과 장도국의 경력 단절 호소, 예산·고용 및 2025~2026년 노사 갈등을 다룬다.
   - [문서 페이지](https://belorin.github.io/notes/gwangju-city-theatre-institutional-history/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/gwangju-city-theatre-institutional-history.md)
 
 ## 언어

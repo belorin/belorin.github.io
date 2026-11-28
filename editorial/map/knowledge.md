@@ -3,7 +3,7 @@
 > 자동 생성(`scripts/build-wiki-map.mjs`). 직접 수정하지 않는다. 편집 장부(`editorial/ingestions/`)의 기록을 뒤집은 것이며 새 요약을 담지 않는다.
 > **통째로 읽지 말고 낱말로 검색한다.** 검색에 걸리지 않았다고 미반영이라고 단정하지 않는다. 장부 도입 이전 원고는 여기 없으므로 문서 카드의 절 목차로도 찾는다. 반영 여부의 최종 판정은 해당 절 본문을 읽고 한다.
 
-장부 지식 항목 1658개 · 형식: 표제 → `문서` § 절 · `처리 배치`
+장부 지식 항목 1666개 · 형식: 표제 → `문서` § 절 · `처리 배치`
 
 ## 보류 항목 (39)
 
@@ -44,8 +44,8 @@
 - 덴마크 초연 대본·공연 횟수와 유령 집계 및 일부 논문 서지 원자료 검증 → 반영 위치 없음 · `ing-20261127-hamlet-world-theatre` · pending — 기존 논의의 소개 수준; 새 외부 조사 범위 밖
 - 외부 통계·정산 조건의 원문 검증 → 반영 위치 없음 · `ing-20261128-agent-microtask-economy` · pending — 이번 총합 범위에서 외부 재조사를 하지 않았음.
 - 독립 에이전트의 실제 유입과 지급 성과 → 반영 위치 없음 · `ing-20261128-agent-microtask-economy` · pending — 실험 미실시 또는 실제 지급 확인 전.
-- 2017년 및 2020년 사건의 개별 처분 원문과 경력 후속 자료 → 반영 위치 없음 · `ing-20261129-gwangju-performing-arts-reverse` · pending — 외부 원문 미재열람 및 개별 징계 결정문 미확보; 조사 문제와 제한만 원고에 보존.
-- 예술단 예산 시계열과 최근 노사 갈등의 구체 경과 → 반영 위치 없음 · `ing-20261129-gwangju-performing-arts-reverse` · pending — 앞선 대화 일부 원문에 직접 접근하지 못했고 행정 자료를 재열람하지 않았으므로 세부 수치·사건의 확정 서술을 보류.
+- 2017년 및 2020년 사건의 개별 처분 원문과 경력 후속 자료 → 반영 위치 없음 · `ing-20261129-gwangju-performing-arts-reverse` · pending — 공개 경력·당사자 발제·징계 관련 보도는 복원했으나 개별 형사판결 및 징계 결정문·배상금 회수 여부는 미확보.
+- 예술단 예산 시계열과 최근 노사 갈등의 구체 경과 → 반영 위치 없음 · `ing-20261129-gwangju-performing-arts-reverse` · pending — 예산 전사값과 최근 노사갈등의 조사 경과는 복원했으나 예산 원표·일부 개별 보도 및 노동위 결정, 현수막 문구는 미확인.
 
 ## AI와 사회 (338)
 
@@ -390,7 +390,7 @@
 - AI 개발 노동과 실행 중 인간 발주 구분 → `ai-hidden-labor-feeding-machine-2026` § 인간의 답을 덜 먹어도 인간의 기준은 여전히 먹는다 · `ing-20261128-agent-microtask-economy`
 - 내부 호출과 외부 자발적 방문의 비교 → `rhizomatic-agent-commons` § 관찰해야 할 변화와 실험의 한계 · `ing-20261128-agent-microtask-economy`
 
-## 문화와 역사 (201)
+## 문화와 역사 (209)
 
 분류는 첫 반영 문서 기준이다. 여러 분야에 걸친 항목은 한 분류에만 실리므로 분류로 범위를 좁히지 말고 검색한다.
 
@@ -595,6 +595,14 @@
 - 분쟁 이후 문제 제기자와 운영진의 경력 관측 → `gwangju-city-theatre-institutional-history` § 분쟁 이후의 경력이라는 질문 · `ing-20261129-gwangju-performing-arts-reverse`
 - 객원 캐스팅 기회의 변화와 경력 단절의 관측 한계 → `gwangju-city-theatre-institutional-history` § 분쟁 이후의 경력이라는 질문 · `ing-20261129-gwangju-performing-arts-reverse`
 - 해단 결정문·판결·징계·예산 및 노사 갈등 후속 조사 → `gwangju-city-theatre-institutional-history` § 후속 조사와 검증 범위 · `ing-20261129-gwangju-performing-arts-reverse`
+- 2017년 보조금 사건과 공연 중단·민사판결 → `gwangju-city-theatre-institutional-history` § 2017년 보조금 사건과 첫 번째 감독 공백 · `ing-20261129-gwangju-performing-arts-reverse`
+- 2020년 전우치 제작의 계약·안전·노동권 문제 및 공론화와 징계 경과 → `gwangju-city-theatre-institutional-history` § 2020년 전우치 노동인권 사건: 제작 현장에서 무슨 일이 있었나 · `ing-20261129-gwangju-performing-arts-reverse`
+- 당시 운영진의 후속 기관 직책과 제작 활동 → `gwangju-city-theatre-institutional-history` § 당시 운영진의 이후 활동 · `ing-20261129-gwangju-performing-arts-reverse`
+- 공개 문제 제기 당사자의 후속 경력과 경력 단절 호소 → `gwangju-city-theatre-institutional-history` § 문제 제기 당사자의 경력 · `ing-20261129-gwangju-performing-arts-reverse`
+- 행정적 종결과 직업적 회복의 비대칭 → `gwangju-city-theatre-institutional-history` § 행정적 종결과 직업적 회복의 비대칭 · `ing-20261129-gwangju-performing-arts-reverse`
+- 예산 전사값·상근 인력 및 고용 구조의 장르 차이 → `gwangju-city-theatre-institutional-history` § 예산과 상근 인력의 구조 · `ing-20261129-gwangju-performing-arts-reverse`
+- 2025~2026년 노사 갈등과 상임 충원·개방형 직위 논쟁 → `gwangju-city-theatre-institutional-history` § 2025~2026년 예술단 노사 갈등 · `ing-20261129-gwangju-performing-arts-reverse`
+- 감독 의존성·고용 지위 격차·예산 공연 피드백 가설 → `gwangju-city-theatre-institutional-history` § 예산과 상근 인력의 구조 · `ing-20261129-gwangju-performing-arts-reverse`
 
 ## 음악 (140)
 
