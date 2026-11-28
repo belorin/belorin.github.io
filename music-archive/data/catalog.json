@@ -2940,6 +2940,96 @@
       "documentation_note": "디어마이전남광주에 재수록된 2024-08-29 광주일보 일정.",
       "performance_status": "historical_schedule_unverified",
       "series_number": "제19회 정기공연"
+    },
+    {
+      "id": "2022-06-yanglim-reading-1",
+      "date": "2022-06-25",
+      "time": "15:00",
+      "title": "양림 — 낭독공연 1회차",
+      "genre": "theatre",
+      "subgenre": "낭독극",
+      "production_id": "2022-06-yanglim-reading",
+      "session_number": 1,
+      "ensemble_ids": [
+        "gwangju-city-theatre"
+      ],
+      "work_ids": [
+        "yanglim-gwangju"
+      ],
+      "venue": "유·스퀘어 문화관 동산아트홀",
+      "conductor": null,
+      "soloists": null,
+      "source_url": "https://gjart.gwangju.go.kr/ko/cmd.do?bnum=5804&boper=view&opencode=p0101",
+      "documentation_note": "공식 상세와 사용자 제공 홍보물 장소·80분·무료·연령 일치; 시각은 뉴시스 기사(https://www.fnnews.com/news/202206161737273840). 2021·2024 제작과 별도.",
+      "performance_status": "historical_schedule_unverified",
+      "duration_minutes": 80
+    },
+    {
+      "id": "2022-06-yanglim-reading-2",
+      "date": "2022-06-25",
+      "time": "19:00",
+      "title": "양림 — 낭독공연 2회차",
+      "genre": "theatre",
+      "subgenre": "낭독극",
+      "production_id": "2022-06-yanglim-reading",
+      "session_number": 2,
+      "ensemble_ids": [
+        "gwangju-city-theatre"
+      ],
+      "work_ids": [
+        "yanglim-gwangju"
+      ],
+      "venue": "유·스퀘어 문화관 동산아트홀",
+      "conductor": null,
+      "soloists": null,
+      "source_url": "https://gjart.gwangju.go.kr/ko/cmd.do?bnum=5804&boper=view&opencode=p0101",
+      "documentation_note": "공식 상세와 사용자 제공 홍보물 장소·80분·무료·연령 일치; 시각은 뉴시스 기사(https://www.fnnews.com/news/202206161737273840). 2021·2024 제작과 별도.",
+      "performance_status": "historical_schedule_unverified",
+      "duration_minutes": 80
+    },
+    {
+      "id": "2021-08-yanglim-reading-1",
+      "date": "2021-08-30",
+      "time": "16:00",
+      "title": "양림 — 낭독공연 1회차",
+      "genre": "theatre",
+      "subgenre": "낭독극",
+      "production_id": "2021-08-yanglim-reading",
+      "session_number": 1,
+      "ensemble_ids": [
+        "gwangju-city-theatre"
+      ],
+      "work_ids": [
+        "yanglim-gwangju"
+      ],
+      "venue": "광주문화예술회관 소극장",
+      "conductor": null,
+      "soloists": null,
+      "source_url": "https://www.newsis.com/view/NISX20210819_0001552801",
+      "documentation_note": "뉴시스 예고 및 공식 공연 영상 검색 결과의 출연 목록. 영상 본문 접근 제한; 회차별 실제 출연 미확인.",
+      "performance_status": "historical_schedule_unverified"
+    },
+    {
+      "id": "2021-08-yanglim-reading-2",
+      "date": "2021-08-30",
+      "time": "19:30",
+      "title": "양림 — 낭독공연 2회차",
+      "genre": "theatre",
+      "subgenre": "낭독극",
+      "production_id": "2021-08-yanglim-reading",
+      "session_number": 2,
+      "ensemble_ids": [
+        "gwangju-city-theatre"
+      ],
+      "work_ids": [
+        "yanglim-gwangju"
+      ],
+      "venue": "광주문화예술회관 소극장",
+      "conductor": null,
+      "soloists": null,
+      "source_url": "https://www.newsis.com/view/NISX20210819_0001552801",
+      "documentation_note": "뉴시스 예고 및 공식 공연 영상 검색 결과의 출연 목록. 영상 본문 접근 제한; 회차별 실제 출연 미확인.",
+      "performance_status": "historical_schedule_unverified"
     }
   ],
   "works": [
@@ -3145,7 +3235,7 @@
     {
       "id": "yanglim-gwangju",
       "title": "양림",
-      "author": null,
+      "author": "이정아",
       "composer": null,
       "genre": "theatre"
     },
@@ -3232,7 +3322,9 @@
     "2019-11-monkey-naju-cast",
     "2025-12-acc-moments-day1-cast",
     "2025-12-acc-moments-day2-cast",
-    "2024-09-all-my-sons-cast"
+    "2024-09-all-my-sons-cast",
+    "2022-06-yanglim-reading-cast",
+    "2021-08-yanglim-reading-cast"
   ],
   "persons": [],
   "production_credit_ids": [
@@ -3248,7 +3340,8 @@
     "2025-12-acc-moments",
     "2024-09-all-my-sons",
     "2024-11-yanglim",
-    "2024-04-giant-root"
+    "2024-04-giant-root",
+    "2022-06-yanglim-reading"
   ],
   "career_events": [
     {
@@ -4591,6 +4684,62 @@
             "source_url": "https://ticket.interpark.com/OtherSite/Ticket/Ticket_GoodsInfo.asp?Ca=01009&GroupCode=15007075",
             "note": "극단 좋은친구들 별도 제작. 티켓 페이지 노희설·황민형·안윤국 등 부분 명부; 2024년 노희설 이름과 동일하지만 동일인 미확정. 후속 등록 대상으로 유보.",
             "links": []
+          }
+        ]
+      },
+      {
+        "id": "2026-11-29-yanglim-reading-06",
+        "source_roster_ids": [
+          "2022-09-midsummer-cast",
+          "gwangju-city-theatre-tartuffe"
+        ],
+        "excluded_roster_ids": [
+          "national-theatre-company-korea-frank-and-stein"
+        ],
+        "productions": [
+          {
+            "production_id": "2022-06-yanglim-reading",
+            "title": "양림 — 2022 낭독극",
+            "schedule_source": "https://gjart.gwangju.go.kr/ko/cmd.do?bnum=5804&boper=view&opencode=p0101",
+            "cast_source": "https://gjart.gwangju.go.kr/ko/cmd.do?bnum=5804&boper=view&opencode=p0101",
+            "roster_id": "2022-06-yanglim-reading-cast",
+            "links": [
+              {
+                "record_id": "2022-09-midsummer-cast-009",
+                "title": "양림",
+                "name": "이혜원",
+                "status": "matching_cast",
+                "target_record_id": "2022-06-yanglim-reading-cast-005",
+                "source_url": "https://gjart.gwangju.go.kr/ko/cmd.do?bnum=5804&boper=view&opencode=p0101"
+              },
+              {
+                "record_id": "gwangju-city-theatre-tartuffe-006",
+                "title": "양림",
+                "name": "김예성",
+                "status": "matching_cast",
+                "target_record_id": "2022-06-yanglim-reading-cast-006",
+                "source_url": "https://gjart.gwangju.go.kr/ko/cmd.do?bnum=5804&boper=view&opencode=p0101"
+              }
+            ],
+            "note": "사용자 사진의 출연 명단. 두 약력의 제작 후보이며 2024 정기공연 명부가 아님."
+          },
+          {
+            "production_id": "2021-08-yanglim-reading",
+            "title": "양림 — 2021 낭독공연",
+            "schedule_source": "https://www.newsis.com/view/NISX20210819_0001552801",
+            "cast_source": "https://www.youtube.com/watch?v=EhH9eJ_rWD0",
+            "roster_id": "2021-08-yanglim-reading-cast",
+            "links": [
+              {
+                "record_id": "2022-09-midsummer-cast-009",
+                "title": "양림",
+                "name": "이혜원",
+                "status": "matching_cast",
+                "target_record_id": "2021-08-yanglim-reading-cast-004",
+                "source_url": "https://www.youtube.com/watch?v=EhH9eJ_rWD0"
+              }
+            ],
+            "note": "영상 검색 결과의 이름 일치; 영상 원문 접근 제한. 2022 제작과 별도."
           }
         ]
       }
