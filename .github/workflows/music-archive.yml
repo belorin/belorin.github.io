@@ -1,0 +1,30 @@
+name: Performing arts archive validation
+on:
+  pull_request:
+    paths:
+      - 'music-archive/**'
+      - '.github/workflows/music-archive.yml'
+  push:
+    branches: [main]
+    paths:
+      - 'music-archive/**'
+      - '.github/workflows/music-archive.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: node music-archive/validate.mjs
+      - run: node music-archive/test-identity.mjs
+      - run: node music-archive/test-reverse-index.mjs
+      - run: node --check music-archive/theatre/app.mjs
+      - run: python3 music-archive/export_sqlite.py "$RUNNER_TEMP/music-archive.sqlite"
