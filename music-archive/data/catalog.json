@@ -460,6 +460,11 @@
       "id": "theatre-storyteller",
       "name": "이야기꾼",
       "type": "theatre"
+    },
+    {
+      "id": "theatre-saramsai",
+      "name": "극단 사람사이",
+      "type": "theatre"
     }
   ],
   "concerts": [
@@ -8997,7 +9002,7 @@
     {
       "id": "2015-smallfest-dragon-1",
       "date": "2015-10-13",
-      "title": "용을 잡는 사람들",
+      "title": "용을 잡는 사람들 — 1회차",
       "genre": "theatre",
       "production_id": "2015-smallfest-dragon",
       "session_number": 1,
@@ -9011,14 +9016,14 @@
       "venue_ids": [
         "art-theater-tong"
       ],
-      "venue_source": "https://nuggets.kr/venues/%EC%98%88%EC%88%A0%EA%B7%B9%EC%9E%A5%20%ED%86%B5",
+      "venue_source": "https://www.grtc.co.kr/subway/noticeBoard/board/1/read/10278?page=51&query=",
       "conductor": null,
       "soloists": null,
       "series_number": "제18회 광주소극장축제",
-      "source_url": "https://nuggets.kr/venues/%EC%98%88%EC%88%A0%EA%B7%B9%EC%9E%A5%20%ED%86%B5",
-      "documentation_note": "KOPIS 전재 공연장 목록 10/13~15 기간 앵커. 매일신문 2016-01-27(https://www.imaeil.com/page/view/2016012700365084525) 제18회 초청작·대구 극단 고도 확인. 전체 회차와 배우 미확인. 2025 극단 청춘 제작과 별도.",
+      "source_url": "https://www.grtc.co.kr/subway/noticeBoard/board/1/read/10278?page=51&query=",
+      "documentation_note": "사용자 제공 2015 제18회 축제 포스터 편성표. 10/13~15 19:30 공지 3회, 대구팀 초청공연. 기존 KOPIS 전재 기간 및 매일신문 회고와 일치. 실제 개최 및 명부 미확인.",
       "performance_status": "historical_schedule_unverified",
-      "session_count_unknown": true
+      "time": "19:30"
     },
     {
       "id": "2017-smallfest-no-visitors-1",
@@ -9279,6 +9284,578 @@
       "documentation_note": "문체부 공식 8/7 19:00, 8/8 15:00·19:00, 8/9 15:00 총 4회 공지. 뉴스1 극단 지니컬쳐 확인. 개별 실제 개최 미확인.",
       "performance_status": "historical_schedule_unverified",
       "time": "15:00"
+    },
+    {
+      "id": "2015-smallfest-dragon-2",
+      "date": "2015-10-14",
+      "title": "용을 잡는 사람들 — 2회차",
+      "genre": "theatre",
+      "production_id": "2015-smallfest-dragon",
+      "session_number": 2,
+      "ensemble_ids": [
+        "theatre-godo"
+      ],
+      "work_ids": [
+        "dragon-hunters"
+      ],
+      "venue": "예술극장 통",
+      "venue_ids": [
+        "art-theater-tong"
+      ],
+      "venue_source": "https://www.grtc.co.kr/subway/noticeBoard/board/1/read/10278?page=51&query=",
+      "conductor": null,
+      "soloists": null,
+      "series_number": "제18회 광주소극장축제",
+      "source_url": "https://www.grtc.co.kr/subway/noticeBoard/board/1/read/10278?page=51&query=",
+      "documentation_note": "사용자 제공 2015 제18회 축제 포스터 편성표. 10/13~15 19:30 공지 3회, 대구팀 초청공연. 기존 KOPIS 전재 기간 및 매일신문 회고와 일치. 실제 개최 및 명부 미확인.",
+      "performance_status": "historical_schedule_unverified",
+      "time": "19:30"
+    },
+    {
+      "id": "2015-smallfest-dragon-3",
+      "date": "2015-10-15",
+      "title": "용을 잡는 사람들 — 3회차",
+      "genre": "theatre",
+      "production_id": "2015-smallfest-dragon",
+      "session_number": 3,
+      "ensemble_ids": [
+        "theatre-godo"
+      ],
+      "work_ids": [
+        "dragon-hunters"
+      ],
+      "venue": "예술극장 통",
+      "venue_ids": [
+        "art-theater-tong"
+      ],
+      "venue_source": "https://www.grtc.co.kr/subway/noticeBoard/board/1/read/10278?page=51&query=",
+      "conductor": null,
+      "soloists": null,
+      "series_number": "제18회 광주소극장축제",
+      "source_url": "https://www.grtc.co.kr/subway/noticeBoard/board/1/read/10278?page=51&query=",
+      "documentation_note": "사용자 제공 2015 제18회 축제 포스터 편성표. 10/13~15 19:30 공지 3회, 대구팀 초청공연. 기존 KOPIS 전재 기간 및 매일신문 회고와 일치. 실제 개최 및 명부 미확인.",
+      "performance_status": "historical_schedule_unverified",
+      "time": "19:30"
+    },
+    {
+      "id": "2015-smallfest-wings-1",
+      "date": "2015-10-15",
+      "time": "19:30",
+      "title": "날개 — 1회차",
+      "genre": "theatre",
+      "production_id": "2015-smallfest-wings",
+      "session_number": 1,
+      "ensemble_ids": [
+        "theatre-eolari"
+      ],
+      "work_ids": [
+        "smallfest-wings"
+      ],
+      "venue": "공연일번지",
+      "venue_ids": [
+        "performance-ilbeonji"
+      ],
+      "venue_source": "https://www.grtc.co.kr/subway/noticeBoard/board/1/read/10278?page=51&query=",
+      "conductor": null,
+      "soloists": null,
+      "series_number": "제18회 광주소극장축제",
+      "source_url": "https://www.grtc.co.kr/subway/noticeBoard/board/1/read/10278?page=51&query=",
+      "documentation_note": "사용자 제공 제18회 축제 포스터 원문 편성표 공지 4회. 실제 개최·출연·제작 명부 미확인. 극단 얼아리 원문. 기존 얼·아리 ID 유지. 광주문화재단 자료(https://www.gjcf.or.kr/async/MultiFile/download.do?FS_KEYNO=FS_0000001688)에서 이상 소설 무대화 확인.",
+      "performance_status": "historical_schedule_unverified"
+    },
+    {
+      "id": "2015-smallfest-wings-2",
+      "date": "2015-10-16",
+      "time": "19:30",
+      "title": "날개 — 2회차",
+      "genre": "theatre",
+      "production_id": "2015-smallfest-wings",
+      "session_number": 2,
+      "ensemble_ids": [
+        "theatre-eolari"
+      ],
+      "work_ids": [
+        "smallfest-wings"
+      ],
+      "venue": "공연일번지",
+      "venue_ids": [
+        "performance-ilbeonji"
+      ],
+      "venue_source": "https://www.grtc.co.kr/subway/noticeBoard/board/1/read/10278?page=51&query=",
+      "conductor": null,
+      "soloists": null,
+      "series_number": "제18회 광주소극장축제",
+      "source_url": "https://www.grtc.co.kr/subway/noticeBoard/board/1/read/10278?page=51&query=",
+      "documentation_note": "사용자 제공 제18회 축제 포스터 원문 편성표 공지 4회. 실제 개최·출연·제작 명부 미확인. 극단 얼아리 원문. 기존 얼·아리 ID 유지. 광주문화재단 자료(https://www.gjcf.or.kr/async/MultiFile/download.do?FS_KEYNO=FS_0000001688)에서 이상 소설 무대화 확인.",
+      "performance_status": "historical_schedule_unverified"
+    },
+    {
+      "id": "2015-smallfest-wings-3",
+      "date": "2015-10-17",
+      "time": "16:00",
+      "title": "날개 — 3회차",
+      "genre": "theatre",
+      "production_id": "2015-smallfest-wings",
+      "session_number": 3,
+      "ensemble_ids": [
+        "theatre-eolari"
+      ],
+      "work_ids": [
+        "smallfest-wings"
+      ],
+      "venue": "공연일번지",
+      "venue_ids": [
+        "performance-ilbeonji"
+      ],
+      "venue_source": "https://www.grtc.co.kr/subway/noticeBoard/board/1/read/10278?page=51&query=",
+      "conductor": null,
+      "soloists": null,
+      "series_number": "제18회 광주소극장축제",
+      "source_url": "https://www.grtc.co.kr/subway/noticeBoard/board/1/read/10278?page=51&query=",
+      "documentation_note": "사용자 제공 제18회 축제 포스터 원문 편성표 공지 4회. 실제 개최·출연·제작 명부 미확인. 극단 얼아리 원문. 기존 얼·아리 ID 유지. 광주문화재단 자료(https://www.gjcf.or.kr/async/MultiFile/download.do?FS_KEYNO=FS_0000001688)에서 이상 소설 무대화 확인.",
+      "performance_status": "historical_schedule_unverified"
+    },
+    {
+      "id": "2015-smallfest-wings-4",
+      "date": "2015-10-17",
+      "time": "19:00",
+      "title": "날개 — 4회차",
+      "genre": "theatre",
+      "production_id": "2015-smallfest-wings",
+      "session_number": 4,
+      "ensemble_ids": [
+        "theatre-eolari"
+      ],
+      "work_ids": [
+        "smallfest-wings"
+      ],
+      "venue": "공연일번지",
+      "venue_ids": [
+        "performance-ilbeonji"
+      ],
+      "venue_source": "https://www.grtc.co.kr/subway/noticeBoard/board/1/read/10278?page=51&query=",
+      "conductor": null,
+      "soloists": null,
+      "series_number": "제18회 광주소극장축제",
+      "source_url": "https://www.grtc.co.kr/subway/noticeBoard/board/1/read/10278?page=51&query=",
+      "documentation_note": "사용자 제공 제18회 축제 포스터 원문 편성표 공지 4회. 실제 개최·출연·제작 명부 미확인. 극단 얼아리 원문. 기존 얼·아리 ID 유지. 광주문화재단 자료(https://www.gjcf.or.kr/async/MultiFile/download.do?FS_KEYNO=FS_0000001688)에서 이상 소설 무대화 확인.",
+      "performance_status": "historical_schedule_unverified"
+    },
+    {
+      "id": "2015-smallfest-swan-song-1",
+      "date": "2015-10-16",
+      "time": "19:30",
+      "title": "백조의 노래 — 1회차",
+      "genre": "theatre",
+      "production_id": "2015-smallfest-swan-song",
+      "session_number": 1,
+      "ensemble_ids": [
+        "theatre-simin"
+      ],
+      "work_ids": [
+        "smallfest-swan-song"
+      ],
+      "venue": "예술극장 통",
+      "venue_ids": [
+        "art-theater-tong"
+      ],
+      "venue_source": "https://www.grtc.co.kr/subway/noticeBoard/board/1/read/10278?page=51&query=",
+      "conductor": null,
+      "soloists": null,
+      "series_number": "제18회 광주소극장축제",
+      "source_url": "https://www.grtc.co.kr/subway/noticeBoard/board/1/read/10278?page=51&query=",
+      "documentation_note": "사용자 제공 제18회 축제 포스터 원문 편성표 공지 4회. 실제 개최·출연·제작 명부 미확인. 작가·각색 미확인.",
+      "performance_status": "historical_schedule_unverified"
+    },
+    {
+      "id": "2015-smallfest-swan-song-2",
+      "date": "2015-10-17",
+      "time": "16:00",
+      "title": "백조의 노래 — 2회차",
+      "genre": "theatre",
+      "production_id": "2015-smallfest-swan-song",
+      "session_number": 2,
+      "ensemble_ids": [
+        "theatre-simin"
+      ],
+      "work_ids": [
+        "smallfest-swan-song"
+      ],
+      "venue": "예술극장 통",
+      "venue_ids": [
+        "art-theater-tong"
+      ],
+      "venue_source": "https://www.grtc.co.kr/subway/noticeBoard/board/1/read/10278?page=51&query=",
+      "conductor": null,
+      "soloists": null,
+      "series_number": "제18회 광주소극장축제",
+      "source_url": "https://www.grtc.co.kr/subway/noticeBoard/board/1/read/10278?page=51&query=",
+      "documentation_note": "사용자 제공 제18회 축제 포스터 원문 편성표 공지 4회. 실제 개최·출연·제작 명부 미확인. 작가·각색 미확인.",
+      "performance_status": "historical_schedule_unverified"
+    },
+    {
+      "id": "2015-smallfest-swan-song-3",
+      "date": "2015-10-17",
+      "time": "19:00",
+      "title": "백조의 노래 — 3회차",
+      "genre": "theatre",
+      "production_id": "2015-smallfest-swan-song",
+      "session_number": 3,
+      "ensemble_ids": [
+        "theatre-simin"
+      ],
+      "work_ids": [
+        "smallfest-swan-song"
+      ],
+      "venue": "예술극장 통",
+      "venue_ids": [
+        "art-theater-tong"
+      ],
+      "venue_source": "https://www.grtc.co.kr/subway/noticeBoard/board/1/read/10278?page=51&query=",
+      "conductor": null,
+      "soloists": null,
+      "series_number": "제18회 광주소극장축제",
+      "source_url": "https://www.grtc.co.kr/subway/noticeBoard/board/1/read/10278?page=51&query=",
+      "documentation_note": "사용자 제공 제18회 축제 포스터 원문 편성표 공지 4회. 실제 개최·출연·제작 명부 미확인. 작가·각색 미확인.",
+      "performance_status": "historical_schedule_unverified"
+    },
+    {
+      "id": "2015-smallfest-swan-song-4",
+      "date": "2015-10-18",
+      "time": "16:00",
+      "title": "백조의 노래 — 4회차",
+      "genre": "theatre",
+      "production_id": "2015-smallfest-swan-song",
+      "session_number": 4,
+      "ensemble_ids": [
+        "theatre-simin"
+      ],
+      "work_ids": [
+        "smallfest-swan-song"
+      ],
+      "venue": "예술극장 통",
+      "venue_ids": [
+        "art-theater-tong"
+      ],
+      "venue_source": "https://www.grtc.co.kr/subway/noticeBoard/board/1/read/10278?page=51&query=",
+      "conductor": null,
+      "soloists": null,
+      "series_number": "제18회 광주소극장축제",
+      "source_url": "https://www.grtc.co.kr/subway/noticeBoard/board/1/read/10278?page=51&query=",
+      "documentation_note": "사용자 제공 제18회 축제 포스터 원문 편성표 공지 4회. 실제 개최·출연·제작 명부 미확인. 작가·각색 미확인.",
+      "performance_status": "historical_schedule_unverified"
+    },
+    {
+      "id": "2015-smallfest-island-1",
+      "date": "2015-10-16",
+      "time": "19:30",
+      "title": "아일랜드 — 1회차",
+      "genre": "theatre",
+      "production_id": "2015-smallfest-island",
+      "session_number": 1,
+      "ensemble_ids": [
+        "theatre-saramsai"
+      ],
+      "work_ids": [
+        "smallfest-island"
+      ],
+      "venue": "씨디아트홀",
+      "venue_ids": [
+        "cd-art-hall"
+      ],
+      "venue_source": "https://www.grtc.co.kr/subway/noticeBoard/board/1/read/10278?page=51&query=",
+      "conductor": null,
+      "soloists": null,
+      "series_number": "제18회 광주소극장축제",
+      "source_url": "https://www.grtc.co.kr/subway/noticeBoard/board/1/read/10278?page=51&query=",
+      "documentation_note": "사용자 제공 제18회 축제 포스터 원문 편성표 공지 4회. 실제 개최·출연·제작 명부 미확인. 작가·각색 미확인.",
+      "performance_status": "historical_schedule_unverified"
+    },
+    {
+      "id": "2015-smallfest-island-2",
+      "date": "2015-10-17",
+      "time": "16:00",
+      "title": "아일랜드 — 2회차",
+      "genre": "theatre",
+      "production_id": "2015-smallfest-island",
+      "session_number": 2,
+      "ensemble_ids": [
+        "theatre-saramsai"
+      ],
+      "work_ids": [
+        "smallfest-island"
+      ],
+      "venue": "씨디아트홀",
+      "venue_ids": [
+        "cd-art-hall"
+      ],
+      "venue_source": "https://www.grtc.co.kr/subway/noticeBoard/board/1/read/10278?page=51&query=",
+      "conductor": null,
+      "soloists": null,
+      "series_number": "제18회 광주소극장축제",
+      "source_url": "https://www.grtc.co.kr/subway/noticeBoard/board/1/read/10278?page=51&query=",
+      "documentation_note": "사용자 제공 제18회 축제 포스터 원문 편성표 공지 4회. 실제 개최·출연·제작 명부 미확인. 작가·각색 미확인.",
+      "performance_status": "historical_schedule_unverified"
+    },
+    {
+      "id": "2015-smallfest-island-3",
+      "date": "2015-10-17",
+      "time": "19:00",
+      "title": "아일랜드 — 3회차",
+      "genre": "theatre",
+      "production_id": "2015-smallfest-island",
+      "session_number": 3,
+      "ensemble_ids": [
+        "theatre-saramsai"
+      ],
+      "work_ids": [
+        "smallfest-island"
+      ],
+      "venue": "씨디아트홀",
+      "venue_ids": [
+        "cd-art-hall"
+      ],
+      "venue_source": "https://www.grtc.co.kr/subway/noticeBoard/board/1/read/10278?page=51&query=",
+      "conductor": null,
+      "soloists": null,
+      "series_number": "제18회 광주소극장축제",
+      "source_url": "https://www.grtc.co.kr/subway/noticeBoard/board/1/read/10278?page=51&query=",
+      "documentation_note": "사용자 제공 제18회 축제 포스터 원문 편성표 공지 4회. 실제 개최·출연·제작 명부 미확인. 작가·각색 미확인.",
+      "performance_status": "historical_schedule_unverified"
+    },
+    {
+      "id": "2015-smallfest-island-4",
+      "date": "2015-10-18",
+      "time": "16:00",
+      "title": "아일랜드 — 4회차",
+      "genre": "theatre",
+      "production_id": "2015-smallfest-island",
+      "session_number": 4,
+      "ensemble_ids": [
+        "theatre-saramsai"
+      ],
+      "work_ids": [
+        "smallfest-island"
+      ],
+      "venue": "씨디아트홀",
+      "venue_ids": [
+        "cd-art-hall"
+      ],
+      "venue_source": "https://www.grtc.co.kr/subway/noticeBoard/board/1/read/10278?page=51&query=",
+      "conductor": null,
+      "soloists": null,
+      "series_number": "제18회 광주소극장축제",
+      "source_url": "https://www.grtc.co.kr/subway/noticeBoard/board/1/read/10278?page=51&query=",
+      "documentation_note": "사용자 제공 제18회 축제 포스터 원문 편성표 공지 4회. 실제 개최·출연·제작 명부 미확인. 작가·각색 미확인.",
+      "performance_status": "historical_schedule_unverified"
+    },
+    {
+      "id": "2015-smallfest-meal-friend-1",
+      "date": "2015-10-22",
+      "time": "19:30",
+      "title": "밥친구 — 1회차",
+      "genre": "theatre",
+      "production_id": "2015-smallfest-meal-friend",
+      "session_number": 1,
+      "ensemble_ids": [
+        "theatre-dic"
+      ],
+      "work_ids": [
+        "smallfest-meal-friend"
+      ],
+      "venue": "공연일번지",
+      "venue_ids": [
+        "performance-ilbeonji"
+      ],
+      "venue_source": "https://www.grtc.co.kr/subway/noticeBoard/board/1/read/10278?page=51&query=",
+      "conductor": null,
+      "soloists": null,
+      "series_number": "제18회 광주소극장축제",
+      "source_url": "https://www.grtc.co.kr/subway/noticeBoard/board/1/read/10278?page=51&query=",
+      "documentation_note": "사용자 제공 제18회 축제 포스터 원문 편성표 공지 4회. 실제 개최·출연·제작 명부 미확인. 포스터 제목 판독값 밥친구, 독립 출처 미확보.",
+      "performance_status": "historical_schedule_unverified"
+    },
+    {
+      "id": "2015-smallfest-meal-friend-2",
+      "date": "2015-10-23",
+      "time": "19:30",
+      "title": "밥친구 — 2회차",
+      "genre": "theatre",
+      "production_id": "2015-smallfest-meal-friend",
+      "session_number": 2,
+      "ensemble_ids": [
+        "theatre-dic"
+      ],
+      "work_ids": [
+        "smallfest-meal-friend"
+      ],
+      "venue": "공연일번지",
+      "venue_ids": [
+        "performance-ilbeonji"
+      ],
+      "venue_source": "https://www.grtc.co.kr/subway/noticeBoard/board/1/read/10278?page=51&query=",
+      "conductor": null,
+      "soloists": null,
+      "series_number": "제18회 광주소극장축제",
+      "source_url": "https://www.grtc.co.kr/subway/noticeBoard/board/1/read/10278?page=51&query=",
+      "documentation_note": "사용자 제공 제18회 축제 포스터 원문 편성표 공지 4회. 실제 개최·출연·제작 명부 미확인. 포스터 제목 판독값 밥친구, 독립 출처 미확보.",
+      "performance_status": "historical_schedule_unverified"
+    },
+    {
+      "id": "2015-smallfest-meal-friend-3",
+      "date": "2015-10-24",
+      "time": "16:00",
+      "title": "밥친구 — 3회차",
+      "genre": "theatre",
+      "production_id": "2015-smallfest-meal-friend",
+      "session_number": 3,
+      "ensemble_ids": [
+        "theatre-dic"
+      ],
+      "work_ids": [
+        "smallfest-meal-friend"
+      ],
+      "venue": "공연일번지",
+      "venue_ids": [
+        "performance-ilbeonji"
+      ],
+      "venue_source": "https://www.grtc.co.kr/subway/noticeBoard/board/1/read/10278?page=51&query=",
+      "conductor": null,
+      "soloists": null,
+      "series_number": "제18회 광주소극장축제",
+      "source_url": "https://www.grtc.co.kr/subway/noticeBoard/board/1/read/10278?page=51&query=",
+      "documentation_note": "사용자 제공 제18회 축제 포스터 원문 편성표 공지 4회. 실제 개최·출연·제작 명부 미확인. 포스터 제목 판독값 밥친구, 독립 출처 미확보.",
+      "performance_status": "historical_schedule_unverified"
+    },
+    {
+      "id": "2015-smallfest-meal-friend-4",
+      "date": "2015-10-24",
+      "time": "19:00",
+      "title": "밥친구 — 4회차",
+      "genre": "theatre",
+      "production_id": "2015-smallfest-meal-friend",
+      "session_number": 4,
+      "ensemble_ids": [
+        "theatre-dic"
+      ],
+      "work_ids": [
+        "smallfest-meal-friend"
+      ],
+      "venue": "공연일번지",
+      "venue_ids": [
+        "performance-ilbeonji"
+      ],
+      "venue_source": "https://www.grtc.co.kr/subway/noticeBoard/board/1/read/10278?page=51&query=",
+      "conductor": null,
+      "soloists": null,
+      "series_number": "제18회 광주소극장축제",
+      "source_url": "https://www.grtc.co.kr/subway/noticeBoard/board/1/read/10278?page=51&query=",
+      "documentation_note": "사용자 제공 제18회 축제 포스터 원문 편성표 공지 4회. 실제 개최·출연·제작 명부 미확인. 포스터 제목 판독값 밥친구, 독립 출처 미확보.",
+      "performance_status": "historical_schedule_unverified"
+    },
+    {
+      "id": "2015-smallfest-family-birth-1",
+      "date": "2015-10-23",
+      "time": "19:30",
+      "title": "가족愛 탄생 — 1회차",
+      "genre": "theatre",
+      "production_id": "2015-smallfest-family-birth",
+      "session_number": 1,
+      "ensemble_ids": [
+        "theatre-up"
+      ],
+      "work_ids": [
+        "smallfest-family-birth"
+      ],
+      "venue": "예술극장 통",
+      "venue_ids": [
+        "art-theater-tong"
+      ],
+      "venue_source": "https://www.grtc.co.kr/subway/noticeBoard/board/1/read/10278?page=51&query=",
+      "conductor": null,
+      "soloists": null,
+      "series_number": "제18회 광주소극장축제",
+      "source_url": "https://www.grtc.co.kr/subway/noticeBoard/board/1/read/10278?page=51&query=",
+      "documentation_note": "사용자 제공 제18회 축제 포스터 원문 편성표 공지 4회. 실제 개최·출연·제작 명부 미확인. 제목은 후대 동일 극단 공연 보도(https://www.mdilbo.com/detail/etc/521473)로 철자 대조. 2017 제작과 별도.",
+      "performance_status": "historical_schedule_unverified"
+    },
+    {
+      "id": "2015-smallfest-family-birth-2",
+      "date": "2015-10-24",
+      "time": "16:00",
+      "title": "가족愛 탄생 — 2회차",
+      "genre": "theatre",
+      "production_id": "2015-smallfest-family-birth",
+      "session_number": 2,
+      "ensemble_ids": [
+        "theatre-up"
+      ],
+      "work_ids": [
+        "smallfest-family-birth"
+      ],
+      "venue": "예술극장 통",
+      "venue_ids": [
+        "art-theater-tong"
+      ],
+      "venue_source": "https://www.grtc.co.kr/subway/noticeBoard/board/1/read/10278?page=51&query=",
+      "conductor": null,
+      "soloists": null,
+      "series_number": "제18회 광주소극장축제",
+      "source_url": "https://www.grtc.co.kr/subway/noticeBoard/board/1/read/10278?page=51&query=",
+      "documentation_note": "사용자 제공 제18회 축제 포스터 원문 편성표 공지 4회. 실제 개최·출연·제작 명부 미확인. 제목은 후대 동일 극단 공연 보도(https://www.mdilbo.com/detail/etc/521473)로 철자 대조. 2017 제작과 별도.",
+      "performance_status": "historical_schedule_unverified"
+    },
+    {
+      "id": "2015-smallfest-family-birth-3",
+      "date": "2015-10-24",
+      "time": "19:00",
+      "title": "가족愛 탄생 — 3회차",
+      "genre": "theatre",
+      "production_id": "2015-smallfest-family-birth",
+      "session_number": 3,
+      "ensemble_ids": [
+        "theatre-up"
+      ],
+      "work_ids": [
+        "smallfest-family-birth"
+      ],
+      "venue": "예술극장 통",
+      "venue_ids": [
+        "art-theater-tong"
+      ],
+      "venue_source": "https://www.grtc.co.kr/subway/noticeBoard/board/1/read/10278?page=51&query=",
+      "conductor": null,
+      "soloists": null,
+      "series_number": "제18회 광주소극장축제",
+      "source_url": "https://www.grtc.co.kr/subway/noticeBoard/board/1/read/10278?page=51&query=",
+      "documentation_note": "사용자 제공 제18회 축제 포스터 원문 편성표 공지 4회. 실제 개최·출연·제작 명부 미확인. 제목은 후대 동일 극단 공연 보도(https://www.mdilbo.com/detail/etc/521473)로 철자 대조. 2017 제작과 별도.",
+      "performance_status": "historical_schedule_unverified"
+    },
+    {
+      "id": "2015-smallfest-family-birth-4",
+      "date": "2015-10-25",
+      "time": "16:00",
+      "title": "가족愛 탄생 — 4회차",
+      "genre": "theatre",
+      "production_id": "2015-smallfest-family-birth",
+      "session_number": 4,
+      "ensemble_ids": [
+        "theatre-up"
+      ],
+      "work_ids": [
+        "smallfest-family-birth"
+      ],
+      "venue": "예술극장 통",
+      "venue_ids": [
+        "art-theater-tong"
+      ],
+      "venue_source": "https://www.grtc.co.kr/subway/noticeBoard/board/1/read/10278?page=51&query=",
+      "conductor": null,
+      "soloists": null,
+      "series_number": "제18회 광주소극장축제",
+      "source_url": "https://www.grtc.co.kr/subway/noticeBoard/board/1/read/10278?page=51&query=",
+      "documentation_note": "사용자 제공 제18회 축제 포스터 원문 편성표 공지 4회. 실제 개최·출연·제작 명부 미확인. 제목은 후대 동일 극단 공연 보도(https://www.mdilbo.com/detail/etc/521473)로 철자 대조. 2017 제작과 별도.",
+      "performance_status": "historical_schedule_unverified"
     }
   ],
   "works": [
@@ -10251,6 +10828,41 @@
     {
       "id": "smallfest-side-ghost",
       "title": "고스트",
+      "author": null,
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "smallfest-wings",
+      "title": "날개",
+      "author": "이상",
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "smallfest-swan-song",
+      "title": "백조의 노래",
+      "author": null,
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "smallfest-island",
+      "title": "아일랜드",
+      "author": null,
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "smallfest-meal-friend",
+      "title": "밥친구",
+      "author": null,
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "smallfest-family-birth",
+      "title": "가족愛 탄생",
       "author": null,
       "composer": null,
       "genre": "theatre"
@@ -13792,7 +14404,7 @@
             "start_date": "2015-10-13",
             "end_date": "2015-10-25",
             "source_url": "https://www.grtc.co.kr/subway/noticeBoard/board/1/read/10278?page=51&query=",
-            "note": "광주도시철도공사 공지. 예술극장 통·공연일번지·씨디아트홀, 평일20:00 토16:00/19:00 일16:00 월 휴무, 개별 작품 배분 불명. 첨부 소극장 연극축제(4차).jpg 존재, 본문 열람 시 타임아웃. 포스터 확보 필요.",
+            "note": "광주도시철도공사 공지. 예술극장 통·공연일번지·씨디아트홀, 평일20:00 토16:00/19:00 일16:00 월 휴무, 개별 작품 배분 불명. 첨부 소극장 연극축제(4차).jpg 존재, 본문 열람 시 타임아웃. 포스터 확보 필요. 후속 사용자 포스터로 전체 6작품·23회 공지 확보. 평일19:30/토16·19/일16으로 원문 정정. 후속 장부 2026-11-29-small-theatre-festival-04.",
             "links": []
           },
           {
@@ -13802,6 +14414,68 @@
             "links": []
           }
         ]
+      },
+      {
+        "id": "2026-11-29-small-theatre-festival-04",
+        "source_roster_ids": [],
+        "excluded_roster_ids": [],
+        "productions": [
+          {
+            "production_id": "2015-smallfest-dragon",
+            "title": "용을 잡는 사람들",
+            "schedule_source": "https://www.grtc.co.kr/subway/noticeBoard/board/1/read/10278?page=51&query=",
+            "cast_source": null,
+            "roster_id": null,
+            "links": [],
+            "note": "사용자 제공 2015 제18회 축제 포스터 편성표. 10/13~15 19:30 공지 3회, 대구팀 초청공연. 기존 KOPIS 전재 기간 및 매일신문 회고와 일치. 실제 개최 및 명부 미확인."
+          },
+          {
+            "production_id": "2015-smallfest-wings",
+            "title": "날개",
+            "schedule_source": "https://www.grtc.co.kr/subway/noticeBoard/board/1/read/10278?page=51&query=",
+            "cast_source": null,
+            "roster_id": null,
+            "links": [],
+            "note": "사용자 제공 제18회 축제 포스터 원문 편성표 공지 4회. 실제 개최·출연·제작 명부 미확인. 극단 얼아리 원문. 기존 얼·아리 ID 유지. 광주문화재단 자료(https://www.gjcf.or.kr/async/MultiFile/download.do?FS_KEYNO=FS_0000001688)에서 이상 소설 무대화 확인."
+          },
+          {
+            "production_id": "2015-smallfest-swan-song",
+            "title": "백조의 노래",
+            "schedule_source": "https://www.grtc.co.kr/subway/noticeBoard/board/1/read/10278?page=51&query=",
+            "cast_source": null,
+            "roster_id": null,
+            "links": [],
+            "note": "사용자 제공 제18회 축제 포스터 원문 편성표 공지 4회. 실제 개최·출연·제작 명부 미확인. 작가·각색 미확인."
+          },
+          {
+            "production_id": "2015-smallfest-island",
+            "title": "아일랜드",
+            "schedule_source": "https://www.grtc.co.kr/subway/noticeBoard/board/1/read/10278?page=51&query=",
+            "cast_source": null,
+            "roster_id": null,
+            "links": [],
+            "note": "사용자 제공 제18회 축제 포스터 원문 편성표 공지 4회. 실제 개최·출연·제작 명부 미확인. 작가·각색 미확인."
+          },
+          {
+            "production_id": "2015-smallfest-meal-friend",
+            "title": "밥친구",
+            "schedule_source": "https://www.grtc.co.kr/subway/noticeBoard/board/1/read/10278?page=51&query=",
+            "cast_source": null,
+            "roster_id": null,
+            "links": [],
+            "note": "사용자 제공 제18회 축제 포스터 원문 편성표 공지 4회. 실제 개최·출연·제작 명부 미확인. 포스터 제목 판독값 밥친구, 독립 출처 미확보."
+          },
+          {
+            "production_id": "2015-smallfest-family-birth",
+            "title": "가족愛 탄생",
+            "schedule_source": "https://www.grtc.co.kr/subway/noticeBoard/board/1/read/10278?page=51&query=",
+            "cast_source": null,
+            "roster_id": null,
+            "links": [],
+            "note": "사용자 제공 제18회 축제 포스터 원문 편성표 공지 4회. 실제 개최·출연·제작 명부 미확인. 제목은 후대 동일 극단 공연 보도(https://www.mdilbo.com/detail/etc/521473)로 철자 대조. 2017 제작과 별도."
+          }
+        ],
+        "unresolved_leads": []
       }
     ]
   },
