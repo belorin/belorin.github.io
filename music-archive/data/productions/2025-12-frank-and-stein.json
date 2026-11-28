@@ -13,9 +13,9 @@
   "source": {
     "label": "프랑크 앤 슈타인 프로그램북 · 제작 및 출연 크레딧",
     "page": null,
-    "note": "프로그램북 인쇄 명단. 원작자는 현대 제작 참여 인력에서 구별. DESIGN 4장으로 제작진 8명 약력 증보. 디자인 콘셉트 및 스케치는 수집 보류. 페이지 번호 미확인. 신규 약력 전사는 사용자 검수 완료."
+    "note": "프로그램북 인쇄 명단. 원작자는 현대 제작 참여 인력에서 구별. DESIGN 4장으로 제작진 8명 약력 증보. 디자인 콘셉트 및 스케치는 수집 보류. 페이지 번호 미확인. 신규 약력 전사는 사용자 검수 완료. CREDIT 및 기관 조직 명부·후원회 5장으로 크레딧 보완. 기존 약력 검수 상태 보존. 기관 명부와 후원회는 공연 제작 참여로 집계하지 않음. 추가 전사 사용자 검수 대기."
   },
-  "transcription_review": "user_reviewed",
+  "transcription_review": "pending",
   "support": {
     "program": "2025 국립예술단체 전막 공연유통",
     "source_url": "https://www.newdaily.co.kr/site/data/html/2025/11/05/2025110500125.amp.html"
@@ -31,7 +31,12 @@
       "entity_type": "person",
       "person_id": null,
       "credit_context": "원작자, 현대 공연 제작 직접 참여 아님",
-      "printed_name": "메리 셸리(Mary Shelley)"
+      "printed_name": "메리 셸리(Mary Shelley)",
+      "source": {
+        "label": "프랑크 앤 슈타인 프로그램북 · CREDIT",
+        "page": null
+      },
+      "printed_role": "작"
     },
     {
       "id": "2025-12-frank-and-stein-credit-002",
@@ -41,7 +46,12 @@
       "role": "각색·연출",
       "name": "남긍호",
       "entity_type": "person",
-      "person_id": null
+      "person_id": null,
+      "source": {
+        "label": "프랑크 앤 슈타인 프로그램북 · CREDIT",
+        "page": null
+      },
+      "printed_role": "각색·연출"
     },
     {
       "id": "2025-12-frank-and-stein-credit-003",
@@ -51,7 +61,12 @@
       "role": "드라마투르그",
       "name": "김옥란",
       "entity_type": "person",
-      "person_id": null
+      "person_id": null,
+      "source": {
+        "label": "프랑크 앤 슈타인 프로그램북 · CREDIT",
+        "page": null
+      },
+      "printed_role": "드라마투르그"
     },
     {
       "id": "2025-12-frank-and-stein-credit-004",
@@ -164,7 +179,12 @@
         "affiliations": [],
         "notes": [],
         "scope": "프로그램북에 인쇄된 전문 약력. 개별 공연의 날짜·단체 및 실제 참여 여부는 별도 확인 전 미확정."
-      }
+      },
+      "source": {
+        "label": "프랑크 앤 슈타인 프로그램북 · CREDIT",
+        "page": null
+      },
+      "printed_role": "무대"
     },
     {
       "id": "2025-12-frank-and-stein-credit-005",
@@ -273,7 +293,12 @@
           "보이첵이 뮤지컬 목록에 두 번 인쇄되어 한 건으로 집계. 얼이섞다는 앞서 사용자 확인한 동일 제목 표기를 적용."
         ],
         "scope": "프로그램북에 인쇄된 전문 약력. 개별 공연의 날짜·단체 및 실제 참여 여부는 별도 확인 전 미확정."
-      }
+      },
+      "source": {
+        "label": "프랑크 앤 슈타인 프로그램북 · CREDIT",
+        "page": null
+      },
+      "printed_role": "조명"
     },
     {
       "id": "2025-12-frank-and-stein-credit-006",
@@ -360,7 +385,12 @@
         "affiliations": [],
         "notes": [],
         "scope": "프로그램북에 인쇄된 전문 약력. 개별 공연의 날짜·단체 및 실제 참여 여부는 별도 확인 전 미확정."
-      }
+      },
+      "source": {
+        "label": "프랑크 앤 슈타인 프로그램북 · CREDIT",
+        "page": null
+      },
+      "printed_role": "음향"
     },
     {
       "id": "2025-12-frank-and-stein-credit-007",
@@ -427,7 +457,12 @@
         "affiliations": [],
         "notes": [],
         "scope": "프로그램북에 인쇄된 전문 약력. 개별 공연의 날짜·단체 및 실제 참여 여부는 별도 확인 전 미확정."
-      }
+      },
+      "source": {
+        "label": "프랑크 앤 슈타인 프로그램북 · CREDIT",
+        "page": null
+      },
+      "printed_role": "의상"
     },
     {
       "id": "2025-12-frank-and-stein-credit-008",
@@ -506,7 +541,12 @@
         "affiliations": [],
         "notes": [],
         "scope": "프로그램북에 인쇄된 전문 약력. 개별 공연의 날짜·단체 및 실제 참여 여부는 별도 확인 전 미확정."
-      }
+      },
+      "source": {
+        "label": "프랑크 앤 슈타인 프로그램북 · CREDIT",
+        "page": null
+      },
+      "printed_role": "소품"
     },
     {
       "id": "2025-12-frank-and-stein-credit-009",
@@ -555,7 +595,12 @@
           "사진 하단 이후 추가 약력 존재 여부 미확인."
         ],
         "scope": "프로그램북에 인쇄된 전문 약력. 개별 공연의 날짜·단체 및 실제 참여 여부는 별도 확인 전 미확정."
-      }
+      },
+      "source": {
+        "label": "프랑크 앤 슈타인 프로그램북 · CREDIT",
+        "page": null
+      },
+      "printed_role": "분장"
     },
     {
       "id": "2025-12-frank-and-stein-credit-010",
@@ -612,7 +657,12 @@
           "2025 광명은 원문에 보이는 제목 그대로 보존."
         ],
         "scope": "프로그램북에 인쇄된 전문 약력. 개별 공연의 날짜·단체 및 실제 참여 여부는 별도 확인 전 미확정."
-      }
+      },
+      "source": {
+        "label": "프랑크 앤 슈타인 프로그램북 · CREDIT",
+        "page": null
+      },
+      "printed_role": "음악"
     },
     {
       "id": "2025-12-frank-and-stein-credit-011",
@@ -663,17 +713,28 @@
         "affiliations": [],
         "notes": [],
         "scope": "프로그램북에 인쇄된 전문 약력. 개별 공연의 날짜·단체 및 실제 참여 여부는 별도 확인 전 미확정."
-      }
+      },
+      "source": {
+        "label": "프랑크 앤 슈타인 프로그램북 · CREDIT",
+        "page": null
+      },
+      "printed_role": "안무"
     },
     {
       "id": "2025-12-frank-and-stein-credit-012",
       "scope": "production",
       "organization": null,
       "department": null,
-      "role": "제작감독",
+      "role": "무대제작감독",
       "name": "노병우",
       "entity_type": "person",
-      "person_id": null
+      "person_id": null,
+      "source": {
+        "label": "프랑크 앤 슈타인 프로그램북 · CREDIT",
+        "page": null
+      },
+      "printed_role": "무대제작감독",
+      "transcription_note": "이전 전사 제작감독을 총괄 크레딧 원문에 따라 정정. ID 유지."
     },
     {
       "id": "2025-12-frank-and-stein-credit-013",
@@ -683,7 +744,12 @@
       "role": "무대감독",
       "name": "이도하",
       "entity_type": "person",
-      "person_id": null
+      "person_id": null,
+      "source": {
+        "label": "프랑크 앤 슈타인 프로그램북 · CREDIT",
+        "page": null
+      },
+      "printed_role": "무대감독"
     },
     {
       "id": "2025-12-frank-and-stein-credit-014",
@@ -693,7 +759,12 @@
       "role": "음향감독",
       "name": "어규식",
       "entity_type": "person",
-      "person_id": null
+      "person_id": null,
+      "source": {
+        "label": "프랑크 앤 슈타인 프로그램북 · CREDIT",
+        "page": null
+      },
+      "printed_role": "음향감독"
     },
     {
       "id": "2025-12-frank-and-stein-credit-015",
@@ -703,7 +774,12 @@
       "role": "조명감독",
       "name": "정동권",
       "entity_type": "person",
-      "person_id": null
+      "person_id": null,
+      "source": {
+        "label": "프랑크 앤 슈타인 프로그램북 · CREDIT",
+        "page": null
+      },
+      "printed_role": "조명감독"
     },
     {
       "id": "2025-12-frank-and-stein-credit-016",
@@ -713,7 +789,12 @@
       "role": "의상감독",
       "name": "조은비",
       "entity_type": "person",
-      "person_id": null
+      "person_id": null,
+      "source": {
+        "label": "프랑크 앤 슈타인 프로그램북 · CREDIT",
+        "page": null
+      },
+      "printed_role": "의상감독"
     },
     {
       "id": "2025-12-frank-and-stein-credit-017",
@@ -723,7 +804,12 @@
       "role": "조연출",
       "name": "정지은",
       "entity_type": "person",
-      "person_id": null
+      "person_id": null,
+      "source": {
+        "label": "프랑크 앤 슈타인 프로그램북 · CREDIT",
+        "page": null
+      },
+      "printed_role": "조연출"
     },
     {
       "id": "2025-12-frank-and-stein-credit-018",
@@ -733,7 +819,12 @@
       "role": "조연출",
       "name": "서진호",
       "entity_type": "person",
-      "person_id": null
+      "person_id": null,
+      "source": {
+        "label": "프랑크 앤 슈타인 프로그램북 · CREDIT",
+        "page": null
+      },
+      "printed_role": "조연출"
     },
     {
       "id": "2025-12-frank-and-stein-credit-019",
@@ -743,7 +834,3633 @@
       "role": "제작진행",
       "name": "이효주",
       "entity_type": "person",
-      "person_id": null
+      "person_id": null,
+      "source": {
+        "label": "프랑크 앤 슈타인 프로그램북 · CREDIT",
+        "page": null
+      },
+      "printed_role": "제작진행"
+    },
+    {
+      "id": "2025-12-frank-and-stein-credit-020",
+      "scope": "production",
+      "organization": null,
+      "department": null,
+      "role": "프로덕션 무대기술 총괄",
+      "name": "음창인",
+      "entity_type": "person",
+      "person_id": null,
+      "source": {
+        "label": "프랑크 앤 슈타인 프로그램북 · CREDIT",
+        "page": null
+      },
+      "transcription_review": "pending",
+      "section": "프로덕션 무대기술"
+    },
+    {
+      "id": "2025-12-frank-and-stein-credit-021",
+      "scope": "production",
+      "organization": null,
+      "department": null,
+      "role": "무대제작",
+      "name": "경은주",
+      "entity_type": "person",
+      "person_id": null,
+      "source": {
+        "label": "프랑크 앤 슈타인 프로그램북 · CREDIT",
+        "page": null
+      },
+      "transcription_review": "pending",
+      "section": "프로덕션 무대기술"
+    },
+    {
+      "id": "2025-12-frank-and-stein-credit-022",
+      "scope": "production",
+      "organization": null,
+      "department": null,
+      "role": "조명",
+      "name": "김용주",
+      "entity_type": "person",
+      "person_id": null,
+      "source": {
+        "label": "프랑크 앤 슈타인 프로그램북 · CREDIT",
+        "page": null
+      },
+      "transcription_review": "pending",
+      "section": "프로덕션 무대기술"
+    },
+    {
+      "id": "2025-12-frank-and-stein-credit-023",
+      "scope": "production",
+      "organization": null,
+      "department": null,
+      "role": "음향",
+      "name": "박정현",
+      "entity_type": "person",
+      "person_id": null,
+      "source": {
+        "label": "프랑크 앤 슈타인 프로그램북 · CREDIT",
+        "page": null
+      },
+      "transcription_review": "pending",
+      "section": "프로덕션 무대기술"
+    },
+    {
+      "id": "2025-12-frank-and-stein-credit-024",
+      "scope": "production",
+      "organization": null,
+      "department": null,
+      "role": "의상",
+      "name": "박지수",
+      "entity_type": "person",
+      "person_id": null,
+      "source": {
+        "label": "프랑크 앤 슈타인 프로그램북 · CREDIT",
+        "page": null
+      },
+      "transcription_review": "pending",
+      "section": "프로덕션 무대기술"
+    },
+    {
+      "id": "2025-12-frank-and-stein-credit-025",
+      "scope": "production",
+      "organization": null,
+      "department": null,
+      "role": "의상",
+      "name": "심나래",
+      "entity_type": "person",
+      "person_id": null,
+      "source": {
+        "label": "프랑크 앤 슈타인 프로그램북 · CREDIT",
+        "page": null
+      },
+      "transcription_review": "pending",
+      "section": "프로덕션 무대기술"
+    },
+    {
+      "id": "2025-12-frank-and-stein-credit-026",
+      "scope": "production",
+      "organization": null,
+      "department": null,
+      "role": "무대조감독",
+      "name": "최규화",
+      "entity_type": "person",
+      "person_id": null,
+      "source": {
+        "label": "프랑크 앤 슈타인 프로그램북 · CREDIT",
+        "page": null
+      },
+      "transcription_review": "pending",
+      "section": "프로덕션 무대기술"
+    },
+    {
+      "id": "2025-12-frank-and-stein-credit-027",
+      "scope": "production",
+      "organization": null,
+      "department": null,
+      "role": "무대진행",
+      "name": "이철재",
+      "entity_type": "person",
+      "person_id": null,
+      "source": {
+        "label": "프랑크 앤 슈타인 프로그램북 · CREDIT",
+        "page": null
+      },
+      "transcription_review": "pending",
+      "section": "프로덕션 무대기술"
+    },
+    {
+      "id": "2025-12-frank-and-stein-credit-028",
+      "scope": "production",
+      "organization": null,
+      "department": null,
+      "role": "무대진행",
+      "name": "손진경",
+      "entity_type": "person",
+      "person_id": null,
+      "source": {
+        "label": "프랑크 앤 슈타인 프로그램북 · CREDIT",
+        "page": null
+      },
+      "transcription_review": "pending",
+      "section": "프로덕션 무대기술"
+    },
+    {
+      "id": "2025-12-frank-and-stein-credit-029",
+      "scope": "production",
+      "organization": null,
+      "department": null,
+      "role": "무대진행",
+      "name": "이찬양",
+      "entity_type": "person",
+      "person_id": null,
+      "source": {
+        "label": "프랑크 앤 슈타인 프로그램북 · CREDIT",
+        "page": null
+      },
+      "transcription_review": "pending",
+      "section": "프로덕션 무대기술"
+    },
+    {
+      "id": "2025-12-frank-and-stein-credit-030",
+      "scope": "production",
+      "organization": null,
+      "department": null,
+      "role": "무대진행",
+      "name": "박찬양",
+      "entity_type": "person",
+      "person_id": null,
+      "source": {
+        "label": "프랑크 앤 슈타인 프로그램북 · CREDIT",
+        "page": null
+      },
+      "transcription_review": "pending",
+      "section": "프로덕션 무대기술"
+    },
+    {
+      "id": "2025-12-frank-and-stein-credit-031",
+      "scope": "production",
+      "organization": null,
+      "department": null,
+      "role": "무대진행",
+      "name": "최민수",
+      "entity_type": "person",
+      "person_id": null,
+      "source": {
+        "label": "프랑크 앤 슈타인 프로그램북 · CREDIT",
+        "page": null
+      },
+      "transcription_review": "pending",
+      "section": "프로덕션 무대기술"
+    },
+    {
+      "id": "2025-12-frank-and-stein-credit-032",
+      "scope": "production",
+      "organization": null,
+      "department": null,
+      "role": "무대진행",
+      "name": "김도훈",
+      "entity_type": "person",
+      "person_id": null,
+      "source": {
+        "label": "프랑크 앤 슈타인 프로그램북 · CREDIT",
+        "page": null
+      },
+      "transcription_review": "pending",
+      "section": "프로덕션 무대기술"
+    },
+    {
+      "id": "2025-12-frank-and-stein-credit-033",
+      "scope": "production",
+      "organization": null,
+      "department": null,
+      "role": "조명프로그래머",
+      "name": "이상민",
+      "entity_type": "person",
+      "person_id": null,
+      "source": {
+        "label": "프랑크 앤 슈타인 프로그램북 · CREDIT",
+        "page": null
+      },
+      "transcription_review": "pending",
+      "section": "프로덕션 무대기술"
+    },
+    {
+      "id": "2025-12-frank-and-stein-credit-034",
+      "scope": "production",
+      "organization": null,
+      "department": null,
+      "role": "조명오퍼레이터",
+      "name": "김경민",
+      "entity_type": "person",
+      "person_id": null,
+      "source": {
+        "label": "프랑크 앤 슈타인 프로그램북 · CREDIT",
+        "page": null
+      },
+      "transcription_review": "pending",
+      "section": "프로덕션 무대기술"
+    },
+    {
+      "id": "2025-12-frank-and-stein-credit-035",
+      "scope": "production",
+      "organization": null,
+      "department": null,
+      "role": "조명오퍼레이터",
+      "name": "문정우",
+      "entity_type": "person",
+      "person_id": null,
+      "source": {
+        "label": "프랑크 앤 슈타인 프로그램북 · CREDIT",
+        "page": null
+      },
+      "transcription_review": "pending",
+      "section": "프로덕션 무대기술"
+    },
+    {
+      "id": "2025-12-frank-and-stein-credit-036",
+      "scope": "production",
+      "organization": null,
+      "department": null,
+      "role": "조명진행",
+      "name": "안현정",
+      "entity_type": "person",
+      "person_id": null,
+      "source": {
+        "label": "프랑크 앤 슈타인 프로그램북 · CREDIT",
+        "page": null
+      },
+      "transcription_review": "pending",
+      "section": "프로덕션 무대기술"
+    },
+    {
+      "id": "2025-12-frank-and-stein-credit-037",
+      "scope": "production",
+      "organization": null,
+      "department": null,
+      "role": "조명진행",
+      "name": "최신영",
+      "entity_type": "person",
+      "person_id": null,
+      "source": {
+        "label": "프랑크 앤 슈타인 프로그램북 · CREDIT",
+        "page": null
+      },
+      "transcription_review": "pending",
+      "section": "프로덕션 무대기술"
+    },
+    {
+      "id": "2025-12-frank-and-stein-credit-038",
+      "scope": "production",
+      "organization": null,
+      "department": null,
+      "role": "조명진행",
+      "name": "이다야",
+      "entity_type": "person",
+      "person_id": null,
+      "source": {
+        "label": "프랑크 앤 슈타인 프로그램북 · CREDIT",
+        "page": null
+      },
+      "transcription_review": "pending",
+      "section": "프로덕션 무대기술"
+    },
+    {
+      "id": "2025-12-frank-and-stein-credit-039",
+      "scope": "production",
+      "organization": null,
+      "department": null,
+      "role": "조명진행",
+      "name": "엄지혜",
+      "entity_type": "person",
+      "person_id": null,
+      "source": {
+        "label": "프랑크 앤 슈타인 프로그램북 · CREDIT",
+        "page": null
+      },
+      "transcription_review": "pending",
+      "section": "프로덕션 무대기술"
+    },
+    {
+      "id": "2025-12-frank-and-stein-credit-040",
+      "scope": "production",
+      "organization": null,
+      "department": null,
+      "role": "조명진행",
+      "name": "이정훈",
+      "entity_type": "person",
+      "person_id": null,
+      "source": {
+        "label": "프랑크 앤 슈타인 프로그램북 · CREDIT",
+        "page": null
+      },
+      "transcription_review": "pending",
+      "section": "프로덕션 무대기술"
+    },
+    {
+      "id": "2025-12-frank-and-stein-credit-041",
+      "scope": "production",
+      "organization": null,
+      "department": null,
+      "role": "조명진행",
+      "name": "김효민",
+      "entity_type": "person",
+      "person_id": null,
+      "source": {
+        "label": "프랑크 앤 슈타인 프로그램북 · CREDIT",
+        "page": null
+      },
+      "transcription_review": "pending",
+      "section": "프로덕션 무대기술"
+    },
+    {
+      "id": "2025-12-frank-and-stein-credit-042",
+      "scope": "production",
+      "organization": null,
+      "department": null,
+      "role": "음향오퍼레이터",
+      "name": "김고은",
+      "entity_type": "person",
+      "person_id": null,
+      "source": {
+        "label": "프랑크 앤 슈타인 프로그램북 · CREDIT",
+        "page": null
+      },
+      "transcription_review": "pending",
+      "section": "프로덕션 무대기술"
+    },
+    {
+      "id": "2025-12-frank-and-stein-credit-043",
+      "scope": "production",
+      "organization": null,
+      "department": null,
+      "role": "음향오퍼레이터",
+      "name": "이진주",
+      "entity_type": "person",
+      "person_id": null,
+      "source": {
+        "label": "프랑크 앤 슈타인 프로그램북 · CREDIT",
+        "page": null
+      },
+      "transcription_review": "pending",
+      "section": "프로덕션 무대기술"
+    },
+    {
+      "id": "2025-12-frank-and-stein-credit-044",
+      "scope": "production",
+      "organization": null,
+      "department": null,
+      "role": "음향진행",
+      "name": "이재학",
+      "entity_type": "person",
+      "person_id": null,
+      "source": {
+        "label": "프랑크 앤 슈타인 프로그램북 · CREDIT",
+        "page": null
+      },
+      "transcription_review": "pending",
+      "section": "프로덕션 무대기술"
+    },
+    {
+      "id": "2025-12-frank-and-stein-credit-045",
+      "scope": "production",
+      "organization": null,
+      "department": null,
+      "role": "음향진행",
+      "name": "강은혁",
+      "entity_type": "person",
+      "person_id": null,
+      "source": {
+        "label": "프랑크 앤 슈타인 프로그램북 · CREDIT",
+        "page": null
+      },
+      "transcription_review": "pending",
+      "section": "프로덕션 무대기술"
+    },
+    {
+      "id": "2025-12-frank-and-stein-credit-046",
+      "scope": "production",
+      "organization": null,
+      "department": null,
+      "role": "음향진행",
+      "name": "윤혜민",
+      "entity_type": "person",
+      "person_id": null,
+      "source": {
+        "label": "프랑크 앤 슈타인 프로그램북 · CREDIT",
+        "page": null
+      },
+      "transcription_review": "pending",
+      "section": "프로덕션 무대기술"
+    },
+    {
+      "id": "2025-12-frank-and-stein-credit-047",
+      "scope": "production",
+      "organization": null,
+      "department": null,
+      "role": "의상진행",
+      "name": "김규리",
+      "entity_type": "person",
+      "person_id": null,
+      "source": {
+        "label": "프랑크 앤 슈타인 프로그램북 · CREDIT",
+        "page": null
+      },
+      "transcription_review": "pending",
+      "section": "프로덕션 무대기술"
+    },
+    {
+      "id": "2025-12-frank-and-stein-credit-048",
+      "scope": "production",
+      "organization": null,
+      "department": null,
+      "role": "의상진행",
+      "name": "박정원",
+      "entity_type": "person",
+      "person_id": null,
+      "source": {
+        "label": "프랑크 앤 슈타인 프로그램북 · CREDIT",
+        "page": null
+      },
+      "transcription_review": "pending",
+      "section": "프로덕션 무대기술"
+    },
+    {
+      "id": "2025-12-frank-and-stein-credit-049",
+      "scope": "production",
+      "organization": null,
+      "department": null,
+      "role": "분장진행",
+      "name": "에스앤비(SNB)",
+      "entity_type": "vendor",
+      "person_id": null,
+      "source": {
+        "label": "프랑크 앤 슈타인 프로그램북 · CREDIT",
+        "page": null
+      },
+      "transcription_review": "pending",
+      "section": "협력 제작·기술"
+    },
+    {
+      "id": "2025-12-frank-and-stein-credit-050",
+      "scope": "production",
+      "organization": "에스앤비(SNB)",
+      "department": null,
+      "role": "분장진행",
+      "name": "김선희",
+      "entity_type": "person",
+      "person_id": null,
+      "source": {
+        "label": "프랑크 앤 슈타인 프로그램북 · CREDIT",
+        "page": null
+      },
+      "transcription_review": "pending",
+      "section": "협력 제작·기술",
+      "printed_position": "대표"
+    },
+    {
+      "id": "2025-12-frank-and-stein-credit-051",
+      "scope": "production",
+      "organization": "에스앤비(SNB)",
+      "department": null,
+      "role": "분장진행",
+      "name": "이수연",
+      "entity_type": "person",
+      "person_id": null,
+      "source": {
+        "label": "프랑크 앤 슈타인 프로그램북 · CREDIT",
+        "page": null
+      },
+      "transcription_review": "pending",
+      "section": "협력 제작·기술",
+      "transcription_note": "업체명 아래 이어지는 인명; 정확한 소속 관계는 별도 확인 전 미확정."
+    },
+    {
+      "id": "2025-12-frank-and-stein-credit-052",
+      "scope": "production",
+      "organization": "에스앤비(SNB)",
+      "department": null,
+      "role": "분장진행",
+      "name": "이유미",
+      "entity_type": "person",
+      "person_id": null,
+      "source": {
+        "label": "프랑크 앤 슈타인 프로그램북 · CREDIT",
+        "page": null
+      },
+      "transcription_review": "pending",
+      "section": "협력 제작·기술",
+      "transcription_note": "업체명 아래 이어지는 인명; 정확한 소속 관계는 별도 확인 전 미확정."
+    },
+    {
+      "id": "2025-12-frank-and-stein-credit-053",
+      "scope": "production",
+      "organization": "에스앤비(SNB)",
+      "department": null,
+      "role": "분장진행",
+      "name": "이태림",
+      "entity_type": "person",
+      "person_id": null,
+      "source": {
+        "label": "프랑크 앤 슈타인 프로그램북 · CREDIT",
+        "page": null
+      },
+      "transcription_review": "pending",
+      "section": "협력 제작·기술",
+      "transcription_note": "업체명 아래 이어지는 인명; 정확한 소속 관계는 별도 확인 전 미확정."
+    },
+    {
+      "id": "2025-12-frank-and-stein-credit-054",
+      "scope": "production",
+      "organization": "에스앤비(SNB)",
+      "department": null,
+      "role": "분장진행",
+      "name": "김태희",
+      "entity_type": "person",
+      "person_id": null,
+      "source": {
+        "label": "프랑크 앤 슈타인 프로그램북 · CREDIT",
+        "page": null
+      },
+      "transcription_review": "pending",
+      "section": "협력 제작·기술",
+      "transcription_note": "업체명 아래 이어지는 인명; 정확한 소속 관계는 별도 확인 전 미확정."
+    },
+    {
+      "id": "2025-12-frank-and-stein-credit-055",
+      "scope": "production",
+      "organization": null,
+      "department": null,
+      "role": "무대제작",
+      "name": "애픽(A.PIC)",
+      "entity_type": "vendor",
+      "person_id": null,
+      "source": {
+        "label": "프랑크 앤 슈타인 프로그램북 · CREDIT",
+        "page": null
+      },
+      "transcription_review": "pending",
+      "section": "협력 제작·기술"
+    },
+    {
+      "id": "2025-12-frank-and-stein-credit-056",
+      "scope": "production",
+      "organization": "애픽(A.PIC)",
+      "department": null,
+      "role": "무대제작",
+      "name": "전종혁",
+      "entity_type": "person",
+      "person_id": null,
+      "source": {
+        "label": "프랑크 앤 슈타인 프로그램북 · CREDIT",
+        "page": null
+      },
+      "transcription_review": "pending",
+      "section": "협력 제작·기술",
+      "printed_position": "대표"
+    },
+    {
+      "id": "2025-12-frank-and-stein-credit-057",
+      "scope": "production",
+      "organization": null,
+      "department": null,
+      "role": "무대제작팀",
+      "name": "권순용",
+      "entity_type": "person",
+      "person_id": null,
+      "source": {
+        "label": "프랑크 앤 슈타인 프로그램북 · CREDIT",
+        "page": null
+      },
+      "transcription_review": "pending",
+      "section": "협력 제작·기술"
+    },
+    {
+      "id": "2025-12-frank-and-stein-credit-058",
+      "scope": "production",
+      "organization": null,
+      "department": null,
+      "role": "무대제작팀",
+      "name": "문병주",
+      "entity_type": "person",
+      "person_id": null,
+      "source": {
+        "label": "프랑크 앤 슈타인 프로그램북 · CREDIT",
+        "page": null
+      },
+      "transcription_review": "pending",
+      "section": "협력 제작·기술"
+    },
+    {
+      "id": "2025-12-frank-and-stein-credit-059",
+      "scope": "production",
+      "organization": null,
+      "department": null,
+      "role": "무대제작팀",
+      "name": "민승기",
+      "entity_type": "person",
+      "person_id": null,
+      "source": {
+        "label": "프랑크 앤 슈타인 프로그램북 · CREDIT",
+        "page": null
+      },
+      "transcription_review": "pending",
+      "section": "협력 제작·기술"
+    },
+    {
+      "id": "2025-12-frank-and-stein-credit-060",
+      "scope": "production",
+      "organization": null,
+      "department": null,
+      "role": "무대제작팀",
+      "name": "편윤장",
+      "entity_type": "person",
+      "person_id": null,
+      "source": {
+        "label": "프랑크 앤 슈타인 프로그램북 · CREDIT",
+        "page": null
+      },
+      "transcription_review": "pending",
+      "section": "협력 제작·기술"
+    },
+    {
+      "id": "2025-12-frank-and-stein-credit-061",
+      "scope": "production",
+      "organization": null,
+      "department": null,
+      "role": "무대제작팀",
+      "name": "설석재",
+      "entity_type": "person",
+      "person_id": null,
+      "source": {
+        "label": "프랑크 앤 슈타인 프로그램북 · CREDIT",
+        "page": null
+      },
+      "transcription_review": "pending",
+      "section": "협력 제작·기술"
+    },
+    {
+      "id": "2025-12-frank-and-stein-credit-062",
+      "scope": "production",
+      "organization": null,
+      "department": null,
+      "role": "무대제작팀",
+      "name": "설석형",
+      "entity_type": "person",
+      "person_id": null,
+      "source": {
+        "label": "프랑크 앤 슈타인 프로그램북 · CREDIT",
+        "page": null
+      },
+      "transcription_review": "pending",
+      "section": "협력 제작·기술"
+    },
+    {
+      "id": "2025-12-frank-and-stein-credit-063",
+      "scope": "production",
+      "organization": null,
+      "department": null,
+      "role": "무대제작팀",
+      "name": "유철환",
+      "entity_type": "person",
+      "person_id": null,
+      "source": {
+        "label": "프랑크 앤 슈타인 프로그램북 · CREDIT",
+        "page": null
+      },
+      "transcription_review": "pending",
+      "section": "협력 제작·기술"
+    },
+    {
+      "id": "2025-12-frank-and-stein-credit-064",
+      "scope": "production",
+      "organization": null,
+      "department": null,
+      "role": "무대제작팀",
+      "name": "이수형",
+      "entity_type": "person",
+      "person_id": null,
+      "source": {
+        "label": "프랑크 앤 슈타인 프로그램북 · CREDIT",
+        "page": null
+      },
+      "transcription_review": "pending",
+      "section": "협력 제작·기술"
+    },
+    {
+      "id": "2025-12-frank-and-stein-credit-065",
+      "scope": "production",
+      "organization": null,
+      "department": null,
+      "role": "무대제작팀",
+      "name": "최병조",
+      "entity_type": "person",
+      "person_id": null,
+      "source": {
+        "label": "프랑크 앤 슈타인 프로그램북 · CREDIT",
+        "page": null
+      },
+      "transcription_review": "pending",
+      "section": "협력 제작·기술"
+    },
+    {
+      "id": "2025-12-frank-and-stein-credit-066",
+      "scope": "production",
+      "organization": null,
+      "department": null,
+      "role": "조명장비임차",
+      "name": "(주)닉스컴퍼니",
+      "entity_type": "vendor",
+      "person_id": null,
+      "source": {
+        "label": "프랑크 앤 슈타인 프로그램북 · CREDIT",
+        "page": null
+      },
+      "transcription_review": "pending",
+      "section": "협력 제작·기술"
+    },
+    {
+      "id": "2025-12-frank-and-stein-credit-067",
+      "scope": "production",
+      "organization": "(주)닉스컴퍼니",
+      "department": null,
+      "role": "조명장비임차",
+      "name": "허은영",
+      "entity_type": "person",
+      "person_id": null,
+      "source": {
+        "label": "프랑크 앤 슈타인 프로그램북 · CREDIT",
+        "page": null
+      },
+      "transcription_review": "pending",
+      "section": "협력 제작·기술",
+      "printed_position": "대표"
+    },
+    {
+      "id": "2025-12-frank-and-stein-credit-068",
+      "scope": "production",
+      "organization": null,
+      "department": null,
+      "role": "음향장비임차",
+      "name": "스타원 커뮤니케이션",
+      "entity_type": "vendor",
+      "person_id": null,
+      "source": {
+        "label": "프랑크 앤 슈타인 프로그램북 · CREDIT",
+        "page": null
+      },
+      "transcription_review": "pending",
+      "section": "협력 제작·기술"
+    },
+    {
+      "id": "2025-12-frank-and-stein-credit-069",
+      "scope": "production",
+      "organization": "스타원 커뮤니케이션",
+      "department": null,
+      "role": "음향장비임차",
+      "name": "원수희",
+      "entity_type": "person",
+      "person_id": null,
+      "source": {
+        "label": "프랑크 앤 슈타인 프로그램북 · CREDIT",
+        "page": null
+      },
+      "transcription_review": "pending",
+      "section": "협력 제작·기술",
+      "printed_position": "대표"
+    },
+    {
+      "id": "2025-12-frank-and-stein-credit-070",
+      "scope": "production",
+      "organization": null,
+      "department": null,
+      "role": "의상제작",
+      "name": "옷장",
+      "entity_type": "vendor",
+      "person_id": null,
+      "source": {
+        "label": "프랑크 앤 슈타인 프로그램북 · CREDIT",
+        "page": null
+      },
+      "transcription_review": "pending",
+      "section": "협력 제작·기술"
+    },
+    {
+      "id": "2025-12-frank-and-stein-credit-071",
+      "scope": "production",
+      "organization": "옷장",
+      "department": null,
+      "role": "의상제작",
+      "name": "이윤진",
+      "entity_type": "person",
+      "person_id": null,
+      "source": {
+        "label": "프랑크 앤 슈타인 프로그램북 · CREDIT",
+        "page": null
+      },
+      "transcription_review": "pending",
+      "section": "협력 제작·기술",
+      "printed_position": "대표"
+    },
+    {
+      "id": "2025-12-frank-and-stein-credit-072",
+      "scope": "production",
+      "organization": null,
+      "department": null,
+      "role": "어시스턴트",
+      "name": "방예원",
+      "entity_type": "person",
+      "person_id": null,
+      "source": {
+        "label": "프랑크 앤 슈타인 프로그램북 · CREDIT",
+        "page": null
+      },
+      "transcription_review": "pending",
+      "section": "협력 제작·기술"
+    },
+    {
+      "id": "2025-12-frank-and-stein-credit-073",
+      "scope": "production",
+      "organization": null,
+      "department": null,
+      "role": "소품제작",
+      "name": "일상, 예원",
+      "entity_type": "vendor",
+      "person_id": null,
+      "source": {
+        "label": "프랑크 앤 슈타인 프로그램북 · CREDIT",
+        "page": null
+      },
+      "transcription_review": "pending",
+      "section": "협력 제작·기술"
+    },
+    {
+      "id": "2025-12-frank-and-stein-credit-074",
+      "scope": "production",
+      "organization": "일상, 예원",
+      "department": null,
+      "role": "소품제작",
+      "name": "이예원",
+      "entity_type": "person",
+      "person_id": null,
+      "source": {
+        "label": "프랑크 앤 슈타인 프로그램북 · CREDIT",
+        "page": null
+      },
+      "transcription_review": "pending",
+      "section": "협력 제작·기술",
+      "printed_position": "대표"
+    },
+    {
+      "id": "2025-12-frank-and-stein-credit-075",
+      "scope": "production",
+      "organization": null,
+      "department": null,
+      "role": "소품팀",
+      "name": "박세은",
+      "entity_type": "person",
+      "person_id": null,
+      "source": {
+        "label": "프랑크 앤 슈타인 프로그램북 · CREDIT",
+        "page": null
+      },
+      "transcription_review": "pending",
+      "section": "협력 제작·기술"
+    },
+    {
+      "id": "2025-12-frank-and-stein-credit-076",
+      "scope": "production",
+      "organization": null,
+      "department": null,
+      "role": "소품팀",
+      "name": "박선영",
+      "entity_type": "person",
+      "person_id": null,
+      "source": {
+        "label": "프랑크 앤 슈타인 프로그램북 · CREDIT",
+        "page": null
+      },
+      "transcription_review": "pending",
+      "section": "협력 제작·기술"
+    },
+    {
+      "id": "2025-12-frank-and-stein-credit-077",
+      "scope": "production",
+      "organization": null,
+      "department": null,
+      "role": "소품팀",
+      "name": "정성근",
+      "entity_type": "person",
+      "person_id": null,
+      "source": {
+        "label": "프랑크 앤 슈타인 프로그램북 · CREDIT",
+        "page": null
+      },
+      "transcription_review": "pending",
+      "section": "협력 제작·기술"
+    },
+    {
+      "id": "2025-12-frank-and-stein-credit-078",
+      "scope": "production",
+      "organization": null,
+      "department": null,
+      "role": "소품팀",
+      "name": "최세현",
+      "entity_type": "person",
+      "person_id": null,
+      "source": {
+        "label": "프랑크 앤 슈타인 프로그램북 · CREDIT",
+        "page": null
+      },
+      "transcription_review": "pending",
+      "section": "협력 제작·기술"
+    },
+    {
+      "id": "2025-12-frank-and-stein-credit-079",
+      "scope": "production",
+      "organization": null,
+      "department": null,
+      "role": "소품팀",
+      "name": "남수정",
+      "entity_type": "person",
+      "person_id": null,
+      "source": {
+        "label": "프랑크 앤 슈타인 프로그램북 · CREDIT",
+        "page": null
+      },
+      "transcription_review": "pending",
+      "section": "협력 제작·기술"
+    },
+    {
+      "id": "2025-12-frank-and-stein-credit-080",
+      "scope": "production",
+      "organization": null,
+      "department": null,
+      "role": "소품팀",
+      "name": "박건우",
+      "entity_type": "person",
+      "person_id": null,
+      "source": {
+        "label": "프랑크 앤 슈타인 프로그램북 · CREDIT",
+        "page": null
+      },
+      "transcription_review": "pending",
+      "section": "협력 제작·기술"
+    },
+    {
+      "id": "2025-12-frank-and-stein-credit-081",
+      "scope": "production",
+      "organization": null,
+      "department": null,
+      "role": "상해예방컨디셔닝",
+      "name": "아르크 아티스트 재활 회복",
+      "entity_type": "vendor",
+      "person_id": null,
+      "source": {
+        "label": "프랑크 앤 슈타인 프로그램북 · CREDIT",
+        "page": null
+      },
+      "transcription_review": "pending",
+      "section": "협력 제작·기술"
+    },
+    {
+      "id": "2025-12-frank-and-stein-credit-082",
+      "scope": "production",
+      "organization": null,
+      "department": null,
+      "role": "홍보협력 총괄",
+      "name": "어라운드 테제",
+      "entity_type": "vendor",
+      "person_id": null,
+      "source": {
+        "label": "프랑크 앤 슈타인 프로그램북 · CREDIT",
+        "page": null
+      },
+      "transcription_review": "pending",
+      "section": "홍보 협력"
+    },
+    {
+      "id": "2025-12-frank-and-stein-credit-083",
+      "scope": "production",
+      "organization": "어라운드 테제",
+      "department": null,
+      "role": "홍보협력 총괄",
+      "name": "조수곤",
+      "entity_type": "person",
+      "person_id": null,
+      "source": {
+        "label": "프랑크 앤 슈타인 프로그램북 · CREDIT",
+        "page": null
+      },
+      "transcription_review": "pending",
+      "section": "홍보 협력"
+    },
+    {
+      "id": "2025-12-frank-and-stein-credit-084",
+      "scope": "production",
+      "organization": "어라운드 테제",
+      "department": null,
+      "role": "홍보협력 총괄",
+      "name": "하정민",
+      "entity_type": "person",
+      "person_id": null,
+      "source": {
+        "label": "프랑크 앤 슈타인 프로그램북 · CREDIT",
+        "page": null
+      },
+      "transcription_review": "pending",
+      "section": "홍보 협력"
+    },
+    {
+      "id": "2025-12-frank-and-stein-credit-085",
+      "scope": "production",
+      "organization": null,
+      "department": null,
+      "role": "사진",
+      "name": "서울사진관",
+      "entity_type": "vendor",
+      "person_id": null,
+      "source": {
+        "label": "프랑크 앤 슈타인 프로그램북 · CREDIT",
+        "page": null
+      },
+      "transcription_review": "pending",
+      "section": "홍보 협력"
+    },
+    {
+      "id": "2025-12-frank-and-stein-credit-086",
+      "scope": "production",
+      "organization": "서울사진관",
+      "department": null,
+      "role": "사진",
+      "name": "김호근",
+      "entity_type": "person",
+      "person_id": null,
+      "source": {
+        "label": "프랑크 앤 슈타인 프로그램북 · CREDIT",
+        "page": null
+      },
+      "transcription_review": "pending",
+      "section": "홍보 협력"
+    },
+    {
+      "id": "2025-12-frank-and-stein-credit-087",
+      "scope": "production",
+      "organization": "서울사진관",
+      "department": null,
+      "role": "사진",
+      "name": "이배희",
+      "entity_type": "person",
+      "person_id": null,
+      "source": {
+        "label": "프랑크 앤 슈타인 프로그램북 · CREDIT",
+        "page": null
+      },
+      "transcription_review": "pending",
+      "section": "홍보 협력"
+    },
+    {
+      "id": "2025-12-frank-and-stein-credit-088",
+      "scope": "production",
+      "organization": "서울사진관",
+      "department": null,
+      "role": "사진",
+      "name": "강지유",
+      "entity_type": "person",
+      "person_id": null,
+      "source": {
+        "label": "프랑크 앤 슈타인 프로그램북 · CREDIT",
+        "page": null
+      },
+      "transcription_review": "pending",
+      "section": "홍보 협력"
+    },
+    {
+      "id": "2025-12-frank-and-stein-credit-089",
+      "scope": "production",
+      "organization": "서울사진관",
+      "department": null,
+      "role": "사진",
+      "name": "원민화",
+      "entity_type": "person",
+      "person_id": null,
+      "source": {
+        "label": "프랑크 앤 슈타인 프로그램북 · CREDIT",
+        "page": null
+      },
+      "transcription_review": "pending",
+      "section": "홍보 협력"
+    },
+    {
+      "id": "2025-12-frank-and-stein-credit-090",
+      "scope": "production",
+      "organization": "서울사진관",
+      "department": null,
+      "role": "사진",
+      "name": "안지윤",
+      "entity_type": "person",
+      "person_id": null,
+      "source": {
+        "label": "프랑크 앤 슈타인 프로그램북 · CREDIT",
+        "page": null
+      },
+      "transcription_review": "pending",
+      "section": "홍보 협력"
+    },
+    {
+      "id": "2025-12-frank-and-stein-credit-091",
+      "scope": "production",
+      "organization": "서울사진관",
+      "department": null,
+      "role": "사진",
+      "name": "이지우",
+      "entity_type": "person",
+      "person_id": null,
+      "source": {
+        "label": "프랑크 앤 슈타인 프로그램북 · CREDIT",
+        "page": null
+      },
+      "transcription_review": "pending",
+      "section": "홍보 협력"
+    },
+    {
+      "id": "2025-12-frank-and-stein-credit-092",
+      "scope": "production",
+      "organization": null,
+      "department": null,
+      "role": "그래픽 디자인",
+      "name": "스튜디오 샘",
+      "entity_type": "vendor",
+      "person_id": null,
+      "source": {
+        "label": "프랑크 앤 슈타인 프로그램북 · CREDIT",
+        "page": null
+      },
+      "transcription_review": "pending",
+      "section": "홍보 협력"
+    },
+    {
+      "id": "2025-12-frank-and-stein-credit-093",
+      "scope": "production",
+      "organization": "스튜디오 샘",
+      "department": null,
+      "role": "그래픽 디자인",
+      "name": "이샘",
+      "entity_type": "person",
+      "person_id": null,
+      "source": {
+        "label": "프랑크 앤 슈타인 프로그램북 · CREDIT",
+        "page": null
+      },
+      "transcription_review": "pending",
+      "section": "홍보 협력"
+    },
+    {
+      "id": "2025-12-frank-and-stein-credit-094",
+      "scope": "production",
+      "organization": "스튜디오 샘",
+      "department": null,
+      "role": "그래픽 디자인",
+      "name": "최미선",
+      "entity_type": "person",
+      "person_id": null,
+      "source": {
+        "label": "프랑크 앤 슈타인 프로그램북 · CREDIT",
+        "page": null
+      },
+      "transcription_review": "pending",
+      "section": "홍보 협력"
+    },
+    {
+      "id": "2025-12-frank-and-stein-credit-095",
+      "scope": "production",
+      "organization": "스튜디오 샘",
+      "department": null,
+      "role": "그래픽 디자인",
+      "name": "고희민",
+      "entity_type": "person",
+      "person_id": null,
+      "source": {
+        "label": "프랑크 앤 슈타인 프로그램북 · CREDIT",
+        "page": null
+      },
+      "transcription_review": "pending",
+      "section": "홍보 협력"
+    },
+    {
+      "id": "2025-12-frank-and-stein-credit-096",
+      "scope": "production",
+      "organization": null,
+      "department": null,
+      "role": "영상",
+      "name": "빔빔",
+      "entity_type": "vendor",
+      "person_id": null,
+      "source": {
+        "label": "프랑크 앤 슈타인 프로그램북 · CREDIT",
+        "page": null
+      },
+      "transcription_review": "pending",
+      "section": "홍보 협력"
+    },
+    {
+      "id": "2025-12-frank-and-stein-credit-097",
+      "scope": "production",
+      "organization": "빔빔",
+      "department": null,
+      "role": "영상",
+      "name": "양현준",
+      "entity_type": "person",
+      "person_id": null,
+      "source": {
+        "label": "프랑크 앤 슈타인 프로그램북 · CREDIT",
+        "page": null
+      },
+      "transcription_review": "pending",
+      "section": "홍보 협력"
+    },
+    {
+      "id": "2025-12-frank-and-stein-credit-098",
+      "scope": "production",
+      "organization": "빔빔",
+      "department": null,
+      "role": "영상",
+      "name": "전진성",
+      "entity_type": "person",
+      "person_id": null,
+      "source": {
+        "label": "프랑크 앤 슈타인 프로그램북 · CREDIT",
+        "page": null
+      },
+      "transcription_review": "pending",
+      "section": "홍보 협력"
+    },
+    {
+      "id": "2025-12-frank-and-stein-credit-099",
+      "scope": "production",
+      "organization": null,
+      "department": null,
+      "role": "홍보촬영 의상",
+      "name": "뮤세",
+      "entity_type": "vendor",
+      "person_id": null,
+      "source": {
+        "label": "프랑크 앤 슈타인 프로그램북 · CREDIT",
+        "page": null
+      },
+      "transcription_review": "pending",
+      "section": "홍보 협력"
+    },
+    {
+      "id": "2025-12-frank-and-stein-credit-100",
+      "scope": "production",
+      "organization": "뮤세",
+      "department": null,
+      "role": "홍보촬영 의상",
+      "name": "이소연",
+      "entity_type": "person",
+      "person_id": null,
+      "source": {
+        "label": "프랑크 앤 슈타인 프로그램북 · CREDIT",
+        "page": null
+      },
+      "transcription_review": "pending",
+      "section": "홍보 협력"
+    },
+    {
+      "id": "2025-12-frank-and-stein-credit-101",
+      "scope": "production",
+      "organization": "뮤세",
+      "department": null,
+      "role": "홍보촬영 의상",
+      "name": "김나영",
+      "entity_type": "person",
+      "person_id": null,
+      "source": {
+        "label": "프랑크 앤 슈타인 프로그램북 · CREDIT",
+        "page": null
+      },
+      "transcription_review": "pending",
+      "section": "홍보 협력"
+    },
+    {
+      "id": "2025-12-frank-and-stein-credit-102",
+      "scope": "production",
+      "organization": null,
+      "department": null,
+      "role": "홍보촬영 분장",
+      "name": "1.141메이크업",
+      "entity_type": "vendor",
+      "person_id": null,
+      "source": {
+        "label": "프랑크 앤 슈타인 프로그램북 · CREDIT",
+        "page": null
+      },
+      "transcription_review": "pending",
+      "section": "홍보 협력"
+    },
+    {
+      "id": "2025-12-frank-and-stein-credit-103",
+      "scope": "production",
+      "organization": "1.141메이크업",
+      "department": null,
+      "role": "홍보촬영 분장",
+      "name": "임영희",
+      "entity_type": "person",
+      "person_id": null,
+      "source": {
+        "label": "프랑크 앤 슈타인 프로그램북 · CREDIT",
+        "page": null
+      },
+      "transcription_review": "pending",
+      "section": "홍보 협력"
+    },
+    {
+      "id": "2025-12-frank-and-stein-credit-104",
+      "scope": "production",
+      "organization": "1.141메이크업",
+      "department": null,
+      "role": "홍보촬영 분장",
+      "name": "김하진",
+      "entity_type": "person",
+      "person_id": null,
+      "source": {
+        "label": "프랑크 앤 슈타인 프로그램북 · CREDIT",
+        "page": null
+      },
+      "transcription_review": "pending",
+      "section": "홍보 협력"
+    },
+    {
+      "id": "2025-12-frank-and-stein-credit-105",
+      "scope": "production",
+      "organization": null,
+      "department": null,
+      "role": "홍보물인쇄",
+      "name": "맥24센터",
+      "entity_type": "vendor",
+      "person_id": null,
+      "source": {
+        "label": "프랑크 앤 슈타인 프로그램북 · CREDIT",
+        "page": null
+      },
+      "transcription_review": "pending",
+      "section": "홍보 협력"
+    },
+    {
+      "id": "2025-12-frank-and-stein-credit-106",
+      "scope": "production",
+      "organization": "맥24센터",
+      "department": null,
+      "role": "홍보물인쇄",
+      "name": "김대영",
+      "entity_type": "person",
+      "person_id": null,
+      "source": {
+        "label": "프랑크 앤 슈타인 프로그램북 · CREDIT",
+        "page": null
+      },
+      "transcription_review": "pending",
+      "section": "홍보 협력"
+    },
+    {
+      "id": "2025-12-frank-and-stein-credit-107",
+      "scope": "production",
+      "organization": "맥24센터",
+      "department": null,
+      "role": "홍보물인쇄",
+      "name": "김진우",
+      "entity_type": "person",
+      "person_id": null,
+      "source": {
+        "label": "프랑크 앤 슈타인 프로그램북 · CREDIT",
+        "page": null
+      },
+      "transcription_review": "pending",
+      "section": "홍보 협력"
+    },
+    {
+      "id": "2025-12-frank-and-stein-credit-108",
+      "scope": "production",
+      "organization": null,
+      "department": null,
+      "role": "옥외광고",
+      "name": "위드디자인광고",
+      "entity_type": "vendor",
+      "person_id": null,
+      "source": {
+        "label": "프랑크 앤 슈타인 프로그램북 · CREDIT",
+        "page": null
+      },
+      "transcription_review": "pending",
+      "section": "홍보 협력"
+    },
+    {
+      "id": "2025-12-frank-and-stein-credit-109",
+      "scope": "production",
+      "organization": "위드디자인광고",
+      "department": null,
+      "role": "옥외광고",
+      "name": "최용철",
+      "entity_type": "person",
+      "person_id": null,
+      "source": {
+        "label": "프랑크 앤 슈타인 프로그램북 · CREDIT",
+        "page": null
+      },
+      "transcription_review": "pending",
+      "section": "홍보 협력"
+    },
+    {
+      "id": "2025-12-frank-and-stein-credit-110",
+      "scope": "production",
+      "organization": "위드디자인광고",
+      "department": null,
+      "role": "옥외광고",
+      "name": "최소영",
+      "entity_type": "person",
+      "person_id": null,
+      "source": {
+        "label": "프랑크 앤 슈타인 프로그램북 · CREDIT",
+        "page": null
+      },
+      "transcription_review": "pending",
+      "section": "홍보 협력"
+    },
+    {
+      "id": "2025-12-frank-and-stein-credit-111",
+      "scope": "production",
+      "organization": null,
+      "department": null,
+      "role": "기획제작 총괄",
+      "name": "이수현",
+      "entity_type": "person",
+      "person_id": null,
+      "source": {
+        "label": "프랑크 앤 슈타인 프로그램북 · CREDIT",
+        "page": null
+      },
+      "transcription_review": "pending",
+      "section": "기획제작"
+    },
+    {
+      "id": "2025-12-frank-and-stein-credit-112",
+      "scope": "production",
+      "organization": null,
+      "department": null,
+      "role": "프로듀서",
+      "name": "성희주",
+      "entity_type": "person",
+      "person_id": null,
+      "source": {
+        "label": "프랑크 앤 슈타인 프로그램북 · CREDIT",
+        "page": null
+      },
+      "transcription_review": "pending",
+      "section": "기획제작"
+    },
+    {
+      "id": "2025-12-frank-and-stein-credit-113",
+      "scope": "production",
+      "organization": null,
+      "department": null,
+      "role": "제작협력",
+      "name": "권보라",
+      "entity_type": "person",
+      "person_id": null,
+      "source": {
+        "label": "프랑크 앤 슈타인 프로그램북 · CREDIT",
+        "page": null
+      },
+      "transcription_review": "pending",
+      "section": "기획제작"
+    },
+    {
+      "id": "2025-12-frank-and-stein-credit-114",
+      "scope": "production",
+      "organization": null,
+      "department": null,
+      "role": "제작협력",
+      "name": "손수강",
+      "entity_type": "person",
+      "person_id": null,
+      "source": {
+        "label": "프랑크 앤 슈타인 프로그램북 · CREDIT",
+        "page": null
+      },
+      "transcription_review": "pending",
+      "section": "기획제작"
+    },
+    {
+      "id": "2025-12-frank-and-stein-credit-115",
+      "scope": "organization_roster",
+      "organization": "국립극단",
+      "department": "이사회",
+      "role": "이사장",
+      "name": "곽정환",
+      "entity_type": "person",
+      "person_id": null,
+      "source": {
+        "label": "프랑크 앤 슈타인 프로그램북 · CREDIT",
+        "page": null
+      },
+      "transcription_review": "pending",
+      "section": "기관 조직 명부",
+      "printed_affiliation": "코웰 회장"
+    },
+    {
+      "id": "2025-12-frank-and-stein-credit-116",
+      "scope": "organization_roster",
+      "organization": "국립극단",
+      "department": "이사회",
+      "role": "이사",
+      "name": "박정희",
+      "entity_type": "person",
+      "person_id": null,
+      "source": {
+        "label": "프랑크 앤 슈타인 프로그램북 · CREDIT",
+        "page": null
+      },
+      "transcription_review": "pending",
+      "section": "기관 조직 명부",
+      "printed_affiliation": "(재)국립극단 단장 겸 예술감독"
+    },
+    {
+      "id": "2025-12-frank-and-stein-credit-117",
+      "scope": "organization_roster",
+      "organization": "국립극단",
+      "department": "이사회",
+      "role": "이사",
+      "name": "이종열",
+      "entity_type": "person",
+      "person_id": null,
+      "source": {
+        "label": "프랑크 앤 슈타인 프로그램북 · CREDIT",
+        "page": null
+      },
+      "transcription_review": "pending",
+      "section": "기관 조직 명부",
+      "printed_affiliation": "한국예술인복지재단 이사장"
+    },
+    {
+      "id": "2025-12-frank-and-stein-credit-118",
+      "scope": "organization_roster",
+      "organization": "국립극단",
+      "department": "이사회",
+      "role": "이사",
+      "name": "임대일",
+      "entity_type": "person",
+      "person_id": null,
+      "source": {
+        "label": "프랑크 앤 슈타인 프로그램북 · CREDIT",
+        "page": null
+      },
+      "transcription_review": "pending",
+      "section": "기관 조직 명부",
+      "printed_affiliation": "(사)한국연극배우협회 이사장"
+    },
+    {
+      "id": "2025-12-frank-and-stein-credit-119",
+      "scope": "organization_roster",
+      "organization": "국립극단",
+      "department": "이사회",
+      "role": "이사",
+      "name": "김은희",
+      "entity_type": "person",
+      "person_id": null,
+      "source": {
+        "label": "프랑크 앤 슈타인 프로그램북 · CREDIT",
+        "page": null
+      },
+      "transcription_review": "pending",
+      "section": "기관 조직 명부",
+      "printed_affiliation": "연극배우"
+    },
+    {
+      "id": "2025-12-frank-and-stein-credit-120",
+      "scope": "organization_roster",
+      "organization": "국립극단",
+      "department": "이사회",
+      "role": "이사",
+      "name": "이단비",
+      "entity_type": "person",
+      "person_id": null,
+      "source": {
+        "label": "프랑크 앤 슈타인 프로그램북 · CREDIT",
+        "page": null
+      },
+      "transcription_review": "pending",
+      "section": "기관 조직 명부",
+      "printed_affiliation": "공연 전문 통번역가·드라마투르그"
+    },
+    {
+      "id": "2025-12-frank-and-stein-credit-121",
+      "scope": "organization_roster",
+      "organization": "국립극단",
+      "department": "이사회",
+      "role": "이사",
+      "name": "심재민",
+      "entity_type": "person",
+      "person_id": null,
+      "source": {
+        "label": "프랑크 앤 슈타인 프로그램북 · CREDIT",
+        "page": null
+      },
+      "transcription_review": "pending",
+      "section": "기관 조직 명부",
+      "printed_affiliation": "가천대학교 교수·연극평론가"
+    },
+    {
+      "id": "2025-12-frank-and-stein-credit-122",
+      "scope": "organization_roster",
+      "organization": "국립극단",
+      "department": "이사회",
+      "role": "이사",
+      "name": "김건표",
+      "entity_type": "person",
+      "person_id": null,
+      "source": {
+        "label": "프랑크 앤 슈타인 프로그램북 · CREDIT",
+        "page": null
+      },
+      "transcription_review": "pending",
+      "section": "기관 조직 명부",
+      "printed_affiliation": "대경대학교 교수·연극평론가"
+    },
+    {
+      "id": "2025-12-frank-and-stein-credit-123",
+      "scope": "organization_roster",
+      "organization": "국립극단",
+      "department": "이사회",
+      "role": "이사",
+      "name": "이용신",
+      "entity_type": "person",
+      "person_id": null,
+      "source": {
+        "label": "프랑크 앤 슈타인 프로그램북 · CREDIT",
+        "page": null
+      },
+      "transcription_review": "pending",
+      "section": "기관 조직 명부",
+      "printed_affiliation": "문화체육관광부 예술정책관"
+    },
+    {
+      "id": "2025-12-frank-and-stein-credit-124",
+      "scope": "organization_roster",
+      "organization": "국립극단",
+      "department": "이사회",
+      "role": "이사",
+      "name": "박인건",
+      "entity_type": "person",
+      "person_id": null,
+      "source": {
+        "label": "프랑크 앤 슈타인 프로그램북 · CREDIT",
+        "page": null
+      },
+      "transcription_review": "pending",
+      "section": "기관 조직 명부",
+      "printed_affiliation": "국립중앙극장 극장장"
+    },
+    {
+      "id": "2025-12-frank-and-stein-credit-125",
+      "scope": "organization_roster",
+      "organization": "국립극단",
+      "department": "이사회",
+      "role": "감사",
+      "name": "이영석",
+      "entity_type": "person",
+      "person_id": null,
+      "source": {
+        "label": "프랑크 앤 슈타인 프로그램북 · CREDIT",
+        "page": null
+      },
+      "transcription_review": "pending",
+      "section": "기관 조직 명부",
+      "printed_affiliation": "위드회계법인 대표이사"
+    },
+    {
+      "id": "2025-12-frank-and-stein-credit-126",
+      "scope": "organization_roster",
+      "organization": "국립극단",
+      "department": null,
+      "role": "단장 겸 예술감독",
+      "name": "박정희",
+      "entity_type": "person",
+      "person_id": null,
+      "source": {
+        "label": "프랑크 앤 슈타인 프로그램북 · CREDIT",
+        "page": null
+      },
+      "transcription_review": "pending",
+      "section": "기관 조직 명부"
+    },
+    {
+      "id": "2025-12-frank-and-stein-credit-127",
+      "scope": "organization_roster",
+      "organization": "국립극단",
+      "department": null,
+      "role": "사무국장",
+      "name": "정광호",
+      "entity_type": "person",
+      "person_id": null,
+      "source": {
+        "label": "프랑크 앤 슈타인 프로그램북 · CREDIT",
+        "page": null
+      },
+      "transcription_review": "pending",
+      "section": "기관 조직 명부"
+    },
+    {
+      "id": "2025-12-frank-and-stein-credit-128",
+      "scope": "organization_roster",
+      "organization": "국립극단",
+      "department": "경영관리팀",
+      "role": "팀장",
+      "name": "신민희",
+      "entity_type": "person",
+      "person_id": null,
+      "source": {
+        "label": "프랑크 앤 슈타인 프로그램북 · CREDIT",
+        "page": null
+      },
+      "transcription_review": "pending",
+      "section": "기관 조직 명부"
+    },
+    {
+      "id": "2025-12-frank-and-stein-credit-129",
+      "scope": "organization_roster",
+      "organization": "국립극단",
+      "department": "경영관리팀",
+      "role": "직책 미표기",
+      "name": "현승은",
+      "entity_type": "person",
+      "person_id": null,
+      "source": {
+        "label": "프랑크 앤 슈타인 프로그램북 · CREDIT",
+        "page": null
+      },
+      "transcription_review": "pending",
+      "section": "기관 조직 명부"
+    },
+    {
+      "id": "2025-12-frank-and-stein-credit-130",
+      "scope": "organization_roster",
+      "organization": "국립극단",
+      "department": "경영관리팀",
+      "role": "직책 미표기",
+      "name": "정병옥",
+      "entity_type": "person",
+      "person_id": null,
+      "source": {
+        "label": "프랑크 앤 슈타인 프로그램북 · CREDIT",
+        "page": null
+      },
+      "transcription_review": "pending",
+      "section": "기관 조직 명부"
+    },
+    {
+      "id": "2025-12-frank-and-stein-credit-131",
+      "scope": "organization_roster",
+      "organization": "국립극단",
+      "department": "경영관리팀",
+      "role": "직책 미표기",
+      "name": "박지민",
+      "entity_type": "person",
+      "person_id": null,
+      "source": {
+        "label": "프랑크 앤 슈타인 프로그램북 · CREDIT",
+        "page": null
+      },
+      "transcription_review": "pending",
+      "section": "기관 조직 명부"
+    },
+    {
+      "id": "2025-12-frank-and-stein-credit-132",
+      "scope": "organization_roster",
+      "organization": "국립극단",
+      "department": "경영관리팀",
+      "role": "직책 미표기",
+      "name": "박예원",
+      "entity_type": "person",
+      "person_id": null,
+      "source": {
+        "label": "프랑크 앤 슈타인 프로그램북 · CREDIT",
+        "page": null
+      },
+      "transcription_review": "pending",
+      "section": "기관 조직 명부"
+    },
+    {
+      "id": "2025-12-frank-and-stein-credit-133",
+      "scope": "organization_roster",
+      "organization": "국립극단",
+      "department": "경영관리팀",
+      "role": "직책 미표기",
+      "name": "이민희",
+      "entity_type": "person",
+      "person_id": null,
+      "source": {
+        "label": "프랑크 앤 슈타인 프로그램북 · CREDIT",
+        "page": null
+      },
+      "transcription_review": "pending",
+      "section": "기관 조직 명부"
+    },
+    {
+      "id": "2025-12-frank-and-stein-credit-134",
+      "scope": "organization_roster",
+      "organization": "국립극단",
+      "department": "경영관리팀",
+      "role": "직책 미표기",
+      "name": "송한유",
+      "entity_type": "person",
+      "person_id": null,
+      "source": {
+        "label": "프랑크 앤 슈타인 프로그램북 · CREDIT",
+        "page": null
+      },
+      "transcription_review": "pending",
+      "section": "기관 조직 명부"
+    },
+    {
+      "id": "2025-12-frank-and-stein-credit-135",
+      "scope": "organization_roster",
+      "organization": "국립극단",
+      "department": "경영관리팀",
+      "role": "직책 미표기",
+      "name": "최신화",
+      "entity_type": "person",
+      "person_id": null,
+      "source": {
+        "label": "프랑크 앤 슈타인 프로그램북 · CREDIT",
+        "page": null
+      },
+      "transcription_review": "pending",
+      "section": "기관 조직 명부"
+    },
+    {
+      "id": "2025-12-frank-and-stein-credit-136",
+      "scope": "organization_roster",
+      "organization": "국립극단",
+      "department": "경영관리팀",
+      "role": "직책 미표기",
+      "name": "김민주",
+      "entity_type": "person",
+      "person_id": null,
+      "source": {
+        "label": "프랑크 앤 슈타인 프로그램북 · CREDIT",
+        "page": null
+      },
+      "transcription_review": "pending",
+      "section": "기관 조직 명부"
+    },
+    {
+      "id": "2025-12-frank-and-stein-credit-137",
+      "scope": "organization_roster",
+      "organization": "국립극단",
+      "department": "경영관리팀",
+      "role": "직책 미표기",
+      "name": "이다미",
+      "entity_type": "person",
+      "person_id": null,
+      "source": {
+        "label": "프랑크 앤 슈타인 프로그램북 · CREDIT",
+        "page": null
+      },
+      "transcription_review": "pending",
+      "section": "기관 조직 명부"
+    },
+    {
+      "id": "2025-12-frank-and-stein-credit-138",
+      "scope": "organization_roster",
+      "organization": "국립극단",
+      "department": "공연기획팀",
+      "role": "팀장",
+      "name": "이수현",
+      "entity_type": "person",
+      "person_id": null,
+      "source": {
+        "label": "프랑크 앤 슈타인 프로그램북 · CREDIT",
+        "page": null
+      },
+      "transcription_review": "pending",
+      "section": "기관 조직 명부"
+    },
+    {
+      "id": "2025-12-frank-and-stein-credit-139",
+      "scope": "organization_roster",
+      "organization": "국립극단",
+      "department": "공연기획팀",
+      "role": "직책 미표기",
+      "name": "권보라",
+      "entity_type": "person",
+      "person_id": null,
+      "source": {
+        "label": "프랑크 앤 슈타인 프로그램북 · CREDIT",
+        "page": null
+      },
+      "transcription_review": "pending",
+      "section": "기관 조직 명부"
+    },
+    {
+      "id": "2025-12-frank-and-stein-credit-140",
+      "scope": "organization_roster",
+      "organization": "국립극단",
+      "department": "공연기획팀",
+      "role": "직책 미표기",
+      "name": "김효선",
+      "entity_type": "person",
+      "person_id": null,
+      "source": {
+        "label": "프랑크 앤 슈타인 프로그램북 · CREDIT",
+        "page": null
+      },
+      "transcription_review": "pending",
+      "section": "기관 조직 명부"
+    },
+    {
+      "id": "2025-12-frank-and-stein-credit-141",
+      "scope": "organization_roster",
+      "organization": "국립극단",
+      "department": "공연기획팀",
+      "role": "직책 미표기",
+      "name": "김정연",
+      "entity_type": "person",
+      "person_id": null,
+      "source": {
+        "label": "프랑크 앤 슈타인 프로그램북 · CREDIT",
+        "page": null
+      },
+      "transcription_review": "pending",
+      "section": "기관 조직 명부"
+    },
+    {
+      "id": "2025-12-frank-and-stein-credit-142",
+      "scope": "organization_roster",
+      "organization": "국립극단",
+      "department": "공연기획팀",
+      "role": "직책 미표기",
+      "name": "이송이",
+      "entity_type": "person",
+      "person_id": null,
+      "source": {
+        "label": "프랑크 앤 슈타인 프로그램북 · CREDIT",
+        "page": null
+      },
+      "transcription_review": "pending",
+      "section": "기관 조직 명부"
+    },
+    {
+      "id": "2025-12-frank-and-stein-credit-143",
+      "scope": "organization_roster",
+      "organization": "국립극단",
+      "department": "공연기획팀",
+      "role": "직책 미표기",
+      "name": "임은지",
+      "entity_type": "person",
+      "person_id": null,
+      "source": {
+        "label": "프랑크 앤 슈타인 프로그램북 · CREDIT",
+        "page": null
+      },
+      "transcription_review": "pending",
+      "section": "기관 조직 명부"
+    },
+    {
+      "id": "2025-12-frank-and-stein-credit-144",
+      "scope": "organization_roster",
+      "organization": "국립극단",
+      "department": "공연기획팀",
+      "role": "직책 미표기",
+      "name": "이슬예",
+      "entity_type": "person",
+      "person_id": null,
+      "source": {
+        "label": "프랑크 앤 슈타인 프로그램북 · CREDIT",
+        "page": null
+      },
+      "transcription_review": "pending",
+      "section": "기관 조직 명부"
+    },
+    {
+      "id": "2025-12-frank-and-stein-credit-145",
+      "scope": "organization_roster",
+      "organization": "국립극단",
+      "department": "공연기획팀",
+      "role": "직책 미표기",
+      "name": "정진영",
+      "entity_type": "person",
+      "person_id": null,
+      "source": {
+        "label": "프랑크 앤 슈타인 프로그램북 · CREDIT",
+        "page": null
+      },
+      "transcription_review": "pending",
+      "section": "기관 조직 명부"
+    },
+    {
+      "id": "2025-12-frank-and-stein-credit-146",
+      "scope": "organization_roster",
+      "organization": "국립극단",
+      "department": "공연기획팀",
+      "role": "직책 미표기",
+      "name": "김주빈",
+      "entity_type": "person",
+      "person_id": null,
+      "source": {
+        "label": "프랑크 앤 슈타인 프로그램북 · CREDIT",
+        "page": null
+      },
+      "transcription_review": "pending",
+      "section": "기관 조직 명부"
+    },
+    {
+      "id": "2025-12-frank-and-stein-credit-147",
+      "scope": "organization_roster",
+      "organization": "국립극단",
+      "department": "공연기획팀",
+      "role": "직책 미표기",
+      "name": "이지윤",
+      "entity_type": "person",
+      "person_id": null,
+      "source": {
+        "label": "프랑크 앤 슈타인 프로그램북 · CREDIT",
+        "page": null
+      },
+      "transcription_review": "pending",
+      "section": "기관 조직 명부"
+    },
+    {
+      "id": "2025-12-frank-and-stein-credit-148",
+      "scope": "organization_roster",
+      "organization": "국립극단",
+      "department": "공연기획팀",
+      "role": "직책 미표기",
+      "name": "손수강",
+      "entity_type": "person",
+      "person_id": null,
+      "source": {
+        "label": "프랑크 앤 슈타인 프로그램북 · CREDIT",
+        "page": null
+      },
+      "transcription_review": "pending",
+      "section": "기관 조직 명부"
+    },
+    {
+      "id": "2025-12-frank-and-stein-credit-149",
+      "scope": "organization_roster",
+      "organization": "국립극단",
+      "department": "공연기획팀",
+      "role": "직책 미표기",
+      "name": "성희주",
+      "entity_type": "person",
+      "person_id": null,
+      "source": {
+        "label": "프랑크 앤 슈타인 프로그램북 · CREDIT",
+        "page": null
+      },
+      "transcription_review": "pending",
+      "section": "기관 조직 명부"
+    },
+    {
+      "id": "2025-12-frank-and-stein-credit-150",
+      "scope": "organization_roster",
+      "organization": "국립극단",
+      "department": "홍보협력팀",
+      "role": "팀장",
+      "name": "박보영",
+      "entity_type": "person",
+      "person_id": null,
+      "source": {
+        "label": "프랑크 앤 슈타인 프로그램북 · CREDIT",
+        "page": null
+      },
+      "transcription_review": "pending",
+      "section": "기관 조직 명부"
+    },
+    {
+      "id": "2025-12-frank-and-stein-credit-151",
+      "scope": "organization_roster",
+      "organization": "국립극단",
+      "department": "홍보협력팀",
+      "role": "직책 미표기",
+      "name": "김성제",
+      "entity_type": "person",
+      "person_id": null,
+      "source": {
+        "label": "프랑크 앤 슈타인 프로그램북 · CREDIT",
+        "page": null
+      },
+      "transcription_review": "pending",
+      "section": "기관 조직 명부"
+    },
+    {
+      "id": "2025-12-frank-and-stein-credit-152",
+      "scope": "organization_roster",
+      "organization": "국립극단",
+      "department": "홍보협력팀",
+      "role": "직책 미표기",
+      "name": "이현아",
+      "entity_type": "person",
+      "person_id": null,
+      "source": {
+        "label": "프랑크 앤 슈타인 프로그램북 · CREDIT",
+        "page": null
+      },
+      "transcription_review": "pending",
+      "section": "기관 조직 명부"
+    },
+    {
+      "id": "2025-12-frank-and-stein-credit-153",
+      "scope": "organization_roster",
+      "organization": "국립극단",
+      "department": "홍보협력팀",
+      "role": "직책 미표기",
+      "name": "이정현",
+      "entity_type": "person",
+      "person_id": null,
+      "source": {
+        "label": "프랑크 앤 슈타인 프로그램북 · CREDIT",
+        "page": null
+      },
+      "transcription_review": "pending",
+      "section": "기관 조직 명부"
+    },
+    {
+      "id": "2025-12-frank-and-stein-credit-154",
+      "scope": "organization_roster",
+      "organization": "국립극단",
+      "department": "홍보협력팀",
+      "role": "직책 미표기",
+      "name": "조영채",
+      "entity_type": "person",
+      "person_id": null,
+      "source": {
+        "label": "프랑크 앤 슈타인 프로그램북 · CREDIT",
+        "page": null
+      },
+      "transcription_review": "pending",
+      "section": "기관 조직 명부"
+    },
+    {
+      "id": "2025-12-frank-and-stein-credit-155",
+      "scope": "organization_roster",
+      "organization": "국립극단",
+      "department": "홍보협력팀",
+      "role": "직책 미표기",
+      "name": "박선영",
+      "entity_type": "person",
+      "person_id": null,
+      "source": {
+        "label": "프랑크 앤 슈타인 프로그램북 · CREDIT",
+        "page": null
+      },
+      "transcription_review": "pending",
+      "section": "기관 조직 명부"
+    },
+    {
+      "id": "2025-12-frank-and-stein-credit-156",
+      "scope": "organization_roster",
+      "organization": "국립극단",
+      "department": "홍보협력팀",
+      "role": "직책 미표기",
+      "name": "최소연",
+      "entity_type": "person",
+      "person_id": null,
+      "source": {
+        "label": "프랑크 앤 슈타인 프로그램북 · CREDIT",
+        "page": null
+      },
+      "transcription_review": "pending",
+      "section": "기관 조직 명부"
+    },
+    {
+      "id": "2025-12-frank-and-stein-credit-157",
+      "scope": "organization_roster",
+      "organization": "국립극단",
+      "department": "홍보협력팀",
+      "role": "직책 미표기",
+      "name": "노소연",
+      "entity_type": "person",
+      "person_id": null,
+      "source": {
+        "label": "프랑크 앤 슈타인 프로그램북 · CREDIT",
+        "page": null
+      },
+      "transcription_review": "pending",
+      "section": "기관 조직 명부"
+    },
+    {
+      "id": "2025-12-frank-and-stein-credit-158",
+      "scope": "organization_roster",
+      "organization": "국립극단",
+      "department": "홍보협력팀",
+      "role": "직책 미표기",
+      "name": "최명은",
+      "entity_type": "person",
+      "person_id": null,
+      "source": {
+        "label": "프랑크 앤 슈타인 프로그램북 · CREDIT",
+        "page": null
+      },
+      "transcription_review": "pending",
+      "section": "기관 조직 명부"
+    },
+    {
+      "id": "2025-12-frank-and-stein-credit-159",
+      "scope": "organization_roster",
+      "organization": "국립극단",
+      "department": "무대기술팀",
+      "role": "팀장",
+      "name": "음창인",
+      "entity_type": "person",
+      "person_id": null,
+      "source": {
+        "label": "프랑크 앤 슈타인 프로그램북 · CREDIT",
+        "page": null
+      },
+      "transcription_review": "pending",
+      "section": "기관 조직 명부"
+    },
+    {
+      "id": "2025-12-frank-and-stein-credit-160",
+      "scope": "organization_roster",
+      "organization": "국립극단",
+      "department": "무대기술팀",
+      "role": "직책 미표기",
+      "name": "김용주",
+      "entity_type": "person",
+      "person_id": null,
+      "source": {
+        "label": "프랑크 앤 슈타인 프로그램북 · CREDIT",
+        "page": null
+      },
+      "transcription_review": "pending",
+      "section": "기관 조직 명부"
+    },
+    {
+      "id": "2025-12-frank-and-stein-credit-161",
+      "scope": "organization_roster",
+      "organization": "국립극단",
+      "department": "무대기술팀",
+      "role": "직책 미표기",
+      "name": "류선영",
+      "entity_type": "person",
+      "person_id": null,
+      "source": {
+        "label": "프랑크 앤 슈타인 프로그램북 · CREDIT",
+        "page": null
+      },
+      "transcription_review": "pending",
+      "section": "기관 조직 명부"
+    },
+    {
+      "id": "2025-12-frank-and-stein-credit-162",
+      "scope": "organization_roster",
+      "organization": "국립극단",
+      "department": "무대기술팀",
+      "role": "직책 미표기",
+      "name": "이병석",
+      "entity_type": "person",
+      "person_id": null,
+      "source": {
+        "label": "프랑크 앤 슈타인 프로그램북 · CREDIT",
+        "page": null
+      },
+      "transcription_review": "pending",
+      "section": "기관 조직 명부"
+    },
+    {
+      "id": "2025-12-frank-and-stein-credit-163",
+      "scope": "organization_roster",
+      "organization": "국립극단",
+      "department": "무대기술팀",
+      "role": "직책 미표기",
+      "name": "박지수",
+      "entity_type": "person",
+      "person_id": null,
+      "source": {
+        "label": "프랑크 앤 슈타인 프로그램북 · CREDIT",
+        "page": null
+      },
+      "transcription_review": "pending",
+      "section": "기관 조직 명부"
+    },
+    {
+      "id": "2025-12-frank-and-stein-credit-164",
+      "scope": "organization_roster",
+      "organization": "국립극단",
+      "department": "무대기술팀",
+      "role": "직책 미표기",
+      "name": "이승수",
+      "entity_type": "person",
+      "person_id": null,
+      "source": {
+        "label": "프랑크 앤 슈타인 프로그램북 · CREDIT",
+        "page": null
+      },
+      "transcription_review": "pending",
+      "section": "기관 조직 명부"
+    },
+    {
+      "id": "2025-12-frank-and-stein-credit-165",
+      "scope": "organization_roster",
+      "organization": "국립극단",
+      "department": "무대기술팀",
+      "role": "직책 미표기",
+      "name": "박정현",
+      "entity_type": "person",
+      "person_id": null,
+      "source": {
+        "label": "프랑크 앤 슈타인 프로그램북 · CREDIT",
+        "page": null
+      },
+      "transcription_review": "pending",
+      "section": "기관 조직 명부"
+    },
+    {
+      "id": "2025-12-frank-and-stein-credit-166",
+      "scope": "organization_roster",
+      "organization": "국립극단",
+      "department": "무대기술팀",
+      "role": "직책 미표기",
+      "name": "김정빈",
+      "entity_type": "person",
+      "person_id": null,
+      "source": {
+        "label": "프랑크 앤 슈타인 프로그램북 · CREDIT",
+        "page": null
+      },
+      "transcription_review": "pending",
+      "section": "기관 조직 명부"
+    },
+    {
+      "id": "2025-12-frank-and-stein-credit-167",
+      "scope": "organization_roster",
+      "organization": "국립극단",
+      "department": "무대기술팀",
+      "role": "직책 미표기",
+      "name": "윤성희",
+      "entity_type": "person",
+      "person_id": null,
+      "source": {
+        "label": "프랑크 앤 슈타인 프로그램북 · CREDIT",
+        "page": null
+      },
+      "transcription_review": "pending",
+      "section": "기관 조직 명부"
+    },
+    {
+      "id": "2025-12-frank-and-stein-credit-168",
+      "scope": "organization_roster",
+      "organization": "국립극단",
+      "department": "무대기술팀",
+      "role": "직책 미표기",
+      "name": "경은주",
+      "entity_type": "person",
+      "person_id": null,
+      "source": {
+        "label": "프랑크 앤 슈타인 프로그램북 · CREDIT",
+        "page": null
+      },
+      "transcription_review": "pending",
+      "section": "기관 조직 명부"
+    },
+    {
+      "id": "2025-12-frank-and-stein-credit-169",
+      "scope": "organization_roster",
+      "organization": "국립극단",
+      "department": "무대기술팀",
+      "role": "직책 미표기",
+      "name": "김태연",
+      "entity_type": "person",
+      "person_id": null,
+      "source": {
+        "label": "프랑크 앤 슈타인 프로그램북 · CREDIT",
+        "page": null
+      },
+      "transcription_review": "pending",
+      "section": "기관 조직 명부"
+    },
+    {
+      "id": "2025-12-frank-and-stein-credit-170",
+      "scope": "organization_roster",
+      "organization": "국립극단",
+      "department": "무대기술팀",
+      "role": "직책 미표기",
+      "name": "장도희",
+      "entity_type": "person",
+      "person_id": null,
+      "source": {
+        "label": "프랑크 앤 슈타인 프로그램북 · CREDIT",
+        "page": null
+      },
+      "transcription_review": "pending",
+      "section": "기관 조직 명부"
+    },
+    {
+      "id": "2025-12-frank-and-stein-credit-171",
+      "scope": "organization_roster",
+      "organization": "국립극단",
+      "department": "무대기술팀",
+      "role": "직책 미표기",
+      "name": "심나래",
+      "entity_type": "person",
+      "person_id": null,
+      "source": {
+        "label": "프랑크 앤 슈타인 프로그램북 · CREDIT",
+        "page": null
+      },
+      "transcription_review": "pending",
+      "section": "기관 조직 명부"
+    },
+    {
+      "id": "2025-12-frank-and-stein-credit-172",
+      "scope": "organization_roster",
+      "organization": "국립극단",
+      "department": "무대기술팀",
+      "role": "직책 미표기",
+      "name": "이상민",
+      "entity_type": "person",
+      "person_id": null,
+      "source": {
+        "label": "프랑크 앤 슈타인 프로그램북 · CREDIT",
+        "page": null
+      },
+      "transcription_review": "pending",
+      "section": "기관 조직 명부"
+    },
+    {
+      "id": "2025-12-frank-and-stein-credit-173",
+      "scope": "organization_roster",
+      "organization": "국립극단",
+      "department": "무대기술팀",
+      "role": "직책 미표기",
+      "name": "박수현",
+      "entity_type": "person",
+      "person_id": null,
+      "source": {
+        "label": "프랑크 앤 슈타인 프로그램북 · CREDIT",
+        "page": null
+      },
+      "transcription_review": "pending",
+      "section": "기관 조직 명부"
+    },
+    {
+      "id": "2025-12-frank-and-stein-credit-174",
+      "scope": "organization_roster",
+      "organization": "국립극단",
+      "department": "창작개발팀",
+      "role": "팀장",
+      "name": "정용성",
+      "entity_type": "person",
+      "person_id": null,
+      "source": {
+        "label": "프랑크 앤 슈타인 프로그램북 · CREDIT",
+        "page": null
+      },
+      "transcription_review": "pending",
+      "section": "기관 조직 명부"
+    },
+    {
+      "id": "2025-12-frank-and-stein-credit-175",
+      "scope": "organization_roster",
+      "organization": "국립극단",
+      "department": "창작개발팀",
+      "role": "직책 미표기",
+      "name": "김윤형",
+      "entity_type": "person",
+      "person_id": null,
+      "source": {
+        "label": "프랑크 앤 슈타인 프로그램북 · CREDIT",
+        "page": null
+      },
+      "transcription_review": "pending",
+      "section": "기관 조직 명부"
+    },
+    {
+      "id": "2025-12-frank-and-stein-credit-176",
+      "scope": "organization_roster",
+      "organization": "국립극단",
+      "department": "창작개발팀",
+      "role": "직책 미표기",
+      "name": "박지혜",
+      "entity_type": "person",
+      "person_id": null,
+      "source": {
+        "label": "프랑크 앤 슈타인 프로그램북 · CREDIT",
+        "page": null
+      },
+      "transcription_review": "pending",
+      "section": "기관 조직 명부"
+    },
+    {
+      "id": "2025-12-frank-and-stein-credit-177",
+      "scope": "organization_roster",
+      "organization": "국립극단",
+      "department": "창작개발팀",
+      "role": "직책 미표기",
+      "name": "김수정",
+      "entity_type": "person",
+      "person_id": null,
+      "source": {
+        "label": "프랑크 앤 슈타인 프로그램북 · CREDIT",
+        "page": null
+      },
+      "transcription_review": "pending",
+      "section": "기관 조직 명부"
+    },
+    {
+      "id": "2025-12-frank-and-stein-credit-178",
+      "scope": "organization_roster",
+      "organization": "국립극단",
+      "department": "창작개발팀",
+      "role": "직책 미표기",
+      "name": "주설아",
+      "entity_type": "person",
+      "person_id": null,
+      "source": {
+        "label": "프랑크 앤 슈타인 프로그램북 · CREDIT",
+        "page": null
+      },
+      "transcription_review": "pending",
+      "section": "기관 조직 명부"
+    },
+    {
+      "id": "2025-12-frank-and-stein-credit-179",
+      "scope": "organization_roster",
+      "organization": "국립극단",
+      "department": "창작개발팀",
+      "role": "직책 미표기",
+      "name": "박하은",
+      "entity_type": "person",
+      "person_id": null,
+      "source": {
+        "label": "프랑크 앤 슈타인 프로그램북 · CREDIT",
+        "page": null
+      },
+      "transcription_review": "pending",
+      "section": "기관 조직 명부"
+    },
+    {
+      "id": "2025-12-frank-and-stein-credit-180",
+      "scope": "organization_roster",
+      "organization": "국립극단",
+      "department": "창작개발팀",
+      "role": "직책 미표기",
+      "name": "류정희",
+      "entity_type": "person",
+      "person_id": null,
+      "source": {
+        "label": "프랑크 앤 슈타인 프로그램북 · CREDIT",
+        "page": null
+      },
+      "transcription_review": "pending",
+      "section": "기관 조직 명부"
+    },
+    {
+      "id": "2025-12-frank-and-stein-credit-181",
+      "scope": "organization_roster",
+      "organization": "국립극단",
+      "department": "창작개발팀",
+      "role": "직책 미표기",
+      "name": "김혜민",
+      "entity_type": "person",
+      "person_id": null,
+      "source": {
+        "label": "프랑크 앤 슈타인 프로그램북 · CREDIT",
+        "page": null
+      },
+      "transcription_review": "pending",
+      "section": "기관 조직 명부"
+    },
+    {
+      "id": "2025-12-frank-and-stein-credit-182",
+      "scope": "organization_roster",
+      "organization": "국립극단",
+      "department": "창작개발팀",
+      "role": "직책 미표기",
+      "name": "서현재",
+      "entity_type": "person",
+      "person_id": null,
+      "source": {
+        "label": "프랑크 앤 슈타인 프로그램북 · CREDIT",
+        "page": null
+      },
+      "transcription_review": "pending",
+      "section": "기관 조직 명부"
+    },
+    {
+      "id": "2025-12-frank-and-stein-credit-183",
+      "scope": "organization_roster",
+      "organization": "국립극단",
+      "department": "창작개발팀",
+      "role": "직책 미표기",
+      "name": "유서아",
+      "entity_type": "person",
+      "person_id": null,
+      "source": {
+        "label": "프랑크 앤 슈타인 프로그램북 · CREDIT",
+        "page": null
+      },
+      "transcription_review": "pending",
+      "section": "기관 조직 명부"
+    },
+    {
+      "id": "2025-12-frank-and-stein-credit-184",
+      "scope": "organization_roster",
+      "organization": "국립극단",
+      "department": "극장운영팀",
+      "role": "팀장",
+      "name": "배영주",
+      "entity_type": "person",
+      "person_id": null,
+      "source": {
+        "label": "프랑크 앤 슈타인 프로그램북 · CREDIT",
+        "page": null
+      },
+      "transcription_review": "pending",
+      "section": "기관 조직 명부"
+    },
+    {
+      "id": "2025-12-frank-and-stein-credit-185",
+      "scope": "organization_roster",
+      "organization": "국립극단",
+      "department": "극장운영팀",
+      "role": "직책 미표기",
+      "name": "김나래",
+      "entity_type": "person",
+      "person_id": null,
+      "source": {
+        "label": "프랑크 앤 슈타인 프로그램북 · CREDIT",
+        "page": null
+      },
+      "transcription_review": "pending",
+      "section": "기관 조직 명부"
+    },
+    {
+      "id": "2025-12-frank-and-stein-credit-186",
+      "scope": "organization_roster",
+      "organization": "국립극단",
+      "department": "극장운영팀",
+      "role": "직책 미표기",
+      "name": "김보배",
+      "entity_type": "person",
+      "person_id": null,
+      "source": {
+        "label": "프랑크 앤 슈타인 프로그램북 · CREDIT",
+        "page": null
+      },
+      "transcription_review": "pending",
+      "section": "기관 조직 명부"
+    },
+    {
+      "id": "2025-12-frank-and-stein-credit-187",
+      "scope": "organization_roster",
+      "organization": "국립극단",
+      "department": "극장운영팀",
+      "role": "직책 미표기",
+      "name": "최나연",
+      "entity_type": "person",
+      "person_id": null,
+      "source": {
+        "label": "프랑크 앤 슈타인 프로그램북 · CREDIT",
+        "page": null
+      },
+      "transcription_review": "pending",
+      "section": "기관 조직 명부"
+    },
+    {
+      "id": "2025-12-frank-and-stein-credit-188",
+      "scope": "organization_roster",
+      "organization": "국립극단",
+      "department": "어린이청소년극연구소",
+      "role": "소장 직무대리",
+      "name": "김미선",
+      "entity_type": "person",
+      "person_id": null,
+      "source": {
+        "label": "프랑크 앤 슈타인 프로그램북 · CREDIT",
+        "page": null
+      },
+      "transcription_review": "pending",
+      "section": "기관 조직 명부"
+    },
+    {
+      "id": "2025-12-frank-and-stein-credit-189",
+      "scope": "organization_roster",
+      "organization": "국립극단",
+      "department": "어린이청소년극연구소",
+      "role": "직책 미표기",
+      "name": "손준형",
+      "entity_type": "person",
+      "person_id": null,
+      "source": {
+        "label": "프랑크 앤 슈타인 프로그램북 · CREDIT",
+        "page": null
+      },
+      "transcription_review": "pending",
+      "section": "기관 조직 명부"
+    },
+    {
+      "id": "2025-12-frank-and-stein-credit-190",
+      "scope": "organization_roster",
+      "organization": "국립극단",
+      "department": "어린이청소년극연구소",
+      "role": "직책 미표기",
+      "name": "송영경",
+      "entity_type": "person",
+      "person_id": null,
+      "source": {
+        "label": "프랑크 앤 슈타인 프로그램북 · CREDIT",
+        "page": null
+      },
+      "transcription_review": "pending",
+      "section": "기관 조직 명부"
+    },
+    {
+      "id": "2025-12-frank-and-stein-credit-191",
+      "scope": "organization_roster",
+      "organization": "국립극단",
+      "department": "어린이청소년극연구소",
+      "role": "직책 미표기",
+      "name": "송미옥",
+      "entity_type": "person",
+      "person_id": null,
+      "source": {
+        "label": "프랑크 앤 슈타인 프로그램북 · CREDIT",
+        "page": null
+      },
+      "transcription_review": "pending",
+      "section": "기관 조직 명부"
+    },
+    {
+      "id": "2025-12-frank-and-stein-credit-192",
+      "scope": "organization_roster",
+      "organization": "국립극단",
+      "department": "어린이청소년극연구소",
+      "role": "직책 미표기",
+      "name": "임수빈",
+      "entity_type": "person",
+      "person_id": null,
+      "source": {
+        "label": "프랑크 앤 슈타인 프로그램북 · CREDIT",
+        "page": null
+      },
+      "transcription_review": "pending",
+      "section": "기관 조직 명부"
+    },
+    {
+      "id": "2025-12-frank-and-stein-credit-193",
+      "scope": "organization_roster",
+      "organization": "국립극단",
+      "department": "어린이청소년극연구소",
+      "role": "직책 미표기",
+      "name": "신재은",
+      "entity_type": "person",
+      "person_id": null,
+      "source": {
+        "label": "프랑크 앤 슈타인 프로그램북 · CREDIT",
+        "page": null
+      },
+      "transcription_review": "pending",
+      "section": "기관 조직 명부"
+    },
+    {
+      "id": "2025-12-frank-and-stein-credit-194",
+      "scope": "organization_roster",
+      "organization": "국립극단",
+      "department": "어린이청소년극연구소",
+      "role": "직책 미표기",
+      "name": "정한솔",
+      "entity_type": "person",
+      "person_id": null,
+      "source": {
+        "label": "프랑크 앤 슈타인 프로그램북 · CREDIT",
+        "page": null
+      },
+      "transcription_review": "pending",
+      "section": "기관 조직 명부"
+    },
+    {
+      "id": "2025-12-frank-and-stein-credit-195",
+      "scope": "organization_roster",
+      "organization": "국립극단",
+      "department": "어린이청소년극연구소",
+      "role": "직책 미표기",
+      "name": "이예슬",
+      "entity_type": "person",
+      "person_id": null,
+      "source": {
+        "label": "프랑크 앤 슈타인 프로그램북 · CREDIT",
+        "page": null
+      },
+      "transcription_review": "pending",
+      "section": "기관 조직 명부"
+    },
+    {
+      "id": "2025-12-frank-and-stein-credit-196",
+      "scope": "organization_roster",
+      "organization": "국립극단",
+      "department": "어린이청소년극연구소",
+      "role": "직책 미표기",
+      "name": "이유미",
+      "entity_type": "person",
+      "person_id": null,
+      "source": {
+        "label": "프랑크 앤 슈타인 프로그램북 · CREDIT",
+        "page": null
+      },
+      "transcription_review": "pending",
+      "section": "기관 조직 명부"
+    },
+    {
+      "id": "2025-12-frank-and-stein-credit-197",
+      "scope": "organization_roster",
+      "organization": "국립극단",
+      "department": "어린이청소년극연구소",
+      "role": "직책 미표기",
+      "name": "이유성",
+      "entity_type": "person",
+      "person_id": null,
+      "source": {
+        "label": "프랑크 앤 슈타인 프로그램북 · CREDIT",
+        "page": null
+      },
+      "transcription_review": "pending",
+      "section": "기관 조직 명부"
+    },
+    {
+      "id": "2025-12-frank-and-stein-credit-198",
+      "scope": "organization_roster",
+      "organization": "광주예술의전당",
+      "department": null,
+      "role": "전당장",
+      "name": "윤영문",
+      "entity_type": "person",
+      "person_id": null,
+      "source": {
+        "label": "프랑크 앤 슈타인 프로그램북 · CREDIT",
+        "page": null
+      },
+      "transcription_review": "pending",
+      "section": "기관 조직 명부"
+    },
+    {
+      "id": "2025-12-frank-and-stein-credit-199",
+      "scope": "organization_roster",
+      "organization": "광주예술의전당",
+      "department": null,
+      "role": "공연지원과장",
+      "name": "백홍승",
+      "entity_type": "person",
+      "person_id": null,
+      "source": {
+        "label": "프랑크 앤 슈타인 프로그램북 · CREDIT",
+        "page": null
+      },
+      "transcription_review": "pending",
+      "section": "기관 조직 명부"
+    },
+    {
+      "id": "2025-12-frank-and-stein-credit-200",
+      "scope": "organization_roster",
+      "organization": "광주예술의전당",
+      "department": "홍보마케팅팀",
+      "role": "팀장",
+      "name": "모성일",
+      "entity_type": "person",
+      "person_id": null,
+      "source": {
+        "label": "프랑크 앤 슈타인 프로그램북 · CREDIT",
+        "page": null
+      },
+      "transcription_review": "pending",
+      "section": "기관 조직 명부"
+    },
+    {
+      "id": "2025-12-frank-and-stein-credit-201",
+      "scope": "organization_roster",
+      "organization": "광주예술의전당",
+      "department": "홍보마케팅팀",
+      "role": "직책 미표기",
+      "name": "한진영",
+      "entity_type": "person",
+      "person_id": null,
+      "source": {
+        "label": "프랑크 앤 슈타인 프로그램북 · CREDIT",
+        "page": null
+      },
+      "transcription_review": "pending",
+      "section": "기관 조직 명부"
+    },
+    {
+      "id": "2025-12-frank-and-stein-credit-202",
+      "scope": "organization_roster",
+      "organization": "광주예술의전당",
+      "department": "홍보마케팅팀",
+      "role": "직책 미표기",
+      "name": "김진홍",
+      "entity_type": "person",
+      "person_id": null,
+      "source": {
+        "label": "프랑크 앤 슈타인 프로그램북 · CREDIT",
+        "page": null
+      },
+      "transcription_review": "pending",
+      "section": "기관 조직 명부"
+    },
+    {
+      "id": "2025-12-frank-and-stein-credit-203",
+      "scope": "organization_roster",
+      "organization": "광주예술의전당",
+      "department": "홍보마케팅팀",
+      "role": "직책 미표기",
+      "name": "김아연",
+      "entity_type": "person",
+      "person_id": null,
+      "source": {
+        "label": "프랑크 앤 슈타인 프로그램북 · CREDIT",
+        "page": null
+      },
+      "transcription_review": "pending",
+      "section": "기관 조직 명부"
+    },
+    {
+      "id": "2025-12-frank-and-stein-credit-204",
+      "scope": "organization_roster",
+      "organization": "광주예술의전당",
+      "department": "통합사무국",
+      "role": "직책 미표기",
+      "name": "강주희",
+      "entity_type": "person",
+      "person_id": null,
+      "source": {
+        "label": "프랑크 앤 슈타인 프로그램북 · CREDIT",
+        "page": null
+      },
+      "transcription_review": "pending",
+      "section": "기관 조직 명부"
+    },
+    {
+      "id": "2025-12-frank-and-stein-credit-205",
+      "scope": "organization_roster",
+      "organization": "광주예술의전당",
+      "department": "통합사무국",
+      "role": "직책 미표기",
+      "name": "이영미",
+      "entity_type": "person",
+      "person_id": null,
+      "source": {
+        "label": "프랑크 앤 슈타인 프로그램북 · CREDIT",
+        "page": null
+      },
+      "transcription_review": "pending",
+      "section": "기관 조직 명부"
+    },
+    {
+      "id": "2025-12-frank-and-stein-credit-206",
+      "scope": "organization_roster",
+      "organization": "광주예술의전당",
+      "department": "공연기획팀",
+      "role": "팀장",
+      "name": "이경석",
+      "entity_type": "person",
+      "person_id": null,
+      "source": {
+        "label": "프랑크 앤 슈타인 프로그램북 · CREDIT",
+        "page": null
+      },
+      "transcription_review": "pending",
+      "section": "기관 조직 명부"
+    },
+    {
+      "id": "2025-12-frank-and-stein-credit-207",
+      "scope": "organization_roster",
+      "organization": "광주예술의전당",
+      "department": "공연기획팀",
+      "role": "직책 미표기",
+      "name": "주은혜",
+      "entity_type": "person",
+      "person_id": null,
+      "source": {
+        "label": "프랑크 앤 슈타인 프로그램북 · CREDIT",
+        "page": null
+      },
+      "transcription_review": "pending",
+      "section": "기관 조직 명부"
+    },
+    {
+      "id": "2025-12-frank-and-stein-credit-208",
+      "scope": "organization_roster",
+      "organization": "광주예술의전당",
+      "department": "공연기획팀",
+      "role": "직책 미표기",
+      "name": "김진수",
+      "entity_type": "person",
+      "person_id": null,
+      "source": {
+        "label": "프랑크 앤 슈타인 프로그램북 · CREDIT",
+        "page": null
+      },
+      "transcription_review": "pending",
+      "section": "기관 조직 명부"
+    },
+    {
+      "id": "2025-12-frank-and-stein-credit-209",
+      "scope": "organization_roster",
+      "organization": "광주예술의전당",
+      "department": "공연기획팀",
+      "role": "직책 미표기",
+      "name": "박은수",
+      "entity_type": "person",
+      "person_id": null,
+      "source": {
+        "label": "프랑크 앤 슈타인 프로그램북 · CREDIT",
+        "page": null
+      },
+      "transcription_review": "pending",
+      "section": "기관 조직 명부"
+    },
+    {
+      "id": "2025-12-frank-and-stein-credit-210",
+      "scope": "organization_roster",
+      "organization": "광주예술의전당",
+      "department": "공연기획팀",
+      "role": "직책 미표기",
+      "name": "이가영",
+      "entity_type": "person",
+      "person_id": null,
+      "source": {
+        "label": "프랑크 앤 슈타인 프로그램북 · CREDIT",
+        "page": null
+      },
+      "transcription_review": "pending",
+      "section": "기관 조직 명부"
+    },
+    {
+      "id": "2025-12-frank-and-stein-credit-211",
+      "scope": "organization_roster",
+      "organization": "광주예술의전당",
+      "department": "공연기획팀",
+      "role": "직책 미표기",
+      "name": "노성희",
+      "entity_type": "person",
+      "person_id": null,
+      "source": {
+        "label": "프랑크 앤 슈타인 프로그램북 · CREDIT",
+        "page": null
+      },
+      "transcription_review": "pending",
+      "section": "기관 조직 명부"
+    },
+    {
+      "id": "2025-12-frank-and-stein-credit-212",
+      "scope": "organization_roster",
+      "organization": "광주예술의전당",
+      "department": "공연기획팀",
+      "role": "직책 미표기",
+      "name": "이경민",
+      "entity_type": "person",
+      "person_id": null,
+      "source": {
+        "label": "프랑크 앤 슈타인 프로그램북 · CREDIT",
+        "page": null
+      },
+      "transcription_review": "pending",
+      "section": "기관 조직 명부"
+    },
+    {
+      "id": "2025-12-frank-and-stein-credit-213",
+      "scope": "organization_roster",
+      "organization": "광주예술의전당",
+      "department": "무대팀",
+      "role": "팀장",
+      "name": "박성준",
+      "entity_type": "person",
+      "person_id": null,
+      "source": {
+        "label": "프랑크 앤 슈타인 프로그램북 · CREDIT",
+        "page": null
+      },
+      "transcription_review": "pending",
+      "section": "기관 조직 명부"
+    },
+    {
+      "id": "2025-12-frank-and-stein-credit-214",
+      "scope": "organization_roster",
+      "organization": "광주예술의전당",
+      "department": "무대팀",
+      "role": "직책 미표기",
+      "name": "노보연",
+      "entity_type": "person",
+      "person_id": null,
+      "source": {
+        "label": "프랑크 앤 슈타인 프로그램북 · CREDIT",
+        "page": null
+      },
+      "transcription_review": "pending",
+      "section": "기관 조직 명부"
+    },
+    {
+      "id": "2025-12-frank-and-stein-credit-215",
+      "scope": "organization_roster",
+      "organization": "광주예술의전당",
+      "department": "무대팀",
+      "role": "직책 미표기",
+      "name": "문월승",
+      "entity_type": "person",
+      "person_id": null,
+      "source": {
+        "label": "프랑크 앤 슈타인 프로그램북 · CREDIT",
+        "page": null
+      },
+      "transcription_review": "pending",
+      "section": "기관 조직 명부"
+    },
+    {
+      "id": "2025-12-frank-and-stein-credit-216",
+      "scope": "organization_roster",
+      "organization": "광주예술의전당",
+      "department": "무대팀",
+      "role": "직책 미표기",
+      "name": "국윤강",
+      "entity_type": "person",
+      "person_id": null,
+      "source": {
+        "label": "프랑크 앤 슈타인 프로그램북 · CREDIT",
+        "page": null
+      },
+      "transcription_review": "pending",
+      "section": "기관 조직 명부"
+    },
+    {
+      "id": "2025-12-frank-and-stein-credit-217",
+      "scope": "organization_roster",
+      "organization": "광주예술의전당",
+      "department": "무대팀",
+      "role": "직책 미표기",
+      "name": "박열",
+      "entity_type": "person",
+      "person_id": null,
+      "source": {
+        "label": "프랑크 앤 슈타인 프로그램북 · CREDIT",
+        "page": null
+      },
+      "transcription_review": "pending",
+      "section": "기관 조직 명부"
+    },
+    {
+      "id": "2025-12-frank-and-stein-credit-218",
+      "scope": "organization_roster",
+      "organization": "광주예술의전당",
+      "department": "무대팀",
+      "role": "직책 미표기",
+      "name": "강재성",
+      "entity_type": "person",
+      "person_id": null,
+      "source": {
+        "label": "프랑크 앤 슈타인 프로그램북 · CREDIT",
+        "page": null
+      },
+      "transcription_review": "pending",
+      "section": "기관 조직 명부"
+    },
+    {
+      "id": "2025-12-frank-and-stein-credit-219",
+      "scope": "organization_roster",
+      "organization": "광주예술의전당",
+      "department": "무대팀",
+      "role": "직책 미표기",
+      "name": "김정호",
+      "entity_type": "person",
+      "person_id": null,
+      "source": {
+        "label": "프랑크 앤 슈타인 프로그램북 · CREDIT",
+        "page": null
+      },
+      "transcription_review": "pending",
+      "section": "기관 조직 명부"
+    },
+    {
+      "id": "2025-12-frank-and-stein-credit-220",
+      "scope": "organization_roster",
+      "organization": "광주예술의전당",
+      "department": "무대팀",
+      "role": "직책 미표기",
+      "name": "이상현",
+      "entity_type": "person",
+      "person_id": null,
+      "source": {
+        "label": "프랑크 앤 슈타인 프로그램북 · CREDIT",
+        "page": null
+      },
+      "transcription_review": "pending",
+      "section": "기관 조직 명부"
+    },
+    {
+      "id": "2025-12-frank-and-stein-credit-221",
+      "scope": "organization_roster",
+      "organization": "광주예술의전당",
+      "department": "무대팀",
+      "role": "직책 미표기",
+      "name": "강동욱",
+      "entity_type": "person",
+      "person_id": null,
+      "source": {
+        "label": "프랑크 앤 슈타인 프로그램북 · CREDIT",
+        "page": null
+      },
+      "transcription_review": "pending",
+      "section": "기관 조직 명부"
+    },
+    {
+      "id": "2025-12-frank-and-stein-credit-222",
+      "scope": "organization_roster",
+      "organization": "광주예술의전당",
+      "department": "무대팀",
+      "role": "직책 미표기",
+      "name": "조계원",
+      "entity_type": "person",
+      "person_id": null,
+      "source": {
+        "label": "프랑크 앤 슈타인 프로그램북 · CREDIT",
+        "page": null
+      },
+      "transcription_review": "pending",
+      "section": "기관 조직 명부"
+    },
+    {
+      "id": "2025-12-frank-and-stein-credit-223",
+      "scope": "organization_roster",
+      "organization": "광주예술의전당",
+      "department": "무대팀",
+      "role": "직책 미표기",
+      "name": "조우원",
+      "entity_type": "person",
+      "person_id": null,
+      "source": {
+        "label": "프랑크 앤 슈타인 프로그램북 · CREDIT",
+        "page": null
+      },
+      "transcription_review": "pending",
+      "section": "기관 조직 명부"
+    },
+    {
+      "id": "2025-12-frank-and-stein-credit-224",
+      "scope": "organization_roster",
+      "organization": "광주예술의전당",
+      "department": "무대팀",
+      "role": "직책 미표기",
+      "name": "강기웅",
+      "entity_type": "person",
+      "person_id": null,
+      "source": {
+        "label": "프랑크 앤 슈타인 프로그램북 · CREDIT",
+        "page": null
+      },
+      "transcription_review": "pending",
+      "section": "기관 조직 명부"
+    },
+    {
+      "id": "2025-12-frank-and-stein-credit-225",
+      "scope": "organization_roster",
+      "organization": "광주예술의전당",
+      "department": "무대팀",
+      "role": "직책 미표기",
+      "name": "김이삭",
+      "entity_type": "person",
+      "person_id": null,
+      "source": {
+        "label": "프랑크 앤 슈타인 프로그램북 · CREDIT",
+        "page": null
+      },
+      "transcription_review": "pending",
+      "section": "기관 조직 명부"
+    },
+    {
+      "id": "2025-12-frank-and-stein-credit-226",
+      "scope": "organization_roster",
+      "organization": "광주예술의전당",
+      "department": "무대팀",
+      "role": "직책 미표기",
+      "name": "서종현",
+      "entity_type": "person",
+      "person_id": null,
+      "source": {
+        "label": "프랑크 앤 슈타인 프로그램북 · CREDIT",
+        "page": null
+      },
+      "transcription_review": "pending",
+      "section": "기관 조직 명부"
+    },
+    {
+      "id": "2025-12-frank-and-stein-credit-227",
+      "scope": "organization_roster",
+      "organization": "광주예술의전당",
+      "department": "무대팀",
+      "role": "직책 미표기",
+      "name": "김주성",
+      "entity_type": "person",
+      "person_id": null,
+      "source": {
+        "label": "프랑크 앤 슈타인 프로그램북 · CREDIT",
+        "page": null
+      },
+      "transcription_review": "pending",
+      "section": "기관 조직 명부"
+    },
+    {
+      "id": "2025-12-frank-and-stein-credit-228",
+      "scope": "organization_roster",
+      "organization": "광주예술의전당",
+      "department": null,
+      "role": "관리운영과장",
+      "name": "박관재",
+      "entity_type": "person",
+      "person_id": null,
+      "source": {
+        "label": "프랑크 앤 슈타인 프로그램북 · CREDIT",
+        "page": null
+      },
+      "transcription_review": "pending",
+      "section": "기관 조직 명부"
+    },
+    {
+      "id": "2025-12-frank-and-stein-credit-229",
+      "scope": "organization_roster",
+      "organization": "광주예술의전당",
+      "department": "서무팀",
+      "role": "팀장",
+      "name": "하형석",
+      "entity_type": "person",
+      "person_id": null,
+      "source": {
+        "label": "프랑크 앤 슈타인 프로그램북 · CREDIT",
+        "page": null
+      },
+      "transcription_review": "pending",
+      "section": "기관 조직 명부"
+    },
+    {
+      "id": "2025-12-frank-and-stein-credit-230",
+      "scope": "organization_roster",
+      "organization": "광주예술의전당",
+      "department": "서무팀",
+      "role": "직책 미표기",
+      "name": "김동영",
+      "entity_type": "person",
+      "person_id": null,
+      "source": {
+        "label": "프랑크 앤 슈타인 프로그램북 · CREDIT",
+        "page": null
+      },
+      "transcription_review": "pending",
+      "section": "기관 조직 명부"
+    },
+    {
+      "id": "2025-12-frank-and-stein-credit-231",
+      "scope": "organization_roster",
+      "organization": "광주예술의전당",
+      "department": "서무팀",
+      "role": "직책 미표기",
+      "name": "김선빈",
+      "entity_type": "person",
+      "person_id": null,
+      "source": {
+        "label": "프랑크 앤 슈타인 프로그램북 · CREDIT",
+        "page": null
+      },
+      "transcription_review": "pending",
+      "section": "기관 조직 명부"
+    },
+    {
+      "id": "2025-12-frank-and-stein-credit-232",
+      "scope": "organization_roster",
+      "organization": "광주예술의전당",
+      "department": "서무팀",
+      "role": "직책 미표기",
+      "name": "최승미",
+      "entity_type": "person",
+      "person_id": null,
+      "source": {
+        "label": "프랑크 앤 슈타인 프로그램북 · CREDIT",
+        "page": null
+      },
+      "transcription_review": "pending",
+      "section": "기관 조직 명부"
+    },
+    {
+      "id": "2025-12-frank-and-stein-credit-233",
+      "scope": "organization_roster",
+      "organization": "광주예술의전당",
+      "department": "서무팀",
+      "role": "직책 미표기",
+      "name": "허훈",
+      "entity_type": "person",
+      "person_id": null,
+      "source": {
+        "label": "프랑크 앤 슈타인 프로그램북 · CREDIT",
+        "page": null
+      },
+      "transcription_review": "pending",
+      "section": "기관 조직 명부"
+    },
+    {
+      "id": "2025-12-frank-and-stein-credit-234",
+      "scope": "organization_roster",
+      "organization": "광주예술의전당",
+      "department": "서무팀",
+      "role": "직책 미표기",
+      "name": "반재원",
+      "entity_type": "person",
+      "person_id": null,
+      "source": {
+        "label": "프랑크 앤 슈타인 프로그램북 · CREDIT",
+        "page": null
+      },
+      "transcription_review": "pending",
+      "section": "기관 조직 명부"
+    },
+    {
+      "id": "2025-12-frank-and-stein-credit-235",
+      "scope": "organization_roster",
+      "organization": "광주예술의전당",
+      "department": "서무팀",
+      "role": "직책 미표기",
+      "name": "김홍량",
+      "entity_type": "person",
+      "person_id": null,
+      "source": {
+        "label": "프랑크 앤 슈타인 프로그램북 · CREDIT",
+        "page": null
+      },
+      "transcription_review": "pending",
+      "section": "기관 조직 명부"
+    },
+    {
+      "id": "2025-12-frank-and-stein-credit-236",
+      "scope": "organization_roster",
+      "organization": "광주예술의전당",
+      "department": "시설팀",
+      "role": "팀장",
+      "name": "정동훈",
+      "entity_type": "person",
+      "person_id": null,
+      "source": {
+        "label": "프랑크 앤 슈타인 프로그램북 · CREDIT",
+        "page": null
+      },
+      "transcription_review": "pending",
+      "section": "기관 조직 명부"
+    },
+    {
+      "id": "2025-12-frank-and-stein-credit-237",
+      "scope": "organization_roster",
+      "organization": "광주예술의전당",
+      "department": "시설팀",
+      "role": "직책 미표기",
+      "name": "이강석",
+      "entity_type": "person",
+      "person_id": null,
+      "source": {
+        "label": "프랑크 앤 슈타인 프로그램북 · CREDIT",
+        "page": null
+      },
+      "transcription_review": "pending",
+      "section": "기관 조직 명부"
+    },
+    {
+      "id": "2025-12-frank-and-stein-credit-238",
+      "scope": "organization_roster",
+      "organization": "광주예술의전당",
+      "department": "시설팀",
+      "role": "직책 미표기",
+      "name": "송태준",
+      "entity_type": "person",
+      "person_id": null,
+      "source": {
+        "label": "프랑크 앤 슈타인 프로그램북 · CREDIT",
+        "page": null
+      },
+      "transcription_review": "pending",
+      "section": "기관 조직 명부"
+    },
+    {
+      "id": "2025-12-frank-and-stein-credit-239",
+      "scope": "organization_roster",
+      "organization": "광주예술의전당",
+      "department": "시설팀",
+      "role": "직책 미표기",
+      "name": "천태",
+      "entity_type": "person",
+      "person_id": null,
+      "source": {
+        "label": "프랑크 앤 슈타인 프로그램북 · CREDIT",
+        "page": null
+      },
+      "transcription_review": "pending",
+      "section": "기관 조직 명부"
+    },
+    {
+      "id": "2025-12-frank-and-stein-credit-240",
+      "scope": "organization_roster",
+      "organization": "광주예술의전당",
+      "department": "시설팀",
+      "role": "직책 미표기",
+      "name": "박영우",
+      "entity_type": "person",
+      "person_id": null,
+      "source": {
+        "label": "프랑크 앤 슈타인 프로그램북 · CREDIT",
+        "page": null
+      },
+      "transcription_review": "pending",
+      "section": "기관 조직 명부"
+    },
+    {
+      "id": "2025-12-frank-and-stein-credit-241",
+      "scope": "organization_roster",
+      "organization": "광주예술의전당",
+      "department": "시설팀",
+      "role": "직책 미표기",
+      "name": "김영준",
+      "entity_type": "person",
+      "person_id": null,
+      "source": {
+        "label": "프랑크 앤 슈타인 프로그램북 · CREDIT",
+        "page": null
+      },
+      "transcription_review": "pending",
+      "section": "기관 조직 명부"
+    },
+    {
+      "id": "2025-12-frank-and-stein-credit-242",
+      "scope": "organization_roster",
+      "organization": "광주예술의전당",
+      "department": "시설팀",
+      "role": "직책 미표기",
+      "name": "이가연",
+      "entity_type": "person",
+      "person_id": null,
+      "source": {
+        "label": "프랑크 앤 슈타인 프로그램북 · CREDIT",
+        "page": null
+      },
+      "transcription_review": "pending",
+      "section": "기관 조직 명부"
+    },
+    {
+      "id": "2025-12-frank-and-stein-credit-243",
+      "scope": "organization_roster",
+      "organization": "광주예술의전당",
+      "department": "시설팀",
+      "role": "직책 미표기",
+      "name": "박미선",
+      "entity_type": "person",
+      "person_id": null,
+      "source": {
+        "label": "프랑크 앤 슈타인 프로그램북 · CREDIT",
+        "page": null
+      },
+      "transcription_review": "pending",
+      "section": "기관 조직 명부"
+    },
+    {
+      "id": "2025-12-frank-and-stein-credit-244",
+      "scope": "organization_roster",
+      "organization": "광주예술의전당",
+      "department": "시설팀",
+      "role": "직책 미표기",
+      "name": "조민지",
+      "entity_type": "person",
+      "person_id": null,
+      "source": {
+        "label": "프랑크 앤 슈타인 프로그램북 · CREDIT",
+        "page": null
+      },
+      "transcription_review": "pending",
+      "section": "기관 조직 명부"
     }
   ],
   "profile_review_candidates": [
@@ -769,6 +4486,187 @@
       "pages": null,
       "transcription_review": "user_reviewed",
       "note": "사진 4장, 제작진 8명"
+    },
+    {
+      "label": "프랑크 앤 슈타인 프로그램북 · CREDIT, 국립극단·광주예술의전당 조직 명부, 국립극단 후원회",
+      "pages": null,
+      "transcription_review": "pending",
+      "note": "5장. 후원회는 supporters_roster에 분리."
+    }
+  ],
+  "printed_producer": {
+    "name": "(재)국립극단",
+    "source": {
+      "label": "프랑크 앤 슈타인 프로그램북 · CREDIT",
+      "page": null
+    },
+    "note": "크레딧 제작 표기. 기존 공동제작 정보는 유지."
+  },
+  "supporters_roster": {
+    "organization": "국립극단 후원회",
+    "source": {
+      "label": "프랑크 앤 슈타인 프로그램북 · 국립극단 후원회",
+      "page": null
+    },
+    "transcription_review": "pending",
+    "scope": "기관 후원회 명부. 공연별 후원, 후원 금액, 등급의 구체적 의미, 제작 참여 및 소속은 추정하지 않음.",
+    "groups": [
+      {
+        "label": "Hamlet",
+        "entries": [
+          {
+            "printed_name": "후원회장 이주열"
+          },
+          {
+            "printed_name": "JY Kwak"
+          },
+          {
+            "printed_name": "BC카드"
+          },
+          {
+            "printed_name": "LGT 정병현"
+          },
+          {
+            "printed_name": "SBI저축은행"
+          },
+          {
+            "printed_name": "금융결제원"
+          },
+          {
+            "printed_name": "고려휴먼스"
+          },
+          {
+            "printed_name": "신한은행"
+          },
+          {
+            "printed_name": "(주)하나은행"
+          }
+        ]
+      },
+      {
+        "label": "Macbeth",
+        "entries": [
+          {
+            "printed_name": "갤러리현대"
+          },
+          {
+            "printed_name": "(주)마이다스에셋자산운용"
+          },
+          {
+            "printed_name": "방지오"
+          },
+          {
+            "printed_name": "서울옥션 대표이사 이옥경"
+          },
+          {
+            "printed_name": "(주)얼머스인베스트먼트"
+          },
+          {
+            "printed_name": "에이바이봄"
+          },
+          {
+            "printed_name": "우리벤처파트너스"
+          },
+          {
+            "printed_name": "이혜선"
+          },
+          {
+            "printed_name": "재단법인 국제예술문화재단"
+          },
+          {
+            "printed_name": "(주)서울외국환중개"
+          }
+        ]
+      },
+      {
+        "label": "Othello",
+        "entries": [
+          {
+            "printed_name": "LS증권"
+          },
+          {
+            "printed_name": "박장범"
+          },
+          {
+            "printed_name": "삼일회계법인"
+          },
+          {
+            "printed_name": "성시천"
+          },
+          {
+            "printed_name": "송혜진"
+          },
+          {
+            "printed_name": "유소연"
+          },
+          {
+            "printed_name": "이승현"
+          },
+          {
+            "printed_name": "이재현"
+          },
+          {
+            "printed_name": "정영채"
+          },
+          {
+            "printed_name": "(주)더블케이엔터테인먼트"
+          },
+          {
+            "printed_name": "(주)오토다이렉트카"
+          },
+          {
+            "printed_name": "최진석"
+          },
+          {
+            "printed_name": "학교법인 광운학원"
+          },
+          {
+            "printed_name": "함재봉"
+          }
+        ]
+      }
+    ]
+  },
+  "credit_review_notes": [
+    {
+      "section": "무대제작팀",
+      "printed": "편윤장",
+      "status": "pending"
+    },
+    {
+      "section": "조명진행",
+      "printed": "이다야",
+      "status": "pending"
+    },
+    {
+      "section": "광주예술의전당 시설팀",
+      "printed": "천태",
+      "status": "pending"
+    },
+    {
+      "section": "국립극단 창작개발팀",
+      "printed": "서현재",
+      "status": "pending"
+    },
+    {
+      "section": "후원회 Macbeth",
+      "printed": "(주)얼머스인베스트먼트",
+      "status": "pending"
+    },
+    {
+      "section": "후원회 Hamlet",
+      "printed": "LGT 정병현",
+      "status": "pending"
+    },
+    {
+      "section": "협력 제작",
+      "printed": "아르크 아티스트 재활 회복",
+      "status": "pending"
+    },
+    {
+      "section": "홍보 영상",
+      "printed": "빔빔",
+      "status": "pending"
     }
   ]
 }
