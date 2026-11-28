@@ -4,7 +4,7 @@
 
 ## 현재 상태
 
-- 정본: `music-archive/data/catalog.json`, `data/rosters/`, `data/productions/`. 277개 일정 기록, 80개 명부, 역추적 장부 17회. 확정 인물 ID 0개.
+- 정본: `music-archive/data/catalog.json`, `data/rosters/`, `data/productions/`. 277개 일정 기록, 82개 명부, 역추적 장부 18회. 확정 인물 ID 0개.
 - [PR #63](https://github.com/belorin/belorin.github.io/pull/63) 병합 완료. 전체 검증·회귀 테스트·SQLite 변환 [CI 성공](https://github.com/belorin/belorin.github.io/actions/runs/46159737957). 공개 페이지 실제 브라우저 확인은 남음.
 - 국립극단 《프랑크 앤 슈타인》은 지역 역추적에서 제외. 2023년 시립극단 《안녕, 프랑켄슈타인》과 혼동하지 않는다.
 
@@ -52,15 +52,15 @@
 | IMG-013 | [2020-08 전우치 comeback with 바리](https://gjart.gwangju.go.kr/ko/cmd.do?bnum=3877&boper=view&opencode=p0101) | 출연·제작진·배역 | 반영 완료 — 출연 13명·배역 4명 및 제작진 11건. |
 | IMG-014 | [2021-11 나의 살던 고향](https://gjart.gwangju.go.kr/ko/cmd.do?bnum=5109&boper=view&opencode=p0101) | 개별 회차·시각·출연·제작진·연주팀 | 부분 확보 — 공지 4회·출연 20명·크레딧 6건 반영; 배역 및 재즈 연주팀 이름 미표기. |
 
-| IMG-015 | [2013 뻘](https://gjart.gwangju.go.kr/ko/cmd.do?bnum=3196&boper=view&opencode=p05075&pnum=) | 전체 명부·배역·제작진 | 요청 가능 — 공식 아카이브 상세 이미지 존재, 내용 미판독 |
-| IMG-016 | [2013 오셀로](https://gjart.gwangju.go.kr/ko/cmd.do?bnum=3200&boper=view&opencode=p05075&pnum=) | 정기공연 번호·시각·명부·제작진 | 요청 가능 — 공식 아카이브 상세 이미지 존재, 내용 미판독 |
-| IMG-017 | [2014 오방선생](https://gjart.gwangju.go.kr/ko/cmd.do?bnum=3202&boper=view&opencode=p05075&pnum=) | 회차 번호·전체 명부·제작진 | 요청 가능 — 공식 아카이브 상세 이미지 존재, 내용 미판독 |
-| IMG-018 | [2014 나의 살던 고향](https://gjart.gwangju.go.kr/ko/cmd.do?bnum=3204&boper=view&opencode=p05075&pnum=) | 4회 시각·전체 명부·제작진 | 요청 가능 — 공식 아카이브 상세 이미지 존재, 내용 미판독 |
-| IMG-019 | [2014 전우치:홍련의 전설](https://gjart.gwangju.go.kr/ko/cmd.do?bnum=3203&boper=view&opencode=p05075&pnum=) | 시각·전체 명부·배역·제작진 | 요청 가능 — 공식 아카이브 상세 이미지 존재, 내용 미판독 |
-| IMG-020 | [2015 정율성](https://gjart.gwangju.go.kr/ko/cmd.do?bnum=3205&boper=view&opencode=p05075&pnum=) | 회차 번호·시각·배우·연주팀·제작진 | 요청 가능 — 공식 아카이브 상세 이미지 존재, 내용 미판독 |
-| IMG-021 | [2015 닥터 지바고](https://gjart.gwangju.go.kr/ko/cmd.do?bnum=3207&boper=view&opencode=p05075&pnum=) | 5회 시각·전체 명부·제작진 | 요청 가능 — 공식 아카이브 상세 이미지 존재, 내용 미판독 |
-| IMG-022 | [2016 신시야화](https://gjart.gwangju.go.kr/ko/cmd.do?bnum=113&boper=view&opencode=p05074) | 전체 명부·제작진 | 요청 가능 — 공식 아카이브 상세 이미지 존재, 내용 미판독 |
-| IMG-023 | [2016 추문패거리](https://gjart.gwangju.go.kr/ko/cmd.do?bnum=845&boper=view&opencode=p05074) | 전체 명부·제작진 | 요청 가능 — 공식 아카이브 상세 이미지 존재, 내용 미판독 |
+| IMG-015 | [2013 뻘](https://gjart.gwangju.go.kr/ko/cmd.do?bnum=3196&boper=view&opencode=p05075&pnum=) | 전체 명부·배역·제작진 | 다른 출처 필요 — 사용자 원본 직접 확인, 저해상도로 판독 불가. 동일 이미지 재요청 금지 |
+| IMG-016 | [2013 오셀로](https://gjart.gwangju.go.kr/ko/cmd.do?bnum=3200&boper=view&opencode=p05075&pnum=) | 정기공연 번호·시각·명부·제작진 | 다른 출처 필요 — 사용자 원본 직접 확인, 저해상도로 판독 불가. 동일 이미지 재요청 금지 |
+| IMG-017 | [2014 오방선생](https://gjart.gwangju.go.kr/ko/cmd.do?bnum=3202&boper=view&opencode=p05075&pnum=) | 회차 번호·전체 명부·제작진 | 다른 출처 필요 — 사용자 원본 직접 확인, 저해상도로 판독 불가. 동일 이미지 재요청 금지 |
+| IMG-018 | [2014 나의 살던 고향](https://gjart.gwangju.go.kr/ko/cmd.do?bnum=3204&boper=view&opencode=p05075&pnum=) | 4회 시각·전체 명부·제작진 | 다른 출처 필요 — 사용자 원본 직접 확인, 저해상도로 판독 불가. 동일 이미지 재요청 금지 |
+| IMG-019 | [2014 전우치:홍련의 전설](https://gjart.gwangju.go.kr/ko/cmd.do?bnum=3203&boper=view&opencode=p05075&pnum=) | 시각·전체 명부·배역·제작진 | 다른 출처 필요 — 사용자 원본 직접 확인, 저해상도로 판독 불가. 동일 이미지 재요청 금지 |
+| IMG-020 | [2015 정율성](https://gjart.gwangju.go.kr/ko/cmd.do?bnum=3205&boper=view&opencode=p05075&pnum=) | 회차 번호·시각·배우·연주팀·제작진 | 다른 출처 필요 — 사용자 원본 직접 확인, 저해상도로 판독 불가. 동일 이미지 재요청 금지 |
+| IMG-021 | [2015 닥터 지바고](https://gjart.gwangju.go.kr/ko/cmd.do?bnum=3207&boper=view&opencode=p05075&pnum=) | 5회 시각·전체 명부·제작진 | 다른 출처 필요 — 사용자 원본 직접 확인, 저해상도로 판독 불가. 동일 이미지 재요청 금지 |
+| IMG-022 | [2016 신시야화](https://gjart.gwangju.go.kr/ko/cmd.do?bnum=113&boper=view&opencode=p05074) | 전체 명부·제작진 | 부분 확보 — 출연 11/15명, 제작진 3건 등록; 나머지 이름은 다른 출처 필요 |
+| IMG-023 | [2016 추문패거리](https://gjart.gwangju.go.kr/ko/cmd.do?bnum=845&boper=view&opencode=p05074) | 전체 명부·제작진 | 반영 완료 — 출연 23명·제작진 4건, 배역 미표기; 철자 독립 대조 필요 |
 
 완료 사례: 2022-06 양림 낭독극([PR #65](https://github.com/belorin/belorin.github.io/pull/65)), 2024-11 양림 정기공연([PR #66](https://github.com/belorin/belorin.github.io/pull/66)). 두 제작의 공개 출연·제작 명부 반영 완료; 배역은 미표기라 미확인 상태 유지.
 
@@ -131,6 +131,12 @@
 - 소극장축제 역추적 보류, 시립극단 우선. 공연정보 탭은 2016년부터, 별도 아카이브 탭은 2013년부터 보존. 2012 창단, 2013 뻘·오셀로, 2014 오방선생·나의 살던 고향·전우치 홍련, 2015 악대장 정율성·닥터 지바고, 2016 신시야화·추문패거리 총 10제작 등록. 정기 제2·5·7~27회 번호 직접 확인; 제1·3·4·6회 대응 후보(창단·오셀로·오방선생·정율성)는 번호 직접 확인 전 확정하지 않음. 전체 일정 +25, 명부 +4, 배우 등장 +23, 제작 크레딧 파일 +5.
 - 2016 전우치 4 공식 공개 17명으로 명부 보완. 공식 원형무대와 기존 금남공원 표기 상충, 장소 확정 보류. 2014 홍련 원형무대는 예술의전당 원형무대 새 ID, 금남공원과 별도 유지. 2013·2014 빛골 아리랑은 별도 제작 후보.
 - 사용자 자료 요청 IMG-015~023 추가. 다음은 시립극단 초기 명부와 2016~2026 기획·출장·수시공연 공식 아카이브 전수 대조, 1982~1988 최초 극단 기록. 다른 민간 조사 후순위. 로컬 전체 테스트 미실행, CI 미확인.
+
+## 19차 보완 — 2016년 공식 포스터와 초기 자료 접근 한계
+
+- IMG-022 신시야화: 출연 11/15명, 예술감독·작·각색/연출 3건. 뉴시스 기사로 7명 및 작·연출 대조. IMG-023 추문패거리: 출연 23명·제작진 4건. 두 제작 기존 4회·5회 일정 및 공연장 ID 유지. 배역 미표기, 동일인·실제 출연 미확정.
+- 사용자가 IMG-015~021 원본 직접 확인했으나 화질이 낮아 판독할 수 없다고 보고. 동일 공식 이미지 반복 요청 금지. 이후 DA-Arts·당시 지역 신문(광주일보/무등일보/전남일보)·배우 약력·기관 소장 인쇄 프로그램북 및 오디션 명단 등 다른 경로로 조사한다. 이미지 요청 상태를 다른 출처 필요로 변경.
+- 이번에는 추가 역추적을 중단하고 사용자 제공 자료만 반영. 구조 변경 없음, 로컬 전체 테스트 및 CI 미확인.
 
 ## 다음 역추적
 
