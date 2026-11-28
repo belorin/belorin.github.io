@@ -8094,7 +8094,9 @@
         "credit-observation-archive",
         "gwangju-symphony-roster",
         "gwangju-city-theatre-institutional-history",
-        "gwangju-performance-archive-memo"
+        "gwangju-performance-archive-memo",
+        "gwangju-theatre-social-network-analysis",
+        "gwangju-small-theatre-ecology"
       ],
       "path": "wiki/gwangju-theatre-reverse-archive.md",
       "publish": true,
@@ -8124,7 +8126,9 @@
       ],
       "related": [
         "gwangju-theatre-reverse-archive",
-        "gwangju-performance-archive-memo"
+        "gwangju-performance-archive-memo",
+        "gwangju-theatre-social-network-analysis",
+        "gwangju-small-theatre-ecology"
       ],
       "path": "wiki/gwangju-city-theatre-institutional-history.md",
       "publish": true,
@@ -8152,7 +8156,9 @@
       ],
       "related": [
         "gwangju-theatre-reverse-archive",
-        "gwangju-city-theatre-institutional-history"
+        "gwangju-city-theatre-institutional-history",
+        "gwangju-theatre-social-network-analysis",
+        "gwangju-small-theatre-ecology"
       ],
       "path": "wiki/gwangju-performance-archive-memo.md",
       "publish": true,
@@ -8160,6 +8166,70 @@
       "status": "갱신형 작업 메모",
       "updated": "2026-11-29",
       "source": "저장소 정본 및 접근 가능한 조사 결과 · 외부 원문 재검증 전",
+      "review_state": "needs_review",
+      "last_enriched_on": "2026-11-29"
+    },
+    {
+      "id": "gwangju-theatre-social-network-analysis",
+      "path": "wiki/gwangju-theatre-social-network-analysis.md",
+      "title": "반복 결합 구조와 제도적 위계: 광주 연극계의 시간적 다층 연결망",
+      "category": "사회와 제도",
+      "summary": "공동 제작 합선 점수, 다층 위계, 반복 결합과 협회 직책의 교차, 분석 장부 및 재현 검증과 범용 수리사회학 연구.",
+      "tags": [
+        "사회연결망",
+        "연극",
+        "수리사회학",
+        "반복 결합",
+        "다층 네트워크"
+      ],
+      "aliases": [
+        "광주 연극 연결망 분석",
+        "반복 결합 구조",
+        "공연예술 분석 장부"
+      ],
+      "related": [
+        "gwangju-theatre-reverse-archive",
+        "gwangju-city-theatre-institutional-history",
+        "gwangju-performance-archive-memo",
+        "gwangju-small-theatre-ecology"
+      ],
+      "publish": true,
+      "order": 245,
+      "status": "독립 연구 원고 · 검증 과제 포함",
+      "updated": "2026-11-29",
+      "source": "공개 DB 고정 커밋·기존 조사 및 원본 백서·리플릿 · 일부 보도와 계산 재검증 대기",
+      "review_state": "needs_review",
+      "last_enriched_on": "2026-11-29"
+    },
+    {
+      "id": "gwangju-small-theatre-ecology",
+      "path": "wiki/gwangju-small-theatre-ecology.md",
+      "title": "극단은 많고 관객은 어디에 있는가: 광주 민간 연극의 제작과 수용 생태계",
+      "category": "문화와 역사",
+      "summary": "2018년 소극장축제 위기, 연차 백서의 지원 구조, 실질 인력 풀과 극단 수, 관객·매진·흥행의 수용사.",
+      "tags": [
+        "광주",
+        "소극장",
+        "공연 수용사",
+        "극단",
+        "공공지원"
+      ],
+      "aliases": [
+        "광주 민간 연극 생태계",
+        "소극장축제 경제사",
+        "공연 관객 수용사"
+      ],
+      "related": [
+        "gwangju-theatre-reverse-archive",
+        "gwangju-city-theatre-institutional-history",
+        "gwangju-performance-archive-memo",
+        "gwangju-theatre-social-network-analysis"
+      ],
+      "publish": true,
+      "order": 246,
+      "status": "독립 연구 원고 · 검증 과제 포함",
+      "updated": "2026-11-29",
+      "source": "공개 DB 고정 커밋·기존 조사 및 원본 백서·리플릿 · 일부 보도와 계산 재검증 대기",
       "review_state": "needs_review",
       "last_enriched_on": "2026-11-29"
     }

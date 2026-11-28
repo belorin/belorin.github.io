@@ -104,6 +104,10 @@
 
 한 아카이브 안에 장르별 연구실을 두고 데이터와 인물 식별 체계는 공유한다. 연극·무용·오페라·음악을 가로지르는 음악감독·연출가·무대디자이너를 추적하려면 장르별 DB를 완전히 분리하지 않는 편이 유리하다. 연극의 연도별 활동 수명, 공동 작업 집단, 연출가별 캐스팅, 배역 변화, 민간과 공공의 순환, 제작 직능 밀도 및 제도 변화 전후의 관측이 장기 연구 질문이다. [광주시립극단의 제도사](./gwangju-city-theatre-institutional-history.md)와 연결된다.
 
+## 수집에서 분석으로
+
+제작 명부의 반복 결합을 계량화하는 [시간적 다층 연결망 연구](./gwangju-theatre-social-network-analysis.md)는 이 아카이브의 파생 분석을 별도로 기록한다. 연차 백서와 축제 폐막 보도는 [민간 극단의 경제적 생태계와 공연 수용사](./gwangju-small-theatre-ecology.md)로 연결된다. 공연 일정·명부를 중복 전사하지 않고 고정 DB 커밋과 분석 ID로 계산의 입력·방법·결과·검증 상태를 보존한다. 배우만이 아니라 제작진 및 공식 직책도 독립된 연결층으로 관측하는 것이 다음 단계다.
+
 ## 구현과 검증
 
 2026-11-29 [정비 PR #63](https://github.com/belorin/belorin.github.io/pull/63)을 병합했다. 기존 GitHub Pages 주소와 JSON ID는 유지했다. `reverse-index.mjs`는 장부를 읽고 약력 원문·인명·대상 명부·시간 관계를 검사한다. `export_sqlite.py`는 선택 필드 누락 오류를 수정하고 `profile_work`, `reverse_entry`, `reverse_link`, `production_summary`를 제공한다. `theatre/`는 제작 연보와 역추적 장부 검색 화면이며 별도 DB가 아니다. `validate.mjs`, 기존 동일인 테스트, 신규 역추적 테스트, 연극 화면 문법 검사, SQLite 전체 생성은 [GitHub Actions](https://github.com/belorin/belorin.github.io/actions/runs/46159737957)에서 성공했다. 역사적 사실 전체를 검증한 것은 아니다. 브라우저 실제 배포·렌더링 확인은 남아 있다.
