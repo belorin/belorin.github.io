@@ -16,10 +16,10 @@
     "page": null,
     "type": "booklet_production_cast",
     "production_id": "2025-12-frank-and-stein",
-    "note": "공동제작 출연 명부. 국립극단은 제작 단체 연결용으로, 배우의 소속 단원 여부는 미확인. 공식 홍보 영상에는 Amarbold를 아마르 Amarbold로 병기. 배우별 CHARACTER & CAST / Profile 사진 1차분 10명으로 배역·장르별 약력·수상 이력 증보. 기존 출연 이름은 사용자 검수 완료, 1차 신규 전사는 사용자 재검수 완료. 페이지 번호 미확인. 인터뷰 및 캐릭터 해석은 수집 제외.",
+    "note": "공동제작 출연 명부. 국립극단은 제작 단체 연결용으로, 배우의 소속 단원 여부는 미확인. 공식 홍보 영상에는 Amarbold를 아마르 Amarbold로 병기. 배우별 CHARACTER & CAST / Profile 사진 1차분 10명으로 배역·장르별 약력·수상 이력 증보. 기존 출연 이름은 사용자 검수 완료, 1차 신규 전사는 사용자 재검수 완료. 페이지 번호 미확인. 인터뷰 및 캐릭터 해석은 수집 제외. 2차분 배우 약력 사진 7명 및 이채윤 배역·데뷔작 사용자 전달 1명 증보. 2차 사진 전사는 사용자 검수 대기.",
     "corroboration_url": "https://www.youtube.com/watch?v=PQ-5K3Vo6hU"
   },
-  "transcription_review": "user_reviewed",
+  "transcription_review": "pending",
   "records": [
     {
       "id": "national-theatre-company-korea-frank-and-stein-001",
@@ -557,82 +557,463 @@
     {
       "id": "national-theatre-company-korea-frank-and-stein-011",
       "name": "이채연",
-      "part": "배역 미확인",
+      "part": "소녀 외",
       "role": null,
       "printed_mark": null,
       "category": "actor",
       "person_id": null,
-      "attendance": "unverified"
+      "attendance": "unverified",
+      "role_source": {
+        "label": "프랑크 앤 슈타인 프로그램북 · CHARACTER & CAST / Profile",
+        "page": null
+      },
+      "profile_note": {
+        "source": {
+          "label": "프랑크 앤 슈타인 프로그램북 · CHARACTER & CAST / Profile",
+          "page": null
+        },
+        "transcription_review": "pending",
+        "works": [
+          {
+            "genre": "무용",
+            "title": "사람하다"
+          },
+          {
+            "genre": "무용",
+            "title": "파이브 미-닛 키즈"
+          },
+          {
+            "genre": "무용",
+            "title": "다시 추는 춤, 함께 추는 춤"
+          }
+        ],
+        "awards": [],
+        "affiliations": [],
+        "notes": [],
+        "scope": "프로그램북에 인쇄된 전문 약력. 개별 공연의 날짜·단체 및 실제 출연 여부는 별도 확인 전 미확정."
+      }
     },
     {
       "id": "national-theatre-company-korea-frank-and-stein-012",
       "name": "이채윤",
-      "part": "배역 미확인",
+      "part": "소녀 외",
       "role": null,
       "printed_mark": null,
       "category": "actor",
       "person_id": null,
-      "attendance": "unverified"
+      "attendance": "unverified",
+      "role_source": {
+        "label": "자료 제공자 전달 · 이채윤 배역 및 데뷔작",
+        "page": null
+      },
+      "profile_note": {
+        "source": {
+          "label": "자료 제공자 전달 · 이채윤 배역 및 데뷔작",
+          "page": null
+        },
+        "transcription_review": "user_reviewed",
+        "works": [],
+        "awards": [],
+        "affiliations": [],
+        "notes": [
+          "프랑크 앤 슈타인이 데뷔작이라고 자료 제공자가 전달함. 데뷔 전 활동 내역은 미확인."
+        ],
+        "scope": "자료 제공자 확인; 프로그램북 해당 페이지 직접 전사 아님."
+      }
     },
     {
       "id": "national-theatre-company-korea-frank-and-stein-013",
       "name": "이효성",
-      "part": "배역 미확인",
+      "part": "대장 피조물 외",
       "role": null,
       "printed_mark": null,
       "category": "actor",
       "person_id": null,
-      "attendance": "unverified"
+      "attendance": "unverified",
+      "role_source": {
+        "label": "프랑크 앤 슈타인 프로그램북 · CHARACTER & CAST / Profile",
+        "page": null
+      },
+      "profile_note": {
+        "source": {
+          "label": "프랑크 앤 슈타인 프로그램북 · CHARACTER & CAST / Profile",
+          "page": null
+        },
+        "transcription_review": "pending",
+        "works": [
+          {
+            "genre": "뮤지컬",
+            "title": "전우치"
+          },
+          {
+            "genre": "뮤지컬",
+            "title": "별의전설2"
+          },
+          {
+            "genre": "뮤지컬",
+            "title": "영웅본색"
+          },
+          {
+            "genre": "뮤지컬",
+            "title": "벤허"
+          },
+          {
+            "genre": "무용",
+            "title": "라일락 에피소드"
+          },
+          {
+            "genre": "무용",
+            "title": "아가"
+          },
+          {
+            "genre": "무용",
+            "title": "원(One)"
+          },
+          {
+            "genre": "무용",
+            "title": "인테그랄"
+          },
+          {
+            "genre": "무용",
+            "title": "사랑의 형태"
+          }
+        ],
+        "awards": [],
+        "affiliations": [],
+        "notes": [],
+        "scope": "프로그램북에 인쇄된 전문 약력. 개별 공연의 날짜·단체 및 실제 출연 여부는 별도 확인 전 미확정."
+      }
     },
     {
       "id": "national-theatre-company-korea-frank-and-stein-014",
       "name": "정은재",
-      "part": "배역 미확인",
+      "part": "엘리자베스 엄마 외",
       "role": null,
       "printed_mark": null,
       "category": "actor",
       "person_id": null,
-      "attendance": "unverified"
+      "attendance": "unverified",
+      "role_source": {
+        "label": "프랑크 앤 슈타인 프로그램북 · CHARACTER & CAST / Profile",
+        "page": null
+      },
+      "profile_note": {
+        "source": {
+          "label": "프랑크 앤 슈타인 프로그램북 · CHARACTER & CAST / Profile",
+          "page": null
+        },
+        "transcription_review": "pending",
+        "works": [
+          {
+            "genre": "연극",
+            "title": "비처럼(Comme la pluie)"
+          },
+          {
+            "genre": "연극",
+            "title": "자유수영"
+          },
+          {
+            "genre": "연극",
+            "title": "화목한 수영반 고급스러운 회원님께"
+          },
+          {
+            "genre": "연극",
+            "title": "맥베스"
+          },
+          {
+            "genre": "연극",
+            "title": "=4/3"
+          },
+          {
+            "genre": "연극",
+            "title": "커튼"
+          },
+          {
+            "genre": "연극",
+            "title": "톡"
+          },
+          {
+            "genre": "연극",
+            "title": "그 나쁜 선악과는 어떤 xx가 따먹었을까"
+          },
+          {
+            "genre": "연극",
+            "title": "청년부에 미친 혜인이"
+          },
+          {
+            "genre": "연극",
+            "title": "사라져, 사라지지마"
+          },
+          {
+            "genre": "무용",
+            "title": "피넛버터 아포칼립스"
+          },
+          {
+            "genre": "거리극",
+            "title": "사물들"
+          },
+          {
+            "genre": "거리극",
+            "title": "도시를 틈을 여행하는 환상건축가를 위한 여행서"
+          },
+          {
+            "genre": "거리극",
+            "title": "누군가(Who)"
+          },
+          {
+            "genre": "거리극",
+            "title": "파롤(Parole)"
+          }
+        ],
+        "awards": [],
+        "affiliations": [],
+        "notes": [
+          "=4/3의 기호, 도시를 틈을 여행하는 환상건축가를 위한 여행서의 제목, 마지막 장르 거리극은 사진 굴곡으로 재검수 필요."
+        ],
+        "scope": "프로그램북에 인쇄된 전문 약력. 개별 공연의 날짜·단체 및 실제 출연 여부는 별도 확인 전 미확정."
+      }
     },
     {
       "id": "national-theatre-company-korea-frank-and-stein-015",
       "name": "정현우",
-      "part": "배역 미확인",
+      "part": "박사",
       "role": null,
       "printed_mark": null,
       "category": "actor",
       "person_id": null,
-      "attendance": "unverified"
+      "attendance": "unverified",
+      "role_source": {
+        "label": "프랑크 앤 슈타인 프로그램북 · CHARACTER & CAST / Profile",
+        "page": null
+      },
+      "profile_note": {
+        "source": {
+          "label": "프랑크 앤 슈타인 프로그램북 · CHARACTER & CAST / Profile",
+          "page": null
+        },
+        "transcription_review": "pending",
+        "works": [
+          {
+            "genre": "연극",
+            "title": "내가 광이 날 상인가"
+          },
+          {
+            "genre": "연극",
+            "title": "안녕, 광명"
+          },
+          {
+            "genre": "연극",
+            "title": "적의 화장법"
+          },
+          {
+            "genre": "뮤지컬",
+            "title": "모글리"
+          },
+          {
+            "genre": "뮤지컬",
+            "title": "이상한 나라의 아빠"
+          },
+          {
+            "genre": "뮤지컬",
+            "title": "창업"
+          },
+          {
+            "genre": "음악극",
+            "title": "김덕수전"
+          },
+          {
+            "genre": "무용",
+            "title": "마주하고 마주하니"
+          },
+          {
+            "genre": "무용",
+            "title": "몸의 윤리"
+          },
+          {
+            "genre": "무용",
+            "title": "놀이사용설명법"
+          },
+          {
+            "genre": "무용",
+            "title": "BODY GRADATION"
+          },
+          {
+            "genre": "무용",
+            "title": "BRUSH"
+          }
+        ],
+        "awards": [],
+        "affiliations": [],
+        "notes": [
+          "원본 무용 약력에서 몸의 윤리가 두 번 기재됨; 중복 제목은 한 건으로 기록."
+        ],
+        "scope": "프로그램북에 인쇄된 전문 약력. 개별 공연의 날짜·단체 및 실제 출연 여부는 별도 확인 전 미확정."
+      }
     },
     {
       "id": "national-theatre-company-korea-frank-and-stein-016",
       "name": "조성경",
-      "part": "배역 미확인",
+      "part": "소녀 외",
       "role": null,
       "printed_mark": null,
       "category": "actor",
       "person_id": null,
-      "attendance": "unverified"
+      "attendance": "unverified",
+      "role_source": {
+        "label": "프랑크 앤 슈타인 프로그램북 · CHARACTER & CAST / Profile",
+        "page": null
+      },
+      "profile_note": {
+        "source": {
+          "label": "프랑크 앤 슈타인 프로그램북 · CHARACTER & CAST / Profile",
+          "page": null
+        },
+        "transcription_review": "pending",
+        "works": [
+          {
+            "genre": "연극",
+            "title": "김철관"
+          },
+          {
+            "genre": "연극",
+            "title": "한 여름 밤의 꿈"
+          },
+          {
+            "genre": "연극",
+            "title": "휴먼코메디"
+          },
+          {
+            "genre": "연극",
+            "title": "찌부짜부 친구들"
+          },
+          {
+            "genre": "연극",
+            "title": "보이첵"
+          },
+          {
+            "genre": "연극",
+            "title": "이방인"
+          },
+          {
+            "genre": "연극",
+            "title": "보따리"
+          }
+        ],
+        "awards": [],
+        "affiliations": [],
+        "notes": [
+          "첫 제목 김철관 및 찌부짜부 친구들 표기 재검수 필요."
+        ],
+        "scope": "프로그램북에 인쇄된 전문 약력. 개별 공연의 날짜·단체 및 실제 출연 여부는 별도 확인 전 미확정."
+      }
     },
     {
       "id": "national-theatre-company-korea-frank-and-stein-017",
       "name": "한경수",
-      "part": "배역 미확인",
+      "part": "여자 조수",
       "role": null,
       "printed_mark": null,
       "category": "actor",
       "person_id": null,
-      "attendance": "unverified"
+      "attendance": "unverified",
+      "role_source": {
+        "label": "프랑크 앤 슈타인 프로그램북 · CHARACTER & CAST / Profile",
+        "page": null
+      },
+      "profile_note": {
+        "source": {
+          "label": "프랑크 앤 슈타인 프로그램북 · CHARACTER & CAST / Profile",
+          "page": null
+        },
+        "transcription_review": "pending",
+        "works": [
+          {
+            "genre": "연극",
+            "title": "기형의 즐거움"
+          },
+          {
+            "genre": "연극",
+            "title": "Sayang 사랑"
+          },
+          {
+            "genre": "연극",
+            "title": "What is Thy Bidding"
+          },
+          {
+            "genre": "연극",
+            "title": "Revolutionary Model Play 2.0"
+          },
+          {
+            "genre": "무용",
+            "title": "첫, 디딤"
+          },
+          {
+            "genre": "무용",
+            "title": "Movement X Tech X Sound Lab"
+          },
+          {
+            "genre": "무용",
+            "title": "Interspace"
+          },
+          {
+            "genre": "무용",
+            "title": "Xity"
+          },
+          {
+            "genre": "뮤지컬",
+            "title": "Itsy"
+          }
+        ],
+        "awards": [],
+        "affiliations": [],
+        "notes": [],
+        "scope": "프로그램북에 인쇄된 전문 약력. 개별 공연의 날짜·단체 및 실제 출연 여부는 별도 확인 전 미확정."
+      }
     },
     {
       "id": "national-theatre-company-korea-frank-and-stein-018",
       "name": "황성준",
-      "part": "배역 미확인",
+      "part": "엘리자베스 아빠 외",
       "role": null,
       "printed_mark": null,
       "category": "actor",
       "person_id": null,
-      "attendance": "unverified"
+      "attendance": "unverified",
+      "role_source": {
+        "label": "프랑크 앤 슈타인 프로그램북 · CHARACTER & CAST / Profile",
+        "page": null
+      },
+      "profile_note": {
+        "source": {
+          "label": "프랑크 앤 슈타인 프로그램북 · CHARACTER & CAST / Profile",
+          "page": null
+        },
+        "transcription_review": "pending",
+        "works": [
+          {
+            "genre": "뮤지컬",
+            "title": "링크(R;LINK)"
+          },
+          {
+            "genre": "뮤지컬",
+            "title": "G-SHOW:THE LUNA"
+          },
+          {
+            "genre": "뮤지컬",
+            "title": "SPARKLE"
+          },
+          {
+            "genre": "오페라",
+            "title": "어게인2024투란도트"
+          }
+        ],
+        "awards": [],
+        "affiliations": [],
+        "notes": [
+          "링크(R;LINK) 구두점 재검수 필요."
+        ],
+        "scope": "프로그램북에 인쇄된 전문 약력. 개별 공연의 날짜·단체 및 실제 출연 여부는 별도 확인 전 미확정."
+      }
     },
     {
       "id": "national-theatre-company-korea-frank-and-stein-019",
