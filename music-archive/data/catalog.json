@@ -147,6 +147,16 @@
       "id": "national-theatre-company-korea",
       "name": "국립극단",
       "type": "theatre"
+    },
+    {
+      "id": "theatre-dic",
+      "name": "연극문화공동체 DIC",
+      "type": "theatre"
+    },
+    {
+      "id": "hope-culture-company",
+      "name": "희망문화컴퍼니",
+      "type": "theatre"
     }
   ],
   "concerts": [
@@ -967,6 +977,316 @@
       "source_url": "https://gjart.gwangju.go.kr/ko/cmd.do?bnum=8645&boper=view&opencode=p05074",
       "documentation_note": "공식 일정 및 자료 제공자의 개최 기간 확인. 프로그램북 공통 출연 명부; 개별 회차 실제 출연과 관람 여부는 미확인.",
       "performance_status": "held_user_reported"
+    },
+    {
+      "id": "2026-07-oscar-1",
+      "date": "2026-07-25",
+      "time": "17:00",
+      "title": "오스카와 장미할머니 — 1회차",
+      "genre": "theatre",
+      "production_id": "2026-07-oscar",
+      "session_number": 1,
+      "ensemble_ids": [
+        "gwangju-city-theatre"
+      ],
+      "work_ids": [
+        "oscar-pink-lady"
+      ],
+      "venue": "국립아시아문화전당 예술극장 극장2",
+      "conductor": null,
+      "soloists": null,
+      "duration_minutes": 60,
+      "source_url": "https://gjart.gwangju.go.kr/ko/cmd.do?opencode=p05074",
+      "documentation_note": "ACC 공식 공연 명부. 다른 장소의 동일 출장연극 캐스트 변동 미확인; ACC 회차에만 명부 연결. 순회 일정 7/29 광산문화예술회관, 8/8 북구문화센터, 8/22 서빛마루 문화예술회관은 시간/회차 미확인으로 추가 조사.",
+      "performance_status": "historical_schedule_unverified"
+    },
+    {
+      "id": "2026-07-oscar-2",
+      "date": "2026-08-01",
+      "time": "14:00",
+      "title": "오스카와 장미할머니 — 2회차",
+      "genre": "theatre",
+      "production_id": "2026-07-oscar",
+      "session_number": 2,
+      "ensemble_ids": [
+        "gwangju-city-theatre"
+      ],
+      "work_ids": [
+        "oscar-pink-lady"
+      ],
+      "venue": "광주공연마루",
+      "conductor": null,
+      "soloists": null,
+      "duration_minutes": 60,
+      "source_url": "https://gjart.gwangju.go.kr/ko/cmd.do?opencode=p05074",
+      "documentation_note": "ACC 공식 공연 명부. 다른 장소의 동일 출장연극 캐스트 변동 미확인; ACC 회차에만 명부 연결. 순회 일정 7/29 광산문화예술회관, 8/8 북구문화센터, 8/22 서빛마루 문화예술회관은 시간/회차 미확인으로 추가 조사.",
+      "performance_status": "historical_schedule_unverified"
+    },
+    {
+      "id": "2026-07-oscar-3",
+      "date": "2026-08-01",
+      "time": "17:00",
+      "title": "오스카와 장미할머니 — 3회차",
+      "genre": "theatre",
+      "production_id": "2026-07-oscar",
+      "session_number": 3,
+      "ensemble_ids": [
+        "gwangju-city-theatre"
+      ],
+      "work_ids": [
+        "oscar-pink-lady"
+      ],
+      "venue": "광주공연마루",
+      "conductor": null,
+      "soloists": null,
+      "duration_minutes": 60,
+      "source_url": "https://gjart.gwangju.go.kr/ko/cmd.do?opencode=p05074",
+      "documentation_note": "ACC 공식 공연 명부. 다른 장소의 동일 출장연극 캐스트 변동 미확인; ACC 회차에만 명부 연결. 순회 일정 7/29 광산문화예술회관, 8/8 북구문화센터, 8/22 서빛마루 문화예술회관은 시간/회차 미확인으로 추가 조사.",
+      "performance_status": "historical_schedule_unverified"
+    },
+    {
+      "id": "2026-07-oldman-1",
+      "date": "2026-07-24",
+      "time": "19:30",
+      "title": "올드맨 — 1회차",
+      "genre": "theatre",
+      "production_id": "2026-07-oldman",
+      "session_number": 1,
+      "ensemble_ids": [
+        "hope-culture-company"
+      ],
+      "work_ids": [
+        "old-man-gwangju"
+      ],
+      "venue": "공연일번지",
+      "conductor": null,
+      "soloists": null,
+      "source_url": "https://www.gjcf.or.kr/cf/cultureart/list/calendar/21577/view.do",
+      "documentation_note": "광주일보 예고 출연 명부. 2025년 DIC 공연과 다른 제작 및 캐스트. 2026년 5월 소녀들 약력은 7월 공연 이전이므로 이 회차의 근거가 아님.",
+      "performance_status": "historical_schedule_unverified"
+    },
+    {
+      "id": "2026-07-oldman-2",
+      "date": "2026-07-25",
+      "time": "15:00",
+      "title": "올드맨 — 2회차",
+      "genre": "theatre",
+      "production_id": "2026-07-oldman",
+      "session_number": 2,
+      "ensemble_ids": [
+        "hope-culture-company"
+      ],
+      "work_ids": [
+        "old-man-gwangju"
+      ],
+      "venue": "공연일번지",
+      "conductor": null,
+      "soloists": null,
+      "source_url": "https://www.gjcf.or.kr/cf/cultureart/list/calendar/21577/view.do",
+      "documentation_note": "광주일보 예고 출연 명부. 2025년 DIC 공연과 다른 제작 및 캐스트. 2026년 5월 소녀들 약력은 7월 공연 이전이므로 이 회차의 근거가 아님.",
+      "performance_status": "historical_schedule_unverified"
+    },
+    {
+      "id": "2025-11-woyzeck-1",
+      "date": "2025-11-20",
+      "time": "19:30",
+      "title": "보이체크-1942 — 1회차",
+      "genre": "theatre",
+      "production_id": "2025-11-woyzeck",
+      "session_number": 1,
+      "ensemble_ids": [
+        "gwangju-city-theatre"
+      ],
+      "work_ids": [
+        "woyzeck-1942"
+      ],
+      "venue": "광주예술의전당 소극장",
+      "conductor": null,
+      "soloists": null,
+      "series_number": "제25회",
+      "duration_minutes": 85,
+      "source_url": "https://gjart.gwangju.go.kr/ko/cmd.do?bnum=9408&boper=view&opencode=p05074",
+      "documentation_note": "공식 홍보영상 설명란 11명. 일정·장소는 공식 홈페이지 우선. 배역 및 실제 출연 미확인.",
+      "performance_status": "historical_schedule_unverified"
+    },
+    {
+      "id": "2025-11-woyzeck-2",
+      "date": "2025-11-21",
+      "time": "19:30",
+      "title": "보이체크-1942 — 2회차",
+      "genre": "theatre",
+      "production_id": "2025-11-woyzeck",
+      "session_number": 2,
+      "ensemble_ids": [
+        "gwangju-city-theatre"
+      ],
+      "work_ids": [
+        "woyzeck-1942"
+      ],
+      "venue": "광주예술의전당 소극장",
+      "conductor": null,
+      "soloists": null,
+      "series_number": "제25회",
+      "duration_minutes": 85,
+      "source_url": "https://gjart.gwangju.go.kr/ko/cmd.do?bnum=9408&boper=view&opencode=p05074",
+      "documentation_note": "공식 홍보영상 설명란 11명. 일정·장소는 공식 홈페이지 우선. 배역 및 실제 출연 미확인.",
+      "performance_status": "historical_schedule_unverified"
+    },
+    {
+      "id": "2025-11-woyzeck-3",
+      "date": "2025-11-22",
+      "time": "15:00",
+      "title": "보이체크-1942 — 3회차",
+      "genre": "theatre",
+      "production_id": "2025-11-woyzeck",
+      "session_number": 3,
+      "ensemble_ids": [
+        "gwangju-city-theatre"
+      ],
+      "work_ids": [
+        "woyzeck-1942"
+      ],
+      "venue": "광주예술의전당 소극장",
+      "conductor": null,
+      "soloists": null,
+      "series_number": "제25회",
+      "duration_minutes": 85,
+      "source_url": "https://gjart.gwangju.go.kr/ko/cmd.do?bnum=9408&boper=view&opencode=p05074",
+      "documentation_note": "공식 홍보영상 설명란 11명. 일정·장소는 공식 홈페이지 우선. 배역 및 실제 출연 미확인.",
+      "performance_status": "historical_schedule_unverified"
+    },
+    {
+      "id": "2025-11-woyzeck-4",
+      "date": "2025-11-22",
+      "time": "19:30",
+      "title": "보이체크-1942 — 4회차",
+      "genre": "theatre",
+      "production_id": "2025-11-woyzeck",
+      "session_number": 4,
+      "ensemble_ids": [
+        "gwangju-city-theatre"
+      ],
+      "work_ids": [
+        "woyzeck-1942"
+      ],
+      "venue": "광주예술의전당 소극장",
+      "conductor": null,
+      "soloists": null,
+      "series_number": "제25회",
+      "duration_minutes": 85,
+      "source_url": "https://gjart.gwangju.go.kr/ko/cmd.do?bnum=9408&boper=view&opencode=p05074",
+      "documentation_note": "공식 홍보영상 설명란 11명. 일정·장소는 공식 홈페이지 우선. 배역 및 실제 출연 미확인.",
+      "performance_status": "historical_schedule_unverified"
+    },
+    {
+      "id": "2025-11-oldman-1",
+      "date": "2025-11-13",
+      "time": "19:30",
+      "title": "올드맨 — 1회차",
+      "genre": "theatre",
+      "production_id": "2025-11-oldman",
+      "session_number": 1,
+      "ensemble_ids": [
+        "theatre-dic"
+      ],
+      "work_ids": [
+        "old-man-gwangju"
+      ],
+      "venue": "공연일번지",
+      "conductor": null,
+      "soloists": null,
+      "duration_minutes": 80,
+      "source_url": "https://coldsurf.io/event/%EC%98%AC%EB%93%9C%EB%A7%A8-%EA%B4%91%EC%A3%BC-13th-nov-%EA%B3%B5%EC%97%B0%EC%9D%BC%EB%B2%88%EC%A7%80-%EA%B4%91%EC%A3%BC%EA%B4%91%EC%97%AD%EC%8B%9C-%ED%8B%B0%EC%BC%93",
+      "documentation_note": "2025-11-13~15 공연 기간 확인, 13일 19:30만 개별 시각 확인. 명부는 KOPIS 재제공 자료. 나머지 회차 수 미확인.",
+      "performance_status": "historical_schedule_unverified"
+    },
+    {
+      "id": "2024-04-giant-root-1",
+      "date": "2024-04-25",
+      "time": "19:30",
+      "title": "거대한 뿌리 — 1회차",
+      "genre": "theatre",
+      "production_id": "2024-04-giant-root",
+      "session_number": 1,
+      "ensemble_ids": [
+        "gwangju-city-theatre"
+      ],
+      "work_ids": [
+        "giant-root"
+      ],
+      "venue": "광주예술의전당 소극장",
+      "conductor": null,
+      "soloists": null,
+      "series_number": "제22회",
+      "source_url": "https://gjart.gwangju.go.kr/ko/cmd.do?bnum=7690&boper=view&opencode=p05074",
+      "documentation_note": "공식 일정 확인. 약력상 참여 후보 4명은 별도 후보 장부에만 기록; 해당 제작 출연 명부 미확보.",
+      "performance_status": "historical_schedule_unverified"
+    },
+    {
+      "id": "2024-04-giant-root-2",
+      "date": "2024-04-26",
+      "time": "19:30",
+      "title": "거대한 뿌리 — 2회차",
+      "genre": "theatre",
+      "production_id": "2024-04-giant-root",
+      "session_number": 2,
+      "ensemble_ids": [
+        "gwangju-city-theatre"
+      ],
+      "work_ids": [
+        "giant-root"
+      ],
+      "venue": "광주예술의전당 소극장",
+      "conductor": null,
+      "soloists": null,
+      "series_number": "제22회",
+      "source_url": "https://gjart.gwangju.go.kr/ko/cmd.do?bnum=7690&boper=view&opencode=p05074",
+      "documentation_note": "공식 일정 확인. 약력상 참여 후보 4명은 별도 후보 장부에만 기록; 해당 제작 출연 명부 미확보.",
+      "performance_status": "historical_schedule_unverified"
+    },
+    {
+      "id": "2024-04-giant-root-3",
+      "date": "2024-04-27",
+      "time": "15:00",
+      "title": "거대한 뿌리 — 3회차",
+      "genre": "theatre",
+      "production_id": "2024-04-giant-root",
+      "session_number": 3,
+      "ensemble_ids": [
+        "gwangju-city-theatre"
+      ],
+      "work_ids": [
+        "giant-root"
+      ],
+      "venue": "광주예술의전당 소극장",
+      "conductor": null,
+      "soloists": null,
+      "series_number": "제22회",
+      "source_url": "https://gjart.gwangju.go.kr/ko/cmd.do?bnum=7690&boper=view&opencode=p05074",
+      "documentation_note": "공식 일정 확인. 약력상 참여 후보 4명은 별도 후보 장부에만 기록; 해당 제작 출연 명부 미확보.",
+      "performance_status": "historical_schedule_unverified"
+    },
+    {
+      "id": "2024-04-giant-root-4",
+      "date": "2024-04-27",
+      "time": "19:30",
+      "title": "거대한 뿌리 — 4회차",
+      "genre": "theatre",
+      "production_id": "2024-04-giant-root",
+      "session_number": 4,
+      "ensemble_ids": [
+        "gwangju-city-theatre"
+      ],
+      "work_ids": [
+        "giant-root"
+      ],
+      "venue": "광주예술의전당 소극장",
+      "conductor": null,
+      "soloists": null,
+      "series_number": "제22회",
+      "source_url": "https://gjart.gwangju.go.kr/ko/cmd.do?bnum=7690&boper=view&opencode=p05074",
+      "documentation_note": "공식 일정 확인. 약력상 참여 후보 4명은 별도 후보 장부에만 기록; 해당 제작 출연 명부 미확보.",
+      "performance_status": "historical_schedule_unverified"
     }
   ],
   "works": [
@@ -1033,6 +1353,34 @@
       "author": "몰리에르",
       "composer": null,
       "genre": "theatre"
+    },
+    {
+      "id": "oscar-pink-lady",
+      "title": "오스카와 장미할머니",
+      "author": "에릭 엠마누엘 슈미트",
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "old-man-gwangju",
+      "title": "올드맨",
+      "author": "조수연",
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "woyzeck-1942",
+      "title": "보이체크-1942",
+      "author": "게오르크 뷔히너",
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "giant-root",
+      "title": "거대한 뿌리",
+      "author": "박근형",
+      "composer": null,
+      "genre": "theatre"
     }
   ],
   "roster_ids": [
@@ -1064,7 +1412,11 @@
     "gwangju-city-theatre-hamlet",
     "national-theatre-company-korea-frank-and-stein",
     "gso-2026-11-27",
-    "gwangju-city-theatre-tartuffe"
+    "gwangju-city-theatre-tartuffe",
+    "2026-07-oscar-cast",
+    "2026-07-oldman-cast",
+    "2025-11-woyzeck-cast",
+    "2025-11-oldman-cast"
   ],
   "persons": [],
   "production_credit_ids": [
@@ -1128,5 +1480,197 @@
       ],
       "note": "근속 기간은 전달된 연수 그대로 보존. 입단·상임 전환 정확한 날짜, 퇴임의 행정적 효력일 및 개별 회차 실제 출연 여부는 별도 미확인."
     }
-  ]
+  ],
+  "profile_reverse_index": {
+    "version": 1,
+    "method": "약력 제목에서 과거 제작 탐색. matching_cast는 외부 명부에 이름 기재, 동일인·실제 출연 확정 아님. candidate는 약력과 공연 제목 및 지역의 일치뿐이며 정규 출연 명부에서 제외. chronology_excludes_profile_match는 약력의 작성 시점보다 나중 공연이므로 해당 약력의 출처일 수 없음.",
+    "batches": [
+      {
+        "id": "2026-11-28-hamlet-backfill-01",
+        "source_roster_ids": [
+          "gwangju-city-theatre-hamlet",
+          "gwangju-city-theatre-girls",
+          "gwangju-city-theatre-tartuffe"
+        ],
+        "excluded_roster_ids": [
+          "national-theatre-company-korea-frank-and-stein"
+        ],
+        "productions": [
+          {
+            "production_id": "2026-07-oscar",
+            "title": "오스카와 장미할머니",
+            "schedule_source": "https://gjart.gwangju.go.kr/ko/cmd.do?opencode=p05074",
+            "cast_source": "https://www.acc.go.kr/main/performance.do?PID=0102&action=Read&bnkey=EM_0000009659",
+            "roster_id": "2026-07-oscar-cast",
+            "links": [
+              {
+                "record_id": "gwangju-city-theatre-hamlet-003",
+                "title": "오스카와 장미할머니",
+                "name": "윤미란",
+                "status": "matching_cast",
+                "source_url": "https://www.acc.go.kr/main/performance.do?PID=0102&action=Read&bnkey=EM_0000009659",
+                "target_record_id": "2026-07-oscar-cast-002"
+              },
+              {
+                "record_id": "gwangju-city-theatre-tartuffe-007",
+                "title": "오스카와 장미할머니",
+                "name": "김여름",
+                "status": "chronology_excludes_profile_match",
+                "source_url": "https://www.acc.go.kr/main/performance.do?PID=0102&action=Read&bnkey=EM_0000009659"
+              }
+            ],
+            "note": "ACC 공식 공연 명부. 다른 장소의 동일 출장연극 캐스트 변동 미확인; ACC 회차에만 명부 연결. 순회 일정 7/29 광산문화예술회관, 8/8 북구문화센터, 8/22 서빛마루 문화예술회관은 시간/회차 미확인으로 추가 조사."
+          },
+          {
+            "production_id": "2026-07-oldman",
+            "title": "올드맨",
+            "schedule_source": "https://www.gjcf.or.kr/cf/cultureart/list/calendar/21577/view.do",
+            "cast_source": "https://v.daum.net/v/20260721161121593",
+            "roster_id": "2026-07-oldman-cast",
+            "links": [
+              {
+                "record_id": "gwangju-city-theatre-hamlet-004",
+                "title": "올드맨",
+                "name": "한중곤",
+                "status": "matching_cast",
+                "source_url": "https://v.daum.net/v/20260721161121593",
+                "target_record_id": "2026-07-oldman-cast-001"
+              }
+            ],
+            "note": "광주일보 예고 출연 명부. 2025년 DIC 공연과 다른 제작 및 캐스트. 2026년 5월 소녀들 약력은 7월 공연 이전이므로 이 회차의 근거가 아님."
+          },
+          {
+            "production_id": "2025-11-woyzeck",
+            "title": "보이체크-1942",
+            "schedule_source": "https://gjart.gwangju.go.kr/ko/cmd.do?bnum=9408&boper=view&opencode=p05074",
+            "cast_source": "https://www.youtube.com/watch?v=U2TgJz0AaP4",
+            "roster_id": "2025-11-woyzeck-cast",
+            "links": [
+              {
+                "record_id": "gwangju-city-theatre-hamlet-005",
+                "title": "보이체크",
+                "name": "이명덕",
+                "status": "matching_cast",
+                "source_url": "https://www.youtube.com/watch?v=U2TgJz0AaP4",
+                "target_record_id": "2025-11-woyzeck-cast-003"
+              },
+              {
+                "record_id": "gwangju-city-theatre-hamlet-010",
+                "title": "보이체크",
+                "name": "최이노",
+                "status": "matching_cast",
+                "source_url": "https://www.youtube.com/watch?v=U2TgJz0AaP4",
+                "target_record_id": "2025-11-woyzeck-cast-010"
+              },
+              {
+                "record_id": "gwangju-city-theatre-hamlet-015",
+                "title": "보이체크",
+                "name": "김수옥",
+                "status": "matching_cast",
+                "source_url": "https://www.youtube.com/watch?v=U2TgJz0AaP4",
+                "target_record_id": "2025-11-woyzeck-cast-002"
+              },
+              {
+                "record_id": "gwangju-city-theatre-girls-007",
+                "title": "보이체크1942",
+                "name": "이명덕",
+                "status": "matching_cast",
+                "source_url": "https://www.youtube.com/watch?v=U2TgJz0AaP4",
+                "target_record_id": "2025-11-woyzeck-cast-003"
+              },
+              {
+                "record_id": "gwangju-city-theatre-girls-012",
+                "title": "보이체크1942",
+                "name": "정일행",
+                "status": "matching_cast",
+                "source_url": "https://www.youtube.com/watch?v=U2TgJz0AaP4",
+                "target_record_id": "2025-11-woyzeck-cast-004"
+              }
+            ],
+            "note": "공식 홍보영상 설명란 11명. 일정·장소는 공식 홈페이지 우선. 배역 및 실제 출연 미확인."
+          },
+          {
+            "production_id": "2025-11-oldman",
+            "title": "올드맨",
+            "schedule_source": "https://coldsurf.io/event/%EC%98%AC%EB%93%9C%EB%A7%A8-%EA%B4%91%EC%A3%BC-13th-nov-%EA%B3%B5%EC%97%B0%EC%9D%BC%EB%B2%88%EC%A7%80-%EA%B4%91%EC%A3%BC%EA%B4%91%EC%97%AD%EC%8B%9C-%ED%8B%B0%EC%BC%93",
+            "cast_source": "https://tixkorea.com/product/5845",
+            "roster_id": "2025-11-oldman-cast",
+            "links": [
+              {
+                "record_id": "gwangju-city-theatre-hamlet-004",
+                "title": "올드맨",
+                "name": "한중곤",
+                "status": "matching_cast",
+                "source_url": "https://tixkorea.com/product/5845",
+                "target_record_id": "2025-11-oldman-cast-001"
+              },
+              {
+                "record_id": "gwangju-city-theatre-hamlet-008",
+                "title": "올드맨",
+                "name": "박영국",
+                "status": "matching_cast",
+                "source_url": "https://tixkorea.com/product/5845",
+                "target_record_id": "2025-11-oldman-cast-004"
+              },
+              {
+                "record_id": "gwangju-city-theatre-girls-005",
+                "title": "올드맨",
+                "name": "박영국",
+                "status": "matching_cast",
+                "source_url": "https://tixkorea.com/product/5845",
+                "target_record_id": "2025-11-oldman-cast-004"
+              },
+              {
+                "record_id": "gwangju-city-theatre-girls-015",
+                "title": "올드맨",
+                "name": "한중곤",
+                "status": "matching_cast",
+                "source_url": "https://tixkorea.com/product/5845",
+                "target_record_id": "2025-11-oldman-cast-001"
+              }
+            ],
+            "note": "2025-11-13~15 공연 기간 확인, 13일 19:30만 개별 시각 확인. 명부는 KOPIS 재제공 자료. 나머지 회차 수 미확인."
+          },
+          {
+            "production_id": "2024-04-giant-root",
+            "title": "거대한 뿌리",
+            "schedule_source": "https://gjart.gwangju.go.kr/ko/cmd.do?bnum=7690&boper=view&opencode=p05074",
+            "cast_source": null,
+            "roster_id": null,
+            "links": [
+              {
+                "record_id": "gwangju-city-theatre-hamlet-007",
+                "title": "거대한 뿌리",
+                "name": "이영환",
+                "status": "candidate",
+                "source_url": "https://gjart.gwangju.go.kr/ko/cmd.do?bnum=7690&boper=view&opencode=p05074"
+              },
+              {
+                "record_id": "gwangju-city-theatre-hamlet-009",
+                "title": "거대한 뿌리",
+                "name": "나종근",
+                "status": "candidate",
+                "source_url": "https://gjart.gwangju.go.kr/ko/cmd.do?bnum=7690&boper=view&opencode=p05074"
+              },
+              {
+                "record_id": "gwangju-city-theatre-hamlet-012",
+                "title": "거대한 뿌리",
+                "name": "강현구",
+                "status": "candidate",
+                "source_url": "https://gjart.gwangju.go.kr/ko/cmd.do?bnum=7690&boper=view&opencode=p05074"
+              },
+              {
+                "record_id": "gwangju-city-theatre-hamlet-013",
+                "title": "거대한 뿌리",
+                "name": "채윤정",
+                "status": "candidate",
+                "source_url": "https://gjart.gwangju.go.kr/ko/cmd.do?bnum=7690&boper=view&opencode=p05074"
+              }
+            ],
+            "note": "공식 일정 확인. 약력상 참여 후보 4명은 별도 후보 장부에만 기록; 해당 제작 출연 명부 미확보."
+          }
+        ]
+      }
+    ]
+  }
 }
