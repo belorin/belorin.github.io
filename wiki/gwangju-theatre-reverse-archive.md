@@ -37,31 +37,31 @@
 
 | 조사 차수 | 최초 기록 날짜 | 제작·일정 출처 | 확보 상태 | 약력 연결 수 |
 | --- | --- | --- | --- | ---: |
-| 1 | 2026-07-25 | [오스카와 장미할머니](https://gjart.gwangju.go.kr/ko/cmd.do?opencode=p05074) | [공개 명부](../music-archive/data/rosters/2026-07-oscar-cast.json) | 2 |
-| 1 | 2026-07-24 | [올드맨](https://www.gjcf.or.kr/cf/cultureart/list/calendar/21577/view.do) | [공개 명부](../music-archive/data/rosters/2026-07-oldman-cast.json) | 1 |
-| 1 | 2025-11-20 | [보이체크-1942](https://gjart.gwangju.go.kr/ko/cmd.do?bnum=9408&boper=view&opencode=p05074) | [공개 명부](../music-archive/data/rosters/2025-11-woyzeck-cast.json) | 5 |
-| 1 | 2025-11-13 | [올드맨](https://coldsurf.io/event/%EC%98%AC%EB%93%9C%EB%A7%A8-%EA%B4%91%EC%A3%BC-13th-nov-%EA%B3%B5%EC%97%B0%EC%9D%BC%EB%B2%88%EC%A7%80-%EA%B4%91%EC%A3%BC%EA%B4%91%EC%97%AD%EC%8B%9C-%ED%8B%B0%EC%BC%93) | [공개 명부](../music-archive/data/rosters/2025-11-oldman-cast.json) | 4 |
+| 1 | 2026-07-25 | [오스카와 장미할머니](https://gjart.gwangju.go.kr/ko/cmd.do?opencode=p05074) | [공개 명부](https://github.com/belorin/belorin.github.io/blob/main/music-archive/data/rosters/2026-07-oscar-cast.json) | 2 |
+| 1 | 2026-07-24 | [올드맨](https://www.gjcf.or.kr/cf/cultureart/list/calendar/21577/view.do) | [공개 명부](https://github.com/belorin/belorin.github.io/blob/main/music-archive/data/rosters/2026-07-oldman-cast.json) | 1 |
+| 1 | 2025-11-20 | [보이체크-1942](https://gjart.gwangju.go.kr/ko/cmd.do?bnum=9408&boper=view&opencode=p05074) | [공개 명부](https://github.com/belorin/belorin.github.io/blob/main/music-archive/data/rosters/2025-11-woyzeck-cast.json) | 5 |
+| 1 | 2025-11-13 | [올드맨](https://coldsurf.io/event/%EC%98%AC%EB%93%9C%EB%A7%A8-%EA%B4%91%EC%A3%BC-13th-nov-%EA%B3%B5%EC%97%B0%EC%9D%BC%EB%B2%88%EC%A7%80-%EA%B4%91%EC%A3%BC%EA%B4%91%EC%97%AD%EC%8B%9C-%ED%8B%B0%EC%BC%93) | [공개 명부](https://github.com/belorin/belorin.github.io/blob/main/music-archive/data/rosters/2025-11-oldman-cast.json) | 4 |
 | 1 | 2024-04-25 | [거대한 뿌리](https://gjart.gwangju.go.kr/ko/cmd.do?bnum=7690&boper=view&opencode=p05074) | 후보만 | 4 |
 | 2 | 2025-03-11 | [꽃며느리](https://m.artcnt.co.kr/detail/YynMGG/739383) | 후보만 | 1 |
 | 2 | 2025-03-08 | [용을 잡는 사람들](https://m.artcnt.co.kr/detail/YynMGG/739383) | 후보만 | 1 |
 | 2 | 2025-03-07 | [흑색소음](https://m.artcnt.co.kr/detail/YynMGG/739383) | 후보만 | 3 |
 | 2 | 2025-03-05 | [죄와 벌](https://m.artcnt.co.kr/detail/YynMGG/739383) | 후보만 | 4 |
-| 2 | 2024-10-03 | [오스카와 장미할머니](https://gjart.gwangju.go.kr/ko/cmd.do?bnum=8134&boper=view&opencode=p05074) | [공개 명부](../music-archive/data/rosters/2024-10-oscar-cast.json) | 2 |
+| 2 | 2024-10-03 | [오스카와 장미할머니](https://gjart.gwangju.go.kr/ko/cmd.do?bnum=8134&boper=view&opencode=p05074) | [공개 명부](https://github.com/belorin/belorin.github.io/blob/main/music-archive/data/rosters/2024-10-oscar-cast.json) | 2 |
 | 2 | 2022-04-21 | [모든 군인은 불쌍하다](https://gjart.gwangju.go.kr/ko/cmd.do?bnum=5637&boper=view&opencode=p0101) | 후보만 | 6 |
 | 2 | 2022-03-19 | [순애의 순정이, 없다](https://www.newsis.com/view/NISX20220309_0001787381) | 후보만 | 2 |
-| 2 | 2021-10-09 | [나는 고려인이다](https://www.acc.go.kr/main/performance.do?PID=0102&action=Read&bnkey=EM_0000004589) | [공개 명부](../music-archive/data/rosters/2021-10-koryoin-cast.json) | 1 |
-| 2 | 2018-12-06 | [나의 살던 고향](https://gjart.gwangju.go.kr/ko/cmd.do?opencode=p05074&seyear=2018) | [공개 명부](../music-archive/data/rosters/2018-12-home-cast.json) | 5 |
+| 2 | 2021-10-09 | [나는 고려인이다](https://www.acc.go.kr/main/performance.do?PID=0102&action=Read&bnkey=EM_0000004589) | [공개 명부](https://github.com/belorin/belorin.github.io/blob/main/music-archive/data/rosters/2021-10-koryoin-cast.json) | 1 |
+| 2 | 2018-12-06 | [나의 살던 고향](https://gjart.gwangju.go.kr/ko/cmd.do?opencode=p05074&seyear=2018) | [공개 명부](https://github.com/belorin/belorin.github.io/blob/main/music-archive/data/rosters/2018-12-home-cast.json) | 5 |
 | 2 | 2018-09-06 | [멍키열전](https://gjart.gwangju.go.kr/ko/cmd.do?opencode=p05074&seyear=2018) | 후보만 | 1 |
-| 3 | 2025-12-09 | [시민군 윤상원-님을 위한 행진곡](https://www.mdilbo.com/detail/Sk5YK6/750815) | [공개 명부](../music-archive/data/rosters/2025-12-citizen-yun-cast.json) | 1 |
-| 3 | 2025-06-29 | [리보와 앤](https://gjart.gwangju.go.kr/ko/cmd.do?bnum=9032&boper=view&opencode=p05074) | [공개 명부](../music-archive/data/rosters/2025-06-ribo-cast.json) | 3 |
+| 3 | 2025-12-09 | [시민군 윤상원-님을 위한 행진곡](https://www.mdilbo.com/detail/Sk5YK6/750815) | [공개 명부](https://github.com/belorin/belorin.github.io/blob/main/music-archive/data/rosters/2025-12-citizen-yun-cast.json) | 1 |
+| 3 | 2025-06-29 | [리보와 앤](https://gjart.gwangju.go.kr/ko/cmd.do?bnum=9032&boper=view&opencode=p05074) | [공개 명부](https://github.com/belorin/belorin.github.io/blob/main/music-archive/data/rosters/2025-06-ribo-cast.json) | 3 |
 | 3 | 2023-11-24 | [섬 옆의 섬](https://gjart.gwangju.go.kr/ko/cmd.do?bnum=7329&boper=view&opencode=p05074) | 후보만 | 2 |
 | 3 | 2023-08-18 | [안녕, 프랑켄슈타인](https://gjart.gwangju.go.kr/ko/cmd.do?bnum=6921&boper=view&opencode=p0101) | 후보만 | 3 |
 | 3 | 2023-04-27 | [벚꽃동산](https://gjart.gwangju.go.kr/ko/cmd.do?bnum=6574&boper=view&opencode=p05074) | 후보만 | 6 |
-| 3 | 2022-07-17 | [시간 속 갈매기](https://www.acc.go.kr/main/performance.do?PID=0102&action=Read&bnkey=EM_0000005133) | [공개 명부](../music-archive/data/rosters/2022-07-time-seagull-cast.json) | 1 |
+| 3 | 2022-07-17 | [시간 속 갈매기](https://www.acc.go.kr/main/performance.do?PID=0102&action=Read&bnkey=EM_0000005133) | [공개 명부](https://github.com/belorin/belorin.github.io/blob/main/music-archive/data/rosters/2022-07-time-seagull-cast.json) | 1 |
 | 4 | 2024-11-22 | [양림](https://gjart.gwangju.go.kr/ko/cmd.do?bnum=8343&boper=view&opencode=p05074) | 후보만 | 1 |
-| 4 | 2023-03-03 | [세자매](https://music.dsu.ac.kr/music/index.php?idx=646&mode=view&pCode=MN2000034&pg=4) | [공개 명부](../music-archive/data/rosters/2023-03-three-sisters-cast.json) | 3 |
-| 4 | 2022-09-22 | [한여름밤의 꿈](https://gjart.gwangju.go.kr/ko/cmd.do?bnum=6050&boper=view&opencode=p0101) | [공개 명부](../music-archive/data/rosters/2022-09-midsummer-cast.json) | 4 |
-| 4 | 2017-04-14 | [맥베스 411](https://www.acc.go.kr/main/performance.do?PID=0102&action=Read&bnkey=EM_0000001299) | [공개 명부](../music-archive/data/rosters/2017-04-macbeth411-cast.json) | 2 |
+| 4 | 2023-03-03 | [세자매](https://music.dsu.ac.kr/music/index.php?idx=646&mode=view&pCode=MN2000034&pg=4) | [공개 명부](https://github.com/belorin/belorin.github.io/blob/main/music-archive/data/rosters/2023-03-three-sisters-cast.json) | 3 |
+| 4 | 2022-09-22 | [한여름밤의 꿈](https://gjart.gwangju.go.kr/ko/cmd.do?bnum=6050&boper=view&opencode=p0101) | [공개 명부](https://github.com/belorin/belorin.github.io/blob/main/music-archive/data/rosters/2022-09-midsummer-cast.json) | 4 |
+| 4 | 2017-04-14 | [맥베스 411](https://www.acc.go.kr/main/performance.do?PID=0102&action=Read&bnkey=EM_0000001299) | [공개 명부](https://github.com/belorin/belorin.github.io/blob/main/music-archive/data/rosters/2017-04-macbeth411-cast.json) | 2 |
 
 공연 기간만 확보한 조사 후보:
 
@@ -74,7 +74,7 @@
 | [늙은 부부 이야기](https://mobile.newsis.com/view/NISX20211020_0001620290) | 2021-12-02~2021-12-04 | 한중곤 |
 | [세자매](https://www.newsis.com/view/NISX20191112_0000827283) | 2019-11-21~2019-11-23 | 최진영·조홍일·김수옥·박영국·이종경·양선영·조유진 |
 
-《거대한 뿌리》는 이영환·나종근·강현구·채윤정 약력에서 발견되었으며 김민성·정유정의 예매정보 재제공 개인 페이지도 추가 탐색 단서다. 직접 명부를 찾기 전까지는 후보로만 남는다. 2024년 《오스카와 장미할머니》 순회 일정은 4차에서 10월 5·7·8일을 보충했지만 기존 명부를 다른 회차에 자동 복제하지 않았다. 각 제작의 구체적 날짜·회차·명부·출처 및 불확실성은 [정본 catalog.json](../music-archive/data/catalog.json)과 명부 파일에 있다. 위 표는 2026-11-29 시점의 탐색 지도이며 정본의 대체물이 아니다.
+《거대한 뿌리》는 이영환·나종근·강현구·채윤정 약력에서 발견되었으며 김민성·정유정의 예매정보 재제공 개인 페이지도 추가 탐색 단서다. 직접 명부를 찾기 전까지는 후보로만 남는다. 2024년 《오스카와 장미할머니》 순회 일정은 4차에서 10월 5·7·8일을 보충했지만 기존 명부를 다른 회차에 자동 복제하지 않았다. 각 제작의 구체적 날짜·회차·명부·출처 및 불확실성은 [정본 catalog.json](https://github.com/belorin/belorin.github.io/blob/main/music-archive/data/catalog.json)과 명부 파일에 있다. 위 표는 2026-11-29 시점의 탐색 지도이며 정본의 대체물이 아니다.
 
 ## 반복 제작과 인력 이동의 사례
 
