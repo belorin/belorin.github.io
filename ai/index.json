@@ -6,7 +6,7 @@
     "wiki/manifest.json",
     "wiki/relations.json"
   ],
-  "document_count": 240,
+  "document_count": 243,
   "documents": [
     {
       "id": "living-notes",
@@ -3411,12 +3411,13 @@
       "published": true,
       "review_state": "needs_review",
       "review_label": "프로젝트 설계·예시 판독 검토 필요",
-      "last_updated_on": "2026-10-25",
-      "last_enriched_on": "2026-10-25",
+      "last_updated_on": "2026-11-29",
+      "last_enriched_on": "2026-11-29",
       "last_enriched_note": "explicitly_recorded",
       "related_ids": [
         "book-preview-credit-sourcing",
-        "korea-personal-data-lifecycle"
+        "korea-personal-data-lifecycle",
+        "gwangju-theatre-reverse-archive"
       ],
       "markdown_url": "https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/credit-observation-archive.md",
       "github_url": "https://github.com/belorin/belorin.github.io/blob/main/wiki/credit-observation-archive.md",
@@ -8191,13 +8192,14 @@
       "published": true,
       "review_state": "needs_review",
       "review_label": "2026년 후반 시즌 명부 · Nordic Echo 공연 기록 추가",
-      "last_updated_on": "2026-11-26",
-      "last_enriched_on": "2026-11-26",
+      "last_updated_on": "2026-11-29",
+      "last_enriched_on": "2026-11-29",
       "last_enriched_note": "explicitly_recorded",
       "related_ids": [
         "korean-orchestras-repertoire-2026",
         "orchestra-halls-seasons",
-        "camerata-jeonnam-roster"
+        "camerata-jeonnam-roster",
+        "gwangju-theatre-reverse-archive"
       ],
       "markdown_url": "https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/gwangju-symphony-roster.md",
       "github_url": "https://github.com/belorin/belorin.github.io/blob/main/wiki/gwangju-symphony-roster.md",
@@ -8477,6 +8479,102 @@
       "github_url": "https://github.com/belorin/belorin.github.io/blob/main/wiki/ai-income-field-guide.md",
       "page_url": "https://belorin.github.io/notes/ai-income-field-guide/",
       "app_url": "https://belorin.github.io/#ai-income-field-guide"
+    },
+    {
+      "id": "gwangju-theatre-reverse-archive",
+      "title": "광주·전남 공연예술 아카이브: 약력 역색인과 제작 관계망",
+      "aliases": [
+        "약력 역색인",
+        "광주 연극 아카이브",
+        "공연 제작 관계망"
+      ],
+      "category": "기술·지식 아카이브",
+      "tags": [
+        "공연예술",
+        "연극",
+        "프로그램북",
+        "역추적",
+        "데이터베이스"
+      ],
+      "summary": "연극 약력에서 과거 공연·명부를 발견하는 순환 수집, 네 차례 역추적의 실제 성과, 국내외 아카이브 비교와 장르별 연구 구조 및 구현·검증.",
+      "published": true,
+      "review_state": "needs_review",
+      "review_label": "독립 원고 · 내부 총합",
+      "last_updated_on": "2026-11-29",
+      "last_enriched_on": "2026-11-29",
+      "last_enriched_note": "explicitly_recorded",
+      "related_ids": [
+        "credit-observation-archive",
+        "gwangju-symphony-roster",
+        "gwangju-city-theatre-institutional-history",
+        "gwangju-performance-archive-memo"
+      ],
+      "markdown_url": "https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/gwangju-theatre-reverse-archive.md",
+      "github_url": "https://github.com/belorin/belorin.github.io/blob/main/wiki/gwangju-theatre-reverse-archive.md",
+      "page_url": "https://belorin.github.io/notes/gwangju-theatre-reverse-archive/",
+      "app_url": "https://belorin.github.io/#gwangju-theatre-reverse-archive"
+    },
+    {
+      "id": "gwangju-city-theatre-institutional-history",
+      "title": "광주시립극단의 제도사: 해단, 재창단, 객원 제작과 경력의 지속성",
+      "aliases": [
+        "광주시립극단 역사",
+        "광주 연극사 조사",
+        "1988 광주시립극단 해단"
+      ],
+      "category": "문화와 역사",
+      "tags": [
+        "광주시립극단",
+        "연극사",
+        "객원",
+        "공공예술",
+        "노동"
+      ],
+      "summary": "1988년 해단의 기록 단서, 2012년 재창단 이후 객원 제작제와 감독 임기, 정기공연 연보, 분쟁 이후 경력을 관측하는 연구 문제.",
+      "published": true,
+      "review_state": "needs_review",
+      "review_label": "독립 원고 · 내부 총합",
+      "last_updated_on": "2026-11-29",
+      "last_enriched_on": "2026-11-29",
+      "last_enriched_note": "explicitly_recorded",
+      "related_ids": [
+        "gwangju-theatre-reverse-archive",
+        "gwangju-performance-archive-memo"
+      ],
+      "markdown_url": "https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/gwangju-city-theatre-institutional-history.md",
+      "github_url": "https://github.com/belorin/belorin.github.io/blob/main/wiki/gwangju-city-theatre-institutional-history.md",
+      "page_url": "https://belorin.github.io/notes/gwangju-city-theatre-institutional-history/",
+      "app_url": "https://belorin.github.io/#gwangju-city-theatre-institutional-history"
+    },
+    {
+      "id": "gwangju-performance-archive-memo",
+      "title": "공연예술 아카이브 — 다음 작업 메모",
+      "aliases": [
+        "공연예술 작업 메모",
+        "연극 아카이브 다음 작업"
+      ],
+      "category": "운영",
+      "tags": [
+        "공연예술",
+        "작업 메모",
+        "역추적",
+        "개발"
+      ],
+      "summary": "현행 DB와 검증 상태, 다음 역추적 대상, 전자 프로그램북·KOPIS 수집 및 장르별 개발의 간결한 재개 지침.",
+      "published": true,
+      "review_state": "needs_review",
+      "review_label": "갱신형 작업 메모",
+      "last_updated_on": "2026-11-29",
+      "last_enriched_on": "2026-11-29",
+      "last_enriched_note": "explicitly_recorded",
+      "related_ids": [
+        "gwangju-theatre-reverse-archive",
+        "gwangju-city-theatre-institutional-history"
+      ],
+      "markdown_url": "https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/gwangju-performance-archive-memo.md",
+      "github_url": "https://github.com/belorin/belorin.github.io/blob/main/wiki/gwangju-performance-archive-memo.md",
+      "page_url": "https://belorin.github.io/notes/gwangju-performance-archive-memo/",
+      "app_url": "https://belorin.github.io/#gwangju-performance-archive-memo"
     }
   ]
 }

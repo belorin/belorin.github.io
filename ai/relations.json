@@ -15,7 +15,7 @@
     "wiki/manifest.json",
     "wiki/relations.json"
   ],
-  "edge_count": 923,
+  "edge_count": 933,
   "edges": [
     {
       "from": "living-notes",
@@ -2462,6 +2462,12 @@
     {
       "from": "credit-observation-archive",
       "to": "korea-personal-data-lifecycle",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "credit-observation-archive",
+      "to": "gwangju-theatre-reverse-archive",
       "type": "related_to",
       "basis": "manifest.related"
     },
@@ -5088,6 +5094,12 @@
       "basis": "manifest.related"
     },
     {
+      "from": "gwangju-symphony-roster",
+      "to": "gwangju-theatre-reverse-archive",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
       "from": "camerata-jeonnam-roster",
       "to": "gwangju-symphony-roster",
       "type": "related_to",
@@ -5270,6 +5282,54 @@
     {
       "from": "ai-income-field-guide",
       "to": "agent-market-discovery-observatory",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "gwangju-theatre-reverse-archive",
+      "to": "credit-observation-archive",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "gwangju-theatre-reverse-archive",
+      "to": "gwangju-symphony-roster",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "gwangju-theatre-reverse-archive",
+      "to": "gwangju-city-theatre-institutional-history",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "gwangju-theatre-reverse-archive",
+      "to": "gwangju-performance-archive-memo",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "gwangju-city-theatre-institutional-history",
+      "to": "gwangju-theatre-reverse-archive",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "gwangju-city-theatre-institutional-history",
+      "to": "gwangju-performance-archive-memo",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "gwangju-performance-archive-memo",
+      "to": "gwangju-theatre-reverse-archive",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "gwangju-performance-archive-memo",
+      "to": "gwangju-city-theatre-institutional-history",
       "type": "related_to",
       "basis": "manifest.related"
     },

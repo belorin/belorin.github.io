@@ -25,6 +25,9 @@
 - **[GPT 위키 제0호기: 대화 내보내기에서 지속 집필의 기억 장치로](wiki/gpt-wiki-zero-prototype.md)** · 별칭: GPT 위키 제로호기, GPT 위키 0호기, GPT 위키 초기 구상, ChatGPT 내보내기 위키, GPT 기억 위키 · 수정: 2026-11-02 · 검토: 초기 구상·구현 기록 아님
   - ChatGPT 내보내기와 Codex를 출발점으로, 원본·대화별 변환본·지식 정본의 분리, canon·결정 장부·문맥 묶음·미정 설정 관리, GPT 접근 경로와 집필-승인-증보 순환을 설계한 선행 구상.
   - [문서 페이지](https://belorin.github.io/notes/gpt-wiki-zero-prototype/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/gpt-wiki-zero-prototype.md)
+- **[공연예술 아카이브 — 다음 작업 메모](wiki/gwangju-performance-archive-memo.md)** · 별칭: 공연예술 작업 메모, 연극 아카이브 다음 작업 · 수정: 2026-11-29 · 검토: 갱신형 작업 메모
+  - 현행 DB와 검증 상태, 다음 역추적 대상, 전자 프로그램북·KOPIS 수집 및 장르별 개발의 간결한 재개 지침.
+  - [문서 페이지](https://belorin.github.io/notes/gwangju-performance-archive-memo/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/gwangju-performance-archive-memo.md)
 
 ## 질문
 
@@ -148,7 +151,7 @@
 - **[살아 있는 작곡가의 22.5%: 2026년 가을 오케스트라 통계와 재연의 제도](wiki/orchestra-repertoire-repeat-performance-autumn-2026.md)** · 별칭: 2026년 가을 미국 오케스트라 통계, 현대음악의 재연 컨소시엄 · 수정: 2026-11-10 · 검토: 2026년 가을 후속 조사
   - 10월 공개된 미국 오케스트라 보고서에서 생존 작곡가 비중과 내부 구성의 차이를 읽고, Toulmin 신규 위촉 컨소시엄과 지역 재연 사례를 작품의 생애라는 질문에 연결한다.
   - [문서 페이지](https://belorin.github.io/notes/orchestra-repertoire-repeat-performance-autumn-2026/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/orchestra-repertoire-repeat-performance-autumn-2026.md)
-- **[광주시립교향악단 단원 명부와 공연 참여 기록](wiki/gwangju-symphony-roster.md)** · 별칭: 광주시향 단원 명단, 광주시립교향악단 참여자 아카이브 · 수정: 2026-11-26 · 검토: 2026년 후반 시즌 명부 · Nordic Echo 공연 기록 추가
+- **[광주시립교향악단 단원 명부와 공연 참여 기록](wiki/gwangju-symphony-roster.md)** · 별칭: 광주시향 단원 명단, 광주시립교향악단 참여자 아카이브 · 수정: 2026-11-29 · 검토: 2026년 후반 시즌 명부 · Nordic Echo 공연 기록 추가
   - 광주시립교향악단 2026년 후반 시즌 74명 명부와 10월 23일 Nordic Echo 공연 명부(연주자 85명, 객원 표시 17명)를 비교하고 공연별·시즌별 변화를 축적한다.
   - [문서 페이지](https://belorin.github.io/notes/gwangju-symphony-roster/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/gwangju-symphony-roster.md)
 - **[카메라타전남 공연 참여 기록](wiki/camerata-jeonnam-roster.md)** · 별칭: 카메라타 전남 연주자 명단 · 수정: 2026-11-26 · 검토: 2026-11-06 베토벤 교향곡 제9번 · 관현악 및 합동 합창 명부
@@ -433,6 +436,9 @@
 - **[비엔날레의 평가자는 누구인가: 2026년 가을 비평과 관객상, 폐막 프로그램](wiki/venice-biennale-autumn-criticism-2026.md)** · 별칭: 2026 베니스 비엔날레 가을 후속, Visitors Lions와 폐막 Assembly · 수정: 2026-11-10 · 검토: 2026년 가을 후속 조사
   - 9~10월의 베니스 비엔날레 비평, 관객상 투표 조건과 11월 9일 발표된 폐막 프로그램을 대조해 평가 주체·국가관의 대표성·작가 조직의 지속성을 살핀다.
   - [문서 페이지](https://belorin.github.io/notes/venice-biennale-autumn-criticism-2026/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/venice-biennale-autumn-criticism-2026.md)
+- **[광주시립극단의 제도사: 해단, 재창단, 객원 제작과 경력의 지속성](wiki/gwangju-city-theatre-institutional-history.md)** · 별칭: 광주시립극단 역사, 광주 연극사 조사, 1988 광주시립극단 해단 · 수정: 2026-11-29 · 검토: 독립 원고 · 내부 총합
+  - 1988년 해단의 기록 단서, 2012년 재창단 이후 객원 제작제와 감독 임기, 정기공연 연보, 분쟁 이후 경력을 관측하는 연구 문제.
+  - [문서 페이지](https://belorin.github.io/notes/gwangju-city-theatre-institutional-history/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/gwangju-city-theatre-institutional-history.md)
 
 ## 언어
 
@@ -646,7 +652,7 @@
 
 ## 기술·지식 아카이브
 
-- **[이름의 출현을 기록하는 크레딧 아카이브: 판권면·스탭롤·인사발령](wiki/credit-observation-archive.md)** · 별칭: 크레딧 지도, 이름 관찰 DB, 출현 기록 DB, 크레딧 아카이브 · 수정: 2026-10-25 · 검토: 프로젝트 설계·예시 판독 검토 필요
+- **[이름의 출현을 기록하는 크레딧 아카이브: 판권면·스탭롤·인사발령](wiki/credit-observation-archive.md)** · 별칭: 크레딧 지도, 이름 관찰 DB, 출현 기록 DB, 크레딧 아카이브 · 수정: 2026-11-29 · 검토: 프로젝트 설계·예시 판독 검토 필요
   - 책 판권면과 영화·예능 스탭롤, 공공 인사기록을 출현 로그로 저장하고 동명이인 인물 후보와 원문 크레딧을 구별하는 데이터 모델·단계별 수집·검수 및 공개 정책.
   - [문서 페이지](https://belorin.github.io/notes/credit-observation-archive/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/credit-observation-archive.md)
 - **[온라인 서점 미리보기와 판권면 수집: 기술적 가능성과 허용 범위](wiki/book-preview-credit-sourcing.md)** · 별칭: 미리보기 크롤링, 판권면 OCR, 서점 도서정보 API · 수정: 2026-10-25 · 검토: 자료 수집 설계·서비스별 조건 미검증
@@ -679,6 +685,9 @@
 - **[실제 1원 수익 실험: AI 소액 의뢰 탐색·수행 운영 지침](wiki/ai-income-field-guide.md)** · 별칭: 1원 수익 실험, AI 돈 벌기 운영 지침, 모험가 길드 의뢰 탐색 · 수정: 2026-11-28 · 검토: 독립 원고 · 내부 총합
   - 소액 실수익 실험에서 기존 실패를 반복하지 않도록 시장별 장애물, 후보 평가, 실행 절차와 증빙 장부를 제시한다.
   - [문서 페이지](https://belorin.github.io/notes/ai-income-field-guide/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/ai-income-field-guide.md)
+- **[광주·전남 공연예술 아카이브: 약력 역색인과 제작 관계망](wiki/gwangju-theatre-reverse-archive.md)** · 별칭: 약력 역색인, 광주 연극 아카이브, 공연 제작 관계망 · 수정: 2026-11-29 · 검토: 독립 원고 · 내부 총합
+  - 연극 약력에서 과거 공연·명부를 발견하는 순환 수집, 네 차례 역추적의 실제 성과, 국내외 아카이브 비교와 장르별 연구 구조 및 구현·검증.
+  - [문서 페이지](https://belorin.github.io/notes/gwangju-theatre-reverse-archive/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/gwangju-theatre-reverse-archive.md)
 
 ## 생명과학
 

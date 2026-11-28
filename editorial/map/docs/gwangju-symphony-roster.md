@@ -2,12 +2,12 @@
 
 > 자동 생성 문서 카드. 직접 수정하지 않는다. 판단은 반드시 아래 원고의 해당 절 본문을 읽고 한다.
 
-- id: `gwangju-symphony-roster` · 분류: 음악 · 공개 · 원고: [wiki/gwangju-symphony-roster.md](../../../wiki/gwangju-symphony-roster.md) · 4,444자 · 절 16개
+- id: `gwangju-symphony-roster` · 분류: 음악 · 공개 · 원고: [wiki/gwangju-symphony-roster.md](../../../wiki/gwangju-symphony-roster.md) · 4,730자 · 절 17개
 - 별칭: 광주시향 단원 명단, 광주시립교향악단 참여자 아카이브
 - 요약: 광주시립교향악단 2026년 후반 시즌 74명 명부와 10월 23일 Nordic Echo 공연 명부(연주자 85명, 객원 표시 17명)를 비교하고 공연별·시즌별 변화를 축적한다.
 - 태그: 광주시향, 광주시립교향악단, 단원 명부, 공연 참여, 2026 시즌
-- 수정일: 2026-11-26 · 실제 증보일: 2026-11-26 · 검토: needs_review
-- 관련 문서: `korean-orchestras-repertoire-2026`, `orchestra-halls-seasons`, `camerata-jeonnam-roster`
+- 수정일: 2026-11-29 · 실제 증보일: 2026-11-29 · 검토: needs_review
+- 관련 문서: `korean-orchestras-repertoire-2026`, `orchestra-halls-seasons`, `camerata-jeonnam-roster`, `gwangju-theatre-reverse-archive`
 
 ## 절 목차
 
@@ -29,7 +29,8 @@
     - 후반 시즌 명부와 비교 · L118–149 · 1,053자 · `5c43f109` — (표)
     - 다른 지역 악단과의 교차 기록 · L151–153 · 190자 · `73b6f2d3` — 2026-11-06 카메라타전남의 베토벤 교향곡 제9번 공연 책자에도 박우정(제1바이올린), 박채빈(비올라), 하민중(트럼펫)이 같은 이름·파트로 기재되어 있다.
 - 시즌별 구성 변화 · L155–157 · 186자 · `438ab23e` — 2026년 후반 시즌 명부를 최초 기준점으로 보존한다.
-- 관련 문서 · L159–163 · 167자 · `89558e4c` — 한국 교향악단의 2026년 레퍼토리
+- 장르별 연구와 통합 아카이브 · L159–161 · 264자 · `0f456fbc` — 시즌별 단원 스냅샷은 조직의 변화를 관측하는 자료다.
+- 관련 문서 · L163–167 · 167자 · `89558e4c` — 한국 교향악단의 2026년 레퍼토리
 
 ## 장부에 기록된 반영 지식
 
@@ -45,3 +46,5 @@
   - 후반 시즌 명부와 Nordic Echo 공연 명부 인원 및 직책 차이 · `ing-20261126-gso-nordic-echo`
 - **다른 지역 악단과의 교차 기록**
   - 광주시향 Nordic Echo와 카메라타전남 명부의 이름·파트 일치 사례 · `ing-20261126-camerata-jeonnam-beethoven9`
+- **장르별 연구와 통합 아카이브**
+  - 시즌 스냅샷과 연극 제작 추적의 공통 기반 · `ing-20261129-gwangju-performing-arts-reverse`
