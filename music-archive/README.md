@@ -86,3 +86,7 @@ python3 music-archive/export_sqlite.py /tmp/music-archive-new.sqlite
 ## 공연장 레지스트리 (v0.6)
 
 catalog.venues는 공간의 안정 ID와 parent_id, kind, aliases, name_history, address, latitude/longitude, opened_on/closed_on(정밀도 YYYY-MM-DD 또는 YYYY-MM 등 확인된 범위), seat_capacity, sources를 보존한다. concert.venue는 역사적 원문 표기(누락 시 확인된 출처로 보완), venue_ids는 실제 장소 객체 배열이다. 여러 공간을 명시한 공연은 복수 연결하되 상위 공간 집계는 공연 ID 기준 중복 제거한다. 세부 홀이 불명확하면 시설 수준으로만 연결하고 추정하지 않는다. 빈 venue_ids는 미기재 또는 미연결로 허용하며 검증 가능한 공개 공연 출처를 우선 검색하고 venue_source에 기록한다. 신규 장소는 기존 별칭/주소/연혁과 대조한 뒤 안정 ID를 등록한다. 폐관·명칭 변경 시 기존 ID와 공연 표기를 유지한다. 좌표·객석·개폐관 시기 등은 근거가 없으면 null; 현재 수용 규모를 과거에 소급하지 않는다. 공연장 연구실(venues/) 및 SQLite venue, venue_alias, venue_name_history, concert_venue에서 조회한다. validate.mjs와 test-venues.mjs로 참조·별칭·상위 시설 순환 및 다중 공간 집계를 검증한다.
+
+### 공간 동일성 원칙
+
+공간 동일성은 물리적 공연 공간의 연속성을 기준으로 한다. 명칭·운영 주체 변경, 개보수·증축·재개관 및 객석 규모 변경만으로 새로운 ID를 만들지 않는다. 연혁과 시점별 시설 정보로 기록한다. 같은 물리 공간의 중복 ID는 기존 대표 ID로 연결을 이관하고 merged_ids에 이전 ID를 보존한다. 회관명과 공연장명이 단일 공연 공간을 가리키는 것이 확인되면 통합한다. 같은 시설 안에서도 실제로 다른 무대(대극장/소극장 등)는 별도 ID로 유지한다. 불명확한 경우 근거 확보 전 병합하지 않는다.
