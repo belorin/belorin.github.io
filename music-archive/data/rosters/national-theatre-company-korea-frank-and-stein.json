@@ -16,7 +16,7 @@
     "page": null,
     "type": "booklet_production_cast",
     "production_id": "2025-12-frank-and-stein",
-    "note": "공동제작 출연 명부. 국립극단은 제작 단체 연결용으로, 배우의 소속 단원 여부는 미확인. 공식 홍보 영상에는 Amarbold를 아마르 Amarbold로 병기. 배우별 CHARACTER & CAST / Profile 사진 1차분 10명으로 배역·장르별 약력·수상 이력 증보. 기존 출연 이름은 사용자 검수 완료, 1차 신규 전사는 사용자 재검수 완료. 페이지 번호 미확인. 인터뷰 및 캐릭터 해석은 수집 제외. 2차분 배우 약력 사진 7명 및 이채윤 배역·데뷔작 사용자 전달 1명 증보. 2차 사진 전사는 사용자 검수 완료.",
+    "note": "공동제작 출연 명부. 국립극단은 제작 단체 연결용으로, 배우의 소속 단원 여부는 미확인. 공식 홍보 영상에는 Amarbold를 아마르 Amarbold로 병기. 배우별 CHARACTER & CAST / Profile 사진 1차분 10명으로 배역·장르별 약력·수상 이력 증보. 기존 출연 이름은 사용자 검수 완료, 1차 신규 전사는 사용자 재검수 완료. 페이지 번호 미확인. 인터뷰 및 캐릭터 해석은 수집 제외. 2차분 배우 약력 사진 7명 및 이채윤 배역·데뷔작 사용자 전달 1명 증보. 2차 사진 전사는 사용자 검수 완료. 남긍호는 CREDIT 출연란에 기재된 각색·연출 겸임자로, 배역·실제 출연은 별도 미확인(출연 분류 검토 중).",
     "corroboration_url": "https://www.youtube.com/watch?v=PQ-5K3Vo6hU"
   },
   "transcription_review": "user_reviewed",
@@ -285,7 +285,17 @@
       "printed_mark": null,
       "category": "actor",
       "person_id": null,
-      "attendance": "unverified"
+      "attendance": "unverified",
+      "role_source": {
+        "label": "프랑크 앤 슈타인 프로그램북 · CREDIT 출연란",
+        "page": null
+      },
+      "transcription_note": "총괄 크레딧 출연란에 인쇄되어 있으나 각색·연출도 담당. 배우별 약력 18명 확보분과 별개로 취급. 자료 제공자가 출연 분류에 의문을 제기함. 2025-11-05 공연 예고에는 오디션 선발 배우 18명이라고 기재되어 있으며, 남긍호의 배역 및 실제 출연은 미확인. 인쇄 명부에서 삭제하지 않고 출연 집계 해석 시 별도 구분.",
+      "cast_review": {
+        "status": "unresolved",
+        "source_url": "https://www.newdaily.co.kr/site/data/html/2025/11/05/2025110500125.html",
+        "note": "공연 예고의 오디션 선발 18명과 프로그램북 인쇄 출연 19명은 구별. 실제 출연 여부 확정 전."
+      }
     },
     {
       "id": "national-theatre-company-korea-frank-and-stein-006",
