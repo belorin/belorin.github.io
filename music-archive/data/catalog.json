@@ -178,6 +178,16 @@
       "name": "나는 고려인이다 공연 출연진",
       "type": "project_cast",
       "note": "2021 ACC 공식 출연 명단의 프로젝트 단위 그룹. 고정 단체·개별 소속을 의미하지 않음."
+    },
+    {
+      "id": "singing-art-research",
+      "name": "가창의예술연구회",
+      "type": "musical"
+    },
+    {
+      "id": "dongshin-musical",
+      "name": "동신대학교 뮤지컬 실용음악학과",
+      "type": "university_theatre"
     }
   ],
   "concerts": [
@@ -1726,6 +1736,462 @@
       "source_url": "https://gjart.gwangju.go.kr/ko/cmd.do?opencode=p05074&seyear=2018",
       "documentation_note": "공식 일정 4회. 정일행 약력의 해당 제목은 기존 전사 재판독 표시 있어 후보 유지.",
       "performance_status": "historical_schedule_unverified"
+    },
+    {
+      "id": "2025-12-citizen-yun-1",
+      "date": "2025-12-09",
+      "time": "19:30",
+      "title": "시민군 윤상원-님을 위한 행진곡 — 1회차",
+      "genre": "musical",
+      "production_id": "2025-12-citizen-yun",
+      "session_number": 1,
+      "ensemble_ids": [
+        "singing-art-research"
+      ],
+      "work_ids": [
+        "citizen-yun-musical"
+      ],
+      "venue": "서빛마루문화예술회관",
+      "conductor": null,
+      "soloists": null,
+      "source_url": "https://www.mdilbo.com/detail/Sk5YK6/750815",
+      "documentation_note": "2025-12-08 무등일보 예고. 7명 실명 기재, '등' 표현으로 전체 명부는 미확보. 햄릿 약력은 연극으로 분류했으나 기사는 창작뮤지컬로 분류. 작품 동일성은 후보이며 날짜·이름이 일치하는 공개 출연 정보는 별도로 보존.",
+      "performance_status": "historical_schedule_unverified"
+    },
+    {
+      "id": "2025-12-citizen-yun-2",
+      "date": "2025-12-10",
+      "time": "19:30",
+      "title": "시민군 윤상원-님을 위한 행진곡 — 2회차",
+      "genre": "musical",
+      "production_id": "2025-12-citizen-yun",
+      "session_number": 2,
+      "ensemble_ids": [
+        "singing-art-research"
+      ],
+      "work_ids": [
+        "citizen-yun-musical"
+      ],
+      "venue": "서빛마루문화예술회관",
+      "conductor": null,
+      "soloists": null,
+      "source_url": "https://www.mdilbo.com/detail/Sk5YK6/750815",
+      "documentation_note": "2025-12-08 무등일보 예고. 7명 실명 기재, '등' 표현으로 전체 명부는 미확보. 햄릿 약력은 연극으로 분류했으나 기사는 창작뮤지컬로 분류. 작품 동일성은 후보이며 날짜·이름이 일치하는 공개 출연 정보는 별도로 보존.",
+      "performance_status": "historical_schedule_unverified"
+    },
+    {
+      "id": "2025-06-ribo-1",
+      "date": "2025-06-29",
+      "time": "15:00",
+      "title": "리보와 앤 — 1회차",
+      "genre": "theatre",
+      "production_id": "2025-06-ribo",
+      "session_number": 1,
+      "ensemble_ids": [
+        "gwangju-city-theatre"
+      ],
+      "work_ids": [
+        "ribo-and-ann"
+      ],
+      "venue": "국립아시아문화전당 예술극장 극장2",
+      "conductor": null,
+      "soloists": null,
+      "duration_minutes": 60,
+      "source_url": "https://gjart.gwangju.go.kr/ko/cmd.do?bnum=9032&boper=view&opencode=p05074",
+      "documentation_note": "공식 시립극단 5회 순회 일정. ACC 공식 배역표 및 7/11 틱스코리아 동일 이름 명부 확인. 공통 명부는 확인된 6/29, 7/11 두 회차만 연결; 7/11 배역은 ACC 제작 공통 배역표 참고, 개별 실제 출연 미확인. 기타 3회 캐스트 별도 미확인.",
+      "performance_status": "historical_schedule_unverified"
+    },
+    {
+      "id": "2025-06-ribo-2",
+      "date": "2025-07-04",
+      "time": "19:30",
+      "title": "리보와 앤 — 2회차",
+      "genre": "theatre",
+      "production_id": "2025-06-ribo",
+      "session_number": 2,
+      "ensemble_ids": [
+        "gwangju-city-theatre"
+      ],
+      "work_ids": [
+        "ribo-and-ann"
+      ],
+      "venue": "광주북구문화센터 공연장",
+      "conductor": null,
+      "soloists": null,
+      "duration_minutes": 60,
+      "source_url": "https://gjart.gwangju.go.kr/ko/cmd.do?bnum=9032&boper=view&opencode=p05074",
+      "documentation_note": "공식 시립극단 5회 순회 일정. ACC 공식 배역표 및 7/11 틱스코리아 동일 이름 명부 확인. 공통 명부는 확인된 6/29, 7/11 두 회차만 연결; 7/11 배역은 ACC 제작 공통 배역표 참고, 개별 실제 출연 미확인. 기타 3회 캐스트 별도 미확인.",
+      "performance_status": "historical_schedule_unverified"
+    },
+    {
+      "id": "2025-06-ribo-3",
+      "date": "2025-07-06",
+      "time": "15:00",
+      "title": "리보와 앤 — 3회차",
+      "genre": "theatre",
+      "production_id": "2025-06-ribo",
+      "session_number": 3,
+      "ensemble_ids": [
+        "gwangju-city-theatre"
+      ],
+      "work_ids": [
+        "ribo-and-ann"
+      ],
+      "venue": "광주남구문화예술회관 공연장",
+      "conductor": null,
+      "soloists": null,
+      "duration_minutes": 60,
+      "source_url": "https://gjart.gwangju.go.kr/ko/cmd.do?bnum=9032&boper=view&opencode=p05074",
+      "documentation_note": "공식 시립극단 5회 순회 일정. ACC 공식 배역표 및 7/11 틱스코리아 동일 이름 명부 확인. 공통 명부는 확인된 6/29, 7/11 두 회차만 연결; 7/11 배역은 ACC 제작 공통 배역표 참고, 개별 실제 출연 미확인. 기타 3회 캐스트 별도 미확인.",
+      "performance_status": "historical_schedule_unverified"
+    },
+    {
+      "id": "2025-06-ribo-4",
+      "date": "2025-07-11",
+      "time": "19:30",
+      "title": "리보와 앤 — 4회차",
+      "genre": "theatre",
+      "production_id": "2025-06-ribo",
+      "session_number": 4,
+      "ensemble_ids": [
+        "gwangju-city-theatre"
+      ],
+      "work_ids": [
+        "ribo-and-ann"
+      ],
+      "venue": "광주디자인진흥원 이벤트홀",
+      "conductor": null,
+      "soloists": null,
+      "duration_minutes": 60,
+      "source_url": "https://gjart.gwangju.go.kr/ko/cmd.do?bnum=9032&boper=view&opencode=p05074",
+      "documentation_note": "공식 시립극단 5회 순회 일정. ACC 공식 배역표 및 7/11 틱스코리아 동일 이름 명부 확인. 공통 명부는 확인된 6/29, 7/11 두 회차만 연결; 7/11 배역은 ACC 제작 공통 배역표 참고, 개별 실제 출연 미확인. 기타 3회 캐스트 별도 미확인.",
+      "performance_status": "historical_schedule_unverified"
+    },
+    {
+      "id": "2025-06-ribo-5",
+      "date": "2025-07-16",
+      "time": "19:30",
+      "title": "리보와 앤 — 5회차",
+      "genre": "theatre",
+      "production_id": "2025-06-ribo",
+      "session_number": 5,
+      "ensemble_ids": [
+        "gwangju-city-theatre"
+      ],
+      "work_ids": [
+        "ribo-and-ann"
+      ],
+      "venue": "서빛마루문화예술회관 공연장",
+      "conductor": null,
+      "soloists": null,
+      "duration_minutes": 60,
+      "source_url": "https://gjart.gwangju.go.kr/ko/cmd.do?bnum=9032&boper=view&opencode=p05074",
+      "documentation_note": "공식 시립극단 5회 순회 일정. ACC 공식 배역표 및 7/11 틱스코리아 동일 이름 명부 확인. 공통 명부는 확인된 6/29, 7/11 두 회차만 연결; 7/11 배역은 ACC 제작 공통 배역표 참고, 개별 실제 출연 미확인. 기타 3회 캐스트 별도 미확인.",
+      "performance_status": "historical_schedule_unverified"
+    },
+    {
+      "id": "2023-11-island-1",
+      "date": "2023-11-24",
+      "time": "15:00",
+      "title": "섬 옆의 섬 — 1회차",
+      "genre": "theatre",
+      "production_id": "2023-11-island",
+      "session_number": 1,
+      "ensemble_ids": [
+        "gwangju-city-theatre"
+      ],
+      "work_ids": [
+        "island-next-to-island"
+      ],
+      "venue": "광주예술의전당 소극장",
+      "conductor": null,
+      "soloists": null,
+      "source_url": "https://gjart.gwangju.go.kr/ko/cmd.do?bnum=7329&boper=view&opencode=p05074",
+      "documentation_note": "제2회 창작희곡공모 당선작. 공식 일정, 11/24 관람 후기는 광주청년유니온 기록. 직접 출연 명부 미확보.",
+      "performance_status": "historical_schedule_unverified"
+    },
+    {
+      "id": "2023-11-island-2",
+      "date": "2023-11-24",
+      "time": "19:30",
+      "title": "섬 옆의 섬 — 2회차",
+      "genre": "theatre",
+      "production_id": "2023-11-island",
+      "session_number": 2,
+      "ensemble_ids": [
+        "gwangju-city-theatre"
+      ],
+      "work_ids": [
+        "island-next-to-island"
+      ],
+      "venue": "광주예술의전당 소극장",
+      "conductor": null,
+      "soloists": null,
+      "source_url": "https://gjart.gwangju.go.kr/ko/cmd.do?bnum=7329&boper=view&opencode=p05074",
+      "documentation_note": "제2회 창작희곡공모 당선작. 공식 일정, 11/24 관람 후기는 광주청년유니온 기록. 직접 출연 명부 미확보.",
+      "performance_status": "historical_schedule_unverified"
+    },
+    {
+      "id": "2023-11-island-3",
+      "date": "2023-11-25",
+      "time": "15:00",
+      "title": "섬 옆의 섬 — 3회차",
+      "genre": "theatre",
+      "production_id": "2023-11-island",
+      "session_number": 3,
+      "ensemble_ids": [
+        "gwangju-city-theatre"
+      ],
+      "work_ids": [
+        "island-next-to-island"
+      ],
+      "venue": "광주예술의전당 소극장",
+      "conductor": null,
+      "soloists": null,
+      "source_url": "https://gjart.gwangju.go.kr/ko/cmd.do?bnum=7329&boper=view&opencode=p05074",
+      "documentation_note": "제2회 창작희곡공모 당선작. 공식 일정, 11/24 관람 후기는 광주청년유니온 기록. 직접 출연 명부 미확보.",
+      "performance_status": "historical_schedule_unverified"
+    },
+    {
+      "id": "2023-11-island-4",
+      "date": "2023-11-25",
+      "time": "19:30",
+      "title": "섬 옆의 섬 — 4회차",
+      "genre": "theatre",
+      "production_id": "2023-11-island",
+      "session_number": 4,
+      "ensemble_ids": [
+        "gwangju-city-theatre"
+      ],
+      "work_ids": [
+        "island-next-to-island"
+      ],
+      "venue": "광주예술의전당 소극장",
+      "conductor": null,
+      "soloists": null,
+      "source_url": "https://gjart.gwangju.go.kr/ko/cmd.do?bnum=7329&boper=view&opencode=p05074",
+      "documentation_note": "제2회 창작희곡공모 당선작. 공식 일정, 11/24 관람 후기는 광주청년유니온 기록. 직접 출연 명부 미확보.",
+      "performance_status": "historical_schedule_unverified"
+    },
+    {
+      "id": "2023-08-hello-frankenstein-1",
+      "date": "2023-08-18",
+      "time": "15:00",
+      "title": "안녕, 프랑켄슈타인 — 1회차",
+      "genre": "theatre",
+      "production_id": "2023-08-hello-frankenstein",
+      "session_number": 1,
+      "ensemble_ids": [
+        "gwangju-city-theatre"
+      ],
+      "work_ids": [
+        "hello-frankenstein-gwangju"
+      ],
+      "venue": "광주예술의전당 소극장",
+      "conductor": null,
+      "soloists": null,
+      "series_number": "제21회",
+      "source_url": "https://gjart.gwangju.go.kr/ko/cmd.do?bnum=6921&boper=view&opencode=p0101",
+      "documentation_note": "공식 일정 '18일(금), 19일(토)-15:00, 19:30/ 20일(일)-15:00'에 따라 두 날짜 동일 시간표로 해석. 2025 국립극단 프랑크 앤 슈타인과 별개의 작품/제작. 명부 미확보.",
+      "performance_status": "historical_schedule_unverified"
+    },
+    {
+      "id": "2023-08-hello-frankenstein-2",
+      "date": "2023-08-18",
+      "time": "19:30",
+      "title": "안녕, 프랑켄슈타인 — 2회차",
+      "genre": "theatre",
+      "production_id": "2023-08-hello-frankenstein",
+      "session_number": 2,
+      "ensemble_ids": [
+        "gwangju-city-theatre"
+      ],
+      "work_ids": [
+        "hello-frankenstein-gwangju"
+      ],
+      "venue": "광주예술의전당 소극장",
+      "conductor": null,
+      "soloists": null,
+      "series_number": "제21회",
+      "source_url": "https://gjart.gwangju.go.kr/ko/cmd.do?bnum=6921&boper=view&opencode=p0101",
+      "documentation_note": "공식 일정 '18일(금), 19일(토)-15:00, 19:30/ 20일(일)-15:00'에 따라 두 날짜 동일 시간표로 해석. 2025 국립극단 프랑크 앤 슈타인과 별개의 작품/제작. 명부 미확보.",
+      "performance_status": "historical_schedule_unverified"
+    },
+    {
+      "id": "2023-08-hello-frankenstein-3",
+      "date": "2023-08-19",
+      "time": "15:00",
+      "title": "안녕, 프랑켄슈타인 — 3회차",
+      "genre": "theatre",
+      "production_id": "2023-08-hello-frankenstein",
+      "session_number": 3,
+      "ensemble_ids": [
+        "gwangju-city-theatre"
+      ],
+      "work_ids": [
+        "hello-frankenstein-gwangju"
+      ],
+      "venue": "광주예술의전당 소극장",
+      "conductor": null,
+      "soloists": null,
+      "series_number": "제21회",
+      "source_url": "https://gjart.gwangju.go.kr/ko/cmd.do?bnum=6921&boper=view&opencode=p0101",
+      "documentation_note": "공식 일정 '18일(금), 19일(토)-15:00, 19:30/ 20일(일)-15:00'에 따라 두 날짜 동일 시간표로 해석. 2025 국립극단 프랑크 앤 슈타인과 별개의 작품/제작. 명부 미확보.",
+      "performance_status": "historical_schedule_unverified"
+    },
+    {
+      "id": "2023-08-hello-frankenstein-4",
+      "date": "2023-08-19",
+      "time": "19:30",
+      "title": "안녕, 프랑켄슈타인 — 4회차",
+      "genre": "theatre",
+      "production_id": "2023-08-hello-frankenstein",
+      "session_number": 4,
+      "ensemble_ids": [
+        "gwangju-city-theatre"
+      ],
+      "work_ids": [
+        "hello-frankenstein-gwangju"
+      ],
+      "venue": "광주예술의전당 소극장",
+      "conductor": null,
+      "soloists": null,
+      "series_number": "제21회",
+      "source_url": "https://gjart.gwangju.go.kr/ko/cmd.do?bnum=6921&boper=view&opencode=p0101",
+      "documentation_note": "공식 일정 '18일(금), 19일(토)-15:00, 19:30/ 20일(일)-15:00'에 따라 두 날짜 동일 시간표로 해석. 2025 국립극단 프랑크 앤 슈타인과 별개의 작품/제작. 명부 미확보.",
+      "performance_status": "historical_schedule_unverified"
+    },
+    {
+      "id": "2023-08-hello-frankenstein-5",
+      "date": "2023-08-20",
+      "time": "15:00",
+      "title": "안녕, 프랑켄슈타인 — 5회차",
+      "genre": "theatre",
+      "production_id": "2023-08-hello-frankenstein",
+      "session_number": 5,
+      "ensemble_ids": [
+        "gwangju-city-theatre"
+      ],
+      "work_ids": [
+        "hello-frankenstein-gwangju"
+      ],
+      "venue": "광주예술의전당 소극장",
+      "conductor": null,
+      "soloists": null,
+      "series_number": "제21회",
+      "source_url": "https://gjart.gwangju.go.kr/ko/cmd.do?bnum=6921&boper=view&opencode=p0101",
+      "documentation_note": "공식 일정 '18일(금), 19일(토)-15:00, 19:30/ 20일(일)-15:00'에 따라 두 날짜 동일 시간표로 해석. 2025 국립극단 프랑크 앤 슈타인과 별개의 작품/제작. 명부 미확보.",
+      "performance_status": "historical_schedule_unverified"
+    },
+    {
+      "id": "2023-04-cherry-1",
+      "date": "2023-04-27",
+      "time": "19:30",
+      "title": "벚꽃동산 — 1회차",
+      "genre": "theatre",
+      "production_id": "2023-04-cherry",
+      "session_number": 1,
+      "ensemble_ids": [
+        "gwangju-city-theatre"
+      ],
+      "work_ids": [
+        "cherry-orchard-chekhov"
+      ],
+      "venue": "빛고을시민문화관",
+      "conductor": null,
+      "soloists": null,
+      "series_number": "제20회",
+      "source_url": "https://gjart.gwangju.go.kr/ko/cmd.do?bnum=6574&boper=view&opencode=p05074",
+      "documentation_note": "공식 일정 4회, 4/28 KBC 개최 보도. 최영환 연출. 체호프 희곡의 동명 제작이 많아 후보 연결만 기록.",
+      "performance_status": "historical_schedule_unverified"
+    },
+    {
+      "id": "2023-04-cherry-2",
+      "date": "2023-04-28",
+      "time": "15:00",
+      "title": "벚꽃동산 — 2회차",
+      "genre": "theatre",
+      "production_id": "2023-04-cherry",
+      "session_number": 2,
+      "ensemble_ids": [
+        "gwangju-city-theatre"
+      ],
+      "work_ids": [
+        "cherry-orchard-chekhov"
+      ],
+      "venue": "빛고을시민문화관",
+      "conductor": null,
+      "soloists": null,
+      "series_number": "제20회",
+      "source_url": "https://gjart.gwangju.go.kr/ko/cmd.do?bnum=6574&boper=view&opencode=p05074",
+      "documentation_note": "공식 일정 4회, 4/28 KBC 개최 보도. 최영환 연출. 체호프 희곡의 동명 제작이 많아 후보 연결만 기록.",
+      "performance_status": "historical_schedule_unverified"
+    },
+    {
+      "id": "2023-04-cherry-3",
+      "date": "2023-04-28",
+      "time": "19:30",
+      "title": "벚꽃동산 — 3회차",
+      "genre": "theatre",
+      "production_id": "2023-04-cherry",
+      "session_number": 3,
+      "ensemble_ids": [
+        "gwangju-city-theatre"
+      ],
+      "work_ids": [
+        "cherry-orchard-chekhov"
+      ],
+      "venue": "빛고을시민문화관",
+      "conductor": null,
+      "soloists": null,
+      "series_number": "제20회",
+      "source_url": "https://gjart.gwangju.go.kr/ko/cmd.do?bnum=6574&boper=view&opencode=p05074",
+      "documentation_note": "공식 일정 4회, 4/28 KBC 개최 보도. 최영환 연출. 체호프 희곡의 동명 제작이 많아 후보 연결만 기록.",
+      "performance_status": "historical_schedule_unverified"
+    },
+    {
+      "id": "2023-04-cherry-4",
+      "date": "2023-04-29",
+      "time": "15:00",
+      "title": "벚꽃동산 — 4회차",
+      "genre": "theatre",
+      "production_id": "2023-04-cherry",
+      "session_number": 4,
+      "ensemble_ids": [
+        "gwangju-city-theatre"
+      ],
+      "work_ids": [
+        "cherry-orchard-chekhov"
+      ],
+      "venue": "빛고을시민문화관",
+      "conductor": null,
+      "soloists": null,
+      "series_number": "제20회",
+      "source_url": "https://gjart.gwangju.go.kr/ko/cmd.do?bnum=6574&boper=view&opencode=p05074",
+      "documentation_note": "공식 일정 4회, 4/28 KBC 개최 보도. 최영환 연출. 체호프 희곡의 동명 제작이 많아 후보 연결만 기록.",
+      "performance_status": "historical_schedule_unverified"
+    },
+    {
+      "id": "2022-07-time-seagull-1",
+      "date": "2022-07-17",
+      "time": "17:00",
+      "title": "시간 속 갈매기",
+      "genre": "theatre",
+      "production_id": "2022-07-time-seagull",
+      "session_number": 1,
+      "ensemble_ids": [
+        "dongshin-musical"
+      ],
+      "work_ids": [
+        "time-seagull"
+      ],
+      "venue": "국립아시아문화전당 예술극장 극장2",
+      "conductor": null,
+      "soloists": null,
+      "duration_minutes": 110,
+      "source_url": "https://www.acc.go.kr/main/performance.do?PID=0102&action=Read&bnkey=EM_0000005133",
+      "documentation_note": "ACC 예술대학협력프로그램 공식 배우 명부 10명과 배역. 음악팀 및 스태프는 별도 크레딧 후보. 학생 여부와 개별 소속·실제 출연 미확인.",
+      "performance_status": "historical_schedule_unverified"
     }
   ],
   "works": [
@@ -1885,6 +2351,48 @@
       "author": null,
       "composer": null,
       "genre": "theatre"
+    },
+    {
+      "id": "citizen-yun-musical",
+      "title": "시민군 윤상원-님을 위한 행진곡",
+      "author": "전용호",
+      "composer": null,
+      "genre": "musical"
+    },
+    {
+      "id": "ribo-and-ann",
+      "title": "리보와 앤",
+      "author": "어윤정",
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "island-next-to-island",
+      "title": "섬 옆의 섬",
+      "author": "정범종",
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "hello-frankenstein-gwangju",
+      "title": "안녕, 프랑켄슈타인",
+      "author": null,
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "cherry-orchard-chekhov",
+      "title": "벚꽃동산",
+      "author": "안톤 체호프",
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "time-seagull",
+      "title": "시간 속 갈매기",
+      "author": null,
+      "composer": null,
+      "genre": "theatre"
     }
   ],
   "roster_ids": [
@@ -1923,7 +2431,10 @@
     "2025-11-oldman-cast",
     "2024-10-oscar-cast",
     "2021-10-koryoin-cast",
-    "2018-12-home-cast"
+    "2018-12-home-cast",
+    "2025-12-citizen-yun-cast",
+    "2025-06-ribo-cast",
+    "2022-07-time-seagull-cast"
   ],
   "persons": [],
   "production_credit_ids": [
@@ -2547,6 +3058,300 @@
                 "status": "candidate"
               }
             ]
+          }
+        ]
+      },
+      {
+        "id": "2026-11-29-hamlet-backfill-03",
+        "source_roster_ids": [
+          "gwangju-city-theatre-hamlet",
+          "gwangju-city-theatre-girls",
+          "gwangju-city-theatre-tartuffe"
+        ],
+        "excluded_roster_ids": [
+          "national-theatre-company-korea-frank-and-stein"
+        ],
+        "productions": [
+          {
+            "production_id": "2025-12-citizen-yun",
+            "title": "시민군 윤상원-님을 위한 행진곡",
+            "schedule_source": "https://www.mdilbo.com/detail/Sk5YK6/750815",
+            "cast_source": "https://www.mdilbo.com/detail/Sk5YK6/750815",
+            "roster_id": "2025-12-citizen-yun-cast",
+            "links": [
+              {
+                "record_id": "gwangju-city-theatre-hamlet-001",
+                "title": "시민군 윤상원",
+                "name": "이승학",
+                "status": "matching_cast",
+                "source_url": "https://www.mdilbo.com/detail/Sk5YK6/750815",
+                "target_record_id": "2025-12-citizen-yun-cast-004"
+              }
+            ],
+            "note": "2025-12-08 무등일보 예고. 7명 실명 기재, '등' 표현으로 전체 명부는 미확보. 햄릿 약력은 연극으로 분류했으나 기사는 창작뮤지컬로 분류. 작품 동일성은 후보이며 날짜·이름이 일치하는 공개 출연 정보는 별도로 보존."
+          },
+          {
+            "production_id": "2025-06-ribo",
+            "title": "리보와 앤",
+            "schedule_source": "https://gjart.gwangju.go.kr/ko/cmd.do?bnum=9032&boper=view&opencode=p05074",
+            "cast_source": "https://www.acc.go.kr/main/performance.do?PID=0102&action=Read&bnkey=EM_0000008496",
+            "roster_id": "2025-06-ribo-cast",
+            "links": [
+              {
+                "record_id": "gwangju-city-theatre-girls-006",
+                "title": "리보와 앤",
+                "name": "오창선",
+                "status": "matching_cast",
+                "source_url": "https://www.acc.go.kr/main/performance.do?PID=0102&action=Read&bnkey=EM_0000008496",
+                "target_record_id": "2025-06-ribo-cast-001"
+              },
+              {
+                "record_id": "gwangju-city-theatre-girls-011",
+                "title": "리보와 앤",
+                "name": "정은지",
+                "status": "matching_cast",
+                "source_url": "https://www.acc.go.kr/main/performance.do?PID=0102&action=Read&bnkey=EM_0000008496",
+                "target_record_id": "2025-06-ribo-cast-004"
+              },
+              {
+                "record_id": "gwangju-city-theatre-girls-013",
+                "title": "리보와 앤",
+                "name": "조아라",
+                "status": "matching_cast",
+                "source_url": "https://www.acc.go.kr/main/performance.do?PID=0102&action=Read&bnkey=EM_0000008496",
+                "target_record_id": "2025-06-ribo-cast-003"
+              }
+            ],
+            "note": "공식 시립극단 5회 순회 일정. ACC 공식 배역표 및 7/11 틱스코리아 동일 이름 명부 확인. 공통 명부는 확인된 6/29, 7/11 두 회차만 연결; 7/11 배역은 ACC 제작 공통 배역표 참고, 개별 실제 출연 미확인. 기타 3회 캐스트 별도 미확인.",
+            "additional_sources": [
+              "https://tixkorea.com/product/926"
+            ]
+          },
+          {
+            "production_id": "2023-11-island",
+            "title": "섬 옆의 섬",
+            "schedule_source": "https://gjart.gwangju.go.kr/ko/cmd.do?bnum=7329&boper=view&opencode=p05074",
+            "cast_source": null,
+            "roster_id": null,
+            "links": [
+              {
+                "record_id": "gwangju-city-theatre-girls-008",
+                "title": "섬 옆의 섬",
+                "name": "이유진",
+                "status": "candidate",
+                "source_url": "https://gjart.gwangju.go.kr/ko/cmd.do?bnum=7329&boper=view&opencode=p05074"
+              },
+              {
+                "record_id": "gwangju-city-theatre-tartuffe-009",
+                "title": "섬 옆의 섬",
+                "name": "양동진",
+                "status": "candidate",
+                "source_url": "https://gjart.gwangju.go.kr/ko/cmd.do?bnum=7329&boper=view&opencode=p05074"
+              }
+            ],
+            "note": "제2회 창작희곡공모 당선작. 공식 일정, 11/24 관람 후기는 광주청년유니온 기록. 직접 출연 명부 미확보.",
+            "additional_sources": [
+              "https://gjyouthunion.mixon.io/posts/kZtB5mY"
+            ]
+          },
+          {
+            "production_id": "2023-08-hello-frankenstein",
+            "title": "안녕, 프랑켄슈타인",
+            "schedule_source": "https://gjart.gwangju.go.kr/ko/cmd.do?bnum=6921&boper=view&opencode=p0101",
+            "cast_source": null,
+            "roster_id": null,
+            "links": [
+              {
+                "record_id": "gwangju-city-theatre-hamlet-009",
+                "title": "안녕 프랑켄슈타인",
+                "name": "나종근",
+                "status": "candidate",
+                "source_url": "https://gjart.gwangju.go.kr/ko/cmd.do?bnum=6921&boper=view&opencode=p0101"
+              },
+              {
+                "record_id": "gwangju-city-theatre-girls-008",
+                "title": "안녕, 프랑켄슈타인",
+                "name": "이유진",
+                "status": "candidate",
+                "source_url": "https://gjart.gwangju.go.kr/ko/cmd.do?bnum=6921&boper=view&opencode=p0101"
+              },
+              {
+                "record_id": "gwangju-city-theatre-tartuffe-010",
+                "title": "안녕 프랑켄슈타인",
+                "name": "조홍일",
+                "status": "candidate",
+                "source_url": "https://gjart.gwangju.go.kr/ko/cmd.do?bnum=6921&boper=view&opencode=p0101"
+              }
+            ],
+            "note": "공식 일정 '18일(금), 19일(토)-15:00, 19:30/ 20일(일)-15:00'에 따라 두 날짜 동일 시간표로 해석. 2025 국립극단 프랑크 앤 슈타인과 별개의 작품/제작. 명부 미확보."
+          },
+          {
+            "production_id": "2023-04-cherry",
+            "title": "벚꽃동산",
+            "schedule_source": "https://gjart.gwangju.go.kr/ko/cmd.do?bnum=6574&boper=view&opencode=p05074",
+            "cast_source": null,
+            "roster_id": null,
+            "links": [
+              {
+                "record_id": "gwangju-city-theatre-hamlet-004",
+                "title": "벚꽃동산",
+                "name": "한중곤",
+                "status": "candidate",
+                "source_url": "https://gjart.gwangju.go.kr/ko/cmd.do?bnum=6574&boper=view&opencode=p05074"
+              },
+              {
+                "record_id": "gwangju-city-theatre-hamlet-007",
+                "title": "벚꽃동산",
+                "name": "이영환",
+                "status": "candidate",
+                "source_url": "https://gjart.gwangju.go.kr/ko/cmd.do?bnum=6574&boper=view&opencode=p05074"
+              },
+              {
+                "record_id": "gwangju-city-theatre-girls-015",
+                "title": "벚꽃동산",
+                "name": "한중곤",
+                "status": "candidate",
+                "source_url": "https://gjart.gwangju.go.kr/ko/cmd.do?bnum=6574&boper=view&opencode=p05074"
+              },
+              {
+                "record_id": "gwangju-city-theatre-tartuffe-002",
+                "title": "벚꽃동산",
+                "name": "양선영",
+                "status": "candidate",
+                "source_url": "https://gjart.gwangju.go.kr/ko/cmd.do?bnum=6574&boper=view&opencode=p05074"
+              },
+              {
+                "record_id": "gwangju-city-theatre-tartuffe-009",
+                "title": "벚꽃동산",
+                "name": "양동진",
+                "status": "candidate",
+                "source_url": "https://gjart.gwangju.go.kr/ko/cmd.do?bnum=6574&boper=view&opencode=p05074"
+              },
+              {
+                "record_id": "gwangju-city-theatre-tartuffe-010",
+                "title": "벚꽃동산",
+                "name": "조홍일",
+                "status": "candidate",
+                "source_url": "https://gjart.gwangju.go.kr/ko/cmd.do?bnum=6574&boper=view&opencode=p05074"
+              }
+            ],
+            "note": "공식 일정 4회, 4/28 KBC 개최 보도. 최영환 연출. 체호프 희곡의 동명 제작이 많아 후보 연결만 기록.",
+            "additional_sources": [
+              "https://news.ikbc.co.kr/article/view/kbc202304280066",
+              "https://www.imaeil.com/page/view/2023041909302874219"
+            ]
+          },
+          {
+            "production_id": "2022-07-time-seagull",
+            "title": "시간 속 갈매기",
+            "schedule_source": "https://www.acc.go.kr/main/performance.do?PID=0102&action=Read&bnkey=EM_0000005133",
+            "cast_source": "https://www.acc.go.kr/main/performance.do?PID=0102&action=Read&bnkey=EM_0000005133",
+            "roster_id": "2022-07-time-seagull-cast",
+            "links": [
+              {
+                "record_id": "gwangju-city-theatre-hamlet-016",
+                "title": "시간 속 갈매기",
+                "name": "강병욱",
+                "status": "matching_cast",
+                "source_url": "https://www.acc.go.kr/main/performance.do?PID=0102&action=Read&bnkey=EM_0000005133",
+                "target_record_id": "2022-07-time-seagull-cast-002"
+              }
+            ],
+            "note": "ACC 예술대학협력프로그램 공식 배우 명부 10명과 배역. 음악팀 및 스태프는 별도 크레딧 후보. 학생 여부와 개별 소속·실제 출연 미확인."
+          }
+        ],
+        "unresolved_leads": [
+          {
+            "title": "당신이 집을 비운 사이",
+            "start_date": "2024-09-24",
+            "end_date": "2024-10-20",
+            "ensemble": "극단 논다",
+            "venue": "상무지구 기분좋은극장",
+            "source_url": "https://www.accf.or.kr/main/product/detail/ko/128",
+            "additional_source_urls": [
+              "https://nol.yanolja.com/ticket/meta/performance/%EB%8B%B9%EC%8B%A0%EC%9D%B4-%EC%A7%91%EC%9D%84-%EB%B9%84%EC%9A%B4-%EC%82%AC%EC%9D%B4-%EA%B4%91%EC%A3%BC-frio6SGfr8aT2qbD"
+            ],
+            "note": "ACC재단 축제 공식 일정. 예매 페이지 검색 결과에 문창주(도둑) 표기되나 열린 본문에 배역표가 없어 후보 유지. 회차 수 미확인.",
+            "links": [
+              {
+                "record_id": "gwangju-city-theatre-hamlet-005",
+                "title": "당신이 집을 비운 사이",
+                "name": "이명덕",
+                "status": "candidate"
+              },
+              {
+                "record_id": "gwangju-city-theatre-girls-007",
+                "title": "당신이 집을 비운 사이",
+                "name": "이명덕",
+                "status": "candidate"
+              },
+              {
+                "record_id": "gwangju-city-theatre-tartuffe-001",
+                "title": "당신이 집을 비운 사이",
+                "name": "이명덕",
+                "status": "candidate"
+              },
+              {
+                "record_id": "gwangju-city-theatre-tartuffe-004",
+                "title": "당신이 집을 비운 사이",
+                "name": "문창주",
+                "status": "candidate"
+              }
+            ]
+          },
+          {
+            "title": "가정식 백반 맛있게 먹는 법",
+            "start_date": "2021-11-25",
+            "end_date": "2021-11-27",
+            "ensemble_id": "theatre-cheongchun",
+            "venue": "예술극장 통",
+            "source_url": "https://mobile.newsis.com/view/NISX20211020_0001620290",
+            "note": "2021 극단 청춘 2인극 열전. 2012 광주 동명 제작도 존재. 회차 및 명부 미확인.",
+            "links": [
+              {
+                "record_id": "gwangju-city-theatre-hamlet-012",
+                "title": "가정식 백반 맛있게 먹는 법",
+                "name": "강현구",
+                "status": "candidate"
+              }
+            ]
+          },
+          {
+            "title": "늙은 부부 이야기",
+            "start_date": "2021-12-02",
+            "end_date": "2021-12-04",
+            "ensemble_id": "theatre-cheongchun",
+            "venue": "예술극장 통",
+            "source_url": "https://mobile.newsis.com/view/NISX20211020_0001620290",
+            "note": "2021 극단 청춘 2인극 열전. 다른 연도의 반복 공연 가능. 회차 및 명부 미확인.",
+            "links": [
+              {
+                "record_id": "gwangju-city-theatre-hamlet-004",
+                "title": "늙은 부부 이야기",
+                "name": "한중곤",
+                "status": "candidate"
+              },
+              {
+                "record_id": "gwangju-city-theatre-girls-015",
+                "title": "늙은 부부 이야기",
+                "name": "한중곤",
+                "status": "candidate"
+              }
+            ]
+          }
+        ],
+        "recheck_leads": [
+          {
+            "production_id": "2024-04-giant-root",
+            "names": [
+              "김민성",
+              "정유정"
+            ],
+            "source_urls": [
+              "https://ticketmate.kr/en/artists/%EA%B9%80%EB%AF%BC%EC%84%B1",
+              "https://stagely-gamma.vercel.app/ko/artists/%EC%A0%95%EC%9C%A0%EC%A0%95"
+            ],
+            "note": "예매정보 재제공 개인 페이지에 공연 연결. 직접 명부 미확보, 후보 장부에만 추가."
           }
         ]
       }
