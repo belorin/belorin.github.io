@@ -6,10 +6,10 @@
   "producers": [],
   "sponsors": [],
   "source": {
-    "label": "공개 공연 자료 및 보도",
+    "label": "광주시립극단 레옹스와 레나 공식 상세 · 사용자 제공 화면",
     "page": null,
-    "url": "https://mobile.newsis.com/view/NISX20210416_0001409840",
-    "note": "공연 예고. 최종 제작진 전체 미확보."
+    "url": "https://gjart.gwangju.go.kr/ko/cmd.do?bnum=4413&boper=view&opencode=p0102",
+    "note": "화면에 명시된 크레딧만 등록. 나머지 제작진 미확인. 조직 직책은 홍보물에 제작진과 함께 표기된 직능으로 보존하며 고용 형태 미확정."
   },
   "transcription_review": "pending",
   "credits": [
@@ -24,18 +24,87 @@
       "person_id": null,
       "profile_note": {
         "source": {
-          "label": "2021년 4월 18일 뉴시스",
+          "label": "공식 상세 연출가 약력 · 사용자 제공 화면",
           "page": null,
-          "url": "https://mobile.newsis.com/view/NISX20210416_0001409840"
+          "url": "https://gjart.gwangju.go.kr/ko/cmd.do?bnum=4413&boper=view&opencode=p0102"
         },
         "transcription_review": "source_reviewed",
-        "works": [],
-        "awards": [],
-        "affiliations": [
-          "광주연극협회장 (2021년 기사)"
+        "works": [
+          {
+            "genre": "극작",
+            "title": "양로원탈출기"
+          },
+          {
+            "genre": "극작",
+            "title": "제비집"
+          },
+          {
+            "genre": "극작",
+            "title": "경종비사"
+          },
+          {
+            "genre": "연출",
+            "title": "제비집"
+          },
+          {
+            "genre": "연출",
+            "title": "경종비사"
+          },
+          {
+            "genre": "연출",
+            "title": "그와나"
+          }
         ],
-        "notes": []
+        "awards": [
+          "교육부장관상(1993, 1995)",
+          "광주연극제 희곡상(2005, 2010, 2012, 2016)",
+          "광주연극제 연출상(2016)",
+          "광주연극제 최우수작품상(2016)",
+          "광주연극인상(2010)"
+        ],
+        "affiliations": [
+          "광주연극협회장 (2021년 홍보물 시점)"
+        ],
+        "notes": [
+          "개인희곡집 《장자의 꿈》. 수상 연도와 명칭 원문 보존."
+        ],
+        "supplementary_sources": [
+          {
+            "label": "2021년 4월 18일 뉴시스",
+            "page": null,
+            "url": "https://mobile.newsis.com/view/NISX20210416_0001409840"
+          }
+        ],
+        "scope": "홍보물에 수록된 약력; 개별 과거 제작 및 시기 별도 확인."
       }
+    },
+    {
+      "id": "2021-04-leonce-lena-credit-002",
+      "scope": "production",
+      "organization": null,
+      "department": null,
+      "role": "원작",
+      "name": "게오르크 뷔히너",
+      "entity_type": "person",
+      "person_id": null
+    },
+    {
+      "id": "2021-04-leonce-lena-credit-003",
+      "scope": "production",
+      "organization": null,
+      "department": null,
+      "role": "번역",
+      "name": "임호일",
+      "entity_type": "person",
+      "person_id": null
+    }
+  ],
+  "supplementary_sources": [
+    {
+      "label": "공개 공연 자료 및 보도",
+      "page": null,
+      "url": "https://mobile.newsis.com/view/NISX20210416_0001409840",
+      "note": "공연 예고. 최종 제작진 전체 미확보."
     }
   ]
 }
