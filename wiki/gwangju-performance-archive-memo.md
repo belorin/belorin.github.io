@@ -4,7 +4,7 @@
 
 ## 현재 상태
 
-- 정본: `music-archive/data/catalog.json`, `data/rosters/`, `data/productions/`. 145개 일정 기록, 61개 명부, 역추적 장부 12회·58항목·162연결. 확정 인물 ID 0개.
+- 정본: `music-archive/data/catalog.json`, `data/rosters/`, `data/productions/`. 162개 일정 기록, 66개 명부, 역추적 장부 13회·64항목·174연결. 확정 인물 ID 0개.
 - [PR #63](https://github.com/belorin/belorin.github.io/pull/63) 병합 완료. 전체 검증·회귀 테스트·SQLite 변환 [CI 성공](https://github.com/belorin/belorin.github.io/actions/runs/46159737957). 공개 페이지 실제 브라우저 확인은 남음.
 - 국립극단 《프랑크 앤 슈타인》은 지역 역추적에서 제외. 2023년 시립극단 《안녕, 프랑켄슈타인》과 혼동하지 않는다.
 
@@ -43,11 +43,14 @@
 | IMG-005 | [2022-04 모든 군인은 불쌍하다](https://gjart.gwangju.go.kr/ko/cmd.do?bnum=5637&boper=view&opencode=p0101) | 광주 제작 출연 명단, 배역, 제작진 | 반영 완료 — 출연 20명·제작 11건·기관 4건; 배역은 이미지 미표기 |
 | IMG-006 | [2022-09 한여름밤의 꿈 PDF](https://gjart.gwangju.go.kr/srv/download?M_FILENUM=18730&M_PACODE=gjartconcert&M_PANUM=6050&M_SYSCODE=gjart&p_oper=files) | 제작진 상세 약력, 배우 약력 p.6~9 및 명부 p.2 시각 대조 | 반영 완료 — 전체 PDF 확보. 배우 19명·배역·약력 75건 및 크레딧 40건 검수, 창작진 10명 약력 70작품 이력 추가 |
 | IMG-007 | [2021-08 양림 공식 영상](https://www.youtube.com/watch?v=EhH9eJ_rWD0) | 영상 소개 출연 명부 원문, 가능하면 제작진 | 요청 가능 — 영상 검색 결과만 확보 |
-| IMG-008 | [2018-09 멍키열전 공식 연도 목록](https://gjart.gwangju.go.kr/ko/cmd.do?opencode=p05074&seyear=2018) | 9월 제11회 정기공연 상세 명부·제작진 | 요청 가능 — 10월 그라제와 별도, 상세 자료 존재 미확인 |
+| IMG-008 | [2018-09 멍키열전 공식 연도 목록](https://gjart.gwangju.go.kr/ko/cmd.do?bnum=1926&boper=view&opencode=p05074) | 9월 제11회 정기공연 상세 명부·제작진 | 요청 가능 — 10월 그라제와 별도, 직접 상세 이미지 존재 확인 |
 
 | IMG-009 | [2019-11 세 자매](https://gjart.gwangju.go.kr/ko/cmd.do?bnum=2941&boper=view&opencode=p0102) | 상세 이미지 회차·출연·배역·제작진 | 부분 확보 — 18명·제작 크레딧 21건, 시각 19:30 사용자 확인; 전체 회차 및 배역 미확인 |
 | IMG-010 | [2020-12 연극적 환상](https://gjart.gwangju.go.kr/ko/cmd.do?bnum=4149&boper=view&opencode=p0101) | 상세 이미지 출연·제작진 | 반영 완료 — 출연 16명, 화면 크레딧 4건 및 선욱현 약력 확보; 기타 제작진 미표기 |
 | IMG-011 | [2021-04 레옹스와 레나](https://gjart.gwangju.go.kr/ko/cmd.do?bnum=4413&boper=view&opencode=p0102) | 상세 이미지 출연·배역·제작진 | 반영 완료 — 일반 17명·특별 2명, 화면 크레딧 3건 및 원광연 약력 확보; 배역 이름 연결 미표기 |
+| IMG-012 | [2019-04 달빛 결혼식](https://gjart.gwangju.go.kr/ko/cmd.do?bnum=2507&boper=view&opencode=p05074) | 출연 22명 전체·제작진·배역 | 요청함 — 공식 상세 이미지 확인, 기사 5명 부분 확보 |
+| IMG-013 | [2020-08 전우치 comeback with 바리](https://gjart.gwangju.go.kr/ko/cmd.do?bnum=3877&boper=view&opencode=p0101) | 출연·제작진·배역 | 요청함 — 공식 이미지 확인, 부분 크레딧 확보 |
+| IMG-014 | [2021-11 나의 살던 고향](https://gjart.gwangju.go.kr/ko/cmd.do?bnum=5109&boper=view&opencode=p0101) | 개별 회차·시각·출연·제작진·연주팀 | 요청함 — 공식 이미지 확인, 기간 앵커 등록 |
 
 완료 사례: 2022-06 양림 낭독극([PR #65](https://github.com/belorin/belorin.github.io/pull/65)), 2024-11 양림 정기공연([PR #66](https://github.com/belorin/belorin.github.io/pull/66)). 두 제작의 공개 출연·제작 명부 반영 완료; 배역은 미표기라 미확인 상태 유지.
 
@@ -87,6 +90,11 @@
 
 - 사용자 제공 공식 화면: 2019 세자매 18명·크레딧 21건, 2020 연극적 환상 16명·크레딧 4건, 2021 레옹스와 레나 19명(특별출연 2명)·크레딧 3건. 기존 부분 명부 ID와 신해은 약력 보존. 선욱현·원광연 약력 추가. 신규 등장 51건, 크레딧 26건, 이름 일치 12연결.
 - 세자매는 2019-11-21~23 기간 및 소극장 확인, 공식 안내 시각 19:30 사용자 확인; 개별 회차 미확인으로 시작일 앵커만 추가. 2023 동명 작품과 구분. 나머지 자료는 화면 표기 범위만 등록; 배역/추가 제작진은 미확인.
+
+## 14차 역추적 — 2019~2021 정기/수시공연과 궁동예술극장
+
+- 제13회 달빛 결혼식 4회·22명 중 보도 명단 5명, 나상만 작·연출 및 최주환 사투리 지도; 폐막 약 1,200명 관객. 2019 그라제 멍키열전 4회·공식 8명, 기존 2018 및 나주 별도. 2020 전우치 comeback with 바리 쌍암공원 6회 예정·부분 명부 및 연출/조연출. 2021 나의 살던 고향 제17회 기간 앵커. 2015/2024 나무는 서서 죽는다 각각 기간 앵커 및 부분 명부 3명. 2015 구 궁동예술극장과 2024 미로극장 2관 동일 공간 공식 근거 확보, ID 유지. 신규 일정 17개(기간 앵커 3개 포함), 등장 20건, 크레딧 6건. 날짜·회차·실제 개최 및 전체 명부 미확인 구별.
+- 사용자 요청 장부 IMG-008 직접 링크 보강, IMG-012~014 추가. 작은 데이터 수집 변경은 한 커밋으로 반영하고 자동 CI 결과 확인, 구조 변경에만 별도 PR 원칙.
 
 ## 다음 역추적
 
