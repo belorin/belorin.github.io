@@ -204,6 +204,12 @@
       "id": "gwangju-actors-association",
       "name": "한국연극배우협회 광주시지회",
       "type": "theatre"
+    },
+    {
+      "id": "2023-11-island-music-team",
+      "name": "섬 옆의 섬 연주팀 (2023)",
+      "type": "project_cast",
+      "note": "공연 홍보물의 연주팀 표기; 별도 상설 단체 또는 시립극단 소속으로 간주하지 않음."
     }
   ],
   "concerts": [
@@ -1918,7 +1924,8 @@
       "production_id": "2023-11-island",
       "session_number": 1,
       "ensemble_ids": [
-        "gwangju-city-theatre"
+        "gwangju-city-theatre",
+        "2023-11-island-music-team"
       ],
       "work_ids": [
         "island-next-to-island"
@@ -1927,8 +1934,9 @@
       "conductor": null,
       "soloists": null,
       "source_url": "https://gjart.gwangju.go.kr/ko/cmd.do?bnum=7329&boper=view&opencode=p05074",
-      "documentation_note": "제2회 창작희곡공모 당선작. 공식 일정, 11/24 관람 후기는 광주청년유니온 기록. 직접 출연 명부 미확보.",
-      "performance_status": "historical_schedule_unverified"
+      "documentation_note": "공식 일정과 사용자 제공 상세 화면으로 배우 10명, 연주팀 5명, 제작진 및 70분(인터미션 없음) 확인. 실제 회차별 출연 미확인.",
+      "performance_status": "historical_schedule_unverified",
+      "duration_minutes": 70
     },
     {
       "id": "2023-11-island-2",
@@ -1939,7 +1947,8 @@
       "production_id": "2023-11-island",
       "session_number": 2,
       "ensemble_ids": [
-        "gwangju-city-theatre"
+        "gwangju-city-theatre",
+        "2023-11-island-music-team"
       ],
       "work_ids": [
         "island-next-to-island"
@@ -1948,8 +1957,9 @@
       "conductor": null,
       "soloists": null,
       "source_url": "https://gjart.gwangju.go.kr/ko/cmd.do?bnum=7329&boper=view&opencode=p05074",
-      "documentation_note": "제2회 창작희곡공모 당선작. 공식 일정, 11/24 관람 후기는 광주청년유니온 기록. 직접 출연 명부 미확보.",
-      "performance_status": "historical_schedule_unverified"
+      "documentation_note": "공식 일정과 사용자 제공 상세 화면으로 배우 10명, 연주팀 5명, 제작진 및 70분(인터미션 없음) 확인. 실제 회차별 출연 미확인.",
+      "performance_status": "historical_schedule_unverified",
+      "duration_minutes": 70
     },
     {
       "id": "2023-11-island-3",
@@ -1960,7 +1970,8 @@
       "production_id": "2023-11-island",
       "session_number": 3,
       "ensemble_ids": [
-        "gwangju-city-theatre"
+        "gwangju-city-theatre",
+        "2023-11-island-music-team"
       ],
       "work_ids": [
         "island-next-to-island"
@@ -1969,8 +1980,9 @@
       "conductor": null,
       "soloists": null,
       "source_url": "https://gjart.gwangju.go.kr/ko/cmd.do?bnum=7329&boper=view&opencode=p05074",
-      "documentation_note": "제2회 창작희곡공모 당선작. 공식 일정, 11/24 관람 후기는 광주청년유니온 기록. 직접 출연 명부 미확보.",
-      "performance_status": "historical_schedule_unverified"
+      "documentation_note": "공식 일정과 사용자 제공 상세 화면으로 배우 10명, 연주팀 5명, 제작진 및 70분(인터미션 없음) 확인. 실제 회차별 출연 미확인.",
+      "performance_status": "historical_schedule_unverified",
+      "duration_minutes": 70
     },
     {
       "id": "2023-11-island-4",
@@ -1981,7 +1993,8 @@
       "production_id": "2023-11-island",
       "session_number": 4,
       "ensemble_ids": [
-        "gwangju-city-theatre"
+        "gwangju-city-theatre",
+        "2023-11-island-music-team"
       ],
       "work_ids": [
         "island-next-to-island"
@@ -1990,8 +2003,9 @@
       "conductor": null,
       "soloists": null,
       "source_url": "https://gjart.gwangju.go.kr/ko/cmd.do?bnum=7329&boper=view&opencode=p05074",
-      "documentation_note": "제2회 창작희곡공모 당선작. 공식 일정, 11/24 관람 후기는 광주청년유니온 기록. 직접 출연 명부 미확보.",
-      "performance_status": "historical_schedule_unverified"
+      "documentation_note": "공식 일정과 사용자 제공 상세 화면으로 배우 10명, 연주팀 5명, 제작진 및 70분(인터미션 없음) 확인. 실제 회차별 출연 미확인.",
+      "performance_status": "historical_schedule_unverified",
+      "duration_minutes": 70
     },
     {
       "id": "2023-08-hello-frankenstein-1",
@@ -3330,7 +3344,9 @@
     "2022-06-yanglim-reading-cast",
     "2021-08-yanglim-reading-cast",
     "2024-11-yanglim-cast",
-    "2024-04-giant-root-cast"
+    "2024-04-giant-root-cast",
+    "2023-11-island-cast",
+    "2023-11-island-music-team"
   ],
   "persons": [],
   "production_credit_ids": [
@@ -3347,7 +3363,8 @@
     "2024-09-all-my-sons",
     "2024-11-yanglim",
     "2024-04-giant-root",
-    "2022-06-yanglim-reading"
+    "2022-06-yanglim-reading",
+    "2023-11-island"
   ],
   "career_events": [
     {
@@ -4053,7 +4070,7 @@
                 "source_url": "https://gjart.gwangju.go.kr/ko/cmd.do?bnum=7329&boper=view&opencode=p05074"
               }
             ],
-            "note": "제2회 창작희곡공모 당선작. 공식 일정, 11/24 관람 후기는 광주청년유니온 기록. 직접 출연 명부 미확보.",
+            "note": "제2회 창작희곡공모 당선작. 공식 일정, 11/24 관람 후기는 광주청년유니온 기록. 직접 출연 명부 미확보. 후속 공식 명부 확보: 2026-11-29-island-cast-08 참조.",
             "additional_sources": [
               "https://gjyouthunion.mixon.io/posts/kZtB5mY"
             ]
@@ -4607,7 +4624,7 @@
                 "source_url": "https://www.acc.go.kr/main/performance.do?PID=0102&action=Read&bnkey=EM_0000009194"
               }
             ],
-            "note": "ACC 약력 괄호 정안나. 출연 명부 미확보."
+            "note": "ACC 약력 괄호 정안나. 출연 명부 미확보. 후속 공식 명부 확보: 2026-11-29-island-cast-08 참조."
           },
           {
             "production_id": "2022-04-all-soldiers",
@@ -4808,6 +4825,53 @@
               }
             ],
             "note": "사용자 제공 공식 상세로 기존 후보 5명 전원 이름 일치. 동일인·실제 출연 확정은 아님."
+          }
+        ]
+      },
+      {
+        "id": "2026-11-29-island-cast-08",
+        "source_roster_ids": [
+          "gwangju-city-theatre-girls",
+          "gwangju-city-theatre-tartuffe",
+          "2025-12-acc-moments-day2-cast"
+        ],
+        "excluded_roster_ids": [
+          "national-theatre-company-korea-frank-and-stein"
+        ],
+        "productions": [
+          {
+            "production_id": "2023-11-island",
+            "title": "섬 옆의 섬",
+            "schedule_source": "https://gjart.gwangju.go.kr/ko/cmd.do?bnum=7329&boper=view&opencode=p05074",
+            "cast_source": "https://gjart.gwangju.go.kr/ko/cmd.do?bnum=7329&boper=view&opencode=p05074",
+            "roster_id": "2023-11-island-cast",
+            "links": [
+              {
+                "record_id": "gwangju-city-theatre-girls-008",
+                "title": "섬 옆의 섬",
+                "name": "이유진",
+                "status": "matching_cast",
+                "source_url": "https://gjart.gwangju.go.kr/ko/cmd.do?bnum=7329&boper=view&opencode=p05074",
+                "target_record_id": "2023-11-island-cast-005"
+              },
+              {
+                "record_id": "gwangju-city-theatre-tartuffe-009",
+                "title": "섬 옆의 섬",
+                "name": "양동진",
+                "status": "matching_cast",
+                "source_url": "https://gjart.gwangju.go.kr/ko/cmd.do?bnum=7329&boper=view&opencode=p05074",
+                "target_record_id": "2023-11-island-cast-010"
+              },
+              {
+                "record_id": "2025-12-acc-moments-day2-cast-003",
+                "title": "섬 옆의 섬",
+                "name": "김은숙",
+                "status": "matching_cast",
+                "source_url": "https://gjart.gwangju.go.kr/ko/cmd.do?bnum=7329&boper=view&opencode=p05074",
+                "target_record_id": "2023-11-island-cast-002"
+              }
+            ],
+            "note": "기존 후보 3명 모두 공개 명부 이름 일치. 동일인과 실제 출연 미확정."
           }
         ]
       }
