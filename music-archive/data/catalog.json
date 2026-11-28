@@ -2210,7 +2210,7 @@
       "documentation_note": "공식 시립극단 5회 순회 일정. ACC 공식 배역표 및 7/11 틱스코리아 동일 이름 명부 확인. 공통 명부는 확인된 6/29, 7/11 두 회차만 연결; 7/11 배역은 ACC 제작 공통 배역표 참고, 개별 실제 출연 미확인. 기타 3회 캐스트 별도 미확인.",
       "performance_status": "historical_schedule_unverified",
       "venue_ids": [
-        "seobitmaru-hall"
+        "seobitmaru"
       ]
     },
     {
@@ -6168,9 +6168,14 @@
           "url": "https://gjart.gwangju.go.kr/ko/cmd.do?opencode=p0702",
           "label": "공식 연혁 및 주소",
           "accessed_on": "2026-11-29"
+        },
+        {
+          "url": "https://kjmbc.co.kr/NewsArticle/1403061",
+          "label": "2023-06-16 리모델링·재개관 보도",
+          "accessed_on": "2026-11-29"
         }
       ],
-      "note": "1993-07-01 종합개관일. 대극장은 그 이전 개관. 전남광주예술의전당은 기존 공연 표기 변형이며 공식 개칭으로 확정하지 않음."
+      "note": "1993-07-01 종합개관일. 대극장은 그 이전 개관. 전남광주예술의전당은 기존 공연 표기 변형이며 공식 개칭으로 확정하지 않음. 2023년 리모델링 및 재개관은 동일 시설의 연혁으로 취급하며 기존 공간 ID를 유지."
     },
     {
       "id": "gwangju-arts-center-grand",
@@ -6503,7 +6508,7 @@
       "longitude": null,
       "opened_on": null,
       "closed_on": null,
-      "seat_capacity": null,
+      "seat_capacity": 84,
       "aliases": [
         "빛고을시민문화관 아트스페이스 소공연장"
       ],
@@ -6513,22 +6518,29 @@
           "url": "https://gjart.gwangju.go.kr/ko/cmd.do?opencode=p05074&seyear=2024",
           "label": "기존 공연 기록의 장소 표기",
           "accessed_on": "2026-11-29"
+        },
+        {
+          "url": "https://www.gjcf.or.kr/cf/space/art.do",
+          "label": "광주문화재단 별관 시설 안내",
+          "accessed_on": "2026-11-29"
         }
-      ]
+      ],
+      "note": "별관 5층의 별도 소공연장. 본관 공연장과 같은 공간으로 통합하지 않음."
     },
     {
       "id": "seobitmaru",
       "name": "서빛마루문화예술회관",
-      "kind": "facility",
+      "kind": "hall",
       "parent_id": null,
-      "address": null,
+      "address": "전남광주통합특별시 서구 풍암공원로 30(풍암동)",
       "latitude": null,
       "longitude": null,
       "opened_on": null,
       "closed_on": null,
-      "seat_capacity": null,
+      "seat_capacity": 300,
       "aliases": [
-        "서빛마루문화예술회관"
+        "서빛마루문화예술회관",
+        "서빛마루문화예술회관 공연장"
       ],
       "name_history": [],
       "sources": [
@@ -6536,31 +6548,27 @@
           "url": "https://seobitmaru.seogu.gwangju.kr/user/sub101010/detail?event_no=202609-110288&page=1",
           "label": "기존 공연 기록의 장소 표기",
           "accessed_on": "2026-11-29"
-        }
-      ]
-    },
-    {
-      "id": "seobitmaru-hall",
-      "name": "서빛마루문화예술회관 공연장",
-      "kind": "hall",
-      "parent_id": "seobitmaru",
-      "address": null,
-      "latitude": null,
-      "longitude": null,
-      "opened_on": null,
-      "closed_on": null,
-      "seat_capacity": null,
-      "aliases": [
-        "서빛마루문화예술회관 공연장"
-      ],
-      "name_history": [],
-      "sources": [
+        },
         {
           "url": "https://gjart.gwangju.go.kr/ko/cmd.do?bnum=9032&boper=view&opencode=p05074",
           "label": "기존 공연 기록의 장소 표기",
           "accessed_on": "2026-11-29"
+        },
+        {
+          "url": "https://seobitmaru.seogu.gwangju.kr/user/sub4030",
+          "label": "공식 시설안내",
+          "accessed_on": "2026-11-29"
+        },
+        {
+          "url": "https://www.kocaca.or.kr/shop_contents/myboard_read.htm?category_idx=0&h_search_c=0&h_search_v=&idx=822733&load_type=&me_popup=&myboard_code=st_album&page=2&page_idx=0&page_limit=100&tag_on=",
+          "label": "한국문화예술회관연합회 시설 정보",
+          "accessed_on": "2026-11-29"
         }
-      ]
+      ],
+      "merged_ids": [
+        "seobitmaru-hall"
+      ],
+      "note": "공식 시설 안내에서 단일 공연장 확인. 회관명과 공연장 표기를 동일 공간으로 통합. 일반 객석 300석 및 장애인석 3석 별도 표기. 기존 공연 원문 보존."
     },
     {
       "id": "gwangju-performance-maru",
