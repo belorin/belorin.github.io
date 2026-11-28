@@ -2,7 +2,7 @@
   "id": "ing-20261129-gwangju-performing-arts-reverse",
   "processed_on": "2026-11-29",
   "coverage": "visible-partial",
-  "limit_note": "접근 가능한 조사 결과와 저장소를 종합하고 누락된 제도사·노동인권·후속 경력을 복원. 일부 외부 원문은 재대조했으나 개별 판결·징계·예산 원문과 앞선 일부 발화는 미확보.",
+  "limit_note": "접근 가능한 대화와 저장소 정본 및 일부 재확인한 외부 자료를 종합. 개인별 징계·복귀 결정문, 예산 원표, 일부 과거 보도·현행 조례 및 전체 대화 원문은 미확보. 공개 직업활동 및 기관 자료와 당사자 주장·해석을 분리하고 미확인 개인 정보·추측은 기록하지 않음.",
   "withheld_count": 0,
   "items": [
     {
@@ -366,6 +366,114 @@
         {
           "doc_id": "gwangju-city-theatre-institutional-history",
           "section": "예산과 상근 인력의 구조"
+        }
+      ]
+    },
+    {
+      "id": "k32",
+      "kind": "fact",
+      "title": "재창단 이전 배우 명부와 상임 제작진의 인적 연속성",
+      "status": "integrated",
+      "targets": [
+        {
+          "doc_id": "gwangju-city-theatre-institutional-history",
+          "section": "상임 제작진의 연속성과 민간 연극계"
+        }
+      ]
+    },
+    {
+      "id": "k33",
+      "kind": "fact",
+      "title": "원광연 감독과 고난영 협회장의 공개 직책 및 시즌 단원제 제안",
+      "status": "integrated",
+      "targets": [
+        {
+          "doc_id": "gwangju-city-theatre-institutional-history",
+          "section": "상임 제작진의 연속성과 민간 연극계"
+        }
+      ]
+    },
+    {
+      "id": "k34",
+      "kind": "fact",
+      "title": "2012·2018·2023년 위촉상한연령 변화와 개별 정년 미확인",
+      "status": "integrated",
+      "targets": [
+        {
+          "doc_id": "gwangju-city-theatre-institutional-history",
+          "section": "위촉과 징계, 복귀의 제도적 조건"
+        }
+      ]
+    },
+    {
+      "id": "k35",
+      "kind": "argument",
+      "title": "정직·분리 근무와 복귀 이후 선발권의 구분",
+      "status": "integrated",
+      "targets": [
+        {
+          "doc_id": "gwangju-city-theatre-institutional-history",
+          "section": "위촉과 징계, 복귀의 제도적 조건"
+        }
+      ]
+    },
+    {
+      "id": "k36",
+      "kind": "fact",
+      "title": "시의회의 운영 및 징계 비판과 공식 의사결정 절차",
+      "status": "integrated",
+      "targets": [
+        {
+          "doc_id": "gwangju-city-theatre-institutional-history",
+          "section": "위촉과 징계, 복귀의 제도적 조건"
+        }
+      ]
+    },
+    {
+      "id": "k37",
+      "kind": "fact",
+      "title": "기관 사과문 게시와 당사자 공개 증언, 지역 연대",
+      "status": "integrated",
+      "targets": [
+        {
+          "doc_id": "gwangju-city-theatre-institutional-history",
+          "section": "사과와 회복, 배우제 개편"
+        }
+      ]
+    },
+    {
+      "id": "k38",
+      "kind": "fact",
+      "title": "혼합형 배우제 추진과 공개 오디션의 지속",
+      "status": "integrated",
+      "targets": [
+        {
+          "doc_id": "gwangju-city-theatre-institutional-history",
+          "section": "사과와 회복, 배우제 개편"
+        }
+      ]
+    },
+    {
+      "id": "k39",
+      "kind": "concept",
+      "title": "공개 전문활동 기록과 명예훼손 위험의 구분",
+      "status": "integrated",
+      "targets": [
+        {
+          "doc_id": "gwangju-city-theatre-institutional-history",
+          "section": "공개 기록의 연구 윤리와 표현 기준"
+        }
+      ]
+    },
+    {
+      "id": "k40",
+      "kind": "other",
+      "title": "다음 세션 역추적·질적 발견의 호출문",
+      "status": "integrated",
+      "targets": [
+        {
+          "doc_id": "gwangju-performance-archive-memo",
+          "section": "다음 세션 호출문"
         }
       ]
     }
