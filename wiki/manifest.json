@@ -3277,7 +3277,7 @@
       "title": "이름의 출현을 기록하는 크레딧 아카이브: 판권면·스탭롤·인사발령",
       "category": "기술·지식 아카이브",
       "status": "프로젝트 설계·예시 판독 검토 필요",
-      "updated": "2026-10-25",
+      "updated": "2026-11-29",
       "summary": "책 판권면과 영화·예능 스탭롤, 공공 인사기록을 출현 로그로 저장하고 동명이인 인물 후보와 원문 크레딧을 구별하는 데이터 모델·단계별 수집·검수 및 공개 정책.",
       "tags": [
         "크레딧",
@@ -3290,7 +3290,8 @@
       "source": "내부 총합·외부 미검증",
       "related": [
         "book-preview-credit-sourcing",
-        "korea-personal-data-lifecycle"
+        "korea-personal-data-lifecycle",
+        "gwangju-theatre-reverse-archive"
       ],
       "aliases": [
         "크레딧 지도",
@@ -3299,7 +3300,7 @@
         "크레딧 아카이브"
       ],
       "review_state": "needs_review",
-      "last_enriched_on": "2026-10-25"
+      "last_enriched_on": "2026-11-29"
     },
     {
       "path": "wiki/book-preview-credit-sourcing.md",
@@ -7791,7 +7792,7 @@
       "title": "광주시립교향악단 단원 명부와 공연 참여 기록",
       "category": "음악",
       "status": "2026년 후반 시즌 명부 · Nordic Echo 공연 기록 추가",
-      "updated": "2026-11-26",
+      "updated": "2026-11-29",
       "summary": "광주시립교향악단 2026년 후반 시즌 74명 명부와 10월 23일 Nordic Echo 공연 명부(연주자 85명, 객원 표시 17명)를 비교하고 공연별·시즌별 변화를 축적한다.",
       "tags": [
         "광주시향",
@@ -7804,14 +7805,15 @@
       "related": [
         "korean-orchestras-repertoire-2026",
         "orchestra-halls-seasons",
-        "camerata-jeonnam-roster"
+        "camerata-jeonnam-roster",
+        "gwangju-theatre-reverse-archive"
       ],
       "aliases": [
         "광주시향 단원 명단",
         "광주시립교향악단 참여자 아카이브"
       ],
       "review_state": "needs_review",
-      "last_enriched_on": "2026-11-26"
+      "last_enriched_on": "2026-11-29"
     },
     {
       "id": "camerata-jeonnam-roster",
@@ -8070,6 +8072,96 @@
       "source": "내부 총합 · 외부 원문 재검증 전",
       "review_state": "needs_review",
       "last_enriched_on": "2026-11-28"
+    },
+    {
+      "id": "gwangju-theatre-reverse-archive",
+      "title": "광주·전남 공연예술 아카이브: 약력 역색인과 제작 관계망",
+      "category": "기술·지식 아카이브",
+      "summary": "연극 약력에서 과거 공연·명부를 발견하는 순환 수집, 네 차례 역추적의 실제 성과, 국내외 아카이브 비교와 장르별 연구 구조 및 구현·검증.",
+      "tags": [
+        "공연예술",
+        "연극",
+        "프로그램북",
+        "역추적",
+        "데이터베이스"
+      ],
+      "aliases": [
+        "약력 역색인",
+        "광주 연극 아카이브",
+        "공연 제작 관계망"
+      ],
+      "related": [
+        "credit-observation-archive",
+        "gwangju-symphony-roster",
+        "gwangju-city-theatre-institutional-history",
+        "gwangju-performance-archive-memo"
+      ],
+      "path": "wiki/gwangju-theatre-reverse-archive.md",
+      "publish": true,
+      "order": 242,
+      "status": "독립 원고 · 내부 총합",
+      "updated": "2026-11-29",
+      "source": "저장소 정본 및 접근 가능한 조사 결과 · 외부 원문 재검증 전",
+      "review_state": "needs_review",
+      "last_enriched_on": "2026-11-29"
+    },
+    {
+      "id": "gwangju-city-theatre-institutional-history",
+      "title": "광주시립극단의 제도사: 해단, 재창단, 객원 제작과 경력의 지속성",
+      "category": "문화와 역사",
+      "summary": "1988년 해단의 기록 단서, 2012년 재창단 이후 객원 제작제와 감독 임기, 정기공연 연보, 분쟁 이후 경력을 관측하는 연구 문제.",
+      "tags": [
+        "광주시립극단",
+        "연극사",
+        "객원",
+        "공공예술",
+        "노동"
+      ],
+      "aliases": [
+        "광주시립극단 역사",
+        "광주 연극사 조사",
+        "1988 광주시립극단 해단"
+      ],
+      "related": [
+        "gwangju-theatre-reverse-archive",
+        "gwangju-performance-archive-memo"
+      ],
+      "path": "wiki/gwangju-city-theatre-institutional-history.md",
+      "publish": true,
+      "order": 243,
+      "status": "독립 원고 · 내부 총합",
+      "updated": "2026-11-29",
+      "source": "저장소 정본 및 접근 가능한 조사 결과 · 외부 원문 재검증 전",
+      "review_state": "needs_review",
+      "last_enriched_on": "2026-11-29"
+    },
+    {
+      "id": "gwangju-performance-archive-memo",
+      "title": "공연예술 아카이브 — 다음 작업 메모",
+      "category": "운영",
+      "summary": "현행 DB와 검증 상태, 다음 역추적 대상, 전자 프로그램북·KOPIS 수집 및 장르별 개발의 간결한 재개 지침.",
+      "tags": [
+        "공연예술",
+        "작업 메모",
+        "역추적",
+        "개발"
+      ],
+      "aliases": [
+        "공연예술 작업 메모",
+        "연극 아카이브 다음 작업"
+      ],
+      "related": [
+        "gwangju-theatre-reverse-archive",
+        "gwangju-city-theatre-institutional-history"
+      ],
+      "path": "wiki/gwangju-performance-archive-memo.md",
+      "publish": true,
+      "order": 244,
+      "status": "갱신형 작업 메모",
+      "updated": "2026-11-29",
+      "source": "저장소 정본 및 접근 가능한 조사 결과 · 외부 원문 재검증 전",
+      "review_state": "needs_review",
+      "last_enriched_on": "2026-11-29"
     }
   ]
 }
