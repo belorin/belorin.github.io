@@ -3,7 +3,7 @@
 > 자동 생성(`scripts/build-wiki-map.mjs`). 직접 수정하지 않는다. 편집 장부(`editorial/ingestions/`)의 기록을 뒤집은 것이며 새 요약을 담지 않는다.
 > **통째로 읽지 말고 낱말로 검색한다.** 검색에 걸리지 않았다고 미반영이라고 단정하지 않는다. 장부 도입 이전 원고는 여기 없으므로 문서 카드의 절 목차로도 찾는다. 반영 여부의 최종 판정은 해당 절 본문을 읽고 한다.
 
-장부 지식 항목 1666개 · 형식: 표제 → `문서` § 절 · `처리 배치`
+장부 지식 항목 1675개 · 형식: 표제 → `문서` § 절 · `처리 배치`
 
 ## 보류 항목 (39)
 
@@ -390,7 +390,7 @@
 - AI 개발 노동과 실행 중 인간 발주 구분 → `ai-hidden-labor-feeding-machine-2026` § 인간의 답을 덜 먹어도 인간의 기준은 여전히 먹는다 · `ing-20261128-agent-microtask-economy`
 - 내부 호출과 외부 자발적 방문의 비교 → `rhizomatic-agent-commons` § 관찰해야 할 변화와 실험의 한계 · `ing-20261128-agent-microtask-economy`
 
-## 문화와 역사 (209)
+## 문화와 역사 (217)
 
 분류는 첫 반영 문서 기준이다. 여러 분야에 걸친 항목은 한 분류에만 실리므로 분류로 범위를 좁히지 말고 검색한다.
 
@@ -603,6 +603,14 @@
 - 예산 전사값·상근 인력 및 고용 구조의 장르 차이 → `gwangju-city-theatre-institutional-history` § 예산과 상근 인력의 구조 · `ing-20261129-gwangju-performing-arts-reverse`
 - 2025~2026년 노사 갈등과 상임 충원·개방형 직위 논쟁 → `gwangju-city-theatre-institutional-history` § 2025~2026년 예술단 노사 갈등 · `ing-20261129-gwangju-performing-arts-reverse`
 - 감독 의존성·고용 지위 격차·예산 공연 피드백 가설 → `gwangju-city-theatre-institutional-history` § 예산과 상근 인력의 구조 · `ing-20261129-gwangju-performing-arts-reverse`
+- 재창단 이전 배우 명부와 상임 제작진의 인적 연속성 → `gwangju-city-theatre-institutional-history` § 상임 제작진의 연속성과 민간 연극계 · `ing-20261129-gwangju-performing-arts-reverse`
+- 원광연 감독과 고난영 협회장의 공개 직책 및 시즌 단원제 제안 → `gwangju-city-theatre-institutional-history` § 상임 제작진의 연속성과 민간 연극계 · `ing-20261129-gwangju-performing-arts-reverse`
+- 2012·2018·2023년 위촉상한연령 변화와 개별 정년 미확인 → `gwangju-city-theatre-institutional-history` § 위촉과 징계, 복귀의 제도적 조건 · `ing-20261129-gwangju-performing-arts-reverse`
+- 정직·분리 근무와 복귀 이후 선발권의 구분 → `gwangju-city-theatre-institutional-history` § 위촉과 징계, 복귀의 제도적 조건 · `ing-20261129-gwangju-performing-arts-reverse`
+- 시의회의 운영 및 징계 비판과 공식 의사결정 절차 → `gwangju-city-theatre-institutional-history` § 위촉과 징계, 복귀의 제도적 조건 · `ing-20261129-gwangju-performing-arts-reverse`
+- 기관 사과문 게시와 당사자 공개 증언, 지역 연대 → `gwangju-city-theatre-institutional-history` § 사과와 회복, 배우제 개편 · `ing-20261129-gwangju-performing-arts-reverse`
+- 혼합형 배우제 추진과 공개 오디션의 지속 → `gwangju-city-theatre-institutional-history` § 사과와 회복, 배우제 개편 · `ing-20261129-gwangju-performing-arts-reverse`
+- 공개 전문활동 기록과 명예훼손 위험의 구분 → `gwangju-city-theatre-institutional-history` § 공개 기록의 연구 윤리와 표현 기준 · `ing-20261129-gwangju-performing-arts-reverse`
 
 ## 음악 (140)
 
@@ -1381,7 +1389,7 @@
 - 장기 Spring 설계와 최소 JDBC H2 구현의 구분 → `raspberry-pi-spring-python-public-lab` § 첫 구현에서 선택한 최소 구성 · `ing-20261116-spring-board-deployment-recovery`
 - 시험 실행 완료와 서비스·공개·MCP 쓰기 미확인 경계 → `spring-board-deployment-paths-and-recovery` § 확인된 결과와 남은 일 · `ing-20261116-spring-board-deployment-recovery`
 
-## 운영 (67)
+## 운영 (68)
 
 분류는 첫 반영 문서 기준이다. 여러 분야에 걸친 항목은 한 분류에만 실리므로 분류로 범위를 좁히지 말고 검색한다.
 
@@ -1452,6 +1460,7 @@
 - 원문 접근과 자발적 발견의 구분 → `wiki-operations-pipeline` § 링크를 건네받은 LLM이 읽는 것 · `ing-20261128-agent-microtask-economy`
 - 다음 역추적 우선순위와 전자 프로그램북 재검수 → `gwangju-performance-archive-memo` § 다음 역추적 · `ing-20261129-gwangju-performing-arts-reverse`
 - 다음 개발 우선순위 및 검증 절차 → `gwangju-performance-archive-memo` § 다음 개발 · `ing-20261129-gwangju-performing-arts-reverse`
+- 다음 세션 역추적·질적 발견의 호출문 → `gwangju-performance-archive-memo` § 다음 세션 호출문 · `ing-20261129-gwangju-performing-arts-reverse`
 
 ## 문학 (39)
 

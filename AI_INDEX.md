@@ -26,7 +26,7 @@
   - ChatGPT 내보내기와 Codex를 출발점으로, 원본·대화별 변환본·지식 정본의 분리, canon·결정 장부·문맥 묶음·미정 설정 관리, GPT 접근 경로와 집필-승인-증보 순환을 설계한 선행 구상.
   - [문서 페이지](https://belorin.github.io/notes/gpt-wiki-zero-prototype/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/gpt-wiki-zero-prototype.md)
 - **[공연예술 아카이브 — 다음 작업 메모](wiki/gwangju-performance-archive-memo.md)** · 별칭: 공연예술 작업 메모, 연극 아카이브 다음 작업 · 수정: 2026-11-29 · 검토: 갱신형 작업 메모
-  - 현행 DB와 검증 상태, 다음 역추적 대상, 전자 프로그램북·KOPIS 수집 및 장르별 개발의 간결한 재개 지침.
+  - 현행 DB·검증 상태, 다음 역추적과 개발 우선순위, 질적 제도사 연구 및 공개 근거 기준을 포함한 다음 세션 호출문.
   - [문서 페이지](https://belorin.github.io/notes/gwangju-performance-archive-memo/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/gwangju-performance-archive-memo.md)
 
 ## 질문
@@ -437,7 +437,7 @@
   - 9~10월의 베니스 비엔날레 비평, 관객상 투표 조건과 11월 9일 발표된 폐막 프로그램을 대조해 평가 주체·국가관의 대표성·작가 조직의 지속성을 살핀다.
   - [문서 페이지](https://belorin.github.io/notes/venice-biennale-autumn-criticism-2026/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/venice-biennale-autumn-criticism-2026.md)
 - **[광주시립극단의 제도사: 해단, 재창단, 객원 제작과 경력의 지속성](wiki/gwangju-city-theatre-institutional-history.md)** · 별칭: 광주시립극단 역사, 광주 연극사 조사, 1988 광주시립극단 해단 · 수정: 2026-11-29 · 검토: 독립 원고 · 내부 총합
-  - 1988년 해단과 2012년 재창단, 2017년 보조금 사건, 2020년 전우치 노동인권 사건의 구체 경과, 당시 운영진의 후속 직책과 장도국의 경력 단절 호소, 예산·고용 및 2025~2026년 노사 갈등을 다룬다.
+  - 1988년 해단과 2012년 재창단, 보조금·노동인권 사건, 운영진과 피해 당사자의 이후 경력, 민간 연극계의 인력 연속성, 위촉·징계·복귀 구조, 배우제 개편 및 공개 기록의 검증 기준.
   - [문서 페이지](https://belorin.github.io/notes/gwangju-city-theatre-institutional-history/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/gwangju-city-theatre-institutional-history.md)
 
 ## 언어
