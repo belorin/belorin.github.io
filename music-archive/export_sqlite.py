@@ -24,26 +24,52 @@ def main():
         CREATE TABLE appearance(id TEXT PRIMARY KEY, roster_id TEXT NOT NULL REFERENCES roster(id), position INTEGER NOT NULL, name TEXT NOT NULL, part TEXT NOT NULL, role TEXT, printed_mark TEXT, category TEXT NOT NULL, person_id TEXT REFERENCES person(id), attendance TEXT NOT NULL, casting_scope TEXT, profile_note_json TEXT, UNIQUE(roster_id,position));
         CREATE TABLE production_credit_source(id TEXT PRIMARY KEY,title TEXT,source_json TEXT,transcription_review TEXT);
         CREATE TABLE production_credit(id TEXT PRIMARY KEY,production_id TEXT REFERENCES production_credit_source(id),scope TEXT,organization TEXT,department TEXT,role TEXT,name TEXT,entity_type TEXT,person_id TEXT REFERENCES person(id),ensemble_id TEXT REFERENCES ensemble(id),extra_json TEXT);
+
+        CREATE TABLE profile_work(id INTEGER PRIMARY KEY, appearance_id TEXT REFERENCES appearance(id), credit_id TEXT REFERENCES production_credit(id), ordinal INTEGER NOT NULL, genre TEXT, title TEXT NOT NULL, CHECK((appearance_id IS NULL) != (credit_id IS NULL)));
+        CREATE INDEX profile_work_title ON profile_work(title);
+        CREATE TABLE reverse_entry(id TEXT PRIMARY KEY,batch_id TEXT NOT NULL,kind TEXT NOT NULL,production_id TEXT,title TEXT NOT NULL,start_date TEXT,end_date TEXT,roster_id TEXT REFERENCES roster(id),source_url TEXT,data_json TEXT NOT NULL);
+        CREATE TABLE reverse_link(entry_id TEXT NOT NULL REFERENCES reverse_entry(id),ordinal INTEGER NOT NULL,source_record_id TEXT NOT NULL REFERENCES appearance(id),target_record_id TEXT REFERENCES appearance(id),name TEXT NOT NULL,profile_title TEXT NOT NULL,status TEXT NOT NULL,source_url TEXT,data_json TEXT NOT NULL,PRIMARY KEY(entry_id,ordinal));
+        CREATE INDEX reverse_link_name ON reverse_link(name);
+        CREATE VIEW production_summary AS SELECT production_id,MIN(date) AS first_known_date,MAX(date) AS last_known_date,COUNT(*) AS schedule_records,COUNT(performance_time) AS timed_records FROM concert WHERE production_id IS NOT NULL GROUP BY production_id;
         CREATE INDEX production_credit_name ON production_credit(name);
         CREATE INDEX appearance_name_part ON appearance(name,part);
         CREATE INDEX roster_concert ON roster(concert_id);
         """)
         db.executemany("INSERT INTO ensemble VALUES (?,?,?)",[(x["id"],x["name"],x["type"]) for x in c["ensembles"]])
         db.executemany("INSERT INTO concert VALUES (?,?,?,?,?,?,?,?,?,?,?,?)",[(x["id"],x["date"],x["title"],x.get("venue"),x.get("conductor"),json.dumps(x.get("soloists"),ensure_ascii=False),x.get("documentation_note"),x.get("ensemble_source"),x.get("genre","music"),x.get("time"),x.get("production_id"),x.get("session_number")) for x in c["concerts"]])
-        db.executemany("INSERT INTO work VALUES (?,?,?)",[(x["id"],x["composer"],x["title"]) for x in c["works"]])
+        db.executemany("INSERT INTO work VALUES (?,?,?)",[(x["id"],x.get("composer"),x["title"]) for x in c["works"]])
         db.executemany("INSERT INTO concert_ensemble VALUES (?,?,?)",[(x["id"],e,x.get("ensemble_labels",{}).get(e)) for x in c["concerts"] for e in x["ensemble_ids"]])
         db.executemany("INSERT INTO concert_work VALUES (?,?)",[(x["id"],w) for x in c["concerts"] for w in x["work_ids"]])
         db.executemany("INSERT INTO person VALUES (?,?)",[(x["id"],json.dumps(x,ensure_ascii=False)) for x in c["persons"]])
         for rid in c["roster_ids"]:
             r = load("rosters/"+rid+".json")
-            db.execute("INSERT INTO roster VALUES (?,?,?,?,?,?)",(rid,r["ensemble_id"],r["concert_id"],r["season"],json.dumps(r["source"],ensure_ascii=False),r["transcription_review"]))
-            db.executemany("INSERT INTO roster_session VALUES (?,?)",[(rid,e) for e in r.get("applies_to_concert_ids",[r["concert_id"]] if r["concert_id"] else [])])
+            db.execute("INSERT INTO roster VALUES (?,?,?,?,?,?)",(rid,r["ensemble_id"],r.get("concert_id"),r.get("season"),json.dumps(r["source"],ensure_ascii=False),r["transcription_review"]))
+            db.executemany("INSERT INTO roster_session VALUES (?,?)",[(rid,e) for e in r.get("applies_to_concert_ids",[r.get("concert_id")] if r.get("concert_id") else [])])
             db.executemany("INSERT INTO appearance VALUES (?,?,?,?,?,?,?,?,?,?,?,?)",[(x["id"],rid,i,x["name"],x["part"],x["role"],x["printed_mark"],x["category"],x["person_id"],x["attendance"],x.get("casting_scope"),json.dumps(x.get("profile_note"),ensure_ascii=False)) for i,x in enumerate(r["records"],1)])
         for pid in c.get("production_credit_ids",[]):
             p = load("productions/"+pid+".json")
             db.execute("INSERT INTO production_credit_source VALUES (?,?,?,?)",(pid,p["title"],json.dumps(p["source"],ensure_ascii=False),p["transcription_review"]))
             db.executemany("INSERT INTO production_credit VALUES (?,?,?,?,?,?,?,?,?,?,?)",[(x["id"],pid,x["scope"],x.get("organization"),x.get("department"),x["role"],x["name"],x["entity_type"],x.get("person_id"),x.get("ensemble_id"),json.dumps(x,ensure_ascii=False)) for x in p["credits"]])
         db.executemany("INSERT INTO career_event VALUES (?,?,?,?,?,?,?)",[(x["id"],x["date"],x["name"],x["ensemble_id"],x.get("concert_id"),x["type"],json.dumps(x,ensure_ascii=False)) for x in c.get("career_events",[])])
+        # Flatten profile claims, not verified participation.
+        for table, key in [("appearance", "appearance_id"), ("production_credit", "credit_id")]:
+            query = "SELECT id,profile_note_json FROM appearance" if table == "appearance" else "SELECT id,extra_json FROM production_credit"
+            for rid, raw in db.execute(query).fetchall():
+                profile = json.loads(raw) if raw else None
+                if table == "production_credit":
+                    profile = (profile or {}).get("profile_note")
+                for i, work in enumerate((profile or {}).get("works", [])):
+                    db.execute("INSERT INTO profile_work("+key+",ordinal,genre,title) VALUES (?,?,?,?)",(rid,i,work.get("genre"),work["title"]))
+        for b in c.get("profile_reverse_index", {}).get("batches", []):
+            for kind, items in [("production",b.get("productions",[])),("lead",b.get("unresolved_leads",[]))]:
+                for i,p in enumerate(items):
+                    eid = f'{b["id"]}:{kind}:{i}'
+                    db.execute("INSERT INTO reverse_entry VALUES (?,?,?,?,?,?,?,?,?,?)",(eid,b["id"],kind,p.get("production_id"),p["title"],p.get("start_date"),p.get("end_date"),p.get("roster_id"),p.get("schedule_source") or p.get("source_url"),json.dumps(p,ensure_ascii=False)))
+                    for j,l in enumerate(p.get("links",[])):
+                        db.execute("INSERT INTO reverse_link VALUES (?,?,?,?,?,?,?,?,?)",(eid,j,l["record_id"],l.get("target_record_id"),l["name"],l["title"],l["status"],l.get("source_url"),json.dumps(l,ensure_ascii=False)))
+        violations = db.execute("PRAGMA foreign_key_check").fetchall()
+        if violations:
+            raise ValueError(f"Foreign key violations: {violations}")
         db.commit()
         print("appearances:",db.execute("SELECT COUNT(*) FROM appearance").fetchone()[0])
     finally:
