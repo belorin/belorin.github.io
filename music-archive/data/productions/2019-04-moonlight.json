@@ -1,15 +1,17 @@
 {
   "id": "2019-04-moonlight",
   "title": "달빛 결혼식",
-  "host": null,
+  "host": "광주문화예술회관",
   "organizer": "광주시립극단",
-  "producers": [],
+  "producers": [
+    "광주시립극단"
+  ],
   "sponsors": [],
   "source": {
-    "label": "공개 공연 자료",
+    "label": "공식 공연 상세 이미지 — IMG-012",
     "page": null,
-    "url": "https://www.yna.co.kr/view/AKR20190429061900054",
-    "note": "공개 자료의 명시 직책, 그 외 제작진 미확인."
+    "url": "https://gjart.gwangju.go.kr/ko/cmd.do?bnum=2507&boper=view&opencode=p05074",
+    "note": "공식 상세 사용자 캡처. 출연 22명, 개별 배역 미표기. 기존 폐막 기사 부분 명부와 일치. 기존 출처: https://www.yna.co.kr/view/AKR20190429061900054"
   },
   "transcription_review": "pending",
   "credits": [
@@ -18,8 +20,78 @@
       "scope": "production",
       "organization": null,
       "department": null,
-      "role": "작·연출",
+      "role": "작·연출·예술감독",
       "name": "나상만",
+      "entity_type": "person",
+      "person_id": null
+    },
+    {
+      "id": "2019-04-moonlight-credit-003",
+      "scope": "production",
+      "organization": null,
+      "department": null,
+      "role": "움직임 지도",
+      "name": "최용호",
+      "entity_type": "person",
+      "person_id": null
+    },
+    {
+      "id": "2019-04-moonlight-credit-004",
+      "scope": "production",
+      "organization": null,
+      "department": null,
+      "role": "조명",
+      "name": "장영섭",
+      "entity_type": "person",
+      "person_id": null
+    },
+    {
+      "id": "2019-04-moonlight-credit-005",
+      "scope": "production",
+      "organization": null,
+      "department": null,
+      "role": "음악감독·작곡",
+      "name": "임주신",
+      "entity_type": "person",
+      "person_id": null
+    },
+    {
+      "id": "2019-04-moonlight-credit-006",
+      "scope": "production",
+      "organization": null,
+      "department": null,
+      "role": "의상·가면",
+      "name": "박소영",
+      "entity_type": "person",
+      "person_id": null
+    },
+    {
+      "id": "2019-04-moonlight-credit-007",
+      "scope": "production",
+      "organization": null,
+      "department": null,
+      "role": "영상",
+      "name": "고용한",
+      "entity_type": "person",
+      "person_id": null
+    },
+    {
+      "id": "2019-04-moonlight-credit-008",
+      "scope": "production",
+      "organization": null,
+      "department": null,
+      "role": "소품",
+      "name": "한종신",
+      "entity_type": "person",
+      "person_id": null
+    },
+    {
+      "id": "2019-04-moonlight-credit-009",
+      "scope": "production",
+      "organization": null,
+      "department": null,
+      "role": "분장",
+      "name": "이은경",
       "entity_type": "person",
       "person_id": null
     },
@@ -28,8 +100,118 @@
       "scope": "production",
       "organization": null,
       "department": null,
-      "role": "사투리 지도",
+      "role": "화술·사투리 지도",
       "name": "최주환",
+      "entity_type": "person",
+      "person_id": null
+    },
+    {
+      "id": "2019-04-moonlight-credit-010",
+      "scope": "production",
+      "organization": null,
+      "department": null,
+      "role": "전통연희지도",
+      "name": "장호준",
+      "entity_type": "person",
+      "person_id": null
+    },
+    {
+      "id": "2019-04-moonlight-credit-011",
+      "scope": "production",
+      "organization": null,
+      "department": null,
+      "role": "전통연희지도",
+      "name": "오숙현",
+      "entity_type": "person",
+      "person_id": null
+    },
+    {
+      "id": "2019-04-moonlight-credit-012",
+      "scope": "production",
+      "organization": null,
+      "department": null,
+      "role": "조명오퍼",
+      "name": "임휘성",
+      "entity_type": "person",
+      "person_id": null
+    },
+    {
+      "id": "2019-04-moonlight-credit-013",
+      "scope": "production",
+      "organization": null,
+      "department": null,
+      "role": "조명 프로그래머",
+      "name": "한병수",
+      "entity_type": "person",
+      "person_id": null
+    },
+    {
+      "id": "2019-04-moonlight-credit-014",
+      "scope": "production",
+      "organization": null,
+      "department": null,
+      "role": "영상오퍼",
+      "name": "허준서",
+      "entity_type": "person",
+      "person_id": null
+    },
+    {
+      "id": "2019-04-moonlight-credit-015",
+      "scope": "production",
+      "organization": null,
+      "department": null,
+      "role": "음향오퍼",
+      "name": "김세형",
+      "entity_type": "person",
+      "person_id": null
+    },
+    {
+      "id": "2019-04-moonlight-credit-016",
+      "scope": "organization_roster",
+      "organization": "광주시립극단",
+      "department": null,
+      "role": "운영실장",
+      "name": "김삼진",
+      "entity_type": "person",
+      "person_id": null
+    },
+    {
+      "id": "2019-04-moonlight-credit-017",
+      "scope": "organization_roster",
+      "organization": "광주시립극단",
+      "department": null,
+      "role": "무대감독",
+      "name": "김상오",
+      "entity_type": "person",
+      "person_id": null
+    },
+    {
+      "id": "2019-04-moonlight-credit-018",
+      "scope": "organization_roster",
+      "organization": "광주시립극단",
+      "department": null,
+      "role": "상임연출",
+      "name": "김지훈",
+      "entity_type": "person",
+      "person_id": null
+    },
+    {
+      "id": "2019-04-moonlight-credit-019",
+      "scope": "organization_roster",
+      "organization": "광주시립극단",
+      "department": null,
+      "role": "사무지원",
+      "name": "강은희",
+      "entity_type": "person",
+      "person_id": null
+    },
+    {
+      "id": "2019-04-moonlight-credit-020",
+      "scope": "organization_roster",
+      "organization": "광주문화예술회관",
+      "department": "공연지원과 통합사무국",
+      "role": "홍보마케팅팀",
+      "name": "강주희",
       "entity_type": "person",
       "person_id": null
     }

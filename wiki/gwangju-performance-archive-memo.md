@@ -4,7 +4,7 @@
 
 ## 현재 상태
 
-- 정본: `music-archive/data/catalog.json`, `data/rosters/`, `data/productions/`. 162개 일정 기록, 66개 명부, 역추적 장부 13회·64항목·174연결. 확정 인물 ID 0개.
+- 정본: `music-archive/data/catalog.json`, `data/rosters/`, `data/productions/`. 166개 일정 기록, 69개 명부, 역추적 장부 14회. 확정 인물 ID 0개.
 - [PR #63](https://github.com/belorin/belorin.github.io/pull/63) 병합 완료. 전체 검증·회귀 테스트·SQLite 변환 [CI 성공](https://github.com/belorin/belorin.github.io/actions/runs/46159737957). 공개 페이지 실제 브라우저 확인은 남음.
 - 국립극단 《프랑크 앤 슈타인》은 지역 역추적에서 제외. 2023년 시립극단 《안녕, 프랑켄슈타인》과 혼동하지 않는다.
 
@@ -43,14 +43,14 @@
 | IMG-005 | [2022-04 모든 군인은 불쌍하다](https://gjart.gwangju.go.kr/ko/cmd.do?bnum=5637&boper=view&opencode=p0101) | 광주 제작 출연 명단, 배역, 제작진 | 반영 완료 — 출연 20명·제작 11건·기관 4건; 배역은 이미지 미표기 |
 | IMG-006 | [2022-09 한여름밤의 꿈 PDF](https://gjart.gwangju.go.kr/srv/download?M_FILENUM=18730&M_PACODE=gjartconcert&M_PANUM=6050&M_SYSCODE=gjart&p_oper=files) | 제작진 상세 약력, 배우 약력 p.6~9 및 명부 p.2 시각 대조 | 반영 완료 — 전체 PDF 확보. 배우 19명·배역·약력 75건 및 크레딧 40건 검수, 창작진 10명 약력 70작품 이력 추가 |
 | IMG-007 | [2021-08 양림 공식 영상](https://www.youtube.com/watch?v=EhH9eJ_rWD0) | 영상 소개 출연 명부 원문, 가능하면 제작진 | 요청 가능 — 영상 검색 결과만 확보 |
-| IMG-008 | [2018-09 멍키열전 공식 연도 목록](https://gjart.gwangju.go.kr/ko/cmd.do?bnum=1926&boper=view&opencode=p05074) | 9월 제11회 정기공연 상세 명부·제작진 | 요청 가능 — 10월 그라제와 별도, 직접 상세 이미지 존재 확인 |
+| IMG-008 | [2018-09 멍키열전 공식 연도 목록](https://gjart.gwangju.go.kr/ko/cmd.do?bnum=1926&boper=view&opencode=p05074) | 9월 제11회 정기공연 상세 명부·제작진 | 반영 완료 — 9월 정기공연 출연 10명·배역 8명 및 크레딧 20건. 그라제와 별도. |
 
 | IMG-009 | [2019-11 세 자매](https://gjart.gwangju.go.kr/ko/cmd.do?bnum=2941&boper=view&opencode=p0102) | 상세 이미지 회차·출연·배역·제작진 | 부분 확보 — 18명·제작 크레딧 21건, 시각 19:30 사용자 확인; 전체 회차 및 배역 미확인 |
 | IMG-010 | [2020-12 연극적 환상](https://gjart.gwangju.go.kr/ko/cmd.do?bnum=4149&boper=view&opencode=p0101) | 상세 이미지 출연·제작진 | 반영 완료 — 출연 16명, 화면 크레딧 4건 및 선욱현 약력 확보; 기타 제작진 미표기 |
 | IMG-011 | [2021-04 레옹스와 레나](https://gjart.gwangju.go.kr/ko/cmd.do?bnum=4413&boper=view&opencode=p0102) | 상세 이미지 출연·배역·제작진 | 반영 완료 — 일반 17명·특별 2명, 화면 크레딧 3건 및 원광연 약력 확보; 배역 이름 연결 미표기 |
-| IMG-012 | [2019-04 달빛 결혼식](https://gjart.gwangju.go.kr/ko/cmd.do?bnum=2507&boper=view&opencode=p05074) | 출연 22명 전체·제작진·배역 | 요청함 — 공식 상세 이미지 확인, 기사 5명 부분 확보 |
-| IMG-013 | [2020-08 전우치 comeback with 바리](https://gjart.gwangju.go.kr/ko/cmd.do?bnum=3877&boper=view&opencode=p0101) | 출연·제작진·배역 | 요청함 — 공식 이미지 확인, 부분 크레딧 확보 |
-| IMG-014 | [2021-11 나의 살던 고향](https://gjart.gwangju.go.kr/ko/cmd.do?bnum=5109&boper=view&opencode=p0101) | 개별 회차·시각·출연·제작진·연주팀 | 요청함 — 공식 이미지 확인, 기간 앵커 등록 |
+| IMG-012 | [2019-04 달빛 결혼식](https://gjart.gwangju.go.kr/ko/cmd.do?bnum=2507&boper=view&opencode=p05074) | 출연 22명 전체·제작진·배역 | 반영 완료 — 출연 22명·크레딧 20건, 배역 미표기. |
+| IMG-013 | [2020-08 전우치 comeback with 바리](https://gjart.gwangju.go.kr/ko/cmd.do?bnum=3877&boper=view&opencode=p0101) | 출연·제작진·배역 | 반영 완료 — 출연 13명·배역 4명 및 제작진 11건. |
+| IMG-014 | [2021-11 나의 살던 고향](https://gjart.gwangju.go.kr/ko/cmd.do?bnum=5109&boper=view&opencode=p0101) | 개별 회차·시각·출연·제작진·연주팀 | 부분 확보 — 공지 4회·출연 20명·크레딧 6건 반영; 배역 및 재즈 연주팀 이름 미표기. |
 
 완료 사례: 2022-06 양림 낭독극([PR #65](https://github.com/belorin/belorin.github.io/pull/65)), 2024-11 양림 정기공연([PR #66](https://github.com/belorin/belorin.github.io/pull/66)). 두 제작의 공개 출연·제작 명부 반영 완료; 배역은 미표기라 미확인 상태 유지.
 
@@ -95,6 +95,13 @@
 
 - 제13회 달빛 결혼식 4회·22명 중 보도 명단 5명, 나상만 작·연출 및 최주환 사투리 지도; 폐막 약 1,200명 관객. 2019 그라제 멍키열전 4회·공식 8명, 기존 2018 및 나주 별도. 2020 전우치 comeback with 바리 쌍암공원 6회 예정·부분 명부 및 연출/조연출. 2021 나의 살던 고향 제17회 기간 앵커. 2015/2024 나무는 서서 죽는다 각각 기간 앵커 및 부분 명부 3명. 2015 구 궁동예술극장과 2024 미로극장 2관 동일 공간 공식 근거 확보, ID 유지. 신규 일정 17개(기간 앵커 3개 포함), 등장 20건, 크레딧 6건. 날짜·회차·실제 개최 및 전체 명부 미확인 구별.
 - 사용자 요청 장부 IMG-008 직접 링크 보강, IMG-012~014 추가. 작은 데이터 수집 변경은 한 커밋으로 반영하고 자동 CI 결과 확인, 구조 변경에만 별도 PR 원칙.
+
+## 15차 보완 및 역추적 — 사용자 이미지 IMG-008·012~014
+
+- 4개 제작 공개 명부 65건(기존 6건 ID 보존·59건 추가), 배역 12건, 크레딧 57건. 2021 나의 살던 고향 공지 4회로 구체화(기존 앵커 ID 유지). 2018 멍키열전은 정기공연과 10월·2019 그라제 및 나주 제작 분리. 약력의 이름 일치만 연결; 실제 출연·동일인 미확정. 사용자 제공 이미지는 원본을 저장하지 않고 공식 링크를 남김.
+- 2016 전우치 4: [호남대 공개오디션 기사](https://www.honam.ac.kr/UniNews/727/read/7420)에서 예정 배우 18명 중 5명 및 박윤모·오재익 공동연출 확인. [무등일보 폐막 보도](https://www.mdilbo.com/detail/EHdc4G/485430) 실제 9회·약 5천 명 확인, 개별 실제 일정은 미확인으로 기간 앵커만 등록. 금남공원 야외무대 세부 공간 레지스트리 연결은 기존 ID가 없는 경우 보류. 경주 7월 초청은 별도 제작/일정 후보.
+- 2014 제5회 나의 살던 고향 4회 매진 보도(https://m.ekn.kr/view.php?key=388905), 각색 및 총연출 공개 경력(https://wfac.or.kr/main/?menu=158&mode=view&no=128&order=popular) 확보. 정확한 날짜 및 명부가 없으므로 아직 일정 생성하지 않음. 2025 흑색소음 전국 은상 보도(https://m.artcnt.co.kr/detail/YynMGG/745831), 광주 제작 명부는 아직 미확보. 다음은 2016 전우치 4 전체 명부 및 금남공원 공간, 2014 나의 살던 고향 정확한 일정, 2025 연극제 명부.
+- 로컬 DNS 제한으로 로컬 테스트 미실행. 단순 데이터 추가는 main에 묶음 커밋, 구조 변경 없음. CI 결과 별도 확인.
 
 ## 다음 역추적
 
