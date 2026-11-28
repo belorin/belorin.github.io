@@ -2,7 +2,7 @@
   "id": "ing-20261129-gwangju-performing-arts-reverse",
   "processed_on": "2026-11-29",
   "coverage": "visible-partial",
-  "limit_note": "접근 가능한 발화와 저장소 정본·코드 위주로 처리. 앞선 일부 역사 조사 발화·외부 원문은 재열람하지 않음.",
+  "limit_note": "접근 가능한 조사 결과와 저장소를 종합하고 누락된 제도사·노동인권·후속 경력을 복원. 일부 외부 원문은 재대조했으나 개별 판결·징계·예산 원문과 앞선 일부 발화는 미확보.",
   "withheld_count": 0,
   "items": [
     {
@@ -263,7 +263,7 @@
       "title": "2017년 및 2020년 사건의 개별 처분 원문과 경력 후속 자료",
       "status": "pending",
       "targets": [],
-      "reason": "외부 원문 미재열람 및 개별 징계 결정문 미확보; 조사 문제와 제한만 원고에 보존."
+      "reason": "공개 경력·당사자 발제·징계 관련 보도는 복원했으나 개별 형사판결 및 징계 결정문·배상금 회수 여부는 미확보."
     },
     {
       "id": "k23",
@@ -271,7 +271,103 @@
       "title": "예술단 예산 시계열과 최근 노사 갈등의 구체 경과",
       "status": "pending",
       "targets": [],
-      "reason": "앞선 대화 일부 원문에 직접 접근하지 못했고 행정 자료를 재열람하지 않았으므로 세부 수치·사건의 확정 서술을 보류."
+      "reason": "예산 전사값과 최근 노사갈등의 조사 경과는 복원했으나 예산 원표·일부 개별 보도 및 노동위 결정, 현수막 문구는 미확인."
+    },
+    {
+      "id": "k24",
+      "kind": "fact",
+      "title": "2017년 보조금 사건과 공연 중단·민사판결",
+      "status": "integrated",
+      "targets": [
+        {
+          "doc_id": "gwangju-city-theatre-institutional-history",
+          "section": "2017년 보조금 사건과 첫 번째 감독 공백"
+        }
+      ]
+    },
+    {
+      "id": "k25",
+      "kind": "fact",
+      "title": "2020년 전우치 제작의 계약·안전·노동권 문제 및 공론화와 징계 경과",
+      "status": "integrated",
+      "targets": [
+        {
+          "doc_id": "gwangju-city-theatre-institutional-history",
+          "section": "2020년 전우치 노동인권 사건: 제작 현장에서 무슨 일이 있었나"
+        }
+      ]
+    },
+    {
+      "id": "k26",
+      "kind": "fact",
+      "title": "당시 운영진의 후속 기관 직책과 제작 활동",
+      "status": "integrated",
+      "targets": [
+        {
+          "doc_id": "gwangju-city-theatre-institutional-history",
+          "section": "당시 운영진의 이후 활동"
+        }
+      ]
+    },
+    {
+      "id": "k27",
+      "kind": "fact",
+      "title": "공개 문제 제기 당사자의 후속 경력과 경력 단절 호소",
+      "status": "integrated",
+      "targets": [
+        {
+          "doc_id": "gwangju-city-theatre-institutional-history",
+          "section": "문제 제기 당사자의 경력"
+        }
+      ]
+    },
+    {
+      "id": "k28",
+      "kind": "argument",
+      "title": "행정적 종결과 직업적 회복의 비대칭",
+      "status": "integrated",
+      "targets": [
+        {
+          "doc_id": "gwangju-city-theatre-institutional-history",
+          "section": "행정적 종결과 직업적 회복의 비대칭"
+        }
+      ]
+    },
+    {
+      "id": "k29",
+      "kind": "fact",
+      "title": "예산 전사값·상근 인력 및 고용 구조의 장르 차이",
+      "status": "integrated",
+      "targets": [
+        {
+          "doc_id": "gwangju-city-theatre-institutional-history",
+          "section": "예산과 상근 인력의 구조"
+        }
+      ]
+    },
+    {
+      "id": "k30",
+      "kind": "fact",
+      "title": "2025~2026년 노사 갈등과 상임 충원·개방형 직위 논쟁",
+      "status": "integrated",
+      "targets": [
+        {
+          "doc_id": "gwangju-city-theatre-institutional-history",
+          "section": "2025~2026년 예술단 노사 갈등"
+        }
+      ]
+    },
+    {
+      "id": "k31",
+      "kind": "argument",
+      "title": "감독 의존성·고용 지위 격차·예산 공연 피드백 가설",
+      "status": "integrated",
+      "targets": [
+        {
+          "doc_id": "gwangju-city-theatre-institutional-history",
+          "section": "예산과 상근 인력의 구조"
+        }
+      ]
     }
   ]
 }
