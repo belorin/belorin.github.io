@@ -16590,6 +16590,34 @@
       "conductor": null,
       "soloists": null,
       "documentation_note": "사용자 제공 프로그램북 3쪽 명부 및 공연일. 장소·곡목·공연 지휘자·협연자 미확인. 기재 인원은 실제 출연 확인 아님."
+    },
+    {
+      "id": "2026-02-03-nr2",
+      "date": "2026-02-03",
+      "time": "19:30",
+      "title": "Nr.2",
+      "series_number": "제403회 정기연주회",
+      "production_id": "2026-02-grand-orchestra-week",
+      "session_number": 1,
+      "ensemble_ids": [
+        "gso"
+      ],
+      "work_ids": [],
+      "venue": "광주예술의전당 대극장",
+      "venue_ids": [
+        "gwangju-arts-center-grand"
+      ],
+      "venue_source": {
+        "label": "광주예술의전당 공식 공연 안내",
+        "url": "https://gjart.gwangju.go.kr/ko/cmd.do?bnum=9567&boper=view&opencode=p0101",
+        "accessed_on": "2026-11-29"
+      },
+      "conductor": "이병욱",
+      "soloists": [
+        "박재홍(피아노)"
+      ],
+      "source_url": "https://gjart.gwangju.go.kr/ko/cmd.do?bnum=9567&boper=view&opencode=p0101",
+      "documentation_note": "2026 그랜드 오케스트라 위크(2/3~2/6) 중 광주시향 공연만 등록. 외부 초청 악단 명부 제외. 지휘·협연은 공식 행사 홍보 https://www.youtube.com/watch?v=65SkEYNJ4UY 기준. 기관 명부는 제작 참여가 아님."
     }
   ],
   "works": [
@@ -18793,7 +18821,8 @@
     "2026-12-acc-black-rabbit-cast",
     "gso-2026-01-16",
     "gso-2026-02-13",
-    "gso-2026-04-10"
+    "gso-2026-04-10",
+    "gso-2026-02-03"
   ],
   "persons": [],
   "production_credit_ids": [
@@ -18860,7 +18889,8 @@
     "2022-childfest-tanti",
     "2023-bright-collapse",
     "2024-chosun-beautiful-death",
-    "2026-shin-square-memory"
+    "2026-shin-square-memory",
+    "2026-02-grand-orchestra-week"
   ],
   "career_events": [
     {
