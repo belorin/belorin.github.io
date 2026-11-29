@@ -1004,6 +1004,75 @@
         "source": "https://www.mdilbo.com/detail/etc/514109",
         "verification": "2017 편성 근거. 현재 존속 미확인. 학생 개인 미수집."
       }
+    },
+    {
+      "id": "theatre-bright-night",
+      "name": "극단 밝은밤",
+      "type": "theatre",
+      "profile": {
+        "source": "https://www.yna.co.kr/view/AKR20230531128400054",
+        "verification": "공개 공연 자료; 활동 기반과 소속 현황 별도 확인.",
+        "history": [
+          "2022 조선대학교 극예술연구회 덩달아 무너진 세상 공연팀이 극단 결성",
+          "2023 기사 기준 20~30대 13명",
+          "2025 대표 최혜민 보도 https://v.daum.net/v/20250714090718552 ; 2026 대표 임채빈 보도 https://v.daum.net/v/2Dm94qB3YH",
+          "2025 시작 광주 청년신작예술제 주최·주관"
+        ]
+      }
+    },
+    {
+      "id": "chosun-univ-drama-club",
+      "name": "조선대학교 극예술연구회",
+      "type": "theatre",
+      "profile": {
+        "source": "https://www.khan.co.kr/article/202306090700001",
+        "verification": "공개 공연 자료; 활동 기반과 소속 현황 별도 확인."
+      }
+    },
+    {
+      "id": "chosun-univ-kculture",
+      "name": "조선대학교 K-컬쳐공연·기획학과",
+      "type": "theatre",
+      "profile": {
+        "source": "https://www4.chosun.ac.kr/bbs/entertainment/1090/213381/artclView.do",
+        "verification": "공개 공연 자료; 활동 기반과 소속 현황 별도 확인."
+      }
+    },
+    {
+      "id": "theatre-iam",
+      "name": "Inspire And Motivate (아이엠)",
+      "type": "theatre",
+      "profile": {
+        "source": "https://v.daum.net/v/2Dm94qB3YH",
+        "verification": "공개 공연 자료; 활동 기반과 소속 현황 별도 확인."
+      }
+    },
+    {
+      "id": "theatre-one-person-studio",
+      "name": "일인창작실",
+      "type": "theatre",
+      "profile": {
+        "source": "https://v.daum.net/v/2Dm94qB3YH",
+        "verification": "공개 공연 자료; 활동 기반과 소속 현황 별도 확인."
+      }
+    },
+    {
+      "id": "jj-crew",
+      "name": "J&J크루",
+      "type": "theatre",
+      "profile": {
+        "source": "https://v.daum.net/v/2Dm94qB3YH",
+        "verification": "공개 공연 자료; 활동 기반과 소속 현황 별도 확인."
+      }
+    },
+    {
+      "id": "bn-creative",
+      "name": "BN크리에이티브",
+      "type": "theatre",
+      "profile": {
+        "source": "https://v.daum.net/v/2Dm94qB3YH",
+        "verification": "공개 공연 자료; 활동 기반과 소속 현황 별도 확인."
+      }
     }
   ],
   "concerts": [
@@ -11794,7 +11863,9 @@
       "genre": "theatre",
       "production_id": "2026-peace-guns-flowers",
       "session_number": 1,
-      "ensemble_ids": [],
+      "ensemble_ids": [
+        "theatre-baramkkot"
+      ],
       "work_ids": [
         "2026-peace-guns-flowers-work"
       ],
@@ -11807,7 +11878,7 @@
       "soloists": null,
       "series_number": "제22회 광주국제평화연극제",
       "source_url": "https://www.culture.go.kr/localperform/amateur/perform/view.do?menuNo=400013&pblprfrSn=3944",
-      "documentation_note": "문화포털 편성 제목 미로극장2, 장소 메타데이터 궁동예술극장 상충. 편성 제목 우선, 재확인 필요. 단체·명부 미확보.",
+      "documentation_note": "문화포털 편성 제목 미로극장2, 장소 메타데이터 궁동예술극장 상충. 편성 제목 우선, 재확인 필요. 단체·명부 미확보. KOPIS 전재 PF302376 제작사 문화예술공방 바람꽃, 제작진 양수근·한종신(세부 역할 미표기): https://stagefinder.co.kr/performances/PF302376",
       "performance_status": "historical_schedule_unverified"
     },
     {
@@ -11818,7 +11889,9 @@
       "genre": "theatre",
       "production_id": "2026-peace-guns-flowers",
       "session_number": 2,
-      "ensemble_ids": [],
+      "ensemble_ids": [
+        "theatre-baramkkot"
+      ],
       "work_ids": [
         "2026-peace-guns-flowers-work"
       ],
@@ -11831,7 +11904,7 @@
       "soloists": null,
       "series_number": "제22회 광주국제평화연극제",
       "source_url": "https://www.culture.go.kr/localperform/amateur/perform/view.do?menuNo=400013&pblprfrSn=3944",
-      "documentation_note": "문화포털 편성 제목 미로극장2, 장소 메타데이터 궁동예술극장 상충. 편성 제목 우선, 재확인 필요. 단체·명부 미확보.",
+      "documentation_note": "문화포털 편성 제목 미로극장2, 장소 메타데이터 궁동예술극장 상충. 편성 제목 우선, 재확인 필요. 단체·명부 미확보. KOPIS 전재 PF302376 제작사 문화예술공방 바람꽃, 제작진 양수근·한종신(세부 역할 미표기): https://stagefinder.co.kr/performances/PF302376",
       "performance_status": "historical_schedule_unverified"
     },
     {
@@ -15929,6 +16002,552 @@
       "series_number": "제29회 대한민국청소년연극제",
       "documentation_note": "경남연극협회 공식 편성 및 8/12 동상 수상: https://www.artcnt.co.kr/detail/EHdc4G/746492",
       "performance_status": "historical_schedule_unverified"
+    },
+    {
+      "id": "2022-chosun-collapse-1",
+      "date": "2022-01-01",
+      "title": "덩달아 무너진 세상 — 1회차",
+      "genre": "theatre",
+      "production_id": "2022-chosun-collapse",
+      "session_number": 1,
+      "ensemble_ids": [
+        "chosun-univ-drama-club"
+      ],
+      "work_ids": [
+        "2022-chosun-collapse-work"
+      ],
+      "venue": null,
+      "venue_ids": [],
+      "conductor": null,
+      "soloists": null,
+      "source_url": "https://www.khan.co.kr/article/202306090700001",
+      "documentation_note": "2023 경향신문 회고로 두 공연 개최 확인. 장소·시간·배우 미확인. 장진 아름다운 사인 각색.",
+      "performance_status": "held_reported"
+    },
+    {
+      "id": "2022-chosun-collapse-2",
+      "date": "2022-01-22",
+      "title": "덩달아 무너진 세상 — 2회차",
+      "genre": "theatre",
+      "production_id": "2022-chosun-collapse",
+      "session_number": 2,
+      "ensemble_ids": [
+        "chosun-univ-drama-club"
+      ],
+      "work_ids": [
+        "2022-chosun-collapse-work"
+      ],
+      "venue": null,
+      "venue_ids": [],
+      "conductor": null,
+      "soloists": null,
+      "source_url": "https://www.khan.co.kr/article/202306090700001",
+      "documentation_note": "2023 경향신문 회고로 두 공연 개최 확인. 장소·시간·배우 미확인. 장진 아름다운 사인 각색.",
+      "performance_status": "held_reported"
+    },
+    {
+      "id": "2023-bright-collapse-1",
+      "date": "2023-06-09",
+      "time": "19:00",
+      "title": "덩달아 무너진 세상 — 1회차",
+      "genre": "theatre",
+      "production_id": "2023-bright-collapse",
+      "session_number": 1,
+      "ensemble_ids": [
+        "theatre-bright-night"
+      ],
+      "work_ids": [
+        "2022-chosun-collapse-work"
+      ],
+      "venue": "미로센터 미로극장 2관",
+      "venue_ids": [
+        "miro-theater-2"
+      ],
+      "venue_source": "https://www.khan.co.kr/article/202306090700001",
+      "conductor": null,
+      "soloists": null,
+      "source_url": "https://www.khan.co.kr/article/202306090700001",
+      "documentation_note": "공연팀 극단 창단 후 재공연. 연출 임채빈, 기획 이은샘. 출연명단 https://www.yna.co.kr/view/AKR20230531128400054 ; 개별 배역 미확인.",
+      "performance_status": "historical_schedule_unverified"
+    },
+    {
+      "id": "2023-bright-collapse-2",
+      "date": "2023-06-10",
+      "time": "15:00",
+      "title": "덩달아 무너진 세상 — 2회차",
+      "genre": "theatre",
+      "production_id": "2023-bright-collapse",
+      "session_number": 2,
+      "ensemble_ids": [
+        "theatre-bright-night"
+      ],
+      "work_ids": [
+        "2022-chosun-collapse-work"
+      ],
+      "venue": "미로센터 미로극장 2관",
+      "venue_ids": [
+        "miro-theater-2"
+      ],
+      "venue_source": "https://www.khan.co.kr/article/202306090700001",
+      "conductor": null,
+      "soloists": null,
+      "source_url": "https://www.khan.co.kr/article/202306090700001",
+      "documentation_note": "공연팀 극단 창단 후 재공연. 연출 임채빈, 기획 이은샘. 출연명단 https://www.yna.co.kr/view/AKR20230531128400054 ; 개별 배역 미확인.",
+      "performance_status": "historical_schedule_unverified"
+    },
+    {
+      "id": "2023-bright-collapse-3",
+      "date": "2023-06-10",
+      "time": "19:00",
+      "title": "덩달아 무너진 세상 — 3회차",
+      "genre": "theatre",
+      "production_id": "2023-bright-collapse",
+      "session_number": 3,
+      "ensemble_ids": [
+        "theatre-bright-night"
+      ],
+      "work_ids": [
+        "2022-chosun-collapse-work"
+      ],
+      "venue": "미로센터 미로극장 2관",
+      "venue_ids": [
+        "miro-theater-2"
+      ],
+      "venue_source": "https://www.khan.co.kr/article/202306090700001",
+      "conductor": null,
+      "soloists": null,
+      "source_url": "https://www.khan.co.kr/article/202306090700001",
+      "documentation_note": "공연팀 극단 창단 후 재공연. 연출 임채빈, 기획 이은샘. 출연명단 https://www.yna.co.kr/view/AKR20230531128400054 ; 개별 배역 미확인.",
+      "performance_status": "historical_schedule_unverified"
+    },
+    {
+      "id": "2024-chosun-beautiful-death-1",
+      "date": "2024-05-31",
+      "time": "16:00",
+      "title": "아름다운 사인 — 1회차",
+      "genre": "theatre",
+      "production_id": "2024-chosun-beautiful-death",
+      "session_number": 1,
+      "ensemble_ids": [
+        "chosun-univ-kculture"
+      ],
+      "work_ids": [
+        "2014-studentfest-3-work"
+      ],
+      "venue": "광주아트홀",
+      "venue_ids": [
+        "gwangju-art-hall"
+      ],
+      "venue_source": "https://www4.chosun.ac.kr/bbs/entertainment/1090/213381/artclView.do",
+      "conductor": null,
+      "soloists": null,
+      "source_url": "https://www4.chosun.ac.kr/bbs/entertainment/1090/213381/artclView.do",
+      "documentation_note": "학과 공식 졸업작품 기록. 장진 극본, 김형범 연출. 2014 학교 제작과 별개.",
+      "performance_status": "held_reported"
+    },
+    {
+      "id": "2024-chosun-beautiful-death-2",
+      "date": "2024-05-31",
+      "time": "19:00",
+      "title": "아름다운 사인 — 2회차",
+      "genre": "theatre",
+      "production_id": "2024-chosun-beautiful-death",
+      "session_number": 2,
+      "ensemble_ids": [
+        "chosun-univ-kculture"
+      ],
+      "work_ids": [
+        "2014-studentfest-3-work"
+      ],
+      "venue": "광주아트홀",
+      "venue_ids": [
+        "gwangju-art-hall"
+      ],
+      "venue_source": "https://www4.chosun.ac.kr/bbs/entertainment/1090/213381/artclView.do",
+      "conductor": null,
+      "soloists": null,
+      "source_url": "https://www4.chosun.ac.kr/bbs/entertainment/1090/213381/artclView.do",
+      "documentation_note": "학과 공식 졸업작품 기록. 장진 극본, 김형범 연출. 2014 학교 제작과 별개.",
+      "performance_status": "held_reported"
+    },
+    {
+      "id": "2026-shin-square-memory-1",
+      "date": "2026-11-13",
+      "time": "19:30",
+      "title": "다시 만난 세계: 광장의 기억 — 1회차",
+      "genre": "theatre",
+      "production_id": "2026-shin-square-memory",
+      "session_number": 1,
+      "ensemble_ids": [
+        "theatre-shinmyeong"
+      ],
+      "work_ids": [
+        "2026-shin-square-memory-work"
+      ],
+      "venue": "빛고을시민문화관",
+      "venue_ids": [
+        "bitgoeul"
+      ],
+      "venue_source": "https://www.fnewstv.com/news/newsview.php?ncode=1065579938475340",
+      "conductor": null,
+      "soloists": null,
+      "source_url": "https://www.fnewstv.com/news/newsview.php?ncode=1065579938475340",
+      "documentation_note": "지역대표예술단체 지원 창제작, 5000원. 공식 공지 https://www.gjcf.or.kr/cf/cultureart/list/calendar/21829/view.do ; 언론 공개 명부.",
+      "performance_status": "historical_schedule_unverified"
+    },
+    {
+      "id": "2026-shin-square-memory-2",
+      "date": "2026-11-14",
+      "time": "15:00",
+      "title": "다시 만난 세계: 광장의 기억 — 2회차",
+      "genre": "theatre",
+      "production_id": "2026-shin-square-memory",
+      "session_number": 2,
+      "ensemble_ids": [
+        "theatre-shinmyeong"
+      ],
+      "work_ids": [
+        "2026-shin-square-memory-work"
+      ],
+      "venue": "빛고을시민문화관",
+      "venue_ids": [
+        "bitgoeul"
+      ],
+      "venue_source": "https://www.fnewstv.com/news/newsview.php?ncode=1065579938475340",
+      "conductor": null,
+      "soloists": null,
+      "source_url": "https://www.fnewstv.com/news/newsview.php?ncode=1065579938475340",
+      "documentation_note": "지역대표예술단체 지원 창제작, 5000원. 공식 공지 https://www.gjcf.or.kr/cf/cultureart/list/calendar/21829/view.do ; 언론 공개 명부.",
+      "performance_status": "historical_schedule_unverified"
+    },
+    {
+      "id": "2026-young-new-setup-1",
+      "date": "2026-08-14",
+      "title": "Set-Up!",
+      "genre": "theatre",
+      "production_id": "2026-young-new-setup",
+      "session_number": 1,
+      "ensemble_ids": [
+        "theatre-iam"
+      ],
+      "work_ids": [
+        "2026-young-new-setup-work"
+      ],
+      "venue": "씨어터연바람",
+      "venue_ids": [
+        "theater-yeonbaram"
+      ],
+      "venue_source": "https://v.daum.net/v/2Dm94qB3YH",
+      "conductor": null,
+      "soloists": null,
+      "source_url": "https://v.daum.net/v/2Dm94qB3YH",
+      "documentation_note": "8/14~15 기간 앵커; 밝은밤 주최·주관, 공연시간·개별 회차·배역 미확인.",
+      "performance_status": "historical_schedule_unverified",
+      "series_number": "제2회 광주 청년신작예술제",
+      "session_count_unknown": true
+    },
+    {
+      "id": "2026-young-new-monkeys-1",
+      "date": "2026-08-21",
+      "title": "쓰리몽키즈: 꿍따리샤바라",
+      "genre": "theatre",
+      "production_id": "2026-young-new-monkeys",
+      "session_number": 1,
+      "ensemble_ids": [
+        "theatre-one-person-studio"
+      ],
+      "work_ids": [
+        "2026-young-new-monkeys-work"
+      ],
+      "venue": "씨어터연바람",
+      "venue_ids": [
+        "theater-yeonbaram"
+      ],
+      "venue_source": "https://v.daum.net/v/2Dm94qB3YH",
+      "conductor": null,
+      "soloists": null,
+      "source_url": "https://v.daum.net/v/2Dm94qB3YH",
+      "documentation_note": "8/21~22 기간 앵커; 밝은밤 주최·주관, 공연시간·개별 회차·배역 미확인.",
+      "performance_status": "historical_schedule_unverified",
+      "series_number": "제2회 광주 청년신작예술제",
+      "session_count_unknown": true
+    },
+    {
+      "id": "2026-young-new-photo-1",
+      "date": "2026-08-28",
+      "title": "행복 사진관",
+      "genre": "theatre",
+      "production_id": "2026-young-new-photo",
+      "session_number": 1,
+      "ensemble_ids": [
+        "jj-crew",
+        "bn-creative"
+      ],
+      "work_ids": [
+        "2026-young-new-photo-work"
+      ],
+      "venue": "씨어터연바람",
+      "venue_ids": [
+        "theater-yeonbaram"
+      ],
+      "venue_source": "https://v.daum.net/v/2Dm94qB3YH",
+      "conductor": null,
+      "soloists": null,
+      "source_url": "https://v.daum.net/v/2Dm94qB3YH",
+      "documentation_note": "8/28~29 기간 앵커; 밝은밤 주최·주관, 공연시간·개별 회차·배역 미확인.",
+      "performance_status": "historical_schedule_unverified",
+      "series_number": "제2회 광주 청년신작예술제",
+      "session_count_unknown": true
+    },
+    {
+      "id": "2026-12-acc-black-rabbit-1",
+      "date": "2026-12-10",
+      "time": "11:00",
+      "title": "블랙 래빗: 검은 토끼의 용감한 여행 — 1회차",
+      "genre": "musical",
+      "production_id": "2026-12-acc-black-rabbit",
+      "session_number": 1,
+      "ensemble_ids": [
+        "acc-child-season-ensemble"
+      ],
+      "work_ids": [
+        "2026-acc-black-rabbit-work"
+      ],
+      "venue": "ACC 어린이극장",
+      "venue_ids": [
+        "acc-child-theater"
+      ],
+      "venue_source": "https://www.accf.or.kr/main/product/detail/ko/449",
+      "conductor": null,
+      "soloists": null,
+      "source_url": "https://www.accf.or.kr/main/product/detail/ko/449",
+      "documentation_note": "12월 재공연 예정. 목·금 단체관람 예약 완료 공지. 9월 캐스트와 분리; 12월 KOPIS 전재 부분 명부 https://eungdoit.com/performances/PF307571",
+      "performance_status": "scheduled"
+    },
+    {
+      "id": "2026-12-acc-black-rabbit-2",
+      "date": "2026-12-11",
+      "time": "11:00",
+      "title": "블랙 래빗: 검은 토끼의 용감한 여행 — 2회차",
+      "genre": "musical",
+      "production_id": "2026-12-acc-black-rabbit",
+      "session_number": 2,
+      "ensemble_ids": [
+        "acc-child-season-ensemble"
+      ],
+      "work_ids": [
+        "2026-acc-black-rabbit-work"
+      ],
+      "venue": "ACC 어린이극장",
+      "venue_ids": [
+        "acc-child-theater"
+      ],
+      "venue_source": "https://www.accf.or.kr/main/product/detail/ko/449",
+      "conductor": null,
+      "soloists": null,
+      "source_url": "https://www.accf.or.kr/main/product/detail/ko/449",
+      "documentation_note": "12월 재공연 예정. 목·금 단체관람 예약 완료 공지. 9월 캐스트와 분리; 12월 KOPIS 전재 부분 명부 https://eungdoit.com/performances/PF307571",
+      "performance_status": "scheduled"
+    },
+    {
+      "id": "2026-12-acc-black-rabbit-3",
+      "date": "2026-12-12",
+      "time": "11:00",
+      "title": "블랙 래빗: 검은 토끼의 용감한 여행 — 3회차",
+      "genre": "musical",
+      "production_id": "2026-12-acc-black-rabbit",
+      "session_number": 3,
+      "ensemble_ids": [
+        "acc-child-season-ensemble"
+      ],
+      "work_ids": [
+        "2026-acc-black-rabbit-work"
+      ],
+      "venue": "ACC 어린이극장",
+      "venue_ids": [
+        "acc-child-theater"
+      ],
+      "venue_source": "https://www.accf.or.kr/main/product/detail/ko/449",
+      "conductor": null,
+      "soloists": null,
+      "source_url": "https://www.accf.or.kr/main/product/detail/ko/449",
+      "documentation_note": "12월 재공연 예정. 목·금 단체관람 예약 완료 공지. 9월 캐스트와 분리; 12월 KOPIS 전재 부분 명부 https://eungdoit.com/performances/PF307571",
+      "performance_status": "scheduled"
+    },
+    {
+      "id": "2026-12-acc-black-rabbit-4",
+      "date": "2026-12-12",
+      "time": "15:00",
+      "title": "블랙 래빗: 검은 토끼의 용감한 여행 — 4회차",
+      "genre": "musical",
+      "production_id": "2026-12-acc-black-rabbit",
+      "session_number": 4,
+      "ensemble_ids": [
+        "acc-child-season-ensemble"
+      ],
+      "work_ids": [
+        "2026-acc-black-rabbit-work"
+      ],
+      "venue": "ACC 어린이극장",
+      "venue_ids": [
+        "acc-child-theater"
+      ],
+      "venue_source": "https://www.accf.or.kr/main/product/detail/ko/449",
+      "conductor": null,
+      "soloists": null,
+      "source_url": "https://www.accf.or.kr/main/product/detail/ko/449",
+      "documentation_note": "12월 재공연 예정. 목·금 단체관람 예약 완료 공지. 9월 캐스트와 분리; 12월 KOPIS 전재 부분 명부 https://eungdoit.com/performances/PF307571",
+      "performance_status": "scheduled"
+    },
+    {
+      "id": "2026-12-acc-black-rabbit-5",
+      "date": "2026-12-13",
+      "time": "14:00",
+      "title": "블랙 래빗: 검은 토끼의 용감한 여행 — 5회차",
+      "genre": "musical",
+      "production_id": "2026-12-acc-black-rabbit",
+      "session_number": 5,
+      "ensemble_ids": [
+        "acc-child-season-ensemble"
+      ],
+      "work_ids": [
+        "2026-acc-black-rabbit-work"
+      ],
+      "venue": "ACC 어린이극장",
+      "venue_ids": [
+        "acc-child-theater"
+      ],
+      "venue_source": "https://www.accf.or.kr/main/product/detail/ko/449",
+      "conductor": null,
+      "soloists": null,
+      "source_url": "https://www.accf.or.kr/main/product/detail/ko/449",
+      "documentation_note": "12월 재공연 예정. 목·금 단체관람 예약 완료 공지. 9월 캐스트와 분리; 12월 KOPIS 전재 부분 명부 https://eungdoit.com/performances/PF307571",
+      "performance_status": "scheduled"
+    },
+    {
+      "id": "2026-12-acc-black-rabbit-6",
+      "date": "2026-12-17",
+      "time": "11:00",
+      "title": "블랙 래빗: 검은 토끼의 용감한 여행 — 6회차",
+      "genre": "musical",
+      "production_id": "2026-12-acc-black-rabbit",
+      "session_number": 6,
+      "ensemble_ids": [
+        "acc-child-season-ensemble"
+      ],
+      "work_ids": [
+        "2026-acc-black-rabbit-work"
+      ],
+      "venue": "ACC 어린이극장",
+      "venue_ids": [
+        "acc-child-theater"
+      ],
+      "venue_source": "https://www.accf.or.kr/main/product/detail/ko/449",
+      "conductor": null,
+      "soloists": null,
+      "source_url": "https://www.accf.or.kr/main/product/detail/ko/449",
+      "documentation_note": "12월 재공연 예정. 목·금 단체관람 예약 완료 공지. 9월 캐스트와 분리; 12월 KOPIS 전재 부분 명부 https://eungdoit.com/performances/PF307571",
+      "performance_status": "scheduled"
+    },
+    {
+      "id": "2026-12-acc-black-rabbit-7",
+      "date": "2026-12-18",
+      "time": "11:00",
+      "title": "블랙 래빗: 검은 토끼의 용감한 여행 — 7회차",
+      "genre": "musical",
+      "production_id": "2026-12-acc-black-rabbit",
+      "session_number": 7,
+      "ensemble_ids": [
+        "acc-child-season-ensemble"
+      ],
+      "work_ids": [
+        "2026-acc-black-rabbit-work"
+      ],
+      "venue": "ACC 어린이극장",
+      "venue_ids": [
+        "acc-child-theater"
+      ],
+      "venue_source": "https://www.accf.or.kr/main/product/detail/ko/449",
+      "conductor": null,
+      "soloists": null,
+      "source_url": "https://www.accf.or.kr/main/product/detail/ko/449",
+      "documentation_note": "12월 재공연 예정. 목·금 단체관람 예약 완료 공지. 9월 캐스트와 분리; 12월 KOPIS 전재 부분 명부 https://eungdoit.com/performances/PF307571",
+      "performance_status": "scheduled"
+    },
+    {
+      "id": "2026-12-acc-black-rabbit-8",
+      "date": "2026-12-19",
+      "time": "11:00",
+      "title": "블랙 래빗: 검은 토끼의 용감한 여행 — 8회차",
+      "genre": "musical",
+      "production_id": "2026-12-acc-black-rabbit",
+      "session_number": 8,
+      "ensemble_ids": [
+        "acc-child-season-ensemble"
+      ],
+      "work_ids": [
+        "2026-acc-black-rabbit-work"
+      ],
+      "venue": "ACC 어린이극장",
+      "venue_ids": [
+        "acc-child-theater"
+      ],
+      "venue_source": "https://www.accf.or.kr/main/product/detail/ko/449",
+      "conductor": null,
+      "soloists": null,
+      "source_url": "https://www.accf.or.kr/main/product/detail/ko/449",
+      "documentation_note": "12월 재공연 예정. 목·금 단체관람 예약 완료 공지. 9월 캐스트와 분리; 12월 KOPIS 전재 부분 명부 https://eungdoit.com/performances/PF307571",
+      "performance_status": "scheduled"
+    },
+    {
+      "id": "2026-12-acc-black-rabbit-9",
+      "date": "2026-12-19",
+      "time": "15:00",
+      "title": "블랙 래빗: 검은 토끼의 용감한 여행 — 9회차",
+      "genre": "musical",
+      "production_id": "2026-12-acc-black-rabbit",
+      "session_number": 9,
+      "ensemble_ids": [
+        "acc-child-season-ensemble"
+      ],
+      "work_ids": [
+        "2026-acc-black-rabbit-work"
+      ],
+      "venue": "ACC 어린이극장",
+      "venue_ids": [
+        "acc-child-theater"
+      ],
+      "venue_source": "https://www.accf.or.kr/main/product/detail/ko/449",
+      "conductor": null,
+      "soloists": null,
+      "source_url": "https://www.accf.or.kr/main/product/detail/ko/449",
+      "documentation_note": "12월 재공연 예정. 목·금 단체관람 예약 완료 공지. 9월 캐스트와 분리; 12월 KOPIS 전재 부분 명부 https://eungdoit.com/performances/PF307571",
+      "performance_status": "scheduled"
+    },
+    {
+      "id": "2026-12-acc-black-rabbit-10",
+      "date": "2026-12-20",
+      "time": "14:00",
+      "title": "블랙 래빗: 검은 토끼의 용감한 여행 — 10회차",
+      "genre": "musical",
+      "production_id": "2026-12-acc-black-rabbit",
+      "session_number": 10,
+      "ensemble_ids": [
+        "acc-child-season-ensemble"
+      ],
+      "work_ids": [
+        "2026-acc-black-rabbit-work"
+      ],
+      "venue": "ACC 어린이극장",
+      "venue_ids": [
+        "acc-child-theater"
+      ],
+      "venue_source": "https://www.accf.or.kr/main/product/detail/ko/449",
+      "conductor": null,
+      "soloists": null,
+      "source_url": "https://www.accf.or.kr/main/product/detail/ko/449",
+      "documentation_note": "12월 재공연 예정. 목·금 단체관람 예약 완료 공지. 9월 캐스트와 분리; 12월 KOPIS 전재 부분 명부 https://eungdoit.com/performances/PF307571",
+      "performance_status": "scheduled"
     }
   ],
   "works": [
@@ -17853,7 +18472,7 @@
     {
       "id": "2014-studentfest-3-work",
       "title": "아름다운 사인",
-      "author": null,
+      "author": "장진",
       "composer": null,
       "genre": "theatre"
     },
@@ -17989,6 +18608,41 @@
       "author": null,
       "composer": null,
       "genre": "theatre"
+    },
+    {
+      "id": "2022-chosun-collapse-work",
+      "title": "덩달아 무너진 세상",
+      "author": null,
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "2026-shin-square-memory-work",
+      "title": "다시 만난 세계: 광장의 기억",
+      "author": "백민",
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "2026-young-new-setup-work",
+      "title": "Set-Up!",
+      "author": null,
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "2026-young-new-monkeys-work",
+      "title": "쓰리몽키즈: 꿍따리샤바라",
+      "author": null,
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "2026-young-new-photo-work",
+      "title": "행복 사진관",
+      "author": null,
+      "composer": null,
+      "genre": "theatre"
     }
   ],
   "roster_ids": [
@@ -18090,7 +18744,11 @@
     "2024-gaetdol-youth-song-cast",
     "2022-childfest-tiger-cast",
     "2022-childfest-mouse-cast",
-    "2022-childfest-tanti-cast"
+    "2022-childfest-tanti-cast",
+    "2023-bright-collapse-cast",
+    "2024-chosun-beautiful-death-cast",
+    "2026-shin-square-memory-cast",
+    "2026-12-acc-black-rabbit-cast"
   ],
   "persons": [],
   "production_credit_ids": [
@@ -18154,7 +18812,10 @@
     "2024-gaetdol-youth-song",
     "2022-childfest-tiger",
     "2022-childfest-mouse",
-    "2022-childfest-tanti"
+    "2022-childfest-tanti",
+    "2023-bright-collapse",
+    "2024-chosun-beautiful-death",
+    "2026-shin-square-memory"
   ],
   "career_events": [
     {
