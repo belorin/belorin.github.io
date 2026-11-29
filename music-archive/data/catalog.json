@@ -279,7 +279,19 @@
     {
       "id": "theatre-parangsae",
       "name": "교육극단 파랑새",
-      "type": "theatre"
+      "type": "theatre",
+      "profile": {
+        "region": "광주",
+        "founded": "1989",
+        "representative": "임홍석",
+        "source": "https://dh.aks.ac.kr/~gwangju/wiki/index.php/교육극단_파랑새",
+        "as_of": "2025",
+        "history": [
+          "연극과 표현 연구소 및 공연일번지 운영, 문화·학교·사회 예술교육, 150여 회 이상 공연(지역 인문스토리 플랫폼).",
+          "2022 및 2025 ACC 공연 소개는 연 200여 회 이상 자체 보고: https://www.acc.go.kr/main/performance.do?PID=0102&action=Read&bnkey=EM_0000005743 ; https://www.accf.or.kr/main/product/detail/ko/274"
+        ],
+        "verification": "서로 다른 자료의 공연 횟수 및 대표 시점. 실제 활동량 미검증."
+      }
     },
     {
       "id": "theatre-nonda",
@@ -609,7 +621,18 @@
     {
       "id": "dream-theatre-gwangju-donggu",
       "name": "꿈의 극단 광주 동구",
-      "type": "theatre"
+      "type": "theatre",
+      "profile": {
+        "region": "광주 동구",
+        "founded": "2026",
+        "source": "https://www.accf.or.kr/main/product/detailChildren/ko/445",
+        "as_of": "2026-11-22",
+        "history": [
+          "첫 레퍼토리 참여 단원 28명, 배우 및 제작 참여.",
+          "2026~2030년 계획 https://www.accf.or.kr/main/board/notice-view/1206 ; 11~18세, 교육비 무료 https://www.accf.or.kr/main/education/dreamtheater"
+        ],
+        "verification": "공식 사업 및 공연 안내; 개인 미성년 명부 미수집."
+      }
     },
     {
       "id": "theatre-seonchang",
@@ -799,6 +822,112 @@
           "2025 제40회 창작뮤지컬 어린왕자; 2026 연간 편성표 제41회 12/25~26 예정"
         ],
         "verification": "공식 현황 및 언론 보도. 현황 갱신 시점 미확인."
+      }
+    },
+    {
+      "id": "traditional-shinmyeong-people",
+      "name": "신명을 일구는 사람들",
+      "type": "theatre"
+    },
+    {
+      "id": "puppet-theatre-bom",
+      "name": "극단 봄",
+      "type": "theatre"
+    },
+    {
+      "id": "creative-talmud",
+      "name": "창작집단 탈무드",
+      "type": "theatre"
+    },
+    {
+      "id": "puppet-friends",
+      "name": "인형극단 친구들",
+      "type": "theatre"
+    },
+    {
+      "id": "acc-child-season-ensemble",
+      "name": "ACC 어린이극장 시즌예술단",
+      "type": "theatre",
+      "profile": {
+        "founded": "2026-05-13",
+        "source": "https://www.accf.or.kr/main/board/pressrelease-view/1305",
+        "as_of": "2026-05-13",
+        "history": [
+          "2026 시범사업 출범, 예술감독 최해주, 5~12월 활동; 9월·12월 상설공연 및 교육 콘텐츠 개발."
+        ],
+        "verification": "ACC재단 공식 보도자료"
+      }
+    },
+    {
+      "id": "school-seongdeok",
+      "name": "성덕고등학교 연극반",
+      "type": "theatre",
+      "profile": {
+        "source": "https://mobile.newsis.com/view/NISX20140623_0013001011",
+        "verification": "학교 단위 참가 단체. 존속·현재 단원 규모 별도 검증. 미성년 개인 미수집."
+      }
+    },
+    {
+      "id": "school-jeonnam-commercial-girls",
+      "name": "전남여자상업고등학교 연극반",
+      "type": "theatre",
+      "profile": {
+        "source": "https://mobile.newsis.com/view/NISX20140623_0013001011",
+        "verification": "학교 단위 참가 단체. 존속·현재 단원 규모 별도 검증. 미성년 개인 미수집."
+      }
+    },
+    {
+      "id": "school-chosun-girls",
+      "name": "조선대학교 여자고등학교 연극반",
+      "type": "theatre",
+      "profile": {
+        "source": "https://mobile.newsis.com/view/NISX20140623_0013001011",
+        "verification": "학교 단위 참가 단체. 존속·현재 단원 규모 별도 검증. 미성년 개인 미수집."
+      }
+    },
+    {
+      "id": "school-jangdeok",
+      "name": "장덕고등학교 연극반",
+      "type": "theatre",
+      "profile": {
+        "source": "https://mobile.newsis.com/view/NISX20140623_0013001011",
+        "verification": "학교 단위 참가 단체. 존속·현재 단원 규모 별도 검증. 미성년 개인 미수집."
+      }
+    },
+    {
+      "id": "school-dongsin-girls",
+      "name": "광주동신여자고등학교 연극반 아토",
+      "type": "theatre",
+      "profile": {
+        "source": "https://www.sori21.co.kr/site/1/menu/9/show/performance/21288",
+        "verification": "학교 단위 참가 단체. 존속·현재 단원 규모 별도 검증. 미성년 개인 미수집."
+      }
+    },
+    {
+      "id": "school-salesio-2014",
+      "name": "살레시오 연극반(2014 기사 표기)",
+      "type": "theatre",
+      "profile": {
+        "source": "https://mobile.newsis.com/view/NISX20140623_0013001011",
+        "verification": "학교 단위 참가 단체. 존속·현재 단원 규모 별도 검증. 미성년 개인 미수집."
+      }
+    },
+    {
+      "id": "school-jeonnam-girls",
+      "name": "전남여자고등학교 연극반 한우리",
+      "type": "theatre",
+      "profile": {
+        "source": "https://mobile.newsis.com/view/NISX20140623_0013001011",
+        "verification": "학교 단위 참가 단체. 존속·현재 단원 규모 별도 검증. 미성년 개인 미수집."
+      }
+    },
+    {
+      "id": "school-munjeong-girls",
+      "name": "문정여자고등학교 연극반 등장인물",
+      "type": "theatre",
+      "profile": {
+        "source": "https://munjeong.jge.hs.kr/sub/page.php?page_code=intro_09_03",
+        "verification": "학교 단위 참가 단체. 존속·현재 단원 규모 별도 검증. 미성년 개인 미수집."
       }
     }
   ],
@@ -14718,6 +14847,650 @@
       "source_url": "https://getdol21.tistory.com/925?category=1262015",
       "documentation_note": "극단 자체 공지 2024-10-02, 본문 2022 표기는 시즌2 재공연 설명과 상충하나 2024-11-01 후속 공지 https://getdol21.tistory.com/927 및 요일 일치로 2024 편성 확인. 11/1 우천 장소 변경. 기타 회차 실제 개최 미확인.",
       "performance_status": "historical_schedule_unverified"
+    },
+    {
+      "id": "2022-childfest-tiger-1",
+      "date": "2022-11-05",
+      "time": "13:00",
+      "title": "호랑이 가(歌) — 1회차",
+      "genre": "musical",
+      "production_id": "2022-childfest-tiger",
+      "session_number": 1,
+      "ensemble_ids": [
+        "traditional-shinmyeong-people"
+      ],
+      "work_ids": [
+        "2022-childfest-tiger-work"
+      ],
+      "venue": "ACC 어린이극장",
+      "venue_ids": [
+        "acc-child-theater"
+      ],
+      "venue_source": "https://www.acc.go.kr/main/performance.do?PID=0102&action=Read&bnkey=EM_0000005743",
+      "conductor": null,
+      "soloists": null,
+      "source_url": "https://www.acc.go.kr/main/performance.do?PID=0102&action=Read&bnkey=EM_0000005743",
+      "documentation_note": "ACC 공식 편성 및 공개 제작 명부. 11/12 비공개 경연은 개별 작품·회차 미확인으로 미등록.",
+      "performance_status": "historical_schedule_unverified",
+      "series_number": "2022 빛고을 어린이 연극잔치"
+    },
+    {
+      "id": "2022-childfest-tiger-2",
+      "date": "2022-11-05",
+      "time": "16:00",
+      "title": "호랑이 가(歌) — 2회차",
+      "genre": "musical",
+      "production_id": "2022-childfest-tiger",
+      "session_number": 2,
+      "ensemble_ids": [
+        "traditional-shinmyeong-people"
+      ],
+      "work_ids": [
+        "2022-childfest-tiger-work"
+      ],
+      "venue": "ACC 어린이극장",
+      "venue_ids": [
+        "acc-child-theater"
+      ],
+      "venue_source": "https://www.acc.go.kr/main/performance.do?PID=0102&action=Read&bnkey=EM_0000005743",
+      "conductor": null,
+      "soloists": null,
+      "source_url": "https://www.acc.go.kr/main/performance.do?PID=0102&action=Read&bnkey=EM_0000005743",
+      "documentation_note": "ACC 공식 편성 및 공개 제작 명부. 11/12 비공개 경연은 개별 작품·회차 미확인으로 미등록.",
+      "performance_status": "historical_schedule_unverified",
+      "series_number": "2022 빛고을 어린이 연극잔치"
+    },
+    {
+      "id": "2022-childfest-mouse-1",
+      "date": "2022-11-06",
+      "time": "13:00",
+      "title": "도서관 생쥐 — 1회차",
+      "genre": "musical",
+      "production_id": "2022-childfest-mouse",
+      "session_number": 1,
+      "ensemble_ids": [
+        "puppet-theatre-bom"
+      ],
+      "work_ids": [
+        "2022-childfest-mouse-work"
+      ],
+      "venue": "ACC 어린이극장",
+      "venue_ids": [
+        "acc-child-theater"
+      ],
+      "venue_source": "https://www.acc.go.kr/main/performance.do?PID=0102&action=Read&bnkey=EM_0000005743",
+      "conductor": null,
+      "soloists": null,
+      "source_url": "https://www.acc.go.kr/main/performance.do?PID=0102&action=Read&bnkey=EM_0000005743",
+      "documentation_note": "ACC 공식 편성 및 공개 제작 명부. 11/12 비공개 경연은 개별 작품·회차 미확인으로 미등록.",
+      "performance_status": "historical_schedule_unverified",
+      "series_number": "2022 빛고을 어린이 연극잔치"
+    },
+    {
+      "id": "2022-childfest-mouse-2",
+      "date": "2022-11-06",
+      "time": "16:00",
+      "title": "도서관 생쥐 — 2회차",
+      "genre": "musical",
+      "production_id": "2022-childfest-mouse",
+      "session_number": 2,
+      "ensemble_ids": [
+        "puppet-theatre-bom"
+      ],
+      "work_ids": [
+        "2022-childfest-mouse-work"
+      ],
+      "venue": "ACC 어린이극장",
+      "venue_ids": [
+        "acc-child-theater"
+      ],
+      "venue_source": "https://www.acc.go.kr/main/performance.do?PID=0102&action=Read&bnkey=EM_0000005743",
+      "conductor": null,
+      "soloists": null,
+      "source_url": "https://www.acc.go.kr/main/performance.do?PID=0102&action=Read&bnkey=EM_0000005743",
+      "documentation_note": "ACC 공식 편성 및 공개 제작 명부. 11/12 비공개 경연은 개별 작품·회차 미확인으로 미등록.",
+      "performance_status": "historical_schedule_unverified",
+      "series_number": "2022 빛고을 어린이 연극잔치"
+    },
+    {
+      "id": "2022-childfest-tanti-1",
+      "date": "2022-11-13",
+      "time": "13:00",
+      "title": "용감한 탄티 — 1회차",
+      "genre": "theatre",
+      "production_id": "2022-childfest-tanti",
+      "session_number": 1,
+      "ensemble_ids": [
+        "theatre-parangsae"
+      ],
+      "work_ids": [
+        "smallfest-tanti"
+      ],
+      "venue": "ACC 어린이극장",
+      "venue_ids": [
+        "acc-child-theater"
+      ],
+      "venue_source": "https://www.acc.go.kr/main/performance.do?PID=0102&action=Read&bnkey=EM_0000005743",
+      "conductor": null,
+      "soloists": null,
+      "source_url": "https://www.acc.go.kr/main/performance.do?PID=0102&action=Read&bnkey=EM_0000005743",
+      "documentation_note": "ACC 공식 편성 및 공개 제작 명부. 11/12 비공개 경연은 개별 작품·회차 미확인으로 미등록.",
+      "performance_status": "historical_schedule_unverified",
+      "series_number": "2022 빛고을 어린이 연극잔치"
+    },
+    {
+      "id": "2022-childfest-tanti-2",
+      "date": "2022-11-13",
+      "time": "16:00",
+      "title": "용감한 탄티 — 2회차",
+      "genre": "theatre",
+      "production_id": "2022-childfest-tanti",
+      "session_number": 2,
+      "ensemble_ids": [
+        "theatre-parangsae"
+      ],
+      "work_ids": [
+        "smallfest-tanti"
+      ],
+      "venue": "ACC 어린이극장",
+      "venue_ids": [
+        "acc-child-theater"
+      ],
+      "venue_source": "https://www.acc.go.kr/main/performance.do?PID=0102&action=Read&bnkey=EM_0000005743",
+      "conductor": null,
+      "soloists": null,
+      "source_url": "https://www.acc.go.kr/main/performance.do?PID=0102&action=Read&bnkey=EM_0000005743",
+      "documentation_note": "ACC 공식 편성 및 공개 제작 명부. 11/12 비공개 경연은 개별 작품·회차 미확인으로 미등록.",
+      "performance_status": "historical_schedule_unverified",
+      "series_number": "2022 빛고을 어린이 연극잔치"
+    },
+    {
+      "id": "2025-childfest-sun-moon-1",
+      "date": "2025-10-11",
+      "time": "11:00",
+      "title": "이야기꾼들이 들려주는 해와 달의 이야기 — 1회차",
+      "genre": "theatre",
+      "production_id": "2025-childfest-sun-moon",
+      "session_number": 1,
+      "ensemble_ids": [
+        "creative-talmud"
+      ],
+      "work_ids": [
+        "2025-childfest-sun-moon-work"
+      ],
+      "venue": "ACC 어린이극장",
+      "venue_ids": [
+        "acc-child-theater"
+      ],
+      "venue_source": "https://www.acc.go.kr/main/performance.do?PID=0102&action=Read&bnkey=EM_0000008915",
+      "conductor": null,
+      "soloists": null,
+      "source_url": "https://www.acc.go.kr/main/performance.do?PID=0102&action=Read&bnkey=EM_0000008915",
+      "documentation_note": "ACC 작품별 공식 시간 우선. 지역아동센터 공지는 전 공연 11/15시라고 안내하여 10/18~19와 상충. 출연 미확인.",
+      "performance_status": "historical_schedule_unverified",
+      "series_number": "2025 빛고을 어린이 연극잔치"
+    },
+    {
+      "id": "2025-childfest-sun-moon-2",
+      "date": "2025-10-11",
+      "time": "15:00",
+      "title": "이야기꾼들이 들려주는 해와 달의 이야기 — 2회차",
+      "genre": "theatre",
+      "production_id": "2025-childfest-sun-moon",
+      "session_number": 2,
+      "ensemble_ids": [
+        "creative-talmud"
+      ],
+      "work_ids": [
+        "2025-childfest-sun-moon-work"
+      ],
+      "venue": "ACC 어린이극장",
+      "venue_ids": [
+        "acc-child-theater"
+      ],
+      "venue_source": "https://www.acc.go.kr/main/performance.do?PID=0102&action=Read&bnkey=EM_0000008915",
+      "conductor": null,
+      "soloists": null,
+      "source_url": "https://www.acc.go.kr/main/performance.do?PID=0102&action=Read&bnkey=EM_0000008915",
+      "documentation_note": "ACC 작품별 공식 시간 우선. 지역아동센터 공지는 전 공연 11/15시라고 안내하여 10/18~19와 상충. 출연 미확인.",
+      "performance_status": "historical_schedule_unverified",
+      "series_number": "2025 빛고을 어린이 연극잔치"
+    },
+    {
+      "id": "2025-childfest-tanti-1",
+      "date": "2025-10-12",
+      "time": "11:00",
+      "title": "용감한 탄티 — 1회차",
+      "genre": "theatre",
+      "production_id": "2025-childfest-tanti",
+      "session_number": 1,
+      "ensemble_ids": [
+        "theatre-parangsae"
+      ],
+      "work_ids": [
+        "smallfest-tanti"
+      ],
+      "venue": "ACC 어린이극장",
+      "venue_ids": [
+        "acc-child-theater"
+      ],
+      "venue_source": "https://www.acc.go.kr/main/performance.do?PID=0102&action=Read&bnkey=EM_0000008915",
+      "conductor": null,
+      "soloists": null,
+      "source_url": "https://www.acc.go.kr/main/performance.do?PID=0102&action=Read&bnkey=EM_0000008915",
+      "documentation_note": "ACC 작품별 공식 시간 우선. 지역아동센터 공지는 전 공연 11/15시라고 안내하여 10/18~19와 상충. 출연 미확인.",
+      "performance_status": "historical_schedule_unverified",
+      "series_number": "2025 빛고을 어린이 연극잔치"
+    },
+    {
+      "id": "2025-childfest-tanti-2",
+      "date": "2025-10-12",
+      "time": "15:00",
+      "title": "용감한 탄티 — 2회차",
+      "genre": "theatre",
+      "production_id": "2025-childfest-tanti",
+      "session_number": 2,
+      "ensemble_ids": [
+        "theatre-parangsae"
+      ],
+      "work_ids": [
+        "smallfest-tanti"
+      ],
+      "venue": "ACC 어린이극장",
+      "venue_ids": [
+        "acc-child-theater"
+      ],
+      "venue_source": "https://www.acc.go.kr/main/performance.do?PID=0102&action=Read&bnkey=EM_0000008915",
+      "conductor": null,
+      "soloists": null,
+      "source_url": "https://www.acc.go.kr/main/performance.do?PID=0102&action=Read&bnkey=EM_0000008915",
+      "documentation_note": "ACC 작품별 공식 시간 우선. 지역아동센터 공지는 전 공연 11/15시라고 안내하여 10/18~19와 상충. 출연 미확인.",
+      "performance_status": "historical_schedule_unverified",
+      "series_number": "2025 빛고을 어린이 연극잔치"
+    },
+    {
+      "id": "2025-childfest-friends-1",
+      "date": "2025-10-18",
+      "time": "15:00",
+      "title": "퍼니프렌즈 퍼펫쇼 — 1회차",
+      "genre": "theatre",
+      "production_id": "2025-childfest-friends",
+      "session_number": 1,
+      "ensemble_ids": [
+        "puppet-friends"
+      ],
+      "work_ids": [
+        "2025-childfest-friends-work"
+      ],
+      "venue": "미로센터 미로극장 1관",
+      "venue_ids": [
+        "miro-theater-1"
+      ],
+      "venue_source": "https://www.acc.go.kr/main/performance.do?PID=0102&action=Read&bnkey=EM_0000008915",
+      "conductor": null,
+      "soloists": null,
+      "source_url": "https://www.acc.go.kr/main/performance.do?PID=0102&action=Read&bnkey=EM_0000008915",
+      "documentation_note": "ACC 작품별 공식 시간 우선. 지역아동센터 공지는 전 공연 11/15시라고 안내하여 10/18~19와 상충. 출연 미확인.",
+      "performance_status": "historical_schedule_unverified",
+      "series_number": "2025 빛고을 어린이 연극잔치"
+    },
+    {
+      "id": "2025-childfest-friends-2",
+      "date": "2025-10-18",
+      "time": "17:00",
+      "title": "퍼니프렌즈 퍼펫쇼 — 2회차",
+      "genre": "theatre",
+      "production_id": "2025-childfest-friends",
+      "session_number": 2,
+      "ensemble_ids": [
+        "puppet-friends"
+      ],
+      "work_ids": [
+        "2025-childfest-friends-work"
+      ],
+      "venue": "미로센터 미로극장 1관",
+      "venue_ids": [
+        "miro-theater-1"
+      ],
+      "venue_source": "https://www.acc.go.kr/main/performance.do?PID=0102&action=Read&bnkey=EM_0000008915",
+      "conductor": null,
+      "soloists": null,
+      "source_url": "https://www.acc.go.kr/main/performance.do?PID=0102&action=Read&bnkey=EM_0000008915",
+      "documentation_note": "ACC 작품별 공식 시간 우선. 지역아동센터 공지는 전 공연 11/15시라고 안내하여 10/18~19와 상충. 출연 미확인.",
+      "performance_status": "historical_schedule_unverified",
+      "series_number": "2025 빛고을 어린이 연극잔치"
+    },
+    {
+      "id": "2025-childfest-giant-1",
+      "date": "2025-10-19",
+      "time": "15:00",
+      "title": "제랄다와 거인 — 1회차",
+      "genre": "theatre",
+      "production_id": "2025-childfest-giant",
+      "session_number": 1,
+      "ensemble_ids": [
+        "theatre-mun"
+      ],
+      "work_ids": [
+        "2025-childfest-giant-work"
+      ],
+      "venue": "미로센터 미로극장 1관",
+      "venue_ids": [
+        "miro-theater-1"
+      ],
+      "venue_source": "https://www.acc.go.kr/main/performance.do?PID=0102&action=Read&bnkey=EM_0000008915",
+      "conductor": null,
+      "soloists": null,
+      "source_url": "https://www.acc.go.kr/main/performance.do?PID=0102&action=Read&bnkey=EM_0000008915",
+      "documentation_note": "ACC 작품별 공식 시간 우선. 지역아동센터 공지는 전 공연 11/15시라고 안내하여 10/18~19와 상충. 출연 미확인.",
+      "performance_status": "historical_schedule_unverified",
+      "series_number": "2025 빛고을 어린이 연극잔치"
+    },
+    {
+      "id": "2025-childfest-giant-2",
+      "date": "2025-10-19",
+      "time": "17:00",
+      "title": "제랄다와 거인 — 2회차",
+      "genre": "theatre",
+      "production_id": "2025-childfest-giant",
+      "session_number": 2,
+      "ensemble_ids": [
+        "theatre-mun"
+      ],
+      "work_ids": [
+        "2025-childfest-giant-work"
+      ],
+      "venue": "미로센터 미로극장 1관",
+      "venue_ids": [
+        "miro-theater-1"
+      ],
+      "venue_source": "https://www.acc.go.kr/main/performance.do?PID=0102&action=Read&bnkey=EM_0000008915",
+      "conductor": null,
+      "soloists": null,
+      "source_url": "https://www.acc.go.kr/main/performance.do?PID=0102&action=Read&bnkey=EM_0000008915",
+      "documentation_note": "ACC 작품별 공식 시간 우선. 지역아동센터 공지는 전 공연 11/15시라고 안내하여 10/18~19와 상충. 출연 미확인.",
+      "performance_status": "historical_schedule_unverified",
+      "series_number": "2025 빛고을 어린이 연극잔치"
+    },
+    {
+      "id": "2014-studentfest-1-1",
+      "date": "2014-06-23",
+      "time": "19:00",
+      "title": "방과후 앨리스",
+      "genre": "theatre",
+      "production_id": "2014-studentfest-1",
+      "session_number": 1,
+      "ensemble_ids": [
+        "school-seongdeok"
+      ],
+      "work_ids": [
+        "2014-studentfest-1-work"
+      ],
+      "venue": "유·스퀘어 문화관 동산아트홀",
+      "venue_ids": [
+        "usquare-dongsan"
+      ],
+      "venue_source": "https://mobile.newsis.com/view/NISX20140623_0013001011",
+      "conductor": null,
+      "soloists": null,
+      "source_url": "https://mobile.newsis.com/view/NISX20140623_0013001011",
+      "documentation_note": "뉴시스 당시 편성. 6/23 첫 공연 시간만 명시. 살레시오는 기사 학교 구분 불명. 미성년 명부 미수집.",
+      "performance_status": "historical_schedule_unverified",
+      "series_number": "제25회 광주학생연극제"
+    },
+    {
+      "id": "2014-studentfest-2-1",
+      "date": "2014-06-24",
+      "title": "너를 모를 리가 있겠니",
+      "genre": "theatre",
+      "production_id": "2014-studentfest-2",
+      "session_number": 1,
+      "ensemble_ids": [
+        "school-jeonnam-commercial-girls"
+      ],
+      "work_ids": [
+        "2014-studentfest-2-work"
+      ],
+      "venue": "유·스퀘어 문화관 동산아트홀",
+      "venue_ids": [
+        "usquare-dongsan"
+      ],
+      "venue_source": "https://mobile.newsis.com/view/NISX20140623_0013001011",
+      "conductor": null,
+      "soloists": null,
+      "source_url": "https://mobile.newsis.com/view/NISX20140623_0013001011",
+      "documentation_note": "뉴시스 당시 편성. 6/23 첫 공연 시간만 명시. 살레시오는 기사 학교 구분 불명. 미성년 명부 미수집.",
+      "performance_status": "historical_schedule_unverified",
+      "series_number": "제25회 광주학생연극제"
+    },
+    {
+      "id": "2014-studentfest-3-1",
+      "date": "2014-06-25",
+      "title": "아름다운 사인",
+      "genre": "theatre",
+      "production_id": "2014-studentfest-3",
+      "session_number": 1,
+      "ensemble_ids": [
+        "school-chosun-girls"
+      ],
+      "work_ids": [
+        "2014-studentfest-3-work"
+      ],
+      "venue": "유·스퀘어 문화관 동산아트홀",
+      "venue_ids": [
+        "usquare-dongsan"
+      ],
+      "venue_source": "https://mobile.newsis.com/view/NISX20140623_0013001011",
+      "conductor": null,
+      "soloists": null,
+      "source_url": "https://mobile.newsis.com/view/NISX20140623_0013001011",
+      "documentation_note": "뉴시스 당시 편성. 6/23 첫 공연 시간만 명시. 살레시오는 기사 학교 구분 불명. 미성년 명부 미수집.",
+      "performance_status": "historical_schedule_unverified",
+      "series_number": "제25회 광주학생연극제"
+    },
+    {
+      "id": "2014-studentfest-4-1",
+      "date": "2014-06-26",
+      "title": "니 부모 얼굴이 보고 싶다",
+      "genre": "theatre",
+      "production_id": "2014-studentfest-4",
+      "session_number": 1,
+      "ensemble_ids": [
+        "school-jangdeok"
+      ],
+      "work_ids": [
+        "2014-studentfest-4-work"
+      ],
+      "venue": "유·스퀘어 문화관 동산아트홀",
+      "venue_ids": [
+        "usquare-dongsan"
+      ],
+      "venue_source": "https://mobile.newsis.com/view/NISX20140623_0013001011",
+      "conductor": null,
+      "soloists": null,
+      "source_url": "https://mobile.newsis.com/view/NISX20140623_0013001011",
+      "documentation_note": "뉴시스 당시 편성. 6/23 첫 공연 시간만 명시. 살레시오는 기사 학교 구분 불명. 미성년 명부 미수집.",
+      "performance_status": "historical_schedule_unverified",
+      "series_number": "제25회 광주학생연극제"
+    },
+    {
+      "id": "2014-studentfest-5-1",
+      "date": "2014-06-27",
+      "title": "죽은 시인의 사회",
+      "genre": "theatre",
+      "production_id": "2014-studentfest-5",
+      "session_number": 1,
+      "ensemble_ids": [
+        "school-dongsin-girls"
+      ],
+      "work_ids": [
+        "2014-studentfest-5-work"
+      ],
+      "venue": "유·스퀘어 문화관 동산아트홀",
+      "venue_ids": [
+        "usquare-dongsan"
+      ],
+      "venue_source": "https://mobile.newsis.com/view/NISX20140623_0013001011",
+      "conductor": null,
+      "soloists": null,
+      "source_url": "https://mobile.newsis.com/view/NISX20140623_0013001011",
+      "documentation_note": "뉴시스 당시 편성. 6/23 첫 공연 시간만 명시. 살레시오는 기사 학교 구분 불명. 미성년 명부 미수집.",
+      "performance_status": "historical_schedule_unverified",
+      "series_number": "제25회 광주학생연극제"
+    },
+    {
+      "id": "2014-studentfest-6-1",
+      "date": "2014-06-28",
+      "title": "탈의 소리",
+      "genre": "theatre",
+      "production_id": "2014-studentfest-6",
+      "session_number": 1,
+      "ensemble_ids": [
+        "school-salesio-2014"
+      ],
+      "work_ids": [
+        "2014-studentfest-6-work"
+      ],
+      "venue": "유·스퀘어 문화관 동산아트홀",
+      "venue_ids": [
+        "usquare-dongsan"
+      ],
+      "venue_source": "https://mobile.newsis.com/view/NISX20140623_0013001011",
+      "conductor": null,
+      "soloists": null,
+      "source_url": "https://mobile.newsis.com/view/NISX20140623_0013001011",
+      "documentation_note": "뉴시스 당시 편성. 6/23 첫 공연 시간만 명시. 살레시오는 기사 학교 구분 불명. 미성년 명부 미수집.",
+      "performance_status": "historical_schedule_unverified",
+      "series_number": "제25회 광주학생연극제"
+    },
+    {
+      "id": "2014-studentfest-7-1",
+      "date": "2014-06-29",
+      "title": "너를 모를 리가 있겠니",
+      "genre": "theatre",
+      "production_id": "2014-studentfest-7",
+      "session_number": 1,
+      "ensemble_ids": [
+        "school-jeonnam-girls"
+      ],
+      "work_ids": [
+        "2014-studentfest-7-work"
+      ],
+      "venue": "유·스퀘어 문화관 동산아트홀",
+      "venue_ids": [
+        "usquare-dongsan"
+      ],
+      "venue_source": "https://mobile.newsis.com/view/NISX20140623_0013001011",
+      "conductor": null,
+      "soloists": null,
+      "source_url": "https://mobile.newsis.com/view/NISX20140623_0013001011",
+      "documentation_note": "뉴시스 당시 편성. 6/23 첫 공연 시간만 명시. 살레시오는 기사 학교 구분 불명. 미성년 명부 미수집.",
+      "performance_status": "historical_schedule_unverified",
+      "series_number": "제25회 광주학생연극제"
+    },
+    {
+      "id": "2026-youthfest-1-1",
+      "date": "2026-07-23",
+      "time": "19:30",
+      "title": "수직의 불빛",
+      "genre": "theatre",
+      "production_id": "2026-youthfest-1",
+      "session_number": 1,
+      "ensemble_ids": [
+        "school-jeonnam-commercial-girls"
+      ],
+      "work_ids": [
+        "2026-youthfest-1-work"
+      ],
+      "venue": "광주교육대학교 풍향문화관 하정웅 아트홀",
+      "venue_ids": [
+        "gnue-ha-jung-woong"
+      ],
+      "venue_source": "https://ihopenews.com/news/articleView.html?idxno=255503",
+      "conductor": null,
+      "soloists": null,
+      "source_url": "https://ihopenews.com/news/articleView.html?idxno=255503",
+      "documentation_note": "무료, 지도교사 우태경·김호준; 학생 개인 명부 미수집.",
+      "performance_status": "historical_schedule_unverified",
+      "series_number": "제37회 광주청소년연극제"
+    },
+    {
+      "id": "2026-youthfest-2-1",
+      "date": "2026-07-24",
+      "time": "19:30",
+      "title": "보도지침",
+      "genre": "theatre",
+      "production_id": "2026-youthfest-2",
+      "session_number": 1,
+      "ensemble_ids": [
+        "school-jangdeok"
+      ],
+      "work_ids": [
+        "2026-youthfest-2-work"
+      ],
+      "venue": "광주교육대학교 풍향문화관 하정웅 아트홀",
+      "venue_ids": [
+        "gnue-ha-jung-woong"
+      ],
+      "venue_source": "https://ihopenews.com/news/articleView.html?idxno=255503",
+      "conductor": null,
+      "soloists": null,
+      "source_url": "https://ihopenews.com/news/articleView.html?idxno=255503",
+      "documentation_note": "무료, 지도교사 송선희·이정진; 학생 개인 명부 미수집.",
+      "performance_status": "historical_schedule_unverified",
+      "series_number": "제37회 광주청소년연극제"
+    },
+    {
+      "id": "2026-youthfest-3-1",
+      "date": "2026-07-25",
+      "time": "19:30",
+      "title": "게릴라 시어터",
+      "genre": "theatre",
+      "production_id": "2026-youthfest-3",
+      "session_number": 1,
+      "ensemble_ids": [
+        "school-munjeong-girls"
+      ],
+      "work_ids": [
+        "2026-youthfest-3-work"
+      ],
+      "venue": "광주교육대학교 풍향문화관 하정웅 아트홀",
+      "venue_ids": [
+        "gnue-ha-jung-woong"
+      ],
+      "venue_source": "https://ihopenews.com/news/articleView.html?idxno=255503",
+      "conductor": null,
+      "soloists": null,
+      "source_url": "https://ihopenews.com/news/articleView.html?idxno=255503",
+      "documentation_note": "무료, 지도교사 임소진·이정진; 학생 개인 명부 미수집.",
+      "performance_status": "historical_schedule_unverified",
+      "series_number": "제37회 광주청소년연극제"
+    },
+    {
+      "id": "2026-acc-black-rabbit-1",
+      "date": "2026-09-04",
+      "title": "블랙 래빗: 검은 토끼의 용감한 여행",
+      "genre": "musical",
+      "production_id": "2026-acc-black-rabbit",
+      "session_number": 1,
+      "ensemble_ids": [
+        "acc-child-season-ensemble"
+      ],
+      "work_ids": [
+        "2026-acc-black-rabbit-work"
+      ],
+      "venue": "ACC 어린이극장",
+      "venue_ids": [
+        "acc-child-theater"
+      ],
+      "venue_source": "https://www.artcnt.co.kr/detail/vCwIvJ/757729",
+      "conductor": null,
+      "soloists": null,
+      "source_url": "https://www.artcnt.co.kr/detail/vCwIvJ/757729",
+      "documentation_note": "9/4~27 공연 기간 앵커. 작·연출 최해주. 문체부 상세 9/5 표기와 시작일 상충 가능. 개별 회차 미확인.",
+      "performance_status": "historical_schedule_unverified",
+      "series_number": "ACC 어린이극장 시즌예술단 상설공연",
+      "session_count_unknown": true
     }
   ],
   "works": [
@@ -16589,6 +17362,118 @@
       "author": "이정운",
       "composer": null,
       "genre": "musical"
+    },
+    {
+      "id": "2022-childfest-tiger-work",
+      "title": "호랑이 가(歌)",
+      "author": null,
+      "composer": null,
+      "genre": "musical"
+    },
+    {
+      "id": "2022-childfest-mouse-work",
+      "title": "도서관 생쥐",
+      "author": null,
+      "composer": null,
+      "genre": "musical"
+    },
+    {
+      "id": "2025-childfest-sun-moon-work",
+      "title": "이야기꾼들이 들려주는 해와 달의 이야기",
+      "author": null,
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "2025-childfest-friends-work",
+      "title": "퍼니프렌즈 퍼펫쇼",
+      "author": null,
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "2025-childfest-giant-work",
+      "title": "제랄다와 거인",
+      "author": null,
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "2014-studentfest-1-work",
+      "title": "방과후 앨리스",
+      "author": null,
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "2014-studentfest-2-work",
+      "title": "너를 모를 리가 있겠니",
+      "author": null,
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "2014-studentfest-3-work",
+      "title": "아름다운 사인",
+      "author": null,
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "2014-studentfest-4-work",
+      "title": "니 부모 얼굴이 보고 싶다",
+      "author": null,
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "2014-studentfest-5-work",
+      "title": "죽은 시인의 사회",
+      "author": null,
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "2014-studentfest-6-work",
+      "title": "탈의 소리",
+      "author": null,
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "2014-studentfest-7-work",
+      "title": "너를 모를 리가 있겠니",
+      "author": null,
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "2026-youthfest-1-work",
+      "title": "수직의 불빛",
+      "author": "최미향",
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "2026-youthfest-2-work",
+      "title": "보도지침",
+      "author": "오세혁",
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "2026-youthfest-3-work",
+      "title": "게릴라 시어터",
+      "author": "오세혁",
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "2026-acc-black-rabbit-work",
+      "title": "블랙 래빗: 검은 토끼의 용감한 여행",
+      "author": "최해주",
+      "composer": null,
+      "genre": "musical"
     }
   ],
   "roster_ids": [
@@ -16687,7 +17572,10 @@
     "2026-gaetdol-bap-jeju-cast",
     "suncheon-city-63-cast",
     "suncheon-city-72-cast",
-    "2024-gaetdol-youth-song-cast"
+    "2024-gaetdol-youth-song-cast",
+    "2022-childfest-tiger-cast",
+    "2022-childfest-mouse-cast",
+    "2022-childfest-tanti-cast"
   ],
   "persons": [],
   "production_credit_ids": [
@@ -16748,7 +17636,10 @@
     "2026-shin-spring",
     "2024-ppeol-changpo",
     "suncheon-city-63",
-    "2024-gaetdol-youth-song"
+    "2024-gaetdol-youth-song",
+    "2022-childfest-tiger",
+    "2022-childfest-mouse",
+    "2022-childfest-tanti"
   ],
   "career_events": [
     {
@@ -21642,7 +22533,7 @@
       "longitude": null,
       "opened_on": null,
       "closed_on": null,
-      "seat_capacity": null,
+      "seat_capacity": 120,
       "aliases": [
         "ACC어린이문화원 어린이극장",
         "어린이극장"
@@ -21652,6 +22543,11 @@
         {
           "url": "https://www.acc.go.kr/main/performance.do?PID=0102&action=Read&bnkey=EM_0000006789",
           "label": "축제 공연장 안내",
+          "accessed_on": "2026-11-29"
+        },
+        {
+          "url": "https://www.accf.or.kr/main/product/detail/ko/274",
+          "label": "2025 공연 안내 120석(공연별 제공 좌석; 역사적 소급 금지)",
           "accessed_on": "2026-11-29"
         }
       ]
@@ -22248,6 +23144,29 @@
         {
           "url": "https://getdol21.tistory.com/927",
           "label": "공개 공연 안내",
+          "accessed_on": "2026-11-29"
+        }
+      ]
+    },
+    {
+      "id": "gnue-ha-jung-woong",
+      "name": "광주교육대학교 풍향문화관 하정웅 아트홀",
+      "kind": "hall",
+      "parent_id": null,
+      "address": null,
+      "latitude": null,
+      "longitude": null,
+      "opened_on": null,
+      "closed_on": null,
+      "seat_capacity": null,
+      "aliases": [
+        "하정웅 아트홀"
+      ],
+      "name_history": [],
+      "sources": [
+        {
+          "url": "https://ihopenews.com/news/articleView.html?idxno=255503",
+          "label": "2026 연극제 안내",
           "accessed_on": "2026-11-29"
         }
       ]
