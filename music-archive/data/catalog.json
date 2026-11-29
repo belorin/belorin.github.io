@@ -623,7 +623,8 @@
         "representative": null,
         "history": [
           "1958 목포극협 모체; 1956 동호회 발족은 2008 인터파크 검색 색인에 나타나 원문 재확인 필요",
-          "2000 중앙일보: 갯바람, 안개섬; 전 대표 극작가 김창일"
+          "2000 중앙일보: 갯바람, 안개섬; 전 대표 극작가 김창일",
+          "2000 중앙일보 원문: 당시 단원 20여 명 전원 학생연극제 출신, 1995 목포시립극단 창단의 중심, 1996부터 고교연합 별누리 지도; 1996 시민회관 폐쇄 후 소극장 상실, 2000 목포역 인근 창고 개조 중. 당시 대표 강대흠. 현재 존속 및 공간 동일성 별도 검증."
         ],
         "verification": "공개 기사·기관 DB·단체 자체 소개; 대표와 조직 상태는 해당 출처 시점, 연혁 일부 재검증 필요"
       }
@@ -764,6 +765,40 @@
           "2025 황금여인숙 전남연극제 대상 및 전국 본선 진출"
         ],
         "verification": "공개 기사·기관 DB·단체 자체 소개; 대표와 조직 상태는 해당 출처 시점, 연혁 일부 재검증 필요"
+      }
+    },
+    {
+      "id": "suncheon-city-theatre",
+      "name": "순천시립극단",
+      "type": "theatre",
+      "profile": {
+        "region": "순천",
+        "founded": "1990-12",
+        "source": "https://www.cfsc.or.kr/gears_pds/hr/temp/hr-c13b03f5-4fb0-4a2f-ae25-e08ca06885ef/%EC%96%B5%EC%9A%B8%ED%95%9C%EC%97%AC%EC%9E%90%20%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%A8%EB%B6%81%20B5%20182X257mm%20%ED%91%9C%EC%A7%80%ED%8F%AC%ED%95%A8%2012p.pdf",
+        "as_of": "2026-11-29",
+        "history": [
+          "2021 프로그램북 연보: 1990-12-28~30 창단 공연 둥둥 낙랑 둥, 최인훈 작 조남훈 연출.",
+          "공식 소개 https://sc.go.kr/scart/artcompany/0002/0001/ : 63회 시점 상임연출·단무장·상임연기자 10명, 연간 정기공연 2회 및 특별·찾아가는 공연.",
+          "2025 불가불가 상임연출 박정석, 단원 13·객원 1; 2026 페드르 단원 12·외부출연 20·연출 1 (공연 공지 수치, 현재 정원 아님)"
+        ],
+        "verification": "프로그램북 텍스트 및 공식 소개 검색 색인. PDF 이미지 열람 실패."
+      }
+    },
+    {
+      "id": "mokpo-city-theatre",
+      "name": "목포시립연극단",
+      "type": "theatre",
+      "profile": {
+        "region": "목포",
+        "founded": "1995",
+        "source": "https://art.mokpo.go.kr/tour/festival/art_organization/group",
+        "as_of": "2026-11-29",
+        "history": [
+          "2000 중앙일보 https://www.joongang.co.kr/article/3920089 : 선창 단원이 중심이 되어 창단.",
+          "목포시 단체별 현황: 단무장 1, 단원 3, 지휘자 표기 없음, 합계 4. 기준일 및 고용 형태 미표기.",
+          "2025 제40회 창작뮤지컬 어린왕자; 2026 연간 편성표 제41회 12/25~26 예정"
+        ],
+        "verification": "공식 현황 및 언론 보도. 현황 갱신 시점 미확인."
       }
     }
   ],
@@ -12740,6 +12775,1949 @@
       "source_url": "https://m.gmcf.or.kr/Community/PressRelease/Details?articleId=233612",
       "documentation_note": "광명마당극축제 전야 공연, 광명문화재단 공식 보도자료.",
       "performance_status": "historical_schedule_unverified"
+    },
+    {
+      "id": "suncheon-city-01-1",
+      "date": "1990-12-28",
+      "title": "둥둥 낙랑 둥",
+      "genre": "theatre",
+      "production_id": "suncheon-city-01",
+      "session_number": 1,
+      "ensemble_ids": [
+        "suncheon-city-theatre"
+      ],
+      "work_ids": [
+        "suncheon-city-01-work"
+      ],
+      "venue": null,
+      "venue_ids": [],
+      "conductor": null,
+      "soloists": null,
+      "source_url": "https://www.cfsc.or.kr/gears_pds/hr/temp/hr-c13b03f5-4fb0-4a2f-ae25-e08ca06885ef/%EC%96%B5%EC%9A%B8%ED%95%9C%EC%97%AC%EC%9E%90%20%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%A8%EB%B6%81%20B5%20182X257mm%20%ED%91%9C%EC%A7%80%ED%8F%AC%ED%95%A8%2012p.pdf",
+      "documentation_note": "2021 제63회 프로그램북 연보 1번. 연출 조남훈. 기간 1990-12-28~12.30. 개별 회차 미상; 과거 장소 미표기. PDF 텍스트 판독, 이미지 검수 대기.",
+      "series_number": "제1회 정기공연",
+      "performance_status": "held_reported",
+      "session_count_unknown": true
+    },
+    {
+      "id": "suncheon-city-02-1",
+      "date": "1991-05-04",
+      "title": "둥둥 낙랑 둥",
+      "genre": "theatre",
+      "production_id": "suncheon-city-02",
+      "session_number": 1,
+      "ensemble_ids": [
+        "suncheon-city-theatre"
+      ],
+      "work_ids": [
+        "suncheon-city-01-work"
+      ],
+      "venue": null,
+      "venue_ids": [],
+      "conductor": null,
+      "soloists": null,
+      "source_url": "https://www.cfsc.or.kr/gears_pds/hr/temp/hr-c13b03f5-4fb0-4a2f-ae25-e08ca06885ef/%EC%96%B5%EC%9A%B8%ED%95%9C%EC%97%AC%EC%9E%90%20%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%A8%EB%B6%81%20B5%20182X257mm%20%ED%91%9C%EC%A7%80%ED%8F%AC%ED%95%A8%2012p.pdf",
+      "documentation_note": "2021 제63회 프로그램북 연보 2번. 연출 조남훈. 기간 1991-05-04~5.5. 개별 회차 미상; 과거 장소 미표기. PDF 텍스트 판독, 이미지 검수 대기.",
+      "series_number": "제2회 정기공연",
+      "performance_status": "held_reported",
+      "session_count_unknown": true
+    },
+    {
+      "id": "suncheon-city-03-1",
+      "date": "1991-09-27",
+      "title": "위선자 따르뜨뛰프",
+      "genre": "theatre",
+      "production_id": "suncheon-city-03",
+      "session_number": 1,
+      "ensemble_ids": [
+        "suncheon-city-theatre"
+      ],
+      "work_ids": [
+        "tartuffe-moliere"
+      ],
+      "venue": null,
+      "venue_ids": [],
+      "conductor": null,
+      "soloists": null,
+      "source_url": "https://www.cfsc.or.kr/gears_pds/hr/temp/hr-c13b03f5-4fb0-4a2f-ae25-e08ca06885ef/%EC%96%B5%EC%9A%B8%ED%95%9C%EC%97%AC%EC%9E%90%20%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%A8%EB%B6%81%20B5%20182X257mm%20%ED%91%9C%EC%A7%80%ED%8F%AC%ED%95%A8%2012p.pdf",
+      "documentation_note": "2021 제63회 프로그램북 연보 3번. 연출 조남훈. 기간 1991-09-27~9.29. 개별 회차 미상; 과거 장소 미표기. PDF 텍스트 판독, 이미지 검수 대기.",
+      "series_number": "제3회 정기공연",
+      "performance_status": "held_reported",
+      "session_count_unknown": true
+    },
+    {
+      "id": "suncheon-city-04-1",
+      "date": "1992-07-03",
+      "title": "화니",
+      "genre": "theatre",
+      "production_id": "suncheon-city-04",
+      "session_number": 1,
+      "ensemble_ids": [
+        "suncheon-city-theatre"
+      ],
+      "work_ids": [
+        "suncheon-city-04-work"
+      ],
+      "venue": null,
+      "venue_ids": [],
+      "conductor": null,
+      "soloists": null,
+      "source_url": "https://www.cfsc.or.kr/gears_pds/hr/temp/hr-c13b03f5-4fb0-4a2f-ae25-e08ca06885ef/%EC%96%B5%EC%9A%B8%ED%95%9C%EC%97%AC%EC%9E%90%20%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%A8%EB%B6%81%20B5%20182X257mm%20%ED%91%9C%EC%A7%80%ED%8F%AC%ED%95%A8%2012p.pdf",
+      "documentation_note": "2021 제63회 프로그램북 연보 4번. 연출 김완수. 기간 1992-07-03~7.5. 개별 회차 미상; 과거 장소 미표기. PDF 텍스트 판독, 이미지 검수 대기.",
+      "series_number": "제4회 정기공연",
+      "performance_status": "held_reported",
+      "session_count_unknown": true
+    },
+    {
+      "id": "suncheon-city-05-1",
+      "date": "1992-10-09",
+      "title": "안내놔? 못내놔!",
+      "genre": "theatre",
+      "production_id": "suncheon-city-05",
+      "session_number": 1,
+      "ensemble_ids": [
+        "suncheon-city-theatre"
+      ],
+      "work_ids": [
+        "suncheon-city-05-work"
+      ],
+      "venue": null,
+      "venue_ids": [],
+      "conductor": null,
+      "soloists": null,
+      "source_url": "https://www.cfsc.or.kr/gears_pds/hr/temp/hr-c13b03f5-4fb0-4a2f-ae25-e08ca06885ef/%EC%96%B5%EC%9A%B8%ED%95%9C%EC%97%AC%EC%9E%90%20%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%A8%EB%B6%81%20B5%20182X257mm%20%ED%91%9C%EC%A7%80%ED%8F%AC%ED%95%A8%2012p.pdf",
+      "documentation_note": "2021 제63회 프로그램북 연보 5번. 연출 조남훈. 기간 1992-10-09~10.11. 개별 회차 미상; 과거 장소 미표기. PDF 텍스트 판독, 이미지 검수 대기.",
+      "series_number": "제5회 정기공연",
+      "performance_status": "held_reported",
+      "session_count_unknown": true
+    },
+    {
+      "id": "suncheon-city-06-1",
+      "date": "1993-04-09",
+      "title": "서쪽나라의 멋쟁이",
+      "genre": "theatre",
+      "production_id": "suncheon-city-06",
+      "session_number": 1,
+      "ensemble_ids": [
+        "suncheon-city-theatre"
+      ],
+      "work_ids": [
+        "suncheon-city-06-work"
+      ],
+      "venue": null,
+      "venue_ids": [],
+      "conductor": null,
+      "soloists": null,
+      "source_url": "https://www.cfsc.or.kr/gears_pds/hr/temp/hr-c13b03f5-4fb0-4a2f-ae25-e08ca06885ef/%EC%96%B5%EC%9A%B8%ED%95%9C%EC%97%AC%EC%9E%90%20%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%A8%EB%B6%81%20B5%20182X257mm%20%ED%91%9C%EC%A7%80%ED%8F%AC%ED%95%A8%2012p.pdf",
+      "documentation_note": "2021 제63회 프로그램북 연보 6번. 연출 조남훈. 기간 1993-04-09~4.11. 개별 회차 미상; 과거 장소 미표기. PDF 텍스트 판독, 이미지 검수 대기.",
+      "series_number": "제6회 정기공연",
+      "performance_status": "held_reported",
+      "session_count_unknown": true
+    },
+    {
+      "id": "suncheon-city-07-1",
+      "date": "1993-10-08",
+      "title": "브라이튼 해변의 추억",
+      "genre": "theatre",
+      "production_id": "suncheon-city-07",
+      "session_number": 1,
+      "ensemble_ids": [
+        "suncheon-city-theatre"
+      ],
+      "work_ids": [
+        "suncheon-city-07-work"
+      ],
+      "venue": null,
+      "venue_ids": [],
+      "conductor": null,
+      "soloists": null,
+      "source_url": "https://www.cfsc.or.kr/gears_pds/hr/temp/hr-c13b03f5-4fb0-4a2f-ae25-e08ca06885ef/%EC%96%B5%EC%9A%B8%ED%95%9C%EC%97%AC%EC%9E%90%20%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%A8%EB%B6%81%20B5%20182X257mm%20%ED%91%9C%EC%A7%80%ED%8F%AC%ED%95%A8%2012p.pdf",
+      "documentation_note": "2021 제63회 프로그램북 연보 7번. 연출 반무섭. 기간 1993-10-08~10.10. 개별 회차 미상; 과거 장소 미표기. PDF 텍스트 판독, 이미지 검수 대기.",
+      "series_number": "제7회 정기공연",
+      "performance_status": "held_reported",
+      "session_count_unknown": true
+    },
+    {
+      "id": "suncheon-city-08-1",
+      "date": "1994-07-15",
+      "title": "피고지고 피고지고",
+      "genre": "theatre",
+      "production_id": "suncheon-city-08",
+      "session_number": 1,
+      "ensemble_ids": [
+        "suncheon-city-theatre"
+      ],
+      "work_ids": [
+        "suncheon-city-08-work"
+      ],
+      "venue": null,
+      "venue_ids": [],
+      "conductor": null,
+      "soloists": null,
+      "source_url": "https://www.cfsc.or.kr/gears_pds/hr/temp/hr-c13b03f5-4fb0-4a2f-ae25-e08ca06885ef/%EC%96%B5%EC%9A%B8%ED%95%9C%EC%97%AC%EC%9E%90%20%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%A8%EB%B6%81%20B5%20182X257mm%20%ED%91%9C%EC%A7%80%ED%8F%AC%ED%95%A8%2012p.pdf",
+      "documentation_note": "2021 제63회 프로그램북 연보 8번. 연출 설재록. 기간 1994-07-15~7.17. 개별 회차 미상; 과거 장소 미표기. PDF 텍스트 판독, 이미지 검수 대기.",
+      "series_number": "제8회 정기공연",
+      "performance_status": "held_reported",
+      "session_count_unknown": true
+    },
+    {
+      "id": "suncheon-city-09-1",
+      "date": "1994-10-28",
+      "title": "국물 있사옵니다",
+      "genre": "theatre",
+      "production_id": "suncheon-city-09",
+      "session_number": 1,
+      "ensemble_ids": [
+        "suncheon-city-theatre"
+      ],
+      "work_ids": [
+        "suncheon-city-09-work"
+      ],
+      "venue": null,
+      "venue_ids": [],
+      "conductor": null,
+      "soloists": null,
+      "source_url": "https://www.cfsc.or.kr/gears_pds/hr/temp/hr-c13b03f5-4fb0-4a2f-ae25-e08ca06885ef/%EC%96%B5%EC%9A%B8%ED%95%9C%EC%97%AC%EC%9E%90%20%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%A8%EB%B6%81%20B5%20182X257mm%20%ED%91%9C%EC%A7%80%ED%8F%AC%ED%95%A8%2012p.pdf",
+      "documentation_note": "2021 제63회 프로그램북 연보 9번. 연출 송언근. 기간 1994-10-28~4.30 (원문 종료일 상충). 개별 회차 미상; 과거 장소 미표기. PDF 텍스트 판독, 이미지 검수 대기.",
+      "series_number": "제9회 정기공연",
+      "performance_status": "held_reported",
+      "session_count_unknown": true
+    },
+    {
+      "id": "suncheon-city-11-1",
+      "date": "1995-12-23",
+      "title": "영원한 사랑",
+      "genre": "theatre",
+      "production_id": "suncheon-city-11",
+      "session_number": 1,
+      "ensemble_ids": [
+        "suncheon-city-theatre"
+      ],
+      "work_ids": [
+        "suncheon-city-11-work"
+      ],
+      "venue": null,
+      "venue_ids": [],
+      "conductor": null,
+      "soloists": null,
+      "source_url": "https://www.cfsc.or.kr/gears_pds/hr/temp/hr-c13b03f5-4fb0-4a2f-ae25-e08ca06885ef/%EC%96%B5%EC%9A%B8%ED%95%9C%EC%97%AC%EC%9E%90%20%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%A8%EB%B6%81%20B5%20182X257mm%20%ED%91%9C%EC%A7%80%ED%8F%AC%ED%95%A8%2012p.pdf",
+      "documentation_note": "2021 제63회 프로그램북 연보 11번. 연출 송언근. 기간 1995-12-23~12.24. 개별 회차 미상; 과거 장소 미표기. PDF 텍스트 판독, 이미지 검수 대기.",
+      "series_number": "제11회 정기공연",
+      "performance_status": "held_reported",
+      "session_count_unknown": true
+    },
+    {
+      "id": "suncheon-city-12-1",
+      "date": "1996-05-10",
+      "title": "놀부가 기가 막혀",
+      "genre": "theatre",
+      "production_id": "suncheon-city-12",
+      "session_number": 1,
+      "ensemble_ids": [
+        "suncheon-city-theatre"
+      ],
+      "work_ids": [
+        "suncheon-city-12-work"
+      ],
+      "venue": null,
+      "venue_ids": [],
+      "conductor": null,
+      "soloists": null,
+      "source_url": "https://www.cfsc.or.kr/gears_pds/hr/temp/hr-c13b03f5-4fb0-4a2f-ae25-e08ca06885ef/%EC%96%B5%EC%9A%B8%ED%95%9C%EC%97%AC%EC%9E%90%20%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%A8%EB%B6%81%20B5%20182X257mm%20%ED%91%9C%EC%A7%80%ED%8F%AC%ED%95%A8%2012p.pdf",
+      "documentation_note": "2021 제63회 프로그램북 연보 12번. 연출 송언근. 기간 1996-05-10~5.12. 개별 회차 미상; 과거 장소 미표기. PDF 텍스트 판독, 이미지 검수 대기.",
+      "series_number": "제12회 정기공연",
+      "performance_status": "held_reported",
+      "session_count_unknown": true
+    },
+    {
+      "id": "suncheon-city-13-1",
+      "date": "1996-10-26",
+      "title": "칠수와 만수",
+      "genre": "theatre",
+      "production_id": "suncheon-city-13",
+      "session_number": 1,
+      "ensemble_ids": [
+        "suncheon-city-theatre"
+      ],
+      "work_ids": [
+        "suncheon-city-13-work"
+      ],
+      "venue": null,
+      "venue_ids": [],
+      "conductor": null,
+      "soloists": null,
+      "source_url": "https://www.cfsc.or.kr/gears_pds/hr/temp/hr-c13b03f5-4fb0-4a2f-ae25-e08ca06885ef/%EC%96%B5%EC%9A%B8%ED%95%9C%EC%97%AC%EC%9E%90%20%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%A8%EB%B6%81%20B5%20182X257mm%20%ED%91%9C%EC%A7%80%ED%8F%AC%ED%95%A8%2012p.pdf",
+      "documentation_note": "2021 제63회 프로그램북 연보 13번. 연출 김종호. 기간 1996-10-26~10.27. 개별 회차 미상; 과거 장소 미표기. PDF 텍스트 판독, 이미지 검수 대기.",
+      "series_number": "제13회 정기공연",
+      "performance_status": "held_reported",
+      "session_count_unknown": true
+    },
+    {
+      "id": "suncheon-city-14-1",
+      "date": "1997-07-04",
+      "title": "25년만의 해피엔딩",
+      "genre": "theatre",
+      "production_id": "suncheon-city-14",
+      "session_number": 1,
+      "ensemble_ids": [
+        "suncheon-city-theatre"
+      ],
+      "work_ids": [
+        "suncheon-city-14-work"
+      ],
+      "venue": null,
+      "venue_ids": [],
+      "conductor": null,
+      "soloists": null,
+      "source_url": "https://www.cfsc.or.kr/gears_pds/hr/temp/hr-c13b03f5-4fb0-4a2f-ae25-e08ca06885ef/%EC%96%B5%EC%9A%B8%ED%95%9C%EC%97%AC%EC%9E%90%20%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%A8%EB%B6%81%20B5%20182X257mm%20%ED%91%9C%EC%A7%80%ED%8F%AC%ED%95%A8%2012p.pdf",
+      "documentation_note": "2021 제63회 프로그램북 연보 14번. 연출 김철리. 기간 1997-07-04~7.5. 개별 회차 미상; 과거 장소 미표기. PDF 텍스트 판독, 이미지 검수 대기.",
+      "series_number": "제14회 정기공연",
+      "performance_status": "held_reported",
+      "session_count_unknown": true
+    },
+    {
+      "id": "suncheon-city-15-1",
+      "date": "1997-10-11",
+      "title": "심청이 인당수에 가다",
+      "genre": "theatre",
+      "production_id": "suncheon-city-15",
+      "session_number": 1,
+      "ensemble_ids": [
+        "suncheon-city-theatre"
+      ],
+      "work_ids": [
+        "suncheon-city-15-work"
+      ],
+      "venue": null,
+      "venue_ids": [],
+      "conductor": null,
+      "soloists": null,
+      "source_url": "https://www.cfsc.or.kr/gears_pds/hr/temp/hr-c13b03f5-4fb0-4a2f-ae25-e08ca06885ef/%EC%96%B5%EC%9A%B8%ED%95%9C%EC%97%AC%EC%9E%90%20%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%A8%EB%B6%81%20B5%20182X257mm%20%ED%91%9C%EC%A7%80%ED%8F%AC%ED%95%A8%2012p.pdf",
+      "documentation_note": "2021 제63회 프로그램북 연보 15번. 연출 송언근. 기간 1997-10-11~10.12. 개별 회차 미상; 과거 장소 미표기. PDF 텍스트 판독, 이미지 검수 대기.",
+      "series_number": "제15회 정기공연",
+      "performance_status": "held_reported",
+      "session_count_unknown": true
+    },
+    {
+      "id": "suncheon-city-16-1",
+      "date": "1998-04-07",
+      "title": "돈내놔? 못내놔!",
+      "genre": "theatre",
+      "production_id": "suncheon-city-16",
+      "session_number": 1,
+      "ensemble_ids": [
+        "suncheon-city-theatre"
+      ],
+      "work_ids": [
+        "suncheon-city-16-work"
+      ],
+      "venue": null,
+      "venue_ids": [],
+      "conductor": null,
+      "soloists": null,
+      "source_url": "https://www.cfsc.or.kr/gears_pds/hr/temp/hr-c13b03f5-4fb0-4a2f-ae25-e08ca06885ef/%EC%96%B5%EC%9A%B8%ED%95%9C%EC%97%AC%EC%9E%90%20%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%A8%EB%B6%81%20B5%20182X257mm%20%ED%91%9C%EC%A7%80%ED%8F%AC%ED%95%A8%2012p.pdf",
+      "documentation_note": "2021 제63회 프로그램북 연보 16번. 연출 조남훈. 기간 1998-04-07~4.12. 개별 회차 미상; 과거 장소 미표기. PDF 텍스트 판독, 이미지 검수 대기.",
+      "series_number": "제16회 정기공연",
+      "performance_status": "held_reported",
+      "session_count_unknown": true
+    },
+    {
+      "id": "suncheon-city-17-1",
+      "date": "1999-01-29",
+      "title": "여왕과 창녀",
+      "genre": "theatre",
+      "production_id": "suncheon-city-17",
+      "session_number": 1,
+      "ensemble_ids": [
+        "suncheon-city-theatre"
+      ],
+      "work_ids": [
+        "suncheon-city-17-work"
+      ],
+      "venue": null,
+      "venue_ids": [],
+      "conductor": null,
+      "soloists": null,
+      "source_url": "https://www.cfsc.or.kr/gears_pds/hr/temp/hr-c13b03f5-4fb0-4a2f-ae25-e08ca06885ef/%EC%96%B5%EC%9A%B8%ED%95%9C%EC%97%AC%EC%9E%90%20%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%A8%EB%B6%81%20B5%20182X257mm%20%ED%91%9C%EC%A7%80%ED%8F%AC%ED%95%A8%2012p.pdf",
+      "documentation_note": "2021 제63회 프로그램북 연보 17번. 연출 김영환. 기간 1999-01-29~1.31. 개별 회차 미상; 과거 장소 미표기. PDF 텍스트 판독, 이미지 검수 대기.",
+      "series_number": "제17회 정기공연",
+      "performance_status": "held_reported",
+      "session_count_unknown": true
+    },
+    {
+      "id": "suncheon-city-18-1",
+      "date": "1999-06-22",
+      "title": "위기의 여자",
+      "genre": "theatre",
+      "production_id": "suncheon-city-18",
+      "session_number": 1,
+      "ensemble_ids": [
+        "suncheon-city-theatre"
+      ],
+      "work_ids": [
+        "suncheon-city-18-work"
+      ],
+      "venue": null,
+      "venue_ids": [],
+      "conductor": null,
+      "soloists": null,
+      "source_url": "https://www.cfsc.or.kr/gears_pds/hr/temp/hr-c13b03f5-4fb0-4a2f-ae25-e08ca06885ef/%EC%96%B5%EC%9A%B8%ED%95%9C%EC%97%AC%EC%9E%90%20%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%A8%EB%B6%81%20B5%20182X257mm%20%ED%91%9C%EC%A7%80%ED%8F%AC%ED%95%A8%2012p.pdf",
+      "documentation_note": "2021 제63회 프로그램북 연보 18번. 연출 박병도. 기간 1999-06-22~7.4. 개별 회차 미상; 과거 장소 미표기. PDF 텍스트 판독, 이미지 검수 대기.",
+      "series_number": "제18회 정기공연",
+      "performance_status": "held_reported",
+      "session_count_unknown": true
+    },
+    {
+      "id": "suncheon-city-19-1",
+      "date": "2000-12-21",
+      "title": "마술가게",
+      "genre": "theatre",
+      "production_id": "suncheon-city-19",
+      "session_number": 1,
+      "ensemble_ids": [
+        "suncheon-city-theatre"
+      ],
+      "work_ids": [
+        "suncheon-city-19-work"
+      ],
+      "venue": null,
+      "venue_ids": [],
+      "conductor": null,
+      "soloists": null,
+      "source_url": "https://www.cfsc.or.kr/gears_pds/hr/temp/hr-c13b03f5-4fb0-4a2f-ae25-e08ca06885ef/%EC%96%B5%EC%9A%B8%ED%95%9C%EC%97%AC%EC%9E%90%20%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%A8%EB%B6%81%20B5%20182X257mm%20%ED%91%9C%EC%A7%80%ED%8F%AC%ED%95%A8%2012p.pdf",
+      "documentation_note": "2021 제63회 프로그램북 연보 19번. 연출 김기창. 기간 2000-12-21~12.24. 개별 회차 미상; 과거 장소 미표기. PDF 텍스트 판독, 이미지 검수 대기.",
+      "series_number": "제19회 정기공연",
+      "performance_status": "held_reported",
+      "session_count_unknown": true
+    },
+    {
+      "id": "suncheon-city-20-1",
+      "date": "2001-07-25",
+      "title": "늘부전",
+      "genre": "theatre",
+      "production_id": "suncheon-city-20",
+      "session_number": 1,
+      "ensemble_ids": [
+        "suncheon-city-theatre"
+      ],
+      "work_ids": [
+        "suncheon-city-20-work"
+      ],
+      "venue": null,
+      "venue_ids": [],
+      "conductor": null,
+      "soloists": null,
+      "source_url": "https://www.cfsc.or.kr/gears_pds/hr/temp/hr-c13b03f5-4fb0-4a2f-ae25-e08ca06885ef/%EC%96%B5%EC%9A%B8%ED%95%9C%EC%97%AC%EC%9E%90%20%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%A8%EB%B6%81%20B5%20182X257mm%20%ED%91%9C%EC%A7%80%ED%8F%AC%ED%95%A8%2012p.pdf",
+      "documentation_note": "2021 제63회 프로그램북 연보 20번. 연출 공동연출. 기간 2001-07-25~8.14. 개별 회차 미상; 과거 장소 미표기. PDF 텍스트 판독, 이미지 검수 대기.",
+      "series_number": "제20회 정기공연",
+      "performance_status": "held_reported",
+      "session_count_unknown": true
+    },
+    {
+      "id": "suncheon-city-21-1",
+      "date": "2001-10-26",
+      "title": "취선록",
+      "genre": "theatre",
+      "production_id": "suncheon-city-21",
+      "session_number": 1,
+      "ensemble_ids": [
+        "suncheon-city-theatre"
+      ],
+      "work_ids": [
+        "suncheon-city-21-work"
+      ],
+      "venue": null,
+      "venue_ids": [],
+      "conductor": null,
+      "soloists": null,
+      "source_url": "https://www.cfsc.or.kr/gears_pds/hr/temp/hr-c13b03f5-4fb0-4a2f-ae25-e08ca06885ef/%EC%96%B5%EC%9A%B8%ED%95%9C%EC%97%AC%EC%9E%90%20%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%A8%EB%B6%81%20B5%20182X257mm%20%ED%91%9C%EC%A7%80%ED%8F%AC%ED%95%A8%2012p.pdf",
+      "documentation_note": "2021 제63회 프로그램북 연보 21번. 연출 김세곤. 기간 2001-10-26~10.27. 개별 회차 미상; 과거 장소 미표기. PDF 텍스트 판독, 이미지 검수 대기.",
+      "series_number": "제21회 정기공연",
+      "performance_status": "held_reported",
+      "session_count_unknown": true
+    },
+    {
+      "id": "suncheon-city-22-1",
+      "date": "2002-05-18",
+      "title": "나의 라임오렌지 나무",
+      "genre": "theatre",
+      "production_id": "suncheon-city-22",
+      "session_number": 1,
+      "ensemble_ids": [
+        "suncheon-city-theatre"
+      ],
+      "work_ids": [
+        "suncheon-city-22-work"
+      ],
+      "venue": null,
+      "venue_ids": [],
+      "conductor": null,
+      "soloists": null,
+      "source_url": "https://www.cfsc.or.kr/gears_pds/hr/temp/hr-c13b03f5-4fb0-4a2f-ae25-e08ca06885ef/%EC%96%B5%EC%9A%B8%ED%95%9C%EC%97%AC%EC%9E%90%20%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%A8%EB%B6%81%20B5%20182X257mm%20%ED%91%9C%EC%A7%80%ED%8F%AC%ED%95%A8%2012p.pdf",
+      "documentation_note": "2021 제63회 프로그램북 연보 22번. 연출 고금석. 기간 2002-05-18~5.20. 개별 회차 미상; 과거 장소 미표기. PDF 텍스트 판독, 이미지 검수 대기.",
+      "series_number": "제22회 정기공연",
+      "performance_status": "held_reported",
+      "session_count_unknown": true
+    },
+    {
+      "id": "suncheon-city-23-1",
+      "date": "2002-11-22",
+      "title": "맥베드",
+      "genre": "theatre",
+      "production_id": "suncheon-city-23",
+      "session_number": 1,
+      "ensemble_ids": [
+        "suncheon-city-theatre"
+      ],
+      "work_ids": [
+        "suncheon-city-23-work"
+      ],
+      "venue": null,
+      "venue_ids": [],
+      "conductor": null,
+      "soloists": null,
+      "source_url": "https://www.cfsc.or.kr/gears_pds/hr/temp/hr-c13b03f5-4fb0-4a2f-ae25-e08ca06885ef/%EC%96%B5%EC%9A%B8%ED%95%9C%EC%97%AC%EC%9E%90%20%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%A8%EB%B6%81%20B5%20182X257mm%20%ED%91%9C%EC%A7%80%ED%8F%AC%ED%95%A8%2012p.pdf",
+      "documentation_note": "2021 제63회 프로그램북 연보 23번. 연출 최영화. 기간 2002-11-22~11.23. 개별 회차 미상; 과거 장소 미표기. PDF 텍스트 판독, 이미지 검수 대기.",
+      "series_number": "제23회 정기공연",
+      "performance_status": "held_reported",
+      "session_count_unknown": true
+    },
+    {
+      "id": "suncheon-city-24-1",
+      "date": "2003-03-21",
+      "title": "동승",
+      "genre": "theatre",
+      "production_id": "suncheon-city-24",
+      "session_number": 1,
+      "ensemble_ids": [
+        "suncheon-city-theatre"
+      ],
+      "work_ids": [
+        "suncheon-city-24-work"
+      ],
+      "venue": null,
+      "venue_ids": [],
+      "conductor": null,
+      "soloists": null,
+      "source_url": "https://www.cfsc.or.kr/gears_pds/hr/temp/hr-c13b03f5-4fb0-4a2f-ae25-e08ca06885ef/%EC%96%B5%EC%9A%B8%ED%95%9C%EC%97%AC%EC%9E%90%20%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%A8%EB%B6%81%20B5%20182X257mm%20%ED%91%9C%EC%A7%80%ED%8F%AC%ED%95%A8%2012p.pdf",
+      "documentation_note": "2021 제63회 프로그램북 연보 24번. 연출 김길수. 기간 2003-03-21~3.23. 개별 회차 미상; 과거 장소 미표기. PDF 텍스트 판독, 이미지 검수 대기.",
+      "series_number": "제24회 정기공연",
+      "performance_status": "held_reported",
+      "session_count_unknown": true
+    },
+    {
+      "id": "suncheon-city-25-1",
+      "date": "2004-04-06",
+      "title": "휘가로의 결혼",
+      "genre": "theatre",
+      "production_id": "suncheon-city-25",
+      "session_number": 1,
+      "ensemble_ids": [
+        "suncheon-city-theatre"
+      ],
+      "work_ids": [
+        "suncheon-city-25-work"
+      ],
+      "venue": null,
+      "venue_ids": [],
+      "conductor": null,
+      "soloists": null,
+      "source_url": "https://www.cfsc.or.kr/gears_pds/hr/temp/hr-c13b03f5-4fb0-4a2f-ae25-e08ca06885ef/%EC%96%B5%EC%9A%B8%ED%95%9C%EC%97%AC%EC%9E%90%20%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%A8%EB%B6%81%20B5%20182X257mm%20%ED%91%9C%EC%A7%80%ED%8F%AC%ED%95%A8%2012p.pdf",
+      "documentation_note": "2021 제63회 프로그램북 연보 25번. 연출 김영환. 기간 2004-04-06~4.9. 개별 회차 미상; 과거 장소 미표기. PDF 텍스트 판독, 이미지 검수 대기.",
+      "series_number": "제25회 정기공연",
+      "performance_status": "held_reported",
+      "session_count_unknown": true
+    },
+    {
+      "id": "suncheon-city-26-1",
+      "date": "2004-11-30",
+      "title": "서툰 사람들",
+      "genre": "theatre",
+      "production_id": "suncheon-city-26",
+      "session_number": 1,
+      "ensemble_ids": [
+        "suncheon-city-theatre"
+      ],
+      "work_ids": [
+        "suncheon-city-26-work"
+      ],
+      "venue": null,
+      "venue_ids": [],
+      "conductor": null,
+      "soloists": null,
+      "source_url": "https://www.cfsc.or.kr/gears_pds/hr/temp/hr-c13b03f5-4fb0-4a2f-ae25-e08ca06885ef/%EC%96%B5%EC%9A%B8%ED%95%9C%EC%97%AC%EC%9E%90%20%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%A8%EB%B6%81%20B5%20182X257mm%20%ED%91%9C%EC%A7%80%ED%8F%AC%ED%95%A8%2012p.pdf",
+      "documentation_note": "2021 제63회 프로그램북 연보 26번. 연출 반무섭. 기간 2004-11-30~12.4. 개별 회차 미상; 과거 장소 미표기. PDF 텍스트 판독, 이미지 검수 대기.",
+      "series_number": "제26회 정기공연",
+      "performance_status": "held_reported",
+      "session_count_unknown": true
+    },
+    {
+      "id": "suncheon-city-27-1",
+      "date": "2005-03-02",
+      "title": "칼맨",
+      "genre": "theatre",
+      "production_id": "suncheon-city-27",
+      "session_number": 1,
+      "ensemble_ids": [
+        "suncheon-city-theatre"
+      ],
+      "work_ids": [
+        "suncheon-city-27-work"
+      ],
+      "venue": null,
+      "venue_ids": [],
+      "conductor": null,
+      "soloists": null,
+      "source_url": "https://www.cfsc.or.kr/gears_pds/hr/temp/hr-c13b03f5-4fb0-4a2f-ae25-e08ca06885ef/%EC%96%B5%EC%9A%B8%ED%95%9C%EC%97%AC%EC%9E%90%20%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%A8%EB%B6%81%20B5%20182X257mm%20%ED%91%9C%EC%A7%80%ED%8F%AC%ED%95%A8%2012p.pdf",
+      "documentation_note": "2021 제63회 프로그램북 연보 27번. 연출 주요철. 기간 2005-03-02~3.5. 개별 회차 미상; 과거 장소 미표기. PDF 텍스트 판독, 이미지 검수 대기.",
+      "series_number": "제27회 정기공연",
+      "performance_status": "held_reported",
+      "session_count_unknown": true
+    },
+    {
+      "id": "suncheon-city-28-1",
+      "date": "2005-12-01",
+      "title": "날 보러와요",
+      "genre": "theatre",
+      "production_id": "suncheon-city-28",
+      "session_number": 1,
+      "ensemble_ids": [
+        "suncheon-city-theatre"
+      ],
+      "work_ids": [
+        "suncheon-city-28-work"
+      ],
+      "venue": null,
+      "venue_ids": [],
+      "conductor": null,
+      "soloists": null,
+      "source_url": "https://www.cfsc.or.kr/gears_pds/hr/temp/hr-c13b03f5-4fb0-4a2f-ae25-e08ca06885ef/%EC%96%B5%EC%9A%B8%ED%95%9C%EC%97%AC%EC%9E%90%20%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%A8%EB%B6%81%20B5%20182X257mm%20%ED%91%9C%EC%A7%80%ED%8F%AC%ED%95%A8%2012p.pdf",
+      "documentation_note": "2021 제63회 프로그램북 연보 28번. 연출 이 곤. 기간 2005-12-01~12.3. 개별 회차 미상; 과거 장소 미표기. PDF 텍스트 판독, 이미지 검수 대기.",
+      "series_number": "제28회 정기공연",
+      "performance_status": "held_reported",
+      "session_count_unknown": true
+    },
+    {
+      "id": "suncheon-city-29-1",
+      "date": "2006-03-28",
+      "title": "약초꾼 두리의 비밀",
+      "genre": "theatre",
+      "production_id": "suncheon-city-29",
+      "session_number": 1,
+      "ensemble_ids": [
+        "suncheon-city-theatre"
+      ],
+      "work_ids": [
+        "suncheon-city-29-work"
+      ],
+      "venue": null,
+      "venue_ids": [],
+      "conductor": null,
+      "soloists": null,
+      "source_url": "https://www.cfsc.or.kr/gears_pds/hr/temp/hr-c13b03f5-4fb0-4a2f-ae25-e08ca06885ef/%EC%96%B5%EC%9A%B8%ED%95%9C%EC%97%AC%EC%9E%90%20%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%A8%EB%B6%81%20B5%20182X257mm%20%ED%91%9C%EC%A7%80%ED%8F%AC%ED%95%A8%2012p.pdf",
+      "documentation_note": "2021 제63회 프로그램북 연보 29번. 연출 박장렬. 기간 2006-03-28~3.31. 개별 회차 미상; 과거 장소 미표기. PDF 텍스트 판독, 이미지 검수 대기.",
+      "series_number": "제29회 정기공연",
+      "performance_status": "held_reported",
+      "session_count_unknown": true
+    },
+    {
+      "id": "suncheon-city-30-1",
+      "date": "2006-11-22",
+      "title": "미친 햄릿",
+      "genre": "theatre",
+      "production_id": "suncheon-city-30",
+      "session_number": 1,
+      "ensemble_ids": [
+        "suncheon-city-theatre"
+      ],
+      "work_ids": [
+        "suncheon-city-30-work"
+      ],
+      "venue": null,
+      "venue_ids": [],
+      "conductor": null,
+      "soloists": null,
+      "source_url": "https://www.cfsc.or.kr/gears_pds/hr/temp/hr-c13b03f5-4fb0-4a2f-ae25-e08ca06885ef/%EC%96%B5%EC%9A%B8%ED%95%9C%EC%97%AC%EC%9E%90%20%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%A8%EB%B6%81%20B5%20182X257mm%20%ED%91%9C%EC%A7%80%ED%8F%AC%ED%95%A8%2012p.pdf",
+      "documentation_note": "2021 제63회 프로그램북 연보 30번. 연출 김민호. 기간 2006-11-22~11.24. 개별 회차 미상; 과거 장소 미표기. PDF 텍스트 판독, 이미지 검수 대기.",
+      "series_number": "제30회 정기공연",
+      "performance_status": "held_reported",
+      "session_count_unknown": true
+    },
+    {
+      "id": "suncheon-city-31-1",
+      "date": "2007-03-21",
+      "title": "바냐아저씨",
+      "genre": "theatre",
+      "production_id": "suncheon-city-31",
+      "session_number": 1,
+      "ensemble_ids": [
+        "suncheon-city-theatre"
+      ],
+      "work_ids": [
+        "suncheon-city-31-work"
+      ],
+      "venue": null,
+      "venue_ids": [],
+      "conductor": null,
+      "soloists": null,
+      "source_url": "https://www.cfsc.or.kr/gears_pds/hr/temp/hr-c13b03f5-4fb0-4a2f-ae25-e08ca06885ef/%EC%96%B5%EC%9A%B8%ED%95%9C%EC%97%AC%EC%9E%90%20%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%A8%EB%B6%81%20B5%20182X257mm%20%ED%91%9C%EC%A7%80%ED%8F%AC%ED%95%A8%2012p.pdf",
+      "documentation_note": "2021 제63회 프로그램북 연보 31번. 연출 김민호. 기간 2007-03-21~3.24. 개별 회차 미상; 과거 장소 미표기. PDF 텍스트 판독, 이미지 검수 대기.",
+      "series_number": "제31회 정기공연",
+      "performance_status": "held_reported",
+      "session_count_unknown": true
+    },
+    {
+      "id": "suncheon-city-32-1",
+      "date": "2007-11-27",
+      "title": "느릅나무 밑의 욕망",
+      "genre": "theatre",
+      "production_id": "suncheon-city-32",
+      "session_number": 1,
+      "ensemble_ids": [
+        "suncheon-city-theatre"
+      ],
+      "work_ids": [
+        "suncheon-city-32-work"
+      ],
+      "venue": null,
+      "venue_ids": [],
+      "conductor": null,
+      "soloists": null,
+      "source_url": "https://www.cfsc.or.kr/gears_pds/hr/temp/hr-c13b03f5-4fb0-4a2f-ae25-e08ca06885ef/%EC%96%B5%EC%9A%B8%ED%95%9C%EC%97%AC%EC%9E%90%20%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%A8%EB%B6%81%20B5%20182X257mm%20%ED%91%9C%EC%A7%80%ED%8F%AC%ED%95%A8%2012p.pdf",
+      "documentation_note": "2021 제63회 프로그램북 연보 32번. 연출 김민호. 기간 2007-11-27~11.30. 개별 회차 미상; 과거 장소 미표기. PDF 텍스트 판독, 이미지 검수 대기.",
+      "series_number": "제32회 정기공연",
+      "performance_status": "held_reported",
+      "session_count_unknown": true
+    },
+    {
+      "id": "suncheon-city-33-1",
+      "date": "2008-04-01",
+      "title": "인형의 집",
+      "genre": "theatre",
+      "production_id": "suncheon-city-33",
+      "session_number": 1,
+      "ensemble_ids": [
+        "suncheon-city-theatre"
+      ],
+      "work_ids": [
+        "suncheon-city-33-work"
+      ],
+      "venue": null,
+      "venue_ids": [],
+      "conductor": null,
+      "soloists": null,
+      "source_url": "https://www.cfsc.or.kr/gears_pds/hr/temp/hr-c13b03f5-4fb0-4a2f-ae25-e08ca06885ef/%EC%96%B5%EC%9A%B8%ED%95%9C%EC%97%AC%EC%9E%90%20%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%A8%EB%B6%81%20B5%20182X257mm%20%ED%91%9C%EC%A7%80%ED%8F%AC%ED%95%A8%2012p.pdf",
+      "documentation_note": "2021 제63회 프로그램북 연보 33번. 연출 김민호. 기간 2008-04-01~4.4. 개별 회차 미상; 과거 장소 미표기. PDF 텍스트 판독, 이미지 검수 대기.",
+      "series_number": "제33회 정기공연",
+      "performance_status": "held_reported",
+      "session_count_unknown": true
+    },
+    {
+      "id": "suncheon-city-35-1",
+      "date": "2009-04-08",
+      "title": "벚꽃동산",
+      "genre": "theatre",
+      "production_id": "suncheon-city-35",
+      "session_number": 1,
+      "ensemble_ids": [
+        "suncheon-city-theatre"
+      ],
+      "work_ids": [
+        "suncheon-city-35-work"
+      ],
+      "venue": null,
+      "venue_ids": [],
+      "conductor": null,
+      "soloists": null,
+      "source_url": "https://www.cfsc.or.kr/gears_pds/hr/temp/hr-c13b03f5-4fb0-4a2f-ae25-e08ca06885ef/%EC%96%B5%EC%9A%B8%ED%95%9C%EC%97%AC%EC%9E%90%20%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%A8%EB%B6%81%20B5%20182X257mm%20%ED%91%9C%EC%A7%80%ED%8F%AC%ED%95%A8%2012p.pdf",
+      "documentation_note": "2021 제63회 프로그램북 연보 35번. 연출 김민호. 기간 2009-04-08~4.10. 개별 회차 미상; 과거 장소 미표기. PDF 텍스트 판독, 이미지 검수 대기.",
+      "series_number": "제35회 정기공연",
+      "performance_status": "held_reported",
+      "session_count_unknown": true
+    },
+    {
+      "id": "suncheon-city-36-1",
+      "date": "2009-12-02",
+      "title": "맹진사댁 경사",
+      "genre": "theatre",
+      "production_id": "suncheon-city-36",
+      "session_number": 1,
+      "ensemble_ids": [
+        "suncheon-city-theatre"
+      ],
+      "work_ids": [
+        "suncheon-city-36-work"
+      ],
+      "venue": null,
+      "venue_ids": [],
+      "conductor": null,
+      "soloists": null,
+      "source_url": "https://www.cfsc.or.kr/gears_pds/hr/temp/hr-c13b03f5-4fb0-4a2f-ae25-e08ca06885ef/%EC%96%B5%EC%9A%B8%ED%95%9C%EC%97%AC%EC%9E%90%20%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%A8%EB%B6%81%20B5%20182X257mm%20%ED%91%9C%EC%A7%80%ED%8F%AC%ED%95%A8%2012p.pdf",
+      "documentation_note": "2021 제63회 프로그램북 연보 36번. 연출 김민호. 기간 2009-12-02~12.5. 개별 회차 미상; 과거 장소 미표기. PDF 텍스트 판독, 이미지 검수 대기.",
+      "series_number": "제36회 정기공연",
+      "performance_status": "held_reported",
+      "session_count_unknown": true
+    },
+    {
+      "id": "suncheon-city-37-1",
+      "date": "2010-04-22",
+      "title": "갈매기",
+      "genre": "theatre",
+      "production_id": "suncheon-city-37",
+      "session_number": 1,
+      "ensemble_ids": [
+        "suncheon-city-theatre"
+      ],
+      "work_ids": [
+        "suncheon-city-37-work"
+      ],
+      "venue": null,
+      "venue_ids": [],
+      "conductor": null,
+      "soloists": null,
+      "source_url": "https://www.cfsc.or.kr/gears_pds/hr/temp/hr-c13b03f5-4fb0-4a2f-ae25-e08ca06885ef/%EC%96%B5%EC%9A%B8%ED%95%9C%EC%97%AC%EC%9E%90%20%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%A8%EB%B6%81%20B5%20182X257mm%20%ED%91%9C%EC%A7%80%ED%8F%AC%ED%95%A8%2012p.pdf",
+      "documentation_note": "2021 제63회 프로그램북 연보 37번. 연출 김민호. 기간 2010-04-22~4.24. 개별 회차 미상; 과거 장소 미표기. PDF 텍스트 판독, 이미지 검수 대기.",
+      "series_number": "제37회 정기공연",
+      "performance_status": "held_reported",
+      "session_count_unknown": true
+    },
+    {
+      "id": "suncheon-city-38-1",
+      "date": "2010-12-07",
+      "title": "불효자는 웁니다",
+      "genre": "theatre",
+      "production_id": "suncheon-city-38",
+      "session_number": 1,
+      "ensemble_ids": [
+        "suncheon-city-theatre"
+      ],
+      "work_ids": [
+        "suncheon-city-38-work"
+      ],
+      "venue": null,
+      "venue_ids": [],
+      "conductor": null,
+      "soloists": null,
+      "source_url": "https://www.cfsc.or.kr/gears_pds/hr/temp/hr-c13b03f5-4fb0-4a2f-ae25-e08ca06885ef/%EC%96%B5%EC%9A%B8%ED%95%9C%EC%97%AC%EC%9E%90%20%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%A8%EB%B6%81%20B5%20182X257mm%20%ED%91%9C%EC%A7%80%ED%8F%AC%ED%95%A8%2012p.pdf",
+      "documentation_note": "2021 제63회 프로그램북 연보 38번. 연출 김민호. 기간 2010-12-07~12.10. 개별 회차 미상; 과거 장소 미표기. PDF 텍스트 판독, 이미지 검수 대기.",
+      "series_number": "제38회 정기공연",
+      "performance_status": "held_reported",
+      "session_count_unknown": true
+    },
+    {
+      "id": "suncheon-city-39-1",
+      "date": "2011-03-11",
+      "title": "잘자요 엄마",
+      "genre": "theatre",
+      "production_id": "suncheon-city-39",
+      "session_number": 1,
+      "ensemble_ids": [
+        "suncheon-city-theatre"
+      ],
+      "work_ids": [
+        "suncheon-city-39-work"
+      ],
+      "venue": null,
+      "venue_ids": [],
+      "conductor": null,
+      "soloists": null,
+      "source_url": "https://www.cfsc.or.kr/gears_pds/hr/temp/hr-c13b03f5-4fb0-4a2f-ae25-e08ca06885ef/%EC%96%B5%EC%9A%B8%ED%95%9C%EC%97%AC%EC%9E%90%20%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%A8%EB%B6%81%20B5%20182X257mm%20%ED%91%9C%EC%A7%80%ED%8F%AC%ED%95%A8%2012p.pdf",
+      "documentation_note": "2021 제63회 프로그램북 연보 39번. 연출 김민호. 기간 2011-03-11~3.20. 개별 회차 미상; 과거 장소 미표기. PDF 텍스트 판독, 이미지 검수 대기.",
+      "series_number": "제39회 정기공연",
+      "performance_status": "held_reported",
+      "session_count_unknown": true
+    },
+    {
+      "id": "suncheon-city-40-1",
+      "date": "2011-10-06",
+      "title": "달리고 달린다",
+      "genre": "theatre",
+      "production_id": "suncheon-city-40",
+      "session_number": 1,
+      "ensemble_ids": [
+        "suncheon-city-theatre"
+      ],
+      "work_ids": [
+        "suncheon-city-40-work"
+      ],
+      "venue": null,
+      "venue_ids": [],
+      "conductor": null,
+      "soloists": null,
+      "source_url": "https://www.cfsc.or.kr/gears_pds/hr/temp/hr-c13b03f5-4fb0-4a2f-ae25-e08ca06885ef/%EC%96%B5%EC%9A%B8%ED%95%9C%EC%97%AC%EC%9E%90%20%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%A8%EB%B6%81%20B5%20182X257mm%20%ED%91%9C%EC%A7%80%ED%8F%AC%ED%95%A8%2012p.pdf",
+      "documentation_note": "2021 제63회 프로그램북 연보 40번. 연출 김민호. 기간 2011-10-06~10.8. 개별 회차 미상; 과거 장소 미표기. PDF 텍스트 판독, 이미지 검수 대기.",
+      "series_number": "제40회 정기공연",
+      "performance_status": "held_reported",
+      "session_count_unknown": true
+    },
+    {
+      "id": "suncheon-city-41-1",
+      "date": "2011-12-06",
+      "title": "유쾌 상쾌 통쾌",
+      "genre": "theatre",
+      "production_id": "suncheon-city-41",
+      "session_number": 1,
+      "ensemble_ids": [
+        "suncheon-city-theatre"
+      ],
+      "work_ids": [
+        "suncheon-city-41-work"
+      ],
+      "venue": null,
+      "venue_ids": [],
+      "conductor": null,
+      "soloists": null,
+      "source_url": "https://www.cfsc.or.kr/gears_pds/hr/temp/hr-c13b03f5-4fb0-4a2f-ae25-e08ca06885ef/%EC%96%B5%EC%9A%B8%ED%95%9C%EC%97%AC%EC%9E%90%20%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%A8%EB%B6%81%20B5%20182X257mm%20%ED%91%9C%EC%A7%80%ED%8F%AC%ED%95%A8%2012p.pdf",
+      "documentation_note": "2021 제63회 프로그램북 연보 41번. 연출 김민호. 기간 2011-12-06~12.8. 개별 회차 미상; 과거 장소 미표기. PDF 텍스트 판독, 이미지 검수 대기.",
+      "series_number": "제41회 정기공연",
+      "performance_status": "held_reported",
+      "session_count_unknown": true
+    },
+    {
+      "id": "suncheon-city-42-1",
+      "date": "2012-03-29",
+      "title": "아버지의 낡은 노트",
+      "genre": "theatre",
+      "production_id": "suncheon-city-42",
+      "session_number": 1,
+      "ensemble_ids": [
+        "suncheon-city-theatre"
+      ],
+      "work_ids": [
+        "suncheon-city-42-work"
+      ],
+      "venue": null,
+      "venue_ids": [],
+      "conductor": null,
+      "soloists": null,
+      "source_url": "https://www.cfsc.or.kr/gears_pds/hr/temp/hr-c13b03f5-4fb0-4a2f-ae25-e08ca06885ef/%EC%96%B5%EC%9A%B8%ED%95%9C%EC%97%AC%EC%9E%90%20%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%A8%EB%B6%81%20B5%20182X257mm%20%ED%91%9C%EC%A7%80%ED%8F%AC%ED%95%A8%2012p.pdf",
+      "documentation_note": "2021 제63회 프로그램북 연보 42번. 연출 김민호. 기간 2012-03-29~3.30. 개별 회차 미상; 과거 장소 미표기. PDF 텍스트 판독, 이미지 검수 대기.",
+      "series_number": "제42회 정기공연",
+      "performance_status": "held_reported",
+      "session_count_unknown": true
+    },
+    {
+      "id": "suncheon-city-43-1",
+      "date": "2012-06-19",
+      "title": "검찰관",
+      "genre": "theatre",
+      "production_id": "suncheon-city-43",
+      "session_number": 1,
+      "ensemble_ids": [
+        "suncheon-city-theatre"
+      ],
+      "work_ids": [
+        "suncheon-city-43-work"
+      ],
+      "venue": null,
+      "venue_ids": [],
+      "conductor": null,
+      "soloists": null,
+      "source_url": "https://www.cfsc.or.kr/gears_pds/hr/temp/hr-c13b03f5-4fb0-4a2f-ae25-e08ca06885ef/%EC%96%B5%EC%9A%B8%ED%95%9C%EC%97%AC%EC%9E%90%20%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%A8%EB%B6%81%20B5%20182X257mm%20%ED%91%9C%EC%A7%80%ED%8F%AC%ED%95%A8%2012p.pdf",
+      "documentation_note": "2021 제63회 프로그램북 연보 43번. 연출 김민호. 기간 2012-06-19~6.20. 개별 회차 미상; 과거 장소 미표기. PDF 텍스트 판독, 이미지 검수 대기.",
+      "series_number": "제43회 정기공연",
+      "performance_status": "held_reported",
+      "session_count_unknown": true
+    },
+    {
+      "id": "suncheon-city-44-1",
+      "date": "2012-12-04",
+      "title": "위선자 따르뜨뛰프",
+      "genre": "theatre",
+      "production_id": "suncheon-city-44",
+      "session_number": 1,
+      "ensemble_ids": [
+        "suncheon-city-theatre"
+      ],
+      "work_ids": [
+        "tartuffe-moliere"
+      ],
+      "venue": null,
+      "venue_ids": [],
+      "conductor": null,
+      "soloists": null,
+      "source_url": "https://www.cfsc.or.kr/gears_pds/hr/temp/hr-c13b03f5-4fb0-4a2f-ae25-e08ca06885ef/%EC%96%B5%EC%9A%B8%ED%95%9C%EC%97%AC%EC%9E%90%20%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%A8%EB%B6%81%20B5%20182X257mm%20%ED%91%9C%EC%A7%80%ED%8F%AC%ED%95%A8%2012p.pdf",
+      "documentation_note": "2021 제63회 프로그램북 연보 44번. 연출 김민호. 기간 2012-12-04~12.7. 개별 회차 미상; 과거 장소 미표기. PDF 텍스트 판독, 이미지 검수 대기.",
+      "series_number": "제44회 정기공연",
+      "performance_status": "held_reported",
+      "session_count_unknown": true
+    },
+    {
+      "id": "suncheon-city-45-1",
+      "date": "2013-03-27",
+      "title": "유랑단",
+      "genre": "theatre",
+      "production_id": "suncheon-city-45",
+      "session_number": 1,
+      "ensemble_ids": [
+        "suncheon-city-theatre"
+      ],
+      "work_ids": [
+        "suncheon-city-45-work"
+      ],
+      "venue": null,
+      "venue_ids": [],
+      "conductor": null,
+      "soloists": null,
+      "source_url": "https://www.cfsc.or.kr/gears_pds/hr/temp/hr-c13b03f5-4fb0-4a2f-ae25-e08ca06885ef/%EC%96%B5%EC%9A%B8%ED%95%9C%EC%97%AC%EC%9E%90%20%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%A8%EB%B6%81%20B5%20182X257mm%20%ED%91%9C%EC%A7%80%ED%8F%AC%ED%95%A8%2012p.pdf",
+      "documentation_note": "2021 제63회 프로그램북 연보 45번. 연출 김민호. 기간 2013-03-27~3.29. 개별 회차 미상; 과거 장소 미표기. PDF 텍스트 판독, 이미지 검수 대기.",
+      "series_number": "제45회 정기공연",
+      "performance_status": "held_reported",
+      "session_count_unknown": true
+    },
+    {
+      "id": "suncheon-city-46-1",
+      "date": "2013-06-26",
+      "title": "단순한 이야기",
+      "genre": "theatre",
+      "production_id": "suncheon-city-46",
+      "session_number": 1,
+      "ensemble_ids": [
+        "suncheon-city-theatre"
+      ],
+      "work_ids": [
+        "suncheon-city-46-work"
+      ],
+      "venue": null,
+      "venue_ids": [],
+      "conductor": null,
+      "soloists": null,
+      "source_url": "https://www.cfsc.or.kr/gears_pds/hr/temp/hr-c13b03f5-4fb0-4a2f-ae25-e08ca06885ef/%EC%96%B5%EC%9A%B8%ED%95%9C%EC%97%AC%EC%9E%90%20%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%A8%EB%B6%81%20B5%20182X257mm%20%ED%91%9C%EC%A7%80%ED%8F%AC%ED%95%A8%2012p.pdf",
+      "documentation_note": "2021 제63회 프로그램북 연보 46번. 연출 김민호. 기간 2013-06-26~6.27. 개별 회차 미상; 과거 장소 미표기. PDF 텍스트 판독, 이미지 검수 대기.",
+      "series_number": "제46회 정기공연",
+      "performance_status": "held_reported",
+      "session_count_unknown": true
+    },
+    {
+      "id": "suncheon-city-47-1",
+      "date": "2013-12-04",
+      "title": "늦은 행복",
+      "genre": "theatre",
+      "production_id": "suncheon-city-47",
+      "session_number": 1,
+      "ensemble_ids": [
+        "suncheon-city-theatre"
+      ],
+      "work_ids": [
+        "suncheon-city-47-work"
+      ],
+      "venue": null,
+      "venue_ids": [],
+      "conductor": null,
+      "soloists": null,
+      "source_url": "https://www.cfsc.or.kr/gears_pds/hr/temp/hr-c13b03f5-4fb0-4a2f-ae25-e08ca06885ef/%EC%96%B5%EC%9A%B8%ED%95%9C%EC%97%AC%EC%9E%90%20%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%A8%EB%B6%81%20B5%20182X257mm%20%ED%91%9C%EC%A7%80%ED%8F%AC%ED%95%A8%2012p.pdf",
+      "documentation_note": "2021 제63회 프로그램북 연보 47번. 연출 김민호. 기간 2013-12-04~12.5. 개별 회차 미상; 과거 장소 미표기. PDF 텍스트 판독, 이미지 검수 대기.",
+      "series_number": "제47회 정기공연",
+      "performance_status": "held_reported",
+      "session_count_unknown": true
+    },
+    {
+      "id": "suncheon-city-48-1",
+      "date": "2014-06-17",
+      "title": "술집",
+      "genre": "theatre",
+      "production_id": "suncheon-city-48",
+      "session_number": 1,
+      "ensemble_ids": [
+        "suncheon-city-theatre"
+      ],
+      "work_ids": [
+        "suncheon-city-48-work"
+      ],
+      "venue": null,
+      "venue_ids": [],
+      "conductor": null,
+      "soloists": null,
+      "source_url": "https://www.cfsc.or.kr/gears_pds/hr/temp/hr-c13b03f5-4fb0-4a2f-ae25-e08ca06885ef/%EC%96%B5%EC%9A%B8%ED%95%9C%EC%97%AC%EC%9E%90%20%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%A8%EB%B6%81%20B5%20182X257mm%20%ED%91%9C%EC%A7%80%ED%8F%AC%ED%95%A8%2012p.pdf",
+      "documentation_note": "2021 제63회 프로그램북 연보 48번. 연출 위성신. 기간 2014-06-17~6.18. 개별 회차 미상; 과거 장소 미표기. PDF 텍스트 판독, 이미지 검수 대기.",
+      "series_number": "제48회 정기공연",
+      "performance_status": "held_reported",
+      "session_count_unknown": true
+    },
+    {
+      "id": "suncheon-city-49-1",
+      "date": "2014-12-02",
+      "title": "꽃마차 유랑단",
+      "genre": "theatre",
+      "production_id": "suncheon-city-49",
+      "session_number": 1,
+      "ensemble_ids": [
+        "suncheon-city-theatre"
+      ],
+      "work_ids": [
+        "suncheon-city-49-work"
+      ],
+      "venue": null,
+      "venue_ids": [],
+      "conductor": null,
+      "soloists": null,
+      "source_url": "https://www.cfsc.or.kr/gears_pds/hr/temp/hr-c13b03f5-4fb0-4a2f-ae25-e08ca06885ef/%EC%96%B5%EC%9A%B8%ED%95%9C%EC%97%AC%EC%9E%90%20%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%A8%EB%B6%81%20B5%20182X257mm%20%ED%91%9C%EC%A7%80%ED%8F%AC%ED%95%A8%2012p.pdf",
+      "documentation_note": "2021 제63회 프로그램북 연보 49번. 연출 장제혁. 기간 2014-12-02~12.3. 개별 회차 미상; 과거 장소 미표기. PDF 텍스트 판독, 이미지 검수 대기.",
+      "series_number": "제49회 정기공연",
+      "performance_status": "held_reported",
+      "session_count_unknown": true
+    },
+    {
+      "id": "suncheon-city-50-1",
+      "date": "2015-05-11",
+      "title": "아리동동 시장가는 길",
+      "genre": "theatre",
+      "production_id": "suncheon-city-50",
+      "session_number": 1,
+      "ensemble_ids": [
+        "suncheon-city-theatre"
+      ],
+      "work_ids": [
+        "suncheon-city-50-work"
+      ],
+      "venue": null,
+      "venue_ids": [],
+      "conductor": null,
+      "soloists": null,
+      "source_url": "https://www.cfsc.or.kr/gears_pds/hr/temp/hr-c13b03f5-4fb0-4a2f-ae25-e08ca06885ef/%EC%96%B5%EC%9A%B8%ED%95%9C%EC%97%AC%EC%9E%90%20%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%A8%EB%B6%81%20B5%20182X257mm%20%ED%91%9C%EC%A7%80%ED%8F%AC%ED%95%A8%2012p.pdf",
+      "documentation_note": "2021 제63회 프로그램북 연보 50번. 연출 위성신. 기간 2015-05-11~5.12. 개별 회차 미상; 과거 장소 미표기. PDF 텍스트 판독, 이미지 검수 대기.",
+      "series_number": "제50회 정기공연",
+      "performance_status": "held_reported",
+      "session_count_unknown": true
+    },
+    {
+      "id": "suncheon-city-51-1",
+      "date": "2015-09-23",
+      "title": "세상에서 가장 아름다운 이름 어머니",
+      "genre": "theatre",
+      "production_id": "suncheon-city-51",
+      "session_number": 1,
+      "ensemble_ids": [
+        "suncheon-city-theatre"
+      ],
+      "work_ids": [
+        "suncheon-city-51-work"
+      ],
+      "venue": null,
+      "venue_ids": [],
+      "conductor": null,
+      "soloists": null,
+      "source_url": "https://www.cfsc.or.kr/gears_pds/hr/temp/hr-c13b03f5-4fb0-4a2f-ae25-e08ca06885ef/%EC%96%B5%EC%9A%B8%ED%95%9C%EC%97%AC%EC%9E%90%20%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%A8%EB%B6%81%20B5%20182X257mm%20%ED%91%9C%EC%A7%80%ED%8F%AC%ED%95%A8%2012p.pdf",
+      "documentation_note": "2021 제63회 프로그램북 연보 51번. 연출 위성신. 기간 2015-09-23~9.24. 개별 회차 미상; 과거 장소 미표기. PDF 텍스트 판독, 이미지 검수 대기.",
+      "series_number": "제51회 정기공연",
+      "performance_status": "held_reported",
+      "session_count_unknown": true
+    },
+    {
+      "id": "suncheon-city-52-1",
+      "date": "2016-05-26",
+      "title": "아리동동 시장가는 길",
+      "genre": "theatre",
+      "production_id": "suncheon-city-52",
+      "session_number": 1,
+      "ensemble_ids": [
+        "suncheon-city-theatre"
+      ],
+      "work_ids": [
+        "suncheon-city-50-work"
+      ],
+      "venue": null,
+      "venue_ids": [],
+      "conductor": null,
+      "soloists": null,
+      "source_url": "https://www.cfsc.or.kr/gears_pds/hr/temp/hr-c13b03f5-4fb0-4a2f-ae25-e08ca06885ef/%EC%96%B5%EC%9A%B8%ED%95%9C%EC%97%AC%EC%9E%90%20%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%A8%EB%B6%81%20B5%20182X257mm%20%ED%91%9C%EC%A7%80%ED%8F%AC%ED%95%A8%2012p.pdf",
+      "documentation_note": "2021 제63회 프로그램북 연보 52번. 연출 위성신. 기간 2016-05-26~5.28. 개별 회차 미상; 과거 장소 미표기. PDF 텍스트 판독, 이미지 검수 대기.",
+      "series_number": "제52회 정기공연",
+      "performance_status": "held_reported",
+      "session_count_unknown": true
+    },
+    {
+      "id": "suncheon-city-53-1",
+      "date": "2016-12-01",
+      "title": "청년창업 고군분투기",
+      "genre": "theatre",
+      "production_id": "suncheon-city-53",
+      "session_number": 1,
+      "ensemble_ids": [
+        "suncheon-city-theatre"
+      ],
+      "work_ids": [
+        "suncheon-city-53-work"
+      ],
+      "venue": null,
+      "venue_ids": [],
+      "conductor": null,
+      "soloists": null,
+      "source_url": "https://www.cfsc.or.kr/gears_pds/hr/temp/hr-c13b03f5-4fb0-4a2f-ae25-e08ca06885ef/%EC%96%B5%EC%9A%B8%ED%95%9C%EC%97%AC%EC%9E%90%20%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%A8%EB%B6%81%20B5%20182X257mm%20%ED%91%9C%EC%A7%80%ED%8F%AC%ED%95%A8%2012p.pdf",
+      "documentation_note": "2021 제63회 프로그램북 연보 53번. 연출 위성신. 기간 2016-12-01~12.3. 개별 회차 미상; 과거 장소 미표기. PDF 텍스트 판독, 이미지 검수 대기.",
+      "series_number": "제53회 정기공연",
+      "performance_status": "held_reported",
+      "session_count_unknown": true
+    },
+    {
+      "id": "suncheon-city-54-1",
+      "date": "2017-04-27",
+      "title": "세일즈맨의 죽음",
+      "genre": "theatre",
+      "production_id": "suncheon-city-54",
+      "session_number": 1,
+      "ensemble_ids": [
+        "suncheon-city-theatre"
+      ],
+      "work_ids": [
+        "suncheon-city-54-work"
+      ],
+      "venue": null,
+      "venue_ids": [],
+      "conductor": null,
+      "soloists": null,
+      "source_url": "https://www.cfsc.or.kr/gears_pds/hr/temp/hr-c13b03f5-4fb0-4a2f-ae25-e08ca06885ef/%EC%96%B5%EC%9A%B8%ED%95%9C%EC%97%AC%EC%9E%90%20%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%A8%EB%B6%81%20B5%20182X257mm%20%ED%91%9C%EC%A7%80%ED%8F%AC%ED%95%A8%2012p.pdf",
+      "documentation_note": "2021 제63회 프로그램북 연보 54번. 연출 위성신. 기간 2017-04-27~4.29. 개별 회차 미상; 과거 장소 미표기. PDF 텍스트 판독, 이미지 검수 대기.",
+      "series_number": "제54회 정기공연",
+      "performance_status": "held_reported",
+      "session_count_unknown": true
+    },
+    {
+      "id": "suncheon-city-55-1",
+      "date": "2017-12-14",
+      "title": "만선",
+      "genre": "theatre",
+      "production_id": "suncheon-city-55",
+      "session_number": 1,
+      "ensemble_ids": [
+        "suncheon-city-theatre"
+      ],
+      "work_ids": [
+        "suncheon-city-55-work"
+      ],
+      "venue": null,
+      "venue_ids": [],
+      "conductor": null,
+      "soloists": null,
+      "source_url": "https://www.cfsc.or.kr/gears_pds/hr/temp/hr-c13b03f5-4fb0-4a2f-ae25-e08ca06885ef/%EC%96%B5%EC%9A%B8%ED%95%9C%EC%97%AC%EC%9E%90%20%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%A8%EB%B6%81%20B5%20182X257mm%20%ED%91%9C%EC%A7%80%ED%8F%AC%ED%95%A8%2012p.pdf",
+      "documentation_note": "2021 제63회 프로그램북 연보 55번. 연출 반무섭. 기간 2017-12-14~12.15. 개별 회차 미상; 과거 장소 미표기. PDF 텍스트 판독, 이미지 검수 대기.",
+      "series_number": "제55회 정기공연",
+      "performance_status": "held_reported",
+      "session_count_unknown": true
+    },
+    {
+      "id": "suncheon-city-56-1",
+      "date": "2018-05-24",
+      "title": "중앙동 124 번지",
+      "genre": "theatre",
+      "production_id": "suncheon-city-56",
+      "session_number": 1,
+      "ensemble_ids": [
+        "suncheon-city-theatre"
+      ],
+      "work_ids": [
+        "suncheon-city-56-work"
+      ],
+      "venue": null,
+      "venue_ids": [],
+      "conductor": null,
+      "soloists": null,
+      "source_url": "https://www.cfsc.or.kr/gears_pds/hr/temp/hr-c13b03f5-4fb0-4a2f-ae25-e08ca06885ef/%EC%96%B5%EC%9A%B8%ED%95%9C%EC%97%AC%EC%9E%90%20%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%A8%EB%B6%81%20B5%20182X257mm%20%ED%91%9C%EC%A7%80%ED%8F%AC%ED%95%A8%2012p.pdf",
+      "documentation_note": "2021 제63회 프로그램북 연보 56번. 연출 반무섭. 기간 2018-05-24~5.25. 개별 회차 미상; 과거 장소 미표기. PDF 텍스트 판독, 이미지 검수 대기.",
+      "series_number": "제56회 정기공연",
+      "performance_status": "held_reported",
+      "session_count_unknown": true
+    },
+    {
+      "id": "suncheon-city-57-1",
+      "date": "2018-11-22",
+      "title": "세상에서 가장 아름다운 이별",
+      "genre": "theatre",
+      "production_id": "suncheon-city-57",
+      "session_number": 1,
+      "ensemble_ids": [
+        "suncheon-city-theatre"
+      ],
+      "work_ids": [
+        "suncheon-city-57-work"
+      ],
+      "venue": null,
+      "venue_ids": [],
+      "conductor": null,
+      "soloists": null,
+      "source_url": "https://www.cfsc.or.kr/gears_pds/hr/temp/hr-c13b03f5-4fb0-4a2f-ae25-e08ca06885ef/%EC%96%B5%EC%9A%B8%ED%95%9C%EC%97%AC%EC%9E%90%20%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%A8%EB%B6%81%20B5%20182X257mm%20%ED%91%9C%EC%A7%80%ED%8F%AC%ED%95%A8%2012p.pdf",
+      "documentation_note": "2021 제63회 프로그램북 연보 57번. 연출 반무섭. 기간 2018-11-22~11.23. 개별 회차 미상; 과거 장소 미표기. PDF 텍스트 판독, 이미지 검수 대기.",
+      "series_number": "제57회 정기공연",
+      "performance_status": "held_reported",
+      "session_count_unknown": true
+    },
+    {
+      "id": "suncheon-city-58-1",
+      "date": "2019-04-24",
+      "title": "연기가 눈에 들어갈 때",
+      "genre": "theatre",
+      "production_id": "suncheon-city-58",
+      "session_number": 1,
+      "ensemble_ids": [
+        "suncheon-city-theatre"
+      ],
+      "work_ids": [
+        "suncheon-city-58-work"
+      ],
+      "venue": null,
+      "venue_ids": [],
+      "conductor": null,
+      "soloists": null,
+      "source_url": "https://www.cfsc.or.kr/gears_pds/hr/temp/hr-c13b03f5-4fb0-4a2f-ae25-e08ca06885ef/%EC%96%B5%EC%9A%B8%ED%95%9C%EC%97%AC%EC%9E%90%20%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%A8%EB%B6%81%20B5%20182X257mm%20%ED%91%9C%EC%A7%80%ED%8F%AC%ED%95%A8%2012p.pdf",
+      "documentation_note": "2021 제63회 프로그램북 연보 58번. 연출 반무섭. 기간 2019-04-24~4.25. 개별 회차 미상; 과거 장소 미표기. PDF 텍스트 판독, 이미지 검수 대기.",
+      "series_number": "제58회 정기공연",
+      "performance_status": "held_reported",
+      "session_count_unknown": true
+    },
+    {
+      "id": "suncheon-city-59-1",
+      "date": "2019-11-28",
+      "title": "12인의 배심원",
+      "genre": "theatre",
+      "production_id": "suncheon-city-59",
+      "session_number": 1,
+      "ensemble_ids": [
+        "suncheon-city-theatre"
+      ],
+      "work_ids": [
+        "suncheon-city-59-work"
+      ],
+      "venue": null,
+      "venue_ids": [],
+      "conductor": null,
+      "soloists": null,
+      "source_url": "https://www.cfsc.or.kr/gears_pds/hr/temp/hr-c13b03f5-4fb0-4a2f-ae25-e08ca06885ef/%EC%96%B5%EC%9A%B8%ED%95%9C%EC%97%AC%EC%9E%90%20%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%A8%EB%B6%81%20B5%20182X257mm%20%ED%91%9C%EC%A7%80%ED%8F%AC%ED%95%A8%2012p.pdf",
+      "documentation_note": "2021 제63회 프로그램북 연보 59번. 연출 반무섭. 기간 2019-11-28~11.29. 개별 회차 미상; 과거 장소 미표기. PDF 텍스트 판독, 이미지 검수 대기.",
+      "series_number": "제59회 정기공연",
+      "performance_status": "held_reported",
+      "session_count_unknown": true
+    },
+    {
+      "id": "suncheon-city-60-1",
+      "date": "2020-08-13",
+      "title": "심야야",
+      "genre": "theatre",
+      "production_id": "suncheon-city-60",
+      "session_number": 1,
+      "ensemble_ids": [
+        "suncheon-city-theatre"
+      ],
+      "work_ids": [
+        "suncheon-city-60-work"
+      ],
+      "venue": null,
+      "venue_ids": [],
+      "conductor": null,
+      "soloists": null,
+      "source_url": "https://www.cfsc.or.kr/gears_pds/hr/temp/hr-c13b03f5-4fb0-4a2f-ae25-e08ca06885ef/%EC%96%B5%EC%9A%B8%ED%95%9C%EC%97%AC%EC%9E%90%20%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%A8%EB%B6%81%20B5%20182X257mm%20%ED%91%9C%EC%A7%80%ED%8F%AC%ED%95%A8%2012p.pdf",
+      "documentation_note": "2021 제63회 프로그램북 연보 60번. 연출 반무섭. 기간 2020-08-13~8.14. 개별 회차 미상; 과거 장소 미표기. PDF 텍스트 판독, 이미지 검수 대기.",
+      "series_number": "제60회 정기공연",
+      "performance_status": "held_reported",
+      "session_count_unknown": true
+    },
+    {
+      "id": "suncheon-city-61-1",
+      "date": "2020-12-03",
+      "title": "1948,그날",
+      "genre": "theatre",
+      "production_id": "suncheon-city-61",
+      "session_number": 1,
+      "ensemble_ids": [
+        "suncheon-city-theatre"
+      ],
+      "work_ids": [
+        "suncheon-city-61-work"
+      ],
+      "venue": null,
+      "venue_ids": [],
+      "conductor": null,
+      "soloists": null,
+      "source_url": "https://www.cfsc.or.kr/gears_pds/hr/temp/hr-c13b03f5-4fb0-4a2f-ae25-e08ca06885ef/%EC%96%B5%EC%9A%B8%ED%95%9C%EC%97%AC%EC%9E%90%20%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%A8%EB%B6%81%20B5%20182X257mm%20%ED%91%9C%EC%A7%80%ED%8F%AC%ED%95%A8%2012p.pdf",
+      "documentation_note": "2021 제63회 프로그램북 연보 61번. 연출 반무섭. 기간 2020-12-03~12.4. 개별 회차 미상; 과거 장소 미표기. PDF 텍스트 판독, 이미지 검수 대기.",
+      "series_number": "제61회 정기공연",
+      "performance_status": "held_reported",
+      "session_count_unknown": true
+    },
+    {
+      "id": "suncheon-city-62-1",
+      "date": "2021-04-15",
+      "title": "하얀 앵두",
+      "genre": "theatre",
+      "production_id": "suncheon-city-62",
+      "session_number": 1,
+      "ensemble_ids": [
+        "suncheon-city-theatre"
+      ],
+      "work_ids": [
+        "suncheon-city-62-work"
+      ],
+      "venue": null,
+      "venue_ids": [],
+      "conductor": null,
+      "soloists": null,
+      "source_url": "https://www.cfsc.or.kr/gears_pds/hr/temp/hr-c13b03f5-4fb0-4a2f-ae25-e08ca06885ef/%EC%96%B5%EC%9A%B8%ED%95%9C%EC%97%AC%EC%9E%90%20%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%A8%EB%B6%81%20B5%20182X257mm%20%ED%91%9C%EC%A7%80%ED%8F%AC%ED%95%A8%2012p.pdf",
+      "documentation_note": "2021 제63회 프로그램북 연보 62번. 연출 반무섭. 기간 2021-04-15~4.16. 개별 회차 미상; 과거 장소 미표기. PDF 텍스트 판독, 이미지 검수 대기.",
+      "series_number": "제62회 정기공연",
+      "performance_status": "held_reported",
+      "session_count_unknown": true
+    },
+    {
+      "id": "suncheon-city-63-1",
+      "date": "2021-11-25",
+      "title": "억울한 여자",
+      "genre": "theatre",
+      "production_id": "suncheon-city-63",
+      "session_number": 1,
+      "ensemble_ids": [
+        "suncheon-city-theatre"
+      ],
+      "work_ids": [
+        "suncheon-city-63-work"
+      ],
+      "venue": "순천문화예술회관 대극장",
+      "venue_ids": [
+        "suncheon-culture-grand"
+      ],
+      "venue_source": "https://www.cfsc.or.kr/gears_pds/hr/temp/hr-c13b03f5-4fb0-4a2f-ae25-e08ca06885ef/%EC%96%B5%EC%9A%B8%ED%95%9C%EC%97%AC%EC%9E%90%20%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%A8%EB%B6%81%20B5%20182X257mm%20%ED%91%9C%EC%A7%80%ED%8F%AC%ED%95%A8%2012p.pdf",
+      "conductor": null,
+      "soloists": null,
+      "source_url": "https://www.cfsc.or.kr/gears_pds/hr/temp/hr-c13b03f5-4fb0-4a2f-ae25-e08ca06885ef/%EC%96%B5%EC%9A%B8%ED%95%9C%EC%97%AC%EC%9E%90%20%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%A8%EB%B6%81%20B5%20182X257mm%20%ED%91%9C%EC%A7%80%ED%8F%AC%ED%95%A8%2012p.pdf",
+      "documentation_note": "2021 제63회 프로그램북 연보 63번. 연출 김낙형. 기간 2021-11-25~11.26. 개별 회차 미상; 표지 장소 확인. PDF 텍스트 판독, 이미지 검수 대기.",
+      "series_number": "제63회 정기공연",
+      "performance_status": "held_reported",
+      "session_count_unknown": true
+    },
+    {
+      "id": "suncheon-city-68-1",
+      "date": "2024-05-02",
+      "time": "19:30",
+      "title": "뻘 — 1회차",
+      "genre": "theatre",
+      "production_id": "suncheon-city-68",
+      "session_number": 1,
+      "ensemble_ids": [
+        "suncheon-city-theatre"
+      ],
+      "work_ids": [
+        "suncheon-city-68-work"
+      ],
+      "venue": "순천문화예술회관 대극장",
+      "venue_ids": [
+        "suncheon-culture-grand"
+      ],
+      "venue_source": "https://www.sc.go.kr/board/board.do?boardId=bbs_0000000000000197&category=&cntId=518&mode=view&pageIdx=",
+      "conductor": null,
+      "soloists": null,
+      "source_url": "https://www.sc.go.kr/board/board.do?boardId=bbs_0000000000000197&category=&cntId=518&mode=view&pageIdx=",
+      "documentation_note": "순천시 공지 검색 색인과 서울Pn 날짜 대조 https://go.seoul.co.kr/news/newsView.php?id=20240419500146 . 연출 박정석, 단원 11 객원 1.",
+      "series_number": "제68회 정기공연",
+      "performance_status": "historical_schedule_unverified"
+    },
+    {
+      "id": "suncheon-city-68-2",
+      "date": "2024-05-03",
+      "time": "19:30",
+      "title": "뻘 — 2회차",
+      "genre": "theatre",
+      "production_id": "suncheon-city-68",
+      "session_number": 2,
+      "ensemble_ids": [
+        "suncheon-city-theatre"
+      ],
+      "work_ids": [
+        "suncheon-city-68-work"
+      ],
+      "venue": "순천문화예술회관 대극장",
+      "venue_ids": [
+        "suncheon-culture-grand"
+      ],
+      "venue_source": "https://www.sc.go.kr/board/board.do?boardId=bbs_0000000000000197&category=&cntId=518&mode=view&pageIdx=",
+      "conductor": null,
+      "soloists": null,
+      "source_url": "https://www.sc.go.kr/board/board.do?boardId=bbs_0000000000000197&category=&cntId=518&mode=view&pageIdx=",
+      "documentation_note": "순천시 공지 검색 색인과 서울Pn 날짜 대조 https://go.seoul.co.kr/news/newsView.php?id=20240419500146 . 연출 박정석, 단원 11 객원 1.",
+      "series_number": "제68회 정기공연",
+      "performance_status": "historical_schedule_unverified"
+    },
+    {
+      "id": "suncheon-city-69-1",
+      "date": "2024-12-05",
+      "time": "19:30",
+      "title": "늙은 소년들의 왕국 — 1회차",
+      "genre": "theatre",
+      "production_id": "suncheon-city-69",
+      "session_number": 1,
+      "ensemble_ids": [
+        "suncheon-city-theatre"
+      ],
+      "work_ids": [
+        "suncheon-city-69-work"
+      ],
+      "venue": "순천문화예술회관 대극장",
+      "venue_ids": [
+        "suncheon-culture-grand"
+      ],
+      "venue_source": "https://www.welfarehello.com/community/hometownNews/%EC%88%9C%EC%B2%9C%EC%8B%9C%EB%A6%BD%EA%B7%B9%EB%8B%A8-%EC%A0%9C69%ED%9A%8C-%EC%A0%95%EA%B8%B0%EA%B3%B5%EC%97%B0%EB%8A%99%EC%9D%80-%EC%86%8C%EB%85%84%EB%93%A4%EC%9D%98-%EC%99%95%EA%B5%AD--775c94f9-3e5b-4eff-88fa-8c01860bdfa6",
+      "conductor": null,
+      "soloists": null,
+      "source_url": "https://www.welfarehello.com/community/hometownNews/%EC%88%9C%EC%B2%9C%EC%8B%9C%EB%A6%BD%EA%B7%B9%EB%8B%A8-%EC%A0%9C69%ED%9A%8C-%EC%A0%95%EA%B8%B0%EA%B3%B5%EC%97%B0%EB%8A%99%EC%9D%80-%EC%86%8C%EB%85%84%EB%93%A4%EC%9D%98-%EC%99%95%EA%B5%AD--775c94f9-3e5b-4eff-88fa-8c01860bdfa6",
+      "documentation_note": "순천시 SNS 공지 전재. 연출 1, 단원 11, 객원 3.",
+      "series_number": "제69회 정기공연",
+      "performance_status": "historical_schedule_unverified"
+    },
+    {
+      "id": "suncheon-city-69-2",
+      "date": "2024-12-06",
+      "time": "19:30",
+      "title": "늙은 소년들의 왕국 — 2회차",
+      "genre": "theatre",
+      "production_id": "suncheon-city-69",
+      "session_number": 2,
+      "ensemble_ids": [
+        "suncheon-city-theatre"
+      ],
+      "work_ids": [
+        "suncheon-city-69-work"
+      ],
+      "venue": "순천문화예술회관 대극장",
+      "venue_ids": [
+        "suncheon-culture-grand"
+      ],
+      "venue_source": "https://www.welfarehello.com/community/hometownNews/%EC%88%9C%EC%B2%9C%EC%8B%9C%EB%A6%BD%EA%B7%B9%EB%8B%A8-%EC%A0%9C69%ED%9A%8C-%EC%A0%95%EA%B8%B0%EA%B3%B5%EC%97%B0%EB%8A%99%EC%9D%80-%EC%86%8C%EB%85%84%EB%93%A4%EC%9D%98-%EC%99%95%EA%B5%AD--775c94f9-3e5b-4eff-88fa-8c01860bdfa6",
+      "conductor": null,
+      "soloists": null,
+      "source_url": "https://www.welfarehello.com/community/hometownNews/%EC%88%9C%EC%B2%9C%EC%8B%9C%EB%A6%BD%EA%B7%B9%EB%8B%A8-%EC%A0%9C69%ED%9A%8C-%EC%A0%95%EA%B8%B0%EA%B3%B5%EC%97%B0%EB%8A%99%EC%9D%80-%EC%86%8C%EB%85%84%EB%93%A4%EC%9D%98-%EC%99%95%EA%B5%AD--775c94f9-3e5b-4eff-88fa-8c01860bdfa6",
+      "documentation_note": "순천시 SNS 공지 전재. 연출 1, 단원 11, 객원 3.",
+      "series_number": "제69회 정기공연",
+      "performance_status": "historical_schedule_unverified"
+    },
+    {
+      "id": "suncheon-city-70-1",
+      "date": "2025-05-01",
+      "time": "19:30",
+      "title": "불가불가",
+      "genre": "theatre",
+      "production_id": "suncheon-city-70",
+      "session_number": 1,
+      "ensemble_ids": [
+        "suncheon-city-theatre"
+      ],
+      "work_ids": [
+        "suncheon-city-70-work"
+      ],
+      "venue": "순천문화예술회관 대극장",
+      "venue_ids": [
+        "suncheon-culture-grand"
+      ],
+      "venue_source": "https://www.suncheon.go.kr/board/board.do?boardId=bbs_0000000000000197&cntId=546&mode=view",
+      "conductor": null,
+      "soloists": null,
+      "source_url": "https://www.suncheon.go.kr/board/board.do?boardId=bbs_0000000000000197&cntId=546&mode=view",
+      "documentation_note": "공식 공지 검색 색인: 연출 박정석, 단원 13 객원 1; 5/1 회차 KOPIS 전재 확인. 금요일 공지 표기 있으나 정확한 추가 회차 확인 필요.",
+      "series_number": "제70회 정기공연",
+      "performance_status": "historical_schedule_unverified",
+      "session_count_unknown": true
+    },
+    {
+      "id": "suncheon-city-71-1",
+      "date": "2025-12-12",
+      "time": "10:00",
+      "title": "크리스마스 캐럴 — 1회차",
+      "genre": "musical",
+      "production_id": "suncheon-city-71",
+      "session_number": 1,
+      "ensemble_ids": [
+        "suncheon-city-theatre"
+      ],
+      "work_ids": [
+        "suncheon-city-71-work"
+      ],
+      "venue": "순천문화예술회관 대극장",
+      "venue_ids": [
+        "suncheon-culture-grand"
+      ],
+      "venue_source": "https://www.mcst.go.kr/usr/child/enter/culture/cultureView.jsp?pRo=-1&pSeq=62296",
+      "conductor": null,
+      "soloists": null,
+      "source_url": "https://www.mcst.go.kr/usr/child/enter/culture/cultureView.jsp?pRo=-1&pSeq=62296",
+      "documentation_note": "문체부 공연 정보, 박정석 연출 순천시 공지 색인.",
+      "series_number": "제71회 정기공연",
+      "performance_status": "historical_schedule_unverified"
+    },
+    {
+      "id": "suncheon-city-71-2",
+      "date": "2025-12-12",
+      "time": "19:30",
+      "title": "크리스마스 캐럴 — 2회차",
+      "genre": "musical",
+      "production_id": "suncheon-city-71",
+      "session_number": 2,
+      "ensemble_ids": [
+        "suncheon-city-theatre"
+      ],
+      "work_ids": [
+        "suncheon-city-71-work"
+      ],
+      "venue": "순천문화예술회관 대극장",
+      "venue_ids": [
+        "suncheon-culture-grand"
+      ],
+      "venue_source": "https://www.mcst.go.kr/usr/child/enter/culture/cultureView.jsp?pRo=-1&pSeq=62296",
+      "conductor": null,
+      "soloists": null,
+      "source_url": "https://www.mcst.go.kr/usr/child/enter/culture/cultureView.jsp?pRo=-1&pSeq=62296",
+      "documentation_note": "문체부 공연 정보, 박정석 연출 순천시 공지 색인.",
+      "series_number": "제71회 정기공연",
+      "performance_status": "historical_schedule_unverified"
+    },
+    {
+      "id": "suncheon-city-71-3",
+      "date": "2025-12-13",
+      "time": "15:00",
+      "title": "크리스마스 캐럴 — 3회차",
+      "genre": "musical",
+      "production_id": "suncheon-city-71",
+      "session_number": 3,
+      "ensemble_ids": [
+        "suncheon-city-theatre"
+      ],
+      "work_ids": [
+        "suncheon-city-71-work"
+      ],
+      "venue": "순천문화예술회관 대극장",
+      "venue_ids": [
+        "suncheon-culture-grand"
+      ],
+      "venue_source": "https://www.mcst.go.kr/usr/child/enter/culture/cultureView.jsp?pRo=-1&pSeq=62296",
+      "conductor": null,
+      "soloists": null,
+      "source_url": "https://www.mcst.go.kr/usr/child/enter/culture/cultureView.jsp?pRo=-1&pSeq=62296",
+      "documentation_note": "문체부 공연 정보, 박정석 연출 순천시 공지 색인.",
+      "series_number": "제71회 정기공연",
+      "performance_status": "historical_schedule_unverified"
+    },
+    {
+      "id": "suncheon-city-72-1",
+      "date": "2026-06-19",
+      "time": "19:00",
+      "title": "페드르 — 1회차",
+      "genre": "theatre",
+      "production_id": "suncheon-city-72",
+      "session_number": 1,
+      "ensemble_ids": [
+        "suncheon-city-theatre"
+      ],
+      "work_ids": [
+        "suncheon-city-72-work"
+      ],
+      "venue": "순천문화예술회관 대극장",
+      "venue_ids": [
+        "suncheon-culture-grand"
+      ],
+      "venue_source": "https://www.sc.go.kr/board/board.do?boardId=bbs_0000000000000197&category=&cntId=574&mode=view&pageIdx=",
+      "conductor": null,
+      "soloists": null,
+      "source_url": "https://www.sc.go.kr/board/board.do?boardId=bbs_0000000000000197&category=&cntId=574&mode=view&pageIdx=",
+      "documentation_note": "공식 공지 검색 색인 및 KOPIS 전재 https://tixkorea.com/product/13374; 33명(연출1, 단원12, 외부20); 러닝타임 공지 시간 범위와 KOPIS 160분 차이.",
+      "performance_status": "historical_schedule_unverified"
+    },
+    {
+      "id": "suncheon-city-72-2",
+      "date": "2026-06-20",
+      "time": "15:00",
+      "title": "페드르 — 2회차",
+      "genre": "theatre",
+      "production_id": "suncheon-city-72",
+      "session_number": 2,
+      "ensemble_ids": [
+        "suncheon-city-theatre"
+      ],
+      "work_ids": [
+        "suncheon-city-72-work"
+      ],
+      "venue": "순천문화예술회관 대극장",
+      "venue_ids": [
+        "suncheon-culture-grand"
+      ],
+      "venue_source": "https://www.sc.go.kr/board/board.do?boardId=bbs_0000000000000197&category=&cntId=574&mode=view&pageIdx=",
+      "conductor": null,
+      "soloists": null,
+      "source_url": "https://www.sc.go.kr/board/board.do?boardId=bbs_0000000000000197&category=&cntId=574&mode=view&pageIdx=",
+      "documentation_note": "공식 공지 검색 색인 및 KOPIS 전재 https://tixkorea.com/product/13374; 33명(연출1, 단원12, 외부20); 러닝타임 공지 시간 범위와 KOPIS 160분 차이.",
+      "performance_status": "historical_schedule_unverified"
+    },
+    {
+      "id": "mokpo-city-39-1",
+      "date": "2024-06-08",
+      "time": "16:00",
+      "title": "푸르른 날에 — 1회차",
+      "genre": "theatre",
+      "production_id": "mokpo-city-39",
+      "session_number": 1,
+      "ensemble_ids": [
+        "mokpo-city-theatre"
+      ],
+      "work_ids": [
+        "mokpo-city-39-work"
+      ],
+      "venue": "목포문화예술회관",
+      "venue_ids": [
+        "mokpo-culture-hall"
+      ],
+      "venue_source": "https://www.metroseoul.co.kr/article/20240526500081",
+      "conductor": null,
+      "soloists": null,
+      "source_url": "https://www.metroseoul.co.kr/article/20240526500081",
+      "documentation_note": "목포시 제공 보도. 차범석·김대중 탄생 100주년.",
+      "series_number": "제39회 정기공연",
+      "performance_status": "historical_schedule_unverified"
+    },
+    {
+      "id": "mokpo-city-39-2",
+      "date": "2024-06-09",
+      "time": "16:00",
+      "title": "푸르른 날에 — 2회차",
+      "genre": "theatre",
+      "production_id": "mokpo-city-39",
+      "session_number": 2,
+      "ensemble_ids": [
+        "mokpo-city-theatre"
+      ],
+      "work_ids": [
+        "mokpo-city-39-work"
+      ],
+      "venue": "목포문화예술회관",
+      "venue_ids": [
+        "mokpo-culture-hall"
+      ],
+      "venue_source": "https://www.metroseoul.co.kr/article/20240526500081",
+      "conductor": null,
+      "soloists": null,
+      "source_url": "https://www.metroseoul.co.kr/article/20240526500081",
+      "documentation_note": "목포시 제공 보도. 차범석·김대중 탄생 100주년.",
+      "series_number": "제39회 정기공연",
+      "performance_status": "historical_schedule_unverified"
+    },
+    {
+      "id": "mokpo-city-40-1",
+      "date": "2025-12-25",
+      "time": "16:00",
+      "title": "어린왕자",
+      "genre": "musical",
+      "production_id": "mokpo-city-40",
+      "session_number": 1,
+      "ensemble_ids": [
+        "mokpo-city-theatre"
+      ],
+      "work_ids": [
+        "mokpo-city-40-work"
+      ],
+      "venue": "목포시민문화체육센터 대공연장",
+      "venue_ids": [
+        "mokpo-sports-grand"
+      ],
+      "venue_source": "https://press.starinnews.com/newsRead.php?no=1024941",
+      "conductor": null,
+      "soloists": null,
+      "source_url": "https://press.starinnews.com/newsRead.php?no=1024941",
+      "documentation_note": "극단 보도자료. 부제 가장 중요한 것은 눈에 보이지 않아.",
+      "series_number": "제40회 정기공연",
+      "performance_status": "historical_schedule_unverified"
+    },
+    {
+      "id": "2024-gaetdol-youth-song-1",
+      "date": "2024-10-04",
+      "time": "19:30",
+      "title": "청춘연가 시즌2 — 1회차",
+      "genre": "musical",
+      "production_id": "2024-gaetdol-youth-song",
+      "session_number": 1,
+      "ensemble_ids": [
+        "theatre-gaetdol"
+      ],
+      "work_ids": [
+        "2024-gaetdol-youth-song-work"
+      ],
+      "venue": "목포근대역사관 1관",
+      "venue_ids": [
+        "mokpo-modern-history-1"
+      ],
+      "venue_source": "https://getdol21.tistory.com/925?category=1262015",
+      "conductor": null,
+      "soloists": null,
+      "source_url": "https://getdol21.tistory.com/925?category=1262015",
+      "documentation_note": "극단 자체 공지 2024-10-02, 본문 2022 표기는 시즌2 재공연 설명과 상충하나 2024-11-01 후속 공지 https://getdol21.tistory.com/927 및 요일 일치로 2024 편성 확인. 11/1 우천 장소 변경. 기타 회차 실제 개최 미확인.",
+      "performance_status": "historical_schedule_unverified"
+    },
+    {
+      "id": "2024-gaetdol-youth-song-2",
+      "date": "2024-10-05",
+      "time": "19:30",
+      "title": "청춘연가 시즌2 — 2회차",
+      "genre": "musical",
+      "production_id": "2024-gaetdol-youth-song",
+      "session_number": 2,
+      "ensemble_ids": [
+        "theatre-gaetdol"
+      ],
+      "work_ids": [
+        "2024-gaetdol-youth-song-work"
+      ],
+      "venue": "목포근대역사관 1관",
+      "venue_ids": [
+        "mokpo-modern-history-1"
+      ],
+      "venue_source": "https://getdol21.tistory.com/925?category=1262015",
+      "conductor": null,
+      "soloists": null,
+      "source_url": "https://getdol21.tistory.com/925?category=1262015",
+      "documentation_note": "극단 자체 공지 2024-10-02, 본문 2022 표기는 시즌2 재공연 설명과 상충하나 2024-11-01 후속 공지 https://getdol21.tistory.com/927 및 요일 일치로 2024 편성 확인. 11/1 우천 장소 변경. 기타 회차 실제 개최 미확인.",
+      "performance_status": "historical_schedule_unverified"
+    },
+    {
+      "id": "2024-gaetdol-youth-song-3",
+      "date": "2024-10-18",
+      "time": "20:30",
+      "title": "청춘연가 시즌2 — 3회차",
+      "genre": "musical",
+      "production_id": "2024-gaetdol-youth-song",
+      "session_number": 3,
+      "ensemble_ids": [
+        "theatre-gaetdol"
+      ],
+      "work_ids": [
+        "2024-gaetdol-youth-song-work"
+      ],
+      "venue": "목포근대역사관 1관",
+      "venue_ids": [
+        "mokpo-modern-history-1"
+      ],
+      "venue_source": "https://getdol21.tistory.com/925?category=1262015",
+      "conductor": null,
+      "soloists": null,
+      "source_url": "https://getdol21.tistory.com/925?category=1262015",
+      "documentation_note": "극단 자체 공지 2024-10-02, 본문 2022 표기는 시즌2 재공연 설명과 상충하나 2024-11-01 후속 공지 https://getdol21.tistory.com/927 및 요일 일치로 2024 편성 확인. 11/1 우천 장소 변경. 기타 회차 실제 개최 미확인.",
+      "performance_status": "historical_schedule_unverified"
+    },
+    {
+      "id": "2024-gaetdol-youth-song-4",
+      "date": "2024-10-19",
+      "time": "20:30",
+      "title": "청춘연가 시즌2 — 4회차",
+      "genre": "musical",
+      "production_id": "2024-gaetdol-youth-song",
+      "session_number": 4,
+      "ensemble_ids": [
+        "theatre-gaetdol"
+      ],
+      "work_ids": [
+        "2024-gaetdol-youth-song-work"
+      ],
+      "venue": "목포근대역사관 1관",
+      "venue_ids": [
+        "mokpo-modern-history-1"
+      ],
+      "venue_source": "https://getdol21.tistory.com/925?category=1262015",
+      "conductor": null,
+      "soloists": null,
+      "source_url": "https://getdol21.tistory.com/925?category=1262015",
+      "documentation_note": "극단 자체 공지 2024-10-02, 본문 2022 표기는 시즌2 재공연 설명과 상충하나 2024-11-01 후속 공지 https://getdol21.tistory.com/927 및 요일 일치로 2024 편성 확인. 11/1 우천 장소 변경. 기타 회차 실제 개최 미확인.",
+      "performance_status": "historical_schedule_unverified"
+    },
+    {
+      "id": "2024-gaetdol-youth-song-5",
+      "date": "2024-10-25",
+      "time": "19:30",
+      "title": "청춘연가 시즌2 — 5회차",
+      "genre": "musical",
+      "production_id": "2024-gaetdol-youth-song",
+      "session_number": 5,
+      "ensemble_ids": [
+        "theatre-gaetdol"
+      ],
+      "work_ids": [
+        "2024-gaetdol-youth-song-work"
+      ],
+      "venue": "목포근대역사관 1관",
+      "venue_ids": [
+        "mokpo-modern-history-1"
+      ],
+      "venue_source": "https://getdol21.tistory.com/925?category=1262015",
+      "conductor": null,
+      "soloists": null,
+      "source_url": "https://getdol21.tistory.com/925?category=1262015",
+      "documentation_note": "극단 자체 공지 2024-10-02, 본문 2022 표기는 시즌2 재공연 설명과 상충하나 2024-11-01 후속 공지 https://getdol21.tistory.com/927 및 요일 일치로 2024 편성 확인. 11/1 우천 장소 변경. 기타 회차 실제 개최 미확인.",
+      "performance_status": "historical_schedule_unverified"
+    },
+    {
+      "id": "2024-gaetdol-youth-song-6",
+      "date": "2024-10-26",
+      "time": "19:30",
+      "title": "청춘연가 시즌2 — 6회차",
+      "genre": "musical",
+      "production_id": "2024-gaetdol-youth-song",
+      "session_number": 6,
+      "ensemble_ids": [
+        "theatre-gaetdol"
+      ],
+      "work_ids": [
+        "2024-gaetdol-youth-song-work"
+      ],
+      "venue": "목포근대역사관 1관",
+      "venue_ids": [
+        "mokpo-modern-history-1"
+      ],
+      "venue_source": "https://getdol21.tistory.com/925?category=1262015",
+      "conductor": null,
+      "soloists": null,
+      "source_url": "https://getdol21.tistory.com/925?category=1262015",
+      "documentation_note": "극단 자체 공지 2024-10-02, 본문 2022 표기는 시즌2 재공연 설명과 상충하나 2024-11-01 후속 공지 https://getdol21.tistory.com/927 및 요일 일치로 2024 편성 확인. 11/1 우천 장소 변경. 기타 회차 실제 개최 미확인.",
+      "performance_status": "historical_schedule_unverified"
+    },
+    {
+      "id": "2024-gaetdol-youth-song-7",
+      "date": "2024-11-01",
+      "time": "19:30",
+      "title": "청춘연가 시즌2 — 7회차",
+      "genre": "musical",
+      "production_id": "2024-gaetdol-youth-song",
+      "session_number": 7,
+      "ensemble_ids": [
+        "theatre-gaetdol"
+      ],
+      "work_ids": [
+        "2024-gaetdol-youth-song-work"
+      ],
+      "venue": "유달예술타운 공연장",
+      "venue_ids": [
+        "mokpo-yudal-arttown-hall"
+      ],
+      "venue_source": "https://getdol21.tistory.com/927",
+      "conductor": null,
+      "soloists": null,
+      "source_url": "https://getdol21.tistory.com/925?category=1262015",
+      "documentation_note": "극단 자체 공지 2024-10-02, 본문 2022 표기는 시즌2 재공연 설명과 상충하나 2024-11-01 후속 공지 https://getdol21.tistory.com/927 및 요일 일치로 2024 편성 확인. 11/1 우천 장소 변경. 기타 회차 실제 개최 미확인.",
+      "performance_status": "historical_schedule_unverified"
+    },
+    {
+      "id": "2024-gaetdol-youth-song-8",
+      "date": "2024-11-02",
+      "time": "19:30",
+      "title": "청춘연가 시즌2 — 8회차",
+      "genre": "musical",
+      "production_id": "2024-gaetdol-youth-song",
+      "session_number": 8,
+      "ensemble_ids": [
+        "theatre-gaetdol"
+      ],
+      "work_ids": [
+        "2024-gaetdol-youth-song-work"
+      ],
+      "venue": "목포근대역사관 1관",
+      "venue_ids": [
+        "mokpo-modern-history-1"
+      ],
+      "venue_source": "https://getdol21.tistory.com/925?category=1262015",
+      "conductor": null,
+      "soloists": null,
+      "source_url": "https://getdol21.tistory.com/925?category=1262015",
+      "documentation_note": "극단 자체 공지 2024-10-02, 본문 2022 표기는 시즌2 재공연 설명과 상충하나 2024-11-01 후속 공지 https://getdol21.tistory.com/927 및 요일 일치로 2024 편성 확인. 11/1 우천 장소 변경. 기타 회차 실제 개최 미확인.",
+      "performance_status": "historical_schedule_unverified"
     }
   ],
   "works": [
@@ -14156,6 +16134,461 @@
       "author": null,
       "composer": null,
       "genre": "theatre"
+    },
+    {
+      "id": "suncheon-city-01-work",
+      "title": "둥둥 낙랑 둥",
+      "author": "최인훈",
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "suncheon-city-04-work",
+      "title": "화니",
+      "author": "마르셀 빠뇰",
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "suncheon-city-05-work",
+      "title": "안내놔? 못내놔!",
+      "author": "다리오 포",
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "suncheon-city-06-work",
+      "title": "서쪽나라의 멋쟁이",
+      "author": "존 밀링턴 씽",
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "suncheon-city-07-work",
+      "title": "브라이튼 해변의 추억",
+      "author": "닐 사이먼",
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "suncheon-city-08-work",
+      "title": "피고지고 피고지고",
+      "author": "이만희",
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "suncheon-city-09-work",
+      "title": "국물 있사옵니다",
+      "author": "이근삼",
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "suncheon-city-11-work",
+      "title": "영원한 사랑",
+      "author": "김용락",
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "suncheon-city-12-work",
+      "title": "놀부가 기가 막혀",
+      "author": "송언근",
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "suncheon-city-13-work",
+      "title": "칠수와 만수",
+      "author": "오종우",
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "suncheon-city-14-work",
+      "title": "25년만의 해피엔딩",
+      "author": "버나드 슬레이드",
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "suncheon-city-15-work",
+      "title": "심청이 인당수에 가다",
+      "author": "송언근",
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "suncheon-city-16-work",
+      "title": "돈내놔? 못내놔!",
+      "author": "다리오 포",
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "suncheon-city-17-work",
+      "title": "여왕과 창녀",
+      "author": "유고 베티",
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "suncheon-city-18-work",
+      "title": "위기의 여자",
+      "author": "보봐르",
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "suncheon-city-19-work",
+      "title": "마술가게",
+      "author": "이상범",
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "suncheon-city-20-work",
+      "title": "늘부전",
+      "author": "최인훈",
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "suncheon-city-21-work",
+      "title": "취선록",
+      "author": "김세곤",
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "suncheon-city-22-work",
+      "title": "나의 라임오렌지 나무",
+      "author": "바스콘셀로스",
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "suncheon-city-23-work",
+      "title": "맥베드",
+      "author": "세익스피어",
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "suncheon-city-24-work",
+      "title": "동승",
+      "author": "함세덕",
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "suncheon-city-25-work",
+      "title": "휘가로의 결혼",
+      "author": "보마르쉐",
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "suncheon-city-26-work",
+      "title": "서툰 사람들",
+      "author": "장 진",
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "suncheon-city-27-work",
+      "title": "칼맨",
+      "author": "김태수",
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "suncheon-city-28-work",
+      "title": "날 보러와요",
+      "author": "김광림",
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "suncheon-city-29-work",
+      "title": "약초꾼 두리의 비밀",
+      "author": "강은경",
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "suncheon-city-30-work",
+      "title": "미친 햄릿",
+      "author": "김민호",
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "suncheon-city-31-work",
+      "title": "바냐아저씨",
+      "author": "안톤 체홉",
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "suncheon-city-32-work",
+      "title": "느릅나무 밑의 욕망",
+      "author": "유진 오닐",
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "suncheon-city-33-work",
+      "title": "인형의 집",
+      "author": "헨릭 입센",
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "suncheon-city-35-work",
+      "title": "벚꽃동산",
+      "author": "안톤 체홉",
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "suncheon-city-36-work",
+      "title": "맹진사댁 경사",
+      "author": "오영진",
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "suncheon-city-37-work",
+      "title": "갈매기",
+      "author": "안톤 체홉",
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "suncheon-city-38-work",
+      "title": "불효자는 웁니다",
+      "author": "문진수",
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "suncheon-city-39-work",
+      "title": "잘자요 엄마",
+      "author": "마사 노먼",
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "suncheon-city-40-work",
+      "title": "달리고 달린다",
+      "author": "김민호",
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "suncheon-city-41-work",
+      "title": "유쾌 상쾌 통쾌",
+      "author": "김민호",
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "suncheon-city-42-work",
+      "title": "아버지의 낡은 노트",
+      "author": "김민호",
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "suncheon-city-43-work",
+      "title": "검찰관",
+      "author": "고골",
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "suncheon-city-45-work",
+      "title": "유랑단",
+      "author": "김민호",
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "suncheon-city-46-work",
+      "title": "단순한 이야기",
+      "author": "마리아 라도",
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "suncheon-city-47-work",
+      "title": "늦은 행복",
+      "author": "김민호",
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "suncheon-city-48-work",
+      "title": "술집",
+      "author": "위성신",
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "suncheon-city-49-work",
+      "title": "꽃마차 유랑단",
+      "author": "시모비치",
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "suncheon-city-50-work",
+      "title": "아리동동 시장가는 길",
+      "author": "위성신",
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "suncheon-city-51-work",
+      "title": "세상에서 가장 아름다운 이름 어머니",
+      "author": "고동희",
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "suncheon-city-53-work",
+      "title": "청년창업 고군분투기",
+      "author": "위성신",
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "suncheon-city-54-work",
+      "title": "세일즈맨의 죽음",
+      "author": "아서 밀러",
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "suncheon-city-55-work",
+      "title": "만선",
+      "author": "김원",
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "suncheon-city-56-work",
+      "title": "중앙동 124 번지",
+      "author": "손턴 와일더",
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "suncheon-city-57-work",
+      "title": "세상에서 가장 아름다운 이별",
+      "author": "노희경",
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "suncheon-city-58-work",
+      "title": "연기가 눈에 들어갈 때",
+      "author": "스스미아스유키",
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "suncheon-city-59-work",
+      "title": "12인의 배심원",
+      "author": "레지날드 로즈",
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "suncheon-city-60-work",
+      "title": "심야야",
+      "author": "세익스피어",
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "suncheon-city-61-work",
+      "title": "1948,그날",
+      "author": "양수근",
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "suncheon-city-62-work",
+      "title": "하얀 앵두",
+      "author": "배삼식",
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "suncheon-city-63-work",
+      "title": "억울한 여자",
+      "author": "쓰시다 히데오",
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "suncheon-city-68-work",
+      "title": "뻘",
+      "author": "김은성",
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "suncheon-city-69-work",
+      "title": "늙은 소년들의 왕국",
+      "author": null,
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "suncheon-city-70-work",
+      "title": "불가불가",
+      "author": null,
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "suncheon-city-71-work",
+      "title": "크리스마스 캐럴",
+      "author": null,
+      "composer": null,
+      "genre": "musical"
+    },
+    {
+      "id": "suncheon-city-72-work",
+      "title": "페드르",
+      "author": null,
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "mokpo-city-39-work",
+      "title": "푸르른 날에",
+      "author": "정경진",
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "mokpo-city-40-work",
+      "title": "어린왕자",
+      "author": null,
+      "composer": null,
+      "genre": "musical"
+    },
+    {
+      "id": "2024-gaetdol-youth-song-work",
+      "title": "청춘연가 시즌2",
+      "author": "이정운",
+      "composer": null,
+      "genre": "musical"
     }
   ],
   "roster_ids": [
@@ -14251,7 +16684,10 @@
     "2025-shin-spring-cast",
     "2026-shin-spring-cast",
     "2026-mung-manseon-busan-cast",
-    "2026-gaetdol-bap-jeju-cast"
+    "2026-gaetdol-bap-jeju-cast",
+    "suncheon-city-63-cast",
+    "suncheon-city-72-cast",
+    "2024-gaetdol-youth-song-cast"
   ],
   "persons": [],
   "production_credit_ids": [
@@ -14310,7 +16746,9 @@
     "2013-gcf-bitgol-arirang",
     "2025-shin-spring",
     "2026-shin-spring",
-    "2024-ppeol-changpo"
+    "2024-ppeol-changpo",
+    "suncheon-city-63",
+    "2024-gaetdol-youth-song"
   ],
   "career_events": [
     {
@@ -19718,6 +22156,98 @@
         {
           "url": "https://m.gmcf.or.kr/Community/PressRelease/Details?articleId=233612",
           "label": "공개 공연 자료",
+          "accessed_on": "2026-11-29"
+        }
+      ]
+    },
+    {
+      "id": "mokpo-culture-hall",
+      "name": "목포문화예술회관",
+      "kind": "facility",
+      "parent_id": null,
+      "address": null,
+      "latitude": null,
+      "longitude": null,
+      "opened_on": null,
+      "closed_on": null,
+      "seat_capacity": null,
+      "aliases": [
+        "목포문화예술회관"
+      ],
+      "name_history": [],
+      "sources": [
+        {
+          "url": "https://www.metroseoul.co.kr/article/20240526500081",
+          "label": "공개 공연 안내",
+          "accessed_on": "2026-11-29"
+        }
+      ]
+    },
+    {
+      "id": "mokpo-sports-grand",
+      "name": "목포시민문화체육센터 대공연장",
+      "kind": "hall",
+      "parent_id": null,
+      "address": null,
+      "latitude": null,
+      "longitude": null,
+      "opened_on": null,
+      "closed_on": null,
+      "seat_capacity": null,
+      "aliases": [
+        "목포시민문화체육센터 대공연장"
+      ],
+      "name_history": [],
+      "sources": [
+        {
+          "url": "https://press.starinnews.com/newsRead.php?no=1024941",
+          "label": "공개 공연 안내",
+          "accessed_on": "2026-11-29"
+        }
+      ]
+    },
+    {
+      "id": "mokpo-modern-history-1",
+      "name": "목포근대역사관 1관",
+      "kind": "facility",
+      "parent_id": null,
+      "address": null,
+      "latitude": null,
+      "longitude": null,
+      "opened_on": null,
+      "closed_on": null,
+      "seat_capacity": null,
+      "aliases": [
+        "목포근대역사관 1관"
+      ],
+      "name_history": [],
+      "sources": [
+        {
+          "url": "https://getdol21.tistory.com/925?category=1262015",
+          "label": "공개 공연 안내",
+          "accessed_on": "2026-11-29"
+        }
+      ]
+    },
+    {
+      "id": "mokpo-yudal-arttown-hall",
+      "name": "유달예술타운 공연장",
+      "kind": "hall",
+      "parent_id": null,
+      "address": null,
+      "latitude": null,
+      "longitude": null,
+      "opened_on": null,
+      "closed_on": null,
+      "seat_capacity": null,
+      "aliases": [
+        "유달예술타운 공연장"
+      ],
+      "name_history": [],
+      "sources": [
+        {
+          "url": "https://getdol21.tistory.com/927",
+          "label": "공개 공연 안내",
           "accessed_on": "2026-11-29"
         }
       ]
