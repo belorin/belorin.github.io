@@ -1,0 +1,119 @@
+{
+  "id": "gso-csv-8320",
+  "kind": "production",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000210"
+        },
+        "venue_source": {
+          "kind": "url",
+          "source_id": "src-000210"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "공공데이터 CSV 헤더 제외 0기준 행 8320. 제목의 단체명·공백·인용부호 일부 정리. 전체 프로그램·시각·출연진·실제 개최 미확인. 1일 일정 앵커. 동일 제목·공연장·연속 일자 편성은 동일 제작 후보로 묶되 일자별 실제 횟수 미확인."
+        }
+      }
+    },
+    {
+      "id": "cite-002",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000210"
+        },
+        "venue_source": {
+          "kind": "url",
+          "source_id": "src-000210"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "공공데이터 CSV 헤더 제외 0기준 행 8321. 제목의 단체명·공백·인용부호 일부 정리. 전체 프로그램·시각·출연진·실제 개최 미확인. 1일 일정 앵커. 동일 제목·공연장·연속 일자 편성은 동일 제작 후보로 묶되 일자별 실제 횟수 미확인."
+        }
+      }
+    },
+    {
+      "id": "cite-003",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000210"
+        },
+        "venue_source": {
+          "kind": "url",
+          "source_id": "src-000210"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "공공데이터 CSV 헤더 제외 0기준 행 8322. 제목의 단체명·공백·인용부호 일부 정리. 전체 프로그램·시각·출연진·실제 개최 미확인. 1일 일정 앵커. 동일 제목·공연장·연속 일자 편성은 동일 제작 후보로 묶되 일자별 실제 횟수 미확인."
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "id": "gso-csv-8320-session",
+      "date": "2024-05-03",
+      "title": "광주시향 키즈 콘서트 Flying Symphony",
+      "genre": "music",
+      "ensemble_ids": [
+        "gso"
+      ],
+      "work_ids": [],
+      "venue": "광주문화예술회관 소극장",
+      "venue_ids": [
+        "gwangju-arts-center-small"
+      ],
+      "conductor": null,
+      "soloists": null,
+      "performance_status": "historical_schedule_unverified",
+      "citation_id": "cite-001",
+      "production_id": "gso-csv-8320",
+      "session_number": 1
+    },
+    {
+      "id": "gso-csv-8321-session",
+      "date": "2024-05-04",
+      "title": "광주시향 키즈 콘서트 Flying Symphony",
+      "genre": "music",
+      "ensemble_ids": [
+        "gso"
+      ],
+      "work_ids": [],
+      "venue": "광주문화예술회관 소극장",
+      "venue_ids": [
+        "gwangju-arts-center-small"
+      ],
+      "conductor": null,
+      "soloists": null,
+      "performance_status": "historical_schedule_unverified",
+      "citation_id": "cite-002",
+      "production_id": "gso-csv-8320",
+      "session_number": 2
+    },
+    {
+      "id": "gso-csv-8322-session",
+      "date": "2024-05-05",
+      "title": "광주시향 키즈 콘서트 Flying Symphony",
+      "genre": "music",
+      "ensemble_ids": [
+        "gso"
+      ],
+      "work_ids": [],
+      "venue": "광주문화예술회관 소극장",
+      "venue_ids": [
+        "gwangju-arts-center-small"
+      ],
+      "conductor": null,
+      "soloists": null,
+      "performance_status": "historical_schedule_unverified",
+      "citation_id": "cite-003",
+      "production_id": "gso-csv-8320",
+      "session_number": 3
+    }
+  ]
+}

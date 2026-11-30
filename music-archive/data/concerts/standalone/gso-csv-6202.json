@@ -1,0 +1,44 @@
+{
+  "id": "gso-csv-6202",
+  "kind": "standalone",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000210"
+        },
+        "venue_source": {
+          "kind": "url",
+          "source_id": "src-000210"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "공공데이터 CSV 헤더 제외 0기준 행 6202. 제목의 단체명·공백·인용부호 일부 정리. 전체 프로그램·시각·출연진·실제 개최 미확인. 원문 기간 05-20~05-21의 시작일 앵커, 회차 수 및 공연일 별도 확인."
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "id": "gso-csv-6202",
+      "date": "2014-05-20",
+      "title": "광주시향 정기연주회 바다:",
+      "genre": "music",
+      "ensemble_ids": [
+        "gso"
+      ],
+      "work_ids": [],
+      "venue": "광주문화예술회관 대극장",
+      "venue_ids": [
+        "gwangju-arts-center-grand"
+      ],
+      "conductor": null,
+      "soloists": null,
+      "performance_status": "historical_schedule_unverified",
+      "citation_id": "cite-001",
+      "series": "정기연주회"
+    }
+  ]
+}
