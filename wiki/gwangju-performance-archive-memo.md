@@ -1,10 +1,10 @@
 # 공연예술 아카이브 — 다음 작업 메모
 
-기준: 2026-11-29. [통합 아카이브](https://belorin.github.io/music-archive/) · [연극 연구실](https://belorin.github.io/music-archive/theatre/) · [방법과 수집 현황](./gwangju-theatre-reverse-archive.md) · [광주시립극단 제도사](./gwangju-city-theatre-institutional-history.md)
+기준: 2026-11-30 (v0.8 정본 재구성). [통합 아카이브](https://belorin.github.io/music-archive/) · [연극 연구실](https://belorin.github.io/music-archive/theatre/) · [방법과 수집 현황](./gwangju-theatre-reverse-archive.md) · [광주시립극단 제도사](./gwangju-city-theatre-institutional-history.md)
 
 ## 현재 상태
 
-- 정본: `music-archive/data/catalog.json`, `data/rosters/`, `data/productions/`. 418개 일정 기록, 89개 명부, 역추적 장부 23회. 확정 인물 ID 0개.
+- 정본: `music-archive/data/catalog.json`(등록부와 포인터), `data/concerts/`(회차·인용), `data/sources/`(자료), `data/rosters/`, `data/productions/`, `data/reverse-index/`. 현재 수량은 `node music-archive/validate.mjs`의 출력 및 [최신 아카이브 검증 CI](https://github.com/belorin/belorin.github.io/actions/workflows/music-archive.yml)를 기준으로 삼으며 수동 수치를 중복 관리하지 않는다.
 - [PR #63](https://github.com/belorin/belorin.github.io/pull/63) 병합 완료. 전체 검증·회귀 테스트·SQLite 변환 [CI 성공](https://github.com/belorin/belorin.github.io/actions/runs/46159737957). 공개 페이지 실제 브라우저 확인은 남음.
 - 국립극단 《프랑크 앤 슈타인》은 지역 역추적에서 제외. 2023년 시립극단 《안녕, 프랑켄슈타인》과 혼동하지 않는다.
 
@@ -206,13 +206,13 @@
 
 ## 다음 세션 호출문
 
-belorin/belorin.github.io의 main에서 music-archive/README.md, data/catalog.json, profile_reverse_index, 기존 명부·제작 크레딧과 이 메모를 읽고 광주·전남 지역 연극의 약력 역추적을 재개한다. 2026년 햄릿·소녀들, 2025년 위선자 타르튀프, 2022년 한여름밤의 꿈의 약력부터 최신 제작에서 과거로 조사한다. 국립극단 프랑크 앤 슈타인은 지역 역추적 대상에서 제외하되 원래 기록은 보존한다.
+belorin/belorin.github.io의 main에서 music-archive/README.md의 v0.8 절과 이 메모를 먼저 읽고 광주·전남 지역 연극의 약력 역추적을 재개한다. data/catalog.json은 등록부·포인터만 포함한다. 최신 data/concerts/index.json, data/sources/index.json, data/reverse-index/index.json을 확인하고 필요한 제작·자료·조사 회차 파일과 기존 명부·제작 크레딧만 읽는다. 배포된 music-archive/data/search-index.json 및 source-lookup.json은 탐색 후보이며 최신 main과 대조한다. 기존 인용과 자료를 확인·재사용하고, 회차에 명시한 citation_id만 근거로 연결한다. 새 자료·제작·회차·조사 ID는 해당 manifest 끝에 추가하며 관련 파일을 동일 커밋으로 갱신한다. catalog에 concerts 배열이나 역추적 batches를 다시 넣지 않는다. 2026년 햄릿·소녀들, 2025년 위선자 타르튀프, 2022년 한여름밤의 꿈의 약력부터 최신 제작에서 과거로 조사한다. 국립극단 프랑크 앤 슈타인은 지역 역추적 대상에서 제외하되 원래 기록은 보존한다.
 
 공식 공연자료실의 전자 프로그램북·첨부파일, ACC, DA-Arts, 연극제 기록, 지역 언론을 우선 탐색한다. 먼저 2025년 광주연극제 작품 및 기존 제작의 배역·약력 누락을 보완한다. 발견한 약력에서 새로운 제작을 찾아 재귀적으로 역추적한다. 동일 제목의 재제작 및 날짜·회차·명부 범위를 구별한다. 날짜가 불명확한 작품은 기간 후보로 기록한다. 공개 명부 전체를 수집하고 배우·배역뿐 아니라 제작진·직능·단체·약력 작품·수상·소속의 근거를 남긴다. 이름 일치는 후보이며, 실제 출연과 동일인은 별도 검증한다.
 
 동시에 양적 수집에서 발견한 질적 사실을 보고한다. 특히 2012년 재창단 이전 민간 극단의 공동 작업과 이후 상근 직책으로의 이동, 예술감독과 제작진 및 연극협회의 공개 직책·공동 제작, 공개 오디션 및 심사 절차, 시즌 단원제 시행, 예산과 고용제도 변화가 관심사다. 작품·공식 명부·공개 직업 경력의 관계만 연결하고 사적 친분이나 위법·보복·외부 영향력을 추정하지 않는다. 2020년 사건의 개인별 징계·복귀 근거와 기관 사후 개선은 공개 공식 자료를 확보할 때만 서술한다. 피해 증언, 행정 판단, 판결, 직책 명부는 서로 다른 증거이며 당사자의 공개 발언은 출처를 밝혀 기록한다.
 
-실제 데이터 변경을 커밋하고 validate.mjs, test-identity.mjs, test-reverse-index.mjs, export_sqlite.py 및 CI 결과를 확인한다. 변경 수치와 출처, 불확실성과 실패를 명시한다. 공연장 venue_ids와 venue_source도 점검하고 미기재 장소는 공개 출처에서 보충한다. 수집 과정은 README·이 메모에, 역사적·제도적 발견은 WIKI_PROTOCOL.md에 따라 기존 질적 원고에 증보한다. 새로운 연구 결과 없이 글 수만 늘리지 않는다. 다음 회차에 이어갈 미해결 단서와 검증 상태를 메모에서 갱신한다. 이미지/PDF 판독에 실패하면 위 사용자 자료 요청 장부에 구체적 출처와 필요한 부분을 남기고, 대화 중이면 직접 요청한다. 완료 항목은 반복 요청하지 않는다.
+실제 데이터 변경을 커밋하고 validate.mjs, test-catalog-loader.mjs, test-identity.mjs, test-reverse-index.mjs, test-venues.mjs, export_sqlite.py 및 CI 결과를 확인한다. 변경 수치와 출처, 불확실성과 실패를 명시한다. 공연장 venue_ids와 venue_source도 점검하고 미기재 장소는 공개 출처에서 보충한다. 수집 과정은 README·이 메모에, 역사적·제도적 발견은 WIKI_PROTOCOL.md에 따라 기존 질적 원고에 증보한다. 새로운 연구 결과 없이 글 수만 늘리지 않는다. 다음 회차에 이어갈 미해결 단서와 검증 상태를 메모에서 갱신한다. 이미지/PDF 판독에 실패하면 위 사용자 자료 요청 장부에 구체적 출처와 필요한 부분을 남기고, 대화 중이면 직접 요청한다. 완료 항목은 반복 요청하지 않는다.
 
 ## 기록 기준
 
@@ -417,3 +417,7 @@ belorin/belorin.github.io의 main에서 music-archive/README.md, data/catalog.js
 
 - fetch_file의 빈 본문 문제는 GitHub contents URL을 fetch로 조회하여 우회. 원본 JSON을 파싱한 뒤 기존 ID를 유지하고 일괄 커밋. 기존 2023 광주 세자매 출연 10명은 중복 없이 유지, 제작 크레딧 9건 추가. 2021 불타는 집 장소·시각 보완, 2022 Pray 19:00/19:30 상충 보존.
 - 동신대 맥베스 2021 교내·젊은연극제·ACC·포항·예당, 갈매기 2022 교내·젊은연극제·예당 및 2023 도쿄 기간 앵커: 신규 일정 13건, 작품 2개, 명부 2개(배우 등장 29건), 제작 크레딧 4개 파일(26건), 역추적 묶음 1개. 서울 세자매 및 경종비사는 날짜 미확인으로 후보 장부에 보존. 출처는 각 정본 항목에 기록. 기존 ID/참조 및 JSON 파싱 검사 통과, 전체 CI 및 배포는 별도 확인.
+
+## v0.8 정본 재구성 (2026-11-30)
+
+- [데이터 이관 커밋](https://github.com/belorin/belorin.github.io/commit/2aa2fff7cfc7ea06a9393207f548489a3fcbf4f1): 자료와 인용, 회차를 독립 저장. 원래 필드/배열 순서 재구성 동치 확인. 생성 합본은 배포 전용이며 원본 수정 대상이 아니다. 신규 수집 시 위 호출문과 README v0.8 사용. 수치는 검증 출력 기준. CI/배포 결과는 PR에서 확인한다.

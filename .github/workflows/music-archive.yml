@@ -32,6 +32,14 @@ jobs:
       - run: node --check music-archive/venues/app.mjs
       - run: node --check music-archive/theatre/app.mjs
       - run: python3 music-archive/export_sqlite.py "$RUNNER_TEMP/music-archive.sqlite"
+      - name: Check stable append-only IDs
+        if: github.event_name == 'pull_request' || github.event_name == 'push'
+        env:
+          BEFORE_SHA: ${{ github.event.pull_request.base.sha || github.event.before }}
+        run: |
+          if [ -z "$BEFORE_SHA" ] || [ "$BEFORE_SHA" = "0000000000000000000000000000000000000000" ]; then exit 0; fi
+          git fetch --no-tags origin "$BEFORE_SHA"
+          node music-archive/check-catalog-append-only.mjs "$BEFORE_SHA"
       - name: Compare immutable v0.8 migration baseline
         if: github.event_name == 'pull_request' && github.event.pull_request.head.ref == 'archive/catalog-v08'
         run: |
