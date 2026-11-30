@@ -1302,6 +1302,18 @@
         ],
         "verification": "UP시어터와 초기 레퍼토리 일치, 동일 조직/개칭 여부 확인 전 별도 ID."
       }
+    },
+    {
+      "id": "theatre-damjangi",
+      "name": "극단 담장이",
+      "type": "theatre",
+      "profile": {
+        "region": "광주",
+        "source": "https://www.mdilbo.com/detail/Sk5YK6/752588",
+        "as_of": "2026-01-27",
+        "representative": "문병현",
+        "verification": "당시 보도에 따른 청년극단. 개별 출연자의 상설 소속은 미확인."
+      }
     }
   ],
   "concerts": {
@@ -5402,6 +5414,27 @@
       "author": null,
       "composer": null,
       "genre": "theatre"
+    },
+    {
+      "id": "2009-gipaf-blood-merchant-work",
+      "title": "허삼관 매혈기",
+      "author": "위화(원작)",
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "2015-y-zoo-story-work",
+      "title": "동물원 이야기",
+      "author": null,
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "2024-pureun-kim-daejung-prisoner-work",
+      "title": "사형수 김대중",
+      "author": null,
+      "composer": null,
+      "genre": "theatre"
     }
   ],
   "roster_ids": [
@@ -5543,7 +5576,13 @@
     "2006-gjfest-persona-cast",
     "2006-gjfest-canflower-cast",
     "2011-gjfest-last-train-cast",
-    "2008-national-father-song-cast"
+    "2008-national-father-song-cast",
+    "2009-gipaf-blood-merchant-cast",
+    "2015-y-old-comedian-cast",
+    "2015-y-night-mother-cast",
+    "2015-y-zoo-story-cast",
+    "2024-pureun-kim-daejung-prisoner-cast",
+    "2026-damjangi-clumsy-people-cast"
   ],
   "persons": [],
   "production_credit_ids": [

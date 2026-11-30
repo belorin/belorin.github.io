@@ -1,0 +1,48 @@
+{
+  "id": "2015-y-night-mother",
+  "kind": "production",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000224"
+        },
+        "venue_source": {
+          "kind": "url",
+          "source_id": "src-000224"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "7월 17~19일 편성, 시각과 총 회차 불명. 김민호 연출. 공연 예고 기사, 실제 개최와 개별 회차 출연 미확인."
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "id": "2015-y-night-mother-1",
+      "date": "2015-07-17",
+      "title": "잘자요, 엄마",
+      "genre": "theatre",
+      "production_id": "2015-y-night-mother",
+      "session_number": 1,
+      "ensemble_ids": [
+        "theatre-y"
+      ],
+      "work_ids": [
+        "suncheon-city-39-work"
+      ],
+      "venue": "빛고을 아트스페이스 소극장",
+      "venue_ids": [
+        "bitgoeul-artspace-small"
+      ],
+      "conductor": null,
+      "soloists": null,
+      "series_number": "우리동네 명배우 열전",
+      "performance_status": "historical_schedule_unverified",
+      "citation_id": "cite-001"
+    }
+  ]
+}
