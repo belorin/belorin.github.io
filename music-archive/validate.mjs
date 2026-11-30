@@ -1,3 +1,4 @@
+import {buildReverseReview} from "./reverse-review.mjs";
 import {loadFileCatalog} from "./catalog-fs.mjs";
 import {loadReverseCatalog} from "./reverse-loader.mjs";
 import {readdirSync} from "node:fs";
@@ -31,3 +32,5 @@ const identityKeys=new Set();for(const l of identityOverrides.links){if(!identit
 console.log("Identity candidates:",identity.edges.length,"network:",identity.network());
 
 console.log("Profile reverse index validated:",validateReverse(cat,rs));
+
+console.log("Reverse review validated:",buildReverseReview(cat,read("./data/reverse-review.json")).counts);

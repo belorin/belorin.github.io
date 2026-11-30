@@ -1,3 +1,5 @@
+import {loadReverseCatalog} from "./reverse-loader.mjs";
+import {buildReverseReview} from "./reverse-review.mjs";
 // Only deployment output, never an editable canonical file.
 import {mkdirSync,writeFileSync} from "node:fs";
 import {resolve} from "node:path";
@@ -21,3 +23,8 @@ const unique=x=>[...new Set(x.filter(Boolean))];
 write("search-index.json",{version:1,productions:[...byProd.values()].map(e=>Object.fromEntries(Object.entries(e).map(([k,v])=>[k,Array.isArray(v)?unique(v):v]))),names:Object.fromEntries([...people].sort(([a],[b])=>a.localeCompare(b)).map(([k,v])=>[k,[...v]]))});
 const sm=readData("sources/index.json");write("source-lookup.json",Object.fromEntries(sm.source_ids.map(id=>[readData("sources/"+id+".json").url,id])));
 console.log("Generated archive view/search:",cat.concerts.length,"concerts;",byProd.size,"groups;",people.size,"names;",sm.source_ids.length,"sources");
+
+const review=buildReverseReview(await loadReverseCatalog(cat,readData),readData("reverse-review.json"));
+write("reverse-review.view.json",review);
+console.log("Reverse review:",JSON.stringify(review.counts));
+console.log("Repeated production groups:",JSON.stringify(review.productions.filter(g=>g.refs.length>1).map(g=>({id:g.production_id,refs:g.refs.length,observations:g.observation_refs.length}))));
