@@ -3,7 +3,7 @@
 > 자동 생성(`scripts/build-wiki-map.mjs`). 직접 수정하지 않는다. 편집 장부(`editorial/ingestions/`)의 기록을 뒤집은 것이며 새 요약을 담지 않는다.
 > **통째로 읽지 말고 낱말로 검색한다.** 검색에 걸리지 않았다고 미반영이라고 단정하지 않는다. 장부 도입 이전 원고는 여기 없으므로 문서 카드의 절 목차로도 찾는다. 반영 여부의 최종 판정은 해당 절 본문을 읽고 한다.
 
-장부 지식 항목 1695개 · 형식: 표제 → `문서` § 절 · `처리 배치`
+장부 지식 항목 1696개 · 형식: 표제 → `문서` § 절 · `처리 배치`
 
 ## 보류 항목 (41)
 
@@ -392,7 +392,7 @@
 - AI 개발 노동과 실행 중 인간 발주 구분 → `ai-hidden-labor-feeding-machine-2026` § 인간의 답을 덜 먹어도 인간의 기준은 여전히 먹는다 · `ing-20261128-agent-microtask-economy`
 - 내부 호출과 외부 자발적 방문의 비교 → `rhizomatic-agent-commons` § 관찰해야 할 변화와 실험의 한계 · `ing-20261128-agent-microtask-economy`
 
-## 문화와 역사 (223)
+## 문화와 역사 (224)
 
 분류는 첫 반영 문서 기준이다. 여러 분야에 걸친 항목은 한 분류에만 실리므로 분류로 범위를 좁히지 말고 검색한다.
 
@@ -619,6 +619,7 @@
 - 관객 수와 매진·지원금·수용사 관측 단위 → `gwangju-small-theatre-ecology` § 수용사를 데이터로 만드는 방법 · `ing-20261129-gwangju-theatre-ecology-networks`
 - 백서·축제·예매 자료의 교차와 ACC 참여 효과 → `gwangju-small-theatre-ecology` § 다음 사료와 비교 연구 · `ing-20261129-gwangju-theatre-ecology-networks`
 - 경연 수상작의 후속 지역 유통과 극단의 교육·순회 활동 → `gwangju-small-theatre-ecology` § 극단 수와 실질 제작 집단 수 · `ing-20261130-gwangju-theatre-festival-circulation`
+- 초기 광주연극제와 1996년 전국연극제 관객 형성 및 창작 경연 구조 → `gwangju-small-theatre-ecology` § 전국연극제의 관객과 지역 창작 기반 · `ing-20261130-gwangju-theatre-early-middle`
 
 ## 사회와 제도 (143)
 
