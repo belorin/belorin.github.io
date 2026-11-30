@@ -1,0 +1,49 @@
+{
+  "id": "2015-11-zhivago",
+  "kind": "production",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "venue_source": {
+          "kind": "url",
+          "source_id": "src-000089"
+        },
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000089"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "11/20~22 소극장, 폐막 5회 전석 매진 약 2000명. 예고 및 폐막 기사 실명 9명(약 30명 중); 정순기는 예고 https://mobile.newsis.com/view/NISX20151110_0010405045. 개별 시각 미확인. 공식 https://gjart.gwangju.go.kr/ko/cmd.do?bnum=3207&boper=view&opencode=p05075&pnum="
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "id": "2015-11-zhivago-1",
+      "date": "2015-11-20",
+      "title": "닥터 지바고",
+      "genre": "theatre",
+      "production_id": "2015-11-zhivago",
+      "session_number": 1,
+      "ensemble_ids": [
+        "gwangju-city-theatre"
+      ],
+      "work_ids": [
+        "doctor-zhivago"
+      ],
+      "venue": "광주문화예술회관 소극장",
+      "venue_ids": [
+        "gwangju-arts-center-small"
+      ],
+      "conductor": null,
+      "soloists": null,
+      "performance_status": "held_reported",
+      "series_number": "제7회",
+      "session_count_unknown": true,
+      "citation_id": "cite-001"
+    }
+  ]
+}

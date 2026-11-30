@@ -1,0 +1,48 @@
+{
+  "id": "2020-gwangju-fest-thirsty-fish",
+  "kind": "production",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "venue_source": {
+          "kind": "url",
+          "source_id": "src-000160"
+        },
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000160"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "제34회 광주연극제 예고 일정과 폐막 수상 결과 대조. 두 배우 우수연기상. 전체 명부·배역·시각 미확인."
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "id": "2020-gwangju-fest-thirsty-fish-1",
+      "date": "2020-06-04",
+      "title": "목마른 물고기",
+      "genre": "theatre",
+      "production_id": "2020-gwangju-fest-thirsty-fish",
+      "session_number": 1,
+      "ensemble_ids": [
+        "theatre-saramsai"
+      ],
+      "work_ids": [
+        "2020-gwangju-fest-thirsty-fish-work"
+      ],
+      "venue": "유·스퀘어 문화관 동산아트홀",
+      "venue_ids": [
+        "usquare-dongsan"
+      ],
+      "conductor": null,
+      "soloists": null,
+      "performance_status": "held_reported",
+      "series_number": "제34회 광주연극제",
+      "citation_id": "cite-001"
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "id": "2024-dic-maids-april19",
+  "kind": "production",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "venue_source": {
+          "kind": "url",
+          "source_id": "src-000168"
+        },
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000168"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "4/19~20 실제 공연 보도, 4/26~27 후속 예정. 개별 시각·회차 수 미확인. 3월 예선과 별도 소극장 버전. 4/19~20 기간 앵커. KOPIS 전재 https://nuggets.kr/performances/29402fc7-9f90-4d58-89fc-2b9189240e29 편성 기간 4/19~27 확인. 4/26~27 실제 개최 및 개별 회차는 미검증."
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "id": "2024-dic-maids-april19-1",
+      "date": "2024-04-19",
+      "title": "하녀들",
+      "genre": "theatre",
+      "production_id": "2024-dic-maids-april19",
+      "session_number": 1,
+      "ensemble_ids": [
+        "theatre-dic"
+      ],
+      "work_ids": [
+        "2024-dic-maids-work"
+      ],
+      "venue": "공연일번지",
+      "venue_ids": [
+        "performance-ilbeonji"
+      ],
+      "conductor": null,
+      "soloists": null,
+      "performance_status": "held_reported",
+      "session_count_unknown": true,
+      "citation_id": "cite-001"
+    }
+  ]
+}

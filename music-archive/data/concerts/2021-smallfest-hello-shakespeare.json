@@ -1,0 +1,49 @@
+{
+  "id": "2021-smallfest-hello-shakespeare",
+  "kind": "production",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "venue_source": {
+          "kind": "url",
+          "source_id": "src-000095"
+        },
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000095"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "10/31~11/1 기간 앵커. 회차 미확인."
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "id": "2021-smallfest-hello-shakespeare-1",
+      "date": "2021-10-31",
+      "title": "헬로우 셰익스피어",
+      "genre": "theatre",
+      "production_id": "2021-smallfest-hello-shakespeare",
+      "session_number": 1,
+      "ensemble_ids": [
+        "pureun-theatre"
+      ],
+      "work_ids": [
+        "smallfest-hello-shakespeare"
+      ],
+      "venue": "씨어터연바람",
+      "venue_ids": [
+        "theater-yeonbaram"
+      ],
+      "conductor": null,
+      "soloists": null,
+      "series_number": "제24회 광주소극장축제",
+      "performance_status": "historical_schedule_unverified",
+      "session_count_unknown": true,
+      "citation_id": "cite-001"
+    }
+  ]
+}

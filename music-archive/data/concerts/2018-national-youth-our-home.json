@@ -1,0 +1,49 @@
+{
+  "id": "2018-national-youth-our-home",
+  "kind": "production",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "venue_source": {
+          "kind": "url",
+          "source_id": "src-000142"
+        },
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000142"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "공연장 공식 편성, 무료. 지역 최우수, 각본 최진영: https://www.pressian.com/pages/articles/200923"
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "id": "2018-national-youth-our-home-1",
+      "date": "2018-07-31",
+      "time": "17:00",
+      "title": "우리집이야",
+      "genre": "theatre",
+      "production_id": "2018-national-youth-our-home",
+      "session_number": 1,
+      "ensemble_ids": [
+        "school-dongsin-girls"
+      ],
+      "work_ids": [
+        "2018-national-youth-our-home-work"
+      ],
+      "venue": "한국소리문화의전당 명인홀",
+      "venue_ids": [
+        "jeonju-sori-myeongin"
+      ],
+      "conductor": null,
+      "soloists": null,
+      "series_number": "제22회 전국청소년연극제",
+      "performance_status": "historical_schedule_unverified",
+      "citation_id": "cite-001"
+    }
+  ]
+}

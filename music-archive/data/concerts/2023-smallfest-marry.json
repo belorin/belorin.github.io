@@ -1,0 +1,49 @@
+{
+  "id": "2023-smallfest-marry",
+  "kind": "production",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "venue_source": {
+          "kind": "url",
+          "source_id": "src-000072"
+        },
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000072"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "협력극장 공연 10/20~29. 평일 19:30, 주말 14:00·17:00 공지. 휴연일 미확인으로 기간 앵커."
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "id": "2023-smallfest-marry-1",
+      "date": "2023-10-20",
+      "title": "연애말고 결혼",
+      "genre": "theatre",
+      "production_id": "2023-smallfest-marry",
+      "session_number": 1,
+      "ensemble_ids": [
+        "theatre-nonda"
+      ],
+      "work_ids": [
+        "smallfest-marry"
+      ],
+      "venue": "유스퀘어동산아트홀",
+      "venue_ids": [
+        "usquare-dongsan"
+      ],
+      "conductor": null,
+      "soloists": null,
+      "series_number": "제26회 광주소극장축제",
+      "performance_status": "historical_schedule_unverified",
+      "session_count_unknown": true,
+      "citation_id": "cite-001"
+    }
+  ]
+}

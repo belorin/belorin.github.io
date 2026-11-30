@@ -1,0 +1,42 @@
+{
+  "id": "2026-03-20-bohemian-spring",
+  "kind": "standalone",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "documentation_note": {
+          "kind": "literal",
+          "value": "프로그램북 3쪽. 원본 범례에서 ++는 수석객원, +는 객원. 후반 시즌 책자와 표기 의미가 다르다."
+        },
+        "venue_source": {
+          "kind": "object",
+          "source_id": "src-000004",
+          "fields": {
+            "label": "공연 공식 안내 / 공식 예매 안내",
+            "accessed_on": "2026-11-29",
+            "note": "공연 장소 확인. 실제 개최·참여 여부 별도."
+          }
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "id": "2026-03-20-bohemian-spring",
+      "date": "2026-03-20",
+      "title": "보헤미아의 봄",
+      "ensemble_ids": [
+        "gso"
+      ],
+      "work_ids": [],
+      "venue": "광주예술의전당 대극장",
+      "conductor": null,
+      "soloists": null,
+      "venue_ids": [
+        "gwangju-arts-center-grand"
+      ],
+      "citation_id": "cite-001"
+    }
+  ]
+}

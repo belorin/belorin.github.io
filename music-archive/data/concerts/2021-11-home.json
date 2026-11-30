@@ -1,0 +1,121 @@
+{
+  "id": "2021-11-home",
+  "kind": "production",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000065"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "공식 상세 사용자 제공 화면에서 11/25~27 총 4회 및 시각, 소극장, 120분 확인. 4인조 재즈 밴드 보도(https://www.fnnews.com/news/202111181328287600), 이름 미확인. 공식 상세 사용자 캡처. 출연 20명, 배역 미표기. 4인조 재즈 밴드 이름은 캡처 미표기, 기사 근거만 유지."
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "id": "2021-11-home-1",
+      "date": "2021-11-25",
+      "title": "나의 살던 고향 — 1회차",
+      "genre": "theatre",
+      "production_id": "2021-11-home",
+      "session_number": 1,
+      "ensemble_ids": [
+        "gwangju-city-theatre"
+      ],
+      "work_ids": [
+        "my-old-home"
+      ],
+      "venue": "광주문화예술회관 소극장",
+      "venue_ids": [
+        "gwangju-arts-center-small"
+      ],
+      "conductor": null,
+      "soloists": null,
+      "performance_status": "historical_schedule_unverified",
+      "series_number": "제17회",
+      "duration_minutes": 120,
+      "time": "19:30",
+      "citation_id": "cite-001"
+    },
+    {
+      "id": "2021-11-home-2",
+      "date": "2021-11-26",
+      "title": "나의 살던 고향 — 2회차",
+      "genre": "theatre",
+      "production_id": "2021-11-home",
+      "session_number": 2,
+      "ensemble_ids": [
+        "gwangju-city-theatre"
+      ],
+      "work_ids": [
+        "my-old-home"
+      ],
+      "venue": "광주문화예술회관 소극장",
+      "venue_ids": [
+        "gwangju-arts-center-small"
+      ],
+      "conductor": null,
+      "soloists": null,
+      "performance_status": "historical_schedule_unverified",
+      "series_number": "제17회",
+      "duration_minutes": 120,
+      "time": "19:30",
+      "citation_id": "cite-001"
+    },
+    {
+      "id": "2021-11-home-3",
+      "date": "2021-11-27",
+      "title": "나의 살던 고향 — 3회차",
+      "genre": "theatre",
+      "production_id": "2021-11-home",
+      "session_number": 3,
+      "ensemble_ids": [
+        "gwangju-city-theatre"
+      ],
+      "work_ids": [
+        "my-old-home"
+      ],
+      "venue": "광주문화예술회관 소극장",
+      "venue_ids": [
+        "gwangju-arts-center-small"
+      ],
+      "conductor": null,
+      "soloists": null,
+      "performance_status": "historical_schedule_unverified",
+      "series_number": "제17회",
+      "duration_minutes": 120,
+      "time": "15:00",
+      "citation_id": "cite-001"
+    },
+    {
+      "id": "2021-11-home-4",
+      "date": "2021-11-27",
+      "title": "나의 살던 고향 — 4회차",
+      "genre": "theatre",
+      "production_id": "2021-11-home",
+      "session_number": 4,
+      "ensemble_ids": [
+        "gwangju-city-theatre"
+      ],
+      "work_ids": [
+        "my-old-home"
+      ],
+      "venue": "광주문화예술회관 소극장",
+      "venue_ids": [
+        "gwangju-arts-center-small"
+      ],
+      "conductor": null,
+      "soloists": null,
+      "performance_status": "historical_schedule_unverified",
+      "series_number": "제17회",
+      "duration_minutes": 120,
+      "time": "19:30",
+      "citation_id": "cite-001"
+    }
+  ]
+}

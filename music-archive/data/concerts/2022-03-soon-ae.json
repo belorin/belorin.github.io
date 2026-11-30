@@ -1,0 +1,45 @@
+{
+  "id": "2022-03-soon-ae",
+  "kind": "production",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000033"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "공연 예고 및 극단 채널 일정. 2016년 거창 대학생연극제에서도 동명 공연 출연한 이승학 확인, 2022년 특정 제작 출연은 미확인. 약력 원문 표기 변형 보존. 제36회 광주연극제 이상익 신인연기상: https://mobile.newsis.com/view/NISX20220330_0001814074 (기존 명부 유지, 수상 근거 보강)."
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "id": "2022-03-soon-ae-1",
+      "date": "2022-03-19",
+      "time": "19:30",
+      "title": "순애의 순정이, 없다",
+      "genre": "theatre",
+      "production_id": "2022-03-soon-ae",
+      "session_number": 1,
+      "ensemble_ids": [
+        "theatre-jindallaepine"
+      ],
+      "work_ids": [
+        "soon-ae"
+      ],
+      "venue": "광주문화예술회관 소극장",
+      "conductor": null,
+      "soloists": null,
+      "series_number": "제36회 광주연극제",
+      "performance_status": "historical_schedule_unverified",
+      "venue_ids": [
+        "gwangju-arts-center-small"
+      ],
+      "citation_id": "cite-001"
+    }
+  ]
+}

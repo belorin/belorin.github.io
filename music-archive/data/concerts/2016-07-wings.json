@@ -1,0 +1,49 @@
+{
+  "id": "2016-07-wings",
+  "kind": "production",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "venue_source": {
+          "kind": "url",
+          "source_id": "src-000101"
+        },
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000101"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "사용자 제공 2016 문화가 있는 날 하반기 리플릿 원본 PDF 1~2쪽 대조 완료. 2016-07-27 19:30 빛고을아트스페이스 소공연장, 출연·배역 3명 및 원작·각색연출 일치. 약력 추가. 2015 축제 제작 명부와 동일 여부 미확인."
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "id": "2016-07-wings-1",
+      "date": "2016-07-27",
+      "time": "19:30",
+      "title": "날개",
+      "genre": "theatre",
+      "production_id": "2016-07-wings",
+      "session_number": 1,
+      "ensemble_ids": [
+        "theatre-eolari"
+      ],
+      "work_ids": [
+        "smallfest-wings"
+      ],
+      "venue": "빛고을아트스페이스 소공연장",
+      "venue_ids": [
+        "bitgoeul-artspace-small"
+      ],
+      "conductor": null,
+      "soloists": null,
+      "performance_status": "historical_schedule_unverified",
+      "series_number": "문화가 있는 날",
+      "citation_id": "cite-001"
+    }
+  ]
+}

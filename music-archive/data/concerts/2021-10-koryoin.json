@@ -1,0 +1,45 @@
+{
+  "id": "2021-10-koryoin",
+  "kind": "production",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000034"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "ACC 공식 명부의 일반 출연 20명만 전사. 특별출연 4개 항목 별도 보존. 공연 자체는 복합 퍼포먼스이며 출연자의 세부 장르·배역 미확인. 고정 극단 소속 추정 금지. 2017년 초연 이후 반복 제작."
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "id": "2021-10-koryoin-1",
+      "date": "2021-10-09",
+      "time": "17:00",
+      "title": "나는 고려인이다",
+      "genre": "theatre",
+      "production_id": "2021-10-koryoin",
+      "session_number": 1,
+      "ensemble_ids": [
+        "project-i-am-koryoin"
+      ],
+      "work_ids": [
+        "i-am-koryoin"
+      ],
+      "venue": "국립아시아문화전당 예술극장 극장2",
+      "conductor": null,
+      "soloists": null,
+      "duration_minutes": 75,
+      "performance_status": "historical_schedule_unverified",
+      "venue_ids": [
+        "acc-theater-2"
+      ],
+      "citation_id": "cite-001"
+    }
+  ]
+}

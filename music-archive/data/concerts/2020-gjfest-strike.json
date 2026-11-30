@@ -1,0 +1,48 @@
+{
+  "id": "2020-gjfest-strike",
+  "kind": "production",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "venue_source": {
+          "kind": "url",
+          "source_id": "src-000160"
+        },
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000160"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "출연진 미확인"
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "id": "2020-gjfest-strike-1",
+      "date": "2020-06-10",
+      "title": "대학로는 파업중",
+      "genre": "theatre",
+      "production_id": "2020-gjfest-strike",
+      "session_number": 1,
+      "ensemble_ids": [
+        "theatre-kkachinol"
+      ],
+      "work_ids": [
+        "2020-gjfest-strike-work"
+      ],
+      "venue": "유·스퀘어 문화관 동산아트홀",
+      "venue_ids": [
+        "usquare-dongsan"
+      ],
+      "conductor": null,
+      "soloists": null,
+      "series_number": "제34회 광주연극제",
+      "performance_status": "historical_schedule_unverified",
+      "citation_id": "cite-001"
+    }
+  ]
+}

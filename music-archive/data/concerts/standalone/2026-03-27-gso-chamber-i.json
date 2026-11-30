@@ -1,0 +1,40 @@
+{
+  "id": "2026-03-27-gso-chamber-i",
+  "kind": "standalone",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "documentation_note": {
+          "kind": "literal",
+          "value": "온라인 공연 안내에 기재된 출연 예정 명단. 실제 무대 출연은 미확인."
+        },
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000005"
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "id": "2026-03-27-gso-chamber-i",
+      "date": "2026-03-27",
+      "title": "체임버 시리즈 I — From Vienna to Bohemia",
+      "ensemble_ids": [
+        "gso"
+      ],
+      "work_ids": [],
+      "venue": "국립아시아문화전당 예술극장 극장2",
+      "conductor": null,
+      "soloists": null,
+      "series": "체임버 시리즈",
+      "series_number": "I",
+      "time": "19:30",
+      "venue_ids": [
+        "acc-theater-2"
+      ],
+      "citation_id": "cite-001"
+    }
+  ]
+}

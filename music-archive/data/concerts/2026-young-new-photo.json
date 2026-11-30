@@ -1,0 +1,50 @@
+{
+  "id": "2026-young-new-photo",
+  "kind": "production",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "venue_source": {
+          "kind": "url",
+          "source_id": "src-000147"
+        },
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000147"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "8/28~29 기간 앵커; 밝은밤 주최·주관, 공연시간·개별 회차·배역 미확인."
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "id": "2026-young-new-photo-1",
+      "date": "2026-08-28",
+      "title": "행복 사진관",
+      "genre": "theatre",
+      "production_id": "2026-young-new-photo",
+      "session_number": 1,
+      "ensemble_ids": [
+        "jj-crew",
+        "bn-creative"
+      ],
+      "work_ids": [
+        "2026-young-new-photo-work"
+      ],
+      "venue": "씨어터연바람",
+      "venue_ids": [
+        "theater-yeonbaram"
+      ],
+      "conductor": null,
+      "soloists": null,
+      "performance_status": "historical_schedule_unverified",
+      "series_number": "제2회 광주 청년신작예술제",
+      "session_count_unknown": true,
+      "citation_id": "cite-001"
+    }
+  ]
+}

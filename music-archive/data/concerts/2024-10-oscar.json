@@ -1,0 +1,130 @@
+{
+  "id": "2024-10-oscar",
+  "kind": "production",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000031"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "공식 일정 및 KOPIS 재제공 출연 명단 5명. 2024년 순회 10/5,7,8 별도 공연은 이번 회차에 합산하지 않음. 2026년 재공연과 캐스트 다름."
+        }
+      }
+    },
+    {
+      "id": "cite-002",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000047"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "공식 순회 일정. 10/3 캐스트를 자동 복사하지 않음."
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "id": "2024-10-oscar-1",
+      "date": "2024-10-03",
+      "time": "16:00",
+      "title": "오스카와 장미할머니",
+      "genre": "theatre",
+      "production_id": "2024-10-oscar",
+      "session_number": 1,
+      "ensemble_ids": [
+        "gwangju-city-theatre"
+      ],
+      "work_ids": [
+        "oscar-pink-lady"
+      ],
+      "venue": "광주예술의전당 소극장",
+      "conductor": null,
+      "soloists": null,
+      "duration_minutes": 60,
+      "performance_status": "historical_schedule_unverified",
+      "venue_ids": [
+        "gwangju-arts-center-small"
+      ],
+      "citation_id": "cite-001"
+    },
+    {
+      "id": "2024-10-oscar-2",
+      "date": "2024-10-05",
+      "time": "15:00",
+      "title": "오스카와 장미할머니 — 2회차",
+      "genre": "theatre",
+      "production_id": "2024-10-oscar",
+      "session_number": 2,
+      "ensemble_ids": [
+        "gwangju-city-theatre"
+      ],
+      "work_ids": [
+        "oscar-pink-lady"
+      ],
+      "venue": "서구문화센터 공연장",
+      "conductor": null,
+      "soloists": null,
+      "duration_minutes": 60,
+      "performance_status": "historical_schedule_unverified",
+      "venue_ids": [
+        "seogu-culture-hall"
+      ],
+      "citation_id": "cite-002"
+    },
+    {
+      "id": "2024-10-oscar-3",
+      "date": "2024-10-07",
+      "time": "19:00",
+      "title": "오스카와 장미할머니 — 3회차",
+      "genre": "theatre",
+      "production_id": "2024-10-oscar",
+      "session_number": 3,
+      "ensemble_ids": [
+        "gwangju-city-theatre"
+      ],
+      "work_ids": [
+        "oscar-pink-lady"
+      ],
+      "venue": "광주디자인진흥원 이벤트홀",
+      "conductor": null,
+      "soloists": null,
+      "duration_minutes": 60,
+      "performance_status": "historical_schedule_unverified",
+      "venue_ids": [
+        "gwangju-design-event"
+      ],
+      "citation_id": "cite-002"
+    },
+    {
+      "id": "2024-10-oscar-4",
+      "date": "2024-10-08",
+      "time": "19:00",
+      "title": "오스카와 장미할머니 — 4회차",
+      "genre": "theatre",
+      "production_id": "2024-10-oscar",
+      "session_number": 4,
+      "ensemble_ids": [
+        "gwangju-city-theatre"
+      ],
+      "work_ids": [
+        "oscar-pink-lady"
+      ],
+      "venue": "빛고을시민문화관 아트스페이스 소공연장",
+      "conductor": null,
+      "soloists": null,
+      "duration_minutes": 60,
+      "performance_status": "historical_schedule_unverified",
+      "venue_ids": [
+        "bitgoeul-artspace-small"
+      ],
+      "citation_id": "cite-002"
+    }
+  ]
+}

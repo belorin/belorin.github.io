@@ -1,0 +1,49 @@
+{
+  "id": "2023-smallfest-inner-woman",
+  "kind": "production",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "venue_source": {
+          "kind": "url",
+          "source_id": "src-000072"
+        },
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000072"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "협력극장 공연 10/20~31. 평일 20:00, 주말 15:00·18:00 공지. 휴연일 미확인으로 기간 앵커."
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "id": "2023-smallfest-inner-woman-1",
+      "date": "2023-10-20",
+      "title": "내안의 그녀",
+      "genre": "theatre",
+      "production_id": "2023-smallfest-inner-woman",
+      "session_number": 1,
+      "ensemble_ids": [
+        "playfactory"
+      ],
+      "work_ids": [
+        "smallfest-inner-woman"
+      ],
+      "venue": "기분좋은극장",
+      "venue_ids": [
+        "gibunjoeun-theater"
+      ],
+      "conductor": null,
+      "soloists": null,
+      "series_number": "제26회 광주소극장축제",
+      "performance_status": "historical_schedule_unverified",
+      "session_count_unknown": true,
+      "citation_id": "cite-001"
+    }
+  ]
+}

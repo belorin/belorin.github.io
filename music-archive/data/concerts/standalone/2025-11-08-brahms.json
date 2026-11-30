@@ -1,0 +1,49 @@
+{
+  "id": "2025-11-08-brahms",
+  "kind": "standalone",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "documentation_note": {
+          "kind": "literal",
+          "value": "2025-11-02 광주일보 공연 예고로 부제·일정·장소·지휘·협연·프로그램 대조. 프로그램북 출연 명부는 기존 유지. 실제 개별 출연 미확인."
+        },
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000001"
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "id": "2025-11-08-brahms",
+      "date": "2025-11-08",
+      "title": "브람스, 창작의 여름 VI — 지음지교",
+      "series": "브람스, 창작의 여름",
+      "ensemble_ids": [
+        "gwangju-women-philharmonic"
+      ],
+      "work_ids": [
+        "brahms-violin-concerto-op77",
+        "brahms-serenade-no1-op11"
+      ],
+      "venue": "빛고을시민문화관",
+      "conductor": "박승유",
+      "soloists": [
+        {
+          "name": "김동현",
+          "role": "바이올린",
+          "status": "announced"
+        }
+      ],
+      "series_number": "VI",
+      "time": "17:00",
+      "venue_ids": [
+        "bitgoeul"
+      ],
+      "citation_id": "cite-001"
+    }
+  ]
+}

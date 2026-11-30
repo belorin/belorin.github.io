@@ -1,0 +1,46 @@
+{
+  "id": "2019-gjfest-harmonium",
+  "kind": "production",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "venue_source": {
+          "kind": "url",
+          "source_id": "src-000172"
+        },
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000172"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "광주연극협회 주최, 2만원. 동일 주최 연속 대관으로 제33회 경연 후보. 공식 상세에 연극제 회차·극단·출연진 미표기. 소속사 공식 약력 https://k-worksstudio.com/artists/kim-hyun-kyu 에 2019 김현규 오동식 역. 동일 제작 유력 후보이나 회차·극단 미확인으로 별도 명부 미등록."
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "id": "2019-gjfest-harmonium-1",
+      "date": "2019-03-06",
+      "time": "19:30",
+      "title": "내안의 풍금",
+      "genre": "theatre",
+      "production_id": "2019-gjfest-harmonium",
+      "session_number": 1,
+      "ensemble_ids": [],
+      "work_ids": [
+        "2019-gjfest-harmonium-work"
+      ],
+      "venue": "광주문화예술회관 소극장",
+      "venue_ids": [
+        "gwangju-arts-center-small"
+      ],
+      "conductor": null,
+      "soloists": null,
+      "performance_status": "historical_schedule_unverified",
+      "citation_id": "cite-001"
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "id": "2013-12-othello",
+  "kind": "production",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "venue_source": {
+          "kind": "url",
+          "source_id": "src-000084"
+        },
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000084"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "공식 12/6~7 대극장, 시각·명부·정기공연 번호 미확인. 제3회 추정은 미확정."
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "id": "2013-12-othello-1",
+      "date": "2013-12-06",
+      "title": "오셀로",
+      "genre": "theatre",
+      "production_id": "2013-12-othello",
+      "session_number": 1,
+      "ensemble_ids": [
+        "gwangju-city-theatre"
+      ],
+      "work_ids": [
+        "othello-shakespeare"
+      ],
+      "venue": "광주문화예술회관 대극장",
+      "venue_ids": [
+        "gwangju-arts-center-grand"
+      ],
+      "conductor": null,
+      "soloists": null,
+      "performance_status": "historical_schedule_unverified",
+      "session_count_unknown": true,
+      "citation_id": "cite-001"
+    }
+  ]
+}

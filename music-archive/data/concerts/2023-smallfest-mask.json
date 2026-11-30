@@ -1,0 +1,73 @@
+{
+  "id": "2023-smallfest-mask",
+  "kind": "production",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "venue_source": {
+          "kind": "url",
+          "source_id": "src-000072"
+        },
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000072"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "공개 편성표의 예정 일정. 실제 개최·개별 출연 미확인."
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "id": "2023-smallfest-mask-1",
+      "date": "2023-10-28",
+      "title": "MASK — 1회차",
+      "genre": "theatre",
+      "production_id": "2023-smallfest-mask",
+      "session_number": 1,
+      "ensemble_ids": [
+        "theatre-love"
+      ],
+      "work_ids": [
+        "smallfest-mask"
+      ],
+      "venue": "예린소극장",
+      "venue_ids": [
+        "yerin-small"
+      ],
+      "conductor": null,
+      "soloists": null,
+      "series_number": "제26회 광주소극장축제",
+      "performance_status": "historical_schedule_unverified",
+      "time": "15:00",
+      "citation_id": "cite-001"
+    },
+    {
+      "id": "2023-smallfest-mask-2",
+      "date": "2023-10-28",
+      "title": "MASK — 2회차",
+      "genre": "theatre",
+      "production_id": "2023-smallfest-mask",
+      "session_number": 2,
+      "ensemble_ids": [
+        "theatre-love"
+      ],
+      "work_ids": [
+        "smallfest-mask"
+      ],
+      "venue": "예린소극장",
+      "venue_ids": [
+        "yerin-small"
+      ],
+      "conductor": null,
+      "soloists": null,
+      "series_number": "제26회 광주소극장축제",
+      "performance_status": "historical_schedule_unverified",
+      "time": "18:00",
+      "citation_id": "cite-001"
+    }
+  ]
+}

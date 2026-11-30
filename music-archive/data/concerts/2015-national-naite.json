@@ -1,0 +1,43 @@
+{
+  "id": "2015-national-naite",
+  "kind": "production",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000169"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "예매 달력 날짜 확인, 회차·시간·명부 미확인. 지역 선정은 3/12~20 별도. 김현규 나이테 출연 경력 https://www.fnnews.com/news/202609151155224314 확인, 해당 제작·배역 원본 확인 전 명부 등록 보류."
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "id": "2015-national-naite-1",
+      "date": "2015-06-07",
+      "title": "나이테",
+      "genre": "theatre",
+      "production_id": "2015-national-naite",
+      "session_number": 1,
+      "ensemble_ids": [
+        "theatre-simin"
+      ],
+      "work_ids": [
+        "2015-national-naite-work"
+      ],
+      "venue": "울산문화예술회관 대공연장",
+      "venue_ids": [],
+      "conductor": null,
+      "soloists": null,
+      "series_number": "제33회 전국연극제",
+      "performance_status": "historical_schedule_unverified",
+      "session_count_unknown": true,
+      "citation_id": "cite-001"
+    }
+  ]
+}

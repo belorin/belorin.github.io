@@ -1,0 +1,45 @@
+{
+  "id": "2025-03-flower",
+  "kind": "production",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000030"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "폐막 보도에서 개최 확인. 개별 시각·전체 회차 수 및 명부 미확인. 강원미 우수연기상, 이헌 무대예술상: https://www.mdilbo.com/detail/Sk5YK6/739724"
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "id": "2025-03-flower-1",
+      "date": "2025-03-11",
+      "title": "꽃며느리",
+      "genre": "theatre",
+      "production_id": "2025-03-flower",
+      "session_number": 1,
+      "ensemble_ids": [
+        "theatre-kkachinol"
+      ],
+      "work_ids": [
+        "flower-daughter-in-law"
+      ],
+      "venue": "광산문화예술회관",
+      "conductor": null,
+      "soloists": null,
+      "series_number": "제39회 광주연극제",
+      "performance_status": "held_reported",
+      "session_count_unknown": true,
+      "venue_ids": [
+        "gwangsan-culture"
+      ],
+      "citation_id": "cite-001"
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "id": "2017-studentfest-3",
+  "kind": "production",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "venue_source": {
+          "kind": "url",
+          "source_id": "src-000139"
+        },
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000139"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "6/2~11 매일 한 작품, 기사 순서로 일자 복원. 실제 개최 및 개별 참가자 미확인."
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "id": "2017-studentfest-3-1",
+      "date": "2017-06-04",
+      "time": "19:30",
+      "title": "탑과 그림자",
+      "genre": "theatre",
+      "production_id": "2017-studentfest-3",
+      "session_number": 1,
+      "ensemble_ids": [
+        "school-cnu-attached"
+      ],
+      "work_ids": [
+        "2017-studentfest-3-work"
+      ],
+      "venue": "유·스퀘어 문화관 동산아트홀",
+      "venue_ids": [
+        "usquare-dongsan"
+      ],
+      "conductor": null,
+      "soloists": null,
+      "series_number": "제28회 광주학생연극제",
+      "performance_status": "historical_schedule_unverified",
+      "citation_id": "cite-001"
+    }
+  ]
+}

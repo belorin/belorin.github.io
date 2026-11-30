@@ -1,0 +1,49 @@
+{
+  "id": "2026-acc-black-rabbit",
+  "kind": "production",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "venue_source": {
+          "kind": "url",
+          "source_id": "src-000138"
+        },
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000138"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "9/4~27 공연 기간 앵커. 작·연출 최해주. 문체부 상세 9/5 표기와 시작일 상충 가능. 개별 회차 미확인."
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "id": "2026-acc-black-rabbit-1",
+      "date": "2026-09-04",
+      "title": "블랙 래빗: 검은 토끼의 용감한 여행",
+      "genre": "musical",
+      "production_id": "2026-acc-black-rabbit",
+      "session_number": 1,
+      "ensemble_ids": [
+        "acc-child-season-ensemble"
+      ],
+      "work_ids": [
+        "2026-acc-black-rabbit-work"
+      ],
+      "venue": "ACC 어린이극장",
+      "venue_ids": [
+        "acc-child-theater"
+      ],
+      "conductor": null,
+      "soloists": null,
+      "performance_status": "historical_schedule_unverified",
+      "series_number": "ACC 어린이극장 시즌예술단 상설공연",
+      "session_count_unknown": true,
+      "citation_id": "cite-001"
+    }
+  ]
+}

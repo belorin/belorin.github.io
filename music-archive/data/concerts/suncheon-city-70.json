@@ -1,0 +1,50 @@
+{
+  "id": "suncheon-city-70",
+  "kind": "production",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "venue_source": {
+          "kind": "url",
+          "source_id": "src-000127"
+        },
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000127"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "공식 공지 검색 색인: 연출 박정석, 단원 13 객원 1; 5/1 회차 KOPIS 전재 확인. 금요일 공지 표기 있으나 정확한 추가 회차 확인 필요."
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "id": "suncheon-city-70-1",
+      "date": "2025-05-01",
+      "time": "19:30",
+      "title": "불가불가",
+      "genre": "theatre",
+      "production_id": "suncheon-city-70",
+      "session_number": 1,
+      "ensemble_ids": [
+        "suncheon-city-theatre"
+      ],
+      "work_ids": [
+        "suncheon-city-70-work"
+      ],
+      "venue": "순천문화예술회관 대극장",
+      "venue_ids": [
+        "suncheon-culture-grand"
+      ],
+      "conductor": null,
+      "soloists": null,
+      "series_number": "제70회 정기공연",
+      "performance_status": "historical_schedule_unverified",
+      "session_count_unknown": true,
+      "citation_id": "cite-001"
+    }
+  ]
+}

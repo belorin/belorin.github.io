@@ -1,0 +1,49 @@
+{
+  "id": "2021-gjfest-burning",
+  "kind": "production",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000163"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "동신대 교수 공연 기록에서 개별 시각·장소 확인: https://music.dsu.ac.kr/music/index.php?idx=581&mode=view&pCode=MN2000034 . 세부 홀 ID 미확보."
+        },
+        "venue_source": {
+          "kind": "url",
+          "source_id": "src-000164"
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "id": "2021-gjfest-burning-1",
+      "date": "2021-03-03",
+      "title": "불타는 집 (Burning down the house)",
+      "genre": "theatre",
+      "production_id": "2021-gjfest-burning",
+      "session_number": 1,
+      "ensemble_ids": [
+        "theatre-simin"
+      ],
+      "work_ids": [
+        "2021-gjfest-burning-work"
+      ],
+      "venue": "빛고을시민문화관 대극장",
+      "venue_ids": [
+        "bitgoeul"
+      ],
+      "conductor": null,
+      "soloists": null,
+      "series_number": "제35회 광주연극제",
+      "performance_status": "historical_schedule_unverified",
+      "time": "19:30",
+      "citation_id": "cite-001"
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "id": "2024-smallfest-away",
+  "kind": "production",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "venue_source": {
+          "kind": "url",
+          "source_id": "src-000073"
+        },
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000073"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "9/24~10/20 기간 앵커. 평일 20:00, 주말 15:00·18:00 공지. 휴연일·전체 회차 미확인."
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "id": "2024-smallfest-away-1",
+      "date": "2024-09-24",
+      "title": "당신이 집을 비운 사이",
+      "genre": "theatre",
+      "production_id": "2024-smallfest-away",
+      "session_number": 1,
+      "ensemble_ids": [
+        "theatre-nonda"
+      ],
+      "work_ids": [
+        "smallfest-away"
+      ],
+      "venue": "기분좋은극장",
+      "venue_ids": [
+        "gibunjoeun-theater"
+      ],
+      "conductor": null,
+      "soloists": null,
+      "series_number": "제27회 광주소극장축제",
+      "performance_status": "historical_schedule_unverified",
+      "session_count_unknown": true,
+      "citation_id": "cite-001"
+    }
+  ]
+}

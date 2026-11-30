@@ -1,0 +1,48 @@
+{
+  "id": "2022-gjfest-star",
+  "kind": "production",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "venue_source": {
+          "kind": "url",
+          "source_id": "src-000033"
+        },
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000033"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "출연진 미확인 수상 근거: https://mobile.newsis.com/view/NISX20220330_0001814074"
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "id": "2022-gjfest-star-1",
+      "date": "2022-03-21",
+      "title": "별을 위하여",
+      "genre": "theatre",
+      "production_id": "2022-gjfest-star",
+      "session_number": 1,
+      "ensemble_ids": [
+        "theatre-goodfriends"
+      ],
+      "work_ids": [
+        "2022-gjfest-star-work"
+      ],
+      "venue": "광주문화예술회관 소극장",
+      "venue_ids": [
+        "gwangju-arts-center-small"
+      ],
+      "conductor": null,
+      "soloists": null,
+      "series_number": "제36회 광주연극제",
+      "performance_status": "historical_schedule_unverified",
+      "citation_id": "cite-001"
+    }
+  ]
+}

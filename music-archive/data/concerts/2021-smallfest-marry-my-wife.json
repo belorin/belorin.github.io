@@ -1,0 +1,49 @@
+{
+  "id": "2021-smallfest-marry-my-wife",
+  "kind": "production",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "venue_source": {
+          "kind": "url",
+          "source_id": "src-000095"
+        },
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000095"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "11/5~2022/1/2 장기 공연 기간(https://nuggets.kr/venues/%EA%B8%B0%EB%B6%84%EC%A2%8B%EC%9D%80%EA%B7%B9%EC%9E%A5%20%5B%EC%83%81%EB%AC%B4%EC%A7%80%EA%B5%AC%5D). 축제 기간 해당 회차 및 휴연일 미확인. 장기 공연 전체 출연 명부를 축제 개별 회차에 소급하지 않음."
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "id": "2021-smallfest-marry-my-wife-1",
+      "date": "2021-11-05",
+      "title": "내 아내와 결혼해주세요",
+      "genre": "theatre",
+      "production_id": "2021-smallfest-marry-my-wife",
+      "session_number": 1,
+      "ensemble_ids": [
+        "pleasant-imagination"
+      ],
+      "work_ids": [
+        "smallfest-marry-my-wife"
+      ],
+      "venue": "기분좋은극장",
+      "venue_ids": [
+        "gibunjoeun-theater"
+      ],
+      "conductor": null,
+      "soloists": null,
+      "series_number": "제24회 광주소극장축제",
+      "performance_status": "historical_schedule_unverified",
+      "session_count_unknown": true,
+      "citation_id": "cite-001"
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "id": "2026-mung-manseon-regular",
+  "kind": "production",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "venue_source": {
+          "kind": "url",
+          "source_id": "src-000114"
+        },
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000114"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "제13회 정기공연; 대학 게시판 공연 공지."
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "id": "2026-mung-manseon-regular-1",
+      "date": "2026-03-12",
+      "time": "19:30",
+      "title": "만선",
+      "genre": "theatre",
+      "production_id": "2026-mung-manseon-regular",
+      "session_number": 1,
+      "ensemble_ids": [
+        "theatre-mungchideul"
+      ],
+      "work_ids": [
+        "2026-jnfest-manseon-work"
+      ],
+      "venue": "순천문화예술회관 대극장",
+      "venue_ids": [
+        "suncheon-culture-grand"
+      ],
+      "conductor": null,
+      "soloists": null,
+      "performance_status": "historical_schedule_unverified",
+      "citation_id": "cite-001"
+    }
+  ]
+}

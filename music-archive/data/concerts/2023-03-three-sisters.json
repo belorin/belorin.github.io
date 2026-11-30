@@ -1,0 +1,45 @@
+{
+  "id": "2023-03-three-sisters",
+  "kind": "production",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000044"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "동신대학교 학과 공연 기록, 출연진 10명. 제작 극단 미확인. 이름 장 원/허 난 공백은 검색용 제거; 실제 개인 소속·배역 미확인. 제작 크레딧 9건 별도 연결. 작가 원문 오기 안톱체홉은 안톤 체호프로 정규화."
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "id": "2023-03-three-sisters-1",
+      "date": "2023-03-03",
+      "time": "19:30",
+      "title": "세자매",
+      "genre": "theatre",
+      "production_id": "2023-03-three-sisters",
+      "session_number": 1,
+      "ensemble_ids": [
+        "2023-gwangju-three-sisters-project"
+      ],
+      "work_ids": [
+        "three-sisters-chekhov"
+      ],
+      "venue": "빛고을시민문화관",
+      "conductor": null,
+      "soloists": null,
+      "series_number": "제37회 광주연극제",
+      "performance_status": "historical_schedule_unverified",
+      "venue_ids": [
+        "bitgoeul"
+      ],
+      "citation_id": "cite-001"
+    }
+  ]
+}

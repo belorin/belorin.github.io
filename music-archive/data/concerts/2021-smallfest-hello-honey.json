@@ -1,0 +1,49 @@
+{
+  "id": "2021-smallfest-hello-honey",
+  "kind": "production",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "venue_source": {
+          "kind": "url",
+          "source_id": "src-000095"
+        },
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000095"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "10/29~30 기간 앵커. 개별 시각 미확인."
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "id": "2021-smallfest-hello-honey-1",
+      "date": "2021-10-29",
+      "title": "안녕 여보",
+      "genre": "theatre",
+      "production_id": "2021-smallfest-hello-honey",
+      "session_number": 1,
+      "ensemble_ids": [
+        "theatre-jindallaepine"
+      ],
+      "work_ids": [
+        "smallfest-hello-honey"
+      ],
+      "venue": "문예정터",
+      "venue_ids": [
+        "munye-jeongteo"
+      ],
+      "conductor": null,
+      "soloists": null,
+      "series_number": "제24회 광주소극장축제",
+      "performance_status": "historical_schedule_unverified",
+      "session_count_unknown": true,
+      "citation_id": "cite-001"
+    }
+  ]
+}
