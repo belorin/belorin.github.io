@@ -7,7 +7,13 @@ if(Array.isArray(old("catalog.json").concerts)){console.log("Pre-v0.8 baseline; 
 const beforeSources=old("sources/index.json"),afterSources=readData("sources/index.json");
 const beforeConcerts=old("concerts/index.json"),afterConcerts=readData("concerts/index.json");
 const prefix=(a,b,label)=>assert.deepEqual(b.slice(0,a.length),a,"IDs must append only: "+label);
-prefix(beforeSources.source_ids,afterSources.source_ids,"source_ids");
+// Rights-related withdrawals retire IDs permanently without retaining restricted URLs.
+const withdrawn=afterSources.withdrawn_source_ids||[],oldWithdrawn=beforeSources.withdrawn_source_ids||[];
+prefix(oldWithdrawn,withdrawn,"withdrawn_source_ids");
+assert.equal(new Set(withdrawn).size,withdrawn.length,"duplicate withdrawn source ID");
+assert(withdrawn.every(id=>oldWithdrawn.includes(id)||beforeSources.source_ids.includes(id)),"withdrawal must refer to existing source");
+assert(withdrawn.every(id=>!afterSources.source_ids.includes(id)),"withdrawn source ID reused");
+prefix(beforeSources.source_ids.filter(id=>!withdrawn.includes(id)),afterSources.source_ids,"source_ids");
 for(const k of ["production_ids","standalone_ids","concert_ids"])prefix(beforeConcerts[k],afterConcerts[k],k);
 for(const [ids,dir] of [[beforeConcerts.production_ids,"concerts/"],[beforeConcerts.standalone_ids,"concerts/standalone/"]]){
   for(const id of ids){const p=dir+id+".json";prefix(old(p).citations.map(c=>c.id),readData(p).citations.map(c=>c.id),p+" citations")}
