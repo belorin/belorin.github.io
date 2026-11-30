@@ -17496,7 +17496,7 @@
       "soloists": null,
       "source_url": "https://www.newsis.com/view/NISX20220309_0001787381",
       "series_number": "제36회 광주연극제",
-      "documentation_note": "대상, 송정우 연출상, 유지영 우수연기상 수상 근거: https://mobile.newsis.com/view/NISX20220330_0001814074",
+      "documentation_note": "대상, 송정우 연출상, 유지영 우수연기상 수상 근거: https://mobile.newsis.com/view/NISX20220330_0001814074 지역 대상 유지. 한국연극협회 2022-07-19 본선 참가 불허 결정 보도 https://mobile.newsis.com/view/NISX20220719_0001948692 ; 전국 본선 실제 참가로 기록하지 않음.",
       "performance_status": "held_reported"
     },
     {
@@ -17854,6 +17854,75 @@
       "documentation_note": "4/19~20 실제 공연 보도, 4/26~27 후속 예정. 개별 시각·회차 수 미확인. 3월 예선과 별도 소극장 버전. 4/19~20 기간 앵커.",
       "performance_status": "held_reported",
       "session_count_unknown": true
+    },
+    {
+      "id": "2015-national-naite-1",
+      "date": "2015-06-07",
+      "title": "나이테",
+      "genre": "theatre",
+      "production_id": "2015-national-naite",
+      "session_number": 1,
+      "ensemble_ids": [
+        "theatre-simin"
+      ],
+      "work_ids": [
+        "2015-national-naite-work"
+      ],
+      "venue": "울산문화예술회관 대공연장",
+      "venue_ids": [],
+      "conductor": null,
+      "soloists": null,
+      "source_url": "https://ticket.interpark.com/TiKI/Special/TPCalendar.asp?Ca=&ImgYn=Y&KindOfFlag=P&KindOfGoods=All&PlayDate=20150607",
+      "series_number": "제33회 전국연극제",
+      "documentation_note": "예매 달력 날짜 확인, 회차·시간·명부 미확인. 지역 선정은 3/12~20 별도.",
+      "performance_status": "historical_schedule_unverified",
+      "session_count_unknown": true
+    },
+    {
+      "id": "2023-national-bilmi-1",
+      "date": "2023-06-29",
+      "title": "빌미",
+      "genre": "theatre",
+      "production_id": "2023-national-bilmi",
+      "session_number": 1,
+      "ensemble_ids": [
+        "theatre-goodfriends"
+      ],
+      "work_ids": [
+        "2023-bilmi-work"
+      ],
+      "venue": "제주아트센터 대극장",
+      "venue_ids": [],
+      "conductor": null,
+      "soloists": null,
+      "source_url": "https://2fwww.ttis.kr/2023/06/%ED%94%84%EB%A6%AC%EB%B7%B0_%EC%A0%9C41%ED%9A%8C-%EB%8C%80%ED%95%9C%EB%AF%BC%EA%B5%AD%EC%97%B0%EA%B7%B9%EC%A0%9C/",
+      "series_number": "제41회 대한민국연극제",
+      "documentation_note": "최원석 작·박정석 연출, 지역 예선 날짜 불명. 개최지 근거 https://www.scribd.com/document/673734460/ (검색 색인); 회차 미확인.",
+      "performance_status": "historical_schedule_unverified",
+      "session_count_unknown": true
+    },
+    {
+      "id": "2026-national-wildfire-1",
+      "date": "2026-07-12",
+      "time": "19:30",
+      "title": "상처받은 여인들 : 산불",
+      "genre": "theatre",
+      "production_id": "2026-national-wildfire",
+      "session_number": 1,
+      "ensemble_ids": [
+        "theatre-simin"
+      ],
+      "work_ids": [
+        "2026-gjfest-wildfire-work"
+      ],
+      "venue": "부산시민회관 소극장",
+      "venue_ids": [],
+      "conductor": null,
+      "soloists": null,
+      "source_url": "https://waddamaticket.imweb.me/shop_view/?idx=153",
+      "series_number": "제44회 대한민국연극제",
+      "documentation_note": "정가 20000원. 월간 한국연극 리뷰 개최 확인, 차범석 작·김민호 연출. 지역 예선 출연진 소급 금지.",
+      "performance_status": "held_reported"
     }
   ],
   "works": [
@@ -20187,6 +20256,20 @@
       "author": "장 주네",
       "composer": null,
       "genre": "theatre"
+    },
+    {
+      "id": "2015-national-naite-work",
+      "title": "나이테",
+      "author": null,
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "2023-bilmi-work",
+      "title": "빌미",
+      "author": "최원석",
+      "composer": null,
+      "genre": "theatre"
     }
   ],
   "roster_ids": [
@@ -20318,7 +20401,9 @@
     "2025-03-dragon-cast",
     "2018-gjfest-father-hongmae-cast",
     "2018-national-hongmae-cast",
-    "2024-dic-maids-april19-cast"
+    "2024-dic-maids-april19-cast",
+    "2023-national-bilmi-cast",
+    "2021-gjfest-witch-cast"
   ],
   "persons": [],
   "production_credit_ids": [
@@ -24843,6 +24928,87 @@
             "title": "2023 광주연극제 12만KM",
             "source_url": "https://artistcenter.or.kr/pg/bbs/board.php?bo_table=artist01&wr_id=409",
             "note": "극작 박이수(박지수) 공개 약력. 강현구 햄릿 약력 동명 후보, 제작·일정·배우 미확인.",
+            "links": []
+          }
+        ]
+      },
+      {
+        "id": "2026-11-30-gwangju-theatre-festival-03",
+        "source_roster_ids": [],
+        "excluded_roster_ids": [],
+        "productions": [
+          {
+            "production_id": "2015-national-naite",
+            "title": "나이테",
+            "schedule_source": "https://ticket.interpark.com/TiKI/Special/TPCalendar.asp?Ca=&ImgYn=Y&KindOfFlag=P&KindOfGoods=All&PlayDate=20150607",
+            "cast_source": null,
+            "roster_id": null,
+            "links": [],
+            "note": "예매 달력 날짜 확인, 회차·시간·명부 미확인. 지역 선정은 3/12~20 별도."
+          },
+          {
+            "production_id": "2023-national-bilmi",
+            "title": "빌미",
+            "schedule_source": "https://2fwww.ttis.kr/2023/06/%ED%94%84%EB%A6%AC%EB%B7%B0_%EC%A0%9C41%ED%9A%8C-%EB%8C%80%ED%95%9C%EB%AF%BC%EA%B5%AD%EC%97%B0%EA%B7%B9%EC%A0%9C/",
+            "cast_source": "https://zerodesign.kr/koreadramafestival/?bmode=view&idx=15620778",
+            "roster_id": "2023-national-bilmi-cast",
+            "links": [],
+            "note": "최원석 작·박정석 연출, 지역 예선 날짜 불명. 개최지 근거 https://www.scribd.com/document/673734460/ (검색 색인); 회차 미확인."
+          },
+          {
+            "production_id": "2026-national-wildfire",
+            "title": "상처받은 여인들 : 산불",
+            "schedule_source": "https://waddamaticket.imweb.me/shop_view/?idx=153",
+            "cast_source": null,
+            "roster_id": null,
+            "links": [],
+            "note": "정가 20000원. 월간 한국연극 리뷰 개최 확인, 차범석 작·김민호 연출. 지역 예선 출연진 소급 금지."
+          },
+          {
+            "production_id": "2021-gjfest-witch",
+            "title": "마녀",
+            "schedule_source": "https://www.mt.co.kr/policy/2021/02/25/2021022510138268503",
+            "links": [],
+            "note": "조선대 공식 전문 약력 제35회 광주연극제 마녀 역; 별도 캐스팅 자료 미확인.",
+            "roster_id": "2021-gjfest-witch-cast",
+            "cast_source": "https://www4.chosun.ac.kr/profl/entertainment/73/1962/artclView.do"
+          }
+        ],
+        "unresolved_leads": [
+          {
+            "title": "2024 제38회 이장",
+            "source_url": "https://www4.chosun.ac.kr/profl/entertainment/73/1958/artclView.do",
+            "note": "임근영 며느리 역 공개 전문 약력. 강원미 약력은 제35회 이장 엄마 역으로 별도 기록, 2021 편성에는 이장 미등장. 회차/연도/제작 확인 필요.",
+            "links": []
+          },
+          {
+            "title": "강원미 광주연극제 깡통꽃",
+            "source_url": "https://www4.chosun.ac.kr/profl/entertainment/73/1962/artclView.do",
+            "note": "슬기 역, 연도·극단·일시 미확인.",
+            "links": []
+          },
+          {
+            "title": "강원미 광주연극제 하늘만 푸르러 푸르러",
+            "source_url": "https://www4.chosun.ac.kr/profl/entertainment/73/1962/artclView.do",
+            "note": "학생 역, 연도 미확인. 장흥 공연 김행자 역과 구별.",
+            "links": []
+          },
+          {
+            "title": "2016 경종비사",
+            "source_url": "https://nol.yanolja.com/ticket/meta/artist/%EC%9E%84%EC%9B%90-fpRiJlQ8R6folY3M",
+            "note": "임원 공개 약력 2016년 3월 아트컴퍼니 원 조명팀, 제28회 표기는 2014와 상충. 연도/회차 독립 검증 필요.",
+            "links": []
+          },
+          {
+            "title": "2013 황민영 비빔밥",
+            "source_url": "https://www.gjcf.or.kr/cf/Board/1205/detailView.do",
+            "note": "청춘, 2013 신인연기상 수상자 출연 예정. 광주14색페스티벌 6/24~7/16(보도) 및 백서 기간 상충, 개별 일자 미확인.",
+            "links": []
+          },
+          {
+            "title": "2019 그래도 따뜻했던 무대영상",
+            "source_url": "https://www.mediact.org/web/education/lecture_view.php?bbid=EDUCATION_LECTURE&code=Education&codes=&grp=&m_now=12&mode=View&nums=2442&page=&part_area=&search_mm=&sfl=&stx=&type=2019",
+            "note": "무대영상 제작 약력 검색 색인. 이름 및 일정 검증 전 후보.",
             "links": []
           }
         ]
