@@ -1,0 +1,48 @@
+{
+  "id": "2005-gjfest-csv-snake",
+  "kind": "production",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000210"
+        },
+        "venue_source": {
+          "kind": "url",
+          "source_id": "src-000210"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "공공데이터 CSV 0기준 행 3485 (헤더 제외), 날짜·공연명·주최·비고에서 가공. 시각·하루 실제 회차 수 미확인, 일정 앵커. CSV 말미 하여 누락; 2005 문화예술 4월호 p.161 제목 및 단체 대조."
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "id": "2005-gjfest-csv-snake-1",
+      "date": "2005-04-02",
+      "title": "꽃뱀이 나더러 다리를 감아보자 하여",
+      "genre": "theatre",
+      "production_id": "2005-gjfest-csv-snake",
+      "session_number": 1,
+      "ensemble_ids": [
+        "theatre-eolari"
+      ],
+      "work_ids": [
+        "2005-gjfest-csv-snake-work"
+      ],
+      "venue": "광주문화예술회관 소극장",
+      "venue_ids": [
+        "gwangju-arts-center-small"
+      ],
+      "conductor": null,
+      "soloists": null,
+      "series_number": "제19회 광주연극제",
+      "performance_status": "historical_schedule_unverified",
+      "citation_id": "cite-001"
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "id": "2006-gjfest-csv-moon",
+  "kind": "production",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000210"
+        },
+        "venue_source": {
+          "kind": "url",
+          "source_id": "src-000210"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "공공데이터 CSV 0기준 행 3830 (헤더 제외), 날짜·공연명·주최·비고에서 가공. 시각·하루 실제 회차 수 미확인, 일정 앵커. 3/25~27 기간 앵커, 비경쟁작. 드라마스터디오 표기와 드라마스튜디오 동일 단체 여부 미확인."
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "id": "2006-gjfest-csv-moon-1",
+      "date": "2006-03-25",
+      "title": "달님은 이쁘기도 하셔라",
+      "genre": "theatre",
+      "production_id": "2006-gjfest-csv-moon",
+      "session_number": 1,
+      "ensemble_ids": [],
+      "work_ids": [
+        "2006-gjfest-csv-moon-work"
+      ],
+      "venue": "광주문화예술회관 소극장",
+      "venue_ids": [
+        "gwangju-arts-center-small"
+      ],
+      "conductor": null,
+      "soloists": null,
+      "series_number": "제20회 광주연극제",
+      "performance_status": "historical_schedule_unverified",
+      "citation_id": "cite-001"
+    }
+  ]
+}

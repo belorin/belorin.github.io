@@ -1,0 +1,46 @@
+{
+  "id": "2010-gjfest-csv-taxi",
+  "kind": "production",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000210"
+        },
+        "venue_source": {
+          "kind": "url",
+          "source_id": "src-000210"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "공공데이터 CSV 0기준 행 5009 (헤더 제외), 날짜·공연명·주최·비고에서 가공. 시각·하루 실제 회차 수 미확인, 일정 앵커. CSV 원문 금금용, 제목 오기 여부 확인 필요."
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "id": "2010-gjfest-csv-taxi-1",
+      "date": "2010-04-05",
+      "title": "금금용의 택시일지",
+      "genre": "theatre",
+      "production_id": "2010-gjfest-csv-taxi",
+      "session_number": 1,
+      "ensemble_ids": [],
+      "work_ids": [
+        "2010-gjfest-csv-taxi-work"
+      ],
+      "venue": "광주문화예술회관 소극장",
+      "venue_ids": [
+        "gwangju-arts-center-small"
+      ],
+      "conductor": null,
+      "soloists": null,
+      "series_number": "제24회 광주연극제",
+      "performance_status": "historical_schedule_unverified",
+      "citation_id": "cite-001"
+    }
+  ]
+}

@@ -11,7 +11,11 @@
         },
         "documentation_note": {
           "kind": "literal",
-          "value": "개별 날짜와 대회 공통 하루 2회 시각 명시. 대·소극장 구별 미확인."
+          "value": "개별 날짜와 대회 공통 하루 2회 시각 명시. 대·소극장 구별 미확인. 공공데이터 CSV 행 896: CSV 1996-06-15 베를강 표기, 소극장 확인. 기존 기사 제목 베틀강 유지."
+        },
+        "venue_source": {
+          "kind": "url",
+          "source_id": "src-000210"
         }
       }
     }
@@ -31,9 +35,9 @@
       "work_ids": [
         "theatre-loom-river"
       ],
-      "venue": "광주문화예술회관",
+      "venue": "광주문화예술회관 소극장",
       "venue_ids": [
-        "gwangju-arts-center"
+        "gwangju-arts-center-small"
       ],
       "conductor": null,
       "soloists": null,
@@ -55,9 +59,9 @@
       "work_ids": [
         "theatre-loom-river"
       ],
-      "venue": "광주문화예술회관",
+      "venue": "광주문화예술회관 소극장",
       "venue_ids": [
-        "gwangju-arts-center"
+        "gwangju-arts-center-small"
       ],
       "conductor": null,
       "soloists": null,
