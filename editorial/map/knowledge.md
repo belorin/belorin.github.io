@@ -621,7 +621,7 @@
 - 경연 수상작의 후속 지역 유통과 극단의 교육·순회 활동 → `gwangju-small-theatre-ecology` § 극단 수와 실질 제작 집단 수 · `ing-20261130-gwangju-theatre-festival-circulation`
 - 초기 광주연극제와 1996년 전국연극제 관객 형성 및 창작 경연 구조 → `gwangju-small-theatre-ecology` § 전국연극제의 관객과 지역 창작 기반 · `ing-20261130-gwangju-theatre-early-middle`
 - 1990년대 민간 극단의 공동제작 및 전국연극제 지역 보호 제도 논쟁 → `gwangju-small-theatre-ecology` § 전국연극제의 관객과 지역 창작 기반 · `ing-20261130-gwangju-theatre-early-networks`
-- 2002 청춘 공동 출연망과 1987~1989 목포극협 연속 수상 및 2008 전국연극제 유통 → `gwangju-small-theatre-ecology` § 전국연극제의 관객과 지역 창작 기반 · `ing-20261130-gwangju-theatre-2002-network`
+- 1987~1989 목포극협 연속 수상 및 2008 전국연극제 유통 → `gwangju-small-theatre-ecology` § 전국연극제의 관객과 지역 창작 기반 · `ing-20261130-gwangju-theatre-2002-network`
 
 ## 사회와 제도 (143)
 
