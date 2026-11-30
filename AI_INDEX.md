@@ -439,7 +439,7 @@
 - **[광주시립극단의 제도사: 해단, 재창단, 객원 제작과 경력의 지속성](wiki/gwangju-city-theatre-institutional-history.md)** · 별칭: 광주시립극단 역사, 광주 연극사 조사, 1988 광주시립극단 해단 · 수정: 2026-11-29 · 검토: 독립 원고 · 내부 총합
   - 1988년 해단과 2012년 재창단, 보조금·노동인권 사건, 운영진과 피해 당사자의 이후 경력, 민간 연극계의 인력 연속성, 위촉·징계·복귀 구조, 배우제 개편 및 공개 기록의 검증 기준.
   - [문서 페이지](https://belorin.github.io/notes/gwangju-city-theatre-institutional-history/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/gwangju-city-theatre-institutional-history.md)
-- **[극단은 많고 관객은 어디에 있는가: 광주 민간 연극의 제작과 수용 생태계](wiki/gwangju-small-theatre-ecology.md)** · 별칭: 광주 민간 연극 생태계, 소극장축제 경제사, 공연 관객 수용사 · 수정: 2026-11-30 · 검토: 독립 연구 원고 · 검증 과제 포함
+- **[극단은 많고 관객은 어디에 있는가: 광주 민간 연극의 제작과 수용 생태계](wiki/gwangju-small-theatre-ecology.md)** · 별칭: 광주 민간 연극 생태계, 소극장축제 경제사, 공연 관객 수용사 · 수정: 2026-12-01 · 검토: 독립 연구 원고 · 검증 과제 포함
   - 2018년 소극장축제 위기, 연차 백서의 지원 구조, 실질 인력 풀과 극단 수, 관객·매진·흥행의 수용사.
   - [문서 페이지](https://belorin.github.io/notes/gwangju-small-theatre-ecology/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/gwangju-small-theatre-ecology.md)
 
