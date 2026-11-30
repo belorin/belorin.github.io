@@ -1,0 +1,45 @@
+{
+  "id": "yb-theatre-57310",
+  "kind": "production",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000219"
+        },
+        "venue_source": {
+          "kind": "url",
+          "source_id": "src-000219"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "문예연감 CSV 연번 57310. 원문 시작일·종료일 2005-08-26~2005-08-28. 기간 시작일 앵커, 실제 회차 수 미확인. 시각·실제 출연·개최 여부 미확인. 단체 원문 극단 파랑새, 동명 조직 여부 추가 검증."
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "id": "yb-theatre-57310-1",
+      "date": "2005-08-26",
+      "title": "돈키호테",
+      "genre": "theatre",
+      "production_id": "yb-theatre-57310",
+      "session_number": 1,
+      "ensemble_ids": [
+        "theatre-parangsae"
+      ],
+      "work_ids": [
+        "yb-theatre-57310-work"
+      ],
+      "venue": "광주 궁동예술극장",
+      "venue_ids": [],
+      "conductor": null,
+      "soloists": null,
+      "performance_status": "historical_schedule_unverified",
+      "citation_id": "cite-001"
+    }
+  ]
+}

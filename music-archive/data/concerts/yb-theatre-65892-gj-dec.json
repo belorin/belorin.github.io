@@ -1,0 +1,45 @@
+{
+  "id": "yb-theatre-65892-gj-dec",
+  "kind": "production",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000219"
+        },
+        "venue_source": {
+          "kind": "url",
+          "source_id": "src-000219"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "문예연감 CSV 연번 65892. 장소별 표기에서 추출한 일자 2006-12-14~2006-12-14. 시각·실제 출연·개최 여부 미확인. 연번 65892 장소 괄호의 개별 일자. 작 열 신우탁."
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "id": "yb-theatre-65892-gj-dec-1",
+      "date": "2006-12-14",
+      "title": "가족뮤지컬〈피노키오〉",
+      "genre": "theatre",
+      "production_id": "yb-theatre-65892-gj-dec",
+      "session_number": 1,
+      "ensemble_ids": [
+        "theatre-kkokka-gj"
+      ],
+      "work_ids": [
+        "yb-theatre-65892-gj-apr-work"
+      ],
+      "venue": "광주 5.18기념문화센터",
+      "venue_ids": [],
+      "conductor": null,
+      "soloists": null,
+      "performance_status": "historical_schedule_unverified",
+      "citation_id": "cite-001"
+    }
+  ]
+}

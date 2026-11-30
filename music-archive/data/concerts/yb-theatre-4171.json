@@ -1,0 +1,46 @@
+{
+  "id": "yb-theatre-4171",
+  "kind": "production",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000219"
+        },
+        "venue_source": {
+          "kind": "url",
+          "source_id": "src-000219"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "문예연감 CSV 연번 4171. 원문 시작일·종료일 1999-11-11~1999-11-11. 시각·실제 출연·개최 여부 미확인. "
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "id": "yb-theatre-4171-1",
+      "date": "1999-11-11",
+      "title": "빨간 모자와 늑대",
+      "genre": "theatre",
+      "production_id": "yb-theatre-4171",
+      "session_number": 1,
+      "ensemble_ids": [
+        "theatre-sonamu-gj"
+      ],
+      "work_ids": [
+        "yb-theatre-4171-work"
+      ],
+      "venue": "광주 롯데백화점 특별공연장",
+      "venue_ids": [],
+      "conductor": null,
+      "soloists": null,
+      "performance_status": "historical_schedule_unverified",
+      "citation_id": "cite-001",
+      "series_number": "제8회 빛고을 인형극제"
+    }
+  ]
+}

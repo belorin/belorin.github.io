@@ -1,0 +1,46 @@
+{
+  "id": "yb-theatre-22237",
+  "kind": "production",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000219"
+        },
+        "venue_source": {
+          "kind": "url",
+          "source_id": "src-000219"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "문예연감 CSV 연번 22237. 원문 시작일·종료일 2001-11-23~2001-11-23. 시각·실제 출연·개최 여부 미확인. 작 열 박병옥(직능 미확인)."
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "id": "yb-theatre-22237-1",
+      "date": "2001-11-23",
+      "title": "뮤지컬 백설공주",
+      "genre": "theatre",
+      "production_id": "yb-theatre-22237",
+      "session_number": 1,
+      "ensemble_ids": [
+        "theatre-sonamu-gj"
+      ],
+      "work_ids": [
+        "yb-theatre-22237-work"
+      ],
+      "venue": "광주학생교육문화회관 꼭두극장",
+      "venue_ids": [],
+      "conductor": null,
+      "soloists": null,
+      "performance_status": "historical_schedule_unverified",
+      "citation_id": "cite-001",
+      "series_number": "빛고을인형극제 2001"
+    }
+  ]
+}

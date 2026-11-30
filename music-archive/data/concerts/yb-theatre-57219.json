@@ -1,0 +1,45 @@
+{
+  "id": "yb-theatre-57219",
+  "kind": "production",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000219"
+        },
+        "venue_source": {
+          "kind": "url",
+          "source_id": "src-000219"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "문예연감 CSV 연번 57219. 원문 시작일·종료일 2005-07-31~2005-07-31. 시각·실제 출연·개최 여부 미확인. "
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "id": "yb-theatre-57219-1",
+      "date": "2005-07-31",
+      "title": "인형극 〈오잉?오잉!?〉",
+      "genre": "theatre",
+      "production_id": "yb-theatre-57219",
+      "session_number": 1,
+      "ensemble_ids": [
+        "theatre-parangsae"
+      ],
+      "work_ids": [
+        "yb-theatre-57219-work"
+      ],
+      "venue": "전주 전통문화센터",
+      "venue_ids": [],
+      "conductor": null,
+      "soloists": null,
+      "performance_status": "historical_schedule_unverified",
+      "citation_id": "cite-001"
+    }
+  ]
+}

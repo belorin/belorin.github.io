@@ -1,0 +1,46 @@
+{
+  "id": "yb-theatre-22242",
+  "kind": "production",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000219"
+        },
+        "venue_source": {
+          "kind": "url",
+          "source_id": "src-000219"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "문예연감 CSV 연번 22242. 원문 시작일·종료일 2001-11-24~2001-11-24. 시각·실제 출연·개최 여부 미확인. 단체 원문 각시탈, 지역 및 행사 맥락으로 연결. 작 열 이금숙(직능 미확인)."
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "id": "yb-theatre-22242-1",
+      "date": "2001-11-24",
+      "title": "콩콩콩 팥팥쥐",
+      "genre": "theatre",
+      "production_id": "yb-theatre-22242",
+      "session_number": 1,
+      "ensemble_ids": [
+        "theatre-gaksital-gj"
+      ],
+      "work_ids": [
+        "yb-theatre-22242-work"
+      ],
+      "venue": "광주학생교육문화회관 꼭두극장",
+      "venue_ids": [],
+      "conductor": null,
+      "soloists": null,
+      "performance_status": "historical_schedule_unverified",
+      "citation_id": "cite-001",
+      "series_number": "빛고을인형극제 2001"
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "id": "yb-theatre-49150",
+  "kind": "production",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000219"
+        },
+        "venue_source": {
+          "kind": "url",
+          "source_id": "src-000219"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "문예연감 CSV 연번 49150. 원문 시작일·종료일 2004-05-21~2004-05-21. 시각·실제 출연·개최 여부 미확인. "
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "id": "yb-theatre-49150-1",
+      "date": "2004-05-21",
+      "title": "미키와 마법의 나팔",
+      "genre": "theatre",
+      "production_id": "yb-theatre-49150",
+      "session_number": 1,
+      "ensemble_ids": [
+        "theatre-sonamu-gj"
+      ],
+      "work_ids": [
+        "yb-theatre-49150-work"
+      ],
+      "venue": "광주 서구문화센터",
+      "venue_ids": [],
+      "conductor": null,
+      "soloists": null,
+      "performance_status": "historical_schedule_unverified",
+      "citation_id": "cite-001"
+    }
+  ]
+}

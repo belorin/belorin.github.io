@@ -1,0 +1,45 @@
+{
+  "id": "yb-theatre-66017",
+  "kind": "production",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000219"
+        },
+        "venue_source": {
+          "kind": "url",
+          "source_id": "src-000219"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "문예연감 CSV 연번 66017. 원문 시작일·종료일 2006-05-19~2006-05-20. 기간 시작일 앵커, 실제 회차 수 미확인. 시각·실제 출연·개최 여부 미확인. 단체 원문 극단 파랑새, 작 열 임흥석(임홍석과 동일인/직능 미확인)."
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "id": "yb-theatre-66017-1",
+      "date": "2006-05-19",
+      "title": "뮤지컬〈어린왕자〉",
+      "genre": "theatre",
+      "production_id": "yb-theatre-66017",
+      "session_number": 1,
+      "ensemble_ids": [
+        "theatre-parangsae"
+      ],
+      "work_ids": [
+        "yb-theatre-66017-work"
+      ],
+      "venue": "광주 서구 학생교육문화회관",
+      "venue_ids": [],
+      "conductor": null,
+      "soloists": null,
+      "performance_status": "historical_schedule_unverified",
+      "citation_id": "cite-001"
+    }
+  ]
+}

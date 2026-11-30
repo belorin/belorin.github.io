@@ -1,0 +1,45 @@
+{
+  "id": "yb-theatre-33159",
+  "kind": "production",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000219"
+        },
+        "venue_source": {
+          "kind": "url",
+          "source_id": "src-000219"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "문예연감 CSV 연번 33159. 원문 시작일·종료일 2002-10-11~2002-10-13. 기간 시작일 앵커, 실제 회차 수 미확인. 시각·실제 출연·개최 여부 미확인. 원문 작 열 라이만프랑크 바우."
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "id": "yb-theatre-33159-1",
+      "date": "2002-10-11",
+      "title": "오즈의 마법사",
+      "genre": "theatre",
+      "production_id": "yb-theatre-33159",
+      "session_number": 1,
+      "ensemble_ids": [
+        "theatre-kkokka-gj"
+      ],
+      "work_ids": [
+        "yb-theatre-33159-work"
+      ],
+      "venue": "광주YWCA 대강당",
+      "venue_ids": [],
+      "conductor": null,
+      "soloists": null,
+      "performance_status": "historical_schedule_unverified",
+      "citation_id": "cite-001"
+    }
+  ]
+}

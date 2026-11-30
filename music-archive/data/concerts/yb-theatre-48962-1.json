@@ -1,0 +1,45 @@
+{
+  "id": "yb-theatre-48962-1",
+  "kind": "production",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000219"
+        },
+        "venue_source": {
+          "kind": "url",
+          "source_id": "src-000219"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "문예연감 CSV 연번 48962. 장소별 표기에서 추출한 일자 2004-02-05~2004-02-05. 시각·실제 출연·개최 여부 미확인. 연번 48962 장소 괄호의 개별 일자."
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "id": "yb-theatre-48962-1-1",
+      "date": "2004-02-05",
+      "title": "빨간 모자와 음흉한 늑대",
+      "genre": "theatre",
+      "production_id": "yb-theatre-48962-1",
+      "session_number": 1,
+      "ensemble_ids": [
+        "theatre-gaksital-gj"
+      ],
+      "work_ids": [
+        "yb-theatre-48962-1-work"
+      ],
+      "venue": "광주 광산청소년수련관",
+      "venue_ids": [],
+      "conductor": null,
+      "soloists": null,
+      "performance_status": "historical_schedule_unverified",
+      "citation_id": "cite-001"
+    }
+  ]
+}
