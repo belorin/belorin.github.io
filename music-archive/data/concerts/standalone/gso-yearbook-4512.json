@@ -1,0 +1,64 @@
+{
+  "id": "gso-yearbook-4512",
+  "kind": "standalone",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000219"
+        },
+        "venue_source": {
+          "kind": "url",
+          "source_id": "src-000219"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "문예연감 CSV 연번 4512. 편성·인명은 연감 기재 기준, 실제 출연·공연 시각 미확인. 일부 명단(등)."
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "id": "gso-yearbook-4512",
+      "date": "1999-07-22",
+      "title": "광주시향 제27회 청소년 협주곡 연주회",
+      "genre": "music",
+      "ensemble_ids": [
+        "gso"
+      ],
+      "work_ids": [],
+      "venue": "광주문화예술회관 대극장",
+      "venue_ids": [
+        "gwangju-arts-center-grand"
+      ],
+      "conductor": "임흥규",
+      "soloists": [
+        {
+          "name": "박지명",
+          "role": "협연",
+          "status": "announced"
+        },
+        {
+          "name": "양서희",
+          "role": "협연",
+          "status": "announced"
+        },
+        {
+          "name": "서용성",
+          "role": "협연",
+          "status": "announced"
+        },
+        {
+          "name": "박지현",
+          "role": "협연",
+          "status": "announced"
+        }
+      ],
+      "performance_status": "historical_schedule_unverified",
+      "citation_id": "cite-001"
+    }
+  ]
+}

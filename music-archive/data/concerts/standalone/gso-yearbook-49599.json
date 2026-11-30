@@ -1,0 +1,47 @@
+{
+  "id": "gso-yearbook-49599",
+  "kind": "standalone",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000219"
+        },
+        "venue_source": {
+          "kind": "url",
+          "source_id": "src-000219"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "문예연감 CSV 연번 49599. 편성·인명은 연감 기재 기준, 실제 출연·공연 시각 미확인. 차이코프스키 피아노 협주곡 1번, 브람스 교향곡 1번 등."
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "id": "gso-yearbook-49599",
+      "date": "2004-04-09",
+      "title": "광주시립교향악단 연주회",
+      "genre": "music",
+      "ensemble_ids": [
+        "gso"
+      ],
+      "work_ids": [],
+      "venue": "서울 예술의전당 콘서트홀",
+      "venue_ids": [],
+      "conductor": "김윤영",
+      "soloists": [
+        {
+          "name": "김정은",
+          "role": "피아노",
+          "status": "announced"
+        }
+      ],
+      "performance_status": "historical_schedule_unverified",
+      "citation_id": "cite-001"
+    }
+  ]
+}

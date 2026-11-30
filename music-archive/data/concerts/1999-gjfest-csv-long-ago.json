@@ -15,7 +15,11 @@
         },
         "documentation_note": {
           "kind": "literal",
-          "value": "공공데이터 CSV 0기준 행 1630 (헤더 제외), 날짜·공연명·주최·비고에서 가공. 시각·하루 실제 회차 수 미확인, 일정 앵커. "
+          "value": "공공데이터 CSV 0기준 행 1630 (헤더 제외), 날짜·공연명·주최·비고에서 가공. 시각·하루 실제 회차 수 미확인, 일정 앵커.  문예연감 CSV 연번 7565: 원문 옛날옛적에 훠어이훠이, 기존 제목 변형 유지. 원문 제3회 표기 오기 후보. 작·연출은 연감 작 열의 순서에 따라 해석."
+        },
+        "ensemble_source": {
+          "kind": "url",
+          "source_id": "src-000219"
         }
       }
     }
@@ -28,7 +32,9 @@
       "genre": "theatre",
       "production_id": "1999-gjfest-csv-long-ago",
       "session_number": 1,
-      "ensemble_ids": [],
+      "ensemble_ids": [
+        "theatre-baekje-gwangju"
+      ],
       "work_ids": [
         "1999-gjfest-csv-long-ago-work"
       ],

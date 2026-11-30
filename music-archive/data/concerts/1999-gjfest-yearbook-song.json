@@ -1,0 +1,48 @@
+{
+  "id": "1999-gjfest-yearbook-song",
+  "kind": "production",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000219"
+        },
+        "venue_source": {
+          "kind": "url",
+          "source_id": "src-000219"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "문예연감 CSV 연번 7556. 작·연출 열의 두 이름을 해당 순서로 해석, 실제 개최/출연 미확인. 원문 제3회 표기는 연도 기준 제13회와 상충."
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "id": "1999-gjfest-yearbook-song-1",
+      "date": "1999-03-12",
+      "title": "이런 노래",
+      "genre": "theatre",
+      "production_id": "1999-gjfest-yearbook-song",
+      "session_number": 1,
+      "ensemble_ids": [
+        "theatre-y"
+      ],
+      "work_ids": [
+        "1999-gjfest-yearbook-song-work"
+      ],
+      "venue": "광주문화예술회관 소극장",
+      "venue_ids": [
+        "gwangju-arts-center-small"
+      ],
+      "conductor": null,
+      "soloists": null,
+      "series_number": "제13회 광주연극제",
+      "performance_status": "historical_schedule_unverified",
+      "citation_id": "cite-001"
+    }
+  ]
+}

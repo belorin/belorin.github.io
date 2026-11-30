@@ -1,0 +1,63 @@
+{
+  "id": "gso-yearbook-4325",
+  "kind": "standalone",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000219"
+        },
+        "venue_source": {
+          "kind": "url",
+          "source_id": "src-000219"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "문예연감 CSV 연번 4325. 편성·인명은 연감 기재 기준, 실제 출연·공연 시각 미확인. "
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "id": "gso-yearbook-4325",
+      "date": "1999-04-23",
+      "title": "광주시향 1999 교향악축제",
+      "genre": "music",
+      "ensemble_ids": [
+        "gso"
+      ],
+      "work_ids": [],
+      "venue": "서울 예술의전당 음악당",
+      "venue_ids": [],
+      "conductor": "조지 옥토스",
+      "soloists": [
+        {
+          "name": "김현곤",
+          "role": "클라리넷",
+          "status": "announced"
+        },
+        {
+          "name": "김영률",
+          "role": "호른",
+          "status": "announced"
+        },
+        {
+          "name": "김충배",
+          "role": "바순",
+          "status": "announced"
+        },
+        {
+          "name": "성필관",
+          "role": "오보에",
+          "status": "announced"
+        }
+      ],
+      "performance_status": "historical_schedule_unverified",
+      "citation_id": "cite-001",
+      "series": "교향악축제"
+    }
+  ]
+}

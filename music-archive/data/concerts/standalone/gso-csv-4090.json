@@ -15,7 +15,11 @@
         },
         "documentation_note": {
           "kind": "literal",
-          "value": "공공데이터 CSV 헤더 제외 0기준 행 4090. 주최 또는 제목으로 광주시향 관련 공연 식별. 제목의 단체명·공백 일부 정리; 곡목 전체, 시각, 출연진, 실제 개최 미확인. 1일 일정 앵커. 합동공연, 합창단 세부 확인 필요."
+          "value": "공공데이터 CSV 헤더 제외 0기준 행 4090. 주최 또는 제목으로 광주시향 관련 공연 식별. 제목의 단체명·공백 일부 정리; 곡목 전체, 시각, 출연진, 실제 개최 미확인. 1일 일정 앵커. 합동공연, 합창단 세부 확인 필요. 문예연감 CSV 연번 68142 대조. 지휘·협연은 연감 기재, 실제 출연 미확인. 광주시립합창단 및 일본 아세아 음악교육문화교류회 합창단 참여, 지휘자 2인 원문 표기."
+        },
+        "ensemble_source": {
+          "kind": "url",
+          "source_id": "src-000219"
         }
       }
     }
@@ -27,15 +31,27 @@
       "title": "광주시향 광주시립교향악단-합창단 합동공연 한-일 우호교류연주회 베토벤 제9번 합창",
       "genre": "music",
       "ensemble_ids": [
-        "gso"
+        "gso",
+        "gwangju-choir"
       ],
       "work_ids": [],
       "venue": "광주문화예술회관 대극장",
       "venue_ids": [
         "gwangju-arts-center-grand"
       ],
-      "conductor": null,
-      "soloists": null,
+      "conductor": "금노상, 미즈노노부아끼",
+      "soloists": [
+        {
+          "name": "아베요 우꼬",
+          "role": "소프라노",
+          "status": "announced"
+        },
+        {
+          "name": "고모리미 사씨",
+          "role": "피아노",
+          "status": "announced"
+        }
+      ],
       "performance_status": "historical_schedule_unverified",
       "citation_id": "cite-001"
     }

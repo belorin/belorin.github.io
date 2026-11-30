@@ -15,7 +15,11 @@
         },
         "documentation_note": {
           "kind": "literal",
-          "value": "공공데이터 CSV 헤더 제외 0기준 행 2817. 주최 또는 제목으로 광주시향 관련 공연 식별. 제목의 단체명·공백 일부 정리; 곡목 전체, 시각, 출연진, 실제 개최 미확인. 1일 일정 앵커."
+          "value": "공공데이터 CSV 헤더 제외 0기준 행 2817. 주최 또는 제목으로 광주시향 관련 공연 식별. 제목의 단체명·공백 일부 정리; 곡목 전체, 시각, 출연진, 실제 개최 미확인. 1일 일정 앵커. 문예연감 CSV 연번 40680 대조. 지휘·협연 및 부분 곡목은 연감 기재, 실제 출연 미확인. 지휘 원문 임홍규(임흥규와 동일인 미확인). 살리에리 플루트와 오보에 협주곡, 드보르자크 교향곡 8번."
+        },
+        "ensemble_source": {
+          "kind": "url",
+          "source_id": "src-000219"
         }
       }
     }
@@ -34,8 +38,14 @@
       "venue_ids": [
         "gwangju-arts-center-grand"
       ],
-      "conductor": null,
-      "soloists": null,
+      "conductor": "임홍규",
+      "soloists": [
+        {
+          "name": "이현경",
+          "role": "플루트",
+          "status": "announced"
+        }
+      ],
       "performance_status": "historical_schedule_unverified",
       "citation_id": "cite-001",
       "series": "정기연주회",

@@ -1,0 +1,67 @@
+{
+  "id": "gso-yearbook-13445",
+  "kind": "standalone",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000219"
+        },
+        "venue_source": {
+          "kind": "url",
+          "source_id": "src-000219"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "문예연감 CSV 연번 13445. 편성·인명은 연감 기재 기준, 실제 출연·공연 시각 미확인. 인천상륙작전 50주년 기념."
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "id": "gso-yearbook-13445",
+      "date": "2000-09-19",
+      "title": "광주시향 초청 연주회 — 평화의 음악회",
+      "genre": "music",
+      "ensemble_ids": [
+        "gso"
+      ],
+      "work_ids": [],
+      "venue": "인천종합문예회관 대공연장",
+      "venue_ids": [],
+      "conductor": "김용윤",
+      "soloists": [
+        {
+          "name": "박미애",
+          "role": "소프라노",
+          "status": "announced"
+        },
+        {
+          "name": "최은정",
+          "role": "플루트",
+          "status": "announced"
+        },
+        {
+          "name": "박은선",
+          "role": "오보에",
+          "status": "announced"
+        },
+        {
+          "name": "이영헌",
+          "role": "바순",
+          "status": "announced"
+        },
+        {
+          "name": "안성환",
+          "role": "호른",
+          "status": "announced"
+        }
+      ],
+      "performance_status": "historical_schedule_unverified",
+      "citation_id": "cite-001"
+    }
+  ]
+}

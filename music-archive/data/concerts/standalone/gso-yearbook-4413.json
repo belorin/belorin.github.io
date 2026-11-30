@@ -1,0 +1,51 @@
+{
+  "id": "gso-yearbook-4413",
+  "kind": "standalone",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000219"
+        },
+        "venue_source": {
+          "kind": "url",
+          "source_id": "src-000219"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "문예연감 CSV 연번 4413. 편성·인명은 연감 기재 기준, 실제 출연·공연 시각 미확인. "
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "id": "gso-yearbook-4413",
+      "date": "1999-06-12",
+      "title": "광주시향 제170회 정기연주회",
+      "genre": "music",
+      "ensemble_ids": [
+        "gso"
+      ],
+      "work_ids": [],
+      "venue": "광주문화예술회관 대극장",
+      "venue_ids": [
+        "gwangju-arts-center-grand"
+      ],
+      "conductor": "금노상",
+      "soloists": [
+        {
+          "name": "박영민",
+          "role": "피아노",
+          "status": "announced"
+        }
+      ],
+      "performance_status": "historical_schedule_unverified",
+      "citation_id": "cite-001",
+      "series": "정기연주회",
+      "series_number": "제170회"
+    }
+  ]
+}

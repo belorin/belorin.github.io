@@ -1,0 +1,48 @@
+{
+  "id": "gso-yearbook-40654",
+  "kind": "standalone",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000219"
+        },
+        "venue_source": {
+          "kind": "url",
+          "source_id": "src-000219"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "문예연감 CSV 연번 40654. 편성·인명은 연감 기재 기준, 실제 출연·공연 시각 미확인. 박준상 아리랑 변주곡, 멘델스존 바이올린 협주곡 E단조, 프랑크 교향곡 D단조. 관객 989명(연감)."
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "id": "gso-yearbook-40654",
+      "date": "2003-03-27",
+      "title": "광주시향 교향악축제",
+      "genre": "music",
+      "ensemble_ids": [
+        "gso"
+      ],
+      "work_ids": [],
+      "venue": "서울 예술의전당 콘서트홀",
+      "venue_ids": [],
+      "conductor": "김용윤",
+      "soloists": [
+        {
+          "name": "이경선",
+          "role": "바이올린",
+          "status": "announced"
+        }
+      ],
+      "performance_status": "historical_schedule_unverified",
+      "citation_id": "cite-001",
+      "series": "교향악축제"
+    }
+  ]
+}

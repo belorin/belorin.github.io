@@ -15,7 +15,11 @@
         },
         "documentation_note": {
           "kind": "literal",
-          "value": "공공데이터 CSV 헤더 제외 0기준 행 2762. 주최 또는 제목으로 광주시향 관련 공연 식별. 제목의 단체명·공백 일부 정리; 곡목 전체, 시각, 출연진, 실제 개최 미확인. 1일 일정 앵커."
+          "value": "공공데이터 CSV 헤더 제외 0기준 행 2762. 주최 또는 제목으로 광주시향 관련 공연 식별. 제목의 단체명·공백 일부 정리; 곡목 전체, 시각, 출연진, 실제 개최 미확인. 1일 일정 앵커. 문예연감 CSV 연번 40568 대조. 지휘·협연 및 부분 곡목은 연감 기재, 실제 출연 미확인. 요한 슈트라우스 봄의 소리, 안넨 폴카, 트리치 트라치 폴카, 비엔나 왈츠와 폴카, 행운 열차, 오 솔레미오, 로시니 라 단자, 베르디 축배의 노래, 비제 하바네라, 사라사테 치고이너바이젠. 일부 역할 원문 묶음 표기."
+        },
+        "ensemble_source": {
+          "kind": "url",
+          "source_id": "src-000219"
         }
       }
     }
@@ -34,8 +38,49 @@
       "venue_ids": [
         "gwangju-arts-center-grand"
       ],
-      "conductor": null,
-      "soloists": null,
+      "conductor": "김용윤",
+      "soloists": [
+        {
+          "name": "박미애",
+          "role": "협연",
+          "status": "announced"
+        },
+        {
+          "name": "안수경",
+          "role": "소프라노",
+          "status": "announced"
+        },
+        {
+          "name": "김학남",
+          "role": "메조소프라노",
+          "status": "announced"
+        },
+        {
+          "name": "김상곤",
+          "role": "협연",
+          "status": "announced"
+        },
+        {
+          "name": "김남두",
+          "role": "테너",
+          "status": "announced"
+        },
+        {
+          "name": "김동규",
+          "role": "협연",
+          "status": "announced"
+        },
+        {
+          "name": "최덕식",
+          "role": "바리톤",
+          "status": "announced"
+        },
+        {
+          "name": "김영기",
+          "role": "협연",
+          "status": "announced"
+        }
+      ],
       "performance_status": "historical_schedule_unverified",
       "citation_id": "cite-001"
     }

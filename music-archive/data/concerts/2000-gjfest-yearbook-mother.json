@@ -1,0 +1,49 @@
+{
+  "id": "2000-gjfest-yearbook-mother",
+  "kind": "production",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000219"
+        },
+        "venue_source": {
+          "kind": "url",
+          "source_id": "src-000219"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "문예연감 CSV 연번 17839. 작·연출 열의 두 이름을 해당 순서로 해석, 실제 개최/출연 미확인. 단체 원문 드라마스튜디오 백제, 공동 주체 관계 별도 검증."
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "id": "2000-gjfest-yearbook-mother-1",
+      "date": "2000-04-14",
+      "title": "어머니",
+      "genre": "theatre",
+      "production_id": "2000-gjfest-yearbook-mother",
+      "session_number": 1,
+      "ensemble_ids": [
+        "theatre-drama-studio",
+        "theatre-baekje-gwangju"
+      ],
+      "work_ids": [
+        "2000-gjfest-yearbook-mother-work"
+      ],
+      "venue": "광주문화예술회관 소극장",
+      "venue_ids": [
+        "gwangju-arts-center-small"
+      ],
+      "conductor": null,
+      "soloists": null,
+      "series_number": "제14회 광주연극제",
+      "performance_status": "historical_schedule_unverified",
+      "citation_id": "cite-001"
+    }
+  ]
+}

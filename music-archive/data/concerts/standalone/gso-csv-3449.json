@@ -15,7 +15,11 @@
         },
         "documentation_note": {
           "kind": "literal",
-          "value": "공공데이터 CSV 헤더 제외 0기준 행 3449. 주최 또는 제목으로 광주시향 관련 공연 식별. 제목의 단체명·공백 일부 정리; 곡목 전체, 시각, 출연진, 실제 개최 미확인. 1일 일정 앵커."
+          "value": "공공데이터 CSV 헤더 제외 0기준 행 3449. 주최 또는 제목으로 광주시향 관련 공연 식별. 제목의 단체명·공백 일부 정리; 곡목 전체, 시각, 출연진, 실제 개최 미확인. 1일 일정 앵커. 문예연감 CSV 연번 57709 대조. 지휘·협연 및 부분 곡목은 연감 기재, 실제 출연 미확인. 청산에 살리라, 베르디 맥베드, 모차르트 마술피리, 레온카발로 팔리아치, 들리브 라크메, 푸치니 토스카·라보엠, 베르디 운명의 힘 발췌 등."
+        },
+        "ensemble_source": {
+          "kind": "url",
+          "source_id": "src-000219"
         }
       }
     }
@@ -34,8 +38,74 @@
       "venue_ids": [
         "gwangju-arts-center-grand"
       ],
-      "conductor": null,
-      "soloists": null,
+      "conductor": "임흥규",
+      "soloists": [
+        {
+          "name": "민숙연",
+          "role": "소프라노",
+          "status": "announced"
+        },
+        {
+          "name": "고혜영",
+          "role": "소프라노",
+          "status": "announced"
+        },
+        {
+          "name": "김진희",
+          "role": "소프라노",
+          "status": "announced"
+        },
+        {
+          "name": "정은서",
+          "role": "메조소프라노",
+          "status": "announced"
+        },
+        {
+          "name": "김호태",
+          "role": "테너",
+          "status": "announced"
+        },
+        {
+          "name": "김창환",
+          "role": "테너",
+          "status": "announced"
+        },
+        {
+          "name": "오윤형",
+          "role": "테너",
+          "status": "announced"
+        },
+        {
+          "name": "조효종",
+          "role": "테너",
+          "status": "announced"
+        },
+        {
+          "name": "김범진",
+          "role": "바리톤",
+          "status": "announced"
+        },
+        {
+          "name": "윤영덕",
+          "role": "바리톤",
+          "status": "announced"
+        },
+        {
+          "name": "홍성진",
+          "role": "바리톤",
+          "status": "announced"
+        },
+        {
+          "name": "이영",
+          "role": "바리톤",
+          "status": "announced"
+        },
+        {
+          "name": "이형기",
+          "role": "바리톤",
+          "status": "announced"
+        }
+      ],
       "performance_status": "historical_schedule_unverified",
       "citation_id": "cite-001"
     }

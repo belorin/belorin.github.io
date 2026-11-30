@@ -1,0 +1,52 @@
+{
+  "id": "gso-yearbook-34232",
+  "kind": "standalone",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000219"
+        },
+        "venue_source": {
+          "kind": "url",
+          "source_id": "src-000219"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "문예연감 CSV 연번 34232. 편성·인명은 연감 기재 기준, 실제 출연·공연 시각 미확인. 클라크 고전음악 모음, 미스 사이공 주제가 등."
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "id": "gso-yearbook-34232",
+      "date": "2002-06-07",
+      "title": "광주시향 한여름밤의 음악회",
+      "genre": "music",
+      "ensemble_ids": [
+        "gso"
+      ],
+      "work_ids": [],
+      "venue": "광주 상무지구 2002 광주프라자",
+      "venue_ids": [],
+      "conductor": "임흥규",
+      "soloists": [
+        {
+          "name": "윤원중",
+          "role": "바리톤",
+          "status": "announced"
+        },
+        {
+          "name": "유형민",
+          "role": "소프라노",
+          "status": "announced"
+        }
+      ],
+      "performance_status": "historical_schedule_unverified",
+      "citation_id": "cite-001"
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "id": "gso-yearbook-34060",
+  "kind": "standalone",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000219"
+        },
+        "venue_source": {
+          "kind": "url",
+          "source_id": "src-000219"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "문예연감 CSV 연번 34060. 편성·인명은 연감 기재 기준, 실제 출연·공연 시각 미확인. 국립합창단 참여. 베토벤 피아노 협주곡 5번, 베르디 일 트로바토레 발췌."
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "id": "gso-yearbook-34060",
+      "date": "2002-02-08",
+      "title": "광주시향 서혜경과 뉴욕 메트로폴리탄 주역가수 초청 세계평화음악회",
+      "genre": "music",
+      "ensemble_ids": [
+        "gso"
+      ],
+      "work_ids": [],
+      "venue": "광주문화예술회관 대극장",
+      "venue_ids": [
+        "gwangju-arts-center-grand"
+      ],
+      "conductor": "박동명",
+      "soloists": [
+        {
+          "name": "엘리자베스 바이른",
+          "role": "소프라노",
+          "status": "announced"
+        },
+        {
+          "name": "주디스 엔젤",
+          "role": "메조소프라노",
+          "status": "announced"
+        },
+        {
+          "name": "라울 멜로",
+          "role": "테너",
+          "status": "announced"
+        },
+        {
+          "name": "리차드 젤러",
+          "role": "바리톤",
+          "status": "announced"
+        },
+        {
+          "name": "서혜경",
+          "role": "피아노",
+          "status": "announced"
+        }
+      ],
+      "performance_status": "historical_schedule_unverified",
+      "citation_id": "cite-001"
+    }
+  ]
+}

@@ -15,7 +15,11 @@
         },
         "documentation_note": {
           "kind": "literal",
-          "value": "공공데이터 CSV 헤더 제외 0기준 행 1889. 주최 또는 제목으로 광주시향 관련 공연 식별. 제목의 단체명·공백 일부 정리; 곡목 전체, 시각, 출연진, 실제 개최 미확인. 1일 일정 앵커."
+          "value": "공공데이터 CSV 헤더 제외 0기준 행 1889. 주최 또는 제목으로 광주시향 관련 공연 식별. 제목의 단체명·공백 일부 정리; 곡목 전체, 시각, 출연진, 실제 개최 미확인. 1일 일정 앵커. 문예연감 CSV 연번 13211과 날짜·공연명·단체 대조. 지휘·협연은 연감 기재, 실제 출연 미확인. "
+        },
+        "ensemble_source": {
+          "kind": "url",
+          "source_id": "src-000219"
         }
       }
     }
@@ -35,7 +39,28 @@
         "gwangju-arts-center-small"
       ],
       "conductor": null,
-      "soloists": null,
+      "soloists": [
+        {
+          "name": "주상은",
+          "role": "바이올린",
+          "status": "announced"
+        },
+        {
+          "name": "조지연",
+          "role": "피아노",
+          "status": "announced"
+        },
+        {
+          "name": "하종수",
+          "role": "협연",
+          "status": "announced"
+        },
+        {
+          "name": "추한솔",
+          "role": "플루트",
+          "status": "announced"
+        }
+      ],
       "performance_status": "historical_schedule_unverified",
       "citation_id": "cite-001",
       "series": "청소년·협주곡"

@@ -1,0 +1,64 @@
+{
+  "id": "gso-yearbook-4773",
+  "kind": "standalone",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000219"
+        },
+        "venue_source": {
+          "kind": "url",
+          "source_id": "src-000219"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "문예연감 CSV 연번 4773. 편성·인명은 연감 기재 기준, 실제 출연·공연 시각 미확인. 합창지휘 김동현."
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "id": "gso-yearbook-4773",
+      "date": "1999-12-31",
+      "title": "광주시향 새천년맞이 기념연주회",
+      "genre": "music",
+      "ensemble_ids": [
+        "gso"
+      ],
+      "work_ids": [],
+      "venue": "광주문화예술회관 대극장",
+      "venue_ids": [
+        "gwangju-arts-center-grand"
+      ],
+      "conductor": "김용윤",
+      "soloists": [
+        {
+          "name": "박계",
+          "role": "소프라노",
+          "status": "announced"
+        },
+        {
+          "name": "강양은",
+          "role": "알토",
+          "status": "announced"
+        },
+        {
+          "name": "김백호",
+          "role": "테너",
+          "status": "announced"
+        },
+        {
+          "name": "최덕식",
+          "role": "바리톤",
+          "status": "announced"
+        }
+      ],
+      "performance_status": "historical_schedule_unverified",
+      "citation_id": "cite-001"
+    }
+  ]
+}

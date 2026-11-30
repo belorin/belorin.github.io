@@ -1233,6 +1233,11 @@
       "id": "theatre-millennium-japan",
       "name": "극단 천년왕국(일본)",
       "type": "theatre"
+    },
+    {
+      "id": "theatre-baekje-gwangju",
+      "name": "극단 백제",
+      "type": "theatre"
     }
   ],
   "concerts": {
@@ -3650,7 +3655,7 @@
     {
       "id": "2006-gjfest-persona-work",
       "title": "페르조나",
-      "author": null,
+      "author": "원광연",
       "composer": null,
       "genre": "theatre"
     },
@@ -3755,14 +3760,14 @@
     {
       "id": "theatre-usurpation",
       "title": "찬탈",
-      "author": null,
+      "author": "이희준",
       "composer": null,
       "genre": "theatre"
     },
     {
       "id": "theatre-fallen-petals",
       "title": "꽃잎져서 피",
-      "author": null,
+      "author": "오태영",
       "composer": null,
       "genre": "theatre"
     },
@@ -3860,35 +3865,35 @@
     {
       "id": "1999-gjfest-csv-bicycle-work",
       "title": "자전거",
-      "author": null,
+      "author": "오태석",
       "composer": null,
       "genre": "theatre"
     },
     {
       "id": "1999-gjfest-csv-long-ago-work",
       "title": "옛날옛날 옛적에 훠이훠이",
-      "author": null,
+      "author": "최인훈",
       "composer": null,
       "genre": "theatre"
     },
     {
       "id": "2002-gjfest-csv-live-again-work",
       "title": "사네 또 사네",
-      "author": null,
+      "author": "양태훈",
       "composer": null,
       "genre": "theatre"
     },
     {
       "id": "2002-gjfest-csv-adada-work",
       "title": "아다다, 그 순백의 이름이여",
-      "author": null,
+      "author": "오성환",
       "composer": null,
       "genre": "theatre"
     },
     {
       "id": "2002-gjfest-csv-flower-cart-work",
       "title": "꽃마차는 달려간다",
-      "author": null,
+      "author": "김태수",
       "composer": null,
       "genre": "theatre"
     },
@@ -3923,14 +3928,14 @@
     {
       "id": "2005-gjfest-csv-nursing-home-work",
       "title": "양로원 탈출기",
-      "author": null,
+      "author": "원광연",
       "composer": null,
       "genre": "theatre"
     },
     {
       "id": "2005-gjfest-csv-snake-work",
       "title": "꽃뱀이 나더러 다리를 감아보자 하여",
-      "author": null,
+      "author": "조광화",
       "composer": null,
       "genre": "theatre"
     },
@@ -4283,6 +4288,69 @@
       "author": null,
       "composer": null,
       "genre": "theatre"
+    },
+    {
+      "id": "1999-gjfest-yearbook-promise-work",
+      "title": "약속",
+      "author": "박혜일",
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "1999-gjfest-yearbook-song-work",
+      "title": "이런 노래",
+      "author": "정복근",
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "1999-gjfest-yearbook-moonflower-work",
+      "title": "달맞이꽃",
+      "author": "김병종",
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "2000-gjfest-yearbook-sky-groom-work",
+      "title": "하늘신랑 땅각시",
+      "author": "최인석",
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "2000-gjfest-yearbook-brilliant-sorrow-work",
+      "title": "찬란한 슬픔",
+      "author": "노경식",
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "2000-gjfest-yearbook-mother-work",
+      "title": "어머니",
+      "author": "이윤택",
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "2001-gjfest-yearbook-bibimbap-work",
+      "title": "비빔밥",
+      "author": "김영학",
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "2004-gjfest-yearbook-mother-song-work",
+      "title": "어미의 노래",
+      "author": "김성수",
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "2004-gjfest-yearbook-linked-fate-work",
+      "title": "이어진 운명사",
+      "author": "최영화",
+      "composer": null,
+      "genre": "theatre"
     }
   ],
   "roster_ids": [
@@ -4522,7 +4590,31 @@
     "1996-national-old-comedian",
     "1996-national-darkness-cheongnyeon",
     "1996-national-wind",
-    "2012-national-sea-fog"
+    "2012-national-sea-fog",
+    "1999-gjfest-yearbook-promise",
+    "1999-gjfest-yearbook-song",
+    "1999-gjfest-yearbook-moonflower",
+    "2000-gjfest-yearbook-sky-groom",
+    "2000-gjfest-yearbook-brilliant-sorrow",
+    "2000-gjfest-yearbook-mother",
+    "2000-gjfest-yearbook-usurpation",
+    "2001-gjfest-yearbook-bibimbap",
+    "2001-gjfest-yearbook-fallen-petals",
+    "2001-gjfest-yearbook-snake",
+    "2001-gjfest-yearbook-awkward",
+    "2004-gjfest-yearbook-mother-song",
+    "2004-gjfest-yearbook-linked-fate",
+    "1999-gjfest-csv-bicycle",
+    "1999-gjfest-csv-long-ago",
+    "2002-gjfest-csv-live-again",
+    "2002-gjfest-csv-adada",
+    "2002-gjfest-csv-flower-cart",
+    "2002-gjfest-csv-flesh-bone",
+    "2005-gjfest-csv-nursing-home",
+    "2005-gjfest-csv-xian",
+    "2005-gjfest-csv-snake",
+    "2006-gjfest-29",
+    "2006-gjfest-persona"
   ],
   "career_events": [
     {
