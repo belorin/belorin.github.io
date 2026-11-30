@@ -1,0 +1,142 @@
+{
+  "version": 1,
+  "method": "수동 검토된 조사 대상 묶음. registered는 일정/편성의 정본 등록을 뜻할 뿐 조사 완료 또는 실제 출연 확정이 아니다. 원본 entry ID 및 순서 유지. 다른 제작/회차는 합치지 않는다.",
+  "cases": [
+    {
+      "id": "2019-three-sisters",
+      "refs": [
+        "2026-11-29-hamlet-backfill-04:lead:0"
+      ],
+      "status": "registered",
+      "production_ids": [
+        "2019-11-three-sisters"
+      ],
+      "remaining": "기존 공식 명부 및 19:30 시각 확인. 날짜별 추가 회차와 미등장 약력 후보는 별도 검증."
+    },
+    {
+      "id": "2021-home",
+      "refs": [
+        "2026-11-29-hamlet-backfill-02:lead:1"
+      ],
+      "status": "registered",
+      "production_ids": [
+        "2021-11-home"
+      ],
+      "remaining": "후속 정본 등록 확인. 정확한 전체 회차 및 개별 출연은 원본 근거 범위 유지."
+    },
+    {
+      "id": "2024-trees",
+      "refs": [
+        "2026-11-29-theatre-backfill-05:lead:0"
+      ],
+      "status": "registered",
+      "production_ids": [
+        "2024-08-trees"
+      ],
+      "remaining": "후속 일정·부분 명부 등록. 미확보 전체 명부 및 개별 시각 조사."
+    },
+    {
+      "id": "2015-trees",
+      "refs": [
+        "2026-11-29-theatre-backfill-05:lead:1"
+      ],
+      "status": "registered",
+      "production_ids": [
+        "2015-07-trees"
+      ],
+      "remaining": "후속 정본 등록. 2024년 동명작과 별도, 전체 명부·동일인 미확정."
+    },
+    {
+      "id": "2019-moonlight",
+      "refs": [
+        "2026-11-29-theatre-backfill-12:lead:0"
+      ],
+      "status": "registered",
+      "production_ids": [
+        "2019-04-moonlight"
+      ],
+      "remaining": "후속 일정·명부 근거 참조. 실제 개별 출연은 별도 검증."
+    },
+    {
+      "id": "2014-jeonwoochi",
+      "refs": [
+        "2026-11-29-theatre-backfill-17:lead:0"
+      ],
+      "status": "registered",
+      "production_ids": [
+        "2014-07-jeonwoochi-hongryeon"
+      ],
+      "remaining": "후속 제작 일정 등록. 명부·직능과 정확한 회차 범위는 별도 확인."
+    },
+    {
+      "id": "2015-smallfest-program",
+      "refs": [
+        "2026-11-29-small-theatre-festival-03:lead:1"
+      ],
+      "status": "registered",
+      "production_ids": [
+        "2015-smallfest-dragon",
+        "2015-smallfest-wings",
+        "2015-smallfest-swan-song",
+        "2015-smallfest-island",
+        "2015-smallfest-meal-friend",
+        "2015-smallfest-family-birth"
+      ],
+      "remaining": "후속 사용자 포스터로 6작품·23회 편성 확보. 이전 평일 시각은 정정됨. 개별 명부 확보는 별도."
+    },
+    {
+      "id": "2013-smallfest",
+      "refs": [
+        "2026-11-29-small-theatre-festival-05:lead:1",
+        "2026-11-29-gcf-report-2013-01:lead:9"
+      ],
+      "status": "open",
+      "remaining": "동일 2013 백서 지원내역. 편성·날짜·명부 미확보; 같은 백서만 재검색하지 말고 포스터·당시 기사·인쇄 자료 탐색."
+    },
+    {
+      "id": "2016-gjfest-soonae",
+      "refs": [
+        "2026-11-30-actor-backtrack-01:lead:1",
+        "2026-11-30-gwangju-theatre-festival-05:lead:0"
+      ],
+      "status": "open",
+      "remaining": "호남대 학과 연혁의 동일 지역 참가 기록. 정확한 일자·등록극단·명부 필요. 거창 대학극제 및 2022 제작과 분리."
+    },
+    {
+      "id": "2023-gjfest-120km",
+      "refs": [
+        "2026-11-30-gwangju-theatre-festival-02:lead:9",
+        "2026-11-30-gwangju-theatre-festival-05:lead:4"
+      ],
+      "status": "open",
+      "remaining": "극작 박지수(박이수)·극단 청춘 참가 확보. 지역 개별일·배역·제작진 미확인."
+    },
+    {
+      "id": "2016-gjfest-gyeongjong",
+      "refs": [
+        "2026-11-30-gwangju-theatre-festival-03:lead:3",
+        "2026-11-30-gwangju-theatre-festival-06:lead:1",
+        "2026-11-30-gwangju-theatre-festival-07:lead:0"
+      ],
+      "status": "open",
+      "remaining": "지역 관람기, 조명 약력, 수상·본선 진출 근거를 한 조사 대상으로 연결. 지역 날짜·전체 명부와 전국 본선 날짜·명부는 별개. 약력 회차 번호 상충 유지."
+    },
+    {
+      "id": "2015-gjfest-naite",
+      "refs": [
+        "2026-11-30-gwangju-theatre-festival-02:lead:7",
+        "2026-11-30-gwangju-theatre-festival-07:lead:2"
+      ],
+      "status": "open",
+      "remaining": "같은 지역 경연 기간 및 시민 나이테 선정 근거. 개별 날짜·다른 참가작 미확인. 울산 전국 본선 별도."
+    },
+    {
+      "id": "canflower-profile",
+      "refs": [
+        "2026-11-30-gwangju-theatre-festival-03:lead:1"
+      ],
+      "status": "open",
+      "remaining": "8차에서 2006 광주연극제 깡통꽃 제작과 부분 명부 확보(2006-gjfest-canflower). 강원미 약력의 슬기 역이 그 제작인지 미확인; 별도 제작 가능성을 남기고 기존 명부와 대조."
+    }
+  ]
+}

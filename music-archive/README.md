@@ -133,3 +133,9 @@ catalog-loader.mjs와 catalog-fs.mjs는 기존 in-memory catalog를 복원한다
 - 기준: 380357344f722ce7256ca902116f74d029e6b57d, 데이터 이동 전용 커밋 [2aa2fff](https://github.com/belorin/belorin.github.io/commit/2aa2fff7cfc7ea06a9393207f548489a3fcbf4f1). 그 이전 회차별 수정 이력은 catalog.json의 Git 기록에서 찾는다.
 - 688회차, 제작 385개 및 독립 회차 31개, 자료 179개, 인용 418개. 828,907→147,433 bytes. 기존 회차 순서·누락/null·출처 및 판정 보존. 명부/제작진/작품/단체/장소/역추적 원본은 그대로.
 - SQLite 비교에서 기존 논리 테이블의 수량을 동일하게 유지하되 물리 파일을 담는 source_document는 파일 분리로 증가한다. 원본 파일과 관계형 데이터를 함께 보존하며 이후 서버 전환 때 자료·인용의 독립 SQL 모델을 설계한다.
+
+## 역추적 조사 현황 통합 (v0.8 보완)
+
+원본 조사 회차·entry ID·링크를 삭제하거나 합치지 않는다. data/reverse-review.json에는 사람이/AI가 원자료를 대조해 확인한 동일 조사 대상의 entry ID 묶음과 남은 과제만 기록한다. registered는 일정/편성이 정본에 반영됐다는 뜻이며 모든 명부·실제 출연이 확인된 것은 아니다. open은 동일 조사 대상으로 묶었으나 미해결, unreviewed는 아직 별도 검토되지 않은 기존 후보다. 다른 연도·제작·지역/전국 대회를 제목만으로 합치지 않는다.
+
+[역추적 통합 색인](https://belorin.github.io/music-archive/data/reverse-review.view.json)은 배포 시 자동 생성된다. 기존 제작 ID로 조사 결과를 통합하고 동일 내용·링크는 한 번만 집계하되 원본 entry ID와 링크 ordinal을 모두 참조한다. 같은 제작의 다른 근거·판정은 그대로 남긴다. 새 조사 전 통합 색인에서 제작 ID·작품·인명과 lead 상태를 확인하고 해당 원본만 읽는다. 이미 등록된 후보는 남은 과제만 조사한다. 새 조사로 기존 후보가 해결되면 review에 근거 entry ID와 실제 정본 production_id를 연결한다. CI는 모든 원본 entry 및 링크의 참조 수와 대상 제작의 존재를 검사한다. 검색 색인은 파생물이며 배포 시점과 최신 main 차이를 고려한다.
