@@ -1,13 +1,14 @@
 """Rebuild a read-only analysis copy of the JSON archive into a new SQLite file."""
 import hashlib, json, os, sqlite3, sys
 from pathlib import Path
+from catalog_loader import load_catalog
 root = Path(__file__).resolve().parent / "data"
 def load(p): return json.loads((root / p).read_text(encoding="utf-8"))
 def main():
     if len(sys.argv) != 2: raise SystemExit("Usage: export_sqlite.py OUTPUT.sqlite")
     out = Path(sys.argv[1])
     if out.exists(): raise SystemExit("Refusing to overwrite an existing database.")
-    c = load("catalog.json")
+    c = load_catalog(root)
     ledger = c.get("profile_reverse_index", {})
     if "manifest" in ledger:
         import re

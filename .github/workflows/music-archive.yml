@@ -24,12 +24,22 @@ jobs:
         with:
           python-version: '3.12'
       - run: node music-archive/validate.mjs
+      - run: node music-archive/test-catalog-loader.mjs
+      - run: node music-archive/build-catalog-view.mjs "$RUNNER_TEMP/archive-view"
       - run: node music-archive/test-identity.mjs
       - run: node music-archive/test-reverse-index.mjs
       - run: node music-archive/test-venues.mjs
       - run: node --check music-archive/venues/app.mjs
       - run: node --check music-archive/theatre/app.mjs
       - run: python3 music-archive/export_sqlite.py "$RUNNER_TEMP/music-archive.sqlite"
+      - name: Compare immutable v0.8 migration baseline
+        if: github.event_name == 'pull_request' && github.event.pull_request.head.ref == 'archive/catalog-v08'
+        run: |
+          git fetch --no-tags origin 380357344f722ce7256ca902116f74d029e6b57d
+          node music-archive/verify-v08-migration.mjs 380357344f722ce7256ca902116f74d029e6b57d
+          git worktree add --detach "$RUNNER_TEMP/archive-before" 380357344f722ce7256ca902116f74d029e6b57d
+          python3 "$RUNNER_TEMP/archive-before/music-archive/export_sqlite.py" "$RUNNER_TEMP/archive-before.sqlite"
+          python3 music-archive/compare_sqlite.py "$RUNNER_TEMP/archive-before.sqlite" "$RUNNER_TEMP/music-archive.sqlite"
       - uses: actions/upload-artifact@v4
         with:
           name: music-archive-sqlite-${{ github.sha }}
