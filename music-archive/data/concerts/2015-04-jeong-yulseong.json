@@ -1,0 +1,48 @@
+{
+  "id": "2015-04-jeong-yulseong",
+  "kind": "production",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "venue_source": {
+          "kind": "url",
+          "source_id": "src-000088"
+        },
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000088"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "광주 100년사 2탄, 공식 https://gjart.gwangju.go.kr/ko/cmd.do?bnum=3205&boper=view&opencode=p05075&pnum= 4/10~12 확인. 6인조 악단 예정, 실명 미확인. 제6회 추정, 직접 번호 미확인."
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "id": "2015-04-jeong-yulseong-1",
+      "date": "2015-04-10",
+      "title": "악대장 정율성",
+      "genre": "theatre",
+      "production_id": "2015-04-jeong-yulseong",
+      "session_number": 1,
+      "ensemble_ids": [
+        "gwangju-city-theatre"
+      ],
+      "work_ids": [
+        "jeong-yulseong"
+      ],
+      "venue": "광주문화예술회관 소극장",
+      "venue_ids": [
+        "gwangju-arts-center-small"
+      ],
+      "conductor": null,
+      "soloists": null,
+      "performance_status": "historical_schedule_unverified",
+      "session_count_unknown": true,
+      "citation_id": "cite-001"
+    }
+  ]
+}

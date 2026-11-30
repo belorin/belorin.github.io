@@ -1,0 +1,49 @@
+{
+  "id": "2018-smallfest-spring-spring",
+  "kind": "production",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "venue_source": {
+          "kind": "url",
+          "source_id": "src-000092"
+        },
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000092"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "7/26~28 기간 앵커. 회차 시각 미확인. 2018-08-01 폐막 취재(https://www.mdilbo.com/detail/ehdc4g/547758) 7/26 첫 회차 직접 관람 확인. 관객 기자 포함 2명. 전체 회차 수 미확인."
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "id": "2018-smallfest-spring-spring-1",
+      "date": "2018-07-26",
+      "title": "봄봄",
+      "genre": "theatre",
+      "production_id": "2018-smallfest-spring-spring",
+      "session_number": 1,
+      "ensemble_ids": [
+        "theatre-dic"
+      ],
+      "work_ids": [
+        "smallfest-spring-spring"
+      ],
+      "venue": "공연일번지",
+      "venue_ids": [
+        "performance-ilbeonji"
+      ],
+      "conductor": null,
+      "soloists": null,
+      "series_number": "제21회 광주소극장축제",
+      "performance_status": "held_reported",
+      "session_count_unknown": true,
+      "citation_id": "cite-001"
+    }
+  ]
+}

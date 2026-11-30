@@ -1,0 +1,71 @@
+{
+  "id": "2022-06-yanglim-reading",
+  "kind": "production",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000052"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "공식 상세와 사용자 제공 홍보물 장소·80분·무료·연령 일치; 시각은 뉴시스 기사(https://www.fnnews.com/news/202206161737273840). 2021·2024 제작과 별도."
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "id": "2022-06-yanglim-reading-1",
+      "date": "2022-06-25",
+      "time": "15:00",
+      "title": "양림 — 낭독공연 1회차",
+      "genre": "theatre",
+      "subgenre": "낭독극",
+      "production_id": "2022-06-yanglim-reading",
+      "session_number": 1,
+      "ensemble_ids": [
+        "gwangju-city-theatre"
+      ],
+      "work_ids": [
+        "yanglim-gwangju"
+      ],
+      "venue": "유·스퀘어 문화관 동산아트홀",
+      "conductor": null,
+      "soloists": null,
+      "performance_status": "historical_schedule_unverified",
+      "duration_minutes": 80,
+      "venue_ids": [
+        "usquare-dongsan"
+      ],
+      "citation_id": "cite-001"
+    },
+    {
+      "id": "2022-06-yanglim-reading-2",
+      "date": "2022-06-25",
+      "time": "19:00",
+      "title": "양림 — 낭독공연 2회차",
+      "genre": "theatre",
+      "subgenre": "낭독극",
+      "production_id": "2022-06-yanglim-reading",
+      "session_number": 2,
+      "ensemble_ids": [
+        "gwangju-city-theatre"
+      ],
+      "work_ids": [
+        "yanglim-gwangju"
+      ],
+      "venue": "유·스퀘어 문화관 동산아트홀",
+      "conductor": null,
+      "soloists": null,
+      "performance_status": "historical_schedule_unverified",
+      "duration_minutes": 80,
+      "venue_ids": [
+        "usquare-dongsan"
+      ],
+      "citation_id": "cite-001"
+    }
+  ]
+}

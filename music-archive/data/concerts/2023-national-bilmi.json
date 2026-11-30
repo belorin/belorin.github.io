@@ -1,0 +1,43 @@
+{
+  "id": "2023-national-bilmi",
+  "kind": "production",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000170"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "최원석 작·박정석 연출, 지역 예선 날짜 불명. 개최지 근거 https://www.scribd.com/document/673734460/ (검색 색인); 회차 미확인."
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "id": "2023-national-bilmi-1",
+      "date": "2023-06-29",
+      "title": "빌미",
+      "genre": "theatre",
+      "production_id": "2023-national-bilmi",
+      "session_number": 1,
+      "ensemble_ids": [
+        "theatre-goodfriends"
+      ],
+      "work_ids": [
+        "2023-bilmi-work"
+      ],
+      "venue": "제주아트센터 대극장",
+      "venue_ids": [],
+      "conductor": null,
+      "soloists": null,
+      "series_number": "제41회 대한민국연극제",
+      "performance_status": "historical_schedule_unverified",
+      "session_count_unknown": true,
+      "citation_id": "cite-001"
+    }
+  ]
+}

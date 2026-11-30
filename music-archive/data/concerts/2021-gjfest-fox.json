@@ -1,0 +1,42 @@
+{
+  "id": "2021-gjfest-fox",
+  "kind": "production",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000163"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "행사 두 공연장 중 개별 장소 미확인."
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "id": "2021-gjfest-fox-1",
+      "date": "2021-03-06",
+      "title": "여우누이",
+      "genre": "theatre",
+      "production_id": "2021-gjfest-fox",
+      "session_number": 1,
+      "ensemble_ids": [
+        "theatre-eolari"
+      ],
+      "work_ids": [
+        "2021-gjfest-fox-work"
+      ],
+      "venue": null,
+      "venue_ids": [],
+      "conductor": null,
+      "soloists": null,
+      "series_number": "제35회 광주연극제",
+      "performance_status": "historical_schedule_unverified",
+      "citation_id": "cite-001"
+    }
+  ]
+}

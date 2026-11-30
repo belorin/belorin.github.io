@@ -1,0 +1,49 @@
+{
+  "id": "2013-gcf-thursday-piastra",
+  "kind": "production",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "venue_source": {
+          "kind": "url",
+          "source_id": "src-000103"
+        },
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000103"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "2013 광주문화재단 백서 PDF 162쪽. 제6회, 단체명/출연자 원문 피아스트라. 백서 총 20회 개최 보고. 개인 출연자는 단체 ID 미생성. 제목은 원문."
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "id": "2013-gcf-thursday-piastra-1",
+      "date": "2013-05-02",
+      "title": "Mozart Healing되다",
+      "genre": "music",
+      "production_id": "2013-gcf-thursday-piastra",
+      "session_number": 1,
+      "ensemble_ids": [
+        "piastra"
+      ],
+      "work_ids": [
+        "2013-gcf-work-thursday-piastra"
+      ],
+      "venue": "빛고을시민문화관 아트스페이스 소공연장",
+      "venue_ids": [
+        "bitgoeul-artspace-small"
+      ],
+      "conductor": null,
+      "soloists": null,
+      "series_number": "2013 목요상설무대",
+      "performance_status": "held_reported",
+      "time": "19:30",
+      "citation_id": "cite-001"
+    }
+  ]
+}

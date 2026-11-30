@@ -1,7 +1,7 @@
 import assert from "node:assert/strict";
-import {readFileSync} from "node:fs";
+import {loadFileCatalog} from "./catalog-fs.mjs";
 import {validateVenues,venueConcerts} from "./venues.mjs";
-const c=JSON.parse(readFileSync(new URL("./data/catalog.json",import.meta.url),"utf8"));
+const c=await loadFileCatalog();
 assert.equal(validateVenues(c).linked+c.concerts.filter(x=>!x.venue_ids.length).length,c.concerts.length);
 const g=venueConcerts(c,"gwangju-arts-center");
 assert(g.some(x=>x.venue==="광주문화예술회관 소극장"));

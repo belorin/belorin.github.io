@@ -1,10 +1,10 @@
-# 광주·전남 공연예술인 아카이브 v0.4
+# 광주·전남 공연예술인 아카이브 v0.8
 
 2026년 프로그램북에서 시작하는 공개 명부 데이터베이스. 기존 위키 원고는 역사적 전사본으로 보존하며, 구조화된 명부의 신규 등록·정정은 이 디렉터리의 JSON을 기준으로 한다. 위키의 서술·해설은 기존 원고 정본을 따른다.
 
 ## 구조와 등록 규칙
 
-- data/catalog.json: 단체, 공연, 작품, 명부 색인, 검증된 인물 ID 레지스트리.
+- data/catalog.json: 단체·작품·장소·명부 색인·검증된 인물 ID 및 정본 공연/자료 manifest 포인터. 실제 회차는 data/concerts/, 근거 자료는 data/sources/에 저장한다(v0.8).
 - data/rosters/<id>.json: 시즌 또는 공연별 단체 명부 1개. 원본 순서대로 개별 등장 기록을 저장한다. record.id는 한번 부여하면 변경하거나 재사용하지 않는다.
 - 하나의 공연에 여러 단체 명부를 연결할 수 있다. 날짜를 모르면 추정 날짜를 입력하지 않는다. 날짜가 확인되면 공연 등록.
 - records의 name, part, role, printed_mark는 원본 전사에 근거한다. role이 null이면 미표기이지 평단원 확정이 아니다. category는 집계용 구분이다.
@@ -105,7 +105,31 @@ python3 music-archive/export_sqlite.py /tmp/music-archive.sqlite
 
 ## 역추적 장부 독립 저장 (v0.7)
 
-- 정본 공연/작품/단체/장소는 catalog.json에 유지. 역추적 장부는 data/reverse-index/index.json과 회차별 data/reverse-index/<batch-id>.json에만 기록한다. catalog의 profile_reverse_index 포인터는 고정이며 batches를 다시 삽입하지 않는다.
+- v0.7 당시 정본 공연/작품/단체/장소는 catalog.json에 유지했으나 v0.8에서는 공연을 독립 저장한다. 역추적 장부는 data/reverse-index/index.json과 회차별 data/reverse-index/<batch-id>.json에만 기록한다. catalog의 profile_reverse_index 포인터는 고정이며 batches를 다시 삽입하지 않는다.
 - 새 회차는 기존 index의 batch_ids 끝에 ID를 추가하고 해당 회차 JSON을 같은 Git 커밋으로 작성한다. 이미 있는 회차 수정은 해당 파일만 변경한다. ID와 배열 순서는 기존 파생 entry ID를 보존하기 위해 변경하지 않는다. 목록 누락·중복·미등록 파일은 CI 오류이다.
 - 일반 공연/장소 화면은 역추적 장부를 불러오지 않는다. 연극 연구실과 검증기, SQLite 내보내기만 복원한다. SQLite의 source_document는 분할된 원본 파일을 모두 보존한다.
-- 2026-11-30 이전 30개 회차의 원본 객체를 내용 및 순서 그대로 분리. 새 조사에는 이 경로를 사용한다. 전체 JSON이 다시 1MiB에 접근하면 SQL 서버 이전 진척을 먼저 확인한다.
+- 2026-11-30 이전 30개 회차의 원본 객체를 내용 및 순서 그대로 분리. 새 조사에는 이 경로를 사용한다. 개정 이력: 당시 1MiB에 재접근하면 SQL 서버 이전을 먼저 확인하기로 했으나, v0.8의 자료·인용·회차 독립 재구성으로 이 방침을 대체했다.
+
+## 자료·인용·회차 정본 독립 (v0.8)
+
+원칙: 근거는 복사하지 않고 참조한다. 세 층의 의미는 다음과 같다.
+
+- **자료(source)**: data/sources/<source-id>.json. 문서의 URL, 유형, 열람일 등 문서 식별 메타데이터. data/sources/index.json의 source_ids 순서에 append. 동일 URL을 기존 레지스트리에서 먼저 확인하고 재사용하며, 다른 URL은 동일 문서라는 별도 근거 없이는 병합하지 않는다. 이관 시 미확인 유형/열람일은 null; URL 변경 및 정정은 기존 ID의 재사용이나 무근거 병합으로 처리하지 않는다. 동일 URL의 내용이 바뀌면 새 인용에서 열람시점·주장·변경 내용을 구별한다.
+- **인용(citation)**: data/concerts/<production-id>.json의 citations 배열에 있는 파일 내 안정 ID(cite-001 등). evidence는 기존 필드(source_url, venue_source, completion_source, time_source, ensemble_source, documentation_note)를 키로 둔다. URL은 {kind:"url",source_id:"src-000001"}, URL과 당시 열람/라벨/주석 등 복합 근거는 {kind:"object",source_id:"src-000001",fields:{...}}(fields에 url 없음), URL 아닌 기존 값과 주석은 {kind:"literal",value:...}. 기존 주석 안의 URL은 원문 동치 보존을 위해 문자열 그대로 유지한다. 이관 시 추측해서 신규 열람일·자료 유형을 넣지 않는다. 새 자료 열람 시점은 해당 인용의 fields.accessed_on 또는 note에 명시한다. 같은 근거와 관찰을 실제 공유하는 회차만 같은 인용 ID를 사용한다. 다른 종류의 근거는 별도 evidence 키를 사용한다. 기존 표현에 없는 복수 자료의 일반적인 주장 모델은 추후 별도 설계 대상으로 남긴다.
+- **회차(concert)**: 제작 파일의 concerts 배열. 기존 ID와 날짜·시각·장소·판정·production_id·session_number를 유지하며 citation_id를 명시한 경우에만 그 인용을 참조한다. citation_id 없는 회차에 제작 전체 근거를 자동 상속하지 않는다. production_id가 없는 기존 회차는 data/concerts/standalone/<concert-id>.json의 단일 회차로 저장하고 제작 ID를 만들지 않는다. 정식 제작 크레딧 data/productions/과 혼동하지 않는다.
+
+### 신규 등록 절차
+
+1. 공개 자료를 확인하고 [자료 URL 검색 색인](https://belorin.github.io/music-archive/data/source-lookup.json)에서 기존 source ID 후보를 찾는다. 최신 main의 sources/index.json과 해당 파일을 대조한다. 신규 자료만 새 ID를 할당하고 index의 끝에 추가한다.
+2. [검색 색인](https://belorin.github.io/music-archive/data/search-index.json)으로 제작·작품·연도·단체·인명 후보와 파일 경로를 찾는다. 이름 일치는 동일인 확정이 아니다. 검색 색인은 배포 시점의 파생본이므로 최신 main의 manifest와 해당 파일을 대조한다. 로컬에서는 node music-archive/build-catalog-view.mjs /tmp/archive-view로 생성한다.
+3. 제작 파일의 기존 회차/인용을 확인하고 새 인용 또는 기존 인용을 명시적으로 가리키는 회차를 추가한다. 기존 사실이 정정되면 기존 concert ID를 보존한다. 자료 파일·제작 파일·manifest 변경은 원자적인 한 커밋으로 저장한다. 새 제작/독립 회차 ID는 data/concerts/index.json의 production_ids/standalone_ids 끝에, 신규 회차 ID는 concert_ids 끝에 추가한다. 이 순서가 기존 전체 회차 배열을 보존한다. 새 기록이 없으면 catalog.json을 수정할 필요가 없다.
+4. 명부·크레딧·역추적 장부는 기존 독립 경로에 작성한다. 신규 명부/크레딧/작품/단체/공연장 등 등록부가 변할 때만 catalog.json을 수정한다. 기존 출연 판정, 동일인 검증, casting_scope와 역추적 구분 원칙을 유지한다.
+5. validate.mjs 및 기존 테스트, test-catalog-loader.mjs, export_sqlite.py를 실행하고 CI를 확인한다. manifest 누락·중복·미등록 파일 및 인용 참조 오류, 회차의 인라인 근거, catalog.concerts 배열의 재삽입은 오류다. ID 목록은 끝에만 추가하며 ID 재사용 금지. 병합 시 동시 수정을 확인하고 충돌 시 새 main을 다시 읽어 재검증한다.
+
+### 읽기 경로와 이관 기록
+
+catalog-loader.mjs와 catalog-fs.mjs는 기존 in-memory catalog를 복원한다. Python catalog_loader.py는 같은 계약을 구현하며 SQLite exporter는 기존 관계형 투영을 유지한다. 브라우저는 배포 단계에서만 생성된 data/catalog.view.json을 우선 사용하여 수백 개 원본 파일 요청을 피한다. 원본 파일이 있는 개발 환경에서는 로더로 복원한다. 합본 및 검색 색인은 Git에 편집 가능한 정본으로 커밋하지 않는다. SQLite는 여전히 검증된 초기 이전/분석 스냅샷이며 서버 쓰기 정본은 아니다.
+
+- 기준: 380357344f722ce7256ca902116f74d029e6b57d, 데이터 이동 전용 커밋 [2aa2fff](https://github.com/belorin/belorin.github.io/commit/2aa2fff7cfc7ea06a9393207f548489a3fcbf4f1). 그 이전 회차별 수정 이력은 catalog.json의 Git 기록에서 찾는다.
+- 688회차, 제작 385개 및 독립 회차 31개, 자료 179개, 인용 418개. 828,907→147,433 bytes. 기존 회차 순서·누락/null·출처 및 판정 보존. 명부/제작진/작품/단체/장소/역추적 원본은 그대로.
+- SQLite 비교에서 기존 논리 테이블의 수량을 동일하게 유지하되 물리 파일을 담는 source_document는 파일 분리로 증가한다. 원본 파일과 관계형 데이터를 함께 보존하며 이후 서버 전환 때 자료·인용의 독립 SQL 모델을 설계한다.

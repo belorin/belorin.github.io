@@ -1,0 +1,49 @@
+{
+  "id": "2018-smallfest-duel",
+  "kind": "production",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "venue_source": {
+          "kind": "url",
+          "source_id": "src-000092"
+        },
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000092"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "7/17~18 기간 앵커. 2018년 7/17~28 축제 전체 무료, 한국연극협회 광주지회 주최·주관. 회차 시각 미확인."
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "id": "2018-smallfest-duel-1",
+      "date": "2018-07-17",
+      "title": "결투",
+      "genre": "theatre",
+      "production_id": "2018-smallfest-duel",
+      "session_number": 1,
+      "ensemble_ids": [
+        "theatre-simin"
+      ],
+      "work_ids": [
+        "smallfest-duel"
+      ],
+      "venue": "씨디아트홀",
+      "venue_ids": [
+        "cd-art-hall"
+      ],
+      "conductor": null,
+      "soloists": null,
+      "series_number": "제21회 광주소극장축제",
+      "performance_status": "historical_schedule_unverified",
+      "session_count_unknown": true,
+      "citation_id": "cite-001"
+    }
+  ]
+}

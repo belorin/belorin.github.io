@@ -1,0 +1,65 @@
+{
+  "id": "2022-dsu-seagull-campus",
+  "kind": "production",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000179"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "동신대 회고. 2022 ACC 시간 속 갈매기와 별도 제작으로 유지."
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "id": "2022-dsu-seagull-campus-1",
+      "date": "2022-06-09",
+      "time": "19:30",
+      "title": "갈매기",
+      "genre": "theatre",
+      "production_id": "2022-dsu-seagull-campus",
+      "session_number": 1,
+      "ensemble_ids": [
+        "dongshin-musical"
+      ],
+      "work_ids": [
+        "2022-dongshin-seagull-work"
+      ],
+      "venue": "동신대학교 해인4관 219호 소극장",
+      "venue_ids": [],
+      "conductor": null,
+      "soloists": null,
+      "series_number": "교내 공연",
+      "performance_status": "historical_schedule_unverified",
+      "citation_id": "cite-001"
+    },
+    {
+      "id": "2022-dsu-seagull-campus-2",
+      "date": "2022-06-10",
+      "time": "19:30",
+      "title": "갈매기",
+      "genre": "theatre",
+      "production_id": "2022-dsu-seagull-campus",
+      "session_number": 2,
+      "ensemble_ids": [
+        "dongshin-musical"
+      ],
+      "work_ids": [
+        "2022-dongshin-seagull-work"
+      ],
+      "venue": "동신대학교 해인4관 219호 소극장",
+      "venue_ids": [],
+      "conductor": null,
+      "soloists": null,
+      "series_number": "교내 공연",
+      "performance_status": "historical_schedule_unverified",
+      "citation_id": "cite-001"
+    }
+  ]
+}

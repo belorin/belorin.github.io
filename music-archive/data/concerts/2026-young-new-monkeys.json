@@ -1,0 +1,49 @@
+{
+  "id": "2026-young-new-monkeys",
+  "kind": "production",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "venue_source": {
+          "kind": "url",
+          "source_id": "src-000147"
+        },
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000147"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "8/21~22 기간 앵커; 밝은밤 주최·주관, 공연시간·개별 회차·배역 미확인."
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "id": "2026-young-new-monkeys-1",
+      "date": "2026-08-21",
+      "title": "쓰리몽키즈: 꿍따리샤바라",
+      "genre": "theatre",
+      "production_id": "2026-young-new-monkeys",
+      "session_number": 1,
+      "ensemble_ids": [
+        "theatre-one-person-studio"
+      ],
+      "work_ids": [
+        "2026-young-new-monkeys-work"
+      ],
+      "venue": "씨어터연바람",
+      "venue_ids": [
+        "theater-yeonbaram"
+      ],
+      "conductor": null,
+      "soloists": null,
+      "performance_status": "historical_schedule_unverified",
+      "series_number": "제2회 광주 청년신작예술제",
+      "session_count_unknown": true,
+      "citation_id": "cite-001"
+    }
+  ]
+}

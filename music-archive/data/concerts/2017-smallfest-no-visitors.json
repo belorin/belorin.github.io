@@ -1,0 +1,49 @@
+{
+  "id": "2017-smallfest-no-visitors",
+  "kind": "production",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "venue_source": {
+          "kind": "url",
+          "source_id": "src-000099"
+        },
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000099"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "KBC 2017-07-07(https://news.ikbc.co.kr/article/view/kbc201707060033) 축제 참가작 및 일요일까지 확인. KOPIS 전재 7/7~9 기간 앵커. 같은 해 9/29~10/1 서울 대학로소극장축제 극단 청춘 버전(https://ham451887.tistory.com/20454) 확인하나 7월 광주와 명부 동일 여부 미확인. 제20회는 연차 추정."
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "id": "2017-smallfest-no-visitors-1",
+      "date": "2017-07-07",
+      "title": "절대사절",
+      "genre": "theatre",
+      "production_id": "2017-smallfest-no-visitors",
+      "session_number": 1,
+      "ensemble_ids": [
+        "theatre-cheongchun"
+      ],
+      "work_ids": [
+        "no-visitors-red"
+      ],
+      "venue": "예술극장 통",
+      "venue_ids": [
+        "art-theater-tong"
+      ],
+      "conductor": null,
+      "soloists": null,
+      "series_number": "광주소극장축제(2017)",
+      "performance_status": "historical_schedule_unverified",
+      "session_count_unknown": true,
+      "citation_id": "cite-001"
+    }
+  ]
+}

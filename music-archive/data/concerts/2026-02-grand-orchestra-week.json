@@ -1,0 +1,51 @@
+{
+  "id": "2026-02-grand-orchestra-week",
+  "kind": "production",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "venue_source": {
+          "kind": "object",
+          "source_id": "src-000149",
+          "fields": {
+            "label": "광주예술의전당 공식 공연 안내",
+            "accessed_on": "2026-11-29"
+          }
+        },
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000149"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "2026 그랜드 오케스트라 위크(2/3~2/6) 중 광주시향 공연만 등록. 외부 초청 악단 명부 제외. 지휘·협연은 공식 행사 홍보 https://www.youtube.com/watch?v=65SkEYNJ4UY 기준. 기관 명부는 제작 참여가 아님."
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "id": "2026-02-03-nr2",
+      "date": "2026-02-03",
+      "time": "19:30",
+      "title": "Nr.2",
+      "series_number": "제403회 정기연주회",
+      "production_id": "2026-02-grand-orchestra-week",
+      "session_number": 1,
+      "ensemble_ids": [
+        "gso"
+      ],
+      "work_ids": [],
+      "venue": "광주예술의전당 대극장",
+      "venue_ids": [
+        "gwangju-arts-center-grand"
+      ],
+      "conductor": "이병욱",
+      "soloists": [
+        "박재홍(피아노)"
+      ],
+      "citation_id": "cite-001"
+    }
+  ]
+}

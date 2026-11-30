@@ -1,0 +1,46 @@
+{
+  "id": "2026-10-31-jazz-on-stage",
+  "kind": "standalone",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000016"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "빅밴드 오케스트라 프로그램북 명단 및 편곡 크레딧. 회차 제목·시간·장소·김용필 협연은 공식 공연 안내에 근거. 실제 출연 및 테너 색소폰 2의 인명 구분 미확인."
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "id": "2026-10-31-jazz-on-stage",
+      "date": "2026-10-31",
+      "time": "19:00",
+      "title": "Jazz On Stage — 박수용 재즈오케스트라 콘서트 with 김용필",
+      "genre": "music",
+      "subgenre": "jazz",
+      "ensemble_ids": [
+        "park-sooyong-jazz-orchestra"
+      ],
+      "work_ids": [],
+      "venue": "서빛마루문화예술회관",
+      "conductor": null,
+      "soloists": [
+        {
+          "name": "김용필",
+          "role": "가수",
+          "status": "announced"
+        }
+      ],
+      "venue_ids": [
+        "seobitmaru"
+      ],
+      "citation_id": "cite-001"
+    }
+  ]
+}

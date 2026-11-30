@@ -1,0 +1,49 @@
+{
+  "id": "2021-smallfest-last-20min",
+  "kind": "production",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "venue_source": {
+          "kind": "url",
+          "source_id": "src-000095"
+        },
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000095"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "10/31~11/2 극단 청춘 2인극 열전 첫 작품(https://mobile.newsis.com/view/NISX20211020_0001620290), 축제 보도에도 명시. 회차 미확인. 뒤의 2인극 세 작품은 축제와 별도."
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "id": "2021-smallfest-last-20min-1",
+      "date": "2021-10-31",
+      "title": "마지막 20분 동안 말하다",
+      "genre": "theatre",
+      "production_id": "2021-smallfest-last-20min",
+      "session_number": 1,
+      "ensemble_ids": [
+        "theatre-cheongchun"
+      ],
+      "work_ids": [
+        "smallfest-last-20min"
+      ],
+      "venue": "예술극장 통",
+      "venue_ids": [
+        "art-theater-tong"
+      ],
+      "conductor": null,
+      "soloists": null,
+      "series_number": "제24회 광주소극장축제",
+      "performance_status": "historical_schedule_unverified",
+      "session_count_unknown": true,
+      "citation_id": "cite-001"
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "id": "suncheon-city-72",
+  "kind": "production",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "venue_source": {
+          "kind": "url",
+          "source_id": "src-000129"
+        },
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000129"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "공식 공지 검색 색인 및 KOPIS 전재 https://tixkorea.com/product/13374; 33명(연출1, 단원12, 외부20); 러닝타임 공지 시간 범위와 KOPIS 160분 차이."
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "id": "suncheon-city-72-1",
+      "date": "2026-06-19",
+      "time": "19:00",
+      "title": "페드르 — 1회차",
+      "genre": "theatre",
+      "production_id": "suncheon-city-72",
+      "session_number": 1,
+      "ensemble_ids": [
+        "suncheon-city-theatre"
+      ],
+      "work_ids": [
+        "suncheon-city-72-work"
+      ],
+      "venue": "순천문화예술회관 대극장",
+      "venue_ids": [
+        "suncheon-culture-grand"
+      ],
+      "conductor": null,
+      "soloists": null,
+      "performance_status": "historical_schedule_unverified",
+      "citation_id": "cite-001"
+    },
+    {
+      "id": "suncheon-city-72-2",
+      "date": "2026-06-20",
+      "time": "15:00",
+      "title": "페드르 — 2회차",
+      "genre": "theatre",
+      "production_id": "suncheon-city-72",
+      "session_number": 2,
+      "ensemble_ids": [
+        "suncheon-city-theatre"
+      ],
+      "work_ids": [
+        "suncheon-city-72-work"
+      ],
+      "venue": "순천문화예술회관 대극장",
+      "venue_ids": [
+        "suncheon-culture-grand"
+      ],
+      "conductor": null,
+      "soloists": null,
+      "performance_status": "historical_schedule_unverified",
+      "citation_id": "cite-001"
+    }
+  ]
+}

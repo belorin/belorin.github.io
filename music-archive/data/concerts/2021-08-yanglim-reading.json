@@ -1,0 +1,69 @@
+{
+  "id": "2021-08-yanglim-reading",
+  "kind": "production",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000053"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "뉴시스 예고 및 공식 공연 영상 검색 결과의 출연 목록. 영상 본문 접근 제한; 회차별 실제 출연 미확인."
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "id": "2021-08-yanglim-reading-1",
+      "date": "2021-08-30",
+      "time": "16:00",
+      "title": "양림 — 낭독공연 1회차",
+      "genre": "theatre",
+      "subgenre": "낭독극",
+      "production_id": "2021-08-yanglim-reading",
+      "session_number": 1,
+      "ensemble_ids": [
+        "gwangju-city-theatre"
+      ],
+      "work_ids": [
+        "yanglim-gwangju"
+      ],
+      "venue": "광주문화예술회관 소극장",
+      "conductor": null,
+      "soloists": null,
+      "performance_status": "historical_schedule_unverified",
+      "venue_ids": [
+        "gwangju-arts-center-small"
+      ],
+      "citation_id": "cite-001"
+    },
+    {
+      "id": "2021-08-yanglim-reading-2",
+      "date": "2021-08-30",
+      "time": "19:30",
+      "title": "양림 — 낭독공연 2회차",
+      "genre": "theatre",
+      "subgenre": "낭독극",
+      "production_id": "2021-08-yanglim-reading",
+      "session_number": 2,
+      "ensemble_ids": [
+        "gwangju-city-theatre"
+      ],
+      "work_ids": [
+        "yanglim-gwangju"
+      ],
+      "venue": "광주문화예술회관 소극장",
+      "conductor": null,
+      "soloists": null,
+      "performance_status": "historical_schedule_unverified",
+      "venue_ids": [
+        "gwangju-arts-center-small"
+      ],
+      "citation_id": "cite-001"
+    }
+  ]
+}

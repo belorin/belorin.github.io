@@ -1,0 +1,49 @@
+{
+  "id": "2021-smallfest-that-guy",
+  "kind": "production",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "venue_source": {
+          "kind": "url",
+          "source_id": "src-000095"
+        },
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000095"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "11/5~6 기간 앵커. 뉴시스는 ‘어느 그날’, 동신대 교수 공연 기록은 ‘어느 그 놈’(https://music.dsu.ac.kr/music/index.php?idx=581&mode=view&pCode=MN2000034). 제목 후자 채택, 상충 보존."
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "id": "2021-smallfest-that-guy-1",
+      "date": "2021-11-05",
+      "title": "어느 그 놈",
+      "genre": "theatre",
+      "production_id": "2021-smallfest-that-guy",
+      "session_number": 1,
+      "ensemble_ids": [
+        "theatre-simin"
+      ],
+      "work_ids": [
+        "smallfest-that-guy"
+      ],
+      "venue": "씨어터연바람",
+      "venue_ids": [
+        "theater-yeonbaram"
+      ],
+      "conductor": null,
+      "soloists": null,
+      "series_number": "제24회 광주소극장축제",
+      "performance_status": "historical_schedule_unverified",
+      "session_count_unknown": true,
+      "citation_id": "cite-001"
+    }
+  ]
+}

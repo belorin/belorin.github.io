@@ -1,0 +1,73 @@
+{
+  "id": "2024-smallfest-jazz",
+  "kind": "production",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "venue_source": {
+          "kind": "url",
+          "source_id": "src-000073"
+        },
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000073"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "공개 편성표의 예정 일정. 실제 개최·개별 출연 미확인."
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "id": "2024-smallfest-jazz-1",
+      "date": "2024-09-29",
+      "title": "Myungwon Kim Group — 1회차",
+      "genre": "music",
+      "production_id": "2024-smallfest-jazz",
+      "session_number": 1,
+      "ensemble_ids": [
+        "yesigong-project"
+      ],
+      "work_ids": [
+        "smallfest-jazz"
+      ],
+      "venue": "광주아트홀",
+      "venue_ids": [
+        "gwangju-art-hall"
+      ],
+      "conductor": null,
+      "soloists": null,
+      "series_number": "제27회 광주소극장축제",
+      "performance_status": "historical_schedule_unverified",
+      "time": "14:00",
+      "citation_id": "cite-001"
+    },
+    {
+      "id": "2024-smallfest-jazz-2",
+      "date": "2024-09-29",
+      "title": "Myungwon Kim Group — 2회차",
+      "genre": "music",
+      "production_id": "2024-smallfest-jazz",
+      "session_number": 2,
+      "ensemble_ids": [
+        "yesigong-project"
+      ],
+      "work_ids": [
+        "smallfest-jazz"
+      ],
+      "venue": "광주아트홀",
+      "venue_ids": [
+        "gwangju-art-hall"
+      ],
+      "conductor": null,
+      "soloists": null,
+      "series_number": "제27회 광주소극장축제",
+      "performance_status": "historical_schedule_unverified",
+      "time": "17:00",
+      "citation_id": "cite-001"
+    }
+  ]
+}

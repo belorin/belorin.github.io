@@ -1,0 +1,45 @@
+{
+  "id": "2022-07-time-seagull",
+  "kind": "production",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000042"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "ACC 예술대학협력프로그램 공식 배우 명부 10명과 배역. 음악팀 및 스태프는 별도 크레딧 후보. 학생 여부와 개별 소속·실제 출연 미확인."
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "id": "2022-07-time-seagull-1",
+      "date": "2022-07-17",
+      "time": "17:00",
+      "title": "시간 속 갈매기",
+      "genre": "theatre",
+      "production_id": "2022-07-time-seagull",
+      "session_number": 1,
+      "ensemble_ids": [
+        "dongshin-musical"
+      ],
+      "work_ids": [
+        "time-seagull"
+      ],
+      "venue": "국립아시아문화전당 예술극장 극장2",
+      "conductor": null,
+      "soloists": null,
+      "duration_minutes": 110,
+      "performance_status": "historical_schedule_unverified",
+      "venue_ids": [
+        "acc-theater-2"
+      ],
+      "citation_id": "cite-001"
+    }
+  ]
+}

@@ -1,8 +1,8 @@
+import {loadBrowserCatalog} from "../catalog-loader.mjs";
 import {venueConcerts,venueCoverage} from "../venues.mjs";
 const $=id=>document.getElementById(id), el=(tag,text)=>{const e=document.createElement(tag);if(text!==undefined)e.textContent=text;return e};
 const link=(url,label)=>{const a=el("a",label);a.href=url;return a};
-const response=await fetch("../data/catalog.json");if(!response.ok)throw Error("catalog "+response.status);
-const c=await response.json(),map=new Map(c.venues.map(v=>[v.id,v]));
+const c=await loadBrowserCatalog(new URL("../data/",import.meta.url)),map=new Map(c.venues.map(v=>[v.id,v]));
 const format=x=>[x.date,x.time,x.title,x.venue||"장소 미확인"].filter(Boolean).join(" · ");
 function item(x){const li=el("li",format(x));const u=x.venue_source?.url||x.source_url;if(u)li.append(" ",link(u,"출처"));return li}
 function render(){

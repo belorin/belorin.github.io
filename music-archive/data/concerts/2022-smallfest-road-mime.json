@@ -1,0 +1,49 @@
+{
+  "id": "2022-smallfest-road-mime",
+  "kind": "production",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "venue_source": {
+          "kind": "url",
+          "source_id": "src-000096"
+        },
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000096"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "서울 교류 마임 유진규."
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "id": "2022-smallfest-road-mime-1",
+      "date": "2022-11-01",
+      "title": "내가 가면 그게 길이지",
+      "genre": "performance",
+      "production_id": "2022-smallfest-road-mime",
+      "session_number": 1,
+      "ensemble_ids": [
+        "yujingyu-mime"
+      ],
+      "work_ids": [
+        "smallfest-road-mime"
+      ],
+      "venue": "씨어터연바람",
+      "venue_ids": [
+        "theater-yeonbaram"
+      ],
+      "conductor": null,
+      "soloists": null,
+      "series_number": "제25회 광주소극장축제",
+      "performance_status": "historical_schedule_unverified",
+      "time": "19:30",
+      "citation_id": "cite-001"
+    }
+  ]
+}

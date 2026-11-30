@@ -1,0 +1,46 @@
+{
+  "id": "2021-dsu-macbeth-acc",
+  "kind": "production",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000177"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "ACC 공식 편성 및 후기 https://www.acc.go.kr/webzine/index.do?article=625 . 출연 명부 28명, 제작 10명, 지도교수 4명. 표기 멕베스."
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "id": "2021-dsu-macbeth-acc-1",
+      "date": "2021-07-17",
+      "time": "19:00",
+      "title": "맥베스",
+      "genre": "theatre",
+      "production_id": "2021-dsu-macbeth-acc",
+      "session_number": 1,
+      "ensemble_ids": [
+        "dongshin-musical"
+      ],
+      "work_ids": [
+        "2021-dongshin-macbeth-work"
+      ],
+      "venue": "국립아시아문화전당 예술극장 극장1",
+      "venue_ids": [
+        "acc-theater-1"
+      ],
+      "conductor": null,
+      "soloists": null,
+      "series_number": "ACC 예술대학협력프로그램",
+      "performance_status": "held_reported",
+      "duration_minutes": 100,
+      "citation_id": "cite-001"
+    }
+  ]
+}

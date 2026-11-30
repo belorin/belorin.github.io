@@ -1,0 +1,48 @@
+{
+  "id": "2026-gaetdol-bap-jeju",
+  "kind": "production",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "venue_source": {
+          "kind": "url",
+          "source_id": "src-000122"
+        },
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000122"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "문화포털 공지, KOPIS PF306192 일부 명부. 지역유통 지원."
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "id": "2026-gaetdol-bap-jeju-1",
+      "date": "2026-11-28",
+      "time": "17:00",
+      "title": "남도천지밥",
+      "genre": "theatre",
+      "production_id": "2026-gaetdol-bap-jeju",
+      "session_number": 1,
+      "ensemble_ids": [
+        "theatre-gaetdol"
+      ],
+      "work_ids": [
+        "2026-gaetdol-bap-jeju-work"
+      ],
+      "venue": "제주문예회관 대극장",
+      "venue_ids": [
+        "jeju-culture-grand"
+      ],
+      "conductor": null,
+      "soloists": null,
+      "performance_status": "historical_schedule_unverified",
+      "citation_id": "cite-001"
+    }
+  ]
+}

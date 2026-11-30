@@ -1,0 +1,49 @@
+{
+  "id": "2025-yesul-golden-incheon",
+  "kind": "production",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "venue_source": {
+          "kind": "url",
+          "source_id": "src-000117"
+        },
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000117"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "전남 대표 본선. 90분, 정가 2만원."
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "id": "2025-yesul-golden-incheon-1",
+      "date": "2025-07-06",
+      "time": "19:30",
+      "title": "황금여인숙",
+      "genre": "theatre",
+      "production_id": "2025-yesul-golden-incheon",
+      "session_number": 1,
+      "ensemble_ids": [
+        "theatre-yesulmadang-yeosu"
+      ],
+      "work_ids": [
+        "2025-yesul-golden-work"
+      ],
+      "venue": "인천문화예술회관 소공연장",
+      "venue_ids": [
+        "incheon-culture-small"
+      ],
+      "conductor": null,
+      "soloists": null,
+      "performance_status": "historical_schedule_unverified",
+      "series_number": "제43회 대한민국연극제",
+      "citation_id": "cite-001"
+    }
+  ]
+}

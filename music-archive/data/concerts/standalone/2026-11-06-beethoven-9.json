@@ -1,0 +1,42 @@
+{
+  "id": "2026-11-06-beethoven-9",
+  "kind": "standalone",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "venue_source": {
+          "kind": "object",
+          "source_id": "src-000017",
+          "fields": {
+            "label": "공연 공식 안내 / 공식 예매 안내",
+            "accessed_on": "2026-11-29",
+            "note": "공연 장소 확인. 실제 개최·참여 여부 별도."
+          }
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "id": "2026-11-06-beethoven-9",
+      "date": "2026-11-06",
+      "title": "베토벤 교향곡 제9번",
+      "ensemble_ids": [
+        "camerata-jeonnam",
+        "gwangyang-choir",
+        "cnu-music-choir"
+      ],
+      "work_ids": [
+        "beethoven-symphony-9"
+      ],
+      "venue": "전남광주통합특별시예술의전당 대극장",
+      "conductor": null,
+      "soloists": null,
+      "venue_ids": [
+        "gwangju-arts-center-grand"
+      ],
+      "citation_id": "cite-001"
+    }
+  ]
+}

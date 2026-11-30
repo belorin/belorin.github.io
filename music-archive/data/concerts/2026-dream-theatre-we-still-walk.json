@@ -1,0 +1,48 @@
+{
+  "id": "2026-dream-theatre-we-still-walk",
+  "kind": "production",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "venue_source": {
+          "kind": "url",
+          "source_id": "src-000112"
+        },
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000112"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "ACC재단 보도자료의 첫 공연 예정. 아동·청소년 창작 교육 사업. 미성년 참여자 명부 미수집."
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "id": "2026-dream-theatre-we-still-walk-1",
+      "date": "2026-11-22",
+      "time": "16:00",
+      "title": "We Still Walk - 아직 끝나지 않은 발걸음",
+      "genre": "theatre",
+      "production_id": "2026-dream-theatre-we-still-walk",
+      "session_number": 1,
+      "ensemble_ids": [
+        "dream-theatre-gwangju-donggu"
+      ],
+      "work_ids": [
+        "2026-dream-theatre-we-still-walk-work"
+      ],
+      "venue": "ACC 어린이극장",
+      "venue_ids": [
+        "acc-child-theater"
+      ],
+      "conductor": null,
+      "soloists": null,
+      "performance_status": "historical_schedule_unverified",
+      "citation_id": "cite-001"
+    }
+  ]
+}

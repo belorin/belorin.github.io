@@ -1,0 +1,43 @@
+{
+  "id": "2020-national-crazy",
+  "kind": "production",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000176"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "10/12 발표에서 10/15 본선 일정 확인. 일반 본선 세종문화예술회관 19:30은 공식 행사 계획 https://www.krihs.re.kr/board.es?act=view&bid=0018&list_no=344414&mid=a10604000000 에 근거. 코로나로 6월 보도 9/5 예정에서 변경, 실제 개최·본선 명부 미확인."
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "id": "2020-national-crazy-1",
+      "date": "2020-10-15",
+      "time": "19:30",
+      "title": "이 구역의 미친년은 나다",
+      "genre": "theatre",
+      "production_id": "2020-national-crazy",
+      "session_number": 1,
+      "ensemble_ids": [
+        "theatre-eolari"
+      ],
+      "work_ids": [
+        "2020-gjfest-crazy-work"
+      ],
+      "venue": "세종문화예술회관",
+      "venue_ids": [],
+      "conductor": null,
+      "soloists": null,
+      "series_number": "제38회 대한민국연극제",
+      "performance_status": "historical_schedule_unverified",
+      "citation_id": "cite-001"
+    }
+  ]
+}

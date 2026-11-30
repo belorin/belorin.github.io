@@ -1,0 +1,49 @@
+{
+  "id": "2026-jnfest-yesul",
+  "kind": "production",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "venue_source": {
+          "kind": "url",
+          "source_id": "src-000113"
+        },
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000113"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "3/20 편성은 중도일보·디어마이광주 색인과 일치; https://www.newsline24.co.kr/news/view.php?idx=19372&mcode=m116j138 는 3/21로 상충. 정확한 날짜·회차 추가 확인."
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "id": "2026-jnfest-yesul-1",
+      "date": "2026-03-20",
+      "title": "황금여인숙",
+      "genre": "theatre",
+      "production_id": "2026-jnfest-yesul",
+      "session_number": 1,
+      "ensemble_ids": [
+        "theatre-yesulmadang-yeosu"
+      ],
+      "work_ids": [
+        "2025-yesul-golden-work"
+      ],
+      "venue": "순천문화예술회관 대극장",
+      "venue_ids": [
+        "suncheon-culture-grand"
+      ],
+      "conductor": null,
+      "soloists": null,
+      "performance_status": "historical_schedule_unverified",
+      "series_number": "제44회 전남연극제",
+      "session_count_unknown": true,
+      "citation_id": "cite-001"
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "id": "2025-childfest-friends",
+  "kind": "production",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "venue_source": {
+          "kind": "url",
+          "source_id": "src-000135"
+        },
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000135"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "ACC 작품별 공식 시간 우선. 지역아동센터 공지는 전 공연 11/15시라고 안내하여 10/18~19와 상충. 출연 미확인."
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "id": "2025-childfest-friends-1",
+      "date": "2025-10-18",
+      "time": "15:00",
+      "title": "퍼니프렌즈 퍼펫쇼 — 1회차",
+      "genre": "theatre",
+      "production_id": "2025-childfest-friends",
+      "session_number": 1,
+      "ensemble_ids": [
+        "puppet-friends"
+      ],
+      "work_ids": [
+        "2025-childfest-friends-work"
+      ],
+      "venue": "미로센터 미로극장 1관",
+      "venue_ids": [
+        "miro-theater-1"
+      ],
+      "conductor": null,
+      "soloists": null,
+      "performance_status": "historical_schedule_unverified",
+      "series_number": "2025 빛고을 어린이 연극잔치",
+      "citation_id": "cite-001"
+    },
+    {
+      "id": "2025-childfest-friends-2",
+      "date": "2025-10-18",
+      "time": "17:00",
+      "title": "퍼니프렌즈 퍼펫쇼 — 2회차",
+      "genre": "theatre",
+      "production_id": "2025-childfest-friends",
+      "session_number": 2,
+      "ensemble_ids": [
+        "puppet-friends"
+      ],
+      "work_ids": [
+        "2025-childfest-friends-work"
+      ],
+      "venue": "미로센터 미로극장 1관",
+      "venue_ids": [
+        "miro-theater-1"
+      ],
+      "conductor": null,
+      "soloists": null,
+      "performance_status": "historical_schedule_unverified",
+      "series_number": "2025 빛고을 어린이 연극잔치",
+      "citation_id": "cite-001"
+    }
+  ]
+}

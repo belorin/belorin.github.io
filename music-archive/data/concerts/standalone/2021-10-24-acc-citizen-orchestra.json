@@ -1,0 +1,44 @@
+{
+  "id": "2021-10-24-acc-citizen-orchestra",
+  "kind": "standalone",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "venue_source": {
+          "kind": "url",
+          "source_id": "src-000153"
+        },
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000153"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "시민오케스트라 공식 공연 안내. 객원 명부 별도 표기. 이용권 미확인으로 전체 명부 미전사."
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "id": "2021-10-24-acc-citizen-orchestra",
+      "date": "2021-10-24",
+      "title": "2021 ACC 시민오케스트라",
+      "genre": "music",
+      "ensemble_ids": [
+        "acc-citizen-orchestra"
+      ],
+      "work_ids": [],
+      "venue": "ACC 예술극장 극장2",
+      "venue_ids": [
+        "acc-theater-2"
+      ],
+      "conductor": null,
+      "soloists": null,
+      "performance_status": "historical_schedule_unverified",
+      "time": "17:00",
+      "citation_id": "cite-001"
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "id": "2020-smallfest-may-song",
+  "kind": "production",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "venue_source": {
+          "kind": "url",
+          "source_id": "src-000094"
+        },
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000094"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "11/11~12 기간 앵커. 공지 회차 시각 미확인."
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "id": "2020-smallfest-may-song-1",
+      "date": "2020-11-11",
+      "title": "5월, 님을 위한 노래 나오라 오바",
+      "genre": "theatre",
+      "production_id": "2020-smallfest-may-song",
+      "session_number": 1,
+      "ensemble_ids": [
+        "theatre-tobagi"
+      ],
+      "work_ids": [
+        "smallfest-may-song"
+      ],
+      "venue": "민들레소극장",
+      "venue_ids": [
+        "mindulle-small"
+      ],
+      "conductor": null,
+      "soloists": null,
+      "series_number": "제23회 광주소극장축제",
+      "performance_status": "historical_schedule_unverified",
+      "session_count_unknown": true,
+      "citation_id": "cite-001"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "id": "2026-10-23-nordic-echo",
+  "kind": "standalone",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "venue_source": {
+          "kind": "object",
+          "source_id": "src-000014",
+          "fields": {
+            "label": "공연 공식 안내 / 공식 예매 안내",
+            "accessed_on": "2026-11-29",
+            "note": "공연 장소 확인. 실제 개최·참여 여부 별도."
+          }
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "id": "2026-10-23-nordic-echo",
+      "date": "2026-10-23",
+      "title": "Nordic Echo",
+      "ensemble_ids": [
+        "gso"
+      ],
+      "work_ids": [],
+      "venue": "전남대학교 민주마루",
+      "conductor": null,
+      "soloists": null,
+      "venue_ids": [
+        "cnu-minjumaru"
+      ],
+      "citation_id": "cite-001"
+    }
+  ]
+}

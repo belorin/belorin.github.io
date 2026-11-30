@@ -1,0 +1,44 @@
+{
+  "id": "2015-07-trees",
+  "kind": "production",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000067"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "7/1~12 기간, 예매 검색 색인 부분 명부. 본문 인코딩 오류, 나눔티켓 제작단체·장소 보조 확인(https://www.nanumticket.or.kr/agency/agency_view.html?pac_id=P0001331). 개별 회차 미확인, 시작일 앵커. 현재 미로극장 2관과 동일 물리 공간."
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "id": "2015-07-trees-1",
+      "date": "2015-07-01",
+      "title": "나무는 서서 죽는다",
+      "genre": "theatre",
+      "production_id": "2015-07-trees",
+      "session_number": 1,
+      "ensemble_ids": [
+        "theatre-goodfriends"
+      ],
+      "work_ids": [
+        "trees-die-standing"
+      ],
+      "venue": "궁동예술극장",
+      "venue_ids": [
+        "miro-theater-2"
+      ],
+      "conductor": null,
+      "soloists": null,
+      "performance_status": "historical_schedule_unverified",
+      "session_count_unknown": true,
+      "citation_id": "cite-001"
+    }
+  ]
+}

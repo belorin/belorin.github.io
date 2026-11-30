@@ -1,10 +1,11 @@
+import {loadBrowserCatalog} from "./catalog-loader.mjs";
 import {buildIdentity,statusLabels} from "./identity.mjs";
 "use strict";
 const $=id=>document.getElementById(id);
 const el=(tag,t)=>{const e=document.createElement(tag);if(t!==undefined)e.textContent=t;return e};
 const get=async path=>{const r=await fetch(path);if(!r.ok)throw Error(path+" "+r.status);return r.json()};
 async function main(){
- const cat=await get("data/catalog.json"), rosters=await Promise.all(cat.roster_ids.map(id=>get("data/rosters/"+id+".json")));
+ const cat=await loadBrowserCatalog(new URL("./data/",import.meta.url)), rosters=await Promise.all(cat.roster_ids.map(id=>get("data/rosters/"+id+".json")));
  const ens=new Map(cat.ensembles.map(x=>[x.id,x.name])), concerts=new Map(cat.concerts.map(x=>[x.id,x]));
  const eventLabel=c=>c.date+(c.time?" "+c.time:"")+" · "+c.title;
  const applies=(r,id)=>(r.applies_to_concert_ids||[r.concert_id]).includes(id);

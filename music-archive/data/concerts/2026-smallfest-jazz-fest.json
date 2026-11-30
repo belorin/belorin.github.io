@@ -1,0 +1,47 @@
+{
+  "id": "2026-smallfest-jazz-fest",
+  "kind": "production",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "venue_source": {
+          "kind": "url",
+          "source_id": "src-000079"
+        },
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000079"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "8/12~15 기간 앵커. 뉴스1 공연장 아트스페이스 흥학관. 정확한 회차·단체 미확인."
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "id": "2026-smallfest-jazz-fest-1",
+      "date": "2026-08-12",
+      "title": "광주 소극장 재즈페스티벌",
+      "genre": "music",
+      "production_id": "2026-smallfest-jazz-fest",
+      "session_number": 1,
+      "ensemble_ids": [],
+      "work_ids": [
+        "smallfest-jazz-fest"
+      ],
+      "venue": "아트스페이스 흥학관",
+      "venue_ids": [
+        "heunghakgwan"
+      ],
+      "conductor": null,
+      "soloists": null,
+      "series_number": "제29회 광주소극장축제",
+      "performance_status": "historical_schedule_unverified",
+      "session_count_unknown": true,
+      "citation_id": "cite-001"
+    }
+  ]
+}

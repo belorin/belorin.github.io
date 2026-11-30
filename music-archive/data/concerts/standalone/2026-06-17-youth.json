@@ -1,0 +1,43 @@
+{
+  "id": "2026-06-17-youth",
+  "kind": "standalone",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "documentation_note": {
+          "kind": "literal",
+          "value": "프로그램북 3쪽 명부. 지휘부 직책과 공연 실제 지휘 및 실제 출연 여부는 별도 확인."
+        },
+        "venue_source": {
+          "kind": "object",
+          "source_id": "src-000008",
+          "fields": {
+            "label": "공연 공식 안내 / 공식 예매 안내",
+            "accessed_on": "2026-11-29",
+            "note": "공연 장소 확인. 실제 개최·참여 여부 별도."
+          }
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "id": "2026-06-17-youth",
+      "date": "2026-06-17",
+      "title": "청춘",
+      "series_number": "제407회",
+      "ensemble_ids": [
+        "gso"
+      ],
+      "work_ids": [],
+      "venue": "광주예술의전당 대극장",
+      "conductor": null,
+      "soloists": null,
+      "venue_ids": [
+        "gwangju-arts-center-grand"
+      ],
+      "citation_id": "cite-001"
+    }
+  ]
+}

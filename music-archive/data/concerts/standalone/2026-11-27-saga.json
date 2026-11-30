@@ -1,0 +1,47 @@
+{
+  "id": "2026-11-27-saga",
+  "kind": "standalone",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "documentation_note": {
+          "kind": "literal",
+          "value": "사용자 제공 날짜 및 프로그램북 3쪽. 예정 명부와 실제 출연은 구별. 공식 공연 안내로 회차 번호 대조. 최은재 퇴임은 별도 경력 사건(사용자 전달)으로 보존."
+        },
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000022"
+        },
+        "venue_source": {
+          "kind": "object",
+          "source_id": "src-000023",
+          "fields": {
+            "label": "공연 공식 안내 / 공식 예매 안내",
+            "accessed_on": "2026-11-29",
+            "note": "공연 장소 확인. 실제 개최·참여 여부 별도."
+          }
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "id": "2026-11-27-saga",
+      "date": "2026-11-27",
+      "title": "SAGA",
+      "ensemble_ids": [
+        "gso"
+      ],
+      "work_ids": [],
+      "venue": "전남광주통합특별시예술의전당 대극장",
+      "conductor": null,
+      "soloists": null,
+      "series_number": "제412회",
+      "venue_ids": [
+        "gwangju-arts-center-grand"
+      ],
+      "citation_id": "cite-001"
+    }
+  ]
+}
