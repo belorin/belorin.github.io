@@ -3594,7 +3594,7 @@
       "soloists": null,
       "series_number": "제37회 광주연극제",
       "source_url": "https://music.dsu.ac.kr/music/index.php?idx=646&mode=view&pCode=MN2000034&pg=4",
-      "documentation_note": "동신대학교 학과 공연 기록, 출연진 10명. 제작 극단 미확인. 이름 장 원/허 난 공백은 검색용 제거; 실제 개인 소속·배역 미확인.",
+      "documentation_note": "동신대학교 학과 공연 기록, 출연진 10명. 제작 극단 미확인. 이름 장 원/허 난 공백은 검색용 제거; 실제 개인 소속·배역 미확인. 제작 크레딧 9건 별도 연결. 작가 원문 오기 안톱체홉은 안톤 체호프로 정규화.",
       "performance_status": "historical_schedule_unverified",
       "venue_ids": [
         "bitgoeul"
@@ -17254,14 +17254,18 @@
       "work_ids": [
         "2021-gjfest-burning-work"
       ],
-      "venue": null,
-      "venue_ids": [],
+      "venue": "빛고을시민문화관 대극장",
+      "venue_ids": [
+        "bitgoeul"
+      ],
       "conductor": null,
       "soloists": null,
       "source_url": "https://www.mt.co.kr/policy/2021/02/25/2021022510138268503",
       "series_number": "제35회 광주연극제",
-      "documentation_note": "행사 두 공연장 중 개별 장소 미확인.",
-      "performance_status": "historical_schedule_unverified"
+      "documentation_note": "동신대 교수 공연 기록에서 개별 시각·장소 확인: https://music.dsu.ac.kr/music/index.php?idx=581&mode=view&pCode=MN2000034 . 세부 홀 ID 미확보.",
+      "performance_status": "historical_schedule_unverified",
+      "time": "19:30",
+      "venue_source": "https://music.dsu.ac.kr/music/index.php?idx=581&mode=view&pCode=MN2000034"
     },
     {
       "id": "2021-gjfest-witch-1",
@@ -17396,7 +17400,7 @@
       "soloists": null,
       "source_url": "https://www.newsis.com/view/NISX20220309_0001787381",
       "series_number": "제36회 광주연극제",
-      "documentation_note": "장원 예술상 수상 근거: https://mobile.newsis.com/view/NISX20220330_0001814074",
+      "documentation_note": "장원 예술상 수상 근거: https://mobile.newsis.com/view/NISX20220330_0001814074 동신대 회고 https://music.dsu.ac.kr/music/index.php?idx=582&mode=view&pCode=MN2000034 에서는 19:00으로 기재, 기존 예고 19:30과 상충하므로 기존 시각 유지 및 확인 필요.",
       "performance_status": "historical_schedule_unverified"
     },
     {
@@ -18067,6 +18071,310 @@
       "series_number": "제38회 대한민국연극제",
       "documentation_note": "10/12 발표에서 10/15 본선 일정 확인. 일반 본선 세종문화예술회관 19:30은 공식 행사 계획 https://www.krihs.re.kr/board.es?act=view&bid=0018&list_no=344414&mid=a10604000000 에 근거. 코로나로 6월 보도 9/5 예정에서 변경, 실제 개최·본선 명부 미확인.",
       "performance_status": "historical_schedule_unverified"
+    },
+    {
+      "id": "2021-dsu-macbeth-campus-1",
+      "date": "2021-06-03",
+      "time": "19:30",
+      "title": "맥베스",
+      "genre": "theatre",
+      "production_id": "2021-dsu-macbeth-campus",
+      "session_number": 1,
+      "ensemble_ids": [
+        "dongshin-musical"
+      ],
+      "work_ids": [
+        "2021-dongshin-macbeth-work"
+      ],
+      "venue": "동신대학교 해인4관 219호 소극장",
+      "venue_ids": [],
+      "conductor": null,
+      "soloists": null,
+      "source_url": "https://music.dsu.ac.kr/music/index.php?idx=581&mode=view&pCode=MN2000034",
+      "series_number": "교내 공연",
+      "documentation_note": "동신대 회고. 타 지역 공연과 명부 공유하지 않음.",
+      "performance_status": "historical_schedule_unverified"
+    },
+    {
+      "id": "2021-dsu-macbeth-campus-2",
+      "date": "2021-06-04",
+      "time": "19:30",
+      "title": "맥베스",
+      "genre": "theatre",
+      "production_id": "2021-dsu-macbeth-campus",
+      "session_number": 2,
+      "ensemble_ids": [
+        "dongshin-musical"
+      ],
+      "work_ids": [
+        "2021-dongshin-macbeth-work"
+      ],
+      "venue": "동신대학교 해인4관 219호 소극장",
+      "venue_ids": [],
+      "conductor": null,
+      "soloists": null,
+      "source_url": "https://music.dsu.ac.kr/music/index.php?idx=581&mode=view&pCode=MN2000034",
+      "series_number": "교내 공연",
+      "documentation_note": "동신대 회고. 타 지역 공연과 명부 공유하지 않음.",
+      "performance_status": "historical_schedule_unverified"
+    },
+    {
+      "id": "2021-dsu-macbeth-young-1",
+      "date": "2021-06-28",
+      "time": "15:00",
+      "title": "맥베스",
+      "genre": "theatre",
+      "production_id": "2021-dsu-macbeth-young",
+      "session_number": 1,
+      "ensemble_ids": [
+        "dongshin-musical"
+      ],
+      "work_ids": [
+        "2021-dongshin-macbeth-work"
+      ],
+      "venue": "대학로 민송아트홀 1관",
+      "venue_ids": [],
+      "conductor": null,
+      "soloists": null,
+      "source_url": "https://music.dsu.ac.kr/music/index.php?idx=581&mode=view&pCode=MN2000034",
+      "series_number": "젊은연극제",
+      "documentation_note": "동신대 회고. 캐스팅 미확인.",
+      "performance_status": "historical_schedule_unverified"
+    },
+    {
+      "id": "2021-dsu-macbeth-young-2",
+      "date": "2021-06-28",
+      "time": "19:00",
+      "title": "맥베스",
+      "genre": "theatre",
+      "production_id": "2021-dsu-macbeth-young",
+      "session_number": 2,
+      "ensemble_ids": [
+        "dongshin-musical"
+      ],
+      "work_ids": [
+        "2021-dongshin-macbeth-work"
+      ],
+      "venue": "대학로 민송아트홀 1관",
+      "venue_ids": [],
+      "conductor": null,
+      "soloists": null,
+      "source_url": "https://music.dsu.ac.kr/music/index.php?idx=581&mode=view&pCode=MN2000034",
+      "series_number": "젊은연극제",
+      "documentation_note": "동신대 회고. 캐스팅 미확인.",
+      "performance_status": "historical_schedule_unverified"
+    },
+    {
+      "id": "2021-dsu-macbeth-young-3",
+      "date": "2021-06-29",
+      "time": "18:30",
+      "title": "맥베스",
+      "genre": "theatre",
+      "production_id": "2021-dsu-macbeth-young",
+      "session_number": 3,
+      "ensemble_ids": [
+        "dongshin-musical"
+      ],
+      "work_ids": [
+        "2021-dongshin-macbeth-work"
+      ],
+      "venue": "대학로 민송아트홀 1관",
+      "venue_ids": [],
+      "conductor": null,
+      "soloists": null,
+      "source_url": "https://music.dsu.ac.kr/music/index.php?idx=581&mode=view&pCode=MN2000034",
+      "series_number": "젊은연극제",
+      "documentation_note": "동신대 회고. 캐스팅 미확인.",
+      "performance_status": "historical_schedule_unverified"
+    },
+    {
+      "id": "2021-dsu-macbeth-acc-1",
+      "date": "2021-07-17",
+      "time": "19:00",
+      "title": "맥베스",
+      "genre": "theatre",
+      "production_id": "2021-dsu-macbeth-acc",
+      "session_number": 1,
+      "ensemble_ids": [
+        "dongshin-musical"
+      ],
+      "work_ids": [
+        "2021-dongshin-macbeth-work"
+      ],
+      "venue": "국립아시아문화전당 예술극장 극장1",
+      "venue_ids": [
+        "acc-theater-1"
+      ],
+      "conductor": null,
+      "soloists": null,
+      "source_url": "https://www.acc.go.kr/main/performance.do?PID=0102&action=Read&bnkey=EM_0000004513",
+      "series_number": "ACC 예술대학협력프로그램",
+      "documentation_note": "ACC 공식 편성 및 후기 https://www.acc.go.kr/webzine/index.do?article=625 . 출연 명부 28명, 제작 10명, 지도교수 4명. 표기 멕베스.",
+      "performance_status": "held_reported",
+      "duration_minutes": 100
+    },
+    {
+      "id": "2021-dsu-macbeth-pohang-1",
+      "date": "2021-09-07",
+      "time": "16:00",
+      "title": "맥베스",
+      "genre": "theatre",
+      "production_id": "2021-dsu-macbeth-pohang",
+      "session_number": 1,
+      "ensemble_ids": [
+        "dongshin-musical",
+        "theatre-simin"
+      ],
+      "work_ids": [
+        "2021-dongshin-macbeth-work"
+      ],
+      "venue": "경북교육청문화원 대공연장",
+      "venue_ids": [],
+      "conductor": null,
+      "soloists": null,
+      "source_url": "https://music.dsu.ac.kr/music/index.php?idx=581&mode=view&pCode=MN2000034",
+      "series_number": "제21회 포항바다국제연극제",
+      "documentation_note": "공동 제작 및 문창주 연출 근거 https://www.osen.co.kr/article/G1111649423 ; 대학 수상 보도 https://www.dsu.ac.kr/kr/index.php?idx=17477&mode=view&pCode=dsunews&pg=142 . 전체 명부 미확인.",
+      "performance_status": "held_reported"
+    },
+    {
+      "id": "2021-dsu-macbeth-yedang-1",
+      "date": "2021-11-03",
+      "time": "19:00",
+      "title": "맥베스",
+      "genre": "theatre",
+      "production_id": "2021-dsu-macbeth-yedang",
+      "session_number": 1,
+      "ensemble_ids": [
+        "dongshin-musical"
+      ],
+      "work_ids": [
+        "2021-dongshin-macbeth-work"
+      ],
+      "venue": "예산군 문예회관",
+      "venue_ids": [],
+      "conductor": null,
+      "soloists": null,
+      "source_url": "https://ydiaf2020.dreamweb.kr/univ2021_1",
+      "series_number": "제9회 예당국제공연예술제",
+      "documentation_note": "대학 공식 결과 https://www.dsu.ac.kr/kr/index.php?idx=17477&mode=view&pCode=dsunews&pg=142 : 단체 대상, 김민호 지도교수상, 문창주 연출상, 황성인 최우수연기상(맥베스 역).",
+      "performance_status": "held_reported"
+    },
+    {
+      "id": "2022-dsu-seagull-campus-1",
+      "date": "2022-06-09",
+      "time": "19:30",
+      "title": "갈매기",
+      "genre": "theatre",
+      "production_id": "2022-dsu-seagull-campus",
+      "session_number": 1,
+      "ensemble_ids": [
+        "dongshin-musical"
+      ],
+      "work_ids": [
+        "2022-dongshin-seagull-work"
+      ],
+      "venue": "동신대학교 해인4관 219호 소극장",
+      "venue_ids": [],
+      "conductor": null,
+      "soloists": null,
+      "source_url": "https://music.dsu.ac.kr/music/index.php?idx=582&mode=view&pCode=MN2000034",
+      "series_number": "교내 공연",
+      "documentation_note": "동신대 회고. 2022 ACC 시간 속 갈매기와 별도 제작으로 유지.",
+      "performance_status": "historical_schedule_unverified"
+    },
+    {
+      "id": "2022-dsu-seagull-campus-2",
+      "date": "2022-06-10",
+      "time": "19:30",
+      "title": "갈매기",
+      "genre": "theatre",
+      "production_id": "2022-dsu-seagull-campus",
+      "session_number": 2,
+      "ensemble_ids": [
+        "dongshin-musical"
+      ],
+      "work_ids": [
+        "2022-dongshin-seagull-work"
+      ],
+      "venue": "동신대학교 해인4관 219호 소극장",
+      "venue_ids": [],
+      "conductor": null,
+      "soloists": null,
+      "source_url": "https://music.dsu.ac.kr/music/index.php?idx=582&mode=view&pCode=MN2000034",
+      "series_number": "교내 공연",
+      "documentation_note": "동신대 회고. 2022 ACC 시간 속 갈매기와 별도 제작으로 유지.",
+      "performance_status": "historical_schedule_unverified"
+    },
+    {
+      "id": "2022-dsu-seagull-young-1",
+      "date": "2022-06-30",
+      "time": "19:00",
+      "title": "갈매기",
+      "genre": "theatre",
+      "production_id": "2022-dsu-seagull-young",
+      "session_number": 1,
+      "ensemble_ids": [
+        "dongshin-musical"
+      ],
+      "work_ids": [
+        "2022-dongshin-seagull-work"
+      ],
+      "venue": "대학로 민송아트홀 1관",
+      "venue_ids": [],
+      "conductor": null,
+      "soloists": null,
+      "source_url": "https://music.dsu.ac.kr/music/index.php?idx=582&mode=view&pCode=MN2000034",
+      "series_number": "젊은연극제",
+      "documentation_note": "원문 종료일 6/31은 불가능한 날짜. 시작일만 등록, 전체 회차 미확인.",
+      "performance_status": "historical_schedule_unverified",
+      "session_count_unknown": true
+    },
+    {
+      "id": "2022-dsu-seagull-yedang-1",
+      "date": "2022-09-24",
+      "title": "시간 속의 갈매기",
+      "genre": "theatre",
+      "production_id": "2022-dsu-seagull-yedang",
+      "session_number": 1,
+      "ensemble_ids": [
+        "dongshin-musical"
+      ],
+      "work_ids": [
+        "time-seagull"
+      ],
+      "venue": "예산군청 추사홀",
+      "venue_ids": [],
+      "conductor": null,
+      "soloists": null,
+      "source_url": "https://music.dsu.ac.kr/music/index.php?idx=582&mode=view&pCode=MN2000034",
+      "series_number": "예당국제공연예술제 초청",
+      "documentation_note": "동신대 기록. ACC 제작과 캐스팅 공유 금지.",
+      "performance_status": "historical_schedule_unverified",
+      "session_count_unknown": true
+    },
+    {
+      "id": "2023-dsu-seagull-tokyo-1",
+      "date": "2023-01-14",
+      "title": "갈매기",
+      "genre": "theatre",
+      "production_id": "2023-dsu-seagull-tokyo",
+      "session_number": 1,
+      "ensemble_ids": [
+        "dongshin-musical"
+      ],
+      "work_ids": [
+        "2022-dongshin-seagull-work"
+      ],
+      "venue": "서브테레니안(도쿄 이타바시)",
+      "venue_ids": [],
+      "conductor": null,
+      "soloists": null,
+      "source_url": "https://music.dsu.ac.kr/music/index.php?idx=582&mode=view&pCode=MN2000034",
+      "series_number": "Itabashi Buehne 초청",
+      "documentation_note": "1/14~15 기간 앵커. 개별 회차·시각·명부 미확인.",
+      "performance_status": "historical_schedule_unverified",
+      "session_count_unknown": true
     }
   ],
   "works": [
@@ -20435,6 +20743,20 @@
       "author": null,
       "composer": null,
       "genre": "theatre"
+    },
+    {
+      "id": "2021-dongshin-macbeth-work",
+      "title": "맥베스",
+      "author": "윌리엄 셰익스피어",
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "2022-dongshin-seagull-work",
+      "title": "갈매기",
+      "author": "안톤 체호프",
+      "composer": null,
+      "genre": "theatre"
     }
   ],
   "roster_ids": [
@@ -20569,7 +20891,9 @@
     "2024-dic-maids-april19-cast",
     "2023-national-bilmi-cast",
     "2021-gjfest-witch-cast",
-    "2019-gjfest-retirement-cast"
+    "2019-gjfest-retirement-cast",
+    "2021-dsu-macbeth-acc-cast",
+    "2021-dsu-macbeth-yedang-cast"
   ],
   "persons": [],
   "production_credit_ids": [
@@ -20637,7 +20961,11 @@
     "2023-bright-collapse",
     "2024-chosun-beautiful-death",
     "2026-shin-square-memory",
-    "2026-02-grand-orchestra-week"
+    "2026-02-grand-orchestra-week",
+    "2023-03-three-sisters",
+    "2021-dsu-macbeth-acc",
+    "2021-dsu-macbeth-yedang",
+    "2021-dsu-macbeth-pohang"
   ],
   "career_events": [
     {
@@ -25295,6 +25623,36 @@
             "title": "2017 용궁에 용왕이, 없다 — 대학·극단 제작 연결",
             "source_url": "https://www.honam.ac.kr/UniNews/1386/read/10417",
             "note": "최영화 작, 2017 거창 대학극 대상·이동인 연출상·문성하 연기상. 기존 2017 진달래피네 광주 경연과 동명작; 제작·캐스팅 공유 여부 미확인.",
+            "links": []
+          }
+        ]
+      },
+      {
+        "id": "2026-11-30-gwangju-theatre-festival-06",
+        "source_roster_ids": [],
+        "excluded_roster_ids": [],
+        "productions": [
+          {
+            "production_id": "2023-03-three-sisters",
+            "title": "세자매",
+            "schedule_source": "https://music.dsu.ac.kr/music/index.php?idx=646&mode=view&pCode=MN2000034&pg=4",
+            "cast_source": "https://music.dsu.ac.kr/music/index.php?idx=646&mode=view&pCode=MN2000034&pg=4",
+            "roster_id": "2023-03-three-sisters-cast",
+            "links": [],
+            "note": "기존 배우 명부 유지, 제작진 신규 등록."
+          }
+        ],
+        "unresolved_leads": [
+          {
+            "title": "2023 대학로 열린극장 세자매",
+            "source_url": "https://music.dsu.ac.kr/music/index.php?idx=655&mode=view&pCode=MN2000034",
+            "note": "공연일 미확인. 2023-07-22는 게시일. 배우 김수옥·신온주·김현주·정낙일·이재룡·조정훈·장원·조유진·허난. 각색/연출 김민호, 조연출 문유경·문창주·이고은, 안무 김소형·채효진. 광주 명부와 이름 6개 중첩, 동일인/제작 미확정.",
+            "links": []
+          },
+          {
+            "title": "2016 광주연극제 경종비사",
+            "source_url": "https://spaceppong.wixsite.com/spaceppong/single-post/2016/03/31/%EA%B4%91%EC%A3%BC-%EC%97%B0%EA%B7%B9%EC%A0%9C%EC%97%90%EC%84%9C-%EA%B8%B0%EC%96%B5%EC%97%90-%EC%82%AC%EB%A1%9C%EC%9E%A1%ED%9E%88%EB%8B%A4",
+            "note": "당시 관람기 아트컴퍼니원, 원광연 작/연출, 3일차. 임원 2016-03 조명팀 공개 약력의 회차 번호 상충. 정확한 공연일 미확인.",
             "links": []
           }
         ]
