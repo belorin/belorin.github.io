@@ -1,5 +1,5 @@
 """Rebuild a read-only analysis copy of the JSON archive into a new SQLite file."""
-import json, sqlite3, sys
+import hashlib, json, os, sqlite3, sys
 from pathlib import Path
 root = Path(__file__).resolve().parent / "data"
 def load(p): return json.loads((root / p).read_text(encoding="utf-8"))
@@ -77,10 +77,90 @@ def main():
                     db.execute("INSERT INTO reverse_entry VALUES (?,?,?,?,?,?,?,?,?,?)",(eid,b["id"],kind,p.get("production_id"),p["title"],p.get("start_date"),p.get("end_date"),p.get("roster_id"),p.get("schedule_source") or p.get("source_url"),json.dumps(p,ensure_ascii=False)))
                     for j,l in enumerate(p.get("links",[])):
                         db.execute("INSERT INTO reverse_link VALUES (?,?,?,?,?,?,?,?,?)",(eid,j,l["record_id"],l.get("target_record_id"),l["name"],l["title"],l["status"],l.get("source_url"),json.dumps(l,ensure_ascii=False)))
+
+        # Preserve every original JSON document byte-for-byte, including fields
+        # not yet projected into relational tables. This is a migration snapshot,
+        # not a second independently writable source of truth.
+        db.execute("CREATE TABLE source_document(path TEXT PRIMARY KEY, sha256 TEXT NOT NULL, content BLOB NOT NULL)")
+        db.execute("CREATE TABLE archive_metadata(key TEXT PRIMARY KEY, value TEXT NOT NULL)")
+        db.executemany("INSERT INTO archive_metadata VALUES (?,?)", [
+            ("source_commit", os.environ.get("GITHUB_SHA", "unknown")),
+            ("snapshot_schema", "2"), ("authority", "json_snapshot")])
+        expected_paths = set()
+        for path in sorted(root.rglob("*.json")):
+            rel = path.relative_to(root).as_posix()
+            raw = path.read_bytes()
+            json.loads(raw)
+            expected_paths.add(rel)
+            db.execute("INSERT INTO source_document VALUES (?,?,?)",
+                       (rel, hashlib.sha256(raw).hexdigest(), raw))
+        for rel, digest, raw in db.execute("SELECT path,sha256,content FROM source_document"):
+            if raw != (root / rel).read_bytes() or hashlib.sha256(raw).hexdigest() != digest:
+                raise ValueError("Source roundtrip mismatch: " + rel)
+        if {r[0] for r in db.execute("SELECT path FROM source_document")} != expected_paths:
+            raise ValueError("Missing source documents")
+        def enrich(table, rows, columns=()):
+            db.execute(f"ALTER TABLE {table} ADD COLUMN data_json TEXT")
+            for name in columns:
+                db.execute(f"ALTER TABLE {table} ADD COLUMN {name} TEXT")
+            fields = ["data_json", *columns]
+            statement = f"UPDATE {table} SET " + ",".join(f"{f}=?" for f in fields) + " WHERE id=?"
+            for row in rows:
+                values = [json.dumps(row, ensure_ascii=False)]
+                values += [row.get({"performance_status":"performance_status"}.get(name,name)) for name in columns]
+                if db.execute(statement, (*values,row["id"])).rowcount != 1:
+                    raise ValueError(f"Missing {table} record {row['id']}")
+            if db.execute(f"SELECT COUNT(*) FROM {table} WHERE data_json IS NULL").fetchone()[0]:
+                raise ValueError("Missing record payloads: " + table)
+        enrich("ensemble", c["ensembles"])
+        enrich("concert", c["concerts"], ("source_url","series_number","performance_status"))
+        enrich("work", c["works"], ("author","genre"))
+        rosters = [load("rosters/"+rid+".json") for rid in c["roster_ids"]]
+        productions = [load("productions/"+pid+".json") for pid in c.get("production_credit_ids",[])]
+        enrich("roster", rosters)
+        enrich("appearance", [row for r in rosters for row in r["records"]])
+        enrich("production_credit_source", productions)
+        db.execute("CREATE TABLE reverse_batch(id TEXT PRIMARY KEY, ordinal INTEGER NOT NULL UNIQUE, data_json TEXT NOT NULL)")
+        db.executemany("INSERT INTO reverse_batch VALUES (?,?,?)", [
+            (b["id"],i,json.dumps(b,ensure_ascii=False))
+            for i,b in enumerate(c.get("profile_reverse_index",{}).get("batches",[]))])
+        db.execute("""CREATE TABLE identity_link(
+            a TEXT REFERENCES appearance(id), b TEXT REFERENCES appearance(id),
+            status TEXT NOT NULL, reason TEXT NOT NULL, evidence_json TEXT NOT NULL,
+            data_json TEXT NOT NULL, PRIMARY KEY(a,b), CHECK(a<b))""")
+        identity = load("identity-links.json").get("links",[])
+        for link in identity:
+            a,b = sorted((link["a"],link["b"]))
+            db.execute("INSERT INTO identity_link VALUES (?,?,?,?,?,?)",
+                (a,b,link["status"],link["reason"],json.dumps(link["evidence"],ensure_ascii=False),
+                 json.dumps(link,ensure_ascii=False)))
+        db.execute("CREATE INDEX concert_date ON concert(date)")
+        db.execute("CREATE INDEX concert_production ON concert(production_id)")
+        db.execute("CREATE INDEX work_title ON work(title)")
+        db.execute("CREATE INDEX identity_link_b ON identity_link(b)")
+        counts = {
+            "ensemble":len(c["ensembles"]), "concert":len(c["concerts"]),
+            "work":len(c["works"]), "venue":len(c.get("venues",[])),
+            "person":len(c["persons"]), "career_event":len(c.get("career_events",[])),
+            "roster":len(rosters), "appearance":sum(len(r["records"]) for r in rosters),
+            "production_credit_source":len(productions),
+            "production_credit":sum(len(p["credits"]) for p in productions),
+            "reverse_batch":len(c.get("profile_reverse_index",{}).get("batches",[])),
+            "identity_link":len(identity), "source_document":len(expected_paths)}
+        for table, expected in counts.items():
+            actual = db.execute(f"SELECT COUNT(*) FROM {table}").fetchone()[0]
+            if actual != expected:
+                raise ValueError(f"Count mismatch {table}: {actual} != {expected}")
+        print("Verified counts:", json.dumps(counts, ensure_ascii=False, sort_keys=True))
+        if db.execute("PRAGMA integrity_check").fetchall() != [("ok",)]:
+            raise ValueError("SQLite integrity check failed")
+        print("Source documents byte-for-byte roundtrip: OK")
+
         violations = db.execute("PRAGMA foreign_key_check").fetchall()
         if violations:
             raise ValueError(f"Foreign key violations: {violations}")
         db.commit()
+        print("SQLite bytes:", out.stat().st_size)
         print("appearances:",db.execute("SELECT COUNT(*) FROM appearance").fetchone()[0])
     finally:
         db.close()

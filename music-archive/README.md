@@ -94,3 +94,11 @@ catalog.venues는 공간의 안정 ID와 parent_id, kind, aliases, name_history,
 ## 광주소극장축제 수집
 
 1998년 시작한 광주소극장축제는 시립극단과 별도의 민간 공연예술 조사 축이다. 기존 `series_number`에 `제N회 광주소극장축제`를 기록하고 개별 작품·단체·공연장·명부를 같은 정본에 연결한다. 협력극장 공연·초청작·기간 앵커는 documentation_note에 명시한다. 정확한 회차를 모르면 시작일 앵커만 등록하며, 명부가 없으면 빈 roster를 만들지 않는다. 장르를 연극으로 일괄 분류하지 않고 음악·기타 공연예술을 구분한다. 공식 편성표 내부 상충과 개별 개최 확인 여부를 구별한다. 연도별 자료원 및 미해결 단서는 작업 메모에 유지한다.
+
+## SQLite 초기 이전 스냅샷 (v0.7 준비)
+
+정본은 이 단계에서 JSON 그대로 유지한다. 기존 변환기를 확장하여 SQL 주요 컬럼, 개별 레코드 JSON, 역추적 회차 및 명시적 동일인 연결, 모든 data/**/*.json 원본 바이트를 source_document에 보존한다. archive_metadata에 원본 커밋과 정본 상태를 기록한다. 외래키, SQLite integrity_check, 테이블별 수량, 원본 바이트 왕복 일치 검사 후 CI에서 실제 SQLite 파일을 90일 보관하는 Actions artifact로 제공한다. 생성물은 아직 서버의 쓰기 정본이 아니며 Git에 바이너리를 커밋하지 않는다. 서버 전환 시 별도의 변경 이력·증분 쓰기·백업·스냅샷 발행 프로토콜을 설계하고 이중 쓰기를 금지한다.
+
+```sh
+python3 music-archive/export_sqlite.py /tmp/music-archive.sqlite
+```
