@@ -1,0 +1,47 @@
+{
+  "id": "2007-gjfest-park-family",
+  "kind": "production",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000184"
+        },
+        "venue_source": {
+          "kind": "url",
+          "source_id": "src-000184"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "문화가 소식의 개별 날짜. 기사 머리의 6~7일과 8일 작품 표기 상충, 8일 시간 미기재 처리. 단체 확인 전 공란. "
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "id": "2007-gjfest-park-family-1",
+      "date": "2007-04-07",
+      "time": "19:30",
+      "title": "박무근 일가",
+      "genre": "theatre",
+      "production_id": "2007-gjfest-park-family",
+      "session_number": 1,
+      "ensemble_ids": [],
+      "work_ids": [
+        "2007-gjfest-park-family-work"
+      ],
+      "venue": "광주문화예술회관 소극장",
+      "venue_ids": [
+        "gwangju-arts-center-small"
+      ],
+      "conductor": null,
+      "soloists": null,
+      "series_number": "제21회 광주연극제",
+      "performance_status": "historical_schedule_unverified",
+      "citation_id": "cite-001"
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "id": "2006-gjfest-marriage",
+  "kind": "production",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000183"
+        },
+        "venue_source": {
+          "kind": "url",
+          "source_id": "src-000183"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "2006년 문화예술 5월호에서 비경쟁작으로 확인."
+        },
+        "completion_source": {
+          "kind": "url",
+          "source_id": "src-000182"
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "id": "2006-gjfest-marriage-1",
+      "date": "2006-03-31",
+      "time": "19:30",
+      "title": "결혼",
+      "genre": "theatre",
+      "production_id": "2006-gjfest-marriage",
+      "session_number": 1,
+      "ensemble_ids": [
+        "theatre-t-2006"
+      ],
+      "work_ids": [
+        "2006-gjfest-marriage-work"
+      ],
+      "venue": "광주문화예술회관 소극장",
+      "venue_ids": [
+        "gwangju-arts-center-small"
+      ],
+      "conductor": null,
+      "soloists": null,
+      "series_number": "제20회 광주연극제",
+      "performance_status": "historical_schedule_unverified",
+      "citation_id": "cite-001"
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "id": "2006-gjfest-canflower",
+  "kind": "production",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000183"
+        },
+        "venue_source": {
+          "kind": "url",
+          "source_id": "src-000183"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "2006년 문화예술 5월호에서 경연작으로 확인. 최우수작품·연출·연기상 수상."
+        },
+        "completion_source": {
+          "kind": "url",
+          "source_id": "src-000182"
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "id": "2006-gjfest-canflower-1",
+      "date": "2006-03-30",
+      "time": "19:30",
+      "title": "깡통꽃",
+      "genre": "theatre",
+      "production_id": "2006-gjfest-canflower",
+      "session_number": 1,
+      "ensemble_ids": [
+        "theatre-y"
+      ],
+      "work_ids": [
+        "2006-gjfest-canflower-work"
+      ],
+      "venue": "광주문화예술회관 소극장",
+      "venue_ids": [
+        "gwangju-arts-center-small"
+      ],
+      "conductor": null,
+      "soloists": null,
+      "series_number": "제20회 광주연극제",
+      "performance_status": "historical_schedule_unverified",
+      "citation_id": "cite-001"
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "id": "2011-gjfest-last-train",
+  "kind": "production",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000187"
+        },
+        "venue_source": {
+          "kind": "url",
+          "source_id": "src-000187"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "김영학 저서 목차에 공연 일시 명시. 당시 리뷰에서 극단 터·지역 최우수작품상 확인. 전국 본선 연출 표기와 지역 크레딧 구별."
+        },
+        "completion_source": {
+          "kind": "url",
+          "source_id": "src-000186"
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "id": "2011-gjfest-last-train-1",
+      "date": "2011-03-20",
+      "time": "18:00",
+      "title": "막차 타고 노을 보다",
+      "genre": "theatre",
+      "production_id": "2011-gjfest-last-train",
+      "session_number": 1,
+      "ensemble_ids": [
+        "theatre-teo"
+      ],
+      "work_ids": [
+        "last-train-sunset"
+      ],
+      "venue": "광주문화예술회관 소극장",
+      "venue_ids": [
+        "gwangju-arts-center-small"
+      ],
+      "conductor": null,
+      "soloists": null,
+      "series_number": "제25회 광주연극제",
+      "performance_status": "historical_schedule_unverified",
+      "citation_id": "cite-001"
+    }
+  ]
+}

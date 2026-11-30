@@ -1,0 +1,49 @@
+{
+  "id": "2005-gjfest-buyongsan",
+  "kind": "production",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000181"
+        },
+        "venue_source": {
+          "kind": "url",
+          "source_id": "src-000181"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "『문화예술』 2005년 4월호 p.161 이미지 확인. 작·연출 오성현(원문 표기; 오성완과 동일인/오기 여부 미확인)."
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "id": "2005-gjfest-buyongsan-1",
+      "date": "2005-03-30",
+      "time": "19:30",
+      "title": "부용산 망가",
+      "genre": "theatre",
+      "production_id": "2005-gjfest-buyongsan",
+      "session_number": 1,
+      "ensemble_ids": [
+        "pureun-theatre"
+      ],
+      "work_ids": [
+        "buyongsan-manga"
+      ],
+      "venue": "광주문화예술회관 소극장",
+      "venue_ids": [
+        "gwangju-arts-center-small"
+      ],
+      "conductor": null,
+      "soloists": null,
+      "series_number": "제19회 광주연극제",
+      "performance_status": "historical_schedule_unverified",
+      "citation_id": "cite-001"
+    }
+  ]
+}

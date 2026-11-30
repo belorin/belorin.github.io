@@ -1,0 +1,47 @@
+{
+  "id": "2011-gjfest-plum",
+  "kind": "production",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000188"
+        },
+        "venue_source": {
+          "kind": "url",
+          "source_id": "src-000188"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "광주연극제 초청작 예고. 경연작과 구별. 기사에서 제작단체 정식 표기 미확인."
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "id": "2011-gjfest-plum-1",
+      "date": "2011-03-21",
+      "time": "19:30",
+      "title": "매화연정",
+      "genre": "theatre",
+      "production_id": "2011-gjfest-plum",
+      "session_number": 1,
+      "ensemble_ids": [],
+      "work_ids": [
+        "plum-love"
+      ],
+      "venue": "광주문화예술회관 소극장",
+      "venue_ids": [
+        "gwangju-arts-center-small"
+      ],
+      "conductor": null,
+      "soloists": null,
+      "series_number": "제25회 광주연극제",
+      "performance_status": "historical_schedule_unverified",
+      "citation_id": "cite-001"
+    }
+  ]
+}
