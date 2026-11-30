@@ -1,10 +1,13 @@
+import {loadReverseCatalog} from "../reverse-loader.mjs";
 import {reverseEntries,reverseLabels} from "../reverse-index.mjs";
 const $=id=>document.getElementById(id);
 const el=(tag,t)=>{const n=document.createElement(tag);if(t!==undefined)n.textContent=t;return n};
 const source=(url,label)=>{const a=el("a",label);try{const u=new URL(url,location.href);if(["https:","http:"].includes(u.protocol))a.href=u.href}catch{}return a};
 const res=await fetch("../data/catalog.json");
 if(!res.ok)throw Error("catalog "+res.status);
-const cat=await res.json();
+const cat=await loadReverseCatalog(await res.json(),async path=>{
+  const r=await fetch("../data/"+path);if(!r.ok)throw Error(path+" "+r.status);return r.json();
+}).catch(err=>{ $("status").textContent="역추적 장부 로드 실패: "+err.message;throw err; });
 const ens=new Map(cat.ensembles.map(x=>[x.id,x.name]));
 const entries=reverseEntries(cat);
 const grouped=new Map();

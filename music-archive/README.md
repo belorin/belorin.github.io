@@ -58,13 +58,13 @@ catalog.json의 career_events는 날짜·단체·파트·사건 종류·근속 �
 
 정본 JSON과 기존 URL·ID는 유지한다. theatre/는 동일한 catalog를 읽는 장르별 연구 화면이며 별도 DB가 아니다. 공연 제작 단위로 일정을 묶고, 약력 근거 장부의 이름 및 작품을 검색한다. 전체 명부 검색은 통합 화면에서 유지한다.
 
-catalog.profile_reverse_index(version 1)의 batches는 조사 회차별 근거 장부다. source_roster_ids에는 사용한 원본 명부, excluded_roster_ids에는 의도적으로 제외한 명부, productions에는 production_id·일정 출처·명부 출처·roster_id·links를 둔다. unresolved_leads에는 기간·출처·후보 관계를 남기며 정확한 회차 수를 모를 때 임의 회차를 추가하지 않는다. 기존 조사 기록의 순서를 변경하지 않고 후속 조사 결과를 새 묶음에 추가한다. 화면/SQLite의 entry ID는 묶음 ID·종류·순번의 파생 키다.
+data/reverse-index/index.json(version 1)의 batch_ids와 data/reverse-index/<id>.json은 조사 회차별 근거 장부다. catalog.profile_reverse_index는 고정 manifest 포인터만 보존한다. source_roster_ids에는 사용한 원본 명부, excluded_roster_ids에는 의도적으로 제외한 명부, productions에는 production_id·일정 출처·명부 출처·roster_id·links를 둔다. unresolved_leads에는 기간·출처·후보 관계를 남기며 정확한 회차 수를 모를 때 임의 회차를 추가하지 않는다. 기존 조사 기록의 순서를 변경하지 않고 후속 조사 결과를 새 묶음에 추가한다. 화면/SQLite의 entry ID는 묶음 ID·종류·순번의 파생 키다.
 
 - matching_cast: 원본 약력의 인명·작품명과 특정 제작의 별도 공개 명부에 적힌 이름이 일치. target_record_id로 연결하되 동일인 및 실제 출연 확정은 아니다.
 - candidate: 약력 작품명과 공연 자료의 연결 후보. 정규 명부 및 출연 통계에 합산하지 않는다.
 - chronology_excludes_profile_match: 후보 공연이 약력 작성 시점보다 나중이므로 그 약력의 출처가 될 수 없음.
 
-reverse-index.mjs는 장부를 펼치는 공통 읽기 모듈 및 검증기다. 약력 원문·명부 ID·대상 제작·시점 상한·상태를 검증한다. 제작 기간만 아는 기록과 시각 미확인 일정은 정확한 공연 회차 수와 구별한다. recheck_leads 및 schedule_supplements는 조사 메모이며 자동 인물 연결의 근거로 사용하지 않는다. 기존 catalog의 배치를 유지하여 당장 대규모 마이그레이션하지 않는다.
+reverse-index.mjs는 장부를 펼치는 공통 읽기 모듈 및 검증기다. 약력 원문·명부 ID·대상 제작·시점 상한·상태를 검증한다. 제작 기간만 아는 기록과 시각 미확인 일정은 정확한 공연 회차 수와 구별한다. recheck_leads 및 schedule_supplements는 조사 메모이며 자동 인물 연결의 근거로 사용하지 않는다. reverse-loader.mjs가 필요한 경우에만 회차별 파일을 순서대로 읽어 기존 인메모리 구조로 복원한다.
 
 SQLite에는 profile_work(약력 작품 주장), reverse_entry(제작/기간 후보), reverse_link(상태별 근거), production_summary(확인된 일정 기록 집계)를 추가했다. profile_work는 출연 사실이 아니다. JSON이 정본이며 SQLite는 재생성한다. 명부의 선택 필드 season/concert_id는 누락과 null 모두 처리한다.
 
@@ -102,3 +102,10 @@ catalog.venues는 공간의 안정 ID와 parent_id, kind, aliases, name_history,
 ```sh
 python3 music-archive/export_sqlite.py /tmp/music-archive.sqlite
 ```
+
+## 역추적 장부 독립 저장 (v0.7)
+
+- 정본 공연/작품/단체/장소는 catalog.json에 유지. 역추적 장부는 data/reverse-index/index.json과 회차별 data/reverse-index/<batch-id>.json에만 기록한다. catalog의 profile_reverse_index 포인터는 고정이며 batches를 다시 삽입하지 않는다.
+- 새 회차는 기존 index의 batch_ids 끝에 ID를 추가하고 해당 회차 JSON을 같은 Git 커밋으로 작성한다. 이미 있는 회차 수정은 해당 파일만 변경한다. ID와 배열 순서는 기존 파생 entry ID를 보존하기 위해 변경하지 않는다. 목록 누락·중복·미등록 파일은 CI 오류이다.
+- 일반 공연/장소 화면은 역추적 장부를 불러오지 않는다. 연극 연구실과 검증기, SQLite 내보내기만 복원한다. SQLite의 source_document는 분할된 원본 파일을 모두 보존한다.
+- 2026-11-30 이전 30개 회차의 원본 객체를 내용 및 순서 그대로 분리. 새 조사에는 이 경로를 사용한다. 전체 JSON이 다시 1MiB에 접근하면 SQL 서버 이전 진척을 먼저 확인한다.

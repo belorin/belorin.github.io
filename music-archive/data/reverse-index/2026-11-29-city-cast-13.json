@@ -1,0 +1,141 @@
+{
+  "id": "2026-11-29-city-cast-13",
+  "source_roster_ids": [
+    "gwangju-city-theatre-hamlet",
+    "gwangju-city-theatre-girls",
+    "gwangju-city-theatre-tartuffe",
+    "2022-09-midsummer-cast",
+    "2021-04-leonce-lena-cast"
+  ],
+  "excluded_roster_ids": [
+    "national-theatre-company-korea-frank-and-stein"
+  ],
+  "productions": [
+    {
+      "production_id": "2019-11-three-sisters",
+      "title": "세자매",
+      "schedule_source": "https://www.newsis.com/view/NISX20191112_0000827283",
+      "cast_source": "https://gjart.gwangju.go.kr/ko/cmd.do?bnum=2941&boper=view&opencode=p0102",
+      "roster_id": "2019-11-three-sisters-cast",
+      "links": [
+        {
+          "record_id": "gwangju-city-theatre-hamlet-002",
+          "title": "세자매",
+          "name": "최진영",
+          "status": "matching_cast",
+          "target_record_id": "2019-11-three-sisters-cast-008",
+          "source_url": "https://gjart.gwangju.go.kr/ko/cmd.do?bnum=2941&boper=view&opencode=p0102"
+        },
+        {
+          "record_id": "gwangju-city-theatre-girls-005",
+          "title": "세자매",
+          "name": "박영국",
+          "status": "matching_cast",
+          "target_record_id": "2019-11-three-sisters-cast-012",
+          "source_url": "https://gjart.gwangju.go.kr/ko/cmd.do?bnum=2941&boper=view&opencode=p0102"
+        },
+        {
+          "record_id": "gwangju-city-theatre-girls-009",
+          "title": "세자매",
+          "name": "이종경",
+          "status": "matching_cast",
+          "target_record_id": "2019-11-three-sisters-cast-016",
+          "source_url": "https://gjart.gwangju.go.kr/ko/cmd.do?bnum=2941&boper=view&opencode=p0102"
+        },
+        {
+          "record_id": "gwangju-city-theatre-tartuffe-002",
+          "title": "세자매",
+          "name": "양선영",
+          "status": "matching_cast",
+          "target_record_id": "2019-11-three-sisters-cast-001",
+          "source_url": "https://gjart.gwangju.go.kr/ko/cmd.do?bnum=2941&boper=view&opencode=p0102"
+        },
+        {
+          "record_id": "gwangju-city-theatre-tartuffe-005",
+          "title": "세자매",
+          "name": "조유진",
+          "status": "matching_cast",
+          "target_record_id": "2019-11-three-sisters-cast-017",
+          "source_url": "https://gjart.gwangju.go.kr/ko/cmd.do?bnum=2941&boper=view&opencode=p0102"
+        }
+      ],
+      "note": "기존 후보 8연결 중 5연결 공개 명부 이름 일치. 미등장 후보는 보존. 동일인·실제 출연 미확정."
+    },
+    {
+      "production_id": "2020-12-illusion",
+      "title": "연극적 환상",
+      "schedule_source": "https://gjart.gwangju.go.kr/ko/cmd.do?bnum=4149&boper=view&opencode=p0101",
+      "cast_source": "https://gjart.gwangju.go.kr/ko/cmd.do?bnum=4149&boper=view&opencode=p0101",
+      "roster_id": "2020-12-illusion-cast",
+      "links": [
+        {
+          "record_id": "2022-09-midsummer-cast-004",
+          "name": "이영환",
+          "title": "연극적 환상",
+          "status": "matching_cast",
+          "source_url": "https://gjart.gwangju.go.kr/ko/cmd.do?bnum=4149&boper=view&opencode=p0101",
+          "target_record_id": "2020-12-illusion-cast-002"
+        },
+        {
+          "record_id": "2022-09-midsummer-cast-006",
+          "name": "신해은",
+          "title": "연극적 환상",
+          "status": "matching_cast",
+          "source_url": "https://gjart.gwangju.go.kr/ko/cmd.do?bnum=4149&boper=view&opencode=p0101",
+          "target_record_id": "2020-12-illusion-cast-001"
+        },
+        {
+          "record_id": "gwangju-city-theatre-hamlet-002",
+          "name": "최진영",
+          "title": "연극적 환상",
+          "status": "matching_cast",
+          "source_url": "https://gjart.gwangju.go.kr/ko/cmd.do?bnum=4149&boper=view&opencode=p0101",
+          "target_record_id": "2020-12-illusion-cast-009"
+        },
+        {
+          "record_id": "gwangju-city-theatre-tartuffe-005",
+          "name": "조유진",
+          "title": "연극적 환상",
+          "status": "matching_cast",
+          "source_url": "https://gjart.gwangju.go.kr/ko/cmd.do?bnum=4149&boper=view&opencode=p0101",
+          "target_record_id": "2020-12-illusion-cast-013"
+        },
+        {
+          "record_id": "2021-04-leonce-lena-cast-002",
+          "name": "신해은",
+          "title": "연극적 환상",
+          "status": "matching_cast",
+          "source_url": "https://gjart.gwangju.go.kr/ko/cmd.do?bnum=4149&boper=view&opencode=p0101",
+          "target_record_id": "2020-12-illusion-cast-001"
+        }
+      ],
+      "note": "기존 후보 5연결 중 5연결 공개 명부 이름 일치. 미등장 후보는 보존. 동일인·실제 출연 미확정."
+    },
+    {
+      "production_id": "2021-04-leonce-lena",
+      "title": "레옹스와 레나",
+      "schedule_source": "https://gjart.gwangju.go.kr/ko/cmd.do?bnum=4413&boper=view&opencode=p0102",
+      "cast_source": "https://gjart.gwangju.go.kr/ko/cmd.do?bnum=4413&boper=view&opencode=p0102",
+      "roster_id": "2021-04-leonce-lena-cast",
+      "links": [
+        {
+          "record_id": "2022-09-midsummer-cast-004",
+          "name": "이영환",
+          "title": "레옹스와 레나",
+          "status": "matching_cast",
+          "source_url": "https://gjart.gwangju.go.kr/ko/cmd.do?bnum=4413&boper=view&opencode=p0102",
+          "target_record_id": "2021-04-leonce-lena-cast-003"
+        },
+        {
+          "record_id": "gwangju-city-theatre-tartuffe-008",
+          "name": "최이노",
+          "title": "레옹스와 레나",
+          "status": "matching_cast",
+          "source_url": "https://gjart.gwangju.go.kr/ko/cmd.do?bnum=4413&boper=view&opencode=p0102",
+          "target_record_id": "2021-04-leonce-lena-cast-010"
+        }
+      ],
+      "note": "기존 후보 2연결 중 2연결 공개 명부 이름 일치. 미등장 후보는 보존. 동일인·실제 출연 미확정."
+    }
+  ]
+}

@@ -1,0 +1,201 @@
+{
+  "id": "2026-11-29-hamlet-backfill-04",
+  "source_roster_ids": [
+    "gwangju-city-theatre-hamlet",
+    "gwangju-city-theatre-girls",
+    "gwangju-city-theatre-tartuffe"
+  ],
+  "excluded_roster_ids": [
+    "national-theatre-company-korea-frank-and-stein"
+  ],
+  "productions": [
+    {
+      "production_id": "2024-11-yanglim",
+      "title": "양림",
+      "schedule_source": "https://gjart.gwangju.go.kr/ko/cmd.do?bnum=8343&boper=view&opencode=p05074",
+      "cast_source": "https://gjart.gwangju.go.kr/ko/cmd.do?bnum=8343&boper=view&opencode=p05074",
+      "roster_id": "2024-11-yanglim-cast",
+      "links": [
+        {
+          "record_id": "gwangju-city-theatre-tartuffe-006",
+          "title": "양림",
+          "name": "김예성",
+          "status": "candidate",
+          "source_url": "https://gjart.gwangju.go.kr/ko/cmd.do?bnum=8343&boper=view&opencode=p05074"
+        }
+      ],
+      "note": "공식 최종 일정 5회(초기 모집 보도 4회보다 우선), 첫 회차 단체관람 매진 안내. 2021 낭독공연 기록 및 2022 쇼케이스 보도 존재. 김예성 약력은 특정 제작 미확인. 2026-11-29 공식 상세 화면의 16명 공통 명부 확보. 김예성은 이 명부에 없으므로 기존 약력 후보를 실제 참여 근거로 사용하지 않음. 2022 낭독공연 명부의 이름 일치는 별도 장부 참조."
+    },
+    {
+      "production_id": "2023-03-three-sisters",
+      "title": "세자매",
+      "schedule_source": "https://music.dsu.ac.kr/music/index.php?idx=646&mode=view&pCode=MN2000034&pg=4",
+      "cast_source": "https://music.dsu.ac.kr/music/index.php?idx=646&mode=view&pCode=MN2000034&pg=4",
+      "roster_id": "2023-03-three-sisters-cast",
+      "links": [
+        {
+          "record_id": "gwangju-city-theatre-hamlet-011",
+          "title": "세자매",
+          "name": "조홍일",
+          "status": "matching_cast",
+          "source_url": "https://music.dsu.ac.kr/music/index.php?idx=646&mode=view&pCode=MN2000034&pg=4",
+          "target_record_id": "2023-03-three-sisters-cast-008"
+        },
+        {
+          "record_id": "gwangju-city-theatre-hamlet-015",
+          "title": "세자매",
+          "name": "김수옥",
+          "status": "matching_cast",
+          "source_url": "https://music.dsu.ac.kr/music/index.php?idx=646&mode=view&pCode=MN2000034&pg=4",
+          "target_record_id": "2023-03-three-sisters-cast-001"
+        },
+        {
+          "record_id": "gwangju-city-theatre-tartuffe-010",
+          "title": "세자매",
+          "name": "조홍일",
+          "status": "matching_cast",
+          "source_url": "https://music.dsu.ac.kr/music/index.php?idx=646&mode=view&pCode=MN2000034&pg=4",
+          "target_record_id": "2023-03-three-sisters-cast-008"
+        }
+      ],
+      "note": "동신대학교 학과 공연 기록, 출연진 10명. 제작 극단 미확인. 이름 장 원/허 난 공백은 검색용 제거; 실제 개인 소속·배역 미확인."
+    },
+    {
+      "production_id": "2022-09-midsummer",
+      "title": "한여름밤의 꿈",
+      "schedule_source": "https://gjart.gwangju.go.kr/ko/cmd.do?bnum=6050&boper=view&opencode=p0101",
+      "cast_source": "https://gjart.gwangju.go.kr/srv/download?M_FILENUM=18730&M_PACODE=gjartconcert&M_PANUM=6050&M_SYSCODE=gjart&p_oper=files",
+      "roster_id": "2022-09-midsummer-cast",
+      "links": [
+        {
+          "record_id": "gwangju-city-theatre-hamlet-004",
+          "title": "한 여름밤의 꿈",
+          "name": "한중곤",
+          "status": "matching_cast",
+          "source_url": "https://gjart.gwangju.go.kr/srv/download?M_FILENUM=18730&M_PACODE=gjartconcert&M_PANUM=6050&M_SYSCODE=gjart&p_oper=files",
+          "target_record_id": "2022-09-midsummer-cast-007"
+        },
+        {
+          "record_id": "gwangju-city-theatre-hamlet-007",
+          "title": "한 여름밤의 꿈",
+          "name": "이영환",
+          "status": "matching_cast",
+          "source_url": "https://gjart.gwangju.go.kr/srv/download?M_FILENUM=18730&M_PACODE=gjartconcert&M_PANUM=6050&M_SYSCODE=gjart&p_oper=files",
+          "target_record_id": "2022-09-midsummer-cast-004"
+        },
+        {
+          "record_id": "gwangju-city-theatre-girls-015",
+          "title": "한 여름밤의 꿈",
+          "name": "한중곤",
+          "status": "matching_cast",
+          "source_url": "https://gjart.gwangju.go.kr/srv/download?M_FILENUM=18730&M_PACODE=gjartconcert&M_PANUM=6050&M_SYSCODE=gjart&p_oper=files",
+          "target_record_id": "2022-09-midsummer-cast-007"
+        },
+        {
+          "record_id": "gwangju-city-theatre-tartuffe-010",
+          "title": "한여름 밤의 꿈",
+          "name": "조홍일",
+          "status": "matching_cast",
+          "source_url": "https://gjart.gwangju.go.kr/srv/download?M_FILENUM=18730&M_PACODE=gjartconcert&M_PANUM=6050&M_SYSCODE=gjart&p_oper=files",
+          "target_record_id": "2022-09-midsummer-cast-019"
+        }
+      ],
+      "note": "공식 전자 프로그램북 PDF 텍스트 p.2,6~9(0기준 1,5~8). 페이지 이미지 조회 시간 초과로 시각 검수 미실시. 9/15~17 취소, 9/22~24 및 9/30~10/4 우천 시 취소 가능; 실제 개최 미확인. 19명 공통 제작 명부."
+    },
+    {
+      "production_id": "2017-04-macbeth411",
+      "title": "맥베스 411",
+      "schedule_source": "https://www.acc.go.kr/main/performance.do?PID=0102&action=Read&bnkey=EM_0000001299",
+      "cast_source": "https://www.acc.go.kr/main/performance.do?PID=0102&action=Read&bnkey=EM_0000001299",
+      "roster_id": "2017-04-macbeth411-cast",
+      "links": [
+        {
+          "record_id": "gwangju-city-theatre-hamlet-008",
+          "title": "맥베스 411",
+          "name": "박영국",
+          "status": "matching_cast",
+          "source_url": "https://www.acc.go.kr/main/performance.do?PID=0102&action=Read&bnkey=EM_0000001299",
+          "target_record_id": "2017-04-macbeth411-cast-006"
+        },
+        {
+          "record_id": "gwangju-city-theatre-girls-005",
+          "title": "맥베스 411",
+          "name": "박영국",
+          "status": "matching_cast",
+          "source_url": "https://www.acc.go.kr/main/performance.do?PID=0102&action=Read&bnkey=EM_0000001299",
+          "target_record_id": "2017-04-macbeth411-cast-006"
+        }
+      ],
+      "note": "ACC·광주시립극단 공동 기획제작. ACC 공식 주요출연진 20명. 본문 4/15 15:00과 예매 UI 15:30 상충: 본문 기준 15:00 기록하되 해당 시각 재확인 필요. 진행시간도 상충하여 미입력. 전체 명부·실제 출연 미확인."
+    }
+  ],
+  "unresolved_leads": [
+    {
+      "title": "세자매",
+      "start_date": "2019-11-21",
+      "end_date": "2019-11-23",
+      "ensemble_id": "gwangju-city-theatre",
+      "series_number": "제14회",
+      "venue": "광주문화예술회관 소극장",
+      "source_url": "https://www.newsis.com/view/NISX20191112_0000827283",
+      "note": "2019년 시립극단 별도 제작. 2023년 광주연극제와 구별. 회차·전체 명부 미확인. 공식 상세 이미지 발견: https://gjart.gwangju.go.kr/ko/cmd.do?bnum=2941&boper=view&opencode=p0102. 러닝타임 120분. 김지훈 연출 예정 공모 기사 및 조윤정 이리나 역 외부 약력(https://nol.yanolja.com/ticket/meta/artist/%EC%A1%B0%EC%9C%A4%EC%A0%95-fpRgKknU2WWJDCYb) 확보; 개별 회차 미확인. 후속 공식 명부 확보: 2026-11-29-city-cast-13 참조. 미등장 후보는 보존. 후속 사용자 확인: 공식 안내 시각 19:30. 날짜별 추가 회차는 미확인.",
+      "links": [
+        {
+          "record_id": "gwangju-city-theatre-hamlet-002",
+          "title": "세자매",
+          "name": "최진영",
+          "status": "candidate"
+        },
+        {
+          "record_id": "gwangju-city-theatre-hamlet-011",
+          "title": "세자매",
+          "name": "조홍일",
+          "status": "candidate"
+        },
+        {
+          "record_id": "gwangju-city-theatre-hamlet-015",
+          "title": "세자매",
+          "name": "김수옥",
+          "status": "candidate"
+        },
+        {
+          "record_id": "gwangju-city-theatre-girls-005",
+          "title": "세자매",
+          "name": "박영국",
+          "status": "candidate"
+        },
+        {
+          "record_id": "gwangju-city-theatre-girls-009",
+          "title": "세자매",
+          "name": "이종경",
+          "status": "candidate"
+        },
+        {
+          "record_id": "gwangju-city-theatre-tartuffe-002",
+          "title": "세자매",
+          "name": "양선영",
+          "status": "candidate"
+        },
+        {
+          "record_id": "gwangju-city-theatre-tartuffe-005",
+          "title": "세자매",
+          "name": "조유진",
+          "status": "candidate"
+        },
+        {
+          "record_id": "gwangju-city-theatre-tartuffe-010",
+          "title": "세자매",
+          "name": "조홍일",
+          "status": "candidate"
+        }
+      ]
+    }
+  ],
+  "schedule_supplements": [
+    {
+      "production_id": "2024-10-oscar",
+      "source_url": "https://gjart.gwangju.go.kr/ko/cmd.do?opencode=p05074&seyear=2024",
+      "note": "10/5,7,8 세 회차 추가, 기존 명부 범위 유지."
+    }
+  ]
+}

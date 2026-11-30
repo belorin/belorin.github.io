@@ -8,6 +8,21 @@ def main():
     out = Path(sys.argv[1])
     if out.exists(): raise SystemExit("Refusing to overwrite an existing database.")
     c = load("catalog.json")
+    ledger = c.get("profile_reverse_index", {})
+    if "manifest" in ledger:
+        import re
+        if ledger["manifest"] != "reverse-index/index.json":
+            raise ValueError("Invalid reverse manifest path")
+        manifest = load(ledger["manifest"])
+        ids = manifest["batch_ids"]
+        if manifest["version"] != 1 or not isinstance(ids,list) or any(not isinstance(i,str) or not re.fullmatch(r"[a-zA-Z0-9_-]+",i) or i=="index" for i in ids) or len(set(ids)) != len(ids):
+            raise ValueError("Invalid reverse batch manifest")
+        batches = [load("reverse-index/"+i+".json") for i in ids]
+        if [b["id"] for b in batches] != ids:
+            raise ValueError("Reverse batch ID mismatch")
+        if {p.name for p in (root/"reverse-index").glob("*.json")} != {"index.json", *(i+".json" for i in ids)}:
+            raise ValueError("Unindexed or missing reverse batch files")
+        c["profile_reverse_index"] = {"version":manifest["version"],"method":manifest["method"],"batches":batches}
     db = sqlite3.connect(out)
     try:
         db.execute("PRAGMA foreign_keys = ON")

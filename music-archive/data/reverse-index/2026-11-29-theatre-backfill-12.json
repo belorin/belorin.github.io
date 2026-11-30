@@ -1,0 +1,186 @@
+{
+  "id": "2026-11-29-theatre-backfill-12",
+  "source_roster_ids": [
+    "2022-09-midsummer-cast",
+    "gwangju-city-theatre-hamlet",
+    "gwangju-city-theatre-tartuffe",
+    "2021-04-leonce-lena-cast"
+  ],
+  "excluded_roster_ids": [
+    "national-theatre-company-korea-frank-and-stein"
+  ],
+  "productions": [
+    {
+      "production_id": "2005-06-xian-train",
+      "title": "서안화차",
+      "schedule_source": "https://www.daejeon.go.kr/djac/performanceView.do?code=1114703421&listCondition=&menuSeq=6709&pageIndex=1&type=text&yyyymm=200506",
+      "cast_source": "https://www.daejeon.go.kr/djac/performanceView.do?code=1114703421&listCondition=&menuSeq=6709&pageIndex=1&type=text&yyyymm=200506",
+      "roster_id": "2005-06-xian-train-cast",
+      "links": [],
+      "note": "제도사 기존 2005년 단서 정본화; 후대 명부에 등장하는 고난영·노희설·김상오 등의 공개 이름 연속성 조사. 약력 직접 연결은 아직 없음."
+    },
+    {
+      "production_id": "2010-09-maepum",
+      "title": "매품 삽니다",
+      "schedule_source": "https://gomalee.tistory.com/70",
+      "cast_source": "https://www.newsprime.co.kr/news/article/?no=164894",
+      "roster_id": "2010-09-maepum-cast",
+      "links": [
+        {
+          "record_id": "2022-09-midsummer-cast-016",
+          "name": "이현기",
+          "title": "매품삽니다",
+          "status": "matching_cast",
+          "source_url": "https://www.newsprime.co.kr/news/article/?no=164894",
+          "target_record_id": "2010-09-maepum-cast-012"
+        }
+      ],
+      "note": "약력과 작품 연기상 이름 일치. 배역 미확인."
+    },
+    {
+      "production_id": "2017-03-fiveway-photo",
+      "title": "오거리 사진관",
+      "schedule_source": "https://www.mdilbo.com/detail/etc/505869",
+      "cast_source": null,
+      "roster_id": null,
+      "links": [
+        {
+          "record_id": "2022-09-midsummer-cast-001",
+          "name": "이명덕",
+          "title": "오거리 사진관",
+          "status": "candidate",
+          "source_url": "https://www.mdilbo.com/detail/etc/505869"
+        }
+      ],
+      "note": "2017 광주 제작 후보. 임주신 약력에도 같은 작품 제목 존재하나 제작진 직접 명부 미확보."
+    },
+    {
+      "production_id": "2017-06-fiveway-photo",
+      "title": "오거리 사진관",
+      "schedule_source": "https://dgmbc.com/NewsArticle/559531",
+      "cast_source": null,
+      "roster_id": null,
+      "links": [
+        {
+          "record_id": "2022-09-midsummer-cast-001",
+          "name": "이명덕",
+          "title": "오거리 사진관",
+          "status": "candidate",
+          "source_url": "https://mobile.newsis.com/view/NISX20170312_0014759237"
+        }
+      ],
+      "note": "광주 대표 본선 별도 일정; 캐스팅 미확인."
+    },
+    {
+      "production_id": "2020-12-illusion",
+      "title": "연극적 환상",
+      "schedule_source": "https://gjart.gwangju.go.kr/ko/cmd.do?bnum=4149&boper=view&opencode=p0101",
+      "cast_source": null,
+      "roster_id": null,
+      "links": [
+        {
+          "record_id": "2022-09-midsummer-cast-004",
+          "name": "이영환",
+          "title": "연극적 환상",
+          "status": "candidate",
+          "source_url": "https://gjart.gwangju.go.kr/ko/cmd.do?bnum=4149&boper=view&opencode=p0101"
+        },
+        {
+          "record_id": "2022-09-midsummer-cast-006",
+          "name": "신해은",
+          "title": "연극적 환상",
+          "status": "candidate",
+          "source_url": "https://gjart.gwangju.go.kr/ko/cmd.do?bnum=4149&boper=view&opencode=p0101"
+        },
+        {
+          "record_id": "gwangju-city-theatre-hamlet-002",
+          "name": "최진영",
+          "title": "연극적 환상",
+          "status": "candidate",
+          "source_url": "https://gjart.gwangju.go.kr/ko/cmd.do?bnum=4149&boper=view&opencode=p0101"
+        },
+        {
+          "record_id": "gwangju-city-theatre-tartuffe-005",
+          "name": "조유진",
+          "title": "연극적 환상",
+          "status": "candidate",
+          "source_url": "https://gjart.gwangju.go.kr/ko/cmd.do?bnum=4149&boper=view&opencode=p0101"
+        },
+        {
+          "record_id": "2021-04-leonce-lena-cast-002",
+          "name": "신해은",
+          "title": "연극적 환상",
+          "status": "candidate",
+          "source_url": "https://nol.yanolja.com/ticket/meta/artist/%EC%8B%A0%ED%95%B4%EC%9D%80-fpRkhwXCxw5O5y4h"
+        }
+      ],
+      "note": "신해은 외부 약력도 일정 일치. 직접 전체 출연 명부 미확보. 후속 공식 명부 확보: 2026-11-29-city-cast-13 참조. 미등장 후보는 보존."
+    },
+    {
+      "production_id": "2021-04-leonce-lena",
+      "title": "레옹스와 레나",
+      "schedule_source": "https://gjart.gwangju.go.kr/ko/cmd.do?bnum=4413&boper=view&opencode=p0102",
+      "cast_source": "https://www.playdb.co.kr/playdb/playdblist.asp?Page=39&sPlayType=1&sReqDistrict=&sReqMainCategory=000002&sReqSubCategory=002001&sReqTab=2&sSelectType=2&sStartYear=",
+      "roster_id": "2021-04-leonce-lena-cast",
+      "links": [
+        {
+          "record_id": "2022-09-midsummer-cast-004",
+          "name": "이영환",
+          "title": "레옹스와 레나",
+          "status": "candidate",
+          "source_url": "https://gjart.gwangju.go.kr/ko/cmd.do?bnum=4413&boper=view&opencode=p0102"
+        },
+        {
+          "record_id": "gwangju-city-theatre-tartuffe-008",
+          "name": "최이노",
+          "title": "레옹스와 레나",
+          "status": "candidate",
+          "source_url": "https://gjart.gwangju.go.kr/ko/cmd.do?bnum=4413&boper=view&opencode=p0102"
+        }
+      ],
+      "note": "부분 명부 2명은 확보, 약력 후보 두 이름은 전체 명부 필요. 후속 공식 명부 확보: 2026-11-29-city-cast-13 참조. 미등장 후보는 보존."
+    }
+  ],
+  "unresolved_leads": [
+    {
+      "title": "달빛 결혼식",
+      "start_date": "2019-04-26",
+      "end_date": "2019-04-28",
+      "venue": "광주남구문화예술회관",
+      "source_url": "https://nol.yanolja.com/ticket/meta/artist/%EC%8B%A0%ED%95%B4%EC%9D%80-fpRkhwXCxw5O5y4h",
+      "links": [
+        {
+          "record_id": "2022-09-midsummer-cast-006",
+          "name": "신해은",
+          "title": "달빛 결혼식",
+          "status": "candidate",
+          "source_url": "https://nol.yanolja.com/ticket/meta/artist/%EC%8B%A0%ED%95%B4%EC%9D%80-fpRkhwXCxw5O5y4h"
+        },
+        {
+          "record_id": "2021-04-leonce-lena-cast-002",
+          "name": "신해은",
+          "title": "달빛 결혼식",
+          "status": "candidate",
+          "source_url": "https://nol.yanolja.com/ticket/meta/artist/%EC%8B%A0%ED%95%B4%EC%9D%80-fpRkhwXCxw5O5y4h"
+        }
+      ],
+      "note": "새로 확보한 신해은 외부 약력의 날짜·장소. 공연별 직접 자료 미확보. 후속 일정/명부 정본화: 2026-11-29-theatre-backfill-14; 개별 미확인 근거 유지."
+    },
+    {
+      "title": "침대 밑에 아버지가 산다",
+      "start_date": "2019-11-21",
+      "end_date": "2019-11-23",
+      "source_url": "https://nol.yanolja.com/ticket/meta/artist/%EC%8B%A0%ED%95%B4%EC%9D%80-fpRkhwXCxw5O5y4h",
+      "links": [
+        {
+          "record_id": "2021-04-leonce-lena-cast-002",
+          "name": "신해은",
+          "title": "침대 밑에 아버지가 산다",
+          "status": "candidate",
+          "source_url": "https://nol.yanolja.com/ticket/meta/artist/%EC%8B%A0%ED%95%B4%EC%9D%80-fpRkhwXCxw5O5y4h"
+        }
+      ],
+      "note": "외부 약력에서 재귀 발견. 지역·제작 단체·회차 별도 검증 필요."
+    }
+  ]
+}

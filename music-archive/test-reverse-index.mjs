@@ -13,3 +13,14 @@ assert.throws(()=>validateReverse(typo,rosters),/transcription mismatch/);
 const future=structuredClone(cat);future.concerts[1].date="2027-01-01";
 assert.throws(()=>validateReverse(future,rosters),/future production/);
 console.log("reverse-index tests passed");
+
+// Split manifest loading: preserve order and reject mismatched/missing IDs.
+const {loadReverseCatalog}=await import("./reverse-loader.mjs");
+const pointer={...cat,profile_reverse_index:{manifest:"reverse-index/index.json"}};
+const docs={"reverse-index/index.json":{version:1,method:"test",batch_ids:["b"]},"reverse-index/b.json":cat.profile_reverse_index.batches[0]};
+const read=async p=>{if(!(p in docs))throw Error("missing "+p);return docs[p]};
+const loaded=await loadReverseCatalog(pointer,read);
+assert.deepEqual(loaded.profile_reverse_index.batches,cat.profile_reverse_index.batches);
+assert.deepEqual(reverseEntries(loaded),reverseEntries(cat));
+assert.equal(validateReverse(loaded,rosters).links,1);
+await assert.rejects(()=>loadReverseCatalog(pointer,async p=>p.endsWith("index.json")?docs[p]:{id:"wrong"}),/ID mismatch/);

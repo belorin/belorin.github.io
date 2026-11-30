@@ -1,0 +1,56 @@
+{
+  "id": "2026-11-29-yanglim-reading-06",
+  "source_roster_ids": [
+    "2022-09-midsummer-cast",
+    "gwangju-city-theatre-tartuffe"
+  ],
+  "excluded_roster_ids": [
+    "national-theatre-company-korea-frank-and-stein"
+  ],
+  "productions": [
+    {
+      "production_id": "2022-06-yanglim-reading",
+      "title": "양림 — 2022 낭독극",
+      "schedule_source": "https://gjart.gwangju.go.kr/ko/cmd.do?bnum=5804&boper=view&opencode=p0101",
+      "cast_source": "https://gjart.gwangju.go.kr/ko/cmd.do?bnum=5804&boper=view&opencode=p0101",
+      "roster_id": "2022-06-yanglim-reading-cast",
+      "links": [
+        {
+          "record_id": "2022-09-midsummer-cast-009",
+          "title": "양림",
+          "name": "이혜원",
+          "status": "matching_cast",
+          "target_record_id": "2022-06-yanglim-reading-cast-005",
+          "source_url": "https://gjart.gwangju.go.kr/ko/cmd.do?bnum=5804&boper=view&opencode=p0101"
+        },
+        {
+          "record_id": "gwangju-city-theatre-tartuffe-006",
+          "title": "양림",
+          "name": "김예성",
+          "status": "matching_cast",
+          "target_record_id": "2022-06-yanglim-reading-cast-006",
+          "source_url": "https://gjart.gwangju.go.kr/ko/cmd.do?bnum=5804&boper=view&opencode=p0101"
+        }
+      ],
+      "note": "사용자 사진의 출연 명단. 두 약력의 제작 후보이며 2024 정기공연 명부가 아님."
+    },
+    {
+      "production_id": "2021-08-yanglim-reading",
+      "title": "양림 — 2021 낭독공연",
+      "schedule_source": "https://www.newsis.com/view/NISX20210819_0001552801",
+      "cast_source": "https://www.youtube.com/watch?v=EhH9eJ_rWD0",
+      "roster_id": "2021-08-yanglim-reading-cast",
+      "links": [
+        {
+          "record_id": "2022-09-midsummer-cast-009",
+          "title": "양림",
+          "name": "이혜원",
+          "status": "matching_cast",
+          "target_record_id": "2021-08-yanglim-reading-cast-004",
+          "source_url": "https://www.youtube.com/watch?v=EhH9eJ_rWD0"
+        }
+      ],
+      "note": "영상 검색 결과의 이름 일치; 영상 원문 접근 제한. 2022 제작과 별도."
+    }
+  ]
+}

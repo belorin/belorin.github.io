@@ -1,0 +1,233 @@
+{
+  "id": "2026-11-29-theatre-backfill-05",
+  "source_roster_ids": [
+    "gwangju-city-theatre-hamlet",
+    "gwangju-city-theatre-girls",
+    "gwangju-city-theatre-tartuffe",
+    "2022-09-midsummer-cast",
+    "2025-12-acc-moments-day1-cast",
+    "2025-12-acc-moments-day2-cast"
+  ],
+  "excluded_roster_ids": [
+    "national-theatre-company-korea-frank-and-stein"
+  ],
+  "productions": [
+    {
+      "production_id": "2018-10-monkey-graze",
+      "title": "멍키열전 — 2018 그라제",
+      "schedule_source": "https://gjart.gwangju.go.kr/ko/cmd.do?bnum=1974&boper=view&opencode=p0101",
+      "cast_source": "https://gjart.gwangju.go.kr/ko/cmd.do?bnum=1974&boper=view&opencode=p0101",
+      "roster_id": "2018-10-monkey-graze-cast",
+      "links": [
+        {
+          "record_id": "2022-09-midsummer-cast-001",
+          "title": "멍키열전",
+          "name": "이명덕",
+          "status": "matching_cast",
+          "target_record_id": "2018-10-monkey-graze-cast-004",
+          "source_url": "https://gjart.gwangju.go.kr/ko/cmd.do?bnum=1974&boper=view&opencode=p0101"
+        },
+        {
+          "record_id": "gwangju-city-theatre-girls-012",
+          "title": "멍키열전",
+          "name": "정일행",
+          "status": "matching_cast",
+          "target_record_id": "2018-10-monkey-graze-cast-008",
+          "source_url": "https://gjart.gwangju.go.kr/ko/cmd.do?bnum=1974&boper=view&opencode=p0101"
+        }
+      ],
+      "note": "9월 정기공연과 별도. 기존 후보 장부 유지."
+    },
+    {
+      "production_id": "2019-11-monkey-naju",
+      "title": "멍키열전 — 2019 나주",
+      "schedule_source": "https://mobile.newsis.com/view/NISX20191107_0000822567",
+      "cast_source": "https://mobile.newsis.com/view/NISX20191107_0000822567",
+      "roster_id": "2019-11-monkey-naju-cast",
+      "links": [
+        {
+          "record_id": "2022-09-midsummer-cast-001",
+          "title": "멍키열전",
+          "name": "이명덕",
+          "status": "matching_cast",
+          "target_record_id": "2019-11-monkey-naju-cast-004",
+          "source_url": "https://mobile.newsis.com/view/NISX20191107_0000822567"
+        },
+        {
+          "record_id": "gwangju-city-theatre-girls-012",
+          "title": "멍키열전",
+          "name": "정일행",
+          "status": "matching_cast",
+          "target_record_id": "2019-11-monkey-naju-cast-008",
+          "source_url": "https://mobile.newsis.com/view/NISX20191107_0000822567"
+        }
+      ],
+      "note": "2019 나주 별도 재공연; 동명·동일 이름 후보."
+    },
+    {
+      "production_id": "2024-09-all-my-sons",
+      "title": "모두가 내 아들",
+      "schedule_source": "https://dmgj.kr/board.es?bid=0012&mid=a11009000000&nPage=520",
+      "cast_source": "https://m.artcnt.co.kr/detail/YynMGG/728364",
+      "roster_id": "2024-09-all-my-sons-cast",
+      "links": [
+        {
+          "record_id": "gwangju-city-theatre-tartuffe-006",
+          "title": "모두가 내아들",
+          "name": "김예성",
+          "status": "matching_cast",
+          "target_record_id": "2024-09-all-my-sons-cast-002",
+          "source_url": "https://m.artcnt.co.kr/detail/YynMGG/728364"
+        },
+        {
+          "record_id": "gwangju-city-theatre-hamlet-012",
+          "title": "모두가 내 아들",
+          "name": "강현구",
+          "status": "candidate",
+          "source_url": "https://m.artcnt.co.kr/detail/YynMGG/728364"
+        },
+        {
+          "record_id": "gwangju-city-theatre-hamlet-013",
+          "title": "모두가 나의 아들",
+          "name": "채윤정",
+          "status": "candidate",
+          "source_url": "https://m.artcnt.co.kr/detail/YynMGG/728364"
+        }
+      ],
+      "note": "기사 부분 명부. 강현구·채윤정은 아직 후보."
+    },
+    {
+      "production_id": "2025-04-tartuffe",
+      "title": "위선자 타르튀프",
+      "schedule_source": "https://gjart.gwangju.go.kr/ko/cmd.do?bnum=8645&boper=view&opencode=p05074",
+      "roster_id": "gwangju-city-theatre-tartuffe",
+      "links": [
+        {
+          "record_id": "2025-12-acc-moments-day1-cast-002",
+          "title": "위선자 따르튀프",
+          "name": "김여름",
+          "status": "matching_cast",
+          "target_record_id": "gwangju-city-theatre-tartuffe-007",
+          "source_url": "https://www.acc.go.kr/main/performance.do?PID=0102&action=Read&bnkey=EM_0000009194"
+        }
+      ],
+      "note": "ACC 약력에서 이전 직접 명부와 일치."
+    },
+    {
+      "production_id": "2024-04-giant-root",
+      "title": "거대한 뿌리",
+      "schedule_source": "https://gjart.gwangju.go.kr/ko/cmd.do?bnum=7690&boper=view&opencode=p05074",
+      "cast_source": null,
+      "roster_id": null,
+      "links": [
+        {
+          "record_id": "2025-12-acc-moments-day1-cast-006",
+          "title": "거대한 뿌리",
+          "name": "이정진",
+          "status": "candidate",
+          "source_url": "https://www.acc.go.kr/main/performance.do?PID=0102&action=Read&bnkey=EM_0000009194"
+        }
+      ],
+      "note": "ACC 약력 괄호 이은준. 오디션 보도에서 연출 이은준 확인; 직접 출연 명부 미확보. 후속 공식 명부 확보: 2026-11-29-giant-root-cast-07 참조. 이 항목은 초기 조사 기록."
+    },
+    {
+      "production_id": "2023-11-island",
+      "title": "섬 옆의 섬",
+      "schedule_source": "https://gjart.gwangju.go.kr/ko/cmd.do?bnum=7329&boper=view&opencode=p05074",
+      "cast_source": null,
+      "roster_id": null,
+      "links": [
+        {
+          "record_id": "2025-12-acc-moments-day2-cast-003",
+          "title": "섬 옆의 섬",
+          "name": "김은숙",
+          "status": "candidate",
+          "source_url": "https://www.acc.go.kr/main/performance.do?PID=0102&action=Read&bnkey=EM_0000009194"
+        }
+      ],
+      "note": "ACC 약력 괄호 정안나. 출연 명부 미확보. 후속 공식 명부 확보: 2026-11-29-island-cast-08 참조."
+    },
+    {
+      "production_id": "2022-04-all-soldiers",
+      "title": "모든 군인은 불쌍하다",
+      "schedule_source": "https://gjart.gwangju.go.kr/ko/cmd.do?bnum=5637&boper=view&opencode=p0101",
+      "cast_source": null,
+      "roster_id": null,
+      "links": [
+        {
+          "record_id": "2025-12-acc-moments-day1-cast-004",
+          "title": "모든 군인은 불쌍하다",
+          "name": "이지은",
+          "status": "candidate",
+          "source_url": "https://www.acc.go.kr/main/performance.do?PID=0102&action=Read&bnkey=EM_0000009194"
+        },
+        {
+          "record_id": "2025-12-acc-moments-day1-cast-006",
+          "title": "모든 군인은 불쌍하다",
+          "name": "이정진",
+          "status": "candidate",
+          "source_url": "https://www.acc.go.kr/main/performance.do?PID=0102&action=Read&bnkey=EM_0000009194"
+        },
+        {
+          "record_id": "2022-09-midsummer-cast-008",
+          "title": "모든 군인은 불쌍하다",
+          "name": "노희설",
+          "status": "candidate",
+          "source_url": "https://gjart.gwangju.go.kr/srv/download?M_FILENUM=18730&M_PACODE=gjartconcert&M_PANUM=6050&M_SYSCODE=gjart&p_oper=files"
+        },
+        {
+          "record_id": "2022-09-midsummer-cast-017",
+          "title": "모든 군인은 불쌍하다",
+          "name": "김정오",
+          "status": "candidate",
+          "source_url": "https://gjart.gwangju.go.kr/srv/download?M_FILENUM=18730&M_PACODE=gjartconcert&M_PANUM=6050&M_SYSCODE=gjart&p_oper=files"
+        }
+      ],
+      "note": "동명 작품, 제작별 명부 미확보. 마지막 두 후보의 출처는 2022 프로그램북. 후속 공식 명부 확인: 2026-11-29-cherry-soldiers-cast-10 참조."
+    }
+  ],
+  "unresolved_leads": [
+    {
+      "title": "나무는 서서 죽는다",
+      "start_date": "2024-08-29",
+      "end_date": "2024-08-31",
+      "ensemble_id": "gwangju-actors-association",
+      "series_number": "제18회 정기공연",
+      "venue": "미로센터 미로극장 2관",
+      "source_url": "https://m.artcnt.co.kr/detail/YynMGG/728364",
+      "note": "기간 및 연출 최재성, 노희설(발보아)·이지은(마르다)·김민성(소장) 기사 부분 명부. 개별 시각 미확보, 정규 회차/명부 등록 유보. 후속 일정/명부 정본화: 2026-11-29-theatre-backfill-14; 개별 미확인 근거 유지.",
+      "links": [
+        {
+          "record_id": "gwangju-city-theatre-girls-010",
+          "title": "나무는 서서 죽는다",
+          "name": "이지은",
+          "status": "candidate",
+          "source_url": "https://m.artcnt.co.kr/detail/YynMGG/728364"
+        },
+        {
+          "record_id": "gwangju-city-theatre-tartuffe-003",
+          "title": "나무는 서서 죽는다",
+          "name": "이지은",
+          "status": "candidate",
+          "source_url": "https://m.artcnt.co.kr/detail/YynMGG/728364"
+        },
+        {
+          "record_id": "2025-12-acc-moments-day1-cast-004",
+          "title": "나무는 서서 죽는다",
+          "name": "이지은",
+          "status": "candidate",
+          "source_url": "https://m.artcnt.co.kr/detail/YynMGG/728364"
+        }
+      ]
+    },
+    {
+      "title": "나무는 서서 죽는다",
+      "start_date": "2015-07-01",
+      "end_date": "2015-07-12",
+      "venue": "궁동예술극장",
+      "source_url": "https://ticket.interpark.com/OtherSite/Ticket/Ticket_GoodsInfo.asp?Ca=01009&GroupCode=15007075",
+      "note": "극단 좋은친구들 별도 제작. 티켓 페이지 노희설·황민형·안윤국 등 부분 명부; 2024년 노희설 이름과 동일하지만 동일인 미확정. 후속 등록 대상으로 유보. 후속 일정/명부 정본화: 2026-11-29-theatre-backfill-14; 개별 미확인 근거 유지.",
+      "links": []
+    }
+  ]
+}
