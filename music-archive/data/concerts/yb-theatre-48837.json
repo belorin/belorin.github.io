@@ -1,0 +1,49 @@
+{
+  "id": "yb-theatre-48837",
+  "kind": "production",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000219"
+        },
+        "venue_source": {
+          "kind": "url",
+          "source_id": "src-000219"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "문예연감 CSV 연번 48837. 2004-07-02~2004-07-30. 기간 시작일 앵커, 실제 개별 회차 수 미확인. 시각·실제 개최·출연 미확인. 연감 유피티 표기, 작 열 신동민·김균형. 호남대 2004-06-28 UP시어터 투모로우 김균형 작·연출, 6/29 시작과 연감 날짜 상충. 동일 공연 후보, 하나의 기록으로 유지."
+        },
+        "ensemble_source": {
+          "kind": "url",
+          "source_id": "src-000221"
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "id": "yb-theatre-48837-1",
+      "date": "2004-07-02",
+      "title": "Tommorow",
+      "genre": "theatre",
+      "production_id": "yb-theatre-48837",
+      "session_number": 1,
+      "ensemble_ids": [
+        "theatre-up"
+      ],
+      "work_ids": [
+        "yb-theatre-48837-work"
+      ],
+      "venue": "광주영상예술센터",
+      "venue_ids": [],
+      "conductor": null,
+      "soloists": null,
+      "performance_status": "historical_schedule_unverified",
+      "citation_id": "cite-001"
+    }
+  ]
+}

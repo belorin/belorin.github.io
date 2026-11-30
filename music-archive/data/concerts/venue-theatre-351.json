@@ -1,0 +1,47 @@
+{
+  "id": "venue-theatre-351",
+  "kind": "production",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000210"
+        },
+        "venue_source": {
+          "kind": "url",
+          "source_id": "src-000210"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "공연장 CSV 0기준 행 351. 1994-05-05~1994-05-08. 기간 시작일 앵커, 실제 개별 회차 수 미확인. 시각·실제 개최·출연 미확인. 뮤지컬 표기, 주최 극단시민박윤모(직능 미확인)."
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "id": "venue-theatre-351-1",
+      "date": "1994-05-05",
+      "title": "사랑의 집",
+      "genre": "theatre",
+      "production_id": "venue-theatre-351",
+      "session_number": 1,
+      "ensemble_ids": [
+        "theatre-simin"
+      ],
+      "work_ids": [
+        "1994-gjfest-csv-love-house-work"
+      ],
+      "venue": "광주문화예술회관 소극장",
+      "venue_ids": [
+        "gwangju-arts-center-small"
+      ],
+      "conductor": null,
+      "soloists": null,
+      "performance_status": "historical_schedule_unverified",
+      "citation_id": "cite-001"
+    }
+  ]
+}

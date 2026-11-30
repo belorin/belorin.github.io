@@ -224,7 +224,17 @@
     {
       "id": "theatre-up",
       "name": "극단 유피씨어터",
-      "type": "theatre"
+      "type": "theatre",
+      "profile": {
+        "region": "광주",
+        "source": "https://www.honam.ac.kr/UniNews/2257/read/696",
+        "as_of": "2004-06-28",
+        "representative": "정광호",
+        "history": [
+          "호남대 다매체영상학과 졸업생 중심; 2004년 창단 5주년, 단원 25명이라고 대학뉴스에 기재. 2000~2003 레퍼토리 호남씨어터 연감 기록과 중첩. 동일 조직/개칭 여부 미확인."
+        ],
+        "verification": "당시 대학뉴스, 현재 상태 및 명칭 관계 미확인."
+      }
     },
     {
       "id": "theatre-goodfriends",
@@ -1277,6 +1287,20 @@
         "region": "광주",
         "source": "https://www.gokams.or.kr/05_know/internaldb1_list.aspx?BA_2_RG1idx=5&BA_3_CA1idx=&BA_3_CA2idx=&BA_3_GR1idx=&BA_4_RK2idx=&BA_5_RK2idx=&page=3",
         "verification": "광주 소재 활동 확인; 현재 존속 및 대표자 미확인."
+      }
+    },
+    {
+      "id": "theatre-honam-theater",
+      "name": "호남씨어터",
+      "type": "theatre",
+      "profile": {
+        "region": "광주",
+        "source": "https://www.honam.ac.kr/UniNews/1980/read/3502",
+        "as_of": "2014-03-25",
+        "history": [
+          "2000~2002 문예연감 호남씨어터 표기; 2014 호남대학교 졸업생 중심 레퍼터리 극단으로 소개, 랄랄라극장 상설 이용 계획."
+        ],
+        "verification": "UP시어터와 초기 레퍼토리 일치, 동일 조직/개칭 여부 확인 전 별도 ID."
       }
     }
   ],
@@ -5126,6 +5150,258 @@
       "author": "오성완",
       "composer": null,
       "genre": "theatre"
+    },
+    {
+      "id": "venue-theatre-124-work",
+      "title": "신의 아그네스",
+      "author": null,
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "venue-theatre-149-work",
+      "title": "햄릿",
+      "author": null,
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "venue-theatre-253-work",
+      "title": "욕망이라는 이름의 전차",
+      "author": null,
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "venue-theatre-284-work",
+      "title": "밤으로의 긴 여로",
+      "author": null,
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "venue-theatre-336-work",
+      "title": "노동의 새벽",
+      "author": null,
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "venue-theatre-398-work",
+      "title": "불효자는 웁니다",
+      "author": null,
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "venue-theatre-410-work",
+      "title": "풀잎이야기",
+      "author": null,
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "venue-theatre-433-work",
+      "title": "작업2",
+      "author": null,
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "venue-theatre-588-work",
+      "title": "아가씨와 건달들",
+      "author": null,
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "venue-theatre-646-work",
+      "title": "덕혜옹주",
+      "author": null,
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "venue-theatre-677-work",
+      "title": "자유를 위한 마지막 보고서",
+      "author": null,
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "venue-theatre-792-work",
+      "title": "철부지들",
+      "author": null,
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "venue-theatre-795-work",
+      "title": "사랑에 속고 돈에 울고",
+      "author": null,
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "venue-theatre-852-work",
+      "title": "가스펠",
+      "author": null,
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "venue-theatre-946-work",
+      "title": "그 여자의 소설",
+      "author": null,
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "venue-theatre-1046-work",
+      "title": "그림자를 찾아서",
+      "author": null,
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "venue-theatre-1072-work",
+      "title": "달라진 저승",
+      "author": null,
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "venue-theatre-1080-work",
+      "title": "새",
+      "author": null,
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "venue-theatre-1081-work",
+      "title": "틀",
+      "author": null,
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "venue-theatre-1282-work",
+      "title": "역망이라는 이름의 마차",
+      "author": null,
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "venue-theatre-1453-work",
+      "title": "창",
+      "author": null,
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "venue-theatre-1485-work",
+      "title": "취선록",
+      "author": null,
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "venue-theatre-2011-work",
+      "title": "신의 아그네스",
+      "author": null,
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "venue-theatre-2194-work",
+      "title": "가면무도회",
+      "author": null,
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "venue-theatre-2331-work",
+      "title": "통일다시래기",
+      "author": null,
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "venue-theatre-2460-work",
+      "title": "울밑에선봉선화야",
+      "author": null,
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "venue-theatre-3467-work",
+      "title": "수월래수월래",
+      "author": null,
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "venue-theatre-4074-work",
+      "title": "청산을날더러…",
+      "author": null,
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "venue-theatre-4284-work",
+      "title": "돼지 사냥",
+      "author": null,
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "venue-theatre-4534-work",
+      "title": "혼의노래",
+      "author": null,
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "yb-theatre-18667-work",
+      "title": "리어왕",
+      "author": "셰익스피어",
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "yb-theatre-18668-work",
+      "title": "멕베드",
+      "author": "셰익스피어",
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "yb-theatre-27919-work",
+      "title": "불효자는 웁니다",
+      "author": null,
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "yb-theatre-32367-work",
+      "title": "아름다운 사인",
+      "author": "장진",
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "yb-theatre-32368-work",
+      "title": "고도를 기다리며",
+      "author": "사무엘 베게트",
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "yb-theatre-48837-work",
+      "title": "Tommorow",
+      "author": null,
+      "composer": null,
+      "genre": "theatre"
     }
   ],
   "roster_ids": [
@@ -5438,7 +5714,13 @@
     "yb-theatre-62569",
     "yb-theatre-62587",
     "yb-theatre-72091-gj-nam",
-    "yb-theatre-72044-gj"
+    "yb-theatre-72044-gj",
+    "venue-theatre-946",
+    "yb-theatre-18667",
+    "yb-theatre-18668",
+    "yb-theatre-32367",
+    "yb-theatre-32368",
+    "yb-theatre-48837"
   ],
   "career_events": [
     {

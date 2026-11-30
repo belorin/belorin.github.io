@@ -1,0 +1,47 @@
+{
+  "id": "venue-theatre-2460",
+  "kind": "production",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000210"
+        },
+        "venue_source": {
+          "kind": "url",
+          "source_id": "src-000210"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "공연장 CSV 0기준 행 2460. 2002-03-16~2002-03-17. 기간 시작일 앵커, 실제 개별 회차 수 미확인. 시각·실제 개최·출연 미확인. 원문 제목."
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "id": "venue-theatre-2460-1",
+      "date": "2002-03-16",
+      "title": "울밑에선봉선화야",
+      "genre": "theatre",
+      "production_id": "venue-theatre-2460",
+      "session_number": 1,
+      "ensemble_ids": [
+        "pureun-theatre"
+      ],
+      "work_ids": [
+        "venue-theatre-2460-work"
+      ],
+      "venue": "광주문화예술회관 소극장",
+      "venue_ids": [
+        "gwangju-arts-center-small"
+      ],
+      "conductor": null,
+      "soloists": null,
+      "performance_status": "historical_schedule_unverified",
+      "citation_id": "cite-001"
+    }
+  ]
+}

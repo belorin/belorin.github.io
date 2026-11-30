@@ -1,0 +1,47 @@
+{
+  "id": "venue-theatre-398",
+  "kind": "production",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000210"
+        },
+        "venue_source": {
+          "kind": "url",
+          "source_id": "src-000210"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "공연장 CSV 0기준 행 398. 1994-06-25~1994-06-26. 기간 시작일 앵커, 실제 개별 회차 수 미확인. 시각·실제 개최·출연 미확인. 악극. 문화예술동인얼아리 표기."
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "id": "venue-theatre-398-1",
+      "date": "1994-06-25",
+      "title": "불효자는 웁니다",
+      "genre": "theatre",
+      "production_id": "venue-theatre-398",
+      "session_number": 1,
+      "ensemble_ids": [
+        "theatre-eolari"
+      ],
+      "work_ids": [
+        "venue-theatre-398-work"
+      ],
+      "venue": "광주문화예술회관 소극장",
+      "venue_ids": [
+        "gwangju-arts-center-small"
+      ],
+      "conductor": null,
+      "soloists": null,
+      "performance_status": "historical_schedule_unverified",
+      "citation_id": "cite-001"
+    }
+  ]
+}

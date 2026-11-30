@@ -1,0 +1,45 @@
+{
+  "id": "venue-theatre-3467",
+  "kind": "production",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000210"
+        },
+        "venue_source": {
+          "kind": "url",
+          "source_id": "src-000210"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "공연장 CSV 0기준 행 3467. 2005-03-18~2005-03-19. 기간 시작일 앵커, 실제 개별 회차 수 미확인. 시각·실제 개최·출연 미확인. 제34회 정기공연 마당굿. 신명아트센타박강의 표기; 놀이패 신명 동일 제작 주체 검증 보류."
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "id": "venue-theatre-3467-1",
+      "date": "2005-03-18",
+      "title": "수월래수월래",
+      "genre": "theatre",
+      "production_id": "venue-theatre-3467",
+      "session_number": 1,
+      "ensemble_ids": [],
+      "work_ids": [
+        "venue-theatre-3467-work"
+      ],
+      "venue": "광주문화예술회관 소극장",
+      "venue_ids": [
+        "gwangju-arts-center-small"
+      ],
+      "conductor": null,
+      "soloists": null,
+      "performance_status": "historical_schedule_unverified",
+      "citation_id": "cite-001"
+    }
+  ]
+}
