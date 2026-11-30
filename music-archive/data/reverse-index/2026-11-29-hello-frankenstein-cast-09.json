@@ -1,0 +1,38 @@
+{
+  "id": "2026-11-29-hello-frankenstein-cast-09",
+  "source_roster_ids": [
+    "gwangju-city-theatre-girls",
+    "gwangju-city-theatre-tartuffe"
+  ],
+  "excluded_roster_ids": [
+    "national-theatre-company-korea-frank-and-stein"
+  ],
+  "productions": [
+    {
+      "production_id": "2023-08-hello-frankenstein",
+      "title": "안녕, 프랑켄슈타인",
+      "schedule_source": "https://gjart.gwangju.go.kr/ko/cmd.do?bnum=6921&boper=view&opencode=p0101",
+      "cast_source": "https://gjart.gwangju.go.kr/ko/cmd.do?bnum=6921&boper=view&opencode=p0101",
+      "roster_id": "2023-08-hello-frankenstein-cast",
+      "links": [
+        {
+          "record_id": "gwangju-city-theatre-girls-008",
+          "title": "안녕, 프랑켄슈타인",
+          "name": "이유진",
+          "status": "matching_cast",
+          "source_url": "https://gjart.gwangju.go.kr/ko/cmd.do?bnum=6921&boper=view&opencode=p0101",
+          "target_record_id": "2023-08-hello-frankenstein-cast-001"
+        },
+        {
+          "record_id": "gwangju-city-theatre-tartuffe-010",
+          "title": "안녕 프랑켄슈타인",
+          "name": "조홍일",
+          "status": "matching_cast",
+          "source_url": "https://gjart.gwangju.go.kr/ko/cmd.do?bnum=6921&boper=view&opencode=p0101",
+          "target_record_id": "2023-08-hello-frankenstein-cast-004"
+        }
+      ],
+      "note": "이유진·조홍일 약력과 명부 이름 일치. 나종근은 공개 명부 미등장; 기존 후보 유지, 실제 출연 부정으로 간주하지 않음."
+    }
+  ]
+}

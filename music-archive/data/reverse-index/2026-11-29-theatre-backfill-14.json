@@ -1,0 +1,163 @@
+{
+  "id": "2026-11-29-theatre-backfill-14",
+  "source_roster_ids": [
+    "2022-09-midsummer-cast",
+    "2021-04-leonce-lena-cast",
+    "gwangju-city-theatre-girls",
+    "gwangju-city-theatre-hamlet",
+    "gwangju-city-theatre-tartuffe",
+    "2025-12-acc-moments-day1-cast"
+  ],
+  "excluded_roster_ids": [
+    "national-theatre-company-korea-frank-and-stein"
+  ],
+  "productions": [
+    {
+      "production_id": "2019-04-moonlight",
+      "title": "달빛 결혼식",
+      "schedule_source": "https://gjart.gwangju.go.kr/ko/cmd.do?bnum=2507&boper=view&opencode=p05074",
+      "cast_source": "https://www.yna.co.kr/view/AKR20190429061900054",
+      "roster_id": "2019-04-moonlight-cast",
+      "links": [
+        {
+          "record_id": "2022-09-midsummer-cast-006",
+          "name": "신해은",
+          "title": "달빛 결혼식",
+          "status": "candidate",
+          "source_url": "https://gjart.gwangju.go.kr/ko/cmd.do?bnum=2507&boper=view&opencode=p05074"
+        },
+        {
+          "record_id": "2021-04-leonce-lena-cast-002",
+          "name": "신해은",
+          "title": "달빛 결혼식",
+          "status": "candidate",
+          "source_url": "https://gjart.gwangju.go.kr/ko/cmd.do?bnum=2507&boper=view&opencode=p05074"
+        }
+      ],
+      "note": "공식 시각 4회 및 폐막 연합뉴스 보도에서 4회 개최, 약 1,200명 관객·22명 배우 확인. 부분 명부 5명. 작품 원형의 집필 연도는 공식 상세(1989년)와 폐막 보도(1987년) 상충, 1989년 3월 부산 초연 보도와 구분."
+    },
+    {
+      "production_id": "2019-07-monkey-graze",
+      "title": "멍키열전",
+      "schedule_source": "https://gjart.gwangju.go.kr/ko/cmd.do?bnum=2666&boper=view&opencode=p05074",
+      "cast_source": "https://gjart.gwangju.go.kr/ko/cmd.do?bnum=2666&boper=view&opencode=p05074",
+      "roster_id": "2019-07-monkey-graze-cast",
+      "links": [
+        {
+          "record_id": "2022-09-midsummer-cast-001",
+          "name": "이명덕",
+          "title": "멍키열전",
+          "status": "matching_cast",
+          "source_url": "https://gjart.gwangju.go.kr/ko/cmd.do?bnum=2666&boper=view&opencode=p05074",
+          "target_record_id": "2019-07-monkey-graze-cast-004"
+        },
+        {
+          "record_id": "gwangju-city-theatre-girls-012",
+          "name": "정일행",
+          "title": "멍키열전",
+          "status": "matching_cast",
+          "source_url": "https://gjart.gwangju.go.kr/ko/cmd.do?bnum=2666&boper=view&opencode=p05074",
+          "target_record_id": "2019-07-monkey-graze-cast-008"
+        }
+      ],
+      "note": "공식 상세에 7/13~16 매일 20:00 야외극장, 60분. 2018년 그라제 및 2019년 나주 별도 공연. 실제 개최 미확인."
+    },
+    {
+      "production_id": "2020-08-jeonwoochi-bari",
+      "title": "전우치 comeback with 바리",
+      "schedule_source": "https://gjart.gwangju.go.kr/ko/cmd.do?bnum=3877&boper=view&opencode=p0101",
+      "cast_source": "https://gjyouthunion.mixon.io/search_entries?q%5Bterm%5D=%23%23%EC%A0%84%EC%9A%B0%EC%B9%98",
+      "roster_id": "2020-08-jeonwoochi-bari-cast",
+      "links": [],
+      "note": "공식 일정 및 뉴시스 8/2 보도 일치. 6회 예정, 우천 및 방역에 따른 취소 가능. 회차별 실제 개최 미확인. 9월 그라제 재공연 예고는 별도 확인 전 등록하지 않음."
+    },
+    {
+      "production_id": "2021-11-home",
+      "title": "나의 살던 고향",
+      "schedule_source": "https://gjart.gwangju.go.kr/ko/cmd.do?bnum=5109&boper=view&opencode=p0101",
+      "cast_source": null,
+      "roster_id": null,
+      "links": [
+        {
+          "record_id": "gwangju-city-theatre-hamlet-002",
+          "name": "최진영",
+          "title": "나의 살던 고향",
+          "status": "candidate",
+          "source_url": "https://gjart.gwangju.go.kr/ko/cmd.do?bnum=5109&boper=view&opencode=p0101"
+        },
+        {
+          "record_id": "gwangju-city-theatre-hamlet-003",
+          "name": "윤미란",
+          "title": "나의 살던 고향",
+          "status": "candidate",
+          "source_url": "https://gjart.gwangju.go.kr/ko/cmd.do?bnum=5109&boper=view&opencode=p0101"
+        },
+        {
+          "record_id": "gwangju-city-theatre-hamlet-005",
+          "name": "이명덕",
+          "title": "나의 살던 고향",
+          "status": "candidate",
+          "source_url": "https://gjart.gwangju.go.kr/ko/cmd.do?bnum=5109&boper=view&opencode=p0101"
+        },
+        {
+          "record_id": "gwangju-city-theatre-girls-007",
+          "name": "이명덕",
+          "title": "나의 살던 고향",
+          "status": "candidate",
+          "source_url": "https://gjart.gwangju.go.kr/ko/cmd.do?bnum=5109&boper=view&opencode=p0101"
+        },
+        {
+          "record_id": "gwangju-city-theatre-girls-012",
+          "name": "정일행",
+          "title": "나의 살던 고향",
+          "status": "candidate",
+          "source_url": "https://gjart.gwangju.go.kr/ko/cmd.do?bnum=5109&boper=view&opencode=p0101"
+        }
+      ],
+      "note": "공식 기간 11/25~27, 120분. 개별 시각과 횟수 미확인, 시작일 앵커. 2014·2018과 별도 제작. 4인조 재즈 밴드 라이브 연주 보도(https://www.fnnews.com/news/202111181328287600), 이름 미확인."
+    },
+    {
+      "production_id": "2024-08-trees",
+      "title": "나무는 서서 죽는다",
+      "schedule_source": "https://m.artcnt.co.kr/detail/YynMGG/728364",
+      "cast_source": "https://m.artcnt.co.kr/detail/YynMGG/728364",
+      "roster_id": "2024-08-trees-cast",
+      "links": [
+        {
+          "record_id": "gwangju-city-theatre-girls-010",
+          "name": "이지은",
+          "title": "나무는 서서 죽는다",
+          "status": "matching_cast",
+          "source_url": "https://m.artcnt.co.kr/detail/YynMGG/728364",
+          "target_record_id": "2024-08-trees-cast-002"
+        },
+        {
+          "record_id": "gwangju-city-theatre-tartuffe-003",
+          "name": "이지은",
+          "title": "나무는 서서 죽는다",
+          "status": "matching_cast",
+          "source_url": "https://m.artcnt.co.kr/detail/YynMGG/728364",
+          "target_record_id": "2024-08-trees-cast-002"
+        },
+        {
+          "record_id": "2025-12-acc-moments-day1-cast-004",
+          "name": "이지은",
+          "title": "나무는 서서 죽는다",
+          "status": "matching_cast",
+          "source_url": "https://m.artcnt.co.kr/detail/YynMGG/728364",
+          "target_record_id": "2024-08-trees-cast-002"
+        }
+      ],
+      "note": "8/29~31 기간, 기사 부분 명부. 시각·전체 회차 미확인, 시작일 앵커."
+    },
+    {
+      "production_id": "2015-07-trees",
+      "title": "나무는 서서 죽는다",
+      "schedule_source": "https://ticket.interpark.com/OtherSite/Ticket/Ticket_GoodsInfo.asp?Ca=01009&GroupCode=15007075",
+      "cast_source": "https://ticket.interpark.com/OtherSite/Ticket/Ticket_GoodsInfo.asp?Ca=01009&GroupCode=15007075",
+      "roster_id": "2015-07-trees-cast",
+      "links": [],
+      "note": "7/1~12 기간, 예매 검색 색인 부분 명부. 본문 인코딩 오류, 나눔티켓 제작단체·장소 보조 확인(https://www.nanumticket.or.kr/agency/agency_view.html?pac_id=P0001331). 개별 회차 미확인, 시작일 앵커. 현재 미로극장 2관과 동일 물리 공간."
+    }
+  ]
+}

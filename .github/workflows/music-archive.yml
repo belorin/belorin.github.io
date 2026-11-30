@@ -30,3 +30,9 @@ jobs:
       - run: node --check music-archive/venues/app.mjs
       - run: node --check music-archive/theatre/app.mjs
       - run: python3 music-archive/export_sqlite.py "$RUNNER_TEMP/music-archive.sqlite"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: music-archive-sqlite-${{ github.sha }}
+          path: ${{ runner.temp }}/music-archive.sqlite
+          if-no-files-found: error
+          retention-days: 90

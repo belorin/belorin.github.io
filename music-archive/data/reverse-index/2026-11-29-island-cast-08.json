@@ -1,0 +1,47 @@
+{
+  "id": "2026-11-29-island-cast-08",
+  "source_roster_ids": [
+    "gwangju-city-theatre-girls",
+    "gwangju-city-theatre-tartuffe",
+    "2025-12-acc-moments-day2-cast"
+  ],
+  "excluded_roster_ids": [
+    "national-theatre-company-korea-frank-and-stein"
+  ],
+  "productions": [
+    {
+      "production_id": "2023-11-island",
+      "title": "섬 옆의 섬",
+      "schedule_source": "https://gjart.gwangju.go.kr/ko/cmd.do?bnum=7329&boper=view&opencode=p05074",
+      "cast_source": "https://gjart.gwangju.go.kr/ko/cmd.do?bnum=7329&boper=view&opencode=p05074",
+      "roster_id": "2023-11-island-cast",
+      "links": [
+        {
+          "record_id": "gwangju-city-theatre-girls-008",
+          "title": "섬 옆의 섬",
+          "name": "이유진",
+          "status": "matching_cast",
+          "source_url": "https://gjart.gwangju.go.kr/ko/cmd.do?bnum=7329&boper=view&opencode=p05074",
+          "target_record_id": "2023-11-island-cast-005"
+        },
+        {
+          "record_id": "gwangju-city-theatre-tartuffe-009",
+          "title": "섬 옆의 섬",
+          "name": "양동진",
+          "status": "matching_cast",
+          "source_url": "https://gjart.gwangju.go.kr/ko/cmd.do?bnum=7329&boper=view&opencode=p05074",
+          "target_record_id": "2023-11-island-cast-010"
+        },
+        {
+          "record_id": "2025-12-acc-moments-day2-cast-003",
+          "title": "섬 옆의 섬",
+          "name": "김은숙",
+          "status": "matching_cast",
+          "source_url": "https://gjart.gwangju.go.kr/ko/cmd.do?bnum=7329&boper=view&opencode=p05074",
+          "target_record_id": "2023-11-island-cast-002"
+        }
+      ],
+      "note": "기존 후보 3명 모두 공개 명부 이름 일치. 동일인과 실제 출연 미확정."
+    }
+  ]
+}

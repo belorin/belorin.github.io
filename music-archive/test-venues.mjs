@@ -10,7 +10,9 @@ assert.equal(c.concerts.find(x=>x.id==="2026-10-23-nordic-echo").venue_ids[0],"c
 const a=venueConcerts(c,"acc");assert.equal(a.length,new Set(a.map(x=>x.id)).size);
 const bad=structuredClone(c);bad.concerts[0].venue_ids=["bad"];assert.throws(()=>validateVenues(bad),/invalid venue ref/);
 const cycle=structuredClone(c);cycle.venues[0].parent_id=cycle.venues[0].id;assert.throws(()=>validateVenues(cycle),/parent cycle/);
-assert.equal(venueConcerts(c,"seobitmaru").length,5);
+const seobit = venueConcerts(c,"seobitmaru");
+for (const id of ["2026-10-31-jazz-on-stage","2026-11-noeul-friends-1","2025-12-citizen-yun-1","2025-12-citizen-yun-2","2025-06-ribo-5"]) assert(seobit.some(x=>x.id===id),id);
+assert.deepEqual(seobit.map(x=>x.id).sort(),c.concerts.filter(x=>x.venue_ids.includes("seobitmaru")).map(x=>x.id).sort());
 assert(c.concerts.filter(x=>x.venue?.startsWith("서빛마루")).every(x=>x.venue_ids.includes("seobitmaru")));
 assert(!c.venues.some(x=>x.id==="seobitmaru-hall"));
 assert(c.venues.find(x=>x.id==="seobitmaru").merged_ids.includes("seobitmaru-hall"));

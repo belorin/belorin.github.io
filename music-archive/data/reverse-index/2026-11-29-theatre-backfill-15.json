@@ -1,0 +1,134 @@
+{
+  "id": "2026-11-29-theatre-backfill-15",
+  "source_roster_ids": [
+    "gwangju-city-theatre-girls",
+    "2022-09-midsummer-cast",
+    "2021-04-leonce-lena-cast",
+    "gwangju-city-theatre-hamlet"
+  ],
+  "excluded_roster_ids": [
+    "national-theatre-company-korea-frank-and-stein"
+  ],
+  "productions": [
+    {
+      "production_id": "2018-09-monkey",
+      "title": "멍키열전",
+      "schedule_source": "https://gjart.gwangju.go.kr/ko/cmd.do?bnum=1926&boper=view&opencode=p05074",
+      "cast_source": "https://gjart.gwangju.go.kr/ko/cmd.do?bnum=1926&boper=view&opencode=p05074",
+      "roster_id": "2018-09-monkey-cast",
+      "links": [
+        {
+          "record_id": "gwangju-city-theatre-girls-012",
+          "title": "멍키열전",
+          "name": "정일행",
+          "status": "matching_cast",
+          "source_url": "https://gjart.gwangju.go.kr/ko/cmd.do?bnum=1926&boper=view&opencode=p05074",
+          "target_record_id": "2018-09-monkey-cast-008"
+        },
+        {
+          "record_id": "2022-09-midsummer-cast-001",
+          "name": "이명덕",
+          "title": "멍키열전",
+          "status": "matching_cast",
+          "source_url": "https://gjart.gwangju.go.kr/ko/cmd.do?bnum=1926&boper=view&opencode=p05074",
+          "target_record_id": "2018-09-monkey-cast-004"
+        }
+      ],
+      "note": "공식 상세 사용자 캡처. 출연 10명, 배역 소개 8명; 가호·진효룡 배역 미표기. 천효범은 창작스태프이며 10월 그라제 출연 명부와 구별."
+    },
+    {
+      "production_id": "2019-04-moonlight",
+      "title": "달빛 결혼식",
+      "schedule_source": "https://gjart.gwangju.go.kr/ko/cmd.do?bnum=2507&boper=view&opencode=p05074",
+      "cast_source": "https://gjart.gwangju.go.kr/ko/cmd.do?bnum=2507&boper=view&opencode=p05074",
+      "roster_id": "2019-04-moonlight-cast",
+      "links": [
+        {
+          "record_id": "2022-09-midsummer-cast-006",
+          "name": "신해은",
+          "title": "달빛 결혼식",
+          "status": "matching_cast",
+          "source_url": "https://gjart.gwangju.go.kr/ko/cmd.do?bnum=2507&boper=view&opencode=p05074",
+          "target_record_id": "2019-04-moonlight-cast-019"
+        },
+        {
+          "record_id": "2021-04-leonce-lena-cast-002",
+          "name": "신해은",
+          "title": "달빛 결혼식",
+          "status": "matching_cast",
+          "source_url": "https://gjart.gwangju.go.kr/ko/cmd.do?bnum=2507&boper=view&opencode=p05074",
+          "target_record_id": "2019-04-moonlight-cast-019"
+        }
+      ],
+      "note": "공식 상세 사용자 캡처. 출연 22명, 개별 배역 미표기. 기존 폐막 기사 부분 명부와 일치."
+    },
+    {
+      "production_id": "2020-08-jeonwoochi-bari",
+      "title": "전우치 comeback with 바리",
+      "schedule_source": "https://gjart.gwangju.go.kr/ko/cmd.do?bnum=3877&boper=view&opencode=p0101",
+      "cast_source": "https://gjart.gwangju.go.kr/ko/cmd.do?bnum=3877&boper=view&opencode=p0101",
+      "roster_id": "2020-08-jeonwoochi-bari-cast",
+      "links": [],
+      "note": "공식 상세 사용자 캡처. 출연 13명, 배역 4명. 나머지 배역 미표기. 6회 예정 일정과 실제 개최 여부 구별."
+    },
+    {
+      "production_id": "2021-11-home",
+      "title": "나의 살던 고향",
+      "schedule_source": "https://gjart.gwangju.go.kr/ko/cmd.do?bnum=5109&boper=view&opencode=p0101",
+      "cast_source": "https://gjart.gwangju.go.kr/ko/cmd.do?bnum=5109&boper=view&opencode=p0101",
+      "roster_id": "2021-11-home-cast",
+      "links": [
+        {
+          "record_id": "gwangju-city-theatre-hamlet-002",
+          "name": "최진영",
+          "title": "나의 살던 고향",
+          "status": "candidate",
+          "source_url": "https://gjart.gwangju.go.kr/ko/cmd.do?bnum=5109&boper=view&opencode=p0101"
+        },
+        {
+          "record_id": "gwangju-city-theatre-hamlet-003",
+          "name": "윤미란",
+          "title": "나의 살던 고향",
+          "status": "matching_cast",
+          "source_url": "https://gjart.gwangju.go.kr/ko/cmd.do?bnum=5109&boper=view&opencode=p0101",
+          "target_record_id": "2021-11-home-cast-007"
+        },
+        {
+          "record_id": "gwangju-city-theatre-hamlet-005",
+          "name": "이명덕",
+          "title": "나의 살던 고향",
+          "status": "matching_cast",
+          "source_url": "https://gjart.gwangju.go.kr/ko/cmd.do?bnum=5109&boper=view&opencode=p0101",
+          "target_record_id": "2021-11-home-cast-014"
+        },
+        {
+          "record_id": "gwangju-city-theatre-girls-007",
+          "name": "이명덕",
+          "title": "나의 살던 고향",
+          "status": "matching_cast",
+          "source_url": "https://gjart.gwangju.go.kr/ko/cmd.do?bnum=5109&boper=view&opencode=p0101",
+          "target_record_id": "2021-11-home-cast-014"
+        },
+        {
+          "record_id": "gwangju-city-theatre-girls-012",
+          "name": "정일행",
+          "title": "나의 살던 고향",
+          "status": "matching_cast",
+          "source_url": "https://gjart.gwangju.go.kr/ko/cmd.do?bnum=5109&boper=view&opencode=p0101",
+          "target_record_id": "2021-11-home-cast-010"
+        }
+      ],
+      "note": "공식 상세 사용자 캡처. 출연 20명, 배역 미표기. 4인조 재즈 밴드 이름은 캡처 미표기, 기사 근거만 유지."
+    },
+    {
+      "production_id": "2016-06-jeonwoochi4",
+      "title": "전우치 4",
+      "schedule_source": "https://www.honam.ac.kr/UniNews/727/read/7420",
+      "cast_source": "https://www.honam.ac.kr/UniNews/727/read/7420",
+      "roster_id": "2016-06-jeonwoochi4-cast",
+      "links": [],
+      "note": "폐막 보도 https://www.mdilbo.com/detail/EHdc4G/485430 실제 9회, 약 5천 명. 개별 실제 일정 미확인. 7월 경주 공연 별도."
+    }
+  ],
+  "unresolved_leads": []
+}
