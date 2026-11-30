@@ -1,0 +1,48 @@
+{
+  "id": "2012-national-sea-fog",
+  "kind": "production",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000215"
+        },
+        "venue_source": {
+          "kind": "url",
+          "source_id": "src-000210"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "공공데이터 CSV 0기준 행 5677. 대구 대표, 성석배 연출 확인. 시각은 개별 확인 전 보류."
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "id": "2012-national-sea-fog-1",
+      "date": "2012-06-12",
+      "title": "해무",
+      "genre": "theatre",
+      "production_id": "2012-national-sea-fog",
+      "session_number": 1,
+      "ensemble_ids": [
+        "theatre-cheoyong-daegu"
+      ],
+      "work_ids": [
+        "2012-national-sea-fog-work"
+      ],
+      "venue": "광주문화예술회관 소극장",
+      "venue_ids": [
+        "gwangju-arts-center-small"
+      ],
+      "conductor": null,
+      "soloists": null,
+      "series_number": "제30회 전국연극제",
+      "performance_status": "historical_schedule_unverified",
+      "citation_id": "cite-001"
+    }
+  ]
+}

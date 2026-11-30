@@ -1,0 +1,48 @@
+{
+  "id": "2012-gjfest-kidnap",
+  "kind": "production",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000211"
+        },
+        "venue_source": {
+          "kind": "url",
+          "source_id": "src-000210"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "공공데이터 CSV 0기준 행 5592. 시 발표 참가작 전체 5개와 공연장 CSV 일자 대조. 개별 시각 미확인. "
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "id": "2012-gjfest-kidnap-1",
+      "date": "2012-03-14",
+      "title": "납치",
+      "genre": "theatre",
+      "production_id": "2012-gjfest-kidnap",
+      "session_number": 1,
+      "ensemble_ids": [
+        "theatre-eolari"
+      ],
+      "work_ids": [
+        "2012-gjfest-kidnap-work"
+      ],
+      "venue": "광주문화예술회관 소극장",
+      "venue_ids": [
+        "gwangju-arts-center-small"
+      ],
+      "conductor": null,
+      "soloists": null,
+      "series_number": "제26회 광주연극제",
+      "performance_status": "historical_schedule_unverified",
+      "citation_id": "cite-001"
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "id": "2010-peace-butterfly",
+  "kind": "production",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000214"
+        },
+        "venue_source": {
+          "kind": "url",
+          "source_id": "src-000210"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "공공데이터 CSV 0기준 행 5183. 시각 미확인."
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "id": "2010-peace-butterfly-1",
+      "date": "2010-10-24",
+      "title": "윤이상 나비이마주",
+      "genre": "theatre",
+      "production_id": "2010-peace-butterfly",
+      "session_number": 1,
+      "ensemble_ids": [
+        "theatre-eunsegye-seoul"
+      ],
+      "work_ids": [
+        "2010-peace-butterfly-work"
+      ],
+      "venue": "광주문화예술회관 소극장",
+      "venue_ids": [
+        "gwangju-arts-center-small"
+      ],
+      "conductor": null,
+      "soloists": null,
+      "series_number": "2010 광주평화연극제",
+      "performance_status": "historical_schedule_unverified",
+      "citation_id": "cite-001"
+    }
+  ]
+}

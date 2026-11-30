@@ -1,0 +1,48 @@
+{
+  "id": "2010-peace-grusha",
+  "kind": "production",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000214"
+        },
+        "venue_source": {
+          "kind": "url",
+          "source_id": "src-000210"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "공공데이터 CSV 0기준 행 5188. 신문 19일 표기와 행사 23~31일 상충, CSV 29일 우선. 시각 미확인."
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "id": "2010-peace-grusha-1",
+      "date": "2010-10-29",
+      "title": "달려라! 그루쉐",
+      "genre": "theatre",
+      "production_id": "2010-peace-grusha",
+      "session_number": 1,
+      "ensemble_ids": [
+        "theatre-bong-seoul"
+      ],
+      "work_ids": [
+        "2010-peace-grusha-work"
+      ],
+      "venue": "광주문화예술회관 소극장",
+      "venue_ids": [
+        "gwangju-arts-center-small"
+      ],
+      "conductor": null,
+      "soloists": null,
+      "series_number": "2010 광주평화연극제",
+      "performance_status": "historical_schedule_unverified",
+      "citation_id": "cite-001"
+    }
+  ]
+}
