@@ -1,0 +1,50 @@
+{
+  "id": "1997-national-may-bird",
+  "kind": "production",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000195"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "4/28~29 편성 기간 앵커 1건, 실제 회차 수 미확인. 5·18을 배경으로 한 공동창작. 사후 잡지에서 정식 제목 및 장소 확인."
+        },
+        "venue_source": {
+          "kind": "url",
+          "source_id": "src-000196"
+        },
+        "completion_source": {
+          "kind": "url",
+          "source_id": "src-000196"
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "id": "1997-national-may-bird-1",
+      "date": "1997-04-28",
+      "title": "그해 5월의 진혼곡-새",
+      "genre": "theatre",
+      "production_id": "1997-national-may-bird",
+      "session_number": 1,
+      "ensemble_ids": [
+        "theatre-como"
+      ],
+      "work_ids": [
+        "theatre-may-bird"
+      ],
+      "venue": "부산문화회관 중강당",
+      "venue_ids": [],
+      "conductor": null,
+      "soloists": null,
+      "series_number": "제15회 전국연극제",
+      "performance_status": "historical_schedule_unverified",
+      "citation_id": "cite-001"
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "id": "1992-national-spring",
+  "kind": "production",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000191"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "광주 대표 본선 예고. 공연장·시각·회차 수 미확인. 원문 직접 열람 403, 검색 색인 근거."
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "id": "1992-national-spring-1",
+      "date": "1992-05-27",
+      "title": "봄날",
+      "genre": "theatre",
+      "production_id": "1992-national-spring",
+      "session_number": 1,
+      "ensemble_ids": [
+        "theatre-drama-studio"
+      ],
+      "work_ids": [
+        "theatre-spring-day"
+      ],
+      "venue": "제주(세부 공연장 미확인)",
+      "venue_ids": [],
+      "conductor": null,
+      "soloists": null,
+      "series_number": "제10회 전국연극제",
+      "performance_status": "historical_schedule_unverified",
+      "citation_id": "cite-001"
+    }
+  ]
+}

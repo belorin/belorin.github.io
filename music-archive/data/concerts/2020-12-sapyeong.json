@@ -1,0 +1,93 @@
+{
+  "id": "2020-12-sapyeong",
+  "kind": "production",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000199"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "12/3~5 우수레퍼토리 재공연, 3·4일 19:30 및 5일 16:00. 2010 본선과 명부 공유 금지."
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "id": "2020-12-sapyeong-1",
+      "date": "2020-12-03",
+      "time": "19:30",
+      "title": "사평역",
+      "genre": "theatre",
+      "production_id": "2020-12-sapyeong",
+      "session_number": 1,
+      "ensemble_ids": [
+        "pureun-theatre"
+      ],
+      "work_ids": [
+        "theatre-sapyeong"
+      ],
+      "venue": "빛고을아트스페이스 소공연장",
+      "venue_ids": [
+        "bitgoeul-artspace-small"
+      ],
+      "conductor": null,
+      "soloists": null,
+      "series_number": "우수레퍼토리 공연",
+      "performance_status": "historical_schedule_unverified",
+      "citation_id": "cite-001"
+    },
+    {
+      "id": "2020-12-sapyeong-2",
+      "date": "2020-12-04",
+      "time": "19:30",
+      "title": "사평역",
+      "genre": "theatre",
+      "production_id": "2020-12-sapyeong",
+      "session_number": 2,
+      "ensemble_ids": [
+        "pureun-theatre"
+      ],
+      "work_ids": [
+        "theatre-sapyeong"
+      ],
+      "venue": "빛고을아트스페이스 소공연장",
+      "venue_ids": [
+        "bitgoeul-artspace-small"
+      ],
+      "conductor": null,
+      "soloists": null,
+      "series_number": "우수레퍼토리 공연",
+      "performance_status": "historical_schedule_unverified",
+      "citation_id": "cite-001"
+    },
+    {
+      "id": "2020-12-sapyeong-3",
+      "date": "2020-12-05",
+      "time": "16:00",
+      "title": "사평역",
+      "genre": "theatre",
+      "production_id": "2020-12-sapyeong",
+      "session_number": 3,
+      "ensemble_ids": [
+        "pureun-theatre"
+      ],
+      "work_ids": [
+        "theatre-sapyeong"
+      ],
+      "venue": "빛고을아트스페이스 소공연장",
+      "venue_ids": [
+        "bitgoeul-artspace-small"
+      ],
+      "conductor": null,
+      "soloists": null,
+      "series_number": "우수레퍼토리 공연",
+      "performance_status": "historical_schedule_unverified",
+      "citation_id": "cite-001"
+    }
+  ]
+}
