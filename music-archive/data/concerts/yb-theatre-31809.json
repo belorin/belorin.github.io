@@ -1,0 +1,45 @@
+{
+  "id": "yb-theatre-31809",
+  "kind": "production",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000219"
+        },
+        "venue_source": {
+          "kind": "url",
+          "source_id": "src-000219"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "문예연감 CSV 연번 31809, 원문 시작일 2002-03-08, 종료일 2002-03-08. 시각·실제 개최·출연진 미확인. 작 열 두 이름은 작·연출 순서로 해석. 단체 광주연극협회, 궁동예술극장 개관기념 공연"
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "id": "yb-theatre-31809-1",
+      "date": "2002-03-08",
+      "title": "늙은 도둑이야기",
+      "genre": "theatre",
+      "production_id": "yb-theatre-31809",
+      "session_number": 1,
+      "ensemble_ids": [],
+      "work_ids": [
+        "yb-theatre-31809-work"
+      ],
+      "venue": "궁동예술극장",
+      "venue_ids": [
+        "miro-theater-2"
+      ],
+      "conductor": null,
+      "soloists": null,
+      "performance_status": "historical_schedule_unverified",
+      "citation_id": "cite-001"
+    }
+  ]
+}

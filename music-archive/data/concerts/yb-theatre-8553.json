@@ -1,0 +1,46 @@
+{
+  "id": "yb-theatre-8553",
+  "kind": "production",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000219"
+        },
+        "venue_source": {
+          "kind": "url",
+          "source_id": "src-000219"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "문예연감 CSV 연번 8553, 원문 시작일 1999-12-02, 종료일 1999-12-02. 시각·실제 개최·출연진 미확인. 작 열 두 이름은 작·연출 순서로 해석. "
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "id": "yb-theatre-8553-1",
+      "date": "1999-12-02",
+      "title": "NEXT",
+      "genre": "theatre",
+      "production_id": "yb-theatre-8553",
+      "session_number": 1,
+      "ensemble_ids": [
+        "theatre-drama-studio"
+      ],
+      "work_ids": [
+        "yb-theatre-8553-work"
+      ],
+      "venue": "마산올림픽 국민생활관 대극장",
+      "venue_ids": [],
+      "conductor": null,
+      "soloists": null,
+      "performance_status": "historical_schedule_unverified",
+      "citation_id": "cite-001",
+      "series_number": "제11회 전국 소극장연극축제"
+    }
+  ]
+}

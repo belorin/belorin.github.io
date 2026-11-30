@@ -1,0 +1,45 @@
+{
+  "id": "yb-theatre-49056",
+  "kind": "production",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000219"
+        },
+        "venue_source": {
+          "kind": "url",
+          "source_id": "src-000219"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "문예연감 CSV 연번 49056, 원문 시작일 2004-04-04, 종료일 2004-04-04. 시각·실제 개최·출연진 미확인. "
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "id": "yb-theatre-49056-1",
+      "date": "2004-04-04",
+      "title": "뽕밭에 고깃국",
+      "genre": "theatre",
+      "production_id": "yb-theatre-49056",
+      "session_number": 1,
+      "ensemble_ids": [
+        "theatre-jindallaepine"
+      ],
+      "work_ids": [
+        "yb-theatre-49056-work"
+      ],
+      "venue": "광주 북구청 광장",
+      "venue_ids": [],
+      "conductor": null,
+      "soloists": null,
+      "performance_status": "historical_schedule_unverified",
+      "citation_id": "cite-001"
+    }
+  ]
+}

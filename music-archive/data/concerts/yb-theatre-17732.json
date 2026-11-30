@@ -1,0 +1,43 @@
+{
+  "id": "yb-theatre-17732",
+  "kind": "production",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000219"
+        },
+        "venue_source": {
+          "kind": "url",
+          "source_id": "src-000219"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "문예연감 CSV 연번 17732, 원문 시작일 2000-03-10, 종료일 2000-03-12. 기간 시작일 앵커, 실제 공연일·회차 수 미확인. 시각·실제 개최·출연진 미확인. 작 열 두 이름은 작·연출 순서로 해석. 단체 서울. 광주연극협회 원문, 공동 주체 세부 미확인"
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "id": "yb-theatre-17732-1",
+      "date": "2000-03-10",
+      "title": "봄날",
+      "genre": "theatre",
+      "production_id": "yb-theatre-17732",
+      "session_number": 1,
+      "ensemble_ids": [],
+      "work_ids": [
+        "yb-theatre-17732-work"
+      ],
+      "venue": "국립극장 해오름극장",
+      "venue_ids": [],
+      "conductor": null,
+      "soloists": null,
+      "performance_status": "historical_schedule_unverified",
+      "citation_id": "cite-001"
+    }
+  ]
+}

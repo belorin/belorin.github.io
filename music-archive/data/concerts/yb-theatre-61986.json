@@ -1,0 +1,45 @@
+{
+  "id": "yb-theatre-61986",
+  "kind": "production",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000219"
+        },
+        "venue_source": {
+          "kind": "url",
+          "source_id": "src-000219"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "문예연감 CSV 연번 61986, 원문 시작일 2005-02-23, 종료일 2005-02-27. 기간 시작일 앵커, 실제 공연일·회차 수 미확인. 시각·실제 개최·출연진 미확인. 작 열 박 윤(직능 미상), 2006 오성완 작·연출과 구별"
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "id": "yb-theatre-61986-1",
+      "date": "2005-02-23",
+      "title": "귀향 그리고 귀경",
+      "genre": "theatre",
+      "production_id": "yb-theatre-61986",
+      "session_number": 1,
+      "ensemble_ids": [
+        "pureun-theatre"
+      ],
+      "work_ids": [
+        "yb-theatre-61986-work"
+      ],
+      "venue": "광주소극장 연바람",
+      "venue_ids": [],
+      "conductor": null,
+      "soloists": null,
+      "performance_status": "historical_schedule_unverified",
+      "citation_id": "cite-001"
+    }
+  ]
+}

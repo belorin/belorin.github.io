@@ -1,0 +1,45 @@
+{
+  "id": "yb-theatre-38209",
+  "kind": "production",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000219"
+        },
+        "venue_source": {
+          "kind": "url",
+          "source_id": "src-000210"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "문예연감 CSV 연번 38209, 원문 시작일 2002-11-09, 종료일 2002-11-10. 기간 시작일 앵커, 실제 공연일·회차 수 미확인. 시각·실제 개최·출연진 미확인. 작 열 두 이름은 작·연출 순서로 해석. 단체 광주연극협회, 신파극. 공연장 CSV 2684 악극홍도야울지마라"
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "id": "yb-theatre-38209-1",
+      "date": "2002-11-09",
+      "title": "홍도야 우지마라.오빠가 있다",
+      "genre": "theatre",
+      "production_id": "yb-theatre-38209",
+      "session_number": 1,
+      "ensemble_ids": [],
+      "work_ids": [
+        "yb-theatre-38209-work"
+      ],
+      "venue": "광주문화예술회관 대극장",
+      "venue_ids": [
+        "gwangju-arts-center-grand"
+      ],
+      "conductor": null,
+      "soloists": null,
+      "performance_status": "historical_schedule_unverified",
+      "citation_id": "cite-001"
+    }
+  ]
+}

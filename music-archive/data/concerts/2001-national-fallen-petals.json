@@ -11,11 +11,15 @@
         },
         "venue_source": {
           "kind": "url",
-          "source_id": "src-000201"
+          "source_id": "src-000219"
         },
         "documentation_note": {
           "kind": "literal",
-          "value": "광주 대표, 당대 일자별 예고. 개별 시각 및 세부 홀 미확인."
+          "value": "광주 대표, 당대 일자별 예고. 개별 시각 및 세부 홀 미확인. 문예연감 CSV 연번 27560: 연감 6/4 제주문예회관 대극장, 오태영·오성환 표기. 지역 경연과 별개 제작."
+        },
+        "ensemble_source": {
+          "kind": "url",
+          "source_id": "src-000219"
         }
       }
     }
@@ -34,8 +38,10 @@
       "work_ids": [
         "theatre-fallen-petals"
       ],
-      "venue": "제주도문예회관",
-      "venue_ids": [],
+      "venue": "제주문예회관 대극장",
+      "venue_ids": [
+        "jeju-culture-grand"
+      ],
       "conductor": null,
       "soloists": null,
       "series_number": "제19회 전국연극제",

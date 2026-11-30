@@ -1,0 +1,46 @@
+{
+  "id": "yb-theatre-8560",
+  "kind": "production",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000219"
+        },
+        "venue_source": {
+          "kind": "url",
+          "source_id": "src-000219"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "문예연감 CSV 연번 8560, 원문 시작일 1999-12-03, 종료일 1999-12-05. 기간 시작일 앵커, 실제 공연일·회차 수 미확인. 시각·실제 개최·출연진 미확인. "
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "id": "yb-theatre-8560-1",
+      "date": "1999-12-03",
+      "title": "그들의 사회화",
+      "genre": "theatre",
+      "production_id": "yb-theatre-8560",
+      "session_number": 1,
+      "ensemble_ids": [
+        "theatre-eolari"
+      ],
+      "work_ids": [
+        "yb-theatre-8560-work"
+      ],
+      "venue": "소극장 연바람",
+      "venue_ids": [],
+      "conductor": null,
+      "soloists": null,
+      "performance_status": "historical_schedule_unverified",
+      "citation_id": "cite-001",
+      "series_number": "제2회 광주 소극장페스티벌"
+    }
+  ]
+}

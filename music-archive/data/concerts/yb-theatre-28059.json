@@ -1,0 +1,46 @@
+{
+  "id": "yb-theatre-28059",
+  "kind": "production",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000219"
+        },
+        "venue_source": {
+          "kind": "url",
+          "source_id": "src-000219"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "문예연감 CSV 연번 28059, 원문 시작일 2001-11-11, 종료일 2001-11-13. 기간 시작일 앵커, 실제 공연일·회차 수 미확인. 시각·실제 개최·출연진 미확인. 작 열 두 이름은 작·연출 순서로 해석. 1998 진달래피네 및 2001 순천시립극단 기존 공연과 별개 일정, 작가 김세곤 표기와 상충"
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "id": "yb-theatre-28059-1",
+      "date": "2001-11-11",
+      "title": "취선록",
+      "genre": "theatre",
+      "production_id": "yb-theatre-28059",
+      "session_number": 1,
+      "ensemble_ids": [
+        "suncheon-city-theatre",
+        "theatre-jindallaepine"
+      ],
+      "work_ids": [
+        "yb-theatre-28059-work"
+      ],
+      "venue": "국립극장 달오름극장",
+      "venue_ids": [],
+      "conductor": null,
+      "soloists": null,
+      "performance_status": "historical_schedule_unverified",
+      "citation_id": "cite-001"
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "id": "yb-theatre-72329",
+  "kind": "production",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000219"
+        },
+        "venue_source": {
+          "kind": "url",
+          "source_id": "src-000219"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "문예연감 CSV 연번 72329, 원문 시작일 2006-11-05, 종료일 2006-11-05. 시각·실제 개최·출연진 미확인. 작 열 두 이름은 작·연출 순서로 해석. "
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "id": "yb-theatre-72329-1",
+      "date": "2006-11-05",
+      "title": "상황극 태백산맥",
+      "genre": "theatre",
+      "production_id": "yb-theatre-72329",
+      "session_number": 1,
+      "ensemble_ids": [
+        "pureun-theatre"
+      ],
+      "work_ids": [
+        "yb-theatre-72329-work"
+      ],
+      "venue": "벌교역광장",
+      "venue_ids": [],
+      "conductor": null,
+      "soloists": null,
+      "performance_status": "historical_schedule_unverified",
+      "citation_id": "cite-001"
+    }
+  ]
+}

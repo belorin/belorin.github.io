@@ -1,0 +1,47 @@
+{
+  "id": "yb-theatre-28107",
+  "kind": "production",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000219"
+        },
+        "venue_source": {
+          "kind": "url",
+          "source_id": "src-000210"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "문예연감 CSV 연번 28107, 원문 시작일 2001-11-30, 종료일 2001-11-30. 시각·실제 개최·출연진 미확인. 작 열 두 이름은 작·연출 순서로 해석. 공연장 CSV 2400 주최 광주연극협회, 연감 단체 광주시립극단"
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "id": "yb-theatre-28107-1",
+      "date": "2001-11-30",
+      "title": "마녀사냥",
+      "genre": "theatre",
+      "production_id": "yb-theatre-28107",
+      "session_number": 1,
+      "ensemble_ids": [
+        "gwangju-city-theatre"
+      ],
+      "work_ids": [
+        "yb-theatre-28107-work"
+      ],
+      "venue": "광주문화예술회관 대극장",
+      "venue_ids": [
+        "gwangju-arts-center-grand"
+      ],
+      "conductor": null,
+      "soloists": null,
+      "performance_status": "historical_schedule_unverified",
+      "citation_id": "cite-001"
+    }
+  ]
+}

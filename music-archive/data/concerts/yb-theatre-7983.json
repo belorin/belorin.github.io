@@ -1,0 +1,46 @@
+{
+  "id": "yb-theatre-7983",
+  "kind": "production",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000219"
+        },
+        "venue_source": {
+          "kind": "url",
+          "source_id": "src-000219"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "문예연감 CSV 연번 7983, 원문 시작일 1999-06-14, 종료일 1999-06-14. 시각·실제 개최·출연진 미확인. 작 열 두 이름은 작·연출 순서로 해석. 지역 경연 박용남 연출과 구별"
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "id": "yb-theatre-7983-1",
+      "date": "1999-06-14",
+      "title": "자전거",
+      "genre": "theatre",
+      "production_id": "yb-theatre-7983",
+      "session_number": 1,
+      "ensemble_ids": [
+        "theatre-drama-studio"
+      ],
+      "work_ids": [
+        "1999-gjfest-csv-bicycle-work"
+      ],
+      "venue": "청주 예술의전당",
+      "venue_ids": [],
+      "conductor": null,
+      "soloists": null,
+      "performance_status": "historical_schedule_unverified",
+      "citation_id": "cite-001",
+      "series_number": "제17회 전국연극제"
+    }
+  ]
+}

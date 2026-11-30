@@ -1,0 +1,46 @@
+{
+  "id": "yb-theatre-7796",
+  "kind": "production",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000219"
+        },
+        "venue_source": {
+          "kind": "url",
+          "source_id": "src-000219"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "문예연감 CSV 연번 7796, 원문 시작일 1999-05-06, 종료일 1999-05-06. 시각·실제 개최·출연진 미확인. "
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "id": "yb-theatre-7796-1",
+      "date": "1999-05-06",
+      "title": "자전거",
+      "genre": "theatre",
+      "production_id": "yb-theatre-7796",
+      "session_number": 1,
+      "ensemble_ids": [
+        "theatre-drama-studio"
+      ],
+      "work_ids": [
+        "1999-gjfest-csv-bicycle-work"
+      ],
+      "venue": "올림픽국민생활관 대극장",
+      "venue_ids": [],
+      "conductor": null,
+      "soloists": null,
+      "performance_status": "historical_schedule_unverified",
+      "citation_id": "cite-001",
+      "series_number": "마산 국제연극제"
+    }
+  ]
+}

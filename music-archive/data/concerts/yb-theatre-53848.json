@@ -1,0 +1,45 @@
+{
+  "id": "yb-theatre-53848",
+  "kind": "production",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000219"
+        },
+        "venue_source": {
+          "kind": "url",
+          "source_id": "src-000219"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "문예연감 CSV 연번 53848, 원문 시작일 2004-09-03, 종료일 2004-09-04. 기간 시작일 앵커, 실제 공연일·회차 수 미확인. 시각·실제 개최·출연진 미확인. 작 열 박조열(직능 미상)"
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "id": "yb-theatre-53848-1",
+      "date": "2004-09-03",
+      "title": "토끼와 포수",
+      "genre": "theatre",
+      "production_id": "yb-theatre-53848",
+      "session_number": 1,
+      "ensemble_ids": [
+        "theatre-okseol-gj"
+      ],
+      "work_ids": [
+        "yb-theatre-53848-work"
+      ],
+      "venue": "광주 연바람 소극장",
+      "venue_ids": [],
+      "conductor": null,
+      "soloists": null,
+      "performance_status": "historical_schedule_unverified",
+      "citation_id": "cite-001"
+    }
+  ]
+}

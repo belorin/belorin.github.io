@@ -1,0 +1,45 @@
+{
+  "id": "yb-theatre-72091",
+  "kind": "production",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000219"
+        },
+        "venue_source": {
+          "kind": "url",
+          "source_id": "src-000219"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "문예연감 CSV 연번 72091, 원문 시작일 2006-06-03, 종료일 2006-06-04. 기간 시작일 앵커, 실제 공연일·회차 수 미확인. 시각·실제 개최·출연진 미확인. 작 열 두 이름은 작·연출 순서로 해석. 연감 후속 순회 남구문예회관 6/5~6, 진주 9/2, 공주 9/22, 부산 9/30 별도 후보"
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "id": "yb-theatre-72091-1",
+      "date": "2006-06-03",
+      "title": "아귀야 나오너라",
+      "genre": "theatre",
+      "production_id": "yb-theatre-72091",
+      "session_number": 1,
+      "ensemble_ids": [
+        "theatre-jindallaepine"
+      ],
+      "work_ids": [
+        "yb-theatre-72091-work"
+      ],
+      "venue": "광주 문예정터 소극장",
+      "venue_ids": [],
+      "conductor": null,
+      "soloists": null,
+      "performance_status": "historical_schedule_unverified",
+      "citation_id": "cite-001"
+    }
+  ]
+}
