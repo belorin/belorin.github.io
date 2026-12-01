@@ -1,0 +1,40 @@
+{
+  "id": "2010-10-yeinbang-kimchi-naju",
+  "kind": "production",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000374"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "2010-10-12~14 나주 일정 앵커. 광주 10/19~27 동일 기획의 순회 편성과 구별, 전체 제작 공통 예고 명부이므로 나주 실제 개별 출연 미확인. 시각 자료 상충으로 생략."
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "title": "김치",
+      "genre": "theatre",
+      "ensemble_ids": [
+        "theatre-yeinbang"
+      ],
+      "work_ids": [
+        "yeinbang-kimchi-work"
+      ],
+      "venue": "나주문화예술회관",
+      "venue_ids": [],
+      "performance_status": "historical_schedule_unverified",
+      "session_count_unknown": true,
+      "date": "2010-10-12",
+      "id": "2010-10-yeinbang-kimchi-naju-1",
+      "production_id": "2010-10-yeinbang-kimchi-naju",
+      "session_number": 1,
+      "citation_id": "cite-001"
+    }
+  ]
+}
