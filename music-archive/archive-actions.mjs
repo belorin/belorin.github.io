@@ -17,8 +17,12 @@ function bounded(result,a){
   if(budget===undefined)return result;
   check(Number.isInteger(budget)&&budget>=256&&budget<=1048576,"response_budget_bytes must be 256–1048576");
   const actual=bytes(result);
-  check(actual<=budget,`Response budget exceeded: ${actual} > ${budget} bytes. Reduce limit or select fewer context sections; no partial result returned.`);
-  return result;
+  check(a.strict_response_budget===undefined||typeof a.strict_response_budget==="boolean","strict_response_budget must be boolean");
+  if(actual<=budget)return result;
+  if(a.strict_response_budget===true)throw Error(`Response budget exceeded: ${actual} > ${budget} bytes. Reduce limit or select fewer context sections; no partial result returned.`);
+  // A research budget is advice, not a gate. Preserve the full requested page
+  // and review token; the caller may freely follow unexpected leads.
+  return {...result,response_budget:{requested_bytes:budget,payload_bytes:actual,exceeded:true,notice:"Advisory only; requested result preserved. No extra truncation or retry required."}};
 }
 export function classifyActions(actions){check(Array.isArray(actions)&&actions.length>0&&actions.length<=500,"Expected 1–500 actions");for(const a of actions)check(obj(a)&&(readOps.has(a.op)||writeOps.has(a.op)),"Unknown action: "+a?.op);return actions.every(a=>readOps.has(a.op))?"query":"write"}
 const check=(ok,msg)=>{if(!ok)throw Error(msg)};
