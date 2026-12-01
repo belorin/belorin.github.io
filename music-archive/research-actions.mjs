@@ -111,7 +111,7 @@ export function findResearchTasks(read,o={},context=researchContext(read)){
   // The same production/ensemble scope keeps its task key when switching
   // between a global and a single-ensemble query.
   const perEnsemble=new Map();for(const x of missing){if(!perEnsemble.has(x.ensemble_id))perEnsemble.set(x.ensemble_id,[]);perEnsemble.get(x.ensemble_id).push(x)}
-  for(const [ensemble_id,items] of perEnsemble)rows.push({kind:"missing_cast",id:group,ensemble_id,title:cs[0].title,dates:uniq(cs.filter(c=>items.some(x=>x.concert_id===c.id)).map(c=>c.date)),missing_count:items.length,task_key:taskKey("missing_cast",group,items.map(x=>x.concert_id+"|"+x.ensemble_id).sort()),missing:items.slice(0,12),note:"No actor record in linked roster for these concert/ensemble pairs; not proof of no cast."});
+  for(const [ensemble_id,items] of perEnsemble)rows.push({kind:"missing_cast",id:group,ensemble_id,title:cs[0].title,dates:uniq(cs.filter(c=>items.some(x=>x.concert_id===c.id)).map(c=>c.date)),missing_count:items.length,goal_key:goalKey("missing_cast",[group,ensemble_id]),task_key:taskKey("missing_cast",group,items.map(x=>x.concert_id+"|"+x.ensemble_id).sort()),missing:items.slice(0,12),note:"No actor record in linked roster for these concert/ensemble pairs; not proof of no cast."});
  }
  if(kinds.has("reverse_lead")||kinds.has("profile_work")){
   const m=read("reverse-index/index.json"),batches=m.batch_ids.map(x=>read("reverse-index/"+safe(x)+".json"));
@@ -121,33 +121,45 @@ export function findResearchTasks(read,o={},context=researchContext(read)){
   const rosterByRecord=new Map(rosters.flatMap(r=>r.records.map(x=>[x.id,r])));
   if(kinds.has("reverse_lead"))for(const l of review.leads){if(l.status==="registered")continue;const es=l.refs.map(x=>entries.get(x)).filter(Boolean);const dates=uniq(es.flatMap(x=>[x.start_date,x.end_date]));
    if(!matchYear(dates)||ensemble&&!l.links.some(x=>rosterByRecord.get(x.record_id)?.ensemble_id===ensemble))continue;
-   rows.push({kind:"reverse_lead",id:l.id,task_key:taskKey("reverse_lead",l.id,[[...l.refs].sort(),l.status,l.remaining??null]),titles:l.titles,status:l.status,dates,remaining:l.remaining??null,refs:l.refs,source:l.sources[0]??null,names:uniq(l.links.map(x=>x.name)).slice(0,8)});
+   rows.push({kind:"reverse_lead",id:l.id,goal_key:goalKey("reverse_lead",l.id),task_key:taskKey("reverse_lead",l.id,[[...l.refs].sort(),l.status,l.remaining??null]),titles:l.titles,status:l.status,dates,remaining:l.remaining??null,refs:l.refs,source:l.sources[0]??null,names:uniq(l.links.map(x=>x.name)).slice(0,8)});
   }
   if(kinds.has("profile_work")){
    const seen=new Set(batches.flatMap(b=>[...(b.productions||[]),...(b.unresolved_leads||[])].flatMap(x=>x.links||[]).filter(x=>x.status!=="chronology_excludes_profile_match").map(x=>x.record_id+"|"+x.title)));
    for(const r of rosters){if(ensemble&&r.ensemble_id!==ensemble)continue;const c=byConcert.get(r.concert_id);if(!matchYear([c?.date,r.season]))continue;
-    for(const x of r.records)if(x.category==="actor"){const works=uniq((x.profile_note?.works||[]).map(w=>w.title)).filter(t=>!seen.has(x.id+"|"+t));if(works.length)rows.push({kind:"profile_work",id:x.id,task_key:taskKey("profile_work",x.id,works),roster_id:r.id,name:x.name,ensemble_id:r.ensemble_id,as_of:c?.date||r.season||null,works:works.slice(0,12),unresearched_count:works.length})}
+    for(const x of r.records)if(x.category==="actor"){const works=uniq((x.profile_note?.works||[]).map(w=>w.title)).filter(t=>!seen.has(x.id+"|"+t));if(works.length)rows.push({kind:"profile_work",id:x.id,goal_key:goalKey("profile_work",x.id),task_key:taskKey("profile_work",x.id,works),roster_id:r.id,name:x.name,ensemble_id:r.ensemble_id,as_of:c?.date||r.season||null,works:works.slice(0,12),unresearched_count:works.length})}
    }
   }
  }
  const asOf=o.as_of??new Date().toISOString().slice(0,10);
  check(validDate(asOf),"Invalid as_of date");
  const ledger=read("research-outcomes.json");validateResearchOutcomes(ledger,read("sources/index.json").source_ids);
- const latest=new Map();
- for(const x of ledger.attempts){const old=latest.get(x.task_key);if(!old||x.checked_on>=old.checked_on)if(x.checked_on<=asOf)latest.set(x.task_key,x)}
- const annotated=rows.map(x=>{const attempt=latest.get(x.task_key);const deferred=!!attempt&&["not_found","blocked","needs_user"].includes(attempt.status)&&(!attempt.retry_on||attempt.retry_on>asOf);return {...x,...(attempt?{last_attempt:{id:attempt.id,status:attempt.status,checked_on:attempt.checked_on,retry_on:attempt.retry_on,note:attempt.note}}:{}),deferred}});
+ const latest=new Map(),byGoal=new Map();
+ for(const x of ledger.attempts){
+  if(x.checked_on>asOf)continue;
+  const old=latest.get(x.task_key);if(!old||x.checked_on>=old.checked_on)latest.set(x.task_key,x);
+  if(x.goal_key){const group=byGoal.get(x.goal_key)||new Map();const prior=group.get(x.task_key);if(!prior||x.checked_on>=prior.checked_on)group.set(x.task_key,x);byGoal.set(x.goal_key,group)}
+ }
+ const summarize=a=>({id:a.id,task_key:a.task_key,status:a.status,checked_on:a.checked_on,retry_on:a.retry_on,note:a.note,queries:a.queries});
+ const annotated=rows.map(x=>{
+  const attempt=latest.get(x.task_key);
+  const related=[...(byGoal.get(x.goal_key)?.values()||[])].filter(a=>a.task_key!==x.task_key).sort((a,b)=>b.checked_on.localeCompare(a.checked_on)||b.id.localeCompare(a.id));
+  const deferred=!!attempt&&["not_found","blocked","needs_user"].includes(attempt.status)&&(!attempt.retry_on||attempt.retry_on>asOf);
+  return {...x,...(attempt?{last_attempt:summarize(attempt)}:{}),...(related.length?{related_attempt_count:related.length,related_attempt:summarize(related[0]),related_scope_note:"Same goal, different scope; overlap is unverified and this does not defer the current task."}:{}),deferred};
+ });
  const deferred=annotated.filter(x=>x.deferred).length;
  return {...page(o.include_deferred===true?annotated:annotated.filter(x=>!x.deferred),o),deferred,all_total:rows.length,as_of:asOf};
 }
 
 const taskKey=(kind,id,scope)=>kind+"-"+hash([id,scope]);
+const goalKey=(kind,id)=>"goal-"+kind+"-"+hash(id);
 const outcomeStatuses=["not_found","blocked","needs_user","found","retry"];
 const validDate=x=>typeof x==="string"&&/^\d{4}-\d{2}-\d{2}$/.test(x)&&!Number.isNaN(Date.parse(x+"T00:00:00Z"))&&new Date(x+"T00:00:00Z").toISOString().slice(0,10)===x;
 const shiftDate=(x,n)=>{const d=new Date(x+"T00:00:00Z");d.setUTCDate(d.getUTCDate()+n);return d.toISOString().slice(0,10)};
 export function normalizeResearchOutcome(v){
  check(v&&typeof v==="object"&&!Array.isArray(v),"Outcome object required");
- check(Object.keys(v).every(k=>["id","task_key","status","checked_on","retry_on","note","queries","source_ids"].includes(k)),"Unknown outcome field");
+ check(Object.keys(v).every(k=>["id","task_key","goal_key","status","checked_on","retry_on","note","queries","source_ids"].includes(k)),"Unknown outcome field");
  safe(v.id);check(typeof v.task_key==="string"&&/^(missing_cast|reverse_lead|profile_work)-[a-f0-9]{24}$/.test(v.task_key),"Use a task_key returned by findResearchTasks");
+ if(v.goal_key!==undefined){const kind=v.task_key.slice(0,v.task_key.lastIndexOf("-"));check(typeof v.goal_key==="string"&&new RegExp("^goal-"+kind+"-[a-f0-9]{24}$").test(v.goal_key),"Use a matching goal_key returned by findResearchTasks")}
  check(outcomeStatuses.includes(v.status)&&validDate(v.checked_on),"Invalid outcome status/date");
  check(typeof v.note==="string"&&v.note.trim()&&v.note.length<=2000,"Outcome note required (max 2000 chars)");
  const retry=v.retry_on??(v.status==="not_found"?shiftDate(v.checked_on,30):v.status==="blocked"?shiftDate(v.checked_on,7):null);
@@ -156,7 +168,7 @@ export function normalizeResearchOutcome(v){
  const queries=v.queries??[],source_ids=v.source_ids??[];
  check(Array.isArray(queries)&&queries.length<=20&&queries.every(x=>typeof x==="string"&&x.trim()&&x.length<=300),"Invalid outcome queries");
  check(Array.isArray(source_ids)&&source_ids.length<=20&&source_ids.every(x=>typeof x==="string"&&/^src-\d+$/.test(x))&&new Set(source_ids).size===source_ids.length,"Invalid outcome sources");
- return {id:v.id,task_key:v.task_key,status:v.status,checked_on:v.checked_on,retry_on:retry,note:v.note,queries,source_ids};
+ return {id:v.id,task_key:v.task_key,...(v.goal_key!==undefined?{goal_key:v.goal_key}:{}),status:v.status,checked_on:v.checked_on,retry_on:retry,note:v.note,queries,source_ids};
 }
 export function validateResearchOutcomes(ledger,activeSources){
  check(ledger?.version===1&&Array.isArray(ledger.attempts),"Invalid research outcome ledger");
