@@ -1505,6 +1505,21 @@
         "source": "https://hangyo.com/mobile/article.html?no=893",
         "note": "1999 당시 광주 운천초 동화구연연극부. 학교 동아리이며 전문극단과 구별. 미성년자 개인 명부 미수집."
       }
+    },
+    {
+      "id": "2024-05-baegyangsa-ssanggyeru-project",
+      "name": "백양사 쌍계루 음악극 프로젝트 출연진",
+      "type": "project_cast"
+    },
+    {
+      "id": "theatre-munye-jeongteo-gallery",
+      "name": "문예정터 갤러리씨어터",
+      "type": "theatre"
+    },
+    {
+      "id": "creative-art-gj",
+      "name": "크리에이티브아트",
+      "type": "music"
     }
   ],
   "concerts": {
@@ -6053,6 +6068,13 @@
       "author": null,
       "composer": null,
       "genre": "theatre"
+    },
+    {
+      "id": "2024-05-baegyangsa-ssanggyeru-work",
+      "title": "바람이 머무는 곳, 물길이 만나는 곳",
+      "author": "최민",
+      "composer": "이승규",
+      "genre": "theatre"
     }
   ],
   "roster_ids": [
@@ -6274,7 +6296,8 @@
     "2016-malle-time-cast",
     "2017-yeonwoorang-tissue-cast",
     "2014-city-bitgol-arirang-cast",
-    "2019-winterfest-father-under-bed-cast"
+    "2019-winterfest-father-under-bed-cast",
+    "2024-05-baegyangsa-ssanggyeru-cast"
   ],
   "persons": [],
   "production_credit_ids": [
@@ -6486,7 +6509,8 @@
     "yb-theatre-66119-tour",
     "2006-y-canflower-may",
     "2006-national-canflower",
-    "2012-national-hollyhock"
+    "2012-national-hollyhock",
+    "2024-05-baegyangsa-ssanggyeru"
   ],
   "career_events": [
     {
@@ -8177,6 +8201,27 @@
           "url": "https://kntheater.quv.kr/226",
           "label": "전국청소년연극제 공식 편성",
           "accessed_on": "2026-11-29"
+        }
+      ]
+    },
+    {
+      "id": "jangseong-baegyangsa-ssanggyeru",
+      "name": "백양사 쌍계루 일대",
+      "kind": "outdoor",
+      "parent_id": null,
+      "address": "전남 장성군 백양사",
+      "latitude": null,
+      "longitude": null,
+      "opened_on": null,
+      "closed_on": null,
+      "seat_capacity": null,
+      "aliases": [],
+      "name_history": [],
+      "sources": [
+        {
+          "url": "https://business.jangseong.go.kr/file/wsboard/data/www_notice/1714718330.pdf/2024_%EB%B0%B1%EC%96%91%EC%82%AC_%EB%AA%A8%EB%91%90%EC%9D%98%EC%9E%90%EB%A6%AC%EC%8C%8D%EA%B3%84%EB%A3%A8_%ED%8F%AC%EC%8A%A4%ED%84%B0.pdf?idx=73798",
+          "label": "2024 백양사 모두의 자리_쌍계루 포스터 (사용자 확보 원본)",
+          "accessed_on": "2026-12-01"
         }
       ]
     }
