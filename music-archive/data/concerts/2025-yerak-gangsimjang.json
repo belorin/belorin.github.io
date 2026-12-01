@@ -1,0 +1,42 @@
+{
+  "id": "2025-yerak-gangsimjang",
+  "kind": "production",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000300"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "액팅 공개 출연진 7명 등 부분 명부, 제작진 김보람·김호준·박은비 직능 미표기. 광주문화재단 행사 안내에서 예락 제작, 공공데이터 표준데이터에서 17시 확인."
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "title": "천방지축 강심장",
+      "genre": "theatre",
+      "ensemble_ids": [
+        "theatre-yerak"
+      ],
+      "work_ids": [
+        "2025-yerak-gangsimjang-work"
+      ],
+      "venue": "광산문화예술회관",
+      "venue_ids": [
+        "gwangsan-culture"
+      ],
+      "performance_status": "historical_schedule_unverified",
+      "date": "2025-09-27",
+      "time": "17:00",
+      "id": "2025-yerak-gangsimjang-1",
+      "production_id": "2025-yerak-gangsimjang",
+      "session_number": 1,
+      "citation_id": "cite-001"
+    }
+  ]
+}
