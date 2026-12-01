@@ -1,0 +1,43 @@
+{
+  "id": "2021-08-resident-manseon",
+  "kind": "production",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000354"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "광주문화재단 8/18 공식 공지. 별도 회차, 명부 미확인."
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "title": "만선",
+      "genre": "theatre",
+      "ensemble_ids": [
+        "theatre-baramkkot"
+      ],
+      "work_ids": [
+        "2021-gjfest-manseon-work"
+      ],
+      "venue": "빛고을시민문화관 공연장",
+      "venue_ids": [
+        "bitgoeul"
+      ],
+      "series_number": "2021 상주단체 하하하 페스티벌",
+      "performance_status": "historical_schedule_unverified",
+      "date": "2021-08-25",
+      "time": "19:30",
+      "id": "2021-08-resident-manseon-1",
+      "production_id": "2021-08-resident-manseon",
+      "session_number": 1,
+      "citation_id": "cite-001"
+    }
+  ]
+}
