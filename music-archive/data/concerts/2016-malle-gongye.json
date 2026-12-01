@@ -1,0 +1,57 @@
+{
+  "id": "2016-malle-gongye",
+  "kind": "production",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000310"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "장흥군 2016 업무보고에서 공예태후 제작발표 계획 확인. 날짜는 홍재이 약력, 장소 및 배역은 강원미·임원 약력 대조. 공식 최종 편성표 미확보, 부분 명부."
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "title": "공예태후",
+      "genre": "theatre",
+      "ensemble_ids": [
+        "theatre-malle"
+      ],
+      "work_ids": [
+        "2016-malle-gongye-work"
+      ],
+      "venue": "장흥문화예술회관",
+      "venue_ids": [],
+      "performance_status": "historical_schedule_unverified",
+      "date": "2016-12-22",
+      "id": "2016-malle-gongye-1",
+      "production_id": "2016-malle-gongye",
+      "session_number": 1,
+      "citation_id": "cite-001"
+    },
+    {
+      "title": "공예태후",
+      "genre": "theatre",
+      "ensemble_ids": [
+        "theatre-malle"
+      ],
+      "work_ids": [
+        "2016-malle-gongye-work"
+      ],
+      "venue": "장흥문화예술회관",
+      "venue_ids": [],
+      "performance_status": "historical_schedule_unverified",
+      "date": "2016-12-23",
+      "id": "2016-malle-gongye-2",
+      "production_id": "2016-malle-gongye",
+      "session_number": 2,
+      "citation_id": "cite-001"
+    }
+  ]
+}
