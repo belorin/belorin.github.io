@@ -97,6 +97,20 @@ test("research tasks exclude previously researched profile works and registered 
  assert.equal(result.total,2);assert.deepEqual(result.items.find(x=>x.kind==="profile_work").works,["새 후보"]);assert.equal(result.items.find(x=>x.kind==="reverse_lead").id,"b:lead:0");
 });
 
+test("human and discarded reverse leads retain evidence but leave every normal query",t=>{
+ const {root,put}=fixture(t),e=actionEngine(root);
+ put("reverse-index/index.json",{version:1,batch_ids:["b"]});
+ put("reverse-index/b.json",{id:"b",source_roster_ids:[],productions:[],unresolved_leads:["보류 문헌","범위 밖","온라인 조사"].map(title=>({title,source_url:"https://example.org/source",links:[]}))});
+ put("reverse-review.json",{version:1,cases:[{id:"human",refs:["b:lead:0"],status:"human",human_category:"H2",remaining:"도서관 확인"},{id:"discard",refs:["b:lead:1"],status:"discarded",remaining:"광주 연구 범위 밖"}]});
+ for(const include_deferred of [true,false]){
+  const result=e.run([{op:"findResearchTasks",kinds:["reverse_lead"],include_deferred}]).at(-1).id;
+  assert.equal(result.total,1);assert.equal(result.all_total,1);assert.equal(result.items[0].id,"b:lead:2");
+ }
+ assert.equal(e.read("reverse-index/b.json").unresolved_leads.length,3);
+ put("reverse-review.json",{version:1,cases:[{id:"bad",refs:["b:lead:0"],status:"human",remaining:"누락"}]});
+ assert.throws(()=>actionEngine(root).run([{op:"findResearchTasks",kinds:["reverse_lead"]}]),/missing human category/);
+});
+
 test("outcome cooldown is scope-specific, expires, and never declares a missing cast resolved",t=>{
  const {root}=fixture(t),e=actionEngine(root);
  e.run([{op:"addConcert",value:{...concert(1),genre:"theatre"}},{op:"addConcert",value:{...concert(2),genre:"theatre"}}]);
