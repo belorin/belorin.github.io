@@ -3,6 +3,7 @@ on:
   pull_request:
     paths:
       - 'music-archive/archive-actions.mjs'
+      - 'music-archive/research-actions.mjs'
       - 'music-archive/test-archive-actions.mjs'
       - '.github/workflows/archive-actions.yml'
   push:
