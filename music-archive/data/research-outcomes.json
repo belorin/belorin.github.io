@@ -1,4 +1,132 @@
 {
   "version": 1,
-  "attempts": []
+  "attempts": [
+    {
+      "id": "attempt-20261201-a9c51709e933",
+      "task_key": "reverse_lead-439d8e854bd8a9c51709e933",
+      "goal_key": "goal-reverse_lead-ebacef34611319bd9423ee1e",
+      "status": "not_found",
+      "checked_on": "2026-12-01",
+      "retry_on": "2026-12-31",
+      "note": "호남대 공식 연혁의 지역 참가와 8월 거창 수상은 구별. 지역 일자 미확보.",
+      "queries": [
+        "2016 광주연극제 순애 호남대 순애의 순정이 없다 3월"
+      ],
+      "source_ids": []
+    },
+    {
+      "id": "attempt-20261201-c94e1677839d",
+      "task_key": "reverse_lead-1507aca28f04c94e1677839d",
+      "goal_key": "goal-reverse_lead-f8acdfb5c512063492203cb4",
+      "status": "not_found",
+      "checked_on": "2026-12-01",
+      "retry_on": "2026-12-31",
+      "note": "2025 대구 재공연 보도에서 2023 청춘 참가 재확인. 개별 날짜와 광주 명부 미확보.",
+      "queries": [
+        "2023 광주연극제 청춘 12만km 12만 킬로미터 공연 3월"
+      ],
+      "source_ids": []
+    },
+    {
+      "id": "attempt-20261201-d31dcd63410f",
+      "task_key": "reverse_lead-ab9ce36e88bcd31dcd63410f",
+      "goal_key": "goal-reverse_lead-7422119e224dca5ec2a760d8",
+      "status": "not_found",
+      "checked_on": "2026-12-01",
+      "retry_on": "2026-12-31",
+      "note": "3월31일 게시 관람기의 3일차 표기는 공연일 자체가 아님. 지역 및 청주 본선 개별일 미확보.",
+      "queries": [
+        "경종비사 2016 광주 연극제 3월 29 30 공연",
+        "2016 경종비사 6월 청주 대한민국연극제 공연 일시"
+      ],
+      "source_ids": []
+    },
+    {
+      "id": "attempt-20261201-8fe5faa2e078",
+      "task_key": "reverse_lead-e8f6911b20848fe5faa2e078",
+      "goal_key": "goal-reverse_lead-b9595f21d32f5a8be0102b39",
+      "status": "not_found",
+      "checked_on": "2026-12-01",
+      "retry_on": "2026-12-31",
+      "note": "2015 지역 경연 기간 및 울산 본선 6/7 재확인. 지역 개별일 미확보.",
+      "queries": [
+        "2015 광주연극제 나이테 극단 시민 3월 공연 날짜"
+      ],
+      "source_ids": []
+    },
+    {
+      "id": "attempt-20261201-717efcf2c917",
+      "task_key": "reverse_lead-349c8b31381e717efcf2c917",
+      "goal_key": "goal-reverse_lead-c955f44c3080d57ee8267fa4",
+      "status": "found",
+      "checked_on": "2026-12-01",
+      "retry_on": null,
+      "note": "2006 깡통꽃 기존 제작에 강원미 슬기 부분 명부가 PR99로 등록됨. 약력 자체 연도 미표기 불확실성은 보존.",
+      "queries": [],
+      "source_ids": []
+    },
+    {
+      "id": "attempt-20261201-d7eb71a98096",
+      "task_key": "reverse_lead-5500db179357d7eb71a98096",
+      "goal_key": "goal-reverse_lead-460344fd30fdb0babba6b69e",
+      "status": "found",
+      "checked_on": "2026-12-01",
+      "retry_on": null,
+      "note": "2024-smallfest-away 기존 등록 일정 대조. 출연 후보는 직접 명부 미확보로 유지.",
+      "queries": [
+        "ACC 당신이 집을 비운 사이 2024 출연 문창주 이명덕"
+      ],
+      "source_ids": []
+    },
+    {
+      "id": "attempt-20261201-b5c2c165f8ff",
+      "task_key": "reverse_lead-fb27ff40ea1db5c2c165f8ff",
+      "goal_key": "goal-reverse_lead-bc9e51270fa710bd1f27030d",
+      "status": "found",
+      "checked_on": "2026-12-01",
+      "retry_on": null,
+      "note": "2021 청춘 가정식 백반 제작 기간 및 장소 등록. 배우 직접 확인은 미해결.",
+      "queries": [
+        "광주 가정식 백반 맛있게 먹는 법 2021 강현구 11월 출연"
+      ],
+      "source_ids": []
+    },
+    {
+      "id": "attempt-20261201-4a97e67132a2",
+      "task_key": "reverse_lead-c699d0ea02c84a97e67132a2",
+      "goal_key": "goal-reverse_lead-48d2423f8ea233967115032d",
+      "status": "found",
+      "checked_on": "2026-12-01",
+      "retry_on": null,
+      "note": "2021 청춘 늙은 부부 이야기 제작 기간 및 장소 등록. 배우 직접 확인은 미해결.",
+      "queries": [
+        "광주 늙은 부부 이야기 2021 12월 한중곤 출연"
+      ],
+      "source_ids": []
+    },
+    {
+      "id": "attempt-20261201-98be055b9d1f",
+      "task_key": "reverse_lead-38cb074356a398be055b9d1f",
+      "goal_key": "goal-reverse_lead-b8783d8690046bd83881395b",
+      "status": "found",
+      "checked_on": "2026-12-01",
+      "retry_on": null,
+      "note": "2013-gcf-bitgol-arirang 정본 제작 이미 등록. 전체 명부 별도.",
+      "queries": [],
+      "source_ids": []
+    },
+    {
+      "id": "attempt-20261201-a7e1cafcaffe",
+      "task_key": "reverse_lead-e88dc841246fa7e1cafcaffe",
+      "goal_key": "goal-reverse_lead-ffb5c3c251cb8bd840931534",
+      "status": "found",
+      "checked_on": "2026-12-01",
+      "retry_on": null,
+      "note": "2014 앙코르 제작 등록, 5명 배역, 제작진 6건. 전체 명부 및 회차 미확보.",
+      "queries": [
+        "2013 광주 빛골 아리랑 2014 5월 23 25 공연"
+      ],
+      "source_ids": []
+    }
+  ]
 }
