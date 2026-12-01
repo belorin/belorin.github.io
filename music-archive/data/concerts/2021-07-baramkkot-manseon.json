@@ -1,0 +1,67 @@
+{
+  "id": "2021-07-baramkkot-manseon",
+  "kind": "production",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000233"
+        },
+        "venue_source": {
+          "kind": "url",
+          "source_id": "src-000233"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "김원 작, 최용규 연출, 문화예술공방 바람꽃. 3월 광주연극제 수상작의 재공연으로 보도. 3월 배역 소급 금지, 실제 회차 출연 미확인. 북구청소년수련관과 북구문화센터 공간 동일성 미확인."
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "id": "2021-07-baramkkot-manseon-1",
+      "date": "2021-07-30",
+      "time": "19:30",
+      "title": "만선",
+      "genre": "theatre",
+      "production_id": "2021-07-baramkkot-manseon",
+      "session_number": 1,
+      "ensemble_ids": [
+        "theatre-baramkkot"
+      ],
+      "work_ids": [
+        "2021-gjfest-manseon-work"
+      ],
+      "venue": "북구청소년수련관",
+      "venue_ids": [],
+      "conductor": null,
+      "soloists": null,
+      "performance_status": "historical_schedule_unverified",
+      "citation_id": "cite-001"
+    },
+    {
+      "id": "2021-07-baramkkot-manseon-2",
+      "date": "2021-07-31",
+      "time": "15:00",
+      "title": "만선",
+      "genre": "theatre",
+      "production_id": "2021-07-baramkkot-manseon",
+      "session_number": 2,
+      "ensemble_ids": [
+        "theatre-baramkkot"
+      ],
+      "work_ids": [
+        "2021-gjfest-manseon-work"
+      ],
+      "venue": "북구청소년수련관",
+      "venue_ids": [],
+      "conductor": null,
+      "soloists": null,
+      "performance_status": "historical_schedule_unverified",
+      "citation_id": "cite-001"
+    }
+  ]
+}
