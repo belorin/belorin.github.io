@@ -1,0 +1,42 @@
+{
+  "id": "2021-07-acc-watchman",
+  "kind": "production",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000177"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "ACC 공식 일정 90분, 별개 2021 제작. 2020년 광주연극제 제작과 구분."
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "title": "파수꾼",
+      "genre": "theatre",
+      "ensemble_ids": [
+        "honam-univ-media-performance"
+      ],
+      "work_ids": [
+        "2020-gwangju-fest-watchman-work"
+      ],
+      "venue": "ACC 극장2",
+      "venue_ids": [
+        "acc-theater-2"
+      ],
+      "performance_status": "historical_schedule_unverified",
+      "date": "2021-07-14",
+      "time": "19:00",
+      "id": "2021-07-acc-watchman-1",
+      "production_id": "2021-07-acc-watchman",
+      "session_number": 1,
+      "citation_id": "cite-001"
+    }
+  ]
+}
