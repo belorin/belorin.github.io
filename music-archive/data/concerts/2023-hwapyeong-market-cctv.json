@@ -1,0 +1,53 @@
+{
+  "id": "2023-hwapyeong-market-cctv",
+  "kind": "production",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000324"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "KOPIS 공공누리 1유형 데이터 이용 표기된 공연별 페이지의 7/18~22 기간 시작일 앵커. 극단 청춘 채널 공연 영상은 존재하나 해당 제작의 단체·출연 확정 불가. 박영국·한중곤 약력 후보 미확정. 작가 선욱현은 2024 매일신문 희곡 소개."
+        }
+      }
+    },
+    {
+      "id": "cite-002",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000324"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "KOPIS 공공누리 1유형 데이터 이용 표기된 공연별 페이지의 7/18~22 기간 시작일 앵커. 극단 청춘 채널 공연 영상은 존재하나 해당 제작의 단체·출연 확정 불가. 박영국·한중곤 약력 후보 미확정. 작가 선욱현은 2024 매일신문 희곡 소개.\n\n2024 극작엑스포 보도에서 선욱현 작 및 광주 전통시장 취재 바탕의 창작 확인. [src-000327]"
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "title": "화평시장 CCTV",
+      "genre": "theatre",
+      "ensemble_ids": [],
+      "work_ids": [
+        "2023-hwapyeong-market-cctv-work"
+      ],
+      "venue": "예술극장 통",
+      "venue_ids": [
+        "art-theater-tong"
+      ],
+      "performance_status": "historical_schedule_unverified",
+      "date": "2023-07-18",
+      "session_count_unknown": true,
+      "id": "2023-hwapyeong-market-cctv-1",
+      "production_id": "2023-hwapyeong-market-cctv",
+      "session_number": 1,
+      "citation_id": "cite-002"
+    }
+  ]
+}
