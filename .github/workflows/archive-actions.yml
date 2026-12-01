@@ -59,7 +59,7 @@ jobs:
         run: |
           set -euo pipefail
           node music-archive/archive-actions.mjs batch music-archive/action-request.json --apply > /tmp/archive-result.json 2> /tmp/archive-error.json || { cat /tmp/archive-error.json; exit 1; }
-          python3 -c 'import json; x=json.load(open("/tmp/archive-result.json")); print(json.dumps(x["metrics"]))'
+          cat /tmp/archive-result.json
           # The batch validates JSON and SQLite on a staged copy before writing.
       - name: Commit canonical changes to request branch only
         env:
