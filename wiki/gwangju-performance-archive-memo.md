@@ -38,12 +38,18 @@
 
 | ID | 제작·직접 출처 | 필요한 부분 | 상태·이유 |
 |---|---|---|---|
-| IMG-003 | [2023-08 안녕, 프랑켄슈타인](https://gjart.gwangju.go.kr/ko/cmd.do?bnum=6921&boper=view&opencode=p0101) | 출연 명단, 배역, 제작진 | 부분 확보 — 배역표 14행, 제작 크레딧 12건 반영; 작가 표기 미확인 |
-| IMG-007 | [2021-08 양림 공식 영상](https://www.youtube.com/watch?v=EhH9eJ_rWD0) | 영상 소개 출연 명부 원문, 가능하면 제작진 | 요청 가능 — 영상 검색 결과만 확보 |
+| IMG-003 | [2023-08 안녕, 프랑켄슈타인](https://gjart.gwangju.go.kr/ko/cmd.do?bnum=6921&boper=view&opencode=p0101) | 작가/각색자 확인 | 온라인 재검색 미확보(2026-12-01); 배역·제작진 기존 정본 반영 |
 
-| IMG-009 | [2019-11 세 자매](https://gjart.gwangju.go.kr/ko/cmd.do?bnum=2941&boper=view&opencode=p0102) | 상세 이미지 회차·출연·배역·제작진 | 부분 확보 — 18명·제작 크레딧 21건, 시각 19:30 사용자 확인; 전체 회차 및 배역 미확인 |
-| IMG-014 | [2021-11 나의 살던 고향](https://gjart.gwangju.go.kr/ko/cmd.do?bnum=5109&boper=view&opencode=p0101) | 개별 회차·시각·출연·제작진·연주팀 | 부분 확보 — 공지 4회·출연 20명·크레딧 6건 반영; 배역 및 재즈 연주팀 이름 미표기. |
+| IMG-009 | [2019-11 세 자매](https://gjart.gwangju.go.kr/ko/cmd.do?bnum=2941&boper=view&opencode=p0102) | 날짜별 시각 및 나머지 14명 배역 | 부분 확보 — 4명 배역 추가, [홍보물 제작사 프로그램북](https://papermuselab.com/threesisters) 목업의 나머지 글자 판독 한계 |
+| IMG-014 | [2021-11 나의 살던 고향](https://gjart.gwangju.go.kr/ko/cmd.do?bnum=5109&boper=view&opencode=p0101) | 배우별 배역 및 4인조 재즈 밴드 실명 | 온라인 재검색(2026-12-01) 밴드 인원만 재확인, 실명 미확보. 회차·출연 명부·제작진 기존 반영. |
 
+
+### 인간탐구 이관 — 원본 열람·현장 자료 필요
+
+아래 7건은 이전 사용자 원본 확인에서도 저해상도로 판독 불가했던 과제다. 해결한 것은 아니며 활성 온라인 조사 및 동일 이미지 재요청 대상에서 제외한다. 새로운 독립 출처가 발견되면 해당 질문만 재개한다. 실물 프로그램북·도서관·공연단체 자료실 확보 시 검증한다.
+
+| ID | 제작·직접 출처 | 필요한 부분 | 상태·이유 |
+|---|---|---|---|
 | IMG-015 | [2013 뻘](https://gjart.gwangju.go.kr/ko/cmd.do?bnum=3196&boper=view&opencode=p05075&pnum=) | 전체 명부·배역·제작진 | 다른 출처 필요 — 사용자 원본 직접 확인, 저해상도로 판독 불가. 동일 이미지 재요청 금지 |
 | IMG-016 | [2013 오셀로](https://gjart.gwangju.go.kr/ko/cmd.do?bnum=3200&boper=view&opencode=p05075&pnum=) | 정기공연 번호·시각·명부·제작진 | 다른 출처 필요 — 사용자 원본 직접 확인, 저해상도로 판독 불가. 동일 이미지 재요청 금지 |
 | IMG-017 | [2014 오방선생](https://gjart.gwangju.go.kr/ko/cmd.do?bnum=3202&boper=view&opencode=p05075&pnum=) | 회차 번호·전체 명부·제작진 | 다른 출처 필요 — 사용자 원본 직접 확인, 저해상도로 판독 불가. 동일 이미지 재요청 금지 |
@@ -51,6 +57,8 @@
 | IMG-019 | [2014 전우치:홍련의 전설](https://gjart.gwangju.go.kr/ko/cmd.do?bnum=3203&boper=view&opencode=p05075&pnum=) | 시각·전체 명부·배역·제작진 | 다른 출처 필요 — 사용자 원본 직접 확인, 저해상도로 판독 불가. 동일 이미지 재요청 금지 |
 | IMG-020 | [2015 정율성](https://gjart.gwangju.go.kr/ko/cmd.do?bnum=3205&boper=view&opencode=p05075&pnum=) | 회차 번호·시각·배우·연주팀·제작진 | 다른 출처 필요 — 사용자 원본 직접 확인, 저해상도로 판독 불가. 동일 이미지 재요청 금지 |
 | IMG-021 | [2015 닥터 지바고](https://gjart.gwangju.go.kr/ko/cmd.do?bnum=3207&boper=view&opencode=p05075&pnum=) | 5회 시각·전체 명부·제작진 | 다른 출처 필요 — 사용자 원본 직접 확인, 저해상도로 판독 불가. 동일 이미지 재요청 금지 |
+
+완료된 요청은 활성 표에 남기지 않는다. IMG-007의 영상 소개문 전체와 기존 6명 명부 일치는 `2021-08-yanglim-reading-cast`에 기록했다(2026-12-01). 직접 영상 열람은 실패했고 제작진은 소개문에 미표기였다. 제작진 확보는 독립적인 새로운 자료가 발견될 때만 보충한다.
 
 완료 사례: 2022-06 양림 낭독극([PR #65](https://github.com/belorin/belorin.github.io/pull/65)), 2024-11 양림 정기공연([PR #66](https://github.com/belorin/belorin.github.io/pull/66)). 두 제작의 공개 출연·제작 명부 반영 완료; 배역은 미표기라 미확인 상태 유지.
 
