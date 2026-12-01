@@ -1,0 +1,40 @@
+{
+  "id": "yb-theatre-72091-jinju",
+  "kind": "production",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000219"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "문예연감 공개 CSV 연번 72091의 기존 대조 기록 및 6월 광주 제작 정본 note에 명시된 순회 도시·개별 날짜. 이번 원본 CSV 재확보 실패로 이전 대조 기록에 의거. 공연장 세부·시각·명부 미확인. 광주 6/3~4 및 6/5~6 제작과 별도 일정."
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "title": "아귀야 나오너라",
+      "genre": "theatre",
+      "ensemble_ids": [
+        "theatre-jindallaepine"
+      ],
+      "work_ids": [
+        "yb-theatre-72091-work"
+      ],
+      "venue": "진주(세부 공연장 미확인)",
+      "venue_ids": [],
+      "performance_status": "historical_schedule_unverified",
+      "session_count_unknown": true,
+      "date": "2006-09-02",
+      "id": "yb-theatre-72091-jinju-1",
+      "production_id": "yb-theatre-72091-jinju",
+      "session_number": 1,
+      "citation_id": "cite-001"
+    }
+  ]
+}
