@@ -44,7 +44,11 @@ test("P1 shared context and bounded sections preserve query results",async()=>{
  const partial=multi.results[1].id;
  assert.deepEqual(partial.counts,full.results[0].id.counts);
  assert(!Object.hasOwn(partial,"tasks")&&!Object.hasOwn(partial,"recent_productions"));
- await assert.rejects(executeBatch(root,[{...common,response_budget_bytes:256}],false),/Response budget exceeded/);
+ const advisory=await executeBatch(root,[{...common,response_budget_bytes:256}],false);
+ const {response_budget,...unchanged}=advisory.results[0].id;
+ assert.equal(response_budget.exceeded,true);assert.equal(response_budget.requested_bytes,256);
+ assert.deepEqual(unchanged,full.results[0].id);
+ await assert.rejects(executeBatch(root,[{...common,response_budget_bytes:256,strict_response_budget:true}],false),/Response budget exceeded/);
 });
 test("P1 derived context is invalidated across writes",()=>{
  const e=actionEngine(join(root,"data")),cat=e.read("catalog.json"),ens=cat.ensembles[0],work=cat.works[0];
