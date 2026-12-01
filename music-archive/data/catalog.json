@@ -1355,6 +1355,26 @@
       "name": "지정남 1인극 제작 출연진",
       "type": "project_cast",
       "note": "개인 기획 공연, 신명과 별도."
+    },
+    {
+      "id": "theatre-yeonwoorang",
+      "name": "극단 연우랑",
+      "type": "theatre",
+      "profile": {
+        "region": "광주",
+        "representative": "이현기",
+        "as_of": "2015-04-14",
+        "source": "https://news.nate.com/view/20150414n46999"
+      }
+    },
+    {
+      "id": "theatre-rampa-russia",
+      "name": "람빠극장",
+      "type": "theatre",
+      "profile": {
+        "region": "러시아",
+        "source": "https://news.nate.com/view/20150414n46999"
+      }
     }
   ],
   "concerts": {
@@ -5616,6 +5636,13 @@
       "author": "박효선",
       "composer": null,
       "genre": "theatre"
+    },
+    {
+      "id": "2015-yeonwoorang-love-work",
+      "title": "사랑한다, 사랑하지 않는다",
+      "author": null,
+      "composer": null,
+      "genre": "theatre"
     }
   ],
   "roster_ids": [
@@ -5798,7 +5825,10 @@
     "shin-2012-leadership",
     "shin-2022-leadership",
     "pureun-2011-leadership",
-    "pureun-2024-leadership"
+    "pureun-2024-leadership",
+    "2016-y-salesman-cast",
+    "2015-yeonwoorang-love-local-cast",
+    "2015-yeonwoorang-love-russian-cast"
   ],
   "persons": [],
   "production_credit_ids": [
@@ -5988,7 +6018,9 @@
     "1994-tobagi-moran-daejeon",
     "1996-tobagi-moran-seoul",
     "1997-tobagi-cheongsil",
-    "2022-tobagi-kumhi"
+    "2022-tobagi-kumhi",
+    "2016-y-salesman",
+    "2015-yeonwoorang-love"
   ],
   "career_events": [
     {
