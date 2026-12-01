@@ -1,0 +1,844 @@
+[
+  {
+    "op": "addSource",
+    "url": "https://hyeonaejeong.tistory.com/entry/2005%EB%85%84-%EA%B3%B5%EC%97%B0%EA%B4%80%EB%9E%8C",
+    "type": "retrospective_audience_record",
+    "accessed_on": "2026-12-01"
+  },
+  {
+    "op": "addRoster",
+    "value": {
+      "id": "2005-gjfest-csv-nursing-home-cast",
+      "ensemble_id": "theatre-jindallaepine",
+      "concert_id": "2005-gjfest-csv-nursing-home-1",
+      "applies_to_concert_ids": [
+        "2005-gjfest-csv-nursing-home-1"
+      ],
+      "transcription_review": "source_reviewed",
+      "source": {
+        "label": "2005년 공연관람 (회고 기록)",
+        "wiki": null,
+        "page": null,
+        "type": "online_production_cast",
+        "url": "https://hyeonaejeong.tistory.com/entry/2005%EB%85%84-%EA%B3%B5%EC%97%B0%EA%B4%80%EB%9E%8C",
+        "accessed_on": "2026-12-01",
+        "production_id": "2005-gjfest-csv-nursing-home",
+        "note": "2013년 게시한 2005년 관람 기록. 날짜와 작품·극단은 기존 CSV와 일치, 장소는 대극장 및 문예정터라고 병기되어 기존 소극장 기록과 상충. 원래 일정 장소 변경하지 않음. 개별 실제 출연 미확인."
+      },
+      "records": [
+        {
+          "id": "2005-gjfest-csv-nursing-home-cast-001",
+          "name": "이경진",
+          "part": "최노인",
+          "category": "actor"
+        },
+        {
+          "id": "2005-gjfest-csv-nursing-home-cast-002",
+          "name": "최연진",
+          "part": "양노인",
+          "category": "actor"
+        },
+        {
+          "id": "2005-gjfest-csv-nursing-home-cast-003",
+          "name": "김하정",
+          "part": "윤노인",
+          "category": "actor"
+        },
+        {
+          "id": "2005-gjfest-csv-nursing-home-cast-004",
+          "name": "김현미",
+          "part": "정노인",
+          "category": "actor"
+        },
+        {
+          "id": "2005-gjfest-csv-nursing-home-cast-005",
+          "name": "김소아",
+          "part": "김노인",
+          "category": "actor"
+        },
+        {
+          "id": "2005-gjfest-csv-nursing-home-cast-006",
+          "name": "김소영",
+          "part": "원장",
+          "category": "actor"
+        }
+      ]
+    }
+  },
+  {
+    "op": "registerPerformance",
+    "value": {
+      "id": "2005-jindallaepine-bus",
+      "title": "버스를 기다리며",
+      "source": {
+        "url": "https://hyeonaejeong.tistory.com/entry/2005%EB%85%84-%EA%B3%B5%EC%97%B0%EA%B4%80%EB%9E%8C",
+        "type": "retrospective_audience_record",
+        "accessed_on": "2026-12-01"
+      },
+      "works": [
+        {
+          "id": "2005-jindallaepine-bus-work",
+          "title": "버스를 기다리며",
+          "author": "원광연",
+          "composer": null,
+          "genre": "theatre"
+        }
+      ],
+      "shared": {
+        "genre": "theatre",
+        "ensemble_ids": [
+          "theatre-jindallaepine"
+        ],
+        "work_ids": [
+          "2005-jindallaepine-bus-work"
+        ],
+        "venue": "문예정터",
+        "venue_ids": [
+          "munye-jeongteo"
+        ],
+        "performance_status": "historical_schedule_unverified",
+        "documentation_note": "2013년 작성 관람 기록: 2005-11-19~20. 기간 시작일 앵커만 등록, 회차 수·시각 미확인."
+      },
+      "sessions": [
+        {
+          "date": "2005-11-19"
+        }
+      ],
+      "rosters": [
+        {
+          "id": "2005-jindallaepine-bus-cast",
+          "ensemble_id": "theatre-jindallaepine",
+          "concert_id": "2005-jindallaepine-bus-1",
+          "applies_to_concert_ids": [
+            "2005-jindallaepine-bus-1"
+          ],
+          "transcription_review": "source_reviewed",
+          "source": {
+            "label": "2005년 공연관람 (회고 기록)",
+            "wiki": null,
+            "page": null,
+            "type": "online_production_cast",
+            "url": "https://hyeonaejeong.tistory.com/entry/2005%EB%85%84-%EA%B3%B5%EC%97%B0%EA%B4%80%EB%9E%8C",
+            "accessed_on": "2026-12-01",
+            "production_id": "2005-jindallaepine-bus",
+            "note": "제작 공통 출연 표기. 개별 회차 참석·소속 미확인."
+          },
+          "entries": [
+            [
+              "박영진",
+              "남일"
+            ],
+            [
+              "최현진",
+              "석궁"
+            ],
+            [
+              "김하정",
+              "영자"
+            ],
+            [
+              "김소아",
+              "미소"
+            ],
+            [
+              "장현용",
+              "동호"
+            ]
+          ]
+        }
+      ],
+      "credits": {
+        "transcription_review": "source_reviewed",
+        "source": {
+          "label": "2005년 공연관람 (회고 기록)",
+          "url": "https://hyeonaejeong.tistory.com/entry/2005%EB%85%84-%EA%B3%B5%EC%97%B0%EA%B4%80%EB%9E%8C",
+          "page": null
+        },
+        "credits": [
+          {
+            "id": "2005-jindallaepine-bus-credit-001",
+            "name": "원광연",
+            "role": "작·연출",
+            "scope": "production",
+            "entity_type": "person",
+            "person_id": null
+          },
+          {
+            "id": "2005-jindallaepine-bus-credit-002",
+            "name": "김현미",
+            "role": "음향",
+            "scope": "production",
+            "entity_type": "person",
+            "person_id": null
+          },
+          {
+            "id": "2005-jindallaepine-bus-credit-003",
+            "name": "이지은",
+            "role": "조명",
+            "scope": "production",
+            "entity_type": "person",
+            "person_id": null
+          }
+        ]
+      }
+    }
+  },
+  {
+    "op": "registerPerformance",
+    "value": {
+      "id": "2007-cheongchun-give-love",
+      "title": "사랑을 주세요",
+      "source": {
+        "url": "https://www.gjcf.or.kr/cf/Board/3668/detailView.do",
+        "type": "official_program",
+        "accessed_on": "2026-12-01"
+      },
+      "works": [
+        {
+          "id": "2007-cheongchun-give-love-work",
+          "title": "사랑을 주세요",
+          "author": "닐 사이먼",
+          "composer": null,
+          "genre": "theatre"
+        }
+      ],
+      "shared": {
+        "genre": "theatre",
+        "ensemble_ids": [
+          "theatre-cheongchun"
+        ],
+        "work_ids": [
+          "2007-cheongchun-give-love-work"
+        ],
+        "venue": "궁동예술극장",
+        "venue_ids": [
+          "miro-theater-2"
+        ],
+        "performance_status": "historical_schedule_unverified",
+        "documentation_note": "광주문화재단 검색 색인: 12/22~25 총 7회. 상세 페이지 접근 시간 초과, 2018 극단 연혁에서 2007 제작 확인(https://gongjeon.kr/product/detail.html?cate_no=87&display_group=1&product_no=3202). 기간 시작일만 등록. 2012·2017 동명 재공연에 명부 소급 금지."
+      },
+      "sessions": [
+        {
+          "date": "2007-12-22"
+        }
+      ],
+      "rosters": [
+        {
+          "id": "2007-cheongchun-give-love-cast",
+          "ensemble_id": "theatre-cheongchun",
+          "concert_id": "2007-cheongchun-give-love-1",
+          "applies_to_concert_ids": [
+            "2007-cheongchun-give-love-1"
+          ],
+          "transcription_review": "source_reviewed",
+          "source": {
+            "label": "광주문화재단 공식 게시 검색 색인",
+            "wiki": null,
+            "page": null,
+            "type": "online_production_cast",
+            "url": "https://www.gjcf.or.kr/cf/Board/3668/detailView.do",
+            "accessed_on": "2026-12-01",
+            "production_id": "2007-cheongchun-give-love",
+            "note": "제작 공통 출연 표기. 개별 회차 참석·소속 미확인."
+          },
+          "entries": [
+            [
+              "김은미",
+              "제이"
+            ],
+            [
+              "조경란",
+              "아리"
+            ],
+            [
+              "강한나",
+              "벨라"
+            ],
+            [
+              "조현주",
+              "할머니"
+            ],
+            [
+              "황민형",
+              "루이"
+            ],
+            [
+              "채희영",
+              "거트"
+            ]
+          ]
+        }
+      ],
+      "credits": {
+        "transcription_review": "source_reviewed",
+        "source": {
+          "label": "광주문화재단 공식 게시 검색 색인",
+          "url": "https://www.gjcf.or.kr/cf/Board/3668/detailView.do",
+          "page": null
+        },
+        "credits": [
+          {
+            "id": "2007-cheongchun-give-love-credit-001",
+            "name": "오설균",
+            "role": "연출",
+            "scope": "production",
+            "entity_type": "person",
+            "person_id": null
+          }
+        ]
+      }
+    }
+  },
+  {
+    "op": "registerPerformance",
+    "value": {
+      "id": "2016-cheongchun-godo-ox",
+      "title": "황소, 지붕 위로 올리기",
+      "source": {
+        "url": "https://www.imaeil.com/page/view/2016012700365084525",
+        "type": "news",
+        "accessed_on": "2026-12-01"
+      },
+      "works": [
+        {
+          "id": "2016-cheongchun-godo-ox-work",
+          "title": "황소, 지붕 위로 올리기",
+          "author": "김광탁",
+          "composer": null,
+          "genre": "theatre"
+        }
+      ],
+      "shared": {
+        "genre": "theatre",
+        "ensemble_ids": [
+          "theatre-cheongchun",
+          "theatre-godo"
+        ],
+        "work_ids": [
+          "2016-cheongchun-godo-ox-work"
+        ],
+        "venue": "고도5층극장",
+        "venue_ids": [],
+        "performance_status": "historical_schedule_unverified",
+        "documentation_note": "광주 청춘과 대구 고도 공동제작. 2013년부터 두 극단 교류, 2014년 11월 제17회 광주소극장축제에서 청춘 자체 버전 공연(별개 제작). 2016년 기사 예고."
+      },
+      "sessions": [
+        {
+          "date": "2016-01-28",
+          "time": "19:30"
+        },
+        {
+          "date": "2016-01-29",
+          "time": "19:30"
+        },
+        {
+          "date": "2016-01-30",
+          "time": "19:00"
+        }
+      ],
+      "rosters": [
+        {
+          "id": "2016-cheongchun-godo-ox-local-cast",
+          "ensemble_id": "theatre-cheongchun",
+          "concert_id": "2016-cheongchun-godo-ox-1",
+          "applies_to_concert_ids": [
+            "2016-cheongchun-godo-ox-1",
+            "2016-cheongchun-godo-ox-2",
+            "2016-cheongchun-godo-ox-3"
+          ],
+          "transcription_review": "source_reviewed",
+          "source": {
+            "label": "매일신문 2016-01-27",
+            "wiki": null,
+            "page": null,
+            "type": "online_production_cast",
+            "url": "https://www.imaeil.com/page/view/2016012700365084525",
+            "accessed_on": "2026-12-01",
+            "production_id": "2016-cheongchun-godo-ox",
+            "note": "광주 극단 대표 및 배우. 대구 합작 공연."
+          },
+          "entries": [
+            [
+              "오설균",
+              "남편"
+            ]
+          ]
+        },
+        {
+          "id": "2016-cheongchun-godo-ox-daegu-cast",
+          "ensemble_id": "theatre-godo",
+          "concert_id": "2016-cheongchun-godo-ox-1",
+          "applies_to_concert_ids": [
+            "2016-cheongchun-godo-ox-1",
+            "2016-cheongchun-godo-ox-2",
+            "2016-cheongchun-godo-ox-3"
+          ],
+          "transcription_review": "source_reviewed",
+          "source": {
+            "label": "매일신문 2016-01-27",
+            "wiki": null,
+            "page": null,
+            "type": "online_production_cast",
+            "url": "https://www.imaeil.com/page/view/2016012700365084525",
+            "accessed_on": "2026-12-01",
+            "production_id": "2016-cheongchun-godo-ox",
+            "note": "대구 극단 배우. 광주 극단 협업에 한정하여 등록."
+          },
+          "entries": [
+            [
+              "김예진",
+              "아내"
+            ],
+            [
+              "예병대",
+              "멀티맨"
+            ]
+          ]
+        }
+      ],
+      "credits": {
+        "transcription_review": "source_reviewed",
+        "source": {
+          "label": "매일신문 2016-01-27",
+          "url": "https://www.imaeil.com/page/view/2016012700365084525",
+          "page": null
+        },
+        "credits": [
+          {
+            "id": "2016-cheongchun-godo-ox-credit-001",
+            "name": "오설균",
+            "role": "연출",
+            "scope": "production",
+            "entity_type": "person",
+            "person_id": null
+          }
+        ]
+      }
+    }
+  },
+  {
+    "op": "registerPerformance",
+    "value": {
+      "id": "2003-cnu-drama-love",
+      "title": "사랑을 주세요",
+      "source": {
+        "url": "https://hyeonaejeong.tistory.com/entry/2003%EB%85%84-%EA%B3%B5%EC%97%B0%EA%B4%80%EB%9E%8C",
+        "type": "retrospective_audience_record",
+        "accessed_on": "2026-12-01"
+      },
+      "ensembles": [
+        {
+          "id": "cnu-drama-club",
+          "name": "전대극회",
+          "type": "theatre",
+          "profile": {
+            "region": "광주",
+            "source": "https://hyeonaejeong.tistory.com/entry/2003%EB%85%84-%EA%B3%B5%EC%97%B0%EA%B4%80%EB%9E%8C",
+            "note": "전남대학교 극회, 2003년 제87회 정기공연 기록."
+          }
+        }
+      ],
+      "shared": {
+        "genre": "theatre",
+        "ensemble_ids": [
+          "cnu-drama-club"
+        ],
+        "work_ids": [
+          "2007-cheongchun-give-love-work"
+        ],
+        "venue": "전남대학교 대강당",
+        "venue_ids": [],
+        "performance_status": "historical_schedule_unverified",
+        "documentation_note": "제87회 정기공연, 2013년 게시 관람 기록. 10/3~4 18시 표기이나 각 날짜 시각 적용 미확인. 대학극회 공개 공연, 직업 배우 또는 현재 활동 확정 아님. 대강당과 민주마루 공간 관계 별도 확인."
+      },
+      "sessions": [
+        {
+          "date": "2003-10-03"
+        },
+        {
+          "date": "2003-10-04"
+        }
+      ],
+      "rosters": [
+        {
+          "id": "2003-cnu-drama-love-cast",
+          "ensemble_id": "cnu-drama-club",
+          "concert_id": "2003-cnu-drama-love-1",
+          "applies_to_concert_ids": [
+            "2003-cnu-drama-love-1",
+            "2003-cnu-drama-love-2"
+          ],
+          "transcription_review": "source_reviewed",
+          "source": {
+            "label": "2003년 공연관람 (회고 기록)",
+            "wiki": null,
+            "page": null,
+            "type": "online_production_cast",
+            "url": "https://hyeonaejeong.tistory.com/entry/2003%EB%85%84-%EA%B3%B5%EC%97%B0%EA%B4%80%EB%9E%8C",
+            "accessed_on": "2026-12-01",
+            "production_id": "2003-cnu-drama-love",
+            "note": "제작 공통 출연 표기. 개별 회차 참석·소속 미확인."
+          },
+          "entries": [
+            [
+              "정자윤",
+              "벨라"
+            ],
+            [
+              "박선주",
+              "할머니"
+            ],
+            [
+              "강건욱",
+              "제이"
+            ],
+            [
+              "이정웅",
+              "아리"
+            ],
+            [
+              "최진영",
+              "루이"
+            ],
+            [
+              "김영동",
+              "에디"
+            ],
+            [
+              "김은옥",
+              "거트"
+            ]
+          ]
+        }
+      ],
+      "credits": {
+        "transcription_review": "source_reviewed",
+        "source": {
+          "label": "2003년 공연관람 (회고 기록)",
+          "url": "https://hyeonaejeong.tistory.com/entry/2003%EB%85%84-%EA%B3%B5%EC%97%B0%EA%B4%80%EB%9E%8C",
+          "page": null
+        },
+        "credits": [
+          {
+            "id": "2003-cnu-drama-love-credit-001",
+            "name": "임정건",
+            "role": "기획",
+            "scope": "production",
+            "entity_type": "person",
+            "person_id": null
+          },
+          {
+            "id": "2003-cnu-drama-love-credit-002",
+            "name": "배선미",
+            "role": "연출",
+            "scope": "production",
+            "entity_type": "person",
+            "person_id": null
+          }
+        ]
+      }
+    }
+  },
+  {
+    "op": "registerPerformance",
+    "value": {
+      "id": "2004-cnu-drama-sisters",
+      "title": "그 자매에게 무슨 일이 생겼나",
+      "source": {
+        "url": "https://hyeonaejeong.tistory.com/entry/2004-%EA%B3%B5%EC%97%B0%EA%B4%80%EB%9E%8C",
+        "type": "retrospective_audience_record",
+        "accessed_on": "2026-12-01"
+      },
+      "works": [
+        {
+          "id": "2004-cnu-drama-sisters-work",
+          "title": "그 자매에게 무슨 일이 생겼나",
+          "author": "헨리 파렐",
+          "composer": null,
+          "genre": "theatre"
+        }
+      ],
+      "shared": {
+        "genre": "theatre",
+        "ensemble_ids": [
+          "cnu-drama-club"
+        ],
+        "work_ids": [
+          "2004-cnu-drama-sisters-work"
+        ],
+        "venue": "전남대학교 대강당",
+        "venue_ids": [],
+        "performance_status": "historical_schedule_unverified",
+        "documentation_note": "제88회 전대극회 정기공연. 관람 기록의 4/2~3, 18시 표기. 개별 회차 시각 및 전체 명부 미확인."
+      },
+      "sessions": [
+        {
+          "date": "2004-04-02"
+        },
+        {
+          "date": "2004-04-03"
+        }
+      ],
+      "rosters": [
+        {
+          "id": "2004-cnu-drama-sisters-cast",
+          "ensemble_id": "cnu-drama-club",
+          "concert_id": "2004-cnu-drama-sisters-1",
+          "applies_to_concert_ids": [
+            "2004-cnu-drama-sisters-1",
+            "2004-cnu-drama-sisters-2"
+          ],
+          "transcription_review": "source_reviewed",
+          "source": {
+            "label": "2004년 공연관람 (회고 기록)",
+            "wiki": null,
+            "page": null,
+            "type": "online_production_cast",
+            "url": "https://hyeonaejeong.tistory.com/entry/2004-%EA%B3%B5%EC%97%B0%EA%B4%80%EB%9E%8C",
+            "accessed_on": "2026-12-01",
+            "production_id": "2004-cnu-drama-sisters",
+            "note": "제작 공통 출연 표기. 개별 회차 참석·소속 미확인."
+          },
+          "entries": [
+            [
+              "성화숙",
+              "제인 헛슨"
+            ],
+            [
+              "배선미",
+              "블랜취 헛슨"
+            ]
+          ]
+        }
+      ],
+      "credits": {
+        "transcription_review": "source_reviewed",
+        "source": {
+          "label": "2004년 공연관람 (회고 기록)",
+          "url": "https://hyeonaejeong.tistory.com/entry/2004-%EA%B3%B5%EC%97%B0%EA%B4%80%EB%9E%8C",
+          "page": null
+        },
+        "credits": [
+          {
+            "id": "2004-cnu-drama-sisters-credit-001",
+            "name": "박선주",
+            "role": "기획",
+            "scope": "production",
+            "entity_type": "person",
+            "person_id": null
+          },
+          {
+            "id": "2004-cnu-drama-sisters-credit-002",
+            "name": "임정건",
+            "role": "연출",
+            "scope": "production",
+            "entity_type": "person",
+            "person_id": null
+          }
+        ]
+      }
+    }
+  },
+  {
+    "op": "registerPerformance",
+    "value": {
+      "id": "1994-jindallaepine-solo-reinforcement",
+      "title": "단독강화",
+      "source": {
+        "url": "https://www.arko.or.kr/zine/artspaper94_03/19940319.htm",
+        "type": "journal_article",
+        "accessed_on": "2026-12-01"
+      },
+      "works": [
+        {
+          "id": "1994-jindallaepine-solo-reinforcement-work",
+          "title": "단독강화",
+          "author": "선우휘",
+          "composer": null,
+          "genre": "theatre"
+        }
+      ],
+      "shared": {
+        "genre": "theatre",
+        "ensemble_ids": [
+          "theatre-jindallaepine"
+        ],
+        "work_ids": [
+          "1994-jindallaepine-solo-reinforcement-work"
+        ],
+        "venue": "문예장터",
+        "venue_ids": [],
+        "performance_status": "historical_schedule_unverified",
+        "documentation_note": "1994년 3월 문예진흥원 문화예술 지역문화 기사: 2/12~13 및 2/21~27 공연 보도. 두 기간의 시작일 앵커만 기록, 회차 수 미확인. 문예장터와 문예정터 동일성 미확인. 두 배우가 이전 누군들 광대가 아니랴에도 출연했다고 보도되나 정확한 제작 미확인."
+      },
+      "sessions": [
+        {
+          "date": "1994-02-12"
+        },
+        {
+          "date": "1994-02-21"
+        }
+      ],
+      "rosters": [
+        {
+          "id": "1994-jindallaepine-solo-reinforcement-cast",
+          "ensemble_id": "theatre-jindallaepine",
+          "concert_id": "1994-jindallaepine-solo-reinforcement-1",
+          "applies_to_concert_ids": [
+            "1994-jindallaepine-solo-reinforcement-1",
+            "1994-jindallaepine-solo-reinforcement-2"
+          ],
+          "transcription_review": "source_reviewed",
+          "source": {
+            "label": "문화예술 1994년 3월 지역문화 광주",
+            "wiki": null,
+            "page": null,
+            "type": "online_production_cast",
+            "url": "https://www.arko.or.kr/zine/artspaper94_03/19940319.htm",
+            "accessed_on": "2026-12-01",
+            "production_id": "1994-jindallaepine-solo-reinforcement",
+            "note": "제작 공통 출연 표기. 개별 회차 참석·소속 미확인."
+          },
+          "entries": [
+            [
+              "윤상호",
+              "미표기"
+            ],
+            [
+              "이병곤",
+              "미표기"
+            ]
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "op": "registerPerformance",
+    "value": {
+      "id": "1994-cl-god-leave",
+      "title": "신은 인간의 땅을 떠나라",
+      "source": {
+        "url": "https://www.arko.or.kr/zine/artspaper94_03/19940319.htm",
+        "type": "journal_article",
+        "accessed_on": "2026-12-01"
+      },
+      "ensembles": [
+        {
+          "id": "theatre-cl-gwangju",
+          "name": "극단 씨엘",
+          "type": "theatre",
+          "profile": {
+            "region": "광주",
+            "source": "https://www.arko.or.kr/zine/artspaper94_03/19940319.htm",
+            "note": "1994년 3월 기사 기준 창단작 리타 길들이기 이후 두 번째 작품; 창단일 및 이후 활동 미확인."
+          }
+        }
+      ],
+      "works": [
+        {
+          "id": "1994-cl-god-leave-work",
+          "title": "신은 인간의 땅을 떠나라",
+          "author": "박찬홍",
+          "composer": null,
+          "genre": "theatre"
+        }
+      ],
+      "shared": {
+        "genre": "theatre",
+        "ensemble_ids": [
+          "theatre-cl-gwangju"
+        ],
+        "work_ids": [
+          "1994-cl-god-leave-work"
+        ],
+        "venue": "씨엘아트홀",
+        "venue_ids": [],
+        "performance_status": "historical_schedule_unverified",
+        "documentation_note": "1994년 3월 문화예술 지역문화 기사: 2/16~27, 기간 시작일 앵커. 기사에서 실제 공연 및 출연 보도, 개별 회차 확인은 별도."
+      },
+      "sessions": [
+        {
+          "date": "1994-02-16"
+        }
+      ],
+      "rosters": [
+        {
+          "id": "1994-cl-god-leave-cast",
+          "ensemble_id": "theatre-cl-gwangju",
+          "concert_id": "1994-cl-god-leave-1",
+          "applies_to_concert_ids": [
+            "1994-cl-god-leave-1"
+          ],
+          "transcription_review": "source_reviewed",
+          "source": {
+            "label": "문화예술 1994년 3월 지역문화 광주",
+            "wiki": null,
+            "page": null,
+            "type": "online_production_cast",
+            "url": "https://www.arko.or.kr/zine/artspaper94_03/19940319.htm",
+            "accessed_on": "2026-12-01",
+            "production_id": "1994-cl-god-leave",
+            "note": "제작 공통 출연 표기. 개별 회차 참석·소속 미확인."
+          },
+          "entries": [
+            [
+              "윤희철",
+              "미표기"
+            ],
+            [
+              "정은희",
+              "미표기"
+            ],
+            [
+              "김영록",
+              "미표기"
+            ],
+            [
+              "문미란",
+              "미표기"
+            ]
+          ]
+        }
+      ],
+      "credits": {
+        "transcription_review": "source_reviewed",
+        "source": {
+          "label": "문화예술 1994년 3월 지역문화 광주",
+          "url": "https://www.arko.or.kr/zine/artspaper94_03/19940319.htm",
+          "page": null
+        },
+        "credits": [
+          {
+            "id": "1994-cl-god-leave-credit-001",
+            "name": "윤여송",
+            "role": "연출",
+            "scope": "production",
+            "entity_type": "person",
+            "person_id": null
+          }
+        ]
+      }
+    }
+  },
+  {
+    "op": "suggestIdentityLinks",
+    "roster_ids": [
+      "2005-gjfest-csv-nursing-home-cast",
+      "2005-jindallaepine-bus-cast",
+      "2007-cheongchun-give-love-cast",
+      "2016-cheongchun-godo-ox-local-cast",
+      "2003-cnu-drama-love-cast",
+      "2004-cnu-drama-sisters-cast",
+      "1994-jindallaepine-solo-reinforcement-cast",
+      "1994-cl-god-leave-cast"
+    ],
+    "local_ensemble_ids": [
+      "theatre-jindallaepine",
+      "theatre-cheongchun",
+      "cnu-drama-club",
+      "theatre-cl-gwangju"
+    ],
+    "limit": 100
+  }
+]
