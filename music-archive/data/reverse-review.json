@@ -108,8 +108,9 @@
         "2026-11-30-gwangju-theatre-festival-02:lead:9",
         "2026-11-30-gwangju-theatre-festival-05:lead:4"
       ],
-      "status": "open",
-      "remaining": "극작 박지수(박이수)·극단 청춘 참가 확보. 지역 개별일·배역·제작진 미확인."
+      "status": "human",
+      "remaining": "2023년 4월호 한국연극 및 당시 지역신문에서 개별일·명부·제작진 확인 후보. 청춘 참가와 극작 근거는 보존, 2025 재공연과 구별.",
+      "human_category": "H2"
     },
     {
       "id": "2016-gjfest-gyeongjong",
@@ -118,8 +119,9 @@
         "2026-11-30-gwangju-theatre-festival-06:lead:1",
         "2026-11-30-gwangju-theatre-festival-07:lead:0"
       ],
-      "status": "open",
-      "remaining": "지역 관람기, 조명 약력, 수상·본선 진출 근거를 한 조사 대상으로 연결. 지역 날짜·전체 명부와 전국 본선 날짜·명부는 별개. 약력 회차 번호 상충 유지."
+      "status": "human",
+      "remaining": "지역 및 전국 본선의 실제 개별일·명부·제작진 미확인, 이전 온라인 검색 실패. 기존 H3 프로그램북 대상; 반복 검색·확보 요청 금지. 다른 자료가 자연스럽게 발견되면 재개.",
+      "human_category": "H3"
     },
     {
       "id": "2015-gjfest-naite",
@@ -127,8 +129,9 @@
         "2026-11-30-gwangju-theatre-festival-02:lead:7",
         "2026-11-30-gwangju-theatre-festival-07:lead:2"
       ],
-      "status": "open",
-      "remaining": "같은 지역 경연 기간 및 시민 나이테 선정 근거. 개별 날짜·다른 참가작 미확인. 울산 전국 본선 별도."
+      "status": "human",
+      "remaining": "지역 3/12~20 기간 및 전국 6/7 기존 확인. 2015년 3~4월 지역신문 공연면·한국연극 과월호에서 개별일과 편성 확인 후보. 실물 프로그램은 H3 비활성, 수록·소장 미확인.",
+      "human_category": "H2"
     },
     {
       "id": "canflower-profile",
@@ -432,8 +435,9 @@
         "2026-11-30-gwangju-theatre-festival-07:lead:1",
         "2026-12-01-yearbook-crossmatch-01:lead:3"
       ],
-      "status": "open",
-      "remaining": "행사 원본 연번 967과 편람 53559로 3/27 지역 경연 소속 확인 완료. 남은 질문: 김창훈 약력 4월 가미달 역이 3/27 제작인지 다른 제작인지, 독립 출연 근거 필요. 실물 프로그램북 반복 요청 금지."
+      "status": "human",
+      "remaining": "지역 경연 3/27 등록 완료. 김창훈 약력 4월 가미달 역과 해당 제작 동일성 미확인. 기존 H3 프로그램북 대상; 별도 확보 요청 금지, 새 독립 자료 발견 시 재개.",
+      "human_category": "H3"
     },
     {
       "id": "2009-janggun-super-local",
@@ -617,16 +621,17 @@
       "refs": [
         "2026-11-30-gwangju-theatre-festival-12:lead:4"
       ],
-      "status": "open",
-      "remaining": "행사 967 및 편람 53559·53561·53562·53563, 당대 3/4 조선일보 예고로 3/27~31 행사 기간과 참가작 5편 확인. 네 제작 이미 등록. 남은 청춘 뺑파전의 개별 공연일·명부만 조사. 3/31은 소거 추론일 뿐 확정 금지."
+      "status": "human",
+      "remaining": "기존 4작품·5편 참가 사실 확보. 2004-03-27~31 당시 지역신문 공연면에서 청춘 뺑파전 개별 날짜 및 명부 확인 후보. 3/31을 소거법으로 확정 금지. 문헌 수록·열람 여부 미확인.",
+      "human_category": "H2"
     },
     {
       "id": "2006-overlap-yeonbaram",
       "refs": [
         "2026-12-01-yearbook-theatre-02:lead:7"
       ],
-      "status": "open",
-      "remaining": "편람 66087·72191 원본 재확인. 알을 품은 여우와 귀향 그리고귀경은 같은 기간·장소이나 제목·작 열 인명이 달라 별도 제작으로 이미 등록. 남은 질문은 실제 두 작품 동시 편성 여부뿐. 중복 신규 등록 금지."
+      "status": "discarded",
+      "remaining": "두 제목과 작 열 인명이 다르고 각각 정본에 별도 등록됨. 같은 기간·공간 표기만으로 실제 중복/동시편성 여부를 판단할 수 없음. 강제로 하나를 지우거나 반복 검증하지 않는다. 불확실성은 두 제작 note에 유지하고 독립 근거 발견 시 재검토."
     },
     {
       "id": "1999-moonflower-title",
@@ -635,6 +640,175 @@
       ],
       "status": "open",
       "remaining": "편람 7562의 달맞이꽃 3/13 김병종 작·오성환 연출, 행사 168의 3/9~14 경연 기간 확인. 정본 등록 완료. 공연장 CSV의 달맞이 꿈과 제목 상충만 독립 근거로 검증."
+    },
+    {
+      "id": "1996-festival-policy-not-production",
+      "refs": [
+        "2026-11-30-gwangju-theatre-festival-09:lead:6"
+      ],
+      "status": "discarded",
+      "remaining": "제도 논쟁은 제작·명부 미결이 아니다. 원 조사 회차의 당대 기사와 서술을 보존하고 질적 연구의 필요 시 참조. 제작 등록 대기열에서 폐기."
+    },
+    {
+      "id": "1987-89-award-table-reviewed",
+      "refs": [
+        "2026-11-30-gwangju-theatre-festival-10:lead:0"
+      ],
+      "status": "discarded",
+      "remaining": "원본 이미지 판독을 이미 수행했고 광주 명의 수상 미확인이라는 결과가 장부에 기록됨. 미수상은 미참가의 증거가 아님. 전남 타 지역 수상팀의 개별일 전수조사는 현재 광주 중심 작업 범위 밖. 수상표 재검색 과제 폐기."
+    },
+    {
+      "id": "puppet-festival-general-sweep",
+      "refs": [
+        "2026-12-01-yearbook-theatre-03:lead:7"
+      ],
+      "status": "discarded",
+      "remaining": "구체적 미등록 제작 ID·일자·소재 근거 없는 광범위 순회·외지 인형극단 전수 탐사 항목. 기존 지역 단체의 등록 기록은 보존. 새로 확인되는 광주 제작의 구체적 근거만 별도 조사."
+    },
+    {
+      "id": "external-childrens-troupe-general-sweep",
+      "refs": [
+        "2026-12-01-venue-theatre-04:lead:6"
+      ],
+      "status": "discarded",
+      "remaining": "타 지역 동명·외부 어린이극단을 포괄한 전수 탐사 지시. 특정 미결 제작이 아니며 광주 단체로 추정 연결할 근거 없음. 실제 광주 공연의 신규 독립 근거는 수집 가능."
+    },
+    {
+      "id": "mixed-genre-venue-rows",
+      "refs": [
+        "2026-12-01-venue-theatre-04:lead:7"
+      ],
+      "status": "discarded",
+      "remaining": "공연장 CSV 원본 152·197·215·262행은 팝콘서트·카텐자·꼬두메 콘서트·작곡 발표회. 236행 춤추는돈키호테는 제목만으로 연극 제작 판단 불가. 주최 표기만으로 극단 출연·제작을 추정하는 과제 폐기. 원본 행 유지; 장르 확인된 새 자료만 별도 조사."
+    },
+    {
+      "id": "1993-maninbo-award-recorded",
+      "refs": [
+        "2026-11-30-gwangju-theatre-festival-10:lead:1"
+      ],
+      "status": "registered",
+      "remaining": "1993-09-06 전국 제작 정본의 note에 협회 장려상 및 이진숙 연기상, 안인보 제목 오기 후보가 이미 보존됨. 배역 미확인 유지.",
+      "production_ids": [
+        "1993-national-maninbo"
+      ]
+    },
+    {
+      "id": "2002-flesh-bone-cast-research",
+      "refs": [
+        "2026-11-30-gwangju-theatre-festival-10:lead:5"
+      ],
+      "status": "registered",
+      "remaining": "2002-10-05 전국 및 지역 제작 등록. 이용허락 제한 자료의 명부는 제외; 신규 독립 근거가 있을 때만 명부 보완. 기존 공연 등록 과제 재생성하지 않음.",
+      "production_ids": [
+        "2002-national-flesh-bone",
+        "2002-gjfest-csv-flesh-bone"
+      ]
+    },
+    {
+      "id": "2006-peace-wildfire-cast",
+      "refs": [
+        "2026-12-01-gwangju-theatre-festival-13:lead:7"
+      ],
+      "status": "registered",
+      "remaining": "2006-12-01 합동공연 제작 등록. 남은 배우·참여 극단은 missing_cast 등 별도 조사 범위이며 제작 등록 중복 과제 제외.",
+      "production_ids": [
+        "2006-peace-wildfire"
+      ]
+    },
+    {
+      "id": "2010-peace-production-registered",
+      "refs": [
+        "2026-12-01-gwangju-theatre-festival-13:lead:8"
+      ],
+      "status": "registered",
+      "remaining": "두 제작 날짜 및 장소 기존 등록. 다시라기 제작 단체 동일성, 출연 및 그루쉐 연출 관련 미확인은 정본 note와 원 조사에 보존.",
+      "production_ids": [
+        "2010-peace-grusha",
+        "2010-peace-dasiragi"
+      ]
+    },
+    {
+      "id": "2002-hansel-ending-conflict",
+      "refs": [
+        "2026-12-01-yearbook-theatre-03:lead:9"
+      ],
+      "status": "registered",
+      "remaining": "연감 1/18~19와 신문 1/18~20 상충은 정본에 이미 보존. 1/18 시작 앵커 등록 완료. 실제 종료일은 신규 독립 근거 발견 때 보완.",
+      "production_ids": [
+        "yb-theatre-32643"
+      ]
+    },
+    {
+      "id": "2024-baegyangsa-poster-access",
+      "refs": [
+        "2026-11-30-actor-backtrack-01:lead:2"
+      ],
+      "status": "human",
+      "remaining": "장성군 공식 PDF의 2024-05-15 14:30 음악극 포스터 시각·전체 명부 대조. 이전 스크린샷 시간초과. 직접 원본 PDF가 열리는 경우에만 확인.",
+      "human_category": "H1"
+    },
+    {
+      "id": "2019-festival-month-list-access",
+      "refs": [
+        "2026-11-30-gwangju-theatre-festival-04:lead:1"
+      ],
+      "status": "human",
+      "remaining": "광주예술의전당 2019년 3월 공연목록의 2페이지 직접 접근 실패. 이미 확보한 3/6·8·10 외의 연극제 항목, 제목·단체·일자만 확인.",
+      "human_category": "H1"
+    },
+    {
+      "id": "2014-national-nails-yearbook-access",
+      "refs": [
+        "2026-11-30-gwangju-theatre-festival-07:lead:3"
+      ],
+      "status": "human",
+      "remaining": "군산시 시정백서 직접 다운로드 파일의 전국연극제 사진 설명 6/23(수)와 실제 요일 불일치. 해당 페이지의 행사 제목·광주 대표 개별 일자 및 사진 설명 대조. 확보 가능한 PDF만 요청.",
+      "human_category": "H1"
+    },
+    {
+      "id": "1987-97-award-table-access",
+      "refs": [
+        "2026-11-30-gwangju-theatre-festival-09:lead:5"
+      ],
+      "status": "human",
+      "remaining": "협회 공식 이미지 색인 중 1987~89 이미 확인, 1993·94 일부 확인. 1990~92·1995~97의 광주 명의 수상표 및 미확보 부분만 직접 확인. 외지 전체 수상자 전수 요청 금지.",
+      "human_category": "H1"
+    },
+    {
+      "id": "2010-festival-book",
+      "refs": [
+        "2026-11-30-gwangju-theatre-festival-08:lead:7"
+      ],
+      "status": "human",
+      "remaining": "김영학 《낯선 무대를 찾아서》의 제24회 광주연극제 총평 및 2006 결산. 서지 확인, 실제 소장·열람 및 관련 페이지는 미확인.",
+      "human_category": "H2"
+    },
+    {
+      "id": "1987-first-festival-donggul",
+      "refs": [
+        "2026-11-30-gwangju-theatre-festival-08:lead:0"
+      ],
+      "status": "human",
+      "remaining": "지역 연극사 문헌의 1987 제1회 합동공연 동굴(김승규 작·이상용 연출) 일자·장소·참여극단 확인. 한옥근 광주·전남연극사/김은광 광주연극사연구의 실제 수록 여부 미확인.",
+      "human_category": "H2"
+    },
+    {
+      "id": "1991-93-directing-awards",
+      "refs": [
+        "2026-11-30-gwangju-theatre-festival-09:lead:1"
+      ],
+      "status": "human",
+      "remaining": "강남진 공개 약력의 지킴이·봄날·만인보 1991~93 지역 연출상에 대응하는 지역 개별 제작·일자. 광주연극사 문헌과 당시 공연면 대조 후보, 수록 여부 미확인. 1993 전국 만인보와 구별.",
+      "human_category": "H2"
+    },
+    {
+      "id": "2023-bilmi-regional-print",
+      "refs": [
+        "2026-11-30-gwangju-theatre-festival-01:lead:1"
+      ],
+      "status": "human",
+      "remaining": "2023년 4월호 한국연극 광주연극제 미리보기 및 당시 공연면에서 빌미 지역 경연 일자·명부 확인. 전국 6/29 제작과 구별. 수록 여부 미확인.",
+      "human_category": "H2"
     }
   ]
 }
