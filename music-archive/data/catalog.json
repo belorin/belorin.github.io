@@ -1477,6 +1477,24 @@
       "name": "극단 시민극장",
       "type": "theatre",
       "note": "2003년 광주 공연 편람 연번 45954의 원문 단체명. 소재지·광주 극단 시민과 동일 여부 미확인. 별도 표기 유지."
+    },
+    {
+      "id": "theatre-hongseong-stage",
+      "name": "극단 홍성무대",
+      "type": "theatre",
+      "profile": {
+        "region": "충남",
+        "source": "https://www.hsnews.co.kr/news/68679224-4352-451e-84c6-71d764687e63"
+      }
+    },
+    {
+      "id": "theatre-domo-gangwon",
+      "name": "문화프로덕션 도모",
+      "type": "theatre",
+      "profile": {
+        "region": "강원",
+        "source": "https://arch.cccf.or.kr/?c=exhibit%2Fthhistory%2Fthcompany%2Fthcom01&data=06&r=home"
+      }
     }
   ],
   "concerts": {
@@ -5997,6 +6015,20 @@
       "author": "오성완",
       "composer": null,
       "genre": "theatre"
+    },
+    {
+      "id": "2012-national-arirang-work",
+      "title": "아리랑",
+      "author": null,
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "2012-national-hollyhock-work",
+      "title": "과꽃",
+      "author": "김민정",
+      "composer": null,
+      "genre": "theatre"
     }
   ],
   "roster_ids": [
@@ -6429,7 +6461,8 @@
     "yb-theatre-49168",
     "yb-theatre-66119-tour",
     "2006-y-canflower-may",
-    "2006-national-canflower"
+    "2006-national-canflower",
+    "2012-national-hollyhock"
   ],
   "career_events": [
     {

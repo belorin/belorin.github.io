@@ -1,0 +1,56 @@
+{
+  "id": "2012-national-hollyhock",
+  "kind": "production",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000334"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "춘천문화재단 극단 연보의 2012-06-20 및 공연장 CSV 0기준 5684행 소극장 대조. CSV 06-02는 대회 기간 밖. 회차별 시간 및 전체 배우 명부 미확인."
+        }
+      }
+    },
+    {
+      "id": "cite-002",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000334"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "춘천문화재단 극단 연보의 2012-06-20 및 공연장 CSV 0기준 5684행 소극장 대조. CSV 06-02는 대회 기간 밖. 회차별 시간 및 전체 배우 명부 미확인.\n\n도모 공식 배우 원소연 약력에서 2012 과꽃 공주 역 확인. 연도·작품 일치하나 개별 광주 회차 직접 명부 미확인, 출연 후보로 유지. [src-000336]"
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "title": "과꽃",
+      "genre": "theatre",
+      "ensemble_ids": [
+        "theatre-domo-gangwon"
+      ],
+      "work_ids": [
+        "2012-national-hollyhock-work"
+      ],
+      "venue": "광주문화예술회관 소극장",
+      "venue_ids": [
+        "gwangju-arts-center-small"
+      ],
+      "series_number": "제30회 전국연극제",
+      "performance_status": "historical_schedule_unverified",
+      "date": "2012-06-20",
+      "session_count_unknown": true,
+      "id": "2012-national-hollyhock-1",
+      "production_id": "2012-national-hollyhock",
+      "session_number": 1,
+      "citation_id": "cite-002"
+    }
+  ]
+}

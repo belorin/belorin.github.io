@@ -1,0 +1,78 @@
+{
+  "id": "2012-national-arirang",
+  "kind": "production",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000333"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "홍성신문 예고에서 6/10 두 회차 확인. 공연장 CSV 0기준 행 5674의 날짜 06-01은 대회 기간 밖이므로 해당 날짜 대신 당시 기사 채택, 장소 소극장 원문 사용. 실제 출연 명부 미확인."
+        }
+      }
+    },
+    {
+      "id": "cite-002",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000333"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "홍성신문 예고에서 6/10 두 회차 확인. 공연장 CSV 0기준 행 5674의 날짜 06-01은 대회 기간 밖이므로 해당 날짜 대신 당시 기사 채택, 장소 소극장 원문 사용. 실제 출연 명부 미확인.\n\n홍성신문 후속 기사에서 전국연극제 충남대표 은상 및 재공연 제목 아리랑 이야기 확인. 재공연과 구별. [src-000335]"
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "title": "아리랑",
+      "genre": "theatre",
+      "ensemble_ids": [
+        "theatre-hongseong-stage"
+      ],
+      "work_ids": [
+        "2012-national-arirang-work"
+      ],
+      "venue": "광주문화예술회관 소극장",
+      "venue_ids": [
+        "gwangju-arts-center-small"
+      ],
+      "series_number": "제30회 전국연극제",
+      "performance_status": "historical_schedule_unverified",
+      "date": "2012-06-10",
+      "time": "16:00",
+      "id": "2012-national-arirang-1",
+      "production_id": "2012-national-arirang",
+      "session_number": 1,
+      "citation_id": "cite-002"
+    },
+    {
+      "title": "아리랑",
+      "genre": "theatre",
+      "ensemble_ids": [
+        "theatre-hongseong-stage"
+      ],
+      "work_ids": [
+        "2012-national-arirang-work"
+      ],
+      "venue": "광주문화예술회관 소극장",
+      "venue_ids": [
+        "gwangju-arts-center-small"
+      ],
+      "series_number": "제30회 전국연극제",
+      "performance_status": "historical_schedule_unverified",
+      "date": "2012-06-10",
+      "time": "19:30",
+      "id": "2012-national-arirang-2",
+      "production_id": "2012-national-arirang",
+      "session_number": 2,
+      "citation_id": "cite-001"
+    }
+  ]
+}
