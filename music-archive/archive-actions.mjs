@@ -7,11 +7,19 @@ import {spawnSync} from "node:child_process";
 import {performance} from "node:perf_hooks";
 import {isDeepStrictEqual as equal} from "node:util";
 import {loadCatalog,evidenceFields} from "./catalog-loader.mjs";
-import {suggestIdentityLinks,identityApproval,findResearchTasks,getResearchContext,suggestProductionMatches,normalizeResearchOutcome,validateResearchOutcomes} from "./research-actions.mjs";
+import {researchContext,suggestIdentityLinks,identityApproval,findResearchTasks,getResearchContext,suggestProductionMatches,normalizeResearchOutcome,validateResearchOutcomes} from "./research-actions.mjs";
 const root=dirname(fileURLToPath(import.meta.url));
 const readOps=new Set(["suggestIdentityLinks","findResearchTasks","getResearchContext","suggestProductionMatches"]);
 const writeOps=new Set(["recordResearchOutcome","appendNote","acceptIdentityLinks","registerPerformance","addSource","addPerson","addWork","addEnsemble","addVenue","addConcert","updateConcert","addRoster","addRecord","updateRecord","addProductionCredits","addCredit","addIdentityLink","addReverseBatch"]);
 const bytes=x=>Buffer.byteLength(JSON.stringify(x),"utf8");
+function bounded(result,a){
+  const budget=a.response_budget_bytes;
+  if(budget===undefined)return result;
+  check(Number.isInteger(budget)&&budget>=256&&budget<=1048576,"response_budget_bytes must be 256–1048576");
+  const actual=bytes(result);
+  check(actual<=budget,`Response budget exceeded: ${actual} > ${budget} bytes. Reduce limit or select fewer context sections; no partial result returned.`);
+  return result;
+}
 export function classifyActions(actions){check(Array.isArray(actions)&&actions.length>0&&actions.length<=500,"Expected 1–500 actions");for(const a of actions)check(obj(a)&&(readOps.has(a.op)||writeOps.has(a.op)),"Unknown action: "+a?.op);return actions.every(a=>readOps.has(a.op))?"query":"write"}
 const check=(ok,msg)=>{if(!ok)throw Error(msg)};
 const id=x=>{check(typeof x==="string"&&/^[a-zA-Z0-9_-]+$/.test(x)&&x!=="index","Invalid ID: "+x);return x};
@@ -33,6 +41,8 @@ export function actionEngine(data,metrics=null){
   const cache=new Map(), originals=new Map(), aliases=new Map(), results=[];
   const file=p=>join(data,p);
   const read=p=>{if(metrics)metrics.read_calls++;if(!cache.has(p)){const raw=readFileSync(file(p),"utf8");if(metrics){metrics.files_read++;metrics.file_bytes+=Buffer.byteLength(raw,"utf8")}originals.set(p,raw);cache.set(p,JSON.parse(raw))}else if(metrics)metrics.cache_hits++;return cache.get(p)};
+  let derivedContext=null;
+  const context=()=>{if(!derivedContext){derivedContext=researchContext(read);if(metrics)metrics.context_builds=(metrics.context_builds??0)+1}else if(metrics)metrics.context_hits=(metrics.context_hits??0)+1;return derivedContext};
   const create=(p,x)=>{check(!existsSync(file(p))&&!cache.has(p),"File already exists: "+p);originals.set(p,null);cache.set(p,x)};
   const cat=()=>read("catalog.json"), cm=()=>read("concerts/index.json"), sm=()=>read("sources/index.json");
   const groups=()=>[...cm().production_ids.map(x=>"concerts/"+id(x)+".json"),...cm().standalone_ids.map(x=>"concerts/standalone/"+id(x)+".json")];
@@ -90,12 +100,13 @@ export function actionEngine(data,metrics=null){
   function run(a){
     check(obj(a)&&typeof a.op==="string","Invalid action");
     if(metrics)metrics.expanded_actions++;
+    if(writeOps.has(a.op))derivedContext=null;
     const v=a.value;
     switch(a.op){
-      case "suggestIdentityLinks": return suggestIdentityLinks(read,a);
-      case "findResearchTasks": return findResearchTasks(read,a);
-      case "getResearchContext": return getResearchContext(read,a);
-      case "suggestProductionMatches": return suggestProductionMatches(read,a);
+      case "suggestIdentityLinks": return bounded(suggestIdentityLinks(read,a,context()),a);
+      case "findResearchTasks": return bounded(findResearchTasks(read,a,context()),a);
+      case "getResearchContext": return bounded(getResearchContext(read,a,context()),a);
+      case "suggestProductionMatches": return bounded(suggestProductionMatches(read,a,context()),a);
       case "recordResearchOutcome":{
         const outcome=normalizeResearchOutcome(v),ledger=read("research-outcomes.json");
         append(ledger.attempts,outcome);
@@ -123,7 +134,7 @@ export function actionEngine(data,metrics=null){
         return {id:a.id,source_id:sid};
       }
       case "acceptIdentityLinks":{
-        const links=identityApproval(read,a);
+        const links=identityApproval(read,a,context());
         for(const link of links)run({op:"addIdentityLink",value:link});
         return {accepted:links.length,likely:links.filter(x=>x.status==="likely").length,possible:links.filter(x=>x.status==="possible").length};
       }
@@ -265,7 +276,7 @@ function writeChanges(data,changes){
   catch(e){for(const c of done.reverse()){const p=join(data,c.path);if(c.before===null)rmSync(p);else writeFileSync(p,c.before)}throw e}
 }
 export async function executeBatch(archiveRoot,actions,apply=false,{forceStagedQuery=false,requestBytes=null}={}){
-  const started=performance.now(), metrics={schema:1,revision:process.env.GITHUB_SHA||null,kind:null,input_actions:Array.isArray(actions)?actions.length:null,expanded_actions:0,request_bytes:requestBytes??bytes(actions),result_bytes:null,files_read:0,read_calls:0,cache_hits:0,file_bytes:0,changed_files:0,phase_ms:{},model_tokens:null,status:"failed"};
+  const started=performance.now(), metrics={schema:1,revision:process.env.GITHUB_SHA||null,kind:null,input_actions:Array.isArray(actions)?actions.length:null,expanded_actions:0,request_bytes:requestBytes??bytes(actions),result_bytes:null,files_read:0,read_calls:0,cache_hits:0,file_bytes:0,context_builds:0,context_hits:0,changed_files:0,phase_ms:{},model_tokens:null,status:"failed"};
   const data=join(archiveRoot,"data"), lock=join(archiveRoot,".archive-action-lock");
   let stage,locked=false;
   try{
