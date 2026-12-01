@@ -6,6 +6,7 @@ import {tmpdir} from "node:os";
 import {spawnSync} from "node:child_process";
 import {isDeepStrictEqual as equal} from "node:util";
 import {loadCatalog,evidenceFields} from "./catalog-loader.mjs";
+import {suggestIdentityLinks,identityApproval,findResearchTasks} from "./research-actions.mjs";
 const root=dirname(fileURLToPath(import.meta.url));
 const check=(ok,msg)=>{if(!ok)throw Error(msg)};
 const id=x=>{check(typeof x==="string"&&/^[a-zA-Z0-9_-]+$/.test(x)&&x!=="index","Invalid ID: "+x);return x};
@@ -85,6 +86,48 @@ export function actionEngine(data){
     check(obj(a)&&typeof a.op==="string","Invalid action");
     const v=a.value;
     switch(a.op){
+      case "suggestIdentityLinks": return suggestIdentityLinks(read,a);
+      case "findResearchTasks": return findResearchTasks(read,a);
+      case "acceptIdentityLinks":{
+        const links=identityApproval(read,a);
+        for(const link of links)run({op:"addIdentityLink",value:link});
+        return {accepted:links.length,likely:links.filter(x=>x.status==="likely").length,possible:links.filter(x=>x.status==="possible").length};
+      }
+      case "registerPerformance":{
+        check(obj(v)&&v.title&&Array.isArray(v.sessions)&&v.sessions.length>0&&v.sessions.length<=100,"Performance title and 1–100 explicit sessions required");
+        const production=id(v.id);
+        const shared=v.shared||{};
+        check(obj(shared)&&!["id","production_id","session_number","date","time"].some(k=>Object.hasOwn(shared,k)),"Shared fields cannot include session-specific IDs/dates");
+        for(const [key,op] of [["works","addWork"],["ensembles","addEnsemble"],["venues","addVenue"]])for(const item of v[key]||[])run({op,value:item});
+        if(v.source){check(obj(v.source)&&url(v.source.url),"Explicit source URL required");run({op:"addSource",...v.source,op:"addSource"})}
+        const sessions=[];
+        for(const [i,s] of v.sessions.entries()){
+          check(obj(s)&&!Object.hasOwn(s,"production_id"),"Invalid session");
+          const number=s.session_number??i+1;
+          check(Number.isInteger(number)&&number>0,"Positive session number required");
+          const cid=id(s.id??production+"-"+number);
+          const facts={title:v.title,...(v.source?{source_url:v.source.url}:{}),...shared,...s,id:cid,production_id:production,session_number:number};
+          run({op:"addConcert",value:facts});sessions.push(cid);
+        }
+        check(new Set(sessions).size===sessions.length,"Duplicate session IDs");
+        const rosterIds=[];
+        for(const r of v.rosters||[]){
+          check(obj(r)&&obj(r.source)&&r.source.label&&sessions.includes(r.concert_id),"Roster requires source and explicit anchor session");
+          check(!r.season&&(!r.applies_to_concert_ids||r.applies_to_concert_ids.every(x=>sessions.includes(x))),"Invalid roster session scope");
+          const {entries,...rest}=r;
+          check((Array.isArray(entries))!==Array.isArray(r.records),"Use entries or records");
+          const records=entries?entries.map((row,i)=>{
+            check(Array.isArray(row)&&row.length>=2&&row.length<=3&&typeof row[0]==="string"&&typeof row[1]==="string","Cast tuple [name,part,category?]");
+            return {id:id(r.id)+"-"+String(i+1).padStart(3,"0"),name:row[0],part:row[1],category:row[2]??"actor"};
+          }):r.records;
+          run({op:"addRoster",value:{...rest,records}});rosterIds.push(r.id);
+        }
+        if(v.credits){
+          check(obj(v.credits)&&!Object.hasOwn(v.credits,"id")&&obj(v.credits.source)&&v.credits.source.label,"Credits need explicit source; production ID is derived");
+          run({op:"addProductionCredits",value:{transcription_review:"pending",title:v.title,...v.credits,id:production}});
+        }
+        return {production_id:production,sessions,rosters:rosterIds,credits:v.credits?.credits?.length??0};
+      }
       case "addSource": return source(a.url,a);
       case "addPerson": case "addWork": case "addEnsemble": case "addVenue":{
         const k={addPerson:"persons",addWork:"works",addEnsemble:"ensembles",addVenue:"venues"}[a.op];
@@ -124,7 +167,7 @@ export function actionEngine(data){
         const r=read("rosters/"+id(a.roster_id)+".json"),x=need(r.records,id(a.id));patch(x,a.changes,a.expect);return x.id;
       }
       case "addProductionCredits":{
-        check(obj(v)&&Array.isArray(v.credits)&&v.credits.length>0,"Nonempty credits required");
+        check(obj(v)&&typeof v.title==="string"&&v.title.trim()&&Array.isArray(v.credits)&&v.credits.length>0,"Production title and nonempty credits required");
         cat().production_credit_ids??=[];return indexedAdd(cat().production_credit_ids,"productions",v);
       }
       case "addCredit":{
@@ -200,6 +243,7 @@ export async function executeBatch(archiveRoot,actions,apply=false){
 async function main(){
   const [cmd,...args]=process.argv.slice(2);
   if(cmd==="find"){check(args.length===2||args.length===3,"find KIND QUERY [LIMIT]");return search(join(root,"data"),args[0],args[1],args[2]===undefined?20:Number(args[2]))}
+  if(cmd==="suggestIdentityLinks"||cmd==="findResearchTasks"){check(args.length===1,"Provide options JSON file or -");const o=JSON.parse(readFileSync(args[0]==="-"?0:resolve(args[0]),"utf8"));const e=actionEngine(join(root,"data"));return cmd==="suggestIdentityLinks"?suggestIdentityLinks(e.read,o):findResearchTasks(e.read,o)}
   if(cmd==="batch"){check(args.length===1||args.length===2&&args[1]==="--apply","batch FILE|- [--apply]");const input=JSON.parse(readFileSync(args[0]==="-"?0:resolve(args[0]),"utf8"));return executeBatch(root,input,args[1]==="--apply")}
   throw Error("Usage: archive-actions.mjs find KIND QUERY [LIMIT] | batch FILE|- [--apply]");
 }
