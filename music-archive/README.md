@@ -277,8 +277,8 @@ v2의 정본 및 판정 원칙을 유지한다. 신규 사건 스키마나 인�
 
 - `getResearchContext`: ensemble_id 필수, limit 1–30(기본 12). 해당 단체의 제작/일정/공연 명부/시즌 명부 수, 최근 제작 ID·경로·기간·명부 ID, 반복 출연 표기 이름, 시즌 명부의 직책 표기와 출처, 미해결 조사 과제를 제한된 크기로 반환한다. 동일 이름은 동일인 또는 소속을 의미하지 않는다. 개별 제작/명부는 필요할 때만 정본을 열람한다.
 - `suggestProductionMatches`: title 필수(정규화 후 2자 이상), ensemble_id/date 선택, limit/offset. 제목과 연결 작품명, 극단, 날짜 간격을 비교한다. 후보일 뿐 동일 제작을 자동 병합하지 않는다. 기간 앵커와 실제 회차는 계속 구별한다.
-- `findResearchTasks`: 각 항목에 task_key를 반환한다. 제작·단체·미확보 회차 또는 미확인 약력 작품의 범위가 달라지면 다른 키가 나온다. 전체 조회와 단체별 조회에서 동일한 미확보 범위는 같은 키를 유지하며 공동제작 상대 단체의 과제를 함께 숨기지 않는다. 기존 limit/offset 유지. as_of는 YYYY-MM-DD(기본 UTC 오늘), include_deferred:true는 보류 과제까지 조회. total은 현재 조회 가능한 수, all_total은 전체, deferred는 보류 수.
-- `recordResearchOutcome`: value의 id는 안정적인 조사 시도 ID(같은 내용 재실행은 no-op), task_key는 실제 조회 결과, checked_on은 실제 조사일, status는 not_found/blocked/needs_user/found/retry, note는 결과 및 이유. queries(최대 20개) 및 기존 등록 source_ids(최대 20개)는 선택. not_found는 기본 30일, blocked는 7일 뒤 재조회; retry_on으로 변경 가능. needs_user는 retry_on 없으면 보류, retry로 재개. found는 사실 등록을 대체하지 않고 여전히 부족한 과제는 숨기지 않는다. 조사 실패는 자료의 부재를 확정하지 않는다. 공개 이용 제한 자료 링크나 비공개 정보는 장부에도 남기지 않는다.
+- `findResearchTasks`: 각 항목에 task_key를 반환한다. 제작·단체·미확보 회차 또는 미확인 약력 작품의 범위가 달라지면 다른 키가 나온다. 전체 조회와 단체별 조회에서 동일한 미확보 범위는 같은 키를 유지하며 공동제작 상대 단체의 과제를 함께 숨기지 않는다. 기존 limit/offset 유지. as_of는 YYYY-MM-DD(기본 UTC 오늘), 보류 과제도 기본 조회하며, include_deferred:false일 때만 제외한다. total은 필터 적용 후 수, all_total은 전체, deferred는 재시도 유예 권고 수.
+- `recordResearchOutcome`: value의 id는 안정적인 조사 시도 ID(같은 내용 재실행은 no-op), task_key는 실제 조회 결과, checked_on은 실제 조사일, status는 not_found/blocked/needs_user/found/retry, note는 결과 및 이유. queries(최대 20개) 및 기존 등록 source_ids(최대 20개)는 선택. not_found는 기본 30일, blocked는 7일 뒤 재조회 권고; retry_on으로 변경 가능. needs_user는 retry_on 없으면 기한 미정 권고, retry로 해제. 새 단서가 있으면 언제든 조사할 수 있다. found는 사실 등록을 대체하지 않고 여전히 부족한 과제는 숨기지 않는다. 조사 실패는 자료의 부재를 확정하지 않는다. 공개 이용 제한 자료 링크나 비공개 정보는 장부에도 남기지 않는다.
 - `appendNote`: target roster/concert/record, id, text, source:{url,type?,accessed_on?}. record는 roster_id 및 기존 profile_note 필수. source URL을 등록하고 메모에 [src-…] 참조를 추가, 기존 문장은 보존한다. 같은 내용 재실행은 중복 추가하지 않는다. concert는 지정 회차의 인용만 분리/재사용하며 다른 공유 회차를 수정하지 않는다. 아직 범용 사건 객체가 아닌 메모 축적용.
 - 모든 액션 batch(dry-run 포함)는 임시 복사본에서 Node 정본 검증과 Python SQLite 내보내기를 통과한 후에만 적용한다. 로컬 Python 3 필요, 기본 실행 파일 python3, Windows 등에서는 ARCHIVE_PYTHON 환경변수로 python 지정 가능. 간략 entries와 addRecord의 printed_mark 기본값은 null.
 
@@ -313,13 +313,18 @@ batch 응답에 metrics 추가: revision(GITHUB_SHA 또는 null), kind, input_ac
 
 하나의 batch에서 파생 공연/명부 문맥을 재사용한다. 쓰기 액션 전 무효화하며, 동일인 승인 시 현재 후보 재검증은 유지한다. metrics.context_builds/context_hits로 확인 가능. 동일 이름 후보는 요청 범위에 한쪽 이상 포함된 쌍만 열거하고, 공통 명부 이름은 제작 쌍별 재사용한다. 기존 후보의 등급·해시·정렬 정책은 변경하지 않는다.
 
-getResearchContext의 선택 옵션 sections는 recent_productions, frequent_actor_names, season_snapshots, tasks 중 필요한 항목만 지정한다(기본 모두, []는 단체/집계/주의사항만). tasks를 제외하면 역추적 과제 집계도 수행하지 않는다. 네 읽기 액션에 선택적으로 response_budget_bytes(256–1048576)를 설정할 수 있다. 각 액션 결과 JSON의 실제 UTF-8 바이트 기준이며, 전체 배치/로그/모델 토큰 예산이 아니다. 예산을 넘으면 오류와 실제 바이트를 반환하고 limit/sections를 조정하여 재조회한다. 근거 및 리뷰 페이지를 임의 절단하거나 승인 범위를 변경하지 않는다. 기존 limit/offset, detail:true, 리뷰 토큰 호환 유지. 기본값 강제 변경 및 snapshot 결합 cursor는 실제 사용 관측 이후 검토한다.
+getResearchContext의 선택 옵션 sections는 recent_productions, frequent_actor_names, season_snapshots, tasks 중 필요한 항목만 지정한다(기본 모두, []는 단체/집계/주의사항만). tasks를 제외하면 역추적 과제 집계도 수행하지 않는다. 네 읽기 액션에 선택적으로 response_budget_bytes(256–1048576)를 설정할 수 있다. 각 액션 결과 JSON의 실제 UTF-8 바이트 기준이며, 전체 배치/로그/모델 토큰 예산이 아니다. 예산을 넘으면 실제 바이트와 권고 메시지를 덧붙이되 요청된 결과를 그대로 반환한다. strict_response_budget:true를 명시한 경우에만 오류를 반환한다. 근거 및 리뷰 페이지를 임의 절단하거나 승인 범위를 변경하지 않는다. 기존 limit/offset, detail:true, 리뷰 토큰 호환 유지. 기본값 강제 변경 및 snapshot 결합 cursor는 실제 사용 관측 이후 검토한다.
 
 
 ### 최적화 v4 P2 — 조사 목표 연속성
 
 findResearchTasks는 기존 task_key(해당 범위의 해시)를 유지하면서 goal_key(제작·단체, 역추적 통합 후보 ID, 약력 레코드 기반)를 추가한다. 동일한 제작/단체라도 미확보 회차가 줄면 task_key는 바뀌고 goal_key는 유지된다. 역추적 통합 후보 자체가 재편성되면 별도 목표가 될 수 있다. recordResearchOutcome에는 조회 결과의 goal_key를 task_key와 함께 전달한다(기존 기록 호환을 위해 선택 필드). 형식과 kind 일치는 검증하지만 원본 조회 결과를 정확히 복사하는 책임은 호출자에게 있다.
 
-정확히 같은 task_key만 기존 보류/재개 규칙을 적용한다. 동일 목표의 다른 범위에서 수행한 가장 최근 시도는 related_attempt 및 관련 범위 수로 제공한다. 이전 검색어/결과를 활용하되 실제 범위 중첩이 확인된 것으로 간주하지 않으며 자동 보류하지 않는다. 조회 시 last_attempt/related_attempt에서 이전 검색어를 확인하고 같은 검색을 반복할 이유가 있는지 판단한다. 기록이 없는 상태에서는 추정 검색 결과를 만들지 않는다.
+정확히 같은 task_key에만 재시도 유예 권고를 표시한다. 기본적으로 모든 과제를 조회하며 include_deferred:false일 때만 권고 과제를 제외한다. 동일 목표의 다른 범위에서 수행한 가장 최근 시도는 related_attempt 및 관련 범위 수로 제공한다. 이전 검색어/결과를 활용하되 실제 범위 중첩이 확인된 것으로 간주하지 않으며 자동 보류하지 않는다. 조회 시 last_attempt/related_attempt에서 이전 검색어를 확인하고 같은 검색을 반복할 이유가 있는지 판단한다. 기록이 없는 상태에서는 추정 검색 결과를 만들지 않는다.
 
 조사 세션은 실제로 시도한 findResearchTasks의 task_key 및 goal_key를 결과 기록에 함께 보존하고, 확인한 검색어와 발견/미확보/장애/사용자 요청을 기록한다. 새로운 사실은 별도 정본 등록으로 반영한다. 시도 장부의 성과 기록이 쌓이기 전에는 경험적 성공률이나 토큰 대비 수익률을 추정하지 않는다.
+
+
+### 최적화 원칙 보완 — 탐사 우선
+
+최적화의 목적은 조사량 자체를 줄이는 것이 아니라 같은 자원으로 더 깊고 넓게 조사하는 것이다. P0의 읽기/쓰기 분리와 P1의 캐시·동치 계산 개선은 유지한다. 응답 예산은 기본적으로 권고이며 지정한 페이지/섹션의 내용은 보존한다. P2의 과거 실패/재시도 날짜는 기억과 참고 자료이지 조사 금지 규칙이 아니다. 기본 조회에서 과제를 숨기거나 순서를 바꾸지 않는다. include_deferred:false 및 strict_response_budget:true는 호출자가 명시적으로 선택할 때만 적용한다. 예상 밖의 인물·극단·시대·출처가 발견되면 범위를 자유롭게 넓히고, 기존 과제 목록 밖의 조사 및 원본 열람도 허용한다. 연구자의 자유와 정본의 무결성은 별개다. 출처 검증, 동일인 승인, 쓰기 검증, 자료 이용권 규칙은 계속 유지한다. P3는 연구 제어자가 아니라 선택 가능한 추천 도구로 설계하고, 실제 시도 기록이 쌓일 때까지 구현을 보류한다.
