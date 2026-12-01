@@ -1,0 +1,323 @@
+[
+  {
+    "op": "registerPerformance",
+    "value": {
+      "id": "2016-y-salesman",
+      "title": "세일즈맨의 죽음",
+      "source": {
+        "url": "https://view.asiae.co.kr/article/2016110615010197417",
+        "type": "news",
+        "accessed_on": "2026-12-01"
+      },
+      "shared": {
+        "genre": "theatre",
+        "ensemble_ids": [
+          "theatre-y"
+        ],
+        "work_ids": [
+          "suncheon-city-54-work"
+        ],
+        "venue": "광주 북구 청소년수련관 상상마루",
+        "performance_status": "historical_schedule_unverified",
+        "documentation_note": "2016-11-06 보도, 11월 8~11일 매일 20시 예고. 실제 개최 및 출연 여부 미확인. 공연장 별도 ID 미등록."
+      },
+      "sessions": [
+        {
+          "date": "2016-11-08",
+          "time": "20:00"
+        },
+        {
+          "date": "2016-11-09",
+          "time": "20:00"
+        },
+        {
+          "date": "2016-11-10",
+          "time": "20:00"
+        },
+        {
+          "date": "2016-11-11",
+          "time": "20:00"
+        }
+      ],
+      "rosters": [
+        {
+          "id": "2016-y-salesman-cast",
+          "ensemble_id": "theatre-y",
+          "concert_id": "2016-y-salesman-1",
+          "applies_to_concert_ids": [
+            "2016-y-salesman-1",
+            "2016-y-salesman-2",
+            "2016-y-salesman-3",
+            "2016-y-salesman-4"
+          ],
+          "transcription_review": "source_reviewed",
+          "source": {
+            "label": "아시아경제 2016-11-06 공연 예고",
+            "wiki": null,
+            "page": null,
+            "type": "online_production_cast",
+            "url": "https://view.asiae.co.kr/article/2016110615010197417",
+            "accessed_on": "2026-12-01",
+            "production_id": "2016-y-salesman",
+            "note": "기사 예고에 명시된 제작 공통 출연 명단; 개별 회차 참석 및 배역 미확인."
+          },
+          "entries": [
+            [
+              "이현기",
+              "미표기"
+            ],
+            [
+              "박경단",
+              "미표기"
+            ],
+            [
+              "최용규",
+              "미표기"
+            ],
+            [
+              "임홍석",
+              "미표기"
+            ],
+            [
+              "윤미란",
+              "미표기"
+            ],
+            [
+              "김주열",
+              "미표기"
+            ],
+            [
+              "김경옥",
+              "미표기"
+            ],
+            [
+              "이채연",
+              "미표기"
+            ],
+            [
+              "조민주",
+              "미표기"
+            ],
+            [
+              "정낙일",
+              "미표기"
+            ]
+          ]
+        }
+      ],
+      "credits": {
+        "transcription_review": "source_reviewed",
+        "source": {
+          "label": "아시아경제 2016-11-06 공연 예고",
+          "url": "https://view.asiae.co.kr/article/2016110615010197417",
+          "page": null
+        },
+        "credits": [
+          {
+            "id": "2016-y-salesman-credit-001",
+            "name": "최영화",
+            "role": "연출",
+            "scope": "production",
+            "entity_type": "person",
+            "person_id": null
+          },
+          {
+            "id": "2016-y-salesman-credit-002",
+            "name": "박규상",
+            "role": "예술감독",
+            "scope": "production",
+            "entity_type": "person",
+            "person_id": null
+          },
+          {
+            "id": "2016-y-salesman-credit-003",
+            "name": "김현수",
+            "role": "각색",
+            "scope": "production",
+            "entity_type": "person",
+            "person_id": null
+          }
+        ]
+      }
+    }
+  },
+  {
+    "op": "registerPerformance",
+    "value": {
+      "id": "2015-yeonwoorang-love",
+      "title": "사랑한다, 사랑하지 않는다",
+      "source": {
+        "url": "https://news.nate.com/view/20150414n46999",
+        "type": "news",
+        "accessed_on": "2026-12-01"
+      },
+      "ensembles": [
+        {
+          "id": "theatre-yeonwoorang",
+          "name": "극단 연우랑",
+          "type": "theatre",
+          "profile": {
+            "region": "광주",
+            "representative": "이현기",
+            "as_of": "2015-04-14",
+            "source": "https://news.nate.com/view/20150414n46999"
+          }
+        },
+        {
+          "id": "theatre-rampa-russia",
+          "name": "람빠극장",
+          "type": "theatre",
+          "profile": {
+            "region": "러시아",
+            "source": "https://news.nate.com/view/20150414n46999"
+          }
+        }
+      ],
+      "works": [
+        {
+          "id": "2015-yeonwoorang-love-work",
+          "title": "사랑한다, 사랑하지 않는다",
+          "author": null,
+          "composer": null,
+          "genre": "theatre"
+        }
+      ],
+      "shared": {
+        "genre": "theatre",
+        "ensemble_ids": [
+          "theatre-yeonwoorang",
+          "theatre-rampa-russia"
+        ],
+        "work_ids": [
+          "2015-yeonwoorang-love-work"
+        ],
+        "venue": "궁동예술극장",
+        "venue_ids": [
+          "miro-theater-2"
+        ],
+        "performance_status": "historical_schedule_unverified",
+        "documentation_note": "광주 극단 연우랑과 러시아 람빠극장 공동 공연. 2015-04-14 뉴스1 보도. 4월 15~17일 19:30 예고. 2014 전국연극제 초청작과 별개 제작; 과거 명부로 소급하지 않음."
+      },
+      "sessions": [
+        {
+          "date": "2015-04-15",
+          "time": "19:30"
+        },
+        {
+          "date": "2015-04-16",
+          "time": "19:30"
+        },
+        {
+          "date": "2015-04-17",
+          "time": "19:30"
+        }
+      ],
+      "rosters": [
+        {
+          "id": "2015-yeonwoorang-love-local-cast",
+          "ensemble_id": "theatre-yeonwoorang",
+          "concert_id": "2015-yeonwoorang-love-1",
+          "applies_to_concert_ids": [
+            "2015-yeonwoorang-love-1",
+            "2015-yeonwoorang-love-2",
+            "2015-yeonwoorang-love-3"
+          ],
+          "transcription_review": "source_reviewed",
+          "source": {
+            "label": "뉴스1 2015-04-14 광주 출연진",
+            "wiki": null,
+            "page": null,
+            "type": "online_production_cast",
+            "url": "https://news.nate.com/view/20150414n46999",
+            "accessed_on": "2026-12-01",
+            "production_id": "2015-yeonwoorang-love",
+            "note": "기사 예고에 명시된 제작 공통 출연 명단; 개별 회차 참석 및 배역 미확인."
+          },
+          "entries": [
+            [
+              "장도영",
+              "미표기"
+            ],
+            [
+              "이나현",
+              "미표기"
+            ],
+            [
+              "최효주",
+              "미표기"
+            ]
+          ]
+        },
+        {
+          "id": "2015-yeonwoorang-love-russian-cast",
+          "ensemble_id": "theatre-rampa-russia",
+          "concert_id": "2015-yeonwoorang-love-1",
+          "applies_to_concert_ids": [
+            "2015-yeonwoorang-love-1",
+            "2015-yeonwoorang-love-2",
+            "2015-yeonwoorang-love-3"
+          ],
+          "transcription_review": "source_reviewed",
+          "source": {
+            "label": "뉴스1 2015-04-14 러시아 출연진",
+            "wiki": null,
+            "page": null,
+            "type": "online_production_cast",
+            "url": "https://news.nate.com/view/20150414n46999",
+            "accessed_on": "2026-12-01",
+            "production_id": "2015-yeonwoorang-love",
+            "note": "기사 예고에 명시된 제작 공통 출연 명단; 개별 회차 참석 및 배역 미확인."
+          },
+          "entries": [
+            [
+              "뜨레낀 블라디미르",
+              "미표기"
+            ],
+            [
+              "두보봐야 루드밀라",
+              "미표기"
+            ]
+          ]
+        }
+      ],
+      "credits": {
+        "transcription_review": "source_reviewed",
+        "source": {
+          "label": "뉴스1 2015-04-14 공연 예고",
+          "url": "https://news.nate.com/view/20150414n46999",
+          "page": null
+        },
+        "credits": [
+          {
+            "id": "2015-yeonwoorang-love-credit-001",
+            "name": "김민호",
+            "role": "공동연출",
+            "scope": "production",
+            "entity_type": "person",
+            "person_id": null
+          },
+          {
+            "id": "2015-yeonwoorang-love-credit-002",
+            "name": "따찌아나 이바노브나 뜨렌끼나",
+            "role": "공동연출",
+            "scope": "production",
+            "entity_type": "person",
+            "person_id": null
+          }
+        ]
+      }
+    }
+  },
+  {
+    "op": "suggestIdentityLinks",
+    "roster_ids": [
+      "2016-y-salesman-cast",
+      "2015-yeonwoorang-love-local-cast"
+    ],
+    "local_ensemble_ids": [
+      "theatre-y",
+      "theatre-yeonwoorang"
+    ],
+    "limit": 40
+  }
+]
