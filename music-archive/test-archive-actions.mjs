@@ -99,7 +99,7 @@ test("outcome cooldown is scope-specific, expires, and never declares a missing 
  const {root}=fixture(t),e=actionEngine(root);
  e.run([{op:"addConcert",value:{...concert(1),genre:"theatre"}},{op:"addConcert",value:{...concert(2),genre:"theatre"}}]);
  const find=(opts={})=>e.run([{op:"findResearchTasks",kinds:["missing_cast"],as_of:"2026-01-01",...opts}]).at(-1).id;
- const task=find().items[0],attempt={id:"attempt-1",task_key:task.task_key,status:"not_found",checked_on:"2026-01-01",note:"검색했으나 자료 미확보"};
+ const task=find().items[0],attempt={id:"attempt-1",task_key:task.task_key,goal_key:task.goal_key,status:"not_found",checked_on:"2026-01-01",note:"검색했으나 자료 미확보",queries:["작품 배우"]};
  e.run([{op:"recordResearchOutcome",value:attempt},{op:"recordResearchOutcome",value:attempt}]);
  assert.equal(e.read("research-outcomes.json").attempts.length,1);
  assert.equal(find().total,0);assert.equal(find().deferred,1);
@@ -111,7 +111,10 @@ test("outcome cooldown is scope-specific, expires, and never declares a missing 
  e.run([{op:"recordResearchOutcome",value:{...attempt,id:"attempt-3",status:"needs_user",checked_on:"2026-01-03"}}]);
  assert.equal(find({as_of:"2026-01-04"}).total,0);
  e.run([{op:"addRoster",value:{id:"r",ensemble_id:"e",concert_id:"p-1",source:{label:"자료",wiki:null},records:[{id:"r-1",name:"배우",part:"역",category:"actor"}]}}]);
- assert.notEqual(find({as_of:"2026-01-04"}).items[0].task_key,task.task_key);
+ const changed=find({as_of:"2026-01-04"}).items[0];
+ assert.notEqual(changed.task_key,task.task_key);assert.equal(changed.goal_key,task.goal_key);
+ assert.equal(changed.related_attempt.id,"attempt-3");assert.deepEqual(changed.related_attempt.queries,["작품 배우"]);assert.equal(changed.deferred,false);
+ assert.throws(()=>e.run([{op:"recordResearchOutcome",value:{...attempt,id:"bad-goal",goal_key:"goal-profile_work-"+"a".repeat(24)}}]),/matching goal_key/);
  assert.throws(()=>e.run([{op:"recordResearchOutcome",value:{...attempt,id:"bad-date",checked_on:"2026-02-30"}}]),/Invalid outcome status/);
  assert.throws(()=>e.run([{op:"recordResearchOutcome",value:{...attempt,id:"bad-src",source_ids:["src-999999"]}}]),/not active/);
 });
