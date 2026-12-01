@@ -17,6 +17,7 @@ permissions:
   contents: read
 jobs:
   test:
+    if: github.event_name == 'pull_request'
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -30,7 +31,6 @@ jobs:
         run: node --test music-archive/test-archive-actions-integration.mjs
   apply:
     if: github.event_name == 'push' && startsWith(github.ref, 'refs/heads/archive-request/')
-    needs: test
     runs-on: ubuntu-latest
     permissions:
       contents: write
@@ -44,10 +44,22 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
+      - name: Classify request
+        id: classify
+        run: |
+          set -euo pipefail
+          kind=$(node music-archive/archive-actions.mjs classify music-archive/action-request.json | python3 -c 'import sys,json; print(json.load(sys.stdin)["kind"])')
+          echo "kind=$kind" >> "$GITHUB_OUTPUT"
+      - name: Test write request
+        if: steps.classify.outputs.kind == 'write'
+        run: |
+          node --test music-archive/test-archive-actions.mjs
+          node music-archive/validate.mjs
       - name: Apply validated batch
         run: |
           set -euo pipefail
-          node music-archive/archive-actions.mjs batch music-archive/action-request.json --apply | tee /tmp/archive-result.json
+          node music-archive/archive-actions.mjs batch music-archive/action-request.json --apply > /tmp/archive-result.json 2> /tmp/archive-error.json || { cat /tmp/archive-error.json; exit 1; }
+          cat /tmp/archive-result.json
           # The batch validates JSON and SQLite on a staged copy before writing.
       - name: Commit canonical changes to request branch only
         env:
@@ -62,6 +74,10 @@ jobs:
           git commit -m "Apply validated archive request"
           git push origin "HEAD:$REQUEST_REF"
       - uses: actions/upload-artifact@v4
+        if: always()
         with:
           name: archive-action-result
-          path: /tmp/archive-result.json
+          path: |
+            /tmp/archive-result.json
+            /tmp/archive-error.json
+          if-no-files-found: ignore

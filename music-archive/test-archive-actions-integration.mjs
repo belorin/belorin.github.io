@@ -19,3 +19,17 @@ test("research context and candidate reads on the canonical archive stay read-on
  assert(results[0].id.counts.season_rosters>0);assert(results[0].id.counts.cast_rosters>0);
  assert(results[1].id.items.some(x=>x.id==="2022-tobagi-kumhi"));assert.equal(e.changes().length,0);
 });
+
+test("fast read batch equals staged validation and emits measured bytes",async()=>{
+ const actions=[{op:"getResearchContext",ensemble_id:"theatre-tobagi",limit:3,as_of:"2026-12-01"},{op:"suggestProductionMatches",title:"금희의 오월",limit:3}];
+ const fast=await executeBatch(root,actions,false);
+ const slow=await executeBatch(root,actions,false,{forceStagedQuery:true});
+ assert.deepEqual(fast.results,slow.results);
+ assert.equal(fast.metrics.kind,"query");
+ assert.equal(fast.metrics.phase_ms.export,undefined);
+ assert(Number.isInteger(slow.metrics.phase_ms.export));
+ assert.equal(fast.metrics.changed_files,0);
+ assert.equal(fast.metrics.model_tokens,null);
+ assert(fast.metrics.files_read>0&&fast.metrics.result_bytes>0&&fast.metrics.cache_hits>0);
+ await assert.rejects(executeBatch(root,[{op:"unknown"}]),/Unknown action/);
+});
