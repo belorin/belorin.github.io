@@ -30,7 +30,8 @@ test("fast read batch equals staged validation and emits measured bytes",async()
  assert(Number.isInteger(slow.metrics.phase_ms.export));
  assert.equal(fast.metrics.changed_files,0);
  assert.equal(fast.metrics.model_tokens,null);
- assert(fast.metrics.files_read>0&&fast.metrics.result_bytes>0&&fast.metrics.cache_hits>0);
+ assert(fast.metrics.files_read>0&&fast.metrics.result_bytes>0&&fast.metrics.context_hits>0);
+ assert.equal(fast.metrics.read_calls,fast.metrics.files_read+fast.metrics.cache_hits);
  await assert.rejects(executeBatch(root,[{op:"unknown"}]),/Unknown action/);
 });
 
