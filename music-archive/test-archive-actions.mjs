@@ -134,3 +134,13 @@ test("append note is replayable, source registered, shared concert citation not 
  assert.equal(e.read("rosters/r.json").source.note,"기존\n\n단원 관측 [src-000011]");
  assert.deepEqual(e.read("rosters/r.json").records[0].profile_note.notes,["기존 약력","추가 약력 [src-000011]"]);
 });
+
+test("missing cast task key is stable across global and ensemble queries without hiding a co-producing troupe",t=>{
+ const {root}=fixture(t),e=actionEngine(root);
+ e.run([{op:"addEnsemble",value:{id:"e2",name:"다른 극단"}},{op:"addConcert",value:{...concert(1),genre:"theatre",ensemble_ids:["e","e2"]}}]);
+ const find=(opts={})=>e.run([{op:"findResearchTasks",kinds:["missing_cast"],as_of:"2026-01-01",...opts}]).at(-1).id;
+ const global=find(),one=find({ensemble_id:"e"});
+ assert.equal(global.total,2);assert.equal(global.items.find(x=>x.ensemble_id==="e").task_key,one.items[0].task_key);
+ e.run([{op:"recordResearchOutcome",value:{id:"tried-e",task_key:one.items[0].task_key,status:"not_found",checked_on:"2026-01-01",note:"극단 e 자료 검색"}}]);
+ assert.equal(find().total,1);assert.equal(find().items[0].ensemble_id,"e2");
+});

@@ -4,11 +4,18 @@ import {test} from "node:test";
 import {readFileSync,existsSync} from "node:fs";
 import {dirname,join} from "node:path";
 import {fileURLToPath} from "node:url";
-import {executeBatch} from "./archive-actions.mjs";
+import {executeBatch,actionEngine} from "./archive-actions.mjs";
 const root=dirname(fileURLToPath(import.meta.url));
 test("staged compact performance passes full JSON and SQLite validation without writing canonical data",async()=>{
  const c=JSON.parse(readFileSync(join(root,"data/catalog.json"),"utf8"));
  const id="archive-action-integration-fixture";
  const out=await executeBatch(root,[{op:"registerPerformance",value:{id,title:"검증 전용 가상 공연",source:{url:"https://example.invalid/archive-action-fixture"},shared:{genre:"theatre",ensemble_ids:[c.ensembles[0].id],work_ids:[c.works[0].id],venue:null,venue_ids:[],conductor:null,soloists:null,performance_status:"historical_schedule_unverified"},sessions:[{date:"2026-01-01"}],rosters:[{id:id+"-cast",ensemble_id:c.ensembles[0].id,concert_id:id+"-1",source:{label:"검증용",wiki:null},entries:[["가상 배우","역"]]}]}}],false);
  assert.equal(out.ok,true);assert.equal(out.mode,"dry-run");assert.equal(existsSync(join(root,"data/concerts",id+".json")),false);
+});
+
+test("research context and candidate reads on the canonical archive stay read-only",()=>{
+ const e=actionEngine(join(root,"data"));
+ const results=e.run([{op:"getResearchContext",ensemble_id:"theatre-tobagi",limit:5},{op:"suggestProductionMatches",title:"금희의 오월",ensemble_id:"theatre-tobagi",date:"2022-05-20",limit:5}]);
+ assert(results[0].id.counts.season_rosters>0);assert(results[0].id.counts.cast_rosters>0);
+ assert(results[1].id.items.some(x=>x.id==="2022-tobagi-kumhi"));assert.equal(e.changes().length,0);
 });

@@ -101,7 +101,10 @@ export function findResearchTasks(read,o={},context=researchContext(read)){
  const covered=new Set();for(const r of rosters)if(r.records.some(x=>x.category==="actor"))for(const cid of r.applies_to_concert_ids||[r.concert_id])if(cid)covered.add(cid+"|"+r.ensemble_id);
  if(kinds.has("missing_cast"))for(const [group,cs] of byGroup){const theatre=cs.filter(c=>["theatre","musical"].includes(c.genre));if(!theatre.length)continue;
   const missing=theatre.filter(c=>matchYear([c.date])).flatMap(c=>c.ensemble_ids.filter(e=>(!ensemble||e===ensemble)&&!covered.has(c.id+"|"+e)).map(e=>({concert_id:c.id,ensemble_id:e})));
-  if(missing.length)rows.push({kind:"missing_cast",id:group,title:cs[0].title,dates:uniq(cs.map(c=>c.date)),missing_count:missing.length,task_key:taskKey("missing_cast",group,missing.map(x=>x.concert_id+"|"+x.ensemble_id).sort()),missing:missing.slice(0,12),note:"No actor record in linked roster for these concert/ensemble pairs; not proof of no cast."});
+  // The same production/ensemble scope keeps its task key when switching
+  // between a global and a single-ensemble query.
+  const perEnsemble=new Map();for(const x of missing){if(!perEnsemble.has(x.ensemble_id))perEnsemble.set(x.ensemble_id,[]);perEnsemble.get(x.ensemble_id).push(x)}
+  for(const [ensemble_id,items] of perEnsemble)rows.push({kind:"missing_cast",id:group,ensemble_id,title:cs[0].title,dates:uniq(cs.filter(c=>items.some(x=>x.concert_id===c.id)).map(c=>c.date)),missing_count:items.length,task_key:taskKey("missing_cast",group,items.map(x=>x.concert_id+"|"+x.ensemble_id).sort()),missing:items.slice(0,12),note:"No actor record in linked roster for these concert/ensemble pairs; not proof of no cast."});
  }
  if(kinds.has("reverse_lead")||kinds.has("profile_work")){
   const m=read("reverse-index/index.json"),batches=m.batch_ids.map(x=>read("reverse-index/"+safe(x)+".json"));
@@ -111,7 +114,7 @@ export function findResearchTasks(read,o={},context=researchContext(read)){
   const rosterByRecord=new Map(rosters.flatMap(r=>r.records.map(x=>[x.id,r])));
   if(kinds.has("reverse_lead"))for(const l of review.leads){if(l.status==="registered")continue;const es=l.refs.map(x=>entries.get(x)).filter(Boolean);const dates=uniq(es.flatMap(x=>[x.start_date,x.end_date]));
    if(!matchYear(dates)||ensemble&&!l.links.some(x=>rosterByRecord.get(x.record_id)?.ensemble_id===ensemble))continue;
-   rows.push({kind:"reverse_lead",id:l.id,task_key:taskKey("reverse_lead",l.id,[...l.refs].sort()),titles:l.titles,status:l.status,dates,remaining:l.remaining??null,refs:l.refs,source:l.sources[0]??null,names:uniq(l.links.map(x=>x.name)).slice(0,8)});
+   rows.push({kind:"reverse_lead",id:l.id,task_key:taskKey("reverse_lead",l.id,[[...l.refs].sort(),l.status,l.remaining??null]),titles:l.titles,status:l.status,dates,remaining:l.remaining??null,refs:l.refs,source:l.sources[0]??null,names:uniq(l.links.map(x=>x.name)).slice(0,8)});
   }
   if(kinds.has("profile_work")){
    const seen=new Set(batches.flatMap(b=>[...(b.productions||[]),...(b.unresolved_leads||[])].flatMap(x=>x.links||[]).filter(x=>x.status!=="chronology_excludes_profile_match").map(x=>x.record_id+"|"+x.title)));

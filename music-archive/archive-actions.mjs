@@ -100,7 +100,7 @@ export function actionEngine(data){
         check(typeof a.text==="string"&&a.text.trim()&&a.text.length<=4000,"Nonempty note (max 4000 chars)");
         check(obj(a.source)&&url(a.source.url),"Note requires source URL");
         const sid=source(a.source.url,a.source),note=a.text.trim()+" ["+sid+"]";
-        const addText=old=>{check(old==null||typeof old==="string","Cannot append to non-text note");return (old||"").split("\n\n").includes(note)?old:[old,note].filter(Boolean).join("\n\n")};
+        const addText=old=>{check(old==null||typeof old==="string","Cannot append to non-text note");return ("\n\n"+(old||"")+"\n\n").includes("\n\n"+note+"\n\n")?old:[old,note].filter(Boolean).join("\n\n")};
         if(a.target==="roster"){
           const r=read("rosters/"+id(a.id)+".json");r.source.note=addText(r.source.note);
         }else if(a.target==="concert"){
