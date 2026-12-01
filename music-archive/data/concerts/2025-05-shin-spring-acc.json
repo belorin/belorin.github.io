@@ -1,0 +1,48 @@
+{
+  "id": "2025-05-shin-spring-acc",
+  "kind": "production",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000246"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "10월 15~16일 민주홀 제작과 분리. 공식 안내 배우 8명, 악사 김종일 및 음향 강다미, 연출 남기성. 열린마당 세부 장소 ID 없음, 시설 수준 연결."
+        },
+        "venue_source": {
+          "kind": "url",
+          "source_id": "src-000246"
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "id": "2025-05-shin-spring-acc-1",
+      "date": "2025-05-24",
+      "time": "17:40",
+      "title": "언젠가 봄날에",
+      "genre": "theatre",
+      "production_id": "2025-05-shin-spring-acc",
+      "session_number": 1,
+      "ensemble_ids": [
+        "theatre-shinmyeong"
+      ],
+      "work_ids": [
+        "2025-shin-spring-work"
+      ],
+      "venue": "국립아시아문화전당 열린마당",
+      "venue_ids": [
+        "acc"
+      ],
+      "conductor": null,
+      "soloists": null,
+      "performance_status": "historical_schedule_unverified",
+      "citation_id": "cite-001"
+    }
+  ]
+}
