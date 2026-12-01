@@ -136,7 +136,7 @@ catalog-loader.mjs와 catalog-fs.mjs는 기존 in-memory catalog를 복원한다
 
 ## 역추적 조사 현황 통합 (v0.8 보완)
 
-원본 조사 회차·entry ID·링크를 삭제하거나 합치지 않는다. data/reverse-review.json에는 사람이/AI가 원자료를 대조해 확인한 동일 조사 대상의 entry ID 묶음과 남은 과제만 기록한다. registered는 일정/편성이 정본에 반영됐다는 뜻이며 모든 명부·실제 출연이 확인된 것은 아니다. open은 동일 조사 대상으로 묶었으나 미해결, unreviewed는 아직 별도 검토되지 않은 기존 후보다. 다른 연도·제작·지역/전국 대회를 제목만으로 합치지 않는다.
+원본 조사 회차·entry ID·링크를 삭제하거나 합치지 않는다. data/reverse-review.json에는 사람이/AI가 원자료를 대조해 확인한 동일 조사 대상의 entry ID 묶음과 남은 과제만 기록한다. registered는 일정/편성이 정본에 반영됐다는 뜻이며 모든 명부·실제 출연이 확인된 것은 아니다. open은 동일 조사 대상으로 묶었으나 미해결, unreviewed는 아직 별도 검토되지 않은 기존 후보다. human은 인간탐구로 이관한 과제(`human_category`: H1/H2/H3 필수), discarded는 범위 밖·근거 부족·정본에 이미 보존된 비생산적 질문 등 검토 후 폐기한 조사 과제다. 두 상태는 등록 완료가 아니며, 원본 근거와 판정 사유는 보존하되 일반 조회에서 항상 제외한다. 독립적인 새 자료가 실제로 확보되면 명시적으로 open으로 되돌릴 수 있다. 다른 연도·제작·지역/전국 대회를 제목만으로 합치지 않는다.
 
 [역추적 통합 색인](https://belorin.github.io/music-archive/data/reverse-review.view.json)은 배포 시 자동 생성된다. 기존 제작 ID로 조사 결과를 통합하고 동일 내용·링크는 한 번만 집계하되 원본 entry ID와 링크 ordinal을 모두 참조한다. 같은 제작의 다른 근거·판정은 그대로 남긴다. 새 조사 전 통합 색인에서 제작 ID·작품·인명과 lead 상태를 확인하고 해당 원본만 읽는다. 이미 등록된 후보는 남은 과제만 조사한다. 새 조사로 기존 후보가 해결되면 review에 근거 entry ID와 실제 정본 production_id를 연결한다. CI는 모든 원본 entry 및 링크의 참조 수와 대상 제작의 존재를 검사한다. 검색 색인은 파생물이며 배포 시점과 최신 main 차이를 고려한다.
 
@@ -264,7 +264,7 @@ GitHub 요청 배열에도 같은 읽기 액션을 넣을 수 있다:
 echo '{"kinds":["missing_cast","reverse_lead","profile_work"],"ensemble_id":"theatre-y","limit":10}' | node music-archive/archive-actions.mjs findResearchTasks -
 ```
 
-GitHub 요청에서도 {"op":"findResearchTasks",...} 사용 가능. from_year/to_year 및 ensemble_id는 선택 사항(기간이 불명확하면 연도 필터 결과에서 제외). missing_cast는 연극/뮤지컬의 회차·단체에 연결된 배우 명부가 없는 항목을 제작·단체별로 묶는다(v3). reverse_lead는 통합 장부의 미등록/open 및 unreviewed만 보여 준다. profile_work는 기존 약력 작품 중 역추적 장부에 후보/매칭이 없는 작품만 표시한다. 이미 등록된 lead의 잔여 조사 사항까지 자동 추적하는 기능은 아직 없다. 이들은 조사 우선순위 후보이지 기록 부재나 공연 미개최의 확정이 아니다. 출력 제한/offset은 연결 후보와 같다.
+GitHub 요청에서도 {"op":"findResearchTasks",...} 사용 가능. from_year/to_year 및 ensemble_id는 선택 사항(기간이 불명확하면 연도 필터 결과에서 제외). missing_cast는 연극/뮤지컬의 회차·단체에 연결된 배우 명부가 없는 항목을 제작·단체별로 묶는다(v3). reverse_lead는 통합 장부의 open 및 unreviewed만 보여 준다. registered/human/discarded는 include_deferred:true에서도 제외된다. 이는 조회 결과의 토큰 절감이며 원본 역추적 파일의 기계적 로딩을 제거하는 변경은 아니다. profile_work는 기존 약력 작품 중 역추적 장부에 후보/매칭이 없는 작품만 표시한다. 이미 등록된 lead의 잔여 조사 사항까지 자동 추적하는 기능은 아직 없다. 이들은 조사 우선순위 후보이지 기록 부재나 공연 미개최의 확정이 아니다. 출력 제한/offset은 연결 후보와 같다.
 
 ### 검증 및 평가
 
