@@ -1430,6 +1430,24 @@
       "name": "2026 서빛마루 질투 제작 출연진",
       "type": "project_cast",
       "note": "제작 단위 임시 명부, 고정 극단 소속 미확인."
+    },
+    {
+      "id": "theatre-artcompany-one",
+      "name": "극단 아트컴퍼니원",
+      "type": "theatre",
+      "profile": {
+        "region": "광주",
+        "source": "https://gjart.gwangju.go.kr/ko/cmd.do?bnum=2161&boper=view&opencode=p0101"
+      }
+    },
+    {
+      "id": "theatre-yerak",
+      "name": "예락",
+      "type": "theatre",
+      "profile": {
+        "region": "광주",
+        "source": "https://acting.kr/home/performance/PF273700"
+      }
     }
   ],
   "concerts": {
@@ -5831,6 +5849,34 @@
       "author": null,
       "composer": null,
       "genre": "theatre"
+    },
+    {
+      "id": "2014-kkakji-mangdae-work",
+      "title": "망대",
+      "author": null,
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "2018-artcompanyone-hide-seek-work",
+      "title": "숨바꼭질",
+      "author": null,
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "2025-kkakji-nora-work",
+      "title": "노라의 뽄(本)",
+      "author": "박강의",
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "2025-yerak-gangsimjang-work",
+      "title": "천방지축 강심장",
+      "author": null,
+      "composer": null,
+      "genre": "theatre"
     }
   ],
   "roster_ids": [
@@ -6038,7 +6084,12 @@
     "2003-gjfest-csv-mongyeon-cast",
     "2011-drama-studio-old-love-cast",
     "2026-seobitmaru-jealousy-cast",
-    "2026-kkakji-three-friends-cast"
+    "2026-kkakji-three-friends-cast",
+    "2014-kkakji-mangdae-cast",
+    "2018-artcompanyone-hide-seek-cast",
+    "2025-kkakji-nora-cast",
+    "2025-yerak-gangsimjang-cast",
+    "2026-yerak-gangsimjang-cast"
   ],
   "persons": [],
   "production_credit_ids": [
@@ -6242,7 +6293,9 @@
     "2004-cnu-drama-sisters",
     "1994-cl-god-leave",
     "1992-drama-studio-equus",
-    "1994-jindallaepine-taebaek"
+    "1994-jindallaepine-taebaek",
+    "2014-kkakji-mangdae",
+    "2025-kkakji-nora"
   ],
   "career_events": [
     {
