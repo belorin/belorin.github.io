@@ -1,0 +1,227 @@
+[
+  {
+    "op": "registerPerformance",
+    "value": {
+      "id": "2012-national-arirang",
+      "title": "아리랑",
+      "source": {
+        "url": "https://www.hsnews.co.kr/news/68679224-4352-451e-84c6-71d764687e63",
+        "type": "news",
+        "accessed_on": "2026-12-01"
+      },
+      "works": [
+        {
+          "id": "2012-national-arirang-work",
+          "title": "아리랑",
+          "author": null,
+          "composer": null,
+          "genre": "theatre"
+        }
+      ],
+      "ensembles": [
+        {
+          "id": "theatre-hongseong-stage",
+          "name": "극단 홍성무대",
+          "type": "theatre",
+          "profile": {
+            "region": "충남",
+            "source": "https://www.hsnews.co.kr/news/68679224-4352-451e-84c6-71d764687e63"
+          }
+        }
+      ],
+      "shared": {
+        "genre": "theatre",
+        "ensemble_ids": [
+          "theatre-hongseong-stage"
+        ],
+        "work_ids": [
+          "2012-national-arirang-work"
+        ],
+        "venue": "광주문화예술회관 소극장",
+        "venue_ids": [
+          "gwangju-arts-center-small"
+        ],
+        "series_number": "제30회 전국연극제",
+        "performance_status": "historical_schedule_unverified",
+        "documentation_note": "홍성신문 예고에서 6/10 두 회차 확인. 공연장 CSV 0기준 행 5674의 날짜 06-01은 대회 기간 밖이므로 해당 날짜 대신 당시 기사 채택, 장소 소극장 원문 사용. 실제 출연 명부 미확인."
+      },
+      "sessions": [
+        {
+          "date": "2012-06-10",
+          "time": "16:00"
+        },
+        {
+          "date": "2012-06-10",
+          "time": "19:30"
+        }
+      ]
+    }
+  },
+  {
+    "op": "registerPerformance",
+    "value": {
+      "id": "2012-national-hollyhock",
+      "title": "과꽃",
+      "source": {
+        "url": "https://arch.cccf.or.kr/?c=exhibit%2Fthhistory%2Fthcompany%2Fthcom01&data=06&r=home",
+        "type": "official_history",
+        "accessed_on": "2026-12-01"
+      },
+      "works": [
+        {
+          "id": "2012-national-hollyhock-work",
+          "title": "과꽃",
+          "author": "김민정",
+          "composer": null,
+          "genre": "theatre"
+        }
+      ],
+      "ensembles": [
+        {
+          "id": "theatre-domo-gangwon",
+          "name": "문화프로덕션 도모",
+          "type": "theatre",
+          "profile": {
+            "region": "강원",
+            "source": "https://arch.cccf.or.kr/?c=exhibit%2Fthhistory%2Fthcompany%2Fthcom01&data=06&r=home"
+          }
+        }
+      ],
+      "shared": {
+        "genre": "theatre",
+        "ensemble_ids": [
+          "theatre-domo-gangwon"
+        ],
+        "work_ids": [
+          "2012-national-hollyhock-work"
+        ],
+        "venue": "광주문화예술회관 소극장",
+        "venue_ids": [
+          "gwangju-arts-center-small"
+        ],
+        "series_number": "제30회 전국연극제",
+        "performance_status": "historical_schedule_unverified",
+        "documentation_note": "춘천문화재단 극단 연보의 2012-06-20 및 공연장 CSV 0기준 5684행 소극장 대조. CSV 06-02는 대회 기간 밖. 회차별 시간 및 전체 배우 명부 미확인."
+      },
+      "sessions": [
+        {
+          "date": "2012-06-20",
+          "session_count_unknown": true
+        }
+      ],
+      "credits": {
+        "transcription_review": "source_reviewed",
+        "source": {
+          "label": "춘천문화재단 극단 연보",
+          "url": "https://arch.cccf.or.kr/?c=exhibit%2Fthhistory%2Fthcompany%2Fthcom01&data=06&r=home",
+          "page": null
+        },
+        "credits": [
+          {
+            "id": "2012-national-hollyhock-credit-1",
+            "name": "김민정",
+            "role": "작",
+            "scope": "production",
+            "entity_type": "person",
+            "person_id": null
+          },
+          {
+            "id": "2012-national-hollyhock-credit-2",
+            "name": "황운기",
+            "role": "연출",
+            "scope": "production",
+            "entity_type": "person",
+            "person_id": null
+          }
+        ]
+      }
+    }
+  },
+  {
+    "op": "appendNote",
+    "target": "concert",
+    "id": "2012-national-arirang-1",
+    "text": "홍성신문 후속 기사에서 전국연극제 충남대표 은상 및 재공연 제목 아리랑 이야기 확인. 재공연과 구별.",
+    "source": {
+      "url": "https://www.hsnews.co.kr/news/44d46cc0-1012-4bd1-be7c-a4070cd6a5c0",
+      "type": "news",
+      "accessed_on": "2026-12-01"
+    }
+  },
+  {
+    "op": "appendNote",
+    "target": "concert",
+    "id": "2012-national-hollyhock-1",
+    "text": "도모 공식 배우 원소연 약력에서 2012 과꽃 공주 역 확인. 연도·작품 일치하나 개별 광주 회차 직접 명부 미확인, 출연 후보로 유지.",
+    "source": {
+      "url": "https://www.artdomo.co.kr/theatre/?bmode=view&idx=154126805&q=YToxOntzOjEyOiJrZXl3b3JkX3R5cGUiO3M6MzoiYWxsIjt9&t=board",
+      "type": "official_profile",
+      "accessed_on": "2026-12-01"
+    }
+  },
+  {
+    "op": "registerPerformance",
+    "value": {
+      "id": "2005-jeong-yulseong-festival",
+      "title": "제1회 광주 정율성 국제음악제",
+      "source": {
+        "url": "https://www.data.go.kr/data/15097637/fileData.do",
+        "type": "public_csv",
+        "accessed_on": "2026-12-01"
+      },
+      "shared": {
+        "genre": "music",
+        "ensemble_ids": [
+          "gso",
+          "gwangju-city-youth-choir"
+        ],
+        "work_ids": [],
+        "venue": "광주문화예술회관 대극장",
+        "venue_ids": [
+          "gwangju-arts-center-grand"
+        ],
+        "performance_status": "historical_schedule_unverified",
+        "session_count_unknown": true,
+        "documentation_note": "편람 연번 61896 및 공연장 CSV 0기준 3726행 일치: 2005-11-11~12 행사 전체의 기간 앵커. 두 지역 단체는 행사 전체 참여 예정 명단에 포함된 것이며 11/11 양 단체 동시 공연으로 확정하지 않음. 서울심포니·국립합창단·중국 예술단 및 성악·피아노 협연 등 개별일 미확인. 연합뉴스 예고 11/11 광주소년합창단 동요, 12일 국립합창단·중국교향악단합창단 예정."
+      },
+      "sessions": [
+        {
+          "date": "2005-11-11"
+        }
+      ]
+    }
+  },
+  {
+    "op": "appendNote",
+    "target": "concert",
+    "id": "2005-jeong-yulseong-festival-1",
+    "text": "2005-08-06 서울신문 예고: 광주시립교향악단, 서울심포니오케스트라, 국립합창단, 박선영, 김명지, 임미정 참여 예정. 개인별·단체별 실제 회차 확정하지 않음.",
+    "source": {
+      "url": "https://go.seoul.co.kr/news/newsView.php?id=20050806008014",
+      "type": "news",
+      "accessed_on": "2026-12-01"
+    }
+  },
+  {
+    "op": "appendNote",
+    "target": "concert",
+    "id": "2005-jeong-yulseong-festival-1",
+    "text": "2005-11-06 연합뉴스 예고: 11일 광주소년합창단의 동요, 12일 국립합창단 및 중국교향악단합창단 예정. 편람의 광주시립소년소녀합창단 표기와 단체명 차이 보존.",
+    "source": {
+      "url": "https://news.nate.com/view/20051106n29510?mid=n0000",
+      "type": "news",
+      "accessed_on": "2026-12-01"
+    }
+  },
+  {
+    "op": "appendNote",
+    "target": "concert",
+    "id": "yb-theatre-7983-1",
+    "text": "1999년 당시 문화예술 7월호 전국연극제 리뷰에서 광주 드라마스튜디오 자전거, 오태석 작·강남진 연출 및 실제 무대 상연 확인. 편람 연번 7983의 6/14와 대조; 지역 3/9 박용남 연출과 구별.",
+    "source": {
+      "url": "https://www.arko.or.kr/zine/artspaper99_07/44.htm",
+      "type": "article",
+      "accessed_on": "2026-12-01"
+    }
+  }
+]
