@@ -1,0 +1,50 @@
+{
+  "ticket_id": "04",
+  "status": "not_found",
+  "findings": [
+    {
+      "year": 1998,
+      "title": "취선록",
+      "ensemble": "진달래피네",
+      "actors": [
+        {
+          "name": "고난영",
+          "role": null,
+          "evidence": "전국연극제 연기상"
+        }
+      ],
+      "source_url": "https://www.hankyung.com/article/1998111301981",
+      "source_title": "[단신] 극단 진달래피네, 제16회 전국연극제 대상 수상",
+      "source_date": "1998-11-13",
+      "uncertainty": "인접 연도 단서, 기존 등록 여부 미확인. 배역 미상."
+    },
+    {
+      "year": 1994,
+      "title": "단독강화",
+      "ensemble": "진달래 피네",
+      "period": "2월 12~13일, 21~27일",
+      "venue": "문예장터",
+      "actors": [
+        {
+          "name": "윤상호",
+          "role": null
+        },
+        {
+          "name": "이병곤",
+          "role": null
+        }
+      ],
+      "source_url": "https://www.arko.or.kr/zine/artspaper94_03/19940319.htm",
+      "source_title": "지역문화 / 광주",
+      "source_date": "1994-03",
+      "uncertainty": "인접 과거 연도 단서. 기사에서 두 배우의 연기 확인, 전체 명부 아님."
+    }
+  ],
+  "queries": [
+    "2002 광주 극단 연극 출연 배우 2002년 진달래피네 시민",
+    "2002 광주 연극 극단 출연진 배우 공연 2002 토박이 신명",
+    "\"2002\" \"광주\" \"극단\" 연극 before:2004-01-01 after:2001-12-31"
+  ],
+  "uncertainty": "2002년 직접 명부 미확보. 검색 결과는 주로 후대 기사. 이용 제한 표시 자료 제외. 동일인 및 기존 등록 여부 미검증.",
+  "failure_reason": "목표 연도에 해당하는 배우 명시 자료를 검색 결과에서 확인하지 못함."
+}
