@@ -14,7 +14,6 @@
 
 | 자료 | 요청할 부분 |
 |---|---|
-| [장성군 2024 백양사 포스터 PDF](https://business.jangseong.go.kr/file/wsboard/data/www_notice/1714718330.pdf/2024_%EB%B0%B1%EC%96%91%EC%82%AC_%EB%AA%A8%EB%91%90%EC%9D%98%EC%9E%90%EB%A6%AC%EC%8C%8D%EA%B3%84%EB%A3%A8_%ED%8F%AC%EC%8A%A4%ED%84%B0.pdf?idx=73798) | 5/15 음악극 14:30 및 명부. 이전 스크린샷 시간초과. (2024-baegyangsa-poster-access) |
 | [광주예술의전당 2019년 3월 공연목록](https://gjart.gwangju.go.kr/ko/cmd.do?YYYYMM=2019-03&opencode=p0101) | 2페이지의 연극제 제목·단체·일자. 3/6·8·10 제외. (2019-festival-month-list-access) |
 | [군산시 시정백서 다운로드](https://tour.gunsan.go.kr/_cms/board/fileDownload/317/279804/130540) | 2014 전국연극제 광주 대표작 발톱을 깎아도 사진 설명·일자. 6/23(수) 표기 상충. (2014-national-nails-yearbook-access) |
 | [한국연극협회 수상표](https://ktheater.bravod.co.kr/sub5_3.html?page_num=5) | 1990~92·1995~97 광주 명의 미확보 수상 정보만. 1987~89 이미 확인, 1993·94 일부 확보. (1987-97-award-table-access) |
