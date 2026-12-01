@@ -314,3 +314,12 @@ batch 응답에 metrics 추가: revision(GITHUB_SHA 또는 null), kind, input_ac
 하나의 batch에서 파생 공연/명부 문맥을 재사용한다. 쓰기 액션 전 무효화하며, 동일인 승인 시 현재 후보 재검증은 유지한다. metrics.context_builds/context_hits로 확인 가능. 동일 이름 후보는 요청 범위에 한쪽 이상 포함된 쌍만 열거하고, 공통 명부 이름은 제작 쌍별 재사용한다. 기존 후보의 등급·해시·정렬 정책은 변경하지 않는다.
 
 getResearchContext의 선택 옵션 sections는 recent_productions, frequent_actor_names, season_snapshots, tasks 중 필요한 항목만 지정한다(기본 모두, []는 단체/집계/주의사항만). tasks를 제외하면 역추적 과제 집계도 수행하지 않는다. 네 읽기 액션에 선택적으로 response_budget_bytes(256–1048576)를 설정할 수 있다. 각 액션 결과 JSON의 실제 UTF-8 바이트 기준이며, 전체 배치/로그/모델 토큰 예산이 아니다. 예산을 넘으면 오류와 실제 바이트를 반환하고 limit/sections를 조정하여 재조회한다. 근거 및 리뷰 페이지를 임의 절단하거나 승인 범위를 변경하지 않는다. 기존 limit/offset, detail:true, 리뷰 토큰 호환 유지. 기본값 강제 변경 및 snapshot 결합 cursor는 실제 사용 관측 이후 검토한다.
+
+
+### 최적화 v4 P2 — 조사 목표 연속성
+
+findResearchTasks는 기존 task_key(해당 범위의 해시)를 유지하면서 goal_key(제작·단체, 역추적 통합 후보 ID, 약력 레코드 기반)를 추가한다. 동일한 제작/단체라도 미확보 회차가 줄면 task_key는 바뀌고 goal_key는 유지된다. 역추적 통합 후보 자체가 재편성되면 별도 목표가 될 수 있다. recordResearchOutcome에는 조회 결과의 goal_key를 task_key와 함께 전달한다(기존 기록 호환을 위해 선택 필드). 형식과 kind 일치는 검증하지만 원본 조회 결과를 정확히 복사하는 책임은 호출자에게 있다.
+
+정확히 같은 task_key만 기존 보류/재개 규칙을 적용한다. 동일 목표의 다른 범위에서 수행한 가장 최근 시도는 related_attempt 및 관련 범위 수로 제공한다. 이전 검색어/결과를 활용하되 실제 범위 중첩이 확인된 것으로 간주하지 않으며 자동 보류하지 않는다. 조회 시 last_attempt/related_attempt에서 이전 검색어를 확인하고 같은 검색을 반복할 이유가 있는지 판단한다. 기록이 없는 상태에서는 추정 검색 결과를 만들지 않는다.
+
+조사 세션은 실제로 시도한 findResearchTasks의 task_key 및 goal_key를 결과 기록에 함께 보존하고, 확인한 검색어와 발견/미확보/장애/사용자 요청을 기록한다. 새로운 사실은 별도 정본 등록으로 반영한다. 시도 장부의 성과 기록이 쌓이기 전에는 경험적 성공률이나 토큰 대비 수익률을 추정하지 않는다.
