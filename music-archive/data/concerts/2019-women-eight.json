@@ -1,0 +1,41 @@
+{
+  "id": "2019-women-eight",
+  "kind": "production",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000232"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "2019-06-21 보도에서 6/22까지 진행한다고 명시. 확인된 종료일 앵커, 시작일·개별 시간·공연장 미확인."
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "id": "2019-women-eight-1",
+      "date": "2019-06-22",
+      "title": "여덟명의 여자들",
+      "genre": "theatre",
+      "production_id": "2019-women-eight",
+      "session_number": 1,
+      "ensemble_ids": [
+        "gwangju-women-theatre-union"
+      ],
+      "work_ids": [
+        "2019-women-eight-work"
+      ],
+      "venue": "미확인",
+      "venue_ids": [],
+      "conductor": null,
+      "soloists": null,
+      "performance_status": "historical_schedule_unverified",
+      "citation_id": "cite-001"
+    }
+  ]
+}

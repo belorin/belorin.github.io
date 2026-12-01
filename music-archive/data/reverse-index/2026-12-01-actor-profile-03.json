@@ -1,0 +1,123 @@
+{
+  "id": "2026-12-01-actor-profile-03",
+  "source_roster_ids": [
+    "2026-free-last-train-cast",
+    "2025-03-flower-cast"
+  ],
+  "excluded_roster_ids": [],
+  "productions": [
+    {
+      "production_id": "2006-gjfest-canflower",
+      "title": "깡통꽃",
+      "schedule_source": "https://news.nate.com/view/20060326n00201",
+      "cast_source": "https://www.arko.or.kr/board/view/4057?bid=&cid=13061&sf_icon_category=",
+      "roster_id": "2006-gjfest-canflower-cast",
+      "links": [
+        {
+          "record_id": "2026-free-last-train-cast-006",
+          "title": "깡통꽃",
+          "name": "윤희철",
+          "status": "matching_cast",
+          "source_url": "https://www.arko.or.kr/board/view/4057?bid=&cid=13061&sf_icon_category=",
+          "target_record_id": "2006-gjfest-canflower-cast-001"
+        },
+        {
+          "record_id": "2025-03-flower-cast-001",
+          "title": "깡통꽃",
+          "name": "강원미",
+          "status": "candidate",
+          "source_url": "https://www4.chosun.ac.kr/profl/entertainment/73/1962/artclView.do"
+        }
+      ],
+      "note": "강원미 약력 광주연극제 슬기 역, 연도 미기재. 지역 2006 제작 후보."
+    },
+    {
+      "production_id": "2008-gjfest-csv-happy-family",
+      "title": "행복한 가족",
+      "schedule_source": "https://www.data.go.kr/data/3036271/fileData.do",
+      "cast_source": null,
+      "roster_id": null,
+      "links": [
+        {
+          "record_id": "2026-free-last-train-cast-006",
+          "title": "행복한 가족",
+          "name": "윤희철",
+          "status": "candidate",
+          "source_url": "https://www.kns.tv/news/articleView.html?idxno=37344"
+        }
+      ],
+      "note": "인터뷰에서 광주연극제 연기상 명시. 정확한 수상 연도·단체는 미확인."
+    },
+    {
+      "production_id": "2010-gjfest-csv-sapyeong",
+      "title": "사평역",
+      "schedule_source": "https://www.data.go.kr/data/3036271/fileData.do",
+      "cast_source": null,
+      "roster_id": null,
+      "links": [
+        {
+          "record_id": "2026-free-last-train-cast-006",
+          "title": "사평역",
+          "name": "윤희철",
+          "status": "candidate",
+          "source_url": "https://www.kns.tv/news/articleView.html?idxno=37344"
+        }
+      ],
+      "note": "2011 이전 출연 경력. 2010 지역 제작인지 확인 필요."
+    },
+    {
+      "production_id": "1994-gjfest-csv-han",
+      "title": "한씨연대기",
+      "schedule_source": "https://www.data.go.kr/data/3036271/fileData.do",
+      "cast_source": null,
+      "roster_id": null,
+      "links": [
+        {
+          "record_id": "2026-free-last-train-cast-006",
+          "title": "한씨연대기",
+          "name": "윤희철",
+          "status": "candidate",
+          "source_url": "https://www.kns.tv/news/articleView.html?idxno=37344"
+        }
+      ],
+      "note": "1990년대 약력 및 지역 일정 대응, 다른 제작 가능."
+    },
+    {
+      "production_id": "2021-gjfest-witch",
+      "title": "마녀",
+      "schedule_source": "https://www4.chosun.ac.kr/profl/entertainment/73/1962/artclView.do",
+      "cast_source": "https://www4.chosun.ac.kr/profl/entertainment/73/1962/artclView.do",
+      "roster_id": "2021-gjfest-witch-cast",
+      "links": [
+        {
+          "record_id": "2025-03-flower-cast-001",
+          "title": "마녀",
+          "name": "강원미",
+          "status": "matching_cast",
+          "source_url": "https://www4.chosun.ac.kr/profl/entertainment/73/1962/artclView.do",
+          "target_record_id": "2021-gjfest-witch-cast-001"
+        }
+      ],
+      "note": "제35회와 배역 일치."
+    },
+    {
+      "production_id": "2013-08-jeonwoochi",
+      "title": "전우치",
+      "schedule_source": "https://www4.chosun.ac.kr/profl/entertainment/73/1962/artclView.do",
+      "cast_source": "https://www4.chosun.ac.kr/profl/entertainment/73/1962/artclView.do",
+      "roster_id": "2013-08-jeonwoochi-cast",
+      "links": [
+        {
+          "record_id": "2025-03-flower-cast-001",
+          "title": "전우치",
+          "name": "강원미",
+          "status": "matching_cast",
+          "source_url": "https://www4.chosun.ac.kr/profl/entertainment/73/1962/artclView.do",
+          "target_record_id": "2013-08-jeonwoochi-cast-002"
+        }
+      ],
+      "note": "시립극단 및 구미호 배역 일치."
+    }
+  ],
+  "unresolved_leads": []
+}
