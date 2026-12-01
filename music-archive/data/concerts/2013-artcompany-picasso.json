@@ -1,0 +1,153 @@
+{
+  "id": "2013-artcompany-picasso",
+  "kind": "production",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000321"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "광주문화재단 공식 게시물의 검색 색인에서 6/21~23 광산문화예술회관 4회 시간표 확인(원문 열기 502). 선욱현 작: 상명대 공식 공연연보 및 작가 공개 약력 교차. 6/26 추가 일정은 6/10 보도. 직접 출연 명부 없음."
+        }
+      }
+    },
+    {
+      "id": "cite-002",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000322"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "6/26 유스퀘어 동산아트홀 축제 편성. 6/21~23 광산문화예술회관 제작과 동일 작품·단체의 연속 공연 예고. 개별 실제 출연 미확인."
+        }
+      }
+    },
+    {
+      "id": "cite-003",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000321"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "광주문화재단 공식 게시물의 검색 색인에서 6/21~23 광산문화예술회관 4회 시간표 확인(원문 열기 502). 선욱현 작: 상명대 공식 공연연보 및 작가 공개 약력 교차. 6/26 추가 일정은 6/10 보도. 직접 출연 명부 없음.\n\n극작 선욱현은 상명대 공식 공연연보의 동명 희곡 작가 표기에서 확인. 광주 제작 각색 여부 미확인. [src-000326]"
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "title": "피카소 돈년 두보",
+      "genre": "theatre",
+      "ensemble_ids": [
+        "theatre-artcompany-one"
+      ],
+      "work_ids": [
+        "2013-artcompany-picasso-work"
+      ],
+      "venue": "광산문화예술회관",
+      "venue_ids": [
+        "gwangsan-culture"
+      ],
+      "performance_status": "historical_schedule_unverified",
+      "date": "2013-06-21",
+      "time": "19:30",
+      "id": "2013-artcompany-picasso-1",
+      "production_id": "2013-artcompany-picasso",
+      "session_number": 1,
+      "citation_id": "cite-003"
+    },
+    {
+      "title": "피카소 돈년 두보",
+      "genre": "theatre",
+      "ensemble_ids": [
+        "theatre-artcompany-one"
+      ],
+      "work_ids": [
+        "2013-artcompany-picasso-work"
+      ],
+      "venue": "광산문화예술회관",
+      "venue_ids": [
+        "gwangsan-culture"
+      ],
+      "performance_status": "historical_schedule_unverified",
+      "date": "2013-06-22",
+      "time": "16:00",
+      "id": "2013-artcompany-picasso-2",
+      "production_id": "2013-artcompany-picasso",
+      "session_number": 2,
+      "citation_id": "cite-001"
+    },
+    {
+      "title": "피카소 돈년 두보",
+      "genre": "theatre",
+      "ensemble_ids": [
+        "theatre-artcompany-one"
+      ],
+      "work_ids": [
+        "2013-artcompany-picasso-work"
+      ],
+      "venue": "광산문화예술회관",
+      "venue_ids": [
+        "gwangsan-culture"
+      ],
+      "performance_status": "historical_schedule_unverified",
+      "date": "2013-06-22",
+      "time": "19:30",
+      "id": "2013-artcompany-picasso-3",
+      "production_id": "2013-artcompany-picasso",
+      "session_number": 3,
+      "citation_id": "cite-001"
+    },
+    {
+      "title": "피카소 돈년 두보",
+      "genre": "theatre",
+      "ensemble_ids": [
+        "theatre-artcompany-one"
+      ],
+      "work_ids": [
+        "2013-artcompany-picasso-work"
+      ],
+      "venue": "광산문화예술회관",
+      "venue_ids": [
+        "gwangsan-culture"
+      ],
+      "performance_status": "historical_schedule_unverified",
+      "date": "2013-06-23",
+      "time": "17:00",
+      "id": "2013-artcompany-picasso-4",
+      "production_id": "2013-artcompany-picasso",
+      "session_number": 4,
+      "citation_id": "cite-001"
+    },
+    {
+      "title": "피카소 돈년 두보",
+      "genre": "theatre",
+      "ensemble_ids": [
+        "theatre-artcompany-one"
+      ],
+      "work_ids": [
+        "2013-artcompany-picasso-work"
+      ],
+      "venue": "유·스퀘어 문화관 동산아트홀",
+      "venue_ids": [
+        "usquare-dongsan"
+      ],
+      "performance_status": "historical_schedule_unverified",
+      "date": "2013-06-26",
+      "time": "19:30",
+      "series_number": "2013 광주 14색 페스티벌",
+      "id": "2013-artcompany-picasso-5",
+      "production_id": "2013-artcompany-picasso",
+      "session_number": 5,
+      "citation_id": "cite-002"
+    }
+  ]
+}
