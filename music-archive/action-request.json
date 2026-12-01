@@ -1,0 +1,111 @@
+[
+  {
+    "op": "addProductionCredits",
+    "value": {
+      "id": "2022-smallfest-late-happiness",
+      "title": "늦은 행복",
+      "source": {
+        "url": "https://cess.dsu.ac.kr/music/index.php?idx=599&mode=view&pCode=MN2000034&pg=5",
+        "label": "동신대 교수 공연 2022-11-08 게시물",
+        "page": null,
+        "wiki": null,
+        "accessed_on": "2026-12-01"
+      },
+      "transcription_review": "source_reviewed",
+      "credits": [
+        {
+          "id": "2022-smallfest-late-happiness-credit-001",
+          "name": "김민호",
+          "role": "연출",
+          "scope": "production",
+          "entity_type": "person",
+          "person_id": null
+        }
+      ]
+    }
+  },
+  {
+    "op": "appendNote",
+    "target": "concert",
+    "id": "2022-smallfest-late-happiness-1",
+    "text": "동신대 2022-11-08 공식 사후 게시물에서 11/4~5 예술극장 통 극단 시민 김민호 연출 확인. 공연 영상 링크 https://www.youtube.com/watch?v=p9exl9l3SkM (영상 자체 열람 실패, 개별 출연 및 회차 확인 유보).",
+    "source": {
+      "url": "https://cess.dsu.ac.kr/music/index.php?idx=599&mode=view&pCode=MN2000034&pg=5",
+      "type": "official_university_report",
+      "accessed_on": "2026-12-01"
+    }
+  },
+  {
+    "op": "appendNote",
+    "target": "concert",
+    "id": "2021-smallfest-hello-honey-1",
+    "text": "호남대 최민 교수 공식 약력의 2021 《안녕, 여보》 각색·연출·남자 역 기재. 연도·작품 일치하나 축제 제작 직접 명부가 아니므로 출연 후보로 유지.",
+    "source": {
+      "url": "https://tf.honam.ac.kr/DepartmentProfessor/3704",
+      "type": "official_professional_profile",
+      "accessed_on": "2026-12-01"
+    }
+  },
+  {
+    "op": "appendNote",
+    "target": "concert",
+    "id": "2024-smallfest-error-1",
+    "text": "동신대 2024-10-08 참가작 소개와 10/16 사후 공연 사진 게시물 확인. 제작 단위 개최 근거 보강, 개별 회차 및 명부 확인 유보.",
+    "source": {
+      "url": "https://music.dsu.ac.kr/music/index.php?idx=773&mode=view&pCode=MN2000032&pg=5",
+      "type": "official_university_report",
+      "accessed_on": "2026-12-01"
+    }
+  },
+  {
+    "op": "appendNote",
+    "target": "concert",
+    "id": "2024-smallfest-error-2",
+    "text": "동신대 공식 참가작 소개 및 사후 사진. 개별 회차 출연자 미확인.",
+    "source": {
+      "url": "https://music.dsu.ac.kr/music/index.php?idx=758&mode=view&pCode=MN2000032&pg=5",
+      "type": "official_university_notice",
+      "accessed_on": "2026-12-01"
+    }
+  },
+  {
+    "op": "appendNote",
+    "target": "concert",
+    "id": "2021-smallfest-last-20min-1",
+    "text": "2021-10-20 뉴시스 기사에서 10/31~11/2 예술극장 통의 극단 청춘 2인극 열전 첫 작품임을 확인. 이후 11/25~27 가정식 백반 맛있게 먹는 법, 12/2~4 늙은 부부 이야기, 12/9~11 32일의 식탁은 별개 편성으로 축제 소속 추정 금지.",
+    "source": {
+      "url": "https://mobile.newsis.com/view/NISX20211020_0001620290",
+      "type": "news",
+      "accessed_on": "2026-12-01"
+    }
+  },
+  {
+    "op": "appendNote",
+    "target": "concert",
+    "id": "2015-smallfest-dragon-1",
+    "text": "2016-01-27 매일신문 회고가 2015년 10월 제18회 광주소극장축제에서 대구 극단 고도가 예술극장 통에 초청되어 용을 잡는 사람들을 공연했다고 명시. 청춘·고도 2013년부터 교류, 2014년 11월 제17회에는 청춘 자체 황소, 지붕 위로 올리기(오설균 연출), 2016년 대구 합작은 별개 제작.",
+    "source": {
+      "url": "https://www.imaeil.com/page/view/2016012700365084525",
+      "type": "news",
+      "accessed_on": "2026-12-01"
+    }
+  },
+  {
+    "op": "addReverseBatch",
+    "value": {
+      "id": "2026-12-01-smallfest-revisit-01",
+      "source_roster_ids": [],
+      "excluded_roster_ids": [],
+      "productions": [],
+      "unresolved_leads": [
+        {
+          "title": "황소, 지붕 위로 올리기 — 제17회 광주소극장축제",
+          "ensemble_id": "theatre-cheongchun",
+          "source_url": "https://www.imaeil.com/page/view/2016012700365084525",
+          "note": "2014년 11월 극단 청춘, 김광탁 원작, 오설균 연출의 자체 제작을 2016년 1월 매일신문 기사에서 명시. 정확한 일자·장소·명부 미확인. 2016-cheongchun-godo-ox 공동제작과 분리. 임의 날짜 생성 금지.",
+          "links": []
+        }
+      ]
+    }
+  }
+]
