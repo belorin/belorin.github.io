@@ -1,0 +1,42 @@
+{
+  "id": "2026-kkakji-three-friends",
+  "kind": "production",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000296"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "서구청 주최 무대공감콘서트 #3. 공식 안내에서 극단 깍지 명시."
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "title": "세친구 기동타격대",
+      "genre": "theatre",
+      "ensemble_ids": [
+        "theatre-kkakji"
+      ],
+      "work_ids": [
+        "2026-kkakji-three-friends-work"
+      ],
+      "venue": "서빛마루문화예술회관 공연장",
+      "venue_ids": [
+        "seobitmaru"
+      ],
+      "performance_status": "historical_schedule_unverified",
+      "date": "2026-08-08",
+      "time": "17:00",
+      "id": "2026-kkakji-three-friends-1",
+      "production_id": "2026-kkakji-three-friends",
+      "session_number": 1,
+      "citation_id": "cite-001"
+    }
+  ]
+}
