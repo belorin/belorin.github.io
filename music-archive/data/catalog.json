@@ -1530,6 +1530,21 @@
       "id": "2023-07-baegyangsa-ssanggyeru-project",
       "name": "2023 백양사 쌍계루 음악극 프로젝트 출연진",
       "type": "project_cast"
+    },
+    {
+      "id": "2024-11-suwan-blast-project",
+      "name": "2024 고려인 이주역사문화공연 《폭발》 프로젝트 출연진",
+      "type": "project_cast"
+    },
+    {
+      "id": "2025-10-gjcf-bowl-project",
+      "name": "2025 유아예술공연 《그릇을 만들어주세요》 프로젝트",
+      "type": "project_cast"
+    },
+    {
+      "id": "2025-05-baegyangsa-ssanggyeru-project",
+      "name": "2025 백양사 쌍계루 음악극 프로젝트",
+      "type": "project_cast"
     }
   ],
   "concerts": {
@@ -6085,6 +6100,13 @@
       "author": "최민",
       "composer": "이승규",
       "genre": "theatre"
+    },
+    {
+      "id": "gjcf-bowl-work",
+      "title": "그릇을 만들어주세요",
+      "author": "최민",
+      "composer": null,
+      "genre": "theatre"
     }
   ],
   "roster_ids": [
@@ -6309,7 +6331,8 @@
     "2019-winterfest-father-under-bed-cast",
     "2024-05-baegyangsa-ssanggyeru-cast",
     "2021-07-acc-watchman-cast",
-    "2023-07-baegyangsa-ssanggyeru-cast"
+    "2023-07-baegyangsa-ssanggyeru-cast",
+    "2024-11-suwan-blast-cast"
   ],
   "persons": [],
   "production_credit_ids": [
@@ -6525,7 +6548,9 @@
     "2024-05-baegyangsa-ssanggyeru",
     "2020-gwangju-fest-watchman",
     "2021-07-acc-watchman",
-    "2023-07-baegyangsa-ssanggyeru"
+    "2023-07-baegyangsa-ssanggyeru",
+    "2024-11-suwan-blast",
+    "2025-10-gjcf-bowl"
   ],
   "career_events": [
     {
@@ -8236,6 +8261,27 @@
         {
           "url": "https://business.jangseong.go.kr/file/wsboard/data/www_notice/1714718330.pdf/2024_%EB%B0%B1%EC%96%91%EC%82%AC_%EB%AA%A8%EB%91%90%EC%9D%98%EC%9E%90%EB%A6%AC%EC%8C%8D%EA%B3%84%EB%A3%A8_%ED%8F%AC%EC%8A%A4%ED%84%B0.pdf?idx=73798",
           "label": "2024 백양사 모두의 자리_쌍계루 포스터 (사용자 확보 원본)",
+          "accessed_on": "2026-12-01"
+        }
+      ]
+    },
+    {
+      "id": "suwan-culture-sports-center",
+      "name": "수완문화체육센터",
+      "kind": "facility",
+      "parent_id": null,
+      "address": null,
+      "latitude": null,
+      "longitude": null,
+      "opened_on": null,
+      "closed_on": null,
+      "seat_capacity": null,
+      "aliases": [],
+      "name_history": [],
+      "sources": [
+        {
+          "url": "https://www.honam.ac.kr/UniNews/74/read/24204",
+          "label": "호남대 공연 개최 보도",
           "accessed_on": "2026-12-01"
         }
       ]
