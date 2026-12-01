@@ -542,5 +542,174 @@
         "https://www.acc.go.kr/main/performance.do?PID=0102&action=Read&bnkey=EM_0000004513"
       ]
     }
+  },
+  {
+    "op": "registerPerformance",
+    "value": {
+      "id": "2023-07-baegyangsa-ssanggyeru",
+      "title": "바람이 머무는 곳, 물길이 만나는 곳",
+      "source": {
+        "url": "https://www.jangseong.go.kr/file/wsboard/data/www_notice/1687755286.pdf/%EC%9E%A5%EC%84%B1%EA%B5%B0%2B%EB%B0%B1%EC%96%91%EC%82%AC%2B%EB%AA%A8%EB%91%90%EC%9D%98%EC%9E%90%EB%A6%AC%EC%8C%8D%EA%B3%84%EB%A3%A8%2B%EC%9B%B9%ED%8F%AC%EC%8A%A4%ED%84%B0-%28%EC%82%AC%29%EA%B4%91%EC%A3%BC%EB%AC%B8%ED%99%94%EB%82%98%EB%A3%A8.pdf?idx=68906",
+        "type": "official_poster",
+        "accessed_on": "2026-12-01"
+      },
+      "ensembles": [
+        {
+          "id": "2023-07-baegyangsa-ssanggyeru-project",
+          "name": "2023 백양사 쌍계루 음악극 프로젝트 출연진",
+          "type": "project_cast"
+        }
+      ],
+      "shared": {
+        "genre": "theatre",
+        "ensemble_ids": [
+          "2023-07-baegyangsa-ssanggyeru-project"
+        ],
+        "work_ids": [
+          "2024-05-baegyangsa-ssanggyeru-work"
+        ],
+        "venue": "백양사 쌍계루 일대",
+        "venue_ids": [
+          "jangseong-baegyangsa-ssanggyeru"
+        ],
+        "series_number": "2023 전통산사문화재 활용사업 — 모두의 자리, 쌍계루",
+        "performance_status": "historical_schedule_unverified",
+        "documentation_note": "장성군 공식 포스터 1~2p 사용자 확보 원본 시각 검수. 야외 음악극 15:30~16:10, 행사 15:00~17:30, 대상 일반인 100명. 주최 장성군, 주관 백양사·광주문화나루, 후원 문화재청. 제작단체 및 최민의 배역, 현악 연주자 미표기. 인문학 토크 김병조·무공스님은 공연 명부에서 제외."
+      },
+      "sessions": [
+        {
+          "date": "2023-07-01",
+          "time": "15:30"
+        }
+      ],
+      "rosters": [
+        {
+          "id": "2023-07-baegyangsa-ssanggyeru-cast",
+          "ensemble_id": "2023-07-baegyangsa-ssanggyeru-project",
+          "concert_id": "2023-07-baegyangsa-ssanggyeru-1",
+          "source": {
+            "url": "https://www.jangseong.go.kr/file/wsboard/data/www_notice/1687755286.pdf/%EC%9E%A5%EC%84%B1%EA%B5%B0%2B%EB%B0%B1%EC%96%91%EC%82%AC%2B%EB%AA%A8%EB%91%90%EC%9D%98%EC%9E%90%EB%A6%AC%EC%8C%8D%EA%B3%84%EB%A3%A8%2B%EC%9B%B9%ED%8F%AC%EC%8A%A4%ED%84%B0-%28%EC%82%AC%29%EA%B4%91%EC%A3%BC%EB%AC%B8%ED%99%94%EB%82%98%EB%A3%A8.pdf?idx=68906",
+            "label": "2023 백양사 모두의 자리_쌍계루 웹포스터 (사용자 확보 원본)",
+            "page": 2,
+            "wiki": null,
+            "type": "official_poster",
+            "accessed_on": "2026-12-01"
+          },
+          "transcription_review": "source_reviewed",
+          "entries": [
+            [
+              "이승규",
+              "피아노",
+              "instrumentalist"
+            ],
+            [
+              "권용만",
+              "포은 정몽주 (바리톤)"
+            ],
+            [
+              "김종우",
+              "삼봉 정도전 (바리톤)"
+            ],
+            [
+              "장호영",
+              "보부상 A (테너)"
+            ],
+            [
+              "이승학",
+              "보부상 B"
+            ]
+          ]
+        }
+      ],
+      "credits": {
+        "source": {
+          "url": "https://www.jangseong.go.kr/file/wsboard/data/www_notice/1687755286.pdf/%EC%9E%A5%EC%84%B1%EA%B5%B0%2B%EB%B0%B1%EC%96%91%EC%82%AC%2B%EB%AA%A8%EB%91%90%EC%9D%98%EC%9E%90%EB%A6%AC%EC%8C%8D%EA%B3%84%EB%A3%A8%2B%EC%9B%B9%ED%8F%AC%EC%8A%A4%ED%84%B0-%28%EC%82%AC%29%EA%B4%91%EC%A3%BC%EB%AC%B8%ED%99%94%EB%82%98%EB%A3%A8.pdf?idx=68906",
+          "label": "2023 백양사 모두의 자리_쌍계루 웹포스터 (사용자 확보 원본)",
+          "page": 2,
+          "wiki": null,
+          "type": "official_poster",
+          "accessed_on": "2026-12-01"
+        },
+        "transcription_review": "source_reviewed",
+        "credits": [
+          {
+            "id": "2023-07-baegyangsa-ssanggyeru-credit-1",
+            "name": "최민",
+            "role": "작",
+            "scope": "production",
+            "entity_type": "person",
+            "person_id": null
+          },
+          {
+            "id": "2023-07-baegyangsa-ssanggyeru-credit-2",
+            "name": "최민",
+            "role": "연출",
+            "scope": "production",
+            "entity_type": "person",
+            "person_id": null
+          },
+          {
+            "id": "2023-07-baegyangsa-ssanggyeru-credit-3",
+            "name": "이승규",
+            "role": "작곡",
+            "scope": "production",
+            "entity_type": "person",
+            "person_id": null
+          }
+        ]
+      }
+    }
+  },
+  {
+    "op": "addIdentityLink",
+    "value": {
+      "a": "2023-07-baegyangsa-ssanggyeru-cast-001",
+      "b": "2024-05-baegyangsa-ssanggyeru-cast-002",
+      "status": "likely",
+      "reason": "2023·2024 장성군 공식 포스터의 동일 작품, 동일 성명·직능 및 배역 표기 일치. 별도 연도 제작, 실제 출연은 미확인.",
+      "evidence": [
+        "https://www.jangseong.go.kr/file/wsboard/data/www_notice/1687755286.pdf/%EC%9E%A5%EC%84%B1%EA%B5%B0%2B%EB%B0%B1%EC%96%91%EC%82%AC%2B%EB%AA%A8%EB%91%90%EC%9D%98%EC%9E%90%EB%A6%AC%EC%8C%8D%EA%B3%84%EB%A3%A8%2B%EC%9B%B9%ED%8F%AC%EC%8A%A4%ED%84%B0-%28%EC%82%AC%29%EA%B4%91%EC%A3%BC%EB%AC%B8%ED%99%94%EB%82%98%EB%A3%A8.pdf?idx=68906",
+        "https://business.jangseong.go.kr/file/wsboard/data/www_notice/1714718330.pdf/2024_%EB%B0%B1%EC%96%91%EC%82%AC_%EB%AA%A8%EB%91%90%EC%9D%98%EC%9E%90%EB%A6%AC%EC%8C%8D%EA%B3%84%EB%A3%A8_%ED%8F%AC%EC%8A%A4%ED%84%B0.pdf?idx=73798"
+      ]
+    }
+  },
+  {
+    "op": "addIdentityLink",
+    "value": {
+      "a": "2023-07-baegyangsa-ssanggyeru-cast-002",
+      "b": "2024-05-baegyangsa-ssanggyeru-cast-003",
+      "status": "likely",
+      "reason": "2023·2024 장성군 공식 포스터의 동일 작품, 동일 성명·직능 및 배역 표기 일치. 별도 연도 제작, 실제 출연은 미확인.",
+      "evidence": [
+        "https://www.jangseong.go.kr/file/wsboard/data/www_notice/1687755286.pdf/%EC%9E%A5%EC%84%B1%EA%B5%B0%2B%EB%B0%B1%EC%96%91%EC%82%AC%2B%EB%AA%A8%EB%91%90%EC%9D%98%EC%9E%90%EB%A6%AC%EC%8C%8D%EA%B3%84%EB%A3%A8%2B%EC%9B%B9%ED%8F%AC%EC%8A%A4%ED%84%B0-%28%EC%82%AC%29%EA%B4%91%EC%A3%BC%EB%AC%B8%ED%99%94%EB%82%98%EB%A3%A8.pdf?idx=68906",
+        "https://business.jangseong.go.kr/file/wsboard/data/www_notice/1714718330.pdf/2024_%EB%B0%B1%EC%96%91%EC%82%AC_%EB%AA%A8%EB%91%90%EC%9D%98%EC%9E%90%EB%A6%AC%EC%8C%8D%EA%B3%84%EB%A3%A8_%ED%8F%AC%EC%8A%A4%ED%84%B0.pdf?idx=73798"
+      ]
+    }
+  },
+  {
+    "op": "addIdentityLink",
+    "value": {
+      "a": "2023-07-baegyangsa-ssanggyeru-cast-004",
+      "b": "2024-05-baegyangsa-ssanggyeru-cast-005",
+      "status": "likely",
+      "reason": "2023·2024 장성군 공식 포스터의 동일 작품, 동일 성명·직능 및 배역 표기 일치. 별도 연도 제작, 실제 출연은 미확인.",
+      "evidence": [
+        "https://www.jangseong.go.kr/file/wsboard/data/www_notice/1687755286.pdf/%EC%9E%A5%EC%84%B1%EA%B5%B0%2B%EB%B0%B1%EC%96%91%EC%82%AC%2B%EB%AA%A8%EB%91%90%EC%9D%98%EC%9E%90%EB%A6%AC%EC%8C%8D%EA%B3%84%EB%A3%A8%2B%EC%9B%B9%ED%8F%AC%EC%8A%A4%ED%84%B0-%28%EC%82%AC%29%EA%B4%91%EC%A3%BC%EB%AC%B8%ED%99%94%EB%82%98%EB%A3%A8.pdf?idx=68906",
+        "https://business.jangseong.go.kr/file/wsboard/data/www_notice/1714718330.pdf/2024_%EB%B0%B1%EC%96%91%EC%82%AC_%EB%AA%A8%EB%91%90%EC%9D%98%EC%9E%90%EB%A6%AC%EC%8C%8D%EA%B3%84%EB%A3%A8_%ED%8F%AC%EC%8A%A4%ED%84%B0.pdf?idx=73798"
+      ]
+    }
+  },
+  {
+    "op": "addIdentityLink",
+    "value": {
+      "a": "2023-07-baegyangsa-ssanggyeru-cast-005",
+      "b": "2024-05-baegyangsa-ssanggyeru-cast-006",
+      "status": "likely",
+      "reason": "2023·2024 장성군 공식 포스터의 동일 작품, 동일 성명·직능 및 배역 표기 일치. 별도 연도 제작, 실제 출연은 미확인.",
+      "evidence": [
+        "https://www.jangseong.go.kr/file/wsboard/data/www_notice/1687755286.pdf/%EC%9E%A5%EC%84%B1%EA%B5%B0%2B%EB%B0%B1%EC%96%91%EC%82%AC%2B%EB%AA%A8%EB%91%90%EC%9D%98%EC%9E%90%EB%A6%AC%EC%8C%8D%EA%B3%84%EB%A3%A8%2B%EC%9B%B9%ED%8F%AC%EC%8A%A4%ED%84%B0-%28%EC%82%AC%29%EA%B4%91%EC%A3%BC%EB%AC%B8%ED%99%94%EB%82%98%EB%A3%A8.pdf?idx=68906",
+        "https://business.jangseong.go.kr/file/wsboard/data/www_notice/1714718330.pdf/2024_%EB%B0%B1%EC%96%91%EC%82%AC_%EB%AA%A8%EB%91%90%EC%9D%98%EC%9E%90%EB%A6%AC%EC%8C%8D%EA%B3%84%EB%A3%A8_%ED%8F%AC%EC%8A%A4%ED%84%B0.pdf?idx=73798"
+      ]
+    }
   }
 ]
