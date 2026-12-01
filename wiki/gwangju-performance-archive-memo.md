@@ -33,6 +33,6 @@
 
 - [연결망 연구와 분석 장부](./gwangju-theatre-social-network-analysis.md) · [민간 극단 생태계](./gwangju-small-theatre-ecology.md) · [시립극단 제도사](./gwangju-city-theatre-institutional-history.md) · [역추적 방법](./gwangju-theatre-reverse-archive.md).
 - [정리 전 전체 작업 메모](https://github.com/belorin/belorin.github.io/blob/a52a27a2a01a5f8a6bd7debd61062bdaeb3edbaa/wiki/gwangju-performance-archive-memo.md) — 과거 회차별 조사, 정본으로 옮기지 못한 세부 후보, CSV 원본 행 보류, 클래식 조사, 분석·개발 계획 및 존재·사건·관측 발전 예제. **일상 조사 시작 시 읽지 않는다.** 현재 과제의 구체적인 제목이나 ID로 해당 절을 찾을 때만 열람한다. 과거 수량·미결 상태는 최신 정본과 대조한다.
-- 이용허락 제한 없는 공연장 CSV(src-000210, 공공데이터 3036271)·문예연감 CSV(src-000219, 15097637)는 재검증이 필요한 행만 원본 확보 후 확인. 원본 전체 정본 저장 금지.
+- [원본 자료 목록](../music-archive/raw-sources/README.md): 공연장 CSV(src-000210), 문예연감 편람 CSV(src-000219), 공연행사 CSV. 세 원본은 확보되어 별도 보관. 재검증 시 필요한 행만 프로그램으로 추출하며 원본 전체를 정본이나 모델 컨텍스트에 넣지 않는다.
 
 완료 목록을 이 문서에 다시 쌓지 않는다. 과거 조사 과정은 Git 이력, 사실과 출처는 DB, 질적 해석은 관련 연구 문서가 맡는다.
