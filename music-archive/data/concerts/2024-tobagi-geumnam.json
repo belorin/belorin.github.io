@@ -1,0 +1,48 @@
+{
+  "id": "2024-tobagi-geumnam",
+  "kind": "production",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000250"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "공식 프로그램의 극단 토박이 제작. 광장 세부 공간 ID 없어 시설 수준 연결."
+        },
+        "venue_source": {
+          "kind": "url",
+          "source_id": "src-000250"
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "title": "오! 금남식당",
+      "genre": "theatre",
+      "ensemble_ids": [
+        "theatre-tobagi"
+      ],
+      "work_ids": [
+        "2024-tobagi-geumnam-work"
+      ],
+      "venue": "ACC 5·18민주광장",
+      "venue_ids": [
+        "acc"
+      ],
+      "conductor": null,
+      "soloists": null,
+      "performance_status": "historical_schedule_unverified",
+      "date": "2024-05-18",
+      "time": "17:18",
+      "id": "2024-tobagi-geumnam-1",
+      "production_id": "2024-tobagi-geumnam",
+      "session_number": 1,
+      "citation_id": "cite-001"
+    }
+  ]
+}
