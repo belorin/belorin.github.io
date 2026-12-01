@@ -18,6 +18,23 @@
           "value": "문예연감 CSV 연번 17830. 작·연출 열의 두 이름을 해당 순서로 해석, 실제 개최/출연 미확인. "
         }
       }
+    },
+    {
+      "id": "cite-002",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000219"
+        },
+        "venue_source": {
+          "kind": "url",
+          "source_id": "src-000219"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "문예연감 CSV 연번 17830. 작·연출 열의 두 이름을 해당 순서로 해석, 실제 개최/출연 미확인. \n\n공연행사 CSV 연번 393: 2000-04-11~15 광주연극제(원문 제4회, 기존 회차 번호와 상충), 얼아리 그들의 사회화 외 4작품 명시. 편람의 나머지 4편 개별일과 대조; 그들의 사회화는 편람 일자 00이므로 날짜 확정하지 않음. [src-000331]"
+        }
+      }
     }
   ],
   "concerts": [
@@ -42,7 +59,7 @@
       "soloists": null,
       "series_number": "제14회 광주연극제",
       "performance_status": "historical_schedule_unverified",
-      "citation_id": "cite-001"
+      "citation_id": "cite-002"
     }
   ]
 }

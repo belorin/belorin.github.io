@@ -27,6 +27,19 @@
           "value": "문예연감 공개 CSV 연번 72091의 기존 대조 기록 및 6월 광주 제작 정본 note에 명시된 순회 도시·개별 날짜. 이번 원본 CSV 재확보 실패로 이전 대조 기록에 의거. 공연장 세부·시각·명부 미확인. 광주 6/3~4 및 6/5~6 제작과 별도 일정.\n\n작가 선욱현 공개 약력에서 2006 제3회 고마나루 향토연극축제 공식 참가작 확인. 해당 9/22 공연과 축제 편성의 정확한 대응·장소는 별도 확인 필요. [src-000330]"
         }
       }
+    },
+    {
+      "id": "cite-003",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000219"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "문예연감 공개 CSV 연번 72091의 기존 대조 기록 및 6월 광주 제작 정본 note에 명시된 순회 도시·개별 날짜. 이번 원본 CSV 재확보 실패로 이전 대조 기록에 의거. 공연장 세부·시각·명부 미확인. 광주 6/3~4 및 6/5~6 제작과 별도 일정.\n\n작가 선욱현 공개 약력에서 2006 제3회 고마나루 향토연극축제 공식 참가작 확인. 해당 9/22 공연과 축제 편성의 정확한 대응·장소는 별도 확인 필요. [src-000330]\n\n사용자 재제공 편람 원본 연번 72091 장소 괄호 직접 확인: 공주쌍수정 야외 무대. 작 열 선욱현, 최영화(작·연출 순서 해석). [src-000219]"
+        }
+      }
     }
   ],
   "concerts": [
@@ -39,7 +52,7 @@
       "work_ids": [
         "yb-theatre-72091-work"
       ],
-      "venue": "공주(세부 공연장 미확인)",
+      "venue": "공주쌍수정 야외 무대",
       "venue_ids": [],
       "performance_status": "historical_schedule_unverified",
       "session_count_unknown": true,
@@ -47,7 +60,7 @@
       "id": "yb-theatre-72091-gongju-1",
       "production_id": "yb-theatre-72091-gongju",
       "session_number": 1,
-      "citation_id": "cite-002"
+      "citation_id": "cite-003"
     }
   ]
 }

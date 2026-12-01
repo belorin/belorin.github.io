@@ -18,6 +18,23 @@
           "value": "공공데이터 CSV 0기준 행 2807 (헤더 제외), 날짜·공연명·주최·비고에서 가공. 시각·하루 실제 회차 수 미확인, 일정 앵커. CSV 단체 진달레피네 표기 정규화. 2003 대표작 단서와 일치."
         }
       }
+    },
+    {
+      "id": "cite-002",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000210"
+        },
+        "venue_source": {
+          "kind": "url",
+          "source_id": "src-000210"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "공공데이터 CSV 0기준 행 2807 (헤더 제외), 날짜·공연명·주최·비고에서 가공. 시각·하루 실제 회차 수 미확인, 일정 앵커. CSV 단체 진달레피네 표기 정규화. 2003 대표작 단서와 일치.\n\n공연행사 CSV 연번 878: 공주 2003-06-12~30 제21회 전국연극제 광주 대표 진달래피네 몽연 확인. 지역 3/31 제작과 구분. 본선 날짜 미확인. [src-000331]"
+        }
+      }
     }
   ],
   "concerts": [
@@ -42,7 +59,7 @@
       "soloists": null,
       "series_number": "제17회 광주연극제",
       "performance_status": "historical_schedule_unverified",
-      "citation_id": "cite-001"
+      "citation_id": "cite-002"
     }
   ]
 }
