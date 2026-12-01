@@ -71,6 +71,8 @@ test("regional actor proposals compare co-cast names and require explicit review
  const suggested=e.run([{op:"suggestIdentityLinks",...options}]).at(-1).id;
  assert.equal(suggested.total,3);
  const compact=e.run([{op:"suggestIdentityLinks",...options,detail:false}]).at(-1).id;
+ const advisory=e.run([{op:"suggestIdentityLinks",...options,response_budget_bytes:256}]).at(-1).id;
+ assert.equal(advisory.response_budget.exceeded,true);assert.equal(advisory.review_token,suggested.review_token);assert.deepEqual(advisory.items,suggested.items);
  assert.equal(compact.review_token,suggested.review_token);assert.equal(compact.records.length,6);assert.equal(compact.rosters.length,2);assert.equal(compact.items.length,3);
  assert(suggested.items.every(x=>x.recommended==="likely"&&x.common_cast_names.length===2));
  assert.equal(e.read("identity-links.json").links.length,0);
@@ -102,14 +104,16 @@ test("outcome cooldown is scope-specific, expires, and never declares a missing 
  const task=find().items[0],attempt={id:"attempt-1",task_key:task.task_key,goal_key:task.goal_key,status:"not_found",checked_on:"2026-01-01",note:"검색했으나 자료 미확보",queries:["작품 배우"]};
  e.run([{op:"recordResearchOutcome",value:attempt},{op:"recordResearchOutcome",value:attempt}]);
  assert.equal(e.read("research-outcomes.json").attempts.length,1);
- assert.equal(find().total,0);assert.equal(find().deferred,1);
+ assert.equal(find().total,1);assert.equal(find().deferred,1);assert.equal(find().items[0].deferred,true);
+ assert.equal(find({include_deferred:false}).total,0);assert.equal(find({include_deferred:false}).all_total,1);
  assert.equal(find({include_deferred:true}).items[0].last_attempt.retry_on,"2026-01-31");
  assert.equal(find({as_of:"2026-01-31"}).total,1);
  assert.equal(find({as_of:"2025-12-31"}).total,1);
  e.run([{op:"recordResearchOutcome",value:{...attempt,id:"attempt-2",status:"found",checked_on:"2026-01-02"}}]);
  assert.equal(find({as_of:"2026-01-02"}).total,1);
  e.run([{op:"recordResearchOutcome",value:{...attempt,id:"attempt-3",status:"needs_user",checked_on:"2026-01-03"}}]);
- assert.equal(find({as_of:"2026-01-04"}).total,0);
+ assert.equal(find({as_of:"2026-01-04"}).total,1);assert.equal(find({as_of:"2026-01-04"}).items[0].deferred,true);
+ assert.equal(find({as_of:"2026-01-04",include_deferred:false}).total,0);
  e.run([{op:"addRoster",value:{id:"r",ensemble_id:"e",concert_id:"p-1",source:{label:"자료",wiki:null},records:[{id:"r-1",name:"배우",part:"역",category:"actor"}]}}]);
  const changed=find({as_of:"2026-01-04"}).items[0];
  assert.notEqual(changed.task_key,task.task_key);assert.equal(changed.goal_key,task.goal_key);
@@ -145,5 +149,8 @@ test("missing cast task key is stable across global and ensemble queries without
  const global=find(),one=find({ensemble_id:"e"});
  assert.equal(global.total,2);assert.equal(global.items.find(x=>x.ensemble_id==="e").task_key,one.items[0].task_key);
  e.run([{op:"recordResearchOutcome",value:{id:"tried-e",task_key:one.items[0].task_key,status:"not_found",checked_on:"2026-01-01",note:"극단 e 자료 검색"}}]);
- assert.equal(find().total,1);assert.equal(find().items[0].ensemble_id,"e2");
+ assert.equal(find().total,2);assert.equal(find().items.find(x=>x.ensemble_id==="e").deferred,true);
+ assert.equal(find({include_deferred:false}).total,1);assert.equal(find({include_deferred:false}).items[0].ensemble_id,"e2");
+ const context=e.run([{op:"getResearchContext",ensemble_id:"e",as_of:"2026-01-01"}]).at(-1).id;
+ assert.equal(context.tasks.total,1);assert.equal(context.tasks.items[0].deferred,true);
 });
