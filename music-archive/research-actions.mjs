@@ -83,13 +83,13 @@ export function identityApproval(read,o={}){
  check(Array.isArray(ids)&&ids.length>0&&ids.length<=100&&new Set(ids).size===ids.length,"Approve 1–100 unique reviewed candidates");
  return ids.map(key=>{
   const c=byId.get(key);check(c,"Unknown or stale identity candidate: "+key);
-  return {a:c.a.id,b:c.b.id,status:c.recommended,reason:"지역 공연/단체 근거·동일 이름·연기 분야 일치"+(c.same_ensemble?"·동일 단체":"")+(c.common_cast_names.length?"·공통 출연 표기 이름 "+c.common_cast_names.length+"개":""),evidence:[
-   {type:"roster_comparison",label:"출연 명부 비교",roster_ids:[c.a.roster,c.b.roster],sources:[c.a.source,c.b.source],region_basis:[c.a.region_basis,c.b.region_basis],gap_years:c.gap_years,common_cast_names:c.common_cast_names,note:"공통 이름은 별도 동일인 확정 아님. 실제 출연 미확정."}
+  return {a:c.a.id,b:c.b.id,status:c.recommended,reason:"지역 공연/단체 근거·동일 이름·연기 분야 일치"+(c.same_ensemble?"·동일 단체":"")+(c.common_cast_names.length?"·공통 명부 표기 이름 "+c.common_cast_names.length+"개":""),evidence:[
+   {type:"roster_comparison",label:"명부 비교",roster_ids:[c.a.roster,c.b.roster],sources:[c.a.source,c.b.source],region_basis:[c.a.region_basis,c.b.region_basis],gap_years:c.gap_years,common_cast_names:c.common_cast_names,note:"공통 이름은 별도 동일인 확정 아님. 실제 출연 미확정."}
   ]};
  });
 }
-export function findResearchTasks(read,o={}){
- const {cat,concerts,rosters,byEnsemble}=researchContext(read);
+export function findResearchTasks(read,o={},context=researchContext(read)){
+ const {cat,concerts,rosters,byEnsemble}=context;
  const kinds=new Set(o.kinds||["missing_cast","reverse_lead","profile_work"]);
  check([...kinds].every(k=>["missing_cast","reverse_lead","profile_work"].includes(k)),"Unknown research task kind");
  const from=o.from_year??null,to=o.to_year??null;
@@ -101,7 +101,7 @@ export function findResearchTasks(read,o={}){
  const covered=new Set();for(const r of rosters)if(r.records.some(x=>x.category==="actor"))for(const cid of r.applies_to_concert_ids||[r.concert_id])if(cid)covered.add(cid+"|"+r.ensemble_id);
  if(kinds.has("missing_cast"))for(const [group,cs] of byGroup){const theatre=cs.filter(c=>["theatre","musical"].includes(c.genre));if(!theatre.length)continue;
   const missing=theatre.filter(c=>matchYear([c.date])).flatMap(c=>c.ensemble_ids.filter(e=>(!ensemble||e===ensemble)&&!covered.has(c.id+"|"+e)).map(e=>({concert_id:c.id,ensemble_id:e})));
-  if(missing.length)rows.push({kind:"missing_cast",id:group,title:cs[0].title,dates:uniq(cs.map(c=>c.date)),missing_count:missing.length,missing:missing.slice(0,12),note:"No actor record in linked roster for these concert/ensemble pairs; not proof of no cast."});
+  if(missing.length)rows.push({kind:"missing_cast",id:group,title:cs[0].title,dates:uniq(cs.map(c=>c.date)),missing_count:missing.length,task_key:taskKey("missing_cast",group,missing.map(x=>x.concert_id+"|"+x.ensemble_id).sort()),missing:missing.slice(0,12),note:"No actor record in linked roster for these concert/ensemble pairs; not proof of no cast."});
  }
  if(kinds.has("reverse_lead")||kinds.has("profile_work")){
   const m=read("reverse-index/index.json"),batches=m.batch_ids.map(x=>read("reverse-index/"+safe(x)+".json"));
@@ -111,14 +111,89 @@ export function findResearchTasks(read,o={}){
   const rosterByRecord=new Map(rosters.flatMap(r=>r.records.map(x=>[x.id,r])));
   if(kinds.has("reverse_lead"))for(const l of review.leads){if(l.status==="registered")continue;const es=l.refs.map(x=>entries.get(x)).filter(Boolean);const dates=uniq(es.flatMap(x=>[x.start_date,x.end_date]));
    if(!matchYear(dates)||ensemble&&!l.links.some(x=>rosterByRecord.get(x.record_id)?.ensemble_id===ensemble))continue;
-   rows.push({kind:"reverse_lead",id:l.id,titles:l.titles,status:l.status,dates,remaining:l.remaining??null,refs:l.refs,source:l.sources[0]??null,names:uniq(l.links.map(x=>x.name)).slice(0,8)});
+   rows.push({kind:"reverse_lead",id:l.id,task_key:taskKey("reverse_lead",l.id,[...l.refs].sort()),titles:l.titles,status:l.status,dates,remaining:l.remaining??null,refs:l.refs,source:l.sources[0]??null,names:uniq(l.links.map(x=>x.name)).slice(0,8)});
   }
   if(kinds.has("profile_work")){
    const seen=new Set(batches.flatMap(b=>[...(b.productions||[]),...(b.unresolved_leads||[])].flatMap(x=>x.links||[]).filter(x=>x.status!=="chronology_excludes_profile_match").map(x=>x.record_id+"|"+x.title)));
    for(const r of rosters){if(ensemble&&r.ensemble_id!==ensemble)continue;const c=byConcert.get(r.concert_id);if(!matchYear([c?.date,r.season]))continue;
-    for(const x of r.records)if(x.category==="actor"){const works=uniq((x.profile_note?.works||[]).map(w=>w.title)).filter(t=>!seen.has(x.id+"|"+t));if(works.length)rows.push({kind:"profile_work",id:x.id,roster_id:r.id,name:x.name,ensemble_id:r.ensemble_id,as_of:c?.date||r.season||null,works:works.slice(0,12),unresearched_count:works.length})}
+    for(const x of r.records)if(x.category==="actor"){const works=uniq((x.profile_note?.works||[]).map(w=>w.title)).filter(t=>!seen.has(x.id+"|"+t));if(works.length)rows.push({kind:"profile_work",id:x.id,task_key:taskKey("profile_work",x.id,works),roster_id:r.id,name:x.name,ensemble_id:r.ensemble_id,as_of:c?.date||r.season||null,works:works.slice(0,12),unresearched_count:works.length})}
    }
   }
  }
- return page(rows,o);
+ const asOf=o.as_of??new Date().toISOString().slice(0,10);
+ check(validDate(asOf),"Invalid as_of date");
+ const ledger=read("research-outcomes.json");validateResearchOutcomes(ledger,read("sources/index.json").source_ids);
+ const latest=new Map();
+ for(const x of ledger.attempts){const old=latest.get(x.task_key);if(!old||x.checked_on>=old.checked_on)if(x.checked_on<=asOf)latest.set(x.task_key,x)}
+ const annotated=rows.map(x=>{const attempt=latest.get(x.task_key);const deferred=!!attempt&&["not_found","blocked","needs_user"].includes(attempt.status)&&(!attempt.retry_on||attempt.retry_on>asOf);return {...x,...(attempt?{last_attempt:{id:attempt.id,status:attempt.status,checked_on:attempt.checked_on,retry_on:attempt.retry_on,note:attempt.note}}:{}),deferred}});
+ const deferred=annotated.filter(x=>x.deferred).length;
+ return {...page(o.include_deferred===true?annotated:annotated.filter(x=>!x.deferred),o),deferred,all_total:rows.length,as_of:asOf};
+}
+
+const taskKey=(kind,id,scope)=>kind+"-"+hash([id,scope]);
+const outcomeStatuses=["not_found","blocked","needs_user","found","retry"];
+const validDate=x=>typeof x==="string"&&/^\d{4}-\d{2}-\d{2}$/.test(x)&&!Number.isNaN(Date.parse(x+"T00:00:00Z"))&&new Date(x+"T00:00:00Z").toISOString().slice(0,10)===x;
+const shiftDate=(x,n)=>{const d=new Date(x+"T00:00:00Z");d.setUTCDate(d.getUTCDate()+n);return d.toISOString().slice(0,10)};
+export function normalizeResearchOutcome(v){
+ check(v&&typeof v==="object"&&!Array.isArray(v),"Outcome object required");
+ check(Object.keys(v).every(k=>["id","task_key","status","checked_on","retry_on","note","queries","source_ids"].includes(k)),"Unknown outcome field");
+ safe(v.id);check(typeof v.task_key==="string"&&/^(missing_cast|reverse_lead|profile_work)-[a-f0-9]{24}$/.test(v.task_key),"Use a task_key returned by findResearchTasks");
+ check(outcomeStatuses.includes(v.status)&&validDate(v.checked_on),"Invalid outcome status/date");
+ check(typeof v.note==="string"&&v.note.trim()&&v.note.length<=2000,"Outcome note required (max 2000 chars)");
+ const retry=v.retry_on??(v.status==="not_found"?shiftDate(v.checked_on,30):v.status==="blocked"?shiftDate(v.checked_on,7):null);
+ check(retry===null||validDate(retry)&&retry>=v.checked_on,"Invalid retry_on");
+ check(!["found","retry"].includes(v.status)||retry===null,"Found/retry do not defer");
+ const queries=v.queries??[],source_ids=v.source_ids??[];
+ check(Array.isArray(queries)&&queries.length<=20&&queries.every(x=>typeof x==="string"&&x.trim()&&x.length<=300),"Invalid outcome queries");
+ check(Array.isArray(source_ids)&&source_ids.length<=20&&source_ids.every(x=>typeof x==="string"&&/^src-\d+$/.test(x))&&new Set(source_ids).size===source_ids.length,"Invalid outcome sources");
+ return {id:v.id,task_key:v.task_key,status:v.status,checked_on:v.checked_on,retry_on:retry,note:v.note,queries,source_ids};
+}
+export function validateResearchOutcomes(ledger,activeSources){
+ check(ledger?.version===1&&Array.isArray(ledger.attempts),"Invalid research outcome ledger");
+ const ids=new Set(),sources=new Set(activeSources);
+ for(const a of ledger.attempts){const n=normalizeResearchOutcome(a);check(!ids.has(a.id),"Duplicate outcome ID");ids.add(a.id);
+  check(Object.keys(n).every(k=>JSON.stringify(n[k])===JSON.stringify(a[k])),"Noncanonical research outcome");
+  check(a.source_ids.every(x=>sources.has(x)),"Outcome source not active");
+ }
+ return {attempts:ids.size,tasks:new Set(ledger.attempts.map(x=>x.task_key)).size};
+}
+function productionGroups(concerts){
+ const groups=new Map();for(const c of concerts){const key=c.production_id||c.id;if(!groups.has(key))groups.set(key,[]);groups.get(key).push(c)}return groups;
+}
+function groupSummary(id,cs){
+ const ordered=[...cs].sort((a,b)=>a.date.localeCompare(b.date)||(a.time||"").localeCompare(b.time||""));
+ const dates=uniq(cs.map(c=>c.date));
+ return {id,title:ordered[0].title,from:dates[0],to:dates.at(-1),schedules:cs.length,ensemble_ids:uniq(cs.flatMap(c=>c.ensemble_ids)),work_ids:uniq(cs.flatMap(c=>c.work_ids)),venue_ids:uniq(cs.flatMap(c=>c.venue_ids||[])),path:"concerts/"+(ordered[0].production_id?"":"standalone/")+id+".json"};
+}
+export function getResearchContext(read,o={}){
+ const ctx=researchContext(read),{concerts,rosters,byEnsemble,byConcert}=ctx;
+ const e=byEnsemble.get(o.ensemble_id);check(e,"Known ensemble_id required");
+ const limit=o.limit??12;check(Number.isInteger(limit)&&limit>=1&&limit<=30,"Context limit 1–30");
+ const groups=productionGroups(concerts),productions=[...groups].filter(([_,cs])=>cs.some(c=>c.ensemble_ids.includes(e.id))).map(([id,cs])=>groupSummary(id,cs)).sort((a,b)=>b.to.localeCompare(a.to)||a.id.localeCompare(b.id));
+ const relevant=rosters.filter(r=>r.ensemble_id===e.id),cast=relevant.filter(r=>r.concert_id),snapshots=relevant.filter(r=>r.season);
+ const names=new Map();for(const r of cast){const c=byConcert.get(r.concert_id);for(const x of r.records)if(x.category==="actor"){const n=norm(x.name);if(!names.has(n))names.set(n,new Set());names.get(n).add(c?.production_id||c?.id||r.id)}}
+ const frequent=[...names].map(([name,ps])=>({name,productions:ps.size})).sort((a,b)=>b.productions-a.productions||a.name.localeCompare(b.name)).slice(0,limit);
+ const snapshotRows=snapshots.map(r=>({id:r.id,season:r.season,source:r.source?.url||r.source?.label||null,type:r.source?.type??null,count:r.records.length,records:r.records.slice(0,limit).map(x=>[x.name,x.role??null,x.part])})).sort((a,b)=>b.season.localeCompare(a.season)||a.id.localeCompare(b.id));
+ const recent=productions.slice(0,limit).map(p=>({...p,roster_ids:cast.filter(r=>{const c=byConcert.get(r.concert_id);return (c?.production_id||c?.id)===p.id}).map(r=>r.id)}));
+ const tasks=findResearchTasks(read,{ensemble_id:e.id,limit,as_of:o.as_of,include_deferred:o.include_deferred},ctx);
+ return {ensemble:{id:e.id,name:e.name,type:e.type??null,region:e.profile?.region??e.region??null},counts:{productions:productions.length,schedules:concerts.filter(c=>c.ensemble_ids.includes(e.id)).length,cast_rosters:cast.length,season_rosters:snapshots.length,actor_name_strings:names.size},recent_productions:recent,frequent_actor_names:frequent,season_snapshots:snapshotRows.slice(0,limit),tasks,notice:"Printed actor names are not resolved identities or membership. Season snapshots preserve their own scope; partial lists remain partial."};
+}
+const titleKey=x=>norm(x).normalize("NFKC").toLowerCase().replace(/\s*[—–-]\s*\d+\s*회차\s*$/u,"").replace(/[\s\p{P}\p{S}]/gu,"");
+export function suggestProductionMatches(read,o={}){
+ const {cat,concerts,byEnsemble,rosters,byConcert}=researchContext(read),key=titleKey(o.title);
+ check(key.length>=2,"Title of at least two normalized characters required");
+ check(o.ensemble_id===undefined||byEnsemble.has(o.ensemble_id),"Unknown ensemble");
+ check(o.date===undefined||validDate(o.date),"Invalid candidate date");
+ const workById=new Map(cat.works.map(w=>[w.id,w])),castCounts=new Map();
+ for(const r of rosters){const c=byConcert.get(r.concert_id);if(c&&r.records.some(x=>x.category==="actor")){const k=c.production_id||c.id;castCounts.set(k,(castCounts.get(k)||0)+1)}}
+ const rows=[];for(const [id,cs] of productionGroups(concerts)){
+  const p=groupSummary(id,cs),titles=uniq([...cs.map(c=>c.title),...p.work_ids.map(id=>workById.get(id)?.title)]).map(titleKey).filter(Boolean);
+  const exact=titles.includes(key),partial=titles.some(t=>t.length>=2&&(t.includes(key)||key.includes(t)));
+  if(!exact&&!partial)continue;
+  const sameEnsemble=o.ensemble_id===undefined?null:p.ensemble_ids.includes(o.ensemble_id);
+  const gap=o.date===undefined?null:Math.min(...cs.map(c=>Math.abs(Date.parse(c.date)-Date.parse(o.date))/86400000));
+  rows.push({...p,exact_title:exact,same_ensemble:sameEnsemble,date_gap_days:gap,actor_rosters:castCounts.get(id)||0});
+ }
+ rows.sort((a,b)=>Number(b.exact_title)-Number(a.exact_title)||Number(b.same_ensemble===true)-Number(a.same_ensemble===true)||(a.date_gap_days??0)-(b.date_gap_days??0)||b.to.localeCompare(a.to)||a.id.localeCompare(b.id));
+ return {...page(rows,o),notice:"Candidates only: shared title, ensemble or date is not production identity. Inspect the canonical file and sources before registration."};
 }

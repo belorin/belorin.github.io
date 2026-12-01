@@ -269,3 +269,34 @@ GitHub 요청에서도 {"op":"findResearchTasks",...} 사용 가능. from_year/t
 ### 검증 및 평가
 
 기존 테스트에 복합 등록 재실행, 명부 범위 유지, 출처/지역/공통 이름 기반 연결 제안, 명시적 승인, 기존 distinct 보호, 오래된 후보 토큰 거부, 압축 응답, 등록된 역추적 후보 제외를 추가한다. 전체 정본 및 SQLite 검증은 기존 CI를 따른다. 액션 수와 모델 입력/출력 토큰은 다르므로 절감률은 실험 후 기록한다. 대규모 후보 탐색을 기본 자동 확정/자동 승인으로 바꾸지 않는다.
+
+
+## 에이전트 액션 계층 v3 — 조사 문맥·시도 장부·안전한 보강
+
+v2의 정본 및 판정 원칙을 유지한다. 신규 사건 스키마나 인물 자동 병합은 추가하지 않는다.
+
+- `getResearchContext`: ensemble_id 필수, limit 1–30(기본 12). 해당 단체의 제작/일정/공연 명부/시즌 명부 수, 최근 제작 ID·경로·기간·명부 ID, 반복 출연 표기 이름, 시즌 명부의 직책 표기와 출처, 미해결 조사 과제를 제한된 크기로 반환한다. 동일 이름은 동일인 또는 소속을 의미하지 않는다. 개별 제작/명부는 필요할 때만 정본을 열람한다.
+- `suggestProductionMatches`: title 필수(정규화 후 2자 이상), ensemble_id/date 선택, limit/offset. 제목과 연결 작품명, 극단, 날짜 간격을 비교한다. 후보일 뿐 동일 제작을 자동 병합하지 않는다. 기간 앵커와 실제 회차는 계속 구별한다.
+- `findResearchTasks`: 각 항목에 task_key를 반환한다. 제작·단체·미확보 회차 또는 미확인 약력 작품의 범위가 달라지면 다른 키가 나온다. 기존 limit/offset 유지. as_of는 YYYY-MM-DD(기본 UTC 오늘), include_deferred:true는 보류 과제까지 조회. total은 현재 조회 가능한 수, all_total은 전체, deferred는 보류 수.
+- `recordResearchOutcome`: value의 id는 안정적인 조사 시도 ID(같은 내용 재실행은 no-op), task_key는 실제 조회 결과, checked_on은 실제 조사일, status는 not_found/blocked/needs_user/found/retry, note는 결과 및 이유. queries(최대 20개) 및 기존 등록 source_ids(최대 20개)는 선택. not_found는 기본 30일, blocked는 7일 뒤 재조회; retry_on으로 변경 가능. needs_user는 retry_on 없으면 보류, retry로 재개. found는 사실 등록을 대체하지 않고 여전히 부족한 과제는 숨기지 않는다. 조사 실패는 자료의 부재를 확정하지 않는다. 공개 이용 제한 자료 링크나 비공개 정보는 장부에도 남기지 않는다.
+- `appendNote`: target roster/concert/record, id, text, source:{url,type?,accessed_on?}. record는 roster_id 및 기존 profile_note 필수. source URL을 등록하고 메모에 [src-…] 참조를 추가, 기존 문장은 보존한다. 같은 내용 재실행은 중복 추가하지 않는다. concert는 지정 회차의 인용만 분리/재사용하며 다른 공유 회차를 수정하지 않는다. 아직 범용 사건 객체가 아닌 메모 축적용.
+- 모든 액션 batch(dry-run 포함)는 임시 복사본에서 Node 정본 검증과 Python SQLite 내보내기를 통과한 후에만 적용한다. 로컬 Python 3 필요, 기본 실행 파일 python3, Windows 등에서는 ARCHIVE_PYTHON 환경변수로 python 지정 가능. 간략 entries와 addRecord의 printed_mark 기본값은 null.
+
+예시(실제 ID/조회 결과로 교체):
+
+```json
+[
+  {"op":"getResearchContext","ensemble_id":"theatre-tobagi","limit":8},
+  {"op":"suggestProductionMatches","title":"금희의 오월","ensemble_id":"theatre-tobagi","date":"2022-05-20","limit":8},
+  {"op":"findResearchTasks","ensemble_id":"theatre-tobagi","include_deferred":true,"limit":10}
+]
+```
+
+```json
+[
+  {"op":"recordResearchOutcome","value":{"id":"attempt-UNIQUE-ID","task_key":"ACTUAL-TASK-KEY","status":"not_found","checked_on":"2026-12-01","note":"확인한 자료와 미확보 이유","queries":["검색어"]}},
+  {"op":"appendNote","target":"roster","id":"ACTUAL-ROSTER-ID","text":"출처에서 확인한 새로운 사실과 불확실성","source":{"url":"https://example.org/article","type":"news","accessed_on":"2026-12-01"}}
+]
+```
+
+읽기 전용 액션은 로컬 CLI에서도 JSON 옵션 파일 또는 stdin(-)으로 실행 가능. GitHub에서는 기존 요청 브랜치 방식. 등록·후보 조회 → 검토 → 승인/후속 기록을 같은 조사 브랜치에서 수행하고 마지막에 한 PR로 묶는다. 조사 시도 장부 `data/research-outcomes.json`은 연구 상태이며 공연/소속/동일인 사실이 아니다. SQLite 원본 문서에 보존되나 별도 관계형 사실 테이블은 만들지 않는다. 향후 소속 관측과 사건 정형화는 실제 사례가 축적된 뒤 검토한다.

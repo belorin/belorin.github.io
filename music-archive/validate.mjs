@@ -1,4 +1,5 @@
 import {buildReverseReview} from "./reverse-review.mjs";
+import {validateResearchOutcomes} from "./research-actions.mjs";
 import {loadFileCatalog} from "./catalog-fs.mjs";
 import {loadReverseCatalog} from "./reverse-loader.mjs";
 import {readdirSync} from "node:fs";
@@ -17,6 +18,7 @@ if(rawCatalog.profile_reverse_index?.manifest){
 }
 console.log("Reverse split catalog loaded:",cat.profile_reverse_index?.batches.length||0);
 const sm=read("./data/sources/index.json"),cm=read("./data/concerts/index.json");
+console.log("Research outcomes validated:",validateResearchOutcomes(read("./data/research-outcomes.json"),sm.source_ids));
 console.log("Canonical catalog:",{sources:sm.source_ids.length,productions:cm.production_ids.length,standalone:cm.standalone_ids.length,citations:[...cm.production_ids.map(id=>"concerts/"+id+".json"),...cm.standalone_ids.map(id=>"concerts/standalone/"+id+".json")].reduce((n,p)=>n+read("./data/"+p).citations.length,0),works:cat.works.length,persons:cat.persons.length});
 console.log("Venue registry validated:",validateVenues(cat));
 const rs=cat.roster_ids.map(id=>read("./data/rosters/"+id+".json"));

@@ -6,7 +6,7 @@ import {tmpdir} from "node:os";
 import {spawnSync} from "node:child_process";
 import {isDeepStrictEqual as equal} from "node:util";
 import {loadCatalog,evidenceFields} from "./catalog-loader.mjs";
-import {suggestIdentityLinks,identityApproval,findResearchTasks} from "./research-actions.mjs";
+import {suggestIdentityLinks,identityApproval,findResearchTasks,getResearchContext,suggestProductionMatches,normalizeResearchOutcome,validateResearchOutcomes} from "./research-actions.mjs";
 const root=dirname(fileURLToPath(import.meta.url));
 const check=(ok,msg)=>{if(!ok)throw Error(msg)};
 const id=x=>{check(typeof x==="string"&&/^[a-zA-Z0-9_-]+$/.test(x)&&x!=="index","Invalid ID: "+x);return x};
@@ -75,7 +75,7 @@ export function actionEngine(data){
   }
   function record(value,roster){
     check(obj(value)&&value.name&&value.part&&value.category,"Record requires name, part, category");
-    return {person_id:null,attendance:"unverified",role:null,...value,id:id(value.id)};
+    return {person_id:null,attendance:"unverified",role:null,printed_mark:null,...value,id:id(value.id)};
   }
   function indexedAdd(index,dir,value){
     check(obj(value),"Expected object");const key=id(value.id),p=dir+"/"+key+".json";
@@ -88,6 +88,34 @@ export function actionEngine(data){
     switch(a.op){
       case "suggestIdentityLinks": return suggestIdentityLinks(read,a);
       case "findResearchTasks": return findResearchTasks(read,a);
+      case "getResearchContext": return getResearchContext(read,a);
+      case "suggestProductionMatches": return suggestProductionMatches(read,a);
+      case "recordResearchOutcome":{
+        const outcome=normalizeResearchOutcome(v),ledger=read("research-outcomes.json");
+        append(ledger.attempts,outcome);
+        validateResearchOutcomes(ledger,sm().source_ids);
+        return outcome.id;
+      }
+      case "appendNote":{
+        check(typeof a.text==="string"&&a.text.trim()&&a.text.length<=4000,"Nonempty note (max 4000 chars)");
+        check(obj(a.source)&&url(a.source.url),"Note requires source URL");
+        const sid=source(a.source.url,a.source),note=a.text.trim()+" ["+sid+"]";
+        const addText=old=>{check(old==null||typeof old==="string","Cannot append to non-text note");return (old||"").split("\n\n").includes(note)?old:[old,note].filter(Boolean).join("\n\n")};
+        if(a.target==="roster"){
+          const r=read("rosters/"+id(a.id)+".json");r.source.note=addText(r.source.note);
+        }else if(a.target==="concert"){
+          const {g,c}=findConcert(a.id),old=lookup(g.citations,c.citation_id)?.evidence?.documentation_note;
+          check(!old||old.kind==="literal","Unexpected documentation note");
+          const next=addText(old?.value);
+          if(next!==old?.value)run({op:"updateConcert",id:c.id,expectCitation:c.citation_id??null,evidence:{documentation_note:next}});
+        }else if(a.target==="record"){
+          const r=read("rosters/"+id(a.roster_id)+".json"),x=need(r.records,id(a.id));
+          check(obj(x.profile_note),"Record needs an existing profile_note");
+          x.profile_note.notes??=[];check(Array.isArray(x.profile_note.notes)&&x.profile_note.notes.every(n=>typeof n==="string"),"Invalid profile notes");
+          if(!x.profile_note.notes.includes(note))x.profile_note.notes.push(note);
+        }else throw Error("Note target must be roster, concert or record");
+        return {id:a.id,source_id:sid};
+      }
       case "acceptIdentityLinks":{
         const links=identityApproval(read,a);
         for(const link of links)run({op:"addIdentityLink",value:link});
@@ -216,6 +244,8 @@ export async function search(data,kind,query,limit=20){
 function validate(stage){
   const r=spawnSync(process.execPath,[join(stage,"validate.mjs")],{encoding:"utf8",maxBuffer:16*1024*1024});
   check(r.status===0,"Validation failed: "+(r.stderr||r.stdout||String(r.error)).slice(-3000));
+  const sql=spawnSync(process.env.ARCHIVE_PYTHON||"python3",[join(stage,"export_sqlite.py"),join(stage,"validation.sqlite")],{encoding:"utf8",maxBuffer:16*1024*1024});
+  check(sql.status===0,"SQLite validation failed: "+(sql.stderr||sql.stdout||String(sql.error)).slice(-3000));
 }
 function writeChanges(data,changes){
   // Local lock protects other action processes, not arbitrary manual editors.
@@ -232,7 +262,7 @@ export async function executeBatch(archiveRoot,actions,apply=false){
     if(apply){mkdirSync(lock);locked=true}
     stage=mkdtempSync(join(tmpdir(),"archive-action-"));
     cpSync(data,join(stage,"data"),{recursive:true});
-    for(const f of readdirSync(archiveRoot))if(f.endsWith(".mjs"))cpSync(join(archiveRoot,f),join(stage,f));
+    for(const f of readdirSync(archiveRoot))if(f.endsWith(".mjs")||f.endsWith(".py"))cpSync(join(archiveRoot,f),join(stage,f));
     const e=actionEngine(join(stage,"data")),results=e.run(actions),changes=e.changes();
     writeChanges(join(stage,"data"),changes);
     validate(stage);
@@ -243,7 +273,7 @@ export async function executeBatch(archiveRoot,actions,apply=false){
 async function main(){
   const [cmd,...args]=process.argv.slice(2);
   if(cmd==="find"){check(args.length===2||args.length===3,"find KIND QUERY [LIMIT]");return search(join(root,"data"),args[0],args[1],args[2]===undefined?20:Number(args[2]))}
-  if(cmd==="suggestIdentityLinks"||cmd==="findResearchTasks"){check(args.length===1,"Provide options JSON file or -");const o=JSON.parse(readFileSync(args[0]==="-"?0:resolve(args[0]),"utf8"));const e=actionEngine(join(root,"data"));return cmd==="suggestIdentityLinks"?suggestIdentityLinks(e.read,o):findResearchTasks(e.read,o)}
+  if(["suggestIdentityLinks","findResearchTasks","getResearchContext","suggestProductionMatches"].includes(cmd)){check(args.length===1,"Provide options JSON file or -");const o=JSON.parse(readFileSync(args[0]==="-"?0:resolve(args[0]),"utf8"));const e=actionEngine(join(root,"data"));return e.run([{...o,op:cmd}])[0].id}
   if(cmd==="batch"){check(args.length===1||args.length===2&&args[1]==="--apply","batch FILE|- [--apply]");const input=JSON.parse(readFileSync(args[0]==="-"?0:resolve(args[0]),"utf8"));return executeBatch(root,input,args[1]==="--apply")}
   throw Error("Usage: archive-actions.mjs find KIND QUERY [LIMIT] | batch FILE|- [--apply]");
 }

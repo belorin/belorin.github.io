@@ -5,6 +5,7 @@ on:
       - 'music-archive/archive-actions.mjs'
       - 'music-archive/research-actions.mjs'
       - 'music-archive/test-archive-actions.mjs'
+      - 'music-archive/test-archive-actions-integration.mjs'
       - '.github/workflows/archive-actions.yml'
   push:
     branches:
@@ -24,6 +25,9 @@ jobs:
           node-version: '22'
       - run: node --test music-archive/test-archive-actions.mjs
       - run: node music-archive/validate.mjs
+      - name: Staged compact registration / SQLite regression
+        if: github.event_name == 'pull_request'
+        run: node --test music-archive/test-archive-actions-integration.mjs
   apply:
     if: github.event_name == 'push' && startsWith(github.ref, 'refs/heads/archive-request/')
     needs: test
@@ -44,8 +48,7 @@ jobs:
         run: |
           set -euo pipefail
           node music-archive/archive-actions.mjs batch music-archive/action-request.json --apply | tee /tmp/archive-result.json
-          node music-archive/validate.mjs
-          python3 music-archive/export_sqlite.py /tmp/archive-action.sqlite
+          # The batch validates JSON and SQLite on a staged copy before writing.
       - name: Commit canonical changes to request branch only
         env:
           REQUEST_REF: ${{ github.ref }}
