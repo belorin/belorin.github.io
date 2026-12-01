@@ -4,6 +4,8 @@
 
 ## 현재 상태
 
+**조사 모드 — 미해결 과제 소진 우선 (2026-12-01 사용자 지시).** 새로운 조사 단서를 무한 증식시키기보다 기존 미해결 메모를 하나씩 선택하여 검증·등록·종결한다. 작업 전에 최신 정본과 대조하여 이미 등록된 과제를 제거하고, 남은 과제는 구체적인 질문 하나로 좁힌다. 출처와 역사적 사실·동일인 불확실성·원본 판독 한계는 정본에서 보존한다. 해결된 임시 조사 문장만 제거하며 아직 미검증인 약력이나 사실을 삭제하지 않는다. `findResearchTasks`의 실제 과제 키 및 `recordResearchOutcome`을 활용하되 found 상태가 사실 등록을 대체하지 않는다. 새로운 독립 단서는 기존 과제를 해결하는 데 필요한 경우 우선 수집한다.
+
 - 정본: `music-archive/data/catalog.json`(등록부와 포인터), `data/concerts/`(회차·인용), `data/sources/`(자료), `data/rosters/`, `data/productions/`, `data/reverse-index/`. 현재 수량은 `node music-archive/validate.mjs`의 출력 및 [최신 아카이브 검증 CI](https://github.com/belorin/belorin.github.io/actions/workflows/music-archive.yml)를 기준으로 삼으며 수동 수치를 중복 관리하지 않는다.
 - [PR #63](https://github.com/belorin/belorin.github.io/pull/63) 병합 완료. 전체 검증·회귀 테스트·SQLite 변환 [CI 성공](https://github.com/belorin/belorin.github.io/actions/runs/46159737957). 공개 페이지 실제 브라우저 확인은 남음.
 - 국립극단 《프랑크 앤 슈타인》은 지역 역추적에서 제외. 2023년 시립극단 《안녕, 프랑켄슈타인》과 혼동하지 않는다.
@@ -32,24 +34,14 @@
 - 요청에는 안정 요청 ID, 제작명·연도·제작 ID, 출처 직접 링크, 필요한 명부/배역/약력/제작진 및 페이지 범위(알면), 접근 실패 이유, 상태(요청 가능/요청함/부분 확보/반영 완료/자료 없음)를 남긴다. 이미지가 실제 존재하는지 모르면 미확인이라고 쓴다.
 - 사용자가 참여 중인 대화에서는 가치 높은 요청을 직접 제시한다. 자동/독립 조사에서는 이 장부에 남기고 다른 조사로 진행한다. 전체 책자 대신 필요한 부분 확대 캡처를 우선 요청하고 이미 완료한 항목을 반복 요청하지 않는다.
 - 자료를 받으면 제작 연도·공연장·회차를 먼저 대조하고, 기존 ID와 명부를 중복 생성하지 않으며 실제 DB와 출처/검수 상태를 갱신한다. 원본 이미지 자체는 저장하지 않는다. 자료 요청과 사용자 제공은 동일인 확정 또는 실제 출연의 증명이 아니다.
-- DB 반영 및 검증 후 요청 상태를 완료 또는 부분 확보로 수정하고 남은 필요 항목만 유지한다. 이전 요청의 완료 근거는 PR/커밋에 연결한다.
+- DB 반영 및 검증 후 해결된 요청은 활성 표에서 삭제한다. 완료 근거는 정본 명부·제작 크레딧 및 Git 이력에 남긴다. 부분 확보는 남은 질문만 남기며, 원본의 미표기 자체가 사실이면 중복 요청하지 않는다. 온라인으로 해결할 수 없는 과제는 인간탐구로 분리하고 반복 검색하지 않는다.
 
 | ID | 제작·직접 출처 | 필요한 부분 | 상태·이유 |
 |---|---|---|---|
-| IMG-001 | [2024-04 거대한 뿌리](https://gjart.gwangju.go.kr/ko/cmd.do?bnum=7690&boper=view&opencode=p05074) | 출연 명단, 배역, 최종 제작진 | 반영 완료 — 배우 14명·배역 및 제작 크레딧 12건. 작 박근형·연출 이은준 사용자 확인 및 발표 자료 대조 |
-| IMG-002 | [2023-11 섬 옆의 섬](https://gjart.gwangju.go.kr/ko/cmd.do?bnum=7329&boper=view&opencode=p05074) | 출연 명단, 배역, 제작진 | 반영 완료 — 배우·배역 10명, 연주팀 5명, 제작 크레딧 13건; 피아노 노미연 사용자 확인 |
 | IMG-003 | [2023-08 안녕, 프랑켄슈타인](https://gjart.gwangju.go.kr/ko/cmd.do?bnum=6921&boper=view&opencode=p0101) | 출연 명단, 배역, 제작진 | 부분 확보 — 배역표 14행, 제작 크레딧 12건 반영; 작가 표기 미확인 |
-| IMG-004 | [2023-04 벚꽃동산](https://gjart.gwangju.go.kr/ko/cmd.do?bnum=6574&boper=view&opencode=p05074) | 출연 명단, 배역, 제작진 | 반영 완료 — 출연 15명·제작 크레딧 13건; 배역은 이미지 미표기 |
-| IMG-005 | [2022-04 모든 군인은 불쌍하다](https://gjart.gwangju.go.kr/ko/cmd.do?bnum=5637&boper=view&opencode=p0101) | 광주 제작 출연 명단, 배역, 제작진 | 반영 완료 — 출연 20명·제작 11건·기관 4건; 배역은 이미지 미표기 |
-| IMG-006 | [2022-09 한여름밤의 꿈 PDF](https://gjart.gwangju.go.kr/srv/download?M_FILENUM=18730&M_PACODE=gjartconcert&M_PANUM=6050&M_SYSCODE=gjart&p_oper=files) | 제작진 상세 약력, 배우 약력 p.6~9 및 명부 p.2 시각 대조 | 반영 완료 — 전체 PDF 확보. 배우 19명·배역·약력 75건 및 크레딧 40건 검수, 창작진 10명 약력 70작품 이력 추가 |
 | IMG-007 | [2021-08 양림 공식 영상](https://www.youtube.com/watch?v=EhH9eJ_rWD0) | 영상 소개 출연 명부 원문, 가능하면 제작진 | 요청 가능 — 영상 검색 결과만 확보 |
-| IMG-008 | [2018-09 멍키열전 공식 연도 목록](https://gjart.gwangju.go.kr/ko/cmd.do?bnum=1926&boper=view&opencode=p05074) | 9월 제11회 정기공연 상세 명부·제작진 | 반영 완료 — 9월 정기공연 출연 10명·배역 8명 및 크레딧 20건. 그라제와 별도. |
 
 | IMG-009 | [2019-11 세 자매](https://gjart.gwangju.go.kr/ko/cmd.do?bnum=2941&boper=view&opencode=p0102) | 상세 이미지 회차·출연·배역·제작진 | 부분 확보 — 18명·제작 크레딧 21건, 시각 19:30 사용자 확인; 전체 회차 및 배역 미확인 |
-| IMG-010 | [2020-12 연극적 환상](https://gjart.gwangju.go.kr/ko/cmd.do?bnum=4149&boper=view&opencode=p0101) | 상세 이미지 출연·제작진 | 반영 완료 — 출연 16명, 화면 크레딧 4건 및 선욱현 약력 확보; 기타 제작진 미표기 |
-| IMG-011 | [2021-04 레옹스와 레나](https://gjart.gwangju.go.kr/ko/cmd.do?bnum=4413&boper=view&opencode=p0102) | 상세 이미지 출연·배역·제작진 | 반영 완료 — 일반 17명·특별 2명, 화면 크레딧 3건 및 원광연 약력 확보; 배역 이름 연결 미표기 |
-| IMG-012 | [2019-04 달빛 결혼식](https://gjart.gwangju.go.kr/ko/cmd.do?bnum=2507&boper=view&opencode=p05074) | 출연 22명 전체·제작진·배역 | 반영 완료 — 출연 22명·크레딧 20건, 배역 미표기. |
-| IMG-013 | [2020-08 전우치 comeback with 바리](https://gjart.gwangju.go.kr/ko/cmd.do?bnum=3877&boper=view&opencode=p0101) | 출연·제작진·배역 | 반영 완료 — 출연 13명·배역 4명 및 제작진 11건. |
 | IMG-014 | [2021-11 나의 살던 고향](https://gjart.gwangju.go.kr/ko/cmd.do?bnum=5109&boper=view&opencode=p0101) | 개별 회차·시각·출연·제작진·연주팀 | 부분 확보 — 공지 4회·출연 20명·크레딧 6건 반영; 배역 및 재즈 연주팀 이름 미표기. |
 
 | IMG-015 | [2013 뻘](https://gjart.gwangju.go.kr/ko/cmd.do?bnum=3196&boper=view&opencode=p05075&pnum=) | 전체 명부·배역·제작진 | 다른 출처 필요 — 사용자 원본 직접 확인, 저해상도로 판독 불가. 동일 이미지 재요청 금지 |
@@ -59,8 +51,6 @@
 | IMG-019 | [2014 전우치:홍련의 전설](https://gjart.gwangju.go.kr/ko/cmd.do?bnum=3203&boper=view&opencode=p05075&pnum=) | 시각·전체 명부·배역·제작진 | 다른 출처 필요 — 사용자 원본 직접 확인, 저해상도로 판독 불가. 동일 이미지 재요청 금지 |
 | IMG-020 | [2015 정율성](https://gjart.gwangju.go.kr/ko/cmd.do?bnum=3205&boper=view&opencode=p05075&pnum=) | 회차 번호·시각·배우·연주팀·제작진 | 다른 출처 필요 — 사용자 원본 직접 확인, 저해상도로 판독 불가. 동일 이미지 재요청 금지 |
 | IMG-021 | [2015 닥터 지바고](https://gjart.gwangju.go.kr/ko/cmd.do?bnum=3207&boper=view&opencode=p05075&pnum=) | 5회 시각·전체 명부·제작진 | 다른 출처 필요 — 사용자 원본 직접 확인, 저해상도로 판독 불가. 동일 이미지 재요청 금지 |
-| IMG-022 | [2016 신시야화](https://gjart.gwangju.go.kr/ko/cmd.do?bnum=113&boper=view&opencode=p05074) | 전체 명부·제작진 | 반영 완료 — 후속 고해상도 확대본 출연 15/15명·제작진 3건, 배역 미표기 |
-| IMG-023 | [2016 추문패거리](https://gjart.gwangju.go.kr/ko/cmd.do?bnum=845&boper=view&opencode=p05074) | 전체 명부·제작진 | 반영 완료 — 출연 23명·제작진 4건, 배역 미표기; 철자 독립 대조 필요 |
 
 완료 사례: 2022-06 양림 낭독극([PR #65](https://github.com/belorin/belorin.github.io/pull/65)), 2024-11 양림 정기공연([PR #66](https://github.com/belorin/belorin.github.io/pull/66)). 두 제작의 공개 출연·제작 명부 반영 완료; 배역은 미표기라 미확인 상태 유지.
 
