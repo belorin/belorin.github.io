@@ -399,8 +399,11 @@
         "2026-12-01-yearbook-theatre-02:lead:8",
         "2026-12-01-yearbook-theatre-03:lead:1"
       ],
-      "status": "open",
-      "remaining": "22066·22067·33041·49025는 기존 정본 등록. 남은 22212 학교 순회(2001-10-31~11-12)의 학교별 날짜·장소를 확인. 서울 동명 단체 제외."
+      "status": "registered",
+      "remaining": "편람 원본 연번 22212 재확인, 학교 순회 기간 앵커 등록. 개별 학교명·일자 미확인.",
+      "production_ids": [
+        "yb-theatre-22212-tour"
+      ]
     },
     {
       "id": "2003-simin-theatre-identity",
@@ -408,8 +411,11 @@
         "2026-12-01-yearbook-theatre-02:lead:6",
         "2026-12-01-yearbook-theatre-03:lead:5"
       ],
-      "status": "open",
-      "remaining": "같은 연번 45954, 바이러스 10 LOVE 12/5~7 궁동예술극장. 시민극장과 광주 극단 시민의 동일성 확인 전 등록 보류."
+      "status": "registered",
+      "remaining": "편람 원본 연번 45954로 광주 공연 등록. 극단 시민극장 원문 단체명 별도 유지, 광주 극단 시민과 동일성 미확인; 병합 금지.",
+      "production_ids": [
+        "yb-theatre-45954"
+      ]
     },
     {
       "id": "2004-tomorrow-date-identity",
@@ -427,7 +433,7 @@
         "2026-12-01-yearbook-crossmatch-01:lead:3"
       ],
       "status": "open",
-      "remaining": "yb-theatre-2004가 아닌 2004-gjfest-yearbook-mother-song(연번 53559) 3/27 등록 완료. 지역 경연 소속은 후보이고 김창훈 공개 약력의 4월 가미달 역과 시점 차이 미확인. 실제 프로그램으로 검증; 2003 제작 별도."
+      "remaining": "행사 원본 연번 967과 편람 53559로 3/27 지역 경연 소속 확인 완료. 남은 질문: 김창훈 약력 4월 가미달 역이 3/27 제작인지 다른 제작인지, 독립 출연 근거 필요. 실물 프로그램북 반복 요청 금지."
     },
     {
       "id": "2009-janggun-super-local",
@@ -462,8 +468,76 @@
         "2026-11-30-gwangju-theatre-festival-08:lead:3",
         "2026-12-01-yearbook-crossmatch-01:lead:2"
       ],
-      "status": "open",
-      "remaining": "2004-gjfest-yearbook-linked-fate(연번 53562) 3/29 기록 있음. 지역 대상작 이어진 인생사애와 이어진 운명사 제목 상충, 경연 소속·명부 확인. 5월 전국 본선 별도."
+      "status": "registered",
+      "remaining": "행사 원본 연번 967과 편람 53562의 지역 경연 제목·극단·일자 대조 완료. 5월 전국 본선 이어진 인생사애와 제목 관계 및 명부 미확인; 별도 제작 유지.",
+      "production_ids": [
+        "2004-gjfest-yearbook-linked-fate"
+      ]
+    },
+    {
+      "id": "2001-father-song-tour",
+      "refs": [
+        "2026-12-01-yearbook-theatre-02:lead:1"
+      ],
+      "status": "registered",
+      "production_ids": [
+        "yb-theatre-27893-tour"
+      ],
+      "remaining": "원본 연번 27893의 두 단체·순회 지역·기간 등록. 개별 일시 미확인."
+    },
+    {
+      "id": "2004-shinmyeong-facility-shows",
+      "refs": [
+        "2026-12-01-yearbook-theatre-03:lead:4"
+      ],
+      "status": "registered",
+      "production_ids": [
+        "yb-theatre-49024-tour",
+        "yb-theatre-49168"
+      ],
+      "remaining": "원본 연번 49024·49168 등록. 순회 개별 일자 및 민주공원 큰방 장소 동일성 미확인."
+    },
+    {
+      "id": "2006-canflower-tour-and-date",
+      "refs": [
+        "2026-12-01-yearbook-crossmatch-01:lead:4"
+      ],
+      "status": "registered",
+      "production_ids": [
+        "2006-gjfest-canflower",
+        "2006-y-canflower-may",
+        "2006-national-canflower"
+      ],
+      "remaining": "당대 3/26 기사로 지역 3/30 19:30 유지. 편람 연번 71977·공연장 3883행으로 5/6~7 재공연 및 10/17 전국 본선 별도 등록. 행사 연번 1290과 공식 시상 결과 대조. 명부 및 편람 3/31 상충 보존."
+    },
+    {
+      "id": "2000-2001-festival-period",
+      "refs": [
+        "2026-11-30-gwangju-theatre-festival-12:lead:2"
+      ],
+      "status": "registered",
+      "production_ids": [
+        "2000-gjfest-yearbook-sky-groom",
+        "2000-gjfest-yearbook-brilliant-sorrow",
+        "2000-gjfest-yearbook-mother",
+        "2000-gjfest-yearbook-usurpation",
+        "2001-gjfest-yearbook-bibimbap",
+        "2001-gjfest-yearbook-fallen-petals",
+        "2001-gjfest-yearbook-snake",
+        "2001-gjfest-yearbook-awkward"
+      ],
+      "remaining": "행사 연번 393·512로 2000 4/11~15 5작품, 2001 4/19~22 4작품 확인. 2000 그들의 사회화 개별일 미확인 과제는 yearbook-crossmatch-01:lead:0에 남음. 원문 제4회 번호 상충 보존."
+    },
+    {
+      "id": "2003-festival-mongyeon-representative",
+      "refs": [
+        "2026-11-30-gwangju-theatre-festival-08:lead:2"
+      ],
+      "status": "registered",
+      "production_ids": [
+        "2003-gjfest-csv-mongyeon"
+      ],
+      "remaining": "지역 제작 3/31 등록, 행사 연번 878의 공주 전국연극제 광주 대표 진달래피네 몽연 확인. 본선 개별일 및 전체 명부 미확인."
     }
   ]
 }
