@@ -33,3 +33,21 @@ test("fast read batch equals staged validation and emits measured bytes",async()
  assert(fast.metrics.files_read>0&&fast.metrics.result_bytes>0&&fast.metrics.cache_hits>0);
  await assert.rejects(executeBatch(root,[{op:"unknown"}]),/Unknown action/);
 });
+
+test("P1 shared context and bounded sections preserve query results",async()=>{
+ const common={op:"getResearchContext",ensemble_id:"theatre-tobagi",limit:3,as_of:"2026-12-01"};
+ const full=await executeBatch(root,[common],false);
+ const multi=await executeBatch(root,[common,{...common,sections:[],response_budget_bytes:2048},{op:"suggestProductionMatches",title:"금희의 오월",limit:3}],false);
+ assert.deepEqual(multi.results[0],full.results[0]);
+ assert.equal(multi.metrics.context_builds,1);assert.equal(multi.metrics.context_hits,2);
+ const partial=multi.results[1].id;
+ assert.deepEqual(partial.counts,full.results[0].id.counts);
+ assert(!Object.hasOwn(partial,"tasks")&&!Object.hasOwn(partial,"recent_productions"));
+ await assert.rejects(executeBatch(root,[{...common,response_budget_bytes:256}],false),/Response budget exceeded/);
+});
+test("P1 derived context is invalidated across writes",()=>{
+ const e=actionEngine(join(root,"data")),cat=e.read("catalog.json"),ens=cat.ensembles[0],work=cat.works[0];
+ const op={op:"suggestProductionMatches",title:"최적화검증용가상공연",limit:3};
+ const out=e.run([op,{op:"addConcert",value:{id:"p1-context-fixture",title:op.title,date:"2026-01-01",ensemble_ids:[ens.id],work_ids:[work.id]}},op]);
+ assert.equal(out[0].id.total,0);assert.equal(out[2].id.items[0].id,"p1-context-fixture");
+});
