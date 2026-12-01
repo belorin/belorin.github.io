@@ -1,0 +1,63 @@
+name: Archive action layer
+on:
+  pull_request:
+    paths:
+      - 'music-archive/archive-actions.mjs'
+      - 'music-archive/test-archive-actions.mjs'
+      - '.github/workflows/archive-actions.yml'
+  push:
+    branches:
+      - 'archive-request/**'
+    paths:
+      - 'music-archive/action-request.json'
+
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: node --test music-archive/test-archive-actions.mjs
+      - run: node music-archive/validate.mjs
+  apply:
+    if: github.event_name == 'push' && startsWith(github.ref, 'refs/heads/archive-request/')
+    needs: test
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    concurrency:
+      group: archive-action-${{ github.ref }}
+      cancel-in-progress: false
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.sha }}
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Apply validated batch
+        run: |
+          set -euo pipefail
+          node music-archive/archive-actions.mjs batch music-archive/action-request.json --apply | tee /tmp/archive-result.json
+          node music-archive/validate.mjs
+          python3 music-archive/export_sqlite.py /tmp/archive-action.sqlite
+      - name: Commit canonical changes to request branch only
+        env:
+          REQUEST_REF: ${{ github.ref }}
+        run: |
+          set -euo pipefail
+          [[ "$REQUEST_REF" == refs/heads/archive-request/* ]]
+          git config user.name "archive-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add music-archive/data
+          git rm music-archive/action-request.json
+          git commit -m "Apply validated archive request"
+          git push origin "HEAD:$REQUEST_REF"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: archive-action-result
+          path: /tmp/archive-result.json
