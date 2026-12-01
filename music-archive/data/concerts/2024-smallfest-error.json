@@ -18,6 +18,40 @@
           "value": "공개 편성표의 예정 일정. 실제 개최·개별 출연 미확인."
         }
       }
+    },
+    {
+      "id": "cite-002",
+      "evidence": {
+        "venue_source": {
+          "kind": "url",
+          "source_id": "src-000073"
+        },
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000073"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "공개 편성표의 예정 일정. 실제 개최·개별 출연 미확인.\n\n동신대 2024-10-08 참가작 소개와 10/16 사후 공연 사진 게시물 확인. 제작 단위 개최 근거 보강, 개별 회차 및 명부 확인 유보. [src-000369]"
+        }
+      }
+    },
+    {
+      "id": "cite-003",
+      "evidence": {
+        "venue_source": {
+          "kind": "url",
+          "source_id": "src-000073"
+        },
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000073"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "공개 편성표의 예정 일정. 실제 개최·개별 출연 미확인.\n\n동신대 공식 참가작 소개 및 사후 사진. 개별 회차 출연자 미확인. [src-000370]"
+        }
+      }
     }
   ],
   "concerts": [
@@ -43,7 +77,7 @@
       "series_number": "제27회 광주소극장축제",
       "performance_status": "historical_schedule_unverified",
       "time": "15:00",
-      "citation_id": "cite-001"
+      "citation_id": "cite-002"
     },
     {
       "id": "2024-smallfest-error-2",
@@ -67,7 +101,7 @@
       "series_number": "제27회 광주소극장축제",
       "performance_status": "historical_schedule_unverified",
       "time": "15:00",
-      "citation_id": "cite-001"
+      "citation_id": "cite-003"
     }
   ]
 }
