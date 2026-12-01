@@ -1,0 +1,48 @@
+{
+  "id": "2018-pureun-sadon",
+  "kind": "production",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000252"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "있다-잇다 페스티벌 광주 공연 예고. 제18회 한국 국제 2인극 페스티벌 최우수작품상·희곡상 수상. 서울 본선 날짜 미확인으로 등록하지 않음."
+        },
+        "venue_source": {
+          "kind": "url",
+          "source_id": "src-000252"
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "title": "사돈언니",
+      "genre": "theatre",
+      "ensemble_ids": [
+        "pureun-theatre"
+      ],
+      "work_ids": [
+        "2018-pureun-sadon-work"
+      ],
+      "venue": "씨어터연바람",
+      "venue_ids": [
+        "theater-yeonbaram"
+      ],
+      "conductor": null,
+      "soloists": null,
+      "performance_status": "historical_schedule_unverified",
+      "date": "2018-12-08",
+      "time": "16:00",
+      "id": "2018-pureun-sadon-1",
+      "production_id": "2018-pureun-sadon",
+      "session_number": 1,
+      "citation_id": "cite-001"
+    }
+  ]
+}

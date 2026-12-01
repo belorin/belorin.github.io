@@ -1,0 +1,71 @@
+{
+  "id": "2025-shin-reunion",
+  "kind": "production",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000251"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "제45회 정기공연 음악극. 2026년 광장의 기억은 별도 작품/제작. 특별출연 박성언밴드, 조명·음향 위드커뮤니케이션 표기. 배우·춤꾼·악사 구별."
+        },
+        "venue_source": {
+          "kind": "url",
+          "source_id": "src-000251"
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "title": "다시 만난 세계",
+      "genre": "theatre",
+      "ensemble_ids": [
+        "theatre-shinmyeong"
+      ],
+      "work_ids": [
+        "2025-shin-reunion-work"
+      ],
+      "venue": "ACC어린이문화원 어린이극장",
+      "venue_ids": [
+        "acc-child-theater"
+      ],
+      "conductor": null,
+      "soloists": null,
+      "performance_status": "historical_schedule_unverified",
+      "date": "2025-09-13",
+      "time": "14:00",
+      "id": "2025-shin-reunion-1",
+      "production_id": "2025-shin-reunion",
+      "session_number": 1,
+      "citation_id": "cite-001"
+    },
+    {
+      "title": "다시 만난 세계",
+      "genre": "theatre",
+      "ensemble_ids": [
+        "theatre-shinmyeong"
+      ],
+      "work_ids": [
+        "2025-shin-reunion-work"
+      ],
+      "venue": "ACC어린이문화원 어린이극장",
+      "venue_ids": [
+        "acc-child-theater"
+      ],
+      "conductor": null,
+      "soloists": null,
+      "performance_status": "historical_schedule_unverified",
+      "date": "2025-09-13",
+      "time": "17:00",
+      "id": "2025-shin-reunion-2",
+      "production_id": "2025-shin-reunion",
+      "session_number": 2,
+      "citation_id": "cite-001"
+    }
+  ]
+}
