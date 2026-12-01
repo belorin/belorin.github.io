@@ -1,0 +1,47 @@
+{
+  "id": "1997-tobagi-cheongsil",
+  "kind": "production",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000257"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "7/5~13 공연 기간 시작일 앵커. 월·장소는 별도 공개 글 https://yoonbc77.tistory.com/10374 와 대조. 문예지 연출 표기 박효신은 박효선 오기 가능성 있어 연출 크레딧 보류. 더블 캐스팅 일자 미확인."
+        },
+        "venue_source": {
+          "kind": "url",
+          "source_id": "src-000257"
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "title": "청실홍실",
+      "genre": "theatre",
+      "ensemble_ids": [
+        "theatre-tobagi"
+      ],
+      "work_ids": [
+        "tobagi-cheongsil-work"
+      ],
+      "venue": "민들레소극장",
+      "venue_ids": [
+        "mindulle-small"
+      ],
+      "conductor": null,
+      "soloists": null,
+      "performance_status": "held_reported",
+      "date": "1997-07-05",
+      "id": "1997-tobagi-cheongsil-1",
+      "production_id": "1997-tobagi-cheongsil",
+      "session_number": 1,
+      "citation_id": "cite-001"
+    }
+  ]
+}
