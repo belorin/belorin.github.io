@@ -1,0 +1,18 @@
+[
+  {
+    "op": "findResearchTasks",
+    "kinds": [
+      "reverse_lead"
+    ],
+    "include_deferred": false,
+    "limit": 1
+  },
+  {
+    "op": "findResearchTasks",
+    "kinds": [
+      "reverse_lead"
+    ],
+    "include_deferred": true,
+    "limit": 1
+  }
+]
