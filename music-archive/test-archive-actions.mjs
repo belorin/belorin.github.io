@@ -65,9 +65,11 @@ test("regional actor proposals compare co-cast names and require explicit review
  }
  const people=[["가나다"],["공통1"],["공통2"],["어린이","어린이객원"]];
  e.run([{op:"addEnsemble",value:{id:"e2",name:"다른 극단",profile:{region:"광주"}}},{op:"addEnsemble",value:{id:"outside",name:"외지 극단",profile:{region:"서울"}}},perf("p1","e",people),perf("p2","e2",people),perf("p3","outside",people)]);
- const options={roster_ids:["p1-cast"],local_ensemble_ids:["e"]};
+ const options={roster_ids:["p1-cast"],local_ensemble_ids:["e"],detail:true};
  const suggested=e.run([{op:"suggestIdentityLinks",...options}]).at(-1).id;
  assert.equal(suggested.total,3);
+ const compact=e.run([{op:"suggestIdentityLinks",...options,detail:false}]).at(-1).id;
+ assert.equal(compact.review_token,suggested.review_token);assert.equal(compact.records.length,6);assert.equal(compact.rosters.length,2);assert.equal(compact.items.length,3);
  assert(suggested.items.every(x=>x.recommended==="likely"&&x.common_cast_names.length===2));
  assert.equal(e.read("identity-links.json").links.length,0);
  assert.throws(()=>e.run([{op:"acceptIdentityLinks",...options,review_token:"bad"}]),/Stale review page/);
