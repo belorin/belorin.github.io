@@ -1,0 +1,35 @@
+{
+  "ticket_id": "03",
+  "status": "not_found",
+  "findings": [
+    {
+      "year": 2001,
+      "ensemble": "놀이패 신명",
+      "title": "꽃등 들어 님 오시면",
+      "evidence": "2006년 현장 기사에서 2001년 초연 및 전국 순회 확인. 2006년 담양 공연 박강의 출연은 확인되나 2001년으로 소급 불가.",
+      "source_title": "놀이패 신명의 용서와 화해의 몸짓들!",
+      "source_date": "2006-10-02",
+      "url": "https://www.dailian.co.kr/news/view/45736"
+    },
+    {
+      "type": "human_research_lead",
+      "evidence": "2022년 8~9월 오월미술관 신명 아카이브전에서 공연연보와 포스터 전시. 2001년 명부 확인을 위한 소장 자료 문의 후보.",
+      "source_title": "광주민중항쟁과 함께한 '놀이패 신명' 40돌 잔치",
+      "source_date": "2022-07-21",
+      "url": "https://www.mdilbo.com/detail/MBEzew/674424"
+    },
+    {
+      "type": "bibliography_lead",
+      "evidence": "김도일 2011년 조선대학교 마당극 연구 및 김선출 2001년 5월의 문화예술 서지 확인. 본문 명부 미확인.",
+      "url": "https://m.riss.kr/search/detail/DetailView.do?control_no=98d2f7c5da58e22b7f7a54760bb41745&p_mat_type=1a0202e37d52c72d"
+    }
+  ],
+  "queries": [
+    "2001 광주 연극 극단 출연 배우 신명 청춘 얼아리 공연 2001",
+    "2001 광주 전국연극제 연기상",
+    "2001 놀이패 신명 출연 꽃등",
+    "2001 극단 광주 연극 배우 출연 2001년"
+  ],
+  "uncertainty": "2001년 직접 출연 명부 없음. 기존 DB 중복 여부는 후속 정리 시 검토.",
+  "failure_reason": "검색 결과 대부분 타지역 또는 후대 공연. 2001년 배역과 배우를 연결할 직접 근거 미확보."
+}
