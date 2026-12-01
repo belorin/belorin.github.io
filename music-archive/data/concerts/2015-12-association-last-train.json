@@ -1,0 +1,40 @@
+{
+  "id": "2015-12-association-last-train",
+  "kind": "production",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000382"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "2015-12-23 뉴시스 공연 예고, 12/29~31 기간 시작일 앵커. 60세 이상 원로 및 후배 연극인 합동 제작. 2011 극단 터 제작과 구별. 예고 명부 14명, 실제 개최 및 개별 출연 미확인."
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "title": "막차 타고 노을 보다",
+      "genre": "theatre",
+      "ensemble_ids": [
+        "theatre-gj-association-joint"
+      ],
+      "work_ids": [
+        "last-train-sunset"
+      ],
+      "venue": "광주콘텐츠산업지원센터 레드피크씨어터",
+      "venue_ids": [],
+      "performance_status": "historical_schedule_unverified",
+      "session_count_unknown": true,
+      "date": "2015-12-29",
+      "id": "2015-12-association-last-train-1",
+      "production_id": "2015-12-association-last-train",
+      "session_number": 1,
+      "citation_id": "cite-001"
+    }
+  ]
+}
