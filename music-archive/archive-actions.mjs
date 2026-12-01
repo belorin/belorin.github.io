@@ -4,10 +4,15 @@ import {resolve,join,dirname} from "node:path";
 import {fileURLToPath} from "node:url";
 import {tmpdir} from "node:os";
 import {spawnSync} from "node:child_process";
+import {performance} from "node:perf_hooks";
 import {isDeepStrictEqual as equal} from "node:util";
 import {loadCatalog,evidenceFields} from "./catalog-loader.mjs";
 import {suggestIdentityLinks,identityApproval,findResearchTasks,getResearchContext,suggestProductionMatches,normalizeResearchOutcome,validateResearchOutcomes} from "./research-actions.mjs";
 const root=dirname(fileURLToPath(import.meta.url));
+const readOps=new Set(["suggestIdentityLinks","findResearchTasks","getResearchContext","suggestProductionMatches"]);
+const writeOps=new Set(["recordResearchOutcome","appendNote","acceptIdentityLinks","registerPerformance","addSource","addPerson","addWork","addEnsemble","addVenue","addConcert","updateConcert","addRoster","addRecord","updateRecord","addProductionCredits","addCredit","addIdentityLink","addReverseBatch"]);
+const bytes=x=>Buffer.byteLength(JSON.stringify(x),"utf8");
+export function classifyActions(actions){check(Array.isArray(actions)&&actions.length>0&&actions.length<=500,"Expected 1–500 actions");for(const a of actions)check(obj(a)&&(readOps.has(a.op)||writeOps.has(a.op)),"Unknown action: "+a?.op);return actions.every(a=>readOps.has(a.op))?"query":"write"}
 const check=(ok,msg)=>{if(!ok)throw Error(msg)};
 const id=x=>{check(typeof x==="string"&&/^[a-zA-Z0-9_-]+$/.test(x)&&x!=="index","Invalid ID: "+x);return x};
 const obj=x=>x&&typeof x==="object"&&!Array.isArray(x);
@@ -24,10 +29,10 @@ const patch=(target,changes,expect,blocked=[])=>{
     target[k]=changes[k];
   }
 };
-export function actionEngine(data){
+export function actionEngine(data,metrics=null){
   const cache=new Map(), originals=new Map(), aliases=new Map(), results=[];
   const file=p=>join(data,p);
-  const read=p=>{if(!cache.has(p)){const raw=readFileSync(file(p),"utf8");originals.set(p,raw);cache.set(p,JSON.parse(raw))}return cache.get(p)};
+  const read=p=>{if(metrics)metrics.read_calls++;if(!cache.has(p)){const raw=readFileSync(file(p),"utf8");if(metrics){metrics.files_read++;metrics.file_bytes+=Buffer.byteLength(raw,"utf8")}originals.set(p,raw);cache.set(p,JSON.parse(raw))}else if(metrics)metrics.cache_hits++;return cache.get(p)};
   const create=(p,x)=>{check(!existsSync(file(p))&&!cache.has(p),"File already exists: "+p);originals.set(p,null);cache.set(p,x)};
   const cat=()=>read("catalog.json"), cm=()=>read("concerts/index.json"), sm=()=>read("sources/index.json");
   const groups=()=>[...cm().production_ids.map(x=>"concerts/"+id(x)+".json"),...cm().standalone_ids.map(x=>"concerts/standalone/"+id(x)+".json")];
@@ -84,6 +89,7 @@ export function actionEngine(data){
   }
   function run(a){
     check(obj(a)&&typeof a.op==="string","Invalid action");
+    if(metrics)metrics.expanded_actions++;
     const v=a.value;
     switch(a.op){
       case "suggestIdentityLinks": return suggestIdentityLinks(read,a);
@@ -241,10 +247,13 @@ export async function search(data,kind,query,limit=20){
   }else throw Error("Unknown search kind");
   return {total:rows.length,shown:Math.min(rows.length,limit),matches:rows.slice(0,limit)};
 }
-function validate(stage){
+function validate(stage,metrics){
+  let t=performance.now();
   const r=spawnSync(process.execPath,[join(stage,"validate.mjs")],{encoding:"utf8",maxBuffer:16*1024*1024});
   check(r.status===0,"Validation failed: "+(r.stderr||r.stdout||String(r.error)).slice(-3000));
+  metrics.phase_ms.validate=Math.round(performance.now()-t);t=performance.now();
   const sql=spawnSync(process.env.ARCHIVE_PYTHON||"python3",[join(stage,"export_sqlite.py"),join(stage,"validation.sqlite")],{encoding:"utf8",maxBuffer:16*1024*1024});
+  metrics.phase_ms.export=Math.round(performance.now()-t);
   check(sql.status===0,"SQLite validation failed: "+(sql.stderr||sql.stdout||String(sql.error)).slice(-3000));
 }
 function writeChanges(data,changes){
@@ -255,26 +264,45 @@ function writeChanges(data,changes){
   try{for(const c of changes){const p=join(data,c.path),tmp=p+".archive-action-tmp";mkdirSync(dirname(p),{recursive:true});writeFileSync(tmp,c.after,{flag:"wx"});try{renameSync(tmp,p)}catch(e){rmSync(tmp,{force:true});throw e}done.push(c)}}
   catch(e){for(const c of done.reverse()){const p=join(data,c.path);if(c.before===null)rmSync(p);else writeFileSync(p,c.before)}throw e}
 }
-export async function executeBatch(archiveRoot,actions,apply=false){
+export async function executeBatch(archiveRoot,actions,apply=false,{forceStagedQuery=false,requestBytes=null}={}){
+  const started=performance.now(), metrics={schema:1,revision:process.env.GITHUB_SHA||null,kind:null,input_actions:Array.isArray(actions)?actions.length:null,expanded_actions:0,request_bytes:requestBytes??bytes(actions),result_bytes:null,files_read:0,read_calls:0,cache_hits:0,file_bytes:0,changed_files:0,phase_ms:{},model_tokens:null,status:"failed"};
   const data=join(archiveRoot,"data"), lock=join(archiveRoot,".archive-action-lock");
   let stage,locked=false;
   try{
-    if(apply){mkdirSync(lock);locked=true}
-    stage=mkdtempSync(join(tmpdir(),"archive-action-"));
-    cpSync(data,join(stage,"data"),{recursive:true});
-    for(const f of readdirSync(archiveRoot))if(f.endsWith(".mjs")||f.endsWith(".py"))cpSync(join(archiveRoot,f),join(stage,f));
-    const e=actionEngine(join(stage,"data")),results=e.run(actions),changes=e.changes();
-    writeChanges(join(stage,"data"),changes);
-    validate(stage);
-    if(apply)writeChanges(data,changes);
-    return {ok:true,mode:apply?"applied":"dry-run",actions:results.length,changed_files:changes.map(c=>c.path),results};
-  }finally{if(stage)rmSync(stage,{recursive:true,force:true});if(locked)rmSync(lock,{recursive:true,force:true})}
+    metrics.kind=classifyActions(actions);
+    const fast=metrics.kind==="query"&&!forceStagedQuery;
+    let t=performance.now();
+    if(apply&&!fast){mkdirSync(lock);locked=true}
+    if(!fast){
+      stage=mkdtempSync(join(tmpdir(),"archive-action-"));
+      cpSync(data,join(stage,"data"),{recursive:true});
+      for(const f of readdirSync(archiveRoot))if(f.endsWith(".mjs")||f.endsWith(".py"))cpSync(join(archiveRoot,f),join(stage,f));
+    }
+    metrics.phase_ms.stage=Math.round(performance.now()-t);
+    t=performance.now();
+    const e=actionEngine(fast?data:join(stage,"data"),metrics),results=e.run(actions),changes=e.changes();
+    metrics.phase_ms.compute=Math.round(performance.now()-t);
+    metrics.changed_files=changes.length;
+    if(metrics.kind==="query")check(changes.length===0,"Read-only request attempted a data change");
+    if(!fast){
+      writeChanges(join(stage,"data"),changes);
+      validate(stage,metrics);
+      t=performance.now();if(apply)writeChanges(data,changes);
+      metrics.phase_ms.write=Math.round(performance.now()-t);
+    }
+    metrics.status=changes.length?"success":metrics.kind==="query"?"success":"no-op";
+    const result={ok:true,mode:apply?"applied":"dry-run",actions:results.length,changed_files:changes.map(c=>c.path),results};
+    metrics.result_bytes=bytes(result); // payload without metrics, not API billed tokens
+    return {...result,metrics};
+  }catch(e){e.metrics=metrics;throw e}
+  finally{if(stage)rmSync(stage,{recursive:true,force:true});if(locked)rmSync(lock,{recursive:true,force:true});metrics.elapsed_ms=Math.round(performance.now()-started)}
 }
 async function main(){
   const [cmd,...args]=process.argv.slice(2);
   if(cmd==="find"){check(args.length===2||args.length===3,"find KIND QUERY [LIMIT]");return search(join(root,"data"),args[0],args[1],args[2]===undefined?20:Number(args[2]))}
   if(["suggestIdentityLinks","findResearchTasks","getResearchContext","suggestProductionMatches"].includes(cmd)){check(args.length===1,"Provide options JSON file or -");const o=JSON.parse(readFileSync(args[0]==="-"?0:resolve(args[0]),"utf8"));const e=actionEngine(join(root,"data"));return e.run([{...o,op:cmd}])[0].id}
-  if(cmd==="batch"){check(args.length===1||args.length===2&&args[1]==="--apply","batch FILE|- [--apply]");const input=JSON.parse(readFileSync(args[0]==="-"?0:resolve(args[0]),"utf8"));return executeBatch(root,input,args[1]==="--apply")}
+  if(cmd==="classify"){check(args.length===1,"classify FILE|-");return {kind:classifyActions(JSON.parse(readFileSync(args[0]==="-"?0:resolve(args[0]),"utf8")))}}
+  if(cmd==="batch"){check(args.length===1||args.length===2&&args[1]==="--apply","batch FILE|- [--apply]");const raw=readFileSync(args[0]==="-"?0:resolve(args[0]),"utf8");return executeBatch(root,JSON.parse(raw),args[1]==="--apply",{requestBytes:Buffer.byteLength(raw,"utf8")})}
   throw Error("Usage: archive-actions.mjs find KIND QUERY [LIMIT] | batch FILE|- [--apply]");
 }
-if(process.argv[1]&&resolve(process.argv[1])===fileURLToPath(import.meta.url))try{console.log(JSON.stringify(await main()))}catch(e){console.error(JSON.stringify({ok:false,error:e.message}));process.exitCode=1}
+if(process.argv[1]&&resolve(process.argv[1])===fileURLToPath(import.meta.url))try{console.log(JSON.stringify(await main()))}catch(e){console.error(JSON.stringify({ok:false,error:e.message,...(e.metrics?{metrics:e.metrics}:{})}));process.exitCode=1}
