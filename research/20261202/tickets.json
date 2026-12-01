@@ -1,0 +1,89 @@
+{
+  "batch": "20261202-night",
+  "timezone": "Asia/Seoul",
+  "base": "main",
+  "purpose": "연도별 배우 관측 공백 감소",
+  "policy": "공개 전문 활동만 조사. 이용 제한 자료는 수집·인용 제외. 공연일/기간, 극단, 배우·배역, 원문 URL, 자료 제목·작성일, 불확실성 기록. 전체 명부와 부분 명부, 예고와 실제 개최 구별. 다른 연도 발견도 수집 가능. 동명이인 확정 금지. 검색 실패도 기록. 정본 수정 금지. 결과는 해당 티켓의 results 경로에 create_file로 한 번만 저장. 기존 결과 확인은 정확한 파일 경로만 사용. 저장 실패 시 채팅에 전체 결과와 오류 보고.",
+  "tickets": [
+    {
+      "id": "01",
+      "local_hour": 0,
+      "year": "1999",
+      "objective": "광주연극제 참가 극단과 당시 지역 신문에서 배우 명부 확보",
+      "search_hints": "광주연극제 1999 출연 배우 / 달맞이꽃 / 극단 시민 / 진달래피네",
+      "result_path": "research/20261202/results/01.json"
+    },
+    {
+      "id": "02",
+      "local_hour": 1,
+      "year": "2000",
+      "objective": "광주 지역 극단 공연의 배우 명부 확보",
+      "search_hints": "2000 광주 연극 출연 배우 / 하늘신랑 땅각시 / 극단 토박이 / 푸른연극마을",
+      "result_path": "research/20261202/results/02.json"
+    },
+    {
+      "id": "03",
+      "local_hour": 2,
+      "year": "2001",
+      "objective": "공연·극단 연혁·배우 약력에서 출연 명부 확보",
+      "search_hints": "2001 광주 연극 출연진 / 놀이패 신명 / 극단 청춘 / 얼아리",
+      "result_path": "research/20261202/results/03.json"
+    },
+    {
+      "id": "04",
+      "local_hour": 3,
+      "year": "2002",
+      "objective": "배우가 명시된 당시 공연 기사·홍보물 탐색",
+      "search_hints": "2002 광주 연극 출연 배우 / 극단 시민 / 진달래피네 / 극단 Y",
+      "result_path": "research/20261202/results/04.json"
+    },
+    {
+      "id": "05",
+      "local_hour": 4,
+      "year": "2003~2004",
+      "objective": "지역 연극제·소극장 공연의 미확보 배우 명부",
+      "search_hints": "2003 2004 광주 연극 출연진 / 진달래피네 몽연 이영호 이미 확보 제외 / 극단 청춘 / 얼아리",
+      "result_path": "research/20261202/results/05.json"
+    },
+    {
+      "id": "06",
+      "local_hour": 5,
+      "year": "2005~2006",
+      "objective": "당시 신문·전국 순회 기사에서 광주 극단 출연진 찾기",
+      "search_hints": "2005 2006 광주 연극 출연진 / 극단 Y / 토박이 / 놀이패 신명",
+      "result_path": "research/20261202/results/06.json"
+    },
+    {
+      "id": "07",
+      "local_hour": 6,
+      "year": "2007~2008",
+      "objective": "광주 민간 극단 배우 명부 확보, 나주 예인방 편중 피하기",
+      "search_hints": "2007 2008 광주 연극 출연 배우 / 극단 시민 / 극단 터 / 푸른연극마을",
+      "result_path": "research/20261202/results/07.json"
+    },
+    {
+      "id": "08",
+      "local_hour": 7,
+      "year": "2009~2011",
+      "objective": "광주 민간 극단의 자체 공연·외지 초청 명부",
+      "search_hints": "2009 2010 2011 광주 극단 출연진 / 극단 청춘 / 얼아리 / 토박이 / DIC",
+      "result_path": "research/20261202/results/08.json"
+    },
+    {
+      "id": "09",
+      "local_hour": 8,
+      "year": "2012~2014",
+      "objective": "소극장축제 또는 민간극단 공연의 명부 확보",
+      "search_hints": "2012 2013 2014 광주 소극장연극축제 배우 출연진 / 극단 청춘 / 푸른연극마을 / 극단 시민",
+      "result_path": "research/20261202/results/09.json"
+    },
+    {
+      "id": "10",
+      "local_hour": 9,
+      "year": "자유 탐사",
+      "objective": "광주 연극 배우의 과거 관측 공백을 채울 공개 자료원 발굴 및 실제 명부 확보",
+      "search_hints": "1999~2014 광주 연극 프로그램북 공연 기사 배우 약력 / 새로운 자료원 자유 선택",
+      "result_path": "research/20261202/results/10.json"
+    }
+  ]
+}
