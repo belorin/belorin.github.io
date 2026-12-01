@@ -1,0 +1,39 @@
+{
+  "id": "1998-06-chwison",
+  "kind": "production",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000210"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "공연장 CSV 원본 0기준 행 1441. 1998-06-03, 주최 최영화. 7/1~2 진달래피네 지역 경연, 9/19 극단 Y 표기 및 10~11월 전국 경연과 별도 일정. 동일 희곡·제작단체·배역 미확인."
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "title": "취선록",
+      "genre": "theatre",
+      "ensemble_ids": [],
+      "work_ids": [
+        "1998-06-chwison-work"
+      ],
+      "venue": "광주문화예술회관 소극장",
+      "venue_ids": [
+        "gwangju-arts-center-small"
+      ],
+      "performance_status": "historical_schedule_unverified",
+      "date": "1998-06-03",
+      "id": "1998-06-chwison-1",
+      "production_id": "1998-06-chwison",
+      "session_number": 1,
+      "citation_id": "cite-001"
+    }
+  ]
+}
