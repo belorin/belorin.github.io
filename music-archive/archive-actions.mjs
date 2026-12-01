@@ -1,0 +1,206 @@
+// Action layer over the v0.8 canonical JSON. No eval, no schema migration.
+import {readFileSync,writeFileSync,readdirSync,existsSync,mkdirSync,mkdtempSync,cpSync,rmSync,renameSync} from "node:fs";
+import {resolve,join,dirname} from "node:path";
+import {fileURLToPath} from "node:url";
+import {tmpdir} from "node:os";
+import {spawnSync} from "node:child_process";
+import {isDeepStrictEqual as equal} from "node:util";
+import {loadCatalog,evidenceFields} from "./catalog-loader.mjs";
+const root=dirname(fileURLToPath(import.meta.url));
+const check=(ok,msg)=>{if(!ok)throw Error(msg)};
+const id=x=>{check(typeof x==="string"&&/^[a-zA-Z0-9_-]+$/.test(x)&&x!=="index","Invalid ID: "+x);return x};
+const obj=x=>x&&typeof x==="object"&&!Array.isArray(x);
+const json=x=>JSON.stringify(x,null,2)+"\n";
+const url=x=>typeof x==="string"&&/^https?:\/\//.test(x);
+const lookup=(xs,key)=>xs.find(x=>x.id===key);
+const need=(xs,key)=>{const x=lookup(xs,key);check(x,"Unknown ID: "+key);return x};
+const append=(xs,x)=>{id(x.id);const old=lookup(xs,x.id);if(old){check(equal(old,x),"ID collision: "+x.id);return false}xs.push(x);return true};
+const patch=(target,changes,expect,blocked=[])=>{
+  check(obj(changes)&&Object.keys(changes).length&&obj(expect),"Patch requires changes and expect");
+  for(const k of Object.keys(changes)){
+    check(!["id","__proto__","constructor","prototype",...blocked].includes(k),"Forbidden patch field: "+k);
+    check(Object.hasOwn(expect,k)&&equal(target[k]??null,expect[k]),"Stale/missing expected value: "+k);
+    target[k]=changes[k];
+  }
+};
+export function actionEngine(data){
+  const cache=new Map(), originals=new Map(), aliases=new Map(), results=[];
+  const file=p=>join(data,p);
+  const read=p=>{if(!cache.has(p)){const raw=readFileSync(file(p),"utf8");originals.set(p,raw);cache.set(p,JSON.parse(raw))}return cache.get(p)};
+  const create=(p,x)=>{check(!existsSync(file(p))&&!cache.has(p),"File already exists: "+p);originals.set(p,null);cache.set(p,x)};
+  const cat=()=>read("catalog.json"), cm=()=>read("concerts/index.json"), sm=()=>read("sources/index.json");
+  const groups=()=>[...cm().production_ids.map(x=>"concerts/"+id(x)+".json"),...cm().standalone_ids.map(x=>"concerts/standalone/"+id(x)+".json")];
+  const sourceIds=new Map();
+  function source(u,meta={}){
+    check(url(u),"Source must be HTTP(S)");
+    if(!sourceIds.size)for(const key of sm().source_ids){const s=read("sources/"+id(key)+".json");sourceIds.set(s.url,s.id)}
+    if(sourceIds.has(u))return sourceIds.get(u);
+    const n=Math.max(0,...[...sm().source_ids,...(sm().withdrawn_source_ids||[])].map(x=>Number(x.match(/^src-(\d+)$/)?.[1]||0)))+1;
+    const key="src-"+String(n).padStart(6,"0");
+    create("sources/"+key+".json",{id:key,url:u,type:meta.type??null,accessed_on:meta.accessed_on??null});
+    sm().source_ids.push(key);sourceIds.set(u,key);return key;
+  }
+  function encode(k,v){
+    if(k!=="documentation_note"&&url(v))return {kind:"url",source_id:source(v)};
+    if(k!=="documentation_note"&&obj(v)&&url(v.url)){const {url:u,...fields}=v;return {kind:"object",source_id:source(u),fields}}
+    return {kind:"literal",value:v};
+  }
+  function citation(g,evidence){
+    check(obj(evidence)&&Object.keys(evidence).every(k=>evidenceFields.includes(k)),"Invalid evidence keys");
+    const encoded=Object.fromEntries(Object.entries(evidence).map(([k,v])=>[k,encode(k,v)]));
+    if(!Object.keys(encoded).length)return undefined;
+    const old=g.citations.find(c=>equal(c.evidence,encoded));if(old)return old.id;
+    const n=Math.max(0,...g.citations.map(c=>Number(c.id.match(/^cite-(\d+)$/)?.[1]||0)))+1;
+    const key="cite-"+String(n).padStart(3,"0");g.citations.push({id:key,evidence:encoded});return key;
+  }
+  function groupFor(c){
+    const prod=c.production_id!==undefined, key=id(prod?c.production_id:c.id);
+    const p="concerts/"+(prod?"":"standalone/")+key+".json";
+    const ids=prod?cm().production_ids:cm().standalone_ids;
+    if(!ids.includes(key)){create(p,{id:key,kind:prod?"production":"standalone",citations:[],concerts:[]});ids.push(key)}
+    return read(p);
+  }
+  function findConcert(key){
+    id(key);check(cm().concert_ids.includes(key),"Unknown concert: "+key);
+    for(const p of groups()){const g=read(p),c=lookup(g.concerts,key);if(c)return {g,c}}
+    throw Error("Missing concert: "+key);
+  }
+  function split(value){
+    check(obj(value),"Expected record object");
+    const facts={...value}, evidence={};
+    check(!Object.hasOwn(facts,"citation_id"),"Use evidence fields, not citation_id");
+    for(const k of evidenceFields)if(Object.hasOwn(facts,k)){evidence[k]=facts[k];delete facts[k]}
+    return {facts,evidence};
+  }
+  function record(value,roster){
+    check(obj(value)&&value.name&&value.part&&value.category,"Record requires name, part, category");
+    return {person_id:null,attendance:"unverified",role:null,...value,id:id(value.id)};
+  }
+  function indexedAdd(index,dir,value){
+    check(obj(value),"Expected object");const key=id(value.id),p=dir+"/"+key+".json";
+    if(index.includes(key)){check(equal(read(p),value),"Existing object differs: "+key);return key}
+    create(p,value);index.push(key);return key;
+  }
+  function run(a){
+    check(obj(a)&&typeof a.op==="string","Invalid action");
+    const v=a.value;
+    switch(a.op){
+      case "addSource": return source(a.url,a);
+      case "addPerson": case "addWork": case "addEnsemble": case "addVenue":{
+        const k={addPerson:"persons",addWork:"works",addEnsemble:"ensembles",addVenue:"venues"}[a.op];
+        check(obj(v)&&(k==="works"?v.title:v.name),"Missing name/title");append(cat()[k],v);return v.id;
+      }
+      case "addConcert":{
+        const {facts,evidence}=split(v);id(facts.id);
+        check(facts.title&&typeof facts.date==="string"&&Array.isArray(facts.ensemble_ids)&&Array.isArray(facts.work_ids),"Concert requires title/date/ensemble_ids/work_ids");
+        const g=cm().concert_ids.includes(facts.id)?findConcert(facts.id).g:groupFor(facts);
+        const ref=citation(g,evidence);if(ref)facts.citation_id=ref;
+        if(cm().concert_ids.includes(facts.id)){check(equal(need(g.concerts,facts.id),facts),"Existing concert differs: "+facts.id);return facts.id}
+        append(g.concerts,facts);cm().concert_ids.push(facts.id);return facts.id;
+      }
+      case "updateConcert":{
+        const {g,c}=findConcert(a.id);
+        if(a.changes)patch(c,a.changes,a.expect,["production_id","citation_id",...evidenceFields]);
+        if(a.evidence){
+          // Updating evidence is explicit and never edits a shared citation in place.
+          check(Object.hasOwn(a,"expectCitation")&&(c.citation_id??null)===a.expectCitation,"Stale citation");
+          const prev=lookup(g.citations,c.citation_id)?.evidence||{};
+          const next={...prev,...Object.fromEntries(Object.entries(a.evidence).map(([k,x])=>{check(evidenceFields.includes(k),"Unknown evidence field");return [k,encode(k,x)]}))};
+          const old=g.citations.find(x=>equal(x.evidence,next));
+          if(old)c.citation_id=old.id;
+          else {const n=Math.max(0,...g.citations.map(x=>Number(x.id.match(/^cite-(\d+)$/)?.[1]||0)))+1;const key="cite-"+String(n).padStart(3,"0");g.citations.push({id:key,evidence:next});c.citation_id=key}
+        }
+        return c.id;
+      }
+      case "addRoster":{
+        check(obj(v)&&Array.isArray(v.records)&&v.records.length>0,"Nonempty roster required");
+        const r={transcription_review:"pending",...v,records:v.records.map(x=>record(x,v))};
+        return indexedAdd(cat().roster_ids,"rosters",r);
+      }
+      case "addRecord":{
+        const r=read("rosters/"+id(a.roster_id)+".json");const x=record(v,r);append(r.records,x);return x.id;
+      }
+      case "updateRecord":{
+        const r=read("rosters/"+id(a.roster_id)+".json"),x=need(r.records,id(a.id));patch(x,a.changes,a.expect);return x.id;
+      }
+      case "addProductionCredits":{
+        check(obj(v)&&Array.isArray(v.credits)&&v.credits.length>0,"Nonempty credits required");
+        cat().production_credit_ids??=[];return indexedAdd(cat().production_credit_ids,"productions",v);
+      }
+      case "addCredit":{
+        const p=read("productions/"+id(a.production_id)+".json");check(obj(v)&&v.name&&v.role,"Credit name/role required");append(p.credits,{person_id:null,...v});return v.id;
+      }
+      case "addIdentityLink":{
+        check(obj(v)&&v.a!==v.b&&v.reason&&["possible","likely","confirmed","distinct"].includes(v.status)&&Array.isArray(v.evidence),"Invalid identity link");
+        const xs=read("identity-links.json").links, old=xs.find(x=>[x.a,x.b].sort().join("|")===[v.a,v.b].sort().join("|"));
+        if(old){check(equal(old,{...v,a:old.a,b:old.b}),"Existing identity judgment differs");return [old.a,old.b]}
+        xs.push(v);return [v.a,v.b];
+      }
+      case "addReverseBatch": return indexedAdd(read("reverse-index/index.json").batch_ids,"reverse-index",v);
+      default: throw Error("Unknown action: "+a.op);
+    }
+  }
+  function resolveAliases(x){
+    if(typeof x==="string"&&/^\$[a-zA-Z0-9_-]+$/.test(x)){check(aliases.has(x.slice(1)),"Unknown alias: "+x);return aliases.get(x.slice(1))}
+    if(Array.isArray(x))return x.map(resolveAliases);
+    if(obj(x))return Object.fromEntries(Object.entries(x).map(([k,v])=>[k,resolveAliases(v)]));
+    return x;
+  }
+  return {
+    run(actions){check(Array.isArray(actions)&&actions.length>0&&actions.length<=500,"Expected 1–500 actions");for(const [i,a] of actions.entries()){try{const r=run(resolveAliases(a));if(a.as!==undefined){id(a.as);check(!aliases.has(a.as),"Alias already exists");aliases.set(a.as,r)}results.push({op:a.op,id:r})}catch(e){throw Error("Action "+(i+1)+": "+e.message)}}return results},
+    changes(){return [...cache].filter(([p,v])=>originals.get(p)===null||!equal(JSON.parse(originals.get(p)),v)).map(([p,v])=>({path:p,before:originals.get(p),after:json(v)}))},
+    read
+  };
+}
+export async function search(data,kind,query,limit=20){
+  check(query.trim()&&Number.isInteger(limit)&&limit>=1&&limit<=100,"Query and limit 1–100 required");
+  const read=p=>JSON.parse(readFileSync(join(data,p),"utf8"));
+  const cat=read("catalog.json"), q=query.normalize("NFKC").toLowerCase(), match=x=>typeof x==="string"&&x.normalize("NFKC").toLowerCase().includes(q);
+  let rows=[];
+  if(kind==="source"){rows=read("sources/index.json").source_ids.map(x=>read("sources/"+id(x)+".json")).filter(x=>match(x.url)||match(x.id))}
+  else if(["person","record","credit"].includes(kind)){
+    if(kind==="person")rows=cat.persons.filter(x=>match(x.name)||match(x.id)).map(x=>({kind:"person",id:x.id,name:x.name}));
+    if(kind!=="credit")for(const key of cat.roster_ids){const r=read("rosters/"+id(key)+".json");for(const x of r.records)if(match(x.name)||match(x.id))rows.push({kind:"record",roster_id:key,id:x.id,name:x.name,part:x.part,person_id:x.person_id,concert_id:r.concert_id,ensemble_id:r.ensemble_id})}
+    if(kind!=="record")for(const key of cat.production_credit_ids||[]){const p=read("productions/"+id(key)+".json");for(const x of p.credits)if(x.entity_type==="person"&&(match(x.name)||match(x.id)))rows.push({kind:"credit",production_id:key,id:x.id,name:x.name,role:x.role,person_id:x.person_id})}
+  }else if(kind==="concert"){
+    const full=await loadCatalog(cat,read,{strict:true});
+    rows=full.concerts.filter(x=>[x.id,x.title,x.production_id,x.date,...x.ensemble_ids,...x.work_ids].some(match)).map(x=>({id:x.id,title:x.title,date:x.date,time:x.time,production_id:x.production_id,ensemble_ids:x.ensemble_ids,work_ids:x.work_ids}));
+  }else if(["work","ensemble","venue"].includes(kind)){
+    rows=cat[{work:"works",ensemble:"ensembles",venue:"venues"}[kind]].filter(x=>[x.id,x.title,x.name,...(x.aliases||[])].some(match)).map(x=>({id:x.id,name:x.name,title:x.title,aliases:x.aliases}));
+  }else throw Error("Unknown search kind");
+  return {total:rows.length,shown:Math.min(rows.length,limit),matches:rows.slice(0,limit)};
+}
+function validate(stage){
+  const r=spawnSync(process.execPath,[join(stage,"validate.mjs")],{encoding:"utf8",maxBuffer:16*1024*1024});
+  check(r.status===0,"Validation failed: "+(r.stderr||r.stdout||String(r.error)).slice(-3000));
+}
+function writeChanges(data,changes){
+  // Local lock protects other action processes, not arbitrary manual editors.
+  // Validate all changed file preimages before replacement and rollback on failure.
+  for(const c of changes){const p=join(data,c.path);check((existsSync(p)?readFileSync(p,"utf8"):null)===c.before,"Concurrent change: "+c.path)}
+  const done=[];
+  try{for(const c of changes){const p=join(data,c.path),tmp=p+".archive-action-tmp";mkdirSync(dirname(p),{recursive:true});writeFileSync(tmp,c.after,{flag:"wx"});try{renameSync(tmp,p)}catch(e){rmSync(tmp,{force:true});throw e}done.push(c)}}
+  catch(e){for(const c of done.reverse()){const p=join(data,c.path);if(c.before===null)rmSync(p);else writeFileSync(p,c.before)}throw e}
+}
+export async function executeBatch(archiveRoot,actions,apply=false){
+  const data=join(archiveRoot,"data"), lock=join(archiveRoot,".archive-action-lock");
+  let stage,locked=false;
+  try{
+    if(apply){mkdirSync(lock);locked=true}
+    stage=mkdtempSync(join(tmpdir(),"archive-action-"));
+    cpSync(data,join(stage,"data"),{recursive:true});
+    for(const f of readdirSync(archiveRoot))if(f.endsWith(".mjs"))cpSync(join(archiveRoot,f),join(stage,f));
+    const e=actionEngine(join(stage,"data")),results=e.run(actions),changes=e.changes();
+    writeChanges(join(stage,"data"),changes);
+    validate(stage);
+    if(apply)writeChanges(data,changes);
+    return {ok:true,mode:apply?"applied":"dry-run",actions:results.length,changed_files:changes.map(c=>c.path),results};
+  }finally{if(stage)rmSync(stage,{recursive:true,force:true});if(locked)rmSync(lock,{recursive:true,force:true})}
+}
+async function main(){
+  const [cmd,...args]=process.argv.slice(2);
+  if(cmd==="find"){check(args.length===2||args.length===3,"find KIND QUERY [LIMIT]");return search(join(root,"data"),args[0],args[1],args[2]===undefined?20:Number(args[2]))}
+  if(cmd==="batch"){check(args.length===1||args.length===2&&args[1]==="--apply","batch FILE|- [--apply]");const input=JSON.parse(readFileSync(args[0]==="-"?0:resolve(args[0]),"utf8"));return executeBatch(root,input,args[1]==="--apply")}
+  throw Error("Usage: archive-actions.mjs find KIND QUERY [LIMIT] | batch FILE|- [--apply]");
+}
+if(process.argv[1]&&resolve(process.argv[1])===fileURLToPath(import.meta.url))try{console.log(JSON.stringify(await main()))}catch(e){console.error(JSON.stringify({ok:false,error:e.message}));process.exitCode=1}
