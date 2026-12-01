@@ -1,0 +1,111 @@
+[
+  {
+    "op": "acceptIdentityLinks",
+    "roster_ids": [
+      "2019-yerin-beautiful-time-cast",
+      "2024-acc-mirhai-cast",
+      "2018-yeinbang-hongmae-tour-cast",
+      "2015-smalltheatre-byeoleogok-daejeon-cast",
+      "2026-yeonwoorang-pig-cast"
+    ],
+    "local_ensemble_ids": [
+      "theatre-yerin",
+      "theatre-yeinbang",
+      "gukak-gakin-gaksaek",
+      "theatre-yeonwoorang"
+    ],
+    "limit": 100,
+    "review_token": "e9be612a8ce1bdd0a72f7e68"
+  },
+  {
+    "op": "addIdentityLink",
+    "value": {
+      "a": "2016-06-jeonwoochi4-cast-001",
+      "b": "2021-10-koryoin-cast-017",
+      "status": "likely",
+      "reason": "임현수: 2016 호남대 오디션 선발 및 2021 ACC 광주 제작에서 이름 일치, 정은지·진소연 및 동료 배우 재등장. 실제 동일인 확정은 아님.",
+      "evidence": [
+        "https://www.honam.ac.kr/UniNews/727/read/7420",
+        "https://www.acc.go.kr/main/performance.do?PID=0102&action=Read&bnkey=EM_0000004589"
+      ]
+    }
+  },
+  {
+    "op": "addIdentityLink",
+    "value": {
+      "a": "2016-06-jeonwoochi4-cast-001",
+      "b": "2026-yeonwoorang-pig-cast-005",
+      "status": "possible",
+      "reason": "임현수: 2016 대학 오디션 자료와 2026 연우랑 출연 명단에 동일 이름 및 동료 배우 재등장.",
+      "evidence": [
+        "https://www.honam.ac.kr/UniNews/727/read/7420",
+        "https://onstagy.com/performances/3771"
+      ]
+    }
+  },
+  {
+    "op": "addIdentityLink",
+    "value": {
+      "a": "2021-10-koryoin-cast-017",
+      "b": "2026-yeonwoorang-pig-cast-005",
+      "status": "possible",
+      "reason": "임현수: 2021 ACC와 2026 연우랑 공연 명부의 동명 및 동료 재등장.",
+      "evidence": [
+        "https://www.acc.go.kr/main/performance.do?PID=0102&action=Read&bnkey=EM_0000004589",
+        "https://onstagy.com/performances/3771"
+      ]
+    }
+  },
+  {
+    "op": "addIdentityLink",
+    "value": {
+      "a": "2016-06-jeonwoochi4-cast-002",
+      "b": "2021-10-koryoin-cast-016",
+      "status": "likely",
+      "reason": "주현지: 2016 호남대 오디션 선발 및 2021 ACC 광주 제작에서 이름 일치, 정은지·진소연 및 동료 배우 재등장. 실제 동일인 확정은 아님.",
+      "evidence": [
+        "https://www.honam.ac.kr/UniNews/727/read/7420",
+        "https://www.acc.go.kr/main/performance.do?PID=0102&action=Read&bnkey=EM_0000004589"
+      ]
+    }
+  },
+  {
+    "op": "addIdentityLink",
+    "value": {
+      "a": "2016-06-jeonwoochi4-cast-002",
+      "b": "2026-yeonwoorang-pig-cast-004",
+      "status": "possible",
+      "reason": "주현지: 2016 대학 오디션 자료와 2026 연우랑 출연 명단에 동일 이름 및 동료 배우 재등장.",
+      "evidence": [
+        "https://www.honam.ac.kr/UniNews/727/read/7420",
+        "https://onstagy.com/performances/3771"
+      ]
+    }
+  },
+  {
+    "op": "addIdentityLink",
+    "value": {
+      "a": "2021-10-koryoin-cast-016",
+      "b": "2026-yeonwoorang-pig-cast-004",
+      "status": "possible",
+      "reason": "주현지: 2021 ACC와 2026 연우랑 공연 명부의 동명 및 동료 재등장.",
+      "evidence": [
+        "https://www.acc.go.kr/main/performance.do?PID=0102&action=Read&bnkey=EM_0000004589",
+        "https://onstagy.com/performances/3771"
+      ]
+    }
+  },
+  {
+    "op": "addIdentityLink",
+    "value": {
+      "a": "2015-smalltheatre-byeoleogok-daejeon-cast-003",
+      "b": "2014-yeonwoorang-sun-moon-cast-005",
+      "status": "likely",
+      "reason": "정이형의 2015년 공개 약력에 2014년 연우랑 작품 해가 지면 달이 뜨고 명시, 지역 및 이름 일치.",
+      "evidence": [
+        "https://curtain-call.tistory.com/entry/%EB%B3%84%EC%96%B4%EA%B3%A1-%EC%A0%9C1%ED%9A%8C-%EB%8C%80%ED%95%9C%EB%AF%BC%EA%B5%AD%EC%86%8C%EA%B7%B9%EC%9E%A5%EC%97%B4%EC%A0%84-%ED%95%A9%EB%8F%99%EA%B3%B5%EC%97%B0-IN-%EB%8C%80%EC%A0%84-%EC%86%8C%EA%B7%B9%EC%9E%A5-%ED%95%AB%EB%8F%84%EA%B7%B8",
+        "https://m.knnews.co.kr/mView.php?idxno=1107973"
+      ]
+    }
+  }
+]
