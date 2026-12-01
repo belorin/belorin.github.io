@@ -152,3 +152,53 @@ catalog-loader.mjs와 catalog-fs.mjs는 기존 in-memory catalog를 복원한다
 ### 지역 연극인 탐색용 느슨한 연결 (2026-12-01)
 
 광주 지역 공연 제작의 동일 이름·연기 분야는 타 극단이라도 명시적 possible 직접 연결로 적극 등록한다. 지역 활동 시기, 약력 작품·배역 또는 반복 협업 인맥이 교차하면 likely로 상향할 수 있다. 기존 distinct/confirmed 등 명시 판정을 덮어쓰지 않는다. 외지 동명, 미성년자, 직능 상충, 연대 불일치는 제외하거나 별도 검토한다. 추정 이상 관계망과 연보 탐색에 활용하되 원본 person_id 및 실제 출연 판정은 변경하지 않으며 전이적으로 확정하지 않는다. 약력 기반 작품 후보는 reverse-index에 두어 확정 출연 통계와 분리한다. 이번에는 알고리즘 변경 없이 직접 검토 장부를 확대한다.
+
+
+## 에이전트 액션 계층 v1 — 데이터 조작의 압축
+
+정본 구조(v0.8)는 그대로 유지하고 AI는 전체 JSON 대신 작은 선언형 액션 배열을 작성한다. CLI가 정확한 ID 검색, 자료 URL 중복 검사, 철회된 ID 재사용 방지, 인용 공유/분리, manifest 등록, 검증을 담당한다. 검색은 후보이지 동일인 판정이 아니다. 원자료·판정·실제 참석 여부는 연구자가 책임진다.
+
+### 로컬 (Claude Code 등)
+
+```sh
+node music-archive/archive-actions.mjs find person 윤희철 20
+node music-archive/archive-actions.mjs find concert 햄릿 10
+node music-archive/archive-actions.mjs find source 'https://example.org/' 10
+node music-archive/archive-actions.mjs batch /tmp/archive-request.json
+node music-archive/archive-actions.mjs batch /tmp/archive-request.json --apply
+node --test music-archive/test-archive-actions.mjs
+```
+
+find의 종류: person(인물 등록부+출연+제작 크레딧), record, credit, concert, source, work, ensemble, venue. 기본 20건, 최대 100건; total로 누락 여부를 확인한다. 공연 검색은 ID/제목/날짜/단체 ID/작품 ID를 대상으로 한다. 전역 검색 이후 필요한 기존 정본 파일만 읽는다. batch는 기본 dry-run이며 임시 복사본의 전체 정본 검증을 통과한 경우에만 --apply로 실제 파일을 변경한다. 결과에는 조작 수, 변경 파일 경로, ID만 반환한다. 데이터 변경은 한 Git 커밋으로 묶고 push 충돌 시 최신 main에서 재검증한다. 로컬 lock은 다른 액션 프로세스만 막는다. 수동 편집과 동시에 실행하지 않는다. 여러 파일의 파일시스템 쓰기는 Git 커밋 수준의 원자성과 다르므로 커밋 전 검토한다.
+
+### 액션 입력 계약
+
+JSON 배열(최대 500개); 실행 순서대로 참조가 성립해야 한다. 아래는 형식 예시이며 실제 조사 근거로 등록하지 않는다.
+
+```json
+[
+  {"op":"addSource","url":"https://example.org/program","type":"news","accessed_on":"2026-12-01"},
+  {"op":"addRecord","roster_id":"EXISTING_ROSTER_ID","value":{"id":"NEW_RECORD_ID","name":"배우 이름","part":"배역","category":"actor"}},
+  {"op":"updateRecord","roster_id":"EXISTING_ROSTER_ID","id":"NEW_RECORD_ID","expect":{"part":"배역"},"changes":{"part":"정정 배역"}}
+]
+```
+
+- addSource: URL로 정확히 일치하는 기존 ID 반환, 없으면 신규 ID 배정.
+- addWork/addEnsemble/addPerson/addVenue: value에 기존 스키마에 맞는 안정 ID 및 필드. 이름만으로 기존 인물 합치기 금지.
+- addConcert: value에 id/date/title/ensemble_ids/work_ids, 제작이면 production_id/session_number; 기존 근거 필드(source_url 등)를 평평하게 제공하면 자동 분리. 같은 자료와 근거 조합은 제작 파일에서 같은 citation_id 재사용. 여러 회차의 근거가 다르면 인용 분리. 기존 회차 ID의 변경은 updateConcert 사용.
+- updateConcert: id, changes, expect(변경 필드별 예상 기존 값). 근거 변경은 evidence 객체와 expectCitation(기존 citation_id 또는 null); 기존 공유 인용을 제자리 수정하지 않는다.
+- addRoster: value에 기존 명부 스키마(출처, 단체, 회차/시즌, records 등). addRecord: roster_id와 value(안정 ID, 이름, part, category); person_id=null, attendance=unverified, role=null 기본값. updateRecord: roster_id/id/changes/expect.
+- addProductionCredits: value에 기존 제작 크레딧 파일 구조. addCredit: production_id와 기존 크레딧 스키마 value. addIdentityLink: value에 a/b/status/reason/evidence; 이전 판정을 덮어쓰지 않는다. addReverseBatch: value에 기존 역추적 배치 구조.
+- 동일 ID와 동일 내용의 신규 등록은 no-op. 동일 ID의 다른 내용은 오류. 수정은 기존 값 명시가 필수(누락과 null은 기대값 비교에서 동일 취급). 선택적 as로 액션 결과 ID를 이름에 저장하고 뒤의 액션 값에서 "$이름"으로 참조할 수 있다. 자동 인물 병합, 기록 삭제, 권리 철회, 기존 역추적 회차의 변경은 이 초판에 없다.
+- 근거의 사실 정확성, 다른 ID에 숨은 중복 제작·동명이인, 자료 이용 권한은 자동 검증이 해결하지 않는다. 명시적 확인과 원본 연구 규칙을 계속 적용한다.
+
+### GitHub 연결만 가능한 에이전트 (ChatGPT 등)
+
+CLI를 직접 실행할 수 없어도 GitHub Actions로 동일한 액션을 처리할 수 있다. 이 기능은 코드 PR이 main에 병합된 뒤 사용한다.
+
+1. 최신 main으로부터 고유 브랜치 archive-request/<조사ID>를 생성한다.
+2. 위 JSON 배열만 music-archive/action-request.json에 신규 커밋한다. 프로그램 코드를 함께 수정하지 않는다.
+3. Archive action layer 워크플로가 해당 브랜치에서 테스트/전체 정본 검증/액션 실행/SQLite export를 수행한다. 성공하면 봇이 정본 변경과 요청 파일 제거를 한 커밋으로 해당 브랜치에 저장한다. 결과 artifact 및 GitHub Actions 로그를 확인한다. 실패 시 브랜치에는 미처리 요청만 남는다.
+4. 결과 커밋과 diff를 확인하고 main에 대한 PR을 만든다. main 자동 병합은 하지 않는다. 같은 브랜치에서 미처리 요청을 중복 제출하지 않는다. 오래된 요청 브랜치는 최신 main에서 재실행하고 판정 충돌을 해결한다.
+
+읽기는 기존 배포 검색 색인으로 후보를 좁히되 배포 지연을 고려해 최신 main의 원본을 확인한다. 로컬 또는 GitHub Actions 내부에서만 큰 정본 전체가 검증용으로 로딩된다. 성공 결과/오류 메시지만 모델에 전달하는 것이 목적이다. 토큰 절감량은 추후 실제 같은 조사량의 비교로 측정한다.
