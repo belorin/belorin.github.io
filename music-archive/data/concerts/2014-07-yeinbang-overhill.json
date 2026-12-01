@@ -1,0 +1,40 @@
+{
+  "id": "2014-07-yeinbang-overhill",
+  "kind": "production",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000378"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "2014-07-14 공연 예고 명부, 7/19 사후 보도 https://mobile.newsis.com/view/NISX20140719_0013057785 에서 당일 개최 및 김치 체험 연계 행사 확인. 다른 날짜와 실제 개별 출연 미확인. 2012 광주연극제 제작과 구별."
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "title": "언덕을 넘어서 가자",
+      "genre": "theatre",
+      "ensemble_ids": [
+        "theatre-yeinbang"
+      ],
+      "work_ids": [
+        "2012-gjfest-hill-work"
+      ],
+      "venue": "나주문화예술회관",
+      "venue_ids": [],
+      "performance_status": "held_reported",
+      "session_count_unknown": true,
+      "date": "2014-07-19",
+      "id": "2014-07-yeinbang-overhill-1",
+      "production_id": "2014-07-yeinbang-overhill",
+      "session_number": 1,
+      "citation_id": "cite-001"
+    }
+  ]
+}
