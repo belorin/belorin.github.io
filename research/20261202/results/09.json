@@ -1,0 +1,84 @@
+{
+  "ticket_id": "09",
+  "status": "found",
+  "findings": [
+    {
+      "title": "비빔밥",
+      "ensemble": "극단 청춘",
+      "period": "2013-06-24~2013-07-16 축제 기간, 개별 일자 미확인",
+      "venue": "유스퀘어문화관",
+      "actors": [
+        {
+          "name": "황민영",
+          "role": null
+        }
+      ],
+      "roster": "partial",
+      "performance_status": "announced",
+      "source_url": "https://www.gjcf.or.kr/cf/Board/1205/detailView.do",
+      "source_title": "'14가지 색깔 14가지 공연' 시작",
+      "source_date": "2013-06-19",
+      "note": "2013 광주연극제 신인연기상 수상자라고 명시. 해당 수상작은 미확인."
+    },
+    {
+      "type": "festival_lead",
+      "title": "광주 14색 페스티벌",
+      "period": "2013-06-24~2013-07-16",
+      "venue": "유스퀘어문화관",
+      "productions": [
+        [
+          "아트컴퍼니원",
+          "피카소 돈년 두보"
+        ],
+        [
+          "극단 크리에이티브드라마",
+          "욕망이라는 이름의 마차"
+        ],
+        [
+          "극단 청춘",
+          "비빔밥"
+        ],
+        [
+          "극단 시민",
+          "연산의 꿈"
+        ],
+        [
+          "놀이패 신명",
+          "꽃 같은 시절"
+        ],
+        [
+          "푸른연극마을",
+          "한 남자"
+        ]
+      ],
+      "source_url": "https://www.gjcf.or.kr/cf/Board/1205/detailView.do",
+      "source_title": "'14가지 색깔 14가지 공연' 시작",
+      "source_date": "2013-06-19",
+      "performance_status": "announced",
+      "note": "상주단체 첫 공동행사. 개별 일정과 나머지 명부 미확인."
+    },
+    {
+      "title": "실례합니다",
+      "ensemble": "연극문화공동체 DIC",
+      "period": "2013-04-11~2013-04-27",
+      "venue": "공연일번지 관련 공지, 정확한 공연장 미확인",
+      "actors": [],
+      "performance_status": "announced",
+      "source_url": "https://www.gjcf.or.kr/cf/Board/4658/detailView.do",
+      "source_title": "<알림> 연극 단원 및 배우 모집 - 공연일번지",
+      "source_date": "2013-03-08"
+    }
+  ],
+  "source_urls": [
+    "https://www.gjcf.or.kr/cf/Board/1205/detailView.do",
+    "https://www.gjcf.or.kr/cf/Board/4658/detailView.do"
+  ],
+  "queries": [
+    "광주 극단 청춘 2013 연극 출연 배우 소극장",
+    "광주 푸른연극마을 2014 연극 출연 배우",
+    "광주 소극장 연극축제 2012 출연 배우 극단",
+    "광주 \"극단\" \"출연\" 연극 2013 광주 소극장 before:2015-01-01 after:2012-01-01"
+  ],
+  "uncertainty": "예고 자료 기반. 실제 개최, 배역, 개별 회차, 기존 DB 중복 및 동일인 여부 미확인. 2014 시민 참여 공연과 외부 초청작은 전문 지역 배우 명부 목표에서 제외. 2012·2014 직접 명부 미확보.",
+  "failure_reason": null
+}
