@@ -62,7 +62,19 @@ export function identityCandidates(read,o={}){
 }
 export function suggestIdentityLinks(read,o={}){
  const p=page(identityCandidates(read,o),o);
- return {...p,review_token:hash(p.items.map(x=>x.candidate_id)),notice:"Candidate only; shared names are not confirmed identities; no attendance or person_id changes."};
+ const meta={total:p.total,offset:p.offset,shown:p.shown,next_offset:p.next_offset,review_token:hash(p.items.map(x=>x.candidate_id)),notice:"Candidate only; shared names are not confirmed identities; no attendance or person_id changes."};
+ if(o.detail===true)return {...meta,items:p.items};
+ // Dictionary encoding: repeat neither roster metadata nor record IDs for dense pair sets.
+ const rosters=[],records=[],ri=new Map(),xi=new Map();
+ function ref(x,name){
+  const roster=[x.roster,x.production,x.date,x.ensemble,x.region_basis,x.source];
+  const key=JSON.stringify(roster);
+  if(!ri.has(key)){ri.set(key,rosters.length);rosters.push(roster)}
+  if(!xi.has(x.id)){xi.set(x.id,records.length);records.push([x.id,name,x.part,ri.get(key),x.person_id])}
+  return xi.get(x.id);
+ }
+ const items=p.items.map(x=>[x.candidate_id,ref(x.a,x.name),ref(x.b,x.name),x.recommended,x.common_cast_names.length,x.common_cast_names.slice(0,8),x.gap_years,x.shared_source]);
+ return {...meta,fields:{rosters:["roster_id","production_id","date","ensemble_id","region_basis","source"],records:["record_id","name","part","roster_index","person_id"],items:["candidate_id","record_a_index","record_b_index","recommended","common_name_count","common_names_sample","gap_years","shared_source"]},rosters,records,items};
 }
 export function identityApproval(read,o={}){
  const rows=identityCandidates(read,o),byId=new Map(rows.map(x=>[x.candidate_id,x]));
