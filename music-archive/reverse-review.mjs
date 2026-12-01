@@ -28,7 +28,9 @@ export function buildReverseReview(cat,review){
     prod.get(e.production_id).push(e)
   }
   for(const c of review.cases){
-    check(typeof c.id==="string"&&!caseIds.has(c.id)&&Array.isArray(c.refs)&&c.refs.length&&["registered","open"].includes(c.status)&&typeof c.remaining==="string"&&c.remaining,"invalid case "+c.id);caseIds.add(c.id);
+    check(typeof c.id==="string"&&!caseIds.has(c.id)&&Array.isArray(c.refs)&&c.refs.length&&["registered","open","human","discarded"].includes(c.status)&&typeof c.remaining==="string"&&c.remaining,"invalid case "+c.id);caseIds.add(c.id);
+    check(c.status!=="human"||["H1","H2","H3"].includes(c.human_category),"missing human category "+c.id);
+    check(c.status==="human"||!Object.hasOwn(c,"human_category"),"unexpected human category "+c.id);
     const es=c.refs.map(id=>{check(byId.get(id)?.kind==="lead"&&!used.has(id),"unknown/reused lead "+id);used.add(id);return byId.get(id)});
     check(c.status!=="registered"||(Array.isArray(c.production_ids)&&c.production_ids.length&&c.production_ids.every(id=>productionIds.has(id))),"missing registered production "+c.id);
     leads.push({...c,...aggregate(es)})
@@ -41,6 +43,6 @@ export function buildReverseReview(cat,review){
   const linkRefs=groups.flatMap(g=>g.links.flatMap(l=>l.refs));
   check(linkRefs.length===entries.reduce((n,e)=>n+e.links.length,0),"link coverage");
   const names=new Map();for(const g of groups)for(const l of g.links){if(!names.has(l.name))names.set(l.name,new Set());names.get(l.name).add(g.production_id||g.id)}
-  const counts={batches:cat.profile_reverse_index.batches.length,entries:entries.length,production_entries:entries.filter(e=>e.kind==="production").length,productions:productions.length,repeat_productions:productions.filter(g=>g.refs.length>1).length,lead_entries:entries.filter(e=>e.kind==="lead").length,lead_groups:leads.length,registered_lead_groups:leads.filter(g=>g.status==="registered").length,registered_lead_entries:leads.filter(g=>g.status==="registered").reduce((n,g)=>n+g.refs.length,0),open_lead_groups:leads.filter(g=>g.status!=="registered").length,exact_repeated_observations:entries.length-groups.reduce((n,g)=>n+g.observation_refs.length,0),links:linkRefs.length,distinct_link_payloads:groups.reduce((n,g)=>n+g.links.length,0)};
+  const counts={batches:cat.profile_reverse_index.batches.length,entries:entries.length,production_entries:entries.filter(e=>e.kind==="production").length,productions:productions.length,repeat_productions:productions.filter(g=>g.refs.length>1).length,lead_entries:entries.filter(e=>e.kind==="lead").length,lead_groups:leads.length,registered_lead_groups:leads.filter(g=>g.status==="registered").length,registered_lead_entries:leads.filter(g=>g.status==="registered").reduce((n,g)=>n+g.refs.length,0),open_lead_groups:leads.filter(g=>["open","unreviewed"].includes(g.status)).length,human_lead_groups:leads.filter(g=>g.status==="human").length,discarded_lead_groups:leads.filter(g=>g.status==="discarded").length,exact_repeated_observations:entries.length-groups.reduce((n,g)=>n+g.observation_refs.length,0),links:linkRefs.length,distinct_link_payloads:groups.reduce((n,g)=>n+g.links.length,0)};
   return {version:1,counts,productions,leads,names:Object.fromEntries([...names].map(([n,s])=>[n,[...s]]))};
 }
