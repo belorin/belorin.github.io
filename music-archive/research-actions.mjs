@@ -147,7 +147,11 @@ export function findResearchTasks(read,o={},context=researchContext(read)){
   return {...x,...(attempt?{last_attempt:summarize(attempt)}:{}),...(related.length?{related_attempt_count:related.length,related_attempt:summarize(related[0]),related_scope_note:"Same goal, different scope; overlap is unverified and this does not defer the current task."}:{}),deferred};
  });
  const deferred=annotated.filter(x=>x.deferred).length;
- return {...page(o.include_deferred===true?annotated:annotated.filter(x=>!x.deferred),o),deferred,all_total:rows.length,as_of:asOf};
+ // Prior attempts are advisory by default. Only an explicit filter hides
+ // temporarily deferred tasks; it never prevents research or registration.
+ check(o.include_deferred===undefined||typeof o.include_deferred==="boolean","include_deferred must be boolean");
+ const includeDeferred=o.include_deferred!==false;
+ return {...page(includeDeferred?annotated:annotated.filter(x=>!x.deferred),o),deferred,all_total:rows.length,include_deferred:includeDeferred,as_of:asOf};
 }
 
 const taskKey=(kind,id,scope)=>kind+"-"+hash([id,scope]);
