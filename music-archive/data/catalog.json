@@ -1314,6 +1314,23 @@
         "representative": "문병현",
         "verification": "당시 보도에 따른 청년극단. 개별 출연자의 상설 소속은 미확인."
       }
+    },
+    {
+      "id": "theatre-free",
+      "name": "극단 FREE",
+      "type": "theatre",
+      "profile": {
+        "region": "광주",
+        "source": "https://ttis.co.kr/16/?bmode=view&idx=174937397",
+        "as_of": "2026-10",
+        "verification": "평론에서 광주 활동 극단으로 명시. 극단 터와 조직 동일성 및 소속 관계 미확인."
+      }
+    },
+    {
+      "id": "2020-geumbok-project-cast",
+      "name": "금복음악다방 합동 출연진 (2020)",
+      "type": "project_cast",
+      "note": "터·Y·진달래피네·사람사이 공동제작. 개별 배우 소속 미확인."
     }
   ],
   "concerts": {
@@ -5435,6 +5452,13 @@
       "author": null,
       "composer": null,
       "genre": "theatre"
+    },
+    {
+      "id": "geumbok-music-cafe",
+      "title": "금복음악다방",
+      "author": "박규상",
+      "composer": null,
+      "genre": "theatre"
     }
   ],
   "roster_ids": [
@@ -5582,7 +5606,10 @@
     "2015-y-night-mother-cast",
     "2015-y-zoo-story-cast",
     "2024-pureun-kim-daejung-prisoner-cast",
-    "2026-damjangi-clumsy-people-cast"
+    "2026-damjangi-clumsy-people-cast",
+    "2026-free-last-train-cast",
+    "2022-06-goodfriends-star-cast",
+    "2020-peace-geumbok-cast"
   ],
   "persons": [],
   "production_credit_ids": [

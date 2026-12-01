@@ -1,0 +1,52 @@
+{
+  "id": "2020-peace-geumbok",
+  "kind": "production",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000230"
+        },
+        "venue_source": {
+          "kind": "url",
+          "source_id": "src-000230"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "박규상 작·최영화 연출. 변경 예고 9/2 폐막 주제공연, 시각 미확인. 후속 수상 기사에서 제작 참여 배우 7명 및 특별출연 1명 확인. 고마나루 등 다른 공연의 회차별 동일 캐스팅 미확인; 9/2 실제 개별 출연도 확정하지 않음. 출연 근거: https://www.mdilbo.com/detail/EHdc4G/637224"
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "id": "2020-peace-geumbok-1",
+      "date": "2020-09-02",
+      "title": "금복음악다방",
+      "genre": "theatre",
+      "production_id": "2020-peace-geumbok",
+      "session_number": 1,
+      "ensemble_ids": [
+        "theatre-teo",
+        "theatre-y",
+        "theatre-jindallaepine",
+        "theatre-saramsai",
+        "2020-geumbok-project-cast"
+      ],
+      "work_ids": [
+        "geumbok-music-cafe"
+      ],
+      "venue": "예술극장 통",
+      "venue_ids": [
+        "art-theater-tong"
+      ],
+      "conductor": null,
+      "soloists": null,
+      "series_number": "제16회 광주국제평화연극제",
+      "performance_status": "historical_schedule_unverified",
+      "citation_id": "cite-001"
+    }
+  ]
+}

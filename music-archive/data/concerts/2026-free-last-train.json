@@ -1,0 +1,75 @@
+{
+  "id": "2026-free-last-train",
+  "kind": "production",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000227"
+        },
+        "venue_source": {
+          "kind": "url",
+          "source_id": "src-000228"
+        },
+        "time_source": {
+          "kind": "url",
+          "source_id": "src-000228"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "김창일 작, 정순기 연출. 2011 극단 터 제작과 동일 희곡, 별도 제작. 평론 간우, 예고 건우 표기 상충. 배우별 회차 확인 불가. 리뷰에서 확인한 9명만 등록."
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "id": "2026-free-last-train-1",
+      "date": "2026-08-25",
+      "time": "19:30",
+      "title": "막차 타고 노을 보다",
+      "genre": "theatre",
+      "production_id": "2026-free-last-train",
+      "session_number": 1,
+      "ensemble_ids": [
+        "theatre-free"
+      ],
+      "work_ids": [
+        "last-train-sunset"
+      ],
+      "venue": "광산문화예술회관",
+      "venue_ids": [
+        "gwangsan-culture"
+      ],
+      "conductor": null,
+      "soloists": null,
+      "performance_status": "historical_schedule_unverified",
+      "citation_id": "cite-001"
+    },
+    {
+      "id": "2026-free-last-train-2",
+      "date": "2026-08-26",
+      "time": "19:30",
+      "title": "막차 타고 노을 보다",
+      "genre": "theatre",
+      "production_id": "2026-free-last-train",
+      "session_number": 2,
+      "ensemble_ids": [
+        "theatre-free"
+      ],
+      "work_ids": [
+        "last-train-sunset"
+      ],
+      "venue": "광산문화예술회관",
+      "venue_ids": [
+        "gwangsan-culture"
+      ],
+      "conductor": null,
+      "soloists": null,
+      "performance_status": "historical_schedule_unverified",
+      "citation_id": "cite-001"
+    }
+  ]
+}
