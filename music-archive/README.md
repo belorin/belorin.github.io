@@ -202,3 +202,70 @@ CLI를 직접 실행할 수 없어도 GitHub Actions로 동일한 액션을 처�
 4. 결과 커밋과 diff를 확인하고 main에 대한 PR을 만든다. main 자동 병합은 하지 않는다. 같은 브랜치에서 미처리 요청을 중복 제출하지 않는다. 오래된 요청 브랜치는 최신 main에서 재실행하고 판정 충돌을 해결한다.
 
 읽기는 기존 배포 검색 색인으로 후보를 좁히되 배포 지연을 고려해 최신 main의 원본을 확인한다. 로컬 또는 GitHub Actions 내부에서만 큰 정본 전체가 검증용으로 로딩된다. 성공 결과/오류 메시지만 모델에 전달하는 것이 목적이다. 토큰 절감량은 추후 실제 같은 조사량의 비교로 측정한다.
+
+
+## 에이전트 액션 계층 v2 — 연구 후보와 복합 등록
+
+2026-12-01 실제 조사에서 연결 액션이 71개 중 47개를 차지한 점을 개선한다. 기존 v1 액션과 정본 스키마는 유지한다. 새로운 기능은 조사 판단을 대체하지 않고, 기계적으로 반복할 후보 검색과 입력을 압축한다.
+
+### 인물 연결 후보 → 검토 → 일괄 승인
+
+로컬 CLI:
+```sh
+echo '{"roster_ids":["실제-명부-ID"],"limit":30}' | node music-archive/archive-actions.mjs suggestIdentityLinks -
+```
+
+GitHub 요청 배열에도 같은 읽기 액션을 넣을 수 있다:
+```json
+[{"op":"suggestIdentityLinks","roster_ids":["실제-명부-ID"],"limit":30}]
+```
+
+- roster_ids 또는 record_ids 필수. 광주 지역 공연 또는 단체 소재 근거가 양쪽에 있어야 하며, 지역 활동이 확인된 단체는 local_ensemble_ids로 명시 가능(연구자가 지역 근거를 확인할 책임). 공연 장소는 배우의 거주지나 소속을 증명하지 않는다.
+- 현재 범위는 배우(category=actor)만. 이름의 NFC 및 공백 정규화, 동일 직능, 별도 제작, 지역 근거, 동일 극단, 공통 출연 표기 이름, 날짜 간격을 비교한다. 명시적 어린이/청소년 객원 기록, 기존 명시 판정(별개 포함), 양쪽 person_id가 있는 기록, 동일 제작 및 설정 간격 초과(기본 40년)는 제외한다. 알려지지 않은 지역은 추측하지 않는다. 공통 이름은 확인된 동일인이 아니다.
+- 서로 다른 자료 URL 또는 같은 URL 여부, 연도 간격, 동일 극단이나 공통 이름 2개 이상에 따라 유력/추정을 제안한다. 날짜 미확인 또는 같은 자료 URL이면 추정으로 제한한다. 이것은 통계적 확률이 아니라 휴리스틱이며 확정 판단을 만들지 않는다.
+- 기본 출력은 rosters, records, items의 사전/배열 구조이며 fields에 각 배열의 열 정의가 있다. 인덱스는 0부터. detail:true는 풀어 쓴 결과, limit 최대 100, offset으로 페이지 조회. common_names_sample 최대 8명; 전체 이름 목록이 필요하면 detail:true.
+- 승인할 후보만 candidate_ids로 선택하거나, 현재 페이지를 전부 검토해 동의한 경우 같은 검색 조건/offset/limit 및 review_token으로 일괄 승인한다. 후보 내용이나 목록이 달라지면 오래된 토큰은 실패한다. 기존 판정을 덮어쓰지 않고 새 possible/likely 직접 연결만 저장하며 person_id와 attendance는 수정하지 않는다. 승인 전 후보의 근거를 검토해야 한다.
+
+```json
+[{"op":"acceptIdentityLinks","roster_ids":["실제-명부-ID"],"limit":30,"review_token":"실제로 검토한 결과의 토큰"}]
+```
+
+부분 승인: review_token 대신 candidate_ids 배열. 다른 등급이나 사유를 부여하려면 기존 addIdentityLink로 개별 판단을 명시한다. 후보 결과와 승인 결과는 로컬 출력 또는 archive-action-result artifact에서 확인한다. GitHub만 쓰는 환경에서는 읽기 전용 요청 브랜치에 요청 파일 제거 커밋이 생기지만 정본 수정 및 main 병합은 불필요하다. 새 승인 브랜치는 최신 main을 기준으로 생성한다.
+
+### 복합 등록 registerPerformance
+
+하나의 제작에 반복되는 제목·출처·공연 정보를 공유하고 회차별 차이만 명시한다. 기존 안정 ID를 명시하거나 신규 제작 ID에서 회차/명부 기록 ID를 생성한다. 다음은 형식 예시(가상의 공연)이다.
+
+```json
+[{
+  "op":"registerPerformance",
+  "value":{
+    "id":"example-production",
+    "title":"예시 공연",
+    "source":{"url":"https://example.org/show","type":"news"},
+    "shared":{"genre":"theatre","ensemble_ids":["기존단체ID"],"work_ids":["기존작품ID"],"documentation_note":"예고 일정"},
+    "sessions":[{"date":"2026-01-01","time":"14:00"},{"date":"2026-01-01","time":"19:00"}],
+    "rosters":[{
+      "id":"example-cast",
+      "ensemble_id":"기존단체ID",
+      "concert_id":"example-production-1",
+      "source":{"label":"명부 출처","wiki":null,"url":"https://example.org/show"},
+      "entries":[["배우 A","배역 A"],["배우 B","미표기"]]
+    }]
+  }
+}]
+```
+
+새 작품/단체/장소는 value.works/ensembles/venues에 원 스키마 객체를 제공한다. 공유 필드에 날짜·회차 ID 금지; sessions에 실제 확인된 일정 또는 기간 앵커만 입력. 공연별 자료와 정보가 다른 경우 해당 회차에서 덮어쓴다. entries는 [이름, 배역/파트, category(생략 시 actor)]이고 원래 records 객체도 사용 가능. 명부 적용 회차는 concert_id 및 명시적 applies_to_concert_ids만 사용하며 전체 회차로 자동 확장하지 않는다. 제작 크레딧은 value.credits에 source와 기존 credits 배열을 제공하며 title을 자동 보충한다. 출처 공유는 회차 자료/인용 계층에 적용되며 명부 출처는 별도 명시한다. 같은 ID의 다른 내용은 충돌로 중단. 묶음은 기존 검증 절차에 따라 적용한다. 기존 addProductionCredits에도 title 누락 검사를 추가했다.
+
+### findResearchTasks — 다음 조사 대상 조회
+
+```sh
+echo '{"kinds":["missing_cast","reverse_lead","profile_work"],"ensemble_id":"theatre-y","limit":10}' | node music-archive/archive-actions.mjs findResearchTasks -
+```
+
+GitHub 요청에서도 {"op":"findResearchTasks",...} 사용 가능. from_year/to_year 및 ensemble_id는 선택 사항(기간이 불명확하면 연도 필터 결과에서 제외). missing_cast는 연극/뮤지컬의 회차·단체에 연결된 배우 명부가 없는 항목을 제작별로 묶는다. reverse_lead는 통합 장부의 미등록/open 및 unreviewed만 보여 준다. profile_work는 기존 약력 작품 중 역추적 장부에 후보/매칭이 없는 작품만 표시한다. 이미 등록된 lead의 잔여 조사 사항까지 자동 추적하는 기능은 아직 없다. 이들은 조사 우선순위 후보이지 기록 부재나 공연 미개최의 확정이 아니다. 출력 제한/offset은 연결 후보와 같다.
+
+### 검증 및 평가
+
+기존 테스트에 복합 등록 재실행, 명부 범위 유지, 출처/지역/공통 이름 기반 연결 제안, 명시적 승인, 기존 distinct 보호, 오래된 후보 토큰 거부, 압축 응답, 등록된 역추적 후보 제외를 추가한다. 전체 정본 및 SQLite 검증은 기존 CI를 따른다. 액션 수와 모델 입력/출력 토큰은 다르므로 절감률은 실험 후 기록한다. 대규모 후보 탐색을 기본 자동 확정/자동 승인으로 바꾸지 않는다.
