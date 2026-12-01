@@ -12,6 +12,8 @@ function fixture(t){
  put("sources/index.json",{version:1,source_ids:["src-000001"],withdrawn_source_ids:["src-000009"]});
  put("sources/src-000001.json",{id:"src-000001",url:"https://example.org/old",type:null,accessed_on:null});
  put("concerts/index.json",{version:1,production_ids:[],standalone_ids:[],concert_ids:[]});
+ put("research-outcomes.json",{version:1,attempts:[]});
+ put("reverse-index/index.json",{version:1,batch_ids:[]});put("reverse-review.json",{version:1,cases:[]});
  return {root,put};
 }
 const concert=(i)=>({id:"p-"+i,production_id:"p",session_number:i,date:"2026-01-01",title:"작품",ensemble_ids:["e"],work_ids:["w"],source_url:"https://example.org/new"});
@@ -51,7 +53,7 @@ test("composite performance is replayable and retains explicit roster scope",t=>
  const a={op:"registerPerformance",value:{id:"new",title:"새 작품",source:{url:"https://example.org/show"},shared:{genre:"theatre",ensemble_ids:["e"],work_ids:["w"]},sessions:[{date:"2026-01-01",time:"14:00"},{date:"2026-01-01",time:"19:00"}],rosters:[{id:"new-cast",ensemble_id:"e",concert_id:"new-1",source:{label:"출연표",wiki:null},entries:[["배우","역"]]}],credits:{source:{label:"제작표"},credits:[{id:"new-credit-1",name:"연출자",role:"연출",scope:"production",entity_type:"person",person_id:null}]}}};
  e.run([a]);for(const c of e.changes())put(c.path,JSON.parse(c.after));
  const again=actionEngine(root);again.run([a]);assert.equal(again.changes().length,0);
- assert.equal(again.read("rosters/new-cast.json").records[0].id,"new-cast-001");
+ assert.equal(again.read("rosters/new-cast.json").records[0].id,"new-cast-001");assert.equal(again.read("rosters/new-cast.json").records[0].printed_mark,null);
  assert.equal(again.read("rosters/new-cast.json").applies_to_concert_ids,undefined);
  assert.equal(again.read("productions/new.json").title,"새 작품");
  const tasks=again.run([{op:"findResearchTasks",kinds:["missing_cast"]}]).at(-1).id;
@@ -91,4 +93,54 @@ test("research tasks exclude previously researched profile works and registered 
  e.run([{op:"addConcert",value:concert(1)},{op:"addRoster",value:{id:"r",ensemble_id:"e",concert_id:"p-1",source:{label:"자료",wiki:null},records:[{id:"r1",name:"배우",part:"역",category:"actor",profile_note:{works:[{title:"기존 후보"},{title:"새 후보"}]}}]}}]);
  const result=e.run([{op:"findResearchTasks",kinds:["reverse_lead","profile_work"]}]).at(-1).id;
  assert.equal(result.total,2);assert.deepEqual(result.items.find(x=>x.kind==="profile_work").works,["새 후보"]);assert.equal(result.items.find(x=>x.kind==="reverse_lead").id,"b:lead:0");
+});
+
+test("outcome cooldown is scope-specific, expires, and never declares a missing cast resolved",t=>{
+ const {root}=fixture(t),e=actionEngine(root);
+ e.run([{op:"addConcert",value:{...concert(1),genre:"theatre"}},{op:"addConcert",value:{...concert(2),genre:"theatre"}}]);
+ const find=(opts={})=>e.run([{op:"findResearchTasks",kinds:["missing_cast"],as_of:"2026-01-01",...opts}]).at(-1).id;
+ const task=find().items[0],attempt={id:"attempt-1",task_key:task.task_key,status:"not_found",checked_on:"2026-01-01",note:"검색했으나 자료 미확보"};
+ e.run([{op:"recordResearchOutcome",value:attempt},{op:"recordResearchOutcome",value:attempt}]);
+ assert.equal(e.read("research-outcomes.json").attempts.length,1);
+ assert.equal(find().total,0);assert.equal(find().deferred,1);
+ assert.equal(find({include_deferred:true}).items[0].last_attempt.retry_on,"2026-01-31");
+ assert.equal(find({as_of:"2026-01-31"}).total,1);
+ assert.equal(find({as_of:"2025-12-31"}).total,1);
+ e.run([{op:"recordResearchOutcome",value:{...attempt,id:"attempt-2",status:"found",checked_on:"2026-01-02"}}]);
+ assert.equal(find({as_of:"2026-01-02"}).total,1);
+ e.run([{op:"recordResearchOutcome",value:{...attempt,id:"attempt-3",status:"needs_user",checked_on:"2026-01-03"}}]);
+ assert.equal(find({as_of:"2026-01-04"}).total,0);
+ e.run([{op:"addRoster",value:{id:"r",ensemble_id:"e",concert_id:"p-1",source:{label:"자료",wiki:null},records:[{id:"r-1",name:"배우",part:"역",category:"actor"}]}}]);
+ assert.notEqual(find({as_of:"2026-01-04"}).items[0].task_key,task.task_key);
+ assert.throws(()=>e.run([{op:"recordResearchOutcome",value:{...attempt,id:"bad-date",checked_on:"2026-02-30"}}]),/Invalid outcome status/);
+ assert.throws(()=>e.run([{op:"recordResearchOutcome",value:{...attempt,id:"bad-src",source_ids:["src-999999"]}}]),/not active/);
+});
+test("context is bounded and separates season membership from cast; production candidates preserve identity uncertainty",t=>{
+ const {root}=fixture(t),e=actionEngine(root);
+ e.run([{op:"addConcert",value:{...concert(1),title:"작품 — 1회차",genre:"theatre"}},{op:"addConcert",value:{...concert(2),title:"작품 — 2회차",genre:"theatre"}},{op:"addRoster",value:{id:"season",ensemble_id:"e",season:"2020년",source:{label:"단원",wiki:null},records:[{id:"s-1",name:"단원",part:"연극",category:"actor",role:"상근"}]}},{op:"addRoster",value:{id:"cast",ensemble_id:"e",concert_id:"p-1",source:{label:"명부",wiki:null},records:[{id:"c-1",name:"배우",part:"역",category:"actor"}]}}]);
+ const c=e.run([{op:"getResearchContext",ensemble_id:"e",limit:1}]).at(-1).id;
+ assert.equal(c.counts.productions,1);assert.equal(c.counts.schedules,2);assert.equal(c.counts.season_rosters,1);assert.equal(c.counts.cast_rosters,1);
+ assert.deepEqual(c.frequent_actor_names,[{name:"배우",productions:1}]);assert.equal(c.season_snapshots[0].records[0][0],"단원");
+ const m=e.run([{op:"suggestProductionMatches",title:"작품",ensemble_id:"e",date:"2026-01-01"}]).at(-1).id;
+ assert.equal(m.total,1);assert.equal(m.items[0].id,"p");assert.equal(m.items[0].exact_title,true);assert.equal(m.items[0].date_gap_days,0);
+});
+test("append note is replayable, source registered, shared concert citation not overwritten",t=>{
+ const {root}=fixture(t),e=actionEngine(root);
+ e.run([{op:"addConcert",value:concert(1)},{op:"addConcert",value:concert(2)},{op:"addRoster",value:{id:"r",ensemble_id:"e",concert_id:"p-1",source:{label:"자료",wiki:null,note:"기존"},records:[{id:"r-1",name:"배우",part:"역",category:"actor",profile_note:{notes:["기존 약력"]}}]}}]);
+ const source={url:"https://example.org/additional",type:"news"};
+ const actions=[{op:"appendNote",target:"concert",id:"p-1",text:"새 발견",source},{op:"appendNote",target:"roster",id:"r",text:"단원 관측",source},{op:"appendNote",target:"record",roster_id:"r",id:"r-1",text:"추가 약력",source}];
+ e.run(actions);e.run(actions);
+ const g=e.read("concerts/p.json");assert.equal(g.citations.length,2);assert.notEqual(g.concerts[0].citation_id,g.concerts[1].citation_id);
+ assert.equal(e.read("rosters/r.json").source.note,"기존\n\n단원 관측 [src-000011]");
+ assert.deepEqual(e.read("rosters/r.json").records[0].profile_note.notes,["기존 약력","추가 약력 [src-000011]"]);
+});
+
+test("missing cast task key is stable across global and ensemble queries without hiding a co-producing troupe",t=>{
+ const {root}=fixture(t),e=actionEngine(root);
+ e.run([{op:"addEnsemble",value:{id:"e2",name:"다른 극단"}},{op:"addConcert",value:{...concert(1),genre:"theatre",ensemble_ids:["e","e2"]}}]);
+ const find=(opts={})=>e.run([{op:"findResearchTasks",kinds:["missing_cast"],as_of:"2026-01-01",...opts}]).at(-1).id;
+ const global=find(),one=find({ensemble_id:"e"});
+ assert.equal(global.total,2);assert.equal(global.items.find(x=>x.ensemble_id==="e").task_key,one.items[0].task_key);
+ e.run([{op:"recordResearchOutcome",value:{id:"tried-e",task_key:one.items[0].task_key,status:"not_found",checked_on:"2026-01-01",note:"극단 e 자료 검색"}}]);
+ assert.equal(find().total,1);assert.equal(find().items[0].ensemble_id,"e2");
 });
