@@ -1,0 +1,239 @@
+[
+  {
+    "op": "registerPerformance",
+    "value": {
+      "id": "yb-theatre-4180",
+      "title": "맛있는 찐빵",
+      "source": {
+        "url": "https://www.data.go.kr/data/15097637/fileData.do",
+        "type": "public_csv",
+        "accessed_on": "2026-12-01"
+      },
+      "works": [
+        {
+          "id": "yb-theatre-4180-work",
+          "title": "맛있는 찐빵",
+          "author": null,
+          "composer": null,
+          "genre": "theatre"
+        }
+      ],
+      "ensembles": [
+        {
+          "id": "theatre-uncheon-school",
+          "name": "운천초등학교 인형극단",
+          "type": "theatre",
+          "profile": {
+            "region": "광주",
+            "source": "https://hangyo.com/mobile/article.html?no=893",
+            "note": "1999 당시 광주 운천초 동화구연연극부. 학교 동아리이며 전문극단과 구별. 미성년자 개인 명부 미수집."
+          }
+        }
+      ],
+      "shared": {
+        "genre": "theatre",
+        "ensemble_ids": [
+          "theatre-uncheon-school"
+        ],
+        "work_ids": [
+          "yb-theatre-4180-work"
+        ],
+        "venue": "광주 롯데백화점 특별공연장",
+        "venue_ids": [],
+        "series_number": "제8회 빛고을인형극제",
+        "performance_status": "historical_schedule_unverified",
+        "documentation_note": "편람 원본 연번 4180의 1999-11-13, 행사 원본 연번 234의 11/11~14 대회 기간 일치. 1999-11-01 한국교육신문 광주 운천초 동극부가 해당 작품으로 8월 춘천인형극제 참가 보도; 학교 소재 및 작품 확인. 8월과 11월 제작 일정 구별. 개인 명부 수집하지 않음."
+      },
+      "sessions": [
+        {
+          "date": "1999-11-13"
+        }
+      ]
+    }
+  },
+  {
+    "op": "appendNote",
+    "target": "concert",
+    "id": "yb-theatre-4180-1",
+    "text": "학교 소재와 동일 제목을 당시 기사로 대조. 학생 개인 이름은 등록하지 않음.",
+    "source": {
+      "url": "https://hangyo.com/mobile/article.html?no=893",
+      "type": "news",
+      "accessed_on": "2026-12-01"
+    }
+  },
+  {
+    "op": "registerPerformance",
+    "value": {
+      "id": "yb-theatre-72044-may",
+      "title": "마당극〈심청〉",
+      "source": {
+        "url": "https://www.data.go.kr/data/15097637/fileData.do",
+        "type": "public_csv",
+        "accessed_on": "2026-12-01"
+      },
+      "shared": {
+        "genre": "theatre",
+        "ensemble_ids": [
+          "pureun-theatre"
+        ],
+        "work_ids": [
+          "yb-theatre-72044-gj-work"
+        ],
+        "venue": "다향제특설무대",
+        "venue_ids": [],
+        "performance_status": "historical_schedule_unverified",
+        "session_count_unknown": true,
+        "documentation_note": "편람 원본 연번 72044. 5/6~9 원문 행 전체 기간, 장소 첫 표기 다향제특설무대. 장소별 시작·종료 대응은 원문에 날짜 괄호가 없어서 기간 앵커로 유지. 작 열 오성완·오성완, 기존 6/10~11 광주영상센터 제작과 같은 작품. 실제 회차·명부 미확인."
+      },
+      "sessions": [
+        {
+          "date": "2006-05-06"
+        }
+      ]
+    }
+  },
+  {
+    "op": "registerPerformance",
+    "value": {
+      "id": "yb-theatre-72044-sep",
+      "title": "마당극〈심청〉",
+      "source": {
+        "url": "https://www.data.go.kr/data/15097637/fileData.do",
+        "type": "public_csv",
+        "accessed_on": "2026-12-01"
+      },
+      "shared": {
+        "genre": "theatre",
+        "ensemble_ids": [
+          "pureun-theatre"
+        ],
+        "work_ids": [
+          "yb-theatre-72044-gj-work"
+        ],
+        "venue": "심청축제특설무대",
+        "venue_ids": [],
+        "performance_status": "historical_schedule_unverified",
+        "session_count_unknown": true,
+        "documentation_note": "편람 원본 연번 72044. 장소 괄호 9/29~10/1 직접 표기, 기간 시작일 앵커. 작 열 오성완·오성완, 기존 6/10~11 광주영상센터 제작과 같은 작품. 실제 회차·명부 미확인."
+      },
+      "sessions": [
+        {
+          "date": "2006-09-29"
+        }
+      ]
+    }
+  },
+  {
+    "op": "registerPerformance",
+    "value": {
+      "id": "2010-gjfest-opening-gala",
+      "title": "제24회 광주연극제 개막식 갈라쇼",
+      "source": {
+        "url": "https://www.data.go.kr/data/3036271/fileData.do",
+        "type": "public_csv",
+        "accessed_on": "2026-12-01"
+      },
+      "shared": {
+        "genre": "performance",
+        "ensemble_ids": [],
+        "work_ids": [],
+        "venue": "광주문화예술회관 소극장",
+        "venue_ids": [
+          "gwangju-arts-center-small"
+        ],
+        "series_number": "제24회 광주연극제",
+        "performance_status": "historical_schedule_unverified",
+        "documentation_note": "공연장 CSV 원본 0기준 행 5006. 2010-04-03, 주최 연극협회. 경연작과 별도 개막 행사. 시각·명부·개별 프로그램 미확인."
+      },
+      "sessions": [
+        {
+          "date": "2010-04-03"
+        }
+      ]
+    }
+  },
+  {
+    "op": "registerPerformance",
+    "value": {
+      "id": "1998-06-chwison",
+      "title": "취선록",
+      "source": {
+        "url": "https://www.data.go.kr/data/3036271/fileData.do",
+        "type": "public_csv",
+        "accessed_on": "2026-12-01"
+      },
+      "works": [
+        {
+          "id": "1998-06-chwison-work",
+          "title": "취선록",
+          "author": null,
+          "composer": null,
+          "genre": "theatre"
+        }
+      ],
+      "shared": {
+        "genre": "theatre",
+        "ensemble_ids": [],
+        "work_ids": [
+          "1998-06-chwison-work"
+        ],
+        "venue": "광주문화예술회관 소극장",
+        "venue_ids": [
+          "gwangju-arts-center-small"
+        ],
+        "performance_status": "historical_schedule_unverified",
+        "documentation_note": "공연장 CSV 원본 0기준 행 1441. 1998-06-03, 주최 최영화. 7/1~2 진달래피네 지역 경연, 9/19 극단 Y 표기 및 10~11월 전국 경연과 별도 일정. 동일 희곡·제작단체·배역 미확인."
+      },
+      "sessions": [
+        {
+          "date": "1998-06-03"
+        }
+      ]
+    }
+  },
+  {
+    "op": "appendNote",
+    "target": "concert",
+    "id": "yb-theatre-66087-1",
+    "text": "편람 원본 연번 66087 직접 재확인: 2006-08-15~19 공연예술촌 연바람, 알을 품은 여우, 이당금·이당금. 동기간 연번 72191 다른 제목 및 작 열 오성완·오성완. 두 제목·창작자 다름; 동일 제작 병합 금지. 실제 동시 편성 미확인.",
+    "source": {
+      "url": "https://www.data.go.kr/data/15097637/fileData.do",
+      "type": "public_csv",
+      "accessed_on": "2026-12-01"
+    }
+  },
+  {
+    "op": "appendNote",
+    "target": "concert",
+    "id": "yb-theatre-72191-1",
+    "text": "편람 원본 연번 72191 직접 재확인: 2006-08-15~19 공연예술촌 연바람, 귀향 그리고귀경, 오성완·오성완. 연번 66087과 다른 제목·창작자, 별도 편성 후보 유지.",
+    "source": {
+      "url": "https://www.data.go.kr/data/15097637/fileData.do",
+      "type": "public_csv",
+      "accessed_on": "2026-12-01"
+    }
+  },
+  {
+    "op": "appendNote",
+    "target": "concert",
+    "id": "1999-gjfest-yearbook-moonflower-1",
+    "text": "행사 원본 연번 168의 3/9~14 다섯 작품 경연과 편람 7562의 3/13 달맞이꽃, 김병종 작·오성환 연출 교차. 공연장 CSV의 달맞이 꿈 표기와 충돌, 원제 독립 확인 전까지 편람 제목 유지.",
+    "source": {
+      "url": "https://www.data.go.kr/data/15097015/fileData.do",
+      "type": "public_csv",
+      "accessed_on": "2026-12-01"
+    }
+  },
+  {
+    "op": "appendNote",
+    "target": "concert",
+    "id": "2004-gjfest-yearbook-linked-fate-1",
+    "text": "행사 원본 연번 967과 당대 2004-03-04 조선일보 예고에서 3/27~31 경연 기간 확인. 편람 53559·53561·53562·53563의 3/27~30 개별일은 확보. 5번째 청춘 뺑파전은 행사 자료 참가작으로 확인하되 3/31 가능성만으로 개별 날짜를 확정하지 않음.",
+    "source": {
+      "url": "https://www.chosun.com/site/data/html_dir/2004/03/04/2004030470479.html",
+      "type": "news",
+      "accessed_on": "2026-12-01"
+    }
+  }
+]
