@@ -18,8 +18,8 @@ export function researchContext(read){
  function region(r,c,extra){const e=byEnsemble.get(r.ensemble_id);if(extra.has(r.ensemble_id))return "explicit_local_ensemble";if(localText(e?.profile?.region)||localText(e?.region))return "ensemble_region";if((c?.venue_ids||[]).some(x=>venueLocal(x))||localText(c?.venue))return "performance_region";return null}
  return {cat,concerts,byConcert,byEnsemble,rosters,region};
 }
-export function identityCandidates(read,o={}){
- const {cat,rosters,byConcert,byEnsemble,region}=researchContext(read);
+export function identityCandidates(read,o={},context=researchContext(read)){
+ const {rosters,byConcert,byEnsemble,region}=context;
  const target=new Set(o.roster_ids||[]), selected=new Set(o.record_ids||[]), extra=new Set(o.local_ensemble_ids||[]);
  check(target.size||selected.size,"Specify roster_ids or record_ids to bound identity search");
  check([...target].every(id=>rosters.some(r=>r.id===id))&&[...extra].every(id=>byEnsemble.has(id)),"Unknown roster/ensemble scope");
@@ -39,17 +39,24 @@ export function identityCandidates(read,o={}){
  const existing=new Set(read("identity-links.json").links.map(x=>pairKey(x.a,x.b)));
  const byName=new Map();for(const x of rows){if(!byName.has(x.name))byName.set(x.name,[]);byName.get(x.name).push(x)}
  const inScope=x=>target.has(x.r.id)||selected.has(x.x.id);
- const candidates=[];
- for(const xs of byName.values())for(let i=0;i<xs.length;i++)for(let j=i+1;j<xs.length;j++){
+ const candidates=[],commonByGroup=new Map();
+ // Enumerate only pairs with at least one selected endpoint. Preserve pair order
+ // and the exact candidate details/hash; do not infer transitive links.
+ for(const xs of byName.values())for(let i=0;i<xs.length;i++){
+  if(!inScope(xs[i]))continue;
+  for(let j=0;j<xs.length;j++){
+  if(i===j||j<i&&inScope(xs[j]))continue;
   let a=xs[i],b=xs[j];
-  if(!inScope(a)&&!inScope(b)||a.group===b.group||a.family!==b.family||!a.local||!b.local)continue;
+  if(a.group===b.group||a.family!==b.family||!a.local||!b.local)continue;
   if(a.x.person_id&&b.x.person_id)continue; // already resolved or conflicting; do not create a new hypothesis
   if(existing.has(pairKey(a.x.id,b.x.id)))continue; // all explicit statuses, including distinct
   if(a.x.id>b.x.id)[a,b]=[b,a];
   const ay=Number(String(a.date||"").match(/^\d{4}/)?.[0]),by=Number(String(b.date||"").match(/^\d{4}/)?.[0]);
   const gap=Number.isFinite(ay)&&Number.isFinite(by)?Math.abs(ay-by):null;
   if(gap!==null&&gap>maxGap)continue;
-  const common=uniq([...namesByGroup.get(a.group)].filter(n=>n!==a.name&&namesByGroup.get(b.group).has(n)));
+  const groupPair=JSON.stringify([a.group,b.group].sort());
+  if(!commonByGroup.has(groupPair))commonByGroup.set(groupPair,uniq([...namesByGroup.get(a.group)].filter(n=>namesByGroup.get(b.group).has(n))));
+  const common=commonByGroup.get(groupPair).filter(n=>n!==a.name);
   const same=a.r.ensemble_id===b.r.ensemble_id;
   const sameSource=!!a.r.source?.url&&a.r.source.url===b.r.source?.url;
   const status=!sameSource&&gap!==null&&(same||common.length>=2)?"likely":"possible";
@@ -57,11 +64,11 @@ export function identityCandidates(read,o={}){
   const details={name:a.name,field:a.family,a:brief(a),b:brief(b),same_ensemble:same,shared_source:sameSource,gap_years:gap,common_cast_names:common,recommended:status};
   const candidate_id=hash(details);
   candidates.push({candidate_id,...details});
- }
+ }}
  return candidates.sort((a,b)=>Number(b.recommended==="likely")-Number(a.recommended==="likely")||b.common_cast_names.length-a.common_cast_names.length||a.candidate_id.localeCompare(b.candidate_id));
 }
-export function suggestIdentityLinks(read,o={}){
- const p=page(identityCandidates(read,o),o);
+export function suggestIdentityLinks(read,o={},context=researchContext(read)){
+ const p=page(identityCandidates(read,o,context),o);
  const meta={total:p.total,offset:p.offset,shown:p.shown,next_offset:p.next_offset,review_token:hash(p.items.map(x=>x.candidate_id)),notice:"Candidate only; shared names are not confirmed identities; no attendance or person_id changes."};
  if(o.detail===true)return {...meta,items:p.items};
  // Dictionary encoding: repeat neither roster metadata nor record IDs for dense pair sets.
@@ -76,8 +83,8 @@ export function suggestIdentityLinks(read,o={}){
  const items=p.items.map(x=>[x.candidate_id,ref(x.a,x.name),ref(x.b,x.name),x.recommended,x.common_cast_names.length,x.common_cast_names.slice(0,8),x.gap_years,x.shared_source]);
  return {...meta,fields:{rosters:["roster_id","production_id","date","ensemble_id","region_basis","source"],records:["record_id","name","part","roster_index","person_id"],items:["candidate_id","record_a_index","record_b_index","recommended","common_name_count","common_names_sample","gap_years","shared_source"]},rosters,records,items};
 }
-export function identityApproval(read,o={}){
- const rows=identityCandidates(read,o),byId=new Map(rows.map(x=>[x.candidate_id,x]));
+export function identityApproval(read,o={},context=researchContext(read)){
+ const rows=identityCandidates(read,o,context),byId=new Map(rows.map(x=>[x.candidate_id,x]));
  let ids=o.candidate_ids;
  if(o.review_token!==undefined){check(ids===undefined,"Use candidate_ids or review_token");const p=page(rows,o);check(o.review_token===hash(p.items.map(x=>x.candidate_id)),"Stale review page");ids=p.items.map(x=>x.candidate_id)}
  check(Array.isArray(ids)&&ids.length>0&&ids.length<=100&&new Set(ids).size===ids.length,"Approve 1–100 unique reviewed candidates");
@@ -168,22 +175,26 @@ function groupSummary(id,cs){
  const dates=uniq(cs.map(c=>c.date));
  return {id,title:ordered[0].title,from:dates[0],to:dates.at(-1),schedules:cs.length,ensemble_ids:uniq(cs.flatMap(c=>c.ensemble_ids)),work_ids:uniq(cs.flatMap(c=>c.work_ids)),venue_ids:uniq(cs.flatMap(c=>c.venue_ids||[])),path:"concerts/"+(ordered[0].production_id?"":"standalone/")+id+".json"};
 }
-export function getResearchContext(read,o={}){
- const ctx=researchContext(read),{concerts,rosters,byEnsemble,byConcert}=ctx;
+export function getResearchContext(read,o={},ctx=researchContext(read)){
+ const {concerts,rosters,byEnsemble,byConcert}=ctx;
  const e=byEnsemble.get(o.ensemble_id);check(e,"Known ensemble_id required");
  const limit=o.limit??12;check(Number.isInteger(limit)&&limit>=1&&limit<=30,"Context limit 1–30");
+ const allowed=["recent_productions","frequent_actor_names","season_snapshots","tasks"];
+ const sections=o.sections??allowed;
+ check(Array.isArray(sections)&&sections.every(s=>allowed.includes(s))&&new Set(sections).size===sections.length,"Unknown or duplicate context section");
+ const want=s=>sections.includes(s);
  const groups=productionGroups(concerts),productions=[...groups].filter(([_,cs])=>cs.some(c=>c.ensemble_ids.includes(e.id))).map(([id,cs])=>groupSummary(id,cs)).sort((a,b)=>b.to.localeCompare(a.to)||a.id.localeCompare(b.id));
  const relevant=rosters.filter(r=>r.ensemble_id===e.id),cast=relevant.filter(r=>r.concert_id),snapshots=relevant.filter(r=>r.season);
  const names=new Map();for(const r of cast){const c=byConcert.get(r.concert_id);for(const x of r.records)if(x.category==="actor"){const n=norm(x.name);if(!names.has(n))names.set(n,new Set());names.get(n).add(c?.production_id||c?.id||r.id)}}
  const frequent=[...names].map(([name,ps])=>({name,productions:ps.size})).sort((a,b)=>b.productions-a.productions||a.name.localeCompare(b.name)).slice(0,limit);
  const snapshotRows=snapshots.map(r=>({id:r.id,season:r.season,source:r.source?.url||r.source?.label||null,type:r.source?.type??null,count:r.records.length,records:r.records.slice(0,limit).map(x=>[x.name,x.role??null,x.part])})).sort((a,b)=>b.season.localeCompare(a.season)||a.id.localeCompare(b.id));
  const recent=productions.slice(0,limit).map(p=>({...p,roster_ids:cast.filter(r=>{const c=byConcert.get(r.concert_id);return (c?.production_id||c?.id)===p.id}).map(r=>r.id)}));
- const tasks=findResearchTasks(read,{ensemble_id:e.id,limit,as_of:o.as_of,include_deferred:o.include_deferred},ctx);
- return {ensemble:{id:e.id,name:e.name,type:e.type??null,region:e.profile?.region??e.region??null},counts:{productions:productions.length,schedules:concerts.filter(c=>c.ensemble_ids.includes(e.id)).length,cast_rosters:cast.length,season_rosters:snapshots.length,actor_name_strings:names.size},recent_productions:recent,frequent_actor_names:frequent,season_snapshots:snapshotRows.slice(0,limit),tasks,notice:"Printed actor names are not resolved identities or membership. Season snapshots preserve their own scope; partial lists remain partial."};
+ const tasks=want("tasks")?findResearchTasks(read,{ensemble_id:e.id,limit,as_of:o.as_of,include_deferred:o.include_deferred},ctx):null;
+ return {ensemble:{id:e.id,name:e.name,type:e.type??null,region:e.profile?.region??e.region??null},counts:{productions:productions.length,schedules:concerts.filter(c=>c.ensemble_ids.includes(e.id)).length,cast_rosters:cast.length,season_rosters:snapshots.length,actor_name_strings:names.size},...(want("recent_productions")?{recent_productions:recent}:{}),...(want("frequent_actor_names")?{frequent_actor_names:frequent}:{}),...(want("season_snapshots")?{season_snapshots:snapshotRows.slice(0,limit)}:{}),...(want("tasks")?{tasks}:{}),notice:"Printed actor names are not resolved identities or membership. Season snapshots preserve their own scope; partial lists remain partial."};
 }
 const titleKey=x=>norm(x).normalize("NFKC").toLowerCase().replace(/\s*[—–-]\s*\d+\s*회차\s*$/u,"").replace(/[\s\p{P}\p{S}]/gu,"");
-export function suggestProductionMatches(read,o={}){
- const {cat,concerts,byEnsemble,rosters,byConcert}=researchContext(read),key=titleKey(o.title);
+export function suggestProductionMatches(read,o={},context=researchContext(read)){
+ const {cat,concerts,byEnsemble,rosters,byConcert}=context,key=titleKey(o.title);
  check(key.length>=2,"Title of at least two normalized characters required");
  check(o.ensemble_id===undefined||byEnsemble.has(o.ensemble_id),"Unknown ensemble");
  check(o.date===undefined||validDate(o.date),"Invalid candidate date");
