@@ -119,7 +119,7 @@ export function findResearchTasks(read,o={},context=researchContext(read)){
   const review=buildReverseReview(ledger,read("reverse-review.json"));
   const entries=new Map(batches.flatMap(b=>[[...(b.unresolved_leads||[])].map((x,i)=>[b.id+":lead:"+i,x]),[...(b.productions||[])].map((x,i)=>[b.id+":production:"+i,x])].flat()));
   const rosterByRecord=new Map(rosters.flatMap(r=>r.records.map(x=>[x.id,r])));
-  if(kinds.has("reverse_lead"))for(const l of review.leads){if(l.status==="registered")continue;const es=l.refs.map(x=>entries.get(x)).filter(Boolean);const dates=uniq(es.flatMap(x=>[x.start_date,x.end_date]));
+  if(kinds.has("reverse_lead"))for(const l of review.leads){if(!["open","unreviewed"].includes(l.status))continue;const es=l.refs.map(x=>entries.get(x)).filter(Boolean);const dates=uniq(es.flatMap(x=>[x.start_date,x.end_date]));
    if(!matchYear(dates)||ensemble&&!l.links.some(x=>rosterByRecord.get(x.record_id)?.ensemble_id===ensemble))continue;
    rows.push({kind:"reverse_lead",id:l.id,goal_key:goalKey("reverse_lead",l.id),task_key:taskKey("reverse_lead",l.id,[[...l.refs].sort(),l.status,l.remaining??null]),titles:l.titles,status:l.status,dates,remaining:l.remaining??null,refs:l.refs,source:l.sources[0]??null,names:uniq(l.links.map(x=>x.name)).slice(0,8)});
   }
