@@ -300,3 +300,10 @@ v2의 정본 및 판정 원칙을 유지한다. 신규 사건 스키마나 인�
 ```
 
 읽기 전용 액션은 로컬 CLI에서도 JSON 옵션 파일 또는 stdin(-)으로 실행 가능. GitHub에서는 기존 요청 브랜치 방식. 등록·후보 조회 → 검토 → 승인/후속 기록을 같은 조사 브랜치에서 수행하고 마지막에 한 PR로 묶는다. 조사 시도 장부 `data/research-outcomes.json`은 연구 상태이며 공연/소속/동일인 사실이 아니다. SQLite 원본 문서에 보존되나 별도 관계형 사실 테이블은 만들지 않는다. 향후 소속 관측과 사건 정형화는 실제 사례가 축적된 뒤 검토한다.
+
+
+## 최적화 v4 P0 — 실행 경로 분리 및 계측
+
+[전체 설계](optimization-design.md). 기존 요청 형식 유지. getResearchContext/suggestProductionMatches/suggestIdentityLinks/findResearchTasks만으로 구성된 batch는 read-only allowlist에 따라 정본 checkout을 읽고 변경이 없음을 확인한다. 임시 전체 복사/Node 전체 검증/SQLite export/쓰기 lock은 생략한다. 알 수 없는 액션은 실패하고, 쓰기나 혼합 요청은 기존 staged full validation을 유지한다. GitHub 요청은 한 job에서 분류하고 쓰기만 테스트/기준 검증을 수행한다. 요청 제거 커밋을 위해 기존 요청 브랜치 쓰기 권한은 유지한다(main 자동 변경 없음). 원격 query는 커밋 스냅샷 기준이며 로컬에서 동시에 수동 편집하지 않는다. 전체 정본 무결성 보증은 정본 CI의 역할이며 읽기 전용 응답은 전체 검증을 수행했다는 뜻이 아니다.
+
+batch 응답에 metrics 추가: revision(GITHUB_SHA 또는 null), kind, input_actions, expanded_actions(내부 호출 포함), request_bytes(실제 CLI 입력 또는 JSON 직렬화), result_bytes(metrics 제외 JSON 결과), read_calls/files_read/cache_hits/file_bytes(엔진 읽기만), changed_files, phase_ms(stage/compute/validate/export/write), elapsed_ms, status, model_tokens(null: 모델 사용량을 관찰할 수 없음). 실패 시 가능한 범위에서 metrics를 오류 응답에도 포함한다. CI 결과 artifact와 로그를 활용하고 정본에는 실행 지표를 추가하지 않는다. 바이트 수를 토큰 실측으로 해석하지 않는다. 비교 실험용 executeBatch(...,{forceStagedQuery:true}) 옵션은 프로그래밍 인터페이스의 마지막 인자이며 평소에는 사용하지 않는다. 분류 명령: node music-archive/archive-actions.mjs classify REQUEST.json.
