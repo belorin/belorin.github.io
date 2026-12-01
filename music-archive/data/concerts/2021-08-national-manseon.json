@@ -1,0 +1,42 @@
+{
+  "id": "2021-08-national-manseon",
+  "kind": "production",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000353"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "광주 대표 본선 예매 기록. 90분, 개별 시각·본선 명부 미확인. 7월 광주 재공연 명부 소급 금지."
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "title": "만선",
+      "genre": "theatre",
+      "ensemble_ids": [
+        "theatre-baramkkot"
+      ],
+      "work_ids": [
+        "2021-gjfest-manseon-work"
+      ],
+      "venue": "경북도청 동락관",
+      "venue_ids": [
+        "gyeongbuk-dongnak"
+      ],
+      "series_number": "제39회 대한민국연극제",
+      "performance_status": "historical_schedule_unverified",
+      "date": "2021-08-06",
+      "id": "2021-08-national-manseon-1",
+      "production_id": "2021-08-national-manseon",
+      "session_number": 1,
+      "citation_id": "cite-001"
+    }
+  ]
+}

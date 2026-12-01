@@ -14,6 +14,23 @@
           "value": "행사 두 공연장 중 개별 장소 미확인."
         }
       }
+    },
+    {
+      "id": "cite-002",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000163"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "호남대 2021-03-05 공연 예고 및 학과 연혁에서 3/8 광주문화예술회관 소극장 확인. 3/26 무등일보 회고에 3/9 표기가 있어 날짜 상충; 기존 3/8 예고 일정 유지. 각색·연출 최영화, 원작 한진. 2024 재공연 명부 소급 금지."
+        },
+        "venue_source": {
+          "kind": "url",
+          "source_id": "src-000351"
+        }
+      }
     }
   ],
   "concerts": [
@@ -30,13 +47,15 @@
       "work_ids": [
         "2021-gjfest-blast-work"
       ],
-      "venue": null,
-      "venue_ids": [],
+      "venue": "광주문화예술회관 소극장",
+      "venue_ids": [
+        "gwangju-arts-center-small"
+      ],
       "conductor": null,
       "soloists": null,
       "series_number": "제35회 광주연극제",
       "performance_status": "historical_schedule_unverified",
-      "citation_id": "cite-001"
+      "citation_id": "cite-002"
     }
   ]
 }
