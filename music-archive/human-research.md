@@ -17,6 +17,7 @@
 | [광주예술의전당 2019년 3월 공연목록](https://gjart.gwangju.go.kr/ko/cmd.do?YYYYMM=2019-03&opencode=p0101) | 2페이지의 연극제 제목·단체·일자. 3/6·8·10 제외. (2019-festival-month-list-access) |
 | [군산시 시정백서 다운로드](https://tour.gunsan.go.kr/_cms/board/fileDownload/317/279804/130540) | 2014 전국연극제 광주 대표작 발톱을 깎아도 사진 설명·일자. 6/23(수) 표기 상충. (2014-national-nails-yearbook-access) |
 | [한국연극협회 수상표](https://ktheater.bravod.co.kr/sub5_3.html?page_num=5) | 1990~92·1995~97 광주 명의 미확보 수상 정보만. 1987~89 이미 확인, 1993·94 일부 확보. (1987-97-award-table-access) |
+| [인천문화예술회관 2025 흑색소음 상세 포스터 원본 JPG](https://www.incheon.go.kr/data/editor/20250610/202506101643273051.jpg) | 하단 CAST 및 STAFF 이름·배역·직능. 웹 도구에서 세로 전체가 축소되어 글씨 판독 불가, 원본 파일 다운로드 실패. 원본 해상도가 충분할 때만 확보. (2025-07-national-black-noise) |
 
 접근 가능한 원본만 요청한다. 링크 변경 또는 저해상도 원본은 반복 요청하지 않는다. 원본 자료 목록은 [별도 보관](raw-sources/README.md).
 
