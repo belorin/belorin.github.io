@@ -1,0 +1,41 @@
+{
+  "id": "2009-gjfest-janggun",
+  "kind": "production",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000210"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "공연장 CSV 4723행 4/1과 경연 순서의 4/10 후보 상충. 양쪽이 지지하는 2009년 4월만 등록. 전국 6/7 본선과 별개."
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "title": "장군슈퍼",
+      "genre": "theatre",
+      "ensemble_ids": [
+        "theatre-dic"
+      ],
+      "work_ids": [
+        "theatre-janggun-super"
+      ],
+      "series_number": "제23회 광주연극제",
+      "venue": null,
+      "venue_ids": [],
+      "performance_status": "historical_schedule_unverified",
+      "date": "2009-04",
+      "session_count_unknown": true,
+      "id": "2009-gjfest-janggun-1",
+      "production_id": "2009-gjfest-janggun",
+      "session_number": 1,
+      "citation_id": "cite-001"
+    }
+  ]
+}

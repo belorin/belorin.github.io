@@ -1,0 +1,41 @@
+{
+  "id": "2023-gjfest-bilmi",
+  "kind": "production",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000407"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "광주연극제 좋은친구들 대상 기록. 제주 6/29 전국 본선과 별개. 지역 날짜·명부 미확인, 전국 명부를 소급하지 않음."
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "title": "빌미",
+      "genre": "theatre",
+      "ensemble_ids": [
+        "theatre-goodfriends"
+      ],
+      "work_ids": [
+        "2023-bilmi-work"
+      ],
+      "series_number": "제37회 광주연극제",
+      "venue": null,
+      "venue_ids": [],
+      "performance_status": "historical_schedule_unverified",
+      "date": "2023",
+      "session_count_unknown": true,
+      "id": "2023-gjfest-bilmi-1",
+      "production_id": "2023-gjfest-bilmi",
+      "session_number": 1,
+      "citation_id": "cite-001"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "id": "2015-gjfest-naite",
+  "kind": "production",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000404"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "광주 지역 경연 3/12~20 중 극단 시민 선정. 개별 공연일·명부 미확인. 전국 6/7 본선과 별개."
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "title": "나이테",
+      "genre": "theatre",
+      "ensemble_ids": [
+        "theatre-simin"
+      ],
+      "work_ids": [
+        "2015-national-naite-work"
+      ],
+      "series_number": "제29회 광주연극제",
+      "venue": "광주문화예술회관 소극장",
+      "venue_ids": [
+        "gwangju-arts-center-small"
+      ],
+      "performance_status": "historical_schedule_unverified",
+      "date": "2015-03",
+      "session_count_unknown": true,
+      "id": "2015-gjfest-naite-1",
+      "production_id": "2015-gjfest-naite",
+      "session_number": 1,
+      "citation_id": "cite-001"
+    }
+  ]
+}
