@@ -1,0 +1,42 @@
+{
+  "id": "2012-parangsae-baekgu-seogu",
+  "kind": "production",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000450"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "2012-12-06~09 공연 예고; 회차 수 미상. 위 광산 공연과 동일 제작 순회."
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "title": "안녕! 백구씨~",
+      "genre": "musical",
+      "ensemble_ids": [
+        "theatre-parangsae"
+      ],
+      "work_ids": [
+        "2012-parangsae-baekgu-work"
+      ],
+      "venue": "광주 서구문화센터",
+      "venue_ids": [
+        "gwangju-seogu-culture-center"
+      ],
+      "performance_status": "historical_schedule_unverified",
+      "date": "2012-12-06",
+      "session_count_unknown": true,
+      "id": "2012-parangsae-baekgu-seogu-1",
+      "production_id": "2012-parangsae-baekgu-seogu",
+      "session_number": 1,
+      "citation_id": "cite-001"
+    }
+  ]
+}
