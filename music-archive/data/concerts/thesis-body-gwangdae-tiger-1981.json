@@ -14,6 +14,19 @@
           "value": "김은광(2008) 인쇄 p.52. 광대 재결합 및 해체 직전 공연.. 일자·회차는 사료 확인 범위만 사용."
         }
       }
+    },
+    {
+      "id": "cite-002",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000388"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "김은광(2008) 인쇄 p.52. 광대 재결합 및 해체 직전 공연.. 일자·회차는 사료 확인 범위만 사용.\n\n김도일(2011) p.39,45: 1981년 5월 김정희 연출, YMCA 무진관; 이후 극회 광대 활동 중단. [src-000425]"
+        }
+      }
     }
   ],
   "concerts": [
@@ -26,15 +39,17 @@
       "work_ids": [
         "thesis-body-work-tiger"
       ],
-      "venue": null,
-      "venue_ids": [],
+      "venue": "광주 YMCA 무진관",
+      "venue_ids": [
+        "gwangju-ymca-hall-historic"
+      ],
       "performance_status": "historical_schedule_unverified",
       "session_count_unknown": true,
       "date": "1981-05",
       "id": "thesis-body-gwangdae-tiger-1981-1",
       "production_id": "thesis-body-gwangdae-tiger-1981",
       "session_number": 1,
-      "citation_id": "cite-001"
+      "citation_id": "cite-002"
     }
   ]
 }

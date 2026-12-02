@@ -14,6 +14,19 @@
           "value": "김은광(2008) 인쇄 p.52. 광대 첫 공연/창단 공연물. 1979년 겨울 구성 문맥의 연도 후보, 개별 날짜 미기재.. 일자·회차는 사료 확인 범위만 사용."
         }
       }
+    },
+    {
+      "id": "cite-002",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000388"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "김은광(2008) 인쇄 p.52. 광대 첫 공연/창단 공연물. 1979년 겨울 구성 문맥의 연도 후보, 개별 날짜 미기재.. 일자·회차는 사료 확인 범위만 사용.\n\n김도일(2011) p.39: 1980년 3월 광대 창단공연, YMCA 무진관. 이전 1979년 추정은 결성 시점과 공연 시점을 혼동했을 가능성이 있어 정정; 기존 출처는 보존. [src-000425]"
+        }
+      }
     }
   ],
   "concerts": [
@@ -26,15 +39,17 @@
       "work_ids": [
         "thesis-body-work-pig"
       ],
-      "venue": null,
-      "venue_ids": [],
+      "venue": "광주 YMCA 무진관",
+      "venue_ids": [
+        "gwangju-ymca-hall-historic"
+      ],
       "performance_status": "historical_schedule_unverified",
       "session_count_unknown": true,
-      "date": "1979",
+      "date": "1980-03",
       "id": "thesis-body-gwangdae-pig-1979-1",
       "production_id": "thesis-body-gwangdae-pig-1979",
       "session_number": 1,
-      "citation_id": "cite-001"
+      "citation_id": "cite-002"
     }
   ]
 }
