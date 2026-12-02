@@ -1,0 +1,63 @@
+{
+  "id": "2026-12-02-undated-profile-rescue-01",
+  "source_roster_ids": [
+    "gwangju-city-theatre-hamlet",
+    "gwangju-city-theatre-tartuffe",
+    "gwangju-city-theatre-girls"
+  ],
+  "excluded_roster_ids": [],
+  "productions": [
+    {
+      "production_id": "2026-up-gips-family",
+      "title": "깁스가족",
+      "schedule_source": "https://www.mcst.go.kr/site/s_culture/culture/cultureView.jsp?pSeq=70507",
+      "cast_source": "https://dokdokinfo.kr/performancespecific/pf293135/",
+      "roster_id": "2026-up-gips-family-cast",
+      "links": [
+        {
+          "record_id": "gwangju-city-theatre-hamlet-010",
+          "name": "최이노",
+          "title": "깁스가족",
+          "status": "matching_cast",
+          "source_url": "https://dokdokinfo.kr/performancespecific/pf293135/",
+          "target_record_id": "2026-up-gips-family-cast-002"
+        }
+      ]
+    },
+    {
+      "production_id": "2026-yeonwoorang-pig",
+      "title": "돼지와 오토바이",
+      "schedule_source": "https://www.mcst.go.kr/site/s_culture/culture/cultureView.jsp?pSeq=69904",
+      "cast_source": "https://onstagy.com/performances/3771",
+      "roster_id": "2026-yeonwoorang-pig-cast",
+      "links": [
+        {
+          "record_id": "gwangju-city-theatre-hamlet-014",
+          "name": "주현지",
+          "title": "돼지와 오토바이",
+          "status": "matching_cast",
+          "source_url": "https://onstagy.com/performances/3771",
+          "target_record_id": "2026-yeonwoorang-pig-cast-004"
+        }
+      ]
+    },
+    {
+      "production_id": "2019-04-moonlight",
+      "title": "달빛 결혼식",
+      "schedule_source": "https://www.newswire.co.kr/newsRead.php?no=886273",
+      "cast_source": "https://gjart.gwangju.go.kr/ko/cmd.do?bnum=2507&boper=view&opencode=p05074",
+      "roster_id": "2019-04-moonlight-cast",
+      "links": [
+        {
+          "record_id": "gwangju-city-theatre-tartuffe-012",
+          "name": "박지연",
+          "title": "달빛 결혼식",
+          "status": "matching_cast",
+          "source_url": "https://gjart.gwangju.go.kr/ko/cmd.do?bnum=2507&boper=view&opencode=p05074",
+          "target_record_id": "2019-04-moonlight-cast-020"
+        }
+      ]
+    }
+  ],
+  "unresolved_leads": []
+}
