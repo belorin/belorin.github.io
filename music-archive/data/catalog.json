@@ -278,7 +278,39 @@
     {
       "id": "theatre-cheongchun",
       "name": "극단 청춘",
-      "type": "theatre"
+      "type": "theatre",
+      "region": "광주",
+      "lifecycle": [
+        {
+          "event": "founded",
+          "date": "1989",
+          "status": "reported",
+          "note": "극단 자체 연혁의 1989-02-21 '청춘 메시지' 창단·1992 개칭은 사이트 접속 실패(503)로 미확인",
+          "evidence": [
+            {
+              "source_id": "src-000389",
+              "accessed_on": "2026-12-02",
+              "note": "GOKAMS 예술단체 DB 지정 목록 행: 759, 설립년도 1989"
+            }
+          ]
+        }
+      ],
+      "leadership": [
+        {
+          "name": "오설균",
+          "role": "대표",
+          "as_of": "2013-03-14",
+          "status": "candidate",
+          "note": "GOKAMS 지정 기간 시작일 기준. 목록의 대표는 등록·갱신 시점이 표시되지 않아 해당 시점 대표로 단정하지 않음",
+          "evidence": [
+            {
+              "source_id": "src-000389",
+              "accessed_on": "2026-12-02",
+              "note": "GOKAMS 예술단체 DB 지정 목록 행: 759"
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "national-theatre-company-korea",
@@ -288,7 +320,39 @@
     {
       "id": "theatre-dic",
       "name": "연극문화공동체 DIC",
-      "type": "theatre"
+      "type": "theatre",
+      "region": "광주",
+      "lifecycle": [
+        {
+          "event": "founded",
+          "date": "1989",
+          "status": "reported",
+          "note": "아카이브의 DIC 공연 기록은 2009년부터 관측",
+          "evidence": [
+            {
+              "source_id": "src-000389",
+              "accessed_on": "2026-12-02",
+              "note": "GOKAMS 예술단체 DB 지정 목록 행: 1386, 설립년도 1989"
+            }
+          ]
+        }
+      ],
+      "leadership": [
+        {
+          "name": "정문희",
+          "role": "대표",
+          "as_of": "2011-12-05",
+          "status": "candidate",
+          "note": "GOKAMS 지정 기간 시작일 기준. 목록의 대표는 등록·갱신 시점이 표시되지 않아 해당 시점 대표로 단정하지 않음",
+          "evidence": [
+            {
+              "source_id": "src-000389",
+              "accessed_on": "2026-12-02",
+              "note": "GOKAMS 예술단체 DB 지정 목록 행: 1386"
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "hope-culture-company",
@@ -298,12 +362,131 @@
     {
       "id": "theatre-jindallaepine",
       "name": "극단 진달래피네",
-      "type": "theatre"
+      "type": "theatre",
+      "region": "광주 동구",
+      "lifecycle": [
+        {
+          "event": "founded",
+          "date": "1989-05",
+          "status": "confirmed",
+          "note": "공연전문 단체로 창단",
+          "evidence": [
+            {
+              "source_id": "src-000396",
+              "accessed_on": "2026-12-02",
+              "note": "디지털광주문화대전"
+            },
+            {
+              "source_id": "src-000394",
+              "accessed_on": "2026-12-02",
+              "note": "무등일보 2025-07-28"
+            },
+            {
+              "source_id": "src-000397",
+              "accessed_on": "2026-12-02",
+              "note": "광주드림 2008-06-25"
+            },
+            {
+              "source_id": "src-000389",
+              "accessed_on": "2026-12-02",
+              "note": "GOKAMS 예술단체 DB 지정 목록 행: 753, 설립년도 1989"
+            }
+          ]
+        }
+      ],
+      "leadership": [
+        {
+          "name": "최영화",
+          "role": "대표",
+          "as_of": "2006-06-03",
+          "status": "reported",
+          "evidence": [
+            {
+              "source_id": "src-000398",
+              "accessed_on": "2026-12-02"
+            }
+          ]
+        },
+        {
+          "name": "최영화",
+          "role": "대표",
+          "as_of": "2008-06-25",
+          "status": "reported",
+          "evidence": [
+            {
+              "source_id": "src-000397",
+              "accessed_on": "2026-12-02"
+            }
+          ]
+        },
+        {
+          "name": "최현진",
+          "role": "대표",
+          "as_of": "2025-07-28",
+          "status": "reported",
+          "evidence": [
+            {
+              "source_id": "src-000394",
+              "accessed_on": "2026-12-02"
+            }
+          ]
+        }
+      ],
+      "venue_links": [
+        {
+          "venue_id": "munye-jeongteo",
+          "role": "operated",
+          "from": "1993-11",
+          "status": "confirmed",
+          "note": "1993년 11월 문예정터 개관",
+          "evidence": [
+            {
+              "source_id": "src-000396",
+              "accessed_on": "2026-12-02"
+            },
+            {
+              "source_id": "src-000397",
+              "accessed_on": "2026-12-02"
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "theatre-simin",
       "name": "극단 시민",
-      "type": "theatre"
+      "type": "theatre",
+      "region": "광주",
+      "lifecycle": [
+        {
+          "event": "founded",
+          "date": "1976",
+          "status": "reported",
+          "note": "'1976년 창단된 극단 시민은 올해로 50주년'",
+          "evidence": [
+            {
+              "source_id": "src-000393",
+              "accessed_on": "2026-12-02",
+              "note": "무등일보 2026-03-25"
+            }
+          ]
+        }
+      ],
+      "leadership": [
+        {
+          "name": "장원",
+          "role": "대표",
+          "as_of": "2026-03-25",
+          "status": "reported",
+          "evidence": [
+            {
+              "source_id": "src-000393",
+              "accessed_on": "2026-12-02",
+              "note": "무등일보 2026-03-25, 제40회 광주연극제 대상"
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "theatre-kkachinol",
@@ -351,12 +534,74 @@
     {
       "id": "theatre-y",
       "name": "극단 Y",
-      "type": "theatre"
+      "type": "theatre",
+      "region": "광주",
+      "lifecycle": [
+        {
+          "event": "founded",
+          "date": null,
+          "status": "candidate",
+          "note": "1996년 10월 기사 '광주에서 창단 25주년의 역사를 갖고 있는 Y'. 역산하면 1971년 전후이나 날짜로 확정하지 않음. 1960~70년대 'Y극회'와의 동일성 미확인",
+          "evidence": [
+            {
+              "source_id": "src-000220"
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "theatre-eolari",
       "name": "극단 얼·아리",
-      "type": "theatre"
+      "type": "theatre",
+      "region": "광주",
+      "lifecycle": [
+        {
+          "event": "founded",
+          "date": "1993",
+          "status": "confirmed",
+          "evidence": [
+            {
+              "source_id": "src-000395",
+              "accessed_on": "2026-12-02",
+              "note": "광주드림 2004-05-03: '지난 93년 창단 이래'"
+            },
+            {
+              "source_id": "src-000389",
+              "accessed_on": "2026-12-02",
+              "note": "GOKAMS 예술단체 DB 지정 목록 행: 726, 설립년도 1993"
+            }
+          ]
+        }
+      ],
+      "leadership": [
+        {
+          "name": "김종필",
+          "role": "대표",
+          "as_of": "2004-05-03",
+          "status": "reported",
+          "evidence": [
+            {
+              "source_id": "src-000395",
+              "accessed_on": "2026-12-02"
+            }
+          ]
+        },
+        {
+          "name": "양태훈",
+          "role": "대표",
+          "as_of": "2014-12-15",
+          "status": "candidate",
+          "note": "GOKAMS 지정 기간 시작일 기준. 목록의 대표는 등록·갱신 시점이 표시되지 않아 해당 시점 대표로 단정하지 않음",
+          "evidence": [
+            {
+              "source_id": "src-000389",
+              "accessed_on": "2026-12-02",
+              "note": "GOKAMS 예술단체 DB 지정 목록 행: 726"
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "theatre-up",
@@ -410,7 +655,82 @@
     {
       "id": "pureun-theatre",
       "name": "푸른연극마을",
-      "type": "theatre"
+      "type": "theatre",
+      "region": "광주 동구",
+      "lifecycle": [
+        {
+          "event": "founded",
+          "date": "1993-11",
+          "status": "confirmed",
+          "evidence": [
+            {
+              "source_id": "src-000391",
+              "accessed_on": "2026-12-02"
+            },
+            {
+              "source_id": "src-000389",
+              "accessed_on": "2026-12-02",
+              "note": "GOKAMS 예술단체 DB 지정 목록 행: 1741, 설립년도 1993"
+            }
+          ]
+        }
+      ],
+      "leadership": [
+        {
+          "name": "이당금",
+          "role": "창단자",
+          "from": "1993-11",
+          "status": "reported",
+          "evidence": [
+            {
+              "source_id": "src-000391",
+              "accessed_on": "2026-12-02",
+              "note": "설립자 이당금"
+            }
+          ]
+        },
+        {
+          "name": "이당금",
+          "role": "대표",
+          "as_of": "2022",
+          "status": "reported",
+          "note": "'2022년 현재' 서술과 함께 소개. 오성완은 전 대표",
+          "evidence": [
+            {
+              "source_id": "src-000391",
+              "accessed_on": "2026-12-02"
+            }
+          ]
+        },
+        {
+          "name": "오성완",
+          "role": "대표",
+          "as_of": "2013-12-04",
+          "status": "candidate",
+          "note": "GOKAMS 지정 기간 시작일 기준. 목록의 대표는 등록·갱신 시점이 표시되지 않아 해당 시점 대표로 단정하지 않음. 광주문화예술인문스토리플랫폼은 전 대표로 소개",
+          "evidence": [
+            {
+              "source_id": "src-000389",
+              "accessed_on": "2026-12-02",
+              "note": "GOKAMS 예술단체 DB 지정 목록 행: 1741"
+            }
+          ]
+        }
+      ],
+      "venue_links": [
+        {
+          "venue_id": "theater-yeonbaram",
+          "role": "operated",
+          "status": "reported",
+          "note": "푸른연극마을 전용 극장. 1996년부터 전용 소극장 운영이라는 서술은 연바람 명칭과 직접 연결되지 않음",
+          "evidence": [
+            {
+              "source_id": "src-000391",
+              "accessed_on": "2026-12-02"
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "theatre-baramkkot",
@@ -483,7 +803,38 @@
     {
       "id": "theatre-nonda",
       "name": "극단 논다",
-      "type": "theatre"
+      "type": "theatre",
+      "region": "광주",
+      "lifecycle": [
+        {
+          "event": "founded",
+          "date": "2013",
+          "status": "reported",
+          "evidence": [
+            {
+              "source_id": "src-000389",
+              "accessed_on": "2026-12-02",
+              "note": "GOKAMS 예술단체 DB 지정 목록 행: 671, 설립년도 2013"
+            }
+          ]
+        }
+      ],
+      "leadership": [
+        {
+          "name": "이효은",
+          "role": "대표",
+          "as_of": "2013-12-11",
+          "status": "candidate",
+          "note": "GOKAMS 지정 기간 시작일 기준. 목록의 대표는 등록·갱신 시점이 표시되지 않아 해당 시점 대표로 단정하지 않음",
+          "evidence": [
+            {
+              "source_id": "src-000389",
+              "accessed_on": "2026-12-02",
+              "note": "GOKAMS 예술단체 DB 지정 목록 행: 671"
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "playfactory",
@@ -576,7 +927,74 @@
     {
       "id": "theatre-tobagi",
       "name": "극단 토박이",
-      "type": "theatre"
+      "type": "theatre",
+      "region": "광주 동구",
+      "lifecycle": [
+        {
+          "event": "founded",
+          "date": "1983-11",
+          "status": "confirmed",
+          "note": "박효선을 중심으로 전남대 연극반 출신들이 창단",
+          "evidence": [
+            {
+              "source_id": "src-000390",
+              "accessed_on": "2026-12-02"
+            },
+            {
+              "source_id": "src-000389",
+              "accessed_on": "2026-12-02",
+              "note": "GOKAMS 예술단체 DB 지정 목록 행: 763, 설립년도 1983"
+            }
+          ]
+        }
+      ],
+      "leadership": [
+        {
+          "name": "박효선",
+          "role": "창단자",
+          "from": "1983-11",
+          "status": "reported",
+          "evidence": [
+            {
+              "source_id": "src-000390",
+              "accessed_on": "2026-12-02"
+            }
+          ]
+        },
+        {
+          "name": "임해정",
+          "role": "대표",
+          "as_of": "2006-01-01",
+          "status": "candidate",
+          "note": "GOKAMS 지정 기간 시작일 기준. 목록의 대표는 등록·갱신 시점이 표시되지 않아 해당 시점 대표로 단정하지 않음",
+          "evidence": [
+            {
+              "source_id": "src-000389",
+              "accessed_on": "2026-12-02",
+              "note": "GOKAMS 예술단체 DB 지정 목록 행: 763"
+            }
+          ]
+        }
+      ],
+      "venue_links": [
+        {
+          "venue_id": "mindulle-small",
+          "role": "operated",
+          "from": "1989",
+          "status": "reported",
+          "note": "1989년 전남대 정문 앞 170석 개관(디지털광주문화대전). 현재 동구 동명동 소재 전용 극장으로 소개되어 이전 여부와 공간 동일성 미확인",
+          "evidence": [
+            {
+              "source_id": "src-000399",
+              "accessed_on": "2026-12-02"
+            },
+            {
+              "source_id": "src-000390",
+              "accessed_on": "2026-12-02"
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "theatre-kkakji",
@@ -626,7 +1044,38 @@
     {
       "id": "theatre-teo",
       "name": "극단 터",
-      "type": "theatre"
+      "type": "theatre",
+      "region": "광주",
+      "lifecycle": [
+        {
+          "event": "founded",
+          "date": "1988",
+          "status": "reported",
+          "evidence": [
+            {
+              "source_id": "src-000389",
+              "accessed_on": "2026-12-02",
+              "note": "GOKAMS 예술단체 DB 지정 목록 행: 761, 설립년도 1988, 광주"
+            }
+          ]
+        }
+      ],
+      "leadership": [
+        {
+          "name": "정순기",
+          "role": "대표",
+          "as_of": "2011-12-05",
+          "status": "candidate",
+          "note": "GOKAMS 지정 기간 시작일 기준. 목록의 대표는 등록·갱신 시점이 표시되지 않아 해당 시점 대표로 단정하지 않음",
+          "evidence": [
+            {
+              "source_id": "src-000389",
+              "accessed_on": "2026-12-02",
+              "note": "GOKAMS 예술단체 DB 지정 목록 행: 761"
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "theatre-goryeongto",
@@ -811,7 +1260,24 @@
     {
       "id": "theatre-sori",
       "name": "극단 소리",
-      "type": "theatre"
+      "type": "theatre",
+      "region": "전남",
+      "leadership": [
+        {
+          "name": "이민숙",
+          "role": "대표",
+          "as_of": "2020-05-06",
+          "status": "candidate",
+          "note": "GOKAMS 지정 기간 시작일 기준. 목록의 대표는 등록·갱신 시점이 표시되지 않아 해당 시점 대표로 단정하지 않음",
+          "evidence": [
+            {
+              "source_id": "src-000389",
+              "accessed_on": "2026-12-02",
+              "note": "GOKAMS 예술단체 DB 지정 목록 행: 716"
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "bubble-dragon",
@@ -873,6 +1339,22 @@
           "evidence": [
             {
               "ensemble": "theatre-seonchang"
+            }
+          ]
+        }
+      ],
+      "leadership": [
+        {
+          "name": "정현철",
+          "role": "대표",
+          "as_of": "2014-01-01",
+          "status": "candidate",
+          "note": "GOKAMS 지정 기간 시작일 기준. 목록의 대표는 등록·갱신 시점이 표시되지 않아 해당 시점 대표로 단정하지 않음",
+          "evidence": [
+            {
+              "source_id": "src-000389",
+              "accessed_on": "2026-12-02",
+              "note": "GOKAMS 예술단체 DB 지정 목록 행: 709"
             }
           ]
         }
@@ -990,6 +1472,18 @@
           "evidence": [
             {
               "ensemble": "theatre-shinmyeong"
+            }
+          ]
+        },
+        {
+          "event": "founded",
+          "date": "1978",
+          "status": "reported",
+          "note": "1978년 11월 마당극 「고구마」 공연에서 시작. 기존 등록부 profile의 1982 창단 서술과 상충하며 둘 다 보존",
+          "evidence": [
+            {
+              "source_id": "src-000392",
+              "accessed_on": "2026-12-02"
             }
           ]
         }
@@ -1147,7 +1641,23 @@
         ],
         "verification": "공개 기사·기관 DB·단체 자체 소개; 대표와 조직 상태는 해당 출처 시점, 연혁 일부 재검증 필요"
       },
-      "region": "여수"
+      "region": "여수",
+      "leadership": [
+        {
+          "name": "정재만",
+          "role": "대표",
+          "as_of": "2022-05-06",
+          "status": "candidate",
+          "note": "GOKAMS 지정 기간 시작일 기준. 목록의 대표는 등록·갱신 시점이 표시되지 않아 해당 시점 대표로 단정하지 않음",
+          "evidence": [
+            {
+              "source_id": "src-000389",
+              "accessed_on": "2026-12-02",
+              "note": "GOKAMS 예술단체 DB 지정 목록 행: 732"
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "suncheon-city-theatre",
@@ -1858,7 +2368,37 @@
           "1981년 나주 창단(2018 보도)."
         ]
       },
-      "region": "전남 나주"
+      "region": "전남 나주",
+      "lifecycle": [
+        {
+          "event": "founded",
+          "date": "1981",
+          "status": "reported",
+          "evidence": [
+            {
+              "source_id": "src-000389",
+              "accessed_on": "2026-12-02",
+              "note": "GOKAMS 예술단체 DB 지정 목록 행: 198, (사)전문예술극단 예인방, 설립년도 1981"
+            }
+          ]
+        }
+      ],
+      "leadership": [
+        {
+          "name": "김진호",
+          "role": "대표",
+          "as_of": "2010-02-22",
+          "status": "candidate",
+          "note": "GOKAMS 지정 기간 시작일 기준. 목록의 대표는 등록·갱신 시점이 표시되지 않아 해당 시점 대표로 단정하지 않음",
+          "evidence": [
+            {
+              "source_id": "src-000389",
+              "accessed_on": "2026-12-02",
+              "note": "GOKAMS 예술단체 DB 지정 목록 행: 198"
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "2015-byeoleogok-project",
@@ -2075,6 +2615,15 @@
           ]
         }
       ]
+    },
+    {
+      "id": "theatre-gwangdae-madang",
+      "name": "마당극단 광대",
+      "type": "theatre",
+      "region": "광주",
+      "note": "1980년 전후 광주 마당극 집단(극회 광대). 신명·토박이와의 선후 관계는 자료마다 서술이 다름. 풍물연희예술단 광대(2018)와 별개",
+      "lifecycle": [],
+      "leadership": []
     }
   ],
   "ensemble_relations": [
@@ -2208,6 +2757,49 @@
       "evidence": [
         {
           "wiki": "gwangju-small-theatre-ecology"
+        }
+      ]
+    },
+    {
+      "id": "er-0011",
+      "type": "personnel_origin",
+      "a": "theatre-gwangdae-madang",
+      "b": "theatre-shinmyeong",
+      "status": "reported",
+      "note": "'놀이패 신명의 회원들이 주축이 되어 마당극단 광대를 창설'(광주문화예술인문스토리플랫폼). 반대로 광대 출신이 신명을 만들었다는 서술도 있어 방향 미확정",
+      "evidence": [
+        {
+          "source_id": "src-000392",
+          "accessed_on": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "id": "er-0012",
+      "type": "personnel_origin",
+      "a": "theatre-tobagi",
+      "b": "theatre-gwangdae-madang",
+      "status": "reported",
+      "note": "창단자 박효선이 마당극단 광대에서 활동",
+      "evidence": [
+        {
+          "source_id": "src-000390",
+          "accessed_on": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "id": "er-0013",
+      "type": "distinct_from",
+      "a": "theatre-gwangdae-madang",
+      "b": "gwangdae-percussion",
+      "status": "reported",
+      "note": "같은 이름의 2018년 설립 풍물연희예술단",
+      "evidence": [
+        {
+          "source_id": "src-000389",
+          "accessed_on": "2026-12-02",
+          "note": "GOKAMS 예술단체 DB 지정 목록 행: 1754, 풍물연희예술단 광대 설립년도 2018"
         }
       ]
     }
