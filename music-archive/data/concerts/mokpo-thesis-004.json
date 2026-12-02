@@ -1,0 +1,41 @@
+{
+  "id": "mokpo-thesis-004",
+  "kind": "production",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000424"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "강대흠(2018) 인쇄 p.15. 목포 해군 경비부 정훈부 주최."
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "title": "베토벤의 월광곡",
+      "genre": "theatre",
+      "ensemble_ids": [
+        "mokpo-thesis-004-cast-group"
+      ],
+      "work_ids": [
+        "mokpo-thesis-004-work"
+      ],
+      "venue": "목포 평화극장",
+      "venue_ids": [
+        "mokpo-peace-theatre"
+      ],
+      "session_count_unknown": true,
+      "date": "1951",
+      "id": "mokpo-thesis-004-1",
+      "production_id": "mokpo-thesis-004",
+      "session_number": 1,
+      "citation_id": "cite-001"
+    }
+  ]
+}

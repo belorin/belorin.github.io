@@ -1,0 +1,39 @@
+{
+  "id": "mokpo-thesis-002",
+  "kind": "production",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000424"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "강대흠(2018) 인쇄 p.12–13. 전재민 동포 구호 공연."
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "title": "신촌",
+      "genre": "theatre",
+      "ensemble_ids": [
+        "mokpo-yudal-student-association"
+      ],
+      "work_ids": [
+        "mokpo-thesis-002-work"
+      ],
+      "venue": null,
+      "venue_ids": [],
+      "session_count_unknown": true,
+      "date": "1948-01-18",
+      "id": "mokpo-thesis-002-1",
+      "production_id": "mokpo-thesis-002",
+      "session_number": 1,
+      "citation_id": "cite-001"
+    }
+  ]
+}

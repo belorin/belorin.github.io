@@ -1761,6 +1761,34 @@
               "ensemble": "theatre-seonchang"
             }
           ]
+        },
+        {
+          "event": "founded",
+          "date": "1959-06",
+          "name": "목포극협",
+          "status": "reported",
+          "evidence": [
+            {
+              "source_id": "src-000424",
+              "note": "강대흠(2018) 인쇄 p.19. 가칭 목포극회를 정식 목포극협으로 명명·창립. 기존 1958 모체 창립 관측과 구분.",
+              "accessed_on": "2026-12-02"
+            }
+          ],
+          "note": "가칭 목포극회를 정식 목포극협으로 명명·창립. 기존 1958 모체 창립 관측과 구분. 전신 가칭 목포극회의 초대 회장은 홍순태(인쇄 p.18), 정확한 취임연도 미상."
+        },
+        {
+          "event": "renamed",
+          "date": "1991",
+          "name": "극단 선창",
+          "status": "reported",
+          "evidence": [
+            {
+              "source_id": "src-000424",
+              "note": "강대흠(2018) 인쇄 p.35. 목포극협에서 선창으로 개칭. 차범석이 명명.",
+              "accessed_on": "2026-12-02"
+            }
+          ],
+          "note": "목포극협에서 선창으로 개칭. 차범석이 명명."
         }
       ],
       "leadership": [
@@ -1777,6 +1805,21 @@
               "note": "GOKAMS 예술단체 DB 지정 목록 행: 709"
             }
           ]
+        },
+        {
+          "name": "김길호",
+          "role": "회장",
+          "ordinal": 2,
+          "from": "1959-06",
+          "status": "reported",
+          "evidence": [
+            {
+              "source_id": "src-000424",
+              "note": "강대흠(2018) 인쇄 p.19. 목포극협 정식 창립 때 제2대 회장.",
+              "accessed_on": "2026-12-02"
+            }
+          ],
+          "note": "목포극협 정식 창립 때 제2대 회장."
         }
       ]
     },
@@ -2149,6 +2192,22 @@
               "ensemble": "mokpo-city-theatre"
             }
           ]
+        }
+      ],
+      "leadership": [
+        {
+          "name": "강대흠",
+          "role": "객원연출",
+          "as_of": "2015-12",
+          "status": "reported",
+          "evidence": [
+            {
+              "source_id": "src-000424",
+              "note": "강대흠(2018) 인쇄 p.47. 객원 연출 체제 전환 후 산불 연출.",
+              "accessed_on": "2026-12-02"
+            }
+          ],
+          "note": "객원 연출 체제 전환 후 산불 연출."
         }
       ]
     },
@@ -4050,6 +4109,429 @@
       "id": "theatre-mabangjin",
       "name": "마방진",
       "type": "theatre"
+    },
+    {
+      "id": "mokpo-art-culture-alliance",
+      "name": "목포 예술문화동맹",
+      "type": "theatre",
+      "region": "목포"
+    },
+    {
+      "id": "mokpo-yudal-student-association",
+      "name": "유달학생회",
+      "type": "theatre",
+      "region": "목포"
+    },
+    {
+      "id": "mokpo-culture-federation",
+      "name": "문화단체총연합회 목포지부",
+      "type": "theatre",
+      "region": "목포"
+    },
+    {
+      "id": "mokpo-kn-radio-theatre",
+      "name": "KN방송극회",
+      "type": "theatre",
+      "region": "목포",
+      "lifecycle": [
+        {
+          "event": "founded",
+          "date": "1958-08",
+          "status": "reported",
+          "evidence": [
+            {
+              "source_id": "src-000424",
+              "note": "강대흠(2018) 인쇄 p.18. 홍순태가 창설; 1959~1967 방송 활동.",
+              "accessed_on": "2026-12-02"
+            }
+          ],
+          "note": "홍순태가 창설; 1959~1967 방송 활동."
+        }
+      ],
+      "leadership": [
+        {
+          "name": "홍순태",
+          "role": "창설 주도",
+          "as_of": "1958-08",
+          "status": "reported",
+          "evidence": [
+            {
+              "source_id": "src-000424",
+              "note": "강대흠(2018) 인쇄 p.18. 방송극회 창설.",
+              "accessed_on": "2026-12-02"
+            }
+          ],
+          "note": "방송극회 창설."
+        }
+      ]
+    },
+    {
+      "id": "mokpo-student-eye-theatre",
+      "name": "눈동자극회",
+      "type": "theatre",
+      "region": "목포",
+      "lifecycle": [
+        {
+          "event": "founded",
+          "date": "1966",
+          "status": "reported",
+          "evidence": [
+            {
+              "source_id": "src-000424",
+              "note": "강대흠(2018) 인쇄 p.21. 학생연합극회를 눈동자극회로 명명.",
+              "accessed_on": "2026-12-02"
+            }
+          ],
+          "note": "학생연합극회를 눈동자극회로 명명."
+        }
+      ]
+    },
+    {
+      "id": "mokpo-theatre-madang-1980",
+      "name": "극회 마당",
+      "type": "theatre",
+      "region": "목포",
+      "lifecycle": [
+        {
+          "event": "founded",
+          "date": "1980",
+          "status": "reported",
+          "evidence": [
+            {
+              "source_id": "src-000424",
+              "note": "강대흠(2018) 인쇄 p.27–28. 이재윤·김창일 등 결성, 환절기 공연은 무산.",
+              "accessed_on": "2026-12-02"
+            }
+          ],
+          "note": "이재윤·김창일 등 결성, 환절기 공연은 무산."
+        }
+      ],
+      "leadership": [
+        {
+          "name": "김창일",
+          "role": "회장",
+          "as_of": "1980",
+          "status": "reported",
+          "evidence": [
+            {
+              "source_id": "src-000424",
+              "note": "강대흠(2018) 인쇄 p.27. 결성 때 선출.",
+              "accessed_on": "2026-12-02"
+            }
+          ],
+          "note": "결성 때 선출."
+        }
+      ]
+    },
+    {
+      "id": "mokpo-theatre-gaekseok",
+      "name": "극회 객석",
+      "type": "theatre",
+      "region": "목포",
+      "lifecycle": [
+        {
+          "event": "founded",
+          "date": "1984",
+          "status": "reported",
+          "evidence": [
+            {
+              "source_id": "src-000424",
+              "note": "강대흠(2018) 인쇄 p.30–31. 목포 대학생·성신간호대 학생 중심.",
+              "accessed_on": "2026-12-02"
+            }
+          ],
+          "note": "목포 대학생·성신간호대 학생 중심."
+        }
+      ]
+    },
+    {
+      "id": "mokpo-theatre-tteulak",
+      "name": "극단 뜨락",
+      "type": "theatre",
+      "region": "목포",
+      "lifecycle": [
+        {
+          "event": "founded",
+          "date": "1985",
+          "status": "reported",
+          "evidence": [
+            {
+              "source_id": "src-000424",
+              "note": "강대흠(2018) 인쇄 p.31–32. 대학생 중심 극단 및 카페 소극장.",
+              "accessed_on": "2026-12-02"
+            }
+          ],
+          "note": "대학생 중심 극단 및 카페 소극장."
+        },
+        {
+          "event": "suspended",
+          "date": "1986-09",
+          "status": "reported",
+          "evidence": [
+            {
+              "source_id": "src-000424",
+              "note": "강대흠(2018) 인쇄 p.32. 제8회 정기공연 수전노 이후 활동 중단, 연도는 문맥상 1986.",
+              "accessed_on": "2026-12-02"
+            }
+          ],
+          "note": "제8회 정기공연 수전노 이후 활동 중단, 연도는 문맥상 1986."
+        }
+      ]
+    },
+    {
+      "id": "mokpo-theatre-urinuri",
+      "name": "극단 우리누리",
+      "type": "theatre",
+      "region": "목포",
+      "lifecycle": [
+        {
+          "event": "founded",
+          "date": "1990-07",
+          "status": "reported",
+          "evidence": [
+            {
+              "source_id": "src-000424",
+              "note": "강대흠(2018) 인쇄 p.34–35. 1989년 서술 다음 1990년 9월 창단공연 문맥; 결성월 7월.",
+              "accessed_on": "2026-12-02"
+            }
+          ],
+          "note": "1989년 서술 다음 1990년 9월 창단공연 문맥; 결성월 7월."
+        }
+      ],
+      "leadership": [
+        {
+          "name": "손종환",
+          "role": "대표",
+          "as_of": "1990-09",
+          "status": "reported",
+          "evidence": [
+            {
+              "source_id": "src-000424",
+              "note": "강대흠(2018) 인쇄 p.34. 창단공연 당시 대표.",
+              "accessed_on": "2026-12-02"
+            }
+          ],
+          "note": "창단공연 당시 대표."
+        }
+      ]
+    },
+    {
+      "id": "mokpo-theatre-yeonyeol",
+      "name": "연극동호회 연열",
+      "type": "theatre",
+      "region": "목포"
+    },
+    {
+      "id": "mokpo-theatre-choseong",
+      "name": "극단 초성",
+      "type": "theatre",
+      "region": "목포",
+      "lifecycle": [
+        {
+          "event": "founded",
+          "date": "1996",
+          "status": "reported",
+          "evidence": [
+            {
+              "source_id": "src-000424",
+              "note": "강대흠(2018) 인쇄 p.37. 손종환이 조직.",
+              "accessed_on": "2026-12-02"
+            }
+          ],
+          "note": "손종환이 조직."
+        }
+      ]
+    },
+    {
+      "id": "mokpo-theatre-saegyeol",
+      "name": "극단 새결",
+      "type": "theatre",
+      "region": "목포",
+      "lifecycle": [
+        {
+          "event": "founded",
+          "date": "2001",
+          "status": "reported",
+          "evidence": [
+            {
+              "source_id": "src-000424",
+              "note": "강대흠(2018) 인쇄 p.41. 정권숙 주도로 창단.",
+              "accessed_on": "2026-12-02"
+            }
+          ],
+          "note": "정권숙 주도로 창단."
+        }
+      ]
+    },
+    {
+      "id": "mokpo-theatre-association",
+      "name": "한국연극협회 목포지부",
+      "type": "theatre",
+      "region": "목포",
+      "leadership": [
+        {
+          "name": "이성열",
+          "role": "지부장",
+          "from": "1976",
+          "to": "1979",
+          "status": "reported",
+          "evidence": [
+            {
+              "source_id": "src-000424",
+              "note": "강대흠(2018) 인쇄 p.26–27. 1976 선임, 1979 사퇴.",
+              "accessed_on": "2026-12-02"
+            }
+          ],
+          "note": "1976 선임, 1979 사퇴."
+        },
+        {
+          "name": "이재윤",
+          "role": "부지부장",
+          "from": "1976",
+          "status": "reported",
+          "evidence": [
+            {
+              "source_id": "src-000424",
+              "note": "강대흠(2018) 인쇄 p.26. 1976 선임.",
+              "accessed_on": "2026-12-02"
+            }
+          ],
+          "note": "1976 선임."
+        },
+        {
+          "name": "이재윤",
+          "role": "지부장",
+          "from": "1982-12",
+          "status": "reported",
+          "evidence": [
+            {
+              "source_id": "src-000424",
+              "note": "강대흠(2018) 인쇄 p.28. 임원 개선 후 지부장 선임.",
+              "accessed_on": "2026-12-02"
+            }
+          ],
+          "note": "임원 개선 후 지부장 선임."
+        },
+        {
+          "name": "박대일",
+          "role": "부지부장",
+          "from": "1982-12",
+          "status": "reported",
+          "evidence": [
+            {
+              "source_id": "src-000424",
+              "note": "강대흠(2018) 인쇄 p.28. 임원 개선 후 부지부장 선임.",
+              "accessed_on": "2026-12-02"
+            }
+          ],
+          "note": "임원 개선 후 부지부장 선임."
+        },
+        {
+          "name": "김창일",
+          "role": "지부장",
+          "to": "1996-12",
+          "status": "reported",
+          "evidence": [
+            {
+              "source_id": "src-000424",
+              "note": "강대흠(2018) 인쇄 p.38. 1996년 12월 공연 이후 임기 종료.",
+              "accessed_on": "2026-12-02"
+            }
+          ],
+          "note": "1996년 12월 공연 이후 임기 종료.",
+          "as_of": "1996-12"
+        },
+        {
+          "name": "오덕표",
+          "role": "지부장",
+          "ordinal": 9,
+          "from": "1997-01",
+          "to": "1998-01",
+          "status": "reported",
+          "evidence": [
+            {
+              "source_id": "src-000424",
+              "note": "강대흠(2018) 인쇄 p.38. 1997년 1월 선임, 1998년 1월 사임.",
+              "accessed_on": "2026-12-02"
+            }
+          ],
+          "note": "1997년 1월 선임, 1998년 1월 사임."
+        },
+        {
+          "name": "강대흠",
+          "role": "지부장",
+          "ordinal": 10,
+          "from": "1998-01",
+          "status": "reported",
+          "evidence": [
+            {
+              "source_id": "src-000424",
+              "note": "강대흠(2018) 인쇄 p.38. 제10대 지부장 선임.",
+              "accessed_on": "2026-12-02"
+            }
+          ],
+          "note": "제10대 지부장 선임."
+        }
+      ]
+    },
+    {
+      "id": "mokpo-school-theatre-middle",
+      "name": "목포중학교 연극반",
+      "type": "theatre",
+      "region": "목포"
+    },
+    {
+      "id": "mokpo-guest-jejak",
+      "name": "제작극회",
+      "type": "theatre"
+    },
+    {
+      "id": "mokpo-guest-minye",
+      "name": "극단 민예",
+      "type": "theatre"
+    },
+    {
+      "id": "mokpo-guest-sanha",
+      "name": "극단 산하",
+      "type": "theatre"
+    },
+    {
+      "id": "mokpo-guest-chunchu",
+      "name": "극단 춘추",
+      "type": "theatre"
+    },
+    {
+      "id": "mokpo-guest-seongjwa",
+      "name": "극단 성좌",
+      "type": "theatre"
+    },
+    {
+      "id": "mokpo-guest-ejeotto",
+      "name": "극단 에저또",
+      "type": "theatre"
+    },
+    {
+      "id": "mokpo-guest-onmedia",
+      "name": "온미디어극회",
+      "type": "theatre"
+    },
+    {
+      "id": "mokpo-thesis-003-cast-group",
+      "name": "1951-03-01 별은 밤마다 출연진",
+      "type": "project_cast",
+      "region": "목포"
+    },
+    {
+      "id": "mokpo-thesis-004-cast-group",
+      "name": "1951 베토벤의 월광곡 출연진",
+      "type": "project_cast",
+      "region": "목포"
+    },
+    {
+      "id": "mokpo-thesis-005-cast-group",
+      "name": "1952-12 베니스의 상인 출연진",
+      "type": "project_cast",
+      "region": "목포"
     }
   ],
   "ensemble_relations": [
@@ -10944,6 +11426,580 @@
       "author": "김경주·양준원",
       "composer": null,
       "genre": "theatre"
+    },
+    {
+      "id": "mokpo-thesis-001-work",
+      "title": "눈 내리는 밤",
+      "author": "존 밀링턴 싱",
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "mokpo-thesis-002-work",
+      "title": "신촌",
+      "author": "박경창",
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "mokpo-thesis-003-work",
+      "title": "별은 밤마다",
+      "author": "차범석",
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "mokpo-thesis-004-work",
+      "title": "베토벤의 월광곡",
+      "author": null,
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "mokpo-thesis-005-work",
+      "title": "베니스의 상인",
+      "author": "윌리엄 셰익스피어",
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "mokpo-thesis-006-work",
+      "title": "나는 살아야한다",
+      "author": "차범석",
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "mokpo-thesis-007-work",
+      "title": "공상도시",
+      "author": "차범석",
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "mokpo-thesis-008-work",
+      "title": "역마을 소년",
+      "author": "주평",
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "mokpo-thesis-009-work",
+      "title": "운명의 굴레",
+      "author": "차범석",
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "mokpo-thesis-010-work",
+      "title": "정의의 사람들",
+      "author": "알베르 카뮈",
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "mokpo-thesis-011-work",
+      "title": "장남의 권리",
+      "author": "T.C. 말레이",
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "mokpo-thesis-013-work",
+      "title": "소매치기",
+      "author": "김길호",
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "mokpo-thesis-014-work",
+      "title": "무적",
+      "author": "차범석",
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "mokpo-thesis-015-work",
+      "title": "진공지대",
+      "author": "김길호",
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "mokpo-thesis-016-work",
+      "title": "탄갱부",
+      "author": "죠우코리",
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "mokpo-thesis-017-work",
+      "title": "내고향으로 날 보내주",
+      "author": "스토우",
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "mokpo-thesis-018-work",
+      "title": "달이 떠오를 때",
+      "author": "그레고리",
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "mokpo-thesis-021-work",
+      "title": "곰",
+      "author": "안톤 체호프",
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "mokpo-thesis-023-work",
+      "title": "영웅",
+      "author": "김길호",
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "mokpo-thesis-026-work",
+      "title": "붉은 카네이션",
+      "author": "글렌 휴스",
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "mokpo-thesis-028-work",
+      "title": "표류",
+      "author": "김길호",
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "mokpo-thesis-030-work",
+      "title": "아름다운 도둑",
+      "author": "이근삼",
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "mokpo-thesis-031-work",
+      "title": "담배해독",
+      "author": "안톤 체호프",
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "mokpo-thesis-032-work",
+      "title": "피스톨",
+      "author": "루바케",
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "mokpo-thesis-033-work",
+      "title": "회전의자",
+      "author": "김길호",
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "mokpo-thesis-034-work",
+      "title": "당신의 독백",
+      "author": "김길호",
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "mokpo-thesis-035-work",
+      "title": "봇물 터졌네",
+      "author": "천승세",
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "mokpo-thesis-036-work",
+      "title": "행선지",
+      "author": "차신자",
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "mokpo-thesis-038-work",
+      "title": "수업료를 돌려주세요",
+      "author": "후리쯔",
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "mokpo-thesis-040-work",
+      "title": "소쩍새 울음소리",
+      "author": "이근삼",
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "mokpo-thesis-041-work",
+      "title": "어느 늙은 삐에로의 수첩",
+      "author": "김길호",
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "mokpo-thesis-042-work",
+      "title": "해곡",
+      "author": "김길호",
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "mokpo-thesis-043-work",
+      "title": "두 개의 얼굴",
+      "author": "김청원",
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "mokpo-thesis-046-work",
+      "title": "사윗감을 구합니다",
+      "author": "낀데로스 형제",
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "mokpo-thesis-050-work",
+      "title": "생명의 소리",
+      "author": "김금지",
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "mokpo-thesis-051-work",
+      "title": "서울말뚝이",
+      "author": "허규",
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "mokpo-thesis-052-work",
+      "title": "셋이서 왈츠를",
+      "author": "차범석",
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "mokpo-thesis-053-work",
+      "title": "사랑하는 마리",
+      "author": "지인카",
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "mokpo-thesis-054-work",
+      "title": "내사랑하는 뚱보",
+      "author": null,
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "mokpo-thesis-055-work",
+      "title": "뜨거운 양철지붕 위의 고양이",
+      "author": "테네시 윌리엄스",
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "mokpo-thesis-056-work",
+      "title": "농녀",
+      "author": null,
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "mokpo-thesis-057-work",
+      "title": "적과 벽",
+      "author": null,
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "mokpo-thesis-058-work",
+      "title": "봄날",
+      "author": null,
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "mokpo-thesis-059-work",
+      "title": "백조의 노래",
+      "author": null,
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "mokpo-thesis-060-work",
+      "title": "곡선",
+      "author": null,
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "mokpo-thesis-061-work",
+      "title": "구름을 타는 사람들",
+      "author": "이재윤",
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "mokpo-thesis-062-work",
+      "title": "무인도",
+      "author": "이재윤",
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "mokpo-thesis-063-work",
+      "title": "생일파티",
+      "author": "윤대성",
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "mokpo-thesis-065-work",
+      "title": "조국",
+      "author": "유치진",
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "mokpo-thesis-069-work",
+      "title": "불모지",
+      "author": "차범석",
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "mokpo-thesis-072-work",
+      "title": "우리들끼리만의 한 번",
+      "author": null,
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "mokpo-thesis-073-work",
+      "title": "이혼파티",
+      "author": null,
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "mokpo-thesis-075-work",
+      "title": "도시탈출",
+      "author": "김창일",
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "mokpo-thesis-076-work",
+      "title": "안개섬",
+      "author": "김창일",
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "mokpo-thesis-082-work",
+      "title": "우리읍네 사람들",
+      "author": "손톤 와일더",
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "mokpo-thesis-085-work",
+      "title": "내가 말없는 방랑자라면",
+      "author": null,
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "mokpo-thesis-087-work",
+      "title": "샘골토박이",
+      "author": "김창일",
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "mokpo-thesis-091-work",
+      "title": "더러운 신의 발자국",
+      "author": "하상길",
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "mokpo-thesis-093-work",
+      "title": "리타 길들이기",
+      "author": null,
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "mokpo-thesis-094-work",
+      "title": "이방인들",
+      "author": null,
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "mokpo-thesis-096-work",
+      "title": "에바스미스의 죽음",
+      "author": null,
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "mokpo-thesis-102-work",
+      "title": "희미한 옛사랑의 그림자",
+      "author": null,
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "mokpo-thesis-103-work",
+      "title": "두 남자 두 여자",
+      "author": null,
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "mokpo-thesis-104-work",
+      "title": "신의 아그네스",
+      "author": null,
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "mokpo-thesis-110-work",
+      "title": "막차 탄 동기동창",
+      "author": null,
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "mokpo-thesis-112-work",
+      "title": "해 뜨면 달이 지고",
+      "author": "김태수",
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "mokpo-thesis-116-work",
+      "title": "회상",
+      "author": null,
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "mokpo-thesis-117-work",
+      "title": "아름다운 사인",
+      "author": null,
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "mokpo-thesis-118-work",
+      "title": "이",
+      "author": null,
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "mokpo-thesis-119-work",
+      "title": "김치국씨 환장하다",
+      "author": null,
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "mokpo-thesis-121-work",
+      "title": "삽 도끼",
+      "author": null,
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "mokpo-thesis-122-work",
+      "title": "옥단어!",
+      "author": "차범석",
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "mokpo-thesis-127-work",
+      "title": "소풍",
+      "author": null,
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "mokpo-thesis-130-work",
+      "title": "그 여자의 작은 행복론",
+      "author": null,
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "mokpo-thesis-131-work",
+      "title": "아비",
+      "author": null,
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "mokpo-thesis-133-work",
+      "title": "바람분다 문열어라",
+      "author": null,
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "mokpo-thesis-142-work",
+      "title": "장미의 성",
+      "author": null,
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "mokpo-thesis-144-work",
+      "title": "돈",
+      "author": null,
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "mokpo-thesis-145-work",
+      "title": "왕교수의 직업",
+      "author": null,
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "mokpo-thesis-147-work",
+      "title": "황홀한 고백",
+      "author": null,
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "mokpo-thesis-148-work",
+      "title": "위대한 유산",
+      "author": null,
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "mokpo-thesis-149-work",
+      "title": "성난기계",
+      "author": null,
+      "composer": null,
+      "genre": "theatre"
     }
   ],
   "roster_ids": [
@@ -11233,7 +12289,23 @@
     "midsummer-2002-body-cast",
     "gwangju-hyeomnyul-founding-members",
     "dongu-touring-kim-ujin-lead",
-    "central-yeu-1945-founding-members"
+    "central-yeu-1945-founding-members",
+    "mokpo-thesis-002-cast",
+    "mokpo-thesis-003-cast",
+    "mokpo-thesis-004-cast",
+    "mokpo-thesis-005-cast",
+    "mokpo-thesis-007-cast",
+    "mokpo-thesis-010-cast",
+    "mokpo-thesis-016-cast",
+    "mokpo-thesis-021-cast",
+    "mokpo-thesis-023-cast",
+    "mokpo-thesis-041-cast",
+    "mokpo-thesis-045-cast",
+    "mokpo-thesis-046-cast",
+    "mokpo-thesis-064-cast",
+    "mokpo-thesis-069-cast",
+    "mokpo-thesis-105-cast",
+    "mokpo-thesis-144-cast"
   ],
   "persons": [],
   "production_credit_ids": [
@@ -11974,7 +13046,138 @@
     "thesis-studentfest-14-pig",
     "thesis-studentfest-17-twilight",
     "2019-acc-painting-time",
-    "2019-acc-i-was-not-there"
+    "2019-acc-i-was-not-there",
+    "mokpo-thesis-001",
+    "mokpo-thesis-002",
+    "mokpo-thesis-003",
+    "mokpo-thesis-005",
+    "mokpo-thesis-006",
+    "mokpo-thesis-007",
+    "mokpo-thesis-008",
+    "mokpo-thesis-009",
+    "mokpo-thesis-010",
+    "mokpo-thesis-011",
+    "mokpo-thesis-012",
+    "mokpo-thesis-013",
+    "mokpo-thesis-014",
+    "mokpo-thesis-015",
+    "mokpo-thesis-016",
+    "mokpo-thesis-017",
+    "mokpo-thesis-018",
+    "mokpo-thesis-019",
+    "mokpo-thesis-020",
+    "mokpo-thesis-021",
+    "mokpo-thesis-022",
+    "mokpo-thesis-023",
+    "mokpo-thesis-024",
+    "mokpo-thesis-025",
+    "mokpo-thesis-026",
+    "mokpo-thesis-027",
+    "mokpo-thesis-028",
+    "mokpo-thesis-030",
+    "mokpo-thesis-031",
+    "mokpo-thesis-032",
+    "mokpo-thesis-033",
+    "mokpo-thesis-034",
+    "mokpo-thesis-035",
+    "mokpo-thesis-036",
+    "mokpo-thesis-037",
+    "mokpo-thesis-038",
+    "mokpo-thesis-039",
+    "mokpo-thesis-040",
+    "mokpo-thesis-041",
+    "mokpo-thesis-042",
+    "mokpo-thesis-043",
+    "mokpo-thesis-044",
+    "mokpo-thesis-045",
+    "mokpo-thesis-046",
+    "mokpo-thesis-047",
+    "mokpo-thesis-048",
+    "mokpo-thesis-049",
+    "mokpo-thesis-050",
+    "mokpo-thesis-051",
+    "mokpo-thesis-052",
+    "mokpo-thesis-053",
+    "mokpo-thesis-054",
+    "mokpo-thesis-055",
+    "mokpo-thesis-059",
+    "mokpo-thesis-060",
+    "mokpo-thesis-061",
+    "mokpo-thesis-062",
+    "mokpo-thesis-063",
+    "mokpo-thesis-064",
+    "mokpo-thesis-065",
+    "mokpo-thesis-066",
+    "mokpo-thesis-067",
+    "mokpo-thesis-068",
+    "mokpo-thesis-069",
+    "mokpo-thesis-070",
+    "mokpo-thesis-071",
+    "mokpo-thesis-072",
+    "mokpo-thesis-073",
+    "mokpo-thesis-074",
+    "mokpo-thesis-075",
+    "mokpo-thesis-076",
+    "mokpo-thesis-077",
+    "mokpo-thesis-078",
+    "mokpo-thesis-079",
+    "mokpo-thesis-080",
+    "mokpo-thesis-081",
+    "mokpo-thesis-082",
+    "mokpo-thesis-086",
+    "mokpo-thesis-087",
+    "mokpo-thesis-090",
+    "mokpo-thesis-091",
+    "mokpo-thesis-092",
+    "mokpo-thesis-093",
+    "mokpo-thesis-096",
+    "mokpo-thesis-097",
+    "mokpo-thesis-098",
+    "mokpo-thesis-099",
+    "mokpo-thesis-100",
+    "mokpo-thesis-101",
+    "mokpo-thesis-103",
+    "mokpo-thesis-105",
+    "mokpo-thesis-106",
+    "mokpo-thesis-107",
+    "mokpo-thesis-108",
+    "mokpo-thesis-109",
+    "mokpo-thesis-111",
+    "mokpo-thesis-112",
+    "mokpo-thesis-113",
+    "mokpo-thesis-114",
+    "mokpo-thesis-115",
+    "mokpo-thesis-116",
+    "mokpo-thesis-117",
+    "mokpo-thesis-118",
+    "mokpo-thesis-119",
+    "mokpo-thesis-120",
+    "mokpo-thesis-121",
+    "mokpo-thesis-122",
+    "mokpo-thesis-123",
+    "mokpo-thesis-124",
+    "mokpo-thesis-125",
+    "mokpo-thesis-126",
+    "mokpo-thesis-127",
+    "mokpo-thesis-128",
+    "mokpo-thesis-129",
+    "mokpo-thesis-130",
+    "mokpo-thesis-131",
+    "mokpo-thesis-132",
+    "mokpo-thesis-133",
+    "mokpo-thesis-134",
+    "mokpo-thesis-135",
+    "mokpo-thesis-136",
+    "mokpo-thesis-137",
+    "mokpo-thesis-138",
+    "mokpo-thesis-139",
+    "mokpo-thesis-140",
+    "mokpo-thesis-141",
+    "mokpo-thesis-142",
+    "mokpo-thesis-144",
+    "mokpo-thesis-146",
+    "mokpo-thesis-147",
+    "mokpo-thesis-150"
   ],
   "career_events": [
     {
@@ -14064,6 +15267,492 @@
         }
       ],
       "note": "논문 p.140~141 예술극 장터 개관·휴관 표기. 동일 공간의 후속 운영 및 폐관 여부 미확인."
+    },
+    {
+      "id": "mokpo-peace-theatre",
+      "name": "목포 평화극장",
+      "kind": "hall",
+      "parent_id": null,
+      "aliases": [],
+      "address": null,
+      "latitude": null,
+      "longitude": null,
+      "opened_on": null,
+      "closed_on": null,
+      "seat_capacity": null,
+      "sources": [
+        {
+          "url": "https://www.dbpia.co.kr/journal/detail?nodeId=T14830895",
+          "label": "강대흠, 전남(목포) 근대연극사 연구, 동신대학교 석사학위논문, 2018",
+          "accessed_on": "2026-12-02"
+        }
+      ],
+      "name_history": []
+    },
+    {
+      "id": "mokpo-theatre-old",
+      "name": "목포극장",
+      "kind": "hall",
+      "parent_id": null,
+      "aliases": [],
+      "address": null,
+      "latitude": null,
+      "longitude": null,
+      "opened_on": null,
+      "closed_on": null,
+      "seat_capacity": null,
+      "sources": [
+        {
+          "url": "https://www.dbpia.co.kr/journal/detail?nodeId=T14830895",
+          "label": "강대흠, 전남(목포) 근대연극사 연구, 동신대학교 석사학위논문, 2018",
+          "accessed_on": "2026-12-02"
+        }
+      ],
+      "name_history": []
+    },
+    {
+      "id": "mokpo-yuwon-hall",
+      "name": "목포 유원회관",
+      "kind": "hall",
+      "parent_id": null,
+      "aliases": [],
+      "address": null,
+      "latitude": null,
+      "longitude": null,
+      "opened_on": null,
+      "closed_on": null,
+      "seat_capacity": null,
+      "sources": [
+        {
+          "url": "https://www.dbpia.co.kr/journal/detail?nodeId=T14830895",
+          "label": "강대흠, 전남(목포) 근대연극사 연구, 동신대학교 석사학위논문, 2018",
+          "accessed_on": "2026-12-02"
+        }
+      ],
+      "name_history": []
+    },
+    {
+      "id": "mokpo-yudal-school-hall",
+      "name": "유달초등학교 강당",
+      "kind": "hall",
+      "parent_id": null,
+      "aliases": [],
+      "address": null,
+      "latitude": null,
+      "longitude": null,
+      "opened_on": null,
+      "closed_on": null,
+      "seat_capacity": null,
+      "sources": [
+        {
+          "url": "https://www.dbpia.co.kr/journal/detail?nodeId=T14830895",
+          "label": "강대흠, 전남(목포) 근대연극사 연구, 동신대학교 석사학위논문, 2018",
+          "accessed_on": "2026-12-02"
+        }
+      ],
+      "name_history": []
+    },
+    {
+      "id": "mokpo-shinhon-wedding-hall",
+      "name": "목포 신혼예식장",
+      "kind": "hall",
+      "parent_id": null,
+      "aliases": [],
+      "address": null,
+      "latitude": null,
+      "longitude": null,
+      "opened_on": null,
+      "closed_on": null,
+      "seat_capacity": null,
+      "sources": [
+        {
+          "url": "https://www.dbpia.co.kr/journal/detail?nodeId=T14830895",
+          "label": "강대흠, 전남(목포) 근대연극사 연구, 동신대학교 석사학위논문, 2018",
+          "accessed_on": "2026-12-02"
+        }
+      ],
+      "name_history": []
+    },
+    {
+      "id": "mokpo-nambu-church",
+      "name": "목포 남부교회",
+      "kind": "hall",
+      "parent_id": null,
+      "aliases": [],
+      "address": null,
+      "latitude": null,
+      "longitude": null,
+      "opened_on": null,
+      "closed_on": null,
+      "seat_capacity": null,
+      "sources": [
+        {
+          "url": "https://www.dbpia.co.kr/journal/detail?nodeId=T14830895",
+          "label": "강대흠, 전남(목포) 근대연극사 연구, 동신대학교 석사학위논문, 2018",
+          "accessed_on": "2026-12-02"
+        }
+      ],
+      "name_history": []
+    },
+    {
+      "id": "mokpo-gukchwi-wedding-hall",
+      "name": "목포 국취예식장",
+      "kind": "hall",
+      "parent_id": null,
+      "aliases": [],
+      "address": null,
+      "latitude": null,
+      "longitude": null,
+      "opened_on": null,
+      "closed_on": null,
+      "seat_capacity": null,
+      "sources": [
+        {
+          "url": "https://www.dbpia.co.kr/journal/detail?nodeId=T14830895",
+          "label": "강대흠, 전남(목포) 근대연극사 연구, 동신대학교 석사학위논문, 2018",
+          "accessed_on": "2026-12-02"
+        }
+      ],
+      "name_history": []
+    },
+    {
+      "id": "mokpo-labor-hall",
+      "name": "목포 노동회관",
+      "kind": "hall",
+      "parent_id": null,
+      "aliases": [],
+      "address": null,
+      "latitude": null,
+      "longitude": null,
+      "opened_on": null,
+      "closed_on": null,
+      "seat_capacity": null,
+      "sources": [
+        {
+          "url": "https://www.dbpia.co.kr/journal/detail?nodeId=T14830895",
+          "label": "강대흠, 전남(목포) 근대연극사 연구, 동신대학교 석사학위논문, 2018",
+          "accessed_on": "2026-12-02"
+        }
+      ],
+      "name_history": []
+    },
+    {
+      "id": "mokpo-central-theatre",
+      "name": "목포 중앙극장",
+      "kind": "hall",
+      "parent_id": null,
+      "aliases": [],
+      "address": null,
+      "latitude": null,
+      "longitude": null,
+      "opened_on": null,
+      "closed_on": null,
+      "seat_capacity": null,
+      "sources": [
+        {
+          "url": "https://www.dbpia.co.kr/journal/detail?nodeId=T14830895",
+          "label": "강대흠, 전남(목포) 근대연극사 연구, 동신대학교 석사학위논문, 2018",
+          "accessed_on": "2026-12-02"
+        }
+      ],
+      "name_history": []
+    },
+    {
+      "id": "mokpo-namil-theatre",
+      "name": "목포 남일극장",
+      "kind": "hall",
+      "parent_id": null,
+      "aliases": [],
+      "address": null,
+      "latitude": null,
+      "longitude": null,
+      "opened_on": null,
+      "closed_on": null,
+      "seat_capacity": null,
+      "sources": [
+        {
+          "url": "https://www.dbpia.co.kr/journal/detail?nodeId=T14830895",
+          "label": "강대흠, 전남(목포) 근대연극사 연구, 동신대학교 석사학위논문, 2018",
+          "accessed_on": "2026-12-02"
+        }
+      ],
+      "name_history": []
+    },
+    {
+      "id": "mokpo-citizen-hall-old",
+      "name": "목포 시민회관(옛 남교동)",
+      "kind": "facility",
+      "parent_id": null,
+      "aliases": [],
+      "address": null,
+      "latitude": null,
+      "longitude": null,
+      "opened_on": null,
+      "closed_on": null,
+      "seat_capacity": null,
+      "sources": [
+        {
+          "url": "https://www.dbpia.co.kr/journal/detail?nodeId=T14830895",
+          "label": "강대흠, 전남(목포) 근대연극사 연구, 동신대학교 석사학위논문, 2018",
+          "accessed_on": "2026-12-02"
+        }
+      ],
+      "name_history": []
+    },
+    {
+      "id": "mokpo-artist-sarangbang-old",
+      "name": "예술인사랑방(옛 시민회관)",
+      "kind": "hall",
+      "parent_id": "mokpo-citizen-hall-old",
+      "aliases": [],
+      "address": null,
+      "latitude": null,
+      "longitude": null,
+      "opened_on": "1984-09-22",
+      "closed_on": "1996",
+      "seat_capacity": 150,
+      "sources": [
+        {
+          "url": "https://www.dbpia.co.kr/journal/detail?nodeId=T14830895",
+          "label": "강대흠, 전남(목포) 근대연극사 연구, 동신대학교 석사학위논문, 2018",
+          "accessed_on": "2026-12-02"
+        }
+      ],
+      "name_history": []
+    },
+    {
+      "id": "mokpo-artist-sarangbang-2000",
+      "name": "예술인사랑방(2000년 재개관)",
+      "kind": "hall",
+      "parent_id": null,
+      "aliases": [],
+      "address": null,
+      "latitude": null,
+      "longitude": null,
+      "opened_on": "2000-11-25",
+      "closed_on": null,
+      "seat_capacity": null,
+      "sources": [
+        {
+          "url": "https://www.dbpia.co.kr/journal/detail?nodeId=T14830895",
+          "label": "강대흠, 전남(목포) 근대연극사 연구, 동신대학교 석사학위논문, 2018",
+          "accessed_on": "2026-12-02"
+        }
+      ],
+      "name_history": []
+    },
+    {
+      "id": "mokpo-maria-school-hall",
+      "name": "목포 마리아회고등학교 지하 강당",
+      "kind": "hall",
+      "parent_id": null,
+      "aliases": [],
+      "address": null,
+      "latitude": null,
+      "longitude": null,
+      "opened_on": null,
+      "closed_on": null,
+      "seat_capacity": null,
+      "sources": [
+        {
+          "url": "https://www.dbpia.co.kr/journal/detail?nodeId=T14830895",
+          "label": "강대흠, 전남(목포) 근대연극사 연구, 동신대학교 석사학위논문, 2018",
+          "accessed_on": "2026-12-02"
+        }
+      ],
+      "name_history": []
+    },
+    {
+      "id": "mokpo-tteulak-cafe",
+      "name": "목포 뜨락 소극장",
+      "kind": "hall",
+      "parent_id": null,
+      "aliases": [],
+      "address": null,
+      "latitude": null,
+      "longitude": null,
+      "opened_on": "1985",
+      "closed_on": null,
+      "seat_capacity": null,
+      "sources": [
+        {
+          "url": "https://www.dbpia.co.kr/journal/detail?nodeId=T14830895",
+          "label": "강대흠, 전남(목포) 근대연극사 연구, 동신대학교 석사학위논문, 2018",
+          "accessed_on": "2026-12-02"
+        }
+      ],
+      "name_history": []
+    },
+    {
+      "id": "mokpo-kbs-open-hall",
+      "name": "목포 KBS 공개홀",
+      "kind": "hall",
+      "parent_id": null,
+      "aliases": [],
+      "address": null,
+      "latitude": null,
+      "longitude": null,
+      "opened_on": null,
+      "closed_on": null,
+      "seat_capacity": null,
+      "sources": [
+        {
+          "url": "https://www.dbpia.co.kr/journal/detail?nodeId=T14830895",
+          "label": "강대흠, 전남(목포) 근대연극사 연구, 동신대학교 석사학위논문, 2018",
+          "accessed_on": "2026-12-02"
+        }
+      ],
+      "name_history": []
+    },
+    {
+      "id": "mokpo-gaetdol-small-old",
+      "name": "갯돌 소극장(옛 목포소방서 건너편)",
+      "kind": "hall",
+      "parent_id": null,
+      "aliases": [],
+      "address": null,
+      "latitude": null,
+      "longitude": null,
+      "opened_on": null,
+      "closed_on": null,
+      "seat_capacity": null,
+      "sources": [
+        {
+          "url": "https://www.dbpia.co.kr/journal/detail?nodeId=T14830895",
+          "label": "강대흠, 전남(목포) 근대연극사 연구, 동신대학교 석사학위논문, 2018",
+          "accessed_on": "2026-12-02"
+        }
+      ],
+      "name_history": []
+    },
+    {
+      "id": "mokpo-youth-hall-namgyo",
+      "name": "목포 청년회관(남교소극장)",
+      "kind": "hall",
+      "parent_id": null,
+      "aliases": [
+        "남교소극장",
+        "청년회관"
+      ],
+      "address": null,
+      "latitude": null,
+      "longitude": null,
+      "opened_on": "1934",
+      "closed_on": null,
+      "seat_capacity": null,
+      "sources": [
+        {
+          "url": "https://www.dbpia.co.kr/journal/detail?nodeId=T14830895",
+          "label": "강대흠, 전남(목포) 근대연극사 연구, 동신대학교 석사학위논문, 2018",
+          "accessed_on": "2026-12-02"
+        }
+      ],
+      "name_history": []
+    },
+    {
+      "id": "gwangju-ymca-hall-historic",
+      "name": "광주 YMCA회관",
+      "kind": "hall",
+      "parent_id": null,
+      "aliases": [],
+      "address": null,
+      "latitude": null,
+      "longitude": null,
+      "opened_on": null,
+      "closed_on": null,
+      "seat_capacity": null,
+      "sources": [
+        {
+          "url": "https://www.dbpia.co.kr/journal/detail?nodeId=T14830895",
+          "label": "강대흠, 전남(목포) 근대연극사 연구, 동신대학교 석사학위논문, 2018",
+          "accessed_on": "2026-12-02"
+        }
+      ],
+      "name_history": []
+    },
+    {
+      "id": "gwangju-chosun-univ-hall-historic",
+      "name": "조선대학교 강당",
+      "kind": "hall",
+      "parent_id": null,
+      "aliases": [],
+      "address": null,
+      "latitude": null,
+      "longitude": null,
+      "opened_on": null,
+      "closed_on": null,
+      "seat_capacity": null,
+      "sources": [
+        {
+          "url": "https://www.dbpia.co.kr/journal/detail?nodeId=T14830895",
+          "label": "강대흠, 전남(목포) 근대연극사 연구, 동신대학교 석사학위논문, 2018",
+          "accessed_on": "2026-12-02"
+        }
+      ],
+      "name_history": []
+    },
+    {
+      "id": "haenam-theatre-historic",
+      "name": "해남극장",
+      "kind": "hall",
+      "parent_id": null,
+      "aliases": [],
+      "address": null,
+      "latitude": null,
+      "longitude": null,
+      "opened_on": null,
+      "closed_on": null,
+      "seat_capacity": null,
+      "sources": [
+        {
+          "url": "https://www.dbpia.co.kr/journal/detail?nodeId=T14830895",
+          "label": "강대흠, 전남(목포) 근대연극사 연구, 동신대학교 석사학위논문, 2018",
+          "accessed_on": "2026-12-02"
+        }
+      ],
+      "name_history": []
+    },
+    {
+      "id": "haenam-county-hall-historic",
+      "name": "해남군민회관",
+      "kind": "hall",
+      "parent_id": null,
+      "aliases": [],
+      "address": null,
+      "latitude": null,
+      "longitude": null,
+      "opened_on": null,
+      "closed_on": null,
+      "seat_capacity": null,
+      "sources": [
+        {
+          "url": "https://www.dbpia.co.kr/journal/detail?nodeId=T14830895",
+          "label": "강대흠, 전남(목포) 근대연극사 연구, 동신대학교 석사학위논문, 2018",
+          "accessed_on": "2026-12-02"
+        }
+      ],
+      "name_history": []
+    },
+    {
+      "id": "yeosu-citizen-hall-historic",
+      "name": "여수시민회관",
+      "kind": "hall",
+      "parent_id": null,
+      "aliases": [],
+      "address": null,
+      "latitude": null,
+      "longitude": null,
+      "opened_on": null,
+      "closed_on": null,
+      "seat_capacity": null,
+      "sources": [
+        {
+          "url": "https://www.dbpia.co.kr/journal/detail?nodeId=T14830895",
+          "label": "강대흠, 전남(목포) 근대연극사 연구, 동신대학교 석사학위논문, 2018",
+          "accessed_on": "2026-12-02"
+        }
+      ],
+      "name_history": []
     }
   ],
   "sources": {

@@ -1,0 +1,41 @@
+{
+  "id": "mokpo-thesis-103",
+  "kind": "production",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000424"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "강대흠(2018) 인쇄 p.37. 9/13~24 공연."
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "title": "두 남자 두 여자",
+      "genre": "theatre",
+      "ensemble_ids": [
+        "mokpo-theatre-yeonyeol"
+      ],
+      "work_ids": [
+        "mokpo-thesis-103-work"
+      ],
+      "venue": "갯돌 소극장(옛 목포소방서 건너편)",
+      "venue_ids": [
+        "mokpo-gaetdol-small-old"
+      ],
+      "session_count_unknown": true,
+      "date": "1995-09-13",
+      "id": "mokpo-thesis-103-1",
+      "production_id": "mokpo-thesis-103",
+      "session_number": 1,
+      "citation_id": "cite-001"
+    }
+  ]
+}
