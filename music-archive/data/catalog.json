@@ -433,6 +433,18 @@
               "note": "GOKAMS 예술단체 DB 지정 목록 행: 753, 설립년도 1989"
             }
           ]
+        },
+        {
+          "event": "founded",
+          "date": "1989-05",
+          "status": "reported",
+          "evidence": [
+            {
+              "source_id": "src-000388",
+              "accessed_on": "2026-12-02",
+              "note": "p.135 표7 창단."
+            }
+          ]
         }
       ],
       "leadership": [
@@ -488,6 +500,19 @@
             {
               "source_id": "src-000397",
               "accessed_on": "2026-12-02"
+            }
+          ]
+        },
+        {
+          "venue_id": "munye-jeongteo",
+          "role": "operated",
+          "from": "1993-11",
+          "status": "reported",
+          "evidence": [
+            {
+              "source_id": "src-000388",
+              "accessed_on": "2026-12-02",
+              "note": "p.135 표7 문예정터 개관."
             }
           ]
         }
@@ -1248,6 +1273,31 @@
               "note": "GOKAMS 예술단체 DB 지정 목록 행: 761, 설립년도 1988, 광주"
             }
           ]
+        },
+        {
+          "event": "founded",
+          "date": "1988",
+          "status": "reported",
+          "note": "표8 원문의 월일 20-20은 유효하지 않으므로 연도만 사용.",
+          "evidence": [
+            {
+              "source_id": "src-000388",
+              "accessed_on": "2026-12-02",
+              "note": "p.140 창단."
+            }
+          ]
+        },
+        {
+          "event": "refounded",
+          "date": "1993-12-24",
+          "status": "reported",
+          "evidence": [
+            {
+              "source_id": "src-000388",
+              "accessed_on": "2026-12-02",
+              "note": "p.141 터 재창단."
+            }
+          ]
         }
       ],
       "leadership": [
@@ -1262,6 +1312,22 @@
               "source_id": "src-000389",
               "accessed_on": "2026-12-02",
               "note": "GOKAMS 예술단체 DB 지정 목록 행: 761"
+            }
+          ]
+        }
+      ],
+      "venue_links": [
+        {
+          "venue_id": "teo-art-theatre-historic",
+          "role": "operated",
+          "from": "1989-03-12",
+          "status": "reported",
+          "note": "1990.12 터 휴관 기록은 폐관 확정이 아님.",
+          "evidence": [
+            {
+              "source_id": "src-000388",
+              "accessed_on": "2026-12-02",
+              "note": "p.140~141 개관·휴관."
             }
           ]
         }
@@ -2815,6 +2881,24 @@
       "name": "씨어터라인",
       "type": "theatre",
       "note": "김은광(2008) 인쇄 p.134의 2003년 10월 얼·아리 공동공연 단체 표기. 설립지·연혁·별칭 미확인."
+    },
+    {
+      "id": "theatre-yehu",
+      "name": "극단 예후",
+      "type": "theatre",
+      "note": "김은광(2008) 공연 연표/광주연극제 편성에 기재된 단체. 추가 연혁 및 소재 확인 필요."
+    },
+    {
+      "id": "theatre-yeonin-historic",
+      "name": "시민회관 연인",
+      "type": "theatre",
+      "note": "김은광(2008) 공연 연표/광주연극제 편성에 기재된 단체. 추가 연혁 및 소재 확인 필요."
+    },
+    {
+      "id": "theatre-seoul-76",
+      "name": "서울 76극단",
+      "type": "theatre",
+      "note": "김은광(2008) 공연 연표/광주연극제 편성에 기재된 단체. 추가 연혁 및 소재 확인 필요."
     }
   ],
   "ensemble_relations": [
@@ -8572,6 +8656,335 @@
       "author": "양태훈",
       "composer": null,
       "genre": "theatre"
+    },
+    {
+      "id": "thesis-t7-work-clown",
+      "title": "누군들 광대가 아니랴",
+      "author": "박평목",
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "thesis-t7-work-b-love",
+      "title": "B사감과 러브레터",
+      "author": "현진건",
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "thesis-t7-work-lucky",
+      "title": "운수 좋은날",
+      "author": "현진건",
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "thesis-t7-work-star",
+      "title": "저 별이 위험하다",
+      "author": "김광림",
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "thesis-t7-work-kkokkul",
+      "title": "불효자 꺼꿀이전",
+      "author": "김정숙",
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "thesis-t7-work-dressing",
+      "title": "분장실",
+      "author": "시미즈쿠니오",
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "thesis-t7-work-rice",
+      "title": "쌀밥에 고깃국",
+      "author": "김정숙",
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "thesis-t7-work-oseong",
+      "title": "오성과 한음",
+      "author": "원광연",
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "thesis-t7-work-inspector",
+      "title": "암행어사 출두요",
+      "author": "원광연",
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "thesis-t7-work-plaza",
+      "title": "플라자 스위트",
+      "author": "닐사이먼",
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "thesis-t7-work-ricecake",
+      "title": "똥떡",
+      "author": "원광연",
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "thesis-t7-work-pee",
+      "title": "싸개싸개 오줌싸개",
+      "author": "원광연",
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "thesis-t7-work-morning",
+      "title": "여자의 아침",
+      "author": "선욱현",
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "thesis-t7-work-picasso",
+      "title": "피카소, 돈년, 두보",
+      "author": "선욱현",
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "thesis-t7-work-footloose",
+      "title": "풋루스",
+      "author": null,
+      "composer": null,
+      "genre": "musical"
+    },
+    {
+      "id": "thesis-t7-work-agwi2",
+      "title": "아귀야 나오너라2",
+      "author": "김하정",
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "thesis-t7-work-old",
+      "title": "옛날 옛적에",
+      "author": "김정숙",
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "thesis-t7-work-love-is",
+      "title": "Love is..",
+      "author": "신주희",
+      "composer": null,
+      "genre": "musical"
+    },
+    {
+      "id": "thesis-t8-work-umbrella",
+      "title": "매우 잘생긴 우산하나",
+      "author": "윤흥길",
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "thesis-t8-work-death-praise",
+      "title": "사의 찬미",
+      "author": "윤대성",
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "thesis-t8-work-embrace",
+      "title": "마지막 포옹",
+      "author": "윌리암인지출",
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "thesis-t8-work-grades",
+      "title": "행복은 성적순이 아니잖아요",
+      "author": null,
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "thesis-t8-work-silbimyeong",
+      "title": "실비명",
+      "author": "정복근",
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "thesis-t8-work-rabbit",
+      "title": "토끼와 포수",
+      "author": "박상열",
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "thesis-t8-work-geonbo",
+      "title": "잠꾸러기 건보 말썽꾸러기 빼로",
+      "author": null,
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "thesis-t8-work-carrot",
+      "title": "홍당무",
+      "author": null,
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "thesis-t8-work-motorbike",
+      "title": "돼지와 오토바이",
+      "author": "이만희",
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "thesis-t8-work-male",
+      "title": "남자충동",
+      "author": "조광화",
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "thesis-t8-work-time-machine",
+      "title": "뮤직 타임머신쇼",
+      "author": null,
+      "composer": null,
+      "genre": "musical"
+    },
+    {
+      "id": "thesis-t8-work-gala",
+      "title": "갈라 코서트",
+      "author": null,
+      "composer": null,
+      "genre": "musical"
+    },
+    {
+      "id": "thesis-t8-work-bobo",
+      "title": "보보 캐릭터쇼",
+      "author": null,
+      "composer": null,
+      "genre": "musical"
+    },
+    {
+      "id": "thesis-t8-work-cats",
+      "title": "갈라쇼 (켓츠아이쇼)",
+      "author": null,
+      "composer": null,
+      "genre": "musical"
+    },
+    {
+      "id": "thesis-t8-work-subway",
+      "title": "지하철에서 생긴일",
+      "author": "선욱현",
+      "composer": null,
+      "genre": "musical"
+    },
+    {
+      "id": "thesis-t8-work-beauty",
+      "title": "미녀와야수",
+      "author": null,
+      "composer": null,
+      "genre": "musical"
+    },
+    {
+      "id": "thesis-t8-work-subway-world",
+      "title": "지하철 세상",
+      "author": "선욱현",
+      "composer": null,
+      "genre": "musical"
+    },
+    {
+      "id": "thesis-fest-work-cave",
+      "title": "동굴",
+      "author": "김승규",
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "thesis-fest-work-endless",
+      "title": "끝없는 시련",
+      "author": "박운원",
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "thesis-fest-work-campfire",
+      "title": "모닥불 아침 이슬",
+      "author": "윤조병",
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "thesis-fest-work-son",
+      "title": "사람의 아들",
+      "author": "이문열",
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "thesis-fest-work-winter",
+      "title": "우보시의 어느해 겨울",
+      "author": "신명순",
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "thesis-fest-work-chilsan",
+      "title": "칠산리",
+      "author": "이강백",
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "thesis-fest-work-jeongbusa",
+      "title": "정부사",
+      "author": "설재록",
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "thesis-fest-work-manseon",
+      "title": "만선",
+      "author": "천승세",
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "thesis-fest-work-latitude",
+      "title": "북위 45°",
+      "author": "최인석",
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "thesis-fest-work-organ",
+      "title": "풍금소리",
+      "author": "윤조병",
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "thesis-fest-work-family",
+      "title": "길떠나는 가족",
+      "author": "김의경",
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "thesis-fest-work-maninbo",
+      "title": "만인보",
+      "author": "고은",
+      "composer": null,
+      "genre": "theatre"
     }
   ],
   "roster_ids": [
@@ -9387,7 +9800,110 @@
     "thesis-eolari-t6-partial-041",
     "thesis-eolari-t6-partial-042",
     "thesis-eolari-t6-partial-043",
-    "thesis-eolari-t6-partial-044"
+    "thesis-eolari-t6-partial-044",
+    "thesis-jindallae-t7-003",
+    "thesis-jindallae-t7-004",
+    "thesis-jindallae-t7-007",
+    "thesis-jindallae-t7-008",
+    "thesis-jindallae-t7-010",
+    "thesis-jindallae-t7-012",
+    "thesis-jindallae-t7-014",
+    "thesis-jindallae-t7-016",
+    "thesis-jindallae-t7-018",
+    "thesis-jindallae-t7-022",
+    "thesis-jindallae-t7-023",
+    "thesis-jindallae-t7-024",
+    "thesis-jindallae-t7-025",
+    "thesis-jindallae-t7-026",
+    "thesis-jindallae-t7-027",
+    "thesis-jindallae-t7-028",
+    "thesis-jindallae-t7-029",
+    "thesis-jindallae-t7-030",
+    "thesis-jindallae-t7-031",
+    "thesis-jindallae-t7-032",
+    "thesis-jindallae-t7-034",
+    "thesis-jindallae-t7-035",
+    "thesis-jindallae-t7-037",
+    "thesis-jindallae-t7-039",
+    "thesis-jindallae-t7-040",
+    "thesis-jindallae-t7-041",
+    "thesis-jindallae-t7-042",
+    "thesis-jindallae-t7-044",
+    "thesis-jindallae-t7-045",
+    "thesis-jindallae-t7-046",
+    "thesis-jindallae-t7-048",
+    "thesis-jindallae-t7-049",
+    "thesis-jindallae-t7-050",
+    "thesis-jindallae-t7-051",
+    "thesis-jindallae-t7-052",
+    "thesis-jindallae-t7-053",
+    "thesis-jindallae-t7-054",
+    "thesis-jindallae-t7-057",
+    "thesis-jindallae-t7-059",
+    "thesis-jindallae-t7-060",
+    "thesis-jindallae-t7-066",
+    "thesis-jindallae-t7-069",
+    "thesis-jindallae-t7-070",
+    "thesis-jindallae-t7-071",
+    "thesis-jindallae-t7-072",
+    "thesis-jindallae-t7-073",
+    "thesis-jindallae-t7-074",
+    "thesis-teo-t8-003",
+    "thesis-teo-t8-004",
+    "thesis-teo-t8-005",
+    "thesis-teo-t8-006",
+    "thesis-teo-t8-008",
+    "thesis-teo-t8-009",
+    "thesis-teo-t8-010",
+    "thesis-teo-t8-011",
+    "thesis-teo-t8-012",
+    "thesis-teo-t8-013",
+    "thesis-teo-t8-016",
+    "thesis-teo-t8-017",
+    "thesis-teo-t8-018",
+    "thesis-teo-t8-022",
+    "thesis-teo-t8-023",
+    "thesis-teo-t8-024",
+    "thesis-teo-t8-025",
+    "thesis-teo-t8-026",
+    "thesis-teo-t8-029",
+    "thesis-teo-t8-030",
+    "thesis-teo-t8-031",
+    "thesis-gjfest-01-01",
+    "thesis-gjfest-02-01",
+    "thesis-gjfest-02-02",
+    "thesis-gjfest-03-01",
+    "thesis-gjfest-03-03",
+    "thesis-gjfest-03-04",
+    "thesis-gjfest-04-01",
+    "thesis-gjfest-04-02",
+    "thesis-gjfest-04-03",
+    "thesis-gjfest-05-01",
+    "thesis-gjfest-05-02",
+    "thesis-gjfest-05-04",
+    "thesis-gjfest-06-01",
+    "thesis-gjfest-06-02",
+    "thesis-gjfest-06-03",
+    "thesis-gjfest-06-04",
+    "thesis-gjfest-07-01",
+    "thesis-gjfest-07-03",
+    "thesis-gjfest-21-02",
+    "1994-gjfest-csv-love-house",
+    "1994-gjfest-csv-han",
+    "1995-gjfest-csv-flower-daughter",
+    "thesis-eolari-t6-partial-009",
+    "1998-gjfest-csv-chwison",
+    "1998-gjfest-csv-jo",
+    "1998-gjfest-csv-drifting",
+    "thesis-eolari-t6-partial-021",
+    "2003-gjfest-csv-rubber-shoes",
+    "2003-gjfest-csv-navel",
+    "2003-gjfest-csv-song-world",
+    "2003-gjfest-csv-mongyeon",
+    "2006-gjfest-csv-moon",
+    "2006-gjfest-marriage",
+    "2007-gjfest-laugh-grave",
+    "2007-gjfest-park-family"
   ],
   "career_events": [
     {
@@ -11455,6 +11971,28 @@
         }
       ],
       "note": "약 2004년 이전 회고. 정확한 개촌일 미확인."
+    },
+    {
+      "id": "teo-art-theatre-historic",
+      "name": "예술극장 터",
+      "kind": "hall",
+      "parent_id": null,
+      "address": null,
+      "latitude": null,
+      "longitude": null,
+      "opened_on": "1989-03-12",
+      "closed_on": null,
+      "seat_capacity": null,
+      "aliases": [],
+      "name_history": [],
+      "sources": [
+        {
+          "url": "https://www.riss.kr/link?id=T11466967",
+          "label": "김은광, 광주연극사연구, 동신대학교 석사논문, 2008",
+          "accessed_on": "2026-12-02"
+        }
+      ],
+      "note": "논문 p.140~141 예술극 장터 개관·휴관 표기. 동일 공간의 후속 운영 및 폐관 여부 미확인."
     }
   ],
   "sources": {

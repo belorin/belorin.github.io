@@ -1,0 +1,57 @@
+{
+  "id": "thesis-teo-t8-009",
+  "kind": "production",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000388"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "김은광(2008) 인쇄 p.140, T8-009. 사료의 날짜 1990-02-12, 표1 제4회 경연 드라마스튜디오·터 공동 명의로 통합 실제 회차·출연 미확인."
+        }
+      }
+    },
+    {
+      "id": "cite-002",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000388"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "김은광(2008) 인쇄 p.140, T8-009. 사료의 날짜 1990-02-12, 표1 제4회 경연 드라마스튜디오·터 공동 명의로 통합 실제 회차·출연 미확인.\n\n김은광(2008) 인쇄 p.111, 표1 제4회 광주연극제. 드라마스튜디오·터 공동 명의, 표8 일정과 통합. [src-000388]"
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "title": "실비명",
+      "genre": "theatre",
+      "ensemble_ids": [
+        "theatre-teo",
+        "theatre-drama-studio"
+      ],
+      "work_ids": [
+        "thesis-t8-work-silbimyeong"
+      ],
+      "venue": "광주시민회관",
+      "venue_ids": [
+        "gwangju-civic-hall"
+      ],
+      "performance_status": "historical_schedule_unverified",
+      "session_count_unknown": true,
+      "series_number": "제4회 광주연극제",
+      "date": "1990-02-12",
+      "id": "thesis-teo-t8-009-1",
+      "production_id": "thesis-teo-t8-009",
+      "session_number": 1,
+      "citation_id": "cite-002"
+    }
+  ]
+}

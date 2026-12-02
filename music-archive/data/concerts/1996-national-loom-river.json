@@ -18,6 +18,23 @@
           "source_id": "src-000210"
         }
       }
+    },
+    {
+      "id": "cite-002",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000194"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "개별 날짜와 대회 공통 하루 2회 시각 명시. 대·소극장 구별 미확인. 공공데이터 CSV 행 896: CSV 1996-06-15 베를강 표기, 소극장 확인. 기존 기사 제목 베틀강 유지.\n\n김은광(2008) 인쇄 p.141: 표8 T8-019 1996년 전국연극제 배틀강, 터·풀이 합동. 기존 전국 본선 일정에 통합. [src-000388]"
+        },
+        "venue_source": {
+          "kind": "url",
+          "source_id": "src-000210"
+        }
+      }
     }
   ],
   "concerts": [
@@ -30,7 +47,8 @@
       "production_id": "1996-national-loom-river",
       "session_number": 1,
       "ensemble_ids": [
-        "theatre-puri-gwangju"
+        "theatre-puri-gwangju",
+        "theatre-teo"
       ],
       "work_ids": [
         "theatre-loom-river"
@@ -43,7 +61,7 @@
       "soloists": null,
       "series_number": "제14회 전국연극제",
       "performance_status": "historical_schedule_unverified",
-      "citation_id": "cite-001"
+      "citation_id": "cite-002"
     },
     {
       "id": "1996-national-loom-river-2",
@@ -54,7 +72,8 @@
       "production_id": "1996-national-loom-river",
       "session_number": 2,
       "ensemble_ids": [
-        "theatre-puri-gwangju"
+        "theatre-puri-gwangju",
+        "theatre-teo"
       ],
       "work_ids": [
         "theatre-loom-river"

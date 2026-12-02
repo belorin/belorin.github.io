@@ -1,0 +1,43 @@
+{
+  "id": "thesis-gjfest-03-03",
+  "kind": "production",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000388"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "김은광(2008) 인쇄 p.111 표1 제3회 경연. 우수상. 시민 표2의 1987 표기와 상충, 1989 경연 기준 날짜 정밀도는 확인 범위만 기록. 실제 회차·출연 미확인."
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "title": "모닥불 아침 이슬",
+      "genre": "theatre",
+      "ensemble_ids": [
+        "theatre-simin"
+      ],
+      "work_ids": [
+        "thesis-fest-work-campfire"
+      ],
+      "venue": "광주학생회관",
+      "venue_ids": [
+        "gwangju-student-hall"
+      ],
+      "series_number": "제3회 광주연극제",
+      "session_count_unknown": true,
+      "performance_status": "historical_schedule_unverified",
+      "date": "1989",
+      "id": "thesis-gjfest-03-03-1",
+      "production_id": "thesis-gjfest-03-03",
+      "session_number": 1,
+      "citation_id": "cite-001"
+    }
+  ]
+}

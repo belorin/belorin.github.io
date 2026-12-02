@@ -18,6 +18,23 @@
           "value": "문예연감 CSV 연번 53727, 원문 시작일 2004-06-12, 종료일 2004-06-12. 시각·실제 개최·출연진 미확인. 작 열 두 이름은 작·연출 순서로 해석. 공연장 CSV 3239는 6/12~13, 기간 상충, 시작일만 등록"
         }
       }
+    },
+    {
+      "id": "cite-002",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000219"
+        },
+        "venue_source": {
+          "kind": "url",
+          "source_id": "src-000210"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "문예연감 CSV 연번 53727, 원문 시작일 2004-06-12, 종료일 2004-06-12. 시각·실제 개최·출연진 미확인. 작 열 두 이름은 작·연출 순서로 해석. 공연장 CSV 3239는 6/12~13, 기간 상충, 시작일만 등록\n\n김은광(2008) 인쇄 p.138: 표7 T7-047. 2004.6 몽연 김정숙/최영화 [src-000388]"
+        }
+      }
     }
   ],
   "concerts": [
@@ -41,7 +58,7 @@
       "conductor": null,
       "soloists": null,
       "performance_status": "historical_schedule_unverified",
-      "citation_id": "cite-001"
+      "citation_id": "cite-002"
     }
   ]
 }

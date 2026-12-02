@@ -1,0 +1,56 @@
+{
+  "id": "thesis-teo-t8-005",
+  "kind": "production",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000388"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "김은광(2008) 인쇄 p.140, T8-005. 사료의 날짜 1989-04-24, 표1 제3회 광주연극제 참가·장려상과 종합 실제 회차·출연 미확인."
+        }
+      }
+    },
+    {
+      "id": "cite-002",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000388"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "김은광(2008) 인쇄 p.140, T8-005. 사료의 날짜 1989-04-24, 표1 제3회 광주연극제 참가·장려상과 종합 실제 회차·출연 미확인.\n\n김은광(2008) 인쇄 p.111, 표1 제3회 광주연극제. 장려상. 표8 4.24로 통합. [src-000388]"
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "title": "사의 찬미",
+      "genre": "theatre",
+      "ensemble_ids": [
+        "theatre-teo"
+      ],
+      "work_ids": [
+        "thesis-t8-work-death-praise"
+      ],
+      "venue": "광주학생회관",
+      "venue_ids": [
+        "gwangju-student-hall"
+      ],
+      "performance_status": "historical_schedule_unverified",
+      "session_count_unknown": true,
+      "series_number": "제3회 광주연극제",
+      "date": "1989-04-24",
+      "id": "thesis-teo-t8-005-1",
+      "production_id": "thesis-teo-t8-005",
+      "session_number": 1,
+      "citation_id": "cite-002"
+    }
+  ]
+}

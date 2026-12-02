@@ -1,0 +1,41 @@
+{
+  "id": "thesis-gjfest-01-01",
+  "kind": "production",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000388"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "김은광(2008) 인쇄 p.111 표1 제1회 경연. 합동공연 명의, 개별 극단 미확인 날짜 정밀도는 확인 범위만 기록. 실제 회차·출연 미확인."
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "title": "동굴",
+      "genre": "theatre",
+      "ensemble_ids": [
+        "theatre-gj-association-joint"
+      ],
+      "work_ids": [
+        "thesis-fest-work-cave"
+      ],
+      "venue": null,
+      "venue_ids": [],
+      "series_number": "제1회 광주연극제",
+      "session_count_unknown": true,
+      "performance_status": "historical_schedule_unverified",
+      "date": "1987",
+      "id": "thesis-gjfest-01-01-1",
+      "production_id": "thesis-gjfest-01-01",
+      "session_number": 1,
+      "citation_id": "cite-001"
+    }
+  ]
+}

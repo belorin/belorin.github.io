@@ -14,6 +14,19 @@
           "value": "김은광(2008) 인쇄 p.128, 표5 T5-015. 1993-06-03 일정 표기; 실제 회차 수 및 출연 미확인. 당시 청춘 명의 연표. "
         }
       }
+    },
+    {
+      "id": "cite-002",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000388"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "김은광(2008) 인쇄 p.128, 표5 T5-015. 1993-06-03 일정 표기; 실제 회차 수 및 출연 미확인. 당시 청춘 명의 연표. \n\n김은광(2008) 인쇄 p.112, 표1 제7회 광주연극제. 풀이 명의·김병종 작·오성환 연출, 청춘 표5의 동일 연도 작품·제작진과 종합. 6.3 기존 앵커 유지. [src-000388]"
+        }
+      }
     }
   ],
   "concerts": [
@@ -21,7 +34,8 @@
       "title": "달맞이 꽃",
       "genre": "theatre",
       "ensemble_ids": [
-        "theatre-cheongchun"
+        "theatre-cheongchun",
+        "theatre-puri-gwangju"
       ],
       "work_ids": [
         "1999-gjfest-yearbook-moonflower-work"
@@ -36,7 +50,8 @@
       "id": "thesis-cheongchun-t5-015-1",
       "production_id": "thesis-cheongchun-t5-015",
       "session_number": 1,
-      "citation_id": "cite-001"
+      "citation_id": "cite-002",
+      "series_number": "제7회 광주연극제"
     }
   ]
 }

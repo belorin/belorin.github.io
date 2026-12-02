@@ -18,6 +18,23 @@
           "value": "문화가 소식의 개별 날짜. 기사 머리의 6~7일과 8일 작품 표기 상충, 8일 시간 미기재 처리. 단체 확인 전 공란. "
         }
       }
+    },
+    {
+      "id": "cite-002",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000184"
+        },
+        "venue_source": {
+          "kind": "url",
+          "source_id": "src-000184"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "문화가 소식의 개별 날짜. 기사 머리의 6~7일과 8일 작품 표기 상충, 8일 시간 미기재 처리. 단체 확인 전 공란. \n\n김은광(2008) 인쇄 p.114, 표1 제21회 광주연극제. DIC, 이대영 작. [src-000388]"
+        }
+      }
     }
   ],
   "concerts": [
@@ -29,7 +46,9 @@
       "genre": "theatre",
       "production_id": "2007-gjfest-park-family",
       "session_number": 1,
-      "ensemble_ids": [],
+      "ensemble_ids": [
+        "theatre-dic"
+      ],
       "work_ids": [
         "2007-gjfest-park-family-work"
       ],
@@ -41,7 +60,7 @@
       "soloists": null,
       "series_number": "제21회 광주연극제",
       "performance_status": "historical_schedule_unverified",
-      "citation_id": "cite-001"
+      "citation_id": "cite-002"
     }
   ]
 }
