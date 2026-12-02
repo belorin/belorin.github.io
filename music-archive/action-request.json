@@ -1,0 +1,543 @@
+[
+  {
+    "op": "addSource",
+    "url": "https://www.riss.kr/link?id=T11466967",
+    "type": "academic_thesis",
+    "accessed_on": "2026-12-02"
+  },
+  {
+    "op": "updateConcert",
+    "id": "venue-theatre-1065-1",
+    "expect": {
+      "series_number": null
+    },
+    "changes": {
+      "series_number": "제11회 광주연극제"
+    }
+  },
+  {
+    "op": "appendNote",
+    "target": "concert",
+    "id": "venue-theatre-1065-1",
+    "text": "김은광(2008), 광주연극사연구, 112쪽(부록 표1): 그림자를 찾아서의 제11회 광주연극제 참가 편성 확인. 행사 전체 기간 1997-02-27~03-09. 개별 일자는 기존 공연장 CSV 근거 유지; 실제 출연 미확인.",
+    "source": {
+      "url": "https://www.riss.kr/link?id=T11466967",
+      "type": "academic_thesis",
+      "accessed_on": "2026-12-02"
+    }
+  },
+  {
+    "op": "updateConcert",
+    "id": "venue-theatre-1072-1",
+    "expect": {
+      "series_number": null
+    },
+    "changes": {
+      "series_number": "제11회 광주연극제"
+    }
+  },
+  {
+    "op": "appendNote",
+    "target": "concert",
+    "id": "venue-theatre-1072-1",
+    "text": "김은광(2008), 광주연극사연구, 112쪽(부록 표1): 달라진 저승의 제11회 광주연극제 참가 편성 확인. 행사 전체 기간 1997-02-27~03-09. 개별 일자는 기존 공연장 CSV 근거 유지; 실제 출연 미확인.",
+    "source": {
+      "url": "https://www.riss.kr/link?id=T11466967",
+      "type": "academic_thesis",
+      "accessed_on": "2026-12-02"
+    }
+  },
+  {
+    "op": "updateConcert",
+    "id": "venue-theatre-1080-1",
+    "expect": {
+      "series_number": null
+    },
+    "changes": {
+      "series_number": "제11회 광주연극제"
+    }
+  },
+  {
+    "op": "appendNote",
+    "target": "concert",
+    "id": "venue-theatre-1080-1",
+    "text": "김은광(2008), 광주연극사연구, 112쪽(부록 표1): 새의 제11회 광주연극제 참가 편성 확인. 행사 전체 기간 1997-02-27~03-09. 개별 일자는 기존 공연장 CSV 근거 유지; 실제 출연 미확인.",
+    "source": {
+      "url": "https://www.riss.kr/link?id=T11466967",
+      "type": "academic_thesis",
+      "accessed_on": "2026-12-02"
+    }
+  },
+  {
+    "op": "updateConcert",
+    "id": "venue-theatre-1081-1",
+    "expect": {
+      "series_number": null
+    },
+    "changes": {
+      "series_number": "제11회 광주연극제"
+    }
+  },
+  {
+    "op": "appendNote",
+    "target": "concert",
+    "id": "venue-theatre-1081-1",
+    "text": "김은광(2008), 광주연극사연구, 112쪽(부록 표1): 틀의 제11회 광주연극제 참가 편성 확인. 행사 전체 기간 1997-02-27~03-09. 개별 일자는 기존 공연장 CSV 근거 유지; 실제 출연 미확인.",
+    "source": {
+      "url": "https://www.riss.kr/link?id=T11466967",
+      "type": "academic_thesis",
+      "accessed_on": "2026-12-02"
+    }
+  },
+  {
+    "op": "updateConcert",
+    "id": "venue-theatre-1083-1",
+    "expect": {
+      "series_number": null
+    },
+    "changes": {
+      "series_number": "제11회 광주연극제"
+    }
+  },
+  {
+    "op": "appendNote",
+    "target": "concert",
+    "id": "venue-theatre-1083-1",
+    "text": "김은광(2008), 광주연극사연구, 112쪽(부록 표1): 그 여자의 소설의 제11회 광주연극제 참가 편성 확인. 행사 전체 기간 1997-02-27~03-09. 개별 일자는 기존 공연장 CSV 근거 유지; 실제 출연 미확인.",
+    "source": {
+      "url": "https://www.riss.kr/link?id=T11466967",
+      "type": "academic_thesis",
+      "accessed_on": "2026-12-02"
+    }
+  },
+  {
+    "op": "updateConcert",
+    "id": "yb-theatre-28107-1",
+    "expect": {
+      "ensemble_ids": [
+        "gwangju-city-theatre"
+      ]
+    },
+    "changes": {
+      "ensemble_ids": [
+        "theatre-gj-association-joint"
+      ]
+    }
+  },
+  {
+    "op": "appendNote",
+    "target": "concert",
+    "id": "yb-theatre-28107-1",
+    "text": "김은광(2008), 68·84쪽: 시립극단 재창단 준비를 위한 광주연극협회 합동공연, 2001-11-30~12-01. 기존 연감의 시립극단 표기와 달리 협회 합동 제작으로 분류. 12/1 일정 및 개별 회차 수는 별도 대조 필요. 김효경 연출, 이행원 조연출, 박윤모 제작감독, 정철 예술감독.",
+    "source": {
+      "url": "https://www.riss.kr/link?id=T11466967",
+      "type": "academic_thesis",
+      "accessed_on": "2026-12-02"
+    }
+  },
+  {
+    "op": "addRoster",
+    "value": {
+      "id": "yb-theatre-28107-thesis-2008-cast",
+      "ensemble_id": "theatre-gj-association-joint",
+      "concert_id": "yb-theatre-28107-1",
+      "applies_to_concert_ids": [
+        "yb-theatre-28107-1"
+      ],
+      "transcription_review": "source_reviewed",
+      "source": {
+        "label": "김은광, 광주연극사연구 (동신대, 2008)",
+        "wiki": null,
+        "page": 84,
+        "type": "academic_thesis",
+        "url": "https://www.riss.kr/link?id=T11466967",
+        "accessed_on": "2026-12-02",
+        "note": "협회 합동공연의 명시된 주역 이름만 선별. 전체 출연진 또는 개별 회차의 출연 확인 아님."
+      },
+      "records": [
+        {
+          "id": "yb-theatre-28107-thesis-2008-cast-001",
+          "name": "송명근",
+          "part": "미표기",
+          "category": "actor",
+          "role": null,
+          "printed_mark": null,
+          "person_id": null,
+          "attendance": "unverified"
+        },
+        {
+          "id": "yb-theatre-28107-thesis-2008-cast-002",
+          "name": "류지영",
+          "part": "미표기",
+          "category": "actor",
+          "role": null,
+          "printed_mark": null,
+          "person_id": null,
+          "attendance": "unverified"
+        },
+        {
+          "id": "yb-theatre-28107-thesis-2008-cast-003",
+          "name": "고난영",
+          "part": "미표기",
+          "category": "actor",
+          "role": null,
+          "printed_mark": null,
+          "person_id": null,
+          "attendance": "unverified"
+        },
+        {
+          "id": "yb-theatre-28107-thesis-2008-cast-004",
+          "name": "박규상",
+          "part": "미표기",
+          "category": "actor",
+          "role": null,
+          "printed_mark": null,
+          "person_id": null,
+          "attendance": "unverified"
+        },
+        {
+          "id": "yb-theatre-28107-thesis-2008-cast-005",
+          "name": "정경아",
+          "part": "미표기",
+          "category": "actor",
+          "role": null,
+          "printed_mark": null,
+          "person_id": null,
+          "attendance": "unverified"
+        },
+        {
+          "id": "yb-theatre-28107-thesis-2008-cast-006",
+          "name": "이현기",
+          "part": "미표기",
+          "category": "actor",
+          "role": null,
+          "printed_mark": null,
+          "person_id": null,
+          "attendance": "unverified"
+        },
+        {
+          "id": "yb-theatre-28107-thesis-2008-cast-007",
+          "name": "김상오",
+          "part": "미표기",
+          "category": "actor",
+          "role": null,
+          "printed_mark": null,
+          "person_id": null,
+          "attendance": "unverified"
+        }
+      ]
+    }
+  },
+  {
+    "op": "addRoster",
+    "value": {
+      "id": "yb-theatre-28059-thesis-2008-cast",
+      "ensemble_id": "theatre-jindallaepine",
+      "concert_id": "yb-theatre-28059-1",
+      "applies_to_concert_ids": [
+        "yb-theatre-28059-1"
+      ],
+      "transcription_review": "source_reviewed",
+      "source": {
+        "label": "김은광, 광주연극사연구 (동신대, 2008)",
+        "wiki": null,
+        "page": 84,
+        "type": "academic_thesis",
+        "url": "https://www.riss.kr/link?id=T11466967",
+        "accessed_on": "2026-12-02",
+        "note": "83~84쪽. 진달래피네와 순천시립극단 합동 제작 명부의 일부. 명부 앵커는 진달래피네이나 개인별 단체 소속 미확인."
+      },
+      "records": [
+        {
+          "id": "yb-theatre-28059-thesis-2008-cast-001",
+          "name": "윤상호",
+          "part": "사도세자",
+          "category": "actor",
+          "role": null,
+          "printed_mark": null,
+          "person_id": null,
+          "attendance": "unverified"
+        },
+        {
+          "id": "yb-theatre-28059-thesis-2008-cast-002",
+          "name": "박준희",
+          "part": "화완",
+          "category": "actor",
+          "role": null,
+          "printed_mark": null,
+          "person_id": null,
+          "attendance": "unverified"
+        },
+        {
+          "id": "yb-theatre-28059-thesis-2008-cast-003",
+          "name": "윤희철",
+          "part": "미표기",
+          "category": "actor",
+          "role": null,
+          "printed_mark": null,
+          "person_id": null,
+          "attendance": "unverified"
+        },
+        {
+          "id": "yb-theatre-28059-thesis-2008-cast-004",
+          "name": "조영목",
+          "part": "미표기",
+          "category": "actor",
+          "role": null,
+          "printed_mark": null,
+          "person_id": null,
+          "attendance": "unverified"
+        },
+        {
+          "id": "yb-theatre-28059-thesis-2008-cast-005",
+          "name": "정원",
+          "part": "미표기",
+          "category": "actor",
+          "role": null,
+          "printed_mark": null,
+          "person_id": null,
+          "attendance": "unverified"
+        },
+        {
+          "id": "yb-theatre-28059-thesis-2008-cast-006",
+          "name": "강용복",
+          "part": "미표기",
+          "category": "actor",
+          "role": null,
+          "printed_mark": null,
+          "person_id": null,
+          "attendance": "unverified"
+        },
+        {
+          "id": "yb-theatre-28059-thesis-2008-cast-007",
+          "name": "최성귀",
+          "part": "미표기",
+          "category": "actor",
+          "role": null,
+          "printed_mark": null,
+          "person_id": null,
+          "attendance": "unverified"
+        },
+        {
+          "id": "yb-theatre-28059-thesis-2008-cast-008",
+          "name": "이정미",
+          "part": "미표기",
+          "category": "actor",
+          "role": null,
+          "printed_mark": null,
+          "person_id": null,
+          "attendance": "unverified"
+        }
+      ]
+    }
+  },
+  {
+    "op": "addRoster",
+    "value": {
+      "id": "yb-theatre-72320-thesis-2008-cast",
+      "ensemble_id": "theatre-cheongchun",
+      "concert_id": "yb-theatre-72320-1",
+      "applies_to_concert_ids": [
+        "yb-theatre-72320-1"
+      ],
+      "transcription_review": "source_reviewed",
+      "source": {
+        "label": "김은광, 광주연극사연구 (동신대, 2008)",
+        "wiki": null,
+        "page": 95,
+        "type": "academic_thesis",
+        "url": "https://www.riss.kr/link?id=T11466967",
+        "accessed_on": "2026-12-02",
+        "note": "2006-11-02~04 미로 제작의 출연 관측. 기획 오설균. 기간 앵커와 개별 출연은 구별."
+      },
+      "records": [
+        {
+          "id": "yb-theatre-72320-thesis-2008-cast-001",
+          "name": "정순기",
+          "part": "미표기",
+          "category": "actor",
+          "role": null,
+          "printed_mark": null,
+          "person_id": null,
+          "attendance": "unverified"
+        },
+        {
+          "id": "yb-theatre-72320-thesis-2008-cast-002",
+          "name": "심성일",
+          "part": "미표기",
+          "category": "actor",
+          "role": null,
+          "printed_mark": null,
+          "person_id": null,
+          "attendance": "unverified"
+        },
+        {
+          "id": "yb-theatre-72320-thesis-2008-cast-003",
+          "name": "임홍석",
+          "part": "미표기",
+          "category": "actor",
+          "role": null,
+          "printed_mark": null,
+          "person_id": null,
+          "attendance": "unverified"
+        },
+        {
+          "id": "yb-theatre-72320-thesis-2008-cast-004",
+          "name": "이헌",
+          "part": "미표기",
+          "category": "actor",
+          "role": null,
+          "printed_mark": null,
+          "person_id": null,
+          "attendance": "unverified"
+        },
+        {
+          "id": "yb-theatre-72320-thesis-2008-cast-005",
+          "name": "강한나",
+          "part": "미표기",
+          "category": "actor",
+          "role": null,
+          "printed_mark": null,
+          "person_id": null,
+          "attendance": "unverified"
+        },
+        {
+          "id": "yb-theatre-72320-thesis-2008-cast-006",
+          "name": "채희영",
+          "part": "미표기",
+          "category": "actor",
+          "role": null,
+          "printed_mark": null,
+          "person_id": null,
+          "attendance": "unverified"
+        },
+        {
+          "id": "yb-theatre-72320-thesis-2008-cast-007",
+          "name": "김은미",
+          "part": "미표기",
+          "category": "actor",
+          "role": null,
+          "printed_mark": null,
+          "person_id": null,
+          "attendance": "unverified"
+        },
+        {
+          "id": "yb-theatre-72320-thesis-2008-cast-008",
+          "name": "조경란",
+          "part": "미표기",
+          "category": "actor",
+          "role": null,
+          "printed_mark": null,
+          "person_id": null,
+          "attendance": "unverified"
+        }
+      ]
+    }
+  },
+  {
+    "op": "addRoster",
+    "value": {
+      "id": "2006-gjfest-canflower-thesis-2008-cast",
+      "ensemble_id": "theatre-y",
+      "concert_id": "2006-gjfest-canflower-1",
+      "applies_to_concert_ids": [
+        "2006-gjfest-canflower-1"
+      ],
+      "transcription_review": "source_reviewed",
+      "source": {
+        "label": "김은광, 광주연극사연구 (동신대, 2008)",
+        "wiki": null,
+        "page": 76,
+        "type": "academic_thesis",
+        "url": "https://www.riss.kr/link?id=T11466967",
+        "accessed_on": "2026-12-02",
+        "note": "기존 부분 명부에 없는 이름 5명만 추가. 윤희철·강원미 중복 제외. 한인선 표기는 기존 한인섭과 상충하여 별도 확인 보류."
+      },
+      "records": [
+        {
+          "id": "2006-gjfest-canflower-thesis-2008-cast-001",
+          "name": "박규상",
+          "part": "미표기",
+          "category": "actor",
+          "role": null,
+          "printed_mark": null,
+          "person_id": null,
+          "attendance": "unverified"
+        },
+        {
+          "id": "2006-gjfest-canflower-thesis-2008-cast-002",
+          "name": "조영철",
+          "part": "미표기",
+          "category": "actor",
+          "role": null,
+          "printed_mark": null,
+          "person_id": null,
+          "attendance": "unverified"
+        },
+        {
+          "id": "2006-gjfest-canflower-thesis-2008-cast-003",
+          "name": "정은희",
+          "part": "미표기",
+          "category": "actor",
+          "role": null,
+          "printed_mark": null,
+          "person_id": null,
+          "attendance": "unverified"
+        },
+        {
+          "id": "2006-gjfest-canflower-thesis-2008-cast-004",
+          "name": "강태호",
+          "part": "미표기",
+          "category": "actor",
+          "role": null,
+          "printed_mark": null,
+          "person_id": null,
+          "attendance": "unverified"
+        },
+        {
+          "id": "2006-gjfest-canflower-thesis-2008-cast-005",
+          "name": "김단",
+          "part": "미표기",
+          "category": "actor",
+          "role": null,
+          "printed_mark": null,
+          "person_id": null,
+          "attendance": "unverified"
+        }
+      ]
+    }
+  },
+  {
+    "op": "appendNote",
+    "target": "roster",
+    "id": "2006-gjfest-canflower-cast",
+    "text": "김은광(2008), 76쪽의 출연자 표기는 한인선. 기존 한인섭 표기와 상충하므로 동일인/오기 판정하지 않는다. 윤희철·강원미는 논문에서도 확인된다.",
+    "source": {
+      "url": "https://www.riss.kr/link?id=T11466967",
+      "type": "academic_thesis",
+      "accessed_on": "2026-12-02"
+    }
+  },
+  {
+    "op": "appendNote",
+    "target": "roster",
+    "id": "2003-gjfest-csv-mongyeon-cast",
+    "text": "김은광(2008), 73쪽: 지역 경연에서 윤영배가 죽은 남편 역으로 남자연기상을 받았다고 기술. 이영호 약력의 남편 역과 상충 또는 공연별 캐스팅 차이 가능. 기존 명부를 덮어쓰지 않는다.",
+    "source": {
+      "url": "https://www.riss.kr/link?id=T11466967",
+      "type": "academic_thesis",
+      "accessed_on": "2026-12-02"
+    }
+  },
+  {
+    "op": "appendNote",
+    "target": "roster",
+    "id": "2005-gjfest-csv-nursing-home-cast",
+    "text": "김은광(2008), 92쪽: 양노인 역 최현진 표기(기존 최연진과 상충). 김하정·이경진·김현미·김소영 배역은 논문 서술과 일치. 오기/재공연 여부 미확인.",
+    "source": {
+      "url": "https://www.riss.kr/link?id=T11466967",
+      "type": "academic_thesis",
+      "accessed_on": "2026-12-02"
+    }
+  }
+]
