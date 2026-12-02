@@ -1,0 +1,348 @@
+[
+  {
+    "op": "updateConcert",
+    "id": "2024-gjfest-dic-maids-1",
+    "expect": {
+      "date": "2024-03",
+      "time": null,
+      "session_count_unknown": true
+    },
+    "changes": {
+      "date": "2024-03-09",
+      "time": "19:30",
+      "session_count_unknown": false
+    }
+  },
+  {
+    "op": "appendNote",
+    "target": "concert",
+    "id": "2024-gjfest-dic-maids-1",
+    "text": "광주 인문스토리 플랫폼에 실린 제38회 공식 포스터 직접 판독: 3/9 토요일 19:30 빛고을시민문화관 대극장, DIC 하녀들. 경연 회차 확인.",
+    "source": {
+      "url": "https://dh.aks.ac.kr/~metaArchive/gwangju/2023/광주연극제/광주연극제.jpg",
+      "accessed_on": "2026-12-02"
+    }
+  },
+  {
+    "op": "updateConcert",
+    "id": "2014-national-nails-1",
+    "expect": {
+      "date": "2014",
+      "time": null,
+      "session_count_unknown": true,
+      "venue": null
+    },
+    "changes": {
+      "date": "2014-06-25",
+      "time": "16:00",
+      "session_count_unknown": false,
+      "venue": "군산예술의전당 소공연장"
+    }
+  },
+  {
+    "op": "appendNote",
+    "target": "concert",
+    "id": "2014-national-nails-1",
+    "text": "군산예술의전당 2014-05-01 게시글 첨부 전국연극제공연일정001.jpg 직접 판독: 6/25 수요일 광주 얼 아리 발톱을 깎아도, 16:00·19:30 소공연장. 기존 백서 사진 설명 6/23(수) 오기 정정.",
+    "source": {
+      "url": "https://tour.gunsan.go.kr/arts/m1531/view/239230?s_idx=19",
+      "accessed_on": "2026-12-02"
+    }
+  },
+  {
+    "op": "addConcert",
+    "value": {
+      "id": "2014-national-nails-2",
+      "production_id": "2014-national-nails",
+      "session_number": 2,
+      "date": "2014-06-25",
+      "time": "19:30",
+      "title": "발톱을 깎아도",
+      "genre": "theatre",
+      "ensemble_ids": [
+        "theatre-eolari"
+      ],
+      "work_ids": [
+        "theatre-nails"
+      ],
+      "series_number": "제32회 전국연극제",
+      "venue": "군산예술의전당 소공연장",
+      "venue_ids": [],
+      "session_count_unknown": false,
+      "performance_status": "historical_schedule_unverified",
+      "source_url": "https://tour.gunsan.go.kr/arts/m1531/view/239230?s_idx=19",
+      "documentation_note": "2014-05-01 군산예술의전당 첨부 공식 편성표 6/25 16:00·19:30 확인. 두 번째 회차."
+    }
+  },
+  {
+    "op": "updateConcert",
+    "id": "2016-national-gyeongjong-1",
+    "expect": {
+      "date": "2016",
+      "venue": null
+    },
+    "changes": {
+      "date": "2016-06",
+      "venue": "청주예술의전당 (세부 홀 미확인)"
+    }
+  },
+  {
+    "op": "appendNote",
+    "target": "concert",
+    "id": "2016-national-gyeongjong-1",
+    "text": "제1회 대한민국연극제 2016-06-03~22 청주예술의전당 일원 공식 안내. 임원 공개 약력의 2016-06 본선 조명팀 기록과 교차. 개별일·홀 미확인.",
+    "source": {
+      "url": "https://www.yeonsu.go.kr/main/community/free.asp?page=v&seq=44839",
+      "accessed_on": "2026-12-02"
+    }
+  },
+  {
+    "op": "updateConcert",
+    "id": "2023-gjfest-120km-1",
+    "expect": {
+      "date": "2023"
+    },
+    "changes": {
+      "date": "2023-03"
+    }
+  },
+  {
+    "op": "appendNote",
+    "target": "concert",
+    "id": "2023-gjfest-120km-1",
+    "text": "대구예술인지원센터 공개 포트폴리오 박이수(박지수) 2023.3 제37회 광주연극제 12만KM 극작 명시. 개별일 미확인.",
+    "source": {
+      "url": "https://artistcenter.or.kr/pg/bbs/board.php?bo_table=artist01&sca=%EC%97%B0%EA%B7%B9&wr_id=409",
+      "accessed_on": "2026-12-02"
+    }
+  },
+  {
+    "op": "updateConcert",
+    "id": "2023-national-bilmi-1",
+    "expect": {
+      "date": "2023-06-29",
+      "time": null,
+      "session_count_unknown": true
+    },
+    "changes": {
+      "date": "2023-06-29",
+      "time": "15:00",
+      "session_count_unknown": false
+    }
+  },
+  {
+    "op": "appendNote",
+    "target": "concert",
+    "id": "2023-national-bilmi-1",
+    "text": "2023년 6월 Today's Theater in Seoul 본선 경연 일정표에서 6/29 15:00·19:30 제주아트센터 대극장 확인.",
+    "source": {
+      "url": "https://ttis.kr/2023/06/%ED%94%84%EB%A6%AC%EB%B7%B0_%EC%A0%9C41%ED%9A%8C-%EB%8C%80%ED%95%9C%EB%AF%BC%EA%B5%AD%EC%97%B0%EA%B7%B9%EC%A0%9C/",
+      "accessed_on": "2026-12-02"
+    }
+  },
+  {
+    "op": "addConcert",
+    "value": {
+      "id": "2023-national-bilmi-2",
+      "production_id": "2023-national-bilmi",
+      "session_number": 2,
+      "date": "2023-06-29",
+      "time": "19:30",
+      "title": "빌미",
+      "genre": "theatre",
+      "ensemble_ids": [
+        "theatre-goodfriends"
+      ],
+      "work_ids": [
+        "2023-bilmi-work"
+      ],
+      "series_number": "제41회 대한민국연극제",
+      "venue": "제주아트센터 대극장",
+      "venue_ids": [],
+      "session_count_unknown": false,
+      "performance_status": "historical_schedule_unverified",
+      "source_url": "https://ttis.kr/2023/06/%ED%94%84%EB%A6%AC%EB%B7%B0_%EC%A0%9C41%ED%9A%8C-%EB%8C%80%ED%95%9C%EB%AF%BC%EA%B5%AD%EC%97%B0%EA%B7%B9%EC%A0%9C/",
+      "documentation_note": "본선 경연 일정표 15:00·19:30 중 두 번째 회차. 기존 회차와 같은 제작."
+    }
+  },
+  {
+    "op": "addWork",
+    "value": {
+      "id": "2024-gjfest-return-road-work",
+      "title": "돌아오는길",
+      "author": null,
+      "composer": null,
+      "genre": "theatre"
+    }
+  },
+  {
+    "op": "registerPerformance",
+    "value": {
+      "id": "2024-gjfest-return-road",
+      "title": "돌아오는길",
+      "source": {
+        "url": "https://dh.aks.ac.kr/~metaArchive/gwangju/2023/광주연극제/광주연극제.jpg",
+        "type": "poster",
+        "accessed_on": "2026-12-02"
+      },
+      "shared": {
+        "genre": "theatre",
+        "ensemble_ids": [
+          "theatre-artcompany-one"
+        ],
+        "work_ids": [
+          "2024-gjfest-return-road-work"
+        ],
+        "series_number": "제38회 광주연극제",
+        "venue": "빛고을시민문화관 대극장",
+        "venue_ids": [
+          "bitgoeul"
+        ],
+        "performance_status": "historical_schedule_unverified",
+        "documentation_note": "공식 편성 포스터 직접 판독. 개별 작가·연출 작은 글씨는 추가 확인 필요."
+      },
+      "sessions": [
+        {
+          "date": "2024-03-05",
+          "time": "19:30",
+          "session_count_unknown": false
+        }
+      ]
+    }
+  },
+  {
+    "op": "addWork",
+    "value": {
+      "id": "2024-gjfest-burial-work",
+      "title": "이장",
+      "author": null,
+      "composer": null,
+      "genre": "theatre"
+    }
+  },
+  {
+    "op": "registerPerformance",
+    "value": {
+      "id": "2024-gjfest-burial",
+      "title": "이장",
+      "source": {
+        "url": "https://dh.aks.ac.kr/~metaArchive/gwangju/2023/광주연극제/광주연극제.jpg",
+        "type": "poster",
+        "accessed_on": "2026-12-02"
+      },
+      "shared": {
+        "genre": "theatre",
+        "ensemble_ids": [
+          "theatre-kkachinol"
+        ],
+        "work_ids": [
+          "2024-gjfest-burial-work"
+        ],
+        "series_number": "제38회 광주연극제",
+        "venue": "빛고을시민문화관 대극장",
+        "venue_ids": [
+          "bitgoeul"
+        ],
+        "performance_status": "historical_schedule_unverified",
+        "documentation_note": "공식 편성 포스터 직접 판독. 개별 작가·연출 작은 글씨는 추가 확인 필요."
+      },
+      "sessions": [
+        {
+          "date": "2024-03-06",
+          "time": "19:30",
+          "session_count_unknown": false
+        }
+      ]
+    }
+  },
+  {
+    "op": "addWork",
+    "value": {
+      "id": "2024-gjfest-drift-work",
+      "title": "표해",
+      "author": null,
+      "composer": null,
+      "genre": "theatre"
+    }
+  },
+  {
+    "op": "registerPerformance",
+    "value": {
+      "id": "2024-gjfest-drift",
+      "title": "표해",
+      "source": {
+        "url": "https://dh.aks.ac.kr/~metaArchive/gwangju/2023/광주연극제/광주연극제.jpg",
+        "type": "poster",
+        "accessed_on": "2026-12-02"
+      },
+      "shared": {
+        "genre": "theatre",
+        "ensemble_ids": [
+          "theatre-jindallaepine"
+        ],
+        "work_ids": [
+          "2024-gjfest-drift-work"
+        ],
+        "series_number": "제38회 광주연극제",
+        "venue": "빛고을시민문화관 대극장",
+        "venue_ids": [
+          "bitgoeul"
+        ],
+        "performance_status": "historical_schedule_unverified",
+        "documentation_note": "공식 편성 포스터 직접 판독. 개별 작가·연출 작은 글씨는 추가 확인 필요."
+      },
+      "sessions": [
+        {
+          "date": "2024-03-07",
+          "time": "19:30",
+          "session_count_unknown": false
+        }
+      ]
+    }
+  },
+  {
+    "op": "addWork",
+    "value": {
+      "id": "2024-gjfest-seagull-work",
+      "title": "갈매기",
+      "author": null,
+      "composer": null,
+      "genre": "theatre"
+    }
+  },
+  {
+    "op": "registerPerformance",
+    "value": {
+      "id": "2024-gjfest-seagull",
+      "title": "갈매기",
+      "source": {
+        "url": "https://dh.aks.ac.kr/~metaArchive/gwangju/2023/광주연극제/광주연극제.jpg",
+        "type": "poster",
+        "accessed_on": "2026-12-02"
+      },
+      "shared": {
+        "genre": "theatre",
+        "ensemble_ids": [
+          "theatre-simin"
+        ],
+        "work_ids": [
+          "2024-gjfest-seagull-work"
+        ],
+        "series_number": "제38회 광주연극제",
+        "venue": "빛고을시민문화관 대극장",
+        "venue_ids": [
+          "bitgoeul"
+        ],
+        "performance_status": "historical_schedule_unverified",
+        "documentation_note": "공식 편성 포스터 직접 판독. 개별 작가·연출 작은 글씨는 추가 확인 필요."
+      },
+      "sessions": [
+        {
+          "date": "2024-03-08",
+          "time": "19:30",
+          "session_count_unknown": false
+        }
+      ]
+    }
+  }
+]
