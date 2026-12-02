@@ -1963,6 +1963,47 @@
             }
           ]
         }
+      ],
+      "leadership": [
+        {
+          "name": "윤만식",
+          "role": "대표",
+          "as_of": "1982",
+          "status": "reported",
+          "note": "창립 이후 초기 활동을 이끈 대표; 정확한 임기 미상",
+          "evidence": [
+            {
+              "source_id": "src-000425",
+              "note": "인쇄 40쪽"
+            }
+          ]
+        },
+        {
+          "name": "김호준",
+          "role": "대표",
+          "as_of": "2011",
+          "status": "reported",
+          "note": "논문 작성 당시",
+          "evidence": [
+            {
+              "source_id": "src-000425",
+              "note": "인쇄 45쪽"
+            }
+          ]
+        },
+        {
+          "name": "박강의",
+          "role": "예술감독 겸 상임연출",
+          "as_of": "2011",
+          "status": "reported",
+          "note": "논문 작성 당시",
+          "evidence": [
+            {
+              "source_id": "src-000425",
+              "note": "인쇄 45쪽"
+            }
+          ]
+        }
       ]
     },
     {
@@ -4738,6 +4779,51 @@
       "name": "장안무대",
       "type": "theatre",
       "region": "목포"
+    },
+    {
+      "id": "cnu-folk-culture-club",
+      "name": "전남대학교 민속문화연구회",
+      "type": "university_club",
+      "region": "광주",
+      "leadership": [
+        {
+          "name": "문병화",
+          "role": "회장",
+          "as_of": "1981",
+          "status": "reported",
+          "note": "2011-03-01 인터뷰 각주72",
+          "evidence": [
+            {
+              "source_id": "src-000425",
+              "note": "인쇄 40쪽"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chosun-univ-mask-club",
+      "name": "조선대학교 탈패",
+      "type": "university_club",
+      "region": "광주"
+    },
+    {
+      "id": "gwangju-ymca-mask-club",
+      "name": "Y가면극회",
+      "type": "theatre",
+      "region": "광주"
+    },
+    {
+      "id": "gwangju-ymca-galilee",
+      "name": "문화선교단 갈릴리",
+      "type": "theatre",
+      "region": "광주"
+    },
+    {
+      "id": "theatre-handure",
+      "name": "놀이패 한두레",
+      "type": "theatre",
+      "region": "서울"
     }
   ],
   "ensemble_relations": [
@@ -5247,6 +5333,96 @@
           "source_id": "src-000424",
           "page": "34–35",
           "note": "목포극협 체제에 불만을 느낀 젊은 연극인들이 별도 극단 결성. 1990년 9월 창단공연; 7월은 본문 흐름에 따른 연도 해석."
+        }
+      ]
+    },
+    {
+      "id": "er-0036",
+      "type": "personnel_origin",
+      "a": "theatre-gwangdae-madang",
+      "b": "cnu-folk-culture-club",
+      "status": "reported",
+      "date": "1979",
+      "note": "전남대 탈패가 결성의 중심",
+      "evidence": [
+        {
+          "source_id": "src-000425",
+          "note": "인쇄 39쪽"
+        }
+      ]
+    },
+    {
+      "id": "er-0037",
+      "type": "personnel_origin",
+      "a": "theatre-gwangdae-madang",
+      "b": "cnu-drama-club",
+      "status": "reported",
+      "date": "1979",
+      "note": "전남대 연극반이 결성의 중심",
+      "evidence": [
+        {
+          "source_id": "src-000425",
+          "note": "인쇄 39쪽"
+        }
+      ]
+    },
+    {
+      "id": "er-0038",
+      "type": "personnel_origin",
+      "a": "theatre-gwangdae-madang",
+      "b": "chosun-univ-mask-club",
+      "status": "reported",
+      "date": "1979",
+      "note": "조선대 탈패가 결성의 중심",
+      "evidence": [
+        {
+          "source_id": "src-000425",
+          "note": "인쇄 39쪽"
+        }
+      ]
+    },
+    {
+      "id": "er-0039",
+      "type": "personnel_origin",
+      "a": "theatre-shinmyeong",
+      "b": "gwangju-ymca-galilee",
+      "status": "reported",
+      "date": "1982",
+      "note": "갈릴리와 광대 및 대학 탈패 결합",
+      "evidence": [
+        {
+          "source_id": "src-000425",
+          "note": "인쇄 40쪽"
+        }
+      ]
+    },
+    {
+      "id": "er-0040",
+      "type": "personnel_origin",
+      "a": "theatre-shinmyeong",
+      "b": "cnu-folk-culture-club",
+      "status": "reported",
+      "date": "1985",
+      "note": "대학 탈패 출신들의 입단과 재생산",
+      "evidence": [
+        {
+          "source_id": "src-000425",
+          "note": "인쇄 41쪽"
+        }
+      ]
+    },
+    {
+      "id": "er-0041",
+      "type": "successor_of",
+      "a": "cnu-folk-culture-club",
+      "b": "gwangju-ymca-mask-club",
+      "status": "reported",
+      "date": "1978",
+      "note": "Y가면극회의 활동이 전남대 민속문화연구회 등록으로 이어짐; 동일 조직 개칭 여부는 미확정",
+      "evidence": [
+        {
+          "source_id": "src-000425",
+          "note": "인쇄 39쪽"
         }
       ]
     }
@@ -12284,6 +12460,230 @@
       "author": null,
       "composer": null,
       "genre": "theatre"
+    },
+    {
+      "id": "kimdoil-work-hampeong",
+      "title": "함평고구마",
+      "author": null,
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "kimdoil-work-andam",
+      "title": "안담살이 이야기",
+      "author": null,
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "kimdoil-work-neok",
+      "title": "넋풀이",
+      "author": null,
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "kimdoil-work-lips",
+      "title": "그 입술에 파인 그늘",
+      "author": "신동엽",
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "kimdoil-work-dangje",
+      "title": "당제",
+      "author": "송기숙",
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "kimdoil-work-gwangdae",
+      "title": "광대",
+      "author": null,
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "kimdoil-work-tiger2",
+      "title": "호랑이 놀이 2",
+      "author": null,
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "kimdoil-work-rise",
+      "title": "일어서는 사람들",
+      "author": null,
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "kimdoil-work-hwangto",
+      "title": "황토바람",
+      "author": null,
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "kimdoil-work-school",
+      "title": "학교야! 학교야!",
+      "author": null,
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "kimdoil-work-mother",
+      "title": "어머니 당신의 아들",
+      "author": null,
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "kimdoil-work-rice",
+      "title": "밥이 지일이여",
+      "author": null,
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "kimdoil-work-workers",
+      "title": "노동자 그리고 전선",
+      "author": null,
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "kimdoil-work-hope",
+      "title": "희망자를 접수합니다",
+      "author": null,
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "kimdoil-work-cho",
+      "title": "조씨네 마을 사람들",
+      "author": null,
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "kimdoil-work-malsuk",
+      "title": "말숙이와 봉란이",
+      "author": null,
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "kimdoil-work-siho",
+      "title": "시호시호 이내시호",
+      "author": null,
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "kimdoil-work-rooster",
+      "title": "목쉰 수탉과 홰치는 암탉",
+      "author": "한종근",
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "kimdoil-work-dangje2",
+      "title": "당제2",
+      "author": "송기숙",
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "kimdoil-work-note",
+      "title": "쪽빛노트",
+      "author": null,
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "kimdoil-work-dandelion",
+      "title": "민들레합창",
+      "author": null,
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "kimdoil-work-rose",
+      "title": "유리장미",
+      "author": "고향갑",
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "kimdoil-work-today",
+      "title": "오늘이 오늘이소서",
+      "author": "박강의",
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "kimdoil-work-bully",
+      "title": "천의삼 왕따기",
+      "author": "지정남",
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "kimdoil-work-rain",
+      "title": "비내리는 호남선",
+      "author": "장우재",
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "kimdoil-work-nari",
+      "title": "나리노리",
+      "author": "박강의",
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "kimdoil-work-sangsa",
+      "title": "여허라 상사로세",
+      "author": null,
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "kimdoil-work-suwol",
+      "title": "수월레 수월레",
+      "author": null,
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "kimdoil-work-bari",
+      "title": "바리공주 아리랑을 노래하다",
+      "author": "박강의",
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "kimdoil-work-god",
+      "title": "하느님 우리들의 하느님",
+      "author": "박강의",
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "kimdoil-work-rainbow",
+      "title": "무지개 뜨는 교실",
+      "author": "박강의",
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "kimdoil-work-singari",
+      "title": "신가리 성주풀이",
+      "author": null,
+      "composer": null,
+      "genre": "theatre"
     }
   ],
   "roster_ids": [
@@ -12593,7 +12993,11 @@
     "1987-national-seonchang-sea-wind-kang-cast",
     "1994-national-seonchang-sunset-kang-cast",
     "mokpo-thesis-107-kang-cast",
-    "mokpo-thesis-124-kang-cast"
+    "mokpo-thesis-124-kang-cast",
+    "kimdoil-gwangdae-1979-81-members",
+    "kimdoil-shinmyeong-early-members",
+    "kimdoil-shinmyeong-mid1980s-members",
+    "kimdoil-shinmyeong-2011-members"
   ],
   "persons": [],
   "production_credit_ids": [
@@ -13467,7 +13871,49 @@
     "mokpo-thesis-147",
     "mokpo-thesis-150",
     "1987-national-seonchang-sea-wind",
-    "1994-national-seonchang-sunset"
+    "1994-national-seonchang-sunset",
+    "thesis-body-gwangdae-tiger-1981",
+    "thesis-body-shinmyeong-pig-1982",
+    "thesis-body-shinmyeong-tax-1989",
+    "thesis-body-shinmyeong-honam-line-1999",
+    "kimdoil-1978-hampeong",
+    "kimdoil-1982-andam",
+    "kimdoil-1982-neok",
+    "kimdoil-1983-reinforce",
+    "kimdoil-1984-lips",
+    "kimdoil-1985-dangje",
+    "kimdoil-1987-gwangdae",
+    "kimdoil-1987-tiger2",
+    "kimdoil-1988-rise",
+    "kimdoil-1989-hwangto",
+    "kimdoil-1990-school",
+    "kimdoil-1990-mother",
+    "kimdoil-1990-rice",
+    "kimdoil-1991-workers",
+    "kimdoil-1992-hope",
+    "kimdoil-1992-cho",
+    "kimdoil-1993-malsuk",
+    "kimdoil-1994-siho",
+    "kimdoil-1994-grass",
+    "kimdoil-1994-rooster",
+    "kimdoil-1995-dangje2",
+    "kimdoil-1995-note",
+    "kimdoil-1996-trio",
+    "kimdoil-1997-dandelion",
+    "kimdoil-1997-rise97",
+    "kimdoil-1998-rose",
+    "kimdoil-1999-today",
+    "kimdoil-1999-bully",
+    "kimdoil-2000-rain",
+    "kimdoil-2001-lamp",
+    "kimdoil-2002-nari",
+    "kimdoil-2003-sangsa",
+    "kimdoil-2003-trio03",
+    "kimdoil-2005-suwol",
+    "kimdoil-2006-bari",
+    "kimdoil-2007-god",
+    "kimdoil-2009-rainbow",
+    "kimdoil-2010-spring"
   ],
   "career_events": [
     {
