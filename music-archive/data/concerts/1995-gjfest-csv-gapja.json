@@ -18,6 +18,23 @@
           "value": "공공데이터 CSV 0기준 행 637 (헤더 제외), 날짜·공연명·주최·비고에서 가공. 시각·하루 실제 회차 수 미확인, 일정 앵커. "
         }
       }
+    },
+    {
+      "id": "cite-002",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000210"
+        },
+        "venue_source": {
+          "kind": "url",
+          "source_id": "src-000210"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "공공데이터 CSV 0기준 행 637 (헤더 제외), 날짜·공연명·주최·비고에서 가공. 시각·하루 실제 회차 수 미확인, 일정 앵커. \n\n김은광(2008) 인쇄 p.121, 표3: T3-044: 1995.6.9 묻지마라 갑자생, 최영화 작·연출 및 최우수작품상. 인쇄 p.112 표1은 Y·진달래피네 공동 명의. [src-000388]"
+        }
+      }
     }
   ],
   "concerts": [
@@ -28,7 +45,10 @@
       "genre": "theatre",
       "production_id": "1995-gjfest-csv-gapja",
       "session_number": 1,
-      "ensemble_ids": [],
+      "ensemble_ids": [
+        "theatre-y",
+        "theatre-jindallaepine"
+      ],
       "work_ids": [
         "1995-gjfest-csv-gapja-work"
       ],
@@ -40,7 +60,7 @@
       "soloists": null,
       "series_number": "제9회 광주연극제",
       "performance_status": "historical_schedule_unverified",
-      "citation_id": "cite-001"
+      "citation_id": "cite-002"
     }
   ]
 }
