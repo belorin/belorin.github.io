@@ -1,0 +1,5601 @@
+[
+  {
+    "op": "addEnsemble",
+    "value": {
+      "id": "theatre-yehu",
+      "name": "극단 예후",
+      "type": "theatre",
+      "note": "김은광(2008) 공연 연표/광주연극제 편성에 기재된 단체. 추가 연혁 및 소재 확인 필요."
+    }
+  },
+  {
+    "op": "addEnsemble",
+    "value": {
+      "id": "theatre-yeonin-historic",
+      "name": "시민회관 연인",
+      "type": "theatre",
+      "note": "김은광(2008) 공연 연표/광주연극제 편성에 기재된 단체. 추가 연혁 및 소재 확인 필요."
+    }
+  },
+  {
+    "op": "addEnsemble",
+    "value": {
+      "id": "theatre-seoul-76",
+      "name": "서울 76극단",
+      "type": "theatre",
+      "note": "김은광(2008) 공연 연표/광주연극제 편성에 기재된 단체. 추가 연혁 및 소재 확인 필요."
+    }
+  },
+  {
+    "op": "addVenue",
+    "value": {
+      "id": "teo-art-theatre-historic",
+      "name": "예술극장 터",
+      "kind": "hall",
+      "parent_id": null,
+      "address": null,
+      "latitude": null,
+      "longitude": null,
+      "opened_on": "1989-03-12",
+      "closed_on": null,
+      "seat_capacity": null,
+      "aliases": [],
+      "name_history": [],
+      "sources": [
+        {
+          "url": "https://www.riss.kr/link?id=T11466967",
+          "label": "김은광, 광주연극사연구, 동신대학교 석사논문, 2008",
+          "accessed_on": "2026-12-02"
+        }
+      ],
+      "note": "논문 p.140~141 예술극 장터 개관·휴관 표기. 동일 공간의 후속 운영 및 폐관 여부 미확인."
+    }
+  },
+  {
+    "op": "addEnsembleEvent",
+    "ensemble_id": "theatre-jindallaepine",
+    "field": "lifecycle",
+    "value": {
+      "event": "founded",
+      "date": "1989-05",
+      "status": "reported",
+      "evidence": [
+        {
+          "source_id": "src-000388",
+          "accessed_on": "2026-12-02",
+          "note": "p.135 표7 창단."
+        }
+      ]
+    }
+  },
+  {
+    "op": "addEnsembleEvent",
+    "ensemble_id": "theatre-jindallaepine",
+    "field": "venue_links",
+    "value": {
+      "venue_id": "munye-jeongteo",
+      "role": "operated",
+      "from": "1993-11",
+      "status": "reported",
+      "evidence": [
+        {
+          "source_id": "src-000388",
+          "accessed_on": "2026-12-02",
+          "note": "p.135 표7 문예정터 개관."
+        }
+      ]
+    }
+  },
+  {
+    "op": "addEnsembleEvent",
+    "ensemble_id": "theatre-teo",
+    "field": "lifecycle",
+    "value": {
+      "event": "founded",
+      "date": "1988",
+      "status": "reported",
+      "note": "표8 원문의 월일 20-20은 유효하지 않으므로 연도만 사용.",
+      "evidence": [
+        {
+          "source_id": "src-000388",
+          "accessed_on": "2026-12-02",
+          "note": "p.140 창단."
+        }
+      ]
+    }
+  },
+  {
+    "op": "addEnsembleEvent",
+    "ensemble_id": "theatre-teo",
+    "field": "lifecycle",
+    "value": {
+      "event": "refounded",
+      "date": "1993-12-24",
+      "status": "reported",
+      "evidence": [
+        {
+          "source_id": "src-000388",
+          "accessed_on": "2026-12-02",
+          "note": "p.141 터 재창단."
+        }
+      ]
+    }
+  },
+  {
+    "op": "addEnsembleEvent",
+    "ensemble_id": "theatre-teo",
+    "field": "venue_links",
+    "value": {
+      "venue_id": "teo-art-theatre-historic",
+      "role": "operated",
+      "from": "1989-03-12",
+      "status": "reported",
+      "note": "1990.12 터 휴관 기록은 폐관 확정이 아님.",
+      "evidence": [
+        {
+          "source_id": "src-000388",
+          "accessed_on": "2026-12-02",
+          "note": "p.140~141 개관·휴관."
+        }
+      ]
+    }
+  },
+  {
+    "op": "registerPerformance",
+    "value": {
+      "id": "thesis-jindallae-t7-003",
+      "title": "누군들 광대가 아니랴",
+      "source": {
+        "url": "https://www.riss.kr/link?id=T11466967",
+        "type": "thesis",
+        "accessed_on": "2026-12-02"
+      },
+      "works": [
+        {
+          "id": "thesis-t7-work-clown",
+          "title": "누군들 광대가 아니랴",
+          "author": "박평목",
+          "composer": null,
+          "genre": "theatre"
+        }
+      ],
+      "shared": {
+        "genre": "theatre",
+        "ensemble_ids": [
+          "theatre-jindallaepine"
+        ],
+        "work_ids": [
+          "thesis-t7-work-clown"
+        ],
+        "venue": "문예정터",
+        "venue_ids": [
+          "munye-jeongteo"
+        ],
+        "performance_status": "historical_schedule_unverified",
+        "session_count_unknown": true,
+        "documentation_note": "김은광(2008) 인쇄 p.136, T7-003. 사료의 날짜 1993-12,  실제 회차·출연 미확인."
+      },
+      "sessions": [
+        {
+          "date": "1993-12"
+        }
+      ],
+      "credits": {
+        "host": null,
+        "organizer": null,
+        "producers": [],
+        "sponsors": [],
+        "source": {
+          "label": "김은광, 광주연극사연구, 동신대학교 석사논문, 2008",
+          "url": "https://www.riss.kr/link?id=T11466967",
+          "wiki": null,
+          "page": 136,
+          "type": "thesis",
+          "accessed_on": "2026-12-02"
+        },
+        "transcription_review": "source_reviewed",
+        "credits": [
+          {
+            "id": "thesis-jindallae-t7-003-thesis-credit-1",
+            "scope": "production",
+            "organization": null,
+            "department": null,
+            "role": "작",
+            "name": "박평목",
+            "entity_type": "person",
+            "person_id": null
+          },
+          {
+            "id": "thesis-jindallae-t7-003-thesis-credit-2",
+            "scope": "production",
+            "organization": null,
+            "department": null,
+            "role": "연출",
+            "name": "최영화",
+            "entity_type": "person",
+            "person_id": null
+          }
+        ]
+      }
+    }
+  },
+  {
+    "op": "registerPerformance",
+    "value": {
+      "id": "thesis-jindallae-t7-004",
+      "title": "굿닥터",
+      "source": {
+        "url": "https://www.riss.kr/link?id=T11466967",
+        "type": "thesis",
+        "accessed_on": "2026-12-02"
+      },
+      "shared": {
+        "genre": "theatre",
+        "ensemble_ids": [
+          "theatre-jindallaepine"
+        ],
+        "work_ids": [
+          "thesis-pureun-work-doctor"
+        ],
+        "venue": "문예정터",
+        "venue_ids": [
+          "munye-jeongteo"
+        ],
+        "performance_status": "historical_schedule_unverified",
+        "session_count_unknown": true,
+        "documentation_note": "김은광(2008) 인쇄 p.136, T7-004. 사료의 날짜 1994-01, 1~2월 실제 회차·출연 미확인."
+      },
+      "sessions": [
+        {
+          "date": "1994-01"
+        }
+      ],
+      "credits": {
+        "host": null,
+        "organizer": null,
+        "producers": [],
+        "sponsors": [],
+        "source": {
+          "label": "김은광, 광주연극사연구, 동신대학교 석사논문, 2008",
+          "url": "https://www.riss.kr/link?id=T11466967",
+          "wiki": null,
+          "page": 136,
+          "type": "thesis",
+          "accessed_on": "2026-12-02"
+        },
+        "transcription_review": "source_reviewed",
+        "credits": [
+          {
+            "id": "thesis-jindallae-t7-004-thesis-credit-1",
+            "scope": "production",
+            "organization": null,
+            "department": null,
+            "role": "작",
+            "name": "닐사이먼",
+            "entity_type": "person",
+            "person_id": null
+          }
+        ]
+      }
+    }
+  },
+  {
+    "op": "registerPerformance",
+    "value": {
+      "id": "thesis-jindallae-t7-007",
+      "title": "B사감과 러브레터",
+      "source": {
+        "url": "https://www.riss.kr/link?id=T11466967",
+        "type": "thesis",
+        "accessed_on": "2026-12-02"
+      },
+      "works": [
+        {
+          "id": "thesis-t7-work-b-love",
+          "title": "B사감과 러브레터",
+          "author": "현진건",
+          "composer": null,
+          "genre": "theatre"
+        }
+      ],
+      "shared": {
+        "genre": "theatre",
+        "ensemble_ids": [
+          "theatre-jindallaepine"
+        ],
+        "work_ids": [
+          "thesis-t7-work-b-love"
+        ],
+        "venue": "문예정터",
+        "venue_ids": [
+          "munye-jeongteo"
+        ],
+        "performance_status": "historical_schedule_unverified",
+        "session_count_unknown": true,
+        "documentation_note": "김은광(2008) 인쇄 p.136, T7-007. 사료의 날짜 1994-08, 8~9월 실제 회차·출연 미확인."
+      },
+      "sessions": [
+        {
+          "date": "1994-08"
+        }
+      ],
+      "credits": {
+        "host": null,
+        "organizer": null,
+        "producers": [],
+        "sponsors": [],
+        "source": {
+          "label": "김은광, 광주연극사연구, 동신대학교 석사논문, 2008",
+          "url": "https://www.riss.kr/link?id=T11466967",
+          "wiki": null,
+          "page": 136,
+          "type": "thesis",
+          "accessed_on": "2026-12-02"
+        },
+        "transcription_review": "source_reviewed",
+        "credits": [
+          {
+            "id": "thesis-jindallae-t7-007-thesis-credit-1",
+            "scope": "production",
+            "organization": null,
+            "department": null,
+            "role": "작",
+            "name": "현진건",
+            "entity_type": "person",
+            "person_id": null
+          },
+          {
+            "id": "thesis-jindallae-t7-007-thesis-credit-2",
+            "scope": "production",
+            "organization": null,
+            "department": null,
+            "role": "연출",
+            "name": "김봉조",
+            "entity_type": "person",
+            "person_id": null
+          }
+        ]
+      }
+    }
+  },
+  {
+    "op": "registerPerformance",
+    "value": {
+      "id": "thesis-jindallae-t7-008",
+      "title": "운수 좋은날",
+      "source": {
+        "url": "https://www.riss.kr/link?id=T11466967",
+        "type": "thesis",
+        "accessed_on": "2026-12-02"
+      },
+      "works": [
+        {
+          "id": "thesis-t7-work-lucky",
+          "title": "운수 좋은날",
+          "author": "현진건",
+          "composer": null,
+          "genre": "theatre"
+        }
+      ],
+      "shared": {
+        "genre": "theatre",
+        "ensemble_ids": [
+          "theatre-jindallaepine"
+        ],
+        "work_ids": [
+          "thesis-t7-work-lucky"
+        ],
+        "venue": "문예정터",
+        "venue_ids": [
+          "munye-jeongteo"
+        ],
+        "performance_status": "historical_schedule_unverified",
+        "session_count_unknown": true,
+        "documentation_note": "김은광(2008) 인쇄 p.136, T7-008. 사료의 날짜 1994-09, 9~10월 실제 회차·출연 미확인."
+      },
+      "sessions": [
+        {
+          "date": "1994-09"
+        }
+      ],
+      "credits": {
+        "host": null,
+        "organizer": null,
+        "producers": [],
+        "sponsors": [],
+        "source": {
+          "label": "김은광, 광주연극사연구, 동신대학교 석사논문, 2008",
+          "url": "https://www.riss.kr/link?id=T11466967",
+          "wiki": null,
+          "page": 136,
+          "type": "thesis",
+          "accessed_on": "2026-12-02"
+        },
+        "transcription_review": "source_reviewed",
+        "credits": [
+          {
+            "id": "thesis-jindallae-t7-008-thesis-credit-1",
+            "scope": "production",
+            "organization": null,
+            "department": null,
+            "role": "작",
+            "name": "현진건",
+            "entity_type": "person",
+            "person_id": null
+          },
+          {
+            "id": "thesis-jindallae-t7-008-thesis-credit-2",
+            "scope": "production",
+            "organization": null,
+            "department": null,
+            "role": "연출",
+            "name": "김정운",
+            "entity_type": "person",
+            "person_id": null
+          }
+        ]
+      }
+    }
+  },
+  {
+    "op": "registerPerformance",
+    "value": {
+      "id": "thesis-jindallae-t7-009",
+      "title": "백치아다다",
+      "source": {
+        "url": "https://www.riss.kr/link?id=T11466967",
+        "type": "thesis",
+        "accessed_on": "2026-12-02"
+      },
+      "shared": {
+        "genre": "theatre",
+        "ensemble_ids": [
+          "theatre-jindallaepine"
+        ],
+        "work_ids": [
+          "thesis-pureun-work-adada"
+        ],
+        "venue": "문예정터",
+        "venue_ids": [
+          "munye-jeongteo"
+        ],
+        "performance_status": "historical_schedule_unverified",
+        "session_count_unknown": true,
+        "documentation_note": "김은광(2008) 인쇄 p.136, T7-009. 사료의 날짜 1994-10, 동월 코모 공연 기록과 단체·연출 표기 차이; 동일 제작 가능성 메모, 별도 극단 연표 및 문예정터 명시. 실제 회차·출연 미확인."
+      },
+      "sessions": [
+        {
+          "date": "1994-10"
+        }
+      ],
+      "credits": {
+        "host": null,
+        "organizer": null,
+        "producers": [],
+        "sponsors": [],
+        "source": {
+          "label": "김은광, 광주연극사연구, 동신대학교 석사논문, 2008",
+          "url": "https://www.riss.kr/link?id=T11466967",
+          "wiki": null,
+          "page": 136,
+          "type": "thesis",
+          "accessed_on": "2026-12-02"
+        },
+        "transcription_review": "source_reviewed",
+        "credits": [
+          {
+            "id": "thesis-jindallae-t7-009-thesis-credit-1",
+            "scope": "production",
+            "organization": null,
+            "department": null,
+            "role": "작",
+            "name": "계용묵",
+            "entity_type": "person",
+            "person_id": null
+          },
+          {
+            "id": "thesis-jindallae-t7-009-thesis-credit-2",
+            "scope": "production",
+            "organization": null,
+            "department": null,
+            "role": "연출",
+            "name": "오성완",
+            "entity_type": "person",
+            "person_id": null
+          }
+        ]
+      }
+    }
+  },
+  {
+    "op": "registerPerformance",
+    "value": {
+      "id": "thesis-jindallae-t7-010",
+      "title": "저 별이 위험하다",
+      "source": {
+        "url": "https://www.riss.kr/link?id=T11466967",
+        "type": "thesis",
+        "accessed_on": "2026-12-02"
+      },
+      "works": [
+        {
+          "id": "thesis-t7-work-star",
+          "title": "저 별이 위험하다",
+          "author": "김광림",
+          "composer": null,
+          "genre": "theatre"
+        }
+      ],
+      "shared": {
+        "genre": "theatre",
+        "ensemble_ids": [
+          "theatre-jindallaepine"
+        ],
+        "work_ids": [
+          "thesis-t7-work-star"
+        ],
+        "venue": "문예정터",
+        "venue_ids": [
+          "munye-jeongteo"
+        ],
+        "performance_status": "historical_schedule_unverified",
+        "session_count_unknown": true,
+        "documentation_note": "김은광(2008) 인쇄 p.136, T7-010. 사료의 날짜 1995-02, 2~3월 실제 회차·출연 미확인."
+      },
+      "sessions": [
+        {
+          "date": "1995-02"
+        }
+      ],
+      "credits": {
+        "host": null,
+        "organizer": null,
+        "producers": [],
+        "sponsors": [],
+        "source": {
+          "label": "김은광, 광주연극사연구, 동신대학교 석사논문, 2008",
+          "url": "https://www.riss.kr/link?id=T11466967",
+          "wiki": null,
+          "page": 136,
+          "type": "thesis",
+          "accessed_on": "2026-12-02"
+        },
+        "transcription_review": "source_reviewed",
+        "credits": [
+          {
+            "id": "thesis-jindallae-t7-010-thesis-credit-1",
+            "scope": "production",
+            "organization": null,
+            "department": null,
+            "role": "작",
+            "name": "김광림",
+            "entity_type": "person",
+            "person_id": null
+          },
+          {
+            "id": "thesis-jindallae-t7-010-thesis-credit-2",
+            "scope": "production",
+            "organization": null,
+            "department": null,
+            "role": "연출",
+            "name": "최영화",
+            "entity_type": "person",
+            "person_id": null
+          }
+        ]
+      }
+    }
+  },
+  {
+    "op": "registerPerformance",
+    "value": {
+      "id": "thesis-jindallae-t7-012",
+      "title": "불효자 꺼꿀이전",
+      "source": {
+        "url": "https://www.riss.kr/link?id=T11466967",
+        "type": "thesis",
+        "accessed_on": "2026-12-02"
+      },
+      "works": [
+        {
+          "id": "thesis-t7-work-kkokkul",
+          "title": "불효자 꺼꿀이전",
+          "author": "김정숙",
+          "composer": null,
+          "genre": "theatre"
+        }
+      ],
+      "shared": {
+        "genre": "theatre",
+        "ensemble_ids": [
+          "theatre-jindallaepine"
+        ],
+        "work_ids": [
+          "thesis-t7-work-kkokkul"
+        ],
+        "venue": "문예정터",
+        "venue_ids": [
+          "munye-jeongteo"
+        ],
+        "performance_status": "historical_schedule_unverified",
+        "session_count_unknown": true,
+        "documentation_note": "김은광(2008) 인쇄 p.136, T7-012. 사료의 날짜 1995-05, 5~7월 실제 회차·출연 미확인."
+      },
+      "sessions": [
+        {
+          "date": "1995-05"
+        }
+      ],
+      "credits": {
+        "host": null,
+        "organizer": null,
+        "producers": [],
+        "sponsors": [],
+        "source": {
+          "label": "김은광, 광주연극사연구, 동신대학교 석사논문, 2008",
+          "url": "https://www.riss.kr/link?id=T11466967",
+          "wiki": null,
+          "page": 136,
+          "type": "thesis",
+          "accessed_on": "2026-12-02"
+        },
+        "transcription_review": "source_reviewed",
+        "credits": [
+          {
+            "id": "thesis-jindallae-t7-012-thesis-credit-1",
+            "scope": "production",
+            "organization": null,
+            "department": null,
+            "role": "작",
+            "name": "김정숙",
+            "entity_type": "person",
+            "person_id": null
+          },
+          {
+            "id": "thesis-jindallae-t7-012-thesis-credit-2",
+            "scope": "production",
+            "organization": null,
+            "department": null,
+            "role": "연출",
+            "name": "최영화",
+            "entity_type": "person",
+            "person_id": null
+          }
+        ]
+      }
+    }
+  },
+  {
+    "op": "registerPerformance",
+    "value": {
+      "id": "thesis-jindallae-t7-014",
+      "title": "서툰사람들",
+      "source": {
+        "url": "https://www.riss.kr/link?id=T11466967",
+        "type": "thesis",
+        "accessed_on": "2026-12-02"
+      },
+      "shared": {
+        "genre": "theatre",
+        "ensemble_ids": [
+          "theatre-jindallaepine"
+        ],
+        "work_ids": [
+          "suncheon-city-26-work"
+        ],
+        "venue": "문예정터",
+        "venue_ids": [
+          "munye-jeongteo"
+        ],
+        "performance_status": "historical_schedule_unverified",
+        "session_count_unknown": true,
+        "documentation_note": "김은광(2008) 인쇄 p.136, T7-014. 사료의 날짜 1997-09, 9~10월 실제 회차·출연 미확인."
+      },
+      "sessions": [
+        {
+          "date": "1997-09"
+        }
+      ],
+      "credits": {
+        "host": null,
+        "organizer": null,
+        "producers": [],
+        "sponsors": [],
+        "source": {
+          "label": "김은광, 광주연극사연구, 동신대학교 석사논문, 2008",
+          "url": "https://www.riss.kr/link?id=T11466967",
+          "wiki": null,
+          "page": 136,
+          "type": "thesis",
+          "accessed_on": "2026-12-02"
+        },
+        "transcription_review": "source_reviewed",
+        "credits": [
+          {
+            "id": "thesis-jindallae-t7-014-thesis-credit-1",
+            "scope": "production",
+            "organization": null,
+            "department": null,
+            "role": "작",
+            "name": "장진",
+            "entity_type": "person",
+            "person_id": null
+          },
+          {
+            "id": "thesis-jindallae-t7-014-thesis-credit-2",
+            "scope": "production",
+            "organization": null,
+            "department": null,
+            "role": "연출",
+            "name": "김봉조",
+            "entity_type": "person",
+            "person_id": null
+          }
+        ]
+      }
+    }
+  },
+  {
+    "op": "registerPerformance",
+    "value": {
+      "id": "thesis-jindallae-t7-016",
+      "title": "취선록",
+      "source": {
+        "url": "https://www.riss.kr/link?id=T11466967",
+        "type": "thesis",
+        "accessed_on": "2026-12-02"
+      },
+      "shared": {
+        "genre": "theatre",
+        "ensemble_ids": [
+          "theatre-jindallaepine"
+        ],
+        "work_ids": [
+          "1998-gjfest-csv-chwison-work"
+        ],
+        "venue": "순천문화예술회관",
+        "venue_ids": [],
+        "performance_status": "historical_schedule_unverified",
+        "session_count_unknown": true,
+        "series_number": "제16회 전국연극제",
+        "documentation_note": "김은광(2008) 인쇄 p.136, T7-016. 사료의 날짜 1998-10, 제16회 전국연극제 대통령상·연출상·최우수연기상(개별 수상자 미명시). 실제 회차·출연 미확인."
+      },
+      "sessions": [
+        {
+          "date": "1998-10"
+        }
+      ],
+      "credits": {
+        "host": null,
+        "organizer": null,
+        "producers": [],
+        "sponsors": [],
+        "source": {
+          "label": "김은광, 광주연극사연구, 동신대학교 석사논문, 2008",
+          "url": "https://www.riss.kr/link?id=T11466967",
+          "wiki": null,
+          "page": 136,
+          "type": "thesis",
+          "accessed_on": "2026-12-02"
+        },
+        "transcription_review": "source_reviewed",
+        "credits": [
+          {
+            "id": "thesis-jindallae-t7-016-thesis-credit-1",
+            "scope": "production",
+            "organization": null,
+            "department": null,
+            "role": "작",
+            "name": "김세근",
+            "entity_type": "person",
+            "person_id": null
+          },
+          {
+            "id": "thesis-jindallae-t7-016-thesis-credit-2",
+            "scope": "production",
+            "organization": null,
+            "department": null,
+            "role": "연출",
+            "name": "최영화",
+            "entity_type": "person",
+            "person_id": null
+          }
+        ]
+      }
+    }
+  },
+  {
+    "op": "registerPerformance",
+    "value": {
+      "id": "thesis-jindallae-t7-018",
+      "title": "서툰사람들",
+      "source": {
+        "url": "https://www.riss.kr/link?id=T11466967",
+        "type": "thesis",
+        "accessed_on": "2026-12-02"
+      },
+      "shared": {
+        "genre": "theatre",
+        "ensemble_ids": [
+          "theatre-jindallaepine"
+        ],
+        "work_ids": [
+          "suncheon-city-26-work"
+        ],
+        "venue": "문예정터",
+        "venue_ids": [
+          "munye-jeongteo"
+        ],
+        "performance_status": "historical_schedule_unverified",
+        "session_count_unknown": true,
+        "documentation_note": "김은광(2008) 인쇄 p.137, T7-018. 사료의 날짜 2001-04,  실제 회차·출연 미확인."
+      },
+      "sessions": [
+        {
+          "date": "2001-04"
+        }
+      ],
+      "credits": {
+        "host": null,
+        "organizer": null,
+        "producers": [],
+        "sponsors": [],
+        "source": {
+          "label": "김은광, 광주연극사연구, 동신대학교 석사논문, 2008",
+          "url": "https://www.riss.kr/link?id=T11466967",
+          "wiki": null,
+          "page": 137,
+          "type": "thesis",
+          "accessed_on": "2026-12-02"
+        },
+        "transcription_review": "source_reviewed",
+        "credits": [
+          {
+            "id": "thesis-jindallae-t7-018-thesis-credit-1",
+            "scope": "production",
+            "organization": null,
+            "department": null,
+            "role": "작",
+            "name": "장진",
+            "entity_type": "person",
+            "person_id": null
+          },
+          {
+            "id": "thesis-jindallae-t7-018-thesis-credit-2",
+            "scope": "production",
+            "organization": null,
+            "department": null,
+            "role": "연출",
+            "name": "최영화",
+            "entity_type": "person",
+            "person_id": null
+          }
+        ]
+      }
+    }
+  },
+  {
+    "op": "registerPerformance",
+    "value": {
+      "id": "thesis-jindallae-t7-022",
+      "title": "몽연",
+      "source": {
+        "url": "https://www.riss.kr/link?id=T11466967",
+        "type": "thesis",
+        "accessed_on": "2026-12-02"
+      },
+      "shared": {
+        "genre": "theatre",
+        "ensemble_ids": [
+          "theatre-jindallaepine"
+        ],
+        "work_ids": [
+          "2003-gjfest-csv-mongyeon-work"
+        ],
+        "venue": "문예정터",
+        "venue_ids": [
+          "munye-jeongteo"
+        ],
+        "performance_status": "historical_schedule_unverified",
+        "session_count_unknown": true,
+        "documentation_note": "김은광(2008) 인쇄 p.137, T7-022. 사료의 날짜 2003-04,  실제 회차·출연 미확인."
+      },
+      "sessions": [
+        {
+          "date": "2003-04"
+        }
+      ],
+      "credits": {
+        "host": null,
+        "organizer": null,
+        "producers": [],
+        "sponsors": [],
+        "source": {
+          "label": "김은광, 광주연극사연구, 동신대학교 석사논문, 2008",
+          "url": "https://www.riss.kr/link?id=T11466967",
+          "wiki": null,
+          "page": 137,
+          "type": "thesis",
+          "accessed_on": "2026-12-02"
+        },
+        "transcription_review": "source_reviewed",
+        "credits": [
+          {
+            "id": "thesis-jindallae-t7-022-thesis-credit-1",
+            "scope": "production",
+            "organization": null,
+            "department": null,
+            "role": "작",
+            "name": "김정숙",
+            "entity_type": "person",
+            "person_id": null
+          },
+          {
+            "id": "thesis-jindallae-t7-022-thesis-credit-2",
+            "scope": "production",
+            "organization": null,
+            "department": null,
+            "role": "연출",
+            "name": "최영화",
+            "entity_type": "person",
+            "person_id": null
+          }
+        ]
+      }
+    }
+  },
+  {
+    "op": "registerPerformance",
+    "value": {
+      "id": "thesis-jindallae-t7-023",
+      "title": "불효자 꺼꿀이전",
+      "source": {
+        "url": "https://www.riss.kr/link?id=T11466967",
+        "type": "thesis",
+        "accessed_on": "2026-12-02"
+      },
+      "shared": {
+        "genre": "theatre",
+        "ensemble_ids": [
+          "theatre-jindallaepine"
+        ],
+        "work_ids": [
+          "thesis-t7-work-kkokkul"
+        ],
+        "venue": "현대백화점",
+        "venue_ids": [],
+        "performance_status": "historical_schedule_unverified",
+        "session_count_unknown": true,
+        "documentation_note": "김은광(2008) 인쇄 p.137, T7-023. 사료의 날짜 2003-05, 초청 실제 회차·출연 미확인."
+      },
+      "sessions": [
+        {
+          "date": "2003-05"
+        }
+      ],
+      "credits": {
+        "host": null,
+        "organizer": null,
+        "producers": [],
+        "sponsors": [],
+        "source": {
+          "label": "김은광, 광주연극사연구, 동신대학교 석사논문, 2008",
+          "url": "https://www.riss.kr/link?id=T11466967",
+          "wiki": null,
+          "page": 137,
+          "type": "thesis",
+          "accessed_on": "2026-12-02"
+        },
+        "transcription_review": "source_reviewed",
+        "credits": [
+          {
+            "id": "thesis-jindallae-t7-023-thesis-credit-1",
+            "scope": "production",
+            "organization": null,
+            "department": null,
+            "role": "작",
+            "name": "김정숙",
+            "entity_type": "person",
+            "person_id": null
+          },
+          {
+            "id": "thesis-jindallae-t7-023-thesis-credit-2",
+            "scope": "production",
+            "organization": null,
+            "department": null,
+            "role": "연출",
+            "name": "최영화",
+            "entity_type": "person",
+            "person_id": null
+          }
+        ]
+      }
+    }
+  },
+  {
+    "op": "registerPerformance",
+    "value": {
+      "id": "thesis-jindallae-t7-024",
+      "title": "불효자 꺼꿀이전",
+      "source": {
+        "url": "https://www.riss.kr/link?id=T11466967",
+        "type": "thesis",
+        "accessed_on": "2026-12-02"
+      },
+      "shared": {
+        "genre": "theatre",
+        "ensemble_ids": [
+          "theatre-jindallaepine"
+        ],
+        "work_ids": [
+          "thesis-t7-work-kkokkul"
+        ],
+        "venue": "기아자동차",
+        "venue_ids": [],
+        "performance_status": "historical_schedule_unverified",
+        "session_count_unknown": true,
+        "documentation_note": "김은광(2008) 인쇄 p.137, T7-024. 사료의 날짜 2003-05, 초청 실제 회차·출연 미확인."
+      },
+      "sessions": [
+        {
+          "date": "2003-05"
+        }
+      ],
+      "credits": {
+        "host": null,
+        "organizer": null,
+        "producers": [],
+        "sponsors": [],
+        "source": {
+          "label": "김은광, 광주연극사연구, 동신대학교 석사논문, 2008",
+          "url": "https://www.riss.kr/link?id=T11466967",
+          "wiki": null,
+          "page": 137,
+          "type": "thesis",
+          "accessed_on": "2026-12-02"
+        },
+        "transcription_review": "source_reviewed",
+        "credits": [
+          {
+            "id": "thesis-jindallae-t7-024-thesis-credit-1",
+            "scope": "production",
+            "organization": null,
+            "department": null,
+            "role": "작",
+            "name": "김정숙",
+            "entity_type": "person",
+            "person_id": null
+          },
+          {
+            "id": "thesis-jindallae-t7-024-thesis-credit-2",
+            "scope": "production",
+            "organization": null,
+            "department": null,
+            "role": "연출",
+            "name": "최영화",
+            "entity_type": "person",
+            "person_id": null
+          }
+        ]
+      }
+    }
+  },
+  {
+    "op": "registerPerformance",
+    "value": {
+      "id": "thesis-jindallae-t7-025",
+      "title": "불효자 꺼꿀이전",
+      "source": {
+        "url": "https://www.riss.kr/link?id=T11466967",
+        "type": "thesis",
+        "accessed_on": "2026-12-02"
+      },
+      "shared": {
+        "genre": "theatre",
+        "ensemble_ids": [
+          "theatre-jindallaepine"
+        ],
+        "work_ids": [
+          "thesis-t7-work-kkokkul"
+        ],
+        "venue": "민속박물관",
+        "venue_ids": [],
+        "performance_status": "historical_schedule_unverified",
+        "session_count_unknown": true,
+        "documentation_note": "김은광(2008) 인쇄 p.137, T7-025. 사료의 날짜 2003-05, 초청 실제 회차·출연 미확인."
+      },
+      "sessions": [
+        {
+          "date": "2003-05"
+        }
+      ],
+      "credits": {
+        "host": null,
+        "organizer": null,
+        "producers": [],
+        "sponsors": [],
+        "source": {
+          "label": "김은광, 광주연극사연구, 동신대학교 석사논문, 2008",
+          "url": "https://www.riss.kr/link?id=T11466967",
+          "wiki": null,
+          "page": 137,
+          "type": "thesis",
+          "accessed_on": "2026-12-02"
+        },
+        "transcription_review": "source_reviewed",
+        "credits": [
+          {
+            "id": "thesis-jindallae-t7-025-thesis-credit-1",
+            "scope": "production",
+            "organization": null,
+            "department": null,
+            "role": "작",
+            "name": "김정숙",
+            "entity_type": "person",
+            "person_id": null
+          },
+          {
+            "id": "thesis-jindallae-t7-025-thesis-credit-2",
+            "scope": "production",
+            "organization": null,
+            "department": null,
+            "role": "연출",
+            "name": "최영화",
+            "entity_type": "person",
+            "person_id": null
+          }
+        ]
+      }
+    }
+  },
+  {
+    "op": "registerPerformance",
+    "value": {
+      "id": "thesis-jindallae-t7-026",
+      "title": "불효자 꺼꿀이전",
+      "source": {
+        "url": "https://www.riss.kr/link?id=T11466967",
+        "type": "thesis",
+        "accessed_on": "2026-12-02"
+      },
+      "shared": {
+        "genre": "theatre",
+        "ensemble_ids": [
+          "theatre-jindallaepine"
+        ],
+        "work_ids": [
+          "thesis-t7-work-kkokkul"
+        ],
+        "venue": "양평",
+        "venue_ids": [],
+        "performance_status": "historical_schedule_unverified",
+        "session_count_unknown": true,
+        "documentation_note": "김은광(2008) 인쇄 p.137, T7-026. 사료의 날짜 2003-05, 초청 실제 회차·출연 미확인."
+      },
+      "sessions": [
+        {
+          "date": "2003-05"
+        }
+      ],
+      "credits": {
+        "host": null,
+        "organizer": null,
+        "producers": [],
+        "sponsors": [],
+        "source": {
+          "label": "김은광, 광주연극사연구, 동신대학교 석사논문, 2008",
+          "url": "https://www.riss.kr/link?id=T11466967",
+          "wiki": null,
+          "page": 137,
+          "type": "thesis",
+          "accessed_on": "2026-12-02"
+        },
+        "transcription_review": "source_reviewed",
+        "credits": [
+          {
+            "id": "thesis-jindallae-t7-026-thesis-credit-1",
+            "scope": "production",
+            "organization": null,
+            "department": null,
+            "role": "작",
+            "name": "김정숙",
+            "entity_type": "person",
+            "person_id": null
+          },
+          {
+            "id": "thesis-jindallae-t7-026-thesis-credit-2",
+            "scope": "production",
+            "organization": null,
+            "department": null,
+            "role": "연출",
+            "name": "최영화",
+            "entity_type": "person",
+            "person_id": null
+          }
+        ]
+      }
+    }
+  },
+  {
+    "op": "registerPerformance",
+    "value": {
+      "id": "thesis-jindallae-t7-027",
+      "title": "몽연",
+      "source": {
+        "url": "https://www.riss.kr/link?id=T11466967",
+        "type": "thesis",
+        "accessed_on": "2026-12-02"
+      },
+      "shared": {
+        "genre": "theatre",
+        "ensemble_ids": [
+          "theatre-jindallaepine"
+        ],
+        "work_ids": [
+          "2003-gjfest-csv-mongyeon-work"
+        ],
+        "venue": "공주문화예술회관",
+        "venue_ids": [],
+        "performance_status": "historical_schedule_unverified",
+        "session_count_unknown": true,
+        "series_number": "제21회 전국연극제",
+        "documentation_note": "김은광(2008) 인쇄 p.137, T7-027. 사료의 날짜 2003-06, 제21회 전국연극제 실제 회차·출연 미확인."
+      },
+      "sessions": [
+        {
+          "date": "2003-06"
+        }
+      ],
+      "credits": {
+        "host": null,
+        "organizer": null,
+        "producers": [],
+        "sponsors": [],
+        "source": {
+          "label": "김은광, 광주연극사연구, 동신대학교 석사논문, 2008",
+          "url": "https://www.riss.kr/link?id=T11466967",
+          "wiki": null,
+          "page": 137,
+          "type": "thesis",
+          "accessed_on": "2026-12-02"
+        },
+        "transcription_review": "source_reviewed",
+        "credits": [
+          {
+            "id": "thesis-jindallae-t7-027-thesis-credit-1",
+            "scope": "production",
+            "organization": null,
+            "department": null,
+            "role": "작",
+            "name": "김정숙",
+            "entity_type": "person",
+            "person_id": null
+          },
+          {
+            "id": "thesis-jindallae-t7-027-thesis-credit-2",
+            "scope": "production",
+            "organization": null,
+            "department": null,
+            "role": "연출",
+            "name": "최영화",
+            "entity_type": "person",
+            "person_id": null
+          }
+        ]
+      }
+    }
+  },
+  {
+    "op": "registerPerformance",
+    "value": {
+      "id": "thesis-jindallae-t7-028",
+      "title": "불효자 꺼꿀이전",
+      "source": {
+        "url": "https://www.riss.kr/link?id=T11466967",
+        "type": "thesis",
+        "accessed_on": "2026-12-02"
+      },
+      "shared": {
+        "genre": "theatre",
+        "ensemble_ids": [
+          "theatre-jindallaepine"
+        ],
+        "work_ids": [
+          "thesis-t7-work-kkokkul"
+        ],
+        "venue": "문예정터",
+        "venue_ids": [
+          "munye-jeongteo"
+        ],
+        "performance_status": "historical_schedule_unverified",
+        "session_count_unknown": true,
+        "documentation_note": "김은광(2008) 인쇄 p.137, T7-028. 사료의 날짜 2003-07, 표현·극놀이학교 개교기념 실제 회차·출연 미확인."
+      },
+      "sessions": [
+        {
+          "date": "2003-07"
+        }
+      ],
+      "credits": {
+        "host": null,
+        "organizer": null,
+        "producers": [],
+        "sponsors": [],
+        "source": {
+          "label": "김은광, 광주연극사연구, 동신대학교 석사논문, 2008",
+          "url": "https://www.riss.kr/link?id=T11466967",
+          "wiki": null,
+          "page": 137,
+          "type": "thesis",
+          "accessed_on": "2026-12-02"
+        },
+        "transcription_review": "source_reviewed",
+        "credits": [
+          {
+            "id": "thesis-jindallae-t7-028-thesis-credit-1",
+            "scope": "production",
+            "organization": null,
+            "department": null,
+            "role": "작",
+            "name": "김정숙",
+            "entity_type": "person",
+            "person_id": null
+          },
+          {
+            "id": "thesis-jindallae-t7-028-thesis-credit-2",
+            "scope": "production",
+            "organization": null,
+            "department": null,
+            "role": "연출",
+            "name": "최영화",
+            "entity_type": "person",
+            "person_id": null
+          }
+        ]
+      }
+    }
+  },
+  {
+    "op": "registerPerformance",
+    "value": {
+      "id": "thesis-jindallae-t7-029",
+      "title": "불효자 꺼꿀이전",
+      "source": {
+        "url": "https://www.riss.kr/link?id=T11466967",
+        "type": "thesis",
+        "accessed_on": "2026-12-02"
+      },
+      "shared": {
+        "genre": "theatre",
+        "ensemble_ids": [
+          "theatre-jindallaepine"
+        ],
+        "work_ids": [
+          "thesis-t7-work-kkokkul"
+        ],
+        "venue": "현대백화점",
+        "venue_ids": [],
+        "performance_status": "historical_schedule_unverified",
+        "session_count_unknown": true,
+        "documentation_note": "김은광(2008) 인쇄 p.137, T7-029. 사료의 날짜 2003-08, 초청 실제 회차·출연 미확인."
+      },
+      "sessions": [
+        {
+          "date": "2003-08"
+        }
+      ],
+      "credits": {
+        "host": null,
+        "organizer": null,
+        "producers": [],
+        "sponsors": [],
+        "source": {
+          "label": "김은광, 광주연극사연구, 동신대학교 석사논문, 2008",
+          "url": "https://www.riss.kr/link?id=T11466967",
+          "wiki": null,
+          "page": 137,
+          "type": "thesis",
+          "accessed_on": "2026-12-02"
+        },
+        "transcription_review": "source_reviewed",
+        "credits": [
+          {
+            "id": "thesis-jindallae-t7-029-thesis-credit-1",
+            "scope": "production",
+            "organization": null,
+            "department": null,
+            "role": "작",
+            "name": "김정숙",
+            "entity_type": "person",
+            "person_id": null
+          },
+          {
+            "id": "thesis-jindallae-t7-029-thesis-credit-2",
+            "scope": "production",
+            "organization": null,
+            "department": null,
+            "role": "연출",
+            "name": "최영화",
+            "entity_type": "person",
+            "person_id": null
+          }
+        ]
+      }
+    }
+  },
+  {
+    "op": "registerPerformance",
+    "value": {
+      "id": "thesis-jindallae-t7-030",
+      "title": "불효자 꺼꿀이전",
+      "source": {
+        "url": "https://www.riss.kr/link?id=T11466967",
+        "type": "thesis",
+        "accessed_on": "2026-12-02"
+      },
+      "shared": {
+        "genre": "theatre",
+        "ensemble_ids": [
+          "theatre-jindallaepine"
+        ],
+        "work_ids": [
+          "thesis-t7-work-kkokkul"
+        ],
+        "venue": "나주 도서관",
+        "venue_ids": [],
+        "performance_status": "historical_schedule_unverified",
+        "session_count_unknown": true,
+        "documentation_note": "김은광(2008) 인쇄 p.137, T7-030. 사료의 날짜 2003-09, 초청 실제 회차·출연 미확인."
+      },
+      "sessions": [
+        {
+          "date": "2003-09"
+        }
+      ],
+      "credits": {
+        "host": null,
+        "organizer": null,
+        "producers": [],
+        "sponsors": [],
+        "source": {
+          "label": "김은광, 광주연극사연구, 동신대학교 석사논문, 2008",
+          "url": "https://www.riss.kr/link?id=T11466967",
+          "wiki": null,
+          "page": 137,
+          "type": "thesis",
+          "accessed_on": "2026-12-02"
+        },
+        "transcription_review": "source_reviewed",
+        "credits": [
+          {
+            "id": "thesis-jindallae-t7-030-thesis-credit-1",
+            "scope": "production",
+            "organization": null,
+            "department": null,
+            "role": "작",
+            "name": "김정숙",
+            "entity_type": "person",
+            "person_id": null
+          },
+          {
+            "id": "thesis-jindallae-t7-030-thesis-credit-2",
+            "scope": "production",
+            "organization": null,
+            "department": null,
+            "role": "연출",
+            "name": "최영화",
+            "entity_type": "person",
+            "person_id": null
+          }
+        ]
+      }
+    }
+  },
+  {
+    "op": "registerPerformance",
+    "value": {
+      "id": "thesis-jindallae-t7-031",
+      "title": "불효자 꺼꿀이전",
+      "source": {
+        "url": "https://www.riss.kr/link?id=T11466967",
+        "type": "thesis",
+        "accessed_on": "2026-12-02"
+      },
+      "shared": {
+        "genre": "theatre",
+        "ensemble_ids": [
+          "theatre-jindallaepine"
+        ],
+        "work_ids": [
+          "thesis-t7-work-kkokkul"
+        ],
+        "venue": "광주 북구청",
+        "venue_ids": [],
+        "performance_status": "historical_schedule_unverified",
+        "session_count_unknown": true,
+        "documentation_note": "김은광(2008) 인쇄 p.137, T7-031. 사료의 날짜 2003-10,  실제 회차·출연 미확인."
+      },
+      "sessions": [
+        {
+          "date": "2003-10"
+        }
+      ],
+      "credits": {
+        "host": null,
+        "organizer": null,
+        "producers": [],
+        "sponsors": [],
+        "source": {
+          "label": "김은광, 광주연극사연구, 동신대학교 석사논문, 2008",
+          "url": "https://www.riss.kr/link?id=T11466967",
+          "wiki": null,
+          "page": 137,
+          "type": "thesis",
+          "accessed_on": "2026-12-02"
+        },
+        "transcription_review": "source_reviewed",
+        "credits": [
+          {
+            "id": "thesis-jindallae-t7-031-thesis-credit-1",
+            "scope": "production",
+            "organization": null,
+            "department": null,
+            "role": "작",
+            "name": "김정숙",
+            "entity_type": "person",
+            "person_id": null
+          },
+          {
+            "id": "thesis-jindallae-t7-031-thesis-credit-2",
+            "scope": "production",
+            "organization": null,
+            "department": null,
+            "role": "연출",
+            "name": "최영화",
+            "entity_type": "person",
+            "person_id": null
+          }
+        ]
+      }
+    }
+  },
+  {
+    "op": "registerPerformance",
+    "value": {
+      "id": "thesis-jindallae-t7-032",
+      "title": "분장실",
+      "source": {
+        "url": "https://www.riss.kr/link?id=T11466967",
+        "type": "thesis",
+        "accessed_on": "2026-12-02"
+      },
+      "works": [
+        {
+          "id": "thesis-t7-work-dressing",
+          "title": "분장실",
+          "author": "시미즈쿠니오",
+          "composer": null,
+          "genre": "theatre"
+        }
+      ],
+      "shared": {
+        "genre": "theatre",
+        "ensemble_ids": [
+          "theatre-jindallaepine"
+        ],
+        "work_ids": [
+          "thesis-t7-work-dressing"
+        ],
+        "venue": "문예정터",
+        "venue_ids": [
+          "munye-jeongteo"
+        ],
+        "performance_status": "historical_schedule_unverified",
+        "session_count_unknown": true,
+        "documentation_note": "김은광(2008) 인쇄 p.137, T7-032. 사료의 날짜 2003-11, 광주공연예술축제 실제 회차·출연 미확인."
+      },
+      "sessions": [
+        {
+          "date": "2003-11"
+        }
+      ],
+      "credits": {
+        "host": null,
+        "organizer": null,
+        "producers": [],
+        "sponsors": [],
+        "source": {
+          "label": "김은광, 광주연극사연구, 동신대학교 석사논문, 2008",
+          "url": "https://www.riss.kr/link?id=T11466967",
+          "wiki": null,
+          "page": 137,
+          "type": "thesis",
+          "accessed_on": "2026-12-02"
+        },
+        "transcription_review": "source_reviewed",
+        "credits": [
+          {
+            "id": "thesis-jindallae-t7-032-thesis-credit-1",
+            "scope": "production",
+            "organization": null,
+            "department": null,
+            "role": "작",
+            "name": "시미즈쿠니오",
+            "entity_type": "person",
+            "person_id": null
+          },
+          {
+            "id": "thesis-jindallae-t7-032-thesis-credit-2",
+            "scope": "production",
+            "organization": null,
+            "department": null,
+            "role": "연출",
+            "name": "원광연",
+            "entity_type": "person",
+            "person_id": null
+          }
+        ]
+      }
+    }
+  },
+  {
+    "op": "registerPerformance",
+    "value": {
+      "id": "thesis-jindallae-t7-034",
+      "title": "쌀밥에 고깃국",
+      "source": {
+        "url": "https://www.riss.kr/link?id=T11466967",
+        "type": "thesis",
+        "accessed_on": "2026-12-02"
+      },
+      "works": [
+        {
+          "id": "thesis-t7-work-rice",
+          "title": "쌀밥에 고깃국",
+          "author": "김정숙",
+          "composer": null,
+          "genre": "theatre"
+        }
+      ],
+      "shared": {
+        "genre": "theatre",
+        "ensemble_ids": [
+          "theatre-jindallaepine"
+        ],
+        "work_ids": [
+          "thesis-t7-work-rice"
+        ],
+        "venue": "현대백화점",
+        "venue_ids": [],
+        "performance_status": "historical_schedule_unverified",
+        "session_count_unknown": true,
+        "documentation_note": "김은광(2008) 인쇄 p.137, T7-034. 사료의 날짜 2003-12, 초청 실제 회차·출연 미확인."
+      },
+      "sessions": [
+        {
+          "date": "2003-12"
+        }
+      ],
+      "credits": {
+        "host": null,
+        "organizer": null,
+        "producers": [],
+        "sponsors": [],
+        "source": {
+          "label": "김은광, 광주연극사연구, 동신대학교 석사논문, 2008",
+          "url": "https://www.riss.kr/link?id=T11466967",
+          "wiki": null,
+          "page": 137,
+          "type": "thesis",
+          "accessed_on": "2026-12-02"
+        },
+        "transcription_review": "source_reviewed",
+        "credits": [
+          {
+            "id": "thesis-jindallae-t7-034-thesis-credit-1",
+            "scope": "production",
+            "organization": null,
+            "department": null,
+            "role": "작",
+            "name": "김정숙",
+            "entity_type": "person",
+            "person_id": null
+          },
+          {
+            "id": "thesis-jindallae-t7-034-thesis-credit-2",
+            "scope": "production",
+            "organization": null,
+            "department": null,
+            "role": "연출",
+            "name": "최영화",
+            "entity_type": "person",
+            "person_id": null
+          }
+        ]
+      }
+    }
+  },
+  {
+    "op": "registerPerformance",
+    "value": {
+      "id": "thesis-jindallae-t7-035",
+      "title": "쌀밥에 고깃국",
+      "source": {
+        "url": "https://www.riss.kr/link?id=T11466967",
+        "type": "thesis",
+        "accessed_on": "2026-12-02"
+      },
+      "shared": {
+        "genre": "theatre",
+        "ensemble_ids": [
+          "theatre-jindallaepine"
+        ],
+        "work_ids": [
+          "thesis-t7-work-rice"
+        ],
+        "venue": "금호 리조트",
+        "venue_ids": [],
+        "performance_status": "historical_schedule_unverified",
+        "session_count_unknown": true,
+        "documentation_note": "김은광(2008) 인쇄 p.138, T7-035. 사료의 날짜 2004-02, 초청 실제 회차·출연 미확인."
+      },
+      "sessions": [
+        {
+          "date": "2004-02"
+        }
+      ],
+      "credits": {
+        "host": null,
+        "organizer": null,
+        "producers": [],
+        "sponsors": [],
+        "source": {
+          "label": "김은광, 광주연극사연구, 동신대학교 석사논문, 2008",
+          "url": "https://www.riss.kr/link?id=T11466967",
+          "wiki": null,
+          "page": 138,
+          "type": "thesis",
+          "accessed_on": "2026-12-02"
+        },
+        "transcription_review": "source_reviewed",
+        "credits": [
+          {
+            "id": "thesis-jindallae-t7-035-thesis-credit-1",
+            "scope": "production",
+            "organization": null,
+            "department": null,
+            "role": "작",
+            "name": "김정숙",
+            "entity_type": "person",
+            "person_id": null
+          },
+          {
+            "id": "thesis-jindallae-t7-035-thesis-credit-2",
+            "scope": "production",
+            "organization": null,
+            "department": null,
+            "role": "연출",
+            "name": "최영화",
+            "entity_type": "person",
+            "person_id": null
+          }
+        ]
+      }
+    }
+  },
+  {
+    "op": "registerPerformance",
+    "value": {
+      "id": "thesis-jindallae-t7-036",
+      "title": "쌀밥에 고깃국",
+      "source": {
+        "url": "https://www.riss.kr/link?id=T11466967",
+        "type": "thesis",
+        "accessed_on": "2026-12-02"
+      },
+      "shared": {
+        "genre": "theatre",
+        "ensemble_ids": [
+          "theatre-jindallaepine"
+        ],
+        "work_ids": [
+          "thesis-t7-work-rice"
+        ],
+        "venue": "신세계 백화점",
+        "venue_ids": [],
+        "performance_status": "historical_schedule_unverified",
+        "session_count_unknown": true,
+        "documentation_note": "김은광(2008) 인쇄 p.138, T7-036. 사료의 날짜 2004-02, 초청; 작·연출 미기재 실제 회차·출연 미확인."
+      },
+      "sessions": [
+        {
+          "date": "2004-02"
+        }
+      ]
+    }
+  },
+  {
+    "op": "registerPerformance",
+    "value": {
+      "id": "thesis-jindallae-t7-037",
+      "title": "불효자 꺼꿀이전",
+      "source": {
+        "url": "https://www.riss.kr/link?id=T11466967",
+        "type": "thesis",
+        "accessed_on": "2026-12-02"
+      },
+      "shared": {
+        "genre": "theatre",
+        "ensemble_ids": [
+          "theatre-jindallaepine"
+        ],
+        "work_ids": [
+          "thesis-t7-work-kkokkul"
+        ],
+        "venue": "신세계 백화점",
+        "venue_ids": [],
+        "performance_status": "historical_schedule_unverified",
+        "session_count_unknown": true,
+        "documentation_note": "김은광(2008) 인쇄 p.138, T7-037. 사료의 날짜 2004-03, 초청 실제 회차·출연 미확인."
+      },
+      "sessions": [
+        {
+          "date": "2004-03"
+        }
+      ],
+      "credits": {
+        "host": null,
+        "organizer": null,
+        "producers": [],
+        "sponsors": [],
+        "source": {
+          "label": "김은광, 광주연극사연구, 동신대학교 석사논문, 2008",
+          "url": "https://www.riss.kr/link?id=T11466967",
+          "wiki": null,
+          "page": 138,
+          "type": "thesis",
+          "accessed_on": "2026-12-02"
+        },
+        "transcription_review": "source_reviewed",
+        "credits": [
+          {
+            "id": "thesis-jindallae-t7-037-thesis-credit-1",
+            "scope": "production",
+            "organization": null,
+            "department": null,
+            "role": "작",
+            "name": "김정숙",
+            "entity_type": "person",
+            "person_id": null
+          },
+          {
+            "id": "thesis-jindallae-t7-037-thesis-credit-2",
+            "scope": "production",
+            "organization": null,
+            "department": null,
+            "role": "연출",
+            "name": "최영화",
+            "entity_type": "person",
+            "person_id": null
+          }
+        ]
+      }
+    }
+  },
+  {
+    "op": "registerPerformance",
+    "value": {
+      "id": "thesis-jindallae-t7-039",
+      "title": "불효자 꺼꿀이전",
+      "source": {
+        "url": "https://www.riss.kr/link?id=T11466967",
+        "type": "thesis",
+        "accessed_on": "2026-12-02"
+      },
+      "shared": {
+        "genre": "theatre",
+        "ensemble_ids": [
+          "theatre-jindallaepine"
+        ],
+        "work_ids": [
+          "thesis-t7-work-kkokkul"
+        ],
+        "venue": "화순 고인돌 축제",
+        "venue_ids": [],
+        "performance_status": "historical_schedule_unverified",
+        "session_count_unknown": true,
+        "documentation_note": "김은광(2008) 인쇄 p.138, T7-039. 사료의 날짜 2004-04, 초청 실제 회차·출연 미확인."
+      },
+      "sessions": [
+        {
+          "date": "2004-04"
+        }
+      ],
+      "credits": {
+        "host": null,
+        "organizer": null,
+        "producers": [],
+        "sponsors": [],
+        "source": {
+          "label": "김은광, 광주연극사연구, 동신대학교 석사논문, 2008",
+          "url": "https://www.riss.kr/link?id=T11466967",
+          "wiki": null,
+          "page": 138,
+          "type": "thesis",
+          "accessed_on": "2026-12-02"
+        },
+        "transcription_review": "source_reviewed",
+        "credits": [
+          {
+            "id": "thesis-jindallae-t7-039-thesis-credit-1",
+            "scope": "production",
+            "organization": null,
+            "department": null,
+            "role": "작",
+            "name": "김정숙",
+            "entity_type": "person",
+            "person_id": null
+          },
+          {
+            "id": "thesis-jindallae-t7-039-thesis-credit-2",
+            "scope": "production",
+            "organization": null,
+            "department": null,
+            "role": "연출",
+            "name": "최영화",
+            "entity_type": "person",
+            "person_id": null
+          }
+        ]
+      }
+    }
+  },
+  {
+    "op": "registerPerformance",
+    "value": {
+      "id": "thesis-jindallae-t7-040",
+      "title": "오성과 한음",
+      "source": {
+        "url": "https://www.riss.kr/link?id=T11466967",
+        "type": "thesis",
+        "accessed_on": "2026-12-02"
+      },
+      "works": [
+        {
+          "id": "thesis-t7-work-oseong",
+          "title": "오성과 한음",
+          "author": "원광연",
+          "composer": null,
+          "genre": "theatre"
+        }
+      ],
+      "shared": {
+        "genre": "theatre",
+        "ensemble_ids": [
+          "theatre-jindallaepine"
+        ],
+        "work_ids": [
+          "thesis-t7-work-oseong"
+        ],
+        "venue": "신세계 백화점",
+        "venue_ids": [],
+        "performance_status": "historical_schedule_unverified",
+        "session_count_unknown": true,
+        "documentation_note": "김은광(2008) 인쇄 p.138, T7-040. 사료의 날짜 2004-04, 초청 실제 회차·출연 미확인."
+      },
+      "sessions": [
+        {
+          "date": "2004-04"
+        }
+      ],
+      "credits": {
+        "host": null,
+        "organizer": null,
+        "producers": [],
+        "sponsors": [],
+        "source": {
+          "label": "김은광, 광주연극사연구, 동신대학교 석사논문, 2008",
+          "url": "https://www.riss.kr/link?id=T11466967",
+          "wiki": null,
+          "page": 138,
+          "type": "thesis",
+          "accessed_on": "2026-12-02"
+        },
+        "transcription_review": "source_reviewed",
+        "credits": [
+          {
+            "id": "thesis-jindallae-t7-040-thesis-credit-1",
+            "scope": "production",
+            "organization": null,
+            "department": null,
+            "role": "작",
+            "name": "원광연",
+            "entity_type": "person",
+            "person_id": null
+          },
+          {
+            "id": "thesis-jindallae-t7-040-thesis-credit-2",
+            "scope": "production",
+            "organization": null,
+            "department": null,
+            "role": "연출",
+            "name": "원광연",
+            "entity_type": "person",
+            "person_id": null
+          }
+        ]
+      }
+    }
+  },
+  {
+    "op": "registerPerformance",
+    "value": {
+      "id": "thesis-jindallae-t7-041",
+      "title": "암행어사 출두요",
+      "source": {
+        "url": "https://www.riss.kr/link?id=T11466967",
+        "type": "thesis",
+        "accessed_on": "2026-12-02"
+      },
+      "works": [
+        {
+          "id": "thesis-t7-work-inspector",
+          "title": "암행어사 출두요",
+          "author": "원광연",
+          "composer": null,
+          "genre": "theatre"
+        }
+      ],
+      "shared": {
+        "genre": "theatre",
+        "ensemble_ids": [
+          "theatre-jindallaepine"
+        ],
+        "work_ids": [
+          "thesis-t7-work-inspector"
+        ],
+        "venue": "현대백화점",
+        "venue_ids": [],
+        "performance_status": "historical_schedule_unverified",
+        "session_count_unknown": true,
+        "documentation_note": "김은광(2008) 인쇄 p.138, T7-041. 사료의 날짜 2004-05, 초청 실제 회차·출연 미확인."
+      },
+      "sessions": [
+        {
+          "date": "2004-05"
+        }
+      ],
+      "credits": {
+        "host": null,
+        "organizer": null,
+        "producers": [],
+        "sponsors": [],
+        "source": {
+          "label": "김은광, 광주연극사연구, 동신대학교 석사논문, 2008",
+          "url": "https://www.riss.kr/link?id=T11466967",
+          "wiki": null,
+          "page": 138,
+          "type": "thesis",
+          "accessed_on": "2026-12-02"
+        },
+        "transcription_review": "source_reviewed",
+        "credits": [
+          {
+            "id": "thesis-jindallae-t7-041-thesis-credit-1",
+            "scope": "production",
+            "organization": null,
+            "department": null,
+            "role": "작",
+            "name": "원광연",
+            "entity_type": "person",
+            "person_id": null
+          },
+          {
+            "id": "thesis-jindallae-t7-041-thesis-credit-2",
+            "scope": "production",
+            "organization": null,
+            "department": null,
+            "role": "연출",
+            "name": "원광연",
+            "entity_type": "person",
+            "person_id": null
+          }
+        ]
+      }
+    }
+  },
+  {
+    "op": "registerPerformance",
+    "value": {
+      "id": "thesis-jindallae-t7-042",
+      "title": "불효자 꺼꿀이전",
+      "source": {
+        "url": "https://www.riss.kr/link?id=T11466967",
+        "type": "thesis",
+        "accessed_on": "2026-12-02"
+      },
+      "shared": {
+        "genre": "theatre",
+        "ensemble_ids": [
+          "theatre-jindallaepine"
+        ],
+        "work_ids": [
+          "thesis-t7-work-kkokkul"
+        ],
+        "venue": "계림 초등학교",
+        "venue_ids": [],
+        "performance_status": "historical_schedule_unverified",
+        "session_count_unknown": true,
+        "documentation_note": "김은광(2008) 인쇄 p.138, T7-042. 사료의 날짜 2004-05, 초청 실제 회차·출연 미확인."
+      },
+      "sessions": [
+        {
+          "date": "2004-05"
+        }
+      ],
+      "credits": {
+        "host": null,
+        "organizer": null,
+        "producers": [],
+        "sponsors": [],
+        "source": {
+          "label": "김은광, 광주연극사연구, 동신대학교 석사논문, 2008",
+          "url": "https://www.riss.kr/link?id=T11466967",
+          "wiki": null,
+          "page": 138,
+          "type": "thesis",
+          "accessed_on": "2026-12-02"
+        },
+        "transcription_review": "source_reviewed",
+        "credits": [
+          {
+            "id": "thesis-jindallae-t7-042-thesis-credit-1",
+            "scope": "production",
+            "organization": null,
+            "department": null,
+            "role": "작",
+            "name": "김정숙",
+            "entity_type": "person",
+            "person_id": null
+          },
+          {
+            "id": "thesis-jindallae-t7-042-thesis-credit-2",
+            "scope": "production",
+            "organization": null,
+            "department": null,
+            "role": "연출",
+            "name": "최영화",
+            "entity_type": "person",
+            "person_id": null
+          }
+        ]
+      }
+    }
+  },
+  {
+    "op": "registerPerformance",
+    "value": {
+      "id": "thesis-jindallae-t7-044",
+      "title": "불효자 꺼꿀이전",
+      "source": {
+        "url": "https://www.riss.kr/link?id=T11466967",
+        "type": "thesis",
+        "accessed_on": "2026-12-02"
+      },
+      "shared": {
+        "genre": "theatre",
+        "ensemble_ids": [
+          "theatre-jindallaepine"
+        ],
+        "work_ids": [
+          "thesis-t7-work-kkokkul"
+        ],
+        "venue": "서구문화센터",
+        "venue_ids": [],
+        "performance_status": "historical_schedule_unverified",
+        "session_count_unknown": true,
+        "documentation_note": "김은광(2008) 인쇄 p.138, T7-044. 사료의 날짜 2004-05, 초청 실제 회차·출연 미확인."
+      },
+      "sessions": [
+        {
+          "date": "2004-05"
+        }
+      ],
+      "credits": {
+        "host": null,
+        "organizer": null,
+        "producers": [],
+        "sponsors": [],
+        "source": {
+          "label": "김은광, 광주연극사연구, 동신대학교 석사논문, 2008",
+          "url": "https://www.riss.kr/link?id=T11466967",
+          "wiki": null,
+          "page": 138,
+          "type": "thesis",
+          "accessed_on": "2026-12-02"
+        },
+        "transcription_review": "source_reviewed",
+        "credits": [
+          {
+            "id": "thesis-jindallae-t7-044-thesis-credit-1",
+            "scope": "production",
+            "organization": null,
+            "department": null,
+            "role": "작",
+            "name": "김정숙",
+            "entity_type": "person",
+            "person_id": null
+          },
+          {
+            "id": "thesis-jindallae-t7-044-thesis-credit-2",
+            "scope": "production",
+            "organization": null,
+            "department": null,
+            "role": "연출",
+            "name": "최영화",
+            "entity_type": "person",
+            "person_id": null
+          }
+        ]
+      }
+    }
+  },
+  {
+    "op": "registerPerformance",
+    "value": {
+      "id": "thesis-jindallae-t7-045",
+      "title": "플라자 스위트",
+      "source": {
+        "url": "https://www.riss.kr/link?id=T11466967",
+        "type": "thesis",
+        "accessed_on": "2026-12-02"
+      },
+      "works": [
+        {
+          "id": "thesis-t7-work-plaza",
+          "title": "플라자 스위트",
+          "author": "닐사이먼",
+          "composer": null,
+          "genre": "theatre"
+        }
+      ],
+      "shared": {
+        "genre": "theatre",
+        "ensemble_ids": [
+          "theatre-jindallaepine"
+        ],
+        "work_ids": [
+          "thesis-t7-work-plaza"
+        ],
+        "venue": "광주 신안교회",
+        "venue_ids": [],
+        "performance_status": "historical_schedule_unverified",
+        "session_count_unknown": true,
+        "documentation_note": "김은광(2008) 인쇄 p.138, T7-045. 사료의 날짜 2004-05, 초청 실제 회차·출연 미확인."
+      },
+      "sessions": [
+        {
+          "date": "2004-05"
+        }
+      ],
+      "credits": {
+        "host": null,
+        "organizer": null,
+        "producers": [],
+        "sponsors": [],
+        "source": {
+          "label": "김은광, 광주연극사연구, 동신대학교 석사논문, 2008",
+          "url": "https://www.riss.kr/link?id=T11466967",
+          "wiki": null,
+          "page": 138,
+          "type": "thesis",
+          "accessed_on": "2026-12-02"
+        },
+        "transcription_review": "source_reviewed",
+        "credits": [
+          {
+            "id": "thesis-jindallae-t7-045-thesis-credit-1",
+            "scope": "production",
+            "organization": null,
+            "department": null,
+            "role": "작",
+            "name": "닐사이먼",
+            "entity_type": "person",
+            "person_id": null
+          },
+          {
+            "id": "thesis-jindallae-t7-045-thesis-credit-2",
+            "scope": "production",
+            "organization": null,
+            "department": null,
+            "role": "연출",
+            "name": "김하정",
+            "entity_type": "person",
+            "person_id": null
+          }
+        ]
+      }
+    }
+  },
+  {
+    "op": "registerPerformance",
+    "value": {
+      "id": "thesis-jindallae-t7-046",
+      "title": "암행어사 출두요",
+      "source": {
+        "url": "https://www.riss.kr/link?id=T11466967",
+        "type": "thesis",
+        "accessed_on": "2026-12-02"
+      },
+      "shared": {
+        "genre": "theatre",
+        "ensemble_ids": [
+          "theatre-jindallaepine"
+        ],
+        "work_ids": [
+          "thesis-t7-work-inspector"
+        ],
+        "venue": "신세계 백화점",
+        "venue_ids": [],
+        "performance_status": "historical_schedule_unverified",
+        "session_count_unknown": true,
+        "documentation_note": "김은광(2008) 인쇄 p.138, T7-046. 사료의 날짜 2004-05, 초청 실제 회차·출연 미확인."
+      },
+      "sessions": [
+        {
+          "date": "2004-05"
+        }
+      ],
+      "credits": {
+        "host": null,
+        "organizer": null,
+        "producers": [],
+        "sponsors": [],
+        "source": {
+          "label": "김은광, 광주연극사연구, 동신대학교 석사논문, 2008",
+          "url": "https://www.riss.kr/link?id=T11466967",
+          "wiki": null,
+          "page": 138,
+          "type": "thesis",
+          "accessed_on": "2026-12-02"
+        },
+        "transcription_review": "source_reviewed",
+        "credits": [
+          {
+            "id": "thesis-jindallae-t7-046-thesis-credit-1",
+            "scope": "production",
+            "organization": null,
+            "department": null,
+            "role": "작",
+            "name": "원광연",
+            "entity_type": "person",
+            "person_id": null
+          },
+          {
+            "id": "thesis-jindallae-t7-046-thesis-credit-2",
+            "scope": "production",
+            "organization": null,
+            "department": null,
+            "role": "연출",
+            "name": "원광연",
+            "entity_type": "person",
+            "person_id": null
+          }
+        ]
+      }
+    }
+  },
+  {
+    "op": "registerPerformance",
+    "value": {
+      "id": "thesis-jindallae-t7-048",
+      "title": "똥떡",
+      "source": {
+        "url": "https://www.riss.kr/link?id=T11466967",
+        "type": "thesis",
+        "accessed_on": "2026-12-02"
+      },
+      "works": [
+        {
+          "id": "thesis-t7-work-ricecake",
+          "title": "똥떡",
+          "author": "원광연",
+          "composer": null,
+          "genre": "theatre"
+        }
+      ],
+      "shared": {
+        "genre": "theatre",
+        "ensemble_ids": [
+          "theatre-jindallaepine"
+        ],
+        "work_ids": [
+          "thesis-t7-work-ricecake"
+        ],
+        "venue": "신세계 백화점",
+        "venue_ids": [],
+        "performance_status": "historical_schedule_unverified",
+        "session_count_unknown": true,
+        "documentation_note": "김은광(2008) 인쇄 p.138, T7-048. 사료의 날짜 2004-06, 초청 실제 회차·출연 미확인."
+      },
+      "sessions": [
+        {
+          "date": "2004-06"
+        }
+      ],
+      "credits": {
+        "host": null,
+        "organizer": null,
+        "producers": [],
+        "sponsors": [],
+        "source": {
+          "label": "김은광, 광주연극사연구, 동신대학교 석사논문, 2008",
+          "url": "https://www.riss.kr/link?id=T11466967",
+          "wiki": null,
+          "page": 138,
+          "type": "thesis",
+          "accessed_on": "2026-12-02"
+        },
+        "transcription_review": "source_reviewed",
+        "credits": [
+          {
+            "id": "thesis-jindallae-t7-048-thesis-credit-1",
+            "scope": "production",
+            "organization": null,
+            "department": null,
+            "role": "작",
+            "name": "원광연",
+            "entity_type": "person",
+            "person_id": null
+          },
+          {
+            "id": "thesis-jindallae-t7-048-thesis-credit-2",
+            "scope": "production",
+            "organization": null,
+            "department": null,
+            "role": "연출",
+            "name": "원광연",
+            "entity_type": "person",
+            "person_id": null
+          }
+        ]
+      }
+    }
+  },
+  {
+    "op": "registerPerformance",
+    "value": {
+      "id": "thesis-jindallae-t7-049",
+      "title": "싸개싸개 오줌싸개",
+      "source": {
+        "url": "https://www.riss.kr/link?id=T11466967",
+        "type": "thesis",
+        "accessed_on": "2026-12-02"
+      },
+      "works": [
+        {
+          "id": "thesis-t7-work-pee",
+          "title": "싸개싸개 오줌싸개",
+          "author": "원광연",
+          "composer": null,
+          "genre": "theatre"
+        }
+      ],
+      "shared": {
+        "genre": "theatre",
+        "ensemble_ids": [
+          "theatre-jindallaepine"
+        ],
+        "work_ids": [
+          "thesis-t7-work-pee"
+        ],
+        "venue": "신세계 백화점",
+        "venue_ids": [],
+        "performance_status": "historical_schedule_unverified",
+        "session_count_unknown": true,
+        "documentation_note": "김은광(2008) 인쇄 p.138, T7-049. 사료의 날짜 2004-07, 초청 실제 회차·출연 미확인."
+      },
+      "sessions": [
+        {
+          "date": "2004-07"
+        }
+      ],
+      "credits": {
+        "host": null,
+        "organizer": null,
+        "producers": [],
+        "sponsors": [],
+        "source": {
+          "label": "김은광, 광주연극사연구, 동신대학교 석사논문, 2008",
+          "url": "https://www.riss.kr/link?id=T11466967",
+          "wiki": null,
+          "page": 138,
+          "type": "thesis",
+          "accessed_on": "2026-12-02"
+        },
+        "transcription_review": "source_reviewed",
+        "credits": [
+          {
+            "id": "thesis-jindallae-t7-049-thesis-credit-1",
+            "scope": "production",
+            "organization": null,
+            "department": null,
+            "role": "작",
+            "name": "원광연",
+            "entity_type": "person",
+            "person_id": null
+          },
+          {
+            "id": "thesis-jindallae-t7-049-thesis-credit-2",
+            "scope": "production",
+            "organization": null,
+            "department": null,
+            "role": "연출",
+            "name": "원광연",
+            "entity_type": "person",
+            "person_id": null
+          }
+        ]
+      }
+    }
+  },
+  {
+    "op": "registerPerformance",
+    "value": {
+      "id": "thesis-jindallae-t7-050",
+      "title": "암행어사 출두요",
+      "source": {
+        "url": "https://www.riss.kr/link?id=T11466967",
+        "type": "thesis",
+        "accessed_on": "2026-12-02"
+      },
+      "shared": {
+        "genre": "theatre",
+        "ensemble_ids": [
+          "theatre-jindallaepine"
+        ],
+        "work_ids": [
+          "thesis-t7-work-inspector"
+        ],
+        "venue": "양평",
+        "venue_ids": [],
+        "performance_status": "historical_schedule_unverified",
+        "session_count_unknown": true,
+        "documentation_note": "김은광(2008) 인쇄 p.138, T7-050. 사료의 날짜 2004-07, 초청 실제 회차·출연 미확인."
+      },
+      "sessions": [
+        {
+          "date": "2004-07"
+        }
+      ],
+      "credits": {
+        "host": null,
+        "organizer": null,
+        "producers": [],
+        "sponsors": [],
+        "source": {
+          "label": "김은광, 광주연극사연구, 동신대학교 석사논문, 2008",
+          "url": "https://www.riss.kr/link?id=T11466967",
+          "wiki": null,
+          "page": 138,
+          "type": "thesis",
+          "accessed_on": "2026-12-02"
+        },
+        "transcription_review": "source_reviewed",
+        "credits": [
+          {
+            "id": "thesis-jindallae-t7-050-thesis-credit-1",
+            "scope": "production",
+            "organization": null,
+            "department": null,
+            "role": "작",
+            "name": "원광연",
+            "entity_type": "person",
+            "person_id": null
+          },
+          {
+            "id": "thesis-jindallae-t7-050-thesis-credit-2",
+            "scope": "production",
+            "organization": null,
+            "department": null,
+            "role": "연출",
+            "name": "원광연",
+            "entity_type": "person",
+            "person_id": null
+          }
+        ]
+      }
+    }
+  },
+  {
+    "op": "registerPerformance",
+    "value": {
+      "id": "thesis-jindallae-t7-051",
+      "title": "버스를 기다리며",
+      "source": {
+        "url": "https://www.riss.kr/link?id=T11466967",
+        "type": "thesis",
+        "accessed_on": "2026-12-02"
+      },
+      "shared": {
+        "genre": "theatre",
+        "ensemble_ids": [
+          "theatre-jindallaepine"
+        ],
+        "work_ids": [
+          "2005-jindallaepine-bus-work"
+        ],
+        "venue": "문예정터",
+        "venue_ids": [
+          "munye-jeongteo"
+        ],
+        "performance_status": "historical_schedule_unverified",
+        "session_count_unknown": true,
+        "documentation_note": "김은광(2008) 인쇄 p.138, T7-051. 사료의 날짜 2004-09, 광주공연예술축제 실제 회차·출연 미확인."
+      },
+      "sessions": [
+        {
+          "date": "2004-09"
+        }
+      ],
+      "credits": {
+        "host": null,
+        "organizer": null,
+        "producers": [],
+        "sponsors": [],
+        "source": {
+          "label": "김은광, 광주연극사연구, 동신대학교 석사논문, 2008",
+          "url": "https://www.riss.kr/link?id=T11466967",
+          "wiki": null,
+          "page": 138,
+          "type": "thesis",
+          "accessed_on": "2026-12-02"
+        },
+        "transcription_review": "source_reviewed",
+        "credits": [
+          {
+            "id": "thesis-jindallae-t7-051-thesis-credit-1",
+            "scope": "production",
+            "organization": null,
+            "department": null,
+            "role": "작",
+            "name": "원광연",
+            "entity_type": "person",
+            "person_id": null
+          },
+          {
+            "id": "thesis-jindallae-t7-051-thesis-credit-2",
+            "scope": "production",
+            "organization": null,
+            "department": null,
+            "role": "연출",
+            "name": "원광연",
+            "entity_type": "person",
+            "person_id": null
+          }
+        ]
+      }
+    }
+  },
+  {
+    "op": "registerPerformance",
+    "value": {
+      "id": "thesis-jindallae-t7-052",
+      "title": "여자의 아침",
+      "source": {
+        "url": "https://www.riss.kr/link?id=T11466967",
+        "type": "thesis",
+        "accessed_on": "2026-12-02"
+      },
+      "works": [
+        {
+          "id": "thesis-t7-work-morning",
+          "title": "여자의 아침",
+          "author": "선욱현",
+          "composer": null,
+          "genre": "theatre"
+        }
+      ],
+      "shared": {
+        "genre": "theatre",
+        "ensemble_ids": [
+          "theatre-jindallaepine"
+        ],
+        "work_ids": [
+          "thesis-t7-work-morning"
+        ],
+        "venue": "문예정터",
+        "venue_ids": [
+          "munye-jeongteo"
+        ],
+        "performance_status": "historical_schedule_unverified",
+        "session_count_unknown": true,
+        "documentation_note": "김은광(2008) 인쇄 p.138, T7-052. 사료의 날짜 2004-11, 소극장 연극제 실제 회차·출연 미확인."
+      },
+      "sessions": [
+        {
+          "date": "2004-11"
+        }
+      ],
+      "credits": {
+        "host": null,
+        "organizer": null,
+        "producers": [],
+        "sponsors": [],
+        "source": {
+          "label": "김은광, 광주연극사연구, 동신대학교 석사논문, 2008",
+          "url": "https://www.riss.kr/link?id=T11466967",
+          "wiki": null,
+          "page": 138,
+          "type": "thesis",
+          "accessed_on": "2026-12-02"
+        },
+        "transcription_review": "source_reviewed",
+        "credits": [
+          {
+            "id": "thesis-jindallae-t7-052-thesis-credit-1",
+            "scope": "production",
+            "organization": null,
+            "department": null,
+            "role": "작",
+            "name": "선욱현",
+            "entity_type": "person",
+            "person_id": null
+          },
+          {
+            "id": "thesis-jindallae-t7-052-thesis-credit-2",
+            "scope": "production",
+            "organization": null,
+            "department": null,
+            "role": "연출",
+            "name": "원광연",
+            "entity_type": "person",
+            "person_id": null
+          }
+        ]
+      }
+    }
+  },
+  {
+    "op": "registerPerformance",
+    "value": {
+      "id": "thesis-jindallae-t7-053",
+      "title": "이어진 인생사애",
+      "source": {
+        "url": "https://www.riss.kr/link?id=T11466967",
+        "type": "thesis",
+        "accessed_on": "2026-12-02"
+      },
+      "shared": {
+        "genre": "theatre",
+        "ensemble_ids": [
+          "theatre-jindallaepine"
+        ],
+        "work_ids": [
+          "linked-lives"
+        ],
+        "venue": "담양문화예술회관",
+        "venue_ids": [],
+        "performance_status": "historical_schedule_unverified",
+        "session_count_unknown": true,
+        "documentation_note": "김은광(2008) 인쇄 p.138, T7-053. 사료의 날짜 2004-12,  실제 회차·출연 미확인."
+      },
+      "sessions": [
+        {
+          "date": "2004-12"
+        }
+      ],
+      "credits": {
+        "host": null,
+        "organizer": null,
+        "producers": [],
+        "sponsors": [],
+        "source": {
+          "label": "김은광, 광주연극사연구, 동신대학교 석사논문, 2008",
+          "url": "https://www.riss.kr/link?id=T11466967",
+          "wiki": null,
+          "page": 138,
+          "type": "thesis",
+          "accessed_on": "2026-12-02"
+        },
+        "transcription_review": "source_reviewed",
+        "credits": [
+          {
+            "id": "thesis-jindallae-t7-053-thesis-credit-1",
+            "scope": "production",
+            "organization": null,
+            "department": null,
+            "role": "작",
+            "name": "최영화",
+            "entity_type": "person",
+            "person_id": null
+          },
+          {
+            "id": "thesis-jindallae-t7-053-thesis-credit-2",
+            "scope": "production",
+            "organization": null,
+            "department": null,
+            "role": "연출",
+            "name": "최영화",
+            "entity_type": "person",
+            "person_id": null
+          }
+        ]
+      }
+    }
+  },
+  {
+    "op": "registerPerformance",
+    "value": {
+      "id": "thesis-jindallae-t7-054",
+      "title": "이어진 인생사애",
+      "source": {
+        "url": "https://www.riss.kr/link?id=T11466967",
+        "type": "thesis",
+        "accessed_on": "2026-12-02"
+      },
+      "shared": {
+        "genre": "theatre",
+        "ensemble_ids": [
+          "theatre-jindallaepine"
+        ],
+        "work_ids": [
+          "linked-lives"
+        ],
+        "venue": "해남문화예술회관",
+        "venue_ids": [],
+        "performance_status": "historical_schedule_unverified",
+        "session_count_unknown": true,
+        "documentation_note": "김은광(2008) 인쇄 p.139, T7-054. 사료의 날짜 2004-12,  실제 회차·출연 미확인."
+      },
+      "sessions": [
+        {
+          "date": "2004-12"
+        }
+      ],
+      "credits": {
+        "host": null,
+        "organizer": null,
+        "producers": [],
+        "sponsors": [],
+        "source": {
+          "label": "김은광, 광주연극사연구, 동신대학교 석사논문, 2008",
+          "url": "https://www.riss.kr/link?id=T11466967",
+          "wiki": null,
+          "page": 139,
+          "type": "thesis",
+          "accessed_on": "2026-12-02"
+        },
+        "transcription_review": "source_reviewed",
+        "credits": [
+          {
+            "id": "thesis-jindallae-t7-054-thesis-credit-1",
+            "scope": "production",
+            "organization": null,
+            "department": null,
+            "role": "작",
+            "name": "최영화",
+            "entity_type": "person",
+            "person_id": null
+          },
+          {
+            "id": "thesis-jindallae-t7-054-thesis-credit-2",
+            "scope": "production",
+            "organization": null,
+            "department": null,
+            "role": "연출",
+            "name": "최영화",
+            "entity_type": "person",
+            "person_id": null
+          }
+        ]
+      }
+    }
+  },
+  {
+    "op": "registerPerformance",
+    "value": {
+      "id": "thesis-jindallae-t7-057",
+      "title": "피카소, 돈년, 두보",
+      "source": {
+        "url": "https://www.riss.kr/link?id=T11466967",
+        "type": "thesis",
+        "accessed_on": "2026-12-02"
+      },
+      "works": [
+        {
+          "id": "thesis-t7-work-picasso",
+          "title": "피카소, 돈년, 두보",
+          "author": "선욱현",
+          "composer": null,
+          "genre": "theatre"
+        }
+      ],
+      "shared": {
+        "genre": "theatre",
+        "ensemble_ids": [
+          "theatre-jindallaepine"
+        ],
+        "work_ids": [
+          "thesis-t7-work-picasso"
+        ],
+        "venue": "문예정터",
+        "venue_ids": [
+          "munye-jeongteo"
+        ],
+        "performance_status": "historical_schedule_unverified",
+        "session_count_unknown": true,
+        "documentation_note": "김은광(2008) 인쇄 p.139, T7-057. 사료의 날짜 2005-10, 광주 평화연극제. 원문 표제 보존. 실제 회차·출연 미확인."
+      },
+      "sessions": [
+        {
+          "date": "2005-10"
+        }
+      ],
+      "credits": {
+        "host": null,
+        "organizer": null,
+        "producers": [],
+        "sponsors": [],
+        "source": {
+          "label": "김은광, 광주연극사연구, 동신대학교 석사논문, 2008",
+          "url": "https://www.riss.kr/link?id=T11466967",
+          "wiki": null,
+          "page": 139,
+          "type": "thesis",
+          "accessed_on": "2026-12-02"
+        },
+        "transcription_review": "source_reviewed",
+        "credits": [
+          {
+            "id": "thesis-jindallae-t7-057-thesis-credit-1",
+            "scope": "production",
+            "organization": null,
+            "department": null,
+            "role": "작",
+            "name": "선욱현",
+            "entity_type": "person",
+            "person_id": null
+          },
+          {
+            "id": "thesis-jindallae-t7-057-thesis-credit-2",
+            "scope": "production",
+            "organization": null,
+            "department": null,
+            "role": "연출",
+            "name": "원광연",
+            "entity_type": "person",
+            "person_id": null
+          }
+        ]
+      }
+    }
+  },
+  {
+    "op": "registerPerformance",
+    "value": {
+      "id": "thesis-jindallae-t7-059",
+      "title": "몽연",
+      "source": {
+        "url": "https://www.riss.kr/link?id=T11466967",
+        "type": "thesis",
+        "accessed_on": "2026-12-02"
+      },
+      "shared": {
+        "genre": "theatre",
+        "ensemble_ids": [
+          "theatre-jindallaepine"
+        ],
+        "work_ids": [
+          "2003-gjfest-csv-mongyeon-work"
+        ],
+        "venue": "담양문예회관",
+        "venue_ids": [],
+        "performance_status": "historical_schedule_unverified",
+        "session_count_unknown": true,
+        "documentation_note": "김은광(2008) 인쇄 p.139, T7-059. 사료의 날짜 2005-12,  실제 회차·출연 미확인."
+      },
+      "sessions": [
+        {
+          "date": "2005-12"
+        }
+      ],
+      "credits": {
+        "host": null,
+        "organizer": null,
+        "producers": [],
+        "sponsors": [],
+        "source": {
+          "label": "김은광, 광주연극사연구, 동신대학교 석사논문, 2008",
+          "url": "https://www.riss.kr/link?id=T11466967",
+          "wiki": null,
+          "page": 139,
+          "type": "thesis",
+          "accessed_on": "2026-12-02"
+        },
+        "transcription_review": "source_reviewed",
+        "credits": [
+          {
+            "id": "thesis-jindallae-t7-059-thesis-credit-1",
+            "scope": "production",
+            "organization": null,
+            "department": null,
+            "role": "작",
+            "name": "김정숙",
+            "entity_type": "person",
+            "person_id": null
+          },
+          {
+            "id": "thesis-jindallae-t7-059-thesis-credit-2",
+            "scope": "production",
+            "organization": null,
+            "department": null,
+            "role": "연출",
+            "name": "최영화",
+            "entity_type": "person",
+            "person_id": null
+          }
+        ]
+      }
+    }
+  },
+  {
+    "op": "registerPerformance",
+    "value": {
+      "id": "thesis-jindallae-t7-060",
+      "title": "몽연",
+      "source": {
+        "url": "https://www.riss.kr/link?id=T11466967",
+        "type": "thesis",
+        "accessed_on": "2026-12-02"
+      },
+      "shared": {
+        "genre": "theatre",
+        "ensemble_ids": [
+          "theatre-jindallaepine"
+        ],
+        "work_ids": [
+          "2003-gjfest-csv-mongyeon-work"
+        ],
+        "venue": "나주문예회관",
+        "venue_ids": [],
+        "performance_status": "historical_schedule_unverified",
+        "session_count_unknown": true,
+        "documentation_note": "김은광(2008) 인쇄 p.139, T7-060. 사료의 날짜 2005-12,  실제 회차·출연 미확인."
+      },
+      "sessions": [
+        {
+          "date": "2005-12"
+        }
+      ],
+      "credits": {
+        "host": null,
+        "organizer": null,
+        "producers": [],
+        "sponsors": [],
+        "source": {
+          "label": "김은광, 광주연극사연구, 동신대학교 석사논문, 2008",
+          "url": "https://www.riss.kr/link?id=T11466967",
+          "wiki": null,
+          "page": 139,
+          "type": "thesis",
+          "accessed_on": "2026-12-02"
+        },
+        "transcription_review": "source_reviewed",
+        "credits": [
+          {
+            "id": "thesis-jindallae-t7-060-thesis-credit-1",
+            "scope": "production",
+            "organization": null,
+            "department": null,
+            "role": "작",
+            "name": "김정숙",
+            "entity_type": "person",
+            "person_id": null
+          },
+          {
+            "id": "thesis-jindallae-t7-060-thesis-credit-2",
+            "scope": "production",
+            "organization": null,
+            "department": null,
+            "role": "연출",
+            "name": "최영화",
+            "entity_type": "person",
+            "person_id": null
+          }
+        ]
+      }
+    }
+  },
+  {
+    "op": "registerPerformance",
+    "value": {
+      "id": "thesis-jindallae-t7-066",
+      "title": "웃어라 무덤아",
+      "source": {
+        "url": "https://www.riss.kr/link?id=T11466967",
+        "type": "thesis",
+        "accessed_on": "2026-12-02"
+      },
+      "shared": {
+        "genre": "theatre",
+        "ensemble_ids": [
+          "theatre-jindallaepine"
+        ],
+        "work_ids": [
+          "2007-gjfest-laugh-grave-work"
+        ],
+        "venue": "문예정터",
+        "venue_ids": [
+          "munye-jeongteo"
+        ],
+        "performance_status": "historical_schedule_unverified",
+        "session_count_unknown": true,
+        "documentation_note": "김은광(2008) 인쇄 p.139, T7-066. 사료의 날짜 2007-03, 3~4월 초청, 예술회관 경연과 구별 실제 회차·출연 미확인."
+      },
+      "sessions": [
+        {
+          "date": "2007-03"
+        }
+      ],
+      "credits": {
+        "host": null,
+        "organizer": null,
+        "producers": [],
+        "sponsors": [],
+        "source": {
+          "label": "김은광, 광주연극사연구, 동신대학교 석사논문, 2008",
+          "url": "https://www.riss.kr/link?id=T11466967",
+          "wiki": null,
+          "page": 139,
+          "type": "thesis",
+          "accessed_on": "2026-12-02"
+        },
+        "transcription_review": "source_reviewed",
+        "credits": [
+          {
+            "id": "thesis-jindallae-t7-066-thesis-credit-1",
+            "scope": "production",
+            "organization": null,
+            "department": null,
+            "role": "작",
+            "name": "고연옥",
+            "entity_type": "person",
+            "person_id": null
+          },
+          {
+            "id": "thesis-jindallae-t7-066-thesis-credit-2",
+            "scope": "production",
+            "organization": null,
+            "department": null,
+            "role": "연출",
+            "name": "김하정",
+            "entity_type": "person",
+            "person_id": null
+          }
+        ]
+      }
+    }
+  },
+  {
+    "op": "registerPerformance",
+    "value": {
+      "id": "thesis-jindallae-t7-067",
+      "title": "아귀야 나오너라",
+      "source": {
+        "url": "https://www.riss.kr/link?id=T11466967",
+        "type": "thesis",
+        "accessed_on": "2026-12-02"
+      },
+      "shared": {
+        "genre": "theatre",
+        "ensemble_ids": [
+          "theatre-jindallaepine"
+        ],
+        "work_ids": [
+          "yb-theatre-72091-work"
+        ],
+        "venue": "현대백화점",
+        "venue_ids": [],
+        "performance_status": "historical_schedule_unverified",
+        "session_count_unknown": true,
+        "documentation_note": "김은광(2008) 인쇄 p.139, T7-067. 사료의 날짜 2007-03,  실제 회차·출연 미확인."
+      },
+      "sessions": [
+        {
+          "date": "2007-03"
+        }
+      ]
+    }
+  },
+  {
+    "op": "registerPerformance",
+    "value": {
+      "id": "thesis-jindallae-t7-069",
+      "title": "풋루스",
+      "source": {
+        "url": "https://www.riss.kr/link?id=T11466967",
+        "type": "thesis",
+        "accessed_on": "2026-12-02"
+      },
+      "works": [
+        {
+          "id": "thesis-t7-work-footloose",
+          "title": "풋루스",
+          "author": null,
+          "composer": null,
+          "genre": "musical"
+        }
+      ],
+      "shared": {
+        "genre": "musical",
+        "ensemble_ids": [
+          "theatre-jindallaepine"
+        ],
+        "work_ids": [
+          "thesis-t7-work-footloose"
+        ],
+        "venue": "문예정터",
+        "venue_ids": [
+          "munye-jeongteo"
+        ],
+        "performance_status": "historical_schedule_unverified",
+        "session_count_unknown": true,
+        "documentation_note": "김은광(2008) 인쇄 p.139, T7-069. 사료의 날짜 2007-04, 뮤지컬 실제 회차·출연 미확인."
+      },
+      "sessions": [
+        {
+          "date": "2007-04"
+        }
+      ],
+      "credits": {
+        "host": null,
+        "organizer": null,
+        "producers": [],
+        "sponsors": [],
+        "source": {
+          "label": "김은광, 광주연극사연구, 동신대학교 석사논문, 2008",
+          "url": "https://www.riss.kr/link?id=T11466967",
+          "wiki": null,
+          "page": 139,
+          "type": "thesis",
+          "accessed_on": "2026-12-02"
+        },
+        "transcription_review": "source_reviewed",
+        "credits": [
+          {
+            "id": "thesis-jindallae-t7-069-thesis-credit-1",
+            "scope": "production",
+            "organization": null,
+            "department": null,
+            "role": "연출",
+            "name": "김하정",
+            "entity_type": "person",
+            "person_id": null
+          }
+        ]
+      }
+    }
+  },
+  {
+    "op": "registerPerformance",
+    "value": {
+      "id": "thesis-jindallae-t7-070",
+      "title": "아귀야 나오너라2",
+      "source": {
+        "url": "https://www.riss.kr/link?id=T11466967",
+        "type": "thesis",
+        "accessed_on": "2026-12-02"
+      },
+      "works": [
+        {
+          "id": "thesis-t7-work-agwi2",
+          "title": "아귀야 나오너라2",
+          "author": "김하정",
+          "composer": null,
+          "genre": "theatre"
+        }
+      ],
+      "shared": {
+        "genre": "theatre",
+        "ensemble_ids": [
+          "theatre-jindallaepine"
+        ],
+        "work_ids": [
+          "thesis-t7-work-agwi2"
+        ],
+        "venue": "여수시민회관",
+        "venue_ids": [],
+        "performance_status": "historical_schedule_unverified",
+        "session_count_unknown": true,
+        "documentation_note": "김은광(2008) 인쇄 p.139, T7-070. 사료의 날짜 2007-05, 초청 실제 회차·출연 미확인."
+      },
+      "sessions": [
+        {
+          "date": "2007-05"
+        }
+      ],
+      "credits": {
+        "host": null,
+        "organizer": null,
+        "producers": [],
+        "sponsors": [],
+        "source": {
+          "label": "김은광, 광주연극사연구, 동신대학교 석사논문, 2008",
+          "url": "https://www.riss.kr/link?id=T11466967",
+          "wiki": null,
+          "page": 139,
+          "type": "thesis",
+          "accessed_on": "2026-12-02"
+        },
+        "transcription_review": "source_reviewed",
+        "credits": [
+          {
+            "id": "thesis-jindallae-t7-070-thesis-credit-1",
+            "scope": "production",
+            "organization": null,
+            "department": null,
+            "role": "작",
+            "name": "김하정",
+            "entity_type": "person",
+            "person_id": null
+          },
+          {
+            "id": "thesis-jindallae-t7-070-thesis-credit-2",
+            "scope": "production",
+            "organization": null,
+            "department": null,
+            "role": "연출",
+            "name": "김하정",
+            "entity_type": "person",
+            "person_id": null
+          }
+        ]
+      }
+    }
+  },
+  {
+    "op": "registerPerformance",
+    "value": {
+      "id": "thesis-jindallae-t7-071",
+      "title": "아귀야 나오너라2",
+      "source": {
+        "url": "https://www.riss.kr/link?id=T11466967",
+        "type": "thesis",
+        "accessed_on": "2026-12-02"
+      },
+      "shared": {
+        "genre": "theatre",
+        "ensemble_ids": [
+          "theatre-jindallaepine"
+        ],
+        "work_ids": [
+          "thesis-t7-work-agwi2"
+        ],
+        "venue": "김대중컨벤션센터",
+        "venue_ids": [],
+        "performance_status": "historical_schedule_unverified",
+        "session_count_unknown": true,
+        "documentation_note": "김은광(2008) 인쇄 p.139, T7-071. 사료의 날짜 2007-05, 초청 실제 회차·출연 미확인."
+      },
+      "sessions": [
+        {
+          "date": "2007-05"
+        }
+      ],
+      "credits": {
+        "host": null,
+        "organizer": null,
+        "producers": [],
+        "sponsors": [],
+        "source": {
+          "label": "김은광, 광주연극사연구, 동신대학교 석사논문, 2008",
+          "url": "https://www.riss.kr/link?id=T11466967",
+          "wiki": null,
+          "page": 139,
+          "type": "thesis",
+          "accessed_on": "2026-12-02"
+        },
+        "transcription_review": "source_reviewed",
+        "credits": [
+          {
+            "id": "thesis-jindallae-t7-071-thesis-credit-1",
+            "scope": "production",
+            "organization": null,
+            "department": null,
+            "role": "작",
+            "name": "김하정",
+            "entity_type": "person",
+            "person_id": null
+          },
+          {
+            "id": "thesis-jindallae-t7-071-thesis-credit-2",
+            "scope": "production",
+            "organization": null,
+            "department": null,
+            "role": "연출",
+            "name": "김하정",
+            "entity_type": "person",
+            "person_id": null
+          }
+        ]
+      }
+    }
+  },
+  {
+    "op": "registerPerformance",
+    "value": {
+      "id": "thesis-jindallae-t7-072",
+      "title": "아귀야 나오너라2",
+      "source": {
+        "url": "https://www.riss.kr/link?id=T11466967",
+        "type": "thesis",
+        "accessed_on": "2026-12-02"
+      },
+      "shared": {
+        "genre": "theatre",
+        "ensemble_ids": [
+          "theatre-jindallaepine"
+        ],
+        "work_ids": [
+          "thesis-t7-work-agwi2"
+        ],
+        "venue": "현대백화점",
+        "venue_ids": [],
+        "performance_status": "historical_schedule_unverified",
+        "session_count_unknown": true,
+        "documentation_note": "김은광(2008) 인쇄 p.139, T7-072. 사료의 날짜 2007-05, 초청 실제 회차·출연 미확인."
+      },
+      "sessions": [
+        {
+          "date": "2007-05"
+        }
+      ],
+      "credits": {
+        "host": null,
+        "organizer": null,
+        "producers": [],
+        "sponsors": [],
+        "source": {
+          "label": "김은광, 광주연극사연구, 동신대학교 석사논문, 2008",
+          "url": "https://www.riss.kr/link?id=T11466967",
+          "wiki": null,
+          "page": 139,
+          "type": "thesis",
+          "accessed_on": "2026-12-02"
+        },
+        "transcription_review": "source_reviewed",
+        "credits": [
+          {
+            "id": "thesis-jindallae-t7-072-thesis-credit-1",
+            "scope": "production",
+            "organization": null,
+            "department": null,
+            "role": "작",
+            "name": "김하정",
+            "entity_type": "person",
+            "person_id": null
+          },
+          {
+            "id": "thesis-jindallae-t7-072-thesis-credit-2",
+            "scope": "production",
+            "organization": null,
+            "department": null,
+            "role": "연출",
+            "name": "김하정",
+            "entity_type": "person",
+            "person_id": null
+          }
+        ]
+      }
+    }
+  },
+  {
+    "op": "registerPerformance",
+    "value": {
+      "id": "thesis-jindallae-t7-073",
+      "title": "옛날 옛적에",
+      "source": {
+        "url": "https://www.riss.kr/link?id=T11466967",
+        "type": "thesis",
+        "accessed_on": "2026-12-02"
+      },
+      "works": [
+        {
+          "id": "thesis-t7-work-old",
+          "title": "옛날 옛적에",
+          "author": "김정숙",
+          "composer": null,
+          "genre": "theatre"
+        }
+      ],
+      "shared": {
+        "genre": "theatre",
+        "ensemble_ids": [
+          "theatre-jindallaepine"
+        ],
+        "work_ids": [
+          "thesis-t7-work-old"
+        ],
+        "venue": "현대백화점",
+        "venue_ids": [],
+        "performance_status": "historical_schedule_unverified",
+        "session_count_unknown": true,
+        "documentation_note": "김은광(2008) 인쇄 p.139, T7-073. 사료의 날짜 2007-06, 초청 실제 회차·출연 미확인."
+      },
+      "sessions": [
+        {
+          "date": "2007-06"
+        }
+      ],
+      "credits": {
+        "host": null,
+        "organizer": null,
+        "producers": [],
+        "sponsors": [],
+        "source": {
+          "label": "김은광, 광주연극사연구, 동신대학교 석사논문, 2008",
+          "url": "https://www.riss.kr/link?id=T11466967",
+          "wiki": null,
+          "page": 139,
+          "type": "thesis",
+          "accessed_on": "2026-12-02"
+        },
+        "transcription_review": "source_reviewed",
+        "credits": [
+          {
+            "id": "thesis-jindallae-t7-073-thesis-credit-1",
+            "scope": "production",
+            "organization": null,
+            "department": null,
+            "role": "작",
+            "name": "김정숙",
+            "entity_type": "person",
+            "person_id": null
+          },
+          {
+            "id": "thesis-jindallae-t7-073-thesis-credit-2",
+            "scope": "production",
+            "organization": null,
+            "department": null,
+            "role": "연출",
+            "name": "김하정",
+            "entity_type": "person",
+            "person_id": null
+          }
+        ]
+      }
+    }
+  },
+  {
+    "op": "registerPerformance",
+    "value": {
+      "id": "thesis-jindallae-t7-074",
+      "title": "Love is..",
+      "source": {
+        "url": "https://www.riss.kr/link?id=T11466967",
+        "type": "thesis",
+        "accessed_on": "2026-12-02"
+      },
+      "works": [
+        {
+          "id": "thesis-t7-work-love-is",
+          "title": "Love is..",
+          "author": "신주희",
+          "composer": null,
+          "genre": "musical"
+        }
+      ],
+      "shared": {
+        "genre": "musical",
+        "ensemble_ids": [
+          "theatre-jindallaepine"
+        ],
+        "work_ids": [
+          "thesis-t7-work-love-is"
+        ],
+        "venue": "문예정터",
+        "venue_ids": [
+          "munye-jeongteo"
+        ],
+        "performance_status": "historical_schedule_unverified",
+        "session_count_unknown": true,
+        "series_number": "제10회 광주소극장연극축제",
+        "documentation_note": "김은광(2008) 인쇄 p.139, T7-074. 사료의 날짜 2007-06, 제10회 소극장연극축제 실제 회차·출연 미확인."
+      },
+      "sessions": [
+        {
+          "date": "2007-06"
+        }
+      ],
+      "credits": {
+        "host": null,
+        "organizer": null,
+        "producers": [],
+        "sponsors": [],
+        "source": {
+          "label": "김은광, 광주연극사연구, 동신대학교 석사논문, 2008",
+          "url": "https://www.riss.kr/link?id=T11466967",
+          "wiki": null,
+          "page": 139,
+          "type": "thesis",
+          "accessed_on": "2026-12-02"
+        },
+        "transcription_review": "source_reviewed",
+        "credits": [
+          {
+            "id": "thesis-jindallae-t7-074-thesis-credit-1",
+            "scope": "production",
+            "organization": null,
+            "department": null,
+            "role": "작",
+            "name": "신주희",
+            "entity_type": "person",
+            "person_id": null
+          },
+          {
+            "id": "thesis-jindallae-t7-074-thesis-credit-2",
+            "scope": "production",
+            "organization": null,
+            "department": null,
+            "role": "연출",
+            "name": "강용복",
+            "entity_type": "person",
+            "person_id": null
+          }
+        ]
+      }
+    }
+  },
+  {
+    "op": "appendNote",
+    "target": "concert",
+    "id": "1994-jindallaepine-solo-reinforcement-1",
+    "text": "김은광(2008) 인쇄 p.136: 표7 T7-005. 단독강화 1994.2, 선우휘/김정운, 문예정터",
+    "source": {
+      "url": "https://www.riss.kr/link?id=T11466967",
+      "type": "thesis",
+      "accessed_on": "2026-12-02"
+    }
+  },
+  {
+    "op": "appendNote",
+    "target": "concert",
+    "id": "1994-jindallaepine-taebaek-1",
+    "text": "김은광(2008) 인쇄 p.136: 표7 T7-006. 태백산맥 1994.3~6 전국 순회, 조정래/최영화",
+    "source": {
+      "url": "https://www.riss.kr/link?id=T11466967",
+      "type": "thesis",
+      "accessed_on": "2026-12-02"
+    }
+  },
+  {
+    "op": "appendNote",
+    "target": "concert",
+    "id": "1995-gjfest-csv-gapja-1",
+    "text": "김은광(2008) 인쇄 p.136: 표7 T7-011. 제9회 최우수상, 연출상 및 남녀연기상",
+    "source": {
+      "url": "https://www.riss.kr/link?id=T11466967",
+      "type": "thesis",
+      "accessed_on": "2026-12-02"
+    }
+  },
+  {
+    "op": "appendNote",
+    "target": "concert",
+    "id": "thesis-y-t3-045-1",
+    "text": "김은광(2008) 인쇄 p.136: 표7 T7-013. 1995.10~11 인천 전국연극제 장려상, 진달래피네 연표와 Y 연표의 공동제작 근거",
+    "source": {
+      "url": "https://www.riss.kr/link?id=T11466967",
+      "type": "thesis",
+      "accessed_on": "2026-12-02"
+    }
+  },
+  {
+    "op": "appendNote",
+    "target": "concert",
+    "id": "1998-gjfest-csv-chwison-1",
+    "text": "김은광(2008) 인쇄 p.136: 표7 T7-015. 제12회 최우수상, 연출상, 여자연기상",
+    "source": {
+      "url": "https://www.riss.kr/link?id=T11466967",
+      "type": "thesis",
+      "accessed_on": "2026-12-02"
+    }
+  },
+  {
+    "op": "appendNote",
+    "target": "concert",
+    "id": "2001-gjfest-yearbook-awkward-1",
+    "text": "김은광(2008) 인쇄 p.137: 표7 T7-017. 제15회 무대미술상, 장진/최영화",
+    "source": {
+      "url": "https://www.riss.kr/link?id=T11466967",
+      "type": "thesis",
+      "accessed_on": "2026-12-02"
+    }
+  },
+  {
+    "op": "appendNote",
+    "target": "concert",
+    "id": "suncheon-city-21-1",
+    "text": "김은광(2008) 인쇄 p.137: 표7 T7-019. 2001.10 순천 취선록, 김세근/김세근, 진달래피네 연표 및 순천시립극단 기록과 종합",
+    "source": {
+      "url": "https://www.riss.kr/link?id=T11466967",
+      "type": "thesis",
+      "accessed_on": "2026-12-02"
+    }
+  },
+  {
+    "op": "appendNote",
+    "target": "concert",
+    "id": "yb-theatre-28059-1",
+    "text": "김은광(2008) 인쇄 p.137: 표7 T7-020. 2001.11 국립극장 달오름 서울국제연극제 초청, 김세근/김세근",
+    "source": {
+      "url": "https://www.riss.kr/link?id=T11466967",
+      "type": "thesis",
+      "accessed_on": "2026-12-02"
+    }
+  },
+  {
+    "op": "appendNote",
+    "target": "concert",
+    "id": "2003-gjfest-csv-mongyeon-1",
+    "text": "김은광(2008) 인쇄 p.137: 표7 T7-021. 제17회 최우수상·연출상·남자연기상",
+    "source": {
+      "url": "https://www.riss.kr/link?id=T11466967",
+      "type": "thesis",
+      "accessed_on": "2026-12-02"
+    }
+  },
+  {
+    "op": "appendNote",
+    "target": "concert",
+    "id": "yb-theatre-45939-1",
+    "text": "김은광(2008) 인쇄 p.137: 표7 T7-033. 2003.11~12 플라자 스위트, 닐사이먼/김하정, 소극장 연극제",
+    "source": {
+      "url": "https://www.riss.kr/link?id=T11466967",
+      "type": "thesis",
+      "accessed_on": "2026-12-02"
+    }
+  },
+  {
+    "op": "appendNote",
+    "target": "concert",
+    "id": "2004-gjfest-yearbook-linked-fate-1",
+    "text": "김은광(2008) 인쇄 p.138: 표7 T7-038. 제18회 이어진 인생사애, 기존 이어진 운명사와 제목 차이, 동일 경연. 최우수·연출·남자연기·남녀신인·아역특별상",
+    "source": {
+      "url": "https://www.riss.kr/link?id=T11466967",
+      "type": "thesis",
+      "accessed_on": "2026-12-02"
+    }
+  },
+  {
+    "op": "appendNote",
+    "target": "concert",
+    "id": "2004-national-linked-lives-1",
+    "text": "김은광(2008) 인쇄 p.138: 표7 T7-043. 제22회 대구오페라하우스 전국 경연",
+    "source": {
+      "url": "https://www.riss.kr/link?id=T11466967",
+      "type": "thesis",
+      "accessed_on": "2026-12-02"
+    }
+  },
+  {
+    "op": "appendNote",
+    "target": "concert",
+    "id": "yb-theatre-53727-1",
+    "text": "김은광(2008) 인쇄 p.138: 표7 T7-047. 2004.6 몽연 김정숙/최영화",
+    "source": {
+      "url": "https://www.riss.kr/link?id=T11466967",
+      "type": "thesis",
+      "accessed_on": "2026-12-02"
+    }
+  },
+  {
+    "op": "appendNote",
+    "target": "concert",
+    "id": "2005-gjfest-csv-nursing-home-1",
+    "text": "김은광(2008) 인쇄 p.139: 표7 T7-055. 제19회 여자신인연기상·특별상",
+    "source": {
+      "url": "https://www.riss.kr/link?id=T11466967",
+      "type": "thesis",
+      "accessed_on": "2026-12-02"
+    }
+  },
+  {
+    "op": "appendNote",
+    "target": "concert",
+    "id": "2005-04-jindallaepine-nursing-home-1",
+    "text": "김은광(2008) 인쇄 p.139: 표7 T7-056. 2005.4 문예정터, 원광연/원광연",
+    "source": {
+      "url": "https://www.riss.kr/link?id=T11466967",
+      "type": "thesis",
+      "accessed_on": "2026-12-02"
+    }
+  },
+  {
+    "op": "appendNote",
+    "target": "concert",
+    "id": "2005-jindallaepine-bus-1",
+    "text": "김은광(2008) 인쇄 p.139: 표7 T7-058. 2005.11 문예정터, 원광연/원광연",
+    "source": {
+      "url": "https://www.riss.kr/link?id=T11466967",
+      "type": "thesis",
+      "accessed_on": "2026-12-02"
+    }
+  },
+  {
+    "op": "appendNote",
+    "target": "concert",
+    "id": "yb-theatre-72091-1",
+    "text": "김은광(2008) 인쇄 p.139: 표7 T7-061. 2006.6 문예정터 소극장 연극제",
+    "source": {
+      "url": "https://www.riss.kr/link?id=T11466967",
+      "type": "thesis",
+      "accessed_on": "2026-12-02"
+    }
+  },
+  {
+    "op": "appendNote",
+    "target": "concert",
+    "id": "yb-theatre-72091-gj-nam-1",
+    "text": "김은광(2008) 인쇄 p.139: 표7 T7-062. 2006.6 남구문화예술회관 무대 지원",
+    "source": {
+      "url": "https://www.riss.kr/link?id=T11466967",
+      "type": "thesis",
+      "accessed_on": "2026-12-02"
+    }
+  },
+  {
+    "op": "appendNote",
+    "target": "concert",
+    "id": "yb-theatre-72091-jinju-1",
+    "text": "김은광(2008) 인쇄 p.139: 표7 T7-063. 2006.9 진주 영호남 연극축제",
+    "source": {
+      "url": "https://www.riss.kr/link?id=T11466967",
+      "type": "thesis",
+      "accessed_on": "2026-12-02"
+    }
+  },
+  {
+    "op": "appendNote",
+    "target": "concert",
+    "id": "yb-theatre-72091-gongju-1",
+    "text": "김은광(2008) 인쇄 p.139: 표7 T7-064. 2006.9 공주 고마나루 축제",
+    "source": {
+      "url": "https://www.riss.kr/link?id=T11466967",
+      "type": "thesis",
+      "accessed_on": "2026-12-02"
+    }
+  },
+  {
+    "op": "appendNote",
+    "target": "concert",
+    "id": "yb-theatre-72091-busan-1",
+    "text": "김은광(2008) 인쇄 p.139: 표7 T7-065. 2006.9 부산 교류전",
+    "source": {
+      "url": "https://www.riss.kr/link?id=T11466967",
+      "type": "thesis",
+      "accessed_on": "2026-12-02"
+    }
+  },
+  {
+    "op": "appendNote",
+    "target": "concert",
+    "id": "2007-gjfest-laugh-grave-1",
+    "text": "김은광(2008) 인쇄 p.139: 표7 T7-068. 제21회 웃어라 무덤아, 고연옥/김하정, 여자신인·남자연기상",
+    "source": {
+      "url": "https://www.riss.kr/link?id=T11466967",
+      "type": "thesis",
+      "accessed_on": "2026-12-02"
+    }
+  },
+  {
+    "op": "updateConcert",
+    "id": "thesis-y-t3-045-1",
+    "expect": {
+      "ensemble_ids": [
+        "theatre-y"
+      ]
+    },
+    "changes": {
+      "ensemble_ids": [
+        "theatre-y",
+        "theatre-jindallaepine"
+      ]
+    }
+  },
+  {
+    "op": "updateConcert",
+    "id": "suncheon-city-21-1",
+    "expect": {
+      "ensemble_ids": [
+        "suncheon-city-theatre"
+      ]
+    },
+    "changes": {
+      "ensemble_ids": [
+        "suncheon-city-theatre",
+        "theatre-jindallaepine"
+      ]
+    }
+  },
+  {
+    "op": "updateConcert",
+    "id": "2007-gjfest-laugh-grave-1",
+    "expect": {
+      "ensemble_ids": []
+    },
+    "changes": {
+      "ensemble_ids": [
+        "theatre-jindallaepine"
+      ]
+    }
+  },
+  {
+    "op": "registerPerformance",
+    "value": {
+      "id": "thesis-teo-t8-003",
+      "title": "매우 잘생긴 우산하나",
+      "source": {
+        "url": "https://www.riss.kr/link?id=T11466967",
+        "type": "thesis",
+        "accessed_on": "2026-12-02"
+      },
+      "works": [
+        {
+          "id": "thesis-t8-work-umbrella",
+          "title": "매우 잘생긴 우산하나",
+          "author": "윤흥길",
+          "composer": null,
+          "genre": "theatre"
+        }
+      ],
+      "shared": {
+        "genre": "theatre",
+        "ensemble_ids": [
+          "theatre-teo"
+        ],
+        "work_ids": [
+          "thesis-t8-work-umbrella"
+        ],
+        "venue": null,
+        "venue_ids": [],
+        "performance_status": "historical_schedule_unverified",
+        "session_count_unknown": true,
+        "documentation_note": "김은광(2008) 인쇄 p.140, T8-003. 사료의 날짜 1989-03-30, 노영철 각색 실제 회차·출연 미확인."
+      },
+      "sessions": [
+        {
+          "date": "1989-03-30"
+        }
+      ],
+      "credits": {
+        "host": null,
+        "organizer": null,
+        "producers": [],
+        "sponsors": [],
+        "source": {
+          "label": "김은광, 광주연극사연구, 동신대학교 석사논문, 2008",
+          "url": "https://www.riss.kr/link?id=T11466967",
+          "wiki": null,
+          "page": 140,
+          "type": "thesis",
+          "accessed_on": "2026-12-02"
+        },
+        "transcription_review": "source_reviewed",
+        "credits": [
+          {
+            "id": "thesis-teo-t8-003-thesis-credit-1",
+            "scope": "production",
+            "organization": null,
+            "department": null,
+            "role": "작",
+            "name": "윤흥길",
+            "entity_type": "person",
+            "person_id": null
+          },
+          {
+            "id": "thesis-teo-t8-003-thesis-credit-2",
+            "scope": "production",
+            "organization": null,
+            "department": null,
+            "role": "각색",
+            "name": "노영철",
+            "entity_type": "person",
+            "person_id": null
+          },
+          {
+            "id": "thesis-teo-t8-003-thesis-credit-3",
+            "scope": "production",
+            "organization": null,
+            "department": null,
+            "role": "연출",
+            "name": "윤미숙",
+            "entity_type": "person",
+            "person_id": null
+          }
+        ]
+      }
+    }
+  },
+  {
+    "op": "registerPerformance",
+    "value": {
+      "id": "thesis-teo-t8-004",
+      "title": "관객 모독",
+      "source": {
+        "url": "https://www.riss.kr/link?id=T11466967",
+        "type": "thesis",
+        "accessed_on": "2026-12-02"
+      },
+      "shared": {
+        "genre": "theatre",
+        "ensemble_ids": [
+          "theatre-seoul-76"
+        ],
+        "work_ids": [
+          "thesis-simin-work-offending"
+        ],
+        "venue": "예술극장 터",
+        "venue_ids": [
+          "teo-art-theatre-historic"
+        ],
+        "performance_status": "historical_schedule_unverified",
+        "session_count_unknown": true,
+        "documentation_note": "김은광(2008) 인쇄 p.140, T8-004. 사료의 날짜 1989-04-05, 4.5~10 개관기념 초청, 공연단체 서울76극단, 터 주최 측으로 추정하나 단체 출연으로 기록하지 않음 실제 회차·출연 미확인."
+      },
+      "sessions": [
+        {
+          "date": "1989-04-05"
+        }
+      ],
+      "credits": {
+        "host": null,
+        "organizer": null,
+        "producers": [],
+        "sponsors": [],
+        "source": {
+          "label": "김은광, 광주연극사연구, 동신대학교 석사논문, 2008",
+          "url": "https://www.riss.kr/link?id=T11466967",
+          "wiki": null,
+          "page": 140,
+          "type": "thesis",
+          "accessed_on": "2026-12-02"
+        },
+        "transcription_review": "source_reviewed",
+        "credits": [
+          {
+            "id": "thesis-teo-t8-004-thesis-credit-1",
+            "scope": "production",
+            "organization": null,
+            "department": null,
+            "role": "작",
+            "name": "피터 한트케",
+            "entity_type": "person",
+            "person_id": null
+          }
+        ]
+      }
+    }
+  },
+  {
+    "op": "registerPerformance",
+    "value": {
+      "id": "thesis-teo-t8-005",
+      "title": "사의 찬미",
+      "source": {
+        "url": "https://www.riss.kr/link?id=T11466967",
+        "type": "thesis",
+        "accessed_on": "2026-12-02"
+      },
+      "works": [
+        {
+          "id": "thesis-t8-work-death-praise",
+          "title": "사의 찬미",
+          "author": "윤대성",
+          "composer": null,
+          "genre": "theatre"
+        }
+      ],
+      "shared": {
+        "genre": "theatre",
+        "ensemble_ids": [
+          "theatre-teo"
+        ],
+        "work_ids": [
+          "thesis-t8-work-death-praise"
+        ],
+        "venue": "광주학생회관",
+        "venue_ids": [
+          "gwangju-student-hall"
+        ],
+        "performance_status": "historical_schedule_unverified",
+        "session_count_unknown": true,
+        "series_number": "제3회 광주연극제",
+        "documentation_note": "김은광(2008) 인쇄 p.140, T8-005. 사료의 날짜 1989-04-24, 표1 제3회 광주연극제 참가·장려상과 종합 실제 회차·출연 미확인."
+      },
+      "sessions": [
+        {
+          "date": "1989-04-24"
+        }
+      ],
+      "credits": {
+        "host": null,
+        "organizer": null,
+        "producers": [],
+        "sponsors": [],
+        "source": {
+          "label": "김은광, 광주연극사연구, 동신대학교 석사논문, 2008",
+          "url": "https://www.riss.kr/link?id=T11466967",
+          "wiki": null,
+          "page": 140,
+          "type": "thesis",
+          "accessed_on": "2026-12-02"
+        },
+        "transcription_review": "source_reviewed",
+        "credits": [
+          {
+            "id": "thesis-teo-t8-005-thesis-credit-1",
+            "scope": "production",
+            "organization": null,
+            "department": null,
+            "role": "작",
+            "name": "윤대성",
+            "entity_type": "person",
+            "person_id": null
+          },
+          {
+            "id": "thesis-teo-t8-005-thesis-credit-2",
+            "scope": "production",
+            "organization": null,
+            "department": null,
+            "role": "연출",
+            "name": "노영철",
+            "entity_type": "person",
+            "person_id": null
+          }
+        ]
+      }
+    }
+  },
+  {
+    "op": "registerPerformance",
+    "value": {
+      "id": "thesis-teo-t8-006",
+      "title": "마지막 포옹",
+      "source": {
+        "url": "https://www.riss.kr/link?id=T11466967",
+        "type": "thesis",
+        "accessed_on": "2026-12-02"
+      },
+      "works": [
+        {
+          "id": "thesis-t8-work-embrace",
+          "title": "마지막 포옹",
+          "author": "윌리암인지출",
+          "composer": null,
+          "genre": "theatre"
+        }
+      ],
+      "shared": {
+        "genre": "theatre",
+        "ensemble_ids": [
+          "theatre-teo"
+        ],
+        "work_ids": [
+          "thesis-t8-work-embrace"
+        ],
+        "venue": null,
+        "venue_ids": [],
+        "performance_status": "historical_schedule_unverified",
+        "session_count_unknown": true,
+        "documentation_note": "김은광(2008) 인쇄 p.140, T8-006. 사료의 날짜 1989-06-30, 6.30~7월, 윤미숙 기획 실제 회차·출연 미확인."
+      },
+      "sessions": [
+        {
+          "date": "1989-06-30"
+        }
+      ],
+      "credits": {
+        "host": null,
+        "organizer": null,
+        "producers": [],
+        "sponsors": [],
+        "source": {
+          "label": "김은광, 광주연극사연구, 동신대학교 석사논문, 2008",
+          "url": "https://www.riss.kr/link?id=T11466967",
+          "wiki": null,
+          "page": 140,
+          "type": "thesis",
+          "accessed_on": "2026-12-02"
+        },
+        "transcription_review": "source_reviewed",
+        "credits": [
+          {
+            "id": "thesis-teo-t8-006-thesis-credit-1",
+            "scope": "production",
+            "organization": null,
+            "department": null,
+            "role": "작",
+            "name": "윌리암인지출",
+            "entity_type": "person",
+            "person_id": null
+          },
+          {
+            "id": "thesis-teo-t8-006-thesis-credit-2",
+            "scope": "production",
+            "organization": null,
+            "department": null,
+            "role": "연출",
+            "name": "노영철",
+            "entity_type": "person",
+            "person_id": null
+          },
+          {
+            "id": "thesis-teo-t8-006-thesis-credit-3",
+            "scope": "production",
+            "organization": null,
+            "department": null,
+            "role": "기획",
+            "name": "윤미숙",
+            "entity_type": "person",
+            "person_id": null
+          }
+        ]
+      }
+    }
+  },
+  {
+    "op": "registerPerformance",
+    "value": {
+      "id": "thesis-teo-t8-008",
+      "title": "행복은 성적순이 아니잖아요",
+      "source": {
+        "url": "https://www.riss.kr/link?id=T11466967",
+        "type": "thesis",
+        "accessed_on": "2026-12-02"
+      },
+      "works": [
+        {
+          "id": "thesis-t8-work-grades",
+          "title": "행복은 성적순이 아니잖아요",
+          "author": null,
+          "composer": null,
+          "genre": "theatre"
+        }
+      ],
+      "shared": {
+        "genre": "theatre",
+        "ensemble_ids": [
+          "theatre-teo"
+        ],
+        "work_ids": [
+          "thesis-t8-work-grades"
+        ],
+        "venue": null,
+        "venue_ids": [],
+        "performance_status": "historical_schedule_unverified",
+        "session_count_unknown": true,
+        "documentation_note": "김은광(2008) 인쇄 p.140, T8-008. 사료의 날짜 1989-12-16, 12.16~31 실제 회차·출연 미확인."
+      },
+      "sessions": [
+        {
+          "date": "1989-12-16"
+        }
+      ],
+      "credits": {
+        "host": null,
+        "organizer": null,
+        "producers": [],
+        "sponsors": [],
+        "source": {
+          "label": "김은광, 광주연극사연구, 동신대학교 석사논문, 2008",
+          "url": "https://www.riss.kr/link?id=T11466967",
+          "wiki": null,
+          "page": 140,
+          "type": "thesis",
+          "accessed_on": "2026-12-02"
+        },
+        "transcription_review": "source_reviewed",
+        "credits": [
+          {
+            "id": "thesis-teo-t8-008-thesis-credit-1",
+            "scope": "production",
+            "organization": null,
+            "department": null,
+            "role": "연출",
+            "name": "노영철",
+            "entity_type": "person",
+            "person_id": null
+          }
+        ]
+      }
+    }
+  },
+  {
+    "op": "registerPerformance",
+    "value": {
+      "id": "thesis-teo-t8-009",
+      "title": "실비명",
+      "source": {
+        "url": "https://www.riss.kr/link?id=T11466967",
+        "type": "thesis",
+        "accessed_on": "2026-12-02"
+      },
+      "works": [
+        {
+          "id": "thesis-t8-work-silbimyeong",
+          "title": "실비명",
+          "author": "정복근",
+          "composer": null,
+          "genre": "theatre"
+        }
+      ],
+      "shared": {
+        "genre": "theatre",
+        "ensemble_ids": [
+          "theatre-teo",
+          "theatre-drama-studio"
+        ],
+        "work_ids": [
+          "thesis-t8-work-silbimyeong"
+        ],
+        "venue": "광주시민회관",
+        "venue_ids": [
+          "gwangju-civic-hall"
+        ],
+        "performance_status": "historical_schedule_unverified",
+        "session_count_unknown": true,
+        "series_number": "제4회 광주연극제",
+        "documentation_note": "김은광(2008) 인쇄 p.140, T8-009. 사료의 날짜 1990-02-12, 표1 제4회 경연 드라마스튜디오·터 공동 명의로 통합 실제 회차·출연 미확인."
+      },
+      "sessions": [
+        {
+          "date": "1990-02-12"
+        }
+      ],
+      "credits": {
+        "host": null,
+        "organizer": null,
+        "producers": [],
+        "sponsors": [],
+        "source": {
+          "label": "김은광, 광주연극사연구, 동신대학교 석사논문, 2008",
+          "url": "https://www.riss.kr/link?id=T11466967",
+          "wiki": null,
+          "page": 140,
+          "type": "thesis",
+          "accessed_on": "2026-12-02"
+        },
+        "transcription_review": "source_reviewed",
+        "credits": [
+          {
+            "id": "thesis-teo-t8-009-thesis-credit-1",
+            "scope": "production",
+            "organization": null,
+            "department": null,
+            "role": "작",
+            "name": "정복근",
+            "entity_type": "person",
+            "person_id": null
+          },
+          {
+            "id": "thesis-teo-t8-009-thesis-credit-2",
+            "scope": "production",
+            "organization": null,
+            "department": null,
+            "role": "연출",
+            "name": "노영철",
+            "entity_type": "person",
+            "person_id": null
+          }
+        ]
+      }
+    }
+  },
+  {
+    "op": "registerPerformance",
+    "value": {
+      "id": "thesis-teo-t8-010",
+      "title": "토끼와 포수",
+      "source": {
+        "url": "https://www.riss.kr/link?id=T11466967",
+        "type": "thesis",
+        "accessed_on": "2026-12-02"
+      },
+      "works": [
+        {
+          "id": "thesis-t8-work-rabbit",
+          "title": "토끼와 포수",
+          "author": "박상열",
+          "composer": null,
+          "genre": "theatre"
+        }
+      ],
+      "shared": {
+        "genre": "theatre",
+        "ensemble_ids": [
+          "theatre-teo"
+        ],
+        "work_ids": [
+          "thesis-t8-work-rabbit"
+        ],
+        "venue": null,
+        "venue_ids": [],
+        "performance_status": "historical_schedule_unverified",
+        "session_count_unknown": true,
+        "documentation_note": "김은광(2008) 인쇄 p.141, T8-010. 사료의 날짜 1990-04-06, 4.6~8; 작가 표기 다른 동명 작품과 분리 실제 회차·출연 미확인."
+      },
+      "sessions": [
+        {
+          "date": "1990-04-06"
+        }
+      ],
+      "credits": {
+        "host": null,
+        "organizer": null,
+        "producers": [],
+        "sponsors": [],
+        "source": {
+          "label": "김은광, 광주연극사연구, 동신대학교 석사논문, 2008",
+          "url": "https://www.riss.kr/link?id=T11466967",
+          "wiki": null,
+          "page": 141,
+          "type": "thesis",
+          "accessed_on": "2026-12-02"
+        },
+        "transcription_review": "source_reviewed",
+        "credits": [
+          {
+            "id": "thesis-teo-t8-010-thesis-credit-1",
+            "scope": "production",
+            "organization": null,
+            "department": null,
+            "role": "작",
+            "name": "박상열",
+            "entity_type": "person",
+            "person_id": null
+          },
+          {
+            "id": "thesis-teo-t8-010-thesis-credit-2",
+            "scope": "production",
+            "organization": null,
+            "department": null,
+            "role": "연출",
+            "name": "승의열",
+            "entity_type": "person",
+            "person_id": null
+          }
+        ]
+      }
+    }
+  },
+  {
+    "op": "registerPerformance",
+    "value": {
+      "id": "thesis-teo-t8-011",
+      "title": "콜렉터",
+      "source": {
+        "url": "https://www.riss.kr/link?id=T11466967",
+        "type": "thesis",
+        "accessed_on": "2026-12-02"
+      },
+      "shared": {
+        "genre": "theatre",
+        "ensemble_ids": [
+          "theatre-teo"
+        ],
+        "work_ids": [
+          "thesis-simin-work-collector"
+        ],
+        "venue": null,
+        "venue_ids": [],
+        "performance_status": "historical_schedule_unverified",
+        "session_count_unknown": true,
+        "documentation_note": "김은광(2008) 인쇄 p.141, T8-011. 사료의 날짜 1990-06-07, 6.7~15 실제 회차·출연 미확인."
+      },
+      "sessions": [
+        {
+          "date": "1990-06-07"
+        }
+      ],
+      "credits": {
+        "host": null,
+        "organizer": null,
+        "producers": [],
+        "sponsors": [],
+        "source": {
+          "label": "김은광, 광주연극사연구, 동신대학교 석사논문, 2008",
+          "url": "https://www.riss.kr/link?id=T11466967",
+          "wiki": null,
+          "page": 141,
+          "type": "thesis",
+          "accessed_on": "2026-12-02"
+        },
+        "transcription_review": "source_reviewed",
+        "credits": [
+          {
+            "id": "thesis-teo-t8-011-thesis-credit-1",
+            "scope": "production",
+            "organization": null,
+            "department": null,
+            "role": "작",
+            "name": "존파올즈",
+            "entity_type": "person",
+            "person_id": null
+          },
+          {
+            "id": "thesis-teo-t8-011-thesis-credit-2",
+            "scope": "production",
+            "organization": null,
+            "department": null,
+            "role": "연출",
+            "name": "노영철",
+            "entity_type": "person",
+            "person_id": null
+          }
+        ]
+      }
+    }
+  },
+  {
+    "op": "registerPerformance",
+    "value": {
+      "id": "thesis-teo-t8-012",
+      "title": "잠꾸러기 건보 말썽꾸러기 빼로",
+      "source": {
+        "url": "https://www.riss.kr/link?id=T11466967",
+        "type": "thesis",
+        "accessed_on": "2026-12-02"
+      },
+      "works": [
+        {
+          "id": "thesis-t8-work-geonbo",
+          "title": "잠꾸러기 건보 말썽꾸러기 빼로",
+          "author": null,
+          "composer": null,
+          "genre": "theatre"
+        }
+      ],
+      "shared": {
+        "genre": "theatre",
+        "ensemble_ids": [
+          "theatre-teo"
+        ],
+        "work_ids": [
+          "thesis-t8-work-geonbo"
+        ],
+        "venue": null,
+        "venue_ids": [],
+        "performance_status": "historical_schedule_unverified",
+        "session_count_unknown": true,
+        "documentation_note": "김은광(2008) 인쇄 p.141, T8-012. 사료의 날짜 1990-07-01, 7.1~31, 표의 제목 병기 보존 실제 회차·출연 미확인."
+      },
+      "sessions": [
+        {
+          "date": "1990-07-01"
+        }
+      ],
+      "credits": {
+        "host": null,
+        "organizer": null,
+        "producers": [],
+        "sponsors": [],
+        "source": {
+          "label": "김은광, 광주연극사연구, 동신대학교 석사논문, 2008",
+          "url": "https://www.riss.kr/link?id=T11466967",
+          "wiki": null,
+          "page": 141,
+          "type": "thesis",
+          "accessed_on": "2026-12-02"
+        },
+        "transcription_review": "source_reviewed",
+        "credits": [
+          {
+            "id": "thesis-teo-t8-012-thesis-credit-1",
+            "scope": "production",
+            "organization": null,
+            "department": null,
+            "role": "연출",
+            "name": "노영철",
+            "entity_type": "person",
+            "person_id": null
+          }
+        ]
+      }
+    }
+  },
+  {
+    "op": "registerPerformance",
+    "value": {
+      "id": "thesis-teo-t8-013",
+      "title": "홍당무",
+      "source": {
+        "url": "https://www.riss.kr/link?id=T11466967",
+        "type": "thesis",
+        "accessed_on": "2026-12-02"
+      },
+      "works": [
+        {
+          "id": "thesis-t8-work-carrot",
+          "title": "홍당무",
+          "author": null,
+          "composer": null,
+          "genre": "theatre"
+        }
+      ],
+      "shared": {
+        "genre": "theatre",
+        "ensemble_ids": [
+          "theatre-teo"
+        ],
+        "work_ids": [
+          "thesis-t8-work-carrot"
+        ],
+        "venue": null,
+        "venue_ids": [],
+        "performance_status": "historical_schedule_unverified",
+        "session_count_unknown": true,
+        "documentation_note": "김은광(2008) 인쇄 p.141, T8-013. 사료의 날짜 1990-09-01, 9.1~15 실제 회차·출연 미확인."
+      },
+      "sessions": [
+        {
+          "date": "1990-09-01"
+        }
+      ],
+      "credits": {
+        "host": null,
+        "organizer": null,
+        "producers": [],
+        "sponsors": [],
+        "source": {
+          "label": "김은광, 광주연극사연구, 동신대학교 석사논문, 2008",
+          "url": "https://www.riss.kr/link?id=T11466967",
+          "wiki": null,
+          "page": 141,
+          "type": "thesis",
+          "accessed_on": "2026-12-02"
+        },
+        "transcription_review": "source_reviewed",
+        "credits": [
+          {
+            "id": "thesis-teo-t8-013-thesis-credit-1",
+            "scope": "production",
+            "organization": null,
+            "department": null,
+            "role": "연출",
+            "name": "윤미숙",
+            "entity_type": "person",
+            "person_id": null
+          }
+        ]
+      }
+    }
+  },
+  {
+    "op": "registerPerformance",
+    "value": {
+      "id": "thesis-teo-t8-016",
+      "title": "돼지와 오토바이",
+      "source": {
+        "url": "https://www.riss.kr/link?id=T11466967",
+        "type": "thesis",
+        "accessed_on": "2026-12-02"
+      },
+      "works": [
+        {
+          "id": "thesis-t8-work-motorbike",
+          "title": "돼지와 오토바이",
+          "author": "이만희",
+          "composer": null,
+          "genre": "theatre"
+        }
+      ],
+      "shared": {
+        "genre": "theatre",
+        "ensemble_ids": [
+          "theatre-teo"
+        ],
+        "work_ids": [
+          "thesis-t8-work-motorbike"
+        ],
+        "venue": null,
+        "venue_ids": [],
+        "performance_status": "historical_schedule_unverified",
+        "session_count_unknown": true,
+        "documentation_note": "김은광(2008) 인쇄 p.141, T8-016. 사료의 날짜 1994-04-02, 4.2,3,9~17 일정 표기. 실제 회차 수 미확인 실제 회차·출연 미확인."
+      },
+      "sessions": [
+        {
+          "date": "1994-04-02"
+        }
+      ],
+      "credits": {
+        "host": null,
+        "organizer": null,
+        "producers": [],
+        "sponsors": [],
+        "source": {
+          "label": "김은광, 광주연극사연구, 동신대학교 석사논문, 2008",
+          "url": "https://www.riss.kr/link?id=T11466967",
+          "wiki": null,
+          "page": 141,
+          "type": "thesis",
+          "accessed_on": "2026-12-02"
+        },
+        "transcription_review": "source_reviewed",
+        "credits": [
+          {
+            "id": "thesis-teo-t8-016-thesis-credit-1",
+            "scope": "production",
+            "organization": null,
+            "department": null,
+            "role": "작",
+            "name": "이만희",
+            "entity_type": "person",
+            "person_id": null
+          },
+          {
+            "id": "thesis-teo-t8-016-thesis-credit-2",
+            "scope": "production",
+            "organization": null,
+            "department": null,
+            "role": "연출",
+            "name": "정순기",
+            "entity_type": "person",
+            "person_id": null
+          }
+        ]
+      }
+    }
+  },
+  {
+    "op": "registerPerformance",
+    "value": {
+      "id": "thesis-teo-t8-017",
+      "title": "행복은 성적순이 아니잖아요",
+      "source": {
+        "url": "https://www.riss.kr/link?id=T11466967",
+        "type": "thesis",
+        "accessed_on": "2026-12-02"
+      },
+      "shared": {
+        "genre": "theatre",
+        "ensemble_ids": [
+          "theatre-teo"
+        ],
+        "work_ids": [
+          "thesis-t8-work-grades"
+        ],
+        "venue": null,
+        "venue_ids": [],
+        "performance_status": "historical_schedule_unverified",
+        "session_count_unknown": true,
+        "documentation_note": "김은광(2008) 인쇄 p.141, T8-017. 사료의 날짜 1994-12-05, 12.5~31 실제 회차·출연 미확인."
+      },
+      "sessions": [
+        {
+          "date": "1994-12-05"
+        }
+      ],
+      "credits": {
+        "host": null,
+        "organizer": null,
+        "producers": [],
+        "sponsors": [],
+        "source": {
+          "label": "김은광, 광주연극사연구, 동신대학교 석사논문, 2008",
+          "url": "https://www.riss.kr/link?id=T11466967",
+          "wiki": null,
+          "page": 141,
+          "type": "thesis",
+          "accessed_on": "2026-12-02"
+        },
+        "transcription_review": "source_reviewed",
+        "credits": [
+          {
+            "id": "thesis-teo-t8-017-thesis-credit-1",
+            "scope": "production",
+            "organization": null,
+            "department": null,
+            "role": "작",
+            "name": "임정진",
+            "entity_type": "person",
+            "person_id": null
+          },
+          {
+            "id": "thesis-teo-t8-017-thesis-credit-2",
+            "scope": "production",
+            "organization": null,
+            "department": null,
+            "role": "연출",
+            "name": "정순기",
+            "entity_type": "person",
+            "person_id": null
+          }
+        ]
+      }
+    }
+  },
+  {
+    "op": "registerPerformance",
+    "value": {
+      "id": "thesis-teo-t8-018",
+      "title": "배틀강",
+      "source": {
+        "url": "https://www.riss.kr/link?id=T11466967",
+        "type": "thesis",
+        "accessed_on": "2026-12-02"
+      },
+      "shared": {
+        "genre": "theatre",
+        "ensemble_ids": [
+          "theatre-teo",
+          "theatre-puri-gwangju",
+          "theatre-drama-studio"
+        ],
+        "work_ids": [
+          "theatre-loom-river"
+        ],
+        "venue": "광주문화예술회관",
+        "venue_ids": [
+          "gwangju-arts-center"
+        ],
+        "performance_status": "historical_schedule_unverified",
+        "session_count_unknown": true,
+        "series_number": "제10회 광주연극제",
+        "documentation_note": "김은광(2008) 인쇄 p.141, T8-018. 사료의 날짜 1996-02-24, 표1 제10회 경연 최우수상·연출상, 드라마스튜디오 공동 명의 포함 실제 회차·출연 미확인."
+      },
+      "sessions": [
+        {
+          "date": "1996-02-24"
+        }
+      ],
+      "credits": {
+        "host": null,
+        "organizer": null,
+        "producers": [],
+        "sponsors": [],
+        "source": {
+          "label": "김은광, 광주연극사연구, 동신대학교 석사논문, 2008",
+          "url": "https://www.riss.kr/link?id=T11466967",
+          "wiki": null,
+          "page": 141,
+          "type": "thesis",
+          "accessed_on": "2026-12-02"
+        },
+        "transcription_review": "source_reviewed",
+        "credits": [
+          {
+            "id": "thesis-teo-t8-018-thesis-credit-1",
+            "scope": "production",
+            "organization": null,
+            "department": null,
+            "role": "작",
+            "name": "김용선",
+            "entity_type": "person",
+            "person_id": null
+          },
+          {
+            "id": "thesis-teo-t8-018-thesis-credit-2",
+            "scope": "production",
+            "organization": null,
+            "department": null,
+            "role": "연출",
+            "name": "김용선",
+            "entity_type": "person",
+            "person_id": null
+          }
+        ]
+      }
+    }
+  },
+  {
+    "op": "registerPerformance",
+    "value": {
+      "id": "thesis-teo-t8-022",
+      "title": "남자충동",
+      "source": {
+        "url": "https://www.riss.kr/link?id=T11466967",
+        "type": "thesis",
+        "accessed_on": "2026-12-02"
+      },
+      "works": [
+        {
+          "id": "thesis-t8-work-male",
+          "title": "남자충동",
+          "author": "조광화",
+          "composer": null,
+          "genre": "theatre"
+        }
+      ],
+      "shared": {
+        "genre": "theatre",
+        "ensemble_ids": [
+          "theatre-teo"
+        ],
+        "work_ids": [
+          "thesis-t8-work-male"
+        ],
+        "venue": null,
+        "venue_ids": [],
+        "performance_status": "historical_schedule_unverified",
+        "session_count_unknown": true,
+        "documentation_note": "김은광(2008) 인쇄 p.141, T8-022. 사료의 날짜 1998-12-12, 12.12~13 실제 회차·출연 미확인."
+      },
+      "sessions": [
+        {
+          "date": "1998-12-12"
+        }
+      ],
+      "credits": {
+        "host": null,
+        "organizer": null,
+        "producers": [],
+        "sponsors": [],
+        "source": {
+          "label": "김은광, 광주연극사연구, 동신대학교 석사논문, 2008",
+          "url": "https://www.riss.kr/link?id=T11466967",
+          "wiki": null,
+          "page": 141,
+          "type": "thesis",
+          "accessed_on": "2026-12-02"
+        },
+        "transcription_review": "source_reviewed",
+        "credits": [
+          {
+            "id": "thesis-teo-t8-022-thesis-credit-1",
+            "scope": "production",
+            "organization": null,
+            "department": null,
+            "role": "작",
+            "name": "조광화",
+            "entity_type": "person",
+            "person_id": null
+          },
+          {
+            "id": "thesis-teo-t8-022-thesis-credit-2",
+            "scope": "production",
+            "organization": null,
+            "department": null,
+            "role": "연출",
+            "name": "이행원",
+            "entity_type": "person",
+            "person_id": null
+          }
+        ]
+      }
+    }
+  },
+  {
+    "op": "registerPerformance",
+    "value": {
+      "id": "thesis-teo-t8-023",
+      "title": "뮤직 타임머신쇼",
+      "source": {
+        "url": "https://www.riss.kr/link?id=T11466967",
+        "type": "thesis",
+        "accessed_on": "2026-12-02"
+      },
+      "works": [
+        {
+          "id": "thesis-t8-work-time-machine",
+          "title": "뮤직 타임머신쇼",
+          "author": null,
+          "composer": null,
+          "genre": "musical"
+        }
+      ],
+      "shared": {
+        "genre": "musical",
+        "ensemble_ids": [
+          "theatre-teo"
+        ],
+        "work_ids": [
+          "thesis-t8-work-time-machine"
+        ],
+        "venue": null,
+        "venue_ids": [],
+        "performance_status": "historical_schedule_unverified",
+        "session_count_unknown": true,
+        "documentation_note": "김은광(2008) 인쇄 p.142, T8-023. 사료의 날짜 2000, 극단 터 각색 실제 회차·출연 미확인."
+      },
+      "sessions": [
+        {
+          "date": "2000"
+        }
+      ],
+      "credits": {
+        "host": null,
+        "organizer": null,
+        "producers": [],
+        "sponsors": [],
+        "source": {
+          "label": "김은광, 광주연극사연구, 동신대학교 석사논문, 2008",
+          "url": "https://www.riss.kr/link?id=T11466967",
+          "wiki": null,
+          "page": 142,
+          "type": "thesis",
+          "accessed_on": "2026-12-02"
+        },
+        "transcription_review": "source_reviewed",
+        "credits": [
+          {
+            "id": "thesis-teo-t8-023-thesis-credit-1",
+            "scope": "production",
+            "organization": null,
+            "department": null,
+            "role": "연출",
+            "name": "정순기",
+            "entity_type": "person",
+            "person_id": null
+          }
+        ]
+      }
+    }
+  },
+  {
+    "op": "registerPerformance",
+    "value": {
+      "id": "thesis-teo-t8-024",
+      "title": "갈라 코서트",
+      "source": {
+        "url": "https://www.riss.kr/link?id=T11466967",
+        "type": "thesis",
+        "accessed_on": "2026-12-02"
+      },
+      "works": [
+        {
+          "id": "thesis-t8-work-gala",
+          "title": "갈라 코서트",
+          "author": null,
+          "composer": null,
+          "genre": "musical"
+        }
+      ],
+      "shared": {
+        "genre": "musical",
+        "ensemble_ids": [
+          "theatre-teo"
+        ],
+        "work_ids": [
+          "thesis-t8-work-gala"
+        ],
+        "venue": null,
+        "venue_ids": [],
+        "performance_status": "historical_schedule_unverified",
+        "session_count_unknown": true,
+        "documentation_note": "김은광(2008) 인쇄 p.142, T8-024. 사료의 날짜 2001, 극단 터 각색 실제 회차·출연 미확인."
+      },
+      "sessions": [
+        {
+          "date": "2001"
+        }
+      ],
+      "credits": {
+        "host": null,
+        "organizer": null,
+        "producers": [],
+        "sponsors": [],
+        "source": {
+          "label": "김은광, 광주연극사연구, 동신대학교 석사논문, 2008",
+          "url": "https://www.riss.kr/link?id=T11466967",
+          "wiki": null,
+          "page": 142,
+          "type": "thesis",
+          "accessed_on": "2026-12-02"
+        },
+        "transcription_review": "source_reviewed",
+        "credits": [
+          {
+            "id": "thesis-teo-t8-024-thesis-credit-1",
+            "scope": "production",
+            "organization": null,
+            "department": null,
+            "role": "연출",
+            "name": "정순기",
+            "entity_type": "person",
+            "person_id": null
+          }
+        ]
+      }
+    }
+  },
+  {
+    "op": "registerPerformance",
+    "value": {
+      "id": "thesis-teo-t8-025",
+      "title": "보보 캐릭터쇼",
+      "source": {
+        "url": "https://www.riss.kr/link?id=T11466967",
+        "type": "thesis",
+        "accessed_on": "2026-12-02"
+      },
+      "works": [
+        {
+          "id": "thesis-t8-work-bobo",
+          "title": "보보 캐릭터쇼",
+          "author": null,
+          "composer": null,
+          "genre": "musical"
+        }
+      ],
+      "shared": {
+        "genre": "musical",
+        "ensemble_ids": [
+          "theatre-teo"
+        ],
+        "work_ids": [
+          "thesis-t8-work-bobo"
+        ],
+        "venue": null,
+        "venue_ids": [],
+        "performance_status": "historical_schedule_unverified",
+        "session_count_unknown": true,
+        "documentation_note": "김은광(2008) 인쇄 p.142, T8-025. 사료의 날짜 2002, 극단 터 각색 실제 회차·출연 미확인."
+      },
+      "sessions": [
+        {
+          "date": "2002"
+        }
+      ],
+      "credits": {
+        "host": null,
+        "organizer": null,
+        "producers": [],
+        "sponsors": [],
+        "source": {
+          "label": "김은광, 광주연극사연구, 동신대학교 석사논문, 2008",
+          "url": "https://www.riss.kr/link?id=T11466967",
+          "wiki": null,
+          "page": 142,
+          "type": "thesis",
+          "accessed_on": "2026-12-02"
+        },
+        "transcription_review": "source_reviewed",
+        "credits": [
+          {
+            "id": "thesis-teo-t8-025-thesis-credit-1",
+            "scope": "production",
+            "organization": null,
+            "department": null,
+            "role": "연출",
+            "name": "정순기",
+            "entity_type": "person",
+            "person_id": null
+          }
+        ]
+      }
+    }
+  },
+  {
+    "op": "registerPerformance",
+    "value": {
+      "id": "thesis-teo-t8-026",
+      "title": "꽃마차는 달려간다",
+      "source": {
+        "url": "https://www.riss.kr/link?id=T11466967",
+        "type": "thesis",
+        "accessed_on": "2026-12-02"
+      },
+      "shared": {
+        "genre": "theatre",
+        "ensemble_ids": [
+          "theatre-teo"
+        ],
+        "work_ids": [
+          "2002-gjfest-csv-flower-cart-work"
+        ],
+        "venue": null,
+        "venue_ids": [],
+        "performance_status": "historical_schedule_unverified",
+        "session_count_unknown": true,
+        "documentation_note": "김은광(2008) 인쇄 p.142, T8-026. 사료의 날짜 2002-06-09, 6.9~12, 기존 3월 경연과 다른 일정 실제 회차·출연 미확인."
+      },
+      "sessions": [
+        {
+          "date": "2002-06-09"
+        }
+      ],
+      "credits": {
+        "host": null,
+        "organizer": null,
+        "producers": [],
+        "sponsors": [],
+        "source": {
+          "label": "김은광, 광주연극사연구, 동신대학교 석사논문, 2008",
+          "url": "https://www.riss.kr/link?id=T11466967",
+          "wiki": null,
+          "page": 142,
+          "type": "thesis",
+          "accessed_on": "2026-12-02"
+        },
+        "transcription_review": "source_reviewed",
+        "credits": [
+          {
+            "id": "thesis-teo-t8-026-thesis-credit-1",
+            "scope": "production",
+            "organization": null,
+            "department": null,
+            "role": "작",
+            "name": "김태수",
+            "entity_type": "person",
+            "person_id": null
+          },
+          {
+            "id": "thesis-teo-t8-026-thesis-credit-2",
+            "scope": "production",
+            "organization": null,
+            "department": null,
+            "role": "연출",
+            "name": "정순기",
+            "entity_type": "person",
+            "person_id": null
+          }
+        ]
+      }
+    }
+  },
+  {
+    "op": "registerPerformance",
+    "value": {
+      "id": "thesis-teo-t8-028",
+      "title": "갈라쇼 (켓츠아이쇼)",
+      "source": {
+        "url": "https://www.riss.kr/link?id=T11466967",
+        "type": "thesis",
+        "accessed_on": "2026-12-02"
+      },
+      "works": [
+        {
+          "id": "thesis-t8-work-cats",
+          "title": "갈라쇼 (켓츠아이쇼)",
+          "author": null,
+          "composer": null,
+          "genre": "musical"
+        }
+      ],
+      "shared": {
+        "genre": "musical",
+        "ensemble_ids": [
+          "theatre-teo"
+        ],
+        "work_ids": [
+          "thesis-t8-work-cats"
+        ],
+        "venue": null,
+        "venue_ids": [],
+        "performance_status": "historical_schedule_unverified",
+        "session_count_unknown": true,
+        "documentation_note": "김은광(2008) 인쇄 p.142, T8-028. 사료의 날짜 2003, 뮤지컬 실제 회차·출연 미확인."
+      },
+      "sessions": [
+        {
+          "date": "2003"
+        }
+      ]
+    }
+  },
+  {
+    "op": "registerPerformance",
+    "value": {
+      "id": "thesis-teo-t8-029",
+      "title": "지하철에서 생긴일",
+      "source": {
+        "url": "https://www.riss.kr/link?id=T11466967",
+        "type": "thesis",
+        "accessed_on": "2026-12-02"
+      },
+      "works": [
+        {
+          "id": "thesis-t8-work-subway",
+          "title": "지하철에서 생긴일",
+          "author": "선욱현",
+          "composer": null,
+          "genre": "musical"
+        }
+      ],
+      "shared": {
+        "genre": "musical",
+        "ensemble_ids": [
+          "theatre-teo"
+        ],
+        "work_ids": [
+          "thesis-t8-work-subway"
+        ],
+        "venue": null,
+        "venue_ids": [],
+        "performance_status": "historical_schedule_unverified",
+        "session_count_unknown": true,
+        "documentation_note": "김은광(2008) 인쇄 p.142, T8-029. 사료의 날짜 2004-12-10, 12.10~12 실제 회차·출연 미확인."
+      },
+      "sessions": [
+        {
+          "date": "2004-12-10"
+        }
+      ],
+      "credits": {
+        "host": null,
+        "organizer": null,
+        "producers": [],
+        "sponsors": [],
+        "source": {
+          "label": "김은광, 광주연극사연구, 동신대학교 석사논문, 2008",
+          "url": "https://www.riss.kr/link?id=T11466967",
+          "wiki": null,
+          "page": 142,
+          "type": "thesis",
+          "accessed_on": "2026-12-02"
+        },
+        "transcription_review": "source_reviewed",
+        "credits": [
+          {
+            "id": "thesis-teo-t8-029-thesis-credit-1",
+            "scope": "production",
+            "organization": null,
+            "department": null,
+            "role": "작",
+            "name": "선욱현",
+            "entity_type": "person",
+            "person_id": null
+          },
+          {
+            "id": "thesis-teo-t8-029-thesis-credit-2",
+            "scope": "production",
+            "organization": null,
+            "department": null,
+            "role": "연출",
+            "name": "차영호",
+            "entity_type": "person",
+            "person_id": null
+          }
+        ]
+      }
+    }
+  },
+  {
+    "op": "registerPerformance",
+    "value": {
+      "id": "thesis-teo-t8-030",
+      "title": "미녀와야수",
+      "source": {
+        "url": "https://www.riss.kr/link?id=T11466967",
+        "type": "thesis",
+        "accessed_on": "2026-12-02"
+      },
+      "works": [
+        {
+          "id": "thesis-t8-work-beauty",
+          "title": "미녀와야수",
+          "author": null,
+          "composer": null,
+          "genre": "musical"
+        }
+      ],
+      "shared": {
+        "genre": "musical",
+        "ensemble_ids": [
+          "theatre-teo"
+        ],
+        "work_ids": [
+          "thesis-t8-work-beauty"
+        ],
+        "venue": null,
+        "venue_ids": [],
+        "performance_status": "historical_schedule_unverified",
+        "session_count_unknown": true,
+        "documentation_note": "김은광(2008) 인쇄 p.142, T8-030. 사료의 날짜 2005, 극단 터 각색 실제 회차·출연 미확인."
+      },
+      "sessions": [
+        {
+          "date": "2005"
+        }
+      ],
+      "credits": {
+        "host": null,
+        "organizer": null,
+        "producers": [],
+        "sponsors": [],
+        "source": {
+          "label": "김은광, 광주연극사연구, 동신대학교 석사논문, 2008",
+          "url": "https://www.riss.kr/link?id=T11466967",
+          "wiki": null,
+          "page": 142,
+          "type": "thesis",
+          "accessed_on": "2026-12-02"
+        },
+        "transcription_review": "source_reviewed",
+        "credits": [
+          {
+            "id": "thesis-teo-t8-030-thesis-credit-1",
+            "scope": "production",
+            "organization": null,
+            "department": null,
+            "role": "연출",
+            "name": "정순기",
+            "entity_type": "person",
+            "person_id": null
+          }
+        ]
+      }
+    }
+  },
+  {
+    "op": "registerPerformance",
+    "value": {
+      "id": "thesis-teo-t8-031",
+      "title": "지하철 세상",
+      "source": {
+        "url": "https://www.riss.kr/link?id=T11466967",
+        "type": "thesis",
+        "accessed_on": "2026-12-02"
+      },
+      "works": [
+        {
+          "id": "thesis-t8-work-subway-world",
+          "title": "지하철 세상",
+          "author": "선욱현",
+          "composer": null,
+          "genre": "musical"
+        }
+      ],
+      "shared": {
+        "genre": "musical",
+        "ensemble_ids": [
+          "theatre-teo"
+        ],
+        "work_ids": [
+          "thesis-t8-work-subway-world"
+        ],
+        "venue": null,
+        "venue_ids": [],
+        "performance_status": "historical_schedule_unverified",
+        "session_count_unknown": true,
+        "documentation_note": "김은광(2008) 인쇄 p.142, T8-031. 사료의 날짜 2007-09-27, 원문 종료일 9.31은 달력상 불가능하여 시작일만 기록 실제 회차·출연 미확인."
+      },
+      "sessions": [
+        {
+          "date": "2007-09-27"
+        }
+      ],
+      "credits": {
+        "host": null,
+        "organizer": null,
+        "producers": [],
+        "sponsors": [],
+        "source": {
+          "label": "김은광, 광주연극사연구, 동신대학교 석사논문, 2008",
+          "url": "https://www.riss.kr/link?id=T11466967",
+          "wiki": null,
+          "page": 142,
+          "type": "thesis",
+          "accessed_on": "2026-12-02"
+        },
+        "transcription_review": "source_reviewed",
+        "credits": [
+          {
+            "id": "thesis-teo-t8-031-thesis-credit-1",
+            "scope": "production",
+            "organization": null,
+            "department": null,
+            "role": "작",
+            "name": "선욱현",
+            "entity_type": "person",
+            "person_id": null
+          },
+          {
+            "id": "thesis-teo-t8-031-thesis-credit-2",
+            "scope": "production",
+            "organization": null,
+            "department": null,
+            "role": "연출",
+            "name": "정순기",
+            "entity_type": "person",
+            "person_id": null
+          }
+        ]
+      }
+    }
+  },
+  {
+    "op": "appendNote",
+    "target": "concert",
+    "id": "1996-national-loom-river-1",
+    "text": "김은광(2008) 인쇄 p.141: 표8 T8-019 1996년 전국연극제 배틀강, 터·풀이 합동. 기존 전국 본선 일정에 통합.",
+    "source": {
+      "url": "https://www.riss.kr/link?id=T11466967",
+      "type": "thesis",
+      "accessed_on": "2026-12-02"
+    }
+  },
+  {
+    "op": "updateConcert",
+    "id": "1996-national-loom-river-1",
+    "expect": {
+      "ensemble_ids": [
+        "theatre-puri-gwangju"
+      ]
+    },
+    "changes": {
+      "ensemble_ids": [
+        "theatre-puri-gwangju",
+        "theatre-teo"
+      ]
+    }
+  },
+  {
+    "op": "updateConcert",
+    "id": "1996-national-loom-river-2-1",
+    "expect": {
+      "ensemble_ids": [
+        "theatre-puri-gwangju"
+      ]
+    },
+    "changes": {
+      "ensemble_ids": [
+        "theatre-puri-gwangju",
+        "theatre-teo"
+      ]
+    }
+  },
+  {
+    "op": "appendNote",
+    "target": "concert",
+    "id": "venue-theatre-1072-1",
+    "text": "김은광(2008) 인쇄 p.141: T8-020 1997 달라진 저승 청춘·터 합동, 김광린/이행원 표기. 표1 및 기존 일정과 종합.",
+    "source": {
+      "url": "https://www.riss.kr/link?id=T11466967",
+      "type": "thesis",
+      "accessed_on": "2026-12-02"
+    }
+  },
+  {
+    "op": "updateConcert",
+    "id": "venue-theatre-1072-1",
+    "expect": {
+      "ensemble_ids": [
+        "theatre-cheongchun"
+      ]
+    },
+    "changes": {
+      "ensemble_ids": [
+        "theatre-cheongchun",
+        "theatre-teo"
+      ]
+    }
+  },
+  {
+    "op": "appendNote",
+    "target": "concert",
+    "id": "1998-gjfest-csv-drifting-1",
+    "text": "김은광(2008) 인쇄 p.141: T8-021 1998.7.1~6 제12회 연극제 표류하는 너를 위하여, 정복근/정순기. 기존 7.6 일정과 같은 경연.",
+    "source": {
+      "url": "https://www.riss.kr/link?id=T11466967",
+      "type": "thesis",
+      "accessed_on": "2026-12-02"
+    }
+  },
+  {
+    "op": "updateConcert",
+    "id": "1998-gjfest-csv-drifting-1",
+    "expect": {
+      "ensemble_ids": []
+    },
+    "changes": {
+      "ensemble_ids": [
+        "theatre-teo"
+      ]
+    }
+  },
+  {
+    "op": "appendNote",
+    "target": "concert",
+    "id": "2003-gjfest-csv-rubber-shoes-1",
+    "text": "김은광(2008) 인쇄 p.142: T8-027 검정고무신 2003.3.27 시작, 위기훈/차영호, 터 공연보. 표1 및 기존 CSV와 일치. 종료일 3-3 표기는 불명확.",
+    "source": {
+      "url": "https://www.riss.kr/link?id=T11466967",
+      "type": "thesis",
+      "accessed_on": "2026-12-02"
+    }
+  }
+]
