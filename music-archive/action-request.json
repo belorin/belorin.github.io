@@ -1,0 +1,1419 @@
+[
+  {
+    "op": "addEnsemble",
+    "value": {
+      "id": "theatre-seonghwa-college-historic",
+      "name": "성화대학극단",
+      "type": "theatre",
+      "note": "논문 p.78 2002년 소극장축제 참가."
+    }
+  },
+  {
+    "op": "addEnsemble",
+    "value": {
+      "id": "theatre-songwon-apple-historic",
+      "name": "송원대 사과극단",
+      "type": "theatre",
+      "note": "논문 p.81 2004년 소극장축제 참가."
+    }
+  },
+  {
+    "op": "addEnsemble",
+    "value": {
+      "id": "theatre-dongshin-film-historic",
+      "name": "동신대 연극영화과",
+      "type": "theatre",
+      "note": "논문 p.81 2004년 참가 표기. 현재 학과와 동일성 미확인."
+    }
+  },
+  {
+    "op": "addEnsemble",
+    "value": {
+      "id": "theatre-eve-project-historic",
+      "name": "극단 E.V.E",
+      "type": "theatre",
+      "note": "논문 p.81 프로젝트 그룹."
+    }
+  },
+  {
+    "op": "addEnsemble",
+    "value": {
+      "id": "theatre-coexist-daegu-historic",
+      "name": "연극모임 공존",
+      "type": "theatre",
+      "note": "대구 장애우권익문제연구소 모임. 1996년 엄마의 노래 초연 주체."
+    }
+  },
+  {
+    "op": "addEnsemble",
+    "value": {
+      "id": "gwangju-stage-arts-festival-organizer",
+      "name": "광주국제무대예술축제 진흥회",
+      "type": "theatre",
+      "note": "2003년 축제 주관 사단법인; 2004 조직위원회와 법적 동일성 미확인."
+    }
+  },
+  {
+    "op": "addEnsembleEvent",
+    "ensemble_id": "gwangju-stage-arts-festival-organizer",
+    "field": "leadership",
+    "value": {
+      "name": "강봉규",
+      "role": "이사장",
+      "as_of": "2003-10",
+      "status": "reported",
+      "evidence": [
+        {
+          "source_id": "src-000388",
+          "accessed_on": "2026-12-02",
+          "note": "인쇄 p.78. 2003 광주공연예술축제 주관 사단법인."
+        }
+      ]
+    }
+  },
+  {
+    "op": "addEnsembleEvent",
+    "ensemble_id": "theatre-association-gwangju",
+    "field": "leadership",
+    "value": {
+      "name": "차영호",
+      "role": "회장",
+      "as_of": "2004-09",
+      "status": "reported",
+      "evidence": [
+        {
+          "source_id": "src-000388",
+          "accessed_on": "2026-12-02",
+          "note": "인쇄 p.80. 2004 광주공연예술축제 공동 주최."
+        }
+      ]
+    }
+  },
+  {
+    "op": "registerPerformance",
+    "value": {
+      "id": "thesis-body-seonghwa-nolbu-2002",
+      "title": "놀부전",
+      "source": {
+        "url": "https://www.riss.kr/link?id=T11466967",
+        "type": "thesis",
+        "accessed_on": "2026-12-02"
+      },
+      "works": [
+        {
+          "id": "thesis-body-work-seonghwa-nolbu",
+          "title": "놀부전",
+          "author": null,
+          "composer": null,
+          "genre": "theatre"
+        }
+      ],
+      "shared": {
+        "genre": "theatre",
+        "ensemble_ids": [
+          "theatre-seonghwa-college-historic"
+        ],
+        "work_ids": [
+          "thesis-body-work-seonghwa-nolbu"
+        ],
+        "venue": null,
+        "venue_ids": [],
+        "performance_status": "historical_schedule_unverified",
+        "session_count_unknown": true,
+        "series_number": "제5회 광주소극장연극축제",
+        "documentation_note": "김은광(2008) 인쇄 p.78. 제5회 소극장축제 8.28~10.13 참가, 개별일자 미상; 박규상 지도교수."
+      },
+      "sessions": [
+        {
+          "date": "2002"
+        }
+      ]
+    }
+  },
+  {
+    "op": "addProductionCredits",
+    "value": {
+      "id": "thesis-body-seonghwa-nolbu-2002",
+      "title": "놀부전",
+      "host": null,
+      "organizer": null,
+      "producers": [],
+      "sponsors": [],
+      "source": {
+        "label": "김은광, 광주연극사연구, 동신대학교 석사논문, 2008",
+        "url": "https://www.riss.kr/link?id=T11466967",
+        "wiki": null,
+        "page": 78,
+        "type": "thesis",
+        "accessed_on": "2026-12-02",
+        "note": "제5회 소극장축제 8.28~10.13 참가, 개별일자 미상; 박규상 지도교수."
+      },
+      "transcription_review": "source_reviewed",
+      "credits": [
+        {
+          "id": "thesis-body-seonghwa-nolbu-2002-body78-credit-1",
+          "scope": "production",
+          "organization": null,
+          "department": null,
+          "role": "지도교수",
+          "name": "박규상",
+          "entity_type": "person",
+          "person_id": null
+        }
+      ]
+    }
+  },
+  {
+    "op": "registerPerformance",
+    "value": {
+      "id": "thesis-body-drama-gasigogi-2003",
+      "title": "가시고기",
+      "source": {
+        "url": "https://www.riss.kr/link?id=T11466967",
+        "type": "thesis",
+        "accessed_on": "2026-12-02"
+      },
+      "works": [
+        {
+          "id": "thesis-body-work-gasigogi",
+          "title": "가시고기",
+          "author": null,
+          "composer": null,
+          "genre": "theatre"
+        }
+      ],
+      "shared": {
+        "genre": "theatre",
+        "ensemble_ids": [
+          "theatre-drama-studio"
+        ],
+        "work_ids": [
+          "thesis-body-work-gasigogi"
+        ],
+        "venue": null,
+        "venue_ids": [],
+        "performance_status": "historical_schedule_unverified",
+        "session_count_unknown": true,
+        "series_number": "제6회 광주소극장연극축제",
+        "documentation_note": "김은광(2008) 인쇄 p.79. 제6회 소극장축제 2003.11.28~12.28 참가. 개별 공연일자 미상."
+      },
+      "sessions": [
+        {
+          "date": "2003"
+        }
+      ]
+    }
+  },
+  {
+    "op": "registerPerformance",
+    "value": {
+      "id": "thesis-body-songwon-good-doctor-2004",
+      "title": "굿닥터",
+      "source": {
+        "url": "https://www.riss.kr/link?id=T11466967",
+        "type": "thesis",
+        "accessed_on": "2026-12-02"
+      },
+      "works": [],
+      "shared": {
+        "genre": "theatre",
+        "ensemble_ids": [
+          "theatre-songwon-apple-historic"
+        ],
+        "work_ids": [
+          "thesis-pureun-work-doctor"
+        ],
+        "venue": null,
+        "venue_ids": [],
+        "performance_status": "historical_schedule_unverified",
+        "session_count_unknown": true,
+        "series_number": "제7회 광주소극장연극축제",
+        "documentation_note": "김은광(2008) 인쇄 p.81. 제7회 소극장축제 참가, 본문 축제 기간과 개별 연표 날짜 차이가 있어 연도만."
+      },
+      "sessions": [
+        {
+          "date": "2004"
+        }
+      ]
+    }
+  },
+  {
+    "op": "registerPerformance",
+    "value": {
+      "id": "thesis-body-dongshin-flower-2004",
+      "title": "꽃며느리",
+      "source": {
+        "url": "https://www.riss.kr/link?id=T11466967",
+        "type": "thesis",
+        "accessed_on": "2026-12-02"
+      },
+      "works": [],
+      "shared": {
+        "genre": "theatre",
+        "ensemble_ids": [
+          "theatre-dongshin-film-historic"
+        ],
+        "work_ids": [
+          "flower-daughter-in-law"
+        ],
+        "venue": null,
+        "venue_ids": [],
+        "performance_status": "historical_schedule_unverified",
+        "session_count_unknown": true,
+        "series_number": "제7회 광주소극장연극축제",
+        "documentation_note": "김은광(2008) 인쇄 p.81. 제7회 소극장축제 참가, 개별일자 미상."
+      },
+      "sessions": [
+        {
+          "date": "2004"
+        }
+      ]
+    }
+  },
+  {
+    "op": "registerPerformance",
+    "value": {
+      "id": "thesis-body-peace-train-2005",
+      "title": "기차4",
+      "source": {
+        "url": "https://www.riss.kr/link?id=T11466967",
+        "type": "thesis",
+        "accessed_on": "2026-12-02"
+      },
+      "works": [
+        {
+          "id": "thesis-body-work-train4",
+          "title": "기차4",
+          "author": null,
+          "composer": null,
+          "genre": "theatre"
+        }
+      ],
+      "shared": {
+        "genre": "theatre",
+        "ensemble_ids": [
+          "theatre-choin-seoul"
+        ],
+        "work_ids": [
+          "thesis-body-work-train4"
+        ],
+        "venue": "상무지구 시민공원 야외무대",
+        "venue_ids": [],
+        "performance_status": "historical_schedule_unverified",
+        "session_count_unknown": true,
+        "series_number": "2005 광주평화연극제",
+        "documentation_note": "김은광(2008) 인쇄 p.81. 평화연극제 개막작. 4일 개막식 문맥에서 일정 앵커; 시각 미확인."
+      },
+      "sessions": [
+        {
+          "date": "2005-10-04"
+        }
+      ]
+    }
+  },
+  {
+    "op": "addProductionCredits",
+    "value": {
+      "id": "thesis-body-peace-train-2005",
+      "title": "기차4",
+      "host": null,
+      "organizer": null,
+      "producers": [],
+      "sponsors": [],
+      "source": {
+        "label": "김은광, 광주연극사연구, 동신대학교 석사논문, 2008",
+        "url": "https://www.riss.kr/link?id=T11466967",
+        "wiki": null,
+        "page": 81,
+        "type": "thesis",
+        "accessed_on": "2026-12-02",
+        "note": "평화연극제 개막작. 4일 개막식 문맥에서 일정 앵커; 시각 미확인."
+      },
+      "transcription_review": "source_reviewed",
+      "credits": [
+        {
+          "id": "thesis-body-peace-train-2005-body78-credit-1",
+          "scope": "production",
+          "organization": null,
+          "department": null,
+          "role": "연출",
+          "name": "박정의",
+          "entity_type": "person",
+          "person_id": null
+        }
+      ]
+    }
+  },
+  {
+    "op": "registerPerformance",
+    "value": {
+      "id": "thesis-body-peace-green-2005",
+      "title": "그린",
+      "source": {
+        "url": "https://www.riss.kr/link?id=T11466967",
+        "type": "thesis",
+        "accessed_on": "2026-12-02"
+      },
+      "works": [
+        {
+          "id": "thesis-body-work-green",
+          "title": "그린",
+          "author": null,
+          "composer": null,
+          "genre": "theatre"
+        }
+      ],
+      "shared": {
+        "genre": "theatre",
+        "ensemble_ids": [
+          "theatre-eve-project-historic"
+        ],
+        "work_ids": [
+          "thesis-body-work-green"
+        ],
+        "venue": "상무지구 시민공원 야외무대",
+        "venue_ids": [],
+        "performance_status": "historical_schedule_unverified",
+        "session_count_unknown": true,
+        "series_number": "2005 광주평화연극제",
+        "documentation_note": "김은광(2008) 인쇄 p.81. 평화연극제 10.5 공연."
+      },
+      "sessions": [
+        {
+          "date": "2005-10-05"
+        }
+      ]
+    }
+  },
+  {
+    "op": "addProductionCredits",
+    "value": {
+      "id": "thesis-body-peace-green-2005",
+      "title": "그린",
+      "host": null,
+      "organizer": null,
+      "producers": [],
+      "sponsors": [],
+      "source": {
+        "label": "김은광, 광주연극사연구, 동신대학교 석사논문, 2008",
+        "url": "https://www.riss.kr/link?id=T11466967",
+        "wiki": null,
+        "page": 81,
+        "type": "thesis",
+        "accessed_on": "2026-12-02",
+        "note": "평화연극제 10.5 공연."
+      },
+      "transcription_review": "source_reviewed",
+      "credits": [
+        {
+          "id": "thesis-body-peace-green-2005-body78-credit-1",
+          "scope": "production",
+          "organization": null,
+          "department": null,
+          "role": "연출",
+          "name": "공재민",
+          "entity_type": "person",
+          "person_id": null
+        }
+      ]
+    }
+  },
+  {
+    "op": "registerPerformance",
+    "value": {
+      "id": "thesis-body-cheongchun-maids-2007",
+      "title": "하녀들",
+      "source": {
+        "url": "https://www.riss.kr/link?id=T11466967",
+        "type": "thesis",
+        "accessed_on": "2026-12-02"
+      },
+      "works": [],
+      "shared": {
+        "genre": "theatre",
+        "ensemble_ids": [
+          "theatre-cheongchun"
+        ],
+        "work_ids": [
+          "2024-dic-maids-work"
+        ],
+        "venue": null,
+        "venue_ids": [],
+        "performance_status": "historical_schedule_unverified",
+        "session_count_unknown": true,
+        "series_number": "제10회 광주소극장연극축제",
+        "documentation_note": "김은광(2008) 인쇄 p.82. 제10회 소극장축제 참가. 개별 일자 미상."
+      },
+      "sessions": [
+        {
+          "date": "2007"
+        }
+      ]
+    }
+  },
+  {
+    "op": "appendNote",
+    "target": "concert",
+    "id": "2001-national-fallen-petals-1",
+    "text": "김은광(2008) 인쇄 p.84: 6.4 5·18문예회관 공연으로 본문 기재, 기존 제주 전국연극제 동일 날짜와 장소 상충. 별도 일정인지 오기인지 미확인, 기존 전국 본선 기록 유지.",
+    "source": {
+      "url": "https://www.riss.kr/link?id=T11466967",
+      "type": "thesis",
+      "accessed_on": "2026-12-02"
+    }
+  },
+  {
+    "op": "registerPerformance",
+    "value": {
+      "id": "thesis-body-tobagi-moran-2002",
+      "title": "모란꽃",
+      "source": {
+        "url": "https://www.riss.kr/link?id=T11466967",
+        "type": "thesis",
+        "accessed_on": "2026-12-02"
+      },
+      "works": [],
+      "shared": {
+        "genre": "theatre",
+        "ensemble_ids": [
+          "theatre-tobagi"
+        ],
+        "work_ids": [
+          "tobagi-moran-work"
+        ],
+        "venue": "5·18기념문화관",
+        "venue_ids": [],
+        "performance_status": "historical_schedule_unverified",
+        "session_count_unknown": true,
+        "documentation_note": "김은광(2008) 인쇄 p.85. 5.19~22 5·18기념문화관. 1993 초연, 1994 민족예술상 및 북미 7개 도시 순회 회고."
+      },
+      "sessions": [
+        {
+          "date": "2002-05-19"
+        }
+      ]
+    }
+  },
+  {
+    "op": "addProductionCredits",
+    "value": {
+      "id": "thesis-body-tobagi-moran-2002",
+      "title": "모란꽃",
+      "host": null,
+      "organizer": null,
+      "producers": [],
+      "sponsors": [],
+      "source": {
+        "label": "김은광, 광주연극사연구, 동신대학교 석사논문, 2008",
+        "url": "https://www.riss.kr/link?id=T11466967",
+        "wiki": null,
+        "page": 85,
+        "type": "thesis",
+        "accessed_on": "2026-12-02",
+        "note": "5.19~22 5·18기념문화관. 1993 초연, 1994 민족예술상 및 북미 7개 도시 순회 회고."
+      },
+      "transcription_review": "source_reviewed",
+      "credits": [
+        {
+          "id": "thesis-body-tobagi-moran-2002-body78-credit-1",
+          "scope": "production",
+          "organization": null,
+          "department": null,
+          "role": "작",
+          "name": "박효선",
+          "entity_type": "person",
+          "person_id": null
+        },
+        {
+          "id": "thesis-body-tobagi-moran-2002-body78-credit-2",
+          "scope": "production",
+          "organization": null,
+          "department": null,
+          "role": "연출",
+          "name": "신동호",
+          "entity_type": "person",
+          "person_id": null
+        }
+      ]
+    }
+  },
+  {
+    "op": "registerPerformance",
+    "value": {
+      "id": "thesis-body-ywca-mother-2002",
+      "title": "엄마의 노래",
+      "source": {
+        "url": "https://www.riss.kr/link?id=T11466967",
+        "type": "thesis",
+        "accessed_on": "2026-12-02"
+      },
+      "works": [
+        {
+          "id": "thesis-body-work-ywca-mother",
+          "title": "엄마의 노래",
+          "author": null,
+          "composer": null,
+          "genre": "theatre"
+        }
+      ],
+      "shared": {
+        "genre": "theatre",
+        "ensemble_ids": [],
+        "work_ids": [
+          "thesis-body-work-ywca-mother"
+        ],
+        "venue": "광주YWCA 대강당",
+        "venue_ids": [
+          "gwangju-ywca-hall"
+        ],
+        "performance_status": "historical_schedule_unverified",
+        "session_count_unknown": true,
+        "documentation_note": "김은광(2008) 인쇄 p.89. 광주YWCA 창립80주년 무료 공연 17시 대강당. 1996 대구 공존 초연은 동일 작품이나 2002 공연단체 미기재."
+      },
+      "sessions": [
+        {
+          "date": "2002-11-09"
+        }
+      ]
+    }
+  },
+  {
+    "op": "registerPerformance",
+    "value": {
+      "id": "thesis-body-coexist-mother-1996",
+      "title": "엄마의 노래",
+      "source": {
+        "url": "https://www.riss.kr/link?id=T11466967",
+        "type": "thesis",
+        "accessed_on": "2026-12-02"
+      },
+      "works": [],
+      "shared": {
+        "genre": "theatre",
+        "ensemble_ids": [
+          "theatre-coexist-daegu-historic"
+        ],
+        "work_ids": [
+          "thesis-body-work-ywca-mother"
+        ],
+        "venue": "대구",
+        "venue_ids": [],
+        "performance_status": "historical_schedule_unverified",
+        "session_count_unknown": true,
+        "documentation_note": "김은광(2008) 인쇄 p.89. 대구 장애우권익문제연구소 연극모임 공존 초연. 광주 2002 초청/기념공연의 작품 계보 단서."
+      },
+      "sessions": [
+        {
+          "date": "1996"
+        }
+      ]
+    }
+  },
+  {
+    "op": "updateConcert",
+    "id": "yb-theatre-31809-1",
+    "expect": {
+      "ensemble_ids": []
+    },
+    "changes": {
+      "ensemble_ids": [
+        "theatre-cheongchun"
+      ]
+    }
+  },
+  {
+    "op": "appendNote",
+    "target": "concert",
+    "id": "yb-theatre-31809-1",
+    "text": "김은광(2008) 인쇄 p.85: 궁동예술극장 개관 2002.3.8 개관기념 늙은 도둑이야기(이상우 작·이행원 연출). 2001 청춘 동일 제목·연출로부터 청춘 참여 합리적 추론, 본문 개관 주체 동구청. 정확한 제작단체 별도 확인.",
+    "source": {
+      "url": "https://www.riss.kr/link?id=T11466967",
+      "type": "thesis",
+      "accessed_on": "2026-12-02"
+    }
+  },
+  {
+    "op": "appendNote",
+    "target": "concert",
+    "id": "yb-theatre-28059-1",
+    "text": "김은광(2008) 인쇄 p.83–84: 11.11~13 국립극장 달오름 서울공연예술제 초청, 순천시립극단·진달래피네 합동. 김세근 연출·최영화 기획으로 본문 기재(기존 최영화 연출과 상충). 기존 배우 명부 8명 일치, 전체 20여명.",
+    "source": {
+      "url": "https://www.riss.kr/link?id=T11466967",
+      "type": "thesis",
+      "accessed_on": "2026-12-02"
+    }
+  },
+  {
+    "op": "addCredit",
+    "production_id": "yb-theatre-28059",
+    "value": {
+      "id": "yb-theatre-28059-body78-credit-1",
+      "scope": "production",
+      "organization": null,
+      "department": null,
+      "role": "연출",
+      "name": "김세근",
+      "entity_type": "person",
+      "person_id": null
+    }
+  },
+  {
+    "op": "addCredit",
+    "production_id": "yb-theatre-28059",
+    "value": {
+      "id": "yb-theatre-28059-body78-credit-2",
+      "scope": "production",
+      "organization": null,
+      "department": null,
+      "role": "기획",
+      "name": "최영화",
+      "entity_type": "person",
+      "person_id": null
+    }
+  },
+  {
+    "op": "updateConcert",
+    "id": "venue-theatre-2560-1",
+    "expect": {
+      "ensemble_ids": [
+        "theatre-simin"
+      ]
+    },
+    "changes": {
+      "ensemble_ids": [
+        "theatre-simin",
+        "theatre-gj-association-joint"
+      ]
+    }
+  },
+  {
+    "op": "appendNote",
+    "target": "concert",
+    "id": "venue-theatre-2560-1",
+    "text": "김은광(2008) 인쇄 p.88: 본문 6.9~10 월드컵 축하공연, 기존 CSV 6.1 날짜 상충. 작품·단체·장소 및 월드컵 맥락 근거로 동일 제작에 통합. 시민·협회 공동 제작, 한국 삼국시대 번안 뮤지컬 코미디. 기존 6.1 앵커 유지, 6.9~10 관측 별도 기록.",
+    "source": {
+      "url": "https://www.riss.kr/link?id=T11466967",
+      "type": "thesis",
+      "accessed_on": "2026-12-02"
+    }
+  },
+  {
+    "op": "addProductionCredits",
+    "value": {
+      "id": "venue-theatre-2560",
+      "title": "한여름밤의 꿈",
+      "host": null,
+      "organizer": null,
+      "producers": [],
+      "sponsors": [],
+      "source": {
+        "label": "김은광, 광주연극사연구, 동신대학교 석사논문, 2008",
+        "url": "https://www.riss.kr/link?id=T11466967",
+        "wiki": null,
+        "page": 88,
+        "type": "thesis",
+        "accessed_on": "2026-12-02",
+        "note": "본문 제작진."
+      },
+      "transcription_review": "source_reviewed",
+      "credits": [
+        {
+          "id": "venue-theatre-2560-body78-credit-1",
+          "scope": "production",
+          "organization": null,
+          "department": null,
+          "role": "연출",
+          "name": "정철",
+          "entity_type": "person",
+          "person_id": null
+        },
+        {
+          "id": "venue-theatre-2560-body78-credit-2",
+          "scope": "production",
+          "organization": null,
+          "department": null,
+          "role": "안무",
+          "name": "박준희",
+          "entity_type": "person",
+          "person_id": null
+        },
+        {
+          "id": "venue-theatre-2560-body78-credit-3",
+          "scope": "production",
+          "organization": null,
+          "department": null,
+          "role": "예술감독",
+          "name": "박윤모",
+          "entity_type": "person",
+          "person_id": null
+        },
+        {
+          "id": "venue-theatre-2560-body78-credit-4",
+          "scope": "production",
+          "organization": null,
+          "department": null,
+          "role": "음악",
+          "name": "배창희",
+          "entity_type": "person",
+          "person_id": null
+        }
+      ]
+    }
+  },
+  {
+    "op": "addRoster",
+    "value": {
+      "id": "midsummer-2002-body-cast",
+      "ensemble_id": "theatre-simin",
+      "concert_id": "venue-theatre-2560-1",
+      "source": {
+        "label": "김은광, 광주연극사연구, 동신대학교 석사논문, 2008",
+        "url": "https://www.riss.kr/link?id=T11466967",
+        "wiki": null,
+        "page": 88,
+        "type": "thesis",
+        "accessed_on": "2026-12-02",
+        "note": "공동 제작 실명 출연자, 개인별 시민/협회 소속·배역 및 날짜별 참석 미확인. 시립무용단 10여명 우정 출연."
+      },
+      "transcription_review": "source_reviewed",
+      "records": [
+        {
+          "id": "midsummer-2002-body-cast-001",
+          "name": "조영철",
+          "part": "출연",
+          "role": "출연",
+          "category": "actor",
+          "printed_mark": null,
+          "person_id": null,
+          "attendance": "unverified"
+        },
+        {
+          "id": "midsummer-2002-body-cast-002",
+          "name": "박규상",
+          "part": "출연",
+          "role": "출연",
+          "category": "actor",
+          "printed_mark": null,
+          "person_id": null,
+          "attendance": "unverified"
+        },
+        {
+          "id": "midsummer-2002-body-cast-003",
+          "name": "이현기",
+          "part": "출연",
+          "role": "출연",
+          "category": "actor",
+          "printed_mark": null,
+          "person_id": null,
+          "attendance": "unverified"
+        },
+        {
+          "id": "midsummer-2002-body-cast-004",
+          "name": "이기인",
+          "part": "출연",
+          "role": "출연",
+          "category": "actor",
+          "printed_mark": null,
+          "person_id": null,
+          "attendance": "unverified"
+        },
+        {
+          "id": "midsummer-2002-body-cast-005",
+          "name": "정경아",
+          "part": "출연",
+          "role": "출연",
+          "category": "actor",
+          "printed_mark": null,
+          "person_id": null,
+          "attendance": "unverified"
+        },
+        {
+          "id": "midsummer-2002-body-cast-006",
+          "name": "문진희",
+          "part": "출연",
+          "role": "출연",
+          "category": "actor",
+          "printed_mark": null,
+          "person_id": null,
+          "attendance": "unverified"
+        },
+        {
+          "id": "midsummer-2002-body-cast-007",
+          "name": "김상아",
+          "part": "출연",
+          "role": "출연",
+          "category": "actor",
+          "printed_mark": null,
+          "person_id": null,
+          "attendance": "unverified"
+        },
+        {
+          "id": "midsummer-2002-body-cast-008",
+          "name": "류지영",
+          "part": "출연",
+          "role": "출연",
+          "category": "actor",
+          "printed_mark": null,
+          "person_id": null,
+          "attendance": "unverified"
+        }
+      ]
+    }
+  },
+  {
+    "op": "appendNote",
+    "target": "concert",
+    "id": "yb-theatre-45954-1",
+    "text": "김은광(2008) 인쇄 p.79,89: 시민의 바이러스 10루트2, 김은숙 작·김은광 연출, 12.3~7 궁동예술극장 및 제6회 소극장축제. 기존 12.5 바이러스 10 LOVE/시민극장 미결 명의와 기간·장소·제목이 양립하여 시민 제작에 통합. 얼·아리 연표 공동작업 명의도 보강, 작품명 이형 보존.",
+    "source": {
+      "url": "https://www.riss.kr/link?id=T11466967",
+      "type": "thesis",
+      "accessed_on": "2026-12-02"
+    }
+  },
+  {
+    "op": "updateConcert",
+    "id": "yb-theatre-45954-1",
+    "expect": {
+      "ensemble_ids": [
+        "theatre-simin-theater-unresolved"
+      ]
+    },
+    "changes": {
+      "ensemble_ids": [
+        "theatre-simin",
+        "theatre-eolari"
+      ],
+      "series_number": "제6회 광주소극장연극축제"
+    }
+  },
+  {
+    "op": "addProductionCredits",
+    "value": {
+      "id": "yb-theatre-45954",
+      "title": "바이러스 10 LOVE",
+      "host": null,
+      "organizer": null,
+      "producers": [],
+      "sponsors": [],
+      "source": {
+        "label": "김은광, 광주연극사연구, 동신대학교 석사논문, 2008",
+        "url": "https://www.riss.kr/link?id=T11466967",
+        "wiki": null,
+        "page": 89,
+        "type": "thesis",
+        "accessed_on": "2026-12-02",
+        "note": "본문 시민 공연표기."
+      },
+      "transcription_review": "source_reviewed",
+      "credits": [
+        {
+          "id": "yb-theatre-45954-body78-credit-1",
+          "scope": "production",
+          "organization": null,
+          "department": null,
+          "role": "작",
+          "name": "김은숙",
+          "entity_type": "person",
+          "person_id": null
+        },
+        {
+          "id": "yb-theatre-45954-body78-credit-2",
+          "scope": "production",
+          "organization": null,
+          "department": null,
+          "role": "연출",
+          "name": "김은광",
+          "entity_type": "person",
+          "person_id": null
+        }
+      ]
+    }
+  },
+  {
+    "op": "appendNote",
+    "target": "concert",
+    "id": "2003-gjfest-csv-rubber-shoes-1",
+    "text": "김은광(2008) 인쇄 p.89: 3.27 Y 검정 고무신 차영호 연출, 표1 및 터 연표와 같은 날짜·작품·연출로 공동 명의 관측을 통합.",
+    "source": {
+      "url": "https://www.riss.kr/link?id=T11466967",
+      "type": "thesis",
+      "accessed_on": "2026-12-02"
+    }
+  },
+  {
+    "op": "updateConcert",
+    "id": "2003-gjfest-csv-rubber-shoes-1",
+    "expect": {
+      "ensemble_ids": [
+        "theatre-teo"
+      ]
+    },
+    "changes": {
+      "ensemble_ids": [
+        "theatre-teo",
+        "theatre-y"
+      ]
+    }
+  },
+  {
+    "op": "appendNote",
+    "target": "concert",
+    "id": "thesis-eolari-t6-partial-034-1",
+    "text": "김은광(2008) 인쇄 p.91: 본문 6.11~27 정인과 개관기념공연, 표6 5월과 상충. 동일 작품·단체·개관 행사로 통합, 기존 월 앵커 및 더 구체적 6월 범위 보존.",
+    "source": {
+      "url": "https://www.riss.kr/link?id=T11466967",
+      "type": "thesis",
+      "accessed_on": "2026-12-02"
+    }
+  },
+  {
+    "op": "appendNote",
+    "target": "concert",
+    "id": "thesis-eolari-t6-partial-032-1",
+    "text": "김은광(2008) 인쇄 p.90: 2003년 11월 문예정터 아무일도 없었다, 양태훈 작·연출.",
+    "source": {
+      "url": "https://www.riss.kr/link?id=T11466967",
+      "type": "thesis",
+      "accessed_on": "2026-12-02"
+    }
+  },
+  {
+    "op": "updateConcert",
+    "id": "thesis-eolari-t6-partial-032-1",
+    "expect": {
+      "venue": null,
+      "venue_ids": []
+    },
+    "changes": {
+      "venue": "문예정터",
+      "venue_ids": [
+        "munye-jeongteo"
+      ]
+    }
+  },
+  {
+    "op": "appendNote",
+    "target": "concert",
+    "id": "thesis-eolari-t6-partial-026-1",
+    "text": "김은광(2008) 인쇄 p.78,88: 연바람소극장 8월 도덕적 도둑, 제5회 소극장축제 참가. 다리오프 작·양정인 연출.",
+    "source": {
+      "url": "https://www.riss.kr/link?id=T11466967",
+      "type": "thesis",
+      "accessed_on": "2026-12-02"
+    }
+  },
+  {
+    "op": "updateConcert",
+    "id": "thesis-eolari-t6-partial-026-1",
+    "expect": {
+      "venue": null,
+      "venue_ids": []
+    },
+    "changes": {
+      "venue": "연바람소극장",
+      "venue_ids": [
+        "yeonbaram-small-historic"
+      ],
+      "series_number": "제5회 광주소극장연극축제"
+    }
+  },
+  {
+    "op": "appendNote",
+    "target": "concert",
+    "id": "thesis-teo-t8-029-1",
+    "text": "김은광(2008) 인쇄 p.91: 12.10~12 광주문예회관 소극장, 선욱현 작·차영호 연출.",
+    "source": {
+      "url": "https://www.riss.kr/link?id=T11466967",
+      "type": "thesis",
+      "accessed_on": "2026-12-02"
+    }
+  },
+  {
+    "op": "updateConcert",
+    "id": "thesis-teo-t8-029-1",
+    "expect": {
+      "venue": null,
+      "venue_ids": []
+    },
+    "changes": {
+      "venue": "광주문화예술회관 소극장",
+      "venue_ids": [
+        "gwangju-arts-center-small"
+      ]
+    }
+  },
+  {
+    "op": "appendNote",
+    "target": "concert",
+    "id": "thesis-cheongchun-t5-044-1",
+    "text": "김은광(2008) 인쇄 p.77: 제4회 광주소극장축제 참가 관측. 9.7 개막작.",
+    "source": {
+      "url": "https://www.riss.kr/link?id=T11466967",
+      "type": "thesis",
+      "accessed_on": "2026-12-02"
+    }
+  },
+  {
+    "op": "updateConcert",
+    "id": "thesis-cheongchun-t5-044-1",
+    "expect": {
+      "series_number": null
+    },
+    "changes": {
+      "series_number": "제4회 광주소극장연극축제"
+    }
+  },
+  {
+    "op": "appendNote",
+    "target": "concert",
+    "id": "thesis-y-t3-053-1",
+    "text": "김은광(2008) 인쇄 p.78: 제5회 광주소극장축제 참가 관측. 늙은 코미디언 이야기, 9.10~15.",
+    "source": {
+      "url": "https://www.riss.kr/link?id=T11466967",
+      "type": "thesis",
+      "accessed_on": "2026-12-02"
+    }
+  },
+  {
+    "op": "updateConcert",
+    "id": "thesis-y-t3-053-1",
+    "expect": {
+      "series_number": null
+    },
+    "changes": {
+      "series_number": "제5회 광주소극장연극축제"
+    }
+  },
+  {
+    "op": "appendNote",
+    "target": "concert",
+    "id": "yb-theatre-32304-1",
+    "text": "김은광(2008) 인쇄 p.78: 제5회 광주소극장축제 참가 관측. 택시 드리블, 본문 p.86 장기공연 8.15~9.15와 같은 제작.",
+    "source": {
+      "url": "https://www.riss.kr/link?id=T11466967",
+      "type": "thesis",
+      "accessed_on": "2026-12-02"
+    }
+  },
+  {
+    "op": "appendNote",
+    "target": "concert",
+    "id": "yb-theatre-32286-1",
+    "text": "김은광(2008) 인쇄 p.78: 제5회 광주소극장축제 참가 관측. 여우회 명의, 여성연극동우회 기존 단체 명칭과 동일성 검토.",
+    "source": {
+      "url": "https://www.riss.kr/link?id=T11466967",
+      "type": "thesis",
+      "accessed_on": "2026-12-02"
+    }
+  },
+  {
+    "op": "appendNote",
+    "target": "concert",
+    "id": "yb-theatre-32367-1",
+    "text": "김은광(2008) 인쇄 p.78: 제5회 광주소극장축제 참가 관측. 호남씨어터 아름다운 사인.",
+    "source": {
+      "url": "https://www.riss.kr/link?id=T11466967",
+      "type": "thesis",
+      "accessed_on": "2026-12-02"
+    }
+  },
+  {
+    "op": "appendNote",
+    "target": "concert",
+    "id": "thesis-jindallae-t7-032-1",
+    "text": "김은광(2008) 인쇄 p.79: 2003 광주공연예술축제 참가 관측. 분장실.",
+    "source": {
+      "url": "https://www.riss.kr/link?id=T11466967",
+      "type": "thesis",
+      "accessed_on": "2026-12-02"
+    }
+  },
+  {
+    "op": "updateConcert",
+    "id": "thesis-jindallae-t7-032-1",
+    "expect": {
+      "series_number": null
+    },
+    "changes": {
+      "series_number": "2003 광주공연예술축제"
+    }
+  },
+  {
+    "op": "appendNote",
+    "target": "concert",
+    "id": "yb-theatre-45939-1",
+    "text": "김은광(2008) 인쇄 p.79: 제6회 광주소극장축제 참가 관측. 플라자 스위트.",
+    "source": {
+      "url": "https://www.riss.kr/link?id=T11466967",
+      "type": "thesis",
+      "accessed_on": "2026-12-02"
+    }
+  },
+  {
+    "op": "updateConcert",
+    "id": "yb-theatre-45939-1",
+    "expect": {
+      "series_number": null
+    },
+    "changes": {
+      "series_number": "제6회 광주소극장연극축제"
+    }
+  },
+  {
+    "op": "appendNote",
+    "target": "concert",
+    "id": "yb-theatre-45983-1",
+    "text": "김은광(2008) 인쇄 p.79: 제6회 광주소극장축제 참가 관측. 한놈 두놈 삑구타고.",
+    "source": {
+      "url": "https://www.riss.kr/link?id=T11466967",
+      "type": "thesis",
+      "accessed_on": "2026-12-02"
+    }
+  },
+  {
+    "op": "updateConcert",
+    "id": "yb-theatre-45983-1",
+    "expect": {
+      "series_number": null
+    },
+    "changes": {
+      "series_number": "제6회 광주소극장연극축제"
+    }
+  },
+  {
+    "op": "appendNote",
+    "target": "concert",
+    "id": "thesis-pureun-t4-081-1",
+    "text": "김은광(2008) 인쇄 p.79: 제6회 광주소극장축제 참가 관측. 뮤지컬 가스펠.",
+    "source": {
+      "url": "https://www.riss.kr/link?id=T11466967",
+      "type": "thesis",
+      "accessed_on": "2026-12-02"
+    }
+  },
+  {
+    "op": "updateConcert",
+    "id": "thesis-pureun-t4-081-1",
+    "expect": {
+      "series_number": null
+    },
+    "changes": {
+      "series_number": "제6회 광주소극장연극축제"
+    }
+  },
+  {
+    "op": "appendNote",
+    "target": "concert",
+    "id": "thesis-jindallae-t7-052-1",
+    "text": "김은광(2008) 인쇄 p.81: 제7회 광주소극장축제 참가 관측. 여자의 아침, 개별 연표 11월과 본문 축제 12월 범위 상충.",
+    "source": {
+      "url": "https://www.riss.kr/link?id=T11466967",
+      "type": "thesis",
+      "accessed_on": "2026-12-02"
+    }
+  },
+  {
+    "op": "updateConcert",
+    "id": "thesis-jindallae-t7-052-1",
+    "expect": {
+      "series_number": null
+    },
+    "changes": {
+      "series_number": "제7회 광주소극장연극축제"
+    }
+  },
+  {
+    "op": "appendNote",
+    "target": "concert",
+    "id": "yb-theatre-53969-1",
+    "text": "김은광(2008) 인쇄 p.81: 제7회 광주소극장축제 참가 관측. 꽃뱀; 실제 공연 11.25~12.12로 본문 축제 시작과 일부 양립.",
+    "source": {
+      "url": "https://www.riss.kr/link?id=T11466967",
+      "type": "thesis",
+      "accessed_on": "2026-12-02"
+    }
+  },
+  {
+    "op": "updateConcert",
+    "id": "yb-theatre-53969-1",
+    "expect": {
+      "series_number": null
+    },
+    "changes": {
+      "series_number": "제7회 광주소극장연극축제"
+    }
+  },
+  {
+    "op": "appendNote",
+    "target": "concert",
+    "id": "yb-theatre-53989-1",
+    "text": "김은광(2008) 인쇄 p.81: 제7회 광주소극장축제 참가 관측. 유피씨어터 하늘 끝에서, 기존 12.6과 본문 축제 시작 12.12 상충 보존.",
+    "source": {
+      "url": "https://www.riss.kr/link?id=T11466967",
+      "type": "thesis",
+      "accessed_on": "2026-12-02"
+    }
+  },
+  {
+    "op": "updateConcert",
+    "id": "yb-theatre-53989-1",
+    "expect": {
+      "series_number": null
+    },
+    "changes": {
+      "series_number": "제7회 광주소극장연극축제"
+    }
+  },
+  {
+    "op": "appendNote",
+    "target": "concert",
+    "id": "thesis-pureun-t4-096-1",
+    "text": "김은광(2008) 인쇄 p.82: 제10회 광주소극장축제 참가 관측. 바보 신동섭.",
+    "source": {
+      "url": "https://www.riss.kr/link?id=T11466967",
+      "type": "thesis",
+      "accessed_on": "2026-12-02"
+    }
+  },
+  {
+    "op": "updateConcert",
+    "id": "thesis-pureun-t4-096-1",
+    "expect": {
+      "series_number": null
+    },
+    "changes": {
+      "series_number": "제10회 광주소극장연극축제"
+    }
+  },
+  {
+    "op": "appendNote",
+    "target": "concert",
+    "id": "thesis-simin-119-r06-1",
+    "text": "김은광(2008) 인쇄 p.82: 제10회 광주소극장축제 참가 관측. 택시드리벌.",
+    "source": {
+      "url": "https://www.riss.kr/link?id=T11466967",
+      "type": "thesis",
+      "accessed_on": "2026-12-02"
+    }
+  },
+  {
+    "op": "updateConcert",
+    "id": "thesis-simin-119-r06-1",
+    "expect": {
+      "series_number": null
+    },
+    "changes": {
+      "series_number": "제10회 광주소극장연극축제"
+    }
+  },
+  {
+    "op": "appendNote",
+    "target": "concert",
+    "id": "thesis-y-t3-075-1",
+    "text": "김은광(2008) 인쇄 p.82: 제10회 광주소극장축제 참가 관측. 돈내지 맙시다.",
+    "source": {
+      "url": "https://www.riss.kr/link?id=T11466967",
+      "type": "thesis",
+      "accessed_on": "2026-12-02"
+    }
+  },
+  {
+    "op": "updateConcert",
+    "id": "thesis-y-t3-075-1",
+    "expect": {
+      "series_number": null
+    },
+    "changes": {
+      "series_number": "제10회 광주소극장연극축제"
+    }
+  },
+  {
+    "op": "appendNote",
+    "target": "concert",
+    "id": "thesis-cheongchun-t5-058-1",
+    "text": "김은광(2008) 인쇄 p.90: 9.17~18 궁동예술극장 콜렉터. 본문 10.2~3 축제 참가라고 기재하여 기존 표5 축제 귀속과 상충.",
+    "source": {
+      "url": "https://www.riss.kr/link?id=T11466967",
+      "type": "thesis",
+      "accessed_on": "2026-12-02"
+    }
+  },
+  {
+    "op": "appendNote",
+    "target": "concert",
+    "id": "thesis-cheongchun-t5-059-1",
+    "text": "김은광(2008) 인쇄 p.90: 10.2~3 광주공연예술축제라고 본문 기재, 기존 9월 축제 범위와 상충. 일정 유지.",
+    "source": {
+      "url": "https://www.riss.kr/link?id=T11466967",
+      "type": "thesis",
+      "accessed_on": "2026-12-02"
+    }
+  },
+  {
+    "op": "appendNote",
+    "target": "concert",
+    "id": "thesis-pureun-t4-072-1",
+    "text": "김은광(2008) 인쇄 p.86: 5.23~27 5·18기념문화관. 오성환 작·연출. 토박이 모란꽃 5.19~22와 연속 별도 일정.",
+    "source": {
+      "url": "https://www.riss.kr/link?id=T11466967",
+      "type": "thesis",
+      "accessed_on": "2026-12-02"
+    }
+  },
+  {
+    "op": "appendNote",
+    "target": "concert",
+    "id": "thesis-simin-118-r08-1",
+    "text": "김은광(2008) 인쇄 p.83: 10.18~19 사미인곡 김종진 작, 정철·김종진 연출.",
+    "source": {
+      "url": "https://www.riss.kr/link?id=T11466967",
+      "type": "thesis",
+      "accessed_on": "2026-12-02"
+    }
+  },
+  {
+    "op": "appendNote",
+    "target": "concert",
+    "id": "yb-theatre-72091-jinju-1",
+    "text": "김은광(2008) 인쇄 p.91: 본문 2005 순회 표기와 표7/연감 2006년 상충, 독립 연감 날짜 유지.",
+    "source": {
+      "url": "https://www.riss.kr/link?id=T11466967",
+      "type": "thesis",
+      "accessed_on": "2026-12-02"
+    }
+  },
+  {
+    "op": "appendNote",
+    "target": "concert",
+    "id": "yb-theatre-72091-gongju-1",
+    "text": "김은광(2008) 인쇄 p.91: 본문 2005 순회 표기와 표7/연감 2006년 상충.",
+    "source": {
+      "url": "https://www.riss.kr/link?id=T11466967",
+      "type": "thesis",
+      "accessed_on": "2026-12-02"
+    }
+  },
+  {
+    "op": "appendNote",
+    "target": "concert",
+    "id": "yb-theatre-72091-busan-1",
+    "text": "김은광(2008) 인쇄 p.91: 본문 2005 순회 표기와 표7/연감 2006년 상충.",
+    "source": {
+      "url": "https://www.riss.kr/link?id=T11466967",
+      "type": "thesis",
+      "accessed_on": "2026-12-02"
+    }
+  },
+  {
+    "op": "appendNote",
+    "target": "concert",
+    "id": "2005-04-jindallaepine-nursing-home-1",
+    "text": "김은광(2008) 인쇄 p.91: 4.15~17 문예정터 재공연 원광연 작·연출.",
+    "source": {
+      "url": "https://www.riss.kr/link?id=T11466967",
+      "type": "thesis",
+      "accessed_on": "2026-12-02"
+    }
+  }
+]
