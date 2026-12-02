@@ -25,7 +25,7 @@
 - **[GPT 위키 제0호기: 대화 내보내기에서 지속 집필의 기억 장치로](wiki/gpt-wiki-zero-prototype.md)** · 별칭: GPT 위키 제로호기, GPT 위키 0호기, GPT 위키 초기 구상, ChatGPT 내보내기 위키, GPT 기억 위키 · 수정: 2026-11-02 · 검토: 초기 구상·구현 기록 아님
   - ChatGPT 내보내기와 Codex를 출발점으로, 원본·대화별 변환본·지식 정본의 분리, canon·결정 장부·문맥 묶음·미정 설정 관리, GPT 접근 경로와 집필-승인-증보 순환을 설계한 선행 구상.
   - [문서 페이지](https://belorin.github.io/notes/gpt-wiki-zero-prototype/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/gpt-wiki-zero-prototype.md)
-- **[공연예술 아카이브 — 다음 작업 메모](wiki/gwangju-performance-archive-memo.md)** · 별칭: 공연예술 작업 메모, 연극 아카이브 다음 작업 · 수정: 2026-11-29 · 검토: 갱신형 작업 메모
+- **[공연예술 아카이브 — 다음 작업 메모](wiki/gwangju-performance-archive-memo.md)** · 별칭: 공연예술 작업 메모, 연극 아카이브 다음 작업 · 수정: 2026-12-02 · 검토: 갱신형 작업 메모
   - 현행 DB·검증 상태, 다음 역추적과 개발 우선순위, 질적 제도사 연구 및 공개 근거 기준을 포함한 다음 세션 호출문.
   - [문서 페이지](https://belorin.github.io/notes/gwangju-performance-archive-memo/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/gwangju-performance-archive-memo.md)
 
@@ -439,7 +439,7 @@
 - **[광주시립극단의 제도사: 해단, 재창단, 객원 제작과 경력의 지속성](wiki/gwangju-city-theatre-institutional-history.md)** · 별칭: 광주시립극단 역사, 광주 연극사 조사, 1988 광주시립극단 해단 · 수정: 2026-11-29 · 검토: 독립 원고 · 내부 총합
   - 1988년 해단과 2012년 재창단, 보조금·노동인권 사건, 운영진과 피해 당사자의 이후 경력, 민간 연극계의 인력 연속성, 위촉·징계·복귀 구조, 배우제 개편 및 공개 기록의 검증 기준.
   - [문서 페이지](https://belorin.github.io/notes/gwangju-city-theatre-institutional-history/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/gwangju-city-theatre-institutional-history.md)
-- **[극단은 많고 관객은 어디에 있는가: 광주 민간 연극의 제작과 수용 생태계](wiki/gwangju-small-theatre-ecology.md)** · 별칭: 광주 민간 연극 생태계, 소극장축제 경제사, 공연 관객 수용사 · 수정: 2026-12-01 · 검토: 독립 연구 원고 · 검증 과제 포함
+- **[극단은 많고 관객은 어디에 있는가: 광주 민간 연극의 제작과 수용 생태계](wiki/gwangju-small-theatre-ecology.md)** · 별칭: 광주 민간 연극 생태계, 소극장축제 경제사, 공연 관객 수용사 · 수정: 2026-12-02 · 검토: 독립 연구 원고 · 검증 과제 포함
   - 2018년 소극장축제 위기, 연차 백서의 지원 구조, 실질 인력 풀과 극단 수, 관객·매진·흥행의 수용사.
   - [문서 페이지](https://belorin.github.io/notes/gwangju-small-theatre-ecology/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/gwangju-small-theatre-ecology.md)
 
@@ -535,7 +535,7 @@
 - **[광주 버스, 어디서 갈아탈까? AI에 물어보는 길찾기 안내](wiki/gwangju-bus-transfer-guide.md)** · 별칭: 광주 버스 환승 길찾기, 광주버스 AI 질문 가이드 · 수정: 2026-11-03 · 검토: 광주 버스 길찾기 안내
   - 광주 버스 개편 이후 직통과 환승 경로를 AI에 묻는 방법. 옛 정류장명과 현재 승강장 대조, 운행 방향, 같은 승강장 환승을 실제 사례와 정차 순서 색인으로 확인한다.
   - [문서 페이지](https://belorin.github.io/notes/gwangju-bus-transfer-guide/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/gwangju-bus-transfer-guide.md)
-- **[반복 결합 구조와 제도적 위계: 광주 연극계의 시간적 다층 연결망](wiki/gwangju-theatre-social-network-analysis.md)** · 별칭: 광주 연극 연결망 분석, 반복 결합 구조, 공연예술 분석 장부 · 수정: 2026-11-29 · 검토: 독립 연구 원고 · 검증 과제 포함
+- **[반복 결합 구조와 제도적 위계: 광주 연극계의 시간적 다층 연결망](wiki/gwangju-theatre-social-network-analysis.md)** · 별칭: 광주 연극 연결망 분석, 반복 결합 구조, 공연예술 분석 장부 · 수정: 2026-12-02 · 검토: 독립 연구 원고 · 검증 과제 포함
   - 공동 제작 합선 점수, 다층 위계, 반복 결합과 협회 직책의 교차, 분석 장부 및 재현 검증과 범용 수리사회학 연구.
   - [문서 페이지](https://belorin.github.io/notes/gwangju-theatre-social-network-analysis/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/gwangju-theatre-social-network-analysis.md)
 

@@ -2,11 +2,11 @@
 
 > 자동 생성 문서 카드. 직접 수정하지 않는다. 판단은 반드시 아래 원고의 해당 절 본문을 읽고 한다.
 
-- id: `gwangju-small-theatre-ecology` · 분류: 문화와 역사 · 공개 · 원고: [wiki/gwangju-small-theatre-ecology.md](../../../wiki/gwangju-small-theatre-ecology.md) · 10,567자 · 절 7개
+- id: `gwangju-small-theatre-ecology` · 분류: 문화와 역사 · 공개 · 원고: [wiki/gwangju-small-theatre-ecology.md](../../../wiki/gwangju-small-theatre-ecology.md) · 13,077자 · 절 8개
 - 별칭: 광주 민간 연극 생태계, 소극장축제 경제사, 공연 관객 수용사
 - 요약: 2018년 소극장축제 위기, 연차 백서의 지원 구조, 실질 인력 풀과 극단 수, 관객·매진·흥행의 수용사.
 - 태그: 광주, 소극장, 공연 수용사, 극단, 공공지원
-- 수정일: 2026-12-01 · 실제 증보일: 2026-12-01 · 검토: needs_review
+- 수정일: 2026-12-02 · 실제 증보일: 2026-12-02 · 검토: needs_review
 - 관련 문서: `gwangju-theatre-reverse-archive`, `gwangju-city-theatre-institutional-history`, `gwangju-performance-archive-memo`, `gwangju-theatre-social-network-analysis`
 
 ## 절 목차
@@ -20,7 +20,8 @@
 - 수용사를 데이터로 만드는 방법 · L33–39 · 765자 · `64d72cc3` — 흥행의 흔적은 정밀한 관객 통계에 한정되지 않는다.
 - 어린이·가족극의 별도 경제와 유통 구조 · L41–51 · 2,222자 · `d27607ac` — 일반 연극과 시립극단의 프로그램북을 출발점으로 삼으면 공연 빈도가 높은 어린이극 시장을 놓칠 수 있다.
 - 전국연극제의 관객과 지역 창작 기반 · L53–67 · 3,468자 · `dc5403d9` — 1987년 첫 광주연극제는 김승규 작·이상용 연출의 합동공연 동굴에서 출발했다(광주 인문스토리 플랫폼).
-- 다음 사료와 비교 연구 · L69–71 · 282자 · `3223d2c0` — 연차 백서의 지원사업·공연 실적표, 연극협회 연간 기록과 축제 편성 포스터, 개최 후기, 예매 자료 및 회계자료를 서로 대조한다.
+- NET-08 — 극단 중심의 장기 활동과 제작 계보 · L69–97 · 2,475자 · `0639a7f1` — NET-07의 고정 입력 커밋 3b0ca6be63b60d72c4881920453708fc8df1c9c9을 재사용했다.
+- 다음 사료와 비교 연구 · L99–101 · 282자 · `3223d2c0` — 연차 백서의 지원사업·공연 실적표, 연극협회 연간 기록과 축제 편성 포스터, 개최 후기, 예매 자료 및 회계자료를 서로 대조한다.
 
 ## 장부에 기록된 반영 지식
 
@@ -39,3 +40,6 @@
   - 초기 광주연극제와 1996년 전국연극제 관객 형성 및 창작 경연 구조 · `ing-20261130-gwangju-theatre-early-middle`
   - 1990년대 민간 극단의 공동제작 및 전국연극제 지역 보호 제도 논쟁 · `ing-20261130-gwangju-theatre-early-networks`
   - 1987~1989 목포극협 연속 수상 및 2008 전국연극제 유통 · `ing-20261130-gwangju-theatre-2002-network`
+- **NET-08 — 극단 중심의 장기 활동과 제작 계보**
+  - 극단별 제작과 반복쌍 및 민간 중첩 실측 · `ing-20261202-theatre-network-reuse`
+  - 극단 공식 존속과 제작 역량의 별도 계보 · `ing-20261202-theatre-network-reuse`
