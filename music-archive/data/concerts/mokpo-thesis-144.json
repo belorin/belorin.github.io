@@ -14,6 +14,32 @@
           "value": "강대흠(2018) 인쇄 p.46. 초연 창작 모노드라마."
         }
       }
+    },
+    {
+      "id": "cite-002",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000424"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "강대흠(2018) 인쇄 p.46. 초연 창작 모노드라마.\n\n강대흠(2018) 인쇄 p.46. 김완수는 서울 대하극단 대표로 목포 상주 연출. 2013 순천문화예술회관 교류공연은 이 제작의 후속 순회로 서술; 별도로 2013 강대흠 연출 돈도 나열되어 동일 연출로 합치지 않음. [src-000424]"
+        }
+      }
+    },
+    {
+      "id": "cite-003",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000424"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "강대흠(2018) 인쇄 p.46. 2012 김완수 연출 모노드라마의 순천 교류공연. 세부 홀·월일·실제 회차 및 개별 출연진 미확인."
+        }
+      }
     }
   ],
   "concerts": [
@@ -33,7 +59,25 @@
       "id": "mokpo-thesis-144-1",
       "production_id": "mokpo-thesis-144",
       "session_number": 1,
-      "citation_id": "cite-001"
+      "citation_id": "cite-002"
+    },
+    {
+      "id": "mokpo-thesis-144-2",
+      "production_id": "mokpo-thesis-144",
+      "session_number": 2,
+      "date": "2013",
+      "title": "돈",
+      "genre": "theatre",
+      "ensemble_ids": [
+        "theatre-seonchang"
+      ],
+      "work_ids": [
+        "mokpo-thesis-144-work"
+      ],
+      "venue": "순천문화예술회관",
+      "venue_ids": [],
+      "session_count_unknown": true,
+      "citation_id": "cite-003"
     }
   ]
 }
