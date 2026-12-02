@@ -47,6 +47,7 @@ jobs:
           node music-archive/validate.mjs
           node music-archive/test-catalog-loader.mjs
           node music-archive/test-identity.mjs
+          node music-archive/test-people.mjs
           python3 music-archive/export_sqlite.py /tmp/music-archive.sqlite
       - name: Commit regenerated files to main
         run: |

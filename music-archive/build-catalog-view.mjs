@@ -4,6 +4,7 @@ import {buildReverseReview} from "./reverse-review.mjs";
 import {mkdirSync,writeFileSync} from "node:fs";
 import {resolve} from "node:path";
 import {loadFileCatalog,readData} from "./catalog-fs.mjs";
+import {buildPeople} from "./people.mjs";
 const out=process.argv[2];if(!out)throw Error("Usage: node music-archive/build-catalog-view.mjs OUTPUT_DIR");
 const target=resolve(out);if(target===resolve("music-archive/data"))throw Error("Refuse to write derived data into canonical directory");
 mkdirSync(target,{recursive:true});
@@ -28,3 +29,7 @@ const review=buildReverseReview(await loadReverseCatalog(cat,readData),readData(
 write("reverse-review.view.json",review);
 console.log("Reverse review:",JSON.stringify(review.counts));
 console.log("Repeated production groups:",JSON.stringify(review.productions.filter(g=>g.refs.length>1).map(g=>({id:g.production_id,refs:g.refs.length,observations:g.observation_refs.length}))));
+
+const peopleView=buildPeople(cat,cat.roster_ids.map(id=>readData("rosters/"+id+".json")),(cat.production_credit_ids||[]).map(id=>readData("productions/"+id+".json")),readData("identity-links.json"));
+write("people.view.json",peopleView);
+console.log("Exploratory people groups:",JSON.stringify(peopleView.counts));

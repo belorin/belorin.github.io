@@ -27,10 +27,12 @@ jobs:
       - run: node music-archive/test-catalog-loader.mjs
       - run: node music-archive/build-catalog-view.mjs "$RUNNER_TEMP/archive-view"
       - run: node music-archive/test-identity.mjs
+      - run: node music-archive/test-people.mjs
       - run: node music-archive/test-reverse-index.mjs
       - run: node music-archive/test-venues.mjs
       - run: node --check music-archive/venues/app.mjs
       - run: node --check music-archive/theatre/app.mjs
+      - run: node --check music-archive/people/app.mjs
       - run: python3 music-archive/export_sqlite.py "$RUNNER_TEMP/music-archive.sqlite"
       - name: Check stable append-only IDs
         if: github.event_name == 'pull_request' || github.event_name == 'push'
