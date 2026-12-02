@@ -660,6 +660,33 @@
       "lifecycle": [
         {
           "event": "founded",
+          "date": "1989-11-01",
+          "name": "코스모스",
+          "status": "reported",
+          "note": "표4에서 코모의 전사로 서술된 창단 관측. 1990.6.11 극단 등록은 별개 사건이며 현행 lifecycle 열거형에 없어 메모로 보존.",
+          "evidence": [
+            {
+              "source_id": "src-000388",
+              "accessed_on": "2026-12-02",
+              "note": "김은광(2008) 인쇄 p.123. 창단 및 등록일 표기."
+            }
+          ]
+        },
+        {
+          "event": "renamed",
+          "date": "1993-11-01",
+          "name": "코모",
+          "status": "reported",
+          "evidence": [
+            {
+              "source_id": "src-000388",
+              "accessed_on": "2026-12-02",
+              "note": "김은광(2008) 인쇄 p.123. 코모 개칭 표기."
+            }
+          ]
+        },
+        {
+          "event": "founded",
           "date": "1993-11",
           "status": "confirmed",
           "evidence": [
@@ -679,7 +706,7 @@
           "date": "1998",
           "name": "푸른연극마을",
           "status": "reported",
-          "note": "논문 p.86~87에 기재. 기존 1993년 창단 관측 및 1993년 초 재편 서술과 구별. 역사적 연속성은 단체 관계 후보로 보존.",
+          "note": "논문 p.86~87의 개칭 서술. 기존 1993년 창단 및 재편 서술과 병존. 대표 ID로 역사적 연속성을 관리하되 개칭 시점 상충은 보존.",
           "evidence": [
             {
               "source_id": "src-000388",
@@ -771,6 +798,15 @@
             }
           ]
         }
+      ],
+      "aliases": [
+        "극단 코모",
+        "코모",
+        "극단 코스모스",
+        "코스모스"
+      ],
+      "merged_ids": [
+        "theatre-como"
       ]
     },
     {
@@ -2107,40 +2143,6 @@
       "type": "theatre"
     },
     {
-      "id": "theatre-como",
-      "name": "극단 코모",
-      "type": "theatre",
-      "lifecycle": [
-        {
-          "event": "founded",
-          "date": "1989-11-01",
-          "name": "코스모스",
-          "status": "reported",
-          "note": "표4에서 코모의 전사로 서술된 창단 관측. 1990.6.11 극단 등록은 별개 사건이며 현행 lifecycle 열거형에 없어 메모로 보존.",
-          "evidence": [
-            {
-              "source_id": "src-000388",
-              "accessed_on": "2026-12-02",
-              "note": "김은광(2008) 인쇄 p.123. 창단 및 등록일 표기."
-            }
-          ]
-        },
-        {
-          "event": "renamed",
-          "date": "1993-11-01",
-          "name": "코모",
-          "status": "reported",
-          "evidence": [
-            {
-              "source_id": "src-000388",
-              "accessed_on": "2026-12-02",
-              "note": "김은광(2008) 인쇄 p.123. 코모 개칭 표기."
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "theatre-yeomyeong-daegu",
       "name": "극단 여명",
       "type": "theatre"
@@ -2870,21 +2872,6 @@
           "source_id": "src-000389",
           "accessed_on": "2026-12-02",
           "note": "GOKAMS 예술단체 DB 지정 목록 행: 1754, 풍물연희예술단 광대 설립년도 2018"
-        }
-      ]
-    },
-    {
-      "id": "er-0014",
-      "type": "possibly_same",
-      "a": "theatre-como",
-      "b": "pureun-theatre",
-      "status": "candidate",
-      "note": "논문 표4는 코스모스→코모, 본문 p.86~87은 1998 푸른연극마을 개칭이라고 서술. p.65에는 1993년 재편. 기존 1993년 창단 출처와 비교 필요. ID 통합 보류.",
-      "evidence": [
-        {
-          "source_id": "src-000388",
-          "accessed_on": "2026-12-02",
-          "note": "김은광(2008) 인쇄 p.65, 86–87, 123. 연혁의 역사적 연속성 단서."
         }
       ]
     }
