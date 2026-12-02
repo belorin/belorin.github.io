@@ -1,0 +1,40 @@
+{
+  "id": "thesis-body-green-grape-debut",
+  "kind": "production",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000388"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "김은광(2008) 인쇄 p.20. 창립공연, 오디션 85명 응시·10명 선발, 한 달 연습. 일자·회차는 사료 확인 범위만 사용."
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "title": "기류의 음계",
+      "genre": "theatre",
+      "ensemble_ids": [
+        "theatre-green-grape"
+      ],
+      "work_ids": [
+        "thesis-body-work-air-current"
+      ],
+      "venue": "미국공보원 강당",
+      "venue_ids": [],
+      "performance_status": "historical_schedule_unverified",
+      "session_count_unknown": true,
+      "date": "1965-03-25",
+      "id": "thesis-body-green-grape-debut-1",
+      "production_id": "thesis-body-green-grape-debut",
+      "session_number": 1,
+      "citation_id": "cite-001"
+    }
+  ]
+}
