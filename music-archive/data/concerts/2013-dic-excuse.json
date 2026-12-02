@@ -1,0 +1,39 @@
+{
+  "id": "2013-dic-excuse",
+  "kind": "production",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000385"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "공연 예고 2013-04-11~27, 기간 앵커, 장소 및 실제 개최 미확인."
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "title": "실례합니다",
+      "genre": "theatre",
+      "ensemble_ids": [
+        "theatre-dic"
+      ],
+      "work_ids": [
+        "2013-dic-excuse-work"
+      ],
+      "venue": null,
+      "performance_status": "historical_schedule_unverified",
+      "venue_ids": [],
+      "date": "2013-04-11",
+      "id": "2013-dic-excuse-1",
+      "production_id": "2013-dic-excuse",
+      "session_number": 1,
+      "citation_id": "cite-001"
+    }
+  ]
+}
