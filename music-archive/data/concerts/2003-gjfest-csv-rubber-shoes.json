@@ -18,6 +18,23 @@
           "value": "공공데이터 CSV 0기준 행 2802 (헤더 제외), 날짜·공연명·주최·비고에서 가공. 시각·하루 실제 회차 수 미확인, 일정 앵커. "
         }
       }
+    },
+    {
+      "id": "cite-002",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000210"
+        },
+        "venue_source": {
+          "kind": "url",
+          "source_id": "src-000210"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "공공데이터 CSV 0기준 행 2802 (헤더 제외), 날짜·공연명·주최·비고에서 가공. 시각·하루 실제 회차 수 미확인, 일정 앵커. \n\n김은광(2008) 인쇄 p.122, 표3: T3-056: 2003.3.27 검정 고무신, 위기훈 작·차영호 연출. Y 공연보와 표1 터 명의 및 기존 CSV 터 명의 상충. 단체 확정 보류. [src-000388]"
+        }
+      }
     }
   ],
   "concerts": [
@@ -42,7 +59,7 @@
       "soloists": null,
       "series_number": "제17회 광주연극제",
       "performance_status": "historical_schedule_unverified",
-      "citation_id": "cite-001"
+      "citation_id": "cite-002"
     }
   ]
 }
