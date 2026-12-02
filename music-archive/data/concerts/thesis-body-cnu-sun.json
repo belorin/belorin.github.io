@@ -1,0 +1,40 @@
+{
+  "id": "thesis-body-cnu-sun",
+  "kind": "production",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000388"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "김은광(2008) 인쇄 p.21. 창립공연; 6월은 발족 문맥에 따른 월 앵커, 공연일 미확인. 일자·회차는 사료 확인 범위만 사용."
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "title": "태양",
+      "genre": "theatre",
+      "ensemble_ids": [
+        "cnu-drama-club"
+      ],
+      "work_ids": [
+        "thesis-body-work-sun"
+      ],
+      "venue": null,
+      "venue_ids": [],
+      "performance_status": "historical_schedule_unverified",
+      "session_count_unknown": true,
+      "date": "1965-06",
+      "id": "thesis-body-cnu-sun-1",
+      "production_id": "thesis-body-cnu-sun",
+      "session_number": 1,
+      "citation_id": "cite-001"
+    }
+  ]
+}

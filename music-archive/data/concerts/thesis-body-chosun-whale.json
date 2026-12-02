@@ -1,0 +1,40 @@
+{
+  "id": "thesis-body-chosun-whale",
+  "kind": "production",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000388"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "김은광(2008) 인쇄 p.21. 제7회 공연으로 활동 재개. 일자·회차는 사료 확인 범위만 사용."
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "title": "고래",
+      "genre": "theatre",
+      "ensemble_ids": [
+        "chosun-univ-drama-club"
+      ],
+      "work_ids": [
+        "thesis-body-work-whale"
+      ],
+      "venue": null,
+      "venue_ids": [],
+      "performance_status": "historical_schedule_unverified",
+      "session_count_unknown": true,
+      "date": "1964-07-17",
+      "id": "thesis-body-chosun-whale-1",
+      "production_id": "thesis-body-chosun-whale",
+      "session_number": 1,
+      "citation_id": "cite-001"
+    }
+  ]
+}

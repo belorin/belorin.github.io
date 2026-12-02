@@ -14,6 +14,19 @@
           "value": "김은광(2008) 인쇄 p.119, 표3 T3-006. 1974-06-28 일정 표기; 실제 회차 수 및 출연 미확인.  원문 제목/인명 표기 관측."
         }
       }
+    },
+    {
+      "id": "cite-002",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000388"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "김은광(2008) 인쇄 p.119, 표3 T3-006. 1974-06-28 일정 표기; 실제 회차 수 및 출연 미확인.  원문 제목/인명 표기 관측.\n\n김은광(2008) 인쇄 p.27. 금요살롱드라마 다섯째 공연 라 뮤지카 유석우 연출. 표3의 1974.6.28 동일 작품·연출과 통합, YMCA 백제실 및 시리즈 보강. [src-000388]"
+        }
+      }
     }
   ],
   "concerts": [
@@ -26,7 +39,7 @@
       "work_ids": [
         "thesis-y-work-musica"
       ],
-      "venue": null,
+      "venue": "YMCA 백제실",
       "venue_ids": [],
       "performance_status": "historical_schedule_unverified",
       "session_count_unknown": true,
@@ -34,7 +47,8 @@
       "id": "thesis-y-t3-006-1",
       "production_id": "thesis-y-t3-006",
       "session_number": 1,
-      "citation_id": "cite-001"
+      "citation_id": "cite-002",
+      "series_number": "금요살롱드라마"
     }
   ]
 }
