@@ -1,0 +1,41 @@
+{
+  "id": "2024-childfest-pureumi",
+  "kind": "production",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000456"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "KOPIS 전재 공연장 색인. 공연단체·개별 시각·회차·명부 미확인. 동명 작품은 제목 수준 연결에 한정."
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "title": "푸름이와 지구탐험대",
+      "genre": "theatre",
+      "ensemble_ids": [],
+      "work_ids": [
+        "2024-childfest-pureumi-work"
+      ],
+      "venue": "공연일번지",
+      "venue_ids": [
+        "performance-ilbeonji"
+      ],
+      "performance_status": "historical_schedule_unverified",
+      "series_number": "2024 빛고을 어린이 연극잔치",
+      "date": "2024-11-09",
+      "session_count_unknown": true,
+      "id": "2024-childfest-pureumi-1",
+      "production_id": "2024-childfest-pureumi",
+      "session_number": 1,
+      "citation_id": "cite-001"
+    }
+  ]
+}
