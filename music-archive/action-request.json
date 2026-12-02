@@ -1,0 +1,108 @@
+[
+  {
+    "op": "addRoster",
+    "value": {
+      "id": "2006-gjfest-canflower-thesis-2008-cast",
+      "ensemble_id": "theatre-y",
+      "concert_id": "2006-gjfest-canflower-1",
+      "applies_to_concert_ids": [
+        "2006-gjfest-canflower-1"
+      ],
+      "transcription_review": "source_reviewed",
+      "source": {
+        "label": "김은광, 광주연극사연구 (동신대, 2008)",
+        "wiki": null,
+        "page": 76,
+        "type": "thesis",
+        "url": "https://www.riss.kr/link?id=T11466967",
+        "accessed_on": "2026-12-02",
+        "note": "기존 부분 명부에 없는 이름 5명만 추가. 윤희철·강원미 중복 제외. 한인선/한인섭 상충은 별도 확인."
+      },
+      "records": [
+        {
+          "id": "2006-gjfest-canflower-thesis-2008-cast-001",
+          "name": "박규상",
+          "part": "미표기",
+          "category": "actor",
+          "role": null,
+          "printed_mark": null,
+          "person_id": null,
+          "attendance": "unverified"
+        },
+        {
+          "id": "2006-gjfest-canflower-thesis-2008-cast-002",
+          "name": "조영철",
+          "part": "미표기",
+          "category": "actor",
+          "role": null,
+          "printed_mark": null,
+          "person_id": null,
+          "attendance": "unverified"
+        },
+        {
+          "id": "2006-gjfest-canflower-thesis-2008-cast-003",
+          "name": "정은희",
+          "part": "미표기",
+          "category": "actor",
+          "role": null,
+          "printed_mark": null,
+          "person_id": null,
+          "attendance": "unverified"
+        },
+        {
+          "id": "2006-gjfest-canflower-thesis-2008-cast-004",
+          "name": "강태호",
+          "part": "미표기",
+          "category": "actor",
+          "role": null,
+          "printed_mark": null,
+          "person_id": null,
+          "attendance": "unverified"
+        },
+        {
+          "id": "2006-gjfest-canflower-thesis-2008-cast-005",
+          "name": "김단",
+          "part": "미표기",
+          "category": "actor",
+          "role": null,
+          "printed_mark": null,
+          "person_id": null,
+          "attendance": "unverified"
+        }
+      ]
+    }
+  },
+  {
+    "op": "appendNote",
+    "target": "roster",
+    "id": "2006-gjfest-canflower-cast",
+    "text": "김은광(2008), 76쪽의 출연자 표기는 한인선. 기존 한인섭 표기와 상충하므로 동일인/오기 판정하지 않는다. 윤희철·강원미는 논문에서도 확인된다.",
+    "source": {
+      "url": "https://www.riss.kr/link?id=T11466967",
+      "type": "thesis",
+      "accessed_on": "2026-12-02"
+    }
+  },
+  {
+    "op": "appendNote",
+    "target": "roster",
+    "id": "2003-gjfest-csv-mongyeon-cast",
+    "text": "김은광(2008), 73쪽: 지역 경연에서 윤영배가 죽은 남편 역으로 남자연기상을 받았다고 기술. 이영호 약력의 남편 역과 상충 또는 공연별 캐스팅 차이 가능. 기존 명부를 덮어쓰지 않는다.",
+    "source": {
+      "url": "https://www.riss.kr/link?id=T11466967",
+      "type": "thesis",
+      "accessed_on": "2026-12-02"
+    }
+  },
+  {
+    "op": "appendNote",
+    "target": "roster",
+    "id": "2005-gjfest-csv-nursing-home-cast",
+    "text": "김은광(2008), 92쪽: 양노인 역 최현진 표기(기존 최연진과 상충). 김하정·이경진·김현미·김소영 배역은 논문 서술과 일치. 오기/재공연 여부 미확인.",
+    "source": {
+      "url": "https://www.riss.kr/link?id=T11466967",
+      "type": "thesis",
+      "accessed_on": "2026-12-02"
+    }
+  }
+]
