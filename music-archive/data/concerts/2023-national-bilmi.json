@@ -14,6 +14,32 @@
           "value": "최원석 작·박정석 연출, 지역 예선 날짜 불명. 개최지 근거 https://www.scribd.com/document/673734460/ (검색 색인); 회차 미확인."
         }
       }
+    },
+    {
+      "id": "cite-002",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000170"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "최원석 작·박정석 연출, 지역 예선 날짜 불명. 개최지 근거 https://www.scribd.com/document/673734460/ (검색 색인); 회차 미확인.\n\n2023년 6월 Today's Theater in Seoul 본선 경연 일정표에서 6/29 15:00·19:30 제주아트센터 대극장 확인. [src-000415]"
+        }
+      }
+    },
+    {
+      "id": "cite-003",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000415"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "본선 경연 일정표 15:00·19:30 중 두 번째 회차. 기존 회차와 같은 제작."
+        }
+      }
     }
   ],
   "concerts": [
@@ -36,8 +62,30 @@
       "soloists": null,
       "series_number": "제41회 대한민국연극제",
       "performance_status": "historical_schedule_unverified",
-      "session_count_unknown": true,
-      "citation_id": "cite-001"
+      "session_count_unknown": false,
+      "citation_id": "cite-002",
+      "time": "15:00"
+    },
+    {
+      "id": "2023-national-bilmi-2",
+      "production_id": "2023-national-bilmi",
+      "session_number": 2,
+      "date": "2023-06-29",
+      "time": "19:30",
+      "title": "빌미",
+      "genre": "theatre",
+      "ensemble_ids": [
+        "theatre-goodfriends"
+      ],
+      "work_ids": [
+        "2023-bilmi-work"
+      ],
+      "series_number": "제41회 대한민국연극제",
+      "venue": "제주아트센터 대극장",
+      "venue_ids": [],
+      "session_count_unknown": false,
+      "performance_status": "historical_schedule_unverified",
+      "citation_id": "cite-003"
     }
   ]
 }
