@@ -46,7 +46,9 @@ function detail(){
     const y=e.year||"연도 미상",yearCell=el("td",y!==last?y:"","year n");last=y;
     const when=e.date_from?(e.date_to&&e.date_to!==e.date_from?e.date_from.slice(5)+"–"+e.date_to.slice(5):e.date_from.slice(5)):"";
     const src=el("td",undefined,"muted");const a=el("a",kindLabels[e.kind]||e.kind);a.href=e.roster_id?"../data/rosters/"+e.roster_id+".json":"../data/productions/"+e.production_id+".json";src.append(a);
-    const tr=el("tr");tr.append(yearCell,el("td",when,"n"),el("td",e.title||""),el("td",[e.part,e.role].filter(Boolean).join(" · ")+(e.ensemble?" — "+e.ensemble:"")),src);body.append(tr);
+    const tr=el("tr");const roleCell=el("td",[e.part,e.role].filter(Boolean).join(" · "));
+    if(e.ensemble){roleCell.append(" — ");if(e.ensemble_id){const a=el("a",e.ensemble);a.href="../ensembles/#"+e.ensemble_id;roleCell.append(a)}else roleCell.append(e.ensemble)}
+    tr.append(yearCell,el("td",when,"n"),el("td",e.title||""),roleCell,src);body.append(tr);
   }
   const wrap=el("div",undefined,"table");wrap.append(t);box.append(wrap);
   const pr=g.profile;

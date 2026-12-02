@@ -33,11 +33,14 @@ JSON 배열(최대 500개); 실행 순서대로 참조가 성립해야 한다. �
 
 - addSource: URL로 정확히 일치하는 기존 ID 반환, 없으면 신규 ID 배정.
 - addWork/addEnsemble/addPerson/addVenue: value에 기존 스키마에 맞는 안정 ID 및 필드. 이름만으로 기존 인물 합치기 금지.
+- updateEnsemble: id, changes, expect. region·aliases·wiki_ids·name 같은 단일 값만 고친다. profile·lifecycle·leadership·venue_links·merged_ids는 막혀 있다.
+- addEnsembleEvent: ensemble_id, field(lifecycle/leadership/venue_links), value. value에는 evidence가 1개 이상 있어야 하며 README의 단체 등록부 스키마를 따른다. 같은 내용은 no-op이고, 기존 관측을 고치거나 지우지 않는다.
+- addEnsembleRelation: value에 type/a/b/status/evidence(id 생략). ID는 `er-NNNN`으로 순서대로 부여된다. 같은 type·방향(대칭 관계는 양방향)의 관계가 이미 있으면 내용이 같을 때 기존 ID를 돌려주고, 다르면 오류다.
 - addConcert: value에 id/date/title/ensemble_ids/work_ids, 제작이면 production_id/session_number; 기존 근거 필드(source_url 등)를 평평하게 제공하면 자동 분리. 같은 자료와 근거 조합은 제작 파일에서 같은 citation_id 재사용. 여러 회차의 근거가 다르면 인용 분리. 기존 회차 ID의 변경은 updateConcert 사용.
 - updateConcert: id, changes, expect(변경 필드별 예상 기존 값). 근거 변경은 evidence 객체와 expectCitation(기존 citation_id 또는 null); 기존 공유 인용을 제자리 수정하지 않는다.
 - addRoster: value에 기존 명부 스키마(출처, 단체, 회차/시즌, records 등). addRecord: roster_id와 value(안정 ID, 이름, part, category); person_id=null, attendance=unverified, role=null 기본값. updateRecord: roster_id/id/changes/expect.
 - addProductionCredits: value에 기존 제작 크레딧 파일 구조. addCredit: production_id와 기존 크레딧 스키마 value. addIdentityLink: value에 a/b/status/reason/evidence; 이전 판정을 덮어쓰지 않는다. addReverseBatch: value에 기존 역추적 배치 구조.
-- 동일 ID와 동일 내용의 신규 등록은 no-op. 동일 ID의 다른 내용은 오류. 수정은 기존 값 명시가 필수(누락과 null은 기대값 비교에서 동일 취급). 선택적 as로 액션 결과 ID를 이름에 저장하고 뒤의 액션 값에서 "$이름"으로 참조할 수 있다. 자동 인물 병합, 기록 삭제, 권리 철회, 기존 역추적 회차의 변경은 이 초판에 없다.
+- 동일 ID와 동일 내용의 신규 등록은 no-op. 동일 ID의 다른 내용은 오류. 수정은 기존 값 명시가 필수(누락과 null은 기대값 비교에서 동일 취급). 선택적 as로 액션 결과 ID를 이름에 저장하고 뒤의 액션 값에서 "$이름"으로 참조할 수 있다. 자동 인물 병합, 단체 병합, 기록 삭제, 권리 철회, 기존 역추적 회차의 변경은 액션으로 하지 않는다.
 - 근거의 사실 정확성, 다른 ID에 숨은 중복 제작·동명이인, 자료 이용 권한은 자동 검증이 해결하지 않는다. 명시적 확인과 원본 연구 규칙을 계속 적용한다.
 
 ### GitHub만 쓸 수 있는 에이전트 (요청 브랜치)

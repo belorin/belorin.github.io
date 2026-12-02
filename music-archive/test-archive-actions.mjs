@@ -168,3 +168,20 @@ test("missing cast task key is stable across global and ensemble queries without
  const context=e.run([{op:"getResearchContext",ensemble_id:"e",as_of:"2026-01-01"}]).at(-1).id;
  assert.equal(context.tasks.total,1);assert.equal(context.tasks.items[0].deferred,true);
 });
+test("ensemble registry actions append observations and number relations",t=>{
+ const {root}=fixture(t),e=actionEngine(root);
+ const cat=()=>e.read("catalog.json");
+ e.run([{op:"addEnsemble",value:{id:"f",name:"극단 둘",type:"theatre"}}]);
+ e.run([{op:"updateEnsemble",id:"e",changes:{region:"광주"},expect:{region:null}}]);
+ assert.equal(cat().ensembles[0].region,"광주");
+ assert.throws(()=>e.run([{op:"updateEnsemble",id:"e",changes:{lifecycle:[]},expect:{lifecycle:null}}]),/Forbidden/);
+ const ev={event:"founded",date:"1985",status:"reported",evidence:[{label:"공개 약력"}]};
+ e.run([{op:"addEnsembleEvent",ensemble_id:"e",field:"lifecycle",value:ev},{op:"addEnsembleEvent",ensemble_id:"e",field:"lifecycle",value:ev}]);
+ assert.equal(cat().ensembles[0].lifecycle.length,1);
+ assert.throws(()=>e.run([{op:"addEnsembleEvent",ensemble_id:"e",field:"lifecycle",value:{event:"founded"}}]),/evidence/);
+ const rel={type:"possibly_same",a:"e",b:"f",status:"candidate",evidence:[{label:"편람"}]};
+ const [r1]=e.run([{op:"addEnsembleRelation",value:rel}]).slice(-1);assert.equal(r1.id,"er-0001");
+ assert.equal(e.run([{op:"addEnsembleRelation",value:{...rel,a:"f",b:"e"}}]).at(-1).id,"er-0001");
+ assert.throws(()=>e.run([{op:"addEnsembleRelation",value:{...rel,status:"confirmed"}}]),/differs/);
+ assert.equal(e.run([{op:"addEnsembleRelation",value:{...rel,type:"split_from"}}]).at(-1).id,"er-0002");
+});

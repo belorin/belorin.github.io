@@ -128,7 +128,7 @@ def main():
                     raise ValueError(f"Missing {table} record {row['id']}")
             if db.execute(f"SELECT COUNT(*) FROM {table} WHERE data_json IS NULL").fetchone()[0]:
                 raise ValueError("Missing record payloads: " + table)
-        enrich("ensemble", c["ensembles"])
+        enrich("ensemble", c["ensembles"], ("region",))
         enrich("concert", c["concerts"], ("source_url","series_number","performance_status"))
         enrich("work", c["works"], ("author","genre"))
         rosters = [load("rosters/"+rid+".json") for rid in c["roster_ids"]]
@@ -150,6 +150,19 @@ def main():
             db.execute("INSERT INTO identity_link VALUES (?,?,?,?,?,?)",
                 (a,b,link["status"],link["reason"],json.dumps(link["evidence"],ensure_ascii=False),
                  json.dumps(link,ensure_ascii=False)))
+        # Structured ensemble registry; the verbatim profile stays in ensemble.data_json.
+        db.executescript("""
+        CREATE TABLE ensemble_lifecycle(ensemble_id TEXT NOT NULL REFERENCES ensemble(id), ordinal INTEGER NOT NULL, event TEXT NOT NULL, date TEXT, name TEXT, status TEXT, data_json TEXT NOT NULL, PRIMARY KEY(ensemble_id,ordinal));
+        CREATE TABLE ensemble_leadership(ensemble_id TEXT NOT NULL REFERENCES ensemble(id), ordinal INTEGER NOT NULL, name TEXT NOT NULL, role TEXT NOT NULL, from_date TEXT, to_date TEXT, as_of TEXT, data_json TEXT NOT NULL, PRIMARY KEY(ensemble_id,ordinal));
+        CREATE TABLE ensemble_venue(ensemble_id TEXT NOT NULL REFERENCES ensemble(id), venue_id TEXT NOT NULL REFERENCES venue(id), role TEXT NOT NULL, from_date TEXT, to_date TEXT, data_json TEXT NOT NULL);
+        CREATE TABLE ensemble_relation(id TEXT PRIMARY KEY, type TEXT NOT NULL, a TEXT NOT NULL REFERENCES ensemble(id), b TEXT NOT NULL REFERENCES ensemble(id), status TEXT NOT NULL, date TEXT, data_json TEXT NOT NULL);
+        CREATE INDEX ensemble_leadership_name ON ensemble_leadership(name);
+        """)
+        for e in c["ensembles"]:
+            db.executemany("INSERT INTO ensemble_lifecycle VALUES (?,?,?,?,?,?,?)",[(e["id"],i,x["event"],x.get("date"),x.get("name"),x.get("status"),json.dumps(x,ensure_ascii=False)) for i,x in enumerate(e.get("lifecycle",[]))])
+            db.executemany("INSERT INTO ensemble_leadership VALUES (?,?,?,?,?,?,?,?)",[(e["id"],i,x["name"],x["role"],x.get("from"),x.get("to"),x.get("as_of"),json.dumps(x,ensure_ascii=False)) for i,x in enumerate(e.get("leadership",[]))])
+            db.executemany("INSERT INTO ensemble_venue VALUES (?,?,?,?,?,?)",[(e["id"],x["venue_id"],x["role"],x.get("from"),x.get("to"),json.dumps(x,ensure_ascii=False)) for x in e.get("venue_links",[])])
+        db.executemany("INSERT INTO ensemble_relation VALUES (?,?,?,?,?,?,?)",[(r["id"],r["type"],r["a"],r["b"],r["status"],r.get("date"),json.dumps(r,ensure_ascii=False)) for r in c.get("ensemble_relations",[])])
         db.execute("CREATE INDEX concert_date ON concert(date)")
         db.execute("CREATE INDEX concert_production ON concert(production_id)")
         db.execute("CREATE INDEX work_title ON work(title)")
@@ -162,7 +175,11 @@ def main():
             "production_credit_source":len(productions),
             "production_credit":sum(len(p["credits"]) for p in productions),
             "reverse_batch":len(c.get("profile_reverse_index",{}).get("batches",[])),
-            "identity_link":len(identity), "source_document":len(expected_paths)}
+            "identity_link":len(identity), "source_document":len(expected_paths),
+            "ensemble_lifecycle":sum(len(e.get("lifecycle",[])) for e in c["ensembles"]),
+            "ensemble_leadership":sum(len(e.get("leadership",[])) for e in c["ensembles"]),
+            "ensemble_venue":sum(len(e.get("venue_links",[])) for e in c["ensembles"]),
+            "ensemble_relation":len(c.get("ensemble_relations",[]))}
         for table, expected in counts.items():
             actual = db.execute(f"SELECT COUNT(*) FROM {table}").fetchone()[0]
             if actual != expected:

@@ -12,7 +12,7 @@
 
 | 경로 | 내용 | 성격 |
 | --- | --- | --- |
-| `data/catalog.json` | 단체·작품·장소·인물 등록부, 명부/제작 크레딧 ID 목록, 경력 사건, 각 manifest 포인터 | 정본 |
+| `data/catalog.json` | 단체(연혁·대표·관계 포함)·작품·장소·인물 등록부, 명부/제작 크레딧 ID 목록, 경력 사건, 각 manifest 포인터 | 정본 |
 | `data/concerts/` | 제작별 회차·인용(`<production-id>.json`), 독립 회차(`standalone/<id>.json`), `index.json` | 정본 |
 | `data/sources/` | 자료 레지스트리(`src-NNNNNN.json`), `index.json` | 정본 |
 | `data/rosters/<id>.json` | 공연·시즌별 단체 명부 1개 | 정본 |
@@ -21,7 +21,7 @@
 | `data/reverse-index/` | 약력 역추적 조사 회차 장부 | 정본 |
 | `data/reverse-review.json` | 역추적 후보의 통합 판정 | 정본 |
 | `data/research-outcomes.json` | 조사 시도 장부(연구 상태이지 사실이 아님) | 정본 |
-| `catalog.view.json`, `search-index.json`, `source-lookup.json`, `reverse-review.view.json`, `people.view.json` | 배포 때 `build-catalog-view.mjs`가 생성 | 파생물 |
+| `catalog.view.json`, `search-index.json`, `source-lookup.json`, `reverse-review.view.json`, `people.view.json`, `ensembles.view.json` | 배포 때 `build-catalog-view.mjs`가 생성 | 파생물 |
 | SQLite (`export_sqlite.py`) | 분석용 관계형 스냅샷, CI artifact로 90일 보관 | 파생물 |
 
 - 파생물은 Git에 커밋하지 않고 손으로 고치지 않으며, 정본 디렉터리에 쓰지 않는다.
@@ -65,10 +65,39 @@
 - 동일 기관 명부가 다른 책자에 다시 나오면 `supplementary_sources`에서 기존 크레딧 ID를 참조한다. 별도 객원 소개 페이지의 분류는 `guest_cast`에 보존한다. 제작 파일 내 동일인 후보는 `related_credit_candidates`에 둔다.
 - 프로그램북 전문 약력은 해당 기록의 `profile_note`(source.label/page, transcription_review, works{genre,title}, awards, affiliations, notes)로 보존하고 배역 출처는 `role_source`에 둔다. 약력의 과거 작품은 일시·단체 확인 전 공연·출연 기록으로 만들지 않고, 약력 일치만으로 동일인을 확정하지 않는다. 판독이 불확실하거나 잘린 제목은 보정하지 않고 notes에 표시한다. 상충 직책은 `printed_role`과 notes로 병존시킨다.
 - `catalog.career_events`: 날짜·단체·파트·사건 종류·근속 연수·출처·명부 연결 후보. 사용자 전달 사건은 공개 자료 검증과 구별하고 정확한 입단일·효력일을 추정하지 않는다. 기존 명부는 고치지 않는다.
-- 단체 연혁은 출처와 시점이 붙은 `ensemble.profile`에 보존한다.
+- 단체 소개 원문은 출처와 시점이 붙은 `ensemble.profile`에 보존하고, 창단·대표·관계 같은 구조화 정보는 6절의 단체 등록부 필드에 둔다.
 - 공개 공연 자료에 필요한 이름·파트·직책만 기록하고 사적 정보나 사진 원본은 저장하지 않는다. 어린이 객원은 공개 프로그램의 배역과 객원 구분 외에는 저장하지 않는다.
 
-## 6. 동일인 판단과 인물 연보
+## 6. 단체 등록부
+
+`catalog.ensembles`는 단체의 안정 ID와 이름·유형에 더해 아래 구조화 필드를 둔다. 모두 선택 필드이며, `profile`은 출처 소개의 원문 전사로 그대로 보존한다(구조화 필드는 profile을 고쳐 쓰지 않는다). 검증은 `ensembles.mjs`.
+
+- `region`(활동 지역), `aliases`, `wiki_ids`(관련 위키 문서 ID), `merged_ids`.
+- `lifecycle`: `{event, date, name?, status?, note?, evidence}`. event는 founded/dissolved/refounded/renamed/suspended/resumed. 날짜는 확인된 정밀도까지만(`YYYY`, `YYYY-MM`, `YYYY-MM-DD`), 모르면 null. 명칭 변경은 `renamed`와 새 `name`으로 남기고 ID는 유지한다.
+- `leadership`: `{name, role, from?, to?, as_of?, ordinal?, status?, note?, evidence}`. 임기를 알면 from/to, 특정 시점의 기재만 알면 as_of. 출처 시점의 기재를 임기로 늘려 쓰지 않는다.
+- `venue_links`: `{venue_id, role(resident/operated/base), from?, to?, status?, note?, evidence}`.
+- `evidence`는 정확히 하나의 위치를 가진 객체 배열이다: `source_id`(자료 레지스트리), `wiki`(위키 문서 ID), `roster_id`, `production_id`, `ensemble`(그 단체 항목의 profile·note), `label`(인쇄물 표기, `page` 선택). URL은 직접 쓰지 않고 자료 레지스트리나 위키를 거친다.
+- `status`: confirmed(교차 확인), reported(자료 기재, 기본), candidate(단서). 단체 자체 소개는 reported다.
+
+`catalog.ensemble_relations`는 단체 간 관계 `{id, type, a, b, status, date?, note?, evidence}`이다. ID는 `er-NNNN`으로 끝에만 추가한다.
+
+| type | 뜻 (a → b) |
+| --- | --- |
+| `split_from` | a가 b에서 분화했다 |
+| `successor_of` | a가 b의 후신이다 |
+| `merged_into` | a가 b로 통합됐다 |
+| `part_of` | a가 b의 하위 조직이다 |
+| `affiliated_with` | a가 b(학교·기관 등)에 소속·연계돼 있다 |
+| `co_production_of` | 제작 단위 a에 b가 공동제작으로 참여했다 |
+| `personnel_origin` | a의 주요 인력(창단자 등)이 b 출신이다. 조직 계승이 아니다 |
+| `possibly_same` | 같은 조직일 수 있다(대칭, 보통 candidate) |
+| `distinct_from` | 별개 조직이다(대칭) |
+
+- **단체 동일성**: 명칭·대표·운영 방식 변경, 해단 후 재창단만으로 새 ID를 만들지 않는다(lifecycle로 기록). 같은 조직의 중복 ID가 확인되면 대표 ID로 이관하고 `merged_ids`에 보존한다. 확인 전에는 `possibly_same`으로 두고 병합하지 않는다. 같은 이름·같은 사람이 이끈다는 것만으로 조직 계승을 확정하지 않는다.
+- 제작 단위 출연진(`project_cast`)은 상설 단체가 아니다. 참여 극단은 `co_production_of`로 잇는다.
+- [극단·단체 연보](ensembles/)는 등록부와 공연·명부·크레딧·인물 묶음을 단체별로 모은 파생물(`ensemble-view.mjs`, `ensembles.view.json`)이다. **관측된 대표·감독·운영 직책**은 명부(leadership 등), 단일 단체 제작의 크레딧, 기관 명부, 경력 사건에서 모은 것이며 등록된 임기가 아니다. 확인되면 `leadership`에 등록한다.
+
+## 7. 동일인 판단과 인물 연보
 
 세 층을 구별한다.
 
@@ -82,14 +111,14 @@
    - 화면은 묶음 근거 건수와 검토 표시(45년 이상 활동, 이름 일치만으로 여러 단체 연결, 동시간 분리)를 보여 준다. 약력 작품은 날짜가 없어 연보와 분리한다.
    - 잘못 묶이면 해당 기록 쌍을 장부에 distinct로, 놓친 연결은 possible/likely로 기록한다. 다음 배포부터 반영된다. 묶음 ID(`pg-<가장 앞선 기록 ID>`)는 구성원에 따라 바뀌므로 외부 인용용 안정 ID로 쓰지 않는다.
 
-## 7. 공연장
+## 8. 공연장
 
 - `catalog.venues`: id, parent_id, kind, aliases, name_history, address, latitude/longitude, opened_on/closed_on(확인된 정밀도만), seat_capacity, sources. `concert.venue`는 원문 표기(누락 시 확인된 출처로 보완), `venue_ids`는 실제 장소 객체 배열이다.
 - 여러 공간을 명시한 공연은 복수 연결하고, 상위 공간 집계는 공연 ID로 중복 제거한다. 세부 홀이 불명확하면 시설 수준으로만 연결한다. 빈 `venue_ids`는 허용하며 근거는 `venue_source`에 둔다. 신규 장소는 기존 별칭·주소·연혁과 대조한 뒤 등록한다.
 - 근거 없는 좌표·객석·개폐관 시기는 null로 두고 현재 규모를 과거에 소급하지 않는다. 폐관·명칭 변경 때도 기존 ID와 공연 표기를 유지한다.
 - **공간 동일성**은 물리적 공연 공간의 연속성으로 판단한다. 명칭·운영 주체 변경, 개보수·재개관, 객석 변경만으로 새 ID를 만들지 않는다. 같은 공간의 중복 ID는 대표 ID로 이관하고 `merged_ids`에 보존한다. 회관명과 공연장명이 단일 공간이면 통합하고, 같은 시설 안의 다른 무대(대극장/소극장)는 별도 ID로 둔다. 불명확하면 병합하지 않는다.
 
-## 8. 약력 역추적과 조사 상태
+## 9. 약력 역추적과 조사 상태
 
 - `data/reverse-index/index.json`의 `batch_ids`와 회차별 `<batch-id>.json`이 정본이다. 새 회차는 `batch_ids` 끝에 추가하고 같은 커밋에 파일을 만든다. 기존 회차는 해당 파일만 고치되 ID·순서는 바꾸지 않는다(entry ID가 묶음 ID·종류·순번의 파생 키다). `catalog.profile_reverse_index`는 고정 포인터이며 batches를 다시 넣지 않는다.
 - 회차 내용: `source_roster_ids`, `excluded_roster_ids`, `productions`(production_id·일정 출처·명부 출처·roster_id·links), `unresolved_leads`(기간·출처·후보 관계). 링크 상태는 다음과 같다.
@@ -105,13 +134,13 @@
 - `data/research-outcomes.json`: 조사 시도 기록(검색어·결과·재시도 권고). 기억과 참고 자료일 뿐 조사 금지 규칙이 아니며, 실패는 자료 부재의 확정이 아니다.
 - 인간탐구: AI가 접근하지 못한 자료는 [human-research.md](human-research.md)에 H1(디지털 접근: 링크·필요한 페이지·실패 이유), H2(문헌·신문·잡지: 소장처, 방문별로 묶음), H3(사실상 입수 불가: 비활성, 반복 검색 제외)로 분류한다. 이미 확인한 원본은 재요청하지 않고, 원본 이미지는 저장하지 않으며, 완료 요청은 삭제한다. 일상 조사에서 장부 전체를 읽지 않는다.
 
-## 9. 자료 이용권
+## 10. 자료 이용권
 
 - 이용조건이 불명확하거나 무단 복제·전송·배포 금지가 명시된 기록원 자료는 정본·위키·역추적 장부의 수집·인용 대상에서 빼고, 링크도 남기지 않는다. 독립적으로 확인된 허용 자료만 등록한다.
 - 권리상 철회가 필요한 자료는 `sources/index.json`의 `withdrawn_source_ids`에 ID를 보존하고 `source_ids`와 자료 파일에서 뺀다. 철회 ID는 재사용하지 않는다. 관련 인용·명부·파생 분석도 함께 정정한다. Git 이력·이전 배포의 정리는 권한과 범위를 확인해 처리한다.
 - 신문 보도는 기사 원문·이미지 복제나 명부의 기계적 전재가 아니라, 공연·인물·일자·역할 같은 사실을 선별해 구조화하고 출처를 남기는 방식으로 쓴다.
 
-## 10. 조사 축과 분석 연구
+## 11. 조사 축과 분석 연구
 
 - **광주소극장축제**(1998~): 시립극단과 별개의 민간 공연예술 조사 축. `series_number`에 `제N회 광주소극장축제`를 기록하고 협력극장 공연·초청작·기간 앵커는 documentation_note에 적는다. 장르를 연극으로 일괄 분류하지 않으며 공식 편성표의 내부 상충과 개별 개최 확인을 구별한다. 연도별 자료원과 미해결 단서는 작업 메모에 둔다.
 - **분석 연구**는 등록 규칙과 분석 가정을 분리한다.
@@ -122,12 +151,12 @@
   - 계산 결과는 입력 SHA, 필터·단위·가중치, 코드·시드·원시 결과, 발견 키와 상태를 남긴다. 같은 입력·질문은 기존 결과를 재사용하고, 전체 재실행은 질문 변화·새 데이터·재현 검증·오류 수정이 있을 때 한다.
 - 탐사가 우선이다. 과제 목록·재시도 기록·응답 예산은 참고 도구이며, 예상 밖의 인물·극단·시대·출처가 나오면 범위를 자유롭게 넓힌다. 출처 검증·동일인 승인·쓰기 검증·자료 이용권 규칙은 그대로 지킨다.
 
-## 11. 등록 절차
+## 12. 등록 절차
 
 1. 공개 자료를 확인하고 [자료 URL 색인](https://belorin.github.io/music-archive/data/source-lookup.json)과 최신 main의 `sources/`에서 기존 source ID를 찾는다.
 2. [검색 색인](https://belorin.github.io/music-archive/data/search-index.json)으로 제작·작품·단체·인명 후보와 파일 경로를 찾는다. 배포 시점 파생본이므로 최신 main 원본과 대조한다. 이름 일치는 동일인 확정이 아니다.
 3. 프로그램북이면 원본 전사 → 검수 상태 명시 → 기존 공연 ID 확인 → 단체별 명부 추가 → `catalog.roster_ids` 등록. 미확인 항목은 null로 둔다.
-4. 명부·크레딧·작품·단체·공연장 등록부가 바뀔 때만 `catalog.json`을 고친다.
+4. 명부·크레딧·작품·단체(연혁·대표·관계 포함)·공연장 등록부가 바뀔 때만 `catalog.json`을 고친다.
 5. 가능하면 [ACTIONS.md](ACTIONS.md)의 액션 CLI로 등록한다(중복 검사·manifest 등록·검증을 대신 한다).
 6. 검증 후 커밋하고 CI를 확인한다.
 
@@ -136,17 +165,19 @@ node music-archive/validate.mjs
 node music-archive/test-catalog-loader.mjs
 node music-archive/test-identity.mjs
 node music-archive/test-people.mjs
+node music-archive/test-ensembles.mjs
 node music-archive/test-reverse-index.mjs
 node music-archive/test-venues.mjs
 python3 music-archive/export_sqlite.py /tmp/music-archive.sqlite
 node music-archive/build-catalog-view.mjs /tmp/archive-view   # 파생물 미리보기
 ```
 
-## 12. 화면과 읽기 경로
+## 13. 화면과 읽기 경로
 
 - [통합 검색](./): 이름·파트·단체·공연·시즌·직책·출처 검색, 동일인 후보와 단체 관계망(확인만/유력 이상/추정 이상). 단체 쌍별 후보 수는 이름·분야 조합의 중복 제거 값이지 고유 인물 수가 아니다.
 - [공연예술인 연보](people/): 탐색용 인물 묶음과 연도별 연보.
+- [극단·단체 연보](ensembles/): 단체별 연혁·대표·관계·제작·함께한 사람.
 - [연극 연구실](theatre/): 제작 단위 일정과 약력 역추적 근거. 역추적 장부는 이 화면·검증기·SQLite 내보내기에서만 `reverse-loader.mjs`로 읽는다.
 - [공연장 연구실](venues/): 공간 연혁과 공연 목록.
-- 브라우저는 배포된 `catalog.view.json`·`people.view.json`을 우선 쓰고, 없으면(로컬 개발) 원본 파일에서 복원한다. 파생물이 손상되면 조용히 대체하지 않고 오류로 본다. HTTP로 열어야 한다.
+- 브라우저는 배포된 `catalog.view.json`·`people.view.json`·`ensembles.view.json`을 우선 쓰고, 없으면(로컬 개발) 원본 파일에서 복원한다. 파생물이 손상되면 조용히 대체하지 않고 오류로 본다. HTTP로 열어야 한다.
 - `catalog-loader.mjs`·`catalog-fs.mjs`와 Python `catalog_loader.py`는 같은 읽기 계약을 구현한다. SQLite는 관계형 테이블(공연·명부·크레딧·장소·동일인 연결, profile_work·reverse_entry·reverse_link·production_summary 등)과 함께 모든 `data/**/*.json` 원본 바이트를 `source_document`에 보존한다. `profile_work`는 출연 사실이 아니다.

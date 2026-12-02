@@ -4,12 +4,18 @@
     {
       "id": "gso",
       "name": "광주시립교향악단",
-      "type": "orchestra"
+      "type": "orchestra",
+      "wiki_ids": [
+        "gwangju-symphony-roster"
+      ]
     },
     {
       "id": "camerata-jeonnam",
       "name": "카메라타전남",
-      "type": "orchestra"
+      "type": "orchestra",
+      "wiki_ids": [
+        "camerata-jeonnam-roster"
+      ]
     },
     {
       "id": "gwangyang-choir",
@@ -59,7 +65,60 @@
           "2025년 지역대표 예술단체 선정, 브람스·창작의 여름 등 6개 시리즈 공연"
         ],
         "verification": "프로그램북 자체 소개, 외부 검증 미실시"
-      }
+      },
+      "lifecycle": [
+        {
+          "event": "founded",
+          "date": "1999-05",
+          "status": "reported",
+          "evidence": [
+            {
+              "ensemble": "gwangju-women-philharmonic"
+            }
+          ]
+        }
+      ],
+      "leadership": [
+        {
+          "name": "김유정",
+          "role": "대표",
+          "as_of": "2026-10",
+          "status": "reported",
+          "evidence": [
+            {
+              "ensemble": "gwangju-women-philharmonic"
+            }
+          ]
+        }
+      ],
+      "venue_links": [
+        {
+          "venue_id": "bitgoeul",
+          "role": "resident",
+          "from": "2011",
+          "to": "2019",
+          "status": "reported",
+          "note": "공연장 상주단체",
+          "evidence": [
+            {
+              "ensemble": "gwangju-women-philharmonic"
+            }
+          ]
+        },
+        {
+          "venue_id": "gwangsan-culture",
+          "role": "resident",
+          "from": "2011",
+          "to": "2019",
+          "status": "reported",
+          "note": "공연장 상주단체",
+          "evidence": [
+            {
+              "ensemble": "gwangju-women-philharmonic"
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "park-sooyong-jazz-orchestra",
@@ -136,7 +195,85 @@
         ],
         "verification": "2025년 4월 프로그램북 자체 소개 전사. 외부 검증 미실시. 2017~2018년 공백 및 최초 창단·해단 날짜는 미확인. 인쇄 조직 명부는 2025-04-tartuffe 제작 크레딧에 별도 보존.",
         "transcription_review": "pending"
-      }
+      },
+      "lifecycle": [
+        {
+          "event": "founded",
+          "date": "1982",
+          "status": "reported",
+          "note": "공식 연혁상 최초 창단",
+          "evidence": [
+            {
+              "wiki": "gwangju-city-theatre-institutional-history"
+            }
+          ]
+        },
+        {
+          "event": "dissolved",
+          "date": "1988-01",
+          "status": "reported",
+          "note": "공식 연혁상 해단 시점. 해단 행정문서 미확보",
+          "evidence": [
+            {
+              "wiki": "gwangju-city-theatre-institutional-history"
+            }
+          ]
+        },
+        {
+          "event": "refounded",
+          "date": "2012-04-06",
+          "status": "reported",
+          "evidence": [
+            {
+              "ensemble": "gwangju-city-theatre"
+            }
+          ]
+        }
+      ],
+      "leadership": [
+        {
+          "name": "박윤모",
+          "role": "예술감독",
+          "ordinal": 1,
+          "from": "2012-04",
+          "to": "2017-11",
+          "status": "reported",
+          "evidence": [
+            {
+              "ensemble": "gwangju-city-theatre"
+            }
+          ]
+        },
+        {
+          "name": "나상만",
+          "role": "예술감독",
+          "ordinal": 2,
+          "from": "2018-05",
+          "to": "2020-04",
+          "status": "reported",
+          "evidence": [
+            {
+              "ensemble": "gwangju-city-theatre"
+            }
+          ]
+        },
+        {
+          "name": "원광연",
+          "role": "예술감독",
+          "ordinal": 3,
+          "from": "2024-06",
+          "note": "2025-04 책자 시점 재임",
+          "status": "reported",
+          "evidence": [
+            {
+              "ensemble": "gwangju-city-theatre"
+            }
+          ]
+        }
+      ],
+      "wiki_ids": [
+        "gwangju-city-theatre-institutional-history"
+      ]
     },
     {
       "id": "theatre-cheongchun",
@@ -234,7 +371,21 @@
           "호남대 다매체영상학과 졸업생 중심; 2004년 창단 5주년, 단원 25명이라고 대학뉴스에 기재. 2000~2003 레퍼토리 호남씨어터 연감 기록과 중첩. 동일 조직/개칭 여부 미확인."
         ],
         "verification": "당시 대학뉴스, 현재 상태 및 명칭 관계 미확인."
-      }
+      },
+      "region": "광주",
+      "leadership": [
+        {
+          "name": "정광호",
+          "role": "대표",
+          "as_of": "2004-06-28",
+          "status": "reported",
+          "evidence": [
+            {
+              "ensemble": "theatre-up"
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "theatre-goodfriends",
@@ -301,7 +452,33 @@
           "2022 및 2025 ACC 공연 소개는 연 200여 회 이상 자체 보고: https://www.acc.go.kr/main/performance.do?PID=0102&action=Read&bnkey=EM_0000005743 ; https://www.accf.or.kr/main/product/detail/ko/274"
         ],
         "verification": "서로 다른 자료의 공연 횟수 및 대표 시점. 실제 활동량 미검증."
-      }
+      },
+      "region": "광주",
+      "lifecycle": [
+        {
+          "event": "founded",
+          "date": "1989",
+          "status": "reported",
+          "evidence": [
+            {
+              "ensemble": "theatre-parangsae"
+            }
+          ]
+        }
+      ],
+      "leadership": [
+        {
+          "name": "임홍석",
+          "role": "대표",
+          "as_of": "2025",
+          "status": "reported",
+          "evidence": [
+            {
+              "ensemble": "theatre-parangsae"
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "theatre-nonda",
@@ -356,7 +533,20 @@
     {
       "id": "theatre-yerin",
       "name": "극단 예린",
-      "type": "theatre"
+      "type": "theatre",
+      "venue_links": [
+        {
+          "venue_id": "yerin-small",
+          "role": "operated",
+          "status": "candidate",
+          "note": "공연장 별칭 '극단예린소극장'에 근거한 추정. 운영 주체·기간 미확인",
+          "evidence": [
+            {
+              "label": "venue alias: 극단예린소극장"
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "bitsori-opera",
@@ -642,7 +832,20 @@
           "2026~2030년 계획 https://www.accf.or.kr/main/board/notice-view/1206 ; 11~18세, 교육비 무료 https://www.accf.or.kr/main/education/dreamtheater"
         ],
         "verification": "공식 사업 및 공연 안내; 개인 미성년 명부 미수집."
-      }
+      },
+      "region": "광주 동구",
+      "lifecycle": [
+        {
+          "event": "founded",
+          "date": "2026",
+          "status": "reported",
+          "evidence": [
+            {
+              "ensemble": "dream-theatre-gwangju-donggu"
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "theatre-seonchang",
@@ -660,7 +863,20 @@
           "2000 중앙일보 원문: 당시 단원 20여 명 전원 학생연극제 출신, 1995 목포시립극단 창단의 중심, 1996부터 고교연합 별누리 지도; 1996 시민회관 폐쇄 후 소극장 상실, 2000 목포역 인근 창고 개조 중. 당시 대표 강대흠. 현재 존속 및 공간 동일성 별도 검증."
         ],
         "verification": "공개 기사·기관 DB·단체 자체 소개; 대표와 조직 상태는 해당 출처 시점, 연혁 일부 재검증 필요"
-      }
+      },
+      "region": "목포",
+      "lifecycle": [
+        {
+          "event": "founded",
+          "date": "1958",
+          "status": "reported",
+          "evidence": [
+            {
+              "ensemble": "theatre-seonchang"
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "theatre-miam",
@@ -677,7 +893,33 @@
           "그들의 귀향, 바다의 창고 해창 등 지역 창작극"
         ],
         "verification": "공개 기사·기관 DB·단체 자체 소개; 대표와 조직 상태는 해당 출처 시점, 연혁 일부 재검증 필요"
-      }
+      },
+      "region": "해남",
+      "lifecycle": [
+        {
+          "event": "founded",
+          "date": "1952",
+          "status": "reported",
+          "evidence": [
+            {
+              "ensemble": "theatre-miam"
+            }
+          ]
+        }
+      ],
+      "leadership": [
+        {
+          "name": "고유경",
+          "role": "대표",
+          "as_of": "2026-11-29",
+          "status": "reported",
+          "evidence": [
+            {
+              "ensemble": "theatre-miam"
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "theatre-gaetdol",
@@ -695,7 +937,33 @@
           "2026 남도천지밥·최고네 지역유통 선정"
         ],
         "verification": "공개 기사·기관 DB·단체 자체 소개; 대표와 조직 상태는 해당 출처 시점, 연혁 일부 재검증 필요"
-      }
+      },
+      "region": "목포",
+      "lifecycle": [
+        {
+          "event": "founded",
+          "date": "1981",
+          "status": "reported",
+          "evidence": [
+            {
+              "ensemble": "theatre-gaetdol"
+            }
+          ]
+        }
+      ],
+      "leadership": [
+        {
+          "name": "문관수",
+          "role": "대표",
+          "as_of": "2026-11-29",
+          "status": "reported",
+          "evidence": [
+            {
+              "ensemble": "theatre-gaetdol"
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "theatre-shinmyeong",
@@ -712,7 +980,20 @@
           "2025 자체 보고 정기 45회·순회/기획 1000여회 이상"
         ],
         "verification": "공개 기사·기관 DB·단체 자체 소개; 대표와 조직 상태는 해당 출처 시점, 연혁 일부 재검증 필요"
-      }
+      },
+      "region": "광주",
+      "lifecycle": [
+        {
+          "event": "founded",
+          "date": "1982",
+          "status": "reported",
+          "evidence": [
+            {
+              "ensemble": "theatre-shinmyeong"
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "theatre-baegun",
@@ -729,7 +1010,20 @@
           "제32회 전남연극제 배달의 기수 대상"
         ],
         "verification": "공개 기사·기관 DB·단체 자체 소개; 대표와 조직 상태는 해당 출처 시점, 연혁 일부 재검증 필요"
-      }
+      },
+      "region": "광양",
+      "lifecycle": [
+        {
+          "event": "founded",
+          "date": "1992",
+          "status": "reported",
+          "evidence": [
+            {
+              "ensemble": "theatre-baegun"
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "theatre-cheongja",
@@ -746,7 +1040,21 @@
           "2026 모란이 피기까지 우리는 동상; 창단 2017 전후 추정, 확정 전"
         ],
         "verification": "공개 기사·기관 DB·단체 자체 소개; 대표와 조직 상태는 해당 출처 시점, 연혁 일부 재검증 필요"
-      }
+      },
+      "region": "강진",
+      "leadership": [
+        {
+          "name": "임재필",
+          "role": "대표",
+          "as_of": "2026-11-29",
+          "status": "reported",
+          "evidence": [
+            {
+              "ensemble": "theatre-cheongja"
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "theatre-mungchideul",
@@ -764,7 +1072,33 @@
           "2026 제13회 정기공연 만선"
         ],
         "verification": "공개 기사·기관 DB·단체 자체 소개; 대표와 조직 상태는 해당 출처 시점, 연혁 일부 재검증 필요"
-      }
+      },
+      "region": "순천",
+      "lifecycle": [
+        {
+          "event": "founded",
+          "date": "2014",
+          "status": "reported",
+          "evidence": [
+            {
+              "ensemble": "theatre-mungchideul"
+            }
+          ]
+        }
+      ],
+      "leadership": [
+        {
+          "name": "정윤희",
+          "role": "대표",
+          "as_of": "2026-11-29",
+          "status": "reported",
+          "evidence": [
+            {
+              "ensemble": "theatre-mungchideul"
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "theatre-ppeol",
@@ -781,7 +1115,21 @@
           "2025 푸르른 날에 전남연극제 금상"
         ],
         "verification": "공개 기사·기관 DB·단체 자체 소개; 대표와 조직 상태는 해당 출처 시점, 연혁 일부 재검증 필요"
-      }
+      },
+      "region": "무안",
+      "leadership": [
+        {
+          "name": "장가람",
+          "role": "대표",
+          "as_of": "2026-11-29",
+          "status": "reported",
+          "evidence": [
+            {
+              "ensemble": "theatre-ppeol"
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "theatre-yesulmadang-yeosu",
@@ -798,7 +1146,8 @@
           "2025 황금여인숙 전남연극제 대상 및 전국 본선 진출"
         ],
         "verification": "공개 기사·기관 DB·단체 자체 소개; 대표와 조직 상태는 해당 출처 시점, 연혁 일부 재검증 필요"
-      }
+      },
+      "region": "여수"
     },
     {
       "id": "suncheon-city-theatre",
@@ -815,7 +1164,20 @@
           "2025 불가불가 상임연출 박정석, 단원 13·객원 1; 2026 페드르 단원 12·외부출연 20·연출 1 (공연 공지 수치, 현재 정원 아님)"
         ],
         "verification": "프로그램북 텍스트 및 공식 소개 검색 색인. PDF 이미지 열람 실패."
-      }
+      },
+      "region": "순천",
+      "lifecycle": [
+        {
+          "event": "founded",
+          "date": "1990-12",
+          "status": "reported",
+          "evidence": [
+            {
+              "ensemble": "suncheon-city-theatre"
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "mokpo-city-theatre",
@@ -832,7 +1194,20 @@
           "2025 제40회 창작뮤지컬 어린왕자; 2026 연간 편성표 제41회 12/25~26 예정"
         ],
         "verification": "공식 현황 및 언론 보도. 현황 갱신 시점 미확인."
-      }
+      },
+      "region": "목포",
+      "lifecycle": [
+        {
+          "event": "founded",
+          "date": "1995",
+          "status": "reported",
+          "evidence": [
+            {
+              "ensemble": "mokpo-city-theatre"
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "traditional-shinmyeong-people",
@@ -866,7 +1241,19 @@
           "2026 시범사업 출범, 예술감독 최해주, 5~12월 활동; 9월·12월 상설공연 및 교육 콘텐츠 개발."
         ],
         "verification": "ACC재단 공식 보도자료"
-      }
+      },
+      "lifecycle": [
+        {
+          "event": "founded",
+          "date": "2026-05-13",
+          "status": "reported",
+          "evidence": [
+            {
+              "ensemble": "acc-child-season-ensemble"
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "school-seongdeok",
@@ -917,7 +1304,19 @@
           "지역 최우수 1999·2001·2002·2006·2009·2010·2018. 전국대회 2001·2002·2009 최우수, 2006 대상. 2018 우리집이야, 2021 고등어 출전.",
           "2026-11-29 학교 동아리 게시판 아토 분류 존재하지만 게시물 0건: https://kdsg.jge.hs.kr/xboard/board.php?keyset=&keyset=&mode=list&page=1&page=1&sCat=0&sCat=14&searchword=&searchword=&tbnum=11 ; 현재 운영의 직접 증거 아님."
         ]
-      }
+      },
+      "lifecycle": [
+        {
+          "event": "founded",
+          "date": "1995",
+          "status": "reported",
+          "evidence": [
+            {
+              "ensemble": "school-dongsin-girls"
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "school-salesio-2014",
@@ -1122,7 +1521,34 @@
     {
       "id": "theatre-drama-studio",
       "name": "극단 드라마스튜디오",
-      "type": "theatre"
+      "type": "theatre",
+      "region": "광주",
+      "lifecycle": [
+        {
+          "event": "founded",
+          "date": "1985",
+          "status": "reported",
+          "note": "창단자 강남진의 공개 약력. 이듬해 소극장 운영",
+          "evidence": [
+            {
+              "wiki": "gwangju-small-theatre-ecology"
+            }
+          ]
+        }
+      ],
+      "leadership": [
+        {
+          "name": "강남진",
+          "role": "창단자",
+          "from": "1985",
+          "status": "reported",
+          "evidence": [
+            {
+              "wiki": "gwangju-small-theatre-ecology"
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "theatre-puri-gwangju",
@@ -1267,7 +1693,8 @@
         "region": "광주",
         "source": "https://www.mdilbo.com/detail//179797",
         "verification": "광주 소재 활동 확인; 현재 존속 및 대표자 미확인."
-      }
+      },
+      "region": "광주"
     },
     {
       "id": "theatre-sonamu-gj",
@@ -1277,7 +1704,8 @@
         "region": "광주",
         "source": "https://www.arko.or.kr/zine/artspaper96_10/19961024.htm",
         "verification": "광주 소재 활동 확인; 현재 존속 및 대표자 미확인."
-      }
+      },
+      "region": "광주"
     },
     {
       "id": "theatre-kkokka-gj",
@@ -1287,7 +1715,8 @@
         "region": "광주",
         "source": "https://www.gokams.or.kr/05_know/internaldb1_list.aspx?BA_2_RG1idx=5&BA_3_CA1idx=&BA_3_CA2idx=&BA_3_GR1idx=&BA_4_RK2idx=&BA_5_RK2idx=&page=3",
         "verification": "광주 소재 활동 확인; 현재 존속 및 대표자 미확인."
-      }
+      },
+      "region": "광주"
     },
     {
       "id": "theatre-honam-theater",
@@ -1301,7 +1730,8 @@
           "2000~2002 문예연감 호남씨어터 표기; 2014 호남대학교 졸업생 중심 레퍼터리 극단으로 소개, 랄랄라극장 상설 이용 계획."
         ],
         "verification": "UP시어터와 초기 레퍼토리 일치, 동일 조직/개칭 여부 확인 전 별도 ID."
-      }
+      },
+      "region": "광주"
     },
     {
       "id": "theatre-damjangi",
@@ -1313,7 +1743,21 @@
         "as_of": "2026-01-27",
         "representative": "문병현",
         "verification": "당시 보도에 따른 청년극단. 개별 출연자의 상설 소속은 미확인."
-      }
+      },
+      "region": "광주",
+      "leadership": [
+        {
+          "name": "문병현",
+          "role": "대표",
+          "as_of": "2026-01-27",
+          "status": "reported",
+          "evidence": [
+            {
+              "ensemble": "theatre-damjangi"
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "theatre-free",
@@ -1324,7 +1768,8 @@
         "source": "https://ttis.co.kr/16/?bmode=view&idx=174937397",
         "as_of": "2026-10",
         "verification": "평론에서 광주 활동 극단으로 명시. 극단 터와 조직 동일성 및 소속 관계 미확인."
-      }
+      },
+      "region": "광주"
     },
     {
       "id": "2020-geumbok-project-cast",
@@ -1365,7 +1810,21 @@
         "representative": "이현기",
         "as_of": "2015-04-14",
         "source": "https://news.nate.com/view/20150414n46999"
-      }
+      },
+      "region": "광주",
+      "leadership": [
+        {
+          "name": "이현기",
+          "role": "대표",
+          "as_of": "2015-04-14",
+          "status": "reported",
+          "evidence": [
+            {
+              "ensemble": "theatre-yeonwoorang"
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "theatre-rampa-russia",
@@ -1374,7 +1833,8 @@
       "profile": {
         "region": "러시아",
         "source": "https://news.nate.com/view/20150414n46999"
-      }
+      },
+      "region": "러시아"
     },
     {
       "id": "gukak-gakin-gaksaek",
@@ -1397,7 +1857,8 @@
         "history": [
           "1981년 나주 창단(2018 보도)."
         ]
-      }
+      },
+      "region": "전남 나주"
     },
     {
       "id": "2015-byeoleogok-project",
@@ -1413,7 +1874,8 @@
         "region": "광주",
         "source": "https://hyeonaejeong.tistory.com/entry/2003%EB%85%84-%EA%B3%B5%EC%97%B0%EA%B4%80%EB%9E%8C",
         "note": "전남대학교 극회, 2003년 제87회 정기공연 기록."
-      }
+      },
+      "region": "광주"
     },
     {
       "id": "theatre-cl-gwangju",
@@ -1423,7 +1885,8 @@
         "region": "광주",
         "source": "https://www.arko.or.kr/zine/artspaper94_03/19940319.htm",
         "note": "1994년 3월 기사 기준 창단작 리타 길들이기 이후 두 번째 작품; 창단일 및 이후 활동 미확인."
-      }
+      },
+      "region": "광주"
     },
     {
       "id": "2026-seobitmaru-jealousy-project",
@@ -1438,7 +1901,38 @@
       "profile": {
         "region": "광주",
         "source": "https://gjart.gwangju.go.kr/ko/cmd.do?bnum=2161&boper=view&opencode=p0101"
-      }
+      },
+      "region": "광주",
+      "lifecycle": [
+        {
+          "event": "founded",
+          "date": "2006",
+          "status": "reported",
+          "note": "2018년 대표 인터뷰: 2006년 뮤지컬로 출발",
+          "evidence": [
+            {
+              "wiki": "gwangju-small-theatre-ecology"
+            }
+          ]
+        }
+      ],
+      "leadership": [
+        {
+          "name": "원광연",
+          "role": "대표",
+          "as_of": "2018",
+          "status": "reported",
+          "note": "단체 창단자로도 소개됨",
+          "evidence": [
+            {
+              "wiki": "gwangju-small-theatre-ecology"
+            },
+            {
+              "wiki": "gwangju-city-theatre-institutional-history"
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "theatre-yerak",
@@ -1447,7 +1941,8 @@
       "profile": {
         "region": "광주",
         "source": "https://acting.kr/home/performance/PF273700"
-      }
+      },
+      "region": "광주"
     },
     {
       "id": "2015-remember-women-project",
@@ -1464,7 +1959,8 @@
         "source": "https://www4.chosun.ac.kr/profl/entertainment/73/1962/artclView.do",
         "representative": "강원미",
         "note": "조선대 공개 약력 기준 까치놀 수석 배우 겸 말레 대표, 약력 작성일 미확인."
-      }
+      },
+      "region": "광주"
     },
     {
       "id": "2019-winterfest-father-under-bed-project",
@@ -1485,7 +1981,8 @@
       "profile": {
         "region": "충남",
         "source": "https://www.hsnews.co.kr/news/68679224-4352-451e-84c6-71d764687e63"
-      }
+      },
+      "region": "충남"
     },
     {
       "id": "theatre-domo-gangwon",
@@ -1494,7 +1991,8 @@
       "profile": {
         "region": "강원",
         "source": "https://arch.cccf.or.kr/?c=exhibit%2Fthhistory%2Fthcompany%2Fthcom01&data=06&r=home"
-      }
+      },
+      "region": "강원"
     },
     {
       "id": "theatre-uncheon-school",
@@ -1504,7 +2002,8 @@
         "region": "광주",
         "source": "https://hangyo.com/mobile/article.html?no=893",
         "note": "1999 당시 광주 운천초 동화구연연극부. 학교 동아리이며 전문극단과 구별. 미성년자 개인 명부 미수집."
-      }
+      },
+      "region": "광주"
     },
     {
       "id": "2024-05-baegyangsa-ssanggyeru-project",
@@ -1558,7 +2057,159 @@
           "1969년 창단, 11월30일 창립공연 까마귀떼. 논문 23쪽."
         ],
         "verification": "김은광 2008 석사논문; 세부 연혁 추가 교차검증 필요."
-      }
+      },
+      "region": "광주",
+      "lifecycle": [
+        {
+          "event": "founded",
+          "date": "1969",
+          "status": "reported",
+          "evidence": [
+            {
+              "ensemble": "theatre-iwon"
+            },
+            {
+              "roster_id": "iwon-1969-founding-members",
+              "note": "창립 부문별 구성원, 논문 23쪽"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "ensemble_relations": [
+    {
+      "id": "er-0001",
+      "type": "possibly_same",
+      "a": "theatre-honam-theater",
+      "b": "theatre-up",
+      "status": "candidate",
+      "note": "초기 레퍼토리 일치. 공식 개칭·분화 기록 필요",
+      "evidence": [
+        {
+          "ensemble": "theatre-honam-theater"
+        },
+        {
+          "ensemble": "theatre-up"
+        }
+      ]
+    },
+    {
+      "id": "er-0002",
+      "type": "possibly_same",
+      "a": "theatre-free",
+      "b": "theatre-teo",
+      "status": "candidate",
+      "note": "평론상 광주 활동 극단. 조직 동일성 및 소속 관계 미확인",
+      "evidence": [
+        {
+          "ensemble": "theatre-free"
+        }
+      ]
+    },
+    {
+      "id": "er-0003",
+      "type": "possibly_same",
+      "a": "theatre-simin-theater-unresolved",
+      "b": "theatre-simin",
+      "status": "candidate",
+      "note": "2003년 공연 편람 원문 단체명. 소재지·동일 여부 미확인",
+      "evidence": [
+        {
+          "ensemble": "theatre-simin-theater-unresolved"
+        }
+      ]
+    },
+    {
+      "id": "er-0004",
+      "type": "co_production_of",
+      "a": "2020-geumbok-project-cast",
+      "b": "theatre-teo",
+      "status": "reported",
+      "note": "금복음악다방 합동 출연진",
+      "evidence": [
+        {
+          "ensemble": "2020-geumbok-project-cast"
+        }
+      ]
+    },
+    {
+      "id": "er-0005",
+      "type": "co_production_of",
+      "a": "2020-geumbok-project-cast",
+      "b": "theatre-y",
+      "status": "reported",
+      "note": "금복음악다방 합동 출연진",
+      "evidence": [
+        {
+          "ensemble": "2020-geumbok-project-cast"
+        }
+      ]
+    },
+    {
+      "id": "er-0006",
+      "type": "co_production_of",
+      "a": "2020-geumbok-project-cast",
+      "b": "theatre-jindallaepine",
+      "status": "reported",
+      "note": "금복음악다방 합동 출연진",
+      "evidence": [
+        {
+          "ensemble": "2020-geumbok-project-cast"
+        }
+      ]
+    },
+    {
+      "id": "er-0007",
+      "type": "co_production_of",
+      "a": "2020-geumbok-project-cast",
+      "b": "theatre-saramsai",
+      "status": "reported",
+      "note": "금복음악다방 합동 출연진",
+      "evidence": [
+        {
+          "ensemble": "2020-geumbok-project-cast"
+        }
+      ]
+    },
+    {
+      "id": "er-0008",
+      "type": "distinct_from",
+      "a": "2024-jijeong-solo-project",
+      "b": "theatre-shinmyeong",
+      "status": "reported",
+      "note": "개인 기획 공연으로 신명과 별도",
+      "evidence": [
+        {
+          "ensemble": "2024-jijeong-solo-project"
+        }
+      ]
+    },
+    {
+      "id": "er-0009",
+      "type": "personnel_origin",
+      "a": "theatre-drama-studio",
+      "b": "theatre-simin",
+      "status": "reported",
+      "note": "창단자 강남진: 1976년 시민 입단, 1985년 드라마스튜디오 창단(공개 약력)",
+      "evidence": [
+        {
+          "wiki": "gwangju-small-theatre-ecology"
+        }
+      ]
+    },
+    {
+      "id": "er-0010",
+      "type": "personnel_origin",
+      "a": "theatre-artcompany-one",
+      "b": "theatre-jindallaepine",
+      "status": "candidate",
+      "note": "원광연의 진달래피네 관측과 아트컴퍼니원 창단. 소속 기간 미확인, 연결망 분석 단서",
+      "evidence": [
+        {
+          "wiki": "gwangju-small-theatre-ecology"
+        }
+      ]
     }
   ],
   "concerts": {

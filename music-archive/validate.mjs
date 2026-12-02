@@ -36,3 +36,10 @@ console.log("Identity candidates:",identity.edges.length,"network:",identity.net
 console.log("Profile reverse index validated:",validateReverse(cat,rs));
 
 console.log("Reverse review validated:",buildReverseReview(cat,read("./data/reverse-review.json")).counts);
+
+import {validateEnsembles} from "./ensembles.mjs";
+import {existsSync} from "node:fs";
+// Staged action runs copy only the archive; the wiki manifest check runs in the full checkout.
+const wikiManifest=new URL("../wiki/manifest.json",import.meta.url);
+const wikiIds=existsSync(wikiManifest)?new Set(JSON.parse(readFileSync(wikiManifest,"utf8")).documents.map(d=>d.id)):null;
+console.log("Ensemble registry validated:",validateEnsembles(cat,{sourceIds:new Set(sm.source_ids),wikiIds,rosterIds:new Set(cat.roster_ids),productionIds:new Set([...cm.production_ids,...(cat.production_credit_ids||[])])}));

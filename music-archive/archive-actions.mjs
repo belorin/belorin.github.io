@@ -10,7 +10,7 @@ import {loadCatalog,evidenceFields} from "./catalog-loader.mjs";
 import {researchContext,suggestIdentityLinks,identityApproval,findResearchTasks,getResearchContext,suggestProductionMatches,normalizeResearchOutcome,validateResearchOutcomes} from "./research-actions.mjs";
 const root=dirname(fileURLToPath(import.meta.url));
 const readOps=new Set(["suggestIdentityLinks","findResearchTasks","getResearchContext","suggestProductionMatches"]);
-const writeOps=new Set(["recordResearchOutcome","appendNote","acceptIdentityLinks","registerPerformance","addSource","addPerson","addWork","addEnsemble","addVenue","addConcert","updateConcert","addRoster","addRecord","updateRecord","addProductionCredits","addCredit","addIdentityLink","addReverseBatch"]);
+const writeOps=new Set(["recordResearchOutcome","appendNote","acceptIdentityLinks","registerPerformance","addSource","addPerson","addWork","addEnsemble","updateEnsemble","addEnsembleEvent","addEnsembleRelation","addVenue","addConcert","updateConcert","addRoster","addRecord","updateRecord","addProductionCredits","addCredit","addIdentityLink","addReverseBatch"]);
 const bytes=x=>Buffer.byteLength(JSON.stringify(x),"utf8");
 function bounded(result,a){
   const budget=a.response_budget_bytes;
@@ -181,6 +181,24 @@ export function actionEngine(data,metrics=null){
       case "addPerson": case "addWork": case "addEnsemble": case "addVenue":{
         const k={addPerson:"persons",addWork:"works",addEnsemble:"ensembles",addVenue:"venues"}[a.op];
         check(obj(v)&&(k==="works"?v.title:v.name),"Missing name/title");append(cat()[k],v);return v.id;
+      }
+      case "updateEnsemble":{
+        // Scalar registry fields only; dated observations go through addEnsembleEvent.
+        const e=need(cat().ensembles,id(a.id));patch(e,a.changes,a.expect,["profile","lifecycle","leadership","venue_links","merged_ids"]);return e.id;
+      }
+      case "addEnsembleEvent":{
+        check(["lifecycle","leadership","venue_links"].includes(a.field)&&obj(v)&&Array.isArray(v.evidence)&&v.evidence.length,"Ensemble event needs field (lifecycle/leadership/venue_links) and evidence");
+        const e=need(cat().ensembles,id(a.ensemble_id)),xs=e[a.field]??=[];
+        const i=xs.findIndex(x=>equal(x,v));if(i<0)xs.push(v);return a.ensemble_id+"#"+a.field+"/"+(i<0?xs.length-1:i);
+      }
+      case "addEnsembleRelation":{
+        check(obj(v)&&v.type&&v.a&&v.b&&v.status&&Array.isArray(v.evidence),"Relation needs type/a/b/status/evidence");
+        const rs=cat().ensemble_relations??=[];
+        const same=rs.find(r=>r.type===v.type&&(r.a===v.a&&r.b===v.b||["possibly_same","distinct_from"].includes(v.type)&&r.a===v.b&&r.b===v.a));
+        if(same){const {id:_,...rest}=same,{id:__,...body}={...v,a:same.a,b:same.b};check(equal(rest,body),"Existing relation differs: "+same.id);return same.id}
+        const n=Math.max(0,...rs.map(r=>Number(r.id.slice(3))))+1,key="er-"+String(n).padStart(4,"0");
+        check(!v.id||v.id===key,"Relation IDs are assigned in order; omit id");
+        const {id:_,...body}=v;rs.push({id:key,...body});return key;
       }
       case "addConcert":{
         const {facts,evidence}=split(v);id(facts.id);

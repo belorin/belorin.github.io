@@ -132,7 +132,7 @@ export function buildPeople(cat,rosters,productions=[],ledger={links:[]}){
       ensembles,first_year:years[0]||null,last_year:years.at(-1)||null,
       counts:{entries:ns.length,cast:ns.filter(n=>n.kind==="cast").length,member:ns.filter(n=>n.kind==="member"||n.kind==="staff_roster").length,credit:ns.filter(n=>n.kind==="credit").length,productions:new Set(ns.map(n=>n.production_id||n.roster_id)).size},
       basis,flags,profile,
-      entries:ns.map(n=>compact({id:n.id,kind:n.kind,year:n.year,date_from:n.date_from,date_to:n.date_to,title:n.title,ensemble:n.ensemble,part:n.part,role:n.role,category:n.category,production_id:n.production_id,roster_id:n.roster_id,sessions:n.sessions.length||undefined}))
+      entries:ns.map(n=>compact({id:n.id,kind:n.kind,year:n.year,date_from:n.date_from,date_to:n.date_to,title:n.title,ensemble:n.ensemble,ensemble_id:n.ensemble_id,part:n.part,role:n.role,category:n.category,production_id:n.production_id,roster_id:n.roster_id,sessions:n.sessions.length||undefined}))
     });
   }
   groups.sort((a,b)=>b.counts.productions-a.counts.productions||b.counts.entries-a.counts.entries||a.name.localeCompare(b.name,"ko"));

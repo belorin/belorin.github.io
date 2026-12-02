@@ -2,6 +2,13 @@
 
 현재 규칙은 [README.md](README.md), 액션 계약은 [ACTIONS.md](ACTIONS.md)에 있다. 이 문서는 각 규칙이 언제, 왜 도입됐는지와 이관 기록을 남긴다. 2026-12-02 이전의 README는 버전별 절을 이어 붙이는 방식이었으며 그 원문은 Git 이력에서 볼 수 있다.
 
+## 2026-12-02 — 단체 등록부 구조화와 극단·단체 연보
+
+- 단체 213개가 이름·유형만 갖고, 소개(`profile`)는 출처마다 열쇠가 다른 원문 덩어리였다. 명칭 변경·분화·후신 관계, 대표 이력, 상주 공연장이 정형화되지 않아 단체 단위 질문에 답할 수 없었다.
+- `ensembles.mjs` 검증기와 단체 등록부 필드(region, lifecycle, leadership, venue_links, wiki_ids, merged_ids), `catalog.ensemble_relations`(분화·후신·통합·하위 조직·연계·공동제작·인력 출신·동일 후보·별개)를 추가했다. 모든 항목은 근거 위치(evidence)를 요구한다.
+- 기존 profile에서 지역·창단·대표(as_of)·예술감독 임기를 구조화 필드로 옮기고(profile 원문은 유지), 위키의 시립극단 제도사·민간 연극 생태계 원고에서 시립극단 창단·해단, 드라마스튜디오·아트컴퍼니원 창단과 창단자를 등록했다. 등록부의 동일성 미확인 메모와 공동제작 메모를 관계 10건으로 옮겼다. 첫 등록: 구조화 단체 38개, 연혁 19건, 대표·감독 15건, 공연장 연결 3건, 관계 10건.
+- `ensemble-view.mjs`와 [극단·단체 연보](ensembles/) 화면, SQLite `ensemble_lifecycle`·`ensemble_leadership`·`ensemble_venue`·`ensemble_relation` 테이블, 액션 `updateEnsemble`·`addEnsembleEvent`·`addEnsembleRelation`을 추가했다. 명부·크레딧·경력 사건에서 대표·감독·운영 직책을 모아 "관측된 직책"으로 보여 준다(등록 임기가 아님).
+
 ## 2026-12-02 — 문서 재편
 
 - README를 버전별 누적 기록에서 주제별 현재 규칙으로 다시 썼다. 에이전트 액션 계약은 ACTIONS.md로, 도입 경위와 이관 기록은 이 문서로 옮겼다. 규칙 내용은 바꾸지 않았다.
