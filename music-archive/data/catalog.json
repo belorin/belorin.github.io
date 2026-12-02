@@ -3428,6 +3428,19 @@
               "note": "인쇄 p.21. 활동 위축; 1975년 이후 사실상 소멸이라는 회고."
             }
           ]
+        },
+        {
+          "event": "founded",
+          "date": "1955",
+          "status": "reported",
+          "note": "본문 p.16의 1955년 창설과 p.20의 1965년 창립공연 상충. 동일 단체 명의의 원관측 보존, 전신/오류 가능성.",
+          "evidence": [
+            {
+              "source_id": "src-000388",
+              "accessed_on": "2026-12-02",
+              "note": "인쇄 p.16. 청포도극회 1955년 창설로 기재."
+            }
+          ]
         }
       ]
     },
@@ -3792,6 +3805,231 @@
       "name": "전남대학교",
       "type": "theatre",
       "note": "2005 오월의 신부 제작기관; 논문 p.93~94."
+    },
+    {
+      "id": "changgeuk-kim-changhwan-historic",
+      "name": "김창환 협률사",
+      "type": "performance",
+      "note": "김은광(2008) 인쇄 p.6. 1909 조직, 명창 50여 명. 한일합방 이후 자진 해산, 정확한 해산일 미상.",
+      "lifecycle": [
+        {
+          "event": "founded",
+          "date": "1909",
+          "status": "reported",
+          "note": "김창환 조직.",
+          "evidence": [
+            {
+              "source_id": "src-000388",
+              "accessed_on": "2026-12-02",
+              "note": "인쇄 p.6. 김창환 조직."
+            }
+          ]
+        }
+      ],
+      "leadership": [
+        {
+          "name": "김창환",
+          "role": "조직 주도",
+          "as_of": "1909",
+          "status": "reported",
+          "note": "김창환 협률사 조직.",
+          "evidence": [
+            {
+              "source_id": "src-000388",
+              "accessed_on": "2026-12-02",
+              "note": "인쇄 p.6. 김창환 협률사 조직."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "changgeuk-gwangju-hyeomnyul-historic",
+      "name": "광주협률사",
+      "type": "performance",
+      "note": "김은광(2008) 인쇄 p.6. 김창환 협률사 해산 뒤 창단. 김채만과 문하생, 대표 강용환. 개별 창립일 미상."
+    },
+    {
+      "id": "school-soongil-historic",
+      "name": "숭일학교 성극 공연단",
+      "type": "theatre",
+      "note": "김은광(2008) 인쇄 p.6. 1911년 성탄축하연극 및 이후 지방교회 순회. 공식 극단명 아님."
+    },
+    {
+      "id": "theatre-dongu-touring-historic",
+      "name": "동우회 순회극단",
+      "type": "theatre",
+      "note": "김은광(2008) 인쇄 p.9. 김우진 중심 동경유학생 극예술협회 회원 중심으로 전남 순회; 연도·작품 미기재."
+    },
+    {
+      "id": "theatre-geugyesul-association-tokyo-historic",
+      "name": "극예술협회",
+      "type": "theatre",
+      "note": "김은광(2008) 인쇄 p.9. 동경 유학생 조직, 동우회 순회극단의 주요 인력 기반."
+    },
+    {
+      "id": "theatre-towol-historic",
+      "name": "토월회",
+      "type": "theatre",
+      "note": "김은광(2008) 인쇄 p.9. 1925년 동아일보 12.8 목포 공연 관련 인용. 개별 작품·일자 미기재."
+    },
+    {
+      "id": "theatre-central-yeu-1945",
+      "name": "중앙예우회",
+      "type": "theatre",
+      "note": "김은광(2008) 인쇄 p.10. 1945.10.1 광주, 연극·영화·악극.",
+      "lifecycle": [
+        {
+          "event": "founded",
+          "date": "1945-10-01",
+          "status": "reported",
+          "note": "중앙예우회 탄생.",
+          "evidence": [
+            {
+              "source_id": "src-000388",
+              "accessed_on": "2026-12-02",
+              "note": "인쇄 p.10. 중앙예우회 탄생."
+            }
+          ]
+        }
+      ],
+      "leadership": [
+        {
+          "name": "김용구",
+          "role": "명예단장",
+          "as_of": "1945-10-01",
+          "status": "reported",
+          "note": "창립 명예단장.",
+          "evidence": [
+            {
+              "source_id": "src-000388",
+              "accessed_on": "2026-12-02",
+              "note": "인쇄 p.10. 창립 명예단장."
+            }
+          ]
+        },
+        {
+          "name": "박준오",
+          "role": "단장",
+          "as_of": "1945-10-01",
+          "status": "reported",
+          "note": "창립 단장.",
+          "evidence": [
+            {
+              "source_id": "src-000388",
+              "accessed_on": "2026-12-02",
+              "note": "인쇄 p.10. 창립 단장."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "theatre-baekhwa-historic",
+      "name": "극단 백화",
+      "type": "theatre",
+      "note": "김은광(2008) 인쇄 p.10. 1946년 초 중앙예우회 멤버 중심 창단. 6·25 발발에 따른 해산은 결론 p.100.",
+      "lifecycle": [
+        {
+          "event": "founded",
+          "date": "1946",
+          "status": "reported",
+          "note": "1946년 초.",
+          "evidence": [
+            {
+              "source_id": "src-000388",
+              "accessed_on": "2026-12-02",
+              "note": "인쇄 p.10. 1946년 초."
+            }
+          ]
+        },
+        {
+          "event": "dissolved",
+          "date": "1950",
+          "status": "reported",
+          "note": "6·25 발발에 따라 해산했다는 결론의 회고; 정확한 월일 미상.",
+          "evidence": [
+            {
+              "source_id": "src-000388",
+              "accessed_on": "2026-12-02",
+              "note": "인쇄 p.100. 6·25 발발에 따라 해산했다는 결론의 회고; 정확한 월일 미상."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "theatre-hyeseong-musical-historic",
+      "name": "혜성악극단",
+      "type": "musical",
+      "note": "김은광(2008) 인쇄 p.10. 1946년 봄 최선영 중심 조직.",
+      "lifecycle": [
+        {
+          "event": "founded",
+          "date": "1946",
+          "status": "reported",
+          "note": "1946년 봄.",
+          "evidence": [
+            {
+              "source_id": "src-000388",
+              "accessed_on": "2026-12-02",
+              "note": "인쇄 p.10. 1946년 봄."
+            }
+          ]
+        }
+      ],
+      "leadership": [
+        {
+          "name": "최선영",
+          "role": "조직 주도",
+          "as_of": "1946",
+          "status": "reported",
+          "note": "최선영 중심 조직.",
+          "evidence": [
+            {
+              "source_id": "src-000388",
+              "accessed_on": "2026-12-02",
+              "note": "인쇄 p.10. 최선영 중심 조직."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "school-seoryong-historic",
+      "name": "광주서룡초등학교 동극부",
+      "type": "theatre",
+      "note": "김은광(2008) 인쇄 p.14. 논문 원문 학교 표기. 현재 학교명과 동일성 미확인."
+    },
+    {
+      "id": "university-chungang-drama-historic",
+      "name": "중앙대학교 연극 공연팀",
+      "type": "university_theatre",
+      "note": "김은광(2008) 인쇄 p.15. 1965 전국학생연극제 찬조출연."
+    },
+    {
+      "id": "school-chosun-affiliated-boys-historic",
+      "name": "조대부고 연극부",
+      "type": "theatre",
+      "note": "김은광(2008) 인쇄 p.16. 1966년 제11회 참가."
+    },
+    {
+      "id": "theatre-cheongun-historic",
+      "name": "광주학생 청운회",
+      "type": "theatre",
+      "note": "김은광(2008) 인쇄 p.16. 1969년 제14회 창작극 출품."
+    },
+    {
+      "id": "theatre-sarang-seoul-historic",
+      "name": "사랑극회",
+      "type": "theatre",
+      "note": "김은광(2008) 인쇄 p.17. 서울 아마추어 연극인 모임, 1972년 참가."
+    },
+    {
+      "id": "school-chuntae-girls-middle-historic",
+      "name": "춘태여중 연극팀",
+      "type": "theatre",
+      "note": "김은광(2008) 인쇄 p.17. 논문 원문 학교 표기. 현재 학교명과 동일성 미확인."
     }
   ],
   "ensemble_relations": [
@@ -4192,6 +4430,51 @@
           "source_id": "src-000388",
           "accessed_on": "2026-12-02",
           "note": "인쇄 p.94. 광주연극협회 여성동우회."
+        }
+      ]
+    },
+    {
+      "id": "er-0029",
+      "type": "successor_of",
+      "a": "changgeuk-gwangju-hyeomnyul-historic",
+      "b": "changgeuk-kim-changhwan-historic",
+      "status": "reported",
+      "note": "해산 뒤 이어 창단했다는 서술; 조직 동일성 아님.",
+      "evidence": [
+        {
+          "source_id": "src-000388",
+          "accessed_on": "2026-12-02",
+          "note": "인쇄 p.6. 해산 뒤 이어 창단했다는 서술; 조직 동일성 아님."
+        }
+      ]
+    },
+    {
+      "id": "er-0030",
+      "type": "personnel_origin",
+      "a": "theatre-dongu-touring-historic",
+      "b": "theatre-geugyesul-association-tokyo-historic",
+      "status": "reported",
+      "note": "극예술협회 회원 중심 구성.",
+      "evidence": [
+        {
+          "source_id": "src-000388",
+          "accessed_on": "2026-12-02",
+          "note": "인쇄 p.9. 극예술협회 회원 중심 구성."
+        }
+      ]
+    },
+    {
+      "id": "er-0031",
+      "type": "personnel_origin",
+      "a": "theatre-baekhwa-historic",
+      "b": "theatre-central-yeu-1945",
+      "status": "reported",
+      "note": "중앙예우회 멤버 중심 창단.",
+      "evidence": [
+        {
+          "source_id": "src-000388",
+          "accessed_on": "2026-12-02",
+          "note": "인쇄 p.10. 중앙예우회 멤버 중심 창단."
         }
       ]
     }
@@ -10564,6 +10847,69 @@
       "author": "헨리베스",
       "composer": null,
       "genre": "theatre"
+    },
+    {
+      "id": "thesis-body-work-soongil-christmas",
+      "title": "성탄축하연극 (작품명 미상)",
+      "author": null,
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "thesis-body-work-bell",
+      "title": "종이여 울려라",
+      "author": null,
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "thesis-studentfest-work-chrysanthemum",
+      "title": "들국화",
+      "author": null,
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "thesis-studentfest-work-rabbit-park",
+      "title": "토끼와 포수",
+      "author": "박조열",
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "thesis-studentfest-work-hospital",
+      "title": "11월의 병원극",
+      "author": "주동후",
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "thesis-studentfest-work-caged-birds",
+      "title": "조롱안의 새떼",
+      "author": "한옥근",
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "thesis-studentfest-work-pig",
+      "title": "돼지",
+      "author": "최용주",
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "thesis-studentfest-work-twilight",
+      "title": "황혼녘에 생각일",
+      "author": "F.뒤렌마트",
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "thesis-studentfest-work-whispering-stars",
+      "title": "속삭이는 별들",
+      "author": null,
+      "composer": null,
+      "genre": "theatre"
     }
   ],
   "roster_ids": [
@@ -10850,7 +11196,10 @@
     "theatre-jindallaepine-2007-body-awards",
     "eolari-2001-body-first-newcomer",
     "2026-up-gips-family-cast",
-    "midsummer-2002-body-cast"
+    "midsummer-2002-body-cast",
+    "gwangju-hyeomnyul-founding-members",
+    "dongu-touring-kim-ujin-lead",
+    "central-yeu-1945-founding-members"
   ],
   "persons": [],
   "production_credit_ids": [
@@ -11584,7 +11933,12 @@
     "venue-theatre-2560",
     "yb-theatre-45954",
     "thesis-body-yeouhoe-crimes-2005",
-    "thesis-body-cnu-may-bride-2005"
+    "thesis-body-cnu-may-bride-2005",
+    "thesis-studentfest-10-rabbit-hunter",
+    "thesis-studentfest-11-november-hospital",
+    "thesis-studentfest-13-caged-birds",
+    "thesis-studentfest-14-pig",
+    "thesis-studentfest-17-twilight"
   ],
   "career_events": [
     {
