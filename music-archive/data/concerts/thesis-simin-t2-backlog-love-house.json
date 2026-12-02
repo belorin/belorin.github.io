@@ -1,0 +1,42 @@
+{
+  "id": "thesis-simin-t2-backlog-love-house",
+  "kind": "production",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000388"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "김은광(2008) 인쇄 p.117. 5.4~5 뮤지컬. 1994.3.31 지역 경연과 다른 연도·일정, 별도 재공연. 사료에 근거한 일정 앵커. 실제 회차 수 및 출연 미확인."
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "title": "사랑의 집",
+      "genre": "musical",
+      "ensemble_ids": [
+        "theatre-simin"
+      ],
+      "work_ids": [
+        "1994-gjfest-csv-love-house-work"
+      ],
+      "venue": "광주문화예술회관 소극장",
+      "venue_ids": [
+        "gwangju-arts-center-small"
+      ],
+      "performance_status": "historical_schedule_unverified",
+      "session_count_unknown": true,
+      "date": "1995-05-04",
+      "id": "thesis-simin-t2-backlog-love-house-1",
+      "production_id": "thesis-simin-t2-backlog-love-house",
+      "session_number": 1,
+      "citation_id": "cite-001"
+    }
+  ]
+}

@@ -14,6 +14,19 @@
           "value": "김은광(2008) 인쇄 p.112 표1 제7회 경연. 최우수상. 시민 표2의 명의·일자 상충 및 전국 본선 별개 날짜 정밀도는 확인 범위만 기록. 실제 회차·출연 미확인."
         }
       }
+    },
+    {
+      "id": "cite-002",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000388"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "김은광(2008) 인쇄 p.112 표1 제7회 경연. 최우수상. 시민 표2의 명의·일자 상충 및 전국 본선 별개 날짜 정밀도는 확인 범위만 기록. 실제 회차·출연 미확인.\n\n김은광(2008) 인쇄 p.112,117: 표2 1993.6.4 시민회관 광주 예선 대상, 고은·박윤모. 표1 제7회 드라마스튜디오 최우수상과 같은 작품·작·연출·지역예선으로 통합 및 일자·장소 정밀화. 시민 연표 수록과 드라마스튜디오 명의 차이만으로 공동제작 확정하지 않음. [src-000388]"
+        }
+      }
     }
   ],
   "concerts": [
@@ -26,16 +39,18 @@
       "work_ids": [
         "thesis-fest-work-maninbo"
       ],
-      "venue": null,
-      "venue_ids": [],
+      "venue": "광주시민회관",
+      "venue_ids": [
+        "gwangju-civic-hall"
+      ],
       "series_number": "제7회 광주연극제",
       "session_count_unknown": true,
       "performance_status": "historical_schedule_unverified",
-      "date": "1993",
+      "date": "1993-06-04",
       "id": "thesis-gjfest-07-03-1",
       "production_id": "thesis-gjfest-07-03",
       "session_number": 1,
-      "citation_id": "cite-001"
+      "citation_id": "cite-002"
     }
   ]
 }

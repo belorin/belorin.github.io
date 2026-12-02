@@ -1,0 +1,42 @@
+{
+  "id": "thesis-simin-t2-backlog-cheoyong",
+  "kind": "production",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000388"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "김은광(2008) 인쇄 p.115. 10.28~11.12, 12.29 앵콜 공연의 선행 일정. 본문 p.29의 11월 개관 서술과 날짜 차이 보존, 표의 공연 일정 자체는 등록. 사료에 근거한 일정 앵커. 실제 회차 수 및 출연 미확인."
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "title": "처용의 노래",
+      "genre": "theatre",
+      "ensemble_ids": [
+        "theatre-simin"
+      ],
+      "work_ids": [
+        "thesis-simin-work-cheoyong"
+      ],
+      "venue": "레퍼터리 소극장",
+      "venue_ids": [
+        "repertory-small-gwangju"
+      ],
+      "performance_status": "historical_schedule_unverified",
+      "session_count_unknown": true,
+      "date": "1979-10-28",
+      "id": "thesis-simin-t2-backlog-cheoyong-1",
+      "production_id": "thesis-simin-t2-backlog-cheoyong",
+      "session_number": 1,
+      "citation_id": "cite-001"
+    }
+  ]
+}
