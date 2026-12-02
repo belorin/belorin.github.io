@@ -409,40 +409,6 @@
   },
   {
     "op": "addEnsembleEvent",
-    "ensemble_id": "theatre-gaetdol",
-    "field": "leadership",
-    "value": {
-      "name": "김정희",
-      "role": "회장",
-      "ordinal": 1,
-      "status": "reported",
-      "evidence": [
-        {
-          "source_id": "$paper",
-          "note": "인쇄 p.82"
-        }
-      ]
-    }
-  },
-  {
-    "op": "addEnsembleEvent",
-    "ensemble_id": "theatre-gaetdol",
-    "field": "leadership",
-    "value": {
-      "name": "윤보혁",
-      "role": "회장",
-      "ordinal": 2,
-      "status": "reported",
-      "evidence": [
-        {
-          "source_id": "$paper",
-          "note": "인쇄 p.82"
-        }
-      ]
-    }
-  },
-  {
-    "op": "addEnsembleEvent",
     "ensemble_id": "mokpo-uri-munhwa-eoullim",
     "field": "leadership",
     "value": {
@@ -503,74 +469,6 @@
       "role": "대표",
       "from": "2011",
       "to": "2014",
-      "status": "reported",
-      "evidence": [
-        {
-          "source_id": "$paper",
-          "note": "인쇄 p.83"
-        }
-      ]
-    }
-  },
-  {
-    "op": "addEnsembleEvent",
-    "ensemble_id": "mokpo-minjok-culture-movement-union",
-    "field": "leadership",
-    "value": {
-      "name": "최창선",
-      "role": "운영위원장",
-      "ordinal": 1,
-      "status": "reported",
-      "evidence": [
-        {
-          "source_id": "$paper",
-          "note": "인쇄 p.83"
-        }
-      ]
-    }
-  },
-  {
-    "op": "addEnsembleEvent",
-    "ensemble_id": "mokpo-minjok-culture-movement-union",
-    "field": "leadership",
-    "value": {
-      "name": "이방수",
-      "role": "운영위원장",
-      "ordinal": 2,
-      "status": "reported",
-      "evidence": [
-        {
-          "source_id": "$paper",
-          "note": "인쇄 p.83"
-        }
-      ]
-    }
-  },
-  {
-    "op": "addEnsembleEvent",
-    "ensemble_id": "mokpo-minjok-culture-movement-union",
-    "field": "leadership",
-    "value": {
-      "name": "최응재",
-      "role": "운영위원장",
-      "ordinal": 3,
-      "status": "reported",
-      "evidence": [
-        {
-          "source_id": "$paper",
-          "note": "인쇄 p.83"
-        }
-      ]
-    }
-  },
-  {
-    "op": "addEnsembleEvent",
-    "ensemble_id": "mokpo-minjok-culture-movement-union",
-    "field": "leadership",
-    "value": {
-      "name": "문관수",
-      "role": "운영위원장",
-      "ordinal": 4,
       "status": "reported",
       "evidence": [
         {
@@ -3077,6 +2975,108 @@
         {
           "source_id": "$paper",
           "note": "인쇄 p.84"
+        }
+      ]
+    }
+  },
+  {
+    "op": "addRoster",
+    "value": {
+      "id": "kimdoil2015-gaetdol-early-leaders",
+      "ensemble_id": "theatre-gaetdol",
+      "concert_id": null,
+      "season": "청년Y 놀이패 갯돌 초기 회장 순서 (1985~86)",
+      "transcription_review": "source_reviewed",
+      "source": {
+        "label": "김도일(2015), 광주·전남마당극 형성과 주제의식 연구",
+        "url": "https://www.kci.go.kr/kciportal/landing/article.kci?arti_id=ART002039808",
+        "page": 82,
+        "wiki": null,
+        "type": "membership_snapshot",
+        "accessed_on": "2026-12-02",
+        "note": "역대 직책 순서만 명시, 개별 임기와 취임일 미상."
+      },
+      "records": [
+        {
+          "id": "kimdoil2015-gaetdol-early-leaders-1",
+          "name": "김정희",
+          "part": "1대 회장",
+          "role": "1대 회장",
+          "category": "leadership",
+          "person_id": null,
+          "attendance": "unverified",
+          "printed_mark": null
+        },
+        {
+          "id": "kimdoil2015-gaetdol-early-leaders-2",
+          "name": "윤보혁",
+          "part": "2대 회장",
+          "role": "2대 회장",
+          "category": "leadership",
+          "person_id": null,
+          "attendance": "unverified",
+          "printed_mark": null
+        }
+      ]
+    }
+  },
+  {
+    "op": "addRoster",
+    "value": {
+      "id": "kimdoil2015-mokpo-union-leaders",
+      "ensemble_id": "mokpo-minjok-culture-movement-union",
+      "concert_id": null,
+      "season": "목포민족문화운동연합 운영위원장 순서 (1990년대 초)",
+      "transcription_review": "source_reviewed",
+      "source": {
+        "label": "김도일(2015), 광주·전남마당극 형성과 주제의식 연구",
+        "url": "https://www.kci.go.kr/kciportal/landing/article.kci?arti_id=ART002039808",
+        "page": 83,
+        "wiki": null,
+        "type": "membership_snapshot",
+        "accessed_on": "2026-12-02",
+        "note": "역대 직책 순서만 명시, 개별 임기와 취임일 미상."
+      },
+      "records": [
+        {
+          "id": "kimdoil2015-mokpo-union-leaders-1",
+          "name": "최창선",
+          "part": "1대 운영위원장",
+          "role": "1대 운영위원장",
+          "category": "leadership",
+          "person_id": null,
+          "attendance": "unverified",
+          "printed_mark": null
+        },
+        {
+          "id": "kimdoil2015-mokpo-union-leaders-2",
+          "name": "이방수",
+          "part": "2대 운영위원장",
+          "role": "2대 운영위원장",
+          "category": "leadership",
+          "person_id": null,
+          "attendance": "unverified",
+          "printed_mark": null
+        },
+        {
+          "id": "kimdoil2015-mokpo-union-leaders-3",
+          "name": "최응재",
+          "part": "3대 운영위원장",
+          "role": "3대 운영위원장",
+          "category": "leadership",
+          "person_id": null,
+          "attendance": "unverified",
+          "printed_mark": null
+        },
+        {
+          "id": "kimdoil2015-mokpo-union-leaders-4",
+          "name": "문관수",
+          "part": "4대 운영위원장",
+          "role": "4대 운영위원장",
+          "category": "leadership",
+          "person_id": null,
+          "attendance": "unverified",
+          "printed_mark": null
         }
       ]
     }
