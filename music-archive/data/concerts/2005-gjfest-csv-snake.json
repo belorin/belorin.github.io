@@ -22,6 +22,27 @@
           "source_id": "src-000219"
         }
       }
+    },
+    {
+      "id": "cite-002",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000210"
+        },
+        "venue_source": {
+          "kind": "url",
+          "source_id": "src-000210"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "공공데이터 CSV 0기준 행 3485 (헤더 제외), 날짜·공연명·주최·비고에서 가공. 시각·하루 실제 회차 수 미확인, 일정 앵커. CSV 말미 하여 누락; 2005 문화예술 4월호 p.161 제목 및 단체 대조. 문예연감 CSV 연번 62067: 2001 경연 동명 작품의 최영화 연출과 구별. 작·연출은 연감 작 열의 순서에 따라 해석.\n\n김은광(2008) 인쇄 p.134, T6-040: 2005.4.2 지역 경연, 조광화 작·양태훈 각색·연출. [src-000388]"
+        },
+        "ensemble_source": {
+          "kind": "url",
+          "source_id": "src-000219"
+        }
+      }
     }
   ],
   "concerts": [
@@ -46,7 +67,7 @@
       "soloists": null,
       "series_number": "제19회 광주연극제",
       "performance_status": "historical_schedule_unverified",
-      "citation_id": "cite-001"
+      "citation_id": "cite-002"
     }
   ]
 }

@@ -613,6 +613,19 @@
               "note": "GOKAMS 예술단체 DB 지정 목록 행: 726, 설립년도 1993"
             }
           ]
+        },
+        {
+          "event": "founded",
+          "date": "1993-11",
+          "name": "얼·아리",
+          "status": "reported",
+          "evidence": [
+            {
+              "source_id": "src-000388",
+              "accessed_on": "2026-12-02",
+              "note": "인쇄 p.132 표6 T6-001 창단 월."
+            }
+          ]
         }
       ],
       "leadership": [
@@ -639,6 +652,25 @@
               "source_id": "src-000389",
               "accessed_on": "2026-12-02",
               "note": "GOKAMS 예술단체 DB 지정 목록 행: 726"
+            }
+          ]
+        }
+      ],
+      "venue_links": [
+        {
+          "venue_id": "ari-small-gungdong",
+          "role": "operated",
+          "from": "2004",
+          "status": "reported",
+          "note": "5월·6월 개관기념 공연과 2004.6.11 정인의 기존 공연장 기록 대조. 개관 정확일 미확정.",
+          "evidence": [
+            {
+              "source_id": "src-000388",
+              "accessed_on": "2026-12-02",
+              "note": "인쇄 p.134 T6-034~035 개관기념 공연"
+            },
+            {
+              "production_id": "yb-theatre-53726"
             }
           ]
         }
@@ -8394,6 +8426,27 @@
       "author": "원광연",
       "composer": null,
       "genre": "theatre"
+    },
+    {
+      "id": "thesis-eolari-work-fox",
+      "title": "여우누이",
+      "author": "양태훈",
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "thesis-eolari-work-two",
+      "title": "투맨쇼, 두 번째 이야기",
+      "author": "양태훈",
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "thesis-eolari-work-dream",
+      "title": "꿈먹고 물마시고",
+      "author": "이근삼",
+      "composer": null,
+      "genre": "theatre"
     }
   ],
   "roster_ids": [
@@ -9181,7 +9234,14 @@
     "venue-theatre-1847",
     "yb-theatre-45983",
     "2007-gjfest-bloom-fall",
-    "yb-theatre-66076-gj-tour"
+    "yb-theatre-66076-gj-tour",
+    "venue-theatre-433",
+    "venue-theatre-1046",
+    "thesis-eolari-t6-49",
+    "thesis-eolari-t6-50",
+    "thesis-eolari-t6-51",
+    "thesis-eolari-t6-52",
+    "thesis-eolari-t6-53"
   ],
   "career_events": [
     {

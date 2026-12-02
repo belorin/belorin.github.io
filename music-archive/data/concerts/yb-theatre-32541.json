@@ -18,6 +18,23 @@
           "value": "문예연감 CSV 연번 32541, 원문 시작일 2002-11-28, 종료일 2002-12-23. 기간 시작일 앵커, 실제 공연일·회차 수 미확인. 시각·실제 개최·출연진 미확인. 작 열 두 이름은 작·연출 순서로 해석. "
         }
       }
+    },
+    {
+      "id": "cite-002",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000219"
+        },
+        "venue_source": {
+          "kind": "url",
+          "source_id": "src-000219"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "문예연감 CSV 연번 32541, 원문 시작일 2002-11-28, 종료일 2002-12-23. 기간 시작일 앵커, 실제 공연일·회차 수 미확인. 시각·실제 개최·출연진 미확인. 작 열 두 이름은 작·연출 순서로 해석. \n\n김은광(2008) 인쇄 p.134, T6-027: 2002.11.28~12.23 제11회 정기공연 관객은 없다. 기존 시작일 일치. [src-000388]"
+        }
+      }
     }
   ],
   "concerts": [
@@ -41,7 +58,7 @@
       "conductor": null,
       "soloists": null,
       "performance_status": "historical_schedule_unverified",
-      "citation_id": "cite-001"
+      "citation_id": "cite-002"
     }
   ]
 }
