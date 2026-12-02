@@ -1,0 +1,345 @@
+[
+  {
+    "op": "addWork",
+    "value": {
+      "id": "arko-ballet-requiem",
+      "title": "레퀴엠",
+      "genre": "ballet",
+      "author": null,
+      "composer": null
+    }
+  },
+  {
+    "op": "addWork",
+    "value": {
+      "id": "arko-ballet-don-quixote",
+      "title": "돈키호테",
+      "genre": "ballet",
+      "author": null,
+      "composer": null
+    }
+  },
+  {
+    "op": "addWork",
+    "value": {
+      "id": "arko-ballet-esmeralda",
+      "title": "에스메랄다",
+      "genre": "ballet",
+      "author": null,
+      "composer": null
+    }
+  },
+  {
+    "op": "addWork",
+    "value": {
+      "id": "arko-ballet-ganggangsullae",
+      "title": "강강술래",
+      "genre": "ballet",
+      "author": null,
+      "composer": null
+    }
+  },
+  {
+    "op": "addWork",
+    "value": {
+      "id": "arko-brahms-german-requiem",
+      "title": "독일진혼곡",
+      "genre": "music",
+      "author": null,
+      "composer": "요하네스 브람스"
+    }
+  },
+  {
+    "op": "addEnsemble",
+    "value": {
+      "id": "chosun-univ-ballet",
+      "name": "조선대학교 발레단",
+      "type": "ballet",
+      "region": "광주"
+    }
+  },
+  {
+    "op": "registerPerformance",
+    "value": {
+      "id": "arko-1994-gj-ballet-requiem",
+      "title": "레퀴엠",
+      "source": {
+        "url": "https://www.arko.or.kr/zine/artspaper94_09/19940910.htm",
+        "type": "periodical_article",
+        "accessed_on": "2026-12-02"
+      },
+      "shared": {
+        "work_ids": [
+          "arko-ballet-requiem"
+        ],
+        "genre": "ballet",
+        "ensemble_ids": [
+          "gwangju-ballet"
+        ],
+        "performance_status": "historical_schedule_unverified",
+        "venue": "광주문화예술회관",
+        "venue_ids": [
+          "gwangju-arts-center"
+        ],
+        "documentation_note": "제1회 광주국제발레페스티벌 8/16 공연. 1993년 이갈 페리 객원 안무작 재공연, 당시 광주시립무용단 명칭. 기사에서 4인무 출연 확인; 장소 세부 홀 미확인."
+      },
+      "sessions": [
+        {
+          "date": "1994-08-16"
+        }
+      ],
+      "rosters": [
+        {
+          "id": "arko-1994-gj-ballet-requiem-cast",
+          "concert_id": "arko-1994-gj-ballet-requiem-1",
+          "ensemble_id": "gwangju-ballet",
+          "source": {
+            "url": "https://www.arko.or.kr/zine/artspaper94_09/19940910.htm",
+            "label": "문화예술 1994년 9월호",
+            "type": "online_production_cast",
+            "wiki": null,
+            "accessed_on": "2026-12-02",
+            "note": "주요 4인무 명단, 전체 출연진 아님"
+          },
+          "transcription_review": "source_reviewed",
+          "entries": [
+            [
+              "신민경",
+              "4인무",
+              "dancer"
+            ],
+            [
+              "오윤환",
+              "4인무",
+              "dancer"
+            ],
+            [
+              "박선희",
+              "4인무",
+              "dancer"
+            ],
+            [
+              "박일",
+              "4인무",
+              "dancer"
+            ]
+          ]
+        }
+      ],
+      "credits": {
+        "source": {
+          "label": "문화예술 1994년 9월호",
+          "url": "https://www.arko.or.kr/zine/artspaper94_09/19940910.htm",
+          "page": null
+        },
+        "transcription_review": "source_reviewed",
+        "credits": [
+          {
+            "id": "arko-1994-gj-ballet-requiem-credit-001",
+            "name": "이갈 페리",
+            "role": "안무",
+            "scope": "production",
+            "entity_type": "person",
+            "person_id": null
+          }
+        ]
+      }
+    }
+  },
+  {
+    "op": "registerPerformance",
+    "value": {
+      "id": "arko-1994-gj-ballet-gala",
+      "title": "광주국제발레페스티벌 갈라 — 광주시립무용단",
+      "source": {
+        "url": "https://www.arko.or.kr/zine/artspaper94_09/19940910.htm",
+        "type": "periodical_article",
+        "accessed_on": "2026-12-02"
+      },
+      "shared": {
+        "work_ids": [
+          "arko-ballet-don-quixote",
+          "arko-ballet-esmeralda"
+        ],
+        "genre": "ballet",
+        "ensemble_ids": [
+          "gwangju-ballet"
+        ],
+        "performance_status": "historical_schedule_unverified",
+        "venue": "광주문화예술회관",
+        "venue_ids": [
+          "gwangju-arts-center"
+        ],
+        "documentation_note": "제1회 광주국제발레페스티벌 갈라 8/13 및 17, 기사에 두 작품·두 커플 기재. 일자별 세부 캐스팅 미확인. 전체 국제 갈라 중 광주 단체 출연 부분."
+      },
+      "sessions": [
+        {
+          "date": "1994-08-13"
+        },
+        {
+          "date": "1994-08-17"
+        }
+      ],
+      "rosters": [
+        {
+          "id": "arko-1994-gj-ballet-gala-cast",
+          "concert_id": "arko-1994-gj-ballet-gala-1",
+          "ensemble_id": "gwangju-ballet",
+          "source": {
+            "url": "https://www.arko.or.kr/zine/artspaper94_09/19940910.htm",
+            "label": "문화예술 1994년 9월호",
+            "type": "online_production_cast",
+            "wiki": null,
+            "accessed_on": "2026-12-02",
+            "note": "갈라 전체에 대한 기사 명단. 회차별 배역 미확인."
+          },
+          "transcription_review": "source_reviewed",
+          "entries": [
+            [
+              "박일",
+              "그랑파 (작품별 배역 미확인)",
+              "dancer"
+            ],
+            [
+              "박선희",
+              "그랑파 (작품별 배역 미확인)",
+              "dancer"
+            ],
+            [
+              "오윤환",
+              "그랑파 (작품별 배역 미확인)",
+              "dancer"
+            ],
+            [
+              "신민경",
+              "그랑파 (작품별 배역 미확인)",
+              "dancer"
+            ]
+          ],
+          "applies_to_concert_ids": [
+            "arko-1994-gj-ballet-gala-1",
+            "arko-1994-gj-ballet-gala-2"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "op": "registerPerformance",
+    "value": {
+      "id": "arko-1994-chosun-ganggangsullae",
+      "title": "강강술래",
+      "source": {
+        "url": "https://www.arko.or.kr/zine/artspaper94_09/19940910.htm",
+        "type": "periodical_article",
+        "accessed_on": "2026-12-02"
+      },
+      "shared": {
+        "work_ids": [
+          "arko-ballet-ganggangsullae"
+        ],
+        "genre": "ballet",
+        "ensemble_ids": [
+          "chosun-univ-ballet"
+        ],
+        "performance_status": "historical_schedule_unverified",
+        "venue": "광주문화예술회관",
+        "venue_ids": [
+          "gwangju-arts-center"
+        ],
+        "documentation_note": "제1회 광주국제발레페스티벌 대학 발레 공연 첫날. 우수영의 원무 1막 2장. 정확한 개별 출연 시각 미확인."
+      },
+      "sessions": [
+        {
+          "date": "1994-08-10"
+        }
+      ],
+      "credits": {
+        "source": {
+          "label": "문화예술 1994년 9월호",
+          "url": "https://www.arko.or.kr/zine/artspaper94_09/19940910.htm",
+          "page": null
+        },
+        "transcription_review": "source_reviewed",
+        "credits": [
+          {
+            "id": "arko-1994-chosun-ganggangsullae-credit-001",
+            "name": "박금자",
+            "role": "안무",
+            "scope": "production",
+            "entity_type": "person",
+            "person_id": null
+          }
+        ]
+      }
+    }
+  },
+  {
+    "op": "registerPerformance",
+    "value": {
+      "id": "arko-1994-gj-choir-german-requiem",
+      "title": "독일진혼곡",
+      "source": {
+        "url": "https://www.arko.or.kr/zine/artspaper94_06/19940619.htm",
+        "type": "periodical_article",
+        "accessed_on": "2026-12-02"
+      },
+      "shared": {
+        "work_ids": [
+          "arko-brahms-german-requiem"
+        ],
+        "genre": "music",
+        "ensemble_ids": [
+          "gwangju-choir"
+        ],
+        "performance_status": "historical_schedule_unverified",
+        "venue": "광주문화예술회관 대극장",
+        "venue_ids": [
+          "gwangju-arts-center-grand"
+        ],
+        "documentation_note": "광주시립합창단 제56회 정기연주회. 5·18 전야 공연. 기사에 지휘 김연술, 소프라노 박제(조선대 교수), 바리톤 이종석(서울대 강사) 명시.",
+        "series_number": "제56회 정기연주회",
+        "conductor": "김연술"
+      },
+      "sessions": [
+        {
+          "date": "1994-05-17"
+        }
+      ],
+      "credits": {
+        "source": {
+          "label": "문화예술 1994년 6월호",
+          "url": "https://www.arko.or.kr/zine/artspaper94_06/19940619.htm",
+          "page": null
+        },
+        "transcription_review": "source_reviewed",
+        "credits": [
+          {
+            "id": "arko-1994-gj-choir-german-requiem-credit-001",
+            "name": "김연술",
+            "role": "지휘",
+            "scope": "production",
+            "entity_type": "person",
+            "person_id": null
+          },
+          {
+            "id": "arko-1994-gj-choir-german-requiem-credit-002",
+            "name": "박제",
+            "role": "소프라노 독창",
+            "scope": "production",
+            "entity_type": "person",
+            "person_id": null
+          },
+          {
+            "id": "arko-1994-gj-choir-german-requiem-credit-003",
+            "name": "이종석",
+            "role": "바리톤 독창",
+            "scope": "production",
+            "entity_type": "person",
+            "person_id": null
+          }
+        ]
+      }
+    }
+  }
+]
