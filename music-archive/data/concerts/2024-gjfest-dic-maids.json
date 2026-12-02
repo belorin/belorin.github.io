@@ -14,6 +14,19 @@
           "value": "2024-04-23 리뷰에서 3/5~9 지역 경연 대상·연출상(정문희), 이현숙 쏠랑주 역 연기상 확인. 4월 공연일번지와 전국 본선 별개. 개별일 미확인."
         }
       }
+    },
+    {
+      "id": "cite-002",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000168"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "2024-04-23 리뷰에서 3/5~9 지역 경연 대상·연출상(정문희), 이현숙 쏠랑주 역 연기상 확인. 4월 공연일번지와 전국 본선 별개. 개별일 미확인.\n\n광주 인문스토리 플랫폼에 실린 제38회 공식 포스터 직접 판독: 3/9 토요일 19:30 빛고을시민문화관 대극장, DIC 하녀들. 경연 회차 확인. [src-000411]"
+        }
+      }
     }
   ],
   "concerts": [
@@ -32,12 +45,13 @@
         "bitgoeul"
       ],
       "performance_status": "historical_schedule_unverified",
-      "date": "2024-03",
-      "session_count_unknown": true,
+      "date": "2024-03-09",
+      "session_count_unknown": false,
       "id": "2024-gjfest-dic-maids-1",
       "production_id": "2024-gjfest-dic-maids",
       "session_number": 1,
-      "citation_id": "cite-001"
+      "citation_id": "cite-002",
+      "time": "19:30"
     }
   ]
 }
