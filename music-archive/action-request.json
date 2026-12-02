@@ -1,0 +1,3159 @@
+[
+  {
+    "op": "addEnsemble",
+    "value": {
+      "id": "theatre-association-jeonnam-historic",
+      "name": "한국연극협회 전라남도지부",
+      "type": "theatre",
+      "note": "김은광(2008) p.19. 1962년 도청 공보실 발족; 광주지부라는 서술과 규약상 공식명 구별."
+    }
+  },
+  {
+    "op": "addEnsemble",
+    "value": {
+      "id": "theatre-association-gwangju",
+      "name": "한국연극협회 광주지부",
+      "type": "theatre",
+      "note": "김은광(2008) p.36. 1987년 광주직할시지부 결성 관측; 1962년 전남지부와 별개 행정 단위."
+    }
+  },
+  {
+    "op": "addEnsemble",
+    "value": {
+      "id": "theatre-kbs-gwangju-historic",
+      "name": "광주KBS극회",
+      "type": "theatre",
+      "note": "김은광(2008) p.19. 초기 협회 인력 기반."
+    }
+  },
+  {
+    "op": "addEnsemble",
+    "value": {
+      "id": "theatre-green-grape",
+      "name": "광주학생청포도극회",
+      "type": "theatre",
+      "note": "김은광(2008) p.20. 광주학생청포도예술동인회 산하 극회."
+    }
+  },
+  {
+    "op": "addEnsemble",
+    "value": {
+      "id": "arts-green-grape",
+      "name": "광주학생청포도예술동인회",
+      "type": "theatre",
+      "note": "김은광(2008) p.20. 종합예술 학생동인회."
+    }
+  },
+  {
+    "op": "addEnsemble",
+    "value": {
+      "id": "theatre-namdo-historic",
+      "name": "남도극회",
+      "type": "theatre",
+      "note": "김은광(2008) p.22. 전남매일신문사 부설 지역개발연구소 소속."
+    }
+  },
+  {
+    "op": "addEnsemble",
+    "value": {
+      "id": "theatre-jeonil-historic",
+      "name": "전일극회",
+      "type": "theatre",
+      "note": "김은광(2008) p.22. 전남일보사 부설 전일문화연구소 소속."
+    }
+  },
+  {
+    "op": "addEnsemble",
+    "value": {
+      "id": "theatre-jeonnam-union-1973",
+      "name": "전남연극연합회",
+      "type": "theatre",
+      "note": "김은광(2008) p.25. 1973년 6극회 대표의 연합체."
+    }
+  },
+  {
+    "op": "addEnsemble",
+    "value": {
+      "id": "theatre-sewoo-historic",
+      "name": "세우극회",
+      "type": "theatre",
+      "note": "김은광(2008) p.25. 전남연극연합회 참여."
+    }
+  },
+  {
+    "op": "addEnsemble",
+    "value": {
+      "id": "theatre-irang-historic",
+      "name": "이랑극회",
+      "type": "theatre",
+      "note": "김은광(2008) p.25. 조대공전 극회."
+    }
+  },
+  {
+    "op": "addEnsemble",
+    "value": {
+      "id": "theatre-hyangto-historic",
+      "name": "극단 향토",
+      "type": "theatre",
+      "note": "김은광(2008) p.27. 1974년 창립."
+    }
+  },
+  {
+    "op": "addEnsemble",
+    "value": {
+      "id": "theatre-yeonyeon-historic",
+      "name": "극단 연연",
+      "type": "theatre",
+      "note": "김은광(2008) p.32. 손성권이 주도; 시민회관 연인과 다른 이름, 동일성 미확인."
+    }
+  },
+  {
+    "op": "addEnsemble",
+    "value": {
+      "id": "theatre-honam-academic-society",
+      "name": "호남연극학회",
+      "type": "theatre",
+      "note": "김은광(2008) p.36. 1985년 8개 대학 18명 관계교수 창립."
+    }
+  },
+  {
+    "op": "addEnsembleEvent",
+    "ensemble_id": "theatre-association-jeonnam-historic",
+    "field": "lifecycle",
+    "value": {
+      "event": "founded",
+      "date": "1962-02-17",
+      "status": "reported",
+      "note": "도청 공보실에서 발족.",
+      "evidence": [
+        {
+          "source_id": "src-000388",
+          "accessed_on": "2026-12-02",
+          "note": "인쇄 p.19. 도청 공보실에서 발족."
+        }
+      ]
+    }
+  },
+  {
+    "op": "addEnsembleEvent",
+    "ensemble_id": "theatre-association-jeonnam-historic",
+    "field": "leadership",
+    "value": {
+      "name": "장용건",
+      "role": "1대 지부장",
+      "status": "reported",
+      "note": "초대부터 6대까지 순서가 명시됨; 6대 외 정확한 재임 기간 미확인.",
+      "evidence": [
+        {
+          "source_id": "src-000388",
+          "accessed_on": "2026-12-02",
+          "note": "인쇄 p.19. 초대부터 6대까지 순서가 명시됨; 6대 외 정확한 재임 기간 미확인."
+        }
+      ]
+    }
+  },
+  {
+    "op": "addEnsembleEvent",
+    "ensemble_id": "theatre-association-jeonnam-historic",
+    "field": "leadership",
+    "value": {
+      "name": "박형구",
+      "role": "2대 지부장",
+      "status": "reported",
+      "note": "초대부터 6대까지 순서가 명시됨; 6대 외 정확한 재임 기간 미확인.",
+      "evidence": [
+        {
+          "source_id": "src-000388",
+          "accessed_on": "2026-12-02",
+          "note": "인쇄 p.19. 초대부터 6대까지 순서가 명시됨; 6대 외 정확한 재임 기간 미확인."
+        }
+      ]
+    }
+  },
+  {
+    "op": "addEnsembleEvent",
+    "ensemble_id": "theatre-association-jeonnam-historic",
+    "field": "leadership",
+    "value": {
+      "name": "한상운",
+      "role": "3대 지부장",
+      "status": "reported",
+      "note": "초대부터 6대까지 순서가 명시됨; 6대 외 정확한 재임 기간 미확인.",
+      "evidence": [
+        {
+          "source_id": "src-000388",
+          "accessed_on": "2026-12-02",
+          "note": "인쇄 p.19. 초대부터 6대까지 순서가 명시됨; 6대 외 정확한 재임 기간 미확인."
+        }
+      ]
+    }
+  },
+  {
+    "op": "addEnsembleEvent",
+    "ensemble_id": "theatre-association-jeonnam-historic",
+    "field": "leadership",
+    "value": {
+      "name": "유현준",
+      "role": "4대 지부장",
+      "status": "reported",
+      "note": "초대부터 6대까지 순서가 명시됨; 6대 외 정확한 재임 기간 미확인.",
+      "evidence": [
+        {
+          "source_id": "src-000388",
+          "accessed_on": "2026-12-02",
+          "note": "인쇄 p.19. 초대부터 6대까지 순서가 명시됨; 6대 외 정확한 재임 기간 미확인."
+        }
+      ]
+    }
+  },
+  {
+    "op": "addEnsembleEvent",
+    "ensemble_id": "theatre-association-jeonnam-historic",
+    "field": "leadership",
+    "value": {
+      "name": "오복",
+      "role": "5대 지부장",
+      "status": "reported",
+      "note": "초대부터 6대까지 순서가 명시됨; 6대 외 정확한 재임 기간 미확인.",
+      "evidence": [
+        {
+          "source_id": "src-000388",
+          "accessed_on": "2026-12-02",
+          "note": "인쇄 p.19. 초대부터 6대까지 순서가 명시됨; 6대 외 정확한 재임 기간 미확인."
+        }
+      ]
+    }
+  },
+  {
+    "op": "addEnsembleEvent",
+    "ensemble_id": "theatre-association-jeonnam-historic",
+    "field": "leadership",
+    "value": {
+      "name": "장준길",
+      "role": "6대 지부장",
+      "as_of": "1974",
+      "status": "reported",
+      "note": "초대부터 6대까지 순서가 명시됨; 6대 외 정확한 재임 기간 미확인.",
+      "evidence": [
+        {
+          "source_id": "src-000388",
+          "accessed_on": "2026-12-02",
+          "note": "인쇄 p.19. 초대부터 6대까지 순서가 명시됨; 6대 외 정확한 재임 기간 미확인."
+        }
+      ]
+    }
+  },
+  {
+    "op": "addRoster",
+    "value": {
+      "id": "jeonnam-theatre-association-early-members",
+      "ensemble_id": "theatre-association-jeonnam-historic",
+      "concert_id": null,
+      "season": "1962년 발족 무렵",
+      "source": {
+        "label": "김은광, 광주연극사연구, 동신대학교 석사논문, 2008",
+        "url": "https://www.riss.kr/link?id=T11466967",
+        "wiki": null,
+        "page": 19,
+        "type": "membership_snapshot",
+        "accessed_on": "2026-12-02",
+        "note": "초기 협회 회원 실명 8인, 광주KBS극회 인력이 주축."
+      },
+      "transcription_review": "source_reviewed",
+      "records": [
+        {
+          "id": "jeonnam-theatre-association-early-members-001",
+          "name": "황의돈",
+          "part": "회원",
+          "role": "회원",
+          "category": "staff",
+          "printed_mark": null,
+          "person_id": null,
+          "attendance": "unverified"
+        },
+        {
+          "id": "jeonnam-theatre-association-early-members-002",
+          "name": "김옥순",
+          "part": "회원",
+          "role": "회원",
+          "category": "staff",
+          "printed_mark": null,
+          "person_id": null,
+          "attendance": "unverified"
+        },
+        {
+          "id": "jeonnam-theatre-association-early-members-003",
+          "name": "배성심",
+          "part": "회원",
+          "role": "회원",
+          "category": "staff",
+          "printed_mark": null,
+          "person_id": null,
+          "attendance": "unverified"
+        },
+        {
+          "id": "jeonnam-theatre-association-early-members-004",
+          "name": "장종훈",
+          "part": "회원",
+          "role": "회원",
+          "category": "staff",
+          "printed_mark": null,
+          "person_id": null,
+          "attendance": "unverified"
+        },
+        {
+          "id": "jeonnam-theatre-association-early-members-005",
+          "name": "서옥빈",
+          "part": "회원",
+          "role": "회원",
+          "category": "staff",
+          "printed_mark": null,
+          "person_id": null,
+          "attendance": "unverified"
+        },
+        {
+          "id": "jeonnam-theatre-association-early-members-006",
+          "name": "정세화",
+          "part": "회원",
+          "role": "회원",
+          "category": "staff",
+          "printed_mark": null,
+          "person_id": null,
+          "attendance": "unverified"
+        },
+        {
+          "id": "jeonnam-theatre-association-early-members-007",
+          "name": "김영재",
+          "part": "회원",
+          "role": "회원",
+          "category": "staff",
+          "printed_mark": null,
+          "person_id": null,
+          "attendance": "unverified"
+        },
+        {
+          "id": "jeonnam-theatre-association-early-members-008",
+          "name": "장용길",
+          "part": "회원",
+          "role": "회원",
+          "category": "staff",
+          "printed_mark": null,
+          "person_id": null,
+          "attendance": "unverified"
+        }
+      ]
+    }
+  },
+  {
+    "op": "addEnsembleRelation",
+    "value": {
+      "type": "personnel_origin",
+      "a": "theatre-association-jeonnam-historic",
+      "b": "theatre-kbs-gwangju-historic",
+      "status": "reported",
+      "note": "초기 회원의 주요 기반.",
+      "evidence": [
+        {
+          "source_id": "src-000388",
+          "accessed_on": "2026-12-02",
+          "note": "인쇄 p.19. 초기 회원의 주요 기반."
+        }
+      ]
+    }
+  },
+  {
+    "op": "addEnsembleEvent",
+    "ensemble_id": "theatre-association-gwangju",
+    "field": "lifecycle",
+    "value": {
+      "event": "founded",
+      "date": "1987-03-07",
+      "status": "reported",
+      "note": "광주직할시지부 결성.",
+      "evidence": [
+        {
+          "source_id": "src-000388",
+          "accessed_on": "2026-12-02",
+          "note": "인쇄 p.36. 광주직할시지부 결성."
+        }
+      ]
+    }
+  },
+  {
+    "op": "addRoster",
+    "value": {
+      "id": "gwangju-theatre-association-1987-officers",
+      "ensemble_id": "theatre-association-gwangju",
+      "concert_id": null,
+      "season": "1987-03-07 결성 임원",
+      "source": {
+        "label": "김은광, 광주연극사연구, 동신대학교 석사논문, 2008",
+        "url": "https://www.riss.kr/link?id=T11466967",
+        "wiki": null,
+        "page": 36,
+        "type": "membership_snapshot",
+        "accessed_on": "2026-12-02",
+        "note": "선임 명단 10명."
+      },
+      "transcription_review": "source_reviewed",
+      "records": [
+        {
+          "id": "gwangju-theatre-association-1987-officers-001",
+          "name": "조우현",
+          "part": "지부장",
+          "role": "지부장",
+          "category": "leadership",
+          "printed_mark": null,
+          "person_id": null,
+          "attendance": "unverified"
+        },
+        {
+          "id": "gwangju-theatre-association-1987-officers-002",
+          "name": "한옥근",
+          "part": "부지부장",
+          "role": "부지부장",
+          "category": "leadership",
+          "printed_mark": null,
+          "person_id": null,
+          "attendance": "unverified"
+        },
+        {
+          "id": "gwangju-theatre-association-1987-officers-003",
+          "name": "윤광열",
+          "part": "부지부장",
+          "role": "부지부장",
+          "category": "leadership",
+          "printed_mark": null,
+          "person_id": null,
+          "attendance": "unverified"
+        },
+        {
+          "id": "gwangju-theatre-association-1987-officers-004",
+          "name": "정철",
+          "part": "총무간사",
+          "role": "총무간사",
+          "category": "leadership",
+          "printed_mark": null,
+          "person_id": null,
+          "attendance": "unverified"
+        },
+        {
+          "id": "gwangju-theatre-association-1987-officers-005",
+          "name": "함수남",
+          "part": "감사",
+          "role": "감사",
+          "category": "leadership",
+          "printed_mark": null,
+          "person_id": null,
+          "attendance": "unverified"
+        },
+        {
+          "id": "gwangju-theatre-association-1987-officers-006",
+          "name": "박윤모",
+          "part": "감사",
+          "role": "감사",
+          "category": "leadership",
+          "printed_mark": null,
+          "person_id": null,
+          "attendance": "unverified"
+        },
+        {
+          "id": "gwangju-theatre-association-1987-officers-007",
+          "name": "유현진",
+          "part": "이사",
+          "role": "이사",
+          "category": "leadership",
+          "printed_mark": null,
+          "person_id": null,
+          "attendance": "unverified"
+        },
+        {
+          "id": "gwangju-theatre-association-1987-officers-008",
+          "name": "김진옥",
+          "part": "이사",
+          "role": "이사",
+          "category": "leadership",
+          "printed_mark": null,
+          "person_id": null,
+          "attendance": "unverified"
+        },
+        {
+          "id": "gwangju-theatre-association-1987-officers-009",
+          "name": "주동후",
+          "part": "이사",
+          "role": "이사",
+          "category": "leadership",
+          "printed_mark": null,
+          "person_id": null,
+          "attendance": "unverified"
+        },
+        {
+          "id": "gwangju-theatre-association-1987-officers-010",
+          "name": "유석우",
+          "part": "이사",
+          "role": "이사",
+          "category": "leadership",
+          "printed_mark": null,
+          "person_id": null,
+          "attendance": "unverified"
+        }
+      ]
+    }
+  },
+  {
+    "op": "addEnsembleEvent",
+    "ensemble_id": "theatre-association-gwangju",
+    "field": "leadership",
+    "value": {
+      "name": "조우현",
+      "role": "지부장",
+      "as_of": "1987-03-07",
+      "status": "reported",
+      "note": "결성 시 선임.",
+      "evidence": [
+        {
+          "source_id": "src-000388",
+          "accessed_on": "2026-12-02",
+          "note": "인쇄 p.36. 결성 시 선임."
+        }
+      ]
+    }
+  },
+  {
+    "op": "addEnsembleEvent",
+    "ensemble_id": "arts-green-grape",
+    "field": "lifecycle",
+    "value": {
+      "event": "founded",
+      "date": "1965-01-01",
+      "status": "reported",
+      "note": "최용주가 일반·대학생·고등학생 15명 모집.",
+      "evidence": [
+        {
+          "source_id": "src-000388",
+          "accessed_on": "2026-12-02",
+          "note": "인쇄 p.20. 최용주가 일반·대학생·고등학생 15명 모집."
+        }
+      ]
+    }
+  },
+  {
+    "op": "addEnsembleEvent",
+    "ensemble_id": "arts-green-grape",
+    "field": "leadership",
+    "value": {
+      "name": "최용주",
+      "role": "창립 주도",
+      "as_of": "1965-01-01",
+      "status": "reported",
+      "note": "창립 주도.",
+      "evidence": [
+        {
+          "source_id": "src-000388",
+          "accessed_on": "2026-12-02",
+          "note": "인쇄 p.20. 창립 주도."
+        }
+      ]
+    }
+  },
+  {
+    "op": "addEnsembleRelation",
+    "value": {
+      "type": "part_of",
+      "a": "theatre-green-grape",
+      "b": "arts-green-grape",
+      "status": "reported",
+      "note": "산하 극회.",
+      "evidence": [
+        {
+          "source_id": "src-000388",
+          "accessed_on": "2026-12-02",
+          "note": "인쇄 p.20. 산하 극회."
+        }
+      ]
+    }
+  },
+  {
+    "op": "addEnsembleEvent",
+    "ensemble_id": "theatre-green-grape",
+    "field": "lifecycle",
+    "value": {
+      "event": "founded",
+      "date": "1965",
+      "status": "reported",
+      "note": "1965.3.25 창립공연.",
+      "evidence": [
+        {
+          "source_id": "src-000388",
+          "accessed_on": "2026-12-02",
+          "note": "인쇄 p.20. 1965.3.25 창립공연."
+        }
+      ]
+    }
+  },
+  {
+    "op": "addEnsembleEvent",
+    "ensemble_id": "theatre-green-grape",
+    "field": "lifecycle",
+    "value": {
+      "event": "suspended",
+      "date": "1970",
+      "status": "reported",
+      "note": "활동 위축; 1975년 이후 사실상 소멸이라는 회고.",
+      "evidence": [
+        {
+          "source_id": "src-000388",
+          "accessed_on": "2026-12-02",
+          "note": "인쇄 p.21. 활동 위축; 1975년 이후 사실상 소멸이라는 회고."
+        }
+      ]
+    }
+  },
+  {
+    "op": "registerPerformance",
+    "value": {
+      "id": "thesis-body-green-grape-debut",
+      "title": "기류의 음계",
+      "source": {
+        "url": "https://www.riss.kr/link?id=T11466967",
+        "type": "thesis",
+        "accessed_on": "2026-12-02"
+      },
+      "works": [
+        {
+          "id": "thesis-body-work-air-current",
+          "title": "기류의 음계",
+          "author": "이광래",
+          "composer": null,
+          "genre": "theatre"
+        }
+      ],
+      "shared": {
+        "genre": "theatre",
+        "ensemble_ids": [
+          "theatre-green-grape"
+        ],
+        "work_ids": [
+          "thesis-body-work-air-current"
+        ],
+        "venue": "미국공보원 강당",
+        "venue_ids": [],
+        "performance_status": "historical_schedule_unverified",
+        "session_count_unknown": true,
+        "documentation_note": "김은광(2008) 인쇄 p.20. 창립공연, 오디션 85명 응시·10명 선발, 한 달 연습. 일자·회차는 사료 확인 범위만 사용."
+      },
+      "sessions": [
+        {
+          "date": "1965-03-25"
+        }
+      ],
+      "credits": {
+        "host": null,
+        "organizer": null,
+        "producers": [],
+        "sponsors": [],
+        "source": {
+          "label": "김은광, 광주연극사연구, 동신대학교 석사논문, 2008",
+          "url": "https://www.riss.kr/link?id=T11466967",
+          "wiki": null,
+          "page": 20,
+          "type": "thesis",
+          "accessed_on": "2026-12-02",
+          "note": "창립공연, 오디션 85명 응시·10명 선발, 한 달 연습"
+        },
+        "transcription_review": "source_reviewed",
+        "credits": [
+          {
+            "id": "thesis-body-green-grape-debut-credit-1",
+            "scope": "production",
+            "organization": null,
+            "department": null,
+            "role": "작",
+            "name": "이광래",
+            "entity_type": "person",
+            "person_id": null
+          }
+        ]
+      }
+    }
+  },
+  {
+    "op": "registerPerformance",
+    "value": {
+      "id": "thesis-body-chosun-whale",
+      "title": "고래",
+      "source": {
+        "url": "https://www.riss.kr/link?id=T11466967",
+        "type": "thesis",
+        "accessed_on": "2026-12-02"
+      },
+      "works": [
+        {
+          "id": "thesis-body-work-whale",
+          "title": "고래",
+          "author": "임희재",
+          "composer": null,
+          "genre": "theatre"
+        }
+      ],
+      "shared": {
+        "genre": "theatre",
+        "ensemble_ids": [
+          "chosun-univ-drama-club"
+        ],
+        "work_ids": [
+          "thesis-body-work-whale"
+        ],
+        "venue": null,
+        "venue_ids": [],
+        "performance_status": "historical_schedule_unverified",
+        "session_count_unknown": true,
+        "documentation_note": "김은광(2008) 인쇄 p.21. 제7회 공연으로 활동 재개. 일자·회차는 사료 확인 범위만 사용."
+      },
+      "sessions": [
+        {
+          "date": "1964-07-17"
+        }
+      ],
+      "credits": {
+        "host": null,
+        "organizer": null,
+        "producers": [],
+        "sponsors": [],
+        "source": {
+          "label": "김은광, 광주연극사연구, 동신대학교 석사논문, 2008",
+          "url": "https://www.riss.kr/link?id=T11466967",
+          "wiki": null,
+          "page": 21,
+          "type": "thesis",
+          "accessed_on": "2026-12-02",
+          "note": "제7회 공연으로 활동 재개"
+        },
+        "transcription_review": "source_reviewed",
+        "credits": [
+          {
+            "id": "thesis-body-chosun-whale-credit-1",
+            "scope": "production",
+            "organization": null,
+            "department": null,
+            "role": "작",
+            "name": "임희재",
+            "entity_type": "person",
+            "person_id": null
+          },
+          {
+            "id": "thesis-body-chosun-whale-credit-2",
+            "scope": "production",
+            "organization": null,
+            "department": null,
+            "role": "연출",
+            "name": "정철인",
+            "entity_type": "person",
+            "person_id": null
+          }
+        ]
+      }
+    }
+  },
+  {
+    "op": "addEnsembleEvent",
+    "ensemble_id": "chosun-univ-drama-club",
+    "field": "lifecycle",
+    "value": {
+      "event": "resumed",
+      "date": "1964-07-17",
+      "status": "reported",
+      "note": "제7회 고래 공연으로 재개.",
+      "evidence": [
+        {
+          "source_id": "src-000388",
+          "accessed_on": "2026-12-02",
+          "note": "인쇄 p.21. 제7회 고래 공연으로 재개."
+        }
+      ]
+    }
+  },
+  {
+    "op": "addEnsembleEvent",
+    "ensemble_id": "cnu-drama-club",
+    "field": "lifecycle",
+    "value": {
+      "event": "founded",
+      "date": "1965-06",
+      "status": "reported",
+      "note": "김승규 중심 발족.",
+      "evidence": [
+        {
+          "source_id": "src-000388",
+          "accessed_on": "2026-12-02",
+          "note": "인쇄 p.21. 김승규 중심 발족."
+        }
+      ]
+    }
+  },
+  {
+    "op": "addEnsembleEvent",
+    "ensemble_id": "cnu-drama-club",
+    "field": "leadership",
+    "value": {
+      "name": "김승규",
+      "role": "지도·창립 중심",
+      "as_of": "1965-06",
+      "status": "reported",
+      "note": "전남대 영문학과 교수.",
+      "evidence": [
+        {
+          "source_id": "src-000388",
+          "accessed_on": "2026-12-02",
+          "note": "인쇄 p.21. 전남대 영문학과 교수."
+        }
+      ]
+    }
+  },
+  {
+    "op": "registerPerformance",
+    "value": {
+      "id": "thesis-body-cnu-sun",
+      "title": "태양",
+      "source": {
+        "url": "https://www.riss.kr/link?id=T11466967",
+        "type": "thesis",
+        "accessed_on": "2026-12-02"
+      },
+      "works": [
+        {
+          "id": "thesis-body-work-sun",
+          "title": "태양",
+          "author": "골드워지",
+          "composer": null,
+          "genre": "theatre"
+        }
+      ],
+      "shared": {
+        "genre": "theatre",
+        "ensemble_ids": [
+          "cnu-drama-club"
+        ],
+        "work_ids": [
+          "thesis-body-work-sun"
+        ],
+        "venue": null,
+        "venue_ids": [],
+        "performance_status": "historical_schedule_unverified",
+        "session_count_unknown": true,
+        "documentation_note": "김은광(2008) 인쇄 p.21. 창립공연; 6월은 발족 문맥에 따른 월 앵커, 공연일 미확인. 일자·회차는 사료 확인 범위만 사용."
+      },
+      "sessions": [
+        {
+          "date": "1965-06"
+        }
+      ],
+      "credits": {
+        "host": null,
+        "organizer": null,
+        "producers": [],
+        "sponsors": [],
+        "source": {
+          "label": "김은광, 광주연극사연구, 동신대학교 석사논문, 2008",
+          "url": "https://www.riss.kr/link?id=T11466967",
+          "wiki": null,
+          "page": 21,
+          "type": "thesis",
+          "accessed_on": "2026-12-02",
+          "note": "창립공연; 6월은 발족 문맥에 따른 월 앵커, 공연일 미확인"
+        },
+        "transcription_review": "source_reviewed",
+        "credits": [
+          {
+            "id": "thesis-body-cnu-sun-credit-1",
+            "scope": "production",
+            "organization": null,
+            "department": null,
+            "role": "작",
+            "name": "골드워지",
+            "entity_type": "person",
+            "person_id": null
+          }
+        ]
+      }
+    }
+  },
+  {
+    "op": "addEnsembleEvent",
+    "ensemble_id": "theatre-namdo-historic",
+    "field": "lifecycle",
+    "value": {
+      "event": "founded",
+      "date": "1968",
+      "status": "reported",
+      "note": "한상운 단장, 김승규 중심으로 출발.",
+      "evidence": [
+        {
+          "source_id": "src-000388",
+          "accessed_on": "2026-12-02",
+          "note": "인쇄 p.22. 한상운 단장, 김승규 중심으로 출발."
+        }
+      ]
+    }
+  },
+  {
+    "op": "addEnsembleEvent",
+    "ensemble_id": "theatre-namdo-historic",
+    "field": "leadership",
+    "value": {
+      "name": "한상운",
+      "role": "단장",
+      "as_of": "1968",
+      "status": "reported",
+      "note": "창립 단장.",
+      "evidence": [
+        {
+          "source_id": "src-000388",
+          "accessed_on": "2026-12-02",
+          "note": "인쇄 p.22. 창립 단장."
+        }
+      ]
+    }
+  },
+  {
+    "op": "addRoster",
+    "value": {
+      "id": "namdo-1968-founding-group",
+      "ensemble_id": "theatre-namdo-historic",
+      "concert_id": null,
+      "season": "1968년 창립 무렵",
+      "source": {
+        "label": "김은광, 광주연극사연구, 동신대학교 석사논문, 2008",
+        "url": "https://www.riss.kr/link?id=T11466967",
+        "wiki": null,
+        "page": 22,
+        "type": "membership_snapshot",
+        "accessed_on": "2026-12-02",
+        "note": "공연별 배역은 미확인. 2년간 제자들·태양(김승규 연출), 회색의 크리스마스(유현준 연출) 공연; 개별 연도 미상."
+      },
+      "transcription_review": "source_reviewed",
+      "records": [
+        {
+          "id": "namdo-1968-founding-group-001",
+          "name": "한상운",
+          "part": "단장",
+          "role": "단장",
+          "category": "leadership",
+          "printed_mark": null,
+          "person_id": null,
+          "attendance": "unverified"
+        },
+        {
+          "id": "namdo-1968-founding-group-002",
+          "name": "김승규",
+          "part": "중심 참여자",
+          "role": "중심 참여자",
+          "category": "staff",
+          "printed_mark": null,
+          "person_id": null,
+          "attendance": "unverified"
+        },
+        {
+          "id": "namdo-1968-founding-group-003",
+          "name": "유현준",
+          "part": "참여자",
+          "role": "참여자",
+          "category": "staff",
+          "printed_mark": null,
+          "person_id": null,
+          "attendance": "unverified"
+        },
+        {
+          "id": "namdo-1968-founding-group-004",
+          "name": "문송남",
+          "part": "참여자",
+          "role": "참여자",
+          "category": "staff",
+          "printed_mark": null,
+          "person_id": null,
+          "attendance": "unverified"
+        },
+        {
+          "id": "namdo-1968-founding-group-005",
+          "name": "최용주",
+          "part": "참여자",
+          "role": "참여자",
+          "category": "staff",
+          "printed_mark": null,
+          "person_id": null,
+          "attendance": "unverified"
+        },
+        {
+          "id": "namdo-1968-founding-group-006",
+          "name": "유석우",
+          "part": "참여자",
+          "role": "참여자",
+          "category": "staff",
+          "printed_mark": null,
+          "person_id": null,
+          "attendance": "unverified"
+        }
+      ]
+    }
+  },
+  {
+    "op": "addEnsembleEvent",
+    "ensemble_id": "theatre-jeonil-historic",
+    "field": "lifecycle",
+    "value": {
+      "event": "founded",
+      "date": "1970-12-14",
+      "status": "reported",
+      "note": "창립 사고 게재일.",
+      "evidence": [
+        {
+          "source_id": "src-000388",
+          "accessed_on": "2026-12-02",
+          "note": "인쇄 p.22. 창립 사고 게재일."
+        }
+      ]
+    }
+  },
+  {
+    "op": "registerPerformance",
+    "value": {
+      "id": "thesis-body-jeonil-debut",
+      "title": "하랑의 증명",
+      "source": {
+        "url": "https://www.riss.kr/link?id=T11466967",
+        "type": "thesis",
+        "accessed_on": "2026-12-02"
+      },
+      "works": [
+        {
+          "id": "thesis-body-work-harang",
+          "title": "하랑의 증명",
+          "author": null,
+          "composer": null,
+          "genre": "theatre"
+        }
+      ],
+      "shared": {
+        "genre": "theatre",
+        "ensemble_ids": [
+          "theatre-jeonil-historic"
+        ],
+        "work_ids": [
+          "thesis-body-work-harang"
+        ],
+        "venue": null,
+        "venue_ids": [],
+        "performance_status": "historical_schedule_unverified",
+        "session_count_unknown": true,
+        "documentation_note": "김은광(2008) 인쇄 p.22. 1970.12.14 창립 사고 후 창립공연, 월은 창립 문맥상 추론. 실제 일자 미확인. 일자·회차는 사료 확인 범위만 사용."
+      },
+      "sessions": [
+        {
+          "date": "1970-12"
+        }
+      ],
+      "credits": {
+        "host": null,
+        "organizer": null,
+        "producers": [],
+        "sponsors": [],
+        "source": {
+          "label": "김은광, 광주연극사연구, 동신대학교 석사논문, 2008",
+          "url": "https://www.riss.kr/link?id=T11466967",
+          "wiki": null,
+          "page": 22,
+          "type": "thesis",
+          "accessed_on": "2026-12-02",
+          "note": "1970.12.14 창립 사고 후 창립공연, 월은 창립 문맥상 추론. 실제 일자 미확인"
+        },
+        "transcription_review": "source_reviewed",
+        "credits": [
+          {
+            "id": "thesis-body-jeonil-debut-credit-1",
+            "scope": "production",
+            "organization": null,
+            "department": null,
+            "role": "원작",
+            "name": "한스삭스",
+            "entity_type": "person",
+            "person_id": null
+          },
+          {
+            "id": "thesis-body-jeonil-debut-credit-2",
+            "scope": "production",
+            "organization": null,
+            "department": null,
+            "role": "번역",
+            "name": "이양헌",
+            "entity_type": "person",
+            "person_id": null
+          },
+          {
+            "id": "thesis-body-jeonil-debut-credit-3",
+            "scope": "production",
+            "organization": null,
+            "department": null,
+            "role": "연출",
+            "name": "김중광",
+            "entity_type": "person",
+            "person_id": null
+          }
+        ]
+      }
+    }
+  },
+  {
+    "op": "addRoster",
+    "value": {
+      "id": "jeonil-debut-cast",
+      "ensemble_id": "theatre-jeonil-historic",
+      "concert_id": "thesis-body-jeonil-debut-1",
+      "source": {
+        "label": "김은광, 광주연극사연구, 동신대학교 석사논문, 2008",
+        "url": "https://www.riss.kr/link?id=T11466967",
+        "wiki": null,
+        "page": 22,
+        "type": "thesis",
+        "accessed_on": "2026-12-02",
+        "note": "창립공연 참여자 명시."
+      },
+      "transcription_review": "source_reviewed",
+      "records": [
+        {
+          "id": "jeonil-debut-cast-001",
+          "name": "양정모",
+          "part": "출연",
+          "role": "출연",
+          "category": "actor",
+          "printed_mark": null,
+          "person_id": null,
+          "attendance": "confirmed"
+        },
+        {
+          "id": "jeonil-debut-cast-002",
+          "name": "홍순옥",
+          "part": "출연",
+          "role": "출연",
+          "category": "actor",
+          "printed_mark": null,
+          "person_id": null,
+          "attendance": "confirmed"
+        },
+        {
+          "id": "jeonil-debut-cast-003",
+          "name": "유석우",
+          "part": "출연",
+          "role": "출연",
+          "category": "actor",
+          "printed_mark": null,
+          "person_id": null,
+          "attendance": "confirmed"
+        },
+        {
+          "id": "jeonil-debut-cast-004",
+          "name": "김원호",
+          "part": "출연",
+          "role": "출연",
+          "category": "actor",
+          "printed_mark": null,
+          "person_id": null,
+          "attendance": "confirmed"
+        }
+      ]
+    }
+  },
+  {
+    "op": "addCredit",
+    "production_id": "thesis-body-jeonil-debut",
+    "value": {
+      "id": "thesis-body-jeonil-debut-staff-1",
+      "scope": "production",
+      "organization": null,
+      "department": null,
+      "role": "스태프",
+      "name": "오승윤",
+      "entity_type": "person",
+      "person_id": null
+    }
+  },
+  {
+    "op": "addCredit",
+    "production_id": "thesis-body-jeonil-debut",
+    "value": {
+      "id": "thesis-body-jeonil-debut-staff-2",
+      "scope": "production",
+      "organization": null,
+      "department": null,
+      "role": "스태프",
+      "name": "강연균",
+      "entity_type": "person",
+      "person_id": null
+    }
+  },
+  {
+    "op": "addCredit",
+    "production_id": "thesis-body-jeonil-debut",
+    "value": {
+      "id": "thesis-body-jeonil-debut-staff-3",
+      "scope": "production",
+      "organization": null,
+      "department": null,
+      "role": "스태프",
+      "name": "한승원",
+      "entity_type": "person",
+      "person_id": null
+    }
+  },
+  {
+    "op": "registerPerformance",
+    "value": {
+      "id": "thesis-body-jeonil-tenth-floor",
+      "title": "제10층",
+      "source": {
+        "url": "https://www.riss.kr/link?id=T11466967",
+        "type": "thesis",
+        "accessed_on": "2026-12-02"
+      },
+      "works": [
+        {
+          "id": "thesis-body-work-tenth-floor",
+          "title": "제10층",
+          "author": "이재현",
+          "composer": null,
+          "genre": "theatre"
+        }
+      ],
+      "shared": {
+        "genre": "theatre",
+        "ensemble_ids": [
+          "theatre-jeonil-historic"
+        ],
+        "work_ids": [
+          "thesis-body-work-tenth-floor"
+        ],
+        "venue": null,
+        "venue_ids": [],
+        "performance_status": "historical_schedule_unverified",
+        "session_count_unknown": true,
+        "documentation_note": "김은광(2008) 인쇄 p.23. 제2회 공연. 일자·회차는 사료 확인 범위만 사용."
+      },
+      "sessions": [
+        {
+          "date": "1972-03"
+        }
+      ],
+      "credits": {
+        "host": null,
+        "organizer": null,
+        "producers": [],
+        "sponsors": [],
+        "source": {
+          "label": "김은광, 광주연극사연구, 동신대학교 석사논문, 2008",
+          "url": "https://www.riss.kr/link?id=T11466967",
+          "wiki": null,
+          "page": 23,
+          "type": "thesis",
+          "accessed_on": "2026-12-02",
+          "note": "제2회 공연"
+        },
+        "transcription_review": "source_reviewed",
+        "credits": [
+          {
+            "id": "thesis-body-jeonil-tenth-floor-credit-1",
+            "scope": "production",
+            "organization": null,
+            "department": null,
+            "role": "작",
+            "name": "이재현",
+            "entity_type": "person",
+            "person_id": null
+          },
+          {
+            "id": "thesis-body-jeonil-tenth-floor-credit-2",
+            "scope": "production",
+            "organization": null,
+            "department": null,
+            "role": "연출",
+            "name": "오복",
+            "entity_type": "person",
+            "person_id": null
+          }
+        ]
+      }
+    }
+  },
+  {
+    "op": "addRoster",
+    "value": {
+      "id": "jeonil-1972-tenth-floor-cast",
+      "ensemble_id": "theatre-jeonil-historic",
+      "concert_id": "thesis-body-jeonil-tenth-floor-1",
+      "source": {
+        "label": "김은광, 광주연극사연구, 동신대학교 석사논문, 2008",
+        "url": "https://www.riss.kr/link?id=T11466967",
+        "wiki": null,
+        "page": 23,
+        "type": "thesis",
+        "accessed_on": "2026-12-02",
+        "note": "제2회 공연 출연 명시."
+      },
+      "transcription_review": "source_reviewed",
+      "records": [
+        {
+          "id": "jeonil-1972-tenth-floor-cast-001",
+          "name": "정철",
+          "part": "출연",
+          "role": "출연",
+          "category": "actor",
+          "printed_mark": null,
+          "person_id": null,
+          "attendance": "confirmed"
+        },
+        {
+          "id": "jeonil-1972-tenth-floor-cast-002",
+          "name": "김종진",
+          "part": "출연",
+          "role": "출연",
+          "category": "actor",
+          "printed_mark": null,
+          "person_id": null,
+          "attendance": "confirmed"
+        }
+      ]
+    }
+  },
+  {
+    "op": "addEnsembleEvent",
+    "ensemble_id": "theatre-y",
+    "field": "lifecycle",
+    "value": {
+      "event": "founded",
+      "date": "1970-11-21",
+      "status": "reported",
+      "note": "Y극회 창립, 기존 Y 연표와 창립 인물·작품의 연속성에 근거해 동일 ID 사용.",
+      "evidence": [
+        {
+          "source_id": "src-000388",
+          "accessed_on": "2026-12-02",
+          "note": "인쇄 p.24. Y극회 창립, 기존 Y 연표와 창립 인물·작품의 연속성에 근거해 동일 ID 사용."
+        }
+      ]
+    }
+  },
+  {
+    "op": "registerPerformance",
+    "value": {
+      "id": "thesis-body-y-maeng",
+      "title": "맹진사댁 경사",
+      "source": {
+        "url": "https://www.riss.kr/link?id=T11466967",
+        "type": "thesis",
+        "accessed_on": "2026-12-02"
+      },
+      "shared": {
+        "genre": "musical",
+        "ensemble_ids": [
+          "theatre-y"
+        ],
+        "work_ids": [
+          "suncheon-city-36-work"
+        ],
+        "venue": "광주학생회관",
+        "venue_ids": [
+          "gwangju-student-hall"
+        ],
+        "performance_status": "historical_schedule_unverified",
+        "session_count_unknown": true,
+        "documentation_note": "김은광(2008) 인쇄 p.24. YMCA·밀알회 공동 주최 뮤지컬, Y 활동 문맥. 일자·회차는 사료 확인 범위만 사용."
+      },
+      "sessions": [
+        {
+          "date": "1971-10"
+        }
+      ],
+      "credits": {
+        "host": null,
+        "organizer": null,
+        "producers": [],
+        "sponsors": [],
+        "source": {
+          "label": "김은광, 광주연극사연구, 동신대학교 석사논문, 2008",
+          "url": "https://www.riss.kr/link?id=T11466967",
+          "wiki": null,
+          "page": 24,
+          "type": "thesis",
+          "accessed_on": "2026-12-02",
+          "note": "YMCA·밀알회 공동 주최 뮤지컬, Y 활동 문맥"
+        },
+        "transcription_review": "source_reviewed",
+        "credits": [
+          {
+            "id": "thesis-body-y-maeng-credit-1",
+            "scope": "production",
+            "organization": null,
+            "department": null,
+            "role": "작",
+            "name": "오영진",
+            "entity_type": "person",
+            "person_id": null
+          }
+        ]
+      }
+    }
+  },
+  {
+    "op": "addEnsembleEvent",
+    "ensemble_id": "theatre-y",
+    "field": "leadership",
+    "value": {
+      "name": "차영호",
+      "role": "대표",
+      "status": "reported",
+      "note": "유석우 이후 1번째로 서술된 대표. 재임 기간 미확인.",
+      "evidence": [
+        {
+          "source_id": "src-000388",
+          "accessed_on": "2026-12-02",
+          "note": "인쇄 p.25. 유석우 이후 1번째로 서술된 대표. 재임 기간 미확인."
+        }
+      ]
+    }
+  },
+  {
+    "op": "addEnsembleEvent",
+    "ensemble_id": "theatre-y",
+    "field": "leadership",
+    "value": {
+      "name": "박규상",
+      "role": "대표",
+      "status": "reported",
+      "note": "유석우 이후 2번째로 서술된 대표. 재임 기간 미확인.",
+      "evidence": [
+        {
+          "source_id": "src-000388",
+          "accessed_on": "2026-12-02",
+          "note": "인쇄 p.25. 유석우 이후 2번째로 서술된 대표. 재임 기간 미확인."
+        }
+      ]
+    }
+  },
+  {
+    "op": "addEnsembleEvent",
+    "ensemble_id": "theatre-y",
+    "field": "leadership",
+    "value": {
+      "name": "김미란",
+      "role": "대표",
+      "status": "reported",
+      "note": "유석우 이후 3번째로 서술된 대표. 재임 기간 미확인.",
+      "evidence": [
+        {
+          "source_id": "src-000388",
+          "accessed_on": "2026-12-02",
+          "note": "인쇄 p.25. 유석우 이후 3번째로 서술된 대표. 재임 기간 미확인."
+        }
+      ]
+    }
+  },
+  {
+    "op": "addEnsembleRelation",
+    "value": {
+      "type": "personnel_origin",
+      "a": "gwangju-city-theatre",
+      "b": "theatre-y",
+      "status": "reported",
+      "note": "1981.10 시립극단 예비 발표 때 Y 대다수 멤버 이동 서술, 개인 명단 미확인.",
+      "evidence": [
+        {
+          "source_id": "src-000388",
+          "accessed_on": "2026-12-02",
+          "note": "인쇄 p.25. 1981.10 시립극단 예비 발표 때 Y 대다수 멤버 이동 서술, 개인 명단 미확인."
+        }
+      ]
+    }
+  },
+  {
+    "op": "addEnsembleEvent",
+    "ensemble_id": "theatre-jeonnam-union-1973",
+    "field": "lifecycle",
+    "value": {
+      "event": "founded",
+      "date": "1973-12-08",
+      "status": "reported",
+      "note": "6극회 대표 합의.",
+      "evidence": [
+        {
+          "source_id": "src-000388",
+          "accessed_on": "2026-12-02",
+          "note": "인쇄 p.25. 6극회 대표 합의."
+        }
+      ]
+    }
+  },
+  {
+    "op": "addEnsembleEvent",
+    "ensemble_id": "theatre-iwon",
+    "field": "leadership",
+    "value": {
+      "name": "홍완표",
+      "role": "대표",
+      "as_of": "1973-12-08",
+      "status": "reported",
+      "note": "연합회 결성 참여 대표.",
+      "evidence": [
+        {
+          "source_id": "src-000388",
+          "accessed_on": "2026-12-02",
+          "note": "인쇄 p.25. 연합회 결성 참여 대표."
+        }
+      ]
+    }
+  },
+  {
+    "op": "addEnsembleRelation",
+    "value": {
+      "type": "part_of",
+      "a": "theatre-iwon",
+      "b": "theatre-jeonnam-union-1973",
+      "status": "reported",
+      "note": "연합회 결성 참여.",
+      "evidence": [
+        {
+          "source_id": "src-000388",
+          "accessed_on": "2026-12-02",
+          "note": "인쇄 p.25. 연합회 결성 참여."
+        }
+      ]
+    }
+  },
+  {
+    "op": "addEnsembleEvent",
+    "ensemble_id": "cnu-drama-club",
+    "field": "leadership",
+    "value": {
+      "name": "김태진",
+      "role": "대표",
+      "as_of": "1973-12-08",
+      "status": "reported",
+      "note": "연합회 결성 참여 대표.",
+      "evidence": [
+        {
+          "source_id": "src-000388",
+          "accessed_on": "2026-12-02",
+          "note": "인쇄 p.25. 연합회 결성 참여 대표."
+        }
+      ]
+    }
+  },
+  {
+    "op": "addEnsembleRelation",
+    "value": {
+      "type": "part_of",
+      "a": "cnu-drama-club",
+      "b": "theatre-jeonnam-union-1973",
+      "status": "reported",
+      "note": "연합회 결성 참여.",
+      "evidence": [
+        {
+          "source_id": "src-000388",
+          "accessed_on": "2026-12-02",
+          "note": "인쇄 p.25. 연합회 결성 참여."
+        }
+      ]
+    }
+  },
+  {
+    "op": "addEnsembleEvent",
+    "ensemble_id": "chosun-univ-drama-club",
+    "field": "leadership",
+    "value": {
+      "name": "조우현",
+      "role": "대표",
+      "as_of": "1973-12-08",
+      "status": "reported",
+      "note": "연합회 결성 참여 대표.",
+      "evidence": [
+        {
+          "source_id": "src-000388",
+          "accessed_on": "2026-12-02",
+          "note": "인쇄 p.25. 연합회 결성 참여 대표."
+        }
+      ]
+    }
+  },
+  {
+    "op": "addEnsembleRelation",
+    "value": {
+      "type": "part_of",
+      "a": "chosun-univ-drama-club",
+      "b": "theatre-jeonnam-union-1973",
+      "status": "reported",
+      "note": "연합회 결성 참여.",
+      "evidence": [
+        {
+          "source_id": "src-000388",
+          "accessed_on": "2026-12-02",
+          "note": "인쇄 p.25. 연합회 결성 참여."
+        }
+      ]
+    }
+  },
+  {
+    "op": "addEnsembleEvent",
+    "ensemble_id": "theatre-y",
+    "field": "leadership",
+    "value": {
+      "name": "유석우",
+      "role": "대표",
+      "as_of": "1973-12-08",
+      "status": "reported",
+      "note": "연합회 결성 참여 대표.",
+      "evidence": [
+        {
+          "source_id": "src-000388",
+          "accessed_on": "2026-12-02",
+          "note": "인쇄 p.25. 연합회 결성 참여 대표."
+        }
+      ]
+    }
+  },
+  {
+    "op": "addEnsembleRelation",
+    "value": {
+      "type": "part_of",
+      "a": "theatre-y",
+      "b": "theatre-jeonnam-union-1973",
+      "status": "reported",
+      "note": "연합회 결성 참여.",
+      "evidence": [
+        {
+          "source_id": "src-000388",
+          "accessed_on": "2026-12-02",
+          "note": "인쇄 p.25. 연합회 결성 참여."
+        }
+      ]
+    }
+  },
+  {
+    "op": "addEnsembleEvent",
+    "ensemble_id": "theatre-sewoo-historic",
+    "field": "leadership",
+    "value": {
+      "name": "박정은",
+      "role": "대표",
+      "as_of": "1973-12-08",
+      "status": "reported",
+      "note": "연합회 결성 참여 대표.",
+      "evidence": [
+        {
+          "source_id": "src-000388",
+          "accessed_on": "2026-12-02",
+          "note": "인쇄 p.25. 연합회 결성 참여 대표."
+        }
+      ]
+    }
+  },
+  {
+    "op": "addEnsembleRelation",
+    "value": {
+      "type": "part_of",
+      "a": "theatre-sewoo-historic",
+      "b": "theatre-jeonnam-union-1973",
+      "status": "reported",
+      "note": "연합회 결성 참여.",
+      "evidence": [
+        {
+          "source_id": "src-000388",
+          "accessed_on": "2026-12-02",
+          "note": "인쇄 p.25. 연합회 결성 참여."
+        }
+      ]
+    }
+  },
+  {
+    "op": "addEnsembleEvent",
+    "ensemble_id": "theatre-irang-historic",
+    "field": "leadership",
+    "value": {
+      "name": "한옥근",
+      "role": "대표",
+      "as_of": "1973-12-08",
+      "status": "reported",
+      "note": "연합회 결성 참여 대표.",
+      "evidence": [
+        {
+          "source_id": "src-000388",
+          "accessed_on": "2026-12-02",
+          "note": "인쇄 p.25. 연합회 결성 참여 대표."
+        }
+      ]
+    }
+  },
+  {
+    "op": "addEnsembleRelation",
+    "value": {
+      "type": "part_of",
+      "a": "theatre-irang-historic",
+      "b": "theatre-jeonnam-union-1973",
+      "status": "reported",
+      "note": "연합회 결성 참여.",
+      "evidence": [
+        {
+          "source_id": "src-000388",
+          "accessed_on": "2026-12-02",
+          "note": "인쇄 p.25. 연합회 결성 참여."
+        }
+      ]
+    }
+  },
+  {
+    "op": "addRoster",
+    "value": {
+      "id": "jeonnam-theatre-union-1973-officers",
+      "ensemble_id": "theatre-jeonnam-union-1973",
+      "concert_id": null,
+      "season": "1973-12-08 결성",
+      "source": {
+        "label": "김은광, 광주연극사연구, 동신대학교 석사논문, 2008",
+        "url": "https://www.riss.kr/link?id=T11466967",
+        "wiki": null,
+        "page": 25,
+        "type": "membership_snapshot",
+        "accessed_on": "2026-12-02",
+        "note": "결성 참석 대표 6명과 선임 직책."
+      },
+      "transcription_review": "source_reviewed",
+      "records": [
+        {
+          "id": "jeonnam-theatre-union-1973-officers-001",
+          "name": "김태진",
+          "part": "회장·전대극회 대표",
+          "role": "회장·전대극회 대표",
+          "category": "leadership",
+          "printed_mark": null,
+          "person_id": null,
+          "attendance": "unverified"
+        },
+        {
+          "id": "jeonnam-theatre-union-1973-officers-002",
+          "name": "조우현",
+          "part": "부회장·조대극회 대표",
+          "role": "부회장·조대극회 대표",
+          "category": "leadership",
+          "printed_mark": null,
+          "person_id": null,
+          "attendance": "unverified"
+        },
+        {
+          "id": "jeonnam-theatre-union-1973-officers-003",
+          "name": "홍완표",
+          "part": "부회장·이원 대표",
+          "role": "부회장·이원 대표",
+          "category": "leadership",
+          "printed_mark": null,
+          "person_id": null,
+          "attendance": "unverified"
+        },
+        {
+          "id": "jeonnam-theatre-union-1973-officers-004",
+          "name": "한옥근",
+          "part": "총무·이랑극회 대표",
+          "role": "총무·이랑극회 대표",
+          "category": "leadership",
+          "printed_mark": null,
+          "person_id": null,
+          "attendance": "unverified"
+        },
+        {
+          "id": "jeonnam-theatre-union-1973-officers-005",
+          "name": "유석우",
+          "part": "Y극회 대표",
+          "role": "Y극회 대표",
+          "category": "leadership",
+          "printed_mark": null,
+          "person_id": null,
+          "attendance": "unverified"
+        },
+        {
+          "id": "jeonnam-theatre-union-1973-officers-006",
+          "name": "박정은",
+          "part": "세우극회 대표",
+          "role": "세우극회 대표",
+          "category": "leadership",
+          "printed_mark": null,
+          "person_id": null,
+          "attendance": "unverified"
+        }
+      ]
+    }
+  },
+  {
+    "op": "registerPerformance",
+    "value": {
+      "id": "thesis-body-friday-salon-01",
+      "title": "계곡의 그늘",
+      "source": {
+        "url": "https://www.riss.kr/link?id=T11466967",
+        "type": "thesis",
+        "accessed_on": "2026-12-02"
+      },
+      "works": [
+        {
+          "id": "thesis-body-work-valley",
+          "title": "계곡의 그늘",
+          "author": "죤.M.싱그",
+          "composer": null,
+          "genre": "theatre"
+        }
+      ],
+      "shared": {
+        "genre": "theatre",
+        "ensemble_ids": [
+          "theatre-iwon"
+        ],
+        "work_ids": [
+          "thesis-body-work-valley"
+        ],
+        "venue": "YMCA 백제실",
+        "venue_ids": [],
+        "performance_status": "historical_schedule_unverified",
+        "session_count_unknown": true,
+        "series_number": "금요살롱드라마",
+        "documentation_note": "김은광(2008) 인쇄 p.26. 1973.12 결성 이후 첫 5.24 공연으로 1974년 추론. 일자·회차는 사료 확인 범위만 사용."
+      },
+      "sessions": [
+        {
+          "date": "1974-05-24"
+        }
+      ],
+      "credits": {
+        "host": null,
+        "organizer": null,
+        "producers": [],
+        "sponsors": [],
+        "source": {
+          "label": "김은광, 광주연극사연구, 동신대학교 석사논문, 2008",
+          "url": "https://www.riss.kr/link?id=T11466967",
+          "wiki": null,
+          "page": 26,
+          "type": "thesis",
+          "accessed_on": "2026-12-02",
+          "note": "1973.12 결성 이후 첫 5.24 공연으로 1974년 추론"
+        },
+        "transcription_review": "source_reviewed",
+        "credits": [
+          {
+            "id": "thesis-body-friday-salon-01-credit-1",
+            "scope": "production",
+            "organization": null,
+            "department": null,
+            "role": "작",
+            "name": "죤.M.싱그",
+            "entity_type": "person",
+            "person_id": null
+          },
+          {
+            "id": "thesis-body-friday-salon-01-credit-2",
+            "scope": "production",
+            "organization": null,
+            "department": null,
+            "role": "연출",
+            "name": "홍완표",
+            "entity_type": "person",
+            "person_id": null
+          }
+        ]
+      }
+    }
+  },
+  {
+    "op": "registerPerformance",
+    "value": {
+      "id": "thesis-body-friday-salon-02",
+      "title": "상황 F",
+      "source": {
+        "url": "https://www.riss.kr/link?id=T11466967",
+        "type": "thesis",
+        "accessed_on": "2026-12-02"
+      },
+      "works": [
+        {
+          "id": "thesis-body-work-f",
+          "title": "상황 F",
+          "author": "한옥근",
+          "composer": null,
+          "genre": "theatre"
+        }
+      ],
+      "shared": {
+        "genre": "theatre",
+        "ensemble_ids": [
+          "theatre-irang-historic"
+        ],
+        "work_ids": [
+          "thesis-body-work-f"
+        ],
+        "venue": "YMCA 백제실",
+        "venue_ids": [],
+        "performance_status": "historical_schedule_unverified",
+        "session_count_unknown": true,
+        "series_number": "금요살롱드라마",
+        "documentation_note": "김은광(2008) 인쇄 p.27. 5.24 첫 공연 이후 순서대로 공연; 개별 날짜 미기재. 일자·회차는 사료 확인 범위만 사용."
+      },
+      "sessions": [
+        {
+          "date": "1974"
+        }
+      ],
+      "credits": {
+        "host": null,
+        "organizer": null,
+        "producers": [],
+        "sponsors": [],
+        "source": {
+          "label": "김은광, 광주연극사연구, 동신대학교 석사논문, 2008",
+          "url": "https://www.riss.kr/link?id=T11466967",
+          "wiki": null,
+          "page": 27,
+          "type": "thesis",
+          "accessed_on": "2026-12-02",
+          "note": "5.24 첫 공연 이후 순서대로 공연; 개별 날짜 미기재"
+        },
+        "transcription_review": "source_reviewed",
+        "credits": [
+          {
+            "id": "thesis-body-friday-salon-02-credit-1",
+            "scope": "production",
+            "organization": null,
+            "department": null,
+            "role": "작",
+            "name": "한옥근",
+            "entity_type": "person",
+            "person_id": null
+          },
+          {
+            "id": "thesis-body-friday-salon-02-credit-2",
+            "scope": "production",
+            "organization": null,
+            "department": null,
+            "role": "연출",
+            "name": "한옥근",
+            "entity_type": "person",
+            "person_id": null
+          }
+        ]
+      }
+    }
+  },
+  {
+    "op": "registerPerformance",
+    "value": {
+      "id": "thesis-body-friday-salon-03",
+      "title": "끝없는 아리아",
+      "source": {
+        "url": "https://www.riss.kr/link?id=T11466967",
+        "type": "thesis",
+        "accessed_on": "2026-12-02"
+      },
+      "works": [
+        {
+          "id": "thesis-body-work-aria",
+          "title": "끝없는 아리아",
+          "author": "빈센트 밀레이",
+          "composer": null,
+          "genre": "theatre"
+        }
+      ],
+      "shared": {
+        "genre": "theatre",
+        "ensemble_ids": [
+          "cnu-drama-club"
+        ],
+        "work_ids": [
+          "thesis-body-work-aria"
+        ],
+        "venue": "YMCA 백제실",
+        "venue_ids": [],
+        "performance_status": "historical_schedule_unverified",
+        "session_count_unknown": true,
+        "series_number": "금요살롱드라마",
+        "documentation_note": "김은광(2008) 인쇄 p.27. 5.24 첫 공연 이후 순서대로 공연; 개별 날짜 미기재. 일자·회차는 사료 확인 범위만 사용."
+      },
+      "sessions": [
+        {
+          "date": "1974"
+        }
+      ],
+      "credits": {
+        "host": null,
+        "organizer": null,
+        "producers": [],
+        "sponsors": [],
+        "source": {
+          "label": "김은광, 광주연극사연구, 동신대학교 석사논문, 2008",
+          "url": "https://www.riss.kr/link?id=T11466967",
+          "wiki": null,
+          "page": 27,
+          "type": "thesis",
+          "accessed_on": "2026-12-02",
+          "note": "5.24 첫 공연 이후 순서대로 공연; 개별 날짜 미기재"
+        },
+        "transcription_review": "source_reviewed",
+        "credits": [
+          {
+            "id": "thesis-body-friday-salon-03-credit-1",
+            "scope": "production",
+            "organization": null,
+            "department": null,
+            "role": "작",
+            "name": "빈센트 밀레이",
+            "entity_type": "person",
+            "person_id": null
+          },
+          {
+            "id": "thesis-body-friday-salon-03-credit-2",
+            "scope": "production",
+            "organization": null,
+            "department": null,
+            "role": "연출",
+            "name": "이건식",
+            "entity_type": "person",
+            "person_id": null
+          }
+        ]
+      }
+    }
+  },
+  {
+    "op": "registerPerformance",
+    "value": {
+      "id": "thesis-body-friday-salon-04",
+      "title": "용감한 사형수",
+      "source": {
+        "url": "https://www.riss.kr/link?id=T11466967",
+        "type": "thesis",
+        "accessed_on": "2026-12-02"
+      },
+      "shared": {
+        "genre": "theatre",
+        "ensemble_ids": [
+          "chosun-univ-drama-club"
+        ],
+        "work_ids": [
+          "thesis-y-work-brave"
+        ],
+        "venue": "YMCA 백제실",
+        "venue_ids": [],
+        "performance_status": "historical_schedule_unverified",
+        "session_count_unknown": true,
+        "series_number": "금요살롱드라마",
+        "documentation_note": "김은광(2008) 인쇄 p.27. 5.24 첫 공연 이후 순서대로 공연; 개별 날짜 미기재. 일자·회차는 사료 확인 범위만 사용."
+      },
+      "sessions": [
+        {
+          "date": "1974"
+        }
+      ],
+      "credits": {
+        "host": null,
+        "organizer": null,
+        "producers": [],
+        "sponsors": [],
+        "source": {
+          "label": "김은광, 광주연극사연구, 동신대학교 석사논문, 2008",
+          "url": "https://www.riss.kr/link?id=T11466967",
+          "wiki": null,
+          "page": 27,
+          "type": "thesis",
+          "accessed_on": "2026-12-02",
+          "note": "5.24 첫 공연 이후 순서대로 공연; 개별 날짜 미기재"
+        },
+        "transcription_review": "source_reviewed",
+        "credits": [
+          {
+            "id": "thesis-body-friday-salon-04-credit-1",
+            "scope": "production",
+            "organization": null,
+            "department": null,
+            "role": "작",
+            "name": "홀워디 홀",
+            "entity_type": "person",
+            "person_id": null
+          },
+          {
+            "id": "thesis-body-friday-salon-04-credit-2",
+            "scope": "production",
+            "organization": null,
+            "department": null,
+            "role": "연출",
+            "name": "조우현",
+            "entity_type": "person",
+            "person_id": null
+          }
+        ]
+      }
+    }
+  },
+  {
+    "op": "appendNote",
+    "target": "concert",
+    "id": "thesis-y-t3-006-1",
+    "text": "김은광(2008) 인쇄 p.27. 금요살롱드라마 다섯째 공연 라 뮤지카 유석우 연출. 표3의 1974.6.28 동일 작품·연출과 통합, YMCA 백제실 및 시리즈 보강.",
+    "source": {
+      "url": "https://www.riss.kr/link?id=T11466967",
+      "type": "thesis",
+      "accessed_on": "2026-12-02"
+    }
+  },
+  {
+    "op": "updateConcert",
+    "id": "thesis-y-t3-006-1",
+    "expect": {
+      "venue": null,
+      "venue_ids": [],
+      "series_number": null
+    },
+    "changes": {
+      "venue": "YMCA 백제실",
+      "series_number": "금요살롱드라마"
+    }
+  },
+  {
+    "op": "addEnsembleEvent",
+    "ensemble_id": "theatre-hyangto-historic",
+    "field": "lifecycle",
+    "value": {
+      "event": "founded",
+      "date": "1974-12-01",
+      "status": "reported",
+      "note": "창립.",
+      "evidence": [
+        {
+          "source_id": "src-000388",
+          "accessed_on": "2026-12-02",
+          "note": "인쇄 p.27. 창립."
+        }
+      ]
+    }
+  },
+  {
+    "op": "registerPerformance",
+    "value": {
+      "id": "thesis-body-hyangto-debut-1",
+      "title": "물꼬",
+      "source": {
+        "url": "https://www.riss.kr/link?id=T11466967",
+        "type": "thesis",
+        "accessed_on": "2026-12-02"
+      },
+      "works": [
+        {
+          "id": "thesis-body-work-hyangto-1",
+          "title": "물꼬",
+          "author": "천승세",
+          "composer": null,
+          "genre": "theatre"
+        }
+      ],
+      "shared": {
+        "genre": "theatre",
+        "ensemble_ids": [
+          "theatre-hyangto-historic"
+        ],
+        "work_ids": [
+          "thesis-body-work-hyangto-1"
+        ],
+        "venue": "광주학생회관",
+        "venue_ids": [
+          "gwangju-student-hall"
+        ],
+        "performance_status": "historical_schedule_unverified",
+        "session_count_unknown": true,
+        "documentation_note": "김은광(2008) 인쇄 p.27. 12.11~12 창립공연 두 작품, 개별 회차 미확인. 일자·회차는 사료 확인 범위만 사용."
+      },
+      "sessions": [
+        {
+          "date": "1974-12-11"
+        }
+      ],
+      "credits": {
+        "host": null,
+        "organizer": null,
+        "producers": [],
+        "sponsors": [],
+        "source": {
+          "label": "김은광, 광주연극사연구, 동신대학교 석사논문, 2008",
+          "url": "https://www.riss.kr/link?id=T11466967",
+          "wiki": null,
+          "page": 27,
+          "type": "thesis",
+          "accessed_on": "2026-12-02",
+          "note": "12.11~12 창립공연 두 작품, 개별 회차 미확인"
+        },
+        "transcription_review": "source_reviewed",
+        "credits": [
+          {
+            "id": "thesis-body-hyangto-debut-1-credit-1",
+            "scope": "production",
+            "organization": null,
+            "department": null,
+            "role": "작",
+            "name": "천승세",
+            "entity_type": "person",
+            "person_id": null
+          },
+          {
+            "id": "thesis-body-hyangto-debut-1-credit-2",
+            "scope": "production",
+            "organization": null,
+            "department": null,
+            "role": "연출",
+            "name": "한옥근",
+            "entity_type": "person",
+            "person_id": null
+          }
+        ]
+      }
+    }
+  },
+  {
+    "op": "registerPerformance",
+    "value": {
+      "id": "thesis-body-hyangto-debut-2",
+      "title": "이 억울한 파산",
+      "source": {
+        "url": "https://www.riss.kr/link?id=T11466967",
+        "type": "thesis",
+        "accessed_on": "2026-12-02"
+      },
+      "works": [
+        {
+          "id": "thesis-body-work-hyangto-2",
+          "title": "이 억울한 파산",
+          "author": "한승원",
+          "composer": null,
+          "genre": "theatre"
+        }
+      ],
+      "shared": {
+        "genre": "theatre",
+        "ensemble_ids": [
+          "theatre-hyangto-historic"
+        ],
+        "work_ids": [
+          "thesis-body-work-hyangto-2"
+        ],
+        "venue": "광주학생회관",
+        "venue_ids": [
+          "gwangju-student-hall"
+        ],
+        "performance_status": "historical_schedule_unverified",
+        "session_count_unknown": true,
+        "documentation_note": "김은광(2008) 인쇄 p.27. 12.11~12 창립공연 두 작품, 개별 회차 미확인. 일자·회차는 사료 확인 범위만 사용."
+      },
+      "sessions": [
+        {
+          "date": "1974-12-11"
+        }
+      ],
+      "credits": {
+        "host": null,
+        "organizer": null,
+        "producers": [],
+        "sponsors": [],
+        "source": {
+          "label": "김은광, 광주연극사연구, 동신대학교 석사논문, 2008",
+          "url": "https://www.riss.kr/link?id=T11466967",
+          "wiki": null,
+          "page": 27,
+          "type": "thesis",
+          "accessed_on": "2026-12-02",
+          "note": "12.11~12 창립공연 두 작품, 개별 회차 미확인"
+        },
+        "transcription_review": "source_reviewed",
+        "credits": [
+          {
+            "id": "thesis-body-hyangto-debut-2-credit-1",
+            "scope": "production",
+            "organization": null,
+            "department": null,
+            "role": "작",
+            "name": "한승원",
+            "entity_type": "person",
+            "person_id": null
+          },
+          {
+            "id": "thesis-body-hyangto-debut-2-credit-2",
+            "scope": "production",
+            "organization": null,
+            "department": null,
+            "role": "연출",
+            "name": "주동후",
+            "entity_type": "person",
+            "person_id": null
+          }
+        ]
+      }
+    }
+  },
+  {
+    "op": "registerPerformance",
+    "value": {
+      "id": "thesis-body-hyangto-squid",
+      "title": "전라도 꼴뚜기",
+      "source": {
+        "url": "https://www.riss.kr/link?id=T11466967",
+        "type": "thesis",
+        "accessed_on": "2026-12-02"
+      },
+      "works": [
+        {
+          "id": "thesis-body-work-squid",
+          "title": "전라도 꼴뚜기",
+          "author": "한옥근",
+          "composer": null,
+          "genre": "theatre"
+        }
+      ],
+      "shared": {
+        "genre": "theatre",
+        "ensemble_ids": [
+          "theatre-hyangto-historic"
+        ],
+        "work_ids": [
+          "thesis-body-work-squid"
+        ],
+        "venue": null,
+        "venue_ids": [],
+        "performance_status": "historical_schedule_unverified",
+        "session_count_unknown": true,
+        "series_number": "제19회 전국학생연극제",
+        "documentation_note": "김은광(2008) 인쇄 p.28. 제19회 학생연극제 일반팀 참가; 1974년은 회차 문맥. 12월 창립보다 앞설 수 있어 연도·조직 시점 상충 보존. 일자·회차는 사료 확인 범위만 사용."
+      },
+      "sessions": [
+        {
+          "date": "1974"
+        }
+      ],
+      "credits": {
+        "host": null,
+        "organizer": null,
+        "producers": [],
+        "sponsors": [],
+        "source": {
+          "label": "김은광, 광주연극사연구, 동신대학교 석사논문, 2008",
+          "url": "https://www.riss.kr/link?id=T11466967",
+          "wiki": null,
+          "page": 28,
+          "type": "thesis",
+          "accessed_on": "2026-12-02",
+          "note": "제19회 학생연극제 일반팀 참가; 1974년은 회차 문맥. 12월 창립보다 앞설 수 있어 연도·조직 시점 상충 보존"
+        },
+        "transcription_review": "source_reviewed",
+        "credits": [
+          {
+            "id": "thesis-body-hyangto-squid-credit-1",
+            "scope": "production",
+            "organization": null,
+            "department": null,
+            "role": "작",
+            "name": "한옥근",
+            "entity_type": "person",
+            "person_id": null
+          },
+          {
+            "id": "thesis-body-hyangto-squid-credit-2",
+            "scope": "production",
+            "organization": null,
+            "department": null,
+            "role": "연출",
+            "name": "한옥근",
+            "entity_type": "person",
+            "person_id": null
+          }
+        ]
+      }
+    }
+  },
+  {
+    "op": "registerPerformance",
+    "value": {
+      "id": "thesis-body-hyangto-antiworld",
+      "title": "반세계",
+      "source": {
+        "url": "https://www.riss.kr/link?id=T11466967",
+        "type": "thesis",
+        "accessed_on": "2026-12-02"
+      },
+      "works": [
+        {
+          "id": "thesis-body-work-antiworld",
+          "title": "반세계",
+          "author": "김정개",
+          "composer": null,
+          "genre": "theatre"
+        }
+      ],
+      "shared": {
+        "genre": "theatre",
+        "ensemble_ids": [
+          "theatre-hyangto-historic"
+        ],
+        "work_ids": [
+          "thesis-body-work-antiworld"
+        ],
+        "venue": null,
+        "venue_ids": [],
+        "performance_status": "historical_schedule_unverified",
+        "session_count_unknown": true,
+        "series_number": "제20회 전국학생연극제",
+        "documentation_note": "김은광(2008) 인쇄 p.28. 제20회 학생연극제 일반팀 참가. 일자·회차는 사료 확인 범위만 사용."
+      },
+      "sessions": [
+        {
+          "date": "1975"
+        }
+      ],
+      "credits": {
+        "host": null,
+        "organizer": null,
+        "producers": [],
+        "sponsors": [],
+        "source": {
+          "label": "김은광, 광주연극사연구, 동신대학교 석사논문, 2008",
+          "url": "https://www.riss.kr/link?id=T11466967",
+          "wiki": null,
+          "page": 28,
+          "type": "thesis",
+          "accessed_on": "2026-12-02",
+          "note": "제20회 학생연극제 일반팀 참가"
+        },
+        "transcription_review": "source_reviewed",
+        "credits": [
+          {
+            "id": "thesis-body-hyangto-antiworld-credit-1",
+            "scope": "production",
+            "organization": null,
+            "department": null,
+            "role": "작",
+            "name": "김정개",
+            "entity_type": "person",
+            "person_id": null
+          },
+          {
+            "id": "thesis-body-hyangto-antiworld-credit-2",
+            "scope": "production",
+            "organization": null,
+            "department": null,
+            "role": "연출",
+            "name": "한옥근",
+            "entity_type": "person",
+            "person_id": null
+          }
+        ]
+      }
+    }
+  },
+  {
+    "op": "addEnsembleEvent",
+    "ensemble_id": "theatre-simin",
+    "field": "leadership",
+    "value": {
+      "name": "이광천",
+      "role": "대표",
+      "as_of": "1976",
+      "status": "reported",
+      "note": "창립 주도.",
+      "evidence": [
+        {
+          "source_id": "src-000388",
+          "accessed_on": "2026-12-02",
+          "note": "인쇄 p.28. 창립 주도."
+        }
+      ]
+    }
+  },
+  {
+    "op": "addEnsembleEvent",
+    "ensemble_id": "theatre-simin",
+    "field": "leadership",
+    "value": {
+      "name": "조우현",
+      "role": "대표",
+      "as_of": "1977",
+      "status": "reported",
+      "note": "이광천 서울 이동 후 대표 영입.",
+      "evidence": [
+        {
+          "source_id": "src-000388",
+          "accessed_on": "2026-12-02",
+          "note": "인쇄 p.29. 이광천 서울 이동 후 대표 영입."
+        }
+      ]
+    }
+  },
+  {
+    "op": "addEnsembleRelation",
+    "value": {
+      "type": "personnel_origin",
+      "a": "theatre-simin",
+      "b": "chosun-univ-drama-club",
+      "status": "reported",
+      "note": "조대극회 출신 다수 입단.",
+      "evidence": [
+        {
+          "source_id": "src-000388",
+          "accessed_on": "2026-12-02",
+          "note": "인쇄 p.29. 조대극회 출신 다수 입단."
+        }
+      ]
+    }
+  },
+  {
+    "op": "addRoster",
+    "value": {
+      "id": "simin-1981-directors",
+      "ensemble_id": "theatre-simin",
+      "concert_id": null,
+      "season": "1981년 이후 연출진 관측",
+      "source": {
+        "label": "김은광, 광주연극사연구, 동신대학교 석사논문, 2008",
+        "url": "https://www.riss.kr/link?id=T11466967",
+        "wiki": null,
+        "page": 30,
+        "type": "membership_snapshot",
+        "accessed_on": "2026-12-02",
+        "note": "교대로 연출을 맡은 사람들; 개인 재임 기간 및 공연별 귀속 미확인."
+      },
+      "transcription_review": "source_reviewed",
+      "records": [
+        {
+          "id": "simin-1981-directors-001",
+          "name": "조우현",
+          "part": "연출진",
+          "role": "연출진",
+          "category": "staff",
+          "printed_mark": null,
+          "person_id": null,
+          "attendance": "unverified"
+        },
+        {
+          "id": "simin-1981-directors-002",
+          "name": "이상용",
+          "part": "연출진",
+          "role": "연출진",
+          "category": "staff",
+          "printed_mark": null,
+          "person_id": null,
+          "attendance": "unverified"
+        },
+        {
+          "id": "simin-1981-directors-003",
+          "name": "김영용",
+          "part": "연출진",
+          "role": "연출진",
+          "category": "staff",
+          "printed_mark": null,
+          "person_id": null,
+          "attendance": "unverified"
+        },
+        {
+          "id": "simin-1981-directors-004",
+          "name": "손성권",
+          "part": "연출진",
+          "role": "연출진",
+          "category": "staff",
+          "printed_mark": null,
+          "person_id": null,
+          "attendance": "unverified"
+        },
+        {
+          "id": "simin-1981-directors-005",
+          "name": "정철",
+          "part": "연출진",
+          "role": "연출진",
+          "category": "staff",
+          "printed_mark": null,
+          "person_id": null,
+          "attendance": "unverified"
+        },
+        {
+          "id": "simin-1981-directors-006",
+          "name": "안광희",
+          "part": "연출진",
+          "role": "연출진",
+          "category": "staff",
+          "printed_mark": null,
+          "person_id": null,
+          "attendance": "unverified"
+        }
+      ]
+    }
+  },
+  {
+    "op": "appendNote",
+    "target": "concert",
+    "id": "1976-09-simin-equus-1",
+    "text": "김은광(2008) 인쇄 p.28–29. 창립공연 9.15~16 이후 한 달 이상 연장·앙코르, 누적 관객 8천명 초과(해당 개별 회차 관객 아님). 연습 약 두 달.",
+    "source": {
+      "url": "https://www.riss.kr/link?id=T11466967",
+      "type": "thesis",
+      "accessed_on": "2026-12-02"
+    }
+  },
+  {
+    "op": "addEnsembleEvent",
+    "ensemble_id": "theatre-yehu",
+    "field": "lifecycle",
+    "value": {
+      "event": "founded",
+      "date": "1979-10",
+      "status": "reported",
+      "note": "창작극 위주로 창립.",
+      "evidence": [
+        {
+          "source_id": "src-000388",
+          "accessed_on": "2026-12-02",
+          "note": "인쇄 p.31. 창작극 위주로 창립."
+        }
+      ]
+    }
+  },
+  {
+    "op": "addEnsembleEvent",
+    "ensemble_id": "theatre-yehu",
+    "field": "leadership",
+    "value": {
+      "name": "최병연",
+      "role": "대표",
+      "as_of": "1979-10",
+      "status": "reported",
+      "note": "창립 대표.",
+      "evidence": [
+        {
+          "source_id": "src-000388",
+          "accessed_on": "2026-12-02",
+          "note": "인쇄 p.31. 창립 대표."
+        }
+      ]
+    }
+  },
+  {
+    "op": "addEnsembleEvent",
+    "ensemble_id": "theatre-yehu",
+    "field": "leadership",
+    "value": {
+      "name": "정상섭",
+      "role": "대표",
+      "status": "reported",
+      "note": "후임 대표.",
+      "evidence": [
+        {
+          "source_id": "src-000388",
+          "accessed_on": "2026-12-02",
+          "note": "인쇄 p.32. 후임 대표."
+        }
+      ]
+    }
+  },
+  {
+    "op": "addRoster",
+    "value": {
+      "id": "yehu-1979-founding-members",
+      "ensemble_id": "theatre-yehu",
+      "concert_id": null,
+      "season": "1979-10 창립",
+      "source": {
+        "label": "김은광, 광주연극사연구, 동신대학교 석사논문, 2008",
+        "url": "https://www.riss.kr/link?id=T11466967",
+        "wiki": null,
+        "page": 31,
+        "type": "membership_snapshot",
+        "accessed_on": "2026-12-02",
+        "note": "본문 창립 주축 실명 7명. 개별 담당 및 출연 미확인."
+      },
+      "transcription_review": "source_reviewed",
+      "records": [
+        {
+          "id": "yehu-1979-founding-members-001",
+          "name": "최병연",
+          "part": "대표",
+          "role": "대표",
+          "category": "leadership",
+          "printed_mark": null,
+          "person_id": null,
+          "attendance": "unverified"
+        },
+        {
+          "id": "yehu-1979-founding-members-002",
+          "name": "유석우",
+          "part": "창립 중심 인력",
+          "role": "창립 중심 인력",
+          "category": "staff",
+          "printed_mark": null,
+          "person_id": null,
+          "attendance": "unverified"
+        },
+        {
+          "id": "yehu-1979-founding-members-003",
+          "name": "한송주",
+          "part": "창립 중심 인력",
+          "role": "창립 중심 인력",
+          "category": "staff",
+          "printed_mark": null,
+          "person_id": null,
+          "attendance": "unverified"
+        },
+        {
+          "id": "yehu-1979-founding-members-004",
+          "name": "정상섭",
+          "part": "창립 중심 인력",
+          "role": "창립 중심 인력",
+          "category": "staff",
+          "printed_mark": null,
+          "person_id": null,
+          "attendance": "unverified"
+        },
+        {
+          "id": "yehu-1979-founding-members-005",
+          "name": "임희재",
+          "part": "창립 중심 인력",
+          "role": "창립 중심 인력",
+          "category": "staff",
+          "printed_mark": null,
+          "person_id": null,
+          "attendance": "unverified"
+        },
+        {
+          "id": "yehu-1979-founding-members-006",
+          "name": "이영진",
+          "part": "창립 중심 인력",
+          "role": "창립 중심 인력",
+          "category": "staff",
+          "printed_mark": null,
+          "person_id": null,
+          "attendance": "unverified"
+        },
+        {
+          "id": "yehu-1979-founding-members-007",
+          "name": "강남진",
+          "part": "창립 중심 인력",
+          "role": "창립 중심 인력",
+          "category": "staff",
+          "printed_mark": null,
+          "person_id": null,
+          "attendance": "unverified"
+        }
+      ]
+    }
+  },
+  {
+    "op": "registerPerformance",
+    "value": {
+      "id": "thesis-body-yehu-maeui",
+      "title": "마의태자",
+      "source": {
+        "url": "https://www.riss.kr/link?id=T11466967",
+        "type": "thesis",
+        "accessed_on": "2026-12-02"
+      },
+      "works": [
+        {
+          "id": "thesis-body-work-maeui",
+          "title": "마의태자",
+          "author": "유치진",
+          "composer": null,
+          "genre": "theatre"
+        }
+      ],
+      "shared": {
+        "genre": "theatre",
+        "ensemble_ids": [
+          "theatre-yehu"
+        ],
+        "work_ids": [
+          "thesis-body-work-maeui"
+        ],
+        "venue": "광주학생회관",
+        "venue_ids": [
+          "gwangju-student-hall"
+        ],
+        "performance_status": "historical_schedule_unverified",
+        "session_count_unknown": true,
+        "documentation_note": "김은광(2008) 인쇄 p.31. 창립공연, 1979.10 창립 문맥에서 연도 추론. 일자·회차는 사료 확인 범위만 사용."
+      },
+      "sessions": [
+        {
+          "date": "1979"
+        }
+      ],
+      "credits": {
+        "host": null,
+        "organizer": null,
+        "producers": [],
+        "sponsors": [],
+        "source": {
+          "label": "김은광, 광주연극사연구, 동신대학교 석사논문, 2008",
+          "url": "https://www.riss.kr/link?id=T11466967",
+          "wiki": null,
+          "page": 31,
+          "type": "thesis",
+          "accessed_on": "2026-12-02",
+          "note": "창립공연, 1979.10 창립 문맥에서 연도 추론"
+        },
+        "transcription_review": "source_reviewed",
+        "credits": [
+          {
+            "id": "thesis-body-yehu-maeui-credit-1",
+            "scope": "production",
+            "organization": null,
+            "department": null,
+            "role": "작",
+            "name": "유치진",
+            "entity_type": "person",
+            "person_id": null
+          },
+          {
+            "id": "thesis-body-yehu-maeui-credit-2",
+            "scope": "production",
+            "organization": null,
+            "department": null,
+            "role": "연출",
+            "name": "유석우",
+            "entity_type": "person",
+            "person_id": null
+          }
+        ]
+      }
+    }
+  },
+  {
+    "op": "registerPerformance",
+    "value": {
+      "id": "thesis-body-yehu-nobi",
+      "title": "노비문서",
+      "source": {
+        "url": "https://www.riss.kr/link?id=T11466967",
+        "type": "thesis",
+        "accessed_on": "2026-12-02"
+      },
+      "works": [
+        {
+          "id": "thesis-body-work-nobi",
+          "title": "노비문서",
+          "author": "윤대성",
+          "composer": null,
+          "genre": "theatre"
+        }
+      ],
+      "shared": {
+        "genre": "theatre",
+        "ensemble_ids": [
+          "theatre-yehu"
+        ],
+        "work_ids": [
+          "thesis-body-work-nobi"
+        ],
+        "venue": null,
+        "venue_ids": [],
+        "performance_status": "historical_schedule_unverified",
+        "session_count_unknown": true,
+        "documentation_note": "김은광(2008) 인쇄 p.31. 제2회 공연. 일자·회차는 사료 확인 범위만 사용."
+      },
+      "sessions": [
+        {
+          "date": "1980-04"
+        }
+      ],
+      "credits": {
+        "host": null,
+        "organizer": null,
+        "producers": [],
+        "sponsors": [],
+        "source": {
+          "label": "김은광, 광주연극사연구, 동신대학교 석사논문, 2008",
+          "url": "https://www.riss.kr/link?id=T11466967",
+          "wiki": null,
+          "page": 31,
+          "type": "thesis",
+          "accessed_on": "2026-12-02",
+          "note": "제2회 공연"
+        },
+        "transcription_review": "source_reviewed",
+        "credits": [
+          {
+            "id": "thesis-body-yehu-nobi-credit-1",
+            "scope": "production",
+            "organization": null,
+            "department": null,
+            "role": "작",
+            "name": "윤대성",
+            "entity_type": "person",
+            "person_id": null
+          }
+        ]
+      }
+    }
+  },
+  {
+    "op": "addEnsembleEvent",
+    "ensemble_id": "theatre-yeonyeon-historic",
+    "field": "leadership",
+    "value": {
+      "name": "손성권",
+      "role": "대표·기획·배우·무대장치",
+      "status": "reported",
+      "note": "1인 중심 극단. 빨간 피이터의 고백 500회 이상 순회 서술.",
+      "evidence": [
+        {
+          "source_id": "src-000388",
+          "accessed_on": "2026-12-02",
+          "note": "인쇄 p.32. 1인 중심 극단. 빨간 피이터의 고백 500회 이상 순회 서술."
+        }
+      ]
+    }
+  },
+  {
+    "op": "addRoster",
+    "value": {
+      "id": "yeonyeon-son-seonggwon-profile",
+      "ensemble_id": "theatre-yeonyeon-historic",
+      "concert_id": null,
+      "season": "1975년 이후 활동(1996년 사망)",
+      "source": {
+        "label": "김은광, 광주연극사연구, 동신대학교 석사논문, 2008",
+        "url": "https://www.riss.kr/link?id=T11466967",
+        "wiki": null,
+        "page": 32,
+        "type": "membership_snapshot",
+        "accessed_on": "2026-12-02",
+        "note": "손성권의 개인 활동·다역할 관측; 약력 출연작은 특정 공연 귀속 미확인."
+      },
+      "transcription_review": "source_reviewed",
+      "records": [
+        {
+          "id": "yeonyeon-son-seonggwon-profile-001",
+          "name": "손성권",
+          "part": "대표·배우",
+          "role": "대표·배우",
+          "category": "leadership",
+          "printed_mark": null,
+          "person_id": null,
+          "attendance": "unverified"
+        }
+      ]
+    }
+  },
+  {
+    "op": "appendNote",
+    "target": "concert",
+    "id": "thesis-simin-115-r18-1",
+    "text": "김은광(2008) 인쇄 p.32. 손성권의 대표 모노드라마 빨간 피이터의 고백(카프카 원작) 관련 본문. 전국 500회 이상 순회는 개인 활동 누적 관측, 1981.3.10 시민 기록과 별개 회차 수.",
+    "source": {
+      "url": "https://www.riss.kr/link?id=T11466967",
+      "type": "thesis",
+      "accessed_on": "2026-12-02"
+    }
+  },
+  {
+    "op": "registerPerformance",
+    "value": {
+      "id": "thesis-body-drama-studio-island",
+      "title": "아일랜드",
+      "source": {
+        "url": "https://www.riss.kr/link?id=T11466967",
+        "type": "thesis",
+        "accessed_on": "2026-12-02"
+      },
+      "shared": {
+        "genre": "theatre",
+        "ensemble_ids": [
+          "theatre-drama-studio"
+        ],
+        "work_ids": [
+          "smallfest-island"
+        ],
+        "venue": "드라마스튜디오 전용 소극장",
+        "venue_ids": [],
+        "performance_status": "historical_schedule_unverified",
+        "session_count_unknown": true,
+        "documentation_note": "김은광(2008) 인쇄 p.35. 8.31~9.9, 전남일보 1985.9.3 관극평 인용.. 일자·회차는 사료 확인 범위만 사용."
+      },
+      "sessions": [
+        {
+          "date": "1985-08-31"
+        }
+      ]
+    }
+  },
+  {
+    "op": "addEnsembleEvent",
+    "ensemble_id": "theatre-honam-academic-society",
+    "field": "lifecycle",
+    "value": {
+      "event": "founded",
+      "date": "1985-10-18",
+      "status": "reported",
+      "note": "광주 미문화원강당 창립, 8개 대학 관계교수 18명.",
+      "evidence": [
+        {
+          "source_id": "src-000388",
+          "accessed_on": "2026-12-02",
+          "note": "인쇄 p.35–36. 광주 미문화원강당 창립, 8개 대학 관계교수 18명."
+        }
+      ]
+    }
+  },
+  {
+    "op": "addRoster",
+    "value": {
+      "id": "honam-theatre-society-1985-founders",
+      "ensemble_id": "theatre-honam-academic-society",
+      "concert_id": null,
+      "season": "1985-10-18 창립",
+      "source": {
+        "label": "김은광, 광주연극사연구, 동신대학교 석사논문, 2008",
+        "url": "https://www.riss.kr/link?id=T11466967",
+        "wiki": null,
+        "page": "35–36",
+        "type": "membership_snapshot",
+        "accessed_on": "2026-12-02",
+        "note": "명시된 10명만 등록. 전체 참석 18명, 8개 대학."
+      },
+      "transcription_review": "source_reviewed",
+      "records": [
+        {
+          "id": "honam-theatre-society-1985-founders-001",
+          "name": "김태진",
+          "part": "전남대 교수",
+          "role": "전남대 교수",
+          "category": "staff",
+          "printed_mark": null,
+          "person_id": null,
+          "attendance": "unverified"
+        },
+        {
+          "id": "honam-theatre-society-1985-founders-002",
+          "name": "김세근",
+          "part": "전남대 교수",
+          "role": "전남대 교수",
+          "category": "staff",
+          "printed_mark": null,
+          "person_id": null,
+          "attendance": "unverified"
+        },
+        {
+          "id": "honam-theatre-society-1985-founders-003",
+          "name": "이양헌",
+          "part": "전남대 교수",
+          "role": "전남대 교수",
+          "category": "staff",
+          "printed_mark": null,
+          "person_id": null,
+          "attendance": "unverified"
+        },
+        {
+          "id": "honam-theatre-society-1985-founders-004",
+          "name": "박승규",
+          "part": "호남대 교수",
+          "role": "호남대 교수",
+          "category": "staff",
+          "printed_mark": null,
+          "person_id": null,
+          "attendance": "unverified"
+        },
+        {
+          "id": "honam-theatre-society-1985-founders-005",
+          "name": "양인옥",
+          "part": "호남대 교수",
+          "role": "호남대 교수",
+          "category": "staff",
+          "printed_mark": null,
+          "person_id": null,
+          "attendance": "unverified"
+        },
+        {
+          "id": "honam-theatre-society-1985-founders-006",
+          "name": "한옥근",
+          "part": "조선대 교수",
+          "role": "조선대 교수",
+          "category": "staff",
+          "printed_mark": null,
+          "person_id": null,
+          "attendance": "unverified"
+        },
+        {
+          "id": "honam-theatre-society-1985-founders-007",
+          "name": "조우현",
+          "part": "조선대 교수",
+          "role": "조선대 교수",
+          "category": "staff",
+          "printed_mark": null,
+          "person_id": null,
+          "attendance": "unverified"
+        },
+        {
+          "id": "honam-theatre-society-1985-founders-008",
+          "name": "오인철",
+          "part": "조선대 교수",
+          "role": "조선대 교수",
+          "category": "staff",
+          "printed_mark": null,
+          "person_id": null,
+          "attendance": "unverified"
+        },
+        {
+          "id": "honam-theatre-society-1985-founders-009",
+          "name": "김길수",
+          "part": "순천대 교수",
+          "role": "순천대 교수",
+          "category": "staff",
+          "printed_mark": null,
+          "person_id": null,
+          "attendance": "unverified"
+        },
+        {
+          "id": "honam-theatre-society-1985-founders-010",
+          "name": "이상오",
+          "part": "원광대 교수",
+          "role": "원광대 교수",
+          "category": "staff",
+          "printed_mark": null,
+          "person_id": null,
+          "attendance": "unverified"
+        }
+      ]
+    }
+  },
+  {
+    "op": "registerPerformance",
+    "value": {
+      "id": "thesis-body-city-dasiragi-1987",
+      "title": "다시라기",
+      "source": {
+        "url": "https://www.riss.kr/link?id=T11466967",
+        "type": "thesis",
+        "accessed_on": "2026-12-02"
+      },
+      "shared": {
+        "genre": "theatre",
+        "ensemble_ids": [
+          "gwangju-city-theatre"
+        ],
+        "work_ids": [
+          "2010-peace-dasiragi-work"
+        ],
+        "venue": "서독 칼스루헤 바덴바덴 국립극장",
+        "venue_ids": [],
+        "performance_status": "historical_schedule_unverified",
+        "session_count_unknown": true,
+        "documentation_note": "김은광(2008) 인쇄 p.36. 유럽 종합예술제 초청, 논문 장소 표기 유지.. 일자·회차는 사료 확인 범위만 사용."
+      },
+      "sessions": [
+        {
+          "date": "1987-04"
+        }
+      ]
+    }
+  }
+]
