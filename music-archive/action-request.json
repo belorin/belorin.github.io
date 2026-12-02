@@ -1,0 +1,156 @@
+[
+  {
+    "op": "appendNote",
+    "target": "concert",
+    "id": "yb-theatre-45983-1",
+    "text": "2013년 게시 개인 관람 기록에서도 2003-12-17~20 청춘 연바람 소극장 공연을 기록하며 연출 오설균을 명시. 개별 회차 미확인.",
+    "source": {
+      "url": "https://hyeonaejeong.tistory.com/entry/2003%EB%85%84-%EA%B3%B5%EC%97%B0%EA%B4%80%EB%9E%8C",
+      "type": "online",
+      "accessed_on": "2026-12-02"
+    }
+  },
+  {
+    "op": "appendNote",
+    "target": "concert",
+    "id": "2004-national-linked-lives-1",
+    "text": "개인 관람 회고에 김유진(이어진 역), 최영화 연출 표기. 글 제목 연도 및 날짜·장소가 기존 경연 일정과 상충하여 전국 본선 회차 명부로 연결하지 않음.",
+    "source": {
+      "url": "https://hyeonaejeong.tistory.com/entry/2003%EB%85%84-%EA%B3%B5%EC%97%B0%EA%B4%80%EB%9E%8C",
+      "type": "online",
+      "accessed_on": "2026-12-02"
+    }
+  },
+  {
+    "op": "appendNote",
+    "target": "concert",
+    "id": "yb-theatre-17957-1",
+    "text": "광주MBC 2025-09-19 공개 2000년 5·18 20주기 연극 봄날 영상 설명에 김갑수(한명기), 이지영(대본), 이효준(조연출), 배상석(기획·연출) 표기. 기존 문예연감 공연과 동일 제작 여부 및 지역 소속 미확인.",
+    "source": {
+      "url": "https://www.youtube.com/watch?v=OTAEATJaRvU",
+      "type": "video",
+      "accessed_on": "2026-12-02"
+    }
+  },
+  {
+    "op": "addReverseBatch",
+    "value": {
+      "id": "2026-12-02-night-inbox-review",
+      "source_roster_ids": [],
+      "excluded_roster_ids": [],
+      "productions": [],
+      "unresolved_leads": [
+        {
+          "title": "2000 토박이·신명 전국민족극한마당",
+          "source_url": "https://www.imaeil.com/page/view/2000090614013287692",
+          "note": "새는 앉는 곳마다 깃이 떨어진다 및 비 내리는 호남선 참가 예고. 축제 9/16~10/15, 개별 일자 미확인.",
+          "links": []
+        },
+        {
+          "title": "2000 토박이 과천세계마당극축제",
+          "source_url": "https://www.mdilbo.com/detail/Sk5YK6/700667",
+          "note": "새는 앉는 곳마다 깃이 떨어진다 참가 회고. 개별 일정 미확인.",
+          "links": []
+        },
+        {
+          "title": "2001 신명 초연",
+          "source_url": "https://www.dailian.co.kr/news/view/45736",
+          "note": "꽃등 들어 님 오시면 초연 연도만 확인. 2006년 배우를 소급하지 않음.",
+          "links": []
+        },
+        {
+          "title": "2003 분장실",
+          "source_url": "https://hyeonaejeong.tistory.com/entry/2003%EB%85%84-%EA%B3%B5%EC%97%B0%EA%B4%80%EB%9E%8C",
+          "note": "진달래피네 김유진, 원광연 연출, 문예정터. 날짜 미상.",
+          "links": []
+        },
+        {
+          "title": "2013 광주 14색 페스티벌",
+          "source_url": "https://www.gjcf.or.kr/cf/Board/1205/detailView.do",
+          "note": "청춘 비빔밥 황민영(2013 신인연기상, 수상작 미확인), 크리에이티브드라마 욕망이라는 이름의 마차, 신명 꽃 같은 시절, 푸른연극마을 한 남자. 개별 날짜 미확인. 피카소 돈년 두보와 연산의 꿈은 기존 등록.",
+          "links": []
+        },
+        {
+          "title": "2008 6대 광역시 연극제",
+          "source_url": "https://dgmbc.com/NewsArticle/454072",
+          "note": "광주 참가작 미확인.",
+          "links": []
+        }
+      ]
+    }
+  },
+  {
+    "op": "registerPerformance",
+    "value": {
+      "id": "2003-cheongchun-others-eyes",
+      "title": "타인의 눈",
+      "source": {
+        "url": "https://hyeonaejeong.tistory.com/entry/2003%EB%85%84-%EA%B3%B5%EC%97%B0%EA%B4%80%EB%9E%8C",
+        "type": "online"
+      },
+      "works": [
+        {
+          "id": "2003-cheongchun-others-eyes-work",
+          "title": "타인의 눈",
+          "author": null,
+          "composer": null,
+          "genre": "theatre"
+        }
+      ],
+      "shared": {
+        "genre": "theatre",
+        "ensemble_ids": [
+          "theatre-cheongchun"
+        ],
+        "work_ids": [
+          "2003-cheongchun-others-eyes-work"
+        ],
+        "venue": "연바람 소극장",
+        "documentation_note": "개인 관람 회고 2003-10-31~11-01, 연출 이행원. 기간 앵커, 개별 회차 미확인.",
+        "performance_status": "historical_schedule_unverified"
+      },
+      "sessions": [
+        {
+          "date": "2003-10-31"
+        }
+      ]
+    }
+  },
+  {
+    "op": "registerPerformance",
+    "value": {
+      "id": "2013-dic-excuse",
+      "title": "실례합니다",
+      "source": {
+        "url": "https://www.gjcf.or.kr/cf/Board/4658/detailView.do",
+        "type": "online"
+      },
+      "works": [
+        {
+          "id": "2013-dic-excuse-work",
+          "title": "실례합니다",
+          "author": null,
+          "composer": null,
+          "genre": "theatre"
+        }
+      ],
+      "shared": {
+        "genre": "theatre",
+        "ensemble_ids": [
+          "theatre-dic"
+        ],
+        "work_ids": [
+          "2013-dic-excuse-work"
+        ],
+        "venue": null,
+        "documentation_note": "공연 예고 2013-04-11~27, 기간 앵커, 장소 및 실제 개최 미확인.",
+        "performance_status": "historical_schedule_unverified"
+      },
+      "sessions": [
+        {
+          "date": "2013-04-11"
+        }
+      ]
+    }
+  }
+]
