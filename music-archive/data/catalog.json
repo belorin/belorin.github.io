@@ -1545,6 +1545,20 @@
       "id": "2025-05-baegyangsa-ssanggyeru-project",
       "name": "2025 백양사 쌍계루 음악극 프로젝트",
       "type": "project_cast"
+    },
+    {
+      "id": "theatre-iwon",
+      "name": "극단 이원",
+      "type": "theatre",
+      "profile": {
+        "region": "광주",
+        "founded": "1969",
+        "source": "https://www.riss.kr/link?id=T11466967",
+        "history": [
+          "1969년 창단, 11월30일 창립공연 까마귀떼. 논문 23쪽."
+        ],
+        "verification": "김은광 2008 석사논문; 세부 연혁 추가 교차검증 필요."
+      }
     }
   ],
   "concerts": {
@@ -6158,6 +6172,27 @@
       "author": null,
       "composer": null,
       "genre": "theatre"
+    },
+    {
+      "id": "thesis-bbaengpa-work",
+      "title": "뺑파",
+      "author": "차영호",
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "thesis-sojakji-work",
+      "title": "소작지",
+      "author": "노경식",
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "thesis-crows-work",
+      "title": "까마귀떼",
+      "author": "이용희",
+      "composer": null,
+      "genre": "theatre"
     }
   ],
   "roster_ids": [
@@ -6402,7 +6437,11 @@
     "yb-theatre-45939-cast",
     "yb-theatre-53727-cast",
     "2025-04-dic-spring-cast",
-    "2026-12-parangsae-butterfly-dream-cast"
+    "2026-12-parangsae-butterfly-dream-cast",
+    "yb-theatre-72320-thesis-cast",
+    "yb-theatre-28059-thesis-joint-cast",
+    "2005-04-jindallaepine-nursing-home-cast",
+    "1983-national-simin-sojakji-cast"
   ],
   "persons": [],
   "production_credit_ids": [
@@ -6634,7 +6673,19 @@
     "2009-10-yeinbang-mueobyeol",
     "2010-10-yeinbang-kimchi-gj",
     "2008-09-yeinbang-mother",
-    "2010-05-yeinbang-maternity"
+    "2010-05-yeinbang-maternity",
+    "venue-theatre-1065",
+    "venue-theatre-1072",
+    "venue-theatre-1080",
+    "venue-theatre-1081",
+    "venue-theatre-1083",
+    "yb-theatre-72320",
+    "2005-04-jindallaepine-nursing-home",
+    "2004-03-cheongchun-bbaengpa",
+    "2004-07-cheongchun-bbaengpa",
+    "1983-national-simin-sojakji",
+    "1976-09-simin-equus",
+    "1969-11-iwon-crows"
   ],
   "career_events": [
     {
