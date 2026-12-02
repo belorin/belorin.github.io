@@ -27,6 +27,19 @@
           "value": "편람 원본 연번 45954: 12/5~7 기간 앵커. 단체명 원문 보존, 광주 극단 시민과 병합하지 않음.\n\n김은광(2008) 인쇄 p.134, T6-031: 2003.12 바이러스 10/2, 시민과 연합, 김은광 연출. 기존 바이러스 10 LOVE 및 시민극장 명의와 상충, 동일 제작 확정 보류. [src-000388]"
         }
       }
+    },
+    {
+      "id": "cite-003",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000219"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "편람 원본 연번 45954: 12/5~7 기간 앵커. 단체명 원문 보존, 광주 극단 시민과 병합하지 않음.\n\n김은광(2008) 인쇄 p.134, T6-031: 2003.12 바이러스 10/2, 시민과 연합, 김은광 연출. 기존 바이러스 10 LOVE 및 시민극장 명의와 상충, 동일 제작 확정 보류. [src-000388]\n\n김은광(2008) 인쇄 p.79,89: 시민의 바이러스 10루트2, 김은숙 작·김은광 연출, 12.3~7 궁동예술극장 및 제6회 소극장축제. 기존 12.5 바이러스 10 LOVE/시민극장 미결 명의와 기간·장소·제목이 양립하여 시민 제작에 통합. 얼·아리 연표 공동작업 명의도 보강, 작품명 이형 보존. [src-000388]"
+        }
+      }
     }
   ],
   "concerts": [
@@ -34,7 +47,8 @@
       "title": "바이러스 10 LOVE",
       "genre": "theatre",
       "ensemble_ids": [
-        "theatre-simin-theater-unresolved"
+        "theatre-simin",
+        "theatre-eolari"
       ],
       "work_ids": [
         "yb-theatre-45954-work"
@@ -49,7 +63,7 @@
       "id": "yb-theatre-45954-1",
       "production_id": "yb-theatre-45954",
       "session_number": 1,
-      "citation_id": "cite-002"
+      "citation_id": "cite-003"
     }
   ]
 }

@@ -14,6 +14,19 @@
           "value": "김은광(2008) 인쇄 p.142, T8-029. 사료의 날짜 2004-12-10, 12.10~12 실제 회차·출연 미확인."
         }
       }
+    },
+    {
+      "id": "cite-002",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000388"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "김은광(2008) 인쇄 p.142, T8-029. 사료의 날짜 2004-12-10, 12.10~12 실제 회차·출연 미확인.\n\n김은광(2008) 인쇄 p.91: 12.10~12 광주문예회관 소극장, 선욱현 작·차영호 연출. [src-000388]"
+        }
+      }
     }
   ],
   "concerts": [
@@ -26,15 +39,17 @@
       "work_ids": [
         "thesis-t8-work-subway"
       ],
-      "venue": null,
-      "venue_ids": [],
+      "venue": "광주문화예술회관 소극장",
+      "venue_ids": [
+        "gwangju-arts-center-small"
+      ],
       "performance_status": "historical_schedule_unverified",
       "session_count_unknown": true,
       "date": "2004-12-10",
       "id": "thesis-teo-t8-029-1",
       "production_id": "thesis-teo-t8-029",
       "session_number": 1,
-      "citation_id": "cite-001"
+      "citation_id": "cite-002"
     }
   ]
 }
