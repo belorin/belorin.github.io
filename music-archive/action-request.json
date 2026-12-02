@@ -1,0 +1,197 @@
+[
+  {
+    "op": "addWork",
+    "value": {
+      "id": "arko-work-birds-leave-world",
+      "title": "새들도 세상을 뜨는구나",
+      "author": null,
+      "composer": null,
+      "genre": "theatre"
+    }
+  },
+  {
+    "op": "addWork",
+    "value": {
+      "id": "arko-work-rise-albert",
+      "title": "일어나라 알버트",
+      "author": null,
+      "composer": null,
+      "genre": "theatre"
+    }
+  },
+  {
+    "op": "registerPerformance",
+    "value": {
+      "id": "arko-1993-drama-studio-birds",
+      "title": "새들도 세상을 뜨는구나",
+      "source": {
+        "url": "https://www.arko.or.kr/zine/artspaper93_03/19930321.htm",
+        "type": "periodical_article",
+        "accessed_on": "2026-12-02"
+      },
+      "shared": {
+        "genre": "theatre",
+        "ensemble_ids": [
+          "theatre-drama-studio"
+        ],
+        "work_ids": [
+          "arko-work-birds-leave-world"
+        ],
+        "performance_status": "historical_schedule_unverified",
+        "documentation_note": "1993년 3월호 2월 문화활동 문맥에서 최근 공연으로 소개. 정확한 일자·회차·장소 미확인."
+      },
+      "sessions": [
+        {
+          "date": "1993",
+          "session_count_unknown": true
+        }
+      ]
+    }
+  },
+  {
+    "op": "registerPerformance",
+    "value": {
+      "id": "arko-1993-drama-studio-woman",
+      "title": "위기의 여자",
+      "source": {
+        "url": "https://www.arko.or.kr/zine/artspaper93_03/19930321.htm",
+        "type": "periodical_article",
+        "accessed_on": "2026-12-02"
+      },
+      "shared": {
+        "genre": "theatre",
+        "ensemble_ids": [
+          "theatre-drama-studio"
+        ],
+        "work_ids": [
+          "suncheon-city-18-work"
+        ],
+        "performance_status": "historical_schedule_unverified",
+        "documentation_note": "1993년 3월호 2월 문화활동 문맥의 최근 공연. 순천시립·시민·선창의 동명 제작과 별개. 정확한 날짜 미확인."
+      },
+      "sessions": [
+        {
+          "date": "1993",
+          "session_count_unknown": true
+        }
+      ]
+    }
+  },
+  {
+    "op": "registerPerformance",
+    "value": {
+      "id": "arko-1993-kkachinol-albert",
+      "title": "일어나라 알버트",
+      "source": {
+        "url": "https://www.arko.or.kr/zine/artspaper93_03/19930321.htm",
+        "type": "periodical_article",
+        "accessed_on": "2026-12-02"
+      },
+      "shared": {
+        "genre": "theatre",
+        "ensemble_ids": [
+          "theatre-kkachinol"
+        ],
+        "work_ids": [
+          "arko-work-rise-albert"
+        ],
+        "performance_status": "historical_schedule_unverified",
+        "documentation_note": "1993년 3월호 최근 공연 보도, 정확한 일자·장소 미확인."
+      },
+      "sessions": [
+        {
+          "date": "1993",
+          "session_count_unknown": true
+        }
+      ]
+    }
+  },
+  {
+    "op": "registerPerformance",
+    "value": {
+      "id": "arko-1993-tobagi-moran-oct",
+      "title": "모란꽃",
+      "source": {
+        "url": "https://www.arko.or.kr/zine/artspaper93_11/19931119.htm",
+        "type": "periodical_article",
+        "accessed_on": "2026-12-02"
+      },
+      "shared": {
+        "genre": "theatre",
+        "ensemble_ids": [
+          "theatre-tobagi"
+        ],
+        "work_ids": [
+          "tobagi-moran-work"
+        ],
+        "performance_status": "historical_schedule_unverified",
+        "documentation_note": "전국체전 기간 10월 9~17일, 기간 시작 앵커. 개별 회차 미확인.",
+        "venue": "민들레소극장",
+        "venue_ids": [
+          "mindulle-small"
+        ]
+      },
+      "sessions": [
+        {
+          "date": "1993-10-09",
+          "session_count_unknown": true
+        }
+      ]
+    }
+  },
+  {
+    "op": "registerPerformance",
+    "value": {
+      "id": "arko-1993-dancing-quixote-july",
+      "title": "춤추는 돈키호테",
+      "source": {
+        "url": "https://www.arko.or.kr/zine/artspaper93_08/19930821.htm",
+        "type": "periodical_article",
+        "accessed_on": "2026-12-02"
+      },
+      "shared": {
+        "genre": "musical",
+        "ensemble_ids": [
+          "theatre-simin"
+        ],
+        "work_ids": [
+          "thesis-simin-work-dancing-quixote"
+        ],
+        "venue": "광주문예회관 소극장",
+        "venue_ids": [
+          "gwangju-arts-center-small"
+        ],
+        "performance_status": "historical_schedule_unverified",
+        "documentation_note": "소극장 개관 기념 행사표 7월 12~14일. 기사 후반에는 6월 공연 언급도 있어 별도 공연 또는 오기 여부 미확인. 시민 주최, 연극협회 광주지부 후원, 김종진 원작, 꼬두메 음악. 10월 전국체전 공연과 별도 일정."
+      },
+      "sessions": [
+        {
+          "date": "1993-07-12",
+          "session_count_unknown": true
+        }
+      ]
+    }
+  },
+  {
+    "op": "appendNote",
+    "target": "concert",
+    "id": "thesis-simin-117-r07-1",
+    "text": "문화예술 1993년 11월호는 전국체전 문화행사 최종일인 10월 17일 대극장 공연으로 보도. 논문 10월 12~14일 일정과 차이가 있어 별도 회차인지 일정 변경인지 미확인; 기존 날짜 유지.",
+    "source": {
+      "url": "https://www.arko.or.kr/zine/artspaper93_11/19931119.htm",
+      "type": "periodical_article",
+      "accessed_on": "2026-12-02"
+    }
+  },
+  {
+    "op": "appendNote",
+    "target": "concert",
+    "id": "1996-tobagi-moran-seoul-1",
+    "text": "1996년 2월호에서 서울 왕과시 소극장 2월 6일~3월 3일 공연 예고 확인. 기존 종료일 앵커의 시작일 보강. 1993년 광주 초연 및 여러 도시 순회 언급.",
+    "source": {
+      "url": "https://www.arko.or.kr/zine/artspaper96_02/19960219.htm",
+      "type": "periodical_article",
+      "accessed_on": "2026-12-02"
+    }
+  }
+]
