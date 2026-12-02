@@ -3351,6 +3351,19 @@
               "note": "인쇄 p.73. 제17회 연극제 기사."
             }
           ]
+        },
+        {
+          "name": "차영호",
+          "role": "회장",
+          "as_of": "2004-09",
+          "status": "reported",
+          "evidence": [
+            {
+              "source_id": "src-000388",
+              "accessed_on": "2026-12-02",
+              "note": "인쇄 p.80. 2004 광주공연예술축제 공동 주최."
+            }
+          ]
         }
       ]
     },
@@ -3698,6 +3711,57 @@
       "name": "광주시립극단 재창단 추진위원회",
       "type": "theatre",
       "note": "논문 p.69–70. 2005년 재창단 추진 및 기자회견, 공식 발족일 미확인."
+    },
+    {
+      "id": "theatre-seonghwa-college-historic",
+      "name": "성화대학극단",
+      "type": "theatre",
+      "note": "논문 p.78 2002년 소극장축제 참가."
+    },
+    {
+      "id": "theatre-songwon-apple-historic",
+      "name": "송원대 사과극단",
+      "type": "theatre",
+      "note": "논문 p.81 2004년 소극장축제 참가."
+    },
+    {
+      "id": "theatre-dongshin-film-historic",
+      "name": "동신대 연극영화과",
+      "type": "theatre",
+      "note": "논문 p.81 2004년 참가 표기. 현재 학과와 동일성 미확인."
+    },
+    {
+      "id": "theatre-eve-project-historic",
+      "name": "극단 E.V.E",
+      "type": "theatre",
+      "note": "논문 p.81 프로젝트 그룹."
+    },
+    {
+      "id": "theatre-coexist-daegu-historic",
+      "name": "연극모임 공존",
+      "type": "theatre",
+      "note": "대구 장애우권익문제연구소 모임. 1996년 엄마의 노래 초연 주체."
+    },
+    {
+      "id": "gwangju-stage-arts-festival-organizer",
+      "name": "광주국제무대예술축제 진흥회",
+      "type": "theatre",
+      "note": "2003년 축제 주관 사단법인; 2004 조직위원회와 법적 동일성 미확인.",
+      "leadership": [
+        {
+          "name": "강봉규",
+          "role": "이사장",
+          "as_of": "2003-10",
+          "status": "reported",
+          "evidence": [
+            {
+              "source_id": "src-000388",
+              "accessed_on": "2026-12-02",
+              "note": "인쇄 p.78. 2003 광주공연예술축제 주관 사단법인."
+            }
+          ]
+        }
+      ]
     }
   ],
   "ensemble_relations": [
@@ -10414,6 +10478,41 @@
       "author": null,
       "composer": null,
       "genre": "theatre"
+    },
+    {
+      "id": "thesis-body-work-seonghwa-nolbu",
+      "title": "놀부전",
+      "author": null,
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "thesis-body-work-gasigogi",
+      "title": "가시고기",
+      "author": null,
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "thesis-body-work-train4",
+      "title": "기차4",
+      "author": null,
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "thesis-body-work-green",
+      "title": "그린",
+      "author": null,
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "thesis-body-work-ywca-mother",
+      "title": "엄마의 노래",
+      "author": null,
+      "composer": null,
+      "genre": "theatre"
     }
   ],
   "roster_ids": [
@@ -10699,7 +10798,8 @@
     "theatre-y-2007-body-awards",
     "theatre-jindallaepine-2007-body-awards",
     "eolari-2001-body-first-newcomer",
-    "2026-up-gips-family-cast"
+    "2026-up-gips-family-cast",
+    "midsummer-2002-body-cast"
   ],
   "persons": [],
   "production_credit_ids": [
@@ -11425,7 +11525,13 @@
     "2024-gjfest-seagull",
     "2024-gjfest-dic-maids",
     "2026-up-gips-family",
-    "2024-tobagi-silver-foil"
+    "2024-tobagi-silver-foil",
+    "thesis-body-seonghwa-nolbu-2002",
+    "thesis-body-peace-train-2005",
+    "thesis-body-peace-green-2005",
+    "thesis-body-tobagi-moran-2002",
+    "venue-theatre-2560",
+    "yb-theatre-45954"
   ],
   "career_events": [
     {
