@@ -1,0 +1,41 @@
+{
+  "id": "thesis-eolari-t6-partial-006",
+  "kind": "production",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000388"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "김은광(2008) 인쇄 p.133, 표6 T6-006. 사료 날짜 1995-06-10; 표4 교차 확인 일자. 실제 회차·출연 미확인. 표6의 1995년 6월 코모 공동출품 및 표4 인쇄 p.124 T4-019의 6.10 일정·작·연출 일치. 코모는 pureun-theatre로 통합됨. 광주연극제 참가 표기."
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "title": "영산강 비가",
+      "genre": "theatre",
+      "ensemble_ids": [
+        "theatre-eolari",
+        "pureun-theatre"
+      ],
+      "work_ids": [
+        "thesis-eolari-work-yeongsan"
+      ],
+      "venue": null,
+      "venue_ids": [],
+      "performance_status": "historical_schedule_unverified",
+      "session_count_unknown": true,
+      "date": "1995-06-10",
+      "id": "thesis-eolari-t6-partial-006-1",
+      "production_id": "thesis-eolari-t6-partial-006",
+      "session_number": 1,
+      "citation_id": "cite-001"
+    }
+  ]
+}
