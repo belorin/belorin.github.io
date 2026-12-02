@@ -18,6 +18,23 @@
           "value": "문예연감 CSV 연번 72044. 장소별 표기에서 추출한 일자 2006-06-10~2006-06-11. 기간 시작일 앵커, 실제 회차 수 미확인. 시각·실제 출연·개최 여부 미확인. 작 열 두 이름은 작·연출 순서로 해석. 연번 72044 장소 괄호의 개별 기간; 다향제와 심청축제는 이번 제외."
         }
       }
+    },
+    {
+      "id": "cite-002",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000219"
+        },
+        "venue_source": {
+          "kind": "url",
+          "source_id": "src-000219"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "문예연감 CSV 연번 72044. 장소별 표기에서 추출한 일자 2006-06-10~2006-06-11. 기간 시작일 앵커, 실제 회차 수 미확인. 시각·실제 출연·개최 여부 미확인. 작 열 두 이름은 작·연출 순서로 해석. 연번 72044 장소 괄호의 개별 기간; 다향제와 심청축제는 이번 제외.\n\n김은광(2008) 인쇄 p.126, 표4 T4-088: 5.6~6.11 심청 일정, 기존 5.6 다향제와 6.10 광주 각각 기간 내부; 동일 회차로 병합 안 함. [src-000388]"
+        }
+      }
     }
   ],
   "concerts": [
@@ -39,7 +56,7 @@
       "conductor": null,
       "soloists": null,
       "performance_status": "historical_schedule_unverified",
-      "citation_id": "cite-001"
+      "citation_id": "cite-002"
     }
   ]
 }

@@ -673,6 +673,20 @@
               "note": "GOKAMS 예술단체 DB 지정 목록 행: 1741, 설립년도 1993"
             }
           ]
+        },
+        {
+          "event": "renamed",
+          "date": "1998",
+          "name": "푸른연극마을",
+          "status": "reported",
+          "note": "논문 p.86~87에 기재. 기존 1993년 창단 관측 및 1993년 초 재편 서술과 구별. 역사적 연속성은 단체 관계 후보로 보존.",
+          "evidence": [
+            {
+              "source_id": "src-000388",
+              "accessed_on": "2026-12-02",
+              "note": "김은광(2008) 인쇄 p.86–87. 1989 코스모스 출발, 1998 푸른연극마을로 개칭."
+            }
+          ]
         }
       ],
       "leadership": [
@@ -715,6 +729,20 @@
               "note": "GOKAMS 예술단체 DB 지정 목록 행: 1741"
             }
           ]
+        },
+        {
+          "name": "오성환",
+          "role": "대표",
+          "as_of": "2007-12-26",
+          "status": "reported",
+          "note": "논문 인용 증언의 원문 인명 표기. 오성완과 동일인 판정 아님.",
+          "evidence": [
+            {
+              "source_id": "src-000388",
+              "accessed_on": "2026-12-02",
+              "note": "김은광(2008) 인쇄 p.65. 오성환 대표 증언 채록 일자."
+            }
+          ]
         }
       ],
       "venue_links": [
@@ -727,6 +755,19 @@
             {
               "source_id": "src-000391",
               "accessed_on": "2026-12-02"
+            }
+          ]
+        },
+        {
+          "venue_id": "yeonbaram-small-historic",
+          "role": "operated",
+          "status": "reported",
+          "note": "2002년 장동 전용극장 운영 관측. 보성 이전 시기는 본문 p.60과 p.86의 2005/2003년 표기가 상충하여 종료일 미기재. 현 씨어터연바람과 동일 공간 미확정.",
+          "evidence": [
+            {
+              "source_id": "src-000388",
+              "accessed_on": "2026-12-02",
+              "note": "김은광(2008) 인쇄 p.86–87. 전용 연바람소극장과 보성 이전 서술."
             }
           ]
         }
@@ -2068,7 +2109,36 @@
     {
       "id": "theatre-como",
       "name": "극단 코모",
-      "type": "theatre"
+      "type": "theatre",
+      "lifecycle": [
+        {
+          "event": "founded",
+          "date": "1989-11-01",
+          "name": "코스모스",
+          "status": "reported",
+          "note": "표4에서 코모의 전사로 서술된 창단 관측. 1990.6.11 극단 등록은 별개 사건이며 현행 lifecycle 열거형에 없어 메모로 보존.",
+          "evidence": [
+            {
+              "source_id": "src-000388",
+              "accessed_on": "2026-12-02",
+              "note": "김은광(2008) 인쇄 p.123. 창단 및 등록일 표기."
+            }
+          ]
+        },
+        {
+          "event": "renamed",
+          "date": "1993-11-01",
+          "name": "코모",
+          "status": "reported",
+          "evidence": [
+            {
+              "source_id": "src-000388",
+              "accessed_on": "2026-12-02",
+              "note": "김은광(2008) 인쇄 p.123. 코모 개칭 표기."
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "theatre-yeomyeong-daegu",
@@ -2800,6 +2870,21 @@
           "source_id": "src-000389",
           "accessed_on": "2026-12-02",
           "note": "GOKAMS 예술단체 DB 지정 목록 행: 1754, 풍물연희예술단 광대 설립년도 2018"
+        }
+      ]
+    },
+    {
+      "id": "er-0014",
+      "type": "possibly_same",
+      "a": "theatre-como",
+      "b": "pureun-theatre",
+      "status": "candidate",
+      "note": "논문 표4는 코스모스→코모, 본문 p.86~87은 1998 푸른연극마을 개칭이라고 서술. p.65에는 1993년 재편. 기존 1993년 창단 출처와 비교 필요. ID 통합 보류.",
+      "evidence": [
+        {
+          "source_id": "src-000388",
+          "accessed_on": "2026-12-02",
+          "note": "김은광(2008) 인쇄 p.65, 86–87, 123. 연혁의 역사적 연속성 단서."
         }
       ]
     }
@@ -7898,6 +7983,216 @@
       "author": "다리오포",
       "composer": null,
       "genre": "theatre"
+    },
+    {
+      "id": "thesis-pureun-work-pippi",
+      "title": "말괄량이 삐삐",
+      "author": "이당금",
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "thesis-pureun-work-love",
+      "title": "사랑을 찾아서",
+      "author": "김광림",
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "thesis-pureun-work-adada",
+      "title": "백치 아다다",
+      "author": "계용묵",
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "thesis-pureun-work-treasure",
+      "title": "보물섬",
+      "author": null,
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "thesis-pureun-work-oz",
+      "title": "오즈의 마법사",
+      "author": "이당금",
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "thesis-pureun-work-baby",
+      "title": "아기도깨비 깨비",
+      "author": "이당금",
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "thesis-pureun-work-rhino",
+      "title": "무소뿔",
+      "author": "공지영",
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "thesis-pureun-work-countess",
+      "title": "수염난 백작부인",
+      "author": "닐사이먼",
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "thesis-pureun-work-prince",
+      "title": "왕자와 거지",
+      "author": null,
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "thesis-pureun-work-sorrow",
+      "title": "슬픔의 노래",
+      "author": null,
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "thesis-pureun-work-man",
+      "title": "거세된 남자",
+      "author": "크뢰츠",
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "thesis-pureun-work-kkaebi",
+      "title": "깨비의 모험",
+      "author": "이당금",
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "thesis-pureun-work-rabbit",
+      "title": "토끼전",
+      "author": "이당금",
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "thesis-pureun-work-nepal",
+      "title": "네팔가는 사람들",
+      "author": "장진",
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "thesis-pureun-work-palace",
+      "title": "토끼 용궁 가다",
+      "author": "이당금",
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "thesis-pureun-work-bird",
+      "title": "그해 오월의 진혼곡-새",
+      "author": null,
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "thesis-pureun-work-vain",
+      "title": "허탕",
+      "author": "장진",
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "thesis-pureun-work-doctor",
+      "title": "굿닥터",
+      "author": "닐사이먼",
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "thesis-pureun-work-may-song",
+      "title": "못다부른 그해 오월의 노래",
+      "author": "오성환",
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "thesis-pureun-work-gospel",
+      "title": "가스펠",
+      "author": null,
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "thesis-pureun-work-love-dream",
+      "title": "사랑의 꿈",
+      "author": "세익스피어",
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "thesis-pureun-work-buyong",
+      "title": "부용산",
+      "author": "한송주",
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "thesis-pureun-work-bird-search",
+      "title": "머슴새를 찾아서",
+      "author": "오성환",
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "thesis-pureun-work-bbaengpa",
+      "title": "뺑파전",
+      "author": null,
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "thesis-pureun-work-fool",
+      "title": "바보 신동섭",
+      "author": "위기훈",
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "thesis-pureun-work-lime",
+      "title": "나의 라임오렌지 나무",
+      "author": "바스콘셀레스",
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "thesis-pureun-work-soul",
+      "title": "혼의 소리",
+      "author": null,
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "thesis-pureun-work-love-song",
+      "title": "사랑가",
+      "author": null,
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "thesis-pureun-work-wander",
+      "title": "유랑",
+      "author": null,
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "thesis-pureun-work-school",
+      "title": "통일학교",
+      "author": null,
+      "composer": null,
+      "genre": "theatre"
     }
   ],
   "roster_ids": [
@@ -8583,7 +8878,55 @@
     "suncheon-city-71",
     "2026-acc-black-rabbit",
     "2018-national-hongmae",
-    "2003-cheongchun-others-eyes"
+    "2003-cheongchun-others-eyes",
+    "thesis-pureun-t4-011",
+    "thesis-pureun-t4-012",
+    "thesis-pureun-t4-014",
+    "thesis-pureun-t4-015",
+    "thesis-pureun-t4-016",
+    "thesis-pureun-t4-017",
+    "thesis-pureun-t4-018",
+    "thesis-pureun-t4-021",
+    "thesis-pureun-t4-022",
+    "thesis-pureun-t4-023",
+    "thesis-pureun-t4-024",
+    "thesis-pureun-t4-025",
+    "thesis-pureun-t4-028",
+    "thesis-pureun-t4-029",
+    "thesis-pureun-t4-030",
+    "thesis-pureun-t4-031",
+    "thesis-pureun-t4-032",
+    "thesis-pureun-t4-033",
+    "thesis-pureun-t4-034",
+    "thesis-pureun-t4-036",
+    "thesis-pureun-t4-037",
+    "thesis-pureun-t4-038",
+    "thesis-pureun-t4-039",
+    "thesis-pureun-t4-040",
+    "thesis-pureun-t4-041",
+    "thesis-pureun-t4-042",
+    "thesis-pureun-t4-043",
+    "thesis-pureun-t4-044",
+    "thesis-pureun-t4-045",
+    "thesis-pureun-t4-046",
+    "thesis-pureun-t4-047",
+    "thesis-pureun-t4-048",
+    "thesis-pureun-t4-066",
+    "thesis-pureun-t4-070",
+    "thesis-pureun-t4-072",
+    "thesis-pureun-t4-081",
+    "thesis-pureun-t4-085",
+    "thesis-pureun-t4-087",
+    "thesis-pureun-t4-094",
+    "thesis-pureun-t4-096",
+    "thesis-pureun-t4-097",
+    "thesis-pureun-t4-098",
+    "thesis-pureun-t4-100",
+    "thesis-pureun-t4-101",
+    "2001-national-fallen-petals",
+    "venue-theatre-2460",
+    "yb-theatre-62550",
+    "2008-gjfest-csv-jjambbong"
   ],
   "career_events": [
     {
