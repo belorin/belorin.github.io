@@ -14,6 +14,19 @@
           "value": "김은광, 광주연극사연구, 동신대학교 석사논문, 2008, 인쇄 p.117, 표2. 1992-10-27 일정 표기; 실제 회차 수 미확인. "
         }
       }
+    },
+    {
+      "id": "cite-002",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000388"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "김은광, 광주연극사연구, 동신대학교 석사논문, 2008, 인쇄 p.117, 표2. 1992-10-27 일정 표기; 실제 회차 수 미확인. \n\n김은광(2008) 인쇄 p.49. 광주문예회관 개관 1주년 기념 연극협회 지부 주관 합동 공연, 장 아누이 작. 시민 연표의 기존 일정에 동일 작품·연도·장소 근거 보강. [src-000388]"
+        }
+      }
     }
   ],
   "concerts": [
@@ -21,7 +34,8 @@
       "title": "도적들의 무도회",
       "genre": "theatre",
       "ensemble_ids": [
-        "theatre-simin"
+        "theatre-simin",
+        "theatre-gj-association-joint"
       ],
       "work_ids": [
         "thesis-simin-work-thieves"
@@ -36,7 +50,7 @@
       "id": "thesis-simin-117-r04-1",
       "production_id": "thesis-simin-117-r04",
       "session_number": 1,
-      "citation_id": "cite-001"
+      "citation_id": "cite-002"
     }
   ]
 }

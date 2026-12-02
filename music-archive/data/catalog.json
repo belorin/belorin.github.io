@@ -228,6 +228,32 @@
               "ensemble": "gwangju-city-theatre"
             }
           ]
+        },
+        {
+          "event": "founded",
+          "date": "1982-12",
+          "status": "reported",
+          "note": "약 2년 준비 후 창단. 기존 공식 연혁 1982와 양립.",
+          "evidence": [
+            {
+              "source_id": "src-000388",
+              "accessed_on": "2026-12-02",
+              "note": "인쇄 p.37. 약 2년 준비 후 창단. 기존 공식 연혁 1982와 양립."
+            }
+          ]
+        },
+        {
+          "event": "suspended",
+          "date": "1987-05",
+          "status": "reported",
+          "note": "다시라기 귀국 공연을 끝으로 사실상 활동 종료. 공식 1988.1 해단과 별개 사건.",
+          "evidence": [
+            {
+              "source_id": "src-000388",
+              "accessed_on": "2026-12-02",
+              "note": "인쇄 p.37. 다시라기 귀국 공연을 끝으로 사실상 활동 종료. 공식 1988.1 해단과 별개 사건."
+            }
+          ]
         }
       ],
       "leadership": [
@@ -1799,6 +1825,19 @@
               "accessed_on": "2026-12-02"
             }
           ]
+        },
+        {
+          "event": "founded",
+          "date": "1982",
+          "status": "reported",
+          "note": "82년 창립 회고. 기존 1978/1982 관측과 함께 보존.",
+          "evidence": [
+            {
+              "source_id": "src-000388",
+              "accessed_on": "2026-12-02",
+              "note": "인쇄 p.51. 82년 창립 회고. 기존 1978/1982 관측과 함께 보존."
+            }
+          ]
         }
       ]
     },
@@ -2388,6 +2427,19 @@
               "wiki": "gwangju-small-theatre-ecology"
             }
           ]
+        },
+        {
+          "event": "founded",
+          "date": "1984-10",
+          "status": "reported",
+          "note": "1984.10 창단, 기존 강남진 약력 1985 창단과 상충. 별도 조직으로 분리하지 않음.",
+          "evidence": [
+            {
+              "source_id": "src-000388",
+              "accessed_on": "2026-12-02",
+              "note": "인쇄 p.55. 1984.10 창단, 기존 강남진 약력 1985 창단과 상충. 별도 조직으로 분리하지 않음."
+            }
+          ]
         }
       ],
       "leadership": [
@@ -2399,6 +2451,20 @@
           "evidence": [
             {
               "wiki": "gwangju-small-theatre-ecology"
+            }
+          ]
+        },
+        {
+          "name": "강남진",
+          "role": "대표",
+          "as_of": "1991",
+          "status": "reported",
+          "note": "1991년 10월 기사 문맥에서 대표로 명시.",
+          "evidence": [
+            {
+              "source_id": "src-000388",
+              "accessed_on": "2026-12-02",
+              "note": "인쇄 p.55. 1991년 10월 기사 문맥에서 대표로 명시."
             }
           ]
         }
@@ -3022,7 +3088,34 @@
       "type": "theatre",
       "region": "광주",
       "note": "1980년 전후 광주 마당극 집단(극회 광대). 신명·토박이와의 선후 관계는 자료마다 서술이 다름. 풍물연희예술단 광대(2018)와 별개",
-      "lifecycle": [],
+      "lifecycle": [
+        {
+          "event": "founded",
+          "date": "1979",
+          "status": "reported",
+          "note": "고구마 공연 이후 1979년 겨울 구성.",
+          "evidence": [
+            {
+              "source_id": "src-000388",
+              "accessed_on": "2026-12-02",
+              "note": "인쇄 p.52. 고구마 공연 이후 1979년 겨울 구성."
+            }
+          ]
+        },
+        {
+          "event": "dissolved",
+          "date": "1981-05",
+          "status": "reported",
+          "note": "호랑이 놀이 공연 이후 해체.",
+          "evidence": [
+            {
+              "source_id": "src-000388",
+              "accessed_on": "2026-12-02",
+              "note": "인쇄 p.52. 호랑이 놀이 공연 이후 해체."
+            }
+          ]
+        }
+      ],
       "leadership": []
     },
     {
@@ -3399,8 +3492,51 @@
               "note": "인쇄 p.35–36. 광주 미문화원강당 창립, 8개 대학 관계교수 18명."
             }
           ]
+        },
+        {
+          "event": "founded",
+          "date": "1986-06",
+          "status": "reported",
+          "note": "본문 p.35~36 1985.10.18 창립식 기록과 상충. 두 시점이 창립식/공식 결성인지 미확인.",
+          "evidence": [
+            {
+              "source_id": "src-000388",
+              "accessed_on": "2026-12-02",
+              "note": "인쇄 p.40. 본문 p.35~36 1985.10.18 창립식 기록과 상충. 두 시점이 창립식/공식 결성인지 미확인."
+            }
+          ]
         }
       ]
+    },
+    {
+      "id": "theatre-geoul-jeonnam-historic",
+      "name": "극단 거울",
+      "type": "theatre",
+      "note": "김은광(2008) p.46. 1998년 전남 대표."
+    },
+    {
+      "id": "theatre-yeosu-hyeop-historic",
+      "name": "여수 극협",
+      "type": "theatre",
+      "note": "김은광(2008) p.42. 논문 원문 단체 표기; 현재 여수 연극협회와 동일성은 추가 확인."
+    },
+    {
+      "id": "theatre-cnu-alumni-historic",
+      "name": "전대극회 동우회",
+      "type": "theatre",
+      "note": "김은광(2008) p.42. 전대극회 동우회 공연 명시."
+    },
+    {
+      "id": "theatre-yeouhoe-historic",
+      "name": "극단 여우회",
+      "type": "theatre",
+      "note": "김은광(2008) p.47. 1990년대 여성 배우 구성 극단, 정확한 창단연도 미기재."
+    },
+    {
+      "id": "school-salesio-girls",
+      "name": "살레시오여자고등학교 연극반",
+      "type": "theatre",
+      "note": "김은광(2008) p.45. 1997년 광주학생연극제 대표팀."
     }
   ],
   "ensemble_relations": [
@@ -3727,6 +3863,51 @@
           "source_id": "src-000388",
           "accessed_on": "2026-12-02",
           "note": "인쇄 p.29. 조대극회 출신 다수 입단."
+        }
+      ]
+    },
+    {
+      "id": "er-0024",
+      "type": "personnel_origin",
+      "a": "theatre-cnu-alumni-historic",
+      "b": "cnu-drama-club",
+      "status": "reported",
+      "note": "동우회 명칭과 활동 서술.",
+      "evidence": [
+        {
+          "source_id": "src-000388",
+          "accessed_on": "2026-12-02",
+          "note": "인쇄 p.42. 동우회 명칭과 활동 서술."
+        }
+      ]
+    },
+    {
+      "id": "er-0025",
+      "type": "successor_of",
+      "a": "theatre-shinmyeong",
+      "b": "theatre-gwangdae-madang",
+      "status": "reported",
+      "note": "광대 해체 후 탈춤반 출신 중심의 신명, 마당굿 계승. 기존 반대 방향 인력 기원 관측과 함께 검토.",
+      "evidence": [
+        {
+          "source_id": "src-000388",
+          "accessed_on": "2026-12-02",
+          "note": "인쇄 p.52. 광대 해체 후 탈춤반 출신 중심의 신명, 마당굿 계승. 기존 반대 방향 인력 기원 관측과 함께 검토."
+        }
+      ]
+    },
+    {
+      "id": "er-0026",
+      "type": "split_from",
+      "a": "theatre-tobagi",
+      "b": "theatre-gwangdae-madang",
+      "status": "reported",
+      "note": "광대 해체 후 연극반 출신 중심의 토박이. 별개 조직 ID 유지.",
+      "evidence": [
+        {
+          "source_id": "src-000388",
+          "accessed_on": "2026-12-02",
+          "note": "인쇄 p.52. 광대 해체 후 연극반 출신 중심의 토박이. 별개 조직 ID 유지."
         }
       ]
     }
@@ -9854,6 +10035,90 @@
       "author": "윤대성",
       "composer": null,
       "genre": "theatre"
+    },
+    {
+      "id": "thesis-body-work-kim-deokryeong",
+      "title": "김덕령장군",
+      "author": "김승규",
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "thesis-body-work-daljip",
+      "title": "달집",
+      "author": null,
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "thesis-body-work-small-vessel",
+      "title": "작은 선박에서의 해상경보",
+      "author": null,
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "thesis-body-work-beautiful-return",
+      "title": "아름다운 귀향",
+      "author": null,
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "thesis-body-work-bulseom",
+      "title": "나는 불섬으로 간다",
+      "author": null,
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "thesis-body-work-miser",
+      "title": "수전노",
+      "author": null,
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "thesis-body-work-honam-line",
+      "title": "호남선",
+      "author": null,
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "thesis-body-work-chako",
+      "title": "차코",
+      "author": null,
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "thesis-body-work-pig",
+      "title": "돼지풀이",
+      "author": null,
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "thesis-body-work-tiger",
+      "title": "호랑이 놀이",
+      "author": null,
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "thesis-body-work-water-tax",
+      "title": "못내 못내 수세 못내",
+      "author": null,
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "thesis-body-work-fire-land",
+      "title": "불의 나라",
+      "author": null,
+      "composer": null,
+      "genre": "theatre"
     }
   ],
   "roster_ids": [
@@ -10121,7 +10386,10 @@
     "honam-theatre-society-1985-founders",
     "theatre-y-body-historical-leaders",
     "theatre-yehu-body-historical-leaders",
-    "jeonnam-theatre-association-historical-leaders"
+    "jeonnam-theatre-association-historical-leaders",
+    "city-theatre-1982-1987-resident-directors",
+    "shinmyeong-1991-leadership-observations",
+    "drama-studio-1991-members"
   ],
   "persons": [],
   "production_credit_ids": [
@@ -10833,7 +11101,10 @@
     "thesis-body-hyangto-squid",
     "thesis-body-hyangto-antiworld",
     "thesis-body-yehu-maeui",
-    "thesis-body-yehu-nobi"
+    "thesis-body-yehu-nobi",
+    "thesis-body-city-kim-deokryeong",
+    "thesis-body-drama-studio-castrated-1991",
+    "thesis-body-seonchang-carrot-1991"
   ],
   "career_events": [
     {
