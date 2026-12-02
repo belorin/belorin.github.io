@@ -1,0 +1,40 @@
+{
+  "id": "2001-kkokka-cow-frog",
+  "kind": "production",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000432"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "7월20~22일 두 편 공연 예고; 작품별 회차 미상."
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "title": "소와 개구리 이야기",
+      "genre": "theatre",
+      "ensemble_ids": [
+        "theatre-kkokka-gj"
+      ],
+      "work_ids": [
+        "2001-kkokka-cow-frog-work"
+      ],
+      "venue": "광주YWCA",
+      "venue_ids": [],
+      "performance_status": "historical_schedule_unverified",
+      "date": "2001-07-20",
+      "session_count_unknown": true,
+      "id": "2001-kkokka-cow-frog-1",
+      "production_id": "2001-kkokka-cow-frog",
+      "session_number": 1,
+      "citation_id": "cite-001"
+    }
+  ]
+}

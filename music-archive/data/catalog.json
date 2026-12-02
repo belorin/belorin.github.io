@@ -1176,6 +1176,45 @@
               "ensemble": "theatre-parangsae"
             }
           ]
+        },
+        {
+          "name": "정문희",
+          "role": "대표",
+          "as_of": "2009-05-02",
+          "status": "reported",
+          "note": "2009 경기인형극제 프로그램의 대표 표기.",
+          "evidence": [
+            {
+              "source_id": "src-000436",
+              "note": "2009 경기인형극제 프로그램의 대표 표기."
+            }
+          ]
+        },
+        {
+          "name": "임홍석",
+          "role": "대표",
+          "as_of": "2010-11",
+          "status": "reported",
+          "note": "FREE 2010 참가단체 대표 표기.",
+          "evidence": [
+            {
+              "source_id": "src-000437",
+              "note": "FREE 2010 참가단체 대표 표기."
+            }
+          ]
+        },
+        {
+          "name": "임홍석",
+          "role": "대표",
+          "as_of": "2018-11-13",
+          "status": "reported",
+          "note": "운남어린이도서관 공연 보도.",
+          "evidence": [
+            {
+              "source_id": "src-000438",
+              "note": "운남어린이도서관 공연 보도."
+            }
+          ]
         }
       ]
     },
@@ -3023,7 +3062,51 @@
         "source": "https://www.mdilbo.com/detail//179797",
         "verification": "광주 소재 활동 확인; 현재 존속 및 대표자 미확인."
       },
-      "region": "광주"
+      "region": "광주",
+      "lifecycle": [
+        {
+          "event": "founded",
+          "date": "1989",
+          "status": "reported",
+          "note": "학교 선후배·연극인 10여 명 창단. 첫 작품 요술부채. 2005년 인터뷰 회고.",
+          "evidence": [
+            {
+              "source_id": "src-000427",
+              "note": "학교 선후배·연극인 10여 명 창단. 첫 작품 요술부채. 2005년 인터뷰 회고."
+            }
+          ]
+        }
+      ],
+      "leadership": [
+        {
+          "name": "이금숙",
+          "role": "단장",
+          "as_of": "2005-11-08",
+          "status": "reported",
+          "note": "1988 극단 풀이에서 고도를 기다리며 기획 참여 후 인형극으로 전환.",
+          "evidence": [
+            {
+              "source_id": "src-000427",
+              "note": "1988 극단 풀이에서 고도를 기다리며 기획 참여 후 인형극으로 전환."
+            }
+          ]
+        }
+      ],
+      "venue_links": [
+        {
+          "venue_id": "gwangju-bitgoeul-arts-hall-1996",
+          "role": "base",
+          "from": "1996",
+          "status": "reported",
+          "note": "개관 당시 협력단체, 연습장·공연장 이용 혜택. 상주·운영권 미확인.",
+          "evidence": [
+            {
+              "source_id": "src-000220",
+              "note": "1996년 10월호 개관 기사"
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "theatre-sonamu-gj",
@@ -3034,7 +3117,22 @@
         "source": "https://www.arko.or.kr/zine/artspaper96_10/19961024.htm",
         "verification": "광주 소재 활동 확인; 현재 존속 및 대표자 미확인."
       },
-      "region": "광주"
+      "region": "광주",
+      "venue_links": [
+        {
+          "venue_id": "gwangju-bitgoeul-arts-hall-1996",
+          "role": "base",
+          "from": "1996",
+          "status": "reported",
+          "note": "개관 당시 협력단체, 연습장·공연장 이용 혜택. 상주·운영권 미확인.",
+          "evidence": [
+            {
+              "source_id": "src-000220",
+              "note": "1996년 10월호 개관 기사"
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "theatre-kkokka-gj",
@@ -5380,6 +5478,54 @@
       "name": "광주 기독교청년회",
       "region": "광주",
       "type": "association"
+    },
+    {
+      "id": "gwangju-univ-dongsim-puppetry",
+      "name": "광주대학교 동심인형극회",
+      "type": "university_club",
+      "region": "광주",
+      "note": "유아교육과 전공 소모임. 전문극단과 구별. 1990 춘천인형극제 참가 보고.",
+      "lifecycle": [
+        {
+          "event": "founded",
+          "date": "1986",
+          "status": "reported",
+          "note": "2023 학교 공식 보도는 1986 창설.",
+          "evidence": [
+            {
+              "source_id": "src-000440",
+              "note": "2023 학교 공식 보도는 1986 창설."
+            }
+          ]
+        },
+        {
+          "event": "founded",
+          "date": "1987",
+          "status": "reported",
+          "note": "2016 학교 공식 보도는 1987 창단; 상충 유지.",
+          "evidence": [
+            {
+              "source_id": "src-000439",
+              "note": "2016 학교 공식 보도는 1987 창단; 상충 유지."
+            }
+          ]
+        }
+      ],
+      "leadership": [
+        {
+          "name": "최민수",
+          "role": "지도교수",
+          "as_of": "2016",
+          "status": "reported",
+          "note": "학교 공식 수상 보도.",
+          "evidence": [
+            {
+              "source_id": "src-000439",
+              "note": "학교 공식 수상 보도."
+            }
+          ]
+        }
+      ]
     }
   ],
   "ensemble_relations": [
@@ -6294,6 +6440,21 @@
         {
           "source_id": "src-000426",
           "note": "인쇄 p.75"
+        }
+      ]
+    },
+    {
+      "id": "er-0063",
+      "type": "personnel_origin",
+      "a": "theatre-gaksital-gj",
+      "b": "theatre-puri-gwangju",
+      "date": "1989",
+      "status": "reported",
+      "note": "이금숙의 활동 경로에 한정. 조직의 분리·계승을 뜻하지 않음.",
+      "evidence": [
+        {
+          "source_id": "src-000427",
+          "note": "1988 풀이에서 기획 참여 후 1989 각시탈 창단."
         }
       ]
     }
@@ -13828,6 +13989,111 @@
       "author": null,
       "composer": null,
       "genre": "theatre"
+    },
+    {
+      "id": "1989-gaksital-magic-fan-work",
+      "title": "요술부채",
+      "author": null,
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "1996-gaksital-persimmon-work",
+      "title": "호랑이와 곶감",
+      "author": null,
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "2000-gaksital-magic-flute-naju-work",
+      "title": "요술피리",
+      "author": null,
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "2002-gaksital-goblin-gyeongju-work",
+      "title": "도깨비 이야기",
+      "author": null,
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "2003-gaksital-piping-sheep-work",
+      "title": "피리부는 양",
+      "author": null,
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "2001-kkokka-magic-fan-work",
+      "title": "요술부채",
+      "author": null,
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "2001-kkokka-cow-frog-work",
+      "title": "소와 개구리 이야기",
+      "author": null,
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "2000-kkokka-north-korea-folktales-work",
+      "title": "북한동화 뮤지컬 인형극",
+      "author": null,
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "2009-parangsae-frog-suwon-work",
+      "title": "굴개굴개 청개구리",
+      "author": "정문희",
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "2010-parangsae-little-prince-work",
+      "title": "어린왕자",
+      "author": null,
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "2018-parangsae-water-fairy-library-work",
+      "title": "물의 요정 방울이",
+      "author": null,
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "2018-parangsae-crocodile-duck-library-work",
+      "title": "악어 오리 꾸리꾸리",
+      "author": null,
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "2016-dongsim-heaven-gift-work",
+      "title": "하늘이 준 선물",
+      "author": null,
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "2018-dongsim-after-rain-work",
+      "title": "비온 뒤 맑음",
+      "author": null,
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "2024-dongsim-protect-forest-work",
+      "title": "숲을 지켜, 용",
+      "author": null,
+      "composer": null,
+      "genre": "theatre"
     }
   ],
   "roster_ids": [
@@ -14152,7 +14418,9 @@
     "kimdoil2015-hampeong-cast",
     "kimdoil2015-gaetdol-early-leaders",
     "kimdoil2015-mokpo-union-leaders",
-    "kimdoil2015-handure-mask-instructors"
+    "kimdoil2015-handure-mask-instructors",
+    "2009-parangsae-frog-suwon-cast",
+    "2010-parangsae-little-prince-cast"
   ],
   "persons": [],
   "production_credit_ids": [
@@ -15071,7 +15339,10 @@
     "venue-theatre-410",
     "kimdoil-1982-tiger-seoul",
     "kimdoil2015-mokpo-narak",
-    "kimdoil2015-1989-may-eve"
+    "kimdoil2015-1989-may-eve",
+    "2002-gaksital-goblin-gyeongju",
+    "2009-parangsae-frog-suwon",
+    "2010-parangsae-little-prince"
   ],
   "career_events": [
     {
@@ -17756,6 +18027,28 @@
           "label": "김도일(2015), 광주·전남마당극 형성과 주제의식 연구, 지역사회연구 23(3), 69–89",
           "accessed_on": "2026-12-02",
           "note": "p.84; 운영 기간과 개폐관일 구별. 유달예술타운 공연장과 동일 공간인지 미확인."
+        }
+      ]
+    },
+    {
+      "id": "gwangju-bitgoeul-arts-hall-1996",
+      "name": "빛고을 예술의 전당",
+      "kind": "hall",
+      "parent_id": null,
+      "aliases": [],
+      "address": "광주 동구 금동 54-2",
+      "latitude": null,
+      "longitude": null,
+      "opened_on": "1996",
+      "closed_on": null,
+      "seat_capacity": null,
+      "name_history": [],
+      "sources": [
+        {
+          "url": "https://www.arko.or.kr/zine/artspaper96_10/19961024.htm",
+          "type": "article",
+          "accessed_on": "2026-12-02",
+          "label": "문화예술 1996년 10월호"
         }
       ]
     }
