@@ -1,0 +1,1117 @@
+[
+  {
+    "op": "registerPerformance",
+    "value": {
+      "id": "thesis-body-changgeuk-chunhyang-1991",
+      "title": "춘향전",
+      "source": {
+        "url": "https://www.riss.kr/link?id=T11466967",
+        "type": "thesis",
+        "accessed_on": "2026-12-02"
+      },
+      "works": [
+        {
+          "id": "thesis-body-work-chunhyang",
+          "title": "춘향전",
+          "author": null,
+          "composer": null,
+          "genre": "changgeuk"
+        }
+      ],
+      "shared": {
+        "genre": "changgeuk",
+        "ensemble_ids": [
+          "gwangju-city-changgeuk"
+        ],
+        "work_ids": [
+          "thesis-body-work-chunhyang"
+        ],
+        "venue": "광주문화예술회관 대극장",
+        "venue_ids": [
+          "gwangju-arts-center-grand"
+        ],
+        "performance_status": "historical_schedule_unverified",
+        "session_count_unknown": true,
+        "documentation_note": "김은광(2008) 인쇄 p.56–57. 10.21~22 광주문예회관 개관 기념 창극. 시립국극단 귀속은 앞뒤 문맥상 추론, 배역명만 기재되어 배우 실명 미확인."
+      },
+      "sessions": [
+        {
+          "date": "1991-10-21"
+        }
+      ]
+    }
+  },
+  {
+    "op": "addEnsembleEvent",
+    "ensemble_id": "theatre-eolari",
+    "field": "leadership",
+    "value": {
+      "name": "양태훈",
+      "role": "대표",
+      "as_of": "2008-03-25",
+      "status": "reported",
+      "evidence": [
+        {
+          "source_id": "src-000388",
+          "accessed_on": "2026-12-02",
+          "note": "인쇄 p.58. 증언 채록 각주."
+        }
+      ]
+    }
+  },
+  {
+    "op": "addEnsembleEvent",
+    "ensemble_id": "theatre-cheongchun",
+    "field": "leadership",
+    "value": {
+      "name": "오설균",
+      "role": "대표",
+      "as_of": "2001-10-24",
+      "status": "reported",
+      "evidence": [
+        {
+          "source_id": "src-000388",
+          "accessed_on": "2026-12-02",
+          "note": "인쇄 p.59. 광주일보 인터뷰."
+        }
+      ]
+    }
+  },
+  {
+    "op": "addEnsembleEvent",
+    "ensemble_id": "theatre-association-gwangju",
+    "field": "leadership",
+    "value": {
+      "name": "박윤모",
+      "role": "회장",
+      "as_of": "2001-11",
+      "status": "reported",
+      "evidence": [
+        {
+          "source_id": "src-000388",
+          "accessed_on": "2026-12-02",
+          "note": "인쇄 p.69. 마녀사냥 제작감독 및 회장."
+        }
+      ]
+    }
+  },
+  {
+    "op": "addEnsembleEvent",
+    "ensemble_id": "theatre-association-gwangju",
+    "field": "leadership",
+    "value": {
+      "name": "박윤모",
+      "role": "회장",
+      "as_of": "2003-04-02",
+      "status": "reported",
+      "evidence": [
+        {
+          "source_id": "src-000388",
+          "accessed_on": "2026-12-02",
+          "note": "인쇄 p.73. 제17회 연극제 기사."
+        }
+      ]
+    }
+  },
+  {
+    "op": "addEnsembleEvent",
+    "ensemble_id": "pureun-theatre",
+    "field": "leadership",
+    "value": {
+      "name": "오성환",
+      "role": "대표",
+      "as_of": "2007-12-26",
+      "status": "reported",
+      "evidence": [
+        {
+          "source_id": "src-000388",
+          "accessed_on": "2026-12-02",
+          "note": "인쇄 p.65. 인터뷰 각주; 오성완 표기와 인물 동일성 미확정."
+        }
+      ]
+    }
+  },
+  {
+    "op": "addEnsembleEvent",
+    "ensemble_id": "theatre-eolari",
+    "field": "venue_links",
+    "value": {
+      "venue_id": "ari-small-gungdong",
+      "role": "operated",
+      "from": "2004-04",
+      "to": "2005-10",
+      "status": "reported",
+      "note": "본문 p.60 개관 2004.4, 100석, 2005.10 폐쇄. 기존 2004.5 개관기념 및 p.90 3월 관측과 구별.",
+      "evidence": [
+        {
+          "source_id": "src-000388",
+          "accessed_on": "2026-12-02",
+          "note": "인쇄 p.60. 궁동 예술의 거리 지하 전용 소극장."
+        }
+      ]
+    }
+  },
+  {
+    "op": "addEnsembleEvent",
+    "ensemble_id": "pureun-theatre",
+    "field": "venue_links",
+    "value": {
+      "venue_id": "yeonbaram-small-historic",
+      "role": "operated",
+      "to": "2005-03",
+      "status": "reported",
+      "note": "장동 시대 청산·보성 이전 서술. 기존 2003/2004년 관측 상충 보존.",
+      "evidence": [
+        {
+          "source_id": "src-000388",
+          "accessed_on": "2026-12-02",
+          "note": "인쇄 p.60. 2005.3 보성으로 이전."
+        }
+      ]
+    }
+  },
+  {
+    "op": "addEnsembleEvent",
+    "ensemble_id": "gwangju-city-theatre",
+    "field": "lifecycle",
+    "value": {
+      "event": "dissolved",
+      "date": "1987-12",
+      "status": "reported",
+      "note": "논문 p.68 해체월. 기존 공식 1988.1 및 1987.5 활동 종료와 함께 보존.",
+      "evidence": [
+        {
+          "source_id": "src-000388",
+          "accessed_on": "2026-12-02",
+          "note": "인쇄 p.68. 1987.12 해체라고 서술."
+        }
+      ]
+    }
+  },
+  {
+    "op": "addEnsemble",
+    "value": {
+      "id": "culture-action-gwangju-2005",
+      "name": "문화예술을 행동으로 사랑하는 사람들(문화행동)",
+      "type": "theatre",
+      "note": "논문 p.64–65. 시민 문화 소비자 활동 단체, 2005.5.20 창립."
+    }
+  },
+  {
+    "op": "addEnsembleEvent",
+    "ensemble_id": "culture-action-gwangju-2005",
+    "field": "lifecycle",
+    "value": {
+      "event": "founded",
+      "date": "2005-05-20",
+      "status": "reported",
+      "evidence": [
+        {
+          "source_id": "src-000388",
+          "accessed_on": "2026-12-02",
+          "note": "인쇄 p.64. 오페라하우스 창립총회."
+        }
+      ]
+    }
+  },
+  {
+    "op": "addEnsembleEvent",
+    "ensemble_id": "culture-action-gwangju-2005",
+    "field": "leadership",
+    "value": {
+      "name": "최석현",
+      "role": "공동대표",
+      "as_of": "2005-05-20",
+      "status": "reported",
+      "evidence": [
+        {
+          "source_id": "src-000388",
+          "accessed_on": "2026-12-02",
+          "note": "인쇄 p.64. 창립총회 선임."
+        }
+      ]
+    }
+  },
+  {
+    "op": "addEnsembleEvent",
+    "ensemble_id": "culture-action-gwangju-2005",
+    "field": "leadership",
+    "value": {
+      "name": "김태욱",
+      "role": "공동대표",
+      "as_of": "2005-05-20",
+      "status": "reported",
+      "evidence": [
+        {
+          "source_id": "src-000388",
+          "accessed_on": "2026-12-02",
+          "note": "인쇄 p.64. 창립총회 선임."
+        }
+      ]
+    }
+  },
+  {
+    "op": "registerPerformance",
+    "value": {
+      "id": "thesis-body-culture-action-buyong-2005",
+      "title": "부용산",
+      "source": {
+        "url": "https://www.riss.kr/link?id=T11466967",
+        "type": "thesis",
+        "accessed_on": "2026-12-02"
+      },
+      "works": [],
+      "shared": {
+        "genre": "theatre",
+        "ensemble_ids": [
+          "culture-action-gwangju-2005"
+        ],
+        "work_ids": [
+          "thesis-pureun-work-buyong"
+        ],
+        "venue": null,
+        "venue_ids": [],
+        "performance_status": "historical_schedule_unverified",
+        "session_count_unknown": true,
+        "documentation_note": "김은광(2008) 인쇄 p.64–65. 9.1~3 문화행동 창립 후 첫 작품. 3월 광주연극제 부용산 망가 및 2004 공주 공연과 별도 일정. 문화행동의 주관 관측; 실제 출연극단 미확인."
+      },
+      "sessions": [
+        {
+          "date": "2005-09-01"
+        }
+      ]
+    }
+  },
+  {
+    "op": "updateConcert",
+    "id": "yb-theatre-28107-1",
+    "expect": {
+      "ensemble_ids": [
+        "gwangju-city-theatre"
+      ]
+    },
+    "changes": {
+      "ensemble_ids": [
+        "theatre-gj-association-joint"
+      ]
+    }
+  },
+  {
+    "op": "appendNote",
+    "target": "concert",
+    "id": "yb-theatre-28107-1",
+    "text": "김은광(2008) 인쇄 p.68–69: 2001.11.30~12.1 광주연극협회 시립극단 재창단 준비 합동공연. 연감 시립극단 명의는 준비공연의 명칭으로 해석하여 실제 제작 주체 합동공연 ID에 통합(시립극단 자체 재창단은 2012년). 기존 연감 이용직 연출 관측과 본문 김효경 연출 상충 보존. 원문 주역 7인 및 다른 회원 20여명.",
+    "source": {
+      "url": "https://www.riss.kr/link?id=T11466967",
+      "type": "thesis",
+      "accessed_on": "2026-12-02"
+    }
+  },
+  {
+    "op": "addConcert",
+    "value": {
+      "id": "yb-theatre-28107-2",
+      "date": "2001-12-01",
+      "title": "마녀사냥",
+      "production_id": "yb-theatre-28107",
+      "session_number": 2,
+      "genre": "theatre",
+      "ensemble_ids": [
+        "theatre-gj-association-joint"
+      ],
+      "work_ids": [
+        "yb-theatre-28107-work"
+      ],
+      "venue": "광주문화예술회관 대극장",
+      "venue_ids": [
+        "gwangju-arts-center-grand"
+      ],
+      "performance_status": "historical_schedule_unverified",
+      "session_count_unknown": true,
+      "source_url": "https://www.riss.kr/link?id=T11466967",
+      "documentation_note": "김은광(2008) 인쇄 p.68~69 11.30 및 12.1 양일 준비공연. 일별 공연 시각과 실제 회차 수 미확인."
+    }
+  },
+  {
+    "op": "addCredit",
+    "production_id": "yb-theatre-28107",
+    "value": {
+      "id": "yb-theatre-28107-body57-77-credit-1",
+      "scope": "production",
+      "organization": null,
+      "department": null,
+      "role": "연출",
+      "name": "김효경",
+      "entity_type": "person",
+      "person_id": null
+    }
+  },
+  {
+    "op": "addCredit",
+    "production_id": "yb-theatre-28107",
+    "value": {
+      "id": "yb-theatre-28107-body57-77-credit-2",
+      "scope": "production",
+      "organization": null,
+      "department": null,
+      "role": "조연출",
+      "name": "이행원",
+      "entity_type": "person",
+      "person_id": null
+    }
+  },
+  {
+    "op": "addCredit",
+    "production_id": "yb-theatre-28107",
+    "value": {
+      "id": "yb-theatre-28107-body57-77-credit-3",
+      "scope": "production",
+      "organization": null,
+      "department": null,
+      "role": "제작감독",
+      "name": "박윤모",
+      "entity_type": "person",
+      "person_id": null
+    }
+  },
+  {
+    "op": "addCredit",
+    "production_id": "yb-theatre-28107",
+    "value": {
+      "id": "yb-theatre-28107-body57-77-credit-4",
+      "scope": "production",
+      "organization": null,
+      "department": null,
+      "role": "예술감독",
+      "name": "정철",
+      "entity_type": "person",
+      "person_id": null
+    }
+  },
+  {
+    "op": "addRoster",
+    "value": {
+      "id": "witch-2001-body-cast",
+      "ensemble_id": "theatre-gj-association-joint",
+      "concert_id": "yb-theatre-28107-1",
+      "source": {
+        "label": "김은광, 광주연극사연구, 동신대학교 석사논문, 2008",
+        "url": "https://www.riss.kr/link?id=T11466967",
+        "wiki": null,
+        "page": 69,
+        "type": "thesis",
+        "accessed_on": "2026-12-02",
+        "note": "2001.11.30~12.1 동일 제작 주역 명시. 개별 배역과 날짜별 참석 미확인; 나머지 20여 명 실명 미기재."
+      },
+      "transcription_review": "source_reviewed",
+      "records": [
+        {
+          "id": "witch-2001-body-cast-001",
+          "name": "송명근",
+          "part": "주역",
+          "role": "주역",
+          "category": "actor",
+          "printed_mark": null,
+          "person_id": null,
+          "attendance": "unverified"
+        },
+        {
+          "id": "witch-2001-body-cast-002",
+          "name": "류지영",
+          "part": "주역",
+          "role": "주역",
+          "category": "actor",
+          "printed_mark": null,
+          "person_id": null,
+          "attendance": "unverified"
+        },
+        {
+          "id": "witch-2001-body-cast-003",
+          "name": "고난영",
+          "part": "주역",
+          "role": "주역",
+          "category": "actor",
+          "printed_mark": null,
+          "person_id": null,
+          "attendance": "unverified"
+        },
+        {
+          "id": "witch-2001-body-cast-004",
+          "name": "박규상",
+          "part": "주역",
+          "role": "주역",
+          "category": "actor",
+          "printed_mark": null,
+          "person_id": null,
+          "attendance": "unverified"
+        },
+        {
+          "id": "witch-2001-body-cast-005",
+          "name": "정경아",
+          "part": "주역",
+          "role": "주역",
+          "category": "actor",
+          "printed_mark": null,
+          "person_id": null,
+          "attendance": "unverified"
+        },
+        {
+          "id": "witch-2001-body-cast-006",
+          "name": "이현기",
+          "part": "주역",
+          "role": "주역",
+          "category": "actor",
+          "printed_mark": null,
+          "person_id": null,
+          "attendance": "unverified"
+        },
+        {
+          "id": "witch-2001-body-cast-007",
+          "name": "김상오",
+          "part": "주역",
+          "role": "주역",
+          "category": "actor",
+          "printed_mark": null,
+          "person_id": null,
+          "attendance": "unverified"
+        }
+      ]
+    }
+  },
+  {
+    "op": "addEnsemble",
+    "value": {
+      "id": "gwangju-city-theatre-refoundation-committee-2005",
+      "name": "광주시립극단 재창단 추진위원회",
+      "type": "theatre",
+      "note": "논문 p.69–70. 2005년 재창단 추진 및 기자회견, 공식 발족일 미확인."
+    }
+  },
+  {
+    "op": "addRoster",
+    "value": {
+      "id": "city-theatre-refoundation-2005-committee",
+      "ensemble_id": "gwangju-city-theatre-refoundation-committee-2005",
+      "concert_id": null,
+      "season": "2005~2006년 재창단 추진 서술",
+      "source": {
+        "label": "김은광, 광주연극사연구, 동신대학교 석사논문, 2008",
+        "url": "https://www.riss.kr/link?id=T11466967",
+        "wiki": null,
+        "page": 70,
+        "type": "membership_snapshot",
+        "accessed_on": "2026-12-02",
+        "note": "실명 참여 인사 6인, 발족 정확일과 재임 기간 미확인."
+      },
+      "transcription_review": "source_reviewed",
+      "records": [
+        {
+          "id": "city-theatre-refoundation-2005-committee-001",
+          "name": "이종훈",
+          "part": "추진위 참여",
+          "role": "추진위 참여",
+          "category": "staff",
+          "printed_mark": null,
+          "person_id": null,
+          "attendance": "unverified"
+        },
+        {
+          "id": "city-theatre-refoundation-2005-committee-002",
+          "name": "손숙",
+          "part": "추진위 참여",
+          "role": "추진위 참여",
+          "category": "staff",
+          "printed_mark": null,
+          "person_id": null,
+          "attendance": "unverified"
+        },
+        {
+          "id": "city-theatre-refoundation-2005-committee-003",
+          "name": "유인촌",
+          "part": "추진위 참여",
+          "role": "추진위 참여",
+          "category": "staff",
+          "printed_mark": null,
+          "person_id": null,
+          "attendance": "unverified"
+        },
+        {
+          "id": "city-theatre-refoundation-2005-committee-004",
+          "name": "박정자",
+          "part": "추진위 참여",
+          "role": "추진위 참여",
+          "category": "staff",
+          "printed_mark": null,
+          "person_id": null,
+          "attendance": "unverified"
+        },
+        {
+          "id": "city-theatre-refoundation-2005-committee-005",
+          "name": "김포천",
+          "part": "추진위 참여",
+          "role": "추진위 참여",
+          "category": "staff",
+          "printed_mark": null,
+          "person_id": null,
+          "attendance": "unverified"
+        },
+        {
+          "id": "city-theatre-refoundation-2005-committee-006",
+          "name": "김양균",
+          "part": "추진위 참여",
+          "role": "추진위 참여",
+          "category": "staff",
+          "printed_mark": null,
+          "person_id": null,
+          "attendance": "unverified"
+        }
+      ]
+    }
+  },
+  {
+    "op": "addEnsembleRelation",
+    "value": {
+      "type": "affiliated_with",
+      "a": "gwangju-city-theatre-refoundation-committee-2005",
+      "b": "theatre-association-gwangju",
+      "status": "reported",
+      "note": "한국연극협회·광주연극협회·문화계 인사 중심 재창단 추진.",
+      "evidence": [
+        {
+          "source_id": "src-000388",
+          "accessed_on": "2026-12-02",
+          "note": "인쇄 p.69–70. 재창단 준비 기사."
+        }
+      ]
+    }
+  },
+  {
+    "op": "addRoster",
+    "value": {
+      "id": "mongyeon-2003-body-role",
+      "ensemble_id": "theatre-jindallaepine",
+      "concert_id": "2003-gjfest-csv-mongyeon-1",
+      "source": {
+        "label": "김은광, 광주연극사연구, 동신대학교 석사논문, 2008",
+        "url": "https://www.riss.kr/link?id=T11466967",
+        "wiki": null,
+        "page": 73,
+        "type": "thesis",
+        "accessed_on": "2026-12-02",
+        "note": "2003 광주연극제 기사에 역할·수상 명시. 기존 이영호 자가약력 남편 관측과 이름 상충; 동일인 단정하지 않음. 공연 단위에 관측 귀속."
+      },
+      "transcription_review": "source_reviewed",
+      "records": [
+        {
+          "id": "mongyeon-2003-body-role-001",
+          "name": "윤영배",
+          "part": "죽은 남편",
+          "role": "출연·남자연기상",
+          "category": "actor",
+          "printed_mark": null,
+          "person_id": null,
+          "attendance": "unverified"
+        }
+      ]
+    }
+  },
+  {
+    "op": "appendNote",
+    "target": "concert",
+    "id": "2003-gjfest-csv-mongyeon-1",
+    "text": "김은광(2008) 인쇄 p.73: 최영화 연출상·윤영배 남자연기상(죽은 남편 역). 기존 이영호 약력과 남편 배역 귀속 상충 보존. 전국연극제 6.12 개막.",
+    "source": {
+      "url": "https://www.riss.kr/link?id=T11466967",
+      "type": "thesis",
+      "accessed_on": "2026-12-02"
+    }
+  },
+  {
+    "op": "addRoster",
+    "value": {
+      "id": "yeonsan-2003-body-cast",
+      "ensemble_id": "theatre-eolari",
+      "concert_id": "thesis-eolari-t6-partial-028-1",
+      "source": {
+        "label": "김은광, 광주연극사연구, 동신대학교 석사논문, 2008",
+        "url": "https://www.riss.kr/link?id=T11466967",
+        "wiki": null,
+        "page": 73,
+        "type": "thesis",
+        "accessed_on": "2026-12-02",
+        "note": "제17회 광주연극제 해당 작품 수상자 및 배역 명시."
+      },
+      "transcription_review": "source_reviewed",
+      "records": [
+        {
+          "id": "yeonsan-2003-body-cast-001",
+          "name": "최보엽",
+          "part": "녹수",
+          "role": "여자연기상",
+          "category": "actor",
+          "printed_mark": null,
+          "person_id": null,
+          "attendance": "unverified"
+        },
+        {
+          "id": "yeonsan-2003-body-cast-002",
+          "name": "박영진",
+          "part": "처선",
+          "role": "남자신인연기상",
+          "category": "actor",
+          "printed_mark": null,
+          "person_id": null,
+          "attendance": "unverified"
+        }
+      ]
+    }
+  },
+  {
+    "op": "appendNote",
+    "target": "concert",
+    "id": "thesis-eolari-t6-partial-028-1",
+    "text": "김은광(2008) 인쇄 p.73: 최보엽 녹수 역 여자연기상, 박영진 처선 역 남자신인연기상.",
+    "source": {
+      "url": "https://www.riss.kr/link?id=T11466967",
+      "type": "thesis",
+      "accessed_on": "2026-12-02"
+    }
+  },
+  {
+    "op": "appendNote",
+    "target": "concert",
+    "id": "2003-gjfest-csv-rubber-shoes-1",
+    "text": "김은광(2008) 인쇄 p.73: 터 검정고무신 무대미술상.",
+    "source": {
+      "url": "https://www.riss.kr/link?id=T11466967",
+      "type": "thesis",
+      "accessed_on": "2026-12-02"
+    }
+  },
+  {
+    "op": "appendNote",
+    "target": "concert",
+    "id": "thesis-jindallae-t7-027-1",
+    "text": "김은광(2008) 인쇄 p.73: 6.12부터 공주 제21회 전국연극제 광주 대표. 대회 개막일을 개별 몽연 공연일로 대입하지 않음.",
+    "source": {
+      "url": "https://www.riss.kr/link?id=T11466967",
+      "type": "thesis",
+      "accessed_on": "2026-12-02"
+    }
+  },
+  {
+    "op": "appendNote",
+    "target": "concert",
+    "id": "2004-gjfest-yearbook-linked-fate-1",
+    "text": "김은광(2008) 인쇄 p.74: 최영화와 단원 공동 집필, 최영화 연출상 및 작품 최우수상. 5월 대구 전국 본선 진출.",
+    "source": {
+      "url": "https://www.riss.kr/link?id=T11466967",
+      "type": "thesis",
+      "accessed_on": "2026-12-02"
+    }
+  },
+  {
+    "op": "addRoster",
+    "value": {
+      "id": "theatre-jindallaepine-2004-body-awards",
+      "ensemble_id": "theatre-jindallaepine",
+      "concert_id": null,
+      "season": "2004년 광주연극제 수상자 소속 관측",
+      "source": {
+        "label": "김은광, 광주연극사연구, 동신대학교 석사논문, 2008",
+        "url": "https://www.riss.kr/link?id=T11466967",
+        "wiki": null,
+        "page": 74,
+        "type": "membership_snapshot",
+        "accessed_on": "2026-12-02",
+        "note": "신문 기사에서 수상 및 소속 명시. 작품·배역이 명시되지 않은 경우 임의 연결하지 않음. 기존 참가작/수상 근거와 별개 출처 관측."
+      },
+      "transcription_review": "source_reviewed",
+      "records": [
+        {
+          "id": "theatre-jindallaepine-2004-body-awards-001",
+          "name": "최영화",
+          "part": "연출상",
+          "role": "연출상",
+          "category": "staff",
+          "printed_mark": null,
+          "person_id": null,
+          "attendance": "unverified"
+        },
+        {
+          "id": "theatre-jindallaepine-2004-body-awards-002",
+          "name": "김유진",
+          "part": "여자 신인연기상",
+          "role": "여자 신인연기상",
+          "category": "actor",
+          "printed_mark": null,
+          "person_id": null,
+          "attendance": "unverified"
+        },
+        {
+          "id": "theatre-jindallaepine-2004-body-awards-003",
+          "name": "최현진",
+          "part": "남자 신인연기상",
+          "role": "남자 신인연기상",
+          "category": "actor",
+          "printed_mark": null,
+          "person_id": null,
+          "attendance": "unverified"
+        }
+      ]
+    }
+  },
+  {
+    "op": "addRoster",
+    "value": {
+      "id": "theatre-cheongchun-2004-body-awards",
+      "ensemble_id": "theatre-cheongchun",
+      "concert_id": null,
+      "season": "2004년 광주연극제 수상자 소속 관측",
+      "source": {
+        "label": "김은광, 광주연극사연구, 동신대학교 석사논문, 2008",
+        "url": "https://www.riss.kr/link?id=T11466967",
+        "wiki": null,
+        "page": 74,
+        "type": "membership_snapshot",
+        "accessed_on": "2026-12-02",
+        "note": "신문 기사에서 수상 및 소속 명시. 작품·배역이 명시되지 않은 경우 임의 연결하지 않음. 기존 참가작/수상 근거와 별개 출처 관측."
+      },
+      "transcription_review": "source_reviewed",
+      "records": [
+        {
+          "id": "theatre-cheongchun-2004-body-awards-001",
+          "name": "오설균",
+          "part": "남자연기상",
+          "role": "남자연기상",
+          "category": "actor",
+          "printed_mark": null,
+          "person_id": null,
+          "attendance": "unverified"
+        }
+      ]
+    }
+  },
+  {
+    "op": "addRoster",
+    "value": {
+      "id": "pureun-theatre-2004-body-awards",
+      "ensemble_id": "pureun-theatre",
+      "concert_id": null,
+      "season": "2004년 광주연극제 수상자 소속 관측",
+      "source": {
+        "label": "김은광, 광주연극사연구, 동신대학교 석사논문, 2008",
+        "url": "https://www.riss.kr/link?id=T11466967",
+        "wiki": null,
+        "page": 74,
+        "type": "membership_snapshot",
+        "accessed_on": "2026-12-02",
+        "note": "신문 기사에서 수상 및 소속 명시. 작품·배역이 명시되지 않은 경우 임의 연결하지 않음. 기존 참가작/수상 근거와 별개 출처 관측."
+      },
+      "transcription_review": "source_reviewed",
+      "records": [
+        {
+          "id": "pureun-theatre-2004-body-awards-001",
+          "name": "이당금",
+          "part": "여자연기상",
+          "role": "여자연기상",
+          "category": "actor",
+          "printed_mark": null,
+          "person_id": null,
+          "attendance": "unverified"
+        },
+        {
+          "id": "pureun-theatre-2004-body-awards-002",
+          "name": "심성일",
+          "part": "무대예술상",
+          "role": "무대예술상",
+          "category": "stage_crew",
+          "printed_mark": null,
+          "person_id": null,
+          "attendance": "unverified"
+        }
+      ]
+    }
+  },
+  {
+    "op": "addRoster",
+    "value": {
+      "id": "theatre-eolari-2004-body-awards",
+      "ensemble_id": "theatre-eolari",
+      "concert_id": null,
+      "season": "2004년 광주연극제 수상자 소속 관측",
+      "source": {
+        "label": "김은광, 광주연극사연구, 동신대학교 석사논문, 2008",
+        "url": "https://www.riss.kr/link?id=T11466967",
+        "wiki": null,
+        "page": 74,
+        "type": "membership_snapshot",
+        "accessed_on": "2026-12-02",
+        "note": "신문 기사에서 수상 및 소속 명시. 작품·배역이 명시되지 않은 경우 임의 연결하지 않음. 기존 참가작/수상 근거와 별개 출처 관측."
+      },
+      "transcription_review": "source_reviewed",
+      "records": [
+        {
+          "id": "theatre-eolari-2004-body-awards-001",
+          "name": "류미",
+          "part": "여자 신인연기상",
+          "role": "여자 신인연기상",
+          "category": "actor",
+          "printed_mark": null,
+          "person_id": null,
+          "attendance": "unverified"
+        }
+      ]
+    }
+  },
+  {
+    "op": "addRoster",
+    "value": {
+      "id": "theatre-cheongchun-2006-body-awards",
+      "ensemble_id": "theatre-cheongchun",
+      "concert_id": null,
+      "season": "2006년 광주연극제 수상자 소속 관측",
+      "source": {
+        "label": "김은광, 광주연극사연구, 동신대학교 석사논문, 2008",
+        "url": "https://www.riss.kr/link?id=T11466967",
+        "wiki": null,
+        "page": 76,
+        "type": "membership_snapshot",
+        "accessed_on": "2026-12-02",
+        "note": "신문 기사에서 수상 및 소속 명시. 작품·배역이 명시되지 않은 경우 임의 연결하지 않음. 기존 참가작/수상 근거와 별개 출처 관측."
+      },
+      "transcription_review": "source_reviewed",
+      "records": [
+        {
+          "id": "theatre-cheongchun-2006-body-awards-001",
+          "name": "강한나",
+          "part": "신인연기상",
+          "role": "신인연기상",
+          "category": "actor",
+          "printed_mark": null,
+          "person_id": null,
+          "attendance": "unverified"
+        }
+      ]
+    }
+  },
+  {
+    "op": "addRoster",
+    "value": {
+      "id": "theatre-eolari-2006-body-awards",
+      "ensemble_id": "theatre-eolari",
+      "concert_id": null,
+      "season": "2006년 광주연극제 수상자 소속 관측",
+      "source": {
+        "label": "김은광, 광주연극사연구, 동신대학교 석사논문, 2008",
+        "url": "https://www.riss.kr/link?id=T11466967",
+        "wiki": null,
+        "page": 76,
+        "type": "membership_snapshot",
+        "accessed_on": "2026-12-02",
+        "note": "신문 기사에서 수상 및 소속 명시. 작품·배역이 명시되지 않은 경우 임의 연결하지 않음. 기존 참가작/수상 근거와 별개 출처 관측."
+      },
+      "transcription_review": "source_reviewed",
+      "records": [
+        {
+          "id": "theatre-eolari-2006-body-awards-001",
+          "name": "류진화",
+          "part": "신인연기상",
+          "role": "신인연기상",
+          "category": "actor",
+          "printed_mark": null,
+          "person_id": null,
+          "attendance": "unverified"
+        }
+      ]
+    }
+  },
+  {
+    "op": "addRoster",
+    "value": {
+      "id": "pureun-theatre-2007-body-awards",
+      "ensemble_id": "pureun-theatre",
+      "concert_id": null,
+      "season": "2007년 광주연극제 수상자 소속 관측",
+      "source": {
+        "label": "김은광, 광주연극사연구, 동신대학교 석사논문, 2008",
+        "url": "https://www.riss.kr/link?id=T11466967",
+        "wiki": null,
+        "page": 77,
+        "type": "membership_snapshot",
+        "accessed_on": "2026-12-02",
+        "note": "신문 기사에서 수상 및 소속 명시. 작품·배역이 명시되지 않은 경우 임의 연결하지 않음. 기존 참가작/수상 근거와 별개 출처 관측."
+      },
+      "transcription_review": "source_reviewed",
+      "records": [
+        {
+          "id": "pureun-theatre-2007-body-awards-001",
+          "name": "오성환",
+          "part": "연출상",
+          "role": "연출상",
+          "category": "staff",
+          "printed_mark": null,
+          "person_id": null,
+          "attendance": "unverified"
+        },
+        {
+          "id": "pureun-theatre-2007-body-awards-002",
+          "name": "정일행",
+          "part": "신인연기상",
+          "role": "신인연기상",
+          "category": "actor",
+          "printed_mark": null,
+          "person_id": null,
+          "attendance": "unverified"
+        }
+      ]
+    }
+  },
+  {
+    "op": "addRoster",
+    "value": {
+      "id": "theatre-y-2007-body-awards",
+      "ensemble_id": "theatre-y",
+      "concert_id": null,
+      "season": "2007년 광주연극제 수상자 소속 관측",
+      "source": {
+        "label": "김은광, 광주연극사연구, 동신대학교 석사논문, 2008",
+        "url": "https://www.riss.kr/link?id=T11466967",
+        "wiki": null,
+        "page": 77,
+        "type": "membership_snapshot",
+        "accessed_on": "2026-12-02",
+        "note": "신문 기사에서 수상 및 소속 명시. 작품·배역이 명시되지 않은 경우 임의 연결하지 않음. 기존 참가작/수상 근거와 별개 출처 관측."
+      },
+      "transcription_review": "source_reviewed",
+      "records": [
+        {
+          "id": "theatre-y-2007-body-awards-001",
+          "name": "윤미란",
+          "part": "연기상",
+          "role": "연기상",
+          "category": "actor",
+          "printed_mark": null,
+          "person_id": null,
+          "attendance": "unverified"
+        }
+      ]
+    }
+  },
+  {
+    "op": "addRoster",
+    "value": {
+      "id": "theatre-jindallaepine-2007-body-awards",
+      "ensemble_id": "theatre-jindallaepine",
+      "concert_id": null,
+      "season": "2007년 광주연극제 수상자 소속 관측",
+      "source": {
+        "label": "김은광, 광주연극사연구, 동신대학교 석사논문, 2008",
+        "url": "https://www.riss.kr/link?id=T11466967",
+        "wiki": null,
+        "page": 77,
+        "type": "membership_snapshot",
+        "accessed_on": "2026-12-02",
+        "note": "신문 기사에서 수상 및 소속 명시. 작품·배역이 명시되지 않은 경우 임의 연결하지 않음. 기존 참가작/수상 근거와 별개 출처 관측."
+      },
+      "transcription_review": "source_reviewed",
+      "records": [
+        {
+          "id": "theatre-jindallaepine-2007-body-awards-001",
+          "name": "최현진",
+          "part": "연기상",
+          "role": "연기상",
+          "category": "actor",
+          "printed_mark": null,
+          "person_id": null,
+          "attendance": "unverified"
+        },
+        {
+          "id": "theatre-jindallaepine-2007-body-awards-002",
+          "name": "김소아",
+          "part": "신인연기상",
+          "role": "신인연기상",
+          "category": "actor",
+          "printed_mark": null,
+          "person_id": null,
+          "attendance": "unverified"
+        }
+      ]
+    }
+  },
+  {
+    "op": "addRoster",
+    "value": {
+      "id": "eolari-2001-body-first-newcomer",
+      "ensemble_id": "theatre-eolari",
+      "concert_id": null,
+      "season": "2001년 광주연극제 수상",
+      "source": {
+        "label": "김은광, 광주연극사연구, 동신대학교 석사논문, 2008",
+        "url": "https://www.riss.kr/link?id=T11466967",
+        "wiki": null,
+        "page": 71,
+        "type": "membership_snapshot",
+        "accessed_on": "2026-12-02",
+        "note": "얼·아리 단원 중 최초 신인연기상. 개별 배역 미기재."
+      },
+      "transcription_review": "source_reviewed",
+      "records": [
+        {
+          "id": "eolari-2001-body-first-newcomer-001",
+          "name": "김데레사",
+          "part": "신인연기상",
+          "role": "신인연기상",
+          "category": "actor",
+          "printed_mark": null,
+          "person_id": null,
+          "attendance": "unverified"
+        }
+      ]
+    }
+  },
+  {
+    "op": "appendNote",
+    "target": "concert",
+    "id": "2005-gjfest-csv-xian-1",
+    "text": "김은광(2008) 인쇄 p.75: 윤영배의 지역 연기상 및 전국 본선 연기상 연속 수상 관측. 기존 전국 프로그램 명부 윤성배 표기와 이름 차이; 동일인 자동 확정하지 않음.",
+    "source": {
+      "url": "https://www.riss.kr/link?id=T11466967",
+      "type": "thesis",
+      "accessed_on": "2026-12-02"
+    }
+  },
+  {
+    "op": "appendNote",
+    "target": "concert",
+    "id": "2005-06-xian-train-1",
+    "text": "김은광(2008) 인쇄 p.75: 전국연극제 은상 및 윤영배 연기상이라는 회고. 기존 윤성배 안상곤 배역 인쇄 명부와 상충, 별도 근거 보존.",
+    "source": {
+      "url": "https://www.riss.kr/link?id=T11466967",
+      "type": "thesis",
+      "accessed_on": "2026-12-02"
+    }
+  },
+  {
+    "op": "appendNote",
+    "target": "concert",
+    "id": "2006-gjfest-canflower-1",
+    "text": "김은광(2008) 인쇄 p.75–76: 기존 배우 명부에 추가하지 않고 동일 논문 출연 8명과 대조. 박규상 연출상, 윤희철·한인선·심성일 최우수 연기상(본문 명시), 심성일의 수상 작품 귀속은 미확인.",
+    "source": {
+      "url": "https://www.riss.kr/link?id=T11466967",
+      "type": "thesis",
+      "accessed_on": "2026-12-02"
+    }
+  },
+  {
+    "op": "appendNote",
+    "target": "concert",
+    "id": "2007-gjfest-bloom-fall-1",
+    "text": "김은광(2008) 인쇄 p.76–77: 청춘 최우수상 및 무대예술상. Y 윤미란 연기상 관측은 참가작 5개 명단에 Y가 없는 점과 상충, 별도 소속 관측으로 보존.",
+    "source": {
+      "url": "https://www.riss.kr/link?id=T11466967",
+      "type": "thesis",
+      "accessed_on": "2026-12-02"
+    }
+  }
+]
