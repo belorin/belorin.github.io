@@ -1,0 +1,41 @@
+{
+  "id": "2000-bitgoeul-puppet-gold-axe",
+  "kind": "production",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000444"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "문화포털 작품 재공연 연혁의 공식 초청. 개별 일시·장소·회차 미상. 작품 자료의 일반 배역/스태프 명부는 광주 공연 출연 확정으로 사용하지 않음."
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "title": "연못나라 금도끼",
+      "genre": "theatre",
+      "ensemble_ids": [
+        "theatre-little-prince-puppet"
+      ],
+      "work_ids": [
+        "2000-bitgoeul-puppet-gold-axe-work"
+      ],
+      "venue": null,
+      "venue_ids": [],
+      "performance_status": "held_reported",
+      "series_number": "빛고을인형극제",
+      "date": "2000-11",
+      "session_count_unknown": true,
+      "id": "2000-bitgoeul-puppet-gold-axe-1",
+      "production_id": "2000-bitgoeul-puppet-gold-axe",
+      "session_number": 1,
+      "citation_id": "cite-001"
+    }
+  ]
+}
