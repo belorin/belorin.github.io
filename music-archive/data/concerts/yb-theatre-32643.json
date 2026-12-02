@@ -18,6 +18,36 @@
           "value": "문예연감 CSV 연번 32643. 원문 시작일·종료일 2002-01-18~2002-01-19. 기간 시작일 앵커, 실제 회차 수 미확인. 시각·실제 출연·개최 여부 미확인. 2002-01-17 경향신문은 1/18~20 예고. 종료일 상충으로 시작일만 유지."
         }
       }
+    },
+    {
+      "id": "cite-002",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000219"
+        },
+        "venue_source": {
+          "kind": "url",
+          "source_id": "src-000219"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "문예연감 CSV 연번 32643. 원문 시작일·종료일 2002-01-18~2002-01-19. 기간 시작일 앵커, 실제 회차 수 미확인. 시각·실제 출연·개최 여부 미확인. 2002-01-17 경향신문은 1/18~20 예고. 종료일 상충으로 시작일만 유지.\n\n신문 2002-01-17 기사: 1월18일 10:30·11:30·12:50, 19~20일 12:00·14:00·16:00 총 9회 예정. 연감의 종료일 상충 유지. [src-000434]"
+        }
+      }
+    },
+    {
+      "id": "cite-003",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000434"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "2002-01-17 경향신문 공연 예고. 18~20일 9회 편성."
+        }
+      }
     }
   ],
   "concerts": [
@@ -39,7 +69,160 @@
       "conductor": null,
       "soloists": null,
       "performance_status": "historical_schedule_unverified",
-      "citation_id": "cite-001"
+      "citation_id": "cite-002",
+      "time": "10:30"
+    },
+    {
+      "id": "yb-theatre-32643-2",
+      "production_id": "yb-theatre-32643",
+      "session_number": 2,
+      "title": "헨젤과 그레텔",
+      "date": "2002-01-18",
+      "time": "11:30",
+      "genre": "theatre",
+      "ensemble_ids": [
+        "theatre-kkokka-gj"
+      ],
+      "work_ids": [
+        "yb-theatre-32643-work"
+      ],
+      "venue": "광주YWCA",
+      "venue_ids": [],
+      "performance_status": "historical_schedule_unverified",
+      "citation_id": "cite-003"
+    },
+    {
+      "id": "yb-theatre-32643-3",
+      "production_id": "yb-theatre-32643",
+      "session_number": 3,
+      "title": "헨젤과 그레텔",
+      "date": "2002-01-18",
+      "time": "12:50",
+      "genre": "theatre",
+      "ensemble_ids": [
+        "theatre-kkokka-gj"
+      ],
+      "work_ids": [
+        "yb-theatre-32643-work"
+      ],
+      "venue": "광주YWCA",
+      "venue_ids": [],
+      "performance_status": "historical_schedule_unverified",
+      "citation_id": "cite-003"
+    },
+    {
+      "id": "yb-theatre-32643-4",
+      "production_id": "yb-theatre-32643",
+      "session_number": 4,
+      "title": "헨젤과 그레텔",
+      "date": "2002-01-19",
+      "time": "12:00",
+      "genre": "theatre",
+      "ensemble_ids": [
+        "theatre-kkokka-gj"
+      ],
+      "work_ids": [
+        "yb-theatre-32643-work"
+      ],
+      "venue": "광주YWCA",
+      "venue_ids": [],
+      "performance_status": "historical_schedule_unverified",
+      "citation_id": "cite-003"
+    },
+    {
+      "id": "yb-theatre-32643-5",
+      "production_id": "yb-theatre-32643",
+      "session_number": 5,
+      "title": "헨젤과 그레텔",
+      "date": "2002-01-19",
+      "time": "14:00",
+      "genre": "theatre",
+      "ensemble_ids": [
+        "theatre-kkokka-gj"
+      ],
+      "work_ids": [
+        "yb-theatre-32643-work"
+      ],
+      "venue": "광주YWCA",
+      "venue_ids": [],
+      "performance_status": "historical_schedule_unverified",
+      "citation_id": "cite-003"
+    },
+    {
+      "id": "yb-theatre-32643-6",
+      "production_id": "yb-theatre-32643",
+      "session_number": 6,
+      "title": "헨젤과 그레텔",
+      "date": "2002-01-19",
+      "time": "16:00",
+      "genre": "theatre",
+      "ensemble_ids": [
+        "theatre-kkokka-gj"
+      ],
+      "work_ids": [
+        "yb-theatre-32643-work"
+      ],
+      "venue": "광주YWCA",
+      "venue_ids": [],
+      "performance_status": "historical_schedule_unverified",
+      "citation_id": "cite-003"
+    },
+    {
+      "id": "yb-theatre-32643-7",
+      "production_id": "yb-theatre-32643",
+      "session_number": 7,
+      "title": "헨젤과 그레텔",
+      "date": "2002-01-20",
+      "time": "12:00",
+      "genre": "theatre",
+      "ensemble_ids": [
+        "theatre-kkokka-gj"
+      ],
+      "work_ids": [
+        "yb-theatre-32643-work"
+      ],
+      "venue": "광주YWCA",
+      "venue_ids": [],
+      "performance_status": "historical_schedule_unverified",
+      "citation_id": "cite-003"
+    },
+    {
+      "id": "yb-theatre-32643-8",
+      "production_id": "yb-theatre-32643",
+      "session_number": 8,
+      "title": "헨젤과 그레텔",
+      "date": "2002-01-20",
+      "time": "14:00",
+      "genre": "theatre",
+      "ensemble_ids": [
+        "theatre-kkokka-gj"
+      ],
+      "work_ids": [
+        "yb-theatre-32643-work"
+      ],
+      "venue": "광주YWCA",
+      "venue_ids": [],
+      "performance_status": "historical_schedule_unverified",
+      "citation_id": "cite-003"
+    },
+    {
+      "id": "yb-theatre-32643-9",
+      "production_id": "yb-theatre-32643",
+      "session_number": 9,
+      "title": "헨젤과 그레텔",
+      "date": "2002-01-20",
+      "time": "16:00",
+      "genre": "theatre",
+      "ensemble_ids": [
+        "theatre-kkokka-gj"
+      ],
+      "work_ids": [
+        "yb-theatre-32643-work"
+      ],
+      "venue": "광주YWCA",
+      "venue_ids": [],
+      "performance_status": "historical_schedule_unverified",
+      "citation_id": "cite-003"
     }
   ]
 }
