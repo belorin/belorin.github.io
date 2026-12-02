@@ -811,6 +811,19 @@
               "note": "김은광(2008) 인쇄 p.65. 오성환 대표 증언 채록 일자."
             }
           ]
+        },
+        {
+          "name": "오성완",
+          "role": "대표",
+          "as_of": "2011-03-15",
+          "status": "reported",
+          "evidence": [
+            {
+              "source_id": "src-000188",
+              "accessed_on": "2026-12-02",
+              "note": "기사 게재 시점 푸른연극마을 및 보성공연예술촌 대표."
+            }
+          ]
         }
       ],
       "venue_links": [
@@ -836,6 +849,33 @@
               "source_id": "src-000388",
               "accessed_on": "2026-12-02",
               "note": "김은광(2008) 인쇄 p.86–87. 전용 연바람소극장과 보성 이전 서술."
+            }
+          ]
+        },
+        {
+          "venue_id": "yeonbaram-small-historic",
+          "role": "operated",
+          "from": "1996",
+          "status": "reported",
+          "note": "1996년 개관. 보성 이전 약 2004년 회고와 논문 2003/2005년 표기 상충.",
+          "evidence": [
+            {
+              "source_id": "src-000188",
+              "accessed_on": "2026-12-02",
+              "note": "광주 연바람소극장 개관 및 폐쇄 회고."
+            }
+          ]
+        },
+        {
+          "venue_id": "boseong-yeonbaram-arts-village",
+          "role": "base",
+          "status": "reported",
+          "note": "2011년 거점. 광주 연바람과 별도 물리 공간.",
+          "evidence": [
+            {
+              "source_id": "src-000188",
+              "accessed_on": "2026-12-02",
+              "note": "옛 학동분교 문화공간 및 광주 연습실 병행."
             }
           ]
         }
@@ -8607,7 +8647,8 @@
     "2006-gjfest-canflower-thesis-cast",
     "iwon-1969-founding-members",
     "simin-1977-early-members",
-    "y-1970-founding-members"
+    "y-1970-founding-members",
+    "cheongchun-1993-idanggeum-interview"
   ],
   "persons": [],
   "production_credit_ids": [
@@ -11186,6 +11227,28 @@
       "name_history": [],
       "sources": [],
       "note": "기존 공연 회차의 장소 표기에서 등록. 주소·객석·개폐관 미확인."
+    },
+    {
+      "id": "boseong-yeonbaram-arts-village",
+      "name": "보성공연예술촌 연바람",
+      "kind": "facility",
+      "parent_id": null,
+      "address": "전남 보성군 노동면 학동리 옛 학동분교",
+      "latitude": null,
+      "longitude": null,
+      "opened_on": null,
+      "closed_on": null,
+      "seat_capacity": null,
+      "aliases": [],
+      "name_history": [],
+      "sources": [
+        {
+          "url": "https://www.khan.co.kr/article/201103152135495",
+          "label": "경향신문 2011-03-15 오성완·이당금 인터뷰",
+          "accessed_on": "2026-12-02"
+        }
+      ],
+      "note": "약 2004년 이전 회고. 정확한 개촌일 미확인."
     }
   ],
   "sources": {
