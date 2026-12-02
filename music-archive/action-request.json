@@ -624,7 +624,8 @@
     "id": "thesis-body-gwangdae-pig-1979-1",
     "expect": {
       "date": "1979",
-      "venue": null
+      "venue": null,
+      "venue_ids": []
     },
     "changes": {
       "date": "1980-03",
@@ -649,7 +650,8 @@
     "op": "updateConcert",
     "id": "thesis-body-gwangdae-tiger-1981-1",
     "expect": {
-      "venue": null
+      "venue": null,
+      "venue_ids": []
     },
     "changes": {
       "venue": "광주 YMCA 무진관",
