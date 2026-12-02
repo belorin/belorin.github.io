@@ -1,0 +1,44 @@
+{
+  "id": "2025-seonchang-pollack-jn",
+  "kind": "production",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000409"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "사용자 제공 공식 편성 포스터와 2025년 당시 예고 일정 대조. 비경연팀, 포스터에 별도 장소 예술극장 창고 명시. 기존 목포 소극장 창고 ID 사용. 작가 이강백, 연출 강대흠. 배우 명부 미표기."
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "title": "북어대가리",
+      "genre": "theatre",
+      "ensemble_ids": [
+        "theatre-seonchang"
+      ],
+      "work_ids": [
+        "2025-seonchang-pollack-jn-work"
+      ],
+      "series_number": "제43회 전남연극제",
+      "venue": "예술극장 창고",
+      "venue_ids": [
+        "mokpo-changgo"
+      ],
+      "performance_status": "historical_schedule_unverified",
+      "date": "2025-03-30",
+      "time": "17:00",
+      "session_count_unknown": false,
+      "id": "2025-seonchang-pollack-jn-1",
+      "production_id": "2025-seonchang-pollack-jn",
+      "session_number": 1,
+      "citation_id": "cite-001"
+    }
+  ]
+}
