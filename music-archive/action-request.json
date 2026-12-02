@@ -440,76 +440,6 @@
   {
     "op": "registerPerformance",
     "value": {
-      "id": "thesis-jindallae-t7-009",
-      "title": "백치아다다",
-      "source": {
-        "url": "https://www.riss.kr/link?id=T11466967",
-        "type": "thesis",
-        "accessed_on": "2026-12-02"
-      },
-      "shared": {
-        "genre": "theatre",
-        "ensemble_ids": [
-          "theatre-jindallaepine"
-        ],
-        "work_ids": [
-          "thesis-pureun-work-adada"
-        ],
-        "venue": "문예정터",
-        "venue_ids": [
-          "munye-jeongteo"
-        ],
-        "performance_status": "historical_schedule_unverified",
-        "session_count_unknown": true,
-        "documentation_note": "김은광(2008) 인쇄 p.136, T7-009. 사료의 날짜 1994-10, 동월 코모 공연 기록과 단체·연출 표기 차이; 동일 제작 가능성 메모, 별도 극단 연표 및 문예정터 명시. 실제 회차·출연 미확인."
-      },
-      "sessions": [
-        {
-          "date": "1994-10"
-        }
-      ],
-      "credits": {
-        "host": null,
-        "organizer": null,
-        "producers": [],
-        "sponsors": [],
-        "source": {
-          "label": "김은광, 광주연극사연구, 동신대학교 석사논문, 2008",
-          "url": "https://www.riss.kr/link?id=T11466967",
-          "wiki": null,
-          "page": 136,
-          "type": "thesis",
-          "accessed_on": "2026-12-02"
-        },
-        "transcription_review": "source_reviewed",
-        "credits": [
-          {
-            "id": "thesis-jindallae-t7-009-thesis-credit-1",
-            "scope": "production",
-            "organization": null,
-            "department": null,
-            "role": "작",
-            "name": "계용묵",
-            "entity_type": "person",
-            "person_id": null
-          },
-          {
-            "id": "thesis-jindallae-t7-009-thesis-credit-2",
-            "scope": "production",
-            "organization": null,
-            "department": null,
-            "role": "연출",
-            "name": "오성완",
-            "entity_type": "person",
-            "person_id": null
-          }
-        ]
-      }
-    }
-  },
-  {
-    "op": "registerPerformance",
-    "value": {
       "id": "thesis-jindallae-t7-010",
       "title": "저 별이 위험하다",
       "source": {
@@ -5525,7 +5455,7 @@
   },
   {
     "op": "updateConcert",
-    "id": "1996-national-loom-river-2-1",
+    "id": "1996-national-loom-river-2",
     "expect": {
       "ensemble_ids": [
         "theatre-puri-gwangju"
@@ -5592,6 +5522,3172 @@
     "target": "concert",
     "id": "2003-gjfest-csv-rubber-shoes-1",
     "text": "김은광(2008) 인쇄 p.142: T8-027 검정고무신 2003.3.27 시작, 위기훈/차영호, 터 공연보. 표1 및 기존 CSV와 일치. 종료일 3-3 표기는 불명확.",
+    "source": {
+      "url": "https://www.riss.kr/link?id=T11466967",
+      "type": "thesis",
+      "accessed_on": "2026-12-02"
+    }
+  },
+  {
+    "op": "appendNote",
+    "target": "concert",
+    "id": "thesis-pureun-t4-015-1",
+    "text": "김은광(2008) 인쇄 p.136, 표7 T7-009: 1994.10 백치아다다, 계용묵 작·오성완 연출, 진달래피네 공연보에 문예정터 기재. 표4 T4-015의 10.1~11.20 코모 및 계용묵·오성환 표기와 날짜·작품·연출 이형이 양립하여 동일 일정으로 통합. 공동 명의 및 인명 표기 차이는 근거 보존, 개인 ID 확정 아님.",
+    "source": {
+      "url": "https://www.riss.kr/link?id=T11466967",
+      "type": "thesis",
+      "accessed_on": "2026-12-02"
+    }
+  },
+  {
+    "op": "updateConcert",
+    "id": "thesis-pureun-t4-015-1",
+    "expect": {
+      "ensemble_ids": [
+        "pureun-theatre"
+      ],
+      "venue": null,
+      "venue_ids": []
+    },
+    "changes": {
+      "ensemble_ids": [
+        "pureun-theatre",
+        "theatre-jindallaepine"
+      ],
+      "venue": "문예정터",
+      "venue_ids": [
+        "munye-jeongteo"
+      ]
+    }
+  },
+  {
+    "op": "registerPerformance",
+    "value": {
+      "id": "thesis-gjfest-01-01",
+      "title": "동굴",
+      "source": {
+        "url": "https://www.riss.kr/link?id=T11466967",
+        "type": "thesis",
+        "accessed_on": "2026-12-02"
+      },
+      "works": [
+        {
+          "id": "thesis-fest-work-cave",
+          "title": "동굴",
+          "author": "김승규",
+          "composer": null,
+          "genre": "theatre"
+        }
+      ],
+      "shared": {
+        "genre": "theatre",
+        "ensemble_ids": [
+          "theatre-gj-association-joint"
+        ],
+        "work_ids": [
+          "thesis-fest-work-cave"
+        ],
+        "venue": null,
+        "venue_ids": [],
+        "series_number": "제1회 광주연극제",
+        "session_count_unknown": true,
+        "performance_status": "historical_schedule_unverified",
+        "documentation_note": "김은광(2008) 인쇄 p.111 표1 제1회 경연. 합동공연 명의, 개별 극단 미확인 날짜 정밀도는 확인 범위만 기록. 실제 회차·출연 미확인."
+      },
+      "sessions": [
+        {
+          "date": "1987"
+        }
+      ],
+      "credits": {
+        "host": null,
+        "organizer": null,
+        "producers": [],
+        "sponsors": [],
+        "source": {
+          "label": "김은광, 광주연극사연구, 동신대학교 석사논문, 2008",
+          "url": "https://www.riss.kr/link?id=T11466967",
+          "wiki": null,
+          "page": 111,
+          "type": "thesis",
+          "accessed_on": "2026-12-02"
+        },
+        "transcription_review": "source_reviewed",
+        "credits": [
+          {
+            "id": "thesis-gjfest-01-01-credit-1",
+            "scope": "production",
+            "organization": null,
+            "department": null,
+            "role": "작",
+            "name": "김승규",
+            "entity_type": "person",
+            "person_id": null
+          },
+          {
+            "id": "thesis-gjfest-01-01-credit-2",
+            "scope": "production",
+            "organization": null,
+            "department": null,
+            "role": "연출",
+            "name": "이상용",
+            "entity_type": "person",
+            "person_id": null
+          }
+        ]
+      }
+    }
+  },
+  {
+    "op": "registerPerformance",
+    "value": {
+      "id": "thesis-gjfest-02-01",
+      "title": "화가 이중섭",
+      "source": {
+        "url": "https://www.riss.kr/link?id=T11466967",
+        "type": "thesis",
+        "accessed_on": "2026-12-02"
+      },
+      "works": [],
+      "shared": {
+        "genre": "theatre",
+        "ensemble_ids": [
+          "theatre-drama-studio"
+        ],
+        "work_ids": [
+          "thesis-simin-work-painter"
+        ],
+        "venue": null,
+        "venue_ids": [],
+        "series_number": "제2회 광주연극제",
+        "session_count_unknown": true,
+        "performance_status": "historical_schedule_unverified",
+        "documentation_note": "김은광(2008) 인쇄 p.111 표1 제2회 경연. 작가 표기는 표1 날짜 정밀도는 확인 범위만 기록. 실제 회차·출연 미확인."
+      },
+      "sessions": [
+        {
+          "date": "1988"
+        }
+      ],
+      "credits": {
+        "host": null,
+        "organizer": null,
+        "producers": [],
+        "sponsors": [],
+        "source": {
+          "label": "김은광, 광주연극사연구, 동신대학교 석사논문, 2008",
+          "url": "https://www.riss.kr/link?id=T11466967",
+          "wiki": null,
+          "page": 111,
+          "type": "thesis",
+          "accessed_on": "2026-12-02"
+        },
+        "transcription_review": "source_reviewed",
+        "credits": [
+          {
+            "id": "thesis-gjfest-02-01-credit-1",
+            "scope": "production",
+            "organization": null,
+            "department": null,
+            "role": "작",
+            "name": "이재천",
+            "entity_type": "person",
+            "person_id": null
+          },
+          {
+            "id": "thesis-gjfest-02-01-credit-2",
+            "scope": "production",
+            "organization": null,
+            "department": null,
+            "role": "연출",
+            "name": "안장섭",
+            "entity_type": "person",
+            "person_id": null
+          }
+        ]
+      }
+    }
+  },
+  {
+    "op": "registerPerformance",
+    "value": {
+      "id": "thesis-gjfest-02-02",
+      "title": "끝없는 시련",
+      "source": {
+        "url": "https://www.riss.kr/link?id=T11466967",
+        "type": "thesis",
+        "accessed_on": "2026-12-02"
+      },
+      "works": [
+        {
+          "id": "thesis-fest-work-endless",
+          "title": "끝없는 시련",
+          "author": "박운원",
+          "composer": null,
+          "genre": "theatre"
+        }
+      ],
+      "shared": {
+        "genre": "theatre",
+        "ensemble_ids": [
+          "theatre-simin"
+        ],
+        "work_ids": [
+          "thesis-fest-work-endless"
+        ],
+        "venue": null,
+        "venue_ids": [],
+        "series_number": "제2회 광주연극제",
+        "session_count_unknown": true,
+        "performance_status": "historical_schedule_unverified",
+        "documentation_note": "김은광(2008) 인쇄 p.111 표1 제2회 경연. 최우수상. 시민 표2의 1989년 표기와 상충, 1988 경연 기준으로 통합 날짜 정밀도는 확인 범위만 기록. 실제 회차·출연 미확인."
+      },
+      "sessions": [
+        {
+          "date": "1988"
+        }
+      ],
+      "credits": {
+        "host": null,
+        "organizer": null,
+        "producers": [],
+        "sponsors": [],
+        "source": {
+          "label": "김은광, 광주연극사연구, 동신대학교 석사논문, 2008",
+          "url": "https://www.riss.kr/link?id=T11466967",
+          "wiki": null,
+          "page": 111,
+          "type": "thesis",
+          "accessed_on": "2026-12-02"
+        },
+        "transcription_review": "source_reviewed",
+        "credits": [
+          {
+            "id": "thesis-gjfest-02-02-credit-1",
+            "scope": "production",
+            "organization": null,
+            "department": null,
+            "role": "작",
+            "name": "박운원",
+            "entity_type": "person",
+            "person_id": null
+          },
+          {
+            "id": "thesis-gjfest-02-02-credit-2",
+            "scope": "production",
+            "organization": null,
+            "department": null,
+            "role": "연출",
+            "name": "이상용",
+            "entity_type": "person",
+            "person_id": null
+          }
+        ]
+      }
+    }
+  },
+  {
+    "op": "registerPerformance",
+    "value": {
+      "id": "thesis-gjfest-03-01",
+      "title": "고도를 기다리며",
+      "source": {
+        "url": "https://www.riss.kr/link?id=T11466967",
+        "type": "thesis",
+        "accessed_on": "2026-12-02"
+      },
+      "works": [],
+      "shared": {
+        "genre": "theatre",
+        "ensemble_ids": [
+          "theatre-puri-gwangju"
+        ],
+        "work_ids": [
+          "yb-theatre-32368-work"
+        ],
+        "venue": "광주학생회관",
+        "venue_ids": [
+          "gwangju-student-hall"
+        ],
+        "series_number": "제3회 광주연극제",
+        "session_count_unknown": true,
+        "performance_status": "historical_schedule_unverified",
+        "documentation_note": "김은광(2008) 인쇄 p.111 표1 제3회 경연.  날짜 정밀도는 확인 범위만 기록. 실제 회차·출연 미확인."
+      },
+      "sessions": [
+        {
+          "date": "1989"
+        }
+      ],
+      "credits": {
+        "host": null,
+        "organizer": null,
+        "producers": [],
+        "sponsors": [],
+        "source": {
+          "label": "김은광, 광주연극사연구, 동신대학교 석사논문, 2008",
+          "url": "https://www.riss.kr/link?id=T11466967",
+          "wiki": null,
+          "page": 111,
+          "type": "thesis",
+          "accessed_on": "2026-12-02"
+        },
+        "transcription_review": "source_reviewed",
+        "credits": [
+          {
+            "id": "thesis-gjfest-03-01-credit-1",
+            "scope": "production",
+            "organization": null,
+            "department": null,
+            "role": "작",
+            "name": "S.베케트",
+            "entity_type": "person",
+            "person_id": null
+          },
+          {
+            "id": "thesis-gjfest-03-01-credit-2",
+            "scope": "production",
+            "organization": null,
+            "department": null,
+            "role": "연출",
+            "name": "김진흥",
+            "entity_type": "person",
+            "person_id": null
+          }
+        ]
+      }
+    }
+  },
+  {
+    "op": "registerPerformance",
+    "value": {
+      "id": "thesis-gjfest-03-03",
+      "title": "모닥불 아침 이슬",
+      "source": {
+        "url": "https://www.riss.kr/link?id=T11466967",
+        "type": "thesis",
+        "accessed_on": "2026-12-02"
+      },
+      "works": [
+        {
+          "id": "thesis-fest-work-campfire",
+          "title": "모닥불 아침 이슬",
+          "author": "윤조병",
+          "composer": null,
+          "genre": "theatre"
+        }
+      ],
+      "shared": {
+        "genre": "theatre",
+        "ensemble_ids": [
+          "theatre-simin"
+        ],
+        "work_ids": [
+          "thesis-fest-work-campfire"
+        ],
+        "venue": "광주학생회관",
+        "venue_ids": [
+          "gwangju-student-hall"
+        ],
+        "series_number": "제3회 광주연극제",
+        "session_count_unknown": true,
+        "performance_status": "historical_schedule_unverified",
+        "documentation_note": "김은광(2008) 인쇄 p.111 표1 제3회 경연. 우수상. 시민 표2의 1987 표기와 상충, 1989 경연 기준 날짜 정밀도는 확인 범위만 기록. 실제 회차·출연 미확인."
+      },
+      "sessions": [
+        {
+          "date": "1989"
+        }
+      ],
+      "credits": {
+        "host": null,
+        "organizer": null,
+        "producers": [],
+        "sponsors": [],
+        "source": {
+          "label": "김은광, 광주연극사연구, 동신대학교 석사논문, 2008",
+          "url": "https://www.riss.kr/link?id=T11466967",
+          "wiki": null,
+          "page": 111,
+          "type": "thesis",
+          "accessed_on": "2026-12-02"
+        },
+        "transcription_review": "source_reviewed",
+        "credits": [
+          {
+            "id": "thesis-gjfest-03-03-credit-1",
+            "scope": "production",
+            "organization": null,
+            "department": null,
+            "role": "작",
+            "name": "윤조병",
+            "entity_type": "person",
+            "person_id": null
+          },
+          {
+            "id": "thesis-gjfest-03-03-credit-2",
+            "scope": "production",
+            "organization": null,
+            "department": null,
+            "role": "연출",
+            "name": "이상용",
+            "entity_type": "person",
+            "person_id": null
+          }
+        ]
+      }
+    }
+  },
+  {
+    "op": "registerPerformance",
+    "value": {
+      "id": "thesis-gjfest-03-04",
+      "title": "사람의 아들",
+      "source": {
+        "url": "https://www.riss.kr/link?id=T11466967",
+        "type": "thesis",
+        "accessed_on": "2026-12-02"
+      },
+      "works": [
+        {
+          "id": "thesis-fest-work-son",
+          "title": "사람의 아들",
+          "author": "이문열",
+          "composer": null,
+          "genre": "theatre"
+        }
+      ],
+      "shared": {
+        "genre": "theatre",
+        "ensemble_ids": [
+          "theatre-drama-studio"
+        ],
+        "work_ids": [
+          "thesis-fest-work-son"
+        ],
+        "venue": "광주학생회관",
+        "venue_ids": [
+          "gwangju-student-hall"
+        ],
+        "series_number": "제3회 광주연극제",
+        "session_count_unknown": true,
+        "performance_status": "historical_schedule_unverified",
+        "documentation_note": "김은광(2008) 인쇄 p.111 표1 제3회 경연. 최우수상 날짜 정밀도는 확인 범위만 기록. 실제 회차·출연 미확인."
+      },
+      "sessions": [
+        {
+          "date": "1989"
+        }
+      ],
+      "credits": {
+        "host": null,
+        "organizer": null,
+        "producers": [],
+        "sponsors": [],
+        "source": {
+          "label": "김은광, 광주연극사연구, 동신대학교 석사논문, 2008",
+          "url": "https://www.riss.kr/link?id=T11466967",
+          "wiki": null,
+          "page": 111,
+          "type": "thesis",
+          "accessed_on": "2026-12-02"
+        },
+        "transcription_review": "source_reviewed",
+        "credits": [
+          {
+            "id": "thesis-gjfest-03-04-credit-1",
+            "scope": "production",
+            "organization": null,
+            "department": null,
+            "role": "작",
+            "name": "이문열",
+            "entity_type": "person",
+            "person_id": null
+          },
+          {
+            "id": "thesis-gjfest-03-04-credit-2",
+            "scope": "production",
+            "organization": null,
+            "department": null,
+            "role": "연출",
+            "name": "강남진",
+            "entity_type": "person",
+            "person_id": null
+          }
+        ]
+      }
+    }
+  },
+  {
+    "op": "registerPerformance",
+    "value": {
+      "id": "thesis-gjfest-04-01",
+      "title": "신의 아그네스",
+      "source": {
+        "url": "https://www.riss.kr/link?id=T11466967",
+        "type": "thesis",
+        "accessed_on": "2026-12-02"
+      },
+      "works": [],
+      "shared": {
+        "genre": "theatre",
+        "ensemble_ids": [
+          "theatre-yeonin-historic"
+        ],
+        "work_ids": [
+          "venue-theatre-2011-work"
+        ],
+        "venue": "광주시민회관",
+        "venue_ids": [
+          "gwangju-civic-hall"
+        ],
+        "series_number": "제4회 광주연극제",
+        "session_count_unknown": true,
+        "performance_status": "historical_schedule_unverified",
+        "documentation_note": "김은광(2008) 인쇄 p.111 표1 제4회 경연.  날짜 정밀도는 확인 범위만 기록. 실제 회차·출연 미확인."
+      },
+      "sessions": [
+        {
+          "date": "1990"
+        }
+      ],
+      "credits": {
+        "host": null,
+        "organizer": null,
+        "producers": [],
+        "sponsors": [],
+        "source": {
+          "label": "김은광, 광주연극사연구, 동신대학교 석사논문, 2008",
+          "url": "https://www.riss.kr/link?id=T11466967",
+          "wiki": null,
+          "page": 111,
+          "type": "thesis",
+          "accessed_on": "2026-12-02"
+        },
+        "transcription_review": "source_reviewed",
+        "credits": [
+          {
+            "id": "thesis-gjfest-04-01-credit-1",
+            "scope": "production",
+            "organization": null,
+            "department": null,
+            "role": "작",
+            "name": "존 필미어",
+            "entity_type": "person",
+            "person_id": null
+          },
+          {
+            "id": "thesis-gjfest-04-01-credit-2",
+            "scope": "production",
+            "organization": null,
+            "department": null,
+            "role": "연출",
+            "name": "손권성",
+            "entity_type": "person",
+            "person_id": null
+          }
+        ]
+      }
+    }
+  },
+  {
+    "op": "registerPerformance",
+    "value": {
+      "id": "thesis-gjfest-04-02",
+      "title": "우보시의 어느해 겨울",
+      "source": {
+        "url": "https://www.riss.kr/link?id=T11466967",
+        "type": "thesis",
+        "accessed_on": "2026-12-02"
+      },
+      "works": [
+        {
+          "id": "thesis-fest-work-winter",
+          "title": "우보시의 어느해 겨울",
+          "author": "신명순",
+          "composer": null,
+          "genre": "theatre"
+        }
+      ],
+      "shared": {
+        "genre": "theatre",
+        "ensemble_ids": [
+          "theatre-yehu"
+        ],
+        "work_ids": [
+          "thesis-fest-work-winter"
+        ],
+        "venue": "광주시민회관",
+        "venue_ids": [
+          "gwangju-civic-hall"
+        ],
+        "series_number": "제4회 광주연극제",
+        "session_count_unknown": true,
+        "performance_status": "historical_schedule_unverified",
+        "documentation_note": "김은광(2008) 인쇄 p.111 표1 제4회 경연.  날짜 정밀도는 확인 범위만 기록. 실제 회차·출연 미확인."
+      },
+      "sessions": [
+        {
+          "date": "1990"
+        }
+      ],
+      "credits": {
+        "host": null,
+        "organizer": null,
+        "producers": [],
+        "sponsors": [],
+        "source": {
+          "label": "김은광, 광주연극사연구, 동신대학교 석사논문, 2008",
+          "url": "https://www.riss.kr/link?id=T11466967",
+          "wiki": null,
+          "page": 111,
+          "type": "thesis",
+          "accessed_on": "2026-12-02"
+        },
+        "transcription_review": "source_reviewed",
+        "credits": [
+          {
+            "id": "thesis-gjfest-04-02-credit-1",
+            "scope": "production",
+            "organization": null,
+            "department": null,
+            "role": "작",
+            "name": "신명순",
+            "entity_type": "person",
+            "person_id": null
+          },
+          {
+            "id": "thesis-gjfest-04-02-credit-2",
+            "scope": "production",
+            "organization": null,
+            "department": null,
+            "role": "연출",
+            "name": "정상섭",
+            "entity_type": "person",
+            "person_id": null
+          }
+        ]
+      }
+    }
+  },
+  {
+    "op": "registerPerformance",
+    "value": {
+      "id": "thesis-gjfest-04-03",
+      "title": "칠산리",
+      "source": {
+        "url": "https://www.riss.kr/link?id=T11466967",
+        "type": "thesis",
+        "accessed_on": "2026-12-02"
+      },
+      "works": [
+        {
+          "id": "thesis-fest-work-chilsan",
+          "title": "칠산리",
+          "author": "이강백",
+          "composer": null,
+          "genre": "theatre"
+        }
+      ],
+      "shared": {
+        "genre": "theatre",
+        "ensemble_ids": [
+          "theatre-puri-gwangju"
+        ],
+        "work_ids": [
+          "thesis-fest-work-chilsan"
+        ],
+        "venue": "광주시민회관",
+        "venue_ids": [
+          "gwangju-civic-hall"
+        ],
+        "series_number": "제4회 광주연극제",
+        "session_count_unknown": true,
+        "performance_status": "historical_schedule_unverified",
+        "documentation_note": "김은광(2008) 인쇄 p.111 표1 제4회 경연.  날짜 정밀도는 확인 범위만 기록. 실제 회차·출연 미확인."
+      },
+      "sessions": [
+        {
+          "date": "1990"
+        }
+      ],
+      "credits": {
+        "host": null,
+        "organizer": null,
+        "producers": [],
+        "sponsors": [],
+        "source": {
+          "label": "김은광, 광주연극사연구, 동신대학교 석사논문, 2008",
+          "url": "https://www.riss.kr/link?id=T11466967",
+          "wiki": null,
+          "page": 111,
+          "type": "thesis",
+          "accessed_on": "2026-12-02"
+        },
+        "transcription_review": "source_reviewed",
+        "credits": [
+          {
+            "id": "thesis-gjfest-04-03-credit-1",
+            "scope": "production",
+            "organization": null,
+            "department": null,
+            "role": "작",
+            "name": "이강백",
+            "entity_type": "person",
+            "person_id": null
+          },
+          {
+            "id": "thesis-gjfest-04-03-credit-2",
+            "scope": "production",
+            "organization": null,
+            "department": null,
+            "role": "연출",
+            "name": "김진흥",
+            "entity_type": "person",
+            "person_id": null
+          }
+        ]
+      }
+    }
+  },
+  {
+    "op": "registerPerformance",
+    "value": {
+      "id": "thesis-gjfest-05-01",
+      "title": "정부사",
+      "source": {
+        "url": "https://www.riss.kr/link?id=T11466967",
+        "type": "thesis",
+        "accessed_on": "2026-12-02"
+      },
+      "works": [
+        {
+          "id": "thesis-fest-work-jeongbusa",
+          "title": "정부사",
+          "author": "설재록",
+          "composer": null,
+          "genre": "theatre"
+        }
+      ],
+      "shared": {
+        "genre": "theatre",
+        "ensemble_ids": [
+          "theatre-puri-gwangju"
+        ],
+        "work_ids": [
+          "thesis-fest-work-jeongbusa"
+        ],
+        "venue": null,
+        "venue_ids": [],
+        "series_number": "제5회 광주연극제",
+        "session_count_unknown": true,
+        "performance_status": "historical_schedule_unverified",
+        "documentation_note": "김은광(2008) 인쇄 p.111 표1 제5회 경연.  날짜 정밀도는 확인 범위만 기록. 실제 회차·출연 미확인."
+      },
+      "sessions": [
+        {
+          "date": "1991"
+        }
+      ],
+      "credits": {
+        "host": null,
+        "organizer": null,
+        "producers": [],
+        "sponsors": [],
+        "source": {
+          "label": "김은광, 광주연극사연구, 동신대학교 석사논문, 2008",
+          "url": "https://www.riss.kr/link?id=T11466967",
+          "wiki": null,
+          "page": 111,
+          "type": "thesis",
+          "accessed_on": "2026-12-02"
+        },
+        "transcription_review": "source_reviewed",
+        "credits": [
+          {
+            "id": "thesis-gjfest-05-01-credit-1",
+            "scope": "production",
+            "organization": null,
+            "department": null,
+            "role": "작",
+            "name": "설재록",
+            "entity_type": "person",
+            "person_id": null
+          },
+          {
+            "id": "thesis-gjfest-05-01-credit-2",
+            "scope": "production",
+            "organization": null,
+            "department": null,
+            "role": "연출",
+            "name": "윤여송",
+            "entity_type": "person",
+            "person_id": null
+          }
+        ]
+      }
+    }
+  },
+  {
+    "op": "registerPerformance",
+    "value": {
+      "id": "thesis-gjfest-05-02",
+      "title": "지킴이",
+      "source": {
+        "url": "https://www.riss.kr/link?id=T11466967",
+        "type": "thesis",
+        "accessed_on": "2026-12-02"
+      },
+      "works": [],
+      "shared": {
+        "genre": "theatre",
+        "ensemble_ids": [
+          "theatre-drama-studio"
+        ],
+        "work_ids": [
+          "theatre-guardian"
+        ],
+        "venue": null,
+        "venue_ids": [],
+        "series_number": "제5회 광주연극제",
+        "session_count_unknown": true,
+        "performance_status": "historical_schedule_unverified",
+        "documentation_note": "김은광(2008) 인쇄 p.111 표1 제5회 경연. 최우수상. 6/7 재공연 및 6/13 전국 본선과 별개 지역 경연 날짜 정밀도는 확인 범위만 기록. 실제 회차·출연 미확인."
+      },
+      "sessions": [
+        {
+          "date": "1991"
+        }
+      ],
+      "credits": {
+        "host": null,
+        "organizer": null,
+        "producers": [],
+        "sponsors": [],
+        "source": {
+          "label": "김은광, 광주연극사연구, 동신대학교 석사논문, 2008",
+          "url": "https://www.riss.kr/link?id=T11466967",
+          "wiki": null,
+          "page": 111,
+          "type": "thesis",
+          "accessed_on": "2026-12-02"
+        },
+        "transcription_review": "source_reviewed",
+        "credits": [
+          {
+            "id": "thesis-gjfest-05-02-credit-1",
+            "scope": "production",
+            "organization": null,
+            "department": null,
+            "role": "작",
+            "name": "정복근",
+            "entity_type": "person",
+            "person_id": null
+          },
+          {
+            "id": "thesis-gjfest-05-02-credit-2",
+            "scope": "production",
+            "organization": null,
+            "department": null,
+            "role": "연출",
+            "name": "강남진",
+            "entity_type": "person",
+            "person_id": null
+          }
+        ]
+      }
+    }
+  },
+  {
+    "op": "registerPerformance",
+    "value": {
+      "id": "thesis-gjfest-05-04",
+      "title": "만선",
+      "source": {
+        "url": "https://www.riss.kr/link?id=T11466967",
+        "type": "thesis",
+        "accessed_on": "2026-12-02"
+      },
+      "works": [
+        {
+          "id": "thesis-fest-work-manseon",
+          "title": "만선",
+          "author": "천승세",
+          "composer": null,
+          "genre": "theatre"
+        }
+      ],
+      "shared": {
+        "genre": "theatre",
+        "ensemble_ids": [
+          "theatre-yehu"
+        ],
+        "work_ids": [
+          "thesis-fest-work-manseon"
+        ],
+        "venue": null,
+        "venue_ids": [],
+        "series_number": "제5회 광주연극제",
+        "session_count_unknown": true,
+        "performance_status": "historical_schedule_unverified",
+        "documentation_note": "김은광(2008) 인쇄 p.111 표1 제5회 경연.  날짜 정밀도는 확인 범위만 기록. 실제 회차·출연 미확인."
+      },
+      "sessions": [
+        {
+          "date": "1991"
+        }
+      ],
+      "credits": {
+        "host": null,
+        "organizer": null,
+        "producers": [],
+        "sponsors": [],
+        "source": {
+          "label": "김은광, 광주연극사연구, 동신대학교 석사논문, 2008",
+          "url": "https://www.riss.kr/link?id=T11466967",
+          "wiki": null,
+          "page": 111,
+          "type": "thesis",
+          "accessed_on": "2026-12-02"
+        },
+        "transcription_review": "source_reviewed",
+        "credits": [
+          {
+            "id": "thesis-gjfest-05-04-credit-1",
+            "scope": "production",
+            "organization": null,
+            "department": null,
+            "role": "작",
+            "name": "천승세",
+            "entity_type": "person",
+            "person_id": null
+          },
+          {
+            "id": "thesis-gjfest-05-04-credit-2",
+            "scope": "production",
+            "organization": null,
+            "department": null,
+            "role": "연출",
+            "name": "정상섭",
+            "entity_type": "person",
+            "person_id": null
+          }
+        ]
+      }
+    }
+  },
+  {
+    "op": "registerPerformance",
+    "value": {
+      "id": "thesis-gjfest-06-01",
+      "title": "북위 45°",
+      "source": {
+        "url": "https://www.riss.kr/link?id=T11466967",
+        "type": "thesis",
+        "accessed_on": "2026-12-02"
+      },
+      "works": [
+        {
+          "id": "thesis-fest-work-latitude",
+          "title": "북위 45°",
+          "author": "최인석",
+          "composer": null,
+          "genre": "theatre"
+        }
+      ],
+      "shared": {
+        "genre": "theatre",
+        "ensemble_ids": [
+          "theatre-puri-gwangju"
+        ],
+        "work_ids": [
+          "thesis-fest-work-latitude"
+        ],
+        "venue": null,
+        "venue_ids": [],
+        "series_number": "제6회 광주연극제",
+        "session_count_unknown": true,
+        "performance_status": "historical_schedule_unverified",
+        "documentation_note": "김은광(2008) 인쇄 p.111 표1 제6회 경연.  날짜 정밀도는 확인 범위만 기록. 실제 회차·출연 미확인."
+      },
+      "sessions": [
+        {
+          "date": "1992"
+        }
+      ],
+      "credits": {
+        "host": null,
+        "organizer": null,
+        "producers": [],
+        "sponsors": [],
+        "source": {
+          "label": "김은광, 광주연극사연구, 동신대학교 석사논문, 2008",
+          "url": "https://www.riss.kr/link?id=T11466967",
+          "wiki": null,
+          "page": 111,
+          "type": "thesis",
+          "accessed_on": "2026-12-02"
+        },
+        "transcription_review": "source_reviewed",
+        "credits": [
+          {
+            "id": "thesis-gjfest-06-01-credit-1",
+            "scope": "production",
+            "organization": null,
+            "department": null,
+            "role": "작",
+            "name": "최인석",
+            "entity_type": "person",
+            "person_id": null
+          },
+          {
+            "id": "thesis-gjfest-06-01-credit-2",
+            "scope": "production",
+            "organization": null,
+            "department": null,
+            "role": "연출",
+            "name": "박규상",
+            "entity_type": "person",
+            "person_id": null
+          }
+        ]
+      }
+    }
+  },
+  {
+    "op": "registerPerformance",
+    "value": {
+      "id": "thesis-gjfest-06-02",
+      "title": "봄날",
+      "source": {
+        "url": "https://www.riss.kr/link?id=T11466967",
+        "type": "thesis",
+        "accessed_on": "2026-12-02"
+      },
+      "works": [],
+      "shared": {
+        "genre": "theatre",
+        "ensemble_ids": [
+          "theatre-drama-studio"
+        ],
+        "work_ids": [
+          "theatre-spring-day"
+        ],
+        "venue": null,
+        "venue_ids": [],
+        "series_number": "제6회 광주연극제",
+        "session_count_unknown": true,
+        "performance_status": "historical_schedule_unverified",
+        "documentation_note": "김은광(2008) 인쇄 p.111 표1 제6회 경연. 최우수상. 제주 전국 본선과 구별 날짜 정밀도는 확인 범위만 기록. 실제 회차·출연 미확인."
+      },
+      "sessions": [
+        {
+          "date": "1992"
+        }
+      ],
+      "credits": {
+        "host": null,
+        "organizer": null,
+        "producers": [],
+        "sponsors": [],
+        "source": {
+          "label": "김은광, 광주연극사연구, 동신대학교 석사논문, 2008",
+          "url": "https://www.riss.kr/link?id=T11466967",
+          "wiki": null,
+          "page": 111,
+          "type": "thesis",
+          "accessed_on": "2026-12-02"
+        },
+        "transcription_review": "source_reviewed",
+        "credits": [
+          {
+            "id": "thesis-gjfest-06-02-credit-1",
+            "scope": "production",
+            "organization": null,
+            "department": null,
+            "role": "작",
+            "name": "이강백",
+            "entity_type": "person",
+            "person_id": null
+          },
+          {
+            "id": "thesis-gjfest-06-02-credit-2",
+            "scope": "production",
+            "organization": null,
+            "department": null,
+            "role": "연출",
+            "name": "강남진",
+            "entity_type": "person",
+            "person_id": null
+          }
+        ]
+      }
+    }
+  },
+  {
+    "op": "registerPerformance",
+    "value": {
+      "id": "thesis-gjfest-06-03",
+      "title": "그여자 이순례",
+      "source": {
+        "url": "https://www.riss.kr/link?id=T11466967",
+        "type": "thesis",
+        "accessed_on": "2026-12-02"
+      },
+      "works": [],
+      "shared": {
+        "genre": "theatre",
+        "ensemble_ids": [
+          "theatre-y",
+          "pureun-theatre"
+        ],
+        "work_ids": [
+          "yb-theatre-53528-work"
+        ],
+        "venue": null,
+        "venue_ids": [],
+        "series_number": "제6회 광주연극제",
+        "session_count_unknown": true,
+        "performance_status": "historical_schedule_unverified",
+        "documentation_note": "김은광(2008) 인쇄 p.111 표1 제6회 경연. 코스코스 표기는 코스모스 이형, 조직 연혁에 따라 동일 ID 사용 날짜 정밀도는 확인 범위만 기록. 실제 회차·출연 미확인."
+      },
+      "sessions": [
+        {
+          "date": "1992"
+        }
+      ],
+      "credits": {
+        "host": null,
+        "organizer": null,
+        "producers": [],
+        "sponsors": [],
+        "source": {
+          "label": "김은광, 광주연극사연구, 동신대학교 석사논문, 2008",
+          "url": "https://www.riss.kr/link?id=T11466967",
+          "wiki": null,
+          "page": 111,
+          "type": "thesis",
+          "accessed_on": "2026-12-02"
+        },
+        "transcription_review": "source_reviewed",
+        "credits": [
+          {
+            "id": "thesis-gjfest-06-03-credit-1",
+            "scope": "production",
+            "organization": null,
+            "department": null,
+            "role": "작",
+            "name": "김광림",
+            "entity_type": "person",
+            "person_id": null
+          },
+          {
+            "id": "thesis-gjfest-06-03-credit-2",
+            "scope": "production",
+            "organization": null,
+            "department": null,
+            "role": "연출",
+            "name": "윤여송",
+            "entity_type": "person",
+            "person_id": null
+          }
+        ]
+      }
+    }
+  },
+  {
+    "op": "registerPerformance",
+    "value": {
+      "id": "thesis-gjfest-06-04",
+      "title": "풍금소리",
+      "source": {
+        "url": "https://www.riss.kr/link?id=T11466967",
+        "type": "thesis",
+        "accessed_on": "2026-12-02"
+      },
+      "works": [
+        {
+          "id": "thesis-fest-work-organ",
+          "title": "풍금소리",
+          "author": "윤조병",
+          "composer": null,
+          "genre": "theatre"
+        }
+      ],
+      "shared": {
+        "genre": "theatre",
+        "ensemble_ids": [
+          "theatre-yehu"
+        ],
+        "work_ids": [
+          "thesis-fest-work-organ"
+        ],
+        "venue": null,
+        "venue_ids": [],
+        "series_number": "제6회 광주연극제",
+        "session_count_unknown": true,
+        "performance_status": "historical_schedule_unverified",
+        "documentation_note": "김은광(2008) 인쇄 p.111 표1 제6회 경연.  날짜 정밀도는 확인 범위만 기록. 실제 회차·출연 미확인."
+      },
+      "sessions": [
+        {
+          "date": "1992"
+        }
+      ],
+      "credits": {
+        "host": null,
+        "organizer": null,
+        "producers": [],
+        "sponsors": [],
+        "source": {
+          "label": "김은광, 광주연극사연구, 동신대학교 석사논문, 2008",
+          "url": "https://www.riss.kr/link?id=T11466967",
+          "wiki": null,
+          "page": 111,
+          "type": "thesis",
+          "accessed_on": "2026-12-02"
+        },
+        "transcription_review": "source_reviewed",
+        "credits": [
+          {
+            "id": "thesis-gjfest-06-04-credit-1",
+            "scope": "production",
+            "organization": null,
+            "department": null,
+            "role": "작",
+            "name": "윤조병",
+            "entity_type": "person",
+            "person_id": null
+          },
+          {
+            "id": "thesis-gjfest-06-04-credit-2",
+            "scope": "production",
+            "organization": null,
+            "department": null,
+            "role": "연출",
+            "name": "정상섭",
+            "entity_type": "person",
+            "person_id": null
+          }
+        ]
+      }
+    }
+  },
+  {
+    "op": "registerPerformance",
+    "value": {
+      "id": "thesis-gjfest-07-01",
+      "title": "길떠나는 가족",
+      "source": {
+        "url": "https://www.riss.kr/link?id=T11466967",
+        "type": "thesis",
+        "accessed_on": "2026-12-02"
+      },
+      "works": [
+        {
+          "id": "thesis-fest-work-family",
+          "title": "길떠나는 가족",
+          "author": "김의경",
+          "composer": null,
+          "genre": "theatre"
+        }
+      ],
+      "shared": {
+        "genre": "theatre",
+        "ensemble_ids": [
+          "theatre-yehu"
+        ],
+        "work_ids": [
+          "thesis-fest-work-family"
+        ],
+        "venue": null,
+        "venue_ids": [],
+        "series_number": "제7회 광주연극제",
+        "session_count_unknown": true,
+        "performance_status": "historical_schedule_unverified",
+        "documentation_note": "김은광(2008) 인쇄 p.112 표1 제7회 경연.  날짜 정밀도는 확인 범위만 기록. 실제 회차·출연 미확인."
+      },
+      "sessions": [
+        {
+          "date": "1993"
+        }
+      ],
+      "credits": {
+        "host": null,
+        "organizer": null,
+        "producers": [],
+        "sponsors": [],
+        "source": {
+          "label": "김은광, 광주연극사연구, 동신대학교 석사논문, 2008",
+          "url": "https://www.riss.kr/link?id=T11466967",
+          "wiki": null,
+          "page": 112,
+          "type": "thesis",
+          "accessed_on": "2026-12-02"
+        },
+        "transcription_review": "source_reviewed",
+        "credits": [
+          {
+            "id": "thesis-gjfest-07-01-credit-1",
+            "scope": "production",
+            "organization": null,
+            "department": null,
+            "role": "작",
+            "name": "김의경",
+            "entity_type": "person",
+            "person_id": null
+          },
+          {
+            "id": "thesis-gjfest-07-01-credit-2",
+            "scope": "production",
+            "organization": null,
+            "department": null,
+            "role": "연출",
+            "name": "정춘",
+            "entity_type": "person",
+            "person_id": null
+          }
+        ]
+      }
+    }
+  },
+  {
+    "op": "registerPerformance",
+    "value": {
+      "id": "thesis-gjfest-07-03",
+      "title": "만인보",
+      "source": {
+        "url": "https://www.riss.kr/link?id=T11466967",
+        "type": "thesis",
+        "accessed_on": "2026-12-02"
+      },
+      "works": [
+        {
+          "id": "thesis-fest-work-maninbo",
+          "title": "만인보",
+          "author": "고은",
+          "composer": null,
+          "genre": "theatre"
+        }
+      ],
+      "shared": {
+        "genre": "theatre",
+        "ensemble_ids": [
+          "theatre-drama-studio"
+        ],
+        "work_ids": [
+          "thesis-fest-work-maninbo"
+        ],
+        "venue": null,
+        "venue_ids": [],
+        "series_number": "제7회 광주연극제",
+        "session_count_unknown": true,
+        "performance_status": "historical_schedule_unverified",
+        "documentation_note": "김은광(2008) 인쇄 p.112 표1 제7회 경연. 최우수상. 시민 표2의 명의·일자 상충 및 전국 본선 별개 날짜 정밀도는 확인 범위만 기록. 실제 회차·출연 미확인."
+      },
+      "sessions": [
+        {
+          "date": "1993"
+        }
+      ],
+      "credits": {
+        "host": null,
+        "organizer": null,
+        "producers": [],
+        "sponsors": [],
+        "source": {
+          "label": "김은광, 광주연극사연구, 동신대학교 석사논문, 2008",
+          "url": "https://www.riss.kr/link?id=T11466967",
+          "wiki": null,
+          "page": 112,
+          "type": "thesis",
+          "accessed_on": "2026-12-02"
+        },
+        "transcription_review": "source_reviewed",
+        "credits": [
+          {
+            "id": "thesis-gjfest-07-03-credit-1",
+            "scope": "production",
+            "organization": null,
+            "department": null,
+            "role": "작",
+            "name": "고은",
+            "entity_type": "person",
+            "person_id": null
+          },
+          {
+            "id": "thesis-gjfest-07-03-credit-2",
+            "scope": "production",
+            "organization": null,
+            "department": null,
+            "role": "연출",
+            "name": "박윤모",
+            "entity_type": "person",
+            "person_id": null
+          }
+        ]
+      }
+    }
+  },
+  {
+    "op": "registerPerformance",
+    "value": {
+      "id": "thesis-gjfest-21-02",
+      "title": "머슴새",
+      "source": {
+        "url": "https://www.riss.kr/link?id=T11466967",
+        "type": "thesis",
+        "accessed_on": "2026-12-02"
+      },
+      "works": [],
+      "shared": {
+        "genre": "theatre",
+        "ensemble_ids": [
+          "pureun-theatre"
+        ],
+        "work_ids": [
+          "thesis-pureun-work-bird-search"
+        ],
+        "venue": "광주문화예술회관 소극장",
+        "venue_ids": [
+          "gwangju-arts-center-small"
+        ],
+        "series_number": "제21회 광주연극제",
+        "session_count_unknown": true,
+        "performance_status": "historical_schedule_unverified",
+        "documentation_note": "김은광(2008) 인쇄 p.114 표1 제21회 경연. 4.4~8 경연 범위. 3/31 머슴새를 찾아서는 별도 일정일 수 있어 구별, 작품 계열 연결 날짜 정밀도는 확인 범위만 기록. 실제 회차·출연 미확인."
+      },
+      "sessions": [
+        {
+          "date": "2007-04"
+        }
+      ],
+      "credits": {
+        "host": null,
+        "organizer": null,
+        "producers": [],
+        "sponsors": [],
+        "source": {
+          "label": "김은광, 광주연극사연구, 동신대학교 석사논문, 2008",
+          "url": "https://www.riss.kr/link?id=T11466967",
+          "wiki": null,
+          "page": 114,
+          "type": "thesis",
+          "accessed_on": "2026-12-02"
+        },
+        "transcription_review": "source_reviewed",
+        "credits": [
+          {
+            "id": "thesis-gjfest-21-02-credit-1",
+            "scope": "production",
+            "organization": null,
+            "department": null,
+            "role": "작",
+            "name": "오성완",
+            "entity_type": "person",
+            "person_id": null
+          }
+        ]
+      }
+    }
+  },
+  {
+    "op": "appendNote",
+    "target": "concert",
+    "id": "thesis-teo-t8-005-1",
+    "text": "김은광(2008) 인쇄 p.111, 표1 제3회 광주연극제. 장려상. 표8 4.24로 통합.",
+    "source": {
+      "url": "https://www.riss.kr/link?id=T11466967",
+      "type": "thesis",
+      "accessed_on": "2026-12-02"
+    }
+  },
+  {
+    "op": "appendNote",
+    "target": "concert",
+    "id": "thesis-simin-117-r01-1",
+    "text": "김은광(2008) 인쇄 p.111, 표1 제4회 광주연극제. 최우수상.",
+    "source": {
+      "url": "https://www.riss.kr/link?id=T11466967",
+      "type": "thesis",
+      "accessed_on": "2026-12-02"
+    }
+  },
+  {
+    "op": "appendNote",
+    "target": "concert",
+    "id": "thesis-teo-t8-009-1",
+    "text": "김은광(2008) 인쇄 p.111, 표1 제4회 광주연극제. 드라마스튜디오·터 공동 명의, 표8 일정과 통합.",
+    "source": {
+      "url": "https://www.riss.kr/link?id=T11466967",
+      "type": "thesis",
+      "accessed_on": "2026-12-02"
+    }
+  },
+  {
+    "op": "appendNote",
+    "target": "concert",
+    "id": "thesis-simin-117-r02-1",
+    "text": "김은광(2008) 인쇄 p.111, 표1 제5회 광주연극제. 포류 표기 이형, 시민·Y 공동.",
+    "source": {
+      "url": "https://www.riss.kr/link?id=T11466967",
+      "type": "thesis",
+      "accessed_on": "2026-12-02"
+    }
+  },
+  {
+    "op": "appendNote",
+    "target": "concert",
+    "id": "thesis-cheongchun-t5-015-1",
+    "text": "김은광(2008) 인쇄 p.112, 표1 제7회 광주연극제. 풀이 명의·김병종 작·오성환 연출, 청춘 표5의 동일 연도 작품·제작진과 종합. 6.3 기존 앵커 유지.",
+    "source": {
+      "url": "https://www.riss.kr/link?id=T11466967",
+      "type": "thesis",
+      "accessed_on": "2026-12-02"
+    }
+  },
+  {
+    "op": "appendNote",
+    "target": "concert",
+    "id": "1994-gjfest-csv-love-house-1",
+    "text": "김은광(2008) 인쇄 p.112, 표1 제8회 광주연극제. 미술상 작품, 박윤모 연출 표기.",
+    "source": {
+      "url": "https://www.riss.kr/link?id=T11466967",
+      "type": "thesis",
+      "accessed_on": "2026-12-02"
+    }
+  },
+  {
+    "op": "addProductionCredits",
+    "value": {
+      "id": "1994-gjfest-csv-love-house",
+      "title": "사랑의 집",
+      "host": null,
+      "organizer": null,
+      "producers": [],
+      "sponsors": [],
+      "source": {
+        "label": "김은광, 광주연극사연구, 동신대학교 석사논문, 2008",
+        "url": "https://www.riss.kr/link?id=T11466967",
+        "wiki": null,
+        "page": 112,
+        "type": "thesis",
+        "accessed_on": "2026-12-02",
+        "note": "표1 광주연극제 편성 크레딧."
+      },
+      "transcription_review": "source_reviewed",
+      "credits": [
+        {
+          "id": "1994-gjfest-csv-love-house-t1-credit-1",
+          "scope": "production",
+          "organization": null,
+          "department": null,
+          "role": "연출",
+          "name": "박윤모",
+          "entity_type": "person",
+          "person_id": null
+        }
+      ]
+    }
+  },
+  {
+    "op": "appendNote",
+    "target": "concert",
+    "id": "1994-gjfest-csv-han-1",
+    "text": "김은광(2008) 인쇄 p.112, 표1 제8회 광주연극제. 드라마스튜디오·코모 공동, 작가 창석영 표기(다른 표 황석영), 오성환 연출.",
+    "source": {
+      "url": "https://www.riss.kr/link?id=T11466967",
+      "type": "thesis",
+      "accessed_on": "2026-12-02"
+    }
+  },
+  {
+    "op": "addProductionCredits",
+    "value": {
+      "id": "1994-gjfest-csv-han",
+      "title": "한씨 연대기",
+      "host": null,
+      "organizer": null,
+      "producers": [],
+      "sponsors": [],
+      "source": {
+        "label": "김은광, 광주연극사연구, 동신대학교 석사논문, 2008",
+        "url": "https://www.riss.kr/link?id=T11466967",
+        "wiki": null,
+        "page": 112,
+        "type": "thesis",
+        "accessed_on": "2026-12-02",
+        "note": "표1 광주연극제 편성 크레딧."
+      },
+      "transcription_review": "source_reviewed",
+      "credits": [
+        {
+          "id": "1994-gjfest-csv-han-t1-credit-1",
+          "scope": "production",
+          "organization": null,
+          "department": null,
+          "role": "연출",
+          "name": "오성환",
+          "entity_type": "person",
+          "person_id": null
+        }
+      ]
+    }
+  },
+  {
+    "op": "appendNote",
+    "target": "concert",
+    "id": "1994-gjfest-csv-nangja-1",
+    "text": "김은광(2008) 인쇄 p.112, 표1 제8회 광주연극제. 최우수상, Y·풀이 공동.",
+    "source": {
+      "url": "https://www.riss.kr/link?id=T11466967",
+      "type": "thesis",
+      "accessed_on": "2026-12-02"
+    }
+  },
+  {
+    "op": "appendNote",
+    "target": "concert",
+    "id": "1994-gjfest-csv-clown-1",
+    "text": "김은광(2008) 인쇄 p.112, 표1 제8회 광주연극제. 청춘 참가, 박평목·윤여송.",
+    "source": {
+      "url": "https://www.riss.kr/link?id=T11466967",
+      "type": "thesis",
+      "accessed_on": "2026-12-02"
+    }
+  },
+  {
+    "op": "appendNote",
+    "target": "concert",
+    "id": "1995-gjfest-csv-gapja-1",
+    "text": "김은광(2008) 인쇄 p.112, 표1 제9회 광주연극제. 최우수상.",
+    "source": {
+      "url": "https://www.riss.kr/link?id=T11466967",
+      "type": "thesis",
+      "accessed_on": "2026-12-02"
+    }
+  },
+  {
+    "op": "appendNote",
+    "target": "concert",
+    "id": "thesis-eolari-t6-partial-006-1",
+    "text": "김은광(2008) 인쇄 p.112, 표1 제9회 광주연극제. 풀이·드라마스튜디오·코모 공동 명의, 얼·아리 표6 참여 관측과 종합. 임옥봉 작 표기와 표4 오성환 작 상충, 오성환 연출.",
+    "source": {
+      "url": "https://www.riss.kr/link?id=T11466967",
+      "type": "thesis",
+      "accessed_on": "2026-12-02"
+    }
+  },
+  {
+    "op": "appendNote",
+    "target": "concert",
+    "id": "1995-gjfest-csv-citizen-k-1",
+    "text": "김은광(2008) 인쇄 p.112, 표1 제9회 광주연극제. 청춘·터 공동.",
+    "source": {
+      "url": "https://www.riss.kr/link?id=T11466967",
+      "type": "thesis",
+      "accessed_on": "2026-12-02"
+    }
+  },
+  {
+    "op": "appendNote",
+    "target": "concert",
+    "id": "1995-gjfest-csv-flower-daughter-1",
+    "text": "김은광(2008) 인쇄 p.112, 표1 제9회 광주연극제. 까치놀, 김창일 작·김영록 연출.",
+    "source": {
+      "url": "https://www.riss.kr/link?id=T11466967",
+      "type": "thesis",
+      "accessed_on": "2026-12-02"
+    }
+  },
+  {
+    "op": "addProductionCredits",
+    "value": {
+      "id": "1995-gjfest-csv-flower-daughter",
+      "title": "꽃며느리",
+      "host": null,
+      "organizer": null,
+      "producers": [],
+      "sponsors": [],
+      "source": {
+        "label": "김은광, 광주연극사연구, 동신대학교 석사논문, 2008",
+        "url": "https://www.riss.kr/link?id=T11466967",
+        "wiki": null,
+        "page": 112,
+        "type": "thesis",
+        "accessed_on": "2026-12-02",
+        "note": "표1 광주연극제 편성 크레딧."
+      },
+      "transcription_review": "source_reviewed",
+      "credits": [
+        {
+          "id": "1995-gjfest-csv-flower-daughter-t1-credit-1",
+          "scope": "production",
+          "organization": null,
+          "department": null,
+          "role": "작",
+          "name": "김창일",
+          "entity_type": "person",
+          "person_id": null
+        },
+        {
+          "id": "1995-gjfest-csv-flower-daughter-t1-credit-2",
+          "scope": "production",
+          "organization": null,
+          "department": null,
+          "role": "연출",
+          "name": "김영록",
+          "entity_type": "person",
+          "person_id": null
+        }
+      ]
+    }
+  },
+  {
+    "op": "appendNote",
+    "target": "concert",
+    "id": "thesis-eolari-t6-partial-009-1",
+    "text": "김은광(2008) 인쇄 p.112, 표1 제10회 광주연극제. 까치놀, 최현묵 작·김영록 연출.",
+    "source": {
+      "url": "https://www.riss.kr/link?id=T11466967",
+      "type": "thesis",
+      "accessed_on": "2026-12-02"
+    }
+  },
+  {
+    "op": "addProductionCredits",
+    "value": {
+      "id": "thesis-eolari-t6-partial-009",
+      "title": "불",
+      "host": null,
+      "organizer": null,
+      "producers": [],
+      "sponsors": [],
+      "source": {
+        "label": "김은광, 광주연극사연구, 동신대학교 석사논문, 2008",
+        "url": "https://www.riss.kr/link?id=T11466967",
+        "wiki": null,
+        "page": 112,
+        "type": "thesis",
+        "accessed_on": "2026-12-02",
+        "note": "표1 광주연극제 편성 크레딧."
+      },
+      "transcription_review": "source_reviewed",
+      "credits": [
+        {
+          "id": "thesis-eolari-t6-partial-009-t1-credit-1",
+          "scope": "production",
+          "organization": null,
+          "department": null,
+          "role": "작",
+          "name": "최현묵",
+          "entity_type": "person",
+          "person_id": null
+        },
+        {
+          "id": "thesis-eolari-t6-partial-009-t1-credit-2",
+          "scope": "production",
+          "organization": null,
+          "department": null,
+          "role": "연출",
+          "name": "김영록",
+          "entity_type": "person",
+          "person_id": null
+        }
+      ]
+    }
+  },
+  {
+    "op": "appendNote",
+    "target": "concert",
+    "id": "thesis-cheongchun-t5-022-1",
+    "text": "김은광(2008) 인쇄 p.112, 표1 제10회 광주연극제. 코모·청춘 공동, 공동구성/오성환 연출(표5 임옥봉 작과 상충).",
+    "source": {
+      "url": "https://www.riss.kr/link?id=T11466967",
+      "type": "thesis",
+      "accessed_on": "2026-12-02"
+    }
+  },
+  {
+    "op": "appendNote",
+    "target": "concert",
+    "id": "thesis-teo-t8-018-1",
+    "text": "김은광(2008) 인쇄 p.112, 표1 제10회 광주연극제. 최우수상 베틀강 표기; 표8 2.24 및 공동 명의 종합.",
+    "source": {
+      "url": "https://www.riss.kr/link?id=T11466967",
+      "type": "thesis",
+      "accessed_on": "2026-12-02"
+    }
+  },
+  {
+    "op": "appendNote",
+    "target": "concert",
+    "id": "venue-theatre-1065-1",
+    "text": "김은광(2008) 인쇄 p.112, 표1 제11회 광주연극제. 공동창작, 양태훈 연출.",
+    "source": {
+      "url": "https://www.riss.kr/link?id=T11466967",
+      "type": "thesis",
+      "accessed_on": "2026-12-02"
+    }
+  },
+  {
+    "op": "appendNote",
+    "target": "concert",
+    "id": "venue-theatre-1072-1",
+    "text": "김은광(2008) 인쇄 p.112, 표1 제11회 광주연극제. 청춘, 표8 터 합동 근거 보강.",
+    "source": {
+      "url": "https://www.riss.kr/link?id=T11466967",
+      "type": "thesis",
+      "accessed_on": "2026-12-02"
+    }
+  },
+  {
+    "op": "appendNote",
+    "target": "concert",
+    "id": "venue-theatre-1080-1",
+    "text": "김은광(2008) 인쇄 p.112, 표1 제11회 광주연극제. 최우수상, 공동구성·오성환 연출.",
+    "source": {
+      "url": "https://www.riss.kr/link?id=T11466967",
+      "type": "thesis",
+      "accessed_on": "2026-12-02"
+    }
+  },
+  {
+    "op": "appendNote",
+    "target": "concert",
+    "id": "venue-theatre-1081-1",
+    "text": "김은광(2008) 인쇄 p.112, 표1 제11회 광주연극제. 까치놀.",
+    "source": {
+      "url": "https://www.riss.kr/link?id=T11466967",
+      "type": "thesis",
+      "accessed_on": "2026-12-02"
+    }
+  },
+  {
+    "op": "appendNote",
+    "target": "concert",
+    "id": "venue-theatre-1083-1",
+    "text": "김은광(2008) 인쇄 p.112, 표1 제11회 광주연극제. Y.",
+    "source": {
+      "url": "https://www.riss.kr/link?id=T11466967",
+      "type": "thesis",
+      "accessed_on": "2026-12-02"
+    }
+  },
+  {
+    "op": "appendNote",
+    "target": "concert",
+    "id": "1998-gjfest-csv-chwison-1",
+    "text": "김은광(2008) 인쇄 p.112, 표1 제12회 광주연극제. 최우수상, 김세근 작·최영화 연출.",
+    "source": {
+      "url": "https://www.riss.kr/link?id=T11466967",
+      "type": "thesis",
+      "accessed_on": "2026-12-02"
+    }
+  },
+  {
+    "op": "addProductionCredits",
+    "value": {
+      "id": "1998-gjfest-csv-chwison",
+      "title": "취선록",
+      "host": null,
+      "organizer": null,
+      "producers": [],
+      "sponsors": [],
+      "source": {
+        "label": "김은광, 광주연극사연구, 동신대학교 석사논문, 2008",
+        "url": "https://www.riss.kr/link?id=T11466967",
+        "wiki": null,
+        "page": 112,
+        "type": "thesis",
+        "accessed_on": "2026-12-02",
+        "note": "표1 광주연극제 편성 크레딧."
+      },
+      "transcription_review": "source_reviewed",
+      "credits": [
+        {
+          "id": "1998-gjfest-csv-chwison-t1-credit-1",
+          "scope": "production",
+          "organization": null,
+          "department": null,
+          "role": "작",
+          "name": "김세근",
+          "entity_type": "person",
+          "person_id": null
+        },
+        {
+          "id": "1998-gjfest-csv-chwison-t1-credit-2",
+          "scope": "production",
+          "organization": null,
+          "department": null,
+          "role": "연출",
+          "name": "최영화",
+          "entity_type": "person",
+          "person_id": null
+        }
+      ]
+    }
+  },
+  {
+    "op": "appendNote",
+    "target": "concert",
+    "id": "1998-gjfest-csv-jo-1",
+    "text": "김은광(2008) 인쇄 p.112, 표1 제12회 광주연극제. 얼·아리, 표6 연바람과 공동 출품, 표4 7.3~4와 기존 7.4 일치; 이청춘(표4 이청준) 작·오성환 연출.",
+    "source": {
+      "url": "https://www.riss.kr/link?id=T11466967",
+      "type": "thesis",
+      "accessed_on": "2026-12-02"
+    }
+  },
+  {
+    "op": "addProductionCredits",
+    "value": {
+      "id": "1998-gjfest-csv-jo",
+      "title": "조만득씨",
+      "host": null,
+      "organizer": null,
+      "producers": [],
+      "sponsors": [],
+      "source": {
+        "label": "김은광, 광주연극사연구, 동신대학교 석사논문, 2008",
+        "url": "https://www.riss.kr/link?id=T11466967",
+        "wiki": null,
+        "page": 112,
+        "type": "thesis",
+        "accessed_on": "2026-12-02",
+        "note": "표1 광주연극제 편성 크레딧."
+      },
+      "transcription_review": "source_reviewed",
+      "credits": [
+        {
+          "id": "1998-gjfest-csv-jo-t1-credit-1",
+          "scope": "production",
+          "organization": null,
+          "department": null,
+          "role": "연출",
+          "name": "오성환",
+          "entity_type": "person",
+          "person_id": null
+        }
+      ]
+    }
+  },
+  {
+    "op": "appendNote",
+    "target": "concert",
+    "id": "1998-gjfest-csv-drifting-1",
+    "text": "김은광(2008) 인쇄 p.112, 표1 제12회 광주연극제. 터, 정복근 작·정순기 연출.",
+    "source": {
+      "url": "https://www.riss.kr/link?id=T11466967",
+      "type": "thesis",
+      "accessed_on": "2026-12-02"
+    }
+  },
+  {
+    "op": "addProductionCredits",
+    "value": {
+      "id": "1998-gjfest-csv-drifting",
+      "title": "표류하는 너를 위하여",
+      "host": null,
+      "organizer": null,
+      "producers": [],
+      "sponsors": [],
+      "source": {
+        "label": "김은광, 광주연극사연구, 동신대학교 석사논문, 2008",
+        "url": "https://www.riss.kr/link?id=T11466967",
+        "wiki": null,
+        "page": 112,
+        "type": "thesis",
+        "accessed_on": "2026-12-02",
+        "note": "표1 광주연극제 편성 크레딧."
+      },
+      "transcription_review": "source_reviewed",
+      "credits": [
+        {
+          "id": "1998-gjfest-csv-drifting-t1-credit-1",
+          "scope": "production",
+          "organization": null,
+          "department": null,
+          "role": "작",
+          "name": "정복근",
+          "entity_type": "person",
+          "person_id": null
+        },
+        {
+          "id": "1998-gjfest-csv-drifting-t1-credit-2",
+          "scope": "production",
+          "organization": null,
+          "department": null,
+          "role": "연출",
+          "name": "정순기",
+          "entity_type": "person",
+          "person_id": null
+        }
+      ]
+    }
+  },
+  {
+    "op": "appendNote",
+    "target": "concert",
+    "id": "1999-gjfest-csv-bicycle-1",
+    "text": "김은광(2008) 인쇄 p.112, 표1 제13회 광주연극제. 최우수상. 표1 9.9~14와 3월 연감·CSV 및 6월 본선 순서 상충; 3월 날짜 유지.",
+    "source": {
+      "url": "https://www.riss.kr/link?id=T11466967",
+      "type": "thesis",
+      "accessed_on": "2026-12-02"
+    }
+  },
+  {
+    "op": "appendNote",
+    "target": "concert",
+    "id": "1999-gjfest-yearbook-promise-1",
+    "text": "김은광(2008) 인쇄 p.112, 표1 제13회 광주연극제. 표1 박해일 작(기존 박혜일 이형), 김은광 연출.",
+    "source": {
+      "url": "https://www.riss.kr/link?id=T11466967",
+      "type": "thesis",
+      "accessed_on": "2026-12-02"
+    }
+  },
+  {
+    "op": "appendNote",
+    "target": "concert",
+    "id": "1999-gjfest-yearbook-song-1",
+    "text": "김은광(2008) 인쇄 p.112, 표1 제13회 광주연극제. 정복근·차영호.",
+    "source": {
+      "url": "https://www.riss.kr/link?id=T11466967",
+      "type": "thesis",
+      "accessed_on": "2026-12-02"
+    }
+  },
+  {
+    "op": "appendNote",
+    "target": "concert",
+    "id": "1999-gjfest-yearbook-moonflower-1",
+    "text": "김은광(2008) 인쇄 p.112, 표1 제13회 광주연극제. 김병종·오성환.",
+    "source": {
+      "url": "https://www.riss.kr/link?id=T11466967",
+      "type": "thesis",
+      "accessed_on": "2026-12-02"
+    }
+  },
+  {
+    "op": "appendNote",
+    "target": "concert",
+    "id": "1999-gjfest-csv-long-ago-1",
+    "text": "김은광(2008) 인쇄 p.112, 표1 제13회 광주연극제. 백제, 최인훈·김영록, 표1 제목 이형.",
+    "source": {
+      "url": "https://www.riss.kr/link?id=T11466967",
+      "type": "thesis",
+      "accessed_on": "2026-12-02"
+    }
+  },
+  {
+    "op": "appendNote",
+    "target": "concert",
+    "id": "2000-gjfest-yearbook-sky-groom-1",
+    "text": "김은광(2008) 인쇄 p.113, 표1 제14회 광주연극제. 푸른연극마을.",
+    "source": {
+      "url": "https://www.riss.kr/link?id=T11466967",
+      "type": "thesis",
+      "accessed_on": "2026-12-02"
+    }
+  },
+  {
+    "op": "appendNote",
+    "target": "concert",
+    "id": "2000-gjfest-yearbook-brilliant-sorrow-1",
+    "text": "김은광(2008) 인쇄 p.113, 표1 제14회 광주연극제. 시민.",
+    "source": {
+      "url": "https://www.riss.kr/link?id=T11466967",
+      "type": "thesis",
+      "accessed_on": "2026-12-02"
+    }
+  },
+  {
+    "op": "appendNote",
+    "target": "concert",
+    "id": "thesis-eolari-t6-partial-021-1",
+    "text": "김은광(2008) 인쇄 p.113, 표1 제14회 광주연극제. 표1 그들의 사회화 2.0, 공동창작·양태훈 연출, 같은 월·단체·경연.",
+    "source": {
+      "url": "https://www.riss.kr/link?id=T11466967",
+      "type": "thesis",
+      "accessed_on": "2026-12-02"
+    }
+  },
+  {
+    "op": "addProductionCredits",
+    "value": {
+      "id": "thesis-eolari-t6-partial-021",
+      "title": "그들의 사회화",
+      "host": null,
+      "organizer": null,
+      "producers": [],
+      "sponsors": [],
+      "source": {
+        "label": "김은광, 광주연극사연구, 동신대학교 석사논문, 2008",
+        "url": "https://www.riss.kr/link?id=T11466967",
+        "wiki": null,
+        "page": 113,
+        "type": "thesis",
+        "accessed_on": "2026-12-02",
+        "note": "표1 광주연극제 편성 크레딧."
+      },
+      "transcription_review": "source_reviewed",
+      "credits": [
+        {
+          "id": "thesis-eolari-t6-partial-021-t1-credit-1",
+          "scope": "production",
+          "organization": null,
+          "department": null,
+          "role": "연출",
+          "name": "양태훈",
+          "entity_type": "person",
+          "person_id": null
+        }
+      ]
+    }
+  },
+  {
+    "op": "appendNote",
+    "target": "concert",
+    "id": "2000-gjfest-yearbook-mother-1",
+    "text": "김은광(2008) 인쇄 p.113, 표1 제14회 광주연극제. 드라마스튜디오·백제.",
+    "source": {
+      "url": "https://www.riss.kr/link?id=T11466967",
+      "type": "thesis",
+      "accessed_on": "2026-12-02"
+    }
+  },
+  {
+    "op": "appendNote",
+    "target": "concert",
+    "id": "2000-gjfest-yearbook-usurpation-1",
+    "text": "김은광(2008) 인쇄 p.113, 표1 제14회 광주연극제. 최우수상.",
+    "source": {
+      "url": "https://www.riss.kr/link?id=T11466967",
+      "type": "thesis",
+      "accessed_on": "2026-12-02"
+    }
+  },
+  {
+    "op": "appendNote",
+    "target": "concert",
+    "id": "2001-gjfest-yearbook-bibimbap-1",
+    "text": "김은광(2008) 인쇄 p.113, 표1 제15회 광주연극제. 청춘.",
+    "source": {
+      "url": "https://www.riss.kr/link?id=T11466967",
+      "type": "thesis",
+      "accessed_on": "2026-12-02"
+    }
+  },
+  {
+    "op": "appendNote",
+    "target": "concert",
+    "id": "2001-gjfest-yearbook-fallen-petals-1",
+    "text": "김은광(2008) 인쇄 p.113, 표1 제15회 광주연극제. 최우수상.",
+    "source": {
+      "url": "https://www.riss.kr/link?id=T11466967",
+      "type": "thesis",
+      "accessed_on": "2026-12-02"
+    }
+  },
+  {
+    "op": "appendNote",
+    "target": "concert",
+    "id": "2001-gjfest-yearbook-snake-1",
+    "text": "김은광(2008) 인쇄 p.113, 표1 제15회 광주연극제. 표1 양태훈 연출, 기존 최영화와 상충. 얼·아리 연표·2005 동일 작품 연출과 교차 근거; 기존 관측 보존.",
+    "source": {
+      "url": "https://www.riss.kr/link?id=T11466967",
+      "type": "thesis",
+      "accessed_on": "2026-12-02"
+    }
+  },
+  {
+    "op": "appendNote",
+    "target": "concert",
+    "id": "2001-gjfest-yearbook-awkward-1",
+    "text": "김은광(2008) 인쇄 p.113, 표1 제15회 광주연극제. 표1 및 진달래피네 표7 최영화 연출 일치, 기존 양태훈과 상충. 양 근거 보존.",
+    "source": {
+      "url": "https://www.riss.kr/link?id=T11466967",
+      "type": "thesis",
+      "accessed_on": "2026-12-02"
+    }
+  },
+  {
+    "op": "appendNote",
+    "target": "concert",
+    "id": "2002-gjfest-csv-live-again-1",
+    "text": "김은광(2008) 인쇄 p.113, 표1 제16회 광주연극제. 표1 6.9~12와 표6 3월 및 CSV 3.22 상충. 기존 일자 유지.",
+    "source": {
+      "url": "https://www.riss.kr/link?id=T11466967",
+      "type": "thesis",
+      "accessed_on": "2026-12-02"
+    }
+  },
+  {
+    "op": "appendNote",
+    "target": "concert",
+    "id": "2002-gjfest-csv-adada-1",
+    "text": "김은광(2008) 인쇄 p.113, 표1 제16회 광주연극제. 푸른연극마을.",
+    "source": {
+      "url": "https://www.riss.kr/link?id=T11466967",
+      "type": "thesis",
+      "accessed_on": "2026-12-02"
+    }
+  },
+  {
+    "op": "appendNote",
+    "target": "concert",
+    "id": "2002-gjfest-csv-flower-cart-1",
+    "text": "김은광(2008) 인쇄 p.113, 표1 제16회 광주연극제. 터. 표8 6.9~12 공연은 별도 일정.",
+    "source": {
+      "url": "https://www.riss.kr/link?id=T11466967",
+      "type": "thesis",
+      "accessed_on": "2026-12-02"
+    }
+  },
+  {
+    "op": "appendNote",
+    "target": "concert",
+    "id": "2002-gjfest-csv-flesh-bone-1",
+    "text": "김은광(2008) 인쇄 p.113, 표1 제16회 광주연극제. 최우수상.",
+    "source": {
+      "url": "https://www.riss.kr/link?id=T11466967",
+      "type": "thesis",
+      "accessed_on": "2026-12-02"
+    }
+  },
+  {
+    "op": "appendNote",
+    "target": "concert",
+    "id": "2003-gjfest-csv-rubber-shoes-1",
+    "text": "김은광(2008) 인쇄 p.113, 표1 제17회 광주연극제. 터, 위기훈·차영호. Y 표3 명의도 병존.",
+    "source": {
+      "url": "https://www.riss.kr/link?id=T11466967",
+      "type": "thesis",
+      "accessed_on": "2026-12-02"
+    }
+  },
+  {
+    "op": "addProductionCredits",
+    "value": {
+      "id": "2003-gjfest-csv-rubber-shoes",
+      "title": "검정고무신",
+      "host": null,
+      "organizer": null,
+      "producers": [],
+      "sponsors": [],
+      "source": {
+        "label": "김은광, 광주연극사연구, 동신대학교 석사논문, 2008",
+        "url": "https://www.riss.kr/link?id=T11466967",
+        "wiki": null,
+        "page": 113,
+        "type": "thesis",
+        "accessed_on": "2026-12-02",
+        "note": "표1 광주연극제 편성 크레딧."
+      },
+      "transcription_review": "source_reviewed",
+      "credits": [
+        {
+          "id": "2003-gjfest-csv-rubber-shoes-t1-credit-1",
+          "scope": "production",
+          "organization": null,
+          "department": null,
+          "role": "작",
+          "name": "위기훈",
+          "entity_type": "person",
+          "person_id": null
+        },
+        {
+          "id": "2003-gjfest-csv-rubber-shoes-t1-credit-2",
+          "scope": "production",
+          "organization": null,
+          "department": null,
+          "role": "연출",
+          "name": "차영호",
+          "entity_type": "person",
+          "person_id": null
+        }
+      ]
+    }
+  },
+  {
+    "op": "appendNote",
+    "target": "concert",
+    "id": "2003-gjfest-csv-navel-1",
+    "text": "김은광(2008) 인쇄 p.113, 표1 제17회 광주연극제. 김윤미·오성환.",
+    "source": {
+      "url": "https://www.riss.kr/link?id=T11466967",
+      "type": "thesis",
+      "accessed_on": "2026-12-02"
+    }
+  },
+  {
+    "op": "addProductionCredits",
+    "value": {
+      "id": "2003-gjfest-csv-navel",
+      "title": "배꼽",
+      "host": null,
+      "organizer": null,
+      "producers": [],
+      "sponsors": [],
+      "source": {
+        "label": "김은광, 광주연극사연구, 동신대학교 석사논문, 2008",
+        "url": "https://www.riss.kr/link?id=T11466967",
+        "wiki": null,
+        "page": 113,
+        "type": "thesis",
+        "accessed_on": "2026-12-02",
+        "note": "표1 광주연극제 편성 크레딧."
+      },
+      "transcription_review": "source_reviewed",
+      "credits": [
+        {
+          "id": "2003-gjfest-csv-navel-t1-credit-1",
+          "scope": "production",
+          "organization": null,
+          "department": null,
+          "role": "작",
+          "name": "김윤미",
+          "entity_type": "person",
+          "person_id": null
+        },
+        {
+          "id": "2003-gjfest-csv-navel-t1-credit-2",
+          "scope": "production",
+          "organization": null,
+          "department": null,
+          "role": "연출",
+          "name": "오성환",
+          "entity_type": "person",
+          "person_id": null
+        }
+      ]
+    }
+  },
+  {
+    "op": "appendNote",
+    "target": "concert",
+    "id": "2003-gjfest-csv-song-world-1",
+    "text": "김은광(2008) 인쇄 p.113, 표1 제17회 광주연극제. 장성희·이행원.",
+    "source": {
+      "url": "https://www.riss.kr/link?id=T11466967",
+      "type": "thesis",
+      "accessed_on": "2026-12-02"
+    }
+  },
+  {
+    "op": "addProductionCredits",
+    "value": {
+      "id": "2003-gjfest-csv-song-world",
+      "title": "이 풍진 세상의 노래",
+      "host": null,
+      "organizer": null,
+      "producers": [],
+      "sponsors": [],
+      "source": {
+        "label": "김은광, 광주연극사연구, 동신대학교 석사논문, 2008",
+        "url": "https://www.riss.kr/link?id=T11466967",
+        "wiki": null,
+        "page": 113,
+        "type": "thesis",
+        "accessed_on": "2026-12-02",
+        "note": "표1 광주연극제 편성 크레딧."
+      },
+      "transcription_review": "source_reviewed",
+      "credits": [
+        {
+          "id": "2003-gjfest-csv-song-world-t1-credit-1",
+          "scope": "production",
+          "organization": null,
+          "department": null,
+          "role": "작",
+          "name": "장성희",
+          "entity_type": "person",
+          "person_id": null
+        },
+        {
+          "id": "2003-gjfest-csv-song-world-t1-credit-2",
+          "scope": "production",
+          "organization": null,
+          "department": null,
+          "role": "연출",
+          "name": "이행원",
+          "entity_type": "person",
+          "person_id": null
+        }
+      ]
+    }
+  },
+  {
+    "op": "appendNote",
+    "target": "concert",
+    "id": "thesis-eolari-t6-partial-028-1",
+    "text": "김은광(2008) 인쇄 p.113, 표1 제17회 광주연극제. 표1 3.27~31 경연, 얼·아리. 정확한 일자 불명.",
+    "source": {
+      "url": "https://www.riss.kr/link?id=T11466967",
+      "type": "thesis",
+      "accessed_on": "2026-12-02"
+    }
+  },
+  {
+    "op": "appendNote",
+    "target": "concert",
+    "id": "2003-gjfest-csv-mongyeon-1",
+    "text": "김은광(2008) 인쇄 p.113, 표1 제17회 광주연극제. 최우수상 김정숙·최영화.",
+    "source": {
+      "url": "https://www.riss.kr/link?id=T11466967",
+      "type": "thesis",
+      "accessed_on": "2026-12-02"
+    }
+  },
+  {
+    "op": "addProductionCredits",
+    "value": {
+      "id": "2003-gjfest-csv-mongyeon",
+      "title": "몽연",
+      "host": null,
+      "organizer": null,
+      "producers": [],
+      "sponsors": [],
+      "source": {
+        "label": "김은광, 광주연극사연구, 동신대학교 석사논문, 2008",
+        "url": "https://www.riss.kr/link?id=T11466967",
+        "wiki": null,
+        "page": 113,
+        "type": "thesis",
+        "accessed_on": "2026-12-02",
+        "note": "표1 광주연극제 편성 크레딧."
+      },
+      "transcription_review": "source_reviewed",
+      "credits": [
+        {
+          "id": "2003-gjfest-csv-mongyeon-t1-credit-1",
+          "scope": "production",
+          "organization": null,
+          "department": null,
+          "role": "작",
+          "name": "김정숙",
+          "entity_type": "person",
+          "person_id": null
+        },
+        {
+          "id": "2003-gjfest-csv-mongyeon-t1-credit-2",
+          "scope": "production",
+          "organization": null,
+          "department": null,
+          "role": "연출",
+          "name": "최영화",
+          "entity_type": "person",
+          "person_id": null
+        }
+      ]
+    }
+  },
+  {
+    "op": "appendNote",
+    "target": "concert",
+    "id": "2004-gjfest-yearbook-mother-song-1",
+    "text": "김은광(2008) 인쇄 p.113, 표1 제18회 광주연극제. 푸른연극마을.",
+    "source": {
+      "url": "https://www.riss.kr/link?id=T11466967",
+      "type": "thesis",
+      "accessed_on": "2026-12-02"
+    }
+  },
+  {
+    "op": "appendNote",
+    "target": "concert",
+    "id": "yb-theatre-53561-1",
+    "text": "김은광(2008) 인쇄 p.113, 표1 제18회 광주연극제. 얼·아리.",
+    "source": {
+      "url": "https://www.riss.kr/link?id=T11466967",
+      "type": "thesis",
+      "accessed_on": "2026-12-02"
+    }
+  },
+  {
+    "op": "appendNote",
+    "target": "concert",
+    "id": "thesis-y-t3-061-1",
+    "text": "김은광(2008) 인쇄 p.113, 표1 제18회 광주연극제. Y.",
+    "source": {
+      "url": "https://www.riss.kr/link?id=T11466967",
+      "type": "thesis",
+      "accessed_on": "2026-12-02"
+    }
+  },
+  {
+    "op": "appendNote",
+    "target": "concert",
+    "id": "2004-03-cheongchun-bbaengpa-1",
+    "text": "김은광(2008) 인쇄 p.113, 표1 제18회 광주연극제. 청춘.",
+    "source": {
+      "url": "https://www.riss.kr/link?id=T11466967",
+      "type": "thesis",
+      "accessed_on": "2026-12-02"
+    }
+  },
+  {
+    "op": "appendNote",
+    "target": "concert",
+    "id": "2004-gjfest-yearbook-linked-fate-1",
+    "text": "김은광(2008) 인쇄 p.113, 표1 제18회 광주연극제. 표1 이어진 인생사 최우수상, 표7 이어진 인생사애 이형.",
+    "source": {
+      "url": "https://www.riss.kr/link?id=T11466967",
+      "type": "thesis",
+      "accessed_on": "2026-12-02"
+    }
+  },
+  {
+    "op": "appendNote",
+    "target": "concert",
+    "id": "2005-gjfest-buyongsan-1",
+    "text": "김은광(2008) 인쇄 p.114, 표1 제19회 광주연극제. 오성환 작·연출(기존 오성현 표기 상충).",
+    "source": {
+      "url": "https://www.riss.kr/link?id=T11466967",
+      "type": "thesis",
+      "accessed_on": "2026-12-02"
+    }
+  },
+  {
+    "op": "appendNote",
+    "target": "concert",
+    "id": "2005-gjfest-csv-nursing-home-1",
+    "text": "김은광(2008) 인쇄 p.114, 표1 제19회 광주연극제. 진달래피네.",
+    "source": {
+      "url": "https://www.riss.kr/link?id=T11466967",
+      "type": "thesis",
+      "accessed_on": "2026-12-02"
+    }
+  },
+  {
+    "op": "appendNote",
+    "target": "concert",
+    "id": "2005-gjfest-csv-xian-1",
+    "text": "김은광(2008) 인쇄 p.114, 표1 제19회 광주연극제. 최우수상.",
+    "source": {
+      "url": "https://www.riss.kr/link?id=T11466967",
+      "type": "thesis",
+      "accessed_on": "2026-12-02"
+    }
+  },
+  {
+    "op": "appendNote",
+    "target": "concert",
+    "id": "2005-gjfest-csv-snake-1",
+    "text": "김은광(2008) 인쇄 p.114, 표1 제19회 광주연극제. 얼·아리.",
+    "source": {
+      "url": "https://www.riss.kr/link?id=T11466967",
+      "type": "thesis",
+      "accessed_on": "2026-12-02"
+    }
+  },
+  {
+    "op": "appendNote",
+    "target": "concert",
+    "id": "2006-gjfest-csv-moon-1",
+    "text": "김은광(2008) 인쇄 p.114, 표1 제20회 광주연극제. 드라마스튜디오, 차영호 연출.",
+    "source": {
+      "url": "https://www.riss.kr/link?id=T11466967",
+      "type": "thesis",
+      "accessed_on": "2026-12-02"
+    }
+  },
+  {
+    "op": "addProductionCredits",
+    "value": {
+      "id": "2006-gjfest-csv-moon",
+      "title": "달님은 이쁘기도 하셔라",
+      "host": null,
+      "organizer": null,
+      "producers": [],
+      "sponsors": [],
+      "source": {
+        "label": "김은광, 광주연극사연구, 동신대학교 석사논문, 2008",
+        "url": "https://www.riss.kr/link?id=T11466967",
+        "wiki": null,
+        "page": 114,
+        "type": "thesis",
+        "accessed_on": "2026-12-02",
+        "note": "표1 광주연극제 편성 크레딧."
+      },
+      "transcription_review": "source_reviewed",
+      "credits": [
+        {
+          "id": "2006-gjfest-csv-moon-t1-credit-1",
+          "scope": "production",
+          "organization": null,
+          "department": null,
+          "role": "연출",
+          "name": "차영호",
+          "entity_type": "person",
+          "person_id": null
+        }
+      ]
+    }
+  },
+  {
+    "op": "appendNote",
+    "target": "concert",
+    "id": "2006-gjfest-29-1",
+    "text": "김은광(2008) 인쇄 p.114, 표1 제20회 광주연극제. 얼·아리.",
+    "source": {
+      "url": "https://www.riss.kr/link?id=T11466967",
+      "type": "thesis",
+      "accessed_on": "2026-12-02"
+    }
+  },
+  {
+    "op": "appendNote",
+    "target": "concert",
+    "id": "2006-gjfest-persona-1",
+    "text": "김은광(2008) 인쇄 p.114, 표1 제20회 광주연극제. 청춘.",
+    "source": {
+      "url": "https://www.riss.kr/link?id=T11466967",
+      "type": "thesis",
+      "accessed_on": "2026-12-02"
+    }
+  },
+  {
+    "op": "appendNote",
+    "target": "concert",
+    "id": "2006-gjfest-canflower-1",
+    "text": "김은광(2008) 인쇄 p.114, 표1 제20회 광주연극제. 최우수상.",
+    "source": {
+      "url": "https://www.riss.kr/link?id=T11466967",
+      "type": "thesis",
+      "accessed_on": "2026-12-02"
+    }
+  },
+  {
+    "op": "appendNote",
+    "target": "concert",
+    "id": "2006-gjfest-marriage-1",
+    "text": "김은광(2008) 인쇄 p.114, 표1 제20회 광주연극제. 표1 터, 강용복 연출. 기존 비경쟁작 극단 티 표기와 상충. 동일 공연에 두 명의 표기 관측 보존, 단체 ID 자체 통합은 별도 근거 필요.",
+    "source": {
+      "url": "https://www.riss.kr/link?id=T11466967",
+      "type": "thesis",
+      "accessed_on": "2026-12-02"
+    }
+  },
+  {
+    "op": "addProductionCredits",
+    "value": {
+      "id": "2006-gjfest-marriage",
+      "title": "결혼",
+      "host": null,
+      "organizer": null,
+      "producers": [],
+      "sponsors": [],
+      "source": {
+        "label": "김은광, 광주연극사연구, 동신대학교 석사논문, 2008",
+        "url": "https://www.riss.kr/link?id=T11466967",
+        "wiki": null,
+        "page": 114,
+        "type": "thesis",
+        "accessed_on": "2026-12-02",
+        "note": "표1 광주연극제 편성 크레딧."
+      },
+      "transcription_review": "source_reviewed",
+      "credits": [
+        {
+          "id": "2006-gjfest-marriage-t1-credit-1",
+          "scope": "production",
+          "organization": null,
+          "department": null,
+          "role": "연출",
+          "name": "강용복",
+          "entity_type": "person",
+          "person_id": null
+        }
+      ]
+    }
+  },
+  {
+    "op": "appendNote",
+    "target": "concert",
+    "id": "thesis-eolari-t6-49-1",
+    "text": "김은광(2008) 인쇄 p.114, 표1 제21회 광주연극제. 표1 공동창작, 표6 양태훈 작·연출.",
+    "source": {
+      "url": "https://www.riss.kr/link?id=T11466967",
+      "type": "thesis",
+      "accessed_on": "2026-12-02"
+    }
+  },
+  {
+    "op": "appendNote",
+    "target": "concert",
+    "id": "2007-gjfest-laugh-grave-1",
+    "text": "김은광(2008) 인쇄 p.114, 표1 제21회 광주연극제. 진달래피네, 고연옥 작·김하정 연출 표7 일치.",
+    "source": {
+      "url": "https://www.riss.kr/link?id=T11466967",
+      "type": "thesis",
+      "accessed_on": "2026-12-02"
+    }
+  },
+  {
+    "op": "addProductionCredits",
+    "value": {
+      "id": "2007-gjfest-laugh-grave",
+      "title": "웃어라 무덤아",
+      "host": null,
+      "organizer": null,
+      "producers": [],
+      "sponsors": [],
+      "source": {
+        "label": "김은광, 광주연극사연구, 동신대학교 석사논문, 2008",
+        "url": "https://www.riss.kr/link?id=T11466967",
+        "wiki": null,
+        "page": 114,
+        "type": "thesis",
+        "accessed_on": "2026-12-02",
+        "note": "표1 광주연극제 편성 크레딧."
+      },
+      "transcription_review": "source_reviewed",
+      "credits": [
+        {
+          "id": "2007-gjfest-laugh-grave-t1-credit-1",
+          "scope": "production",
+          "organization": null,
+          "department": null,
+          "role": "작",
+          "name": "고연옥",
+          "entity_type": "person",
+          "person_id": null
+        },
+        {
+          "id": "2007-gjfest-laugh-grave-t1-credit-2",
+          "scope": "production",
+          "organization": null,
+          "department": null,
+          "role": "연출",
+          "name": "김하정",
+          "entity_type": "person",
+          "person_id": null
+        }
+      ]
+    }
+  },
+  {
+    "op": "appendNote",
+    "target": "concert",
+    "id": "2007-gjfest-park-family-1",
+    "text": "김은광(2008) 인쇄 p.114, 표1 제21회 광주연극제. DIC, 이대영 작.",
+    "source": {
+      "url": "https://www.riss.kr/link?id=T11466967",
+      "type": "thesis",
+      "accessed_on": "2026-12-02"
+    }
+  },
+  {
+    "op": "addProductionCredits",
+    "value": {
+      "id": "2007-gjfest-park-family",
+      "title": "박무근 일가",
+      "host": null,
+      "organizer": null,
+      "producers": [],
+      "sponsors": [],
+      "source": {
+        "label": "김은광, 광주연극사연구, 동신대학교 석사논문, 2008",
+        "url": "https://www.riss.kr/link?id=T11466967",
+        "wiki": null,
+        "page": 114,
+        "type": "thesis",
+        "accessed_on": "2026-12-02",
+        "note": "표1 광주연극제 편성 크레딧."
+      },
+      "transcription_review": "source_reviewed",
+      "credits": [
+        {
+          "id": "2007-gjfest-park-family-t1-credit-1",
+          "scope": "production",
+          "organization": null,
+          "department": null,
+          "role": "작",
+          "name": "이대영",
+          "entity_type": "person",
+          "person_id": null
+        }
+      ]
+    }
+  },
+  {
+    "op": "appendNote",
+    "target": "concert",
+    "id": "2007-gjfest-bloom-fall-1",
+    "text": "김은광(2008) 인쇄 p.114, 표1 제21회 광주연극제. 청춘.",
+    "source": {
+      "url": "https://www.riss.kr/link?id=T11466967",
+      "type": "thesis",
+      "accessed_on": "2026-12-02"
+    }
+  },
+  {
+    "op": "updateConcert",
+    "id": "thesis-cheongchun-t5-015-1",
+    "expect": {
+      "ensemble_ids": [
+        "theatre-cheongchun"
+      ],
+      "series_number": null
+    },
+    "changes": {
+      "ensemble_ids": [
+        "theatre-cheongchun",
+        "theatre-puri-gwangju"
+      ],
+      "series_number": "제7회 광주연극제"
+    }
+  },
+  {
+    "op": "updateConcert",
+    "id": "thesis-eolari-t6-partial-006-1",
+    "expect": {
+      "ensemble_ids": [
+        "pureun-theatre",
+        "theatre-eolari"
+      ],
+      "venue": null,
+      "venue_ids": [],
+      "series_number": null
+    },
+    "changes": {
+      "ensemble_ids": [
+        "pureun-theatre",
+        "theatre-eolari",
+        "theatre-puri-gwangju",
+        "theatre-drama-studio"
+      ],
+      "venue": "광주문화예술회관",
+      "venue_ids": [
+        "gwangju-arts-center"
+      ],
+      "series_number": "제9회 광주연극제"
+    }
+  },
+  {
+    "op": "updateConcert",
+    "id": "1995-gjfest-csv-citizen-k-1",
+    "expect": {
+      "ensemble_ids": [
+        "theatre-cheongchun"
+      ]
+    },
+    "changes": {
+      "ensemble_ids": [
+        "theatre-cheongchun",
+        "theatre-teo"
+      ]
+    }
+  },
+  {
+    "op": "updateConcert",
+    "id": "1995-gjfest-csv-flower-daughter-1",
+    "expect": {
+      "ensemble_ids": []
+    },
+    "changes": {
+      "ensemble_ids": [
+        "theatre-kkachinol"
+      ]
+    }
+  },
+  {
+    "op": "updateConcert",
+    "id": "thesis-eolari-t6-partial-009-1",
+    "expect": {
+      "venue": null,
+      "venue_ids": [],
+      "series_number": null
+    },
+    "changes": {
+      "venue": "광주문화예술회관",
+      "venue_ids": [
+        "gwangju-arts-center"
+      ],
+      "series_number": "제10회 광주연극제"
+    }
+  },
+  {
+    "op": "updateConcert",
+    "id": "thesis-cheongchun-t5-022-1",
+    "expect": {
+      "ensemble_ids": [
+        "theatre-cheongchun"
+      ],
+      "series_number": null
+    },
+    "changes": {
+      "ensemble_ids": [
+        "theatre-cheongchun",
+        "pureun-theatre"
+      ],
+      "series_number": "제10회 광주연극제"
+    }
+  },
+  {
+    "op": "updateConcert",
+    "id": "1998-gjfest-csv-jo-1",
+    "expect": {
+      "ensemble_ids": []
+    },
+    "changes": {
+      "ensemble_ids": [
+        "theatre-eolari",
+        "pureun-theatre"
+      ]
+    }
+  },
+  {
+    "op": "updateConcert",
+    "id": "thesis-eolari-t6-partial-021-1",
+    "expect": {
+      "venue": null,
+      "venue_ids": [],
+      "series_number": null
+    },
+    "changes": {
+      "venue": "광주문화예술회관",
+      "venue_ids": [
+        "gwangju-arts-center"
+      ],
+      "series_number": "제14회 광주연극제"
+    }
+  },
+  {
+    "op": "updateConcert",
+    "id": "thesis-eolari-t6-partial-028-1",
+    "expect": {
+      "venue": null,
+      "venue_ids": [],
+      "series_number": null
+    },
+    "changes": {
+      "venue": "광주문화예술회관",
+      "venue_ids": [
+        "gwangju-arts-center"
+      ],
+      "series_number": "제17회 광주연극제"
+    }
+  },
+  {
+    "op": "updateConcert",
+    "id": "2006-gjfest-csv-moon-1",
+    "expect": {
+      "ensemble_ids": []
+    },
+    "changes": {
+      "ensemble_ids": [
+        "theatre-drama-studio"
+      ]
+    }
+  },
+  {
+    "op": "updateConcert",
+    "id": "2007-gjfest-park-family-1",
+    "expect": {
+      "ensemble_ids": []
+    },
+    "changes": {
+      "ensemble_ids": [
+        "theatre-dic"
+      ]
+    }
+  },
+  {
+    "op": "appendNote",
+    "target": "concert",
+    "id": "thesis-gjfest-02-02-1",
+    "text": "김은광(2008) 인쇄 p.111, 표1 제2회 전체 경연 수상 관측(이 공연에 대한 개인별 귀속 아님): 연기상 강남진·송은미, 연출상 이상용. 개별 수상 작품/배역은 자료 미명시.",
+    "source": {
+      "url": "https://www.riss.kr/link?id=T11466967",
+      "type": "thesis",
+      "accessed_on": "2026-12-02"
+    }
+  },
+  {
+    "op": "appendNote",
+    "target": "concert",
+    "id": "thesis-gjfest-03-04-1",
+    "text": "김은광(2008) 인쇄 p.111, 표1 제3회 전체 경연 수상 관측(이 공연에 대한 개인별 귀속 아님): 연기상 정상섭·전은정, 연출상 강남진, 미술상 김재중. 개별 수상 작품/배역은 자료 미명시.",
+    "source": {
+      "url": "https://www.riss.kr/link?id=T11466967",
+      "type": "thesis",
+      "accessed_on": "2026-12-02"
+    }
+  },
+  {
+    "op": "appendNote",
+    "target": "concert",
+    "id": "thesis-simin-117-r01-1",
+    "text": "김은광(2008) 인쇄 p.111, 표1 제4회 전체 경연 수상 관측(이 공연에 대한 개인별 귀속 아님): 연출상 정상섭, 연기상 박윤모·김미영, 신인연기상 류지영·이진숙, 미술상 김충신. 개별 수상 작품/배역은 자료 미명시.",
+    "source": {
+      "url": "https://www.riss.kr/link?id=T11466967",
+      "type": "thesis",
+      "accessed_on": "2026-12-02"
+    }
+  },
+  {
+    "op": "appendNote",
+    "target": "concert",
+    "id": "thesis-gjfest-05-02-1",
+    "text": "김은광(2008) 인쇄 p.111, 표1 제5회 전체 경연 수상 관측(이 공연에 대한 개인별 귀속 아님): 연출상 강남진, 연기상 박규상·류지영·김미영, 신인연기상 윤영배, 미술상 최남식. 개별 수상 작품/배역은 자료 미명시.",
+    "source": {
+      "url": "https://www.riss.kr/link?id=T11466967",
+      "type": "thesis",
+      "accessed_on": "2026-12-02"
+    }
+  },
+  {
+    "op": "appendNote",
+    "target": "concert",
+    "id": "thesis-gjfest-06-02-1",
+    "text": "김은광(2008) 인쇄 p.111, 표1 제6회 전체 경연 수상 관측(이 공연에 대한 개인별 귀속 아님): 연출상 강남진, 연기상 한중곤·류지영, 신인연기상 안순동·박은영, 미술상 송신영. 개별 수상 작품/배역은 자료 미명시.",
+    "source": {
+      "url": "https://www.riss.kr/link?id=T11466967",
+      "type": "thesis",
+      "accessed_on": "2026-12-02"
+    }
+  },
+  {
+    "op": "appendNote",
+    "target": "concert",
+    "id": "1994-gjfest-csv-nangja-1",
+    "text": "김은광(2008) 인쇄 p.112, 표1 제8회 전체 경연 수상 관측(이 공연에 대한 개인별 귀속 아님): 연기상 윤영배, 신인연기상 이기인·최선희, 미술상 사랑의 집. 개별 수상 작품/배역은 자료 미명시.",
+    "source": {
+      "url": "https://www.riss.kr/link?id=T11466967",
+      "type": "thesis",
+      "accessed_on": "2026-12-02"
+    }
+  },
+  {
+    "op": "appendNote",
+    "target": "concert",
+    "id": "1995-gjfest-csv-gapja-1",
+    "text": "김은광(2008) 인쇄 p.112, 표1 제9회 전체 경연 수상 관측(이 공연에 대한 개인별 귀속 아님): 연출상 최영화, 연기상 김봉조·김명정·고길용, 신인연기상 이당금·정순기, 미술상 심성일. 개별 수상 작품/배역은 자료 미명시.",
+    "source": {
+      "url": "https://www.riss.kr/link?id=T11466967",
+      "type": "thesis",
+      "accessed_on": "2026-12-02"
+    }
+  },
+  {
+    "op": "appendNote",
+    "target": "concert",
+    "id": "thesis-teo-t8-018-1",
+    "text": "김은광(2008) 인쇄 p.112, 표1 제10회 전체 경연 수상 관측(이 공연에 대한 개인별 귀속 아님): 연출상 김용선, 연기상 고길용·이복순, 신인연기상 김상오·박현주, 미술상 심성일. 개별 수상 작품/배역은 자료 미명시.",
+    "source": {
+      "url": "https://www.riss.kr/link?id=T11466967",
+      "type": "thesis",
+      "accessed_on": "2026-12-02"
+    }
+  },
+  {
+    "op": "appendNote",
+    "target": "concert",
+    "id": "venue-theatre-1080-1",
+    "text": "김은광(2008) 인쇄 p.112, 표1 제11회 전체 경연 수상 관측(이 공연에 대한 개인별 귀속 아님): 연출상 차영호, 연기상 박규상·류지영, 신인연기상 송명근·오미나, 미술상 김준. 개별 수상 작품/배역은 자료 미명시.",
+    "source": {
+      "url": "https://www.riss.kr/link?id=T11466967",
+      "type": "thesis",
+      "accessed_on": "2026-12-02"
+    }
+  },
+  {
+    "op": "appendNote",
+    "target": "concert",
+    "id": "1998-gjfest-csv-chwison-1",
+    "text": "김은광(2008) 인쇄 p.112, 표1 제12회 전체 경연 수상 관측(이 공연에 대한 개인별 귀속 아님): 연출상 최영화, 연기상 김기창·고난영, 신인연기상 임선희. 개별 수상 작품/배역은 자료 미명시.",
+    "source": {
+      "url": "https://www.riss.kr/link?id=T11466967",
+      "type": "thesis",
+      "accessed_on": "2026-12-02"
+    }
+  },
+  {
+    "op": "appendNote",
+    "target": "concert",
+    "id": "1999-gjfest-csv-bicycle-1",
+    "text": "김은광(2008) 인쇄 p.112, 표1 제13회 전체 경연 수상 관측(이 공연에 대한 개인별 귀속 아님): 신인연기상 박광재, 연기상 김명정·박규상, 무대미술상 양준호. 개별 수상 작품/배역은 자료 미명시.",
+    "source": {
+      "url": "https://www.riss.kr/link?id=T11466967",
+      "type": "thesis",
+      "accessed_on": "2026-12-02"
+    }
+  },
+  {
+    "op": "appendNote",
+    "target": "concert",
+    "id": "2000-gjfest-yearbook-usurpation-1",
+    "text": "김은광(2008) 인쇄 p.113, 표1 제14회 전체 경연 수상 관측(이 공연에 대한 개인별 귀속 아님): 연기상 윤영배·이당금, 신인연기상 백경숙, 무대미술상 양준호. 개별 수상 작품/배역은 자료 미명시.",
+    "source": {
+      "url": "https://www.riss.kr/link?id=T11466967",
+      "type": "thesis",
+      "accessed_on": "2026-12-02"
+    }
+  },
+  {
+    "op": "appendNote",
+    "target": "concert",
+    "id": "2001-gjfest-yearbook-fallen-petals-1",
+    "text": "김은광(2008) 인쇄 p.113, 표1 제15회 전체 경연 수상 관측(이 공연에 대한 개인별 귀속 아님): 연출상 오성환, 연기상 김상오·문진희, 신인연기상 김데레사, 미술상 최영화. 개별 수상 작품/배역은 자료 미명시.",
+    "source": {
+      "url": "https://www.riss.kr/link?id=T11466967",
+      "type": "thesis",
+      "accessed_on": "2026-12-02"
+    }
+  },
+  {
+    "op": "appendNote",
+    "target": "concert",
+    "id": "2002-gjfest-csv-flesh-bone-1",
+    "text": "김은광(2008) 인쇄 p.113, 표1 제16회 전체 경연 수상 관측(이 공연에 대한 개인별 귀속 아님): 연출상 정순기, 연기상 노희설·정은희, 신인연기상 이헌·정민형, 미술상 극단 청춘. 개별 수상 작품/배역은 자료 미명시.",
+    "source": {
+      "url": "https://www.riss.kr/link?id=T11466967",
+      "type": "thesis",
+      "accessed_on": "2026-12-02"
+    }
+  },
+  {
+    "op": "appendNote",
+    "target": "concert",
+    "id": "2003-gjfest-csv-mongyeon-1",
+    "text": "김은광(2008) 인쇄 p.113, 표1 제17회 전체 경연 수상 관측(이 공연에 대한 개인별 귀속 아님): 연출상 최영화, 연기상 윤영배·최보엽, 신인연기상 박영진, 미술상 극단 터. 개별 수상 작품/배역은 자료 미명시.",
+    "source": {
+      "url": "https://www.riss.kr/link?id=T11466967",
+      "type": "thesis",
+      "accessed_on": "2026-12-02"
+    }
+  },
+  {
+    "op": "appendNote",
+    "target": "concert",
+    "id": "2004-gjfest-yearbook-linked-fate-1",
+    "text": "김은광(2008) 인쇄 p.113, 표1 제18회 전체 경연 수상 관측(이 공연에 대한 개인별 귀속 아님): 연출상 최영화, 연기상 오설균·이당금, 신인연기상 류미·김유진, 무대예술상 심성일. 개별 수상 작품/배역은 자료 미명시.",
+    "source": {
+      "url": "https://www.riss.kr/link?id=T11466967",
+      "type": "thesis",
+      "accessed_on": "2026-12-02"
+    }
+  },
+  {
+    "op": "appendNote",
+    "target": "concert",
+    "id": "2005-gjfest-csv-xian-1",
+    "text": "김은광(2008) 인쇄 p.114, 표1 제19회 전체 경연 수상 관측(이 공연에 대한 개인별 귀속 아님): 연출상 오성환, 연기상 박규상·윤영배, 신인연기상 김선종·김하정, 희곡상 원광연. 개별 수상 작품/배역은 자료 미명시.",
+    "source": {
+      "url": "https://www.riss.kr/link?id=T11466967",
+      "type": "thesis",
+      "accessed_on": "2026-12-02"
+    }
+  },
+  {
+    "op": "appendNote",
+    "target": "concert",
+    "id": "2006-gjfest-canflower-1",
+    "text": "김은광(2008) 인쇄 p.114, 표1 제20회 전체 경연 수상 관측(이 공연에 대한 개인별 귀속 아님): 연출상 박규상, 연기상 윤희철·한인선, 신인연기상 류진화·강한나. 개별 수상 작품/배역은 자료 미명시.",
     "source": {
       "url": "https://www.riss.kr/link?id=T11466967",
       "type": "thesis",
