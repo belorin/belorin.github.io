@@ -1,0 +1,41 @@
+{
+  "id": "thesis-gjfest-05-01",
+  "kind": "production",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000388"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "김은광(2008) 인쇄 p.111 표1 제5회 경연.  날짜 정밀도는 확인 범위만 기록. 실제 회차·출연 미확인."
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "title": "정부사",
+      "genre": "theatre",
+      "ensemble_ids": [
+        "theatre-puri-gwangju"
+      ],
+      "work_ids": [
+        "thesis-fest-work-jeongbusa"
+      ],
+      "venue": null,
+      "venue_ids": [],
+      "series_number": "제5회 광주연극제",
+      "session_count_unknown": true,
+      "performance_status": "historical_schedule_unverified",
+      "date": "1991",
+      "id": "thesis-gjfest-05-01-1",
+      "production_id": "thesis-gjfest-05-01",
+      "session_number": 1,
+      "citation_id": "cite-001"
+    }
+  ]
+}

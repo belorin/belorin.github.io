@@ -1,0 +1,42 @@
+{
+  "id": "thesis-teo-t8-004",
+  "kind": "production",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000388"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "김은광(2008) 인쇄 p.140, T8-004. 사료의 날짜 1989-04-05, 4.5~10 개관기념 초청, 공연단체 서울76극단, 터 주최 측으로 추정하나 단체 출연으로 기록하지 않음 실제 회차·출연 미확인."
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "title": "관객 모독",
+      "genre": "theatre",
+      "ensemble_ids": [
+        "theatre-seoul-76"
+      ],
+      "work_ids": [
+        "thesis-simin-work-offending"
+      ],
+      "venue": "예술극장 터",
+      "venue_ids": [
+        "teo-art-theatre-historic"
+      ],
+      "performance_status": "historical_schedule_unverified",
+      "session_count_unknown": true,
+      "date": "1989-04-05",
+      "id": "thesis-teo-t8-004-1",
+      "production_id": "thesis-teo-t8-004",
+      "session_number": 1,
+      "citation_id": "cite-001"
+    }
+  ]
+}

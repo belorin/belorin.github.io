@@ -14,6 +14,19 @@
           "value": "김은광(2008) 인쇄 p.121, 표3 T3-045. 1995-11-05 일정 표기; 실제 회차 수 및 출연 미확인. 전국연극제 장려상 표기. 다른 참여단체는 미확인. 원문 제목/인명 표기 관측."
         }
       }
+    },
+    {
+      "id": "cite-002",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000388"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "김은광(2008) 인쇄 p.121, 표3 T3-045. 1995-11-05 일정 표기; 실제 회차 수 및 출연 미확인. 전국연극제 장려상 표기. 다른 참여단체는 미확인. 원문 제목/인명 표기 관측.\n\n김은광(2008) 인쇄 p.136: 표7 T7-013. 1995.10~11 인천 전국연극제 장려상, 진달래피네 연표와 Y 연표의 공동제작 근거 [src-000388]"
+        }
+      }
     }
   ],
   "concerts": [
@@ -21,7 +34,8 @@
       "title": "묻지마라 갑자생",
       "genre": "theatre",
       "ensemble_ids": [
-        "theatre-y"
+        "theatre-y",
+        "theatre-jindallaepine"
       ],
       "work_ids": [
         "1995-gjfest-csv-gapja-work"
@@ -34,7 +48,7 @@
       "id": "thesis-y-t3-045-1",
       "production_id": "thesis-y-t3-045",
       "session_number": 1,
-      "citation_id": "cite-001"
+      "citation_id": "cite-002"
     }
   ]
 }

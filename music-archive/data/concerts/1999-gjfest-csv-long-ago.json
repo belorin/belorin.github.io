@@ -22,6 +22,27 @@
           "source_id": "src-000219"
         }
       }
+    },
+    {
+      "id": "cite-002",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000210"
+        },
+        "venue_source": {
+          "kind": "url",
+          "source_id": "src-000210"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "공공데이터 CSV 0기준 행 1630 (헤더 제외), 날짜·공연명·주최·비고에서 가공. 시각·하루 실제 회차 수 미확인, 일정 앵커.  문예연감 CSV 연번 7565: 원문 옛날옛적에 훠어이훠이, 기존 제목 변형 유지. 원문 제3회 표기 오기 후보. 작·연출은 연감 작 열의 순서에 따라 해석.\n\n김은광(2008) 인쇄 p.112, 표1 제13회 광주연극제. 백제, 최인훈·김영록, 표1 제목 이형. [src-000388]"
+        },
+        "ensemble_source": {
+          "kind": "url",
+          "source_id": "src-000219"
+        }
+      }
     }
   ],
   "concerts": [
@@ -46,7 +67,7 @@
       "soloists": null,
       "series_number": "제13회 광주연극제",
       "performance_status": "historical_schedule_unverified",
-      "citation_id": "cite-001"
+      "citation_id": "cite-002"
     }
   ]
 }

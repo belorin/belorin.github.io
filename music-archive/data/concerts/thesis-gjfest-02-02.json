@@ -1,0 +1,54 @@
+{
+  "id": "thesis-gjfest-02-02",
+  "kind": "production",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000388"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "김은광(2008) 인쇄 p.111 표1 제2회 경연. 최우수상. 시민 표2의 1989년 표기와 상충, 1988 경연 기준으로 통합 날짜 정밀도는 확인 범위만 기록. 실제 회차·출연 미확인."
+        }
+      }
+    },
+    {
+      "id": "cite-002",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000388"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "김은광(2008) 인쇄 p.111 표1 제2회 경연. 최우수상. 시민 표2의 1989년 표기와 상충, 1988 경연 기준으로 통합 날짜 정밀도는 확인 범위만 기록. 실제 회차·출연 미확인.\n\n김은광(2008) 인쇄 p.111, 표1 제2회 전체 경연 수상 관측(이 공연에 대한 개인별 귀속 아님): 연기상 강남진·송은미, 연출상 이상용. 개별 수상 작품/배역은 자료 미명시. [src-000388]"
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "title": "끝없는 시련",
+      "genre": "theatre",
+      "ensemble_ids": [
+        "theatre-simin"
+      ],
+      "work_ids": [
+        "thesis-fest-work-endless"
+      ],
+      "venue": null,
+      "venue_ids": [],
+      "series_number": "제2회 광주연극제",
+      "session_count_unknown": true,
+      "performance_status": "historical_schedule_unverified",
+      "date": "1988",
+      "id": "thesis-gjfest-02-02-1",
+      "production_id": "thesis-gjfest-02-02",
+      "session_number": 1,
+      "citation_id": "cite-002"
+    }
+  ]
+}

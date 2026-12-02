@@ -22,6 +22,48 @@
           "source_id": "src-000219"
         }
       }
+    },
+    {
+      "id": "cite-002",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000210"
+        },
+        "venue_source": {
+          "kind": "url",
+          "source_id": "src-000210"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "공공데이터 CSV 0기준 행 1625 (헤더 제외), 날짜·공연명·주최·비고에서 가공. 시각·하루 실제 회차 수 미확인, 일정 앵커. 9차 당시 전국연극제 장려상 후보의 지역 경연 일자 확보. 오태석 작·강남진 연출은 전국 제작 근거로만 유지. 문예연감 CSV 연번 7544: 지역 경연 연출 박용남, 전국 본선 연출 강남진과 구별. 원문 제3회 표기는 제13회와 상충. 작·연출은 연감 작 열의 순서에 따라 해석.\n\n김은광(2008) 인쇄 p.112, 표1 제13회 광주연극제. 최우수상. 표1 9.9~14와 3월 연감·CSV 및 6월 본선 순서 상충; 3월 날짜 유지. [src-000388]"
+        },
+        "ensemble_source": {
+          "kind": "url",
+          "source_id": "src-000219"
+        }
+      }
+    },
+    {
+      "id": "cite-003",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000210"
+        },
+        "venue_source": {
+          "kind": "url",
+          "source_id": "src-000210"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "공공데이터 CSV 0기준 행 1625 (헤더 제외), 날짜·공연명·주최·비고에서 가공. 시각·하루 실제 회차 수 미확인, 일정 앵커. 9차 당시 전국연극제 장려상 후보의 지역 경연 일자 확보. 오태석 작·강남진 연출은 전국 제작 근거로만 유지. 문예연감 CSV 연번 7544: 지역 경연 연출 박용남, 전국 본선 연출 강남진과 구별. 원문 제3회 표기는 제13회와 상충. 작·연출은 연감 작 열의 순서에 따라 해석.\n\n김은광(2008) 인쇄 p.112, 표1 제13회 광주연극제. 최우수상. 표1 9.9~14와 3월 연감·CSV 및 6월 본선 순서 상충; 3월 날짜 유지. [src-000388]\n\n김은광(2008) 인쇄 p.112, 표1 제13회 전체 경연 수상 관측(이 공연에 대한 개인별 귀속 아님): 신인연기상 박광재, 연기상 김명정·박규상, 무대미술상 양준호. 개별 수상 작품/배역은 자료 미명시. [src-000388]"
+        },
+        "ensemble_source": {
+          "kind": "url",
+          "source_id": "src-000219"
+        }
+      }
     }
   ],
   "concerts": [
@@ -46,7 +88,7 @@
       "soloists": null,
       "series_number": "제13회 광주연극제",
       "performance_status": "historical_schedule_unverified",
-      "citation_id": "cite-001"
+      "citation_id": "cite-003"
     }
   ]
 }

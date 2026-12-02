@@ -1,0 +1,56 @@
+{
+  "id": "thesis-gjfest-03-04",
+  "kind": "production",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000388"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "김은광(2008) 인쇄 p.111 표1 제3회 경연. 최우수상 날짜 정밀도는 확인 범위만 기록. 실제 회차·출연 미확인."
+        }
+      }
+    },
+    {
+      "id": "cite-002",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000388"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "김은광(2008) 인쇄 p.111 표1 제3회 경연. 최우수상 날짜 정밀도는 확인 범위만 기록. 실제 회차·출연 미확인.\n\n김은광(2008) 인쇄 p.111, 표1 제3회 전체 경연 수상 관측(이 공연에 대한 개인별 귀속 아님): 연기상 정상섭·전은정, 연출상 강남진, 미술상 김재중. 개별 수상 작품/배역은 자료 미명시. [src-000388]"
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "title": "사람의 아들",
+      "genre": "theatre",
+      "ensemble_ids": [
+        "theatre-drama-studio"
+      ],
+      "work_ids": [
+        "thesis-fest-work-son"
+      ],
+      "venue": "광주학생회관",
+      "venue_ids": [
+        "gwangju-student-hall"
+      ],
+      "series_number": "제3회 광주연극제",
+      "session_count_unknown": true,
+      "performance_status": "historical_schedule_unverified",
+      "date": "1989",
+      "id": "thesis-gjfest-03-04-1",
+      "production_id": "thesis-gjfest-03-04",
+      "session_number": 1,
+      "citation_id": "cite-002"
+    }
+  ]
+}

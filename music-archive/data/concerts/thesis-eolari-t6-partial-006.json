@@ -14,6 +14,19 @@
           "value": "김은광(2008) 인쇄 p.133, 표6 T6-006. 사료 날짜 1995-06-10; 표4 교차 확인 일자. 실제 회차·출연 미확인. 표6의 1995년 6월 코모 공동출품 및 표4 인쇄 p.124 T4-019의 6.10 일정·작·연출 일치. 코모는 pureun-theatre로 통합됨. 광주연극제 참가 표기."
         }
       }
+    },
+    {
+      "id": "cite-002",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000388"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "김은광(2008) 인쇄 p.133, 표6 T6-006. 사료 날짜 1995-06-10; 표4 교차 확인 일자. 실제 회차·출연 미확인. 표6의 1995년 6월 코모 공동출품 및 표4 인쇄 p.124 T4-019의 6.10 일정·작·연출 일치. 코모는 pureun-theatre로 통합됨. 광주연극제 참가 표기.\n\n김은광(2008) 인쇄 p.112, 표1 제9회 광주연극제. 풀이·드라마스튜디오·코모 공동 명의, 얼·아리 표6 참여 관측과 종합. 임옥봉 작 표기와 표4 오성환 작 상충, 오성환 연출. [src-000388]"
+        }
+      }
     }
   ],
   "concerts": [
@@ -21,21 +34,26 @@
       "title": "영산강 비가",
       "genre": "theatre",
       "ensemble_ids": [
+        "pureun-theatre",
         "theatre-eolari",
-        "pureun-theatre"
+        "theatre-puri-gwangju",
+        "theatre-drama-studio"
       ],
       "work_ids": [
         "thesis-eolari-work-yeongsan"
       ],
-      "venue": null,
-      "venue_ids": [],
+      "venue": "광주문화예술회관",
+      "venue_ids": [
+        "gwangju-arts-center"
+      ],
       "performance_status": "historical_schedule_unverified",
       "session_count_unknown": true,
       "date": "1995-06-10",
       "id": "thesis-eolari-t6-partial-006-1",
       "production_id": "thesis-eolari-t6-partial-006",
       "session_number": 1,
-      "citation_id": "cite-001"
+      "citation_id": "cite-002",
+      "series_number": "제9회 광주연극제"
     }
   ]
 }

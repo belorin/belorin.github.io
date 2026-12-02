@@ -14,6 +14,19 @@
           "value": "김은광(2008) 인쇄 p.124, 표4 T4-015. 원문 기간 94.10.01~11.20, 시작일 앵커; 실제 회차 수 미확인. 역사 명의 코모. 작 계용묵, 연출 오성환 표기. 공동은 개인으로 등록하지 않음. "
         }
       }
+    },
+    {
+      "id": "cite-002",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000388"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "김은광(2008) 인쇄 p.124, 표4 T4-015. 원문 기간 94.10.01~11.20, 시작일 앵커; 실제 회차 수 미확인. 역사 명의 코모. 작 계용묵, 연출 오성환 표기. 공동은 개인으로 등록하지 않음. \n\n김은광(2008) 인쇄 p.136, 표7 T7-009: 1994.10 백치아다다, 계용묵 작·오성완 연출, 진달래피네 공연보에 문예정터 기재. 표4 T4-015의 10.1~11.20 코모 및 계용묵·오성환 표기와 날짜·작품·연출 이형이 양립하여 동일 일정으로 통합. 공동 명의 및 인명 표기 차이는 근거 보존, 개인 ID 확정 아님. [src-000388]"
+        }
+      }
     }
   ],
   "concerts": [
@@ -21,20 +34,23 @@
       "title": "백치 아다다",
       "genre": "theatre",
       "ensemble_ids": [
-        "pureun-theatre"
+        "pureun-theatre",
+        "theatre-jindallaepine"
       ],
       "work_ids": [
         "thesis-pureun-work-adada"
       ],
-      "venue": null,
-      "venue_ids": [],
+      "venue": "문예정터",
+      "venue_ids": [
+        "munye-jeongteo"
+      ],
       "performance_status": "historical_schedule_unverified",
       "session_count_unknown": true,
       "date": "1994-10-01",
       "id": "thesis-pureun-t4-015-1",
       "production_id": "thesis-pureun-t4-015",
       "session_number": 1,
-      "citation_id": "cite-001"
+      "citation_id": "cite-002"
     }
   ]
 }
