@@ -1,0 +1,1698 @@
+[
+  {
+    "op": "addEnsemble",
+    "value": {
+      "id": "theatre-theaterline",
+      "name": "씨어터라인",
+      "type": "theatre",
+      "note": "김은광(2008) 인쇄 p.134의 2003년 10월 얼·아리 공동공연 단체 표기. 설립지·연혁·별칭 미확인."
+    }
+  },
+  {
+    "op": "registerPerformance",
+    "value": {
+      "id": "thesis-eolari-t6-partial-002",
+      "title": "프로이드의 꿈",
+      "source": {
+        "url": "https://www.riss.kr/link?id=T11466967",
+        "type": "thesis",
+        "accessed_on": "2026-12-02"
+      },
+      "works": [
+        {
+          "id": "thesis-eolari-work-freud",
+          "title": "프로이드의 꿈",
+          "author": "양태훈",
+          "composer": null,
+          "genre": "theatre"
+        }
+      ],
+      "shared": {
+        "genre": "theatre",
+        "ensemble_ids": [
+          "theatre-eolari"
+        ],
+        "work_ids": [
+          "thesis-eolari-work-freud"
+        ],
+        "venue": null,
+        "venue_ids": [],
+        "performance_status": "historical_schedule_unverified",
+        "session_count_unknown": true,
+        "documentation_note": "김은광(2008) 인쇄 p.132, 표6 T6-002. 사료 날짜 1994-06; 연·월 정밀도, 일자 미확인. 실제 회차·출연 미확인. 제1회 정기공연. 기존 같은 달 불효자는 웁니다와 제목 상이, 동일 제작 여부 미확인."
+      },
+      "sessions": [
+        {
+          "date": "1994-06"
+        }
+      ],
+      "credits": {
+        "host": null,
+        "organizer": null,
+        "producers": [],
+        "sponsors": [],
+        "source": {
+          "label": "김은광, 광주연극사연구, 동신대학교 석사논문, 2008",
+          "url": "https://www.riss.kr/link?id=T11466967",
+          "wiki": null,
+          "page": 132,
+          "type": "thesis",
+          "accessed_on": "2026-12-02"
+        },
+        "transcription_review": "source_reviewed",
+        "credits": [
+          {
+            "id": "thesis-eolari-t6-partial-002-credit-1",
+            "scope": "production",
+            "organization": null,
+            "department": null,
+            "role": "작",
+            "name": "양태훈",
+            "entity_type": "person",
+            "person_id": null
+          },
+          {
+            "id": "thesis-eolari-t6-partial-002-credit-2",
+            "scope": "production",
+            "organization": null,
+            "department": null,
+            "role": "연출",
+            "name": "윤영선",
+            "entity_type": "person",
+            "person_id": null
+          }
+        ]
+      }
+    }
+  },
+  {
+    "op": "registerPerformance",
+    "value": {
+      "id": "thesis-eolari-t6-partial-004",
+      "title": "얼·아리의 파우스트",
+      "source": {
+        "url": "https://www.riss.kr/link?id=T11466967",
+        "type": "thesis",
+        "accessed_on": "2026-12-02"
+      },
+      "works": [
+        {
+          "id": "thesis-eolari-work-faust",
+          "title": "얼·아리의 파우스트",
+          "author": "양태훈",
+          "composer": null,
+          "genre": "theatre"
+        }
+      ],
+      "shared": {
+        "genre": "theatre",
+        "ensemble_ids": [
+          "theatre-eolari"
+        ],
+        "work_ids": [
+          "thesis-eolari-work-faust"
+        ],
+        "venue": null,
+        "venue_ids": [],
+        "performance_status": "historical_schedule_unverified",
+        "session_count_unknown": true,
+        "documentation_note": "김은광(2008) 인쇄 p.132, 표6 T6-004. 사료 날짜 1995-01; 연·월 정밀도, 일자 미확인. 실제 회차·출연 미확인. 제3회 정기공연; 다음 페이지 연속 행 005 포함."
+      },
+      "sessions": [
+        {
+          "date": "1995-01"
+        }
+      ],
+      "credits": {
+        "host": null,
+        "organizer": null,
+        "producers": [],
+        "sponsors": [],
+        "source": {
+          "label": "김은광, 광주연극사연구, 동신대학교 석사논문, 2008",
+          "url": "https://www.riss.kr/link?id=T11466967",
+          "wiki": null,
+          "page": 132,
+          "type": "thesis",
+          "accessed_on": "2026-12-02"
+        },
+        "transcription_review": "source_reviewed",
+        "credits": [
+          {
+            "id": "thesis-eolari-t6-partial-004-credit-1",
+            "scope": "production",
+            "organization": null,
+            "department": null,
+            "role": "작",
+            "name": "양태훈",
+            "entity_type": "person",
+            "person_id": null
+          },
+          {
+            "id": "thesis-eolari-t6-partial-004-credit-2",
+            "scope": "production",
+            "organization": null,
+            "department": null,
+            "role": "연출",
+            "name": "양태훈",
+            "entity_type": "person",
+            "person_id": null
+          }
+        ]
+      }
+    }
+  },
+  {
+    "op": "registerPerformance",
+    "value": {
+      "id": "thesis-eolari-t6-partial-006",
+      "title": "영산강 비가",
+      "source": {
+        "url": "https://www.riss.kr/link?id=T11466967",
+        "type": "thesis",
+        "accessed_on": "2026-12-02"
+      },
+      "works": [
+        {
+          "id": "thesis-eolari-work-yeongsan",
+          "title": "영산강 비가",
+          "author": "오성환",
+          "composer": null,
+          "genre": "theatre"
+        }
+      ],
+      "shared": {
+        "genre": "theatre",
+        "ensemble_ids": [
+          "theatre-eolari",
+          "pureun-theatre"
+        ],
+        "work_ids": [
+          "thesis-eolari-work-yeongsan"
+        ],
+        "venue": null,
+        "venue_ids": [],
+        "performance_status": "historical_schedule_unverified",
+        "session_count_unknown": true,
+        "documentation_note": "김은광(2008) 인쇄 p.133, 표6 T6-006. 사료 날짜 1995-06-10; 표4 교차 확인 일자. 실제 회차·출연 미확인. 표6의 1995년 6월 코모 공동출품 및 표4 인쇄 p.124 T4-019의 6.10 일정·작·연출 일치. 코모는 pureun-theatre로 통합됨. 광주연극제 참가 표기."
+      },
+      "sessions": [
+        {
+          "date": "1995-06-10"
+        }
+      ],
+      "credits": {
+        "host": null,
+        "organizer": null,
+        "producers": [],
+        "sponsors": [],
+        "source": {
+          "label": "김은광, 광주연극사연구, 동신대학교 석사논문, 2008",
+          "url": "https://www.riss.kr/link?id=T11466967",
+          "wiki": null,
+          "page": 133,
+          "type": "thesis",
+          "accessed_on": "2026-12-02"
+        },
+        "transcription_review": "source_reviewed",
+        "credits": [
+          {
+            "id": "thesis-eolari-t6-partial-006-credit-1",
+            "scope": "production",
+            "organization": null,
+            "department": null,
+            "role": "작",
+            "name": "오성환",
+            "entity_type": "person",
+            "person_id": null
+          },
+          {
+            "id": "thesis-eolari-t6-partial-006-credit-2",
+            "scope": "production",
+            "organization": null,
+            "department": null,
+            "role": "연출",
+            "name": "오성환",
+            "entity_type": "person",
+            "person_id": null
+          }
+        ]
+      }
+    }
+  },
+  {
+    "op": "registerPerformance",
+    "value": {
+      "id": "thesis-eolari-t6-partial-007",
+      "title": "연극만들기",
+      "source": {
+        "url": "https://www.riss.kr/link?id=T11466967",
+        "type": "thesis",
+        "accessed_on": "2026-12-02"
+      },
+      "works": [
+        {
+          "id": "thesis-eolari-work-making",
+          "title": "연극만들기",
+          "author": "양태훈",
+          "composer": null,
+          "genre": "theatre"
+        }
+      ],
+      "shared": {
+        "genre": "theatre",
+        "ensemble_ids": [
+          "theatre-eolari"
+        ],
+        "work_ids": [
+          "thesis-eolari-work-making"
+        ],
+        "venue": null,
+        "venue_ids": [],
+        "performance_status": "historical_schedule_unverified",
+        "session_count_unknown": true,
+        "documentation_note": "김은광(2008) 인쇄 p.133, 표6 T6-007. 사료 날짜 1995-09; 연·월 정밀도, 일자 미확인. 실제 회차·출연 미확인. 제4회 정기공연."
+      },
+      "sessions": [
+        {
+          "date": "1995-09"
+        }
+      ],
+      "credits": {
+        "host": null,
+        "organizer": null,
+        "producers": [],
+        "sponsors": [],
+        "source": {
+          "label": "김은광, 광주연극사연구, 동신대학교 석사논문, 2008",
+          "url": "https://www.riss.kr/link?id=T11466967",
+          "wiki": null,
+          "page": 133,
+          "type": "thesis",
+          "accessed_on": "2026-12-02"
+        },
+        "transcription_review": "source_reviewed",
+        "credits": [
+          {
+            "id": "thesis-eolari-t6-partial-007-credit-1",
+            "scope": "production",
+            "organization": null,
+            "department": null,
+            "role": "작",
+            "name": "양태훈",
+            "entity_type": "person",
+            "person_id": null
+          },
+          {
+            "id": "thesis-eolari-t6-partial-007-credit-2",
+            "scope": "production",
+            "organization": null,
+            "department": null,
+            "role": "연출",
+            "name": "양태훈",
+            "entity_type": "person",
+            "person_id": null
+          }
+        ]
+      }
+    }
+  },
+  {
+    "op": "registerPerformance",
+    "value": {
+      "id": "thesis-eolari-t6-partial-008",
+      "title": "사랑과 종말을 위한 협주곡",
+      "source": {
+        "url": "https://www.riss.kr/link?id=T11466967",
+        "type": "thesis",
+        "accessed_on": "2026-12-02"
+      },
+      "works": [
+        {
+          "id": "thesis-eolari-work-concerto",
+          "title": "사랑과 종말을 위한 협주곡",
+          "author": null,
+          "composer": null,
+          "genre": "theatre"
+        }
+      ],
+      "shared": {
+        "genre": "theatre",
+        "ensemble_ids": [
+          "theatre-eolari"
+        ],
+        "work_ids": [
+          "thesis-eolari-work-concerto"
+        ],
+        "venue": null,
+        "venue_ids": [],
+        "performance_status": "historical_schedule_unverified",
+        "session_count_unknown": true,
+        "documentation_note": "김은광(2008) 인쇄 p.133, 표6 T6-008. 사료 날짜 1995-11; 연·월 정밀도, 일자 미확인. 실제 회차·출연 미확인. 워크숍. 시민의 사랑의 종말을 위한 협주곡과 작품 동일성 미확인."
+      },
+      "sessions": [
+        {
+          "date": "1995-11"
+        }
+      ],
+      "credits": {
+        "host": null,
+        "organizer": null,
+        "producers": [],
+        "sponsors": [],
+        "source": {
+          "label": "김은광, 광주연극사연구, 동신대학교 석사논문, 2008",
+          "url": "https://www.riss.kr/link?id=T11466967",
+          "wiki": null,
+          "page": 133,
+          "type": "thesis",
+          "accessed_on": "2026-12-02"
+        },
+        "transcription_review": "source_reviewed",
+        "credits": [
+          {
+            "id": "thesis-eolari-t6-partial-008-credit-1",
+            "scope": "production",
+            "organization": null,
+            "department": null,
+            "role": "연출",
+            "name": "윤영선",
+            "entity_type": "person",
+            "person_id": null
+          }
+        ]
+      }
+    }
+  },
+  {
+    "op": "registerPerformance",
+    "value": {
+      "id": "thesis-eolari-t6-partial-009",
+      "title": "불",
+      "source": {
+        "url": "https://www.riss.kr/link?id=T11466967",
+        "type": "thesis",
+        "accessed_on": "2026-12-02"
+      },
+      "works": [
+        {
+          "id": "thesis-eolari-work-fire",
+          "title": "불",
+          "author": null,
+          "composer": null,
+          "genre": "theatre"
+        }
+      ],
+      "shared": {
+        "genre": "theatre",
+        "ensemble_ids": [
+          "theatre-eolari",
+          "theatre-kkachinol"
+        ],
+        "work_ids": [
+          "thesis-eolari-work-fire"
+        ],
+        "venue": null,
+        "venue_ids": [],
+        "performance_status": "historical_schedule_unverified",
+        "session_count_unknown": true,
+        "documentation_note": "김은광(2008) 인쇄 p.133, 표6 T6-009. 사료 날짜 1996-02; 연·월 정밀도, 일자 미확인. 실제 회차·출연 미확인. 광주연극제 까치놀과 공동 출품. 개별 작·연출 미표기."
+      },
+      "sessions": [
+        {
+          "date": "1996-02"
+        }
+      ]
+    }
+  },
+  {
+    "op": "registerPerformance",
+    "value": {
+      "id": "thesis-eolari-t6-partial-012",
+      "title": "이것이 연극같냐",
+      "source": {
+        "url": "https://www.riss.kr/link?id=T11466967",
+        "type": "thesis",
+        "accessed_on": "2026-12-02"
+      },
+      "works": [
+        {
+          "id": "thesis-eolari-work-is-theatre",
+          "title": "이것이 연극같냐",
+          "author": "양태훈",
+          "composer": null,
+          "genre": "theatre"
+        }
+      ],
+      "shared": {
+        "genre": "theatre",
+        "ensemble_ids": [
+          "theatre-eolari"
+        ],
+        "work_ids": [
+          "thesis-eolari-work-is-theatre"
+        ],
+        "venue": null,
+        "venue_ids": [],
+        "performance_status": "historical_schedule_unverified",
+        "session_count_unknown": true,
+        "documentation_note": "김은광(2008) 인쇄 p.133, 표6 T6-012. 사료 날짜 1997-06; 연·월 정밀도, 일자 미확인. 실제 회차·출연 미확인. 제6회 정기공연."
+      },
+      "sessions": [
+        {
+          "date": "1997-06"
+        }
+      ],
+      "credits": {
+        "host": null,
+        "organizer": null,
+        "producers": [],
+        "sponsors": [],
+        "source": {
+          "label": "김은광, 광주연극사연구, 동신대학교 석사논문, 2008",
+          "url": "https://www.riss.kr/link?id=T11466967",
+          "wiki": null,
+          "page": 133,
+          "type": "thesis",
+          "accessed_on": "2026-12-02"
+        },
+        "transcription_review": "source_reviewed",
+        "credits": [
+          {
+            "id": "thesis-eolari-t6-partial-012-credit-1",
+            "scope": "production",
+            "organization": null,
+            "department": null,
+            "role": "작",
+            "name": "양태훈",
+            "entity_type": "person",
+            "person_id": null
+          },
+          {
+            "id": "thesis-eolari-t6-partial-012-credit-2",
+            "scope": "production",
+            "organization": null,
+            "department": null,
+            "role": "연출",
+            "name": "양태훈",
+            "entity_type": "person",
+            "person_id": null
+          }
+        ]
+      }
+    }
+  },
+  {
+    "op": "registerPerformance",
+    "value": {
+      "id": "thesis-eolari-t6-partial-013",
+      "title": "짜라투스트라와 달리 그는 그렇게 행동했다",
+      "source": {
+        "url": "https://www.riss.kr/link?id=T11466967",
+        "type": "thesis",
+        "accessed_on": "2026-12-02"
+      },
+      "works": [
+        {
+          "id": "thesis-eolari-work-zarathustra",
+          "title": "짜라투스트라와 달리 그는 그렇게 행동했다",
+          "author": "양태훈",
+          "composer": null,
+          "genre": "theatre"
+        }
+      ],
+      "shared": {
+        "genre": "theatre",
+        "ensemble_ids": [
+          "theatre-eolari"
+        ],
+        "work_ids": [
+          "thesis-eolari-work-zarathustra"
+        ],
+        "venue": null,
+        "venue_ids": [],
+        "performance_status": "historical_schedule_unverified",
+        "session_count_unknown": true,
+        "documentation_note": "김은광(2008) 인쇄 p.133, 표6 T6-013. 사료 날짜 1997-09; 연·월 정밀도, 일자 미확인. 실제 회차·출연 미확인. 제7회 정기공연."
+      },
+      "sessions": [
+        {
+          "date": "1997-09"
+        }
+      ],
+      "credits": {
+        "host": null,
+        "organizer": null,
+        "producers": [],
+        "sponsors": [],
+        "source": {
+          "label": "김은광, 광주연극사연구, 동신대학교 석사논문, 2008",
+          "url": "https://www.riss.kr/link?id=T11466967",
+          "wiki": null,
+          "page": 133,
+          "type": "thesis",
+          "accessed_on": "2026-12-02"
+        },
+        "transcription_review": "source_reviewed",
+        "credits": [
+          {
+            "id": "thesis-eolari-t6-partial-013-credit-1",
+            "scope": "production",
+            "organization": null,
+            "department": null,
+            "role": "작",
+            "name": "양태훈",
+            "entity_type": "person",
+            "person_id": null
+          },
+          {
+            "id": "thesis-eolari-t6-partial-013-credit-2",
+            "scope": "production",
+            "organization": null,
+            "department": null,
+            "role": "연출",
+            "name": "양태훈",
+            "entity_type": "person",
+            "person_id": null
+          }
+        ]
+      }
+    }
+  },
+  {
+    "op": "registerPerformance",
+    "value": {
+      "id": "thesis-eolari-t6-partial-014",
+      "title": "심청이는 왜 인당수에 두 번 몸을 던졌는가",
+      "source": {
+        "url": "https://www.riss.kr/link?id=T11466967",
+        "type": "thesis",
+        "accessed_on": "2026-12-02"
+      },
+      "shared": {
+        "genre": "theatre",
+        "ensemble_ids": [
+          "theatre-eolari"
+        ],
+        "work_ids": [
+          "yb-theatre-53561-work"
+        ],
+        "venue": null,
+        "venue_ids": [],
+        "performance_status": "historical_schedule_unverified",
+        "session_count_unknown": true,
+        "documentation_note": "김은광(2008) 인쇄 p.133, 표6 T6-014. 사료 날짜 1997-12; 연·월 정밀도, 일자 미확인. 실제 회차·출연 미확인. 워크숍. 2004년 경연과 별도 연도."
+      },
+      "sessions": [
+        {
+          "date": "1997-12"
+        }
+      ],
+      "credits": {
+        "host": null,
+        "organizer": null,
+        "producers": [],
+        "sponsors": [],
+        "source": {
+          "label": "김은광, 광주연극사연구, 동신대학교 석사논문, 2008",
+          "url": "https://www.riss.kr/link?id=T11466967",
+          "wiki": null,
+          "page": 133,
+          "type": "thesis",
+          "accessed_on": "2026-12-02"
+        },
+        "transcription_review": "source_reviewed",
+        "credits": [
+          {
+            "id": "thesis-eolari-t6-partial-014-credit-1",
+            "scope": "production",
+            "organization": null,
+            "department": null,
+            "role": "작",
+            "name": "오태석",
+            "entity_type": "person",
+            "person_id": null
+          },
+          {
+            "id": "thesis-eolari-t6-partial-014-credit-2",
+            "scope": "production",
+            "organization": null,
+            "department": null,
+            "role": "연출",
+            "name": "김은광",
+            "entity_type": "person",
+            "person_id": null
+          }
+        ]
+      }
+    }
+  },
+  {
+    "op": "registerPerformance",
+    "value": {
+      "id": "thesis-eolari-t6-partial-016",
+      "title": "꽃뱀이 나더러 다리를 아보자하여",
+      "source": {
+        "url": "https://www.riss.kr/link?id=T11466967",
+        "type": "thesis",
+        "accessed_on": "2026-12-02"
+      },
+      "shared": {
+        "genre": "theatre",
+        "ensemble_ids": [
+          "theatre-eolari"
+        ],
+        "work_ids": [
+          "2005-gjfest-csv-snake-work"
+        ],
+        "venue": null,
+        "venue_ids": [],
+        "performance_status": "historical_schedule_unverified",
+        "session_count_unknown": true,
+        "documentation_note": "김은광(2008) 인쇄 p.133, 표6 T6-016. 사료 날짜 1998-08; 연·월 정밀도, 일자 미확인. 실제 회차·출연 미확인. 소극장연극축제. 제목은 논문 표기이며 다른 연도의 '감아보자 하여'와 동일 계열로 연결."
+      },
+      "sessions": [
+        {
+          "date": "1998-08"
+        }
+      ],
+      "credits": {
+        "host": null,
+        "organizer": null,
+        "producers": [],
+        "sponsors": [],
+        "source": {
+          "label": "김은광, 광주연극사연구, 동신대학교 석사논문, 2008",
+          "url": "https://www.riss.kr/link?id=T11466967",
+          "wiki": null,
+          "page": 133,
+          "type": "thesis",
+          "accessed_on": "2026-12-02"
+        },
+        "transcription_review": "source_reviewed",
+        "credits": [
+          {
+            "id": "thesis-eolari-t6-partial-016-credit-1",
+            "scope": "production",
+            "organization": null,
+            "department": null,
+            "role": "작",
+            "name": "조광화",
+            "entity_type": "person",
+            "person_id": null
+          },
+          {
+            "id": "thesis-eolari-t6-partial-016-credit-2",
+            "scope": "production",
+            "organization": null,
+            "department": null,
+            "role": "각색",
+            "name": "양태훈",
+            "entity_type": "person",
+            "person_id": null
+          },
+          {
+            "id": "thesis-eolari-t6-partial-016-credit-3",
+            "scope": "production",
+            "organization": null,
+            "department": null,
+            "role": "연출",
+            "name": "양태훈",
+            "entity_type": "person",
+            "person_id": null
+          }
+        ]
+      }
+    }
+  },
+  {
+    "op": "registerPerformance",
+    "value": {
+      "id": "thesis-eolari-t6-partial-017",
+      "title": "굿 닥터",
+      "source": {
+        "url": "https://www.riss.kr/link?id=T11466967",
+        "type": "thesis",
+        "accessed_on": "2026-12-02"
+      },
+      "shared": {
+        "genre": "theatre",
+        "ensemble_ids": [
+          "theatre-eolari"
+        ],
+        "work_ids": [
+          "thesis-pureun-work-doctor"
+        ],
+        "venue": null,
+        "venue_ids": [],
+        "performance_status": "historical_schedule_unverified",
+        "session_count_unknown": true,
+        "documentation_note": "김은광(2008) 인쇄 p.133, 표6 T6-017. 사료 날짜 1998-12; 연·월 정밀도, 일자 미확인. 실제 회차·출연 미확인. 초청 공연."
+      },
+      "sessions": [
+        {
+          "date": "1998-12"
+        }
+      ],
+      "credits": {
+        "host": null,
+        "organizer": null,
+        "producers": [],
+        "sponsors": [],
+        "source": {
+          "label": "김은광, 광주연극사연구, 동신대학교 석사논문, 2008",
+          "url": "https://www.riss.kr/link?id=T11466967",
+          "wiki": null,
+          "page": 133,
+          "type": "thesis",
+          "accessed_on": "2026-12-02"
+        },
+        "transcription_review": "source_reviewed",
+        "credits": [
+          {
+            "id": "thesis-eolari-t6-partial-017-credit-1",
+            "scope": "production",
+            "organization": null,
+            "department": null,
+            "role": "작",
+            "name": "닐사이먼",
+            "entity_type": "person",
+            "person_id": null
+          },
+          {
+            "id": "thesis-eolari-t6-partial-017-credit-2",
+            "scope": "production",
+            "organization": null,
+            "department": null,
+            "role": "연출",
+            "name": "양정인",
+            "entity_type": "person",
+            "person_id": null
+          }
+        ]
+      }
+    }
+  },
+  {
+    "op": "registerPerformance",
+    "value": {
+      "id": "thesis-eolari-t6-partial-021",
+      "title": "그들의 사회화",
+      "source": {
+        "url": "https://www.riss.kr/link?id=T11466967",
+        "type": "thesis",
+        "accessed_on": "2026-12-02"
+      },
+      "shared": {
+        "genre": "theatre",
+        "ensemble_ids": [
+          "theatre-eolari"
+        ],
+        "work_ids": [
+          "yb-theatre-8560-work"
+        ],
+        "venue": null,
+        "venue_ids": [],
+        "performance_status": "historical_schedule_unverified",
+        "session_count_unknown": true,
+        "documentation_note": "김은광(2008) 인쇄 p.133, 표6 T6-021. 사료 날짜 2000-04; 연·월 정밀도, 일자 미확인. 실제 회차·출연 미확인. 광주연극제. 1999년 정기공연과 별도 연도."
+      },
+      "sessions": [
+        {
+          "date": "2000-04"
+        }
+      ]
+    }
+  },
+  {
+    "op": "registerPerformance",
+    "value": {
+      "id": "thesis-eolari-t6-partial-024",
+      "title": "유령이 왔다",
+      "source": {
+        "url": "https://www.riss.kr/link?id=T11466967",
+        "type": "thesis",
+        "accessed_on": "2026-12-02"
+      },
+      "works": [
+        {
+          "id": "thesis-eolari-work-ghost",
+          "title": "유령이 왔다",
+          "author": "양태훈",
+          "composer": null,
+          "genre": "theatre"
+        }
+      ],
+      "shared": {
+        "genre": "theatre",
+        "ensemble_ids": [
+          "theatre-eolari"
+        ],
+        "work_ids": [
+          "thesis-eolari-work-ghost"
+        ],
+        "venue": null,
+        "venue_ids": [],
+        "performance_status": "historical_schedule_unverified",
+        "session_count_unknown": true,
+        "documentation_note": "김은광(2008) 인쇄 p.133, 표6 T6-024. 사료 날짜 2001-12; 연·월 정밀도, 일자 미확인. 실제 회차·출연 미확인. 제10회 정기공연."
+      },
+      "sessions": [
+        {
+          "date": "2001-12"
+        }
+      ],
+      "credits": {
+        "host": null,
+        "organizer": null,
+        "producers": [],
+        "sponsors": [],
+        "source": {
+          "label": "김은광, 광주연극사연구, 동신대학교 석사논문, 2008",
+          "url": "https://www.riss.kr/link?id=T11466967",
+          "wiki": null,
+          "page": 133,
+          "type": "thesis",
+          "accessed_on": "2026-12-02"
+        },
+        "transcription_review": "source_reviewed",
+        "credits": [
+          {
+            "id": "thesis-eolari-t6-partial-024-credit-1",
+            "scope": "production",
+            "organization": null,
+            "department": null,
+            "role": "작",
+            "name": "양태훈",
+            "entity_type": "person",
+            "person_id": null
+          },
+          {
+            "id": "thesis-eolari-t6-partial-024-credit-2",
+            "scope": "production",
+            "organization": null,
+            "department": null,
+            "role": "연출",
+            "name": "양태훈",
+            "entity_type": "person",
+            "person_id": null
+          }
+        ]
+      }
+    }
+  },
+  {
+    "op": "registerPerformance",
+    "value": {
+      "id": "thesis-eolari-t6-partial-026",
+      "title": "도덕적 도둑",
+      "source": {
+        "url": "https://www.riss.kr/link?id=T11466967",
+        "type": "thesis",
+        "accessed_on": "2026-12-02"
+      },
+      "works": [
+        {
+          "id": "thesis-eolari-work-moral-thief",
+          "title": "도덕적 도둑",
+          "author": "다리오포",
+          "composer": null,
+          "genre": "theatre"
+        }
+      ],
+      "shared": {
+        "genre": "theatre",
+        "ensemble_ids": [
+          "theatre-eolari"
+        ],
+        "work_ids": [
+          "thesis-eolari-work-moral-thief"
+        ],
+        "venue": null,
+        "venue_ids": [],
+        "performance_status": "historical_schedule_unverified",
+        "session_count_unknown": true,
+        "documentation_note": "김은광(2008) 인쇄 p.134, 표6 T6-026. 사료 날짜 2002-08; 연·월 정밀도, 일자 미확인. 실제 회차·출연 미확인. 소극장축제."
+      },
+      "sessions": [
+        {
+          "date": "2002-08"
+        }
+      ],
+      "credits": {
+        "host": null,
+        "organizer": null,
+        "producers": [],
+        "sponsors": [],
+        "source": {
+          "label": "김은광, 광주연극사연구, 동신대학교 석사논문, 2008",
+          "url": "https://www.riss.kr/link?id=T11466967",
+          "wiki": null,
+          "page": 134,
+          "type": "thesis",
+          "accessed_on": "2026-12-02"
+        },
+        "transcription_review": "source_reviewed",
+        "credits": [
+          {
+            "id": "thesis-eolari-t6-partial-026-credit-1",
+            "scope": "production",
+            "organization": null,
+            "department": null,
+            "role": "작",
+            "name": "다리오포",
+            "entity_type": "person",
+            "person_id": null
+          },
+          {
+            "id": "thesis-eolari-t6-partial-026-credit-2",
+            "scope": "production",
+            "organization": null,
+            "department": null,
+            "role": "연출",
+            "name": "양정인",
+            "entity_type": "person",
+            "person_id": null
+          }
+        ]
+      }
+    }
+  },
+  {
+    "op": "registerPerformance",
+    "value": {
+      "id": "thesis-eolari-t6-partial-028",
+      "title": "문제적 인간 연산",
+      "source": {
+        "url": "https://www.riss.kr/link?id=T11466967",
+        "type": "thesis",
+        "accessed_on": "2026-12-02"
+      },
+      "works": [
+        {
+          "id": "thesis-eolari-work-yeonsan",
+          "title": "문제적 인간 연산",
+          "author": "이윤택",
+          "composer": null,
+          "genre": "theatre"
+        }
+      ],
+      "shared": {
+        "genre": "theatre",
+        "ensemble_ids": [
+          "theatre-eolari"
+        ],
+        "work_ids": [
+          "thesis-eolari-work-yeonsan"
+        ],
+        "venue": null,
+        "venue_ids": [],
+        "performance_status": "historical_schedule_unverified",
+        "session_count_unknown": true,
+        "documentation_note": "김은광(2008) 인쇄 p.134, 표6 T6-028. 사료 날짜 2003-03; 연·월 정밀도, 일자 미확인. 실제 회차·출연 미확인. 광주연극제."
+      },
+      "sessions": [
+        {
+          "date": "2003-03"
+        }
+      ],
+      "credits": {
+        "host": null,
+        "organizer": null,
+        "producers": [],
+        "sponsors": [],
+        "source": {
+          "label": "김은광, 광주연극사연구, 동신대학교 석사논문, 2008",
+          "url": "https://www.riss.kr/link?id=T11466967",
+          "wiki": null,
+          "page": 134,
+          "type": "thesis",
+          "accessed_on": "2026-12-02"
+        },
+        "transcription_review": "source_reviewed",
+        "credits": [
+          {
+            "id": "thesis-eolari-t6-partial-028-credit-1",
+            "scope": "production",
+            "organization": null,
+            "department": null,
+            "role": "작",
+            "name": "이윤택",
+            "entity_type": "person",
+            "person_id": null
+          },
+          {
+            "id": "thesis-eolari-t6-partial-028-credit-2",
+            "scope": "production",
+            "organization": null,
+            "department": null,
+            "role": "연출",
+            "name": "김성수",
+            "entity_type": "person",
+            "person_id": null
+          }
+        ]
+      }
+    }
+  },
+  {
+    "op": "registerPerformance",
+    "value": {
+      "id": "thesis-eolari-t6-partial-030",
+      "title": "꽃마차는 달려간다",
+      "source": {
+        "url": "https://www.riss.kr/link?id=T11466967",
+        "type": "thesis",
+        "accessed_on": "2026-12-02"
+      },
+      "shared": {
+        "genre": "theatre",
+        "ensemble_ids": [
+          "theatre-eolari",
+          "theatre-theaterline"
+        ],
+        "work_ids": [
+          "2002-gjfest-csv-flower-cart-work"
+        ],
+        "venue": null,
+        "venue_ids": [],
+        "performance_status": "historical_schedule_unverified",
+        "session_count_unknown": true,
+        "documentation_note": "김은광(2008) 인쇄 p.134, 표6 T6-030. 사료 날짜 2003-10; 연·월 정밀도, 일자 미확인. 실제 회차·출연 미확인. 씨어터라인과 연합 공연. 기존 2002 경연과 다른 연도. 공동 단체는 논문 표기 기반."
+      },
+      "sessions": [
+        {
+          "date": "2003-10"
+        }
+      ]
+    }
+  },
+  {
+    "op": "registerPerformance",
+    "value": {
+      "id": "thesis-eolari-t6-partial-032",
+      "title": "Nothing (아무일도 없었다!)",
+      "source": {
+        "url": "https://www.riss.kr/link?id=T11466967",
+        "type": "thesis",
+        "accessed_on": "2026-12-02"
+      },
+      "works": [
+        {
+          "id": "thesis-eolari-work-nothing",
+          "title": "Nothing (아무일도 없었다!)",
+          "author": "양태훈",
+          "composer": null,
+          "genre": "theatre"
+        }
+      ],
+      "shared": {
+        "genre": "theatre",
+        "ensemble_ids": [
+          "theatre-eolari"
+        ],
+        "work_ids": [
+          "thesis-eolari-work-nothing"
+        ],
+        "venue": null,
+        "venue_ids": [],
+        "performance_status": "historical_schedule_unverified",
+        "session_count_unknown": true,
+        "documentation_note": "김은광(2008) 인쇄 p.134, 표6 T6-032. 사료 날짜 2003-11; 연·월 정밀도, 일자 미확인. 실제 회차·출연 미확인. 제12회 정기공연."
+      },
+      "sessions": [
+        {
+          "date": "2003-11"
+        }
+      ],
+      "credits": {
+        "host": null,
+        "organizer": null,
+        "producers": [],
+        "sponsors": [],
+        "source": {
+          "label": "김은광, 광주연극사연구, 동신대학교 석사논문, 2008",
+          "url": "https://www.riss.kr/link?id=T11466967",
+          "wiki": null,
+          "page": 134,
+          "type": "thesis",
+          "accessed_on": "2026-12-02"
+        },
+        "transcription_review": "source_reviewed",
+        "credits": [
+          {
+            "id": "thesis-eolari-t6-partial-032-credit-1",
+            "scope": "production",
+            "organization": null,
+            "department": null,
+            "role": "작",
+            "name": "양태훈",
+            "entity_type": "person",
+            "person_id": null
+          },
+          {
+            "id": "thesis-eolari-t6-partial-032-credit-2",
+            "scope": "production",
+            "organization": null,
+            "department": null,
+            "role": "연출",
+            "name": "양태훈",
+            "entity_type": "person",
+            "person_id": null
+          }
+        ]
+      }
+    }
+  },
+  {
+    "op": "registerPerformance",
+    "value": {
+      "id": "thesis-eolari-t6-partial-034",
+      "title": "그들의 사회화, 2004",
+      "source": {
+        "url": "https://www.riss.kr/link?id=T11466967",
+        "type": "thesis",
+        "accessed_on": "2026-12-02"
+      },
+      "works": [
+        {
+          "id": "thesis-eolari-work-social-2004",
+          "title": "그들의 사회화, 2004",
+          "author": "양태훈",
+          "composer": null,
+          "genre": "theatre"
+        }
+      ],
+      "shared": {
+        "genre": "theatre",
+        "ensemble_ids": [
+          "theatre-eolari"
+        ],
+        "work_ids": [
+          "thesis-eolari-work-social-2004"
+        ],
+        "venue": null,
+        "venue_ids": [],
+        "performance_status": "historical_schedule_unverified",
+        "session_count_unknown": true,
+        "documentation_note": "김은광(2008) 인쇄 p.134, 표6 T6-034. 사료 날짜 2004-05; 연·월 정밀도, 일자 미확인. 실제 회차·출연 미확인. 개관기념공연. 기존 작품의 개작 가능성은 별도 검증."
+      },
+      "sessions": [
+        {
+          "date": "2004-05"
+        }
+      ],
+      "credits": {
+        "host": null,
+        "organizer": null,
+        "producers": [],
+        "sponsors": [],
+        "source": {
+          "label": "김은광, 광주연극사연구, 동신대학교 석사논문, 2008",
+          "url": "https://www.riss.kr/link?id=T11466967",
+          "wiki": null,
+          "page": 134,
+          "type": "thesis",
+          "accessed_on": "2026-12-02"
+        },
+        "transcription_review": "source_reviewed",
+        "credits": [
+          {
+            "id": "thesis-eolari-t6-partial-034-credit-1",
+            "scope": "production",
+            "organization": null,
+            "department": null,
+            "role": "작",
+            "name": "양태훈",
+            "entity_type": "person",
+            "person_id": null
+          },
+          {
+            "id": "thesis-eolari-t6-partial-034-credit-2",
+            "scope": "production",
+            "organization": null,
+            "department": null,
+            "role": "연출",
+            "name": "양태훈",
+            "entity_type": "person",
+            "person_id": null
+          }
+        ]
+      }
+    }
+  },
+  {
+    "op": "registerPerformance",
+    "value": {
+      "id": "thesis-eolari-t6-partial-036",
+      "title": "투맨쇼",
+      "source": {
+        "url": "https://www.riss.kr/link?id=T11466967",
+        "type": "thesis",
+        "accessed_on": "2026-12-02"
+      },
+      "works": [
+        {
+          "id": "thesis-eolari-work-two-man",
+          "title": "투맨쇼",
+          "author": null,
+          "composer": null,
+          "genre": "theatre"
+        }
+      ],
+      "shared": {
+        "genre": "theatre",
+        "ensemble_ids": [
+          "theatre-eolari"
+        ],
+        "work_ids": [
+          "thesis-eolari-work-two-man"
+        ],
+        "venue": null,
+        "venue_ids": [],
+        "performance_status": "historical_schedule_unverified",
+        "session_count_unknown": true,
+        "documentation_note": "김은광(2008) 인쇄 p.134, 표6 T6-036. 사료 날짜 2004-08; 연·월 정밀도, 일자 미확인. 실제 회차·출연 미확인. 제13회 정기공연. 2007 두 번째 이야기와 구별."
+      },
+      "sessions": [
+        {
+          "date": "2004-08"
+        }
+      ],
+      "credits": {
+        "host": null,
+        "organizer": null,
+        "producers": [],
+        "sponsors": [],
+        "source": {
+          "label": "김은광, 광주연극사연구, 동신대학교 석사논문, 2008",
+          "url": "https://www.riss.kr/link?id=T11466967",
+          "wiki": null,
+          "page": 134,
+          "type": "thesis",
+          "accessed_on": "2026-12-02"
+        },
+        "transcription_review": "source_reviewed",
+        "credits": [
+          {
+            "id": "thesis-eolari-t6-partial-036-credit-1",
+            "scope": "production",
+            "organization": null,
+            "department": null,
+            "role": "작",
+            "name": "양태훈",
+            "entity_type": "person",
+            "person_id": null
+          },
+          {
+            "id": "thesis-eolari-t6-partial-036-credit-2",
+            "scope": "production",
+            "organization": null,
+            "department": null,
+            "role": "작",
+            "name": "김은광",
+            "entity_type": "person",
+            "person_id": null
+          },
+          {
+            "id": "thesis-eolari-t6-partial-036-credit-3",
+            "scope": "production",
+            "organization": null,
+            "department": null,
+            "role": "연출",
+            "name": "양태훈",
+            "entity_type": "person",
+            "person_id": null
+          },
+          {
+            "id": "thesis-eolari-t6-partial-036-credit-4",
+            "scope": "production",
+            "organization": null,
+            "department": null,
+            "role": "연출",
+            "name": "김은광",
+            "entity_type": "person",
+            "person_id": null
+          }
+        ]
+      }
+    }
+  },
+  {
+    "op": "registerPerformance",
+    "value": {
+      "id": "thesis-eolari-t6-partial-037",
+      "title": "바이러스 10/2",
+      "source": {
+        "url": "https://www.riss.kr/link?id=T11466967",
+        "type": "thesis",
+        "accessed_on": "2026-12-02"
+      },
+      "works": [
+        {
+          "id": "thesis-eolari-work-virus",
+          "title": "바이러스 10/2",
+          "author": "김은숙",
+          "composer": null,
+          "genre": "theatre"
+        }
+      ],
+      "shared": {
+        "genre": "theatre",
+        "ensemble_ids": [
+          "theatre-eolari"
+        ],
+        "work_ids": [
+          "thesis-eolari-work-virus"
+        ],
+        "venue": null,
+        "venue_ids": [],
+        "performance_status": "historical_schedule_unverified",
+        "session_count_unknown": true,
+        "documentation_note": "김은광(2008) 인쇄 p.134, 표6 T6-037. 사료 날짜 2004-09; 연·월 정밀도, 일자 미확인. 실제 회차·출연 미확인. 광주공연예술축제. 2003년 바이러스 10 LOVE와 작품 동일성 미확인."
+      },
+      "sessions": [
+        {
+          "date": "2004-09"
+        }
+      ],
+      "credits": {
+        "host": null,
+        "organizer": null,
+        "producers": [],
+        "sponsors": [],
+        "source": {
+          "label": "김은광, 광주연극사연구, 동신대학교 석사논문, 2008",
+          "url": "https://www.riss.kr/link?id=T11466967",
+          "wiki": null,
+          "page": 134,
+          "type": "thesis",
+          "accessed_on": "2026-12-02"
+        },
+        "transcription_review": "source_reviewed",
+        "credits": [
+          {
+            "id": "thesis-eolari-t6-partial-037-credit-1",
+            "scope": "production",
+            "organization": null,
+            "department": null,
+            "role": "작",
+            "name": "김은숙",
+            "entity_type": "person",
+            "person_id": null
+          },
+          {
+            "id": "thesis-eolari-t6-partial-037-credit-2",
+            "scope": "production",
+            "organization": null,
+            "department": null,
+            "role": "연출",
+            "name": "김은광",
+            "entity_type": "person",
+            "person_id": null
+          }
+        ]
+      }
+    }
+  },
+  {
+    "op": "registerPerformance",
+    "value": {
+      "id": "thesis-eolari-t6-partial-041",
+      "title": "바리더기 이야기",
+      "source": {
+        "url": "https://www.riss.kr/link?id=T11466967",
+        "type": "thesis",
+        "accessed_on": "2026-12-02"
+      },
+      "works": [
+        {
+          "id": "thesis-eolari-work-bari",
+          "title": "바리더기 이야기",
+          "author": "양태훈",
+          "composer": null,
+          "genre": "theatre"
+        }
+      ],
+      "shared": {
+        "genre": "theatre",
+        "ensemble_ids": [
+          "theatre-eolari"
+        ],
+        "work_ids": [
+          "thesis-eolari-work-bari"
+        ],
+        "venue": null,
+        "venue_ids": [],
+        "performance_status": "historical_schedule_unverified",
+        "session_count_unknown": true,
+        "documentation_note": "김은광(2008) 인쇄 p.134, 표6 T6-041. 사료 날짜 2005-03; 연·월 정밀도, 일자 미확인. 실제 회차·출연 미확인. 청소년 문화 체험 프로그램 2005년 3~6월."
+      },
+      "sessions": [
+        {
+          "date": "2005-03"
+        }
+      ],
+      "credits": {
+        "host": null,
+        "organizer": null,
+        "producers": [],
+        "sponsors": [],
+        "source": {
+          "label": "김은광, 광주연극사연구, 동신대학교 석사논문, 2008",
+          "url": "https://www.riss.kr/link?id=T11466967",
+          "wiki": null,
+          "page": 134,
+          "type": "thesis",
+          "accessed_on": "2026-12-02"
+        },
+        "transcription_review": "source_reviewed",
+        "credits": [
+          {
+            "id": "thesis-eolari-t6-partial-041-credit-1",
+            "scope": "production",
+            "organization": null,
+            "department": null,
+            "role": "작",
+            "name": "양태훈",
+            "entity_type": "person",
+            "person_id": null
+          },
+          {
+            "id": "thesis-eolari-t6-partial-041-credit-2",
+            "scope": "production",
+            "organization": null,
+            "department": null,
+            "role": "연출",
+            "name": "양태훈",
+            "entity_type": "person",
+            "person_id": null
+          }
+        ]
+      }
+    }
+  },
+  {
+    "op": "registerPerformance",
+    "value": {
+      "id": "thesis-eolari-t6-partial-042",
+      "title": "강아지 똥",
+      "source": {
+        "url": "https://www.riss.kr/link?id=T11466967",
+        "type": "thesis",
+        "accessed_on": "2026-12-02"
+      },
+      "works": [
+        {
+          "id": "thesis-eolari-work-puppy",
+          "title": "강아지 똥",
+          "author": "양태훈",
+          "composer": null,
+          "genre": "theatre"
+        }
+      ],
+      "shared": {
+        "genre": "theatre",
+        "ensemble_ids": [
+          "theatre-eolari"
+        ],
+        "work_ids": [
+          "thesis-eolari-work-puppy"
+        ],
+        "venue": null,
+        "venue_ids": [],
+        "performance_status": "historical_schedule_unverified",
+        "session_count_unknown": true,
+        "documentation_note": "김은광(2008) 인쇄 p.135, 표6 T6-042. 사료 날짜 2005-09; 연·월 정밀도, 일자 미확인. 실제 회차·출연 미확인. 초등학생 문화 체험 프로그램 2005년 9~12월. 원작자·배역 미확인."
+      },
+      "sessions": [
+        {
+          "date": "2005-09"
+        }
+      ],
+      "credits": {
+        "host": null,
+        "organizer": null,
+        "producers": [],
+        "sponsors": [],
+        "source": {
+          "label": "김은광, 광주연극사연구, 동신대학교 석사논문, 2008",
+          "url": "https://www.riss.kr/link?id=T11466967",
+          "wiki": null,
+          "page": 135,
+          "type": "thesis",
+          "accessed_on": "2026-12-02"
+        },
+        "transcription_review": "source_reviewed",
+        "credits": [
+          {
+            "id": "thesis-eolari-t6-partial-042-credit-1",
+            "scope": "production",
+            "organization": null,
+            "department": null,
+            "role": "작",
+            "name": "양태훈",
+            "entity_type": "person",
+            "person_id": null
+          }
+        ]
+      }
+    }
+  },
+  {
+    "op": "registerPerformance",
+    "value": {
+      "id": "thesis-eolari-t6-partial-043",
+      "title": "날개",
+      "source": {
+        "url": "https://www.riss.kr/link?id=T11466967",
+        "type": "thesis",
+        "accessed_on": "2026-12-02"
+      },
+      "shared": {
+        "genre": "theatre",
+        "ensemble_ids": [
+          "theatre-eolari"
+        ],
+        "work_ids": [
+          "smallfest-wings"
+        ],
+        "venue": null,
+        "venue_ids": [],
+        "performance_status": "historical_schedule_unverified",
+        "session_count_unknown": true,
+        "documentation_note": "김은광(2008) 인쇄 p.135, 표6 T6-043. 사료 날짜 2005-09; 연·월 정밀도, 일자 미확인. 실제 회차·출연 미확인. 청소년 문화 체험 프로그램 2005년 9~12월. 표의 작가란 표기. 같은 해 평화연극제 별도 편성."
+      },
+      "sessions": [
+        {
+          "date": "2005-09"
+        }
+      ],
+      "credits": {
+        "host": null,
+        "organizer": null,
+        "producers": [],
+        "sponsors": [],
+        "source": {
+          "label": "김은광, 광주연극사연구, 동신대학교 석사논문, 2008",
+          "url": "https://www.riss.kr/link?id=T11466967",
+          "wiki": null,
+          "page": 135,
+          "type": "thesis",
+          "accessed_on": "2026-12-02"
+        },
+        "transcription_review": "source_reviewed",
+        "credits": [
+          {
+            "id": "thesis-eolari-t6-partial-043-credit-1",
+            "scope": "production",
+            "organization": null,
+            "department": null,
+            "role": "작",
+            "name": "양태훈",
+            "entity_type": "person",
+            "person_id": null
+          }
+        ]
+      }
+    }
+  },
+  {
+    "op": "registerPerformance",
+    "value": {
+      "id": "thesis-eolari-t6-partial-044",
+      "title": "날개",
+      "source": {
+        "url": "https://www.riss.kr/link?id=T11466967",
+        "type": "thesis",
+        "accessed_on": "2026-12-02"
+      },
+      "shared": {
+        "genre": "theatre",
+        "ensemble_ids": [
+          "theatre-eolari"
+        ],
+        "work_ids": [
+          "smallfest-wings"
+        ],
+        "venue": null,
+        "venue_ids": [],
+        "performance_status": "historical_schedule_unverified",
+        "session_count_unknown": true,
+        "documentation_note": "김은광(2008) 인쇄 p.135, 표6 T6-044. 사료 날짜 2005-10; 연·월 정밀도, 일자 미확인. 실제 회차·출연 미확인. 평화연극제. 문화 체험 프로그램과 실제 회차 동일성 미확인."
+      },
+      "sessions": [
+        {
+          "date": "2005-10"
+        }
+      ],
+      "credits": {
+        "host": null,
+        "organizer": null,
+        "producers": [],
+        "sponsors": [],
+        "source": {
+          "label": "김은광, 광주연극사연구, 동신대학교 석사논문, 2008",
+          "url": "https://www.riss.kr/link?id=T11466967",
+          "wiki": null,
+          "page": 135,
+          "type": "thesis",
+          "accessed_on": "2026-12-02"
+        },
+        "transcription_review": "source_reviewed",
+        "credits": [
+          {
+            "id": "thesis-eolari-t6-partial-044-credit-1",
+            "scope": "production",
+            "organization": null,
+            "department": null,
+            "role": "원작",
+            "name": "이상",
+            "entity_type": "person",
+            "person_id": null
+          },
+          {
+            "id": "thesis-eolari-t6-partial-044-credit-2",
+            "scope": "production",
+            "organization": null,
+            "department": null,
+            "role": "각색",
+            "name": "양태훈",
+            "entity_type": "person",
+            "person_id": null
+          },
+          {
+            "id": "thesis-eolari-t6-partial-044-credit-3",
+            "scope": "production",
+            "organization": null,
+            "department": null,
+            "role": "연출",
+            "name": "양태훈",
+            "entity_type": "person",
+            "person_id": null
+          }
+        ]
+      }
+    }
+  }
+]
