@@ -1,0 +1,1347 @@
+[
+  {
+    "op": "addEnsembleEvent",
+    "ensemble_id": "gwangju-city-theatre",
+    "field": "lifecycle",
+    "value": {
+      "event": "founded",
+      "date": "1982-12",
+      "status": "reported",
+      "note": "약 2년 준비 후 창단. 기존 공식 연혁 1982와 양립.",
+      "evidence": [
+        {
+          "source_id": "src-000388",
+          "accessed_on": "2026-12-02",
+          "note": "인쇄 p.37. 약 2년 준비 후 창단. 기존 공식 연혁 1982와 양립."
+        }
+      ]
+    }
+  },
+  {
+    "op": "addEnsembleEvent",
+    "ensemble_id": "gwangju-city-theatre",
+    "field": "lifecycle",
+    "value": {
+      "event": "suspended",
+      "date": "1987-05",
+      "status": "reported",
+      "note": "다시라기 귀국 공연을 끝으로 사실상 활동 종료. 공식 1988.1 해단과 별개 사건.",
+      "evidence": [
+        {
+          "source_id": "src-000388",
+          "accessed_on": "2026-12-02",
+          "note": "인쇄 p.37. 다시라기 귀국 공연을 끝으로 사실상 활동 종료. 공식 1988.1 해단과 별개 사건."
+        }
+      ]
+    }
+  },
+  {
+    "op": "addRoster",
+    "value": {
+      "id": "city-theatre-1982-1987-resident-directors",
+      "ensemble_id": "gwangju-city-theatre",
+      "concert_id": null,
+      "season": "1982~1987 제1·2기 상임연출",
+      "source": {
+        "label": "김은광, 광주연극사연구, 동신대학교 석사논문, 2008",
+        "url": "https://www.riss.kr/link?id=T11466967",
+        "wiki": null,
+        "page": 37,
+        "type": "membership_snapshot",
+        "accessed_on": "2026-12-02",
+        "note": "개별 기수의 정확한 시작·종료일 미기재. 제1기 11회, 제2기 13회 및 인형극 18회."
+      },
+      "transcription_review": "source_reviewed",
+      "records": [
+        {
+          "id": "city-theatre-1982-1987-resident-directors-001",
+          "name": "장준길",
+          "part": "제1기 상임연출",
+          "role": "제1기 상임연출",
+          "category": "leadership",
+          "printed_mark": null,
+          "person_id": null,
+          "attendance": "unverified"
+        },
+        {
+          "id": "city-theatre-1982-1987-resident-directors-002",
+          "name": "김태욱",
+          "part": "제2기 상임연출",
+          "role": "제2기 상임연출",
+          "category": "leadership",
+          "printed_mark": null,
+          "person_id": null,
+          "attendance": "unverified"
+        }
+      ]
+    }
+  },
+  {
+    "op": "registerPerformance",
+    "value": {
+      "id": "thesis-body-city-dasiragi-return",
+      "title": "다시라기",
+      "source": {
+        "url": "https://www.riss.kr/link?id=T11466967",
+        "type": "thesis",
+        "accessed_on": "2026-12-02"
+      },
+      "shared": {
+        "genre": "theatre",
+        "ensemble_ids": [
+          "gwangju-city-theatre"
+        ],
+        "work_ids": [
+          "2010-peace-dasiragi-work"
+        ],
+        "venue": "남도예술회관",
+        "venue_ids": [
+          "namdo-arts-hall"
+        ],
+        "performance_status": "historical_schedule_unverified",
+        "session_count_unknown": true,
+        "documentation_note": "김은광(2008) 인쇄 p.37. 서독 초청 이후 귀국 공연, 사실상 마지막 활동.. 일자·회차는 사료 확인 범위만 사용."
+      },
+      "sessions": [
+        {
+          "date": "1987-05"
+        }
+      ]
+    }
+  },
+  {
+    "op": "registerPerformance",
+    "value": {
+      "id": "thesis-body-city-kim-deokryeong",
+      "title": "김덕령장군",
+      "source": {
+        "url": "https://www.riss.kr/link?id=T11466967",
+        "type": "thesis",
+        "accessed_on": "2026-12-02"
+      },
+      "works": [
+        {
+          "id": "thesis-body-work-kim-deokryeong",
+          "title": "김덕령장군",
+          "author": "김승규",
+          "composer": null,
+          "genre": "theatre"
+        }
+      ],
+      "shared": {
+        "genre": "theatre",
+        "ensemble_ids": [
+          "gwangju-city-theatre"
+        ],
+        "work_ids": [
+          "thesis-body-work-kim-deokryeong"
+        ],
+        "venue": null,
+        "venue_ids": [],
+        "performance_status": "historical_schedule_unverified",
+        "session_count_unknown": true,
+        "documentation_note": "김은광(2008) 인쇄 p.38. 1985.3.10 전남일보 작가 대담에서 시립극단 공연작으로 언급. 공연 연도는 기사 시점 문맥의 잠정 앵커, 이전 공연 가능.. 일자·회차는 사료 확인 범위만 사용."
+      },
+      "sessions": [
+        {
+          "date": "1985"
+        }
+      ],
+      "credits": {
+        "host": null,
+        "organizer": null,
+        "producers": [],
+        "sponsors": [],
+        "source": {
+          "label": "김은광, 광주연극사연구, 동신대학교 석사논문, 2008",
+          "url": "https://www.riss.kr/link?id=T11466967",
+          "wiki": null,
+          "page": 38,
+          "type": "thesis",
+          "accessed_on": "2026-12-02",
+          "note": "1985.3.10 전남일보 작가 대담에서 시립극단 공연작으로 언급. 공연 연도는 기사 시점 문맥의 잠정 앵커, 이전 공연 가능."
+        },
+        "transcription_review": "source_reviewed",
+        "credits": [
+          {
+            "id": "thesis-body-city-kim-deokryeong-credit-1",
+            "scope": "production",
+            "organization": null,
+            "department": null,
+            "role": "작",
+            "name": "김승규",
+            "entity_type": "person",
+            "person_id": null
+          }
+        ]
+      }
+    }
+  },
+  {
+    "op": "addEnsembleEvent",
+    "ensemble_id": "theatre-honam-academic-society",
+    "field": "lifecycle",
+    "value": {
+      "event": "founded",
+      "date": "1986-06",
+      "status": "reported",
+      "note": "본문 p.35~36 1985.10.18 창립식 기록과 상충. 두 시점이 창립식/공식 결성인지 미확인.",
+      "evidence": [
+        {
+          "source_id": "src-000388",
+          "accessed_on": "2026-12-02",
+          "note": "인쇄 p.40. 본문 p.35~36 1985.10.18 창립식 기록과 상충. 두 시점이 창립식/공식 결성인지 미확인."
+        }
+      ]
+    }
+  },
+  {
+    "op": "updateConcert",
+    "id": "thesis-gjfest-06-02-1",
+    "expect": {
+      "date": "1992"
+    },
+    "changes": {
+      "date": "1992-03"
+    }
+  },
+  {
+    "op": "appendNote",
+    "target": "concert",
+    "id": "thesis-gjfest-06-02-1",
+    "text": "김은광(2008) 인쇄 p.48. 3월 광주연극제 4개 작품 중 최우수상, 드라마스튜디오. 기존 연도 단위 날짜를 월 단위로 정밀화.",
+    "source": {
+      "url": "https://www.riss.kr/link?id=T11466967",
+      "type": "thesis",
+      "accessed_on": "2026-12-02"
+    }
+  },
+  {
+    "op": "appendNote",
+    "target": "concert",
+    "id": "1991-national-guardian-1",
+    "text": "김은광(2008) 인쇄 p.42,55–56. 드라마스튜디오 장려상 및 극단 대표 남자연기상 회고. 기존 공식 수상표의 강남진 연기상과 양립. p.42 강영란의 연기상은 광주·전남 참가팀 중 어느 작품 귀속인지 미상.",
+    "source": {
+      "url": "https://www.riss.kr/link?id=T11466967",
+      "type": "thesis",
+      "accessed_on": "2026-12-02"
+    }
+  },
+  {
+    "op": "appendNote",
+    "target": "concert",
+    "id": "thesis-simin-117-r04-1",
+    "text": "김은광(2008) 인쇄 p.49. 광주문예회관 개관 1주년 기념 연극협회 지부 주관 합동 공연, 장 아누이 작. 시민 연표의 기존 일정에 동일 작품·연도·장소 근거 보강.",
+    "source": {
+      "url": "https://www.riss.kr/link?id=T11466967",
+      "type": "thesis",
+      "accessed_on": "2026-12-02"
+    }
+  },
+  {
+    "op": "updateConcert",
+    "id": "thesis-simin-117-r04-1",
+    "expect": {
+      "ensemble_ids": [
+        "theatre-simin"
+      ]
+    },
+    "changes": {
+      "ensemble_ids": [
+        "theatre-simin",
+        "theatre-gj-association-joint"
+      ]
+    }
+  },
+  {
+    "op": "appendNote",
+    "target": "concert",
+    "id": "thesis-simin-117-r07-1",
+    "text": "김은광(2008) 인쇄 p.47. 광주연극인 합동 창작뮤지컬 돈키호테. 시민 연표의 1993.10.12~14 춤추는 돈키호테와 제목·시기·형식 양립, 합동 명의 보강.",
+    "source": {
+      "url": "https://www.riss.kr/link?id=T11466967",
+      "type": "thesis",
+      "accessed_on": "2026-12-02"
+    }
+  },
+  {
+    "op": "updateConcert",
+    "id": "thesis-simin-117-r07-1",
+    "expect": {
+      "ensemble_ids": [
+        "theatre-simin"
+      ]
+    },
+    "changes": {
+      "ensemble_ids": [
+        "theatre-simin",
+        "theatre-gj-association-joint"
+      ]
+    }
+  },
+  {
+    "op": "appendNote",
+    "target": "concert",
+    "id": "1997-tobagi-cheongsil-1",
+    "text": "김은광(2008) 인쇄 p.45. 1997년 흑자경영을 이룬 작품으로 평가. 수입·비용 금액 및 관객 수 미기재.",
+    "source": {
+      "url": "https://www.riss.kr/link?id=T11466967",
+      "type": "thesis",
+      "accessed_on": "2026-12-02"
+    }
+  },
+  {
+    "op": "appendNote",
+    "target": "concert",
+    "id": "venue-theatre-1080-1",
+    "text": "김은광(2008) 인쇄 p.45. 1997년 흑자경영, 초연 창작극 및 광주연극제 최우수상. 금액·관객 수 미기재.",
+    "source": {
+      "url": "https://www.riss.kr/link?id=T11466967",
+      "type": "thesis",
+      "accessed_on": "2026-12-02"
+    }
+  },
+  {
+    "op": "appendNote",
+    "target": "concert",
+    "id": "thesis-jindallae-t7-016-1",
+    "text": "김은광(2008) 인쇄 p.46,50. 제16회 전국연극제 광주 대표 최우수상, 전국 15개 시·도 대표, 17일간 진행. 기존 작품별 수상과 일치.",
+    "source": {
+      "url": "https://www.riss.kr/link?id=T11466967",
+      "type": "thesis",
+      "accessed_on": "2026-12-02"
+    }
+  },
+  {
+    "op": "addEnsemble",
+    "value": {
+      "id": "theatre-geoul-jeonnam-historic",
+      "name": "극단 거울",
+      "type": "theatre",
+      "note": "김은광(2008) p.46. 1998년 전남 대표."
+    }
+  },
+  {
+    "op": "addEnsemble",
+    "value": {
+      "id": "theatre-yeosu-hyeop-historic",
+      "name": "여수 극협",
+      "type": "theatre",
+      "note": "김은광(2008) p.42. 논문 원문 단체 표기; 현재 여수 연극협회와 동일성은 추가 확인."
+    }
+  },
+  {
+    "op": "addEnsemble",
+    "value": {
+      "id": "theatre-cnu-alumni-historic",
+      "name": "전대극회 동우회",
+      "type": "theatre",
+      "note": "김은광(2008) p.42. 전대극회 동우회 공연 명시."
+    }
+  },
+  {
+    "op": "addEnsemble",
+    "value": {
+      "id": "theatre-yeouhoe-historic",
+      "name": "극단 여우회",
+      "type": "theatre",
+      "note": "김은광(2008) p.47. 1990년대 여성 배우 구성 극단, 정확한 창단연도 미기재."
+    }
+  },
+  {
+    "op": "addEnsemble",
+    "value": {
+      "id": "school-salesio-girls",
+      "name": "살레시오여자고등학교 연극반",
+      "type": "theatre",
+      "note": "김은광(2008) p.45. 1997년 광주학생연극제 대표팀."
+    }
+  },
+  {
+    "op": "addEnsembleRelation",
+    "value": {
+      "type": "personnel_origin",
+      "a": "theatre-cnu-alumni-historic",
+      "b": "cnu-drama-club",
+      "status": "reported",
+      "note": "동우회 명칭과 활동 서술.",
+      "evidence": [
+        {
+          "source_id": "src-000388",
+          "accessed_on": "2026-12-02",
+          "note": "인쇄 p.42. 동우회 명칭과 활동 서술."
+        }
+      ]
+    }
+  },
+  {
+    "op": "registerPerformance",
+    "value": {
+      "id": "thesis-body-national-daljip-1991",
+      "title": "달집",
+      "source": {
+        "url": "https://www.riss.kr/link?id=T11466967",
+        "type": "thesis",
+        "accessed_on": "2026-12-02"
+      },
+      "works": [
+        {
+          "id": "thesis-body-work-daljip",
+          "title": "달집",
+          "author": null,
+          "composer": null,
+          "genre": "theatre"
+        }
+      ],
+      "shared": {
+        "genre": "theatre",
+        "ensemble_ids": [
+          "theatre-yeosu-hyeop-historic"
+        ],
+        "work_ids": [
+          "thesis-body-work-daljip"
+        ],
+        "venue": null,
+        "venue_ids": [],
+        "performance_status": "historical_schedule_unverified",
+        "session_count_unknown": true,
+        "series_number": "제9회 전국연극제",
+        "documentation_note": "김은광(2008) 인쇄 p.42. 전국연극제 전남 대표 장려상; 작품의 개별 일자 미기재.. 일자·회차는 사료 확인 범위만 사용."
+      },
+      "sessions": [
+        {
+          "date": "1991"
+        }
+      ]
+    }
+  },
+  {
+    "op": "registerPerformance",
+    "value": {
+      "id": "thesis-body-cnu-alumni-alert-1991",
+      "title": "작은 선박에서의 해상경보",
+      "source": {
+        "url": "https://www.riss.kr/link?id=T11466967",
+        "type": "thesis",
+        "accessed_on": "2026-12-02"
+      },
+      "works": [
+        {
+          "id": "thesis-body-work-small-vessel",
+          "title": "작은 선박에서의 해상경보",
+          "author": null,
+          "composer": null,
+          "genre": "theatre"
+        }
+      ],
+      "shared": {
+        "genre": "theatre",
+        "ensemble_ids": [
+          "theatre-cnu-alumni-historic"
+        ],
+        "work_ids": [
+          "thesis-body-work-small-vessel"
+        ],
+        "venue": null,
+        "venue_ids": [],
+        "performance_status": "historical_schedule_unverified",
+        "session_count_unknown": true,
+        "documentation_note": "김은광(2008) 인쇄 p.42. 1991년 결산에 등장.. 일자·회차는 사료 확인 범위만 사용."
+      },
+      "sessions": [
+        {
+          "date": "1991"
+        }
+      ]
+    }
+  },
+  {
+    "op": "registerPerformance",
+    "value": {
+      "id": "thesis-body-seonchang-flower-1992",
+      "title": "꽃며느리",
+      "source": {
+        "url": "https://www.riss.kr/link?id=T11466967",
+        "type": "thesis",
+        "accessed_on": "2026-12-02"
+      },
+      "shared": {
+        "genre": "theatre",
+        "ensemble_ids": [
+          "theatre-seonchang"
+        ],
+        "work_ids": [
+          "flower-daughter-in-law"
+        ],
+        "venue": null,
+        "venue_ids": [],
+        "performance_status": "historical_schedule_unverified",
+        "session_count_unknown": true,
+        "series_number": "1992 전남연극제",
+        "documentation_note": "김은광(2008) 인쇄 p.48. 전남연극제 최우수상.. 일자·회차는 사료 확인 범위만 사용."
+      },
+      "sessions": [
+        {
+          "date": "1992-04"
+        }
+      ]
+    }
+  },
+  {
+    "op": "registerPerformance",
+    "value": {
+      "id": "thesis-body-seonchang-flower-national-1992",
+      "title": "꽃며느리",
+      "source": {
+        "url": "https://www.riss.kr/link?id=T11466967",
+        "type": "thesis",
+        "accessed_on": "2026-12-02"
+      },
+      "shared": {
+        "genre": "theatre",
+        "ensemble_ids": [
+          "theatre-seonchang"
+        ],
+        "work_ids": [
+          "flower-daughter-in-law"
+        ],
+        "venue": null,
+        "venue_ids": [],
+        "performance_status": "historical_schedule_unverified",
+        "session_count_unknown": true,
+        "series_number": "제10회 전국연극제",
+        "documentation_note": "김은광(2008) 인쇄 p.49. 제10회 전국연극제 전남 대표 장려상. 본문 6월 표기와 기존 광주 대표 전국 본선 5월 일정 차이로 연도만 사용.. 일자·회차는 사료 확인 범위만 사용."
+      },
+      "sessions": [
+        {
+          "date": "1992"
+        }
+      ]
+    }
+  },
+  {
+    "op": "registerPerformance",
+    "value": {
+      "id": "thesis-body-geoul-return-1998",
+      "title": "아름다운 귀향",
+      "source": {
+        "url": "https://www.riss.kr/link?id=T11466967",
+        "type": "thesis",
+        "accessed_on": "2026-12-02"
+      },
+      "works": [
+        {
+          "id": "thesis-body-work-beautiful-return",
+          "title": "아름다운 귀향",
+          "author": null,
+          "composer": null,
+          "genre": "theatre"
+        }
+      ],
+      "shared": {
+        "genre": "theatre",
+        "ensemble_ids": [
+          "theatre-geoul-jeonnam-historic"
+        ],
+        "work_ids": [
+          "thesis-body-work-beautiful-return"
+        ],
+        "venue": "순천문화예술회관",
+        "venue_ids": [],
+        "performance_status": "historical_schedule_unverified",
+        "session_count_unknown": true,
+        "series_number": "제16회 전국연극제",
+        "documentation_note": "김은광(2008) 인쇄 p.46. 전남 대표 우수상. 순천 대회 개최 사실과 기존 취선록 공연장 관측에 근거한 장소 후보; 개별 무대 미확인.. 일자·회차는 사료 확인 범위만 사용."
+      },
+      "sessions": [
+        {
+          "date": "1998-10"
+        }
+      ]
+    }
+  },
+  {
+    "op": "registerPerformance",
+    "value": {
+      "id": "thesis-body-joint-bulseom-1997",
+      "title": "나는 불섬으로 간다",
+      "source": {
+        "url": "https://www.riss.kr/link?id=T11466967",
+        "type": "thesis",
+        "accessed_on": "2026-12-02"
+      },
+      "works": [
+        {
+          "id": "thesis-body-work-bulseom",
+          "title": "나는 불섬으로 간다",
+          "author": null,
+          "composer": null,
+          "genre": "theatre"
+        }
+      ],
+      "shared": {
+        "genre": "theatre",
+        "ensemble_ids": [
+          "theatre-gj-association-joint"
+        ],
+        "work_ids": [
+          "thesis-body-work-bulseom"
+        ],
+        "venue": null,
+        "venue_ids": [],
+        "performance_status": "historical_schedule_unverified",
+        "session_count_unknown": true,
+        "documentation_note": "김은광(2008) 인쇄 p.45. 지역 연극인 합동 작품. 협회 명의는 편의상 합동공연 ID, 직접 주최 여부 미확인.. 일자·회차는 사료 확인 범위만 사용."
+      },
+      "sessions": [
+        {
+          "date": "1997"
+        }
+      ]
+    }
+  },
+  {
+    "op": "registerPerformance",
+    "value": {
+      "id": "thesis-body-joint-miser-1998",
+      "title": "수전노",
+      "source": {
+        "url": "https://www.riss.kr/link?id=T11466967",
+        "type": "thesis",
+        "accessed_on": "2026-12-02"
+      },
+      "works": [
+        {
+          "id": "thesis-body-work-miser",
+          "title": "수전노",
+          "author": null,
+          "composer": null,
+          "genre": "theatre"
+        }
+      ],
+      "shared": {
+        "genre": "theatre",
+        "ensemble_ids": [
+          "theatre-gj-association-joint"
+        ],
+        "work_ids": [
+          "thesis-body-work-miser"
+        ],
+        "venue": null,
+        "venue_ids": [],
+        "performance_status": "historical_schedule_unverified",
+        "session_count_unknown": true,
+        "documentation_note": "김은광(2008) 인쇄 p.48. 광주연극인 합동 공연.. 일자·회차는 사료 확인 범위만 사용."
+      },
+      "sessions": [
+        {
+          "date": "1998"
+        }
+      ]
+    }
+  },
+  {
+    "op": "registerPerformance",
+    "value": {
+      "id": "thesis-body-shinmyeong-honam-line-1999",
+      "title": "호남선",
+      "source": {
+        "url": "https://www.riss.kr/link?id=T11466967",
+        "type": "thesis",
+        "accessed_on": "2026-12-02"
+      },
+      "works": [
+        {
+          "id": "thesis-body-work-honam-line",
+          "title": "호남선",
+          "author": null,
+          "composer": null,
+          "genre": "theatre"
+        }
+      ],
+      "shared": {
+        "genre": "theatre",
+        "ensemble_ids": [
+          "theatre-shinmyeong"
+        ],
+        "work_ids": [
+          "thesis-body-work-honam-line"
+        ],
+        "venue": null,
+        "venue_ids": [],
+        "performance_status": "historical_schedule_unverified",
+        "session_count_unknown": true,
+        "documentation_note": "김은광(2008) 인쇄 p.46. 신명 아트센터 공연. 1999.12.21 전남일보 인용의 연도 문맥; 별도 일자 미기재.. 일자·회차는 사료 확인 범위만 사용."
+      },
+      "sessions": [
+        {
+          "date": "1999"
+        }
+      ]
+    }
+  },
+  {
+    "op": "registerPerformance",
+    "value": {
+      "id": "thesis-body-tobagi-chako-1999",
+      "title": "차코",
+      "source": {
+        "url": "https://www.riss.kr/link?id=T11466967",
+        "type": "thesis",
+        "accessed_on": "2026-12-02"
+      },
+      "works": [
+        {
+          "id": "thesis-body-work-chako",
+          "title": "차코",
+          "author": null,
+          "composer": null,
+          "genre": "theatre"
+        }
+      ],
+      "shared": {
+        "genre": "theatre",
+        "ensemble_ids": [
+          "theatre-tobagi"
+        ],
+        "work_ids": [
+          "thesis-body-work-chako"
+        ],
+        "venue": null,
+        "venue_ids": [],
+        "performance_status": "historical_schedule_unverified",
+        "session_count_unknown": true,
+        "documentation_note": "김은광(2008) 인쇄 p.47. 1999.12.21 전남일보 인용의 연도 문맥.. 일자·회차는 사료 확인 범위만 사용."
+      },
+      "sessions": [
+        {
+          "date": "1999"
+        }
+      ]
+    }
+  },
+  {
+    "op": "addEnsembleEvent",
+    "ensemble_id": "theatre-gwangdae-madang",
+    "field": "lifecycle",
+    "value": {
+      "event": "founded",
+      "date": "1979",
+      "status": "reported",
+      "note": "고구마 공연 이후 1979년 겨울 구성.",
+      "evidence": [
+        {
+          "source_id": "src-000388",
+          "accessed_on": "2026-12-02",
+          "note": "인쇄 p.52. 고구마 공연 이후 1979년 겨울 구성."
+        }
+      ]
+    }
+  },
+  {
+    "op": "addEnsembleEvent",
+    "ensemble_id": "theatre-gwangdae-madang",
+    "field": "lifecycle",
+    "value": {
+      "event": "dissolved",
+      "date": "1981-05",
+      "status": "reported",
+      "note": "호랑이 놀이 공연 이후 해체.",
+      "evidence": [
+        {
+          "source_id": "src-000388",
+          "accessed_on": "2026-12-02",
+          "note": "인쇄 p.52. 호랑이 놀이 공연 이후 해체."
+        }
+      ]
+    }
+  },
+  {
+    "op": "addEnsembleEvent",
+    "ensemble_id": "theatre-shinmyeong",
+    "field": "lifecycle",
+    "value": {
+      "event": "founded",
+      "date": "1982",
+      "status": "reported",
+      "note": "82년 창립 회고. 기존 1978/1982 관측과 함께 보존.",
+      "evidence": [
+        {
+          "source_id": "src-000388",
+          "accessed_on": "2026-12-02",
+          "note": "인쇄 p.51. 82년 창립 회고. 기존 1978/1982 관측과 함께 보존."
+        }
+      ]
+    }
+  },
+  {
+    "op": "addEnsembleRelation",
+    "value": {
+      "type": "successor_of",
+      "a": "theatre-shinmyeong",
+      "b": "theatre-gwangdae-madang",
+      "status": "reported",
+      "note": "광대 해체 후 탈춤반 출신 중심의 신명, 마당굿 계승. 기존 반대 방향 인력 기원 관측과 함께 검토.",
+      "evidence": [
+        {
+          "source_id": "src-000388",
+          "accessed_on": "2026-12-02",
+          "note": "인쇄 p.52. 광대 해체 후 탈춤반 출신 중심의 신명, 마당굿 계승. 기존 반대 방향 인력 기원 관측과 함께 검토."
+        }
+      ]
+    }
+  },
+  {
+    "op": "addEnsembleRelation",
+    "value": {
+      "type": "split_from",
+      "a": "theatre-tobagi",
+      "b": "theatre-gwangdae-madang",
+      "status": "reported",
+      "note": "광대 해체 후 연극반 출신 중심의 토박이. 별개 조직 ID 유지.",
+      "evidence": [
+        {
+          "source_id": "src-000388",
+          "accessed_on": "2026-12-02",
+          "note": "인쇄 p.52. 광대 해체 후 연극반 출신 중심의 토박이. 별개 조직 ID 유지."
+        }
+      ]
+    }
+  },
+  {
+    "op": "registerPerformance",
+    "value": {
+      "id": "thesis-body-gwangdae-pig-1979",
+      "title": "돼지풀이",
+      "source": {
+        "url": "https://www.riss.kr/link?id=T11466967",
+        "type": "thesis",
+        "accessed_on": "2026-12-02"
+      },
+      "works": [
+        {
+          "id": "thesis-body-work-pig",
+          "title": "돼지풀이",
+          "author": null,
+          "composer": null,
+          "genre": "theatre"
+        }
+      ],
+      "shared": {
+        "genre": "theatre",
+        "ensemble_ids": [
+          "theatre-gwangdae-madang"
+        ],
+        "work_ids": [
+          "thesis-body-work-pig"
+        ],
+        "venue": null,
+        "venue_ids": [],
+        "performance_status": "historical_schedule_unverified",
+        "session_count_unknown": true,
+        "documentation_note": "김은광(2008) 인쇄 p.52. 광대 첫 공연/창단 공연물. 1979년 겨울 구성 문맥의 연도 후보, 개별 날짜 미기재.. 일자·회차는 사료 확인 범위만 사용."
+      },
+      "sessions": [
+        {
+          "date": "1979"
+        }
+      ]
+    }
+  },
+  {
+    "op": "registerPerformance",
+    "value": {
+      "id": "thesis-body-gwangdae-tiger-1981",
+      "title": "호랑이 놀이",
+      "source": {
+        "url": "https://www.riss.kr/link?id=T11466967",
+        "type": "thesis",
+        "accessed_on": "2026-12-02"
+      },
+      "works": [
+        {
+          "id": "thesis-body-work-tiger",
+          "title": "호랑이 놀이",
+          "author": null,
+          "composer": null,
+          "genre": "theatre"
+        }
+      ],
+      "shared": {
+        "genre": "theatre",
+        "ensemble_ids": [
+          "theatre-gwangdae-madang"
+        ],
+        "work_ids": [
+          "thesis-body-work-tiger"
+        ],
+        "venue": null,
+        "venue_ids": [],
+        "performance_status": "historical_schedule_unverified",
+        "session_count_unknown": true,
+        "documentation_note": "김은광(2008) 인쇄 p.52. 광대 재결합 및 해체 직전 공연.. 일자·회차는 사료 확인 범위만 사용."
+      },
+      "sessions": [
+        {
+          "date": "1981-05"
+        }
+      ]
+    }
+  },
+  {
+    "op": "registerPerformance",
+    "value": {
+      "id": "thesis-body-shinmyeong-pig-1982",
+      "title": "돼지풀이",
+      "source": {
+        "url": "https://www.riss.kr/link?id=T11466967",
+        "type": "thesis",
+        "accessed_on": "2026-12-02"
+      },
+      "shared": {
+        "genre": "theatre",
+        "ensemble_ids": [
+          "theatre-shinmyeong"
+        ],
+        "work_ids": [
+          "thesis-body-work-pig"
+        ],
+        "venue": "국립극장",
+        "venue_ids": [],
+        "performance_status": "historical_schedule_unverified",
+        "session_count_unknown": true,
+        "documentation_note": "김은광(2008) 인쇄 p.52. 광대 창단공연물의 후속 공연.. 일자·회차는 사료 확인 범위만 사용."
+      },
+      "sessions": [
+        {
+          "date": "1982-08"
+        }
+      ]
+    }
+  },
+  {
+    "op": "registerPerformance",
+    "value": {
+      "id": "thesis-body-shinmyeong-tax-1989",
+      "title": "못내 못내 수세 못내",
+      "source": {
+        "url": "https://www.riss.kr/link?id=T11466967",
+        "type": "thesis",
+        "accessed_on": "2026-12-02"
+      },
+      "works": [
+        {
+          "id": "thesis-body-work-water-tax",
+          "title": "못내 못내 수세 못내",
+          "author": null,
+          "composer": null,
+          "genre": "theatre"
+        }
+      ],
+      "shared": {
+        "genre": "theatre",
+        "ensemble_ids": [
+          "theatre-shinmyeong"
+        ],
+        "work_ids": [
+          "thesis-body-work-water-tax"
+        ],
+        "venue": null,
+        "venue_ids": [],
+        "performance_status": "historical_schedule_unverified",
+        "session_count_unknown": true,
+        "documentation_note": "김은광(2008) 인쇄 p.53. 전남 지역 순회; 지역별 일자·장소 미상.. 일자·회차는 사료 확인 범위만 사용."
+      },
+      "sessions": [
+        {
+          "date": "1989"
+        }
+      ]
+    }
+  },
+  {
+    "op": "addRoster",
+    "value": {
+      "id": "shinmyeong-1991-leadership-observations",
+      "ensemble_id": "theatre-shinmyeong",
+      "concert_id": null,
+      "season": "1991년 기사 회고의 주요 인력",
+      "source": {
+        "label": "김은광, 광주연극사연구, 동신대학교 석사논문, 2008",
+        "url": "https://www.riss.kr/link?id=T11466967",
+        "wiki": null,
+        "page": 53,
+        "type": "membership_snapshot",
+        "accessed_on": "2026-12-02",
+        "note": "대표 및 단원 교체에 대한 서술. 각자의 정확한 직책·임기·1991년 동시 소속 여부 미확인."
+      },
+      "transcription_review": "source_reviewed",
+      "records": [
+        {
+          "id": "shinmyeong-1991-leadership-observations-001",
+          "name": "윤만식",
+          "part": "이끌어 온 인력",
+          "role": "이끌어 온 인력",
+          "category": "leadership",
+          "printed_mark": null,
+          "person_id": null,
+          "attendance": "unverified"
+        },
+        {
+          "id": "shinmyeong-1991-leadership-observations-002",
+          "name": "김태종",
+          "part": "이끌어 온 인력",
+          "role": "이끌어 온 인력",
+          "category": "leadership",
+          "printed_mark": null,
+          "person_id": null,
+          "attendance": "unverified"
+        },
+        {
+          "id": "shinmyeong-1991-leadership-observations-003",
+          "name": "김도일",
+          "part": "이끌어 온 인력",
+          "role": "이끌어 온 인력",
+          "category": "leadership",
+          "printed_mark": null,
+          "person_id": null,
+          "attendance": "unverified"
+        },
+        {
+          "id": "shinmyeong-1991-leadership-observations-004",
+          "name": "정기정",
+          "part": "이끌어 온 인력",
+          "role": "이끌어 온 인력",
+          "category": "leadership",
+          "printed_mark": null,
+          "person_id": null,
+          "attendance": "unverified"
+        }
+      ]
+    }
+  },
+  {
+    "op": "addEnsembleEvent",
+    "ensemble_id": "theatre-drama-studio",
+    "field": "lifecycle",
+    "value": {
+      "event": "founded",
+      "date": "1984-10",
+      "status": "reported",
+      "note": "1984.10 창단, 기존 강남진 약력 1985 창단과 상충. 별도 조직으로 분리하지 않음.",
+      "evidence": [
+        {
+          "source_id": "src-000388",
+          "accessed_on": "2026-12-02",
+          "note": "인쇄 p.55. 1984.10 창단, 기존 강남진 약력 1985 창단과 상충. 별도 조직으로 분리하지 않음."
+        }
+      ]
+    }
+  },
+  {
+    "op": "addEnsembleEvent",
+    "ensemble_id": "theatre-drama-studio",
+    "field": "leadership",
+    "value": {
+      "name": "강남진",
+      "role": "대표",
+      "as_of": "1991",
+      "status": "reported",
+      "note": "1991년 10월 기사 문맥에서 대표로 명시.",
+      "evidence": [
+        {
+          "source_id": "src-000388",
+          "accessed_on": "2026-12-02",
+          "note": "인쇄 p.55. 1991년 10월 기사 문맥에서 대표로 명시."
+        }
+      ]
+    }
+  },
+  {
+    "op": "addRoster",
+    "value": {
+      "id": "drama-studio-1991-members",
+      "ensemble_id": "theatre-drama-studio",
+      "concert_id": null,
+      "season": "1991-10 기사 시점",
+      "source": {
+        "label": "김은광, 광주연극사연구, 동신대학교 석사논문, 2008",
+        "url": "https://www.riss.kr/link?id=T11466967",
+        "wiki": null,
+        "page": 55,
+        "type": "membership_snapshot",
+        "accessed_on": "2026-12-02",
+        "note": "열거된 젊은 연극인 7명; 전체 단원 수 또는 특정 공연 출연진이 아님."
+      },
+      "transcription_review": "source_reviewed",
+      "records": [
+        {
+          "id": "drama-studio-1991-members-001",
+          "name": "김성태",
+          "part": "단원",
+          "role": "단원",
+          "category": "actor",
+          "printed_mark": null,
+          "person_id": null,
+          "attendance": "unverified"
+        },
+        {
+          "id": "drama-studio-1991-members-002",
+          "name": "오성환",
+          "part": "단원",
+          "role": "단원",
+          "category": "actor",
+          "printed_mark": null,
+          "person_id": null,
+          "attendance": "unverified"
+        },
+        {
+          "id": "drama-studio-1991-members-003",
+          "name": "차미애",
+          "part": "단원",
+          "role": "단원",
+          "category": "actor",
+          "printed_mark": null,
+          "person_id": null,
+          "attendance": "unverified"
+        },
+        {
+          "id": "drama-studio-1991-members-004",
+          "name": "이영희",
+          "part": "단원",
+          "role": "단원",
+          "category": "actor",
+          "printed_mark": null,
+          "person_id": null,
+          "attendance": "unverified"
+        },
+        {
+          "id": "drama-studio-1991-members-005",
+          "name": "윤영배",
+          "part": "단원",
+          "role": "단원",
+          "category": "actor",
+          "printed_mark": null,
+          "person_id": null,
+          "attendance": "unverified"
+        },
+        {
+          "id": "drama-studio-1991-members-006",
+          "name": "김경아",
+          "part": "단원",
+          "role": "단원",
+          "category": "actor",
+          "printed_mark": null,
+          "person_id": null,
+          "attendance": "unverified"
+        },
+        {
+          "id": "drama-studio-1991-members-007",
+          "name": "이진숙",
+          "part": "단원",
+          "role": "단원",
+          "category": "actor",
+          "printed_mark": null,
+          "person_id": null,
+          "attendance": "unverified"
+        }
+      ]
+    }
+  },
+  {
+    "op": "registerPerformance",
+    "value": {
+      "id": "thesis-body-drama-studio-castrated-1991",
+      "title": "거세된 남자",
+      "source": {
+        "url": "https://www.riss.kr/link?id=T11466967",
+        "type": "thesis",
+        "accessed_on": "2026-12-02"
+      },
+      "shared": {
+        "genre": "theatre",
+        "ensemble_ids": [
+          "theatre-drama-studio"
+        ],
+        "work_ids": [
+          "thesis-pureun-work-man"
+        ],
+        "venue": "마산",
+        "venue_ids": [],
+        "performance_status": "historical_schedule_unverified",
+        "session_count_unknown": false,
+        "series_number": "제3회 전국소극장연극제",
+        "documentation_note": "김은광(2008) 인쇄 p.54. 제3회 전국소극장연극제 광주 대표, 14일 오후 4시와 7시 공연 편성. 세부 공연장 미기재.. 일자·회차는 사료 확인 범위만 사용."
+      },
+      "sessions": [
+        {
+          "date": "1991-10-14",
+          "time": "16:00"
+        },
+        {
+          "date": "1991-10-14",
+          "time": "19:00"
+        }
+      ],
+      "credits": {
+        "host": null,
+        "organizer": null,
+        "producers": [],
+        "sponsors": [],
+        "source": {
+          "label": "김은광, 광주연극사연구, 동신대학교 석사논문, 2008",
+          "url": "https://www.riss.kr/link?id=T11466967",
+          "wiki": null,
+          "page": 54,
+          "type": "thesis",
+          "accessed_on": "2026-12-02",
+          "note": "제3회 전국소극장연극제 광주 대표, 14일 오후 4시와 7시 공연 편성. 세부 공연장 미기재."
+        },
+        "transcription_review": "source_reviewed",
+        "credits": [
+          {
+            "id": "thesis-body-drama-studio-castrated-1991-credit-1",
+            "scope": "production",
+            "organization": null,
+            "department": null,
+            "role": "작",
+            "name": "프란스 크뢰츠",
+            "entity_type": "person",
+            "person_id": null
+          }
+        ]
+      }
+    }
+  },
+  {
+    "op": "registerPerformance",
+    "value": {
+      "id": "thesis-body-seonchang-carrot-1991",
+      "title": "홍당무",
+      "source": {
+        "url": "https://www.riss.kr/link?id=T11466967",
+        "type": "thesis",
+        "accessed_on": "2026-12-02"
+      },
+      "shared": {
+        "genre": "theatre",
+        "ensemble_ids": [
+          "theatre-seonchang"
+        ],
+        "work_ids": [
+          "thesis-t8-work-carrot"
+        ],
+        "venue": "마산",
+        "venue_ids": [],
+        "performance_status": "historical_schedule_unverified",
+        "session_count_unknown": true,
+        "series_number": "제3회 전국소극장연극제",
+        "documentation_note": "김은광(2008) 인쇄 p.54. 제3회 전국소극장연극제 참가, 개별 일자 미기재.. 일자·회차는 사료 확인 범위만 사용."
+      },
+      "sessions": [
+        {
+          "date": "1991-10"
+        }
+      ],
+      "credits": {
+        "host": null,
+        "organizer": null,
+        "producers": [],
+        "sponsors": [],
+        "source": {
+          "label": "김은광, 광주연극사연구, 동신대학교 석사논문, 2008",
+          "url": "https://www.riss.kr/link?id=T11466967",
+          "wiki": null,
+          "page": 54,
+          "type": "thesis",
+          "accessed_on": "2026-12-02",
+          "note": "제3회 전국소극장연극제 참가, 개별 일자 미기재."
+        },
+        "transcription_review": "source_reviewed",
+        "credits": [
+          {
+            "id": "thesis-body-seonchang-carrot-1991-credit-1",
+            "scope": "production",
+            "organization": null,
+            "department": null,
+            "role": "작",
+            "name": "췰 르나르",
+            "entity_type": "person",
+            "person_id": null
+          }
+        ]
+      }
+    }
+  },
+  {
+    "op": "registerPerformance",
+    "value": {
+      "id": "thesis-body-drama-studio-lime-1992",
+      "title": "나의 라임 오렌지 나무",
+      "source": {
+        "url": "https://www.riss.kr/link?id=T11466967",
+        "type": "thesis",
+        "accessed_on": "2026-12-02"
+      },
+      "shared": {
+        "genre": "theatre",
+        "ensemble_ids": [
+          "theatre-drama-studio"
+        ],
+        "work_ids": [
+          "suncheon-city-22-work"
+        ],
+        "venue": null,
+        "venue_ids": [],
+        "performance_status": "historical_schedule_unverified",
+        "session_count_unknown": true,
+        "documentation_note": "김은광(2008) 인쇄 p.49. 1992년 결산에 장기 공연으로 명시. 1991년 기사에 이미 21회 정기공연물로 1만 관객 동원 기록이 있으므로 별도 1992 재공연 여부는 추가 검증. 1만 관객을 이 일정에 귀속하지 않음.. 일자·회차는 사료 확인 범위만 사용."
+      },
+      "sessions": [
+        {
+          "date": "1992"
+        }
+      ]
+    }
+  },
+  {
+    "op": "registerPerformance",
+    "value": {
+      "id": "thesis-body-drama-studio-fire-1992",
+      "title": "불의 나라",
+      "source": {
+        "url": "https://www.riss.kr/link?id=T11466967",
+        "type": "thesis",
+        "accessed_on": "2026-12-02"
+      },
+      "works": [
+        {
+          "id": "thesis-body-work-fire-land",
+          "title": "불의 나라",
+          "author": null,
+          "composer": null,
+          "genre": "theatre"
+        }
+      ],
+      "shared": {
+        "genre": "theatre",
+        "ensemble_ids": [
+          "theatre-drama-studio"
+        ],
+        "work_ids": [
+          "thesis-body-work-fire-land"
+        ],
+        "venue": null,
+        "venue_ids": [],
+        "performance_status": "historical_schedule_unverified",
+        "session_count_unknown": true,
+        "documentation_note": "김은광(2008) 인쇄 p.49. 1992년 장기공연.. 일자·회차는 사료 확인 범위만 사용."
+      },
+      "sessions": [
+        {
+          "date": "1992"
+        }
+      ]
+    }
+  }
+]
