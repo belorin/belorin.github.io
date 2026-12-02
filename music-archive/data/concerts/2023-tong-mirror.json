@@ -1,0 +1,40 @@
+{
+  "id": "2023-tong-mirror",
+  "kind": "production",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000421"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "문창주 타르튀프 약력의 동명 후보. 뻔뻔한 황당극장, 2023-11-10~11. 개별 회차·단체·명부 미확인."
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "title": "거울",
+      "genre": "theatre",
+      "ensemble_ids": [],
+      "work_ids": [
+        "2023-tong-mirror-work"
+      ],
+      "venue": "예술극장 통",
+      "venue_ids": [
+        "art-theater-tong"
+      ],
+      "performance_status": "historical_schedule_unverified",
+      "date": "2023-11-10",
+      "session_count_unknown": true,
+      "id": "2023-tong-mirror-1",
+      "production_id": "2023-tong-mirror",
+      "session_number": 1,
+      "citation_id": "cite-001"
+    }
+  ]
+}
