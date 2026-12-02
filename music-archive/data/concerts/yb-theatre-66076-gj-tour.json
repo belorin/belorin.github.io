@@ -40,6 +40,58 @@
           "value": "문예연감 공개 CSV 연번 66076에 대한 기존 역추적 장부의 교차 대조 기록: 2006-08-04~09-12 광주애육원·무등육아원·각화종합사회복지관·동구복지회관 순회. 전체 기간 시작 앵커이며 특정 시설의 8/4 공연을 뜻하지 않음. 이번 원본 CSV 재확보 실패, 이전 검토 기록에 의거. 2018 청춘 공개 연혁에서도 2006 가족극 암행어사출두야 확인. 개별 날짜·시각·명부 미확인.\n\n2018년 대한민국연극제 청춘 공연 소개의 단체 연혁에서 2006 가족극 암행어사출두야 확인. 개별 순회 시점·장소는 해당 연혁 미표기. [src-000166]\n\n2026-12-01 사용자 재제공 원본 연번 66076 직접 확인: 8/4~9/12, 네 복지시설 일치. 작 열 원광연, 오설균(작·연출 순서 해석). [src-000219]"
         }
       }
+    },
+    {
+      "id": "cite-004",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000219"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "문예연감 공개 CSV 연번 66076에 대한 기존 역추적 장부의 교차 대조 기록: 2006-08-04~09-12 광주애육원·무등육아원·각화종합사회복지관·동구복지회관 순회. 전체 기간 시작 앵커이며 특정 시설의 8/4 공연을 뜻하지 않음. 이번 원본 CSV 재확보 실패, 이전 검토 기록에 의거. 2018 청춘 공개 연혁에서도 2006 가족극 암행어사출두야 확인. 개별 날짜·시각·명부 미확인.\n\n2018년 대한민국연극제 청춘 공연 소개의 단체 연혁에서 2006 가족극 암행어사출두야 확인. 개별 순회 시점·장소는 해당 연혁 미표기. [src-000166]\n\n2026-12-01 사용자 재제공 원본 연번 66076 직접 확인: 8/4~9/12, 네 복지시설 일치. 작 열 원광연, 오설균(작·연출 순서 해석). [src-000219]\n\n김은광(2008) p.132 T5-075~078: 순회 날짜와 장소의 대응이 확인됨. 8/4 광주애육원, 8/6 무등육아원, 9/9 각화종합사회복지관, 9/12 동구 복지회관. 기존 8/4 기간 앵커를 구체화; 개별 시각·출연 미확인. [src-000388]"
+        }
+      }
+    },
+    {
+      "id": "cite-005",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000388"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "김은광(2008) 인쇄 p.132 표5, T5-076. 순회 중 장소별 일정 앵커, 시각·실제 회차 수·출연 미확인."
+        }
+      }
+    },
+    {
+      "id": "cite-006",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000388"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "김은광(2008) 인쇄 p.132 표5, T5-077. 순회 중 장소별 일정 앵커, 시각·실제 회차 수·출연 미확인."
+        }
+      }
+    },
+    {
+      "id": "cite-007",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000388"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "김은광(2008) 인쇄 p.132 표5, T5-078. 순회 중 장소별 일정 앵커, 시각·실제 회차 수·출연 미확인."
+        }
+      }
     }
   ],
   "concerts": [
@@ -52,7 +104,7 @@
       "work_ids": [
         "yb-theatre-66076-work"
       ],
-      "venue": "광주 복지시설 순회(개별 일정 미확인)",
+      "venue": "광주애육원",
       "venue_ids": [],
       "performance_status": "historical_schedule_unverified",
       "session_count_unknown": true,
@@ -60,7 +112,64 @@
       "id": "yb-theatre-66076-gj-tour-1",
       "production_id": "yb-theatre-66076-gj-tour",
       "session_number": 1,
-      "citation_id": "cite-003"
+      "citation_id": "cite-004"
+    },
+    {
+      "id": "yb-theatre-66076-gj-tour-2",
+      "date": "2006-08-06",
+      "title": "암행어사출두야",
+      "production_id": "yb-theatre-66076-gj-tour",
+      "session_number": 2,
+      "genre": "theatre",
+      "ensemble_ids": [
+        "theatre-cheongchun"
+      ],
+      "work_ids": [
+        "yb-theatre-66076-work"
+      ],
+      "venue": "무등육아원",
+      "venue_ids": [],
+      "performance_status": "historical_schedule_unverified",
+      "session_count_unknown": true,
+      "citation_id": "cite-005"
+    },
+    {
+      "id": "yb-theatre-66076-gj-tour-3",
+      "date": "2006-09-09",
+      "title": "암행어사출두야",
+      "production_id": "yb-theatre-66076-gj-tour",
+      "session_number": 3,
+      "genre": "theatre",
+      "ensemble_ids": [
+        "theatre-cheongchun"
+      ],
+      "work_ids": [
+        "yb-theatre-66076-work"
+      ],
+      "venue": "각화종합사회복지관",
+      "venue_ids": [],
+      "performance_status": "historical_schedule_unverified",
+      "session_count_unknown": true,
+      "citation_id": "cite-006"
+    },
+    {
+      "id": "yb-theatre-66076-gj-tour-4",
+      "date": "2006-09-12",
+      "title": "암행어사출두야",
+      "production_id": "yb-theatre-66076-gj-tour",
+      "session_number": 4,
+      "genre": "theatre",
+      "ensemble_ids": [
+        "theatre-cheongchun"
+      ],
+      "work_ids": [
+        "yb-theatre-66076-work"
+      ],
+      "venue": "동구 복지회관",
+      "venue_ids": [],
+      "performance_status": "historical_schedule_unverified",
+      "session_count_unknown": true,
+      "citation_id": "cite-007"
     }
   ]
 }
