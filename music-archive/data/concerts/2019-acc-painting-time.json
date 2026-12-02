@@ -1,0 +1,42 @@
+{
+  "id": "2019-acc-painting-time",
+  "kind": "production",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000423"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "최영주(2020) 인쇄 p.19–20. ACC와 극단 하땅세 공동제작. 2018 ACC 창작 스토리개발 사업 선정작 시간을 짓는 건축가에서 모티브를 얻음. 2019년 프로그램북 인용으로 공연 연도 확인; 월일·회차 미확인."
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "title": "시간을 칠하는 사람",
+      "genre": "theatre",
+      "ensemble_ids": [
+        "acc-production",
+        "theatre-hattangse"
+      ],
+      "work_ids": [
+        "2019-acc-painting-time-work"
+      ],
+      "venue": "국립아시아문화전당",
+      "venue_ids": [
+        "acc"
+      ],
+      "session_count_unknown": true,
+      "date": "2019",
+      "id": "2019-acc-painting-time-1",
+      "production_id": "2019-acc-painting-time",
+      "session_number": 1,
+      "citation_id": "cite-001"
+    }
+  ]
+}
