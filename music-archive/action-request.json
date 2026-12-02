@@ -1,0 +1,323 @@
+[
+  {
+    "op": "updateConcert",
+    "id": "2025-yesul-golden-jn-1",
+    "expect": {
+      "date": "2025-03-31",
+      "time": null,
+      "session_count_unknown": true
+    },
+    "changes": {
+      "date": "2025-03-28",
+      "time": "19:00",
+      "session_count_unknown": false
+    }
+  },
+  {
+    "op": "appendNote",
+    "target": "concert",
+    "id": "2025-yesul-golden-jn-1",
+    "text": "사용자 제공 제43회 전남연극제 포스터 및 당시 예고가 3/28 19시 경연을 일치하여 명시. 기존 3/31 날짜는 폐막일과 혼동된 기록이므로 정정. 작가 토마스 울프(포스터 토마스울프), 연출 강남진. 기존 폐막 보도와 수상 사실 유지.",
+    "source": {
+      "url": "https://www.newsro.kr/articles/817964",
+      "type": "news",
+      "accessed_on": "2026-12-02"
+    }
+  },
+  {
+    "op": "appendNote",
+    "target": "concert",
+    "id": "2025-ppeol-green-days-jn-1",
+    "text": "사용자 제공 제43회 전남연극제 포스터에서 3/29 19시 경연, 정경진 작가·김재영 연출을 재확인. 기존 일정 유지.",
+    "source": {
+      "url": "https://www.newsro.kr/articles/817964",
+      "type": "news",
+      "accessed_on": "2026-12-02"
+    }
+  },
+  {
+    "op": "addProductionCredits",
+    "value": {
+      "id": "2025-yesul-golden-jn",
+      "title": "황금여인숙",
+      "transcription_review": "source_reviewed",
+      "source": {
+        "label": "제43회 전남연극제 공식 편성 포스터 (사용자 제공, 2026-12-02 판독)",
+        "page": null
+      },
+      "credits": [
+        {
+          "id": "2025-yesul-golden-jn-credit-001",
+          "name": "토마스 울프",
+          "role": "작가",
+          "scope": "production",
+          "entity_type": "person",
+          "person_id": null
+        },
+        {
+          "id": "2025-yesul-golden-jn-credit-002",
+          "name": "강남진",
+          "role": "연출",
+          "scope": "production",
+          "entity_type": "person",
+          "person_id": null
+        }
+      ]
+    }
+  },
+  {
+    "op": "addProductionCredits",
+    "value": {
+      "id": "2025-ppeol-green-days-jn",
+      "title": "푸르른 날에",
+      "transcription_review": "source_reviewed",
+      "source": {
+        "label": "제43회 전남연극제 공식 편성 포스터 (사용자 제공, 2026-12-02 판독)",
+        "page": null
+      },
+      "credits": [
+        {
+          "id": "2025-ppeol-green-days-jn-credit-001",
+          "name": "정경진",
+          "role": "작가",
+          "scope": "production",
+          "entity_type": "person",
+          "person_id": null
+        },
+        {
+          "id": "2025-ppeol-green-days-jn-credit-002",
+          "name": "김재영",
+          "role": "연출",
+          "scope": "production",
+          "entity_type": "person",
+          "person_id": null
+        }
+      ]
+    }
+  },
+  {
+    "op": "addWork",
+    "value": {
+      "id": "2025-baegun-shes-jn-work",
+      "title": "She's",
+      "author": "야스미나 레자",
+      "composer": null,
+      "genre": "theatre"
+    }
+  },
+  {
+    "op": "registerPerformance",
+    "value": {
+      "id": "2025-baegun-shes-jn",
+      "title": "She's",
+      "source": {
+        "url": "https://www.newsro.kr/articles/817964",
+        "type": "news",
+        "accessed_on": "2026-12-02"
+      },
+      "shared": {
+        "genre": "theatre",
+        "ensemble_ids": [
+          "theatre-baegun"
+        ],
+        "work_ids": [
+          "2025-baegun-shes-jn-work"
+        ],
+        "series_number": "제43회 전남연극제",
+        "venue": "여수 진남문예회관",
+        "venue_ids": [
+          "yeosu-jinnam"
+        ],
+        "documentation_note": "사용자 제공 공식 편성 포스터와 2025년 당시 예고 일정 대조. 경연팀, 진남문예회관. 작가 야스미나 레자, 연출 정문희. 배우 명부 미표기.",
+        "performance_status": "historical_schedule_unverified"
+      },
+      "sessions": [
+        {
+          "date": "2025-03-30",
+          "time": "19:00",
+          "session_count_unknown": false
+        }
+      ]
+    }
+  },
+  {
+    "op": "addProductionCredits",
+    "value": {
+      "id": "2025-baegun-shes-jn",
+      "title": "She's",
+      "transcription_review": "source_reviewed",
+      "source": {
+        "label": "제43회 전남연극제 공식 편성 포스터 (사용자 제공, 2026-12-02 판독)",
+        "page": null
+      },
+      "credits": [
+        {
+          "id": "2025-baegun-shes-jn-credit-001",
+          "name": "야스미나 레자",
+          "role": "작가",
+          "scope": "production",
+          "entity_type": "person",
+          "person_id": null
+        },
+        {
+          "id": "2025-baegun-shes-jn-credit-002",
+          "name": "정문희",
+          "role": "연출",
+          "scope": "production",
+          "entity_type": "person",
+          "person_id": null
+        }
+      ]
+    }
+  },
+  {
+    "op": "addWork",
+    "value": {
+      "id": "2025-mungchideul-sad-play-jn-work",
+      "title": "슬픈 연극",
+      "author": "민복기",
+      "composer": null,
+      "genre": "theatre"
+    }
+  },
+  {
+    "op": "registerPerformance",
+    "value": {
+      "id": "2025-mungchideul-sad-play-jn",
+      "title": "슬픈 연극",
+      "source": {
+        "url": "https://www.newsro.kr/articles/817964",
+        "type": "news",
+        "accessed_on": "2026-12-02"
+      },
+      "shared": {
+        "genre": "theatre",
+        "ensemble_ids": [
+          "theatre-mungchideul"
+        ],
+        "work_ids": [
+          "2025-mungchideul-sad-play-jn-work"
+        ],
+        "series_number": "제43회 전남연극제",
+        "venue": "여수 진남문예회관",
+        "venue_ids": [
+          "yeosu-jinnam"
+        ],
+        "documentation_note": "사용자 제공 공식 편성 포스터와 2025년 당시 예고 일정 대조. 경연팀, 진남문예회관. 작가 민복기, 연출 정윤희. 배우 명부 미표기.",
+        "performance_status": "historical_schedule_unverified"
+      },
+      "sessions": [
+        {
+          "date": "2025-03-31",
+          "time": "15:00",
+          "session_count_unknown": false
+        }
+      ]
+    }
+  },
+  {
+    "op": "addProductionCredits",
+    "value": {
+      "id": "2025-mungchideul-sad-play-jn",
+      "title": "슬픈 연극",
+      "transcription_review": "source_reviewed",
+      "source": {
+        "label": "제43회 전남연극제 공식 편성 포스터 (사용자 제공, 2026-12-02 판독)",
+        "page": null
+      },
+      "credits": [
+        {
+          "id": "2025-mungchideul-sad-play-jn-credit-001",
+          "name": "민복기",
+          "role": "작가",
+          "scope": "production",
+          "entity_type": "person",
+          "person_id": null
+        },
+        {
+          "id": "2025-mungchideul-sad-play-jn-credit-002",
+          "name": "정윤희",
+          "role": "연출",
+          "scope": "production",
+          "entity_type": "person",
+          "person_id": null
+        }
+      ]
+    }
+  },
+  {
+    "op": "addWork",
+    "value": {
+      "id": "2025-seonchang-pollack-jn-work",
+      "title": "북어대가리",
+      "author": "이강백",
+      "composer": null,
+      "genre": "theatre"
+    }
+  },
+  {
+    "op": "registerPerformance",
+    "value": {
+      "id": "2025-seonchang-pollack-jn",
+      "title": "북어대가리",
+      "source": {
+        "url": "https://www.newsro.kr/articles/817964",
+        "type": "news",
+        "accessed_on": "2026-12-02"
+      },
+      "shared": {
+        "genre": "theatre",
+        "ensemble_ids": [
+          "theatre-seonchang"
+        ],
+        "work_ids": [
+          "2025-seonchang-pollack-jn-work"
+        ],
+        "series_number": "제43회 전남연극제",
+        "venue": "예술극장 창고",
+        "venue_ids": [
+          "mokpo-changgo"
+        ],
+        "documentation_note": "사용자 제공 공식 편성 포스터와 2025년 당시 예고 일정 대조. 비경연팀, 포스터에 별도 장소 예술극장 창고 명시. 기존 목포 소극장 창고 ID 사용. 작가 이강백, 연출 강대흠. 배우 명부 미표기.",
+        "performance_status": "historical_schedule_unverified"
+      },
+      "sessions": [
+        {
+          "date": "2025-03-30",
+          "time": "17:00",
+          "session_count_unknown": false
+        }
+      ]
+    }
+  },
+  {
+    "op": "addProductionCredits",
+    "value": {
+      "id": "2025-seonchang-pollack-jn",
+      "title": "북어대가리",
+      "transcription_review": "source_reviewed",
+      "source": {
+        "label": "제43회 전남연극제 공식 편성 포스터 (사용자 제공, 2026-12-02 판독)",
+        "page": null
+      },
+      "credits": [
+        {
+          "id": "2025-seonchang-pollack-jn-credit-001",
+          "name": "이강백",
+          "role": "작가",
+          "scope": "production",
+          "entity_type": "person",
+          "person_id": null
+        },
+        {
+          "id": "2025-seonchang-pollack-jn-credit-002",
+          "name": "강대흠",
+          "role": "연출",
+          "scope": "production",
+          "entity_type": "person",
+          "person_id": null
+        }
+      ]
+    }
+  }
+]
