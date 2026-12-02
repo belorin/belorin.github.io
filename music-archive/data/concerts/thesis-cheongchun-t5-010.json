@@ -1,0 +1,40 @@
+{
+  "id": "thesis-cheongchun-t5-010",
+  "kind": "production",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000388"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "김은광(2008) 인쇄 p.128, 표5 T5-010. 1992-12-20~1993-01-31 기간 시작일 앵커; 실제 회차 수 및 출연 미확인. 당시 청춘 명의 연표. 뮤지컬. 5월 공연과 별도 일정."
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "title": "손오공",
+      "genre": "musical",
+      "ensemble_ids": [
+        "theatre-cheongchun"
+      ],
+      "work_ids": [
+        "thesis-cheongchun-work-monkey"
+      ],
+      "venue": "광주패밀리랜드",
+      "venue_ids": [],
+      "performance_status": "historical_schedule_unverified",
+      "session_count_unknown": true,
+      "date": "1992-12-20",
+      "id": "thesis-cheongchun-t5-010-1",
+      "production_id": "thesis-cheongchun-t5-010",
+      "session_number": 1,
+      "citation_id": "cite-001"
+    }
+  ]
+}

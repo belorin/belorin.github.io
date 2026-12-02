@@ -293,6 +293,33 @@
               "note": "GOKAMS 예술단체 DB 지정 목록 행: 759, 설립년도 1989"
             }
           ]
+        },
+        {
+          "event": "founded",
+          "date": "1989-02-21",
+          "name": "청춘 메시지",
+          "status": "reported",
+          "note": "표5는 창단공연으로 표시하며 2/25~26 불가사리 일정을 별도로 기재. 개별 2/21 작품 미확인.",
+          "evidence": [
+            {
+              "source_id": "src-000388",
+              "accessed_on": "2026-12-02",
+              "note": "김은광(2008) 인쇄 p.127. 청춘 메시지 창단 표기."
+            }
+          ]
+        },
+        {
+          "event": "renamed",
+          "date": "1992-02-21",
+          "name": "청춘",
+          "status": "reported",
+          "evidence": [
+            {
+              "source_id": "src-000388",
+              "accessed_on": "2026-12-02",
+              "note": "김은광(2008) 인쇄 p.127. 청춘으로 명칭 변경."
+            }
+          ]
         }
       ],
       "leadership": [
@@ -307,6 +334,20 @@
               "source_id": "src-000389",
               "accessed_on": "2026-12-02",
               "note": "GOKAMS 예술단체 DB 지정 목록 행: 759"
+            }
+          ]
+        },
+        {
+          "name": "오설균",
+          "role": "대표",
+          "from": "1997-05",
+          "status": "reported",
+          "note": "대표 변경 표기, 종료일 미확인.",
+          "evidence": [
+            {
+              "source_id": "src-000388",
+              "accessed_on": "2026-12-02",
+              "note": "김은광(2008) 인쇄 p.128. 대표자 변경."
             }
           ]
         }
@@ -8180,6 +8221,139 @@
       "author": null,
       "composer": null,
       "genre": "theatre"
+    },
+    {
+      "id": "thesis-cheongchun-work-bulgasari",
+      "title": "불가사리",
+      "author": "배봉기",
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "thesis-cheongchun-work-guest",
+      "title": "향교의 손님",
+      "author": "이근삼",
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "thesis-cheongchun-work-scholar",
+      "title": "거지가 된 학자",
+      "author": "이근삼",
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "thesis-cheongchun-work-woman",
+      "title": "그 여자 사람 잡네",
+      "author": "로베르또마",
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "thesis-cheongchun-work-monkey",
+      "title": "손오공",
+      "author": "오승은",
+      "composer": null,
+      "genre": "musical"
+    },
+    {
+      "id": "thesis-cheongchun-work-trap",
+      "title": "고독한 남자의 함정",
+      "author": "로베르또마",
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "thesis-cheongchun-work-tom",
+      "title": "톰 소여의 모험",
+      "author": "마크트웨인",
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "thesis-cheongchun-work-donkey",
+      "title": "당나귀 그림자에 대한 재판",
+      "author": "임옥봉",
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "thesis-cheongchun-work-taxi",
+      "title": "택시? 택시!",
+      "author": "장진",
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "thesis-cheongchun-work-leave",
+      "title": "돌아서서 떠나라",
+      "author": "이만희",
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "thesis-cheongchun-work-jang",
+      "title": "장보고대사일대기 님이여 청해바다여",
+      "author": null,
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "thesis-cheongchun-work-bieon",
+      "title": "비언소",
+      "author": "이상우",
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "thesis-cheongchun-work-jang2",
+      "title": "장보고",
+      "author": null,
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "thesis-cheongchun-work-dragon",
+      "title": "용띠위에개띠",
+      "author": "이만희",
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "thesis-cheongchun-work-friends",
+      "title": "세친구",
+      "author": "김영학",
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "thesis-cheongchun-work-happy",
+      "title": "연극TV동화 행복한 세상",
+      "author": null,
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "thesis-cheongchun-work-nolbu2",
+      "title": "놀부전",
+      "author": null,
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "thesis-cheongchun-work-give",
+      "title": "사랑을 주세요",
+      "author": "닐사이먼",
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "thesis-cheongchun-work-he",
+      "title": "그와나",
+      "author": "원광연",
+      "composer": null,
+      "genre": "theatre"
     }
   ],
   "roster_ids": [
@@ -8913,7 +9087,60 @@
     "2001-national-fallen-petals",
     "venue-theatre-2460",
     "yb-theatre-62550",
-    "2008-gjfest-csv-jjambbong"
+    "2008-gjfest-csv-jjambbong",
+    "thesis-cheongchun-t5-002",
+    "thesis-cheongchun-t5-003",
+    "thesis-cheongchun-t5-004",
+    "thesis-cheongchun-t5-006",
+    "thesis-cheongchun-t5-007",
+    "thesis-cheongchun-t5-008",
+    "thesis-cheongchun-t5-009",
+    "thesis-cheongchun-t5-010",
+    "thesis-cheongchun-t5-011",
+    "thesis-cheongchun-t5-012",
+    "thesis-cheongchun-t5-013",
+    "thesis-cheongchun-t5-014",
+    "thesis-cheongchun-t5-015",
+    "thesis-cheongchun-t5-016",
+    "thesis-cheongchun-t5-017",
+    "thesis-cheongchun-t5-019",
+    "thesis-cheongchun-t5-020",
+    "thesis-cheongchun-t5-022",
+    "thesis-cheongchun-t5-024",
+    "thesis-cheongchun-t5-026",
+    "thesis-cheongchun-t5-027",
+    "thesis-cheongchun-t5-028",
+    "thesis-cheongchun-t5-029",
+    "thesis-cheongchun-t5-030",
+    "thesis-cheongchun-t5-031",
+    "thesis-cheongchun-t5-032",
+    "thesis-cheongchun-t5-035",
+    "thesis-cheongchun-t5-036",
+    "thesis-cheongchun-t5-038",
+    "thesis-cheongchun-t5-039",
+    "thesis-cheongchun-t5-041",
+    "thesis-cheongchun-t5-042",
+    "thesis-cheongchun-t5-043",
+    "thesis-cheongchun-t5-044",
+    "thesis-cheongchun-t5-045",
+    "thesis-cheongchun-t5-048",
+    "thesis-cheongchun-t5-050",
+    "thesis-cheongchun-t5-051",
+    "thesis-cheongchun-t5-057",
+    "thesis-cheongchun-t5-058",
+    "thesis-cheongchun-t5-059",
+    "thesis-cheongchun-t5-060",
+    "thesis-cheongchun-t5-062",
+    "thesis-cheongchun-t5-064",
+    "thesis-cheongchun-t5-067",
+    "thesis-cheongchun-t5-068",
+    "thesis-cheongchun-t5-069",
+    "1994-gjfest-csv-clown",
+    "1995-gjfest-csv-citizen-k",
+    "venue-theatre-1847",
+    "yb-theatre-45983",
+    "2007-gjfest-bloom-fall",
+    "yb-theatre-66076-gj-tour"
   ],
   "career_events": [
     {
