@@ -14,6 +14,19 @@
           "value": "김도일(2011) 인쇄 p.46. 제작연도 기록; 개별 공연일과 회차 미상."
         }
       }
+    },
+    {
+      "id": "cite-002",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000425"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "김도일(2011) 인쇄 p.46. 제작연도 기록; 개별 공연일과 회차 미상.\n\n김도일(2015), 광주·전남마당극 형성과 주제의식 연구, 지역사회연구 23(3), 69–89, p.79 각주21: 신명·토박이·노래패 친구 등 광주민중문화운동협의회 소속 연행단체 공동 제작. [src-000426]"
+        }
+      }
     }
   ],
   "concerts": [
@@ -21,7 +34,9 @@
       "title": "밥이 지일이여",
       "genre": "theatre",
       "ensemble_ids": [
-        "theatre-shinmyeong"
+        "theatre-shinmyeong",
+        "theatre-tobagi",
+        "gwangju-songpae-chingu"
       ],
       "work_ids": [
         "kimdoil-work-rice"
@@ -34,7 +49,7 @@
       "id": "kimdoil-1990-rice-1",
       "production_id": "kimdoil-1990-rice",
       "session_number": 1,
-      "citation_id": "cite-001"
+      "citation_id": "cite-002"
     }
   ]
 }

@@ -14,6 +14,19 @@
           "value": "김도일(2011) 인쇄 p.39. 전남대 민속문화연구회·연극반 공연; 표5의 광대 표기는 후대 계보 구분. p.39 본문 우선."
         }
       }
+    },
+    {
+      "id": "cite-002",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000425"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "김도일(2011) 인쇄 p.39. 전남대 민속문화연구회·연극반 공연; 표5의 광대 표기는 후대 계보 구분. p.39 본문 우선.\n\n김도일(2015), 광주·전남마당극 형성과 주제의식 연구, 지역사회연구 23(3), 69–89, p.72 각주3: 1978-11-27~28 전국 쌀 생산자 대회 및 추수감사제. 기간 앵커, 회차 수 미상. 박효선 대본, 공동 제작 전남대 민속문화연구회와 연극반. [src-000426]"
+        }
+      }
     }
   ],
   "concerts": [
@@ -22,20 +35,21 @@
       "genre": "theatre",
       "ensemble_ids": [
         "cnu-folk-culture-club",
-        "cnu-drama-club"
+        "cnu-drama-club",
+        "hampeong-1978-joint-cast"
       ],
       "work_ids": [
         "kimdoil-work-hampeong"
       ],
-      "venue": null,
+      "venue": "광주시 계림동 천주교회",
       "venue_ids": [],
       "performance_status": "held_reported",
-      "date": "1978",
+      "date": "1978-11-27",
       "session_count_unknown": true,
       "id": "kimdoil-1978-hampeong-1",
       "production_id": "kimdoil-1978-hampeong",
       "session_number": 1,
-      "citation_id": "cite-001"
+      "citation_id": "cite-002"
     }
   ]
 }
