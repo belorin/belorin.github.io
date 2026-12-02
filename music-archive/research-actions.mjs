@@ -1,3 +1,4 @@
+import {validArchiveDate,dateGapDays,dateBounds} from "./archive-dates.mjs";
 // Deterministic research proposals, not identity facts. No writes in this module.
 import {createHash} from "node:crypto";
 import {pairKey,family} from "./identity.mjs";
@@ -98,7 +99,7 @@ export function identityApproval(read,o={},context=researchContext(read)){
 export function findResearchTasks(read,o={},context=researchContext(read)){
  const {cat,concerts,rosters,byEnsemble}=context;
  const kinds=new Set(o.kinds||["missing_cast","reverse_lead","profile_work"]);
- check([...kinds].every(k=>["missing_cast","reverse_lead","profile_work"].includes(k)),"Unknown research task kind");
+ check([...kinds].every(k=>["missing_cast","reverse_lead","profile_work","missing_date"].includes(k)),"Unknown research task kind");
  const from=o.from_year??null,to=o.to_year??null;
  check((from===null||Number.isInteger(from))&&(to===null||Number.isInteger(to))&&(from===null||to===null||from<=to),"Invalid year range");
  const ensemble=o.ensemble_id;check(!ensemble||byEnsemble.has(ensemble),"Unknown ensemble");
@@ -112,6 +113,10 @@ export function findResearchTasks(read,o={},context=researchContext(read)){
   // between a global and a single-ensemble query.
   const perEnsemble=new Map();for(const x of missing){if(!perEnsemble.has(x.ensemble_id))perEnsemble.set(x.ensemble_id,[]);perEnsemble.get(x.ensemble_id).push(x)}
   for(const [ensemble_id,items] of perEnsemble)rows.push({kind:"missing_cast",id:group,ensemble_id,title:cs[0].title,dates:uniq(cs.filter(c=>items.some(x=>x.concert_id===c.id)).map(c=>c.date)),missing_count:items.length,goal_key:goalKey("missing_cast",[group,ensemble_id]),task_key:taskKey("missing_cast",group,items.map(x=>x.concert_id+"|"+x.ensemble_id).sort()),missing:items.slice(0,12),note:"No actor record in linked roster for these concert/ensemble pairs; not proof of no cast."});
+ }
+ if(kinds.has("missing_date"))for(const [group,cs] of byGroup){
+  const missing=cs.filter(c=>matchYear([c.date])&&dateBounds(c.date)?.precision!=="day"&&(!ensemble||c.ensemble_ids.includes(ensemble)));
+  if(missing.length)rows.push({kind:"missing_date",id:group,title:cs[0].title,ensemble_ids:uniq(missing.flatMap(c=>c.ensemble_ids)),dates:uniq(missing.map(c=>c.date)),missing_count:missing.length,goal_key:goalKey("missing_date",group),task_key:taskKey("missing_date",group,missing.map(c=>[c.id,c.date])),missing:missing.slice(0,12).map(c=>({concert_id:c.id,date:c.date,precision:dateBounds(c.date)?.precision})),note:"Registered production; exact date remains a research target, not missing evidence of existence."});
  }
  if(kinds.has("reverse_lead")||kinds.has("profile_work")){
   const m=read("reverse-index/index.json"),batches=m.batch_ids.map(x=>read("reverse-index/"+safe(x)+".json"));
@@ -213,7 +218,7 @@ export function suggestProductionMatches(read,o={},context=researchContext(read)
  const {cat,concerts,byEnsemble,rosters,byConcert}=context,key=titleKey(o.title);
  check(key.length>=2,"Title of at least two normalized characters required");
  check(o.ensemble_id===undefined||byEnsemble.has(o.ensemble_id),"Unknown ensemble");
- check(o.date===undefined||validDate(o.date),"Invalid candidate date");
+ check(o.date===undefined||validArchiveDate(o.date),"Invalid candidate date");
  const workById=new Map(cat.works.map(w=>[w.id,w])),castCounts=new Map();
  for(const r of rosters){const c=byConcert.get(r.concert_id);if(c&&r.records.some(x=>x.category==="actor")){const k=c.production_id||c.id;castCounts.set(k,(castCounts.get(k)||0)+1)}}
  const rows=[];for(const [id,cs] of productionGroups(concerts)){
@@ -221,8 +226,8 @@ export function suggestProductionMatches(read,o={},context=researchContext(read)
   const exact=titles.includes(key),partial=titles.some(t=>t.length>=2&&(t.includes(key)||key.includes(t)));
   if(!exact&&!partial)continue;
   const sameEnsemble=o.ensemble_id===undefined?null:p.ensemble_ids.includes(o.ensemble_id);
-  const gap=o.date===undefined?null:Math.min(...cs.map(c=>Math.abs(Date.parse(c.date)-Date.parse(o.date))/86400000));
-  rows.push({...p,exact_title:exact,same_ensemble:sameEnsemble,date_gap_days:gap,actor_rosters:castCounts.get(id)||0});
+  const gap=o.date===undefined?null:Math.min(...cs.map(c=>dateGapDays(c.date,o.date)).filter(x=>x!==null));
+  rows.push({...p,exact_title:exact,same_ensemble:sameEnsemble,date_gap_days:gap,date_overlap_only:gap===0&&o.date!==undefined&&(o.date.length<10||cs.some(c=>c.date.length<10&&dateGapDays(c.date,o.date)===0)),actor_rosters:castCounts.get(id)||0});
  }
  rows.sort((a,b)=>Number(b.exact_title)-Number(a.exact_title)||Number(b.same_ensemble===true)-Number(a.same_ensemble===true)||(a.date_gap_days??0)-(b.date_gap_days??0)||b.to.localeCompare(a.to)||a.id.localeCompare(b.id));
  return {...page(rows,o),notice:"Candidates only: shared title, ensemble or date is not production identity. Inspect the canonical file and sources before registration."};

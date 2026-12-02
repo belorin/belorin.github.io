@@ -106,7 +106,7 @@ GitHub 요청 배열에도 같은 읽기 액션을 넣을 수 있다:
 }]
 ```
 
-새 작품/단체/장소는 value.works/ensembles/venues에 원 스키마 객체를 제공한다. 공유 필드에 날짜·회차 ID 금지; sessions에 실제 확인된 일정 또는 기간 앵커만 입력. 공연별 자료와 정보가 다른 경우 해당 회차에서 덮어쓴다. entries는 [이름, 배역/파트, category(생략 시 actor)]이고 원래 records 객체도 사용 가능. 명부 적용 회차는 concert_id 및 명시적 applies_to_concert_ids만 사용하며 전체 회차로 자동 확장하지 않는다. 제작 크레딧은 value.credits에 source와 기존 credits 배열을 제공하며 title을 자동 보충한다. 출처 공유는 회차 자료/인용 계층에 적용되며 명부 출처는 별도 명시한다. 같은 ID의 다른 내용은 충돌로 중단. 묶음은 기존 검증 절차에 따라 적용한다. 기존 addProductionCredits에도 title 누락 검사를 추가했다.
+새 작품/단체/장소는 value.works/ensembles/venues에 원 스키마 객체를 제공한다. 공유 필드에 날짜·회차 ID 금지; sessions에 실제 확인된 일정 또는 기간 앵커만 입력. date는 YYYY, YYYY-MM, YYYY-MM-DD 허용. 연·월 단위는 session_count_unknown:true 및 time 생략 필수. 일자 정밀화는 updateConcert로 같은 ID에 반영한다. 공연별 자료와 정보가 다른 경우 해당 회차에서 덮어쓴다. entries는 [이름, 배역/파트, category(생략 시 actor)]이고 원래 records 객체도 사용 가능. 명부 적용 회차는 concert_id 및 명시적 applies_to_concert_ids만 사용하며 전체 회차로 자동 확장하지 않는다. 제작 크레딧은 value.credits에 source와 기존 credits 배열을 제공하며 title을 자동 보충한다. 출처 공유는 회차 자료/인용 계층에 적용되며 명부 출처는 별도 명시한다. 같은 ID의 다른 내용은 충돌로 중단. 묶음은 기존 검증 절차에 따라 적용한다. 기존 addProductionCredits에도 title 누락 검사를 추가했다.
 
 ### findResearchTasks — 다음 조사 대상 조회
 
@@ -121,7 +121,7 @@ GitHub 요청에서도 {"op":"findResearchTasks",...} 사용 가능. from_year/t
 정본 및 판정 원칙은 그대로다. 사건 스키마나 인물 자동 병합은 없다.
 
 - `getResearchContext`: ensemble_id 필수, limit 1–30(기본 12). 해당 단체의 제작/일정/공연 명부/시즌 명부 수, 최근 제작 ID·경로·기간·명부 ID, 반복 출연 표기 이름, 시즌 명부의 직책 표기와 출처, 미해결 조사 과제를 제한된 크기로 반환한다. 동일 이름은 동일인 또는 소속을 의미하지 않는다. 개별 제작/명부는 필요할 때만 정본을 열람한다.
-- `suggestProductionMatches`: title 필수(정규화 후 2자 이상), ensemble_id/date 선택, limit/offset. 제목과 연결 작품명, 극단, 날짜 간격을 비교한다. 후보일 뿐 동일 제작을 자동 병합하지 않는다. 기간 앵커와 실제 회차는 계속 구별한다.
+- `suggestProductionMatches`: title 필수(정규화 후 2자 이상), ensemble_id/date 선택, limit/offset. 제목과 연결 작품명, 극단, 날짜 범위의 최소 간격을 비교한다. date는 연·월·일 정밀도 허용. date_overlap_only가 true이면 0일 간격은 날짜 범위 중첩일 뿐 동일 일자 확정이 아니다. 후보일 뿐 동일 제작을 자동 병합하지 않는다. 기간 앵커와 실제 회차는 계속 구별한다.
 - `findResearchTasks`: 각 항목에 task_key를 반환한다. 제작·단체·미확보 회차 또는 미확인 약력 작품의 범위가 달라지면 다른 키가 나온다. 전체 조회와 단체별 조회에서 동일한 미확보 범위는 같은 키를 유지하며 공동제작 상대 단체의 과제를 함께 숨기지 않는다. 기존 limit/offset 유지. as_of는 YYYY-MM-DD(기본 UTC 오늘), 보류 과제도 기본 조회하며, include_deferred:false일 때만 제외한다. total은 필터 적용 후 수, all_total은 전체, deferred는 재시도 유예 권고 수.
 - `recordResearchOutcome`: value의 id는 안정적인 조사 시도 ID(같은 내용 재실행은 no-op), task_key는 실제 조회 결과, checked_on은 실제 조사일, status는 not_found/blocked/needs_user/found/retry, note는 결과 및 이유. queries(최대 20개) 및 기존 등록 source_ids(최대 20개)는 선택. not_found는 기본 30일, blocked는 7일 뒤 재조회 권고; retry_on으로 변경 가능. needs_user는 retry_on 없으면 기한 미정 권고, retry로 해제. 새 단서가 있으면 언제든 조사할 수 있다. found는 사실 등록을 대체하지 않고 여전히 부족한 과제는 숨기지 않는다. 조사 실패는 자료의 부재를 확정하지 않는다. 공개 이용 제한 자료 링크나 비공개 정보는 장부에도 남기지 않는다.
 - `appendNote`: target roster/concert/record, id, text, source:{url,type?,accessed_on?}. record는 roster_id 및 기존 profile_note 필수. source URL을 등록하고 메모에 [src-…] 참조를 추가, 기존 문장은 보존한다. 같은 내용 재실행은 중복 추가하지 않는다. concert는 지정 회차의 인용만 분리/재사용하며 다른 공유 회차를 수정하지 않는다. 아직 범용 사건 객체가 아닌 메모 축적용.
@@ -169,3 +169,5 @@ findResearchTasks는 기존 task_key(해당 범위의 해시)를 유지하면서
 ### 원칙 — 탐사 우선
 
 최적화의 목적은 조사량 자체를 줄이는 것이 아니라 같은 자원으로 더 깊고 넓게 조사하는 것이다. 읽기/쓰기 분리와 캐시·동치 계산은 유지한다. 응답 예산은 기본적으로 권고이며 지정한 페이지/섹션의 내용은 보존한다. 과거 실패/재시도 날짜는 기억과 참고 자료이지 조사 금지 규칙이 아니다. 기본 조회에서 과제를 숨기거나 순서를 바꾸지 않는다. include_deferred:false 및 strict_response_budget:true는 호출자가 명시적으로 선택할 때만 적용한다. 예상 밖의 인물·극단·시대·출처가 발견되면 범위를 자유롭게 넓히고, 기존 과제 목록 밖의 조사 및 원본 열람도 허용한다. 연구자의 자유와 정본의 무결성은 별개다. 출처 검증, 동일인 승인, 쓰기 검증, 자료 이용권 규칙은 계속 유지한다. 다음 단계의 추천 도구는 연구 제어자가 아니라 선택 가능한 도구로 설계하며, 실제 시도 기록이 쌓일 때까지 구현을 보류한다.
+
+`findResearchTasks`에서 `kinds:["missing_date"]`를 선택하면 연·월 단위 공연 기록을 반환한다. 기본 조회 종류와 순서는 바꾸지 않는다.

@@ -1,3 +1,4 @@
+import {validArchiveDate,definitelyAfter} from "./archive-dates.mjs";
 // A read-only projection of the evidence ledger. Never creates appearances or person IDs.
 export function reverseEntries(cat) {
   const result=[];
@@ -39,9 +40,9 @@ export function validateReverse(cat,rosters) {
       }
     }else{
       assert(p.source_url,at+" lead source");
-      assert(!p.start_date||/^\d{4}-\d{2}-\d{2}$/.test(p.start_date),at+" start date");
-      assert(!p.end_date||/^\d{4}-\d{2}-\d{2}$/.test(p.end_date),at+" end date");
-      assert(!p.start_date||!p.end_date||p.start_date<=p.end_date,at+" date range");
+      assert(!p.start_date||validArchiveDate(p.start_date),at+" start date");
+      assert(!p.end_date||validArchiveDate(p.end_date),at+" end date");
+      assert(!p.start_date||!p.end_date||!definitelyAfter(p.start_date,p.end_date),at+" date range");
     }
     const seen=new Set();
     for(const l of p.links){
@@ -59,8 +60,8 @@ export function validateReverse(cat,rosters) {
       const anchor=concerts.get(source.r.concert_id)?.date;
       const earliest=sessions.map(c=>c.date).sort()[0]||p.start_date;
       if(anchor&&earliest){
-        if(l.status==="chronology_excludes_profile_match")assert(earliest>anchor,at+" exclusion chronology");
-        else assert(earliest<=anchor,at+" future production cannot explain earlier profile");
+        if(l.status==="chronology_excludes_profile_match")assert(definitelyAfter(earliest,anchor),at+" exclusion chronology");
+        else assert(!definitelyAfter(earliest,anchor),at+" future production cannot explain earlier profile");
       }
     }
   }
