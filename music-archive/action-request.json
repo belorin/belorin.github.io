@@ -1,0 +1,665 @@
+[
+  {
+    "op": "addEnsemble",
+    "value": {
+      "id": "theatre-work-and-play-gwangju",
+      "name": "극단 일과 놀이",
+      "region": "광주",
+      "type": "theatre"
+    }
+  },
+  {
+    "op": "addEnsemble",
+    "value": {
+      "id": "gwangju-minjung-culture-council",
+      "name": "광주민중문화운동협의회",
+      "region": "광주",
+      "type": "association"
+    }
+  },
+  {
+    "op": "addEnsemble",
+    "value": {
+      "id": "mokpo-art-pae-daebandong",
+      "name": "미술패 대반동",
+      "region": "목포",
+      "type": "performance"
+    }
+  },
+  {
+    "op": "addEnsemble",
+    "value": {
+      "id": "jeonnam-farmers-association",
+      "name": "전남농민회",
+      "region": "전남",
+      "type": "association"
+    }
+  },
+  {
+    "op": "addEnsemble",
+    "value": {
+      "id": "gwangju-may-joint-struggle-committee",
+      "name": "5월 민중항쟁 계승과 진상규명을 위한 범 민주세력 공동투쟁위원회",
+      "region": "광주",
+      "type": "association"
+    }
+  },
+  {
+    "op": "addEnsemble",
+    "value": {
+      "id": "cheongju-our-dance-research",
+      "name": "우리 춤 연구회",
+      "region": "청주",
+      "type": "performance"
+    }
+  },
+  {
+    "op": "addEnsemble",
+    "value": {
+      "id": "busan-theatre-jagalchi",
+      "name": "극단 자갈치",
+      "region": "부산",
+      "type": "theatre"
+    }
+  },
+  {
+    "op": "addEnsemble",
+    "value": {
+      "id": "gwangju-christian-ymca",
+      "name": "광주 기독교청년회",
+      "region": "광주",
+      "type": "association"
+    }
+  },
+  {
+    "op": "addEnsembleRelation",
+    "value": {
+      "type": "part_of",
+      "a": "mokpo-art-pae-daebandong",
+      "b": "mokpo-minjok-culture-movement-union",
+      "date": "1990",
+      "status": "reported",
+      "note": "결성 참여.",
+      "evidence": [
+        {
+          "source_id": "src-000426",
+          "note": "인쇄 p.83"
+        }
+      ]
+    }
+  },
+  {
+    "op": "addEnsembleRelation",
+    "value": {
+      "type": "part_of",
+      "a": "theatre-shinmyeong",
+      "b": "gwangju-minjung-culture-council",
+      "date": "1990",
+      "status": "reported",
+      "note": "밥이 지일이여 공동 제작 소속 단체.",
+      "evidence": [
+        {
+          "source_id": "src-000426",
+          "note": "인쇄 p.79"
+        }
+      ]
+    }
+  },
+  {
+    "op": "addEnsembleRelation",
+    "value": {
+      "type": "part_of",
+      "a": "theatre-tobagi",
+      "b": "gwangju-minjung-culture-council",
+      "date": "1990",
+      "status": "reported",
+      "note": "밥이 지일이여 공동 제작 소속 단체.",
+      "evidence": [
+        {
+          "source_id": "src-000426",
+          "note": "인쇄 p.79"
+        }
+      ]
+    }
+  },
+  {
+    "op": "addEnsembleRelation",
+    "value": {
+      "type": "part_of",
+      "a": "gwangju-songpae-chingu",
+      "b": "gwangju-minjung-culture-council",
+      "date": "1990",
+      "status": "reported",
+      "note": "밥이 지일이여 공동 제작 소속 단체.",
+      "evidence": [
+        {
+          "source_id": "src-000426",
+          "note": "인쇄 p.79"
+        }
+      ]
+    }
+  },
+  {
+    "op": "addEnsembleRelation",
+    "value": {
+      "type": "part_of",
+      "a": "gwangju-ymca-galilee",
+      "b": "gwangju-christian-ymca",
+      "date": null,
+      "status": "reported",
+      "note": "기독교청년회 산하 문화선교단.",
+      "evidence": [
+        {
+          "source_id": "src-000426",
+          "note": "인쇄 p.75"
+        }
+      ]
+    }
+  },
+  {
+    "op": "addRoster",
+    "value": {
+      "id": "kimdoil2015-handure-mask-instructors",
+      "ensemble_id": "theatre-handure",
+      "concert_id": null,
+      "season": "1977년 겨울 이후 광주 탈춤 전수",
+      "transcription_review": "source_reviewed",
+      "source": {
+        "url": "https://www.kci.go.kr/kciportal/landing/article.kci?arti_id=ART002039808",
+        "type": "membership_snapshot",
+        "accessed_on": "2026-12-02",
+        "label": "김도일(2015), 광주·전남마당극 형성과 주제의식 연구",
+        "page": 71,
+        "wiki": null,
+        "note": "각주1 광주 방문 전수 인물. 정확한 전수일 및 공연 출연 여부 미상."
+      },
+      "records": [
+        {
+          "id": "kimdoil2015-handure-mask-instructors-1",
+          "name": "채희완",
+          "part": "봉산탈춤 전수",
+          "role": "지도",
+          "category": "leadership",
+          "person_id": null,
+          "attendance": "unverified",
+          "printed_mark": null
+        },
+        {
+          "id": "kimdoil2015-handure-mask-instructors-2",
+          "name": "김봉준",
+          "part": "봉산탈춤 전수",
+          "role": "지도",
+          "category": "leadership",
+          "person_id": null,
+          "attendance": "unverified",
+          "printed_mark": null
+        },
+        {
+          "id": "kimdoil2015-handure-mask-instructors-3",
+          "name": "류인택",
+          "part": "봉산탈춤 전수",
+          "role": "지도",
+          "category": "leadership",
+          "person_id": null,
+          "attendance": "unverified",
+          "printed_mark": null
+        },
+        {
+          "id": "kimdoil2015-handure-mask-instructors-4",
+          "name": "임명구",
+          "part": "봉산탈춤 전수",
+          "role": "지도",
+          "category": "leadership",
+          "person_id": null,
+          "attendance": "unverified",
+          "printed_mark": null
+        }
+      ]
+    }
+  },
+  {
+    "op": "addCredit",
+    "production_id": "kimdoil-1978-hampeong",
+    "value": {
+      "id": "kimdoil-1978-hampeong-2015-script",
+      "scope": "production",
+      "organization": null,
+      "department": null,
+      "role": "대본",
+      "name": "박효선",
+      "entity_type": "person",
+      "person_id": null,
+      "source": {
+        "url": "https://www.kci.go.kr/kciportal/landing/article.kci?arti_id=ART002039808",
+        "type": "journal_article",
+        "accessed_on": "2026-12-02",
+        "label": "김도일(2015), 광주·전남마당극 형성과 주제의식 연구",
+        "page": 72
+      }
+    }
+  },
+  {
+    "op": "addCredit",
+    "production_id": "thesis-body-gwangdae-tiger-1981",
+    "value": {
+      "id": "thesis-body-gwangdae-tiger-1981-2015-script-hwang",
+      "scope": "production",
+      "organization": null,
+      "department": null,
+      "role": "공동 대본",
+      "name": "황석영",
+      "entity_type": "person",
+      "person_id": null,
+      "source": {
+        "url": "https://www.kci.go.kr/kciportal/landing/article.kci?arti_id=ART002039808",
+        "type": "journal_article",
+        "accessed_on": "2026-12-02",
+        "label": "김도일(2015), 광주·전남마당극 형성과 주제의식 연구",
+        "page": 73
+      }
+    }
+  },
+  {
+    "op": "addCredit",
+    "production_id": "thesis-body-gwangdae-tiger-1981",
+    "value": {
+      "id": "thesis-body-gwangdae-tiger-1981-2015-script-kim",
+      "scope": "production",
+      "organization": null,
+      "department": null,
+      "role": "공동 대본",
+      "name": "김정희",
+      "entity_type": "person",
+      "person_id": null,
+      "source": {
+        "url": "https://www.kci.go.kr/kciportal/landing/article.kci?arti_id=ART002039808",
+        "type": "journal_article",
+        "accessed_on": "2026-12-02",
+        "label": "김도일(2015), 광주·전남마당극 형성과 주제의식 연구",
+        "page": 73
+      }
+    }
+  },
+  {
+    "op": "addProductionCredits",
+    "value": {
+      "id": "kimdoil2015-mokpo-narak",
+      "title": "나락놀이",
+      "transcription_review": "source_reviewed",
+      "host": null,
+      "organizer": null,
+      "producers": [],
+      "sponsors": [],
+      "source": {
+        "url": "https://www.kci.go.kr/kciportal/landing/article.kci?arti_id=ART002039808",
+        "type": "journal_article",
+        "accessed_on": "2026-12-02",
+        "label": "김도일(2015), 광주·전남마당극 형성과 주제의식 연구",
+        "page": 81,
+        "wiki": null
+      },
+      "credits": [
+        {
+          "id": "kimdoil2015-mokpo-narak-credit-1",
+          "scope": "production",
+          "organization": null,
+          "department": null,
+          "role": "제1마당 대본",
+          "name": "황석영",
+          "entity_type": "person",
+          "person_id": null
+        }
+      ]
+    }
+  },
+  {
+    "op": "addConcert",
+    "value": {
+      "id": "thesis-body-gwangdae-pig-tour-muan",
+      "production_id": "thesis-body-gwangdae-pig-1979",
+      "session_number": 2,
+      "title": "돼지풀이",
+      "date": "1980",
+      "session_count_unknown": true,
+      "genre": "theatre",
+      "ensemble_ids": [
+        "theatre-gwangdae-madang"
+      ],
+      "work_ids": [
+        "thesis-body-work-pig"
+      ],
+      "venue": "무안 해제",
+      "venue_ids": [],
+      "performance_status": "held_reported",
+      "source_url": "https://www.kci.go.kr/kciportal/landing/article.kci?arti_id=ART002039808",
+      "documentation_note": "김도일(2015) p.73 각주5 및 p.74 문맥. 1980년 3월 창립공연 이후 순회; 날짜·회차 수 미상. 각주에 배종렬 병기; 직책 미상."
+    }
+  },
+  {
+    "op": "addConcert",
+    "value": {
+      "id": "thesis-body-gwangdae-pig-tour-gangjin",
+      "production_id": "thesis-body-gwangdae-pig-1979",
+      "session_number": 3,
+      "title": "돼지풀이",
+      "date": "1980",
+      "session_count_unknown": true,
+      "genre": "theatre",
+      "ensemble_ids": [
+        "theatre-gwangdae-madang"
+      ],
+      "work_ids": [
+        "thesis-body-work-pig"
+      ],
+      "venue": "강진 도암",
+      "venue_ids": [],
+      "performance_status": "held_reported",
+      "source_url": "https://www.kci.go.kr/kciportal/landing/article.kci?arti_id=ART002039808",
+      "documentation_note": "김도일(2015) p.73 각주5 및 p.74 문맥. 1980년 3월 창립공연 이후 순회; 날짜·회차 수 미상. 각주에 김규식 병기; 직책 미상."
+    }
+  },
+  {
+    "op": "addConcert",
+    "value": {
+      "id": "thesis-body-gwangdae-pig-tour-catholic",
+      "production_id": "thesis-body-gwangdae-pig-1979",
+      "session_number": 4,
+      "title": "돼지풀이",
+      "date": "1980",
+      "session_count_unknown": true,
+      "genre": "theatre",
+      "ensemble_ids": [
+        "theatre-gwangdae-madang"
+      ],
+      "work_ids": [
+        "thesis-body-work-pig"
+      ],
+      "venue": "가톨릭피정센터",
+      "venue_ids": [],
+      "performance_status": "held_reported",
+      "source_url": "https://www.kci.go.kr/kciportal/landing/article.kci?arti_id=ART002039808",
+      "documentation_note": "김도일(2015) p.73 각주5 및 p.74 문맥. 1980년 3월 창립공연 이후 순회; 날짜·회차 수 미상. 가톨릭농민회 행사. 소재지 미상."
+    }
+  },
+  {
+    "op": "addWork",
+    "value": {
+      "id": "kimdoil2015-1983-fox-mokpo-work",
+      "title": "여우와 포도",
+      "author": null,
+      "composer": null,
+      "genre": "theatre"
+    }
+  },
+  {
+    "op": "registerPerformance",
+    "value": {
+      "id": "kimdoil2015-1983-fox-mokpo",
+      "title": "여우와 포도",
+      "source": {
+        "url": "https://www.kci.go.kr/kciportal/landing/article.kci?arti_id=ART002039808",
+        "type": "journal_article",
+        "accessed_on": "2026-12-02"
+      },
+      "shared": {
+        "genre": "theatre",
+        "ensemble_ids": [
+          "theatre-work-and-play-gwangju"
+        ],
+        "work_ids": [
+          "kimdoil2015-1983-fox-mokpo-work"
+        ],
+        "venue": "목포",
+        "venue_ids": [],
+        "performance_status": "held_reported",
+        "documentation_note": "김도일(2015), 광주·전남마당극 형성과 주제의식 연구, p.82. 목포 극회 민예 초청공연; 민예는 초청자이지 출연단체 아님."
+      },
+      "sessions": [
+        {
+          "date": "1983-11",
+          "session_count_unknown": true
+        }
+      ]
+    }
+  },
+  {
+    "op": "addWork",
+    "value": {
+      "id": "kimdoil2015-1989-may-eve-work",
+      "title": "제9주년 5월 전야제",
+      "author": null,
+      "composer": null,
+      "genre": "performance"
+    }
+  },
+  {
+    "op": "registerPerformance",
+    "value": {
+      "id": "kimdoil2015-1989-may-eve",
+      "title": "제9주년 5월 전야제",
+      "source": {
+        "url": "https://www.kci.go.kr/kciportal/landing/article.kci?arti_id=ART002039808",
+        "type": "journal_article",
+        "accessed_on": "2026-12-02"
+      },
+      "shared": {
+        "genre": "performance",
+        "ensemble_ids": [
+          "theatre-shinmyeong"
+        ],
+        "work_ids": [
+          "kimdoil2015-1989-may-eve-work"
+        ],
+        "venue": "광주 구동체육관",
+        "venue_ids": [],
+        "performance_status": "held_reported",
+        "documentation_note": "김도일(2015), 광주·전남마당극 형성과 주제의식 연구, p.77. 신명 주도, 5공투위 주최·광주민중문화운동협의회 주관. 판소리·민중노래·진혼굿 구성. 정확한 일자 미상."
+      },
+      "sessions": [
+        {
+          "date": "1989",
+          "session_count_unknown": true
+        }
+      ]
+    }
+  },
+  {
+    "op": "addProductionCredits",
+    "value": {
+      "id": "kimdoil2015-1989-may-eve",
+      "title": "제9주년 5월 전야제",
+      "transcription_review": "source_reviewed",
+      "host": null,
+      "organizer": null,
+      "producers": [],
+      "sponsors": [],
+      "source": {
+        "url": "https://www.kci.go.kr/kciportal/landing/article.kci?arti_id=ART002039808",
+        "type": "journal_article",
+        "accessed_on": "2026-12-02",
+        "label": "김도일(2015), 광주·전남마당극 형성과 주제의식 연구",
+        "page": 77,
+        "wiki": null
+      },
+      "credits": [
+        {
+          "id": "kimdoil2015-1989-may-eve-credit-1",
+          "scope": "production",
+          "organization": null,
+          "department": null,
+          "role": "연출",
+          "name": "김도일",
+          "entity_type": "person",
+          "person_id": null
+        },
+        {
+          "id": "kimdoil2015-1989-may-eve-credit-2",
+          "scope": "production",
+          "organization": null,
+          "department": null,
+          "role": "안무",
+          "name": "김은희",
+          "entity_type": "person",
+          "person_id": null
+        }
+      ]
+    }
+  },
+  {
+    "op": "appendNote",
+    "target": "concert",
+    "id": "thesis-body-shinmyeong-pig-1982-1",
+    "text": "김도일(2015), 광주·전남마당극 형성과 주제의식 연구 pp.75~76 각주10: 국립극장장 허규 초청, 국립극장 대극장 원형무대(우천으로 실내), 세미나 제목은 저자 기억에 따른 표기. 같은 행사에서 서울말뚝이도 공연했으나 출연단체 미상.",
+    "source": {
+      "url": "https://www.kci.go.kr/kciportal/landing/article.kci?arti_id=ART002039808",
+      "type": "journal_article",
+      "accessed_on": "2026-12-02"
+    }
+  },
+  {
+    "op": "appendNote",
+    "target": "concert",
+    "id": "thesis-body-shinmyeong-tax-1989-1",
+    "text": "김도일(2015), 광주·전남마당극 형성과 주제의식 연구 p.76 각주13~14: 전남농민회 공동 기획, 화순·진도·해남 등 순회. 개별 일자와 회차 수 불명; 기존 순회 기록을 유지.",
+    "source": {
+      "url": "https://www.kci.go.kr/kciportal/landing/article.kci?arti_id=ART002039808",
+      "type": "journal_article",
+      "accessed_on": "2026-12-02"
+    }
+  },
+  {
+    "op": "appendNote",
+    "target": "concert",
+    "id": "kimdoil-1978-hampeong-1",
+    "text": "김도일(2015), 광주·전남마당극 형성과 주제의식 연구 p.72: 가톨릭농민회 요청으로 제작.",
+    "source": {
+      "url": "https://www.kci.go.kr/kciportal/landing/article.kci?arti_id=ART002039808",
+      "type": "journal_article",
+      "accessed_on": "2026-12-02"
+    }
+  },
+  {
+    "op": "appendNote",
+    "target": "concert",
+    "id": "kimdoil-1985-singari-1",
+    "text": "김도일(2015), 광주·전남마당극 형성과 주제의식 연구 p.76 각주11: 민중문화운동연구회 개최, 제3회 광주민중문화큰잔치 1987-10-17까지 개최; 제2·3회의 작품·개인 출연 미상.",
+    "source": {
+      "url": "https://www.kci.go.kr/kciportal/landing/article.kci?arti_id=ART002039808",
+      "type": "journal_article",
+      "accessed_on": "2026-12-02"
+    }
+  },
+  {
+    "op": "appendNote",
+    "target": "concert",
+    "id": "kimdoil2015-mokpo-sail-1",
+    "text": "김도일(2015), 광주·전남마당극 형성과 주제의식 연구 pp.82~84: 우리문화연구회 어울림(1988~89) 초청공연은 토박이 금희의 5월, 청주 우리 춤 연구회 행복은 성적순이 아니잖아요, 부산 극단 자갈치 민주 꽃신바람. 개별 연도 미상이라 해당 기간의 초청 기록만 보존; 기존 1988 서울 공연과 동일시하지 않음.",
+    "source": {
+      "url": "https://www.kci.go.kr/kciportal/landing/article.kci?arti_id=ART002039808",
+      "type": "journal_article",
+      "accessed_on": "2026-12-02"
+    }
+  },
+  {
+    "op": "appendNote",
+    "target": "concert",
+    "id": "kimdoil2015-mokpo-tears-1",
+    "text": "김도일(2015), 광주·전남마당극 형성과 주제의식 연구 p.83: 이 공연 이전에 갯돌과 신명이 일어서는 사람들 합동 공연. 정확한 날짜 미상; 1997 제작과의 동일성 미확정. p.86의 1990년대 기성작 불감증·점아 점아 콩점아도 개별 연도 미상.",
+    "source": {
+      "url": "https://www.kci.go.kr/kciportal/landing/article.kci?arti_id=ART002039808",
+      "type": "journal_article",
+      "accessed_on": "2026-12-02"
+    }
+  },
+  {
+    "op": "appendNote",
+    "target": "concert",
+    "id": "kimdoil2015-mokpo-barnacle-1",
+    "text": "김도일(2015), 광주·전남마당극 형성과 주제의식 연구 p.86 각주30: 갯돌 관련 선정작 1996 뻘소리, 2001 암태도, 2004 섬사람들(고은정 구성), 2005 풍랑(주정태 작, 해남군 무대지원), 2006 수달장군(고은정 작, 신안군 무대지원). 선정 연도이며 실제 공연일·회차 미상; 공연으로 추가 집계하지 않음.",
+    "source": {
+      "url": "https://www.kci.go.kr/kciportal/landing/article.kci?arti_id=ART002039808",
+      "type": "journal_article",
+      "accessed_on": "2026-12-02"
+    }
+  },
+  {
+    "op": "addWork",
+    "value": {
+      "id": "kimdoil2015-followup-ppeol-work",
+      "title": "뻘소리",
+      "author": null,
+      "composer": null,
+      "genre": "theatre"
+    }
+  },
+  {
+    "op": "addWork",
+    "value": {
+      "id": "kimdoil2015-followup-amtae-work",
+      "title": "암태도",
+      "author": null,
+      "composer": null,
+      "genre": "theatre"
+    }
+  },
+  {
+    "op": "addWork",
+    "value": {
+      "id": "kimdoil2015-followup-island-work",
+      "title": "섬사람들",
+      "author": null,
+      "composer": null,
+      "genre": "theatre"
+    }
+  },
+  {
+    "op": "addWork",
+    "value": {
+      "id": "kimdoil2015-followup-wind-work",
+      "title": "풍랑",
+      "author": "주정태",
+      "composer": null,
+      "genre": "theatre"
+    }
+  },
+  {
+    "op": "addWork",
+    "value": {
+      "id": "kimdoil2015-followup-otter-work",
+      "title": "수달장군",
+      "author": "고은정",
+      "composer": null,
+      "genre": "theatre"
+    }
+  },
+  {
+    "op": "addWork",
+    "value": {
+      "id": "kimdoil2015-followup-flower-shoes-work",
+      "title": "민주 꽃신바람",
+      "author": null,
+      "composer": null,
+      "genre": "theatre"
+    }
+  },
+  {
+    "op": "addWork",
+    "value": {
+      "id": "kimdoil2015-followup-numb-work",
+      "title": "불감증",
+      "author": null,
+      "composer": null,
+      "genre": "theatre"
+    }
+  },
+  {
+    "op": "addWork",
+    "value": {
+      "id": "kimdoil2015-followup-bean-work",
+      "title": "점아 점아 콩점아",
+      "author": null,
+      "composer": null,
+      "genre": "theatre"
+    }
+  }
+]
