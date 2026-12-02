@@ -1,0 +1,42 @@
+{
+  "id": "thesis-body-yehu-maeui",
+  "kind": "production",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000388"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "김은광(2008) 인쇄 p.31. 창립공연, 1979.10 창립 문맥에서 연도 추론. 일자·회차는 사료 확인 범위만 사용."
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "title": "마의태자",
+      "genre": "theatre",
+      "ensemble_ids": [
+        "theatre-yehu"
+      ],
+      "work_ids": [
+        "thesis-body-work-maeui"
+      ],
+      "venue": "광주학생회관",
+      "venue_ids": [
+        "gwangju-student-hall"
+      ],
+      "performance_status": "historical_schedule_unverified",
+      "session_count_unknown": true,
+      "date": "1979",
+      "id": "thesis-body-yehu-maeui-1",
+      "production_id": "thesis-body-yehu-maeui",
+      "session_number": 1,
+      "citation_id": "cite-001"
+    }
+  ]
+}

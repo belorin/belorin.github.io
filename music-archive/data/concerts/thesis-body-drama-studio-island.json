@@ -1,0 +1,40 @@
+{
+  "id": "thesis-body-drama-studio-island",
+  "kind": "production",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000388"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "김은광(2008) 인쇄 p.35. 8.31~9.9, 전남일보 1985.9.3 관극평 인용.. 일자·회차는 사료 확인 범위만 사용."
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "title": "아일랜드",
+      "genre": "theatre",
+      "ensemble_ids": [
+        "theatre-drama-studio"
+      ],
+      "work_ids": [
+        "smallfest-island"
+      ],
+      "venue": "드라마스튜디오 전용 소극장",
+      "venue_ids": [],
+      "performance_status": "historical_schedule_unverified",
+      "session_count_unknown": true,
+      "date": "1985-08-31",
+      "id": "thesis-body-drama-studio-island-1",
+      "production_id": "thesis-body-drama-studio-island",
+      "session_number": 1,
+      "citation_id": "cite-001"
+    }
+  ]
+}

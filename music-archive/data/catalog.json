@@ -551,6 +551,34 @@
               "note": "무등일보 2026-03-25, 제40회 광주연극제 대상"
             }
           ]
+        },
+        {
+          "name": "이광천",
+          "role": "대표",
+          "as_of": "1976",
+          "status": "reported",
+          "note": "창립 주도.",
+          "evidence": [
+            {
+              "source_id": "src-000388",
+              "accessed_on": "2026-12-02",
+              "note": "인쇄 p.28. 창립 주도."
+            }
+          ]
+        },
+        {
+          "name": "조우현",
+          "role": "대표",
+          "as_of": "1977",
+          "status": "reported",
+          "note": "이광천 서울 이동 후 대표 영입.",
+          "evidence": [
+            {
+              "source_id": "src-000388",
+              "accessed_on": "2026-12-02",
+              "note": "인쇄 p.29. 이광천 서울 이동 후 대표 영입."
+            }
+          ]
         }
       ]
     },
@@ -611,6 +639,35 @@
           "evidence": [
             {
               "source_id": "src-000220"
+            }
+          ]
+        },
+        {
+          "event": "founded",
+          "date": "1970-11-21",
+          "status": "reported",
+          "note": "Y극회 창립, 기존 Y 연표와 창립 인물·작품의 연속성에 근거해 동일 ID 사용.",
+          "evidence": [
+            {
+              "source_id": "src-000388",
+              "accessed_on": "2026-12-02",
+              "note": "인쇄 p.24. Y극회 창립, 기존 Y 연표와 창립 인물·작품의 연속성에 근거해 동일 ID 사용."
+            }
+          ]
+        }
+      ],
+      "leadership": [
+        {
+          "name": "유석우",
+          "role": "대표",
+          "as_of": "1973-12-08",
+          "status": "reported",
+          "note": "연합회 결성 참여 대표.",
+          "evidence": [
+            {
+              "source_id": "src-000388",
+              "accessed_on": "2026-12-02",
+              "note": "인쇄 p.25. 연합회 결성 참여 대표."
             }
           ]
         }
@@ -2202,7 +2259,38 @@
       "profile": {
         "source": "https://www.khan.co.kr/article/202306090700001",
         "verification": "공개 공연 자료; 활동 기반과 소속 현황 별도 확인."
-      }
+      },
+      "lifecycle": [
+        {
+          "event": "resumed",
+          "date": "1964-07-17",
+          "status": "reported",
+          "note": "제7회 고래 공연으로 재개.",
+          "evidence": [
+            {
+              "source_id": "src-000388",
+              "accessed_on": "2026-12-02",
+              "note": "인쇄 p.21. 제7회 고래 공연으로 재개."
+            }
+          ]
+        }
+      ],
+      "leadership": [
+        {
+          "name": "조우현",
+          "role": "대표",
+          "as_of": "1973-12-08",
+          "status": "reported",
+          "note": "연합회 결성 참여 대표.",
+          "evidence": [
+            {
+              "source_id": "src-000388",
+              "accessed_on": "2026-12-02",
+              "note": "인쇄 p.25. 연합회 결성 참여 대표."
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "chosun-univ-kculture",
@@ -2666,7 +2754,52 @@
         "source": "https://hyeonaejeong.tistory.com/entry/2003%EB%85%84-%EA%B3%B5%EC%97%B0%EA%B4%80%EB%9E%8C",
         "note": "전남대학교 극회, 2003년 제87회 정기공연 기록."
       },
-      "region": "광주"
+      "region": "광주",
+      "lifecycle": [
+        {
+          "event": "founded",
+          "date": "1965-06",
+          "status": "reported",
+          "note": "김승규 중심 발족.",
+          "evidence": [
+            {
+              "source_id": "src-000388",
+              "accessed_on": "2026-12-02",
+              "note": "인쇄 p.21. 김승규 중심 발족."
+            }
+          ]
+        }
+      ],
+      "leadership": [
+        {
+          "name": "김승규",
+          "role": "지도·창립 중심",
+          "as_of": "1965-06",
+          "status": "reported",
+          "note": "전남대 영문학과 교수.",
+          "evidence": [
+            {
+              "source_id": "src-000388",
+              "accessed_on": "2026-12-02",
+              "note": "인쇄 p.21. 전남대 영문학과 교수."
+            }
+          ]
+        },
+        {
+          "name": "김태진",
+          "role": "대표",
+          "as_of": "1973-12-08",
+          "status": "reported",
+          "note": "연합회 결성 참여 대표.",
+          "evidence": [
+            {
+              "source_id": "src-000388",
+              "accessed_on": "2026-12-02",
+              "note": "인쇄 p.25. 연합회 결성 참여 대표."
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "theatre-cl-gwangju",
@@ -2865,6 +2998,22 @@
             }
           ]
         }
+      ],
+      "leadership": [
+        {
+          "name": "홍완표",
+          "role": "대표",
+          "as_of": "1973-12-08",
+          "status": "reported",
+          "note": "연합회 결성 참여 대표.",
+          "evidence": [
+            {
+              "source_id": "src-000388",
+              "accessed_on": "2026-12-02",
+              "note": "인쇄 p.25. 연합회 결성 참여 대표."
+            }
+          ]
+        }
       ]
     },
     {
@@ -2886,7 +3035,38 @@
       "id": "theatre-yehu",
       "name": "극단 예후",
       "type": "theatre",
-      "note": "김은광(2008) 공연 연표/광주연극제 편성에 기재된 단체. 추가 연혁 및 소재 확인 필요."
+      "note": "김은광(2008) 공연 연표/광주연극제 편성에 기재된 단체. 추가 연혁 및 소재 확인 필요.",
+      "lifecycle": [
+        {
+          "event": "founded",
+          "date": "1979-10",
+          "status": "reported",
+          "note": "창작극 위주로 창립.",
+          "evidence": [
+            {
+              "source_id": "src-000388",
+              "accessed_on": "2026-12-02",
+              "note": "인쇄 p.31. 창작극 위주로 창립."
+            }
+          ]
+        }
+      ],
+      "leadership": [
+        {
+          "name": "최병연",
+          "role": "대표",
+          "as_of": "1979-10",
+          "status": "reported",
+          "note": "창립 대표.",
+          "evidence": [
+            {
+              "source_id": "src-000388",
+              "accessed_on": "2026-12-02",
+              "note": "인쇄 p.31. 창립 대표."
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "theatre-yeonin-historic",
@@ -2899,6 +3079,328 @@
       "name": "서울 76극단",
       "type": "theatre",
       "note": "김은광(2008) 공연 연표/광주연극제 편성에 기재된 단체. 추가 연혁 및 소재 확인 필요."
+    },
+    {
+      "id": "theatre-association-jeonnam-historic",
+      "name": "한국연극협회 전라남도지부",
+      "type": "theatre",
+      "note": "김은광(2008) p.19. 1962년 도청 공보실 발족; 광주지부라는 서술과 규약상 공식명 구별.",
+      "lifecycle": [
+        {
+          "event": "founded",
+          "date": "1962-02-17",
+          "status": "reported",
+          "note": "도청 공보실에서 발족.",
+          "evidence": [
+            {
+              "source_id": "src-000388",
+              "accessed_on": "2026-12-02",
+              "note": "인쇄 p.19. 도청 공보실에서 발족."
+            }
+          ]
+        }
+      ],
+      "leadership": [
+        {
+          "name": "장준길",
+          "role": "6대 지부장",
+          "as_of": "1974",
+          "status": "reported",
+          "note": "초대부터 6대까지 순서가 명시됨; 6대 외 정확한 재임 기간 미확인.",
+          "evidence": [
+            {
+              "source_id": "src-000388",
+              "accessed_on": "2026-12-02",
+              "note": "인쇄 p.19. 초대부터 6대까지 순서가 명시됨; 6대 외 정확한 재임 기간 미확인."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "theatre-association-gwangju",
+      "name": "한국연극협회 광주지부",
+      "type": "theatre",
+      "note": "김은광(2008) p.36. 1987년 광주직할시지부 결성 관측; 1962년 전남지부와 별개 행정 단위.",
+      "lifecycle": [
+        {
+          "event": "founded",
+          "date": "1987-03-07",
+          "status": "reported",
+          "note": "광주직할시지부 결성.",
+          "evidence": [
+            {
+              "source_id": "src-000388",
+              "accessed_on": "2026-12-02",
+              "note": "인쇄 p.36. 광주직할시지부 결성."
+            }
+          ]
+        }
+      ],
+      "leadership": [
+        {
+          "name": "조우현",
+          "role": "지부장",
+          "as_of": "1987-03-07",
+          "status": "reported",
+          "note": "결성 시 선임.",
+          "evidence": [
+            {
+              "source_id": "src-000388",
+              "accessed_on": "2026-12-02",
+              "note": "인쇄 p.36. 결성 시 선임."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "theatre-kbs-gwangju-historic",
+      "name": "광주KBS극회",
+      "type": "theatre",
+      "note": "김은광(2008) p.19. 초기 협회 인력 기반."
+    },
+    {
+      "id": "theatre-green-grape",
+      "name": "광주학생청포도극회",
+      "type": "theatre",
+      "note": "김은광(2008) p.20. 광주학생청포도예술동인회 산하 극회.",
+      "lifecycle": [
+        {
+          "event": "founded",
+          "date": "1965",
+          "status": "reported",
+          "note": "1965.3.25 창립공연.",
+          "evidence": [
+            {
+              "source_id": "src-000388",
+              "accessed_on": "2026-12-02",
+              "note": "인쇄 p.20. 1965.3.25 창립공연."
+            }
+          ]
+        },
+        {
+          "event": "suspended",
+          "date": "1970",
+          "status": "reported",
+          "note": "활동 위축; 1975년 이후 사실상 소멸이라는 회고.",
+          "evidence": [
+            {
+              "source_id": "src-000388",
+              "accessed_on": "2026-12-02",
+              "note": "인쇄 p.21. 활동 위축; 1975년 이후 사실상 소멸이라는 회고."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "arts-green-grape",
+      "name": "광주학생청포도예술동인회",
+      "type": "theatre",
+      "note": "김은광(2008) p.20. 종합예술 학생동인회.",
+      "lifecycle": [
+        {
+          "event": "founded",
+          "date": "1965-01-01",
+          "status": "reported",
+          "note": "최용주가 일반·대학생·고등학생 15명 모집.",
+          "evidence": [
+            {
+              "source_id": "src-000388",
+              "accessed_on": "2026-12-02",
+              "note": "인쇄 p.20. 최용주가 일반·대학생·고등학생 15명 모집."
+            }
+          ]
+        }
+      ],
+      "leadership": [
+        {
+          "name": "최용주",
+          "role": "창립 주도",
+          "as_of": "1965-01-01",
+          "status": "reported",
+          "note": "창립 주도.",
+          "evidence": [
+            {
+              "source_id": "src-000388",
+              "accessed_on": "2026-12-02",
+              "note": "인쇄 p.20. 창립 주도."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "theatre-namdo-historic",
+      "name": "남도극회",
+      "type": "theatre",
+      "note": "김은광(2008) p.22. 전남매일신문사 부설 지역개발연구소 소속.",
+      "lifecycle": [
+        {
+          "event": "founded",
+          "date": "1968",
+          "status": "reported",
+          "note": "한상운 단장, 김승규 중심으로 출발.",
+          "evidence": [
+            {
+              "source_id": "src-000388",
+              "accessed_on": "2026-12-02",
+              "note": "인쇄 p.22. 한상운 단장, 김승규 중심으로 출발."
+            }
+          ]
+        }
+      ],
+      "leadership": [
+        {
+          "name": "한상운",
+          "role": "단장",
+          "as_of": "1968",
+          "status": "reported",
+          "note": "창립 단장.",
+          "evidence": [
+            {
+              "source_id": "src-000388",
+              "accessed_on": "2026-12-02",
+              "note": "인쇄 p.22. 창립 단장."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "theatre-jeonil-historic",
+      "name": "전일극회",
+      "type": "theatre",
+      "note": "김은광(2008) p.22. 전남일보사 부설 전일문화연구소 소속.",
+      "lifecycle": [
+        {
+          "event": "founded",
+          "date": "1970-12-14",
+          "status": "reported",
+          "note": "창립 사고 게재일.",
+          "evidence": [
+            {
+              "source_id": "src-000388",
+              "accessed_on": "2026-12-02",
+              "note": "인쇄 p.22. 창립 사고 게재일."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "theatre-jeonnam-union-1973",
+      "name": "전남연극연합회",
+      "type": "theatre",
+      "note": "김은광(2008) p.25. 1973년 6극회 대표의 연합체.",
+      "lifecycle": [
+        {
+          "event": "founded",
+          "date": "1973-12-08",
+          "status": "reported",
+          "note": "6극회 대표 합의.",
+          "evidence": [
+            {
+              "source_id": "src-000388",
+              "accessed_on": "2026-12-02",
+              "note": "인쇄 p.25. 6극회 대표 합의."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "theatre-sewoo-historic",
+      "name": "세우극회",
+      "type": "theatre",
+      "note": "김은광(2008) p.25. 전남연극연합회 참여.",
+      "leadership": [
+        {
+          "name": "박정은",
+          "role": "대표",
+          "as_of": "1973-12-08",
+          "status": "reported",
+          "note": "연합회 결성 참여 대표.",
+          "evidence": [
+            {
+              "source_id": "src-000388",
+              "accessed_on": "2026-12-02",
+              "note": "인쇄 p.25. 연합회 결성 참여 대표."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "theatre-irang-historic",
+      "name": "이랑극회",
+      "type": "theatre",
+      "note": "김은광(2008) p.25. 조대공전 극회.",
+      "leadership": [
+        {
+          "name": "한옥근",
+          "role": "대표",
+          "as_of": "1973-12-08",
+          "status": "reported",
+          "note": "연합회 결성 참여 대표.",
+          "evidence": [
+            {
+              "source_id": "src-000388",
+              "accessed_on": "2026-12-02",
+              "note": "인쇄 p.25. 연합회 결성 참여 대표."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "theatre-hyangto-historic",
+      "name": "극단 향토",
+      "type": "theatre",
+      "note": "김은광(2008) p.27. 1974년 창립.",
+      "lifecycle": [
+        {
+          "event": "founded",
+          "date": "1974-12-01",
+          "status": "reported",
+          "note": "창립.",
+          "evidence": [
+            {
+              "source_id": "src-000388",
+              "accessed_on": "2026-12-02",
+              "note": "인쇄 p.27. 창립."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "theatre-yeonyeon-historic",
+      "name": "극단 연연",
+      "type": "theatre",
+      "note": "김은광(2008) p.32. 손성권이 주도; 시민회관 연인과 다른 이름, 동일성 미확인."
+    },
+    {
+      "id": "theatre-honam-academic-society",
+      "name": "호남연극학회",
+      "type": "theatre",
+      "note": "김은광(2008) p.36. 1985년 8개 대학 18명 관계교수 창립.",
+      "lifecycle": [
+        {
+          "event": "founded",
+          "date": "1985-10-18",
+          "status": "reported",
+          "note": "광주 미문화원강당 창립, 8개 대학 관계교수 18명.",
+          "evidence": [
+            {
+              "source_id": "src-000388",
+              "accessed_on": "2026-12-02",
+              "note": "인쇄 p.35–36. 광주 미문화원강당 창립, 8개 대학 관계교수 18명."
+            }
+          ]
+        }
+      ]
     }
   ],
   "ensemble_relations": [
@@ -3075,6 +3577,156 @@
           "source_id": "src-000389",
           "accessed_on": "2026-12-02",
           "note": "GOKAMS 예술단체 DB 지정 목록 행: 1754, 풍물연희예술단 광대 설립년도 2018"
+        }
+      ]
+    },
+    {
+      "id": "er-0014",
+      "type": "personnel_origin",
+      "a": "theatre-association-jeonnam-historic",
+      "b": "theatre-kbs-gwangju-historic",
+      "status": "reported",
+      "note": "초기 회원의 주요 기반.",
+      "evidence": [
+        {
+          "source_id": "src-000388",
+          "accessed_on": "2026-12-02",
+          "note": "인쇄 p.19. 초기 회원의 주요 기반."
+        }
+      ]
+    },
+    {
+      "id": "er-0015",
+      "type": "part_of",
+      "a": "theatre-green-grape",
+      "b": "arts-green-grape",
+      "status": "reported",
+      "note": "산하 극회.",
+      "evidence": [
+        {
+          "source_id": "src-000388",
+          "accessed_on": "2026-12-02",
+          "note": "인쇄 p.20. 산하 극회."
+        }
+      ]
+    },
+    {
+      "id": "er-0016",
+      "type": "personnel_origin",
+      "a": "gwangju-city-theatre",
+      "b": "theatre-y",
+      "status": "reported",
+      "note": "1981.10 시립극단 예비 발표 때 Y 대다수 멤버 이동 서술, 개인 명단 미확인.",
+      "evidence": [
+        {
+          "source_id": "src-000388",
+          "accessed_on": "2026-12-02",
+          "note": "인쇄 p.25. 1981.10 시립극단 예비 발표 때 Y 대다수 멤버 이동 서술, 개인 명단 미확인."
+        }
+      ]
+    },
+    {
+      "id": "er-0017",
+      "type": "part_of",
+      "a": "theatre-iwon",
+      "b": "theatre-jeonnam-union-1973",
+      "status": "reported",
+      "note": "연합회 결성 참여.",
+      "evidence": [
+        {
+          "source_id": "src-000388",
+          "accessed_on": "2026-12-02",
+          "note": "인쇄 p.25. 연합회 결성 참여."
+        }
+      ]
+    },
+    {
+      "id": "er-0018",
+      "type": "part_of",
+      "a": "cnu-drama-club",
+      "b": "theatre-jeonnam-union-1973",
+      "status": "reported",
+      "note": "연합회 결성 참여.",
+      "evidence": [
+        {
+          "source_id": "src-000388",
+          "accessed_on": "2026-12-02",
+          "note": "인쇄 p.25. 연합회 결성 참여."
+        }
+      ]
+    },
+    {
+      "id": "er-0019",
+      "type": "part_of",
+      "a": "chosun-univ-drama-club",
+      "b": "theatre-jeonnam-union-1973",
+      "status": "reported",
+      "note": "연합회 결성 참여.",
+      "evidence": [
+        {
+          "source_id": "src-000388",
+          "accessed_on": "2026-12-02",
+          "note": "인쇄 p.25. 연합회 결성 참여."
+        }
+      ]
+    },
+    {
+      "id": "er-0020",
+      "type": "part_of",
+      "a": "theatre-y",
+      "b": "theatre-jeonnam-union-1973",
+      "status": "reported",
+      "note": "연합회 결성 참여.",
+      "evidence": [
+        {
+          "source_id": "src-000388",
+          "accessed_on": "2026-12-02",
+          "note": "인쇄 p.25. 연합회 결성 참여."
+        }
+      ]
+    },
+    {
+      "id": "er-0021",
+      "type": "part_of",
+      "a": "theatre-sewoo-historic",
+      "b": "theatre-jeonnam-union-1973",
+      "status": "reported",
+      "note": "연합회 결성 참여.",
+      "evidence": [
+        {
+          "source_id": "src-000388",
+          "accessed_on": "2026-12-02",
+          "note": "인쇄 p.25. 연합회 결성 참여."
+        }
+      ]
+    },
+    {
+      "id": "er-0022",
+      "type": "part_of",
+      "a": "theatre-irang-historic",
+      "b": "theatre-jeonnam-union-1973",
+      "status": "reported",
+      "note": "연합회 결성 참여.",
+      "evidence": [
+        {
+          "source_id": "src-000388",
+          "accessed_on": "2026-12-02",
+          "note": "인쇄 p.25. 연합회 결성 참여."
+        }
+      ]
+    },
+    {
+      "id": "er-0023",
+      "type": "personnel_origin",
+      "a": "theatre-simin",
+      "b": "chosun-univ-drama-club",
+      "status": "reported",
+      "note": "조대극회 출신 다수 입단.",
+      "evidence": [
+        {
+          "source_id": "src-000388",
+          "accessed_on": "2026-12-02",
+          "note": "인쇄 p.29. 조대극회 출신 다수 입단."
         }
       ]
     }
@@ -9104,6 +9756,104 @@
       "author": null,
       "composer": null,
       "genre": "theatre"
+    },
+    {
+      "id": "thesis-body-work-air-current",
+      "title": "기류의 음계",
+      "author": "이광래",
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "thesis-body-work-whale",
+      "title": "고래",
+      "author": "임희재",
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "thesis-body-work-sun",
+      "title": "태양",
+      "author": "골드워지",
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "thesis-body-work-harang",
+      "title": "하랑의 증명",
+      "author": null,
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "thesis-body-work-tenth-floor",
+      "title": "제10층",
+      "author": "이재현",
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "thesis-body-work-valley",
+      "title": "계곡의 그늘",
+      "author": "죤.M.싱그",
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "thesis-body-work-f",
+      "title": "상황 F",
+      "author": "한옥근",
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "thesis-body-work-aria",
+      "title": "끝없는 아리아",
+      "author": "빈센트 밀레이",
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "thesis-body-work-hyangto-1",
+      "title": "물꼬",
+      "author": "천승세",
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "thesis-body-work-hyangto-2",
+      "title": "이 억울한 파산",
+      "author": "한승원",
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "thesis-body-work-squid",
+      "title": "전라도 꼴뚜기",
+      "author": "한옥근",
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "thesis-body-work-antiworld",
+      "title": "반세계",
+      "author": "김정개",
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "thesis-body-work-maeui",
+      "title": "마의태자",
+      "author": "유치진",
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "thesis-body-work-nobi",
+      "title": "노비문서",
+      "author": "윤대성",
+      "composer": null,
+      "genre": "theatre"
     }
   ],
   "roster_ids": [
@@ -9358,7 +10108,20 @@
     "iwon-1969-founding-members",
     "simin-1977-early-members",
     "y-1970-founding-members",
-    "cheongchun-1993-idanggeum-interview"
+    "cheongchun-1993-idanggeum-interview",
+    "jeonnam-theatre-association-early-members",
+    "gwangju-theatre-association-1987-officers",
+    "namdo-1968-founding-group",
+    "jeonil-debut-cast",
+    "jeonil-1972-tenth-floor-cast",
+    "jeonnam-theatre-union-1973-officers",
+    "simin-1981-directors",
+    "yehu-1979-founding-members",
+    "yeonyeon-son-seonggwon-profile",
+    "honam-theatre-society-1985-founders",
+    "theatre-y-body-historical-leaders",
+    "theatre-yehu-body-historical-leaders",
+    "jeonnam-theatre-association-historical-leaders"
   ],
   "persons": [],
   "production_credit_ids": [
@@ -10054,7 +10817,23 @@
     "thesis-simin-t2-backlog-gospel-yeosu",
     "thesis-simin-t2-backlog-love-house",
     "thesis-simin-t2-backlog-endless",
-    "thesis-simin-t2-backlog-campfire"
+    "thesis-simin-t2-backlog-campfire",
+    "thesis-body-green-grape-debut",
+    "thesis-body-chosun-whale",
+    "thesis-body-cnu-sun",
+    "thesis-body-jeonil-debut",
+    "thesis-body-jeonil-tenth-floor",
+    "thesis-body-y-maeng",
+    "thesis-body-friday-salon-01",
+    "thesis-body-friday-salon-02",
+    "thesis-body-friday-salon-03",
+    "thesis-body-friday-salon-04",
+    "thesis-body-hyangto-debut-1",
+    "thesis-body-hyangto-debut-2",
+    "thesis-body-hyangto-squid",
+    "thesis-body-hyangto-antiworld",
+    "thesis-body-yehu-maeui",
+    "thesis-body-yehu-nobi"
   ],
   "career_events": [
     {

@@ -1,0 +1,40 @@
+{
+  "id": "thesis-body-jeonil-tenth-floor",
+  "kind": "production",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000388"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "김은광(2008) 인쇄 p.23. 제2회 공연. 일자·회차는 사료 확인 범위만 사용."
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "title": "제10층",
+      "genre": "theatre",
+      "ensemble_ids": [
+        "theatre-jeonil-historic"
+      ],
+      "work_ids": [
+        "thesis-body-work-tenth-floor"
+      ],
+      "venue": null,
+      "venue_ids": [],
+      "performance_status": "historical_schedule_unverified",
+      "session_count_unknown": true,
+      "date": "1972-03",
+      "id": "thesis-body-jeonil-tenth-floor-1",
+      "production_id": "thesis-body-jeonil-tenth-floor",
+      "session_number": 1,
+      "citation_id": "cite-001"
+    }
+  ]
+}
