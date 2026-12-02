@@ -14,6 +14,19 @@
           "value": "김은광(2008) 인쇄 p.129, 표5 T5-029. 1999-08-07~1999-08-09 기간 시작일 앵커; 실제 회차 수 및 출연 미확인. 당시 청춘 명의 연표. 완도 장보고축제. 양태훈은 구성."
         }
       }
+    },
+    {
+      "id": "cite-002",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000388"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "김은광(2008) 인쇄 p.129, 표5 T5-029. 1999-08-07~1999-08-09 기간 시작일 앵커; 실제 회차 수 및 출연 미확인. 당시 청춘 명의 연표. 완도 장보고축제. 양태훈은 구성.\n\n김은광(2008) 인쇄 p.133, T6-019: 1999.8 님이여 청해바다여, 청춘과 공동작업. 표5 완도 8.7~9 일정과 제목·월·단체 일치. [src-000388]"
+        }
+      }
     }
   ],
   "concerts": [
@@ -21,7 +34,8 @@
       "title": "장보고대사일대기 님이여 청해바다여",
       "genre": "theatre",
       "ensemble_ids": [
-        "theatre-cheongchun"
+        "theatre-cheongchun",
+        "theatre-eolari"
       ],
       "work_ids": [
         "thesis-cheongchun-work-jang"
@@ -34,7 +48,7 @@
       "id": "thesis-cheongchun-t5-029-1",
       "production_id": "thesis-cheongchun-t5-029",
       "session_number": 1,
-      "citation_id": "cite-001"
+      "citation_id": "cite-002"
     }
   ]
 }
