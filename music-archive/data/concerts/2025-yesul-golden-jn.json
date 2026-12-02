@@ -18,12 +18,29 @@
           "value": "폐막 보도 대상·희곡상 강남진·최우수연기상 양은순. 개별 회차 수 미확인."
         }
       }
+    },
+    {
+      "id": "cite-002",
+      "evidence": {
+        "venue_source": {
+          "kind": "url",
+          "source_id": "src-000116"
+        },
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000116"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "폐막 보도 대상·희곡상 강남진·최우수연기상 양은순. 개별 회차 수 미확인.\n\n사용자 제공 제43회 전남연극제 포스터 및 당시 예고가 3/28 19시 경연을 일치하여 명시. 기존 3/31 날짜는 폐막일과 혼동된 기록이므로 정정. 작가 토마스 울프(포스터 토마스울프), 연출 강남진. 기존 폐막 보도와 수상 사실 유지. [src-000409]"
+        }
+      }
     }
   ],
   "concerts": [
     {
       "id": "2025-yesul-golden-jn-1",
-      "date": "2025-03-31",
+      "date": "2025-03-28",
       "title": "황금여인숙",
       "genre": "theatre",
       "production_id": "2025-yesul-golden-jn",
@@ -42,8 +59,9 @@
       "soloists": null,
       "performance_status": "held_reported",
       "series_number": "제43회 전남연극제",
-      "session_count_unknown": true,
-      "citation_id": "cite-001"
+      "session_count_unknown": false,
+      "citation_id": "cite-002",
+      "time": "19:00"
     }
   ]
 }

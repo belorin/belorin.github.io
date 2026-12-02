@@ -1,0 +1,44 @@
+{
+  "id": "2025-baegun-shes-jn",
+  "kind": "production",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000409"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "사용자 제공 공식 편성 포스터와 2025년 당시 예고 일정 대조. 경연팀, 진남문예회관. 작가 야스미나 레자, 연출 정문희. 배우 명부 미표기."
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "title": "She's",
+      "genre": "theatre",
+      "ensemble_ids": [
+        "theatre-baegun"
+      ],
+      "work_ids": [
+        "2025-baegun-shes-jn-work"
+      ],
+      "series_number": "제43회 전남연극제",
+      "venue": "여수 진남문예회관",
+      "venue_ids": [
+        "yeosu-jinnam"
+      ],
+      "performance_status": "historical_schedule_unverified",
+      "date": "2025-03-30",
+      "time": "19:00",
+      "session_count_unknown": false,
+      "id": "2025-baegun-shes-jn-1",
+      "production_id": "2025-baegun-shes-jn",
+      "session_number": 1,
+      "citation_id": "cite-001"
+    }
+  ]
+}
