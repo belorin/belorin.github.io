@@ -254,6 +254,19 @@
               "note": "인쇄 p.37. 다시라기 귀국 공연을 끝으로 사실상 활동 종료. 공식 1988.1 해단과 별개 사건."
             }
           ]
+        },
+        {
+          "event": "dissolved",
+          "date": "1987-12",
+          "status": "reported",
+          "note": "논문 p.68 해체월. 기존 공식 1988.1 및 1987.5 활동 종료와 함께 보존.",
+          "evidence": [
+            {
+              "source_id": "src-000388",
+              "accessed_on": "2026-12-02",
+              "note": "인쇄 p.68. 1987.12 해체라고 서술."
+            }
+          ]
         }
       ],
       "leadership": [
@@ -374,6 +387,19 @@
               "source_id": "src-000388",
               "accessed_on": "2026-12-02",
               "note": "김은광(2008) 인쇄 p.128. 대표자 변경."
+            }
+          ]
+        },
+        {
+          "name": "오설균",
+          "role": "대표",
+          "as_of": "2001-10-24",
+          "status": "reported",
+          "evidence": [
+            {
+              "source_id": "src-000388",
+              "accessed_on": "2026-12-02",
+              "note": "인쇄 p.59. 광주일보 인터뷰."
             }
           ]
         }
@@ -762,6 +788,19 @@
               "note": "GOKAMS 예술단체 DB 지정 목록 행: 726"
             }
           ]
+        },
+        {
+          "name": "양태훈",
+          "role": "대표",
+          "as_of": "2008-03-25",
+          "status": "reported",
+          "evidence": [
+            {
+              "source_id": "src-000388",
+              "accessed_on": "2026-12-02",
+              "note": "인쇄 p.58. 증언 채록 각주."
+            }
+          ]
         }
       ],
       "venue_links": [
@@ -779,6 +818,21 @@
             },
             {
               "production_id": "yb-theatre-53726"
+            }
+          ]
+        },
+        {
+          "venue_id": "ari-small-gungdong",
+          "role": "operated",
+          "from": "2004-04",
+          "to": "2005-10",
+          "status": "reported",
+          "note": "본문 p.60 개관 2004.4, 100석, 2005.10 폐쇄. 기존 2004.5 개관기념 및 p.90 3월 관측과 구별.",
+          "evidence": [
+            {
+              "source_id": "src-000388",
+              "accessed_on": "2026-12-02",
+              "note": "인쇄 p.60. 궁동 예술의 거리 지하 전용 소극장."
             }
           ]
         }
@@ -964,6 +1018,19 @@
               "note": "기사 게재 시점 푸른연극마을 및 보성공연예술촌 대표."
             }
           ]
+        },
+        {
+          "name": "오성환",
+          "role": "대표",
+          "as_of": "2007-12-26",
+          "status": "reported",
+          "evidence": [
+            {
+              "source_id": "src-000388",
+              "accessed_on": "2026-12-02",
+              "note": "인쇄 p.65. 인터뷰 각주; 오성완 표기와 인물 동일성 미확정."
+            }
+          ]
         }
       ],
       "venue_links": [
@@ -1016,6 +1083,20 @@
               "source_id": "src-000188",
               "accessed_on": "2026-12-02",
               "note": "옛 학동분교 문화공간 및 광주 연습실 병행."
+            }
+          ]
+        },
+        {
+          "venue_id": "yeonbaram-small-historic",
+          "role": "operated",
+          "to": "2005-03",
+          "status": "reported",
+          "note": "장동 시대 청산·보성 이전 서술. 기존 2003/2004년 관측 상충 보존.",
+          "evidence": [
+            {
+              "source_id": "src-000388",
+              "accessed_on": "2026-12-02",
+              "note": "인쇄 p.60. 2005.3 보성으로 이전."
             }
           ]
         }
@@ -3244,6 +3325,32 @@
               "note": "인쇄 p.36. 결성 시 선임."
             }
           ]
+        },
+        {
+          "name": "박윤모",
+          "role": "회장",
+          "as_of": "2001-11",
+          "status": "reported",
+          "evidence": [
+            {
+              "source_id": "src-000388",
+              "accessed_on": "2026-12-02",
+              "note": "인쇄 p.69. 마녀사냥 제작감독 및 회장."
+            }
+          ]
+        },
+        {
+          "name": "박윤모",
+          "role": "회장",
+          "as_of": "2003-04-02",
+          "status": "reported",
+          "evidence": [
+            {
+              "source_id": "src-000388",
+              "accessed_on": "2026-12-02",
+              "note": "인쇄 p.73. 제17회 연극제 기사."
+            }
+          ]
         }
       ]
     },
@@ -3537,6 +3644,60 @@
       "name": "살레시오여자고등학교 연극반",
       "type": "theatre",
       "note": "김은광(2008) p.45. 1997년 광주학생연극제 대표팀."
+    },
+    {
+      "id": "culture-action-gwangju-2005",
+      "name": "문화예술을 행동으로 사랑하는 사람들(문화행동)",
+      "type": "theatre",
+      "note": "논문 p.64–65. 시민 문화 소비자 활동 단체, 2005.5.20 창립.",
+      "lifecycle": [
+        {
+          "event": "founded",
+          "date": "2005-05-20",
+          "status": "reported",
+          "evidence": [
+            {
+              "source_id": "src-000388",
+              "accessed_on": "2026-12-02",
+              "note": "인쇄 p.64. 오페라하우스 창립총회."
+            }
+          ]
+        }
+      ],
+      "leadership": [
+        {
+          "name": "최석현",
+          "role": "공동대표",
+          "as_of": "2005-05-20",
+          "status": "reported",
+          "evidence": [
+            {
+              "source_id": "src-000388",
+              "accessed_on": "2026-12-02",
+              "note": "인쇄 p.64. 창립총회 선임."
+            }
+          ]
+        },
+        {
+          "name": "김태욱",
+          "role": "공동대표",
+          "as_of": "2005-05-20",
+          "status": "reported",
+          "evidence": [
+            {
+              "source_id": "src-000388",
+              "accessed_on": "2026-12-02",
+              "note": "인쇄 p.64. 창립총회 선임."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gwangju-city-theatre-refoundation-committee-2005",
+      "name": "광주시립극단 재창단 추진위원회",
+      "type": "theatre",
+      "note": "논문 p.69–70. 2005년 재창단 추진 및 기자회견, 공식 발족일 미확인."
     }
   ],
   "ensemble_relations": [
@@ -3908,6 +4069,21 @@
           "source_id": "src-000388",
           "accessed_on": "2026-12-02",
           "note": "인쇄 p.52. 광대 해체 후 연극반 출신 중심의 토박이. 별개 조직 ID 유지."
+        }
+      ]
+    },
+    {
+      "id": "er-0027",
+      "type": "affiliated_with",
+      "a": "gwangju-city-theatre-refoundation-committee-2005",
+      "b": "theatre-association-gwangju",
+      "status": "reported",
+      "note": "한국연극협회·광주연극협회·문화계 인사 중심 재창단 추진.",
+      "evidence": [
+        {
+          "source_id": "src-000388",
+          "accessed_on": "2026-12-02",
+          "note": "인쇄 p.69–70. 재창단 준비 기사."
         }
       ]
     }
@@ -10161,6 +10337,13 @@
       "author": null,
       "composer": null,
       "genre": "theatre"
+    },
+    {
+      "id": "thesis-body-work-chunhyang",
+      "title": "춘향전",
+      "author": null,
+      "composer": null,
+      "genre": "changgeuk"
     }
   ],
   "roster_ids": [
@@ -10431,7 +10614,21 @@
     "jeonnam-theatre-association-historical-leaders",
     "city-theatre-1982-1987-resident-directors",
     "shinmyeong-1991-leadership-observations",
-    "drama-studio-1991-members"
+    "drama-studio-1991-members",
+    "witch-2001-body-cast",
+    "city-theatre-refoundation-2005-committee",
+    "mongyeon-2003-body-role",
+    "yeonsan-2003-body-cast",
+    "theatre-jindallaepine-2004-body-awards",
+    "theatre-cheongchun-2004-body-awards",
+    "pureun-theatre-2004-body-awards",
+    "theatre-eolari-2004-body-awards",
+    "theatre-cheongchun-2006-body-awards",
+    "theatre-eolari-2006-body-awards",
+    "pureun-theatre-2007-body-awards",
+    "theatre-y-2007-body-awards",
+    "theatre-jindallaepine-2007-body-awards",
+    "eolari-2001-body-first-newcomer"
   ],
   "persons": [],
   "production_credit_ids": [
