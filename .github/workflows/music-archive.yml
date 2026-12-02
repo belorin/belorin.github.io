@@ -31,6 +31,7 @@ jobs:
       - run: node music-archive/test-ensembles.mjs
       - run: node music-archive/test-reverse-index.mjs
       - run: node music-archive/test-venues.mjs
+      - run: node --test music-archive/test-archive-actions-integration.mjs
       - run: node --check music-archive/venues/app.mjs
       - run: node --check music-archive/theatre/app.mjs
       - run: node --check music-archive/people/app.mjs

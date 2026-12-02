@@ -56,3 +56,15 @@ test("P1 derived context is invalidated across writes",()=>{
  const out=e.run([op,{op:"addConcert",value:{id:"p1-context-fixture",title:op.title,date:"2026-01-01",ensemble_ids:[ens.id],work_ids:[work.id]}},op]);
  assert.equal(out[0].id.total,0);assert.equal(out[2].id.items[0].id,"p1-context-fixture");
 });
+
+import {dateBounds,dateGapDays,definitelyAfter} from "./archive-dates.mjs";
+test("partial historical dates retain precision and validate through SQLite",async()=>{
+ const c=JSON.parse(readFileSync(join(root,"data/catalog.json"),"utf8"));
+ const id="archive-partial-date-fixture";
+ const value={id,title:"검증용 부분 날짜 공연",source:{url:"https://example.invalid/partial-date-fixture"},shared:{genre:"theatre",ensemble_ids:[c.ensembles[0].id],work_ids:[c.works[0].id],venue:null,venue_ids:[],session_count_unknown:true},sessions:[{date:"1994"},{date:"1995-02"}]};
+ const out=await executeBatch(root,[{op:"registerPerformance",value}],false);assert.equal(out.ok,true);assert.equal(existsSync(join(root,"data/concerts",id+".json")),false);
+ const e=actionEngine(join(root,"data"));e.run([{op:"registerPerformance",value}]);
+ const m=e.run([{op:"suggestProductionMatches",title:value.title,date:"1994-07-21"}]).at(-1).id.items.find(x=>x.id===id);assert.equal(m.date_gap_days,0);assert.equal(m.date_overlap_only,true);
+ const tasks=e.run([{op:"findResearchTasks",kinds:["missing_date"],from_year:1994,to_year:1995,ensemble_id:c.ensembles[0].id,limit:100}]).at(-1).id;assert(tasks.items.some(x=>x.id===id&&x.missing_count===2));
+ assert.deepEqual(dateBounds("2000-02"),{precision:"month",start:"2000-02-01",end:"2000-02-29"});assert.equal(dateBounds("1900-02-29"),null);assert.equal(dateBounds("1994-13"),null);assert.equal(dateGapDays("1994","1995-01-01"),1);assert.equal(definitelyAfter("1994-12","1994"),false);assert.equal(definitelyAfter("1995","1994"),true);
+});

@@ -51,6 +51,11 @@ def main():
         CREATE TABLE reverse_entry(id TEXT PRIMARY KEY,batch_id TEXT NOT NULL,kind TEXT NOT NULL,production_id TEXT,title TEXT NOT NULL,start_date TEXT,end_date TEXT,roster_id TEXT REFERENCES roster(id),source_url TEXT,data_json TEXT NOT NULL);
         CREATE TABLE reverse_link(entry_id TEXT NOT NULL REFERENCES reverse_entry(id),ordinal INTEGER NOT NULL,source_record_id TEXT NOT NULL REFERENCES appearance(id),target_record_id TEXT REFERENCES appearance(id),name TEXT NOT NULL,profile_title TEXT NOT NULL,status TEXT NOT NULL,source_url TEXT,data_json TEXT NOT NULL,PRIMARY KEY(entry_id,ordinal));
         CREATE INDEX reverse_link_name ON reverse_link(name);
+        CREATE VIEW concert_date_bounds AS SELECT id AS concert_id,date,
+          CASE length(date) WHEN 4 THEN 'year' WHEN 7 THEN 'month' ELSE 'day' END AS date_precision,
+          CASE length(date) WHEN 4 THEN date||'-01-01' WHEN 7 THEN date||'-01' ELSE date END AS earliest_possible_date,
+          CASE length(date) WHEN 4 THEN date||'-12-31' WHEN 7 THEN date(date||'-01','+1 month','-1 day') ELSE date END AS latest_possible_date
+          FROM concert;
         CREATE VIEW production_summary AS SELECT production_id,MIN(date) AS first_known_date,MAX(date) AS last_known_date,COUNT(*) AS schedule_records,COUNT(performance_time) AS timed_records FROM concert WHERE production_id IS NOT NULL GROUP BY production_id;
         CREATE INDEX production_credit_name ON production_credit(name);
         CREATE INDEX appearance_name_part ON appearance(name,part);
