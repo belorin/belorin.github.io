@@ -18,6 +18,23 @@
           "value": "공공데이터 CSV 0기준 행 321 (헤더 제외), 날짜·공연명·주최·비고에서 가공. 시각·하루 실제 회차 수 미확인, 일정 앵커. "
         }
       }
+    },
+    {
+      "id": "cite-002",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000210"
+        },
+        "venue_source": {
+          "kind": "url",
+          "source_id": "src-000210"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "공공데이터 CSV 0기준 행 321 (헤더 제외), 날짜·공연명·주최·비고에서 가공. 시각·하루 실제 회차 수 미확인, 일정 앵커. \n\n김은광(2008) 인쇄 p.121, 표3: T3-041: 1994.4.1 낭자군, 전대극회 작·차영호 연출, 광주연극제 최우수작품상 표기. 기존 공동 명의 유지. [src-000388]"
+        }
+      }
     }
   ],
   "concerts": [
@@ -43,7 +60,7 @@
       "soloists": null,
       "series_number": "제8회 광주연극제",
       "performance_status": "historical_schedule_unverified",
-      "citation_id": "cite-001"
+      "citation_id": "cite-002"
     }
   ]
 }
