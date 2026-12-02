@@ -40,6 +40,45 @@
           "value": "김은광(2008) 인쇄 p.52. 광대 첫 공연/창단 공연물. 1979년 겨울 구성 문맥의 연도 후보, 개별 날짜 미기재.. 일자·회차는 사료 확인 범위만 사용.\n\n김도일(2011) p.39: 1980년 3월 광대 창단공연, YMCA 무진관. 이전 1979년 추정은 결성 시점과 공연 시점을 혼동했을 가능성이 있어 정정; 기존 출처는 보존. [src-000425]\n\n김도일(2015), 광주·전남마당극 형성과 주제의식 연구, 지역사회연구 23(3), 69–89, p.73 각주5: 1980년 3월 광주 YWCA 무진관이라고 기재. 기존 YMCA 표기와 상충하여 둘 다 보존. 이후 무안 해제·강진 도암·가톨릭피정센터 순회, 개별 일자 미상. [src-000426]"
         }
       }
+    },
+    {
+      "id": "cite-004",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000426"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "김도일(2015) p.73 각주5 및 p.74 문맥. 1980년 3월 창립공연 이후 순회; 날짜·회차 수 미상. 각주에 배종렬 병기; 직책 미상."
+        }
+      }
+    },
+    {
+      "id": "cite-005",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000426"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "김도일(2015) p.73 각주5 및 p.74 문맥. 1980년 3월 창립공연 이후 순회; 날짜·회차 수 미상. 각주에 김규식 병기; 직책 미상."
+        }
+      }
+    },
+    {
+      "id": "cite-006",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000426"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "김도일(2015) p.73 각주5 및 p.74 문맥. 1980년 3월 창립공연 이후 순회; 날짜·회차 수 미상. 가톨릭농민회 행사. 소재지 미상."
+        }
+      }
     }
   ],
   "concerts": [
@@ -63,6 +102,63 @@
       "production_id": "thesis-body-gwangdae-pig-1979",
       "session_number": 1,
       "citation_id": "cite-003"
+    },
+    {
+      "id": "thesis-body-gwangdae-pig-tour-muan",
+      "production_id": "thesis-body-gwangdae-pig-1979",
+      "session_number": 2,
+      "title": "돼지풀이",
+      "date": "1980",
+      "session_count_unknown": true,
+      "genre": "theatre",
+      "ensemble_ids": [
+        "theatre-gwangdae-madang"
+      ],
+      "work_ids": [
+        "thesis-body-work-pig"
+      ],
+      "venue": "무안 해제",
+      "venue_ids": [],
+      "performance_status": "held_reported",
+      "citation_id": "cite-004"
+    },
+    {
+      "id": "thesis-body-gwangdae-pig-tour-gangjin",
+      "production_id": "thesis-body-gwangdae-pig-1979",
+      "session_number": 3,
+      "title": "돼지풀이",
+      "date": "1980",
+      "session_count_unknown": true,
+      "genre": "theatre",
+      "ensemble_ids": [
+        "theatre-gwangdae-madang"
+      ],
+      "work_ids": [
+        "thesis-body-work-pig"
+      ],
+      "venue": "강진 도암",
+      "venue_ids": [],
+      "performance_status": "held_reported",
+      "citation_id": "cite-005"
+    },
+    {
+      "id": "thesis-body-gwangdae-pig-tour-catholic",
+      "production_id": "thesis-body-gwangdae-pig-1979",
+      "session_number": 4,
+      "title": "돼지풀이",
+      "date": "1980",
+      "session_count_unknown": true,
+      "genre": "theatre",
+      "ensemble_ids": [
+        "theatre-gwangdae-madang"
+      ],
+      "work_ids": [
+        "thesis-body-work-pig"
+      ],
+      "venue": "가톨릭피정센터",
+      "venue_ids": [],
+      "performance_status": "held_reported",
+      "citation_id": "cite-006"
     }
   ]
 }

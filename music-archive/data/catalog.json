@@ -5332,6 +5332,54 @@
       "region": "광주",
       "type": "project_cast",
       "note": "개별 배우의 대학 동아리 소속은 미확인. 공동 제작 출연진 구분."
+    },
+    {
+      "id": "theatre-work-and-play-gwangju",
+      "name": "극단 일과 놀이",
+      "region": "광주",
+      "type": "theatre"
+    },
+    {
+      "id": "gwangju-minjung-culture-council",
+      "name": "광주민중문화운동협의회",
+      "region": "광주",
+      "type": "association"
+    },
+    {
+      "id": "mokpo-art-pae-daebandong",
+      "name": "미술패 대반동",
+      "region": "목포",
+      "type": "performance"
+    },
+    {
+      "id": "jeonnam-farmers-association",
+      "name": "전남농민회",
+      "region": "전남",
+      "type": "association"
+    },
+    {
+      "id": "gwangju-may-joint-struggle-committee",
+      "name": "5월 민중항쟁 계승과 진상규명을 위한 범 민주세력 공동투쟁위원회",
+      "region": "광주",
+      "type": "association"
+    },
+    {
+      "id": "cheongju-our-dance-research",
+      "name": "우리 춤 연구회",
+      "region": "청주",
+      "type": "performance"
+    },
+    {
+      "id": "busan-theatre-jagalchi",
+      "name": "극단 자갈치",
+      "region": "부산",
+      "type": "theatre"
+    },
+    {
+      "id": "gwangju-christian-ymca",
+      "name": "광주 기독교청년회",
+      "region": "광주",
+      "type": "association"
     }
   ],
   "ensemble_relations": [
@@ -6171,6 +6219,81 @@
         {
           "source_id": "src-000426",
           "note": "인쇄 p.83"
+        }
+      ]
+    },
+    {
+      "id": "er-0058",
+      "type": "part_of",
+      "a": "mokpo-art-pae-daebandong",
+      "b": "mokpo-minjok-culture-movement-union",
+      "date": "1990",
+      "status": "reported",
+      "note": "결성 참여.",
+      "evidence": [
+        {
+          "source_id": "src-000426",
+          "note": "인쇄 p.83"
+        }
+      ]
+    },
+    {
+      "id": "er-0059",
+      "type": "part_of",
+      "a": "theatre-shinmyeong",
+      "b": "gwangju-minjung-culture-council",
+      "date": "1990",
+      "status": "reported",
+      "note": "밥이 지일이여 공동 제작 소속 단체.",
+      "evidence": [
+        {
+          "source_id": "src-000426",
+          "note": "인쇄 p.79"
+        }
+      ]
+    },
+    {
+      "id": "er-0060",
+      "type": "part_of",
+      "a": "theatre-tobagi",
+      "b": "gwangju-minjung-culture-council",
+      "date": "1990",
+      "status": "reported",
+      "note": "밥이 지일이여 공동 제작 소속 단체.",
+      "evidence": [
+        {
+          "source_id": "src-000426",
+          "note": "인쇄 p.79"
+        }
+      ]
+    },
+    {
+      "id": "er-0061",
+      "type": "part_of",
+      "a": "gwangju-songpae-chingu",
+      "b": "gwangju-minjung-culture-council",
+      "date": "1990",
+      "status": "reported",
+      "note": "밥이 지일이여 공동 제작 소속 단체.",
+      "evidence": [
+        {
+          "source_id": "src-000426",
+          "note": "인쇄 p.79"
+        }
+      ]
+    },
+    {
+      "id": "er-0062",
+      "type": "part_of",
+      "a": "gwangju-ymca-galilee",
+      "b": "gwangju-christian-ymca",
+      "date": null,
+      "status": "reported",
+      "note": "기독교청년회 산하 문화선교단.",
+      "evidence": [
+        {
+          "source_id": "src-000426",
+          "note": "인쇄 p.75"
         }
       ]
     }
@@ -13635,6 +13758,76 @@
       "author": null,
       "composer": null,
       "genre": "theatre"
+    },
+    {
+      "id": "kimdoil2015-1983-fox-mokpo-work",
+      "title": "여우와 포도",
+      "author": null,
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "kimdoil2015-1989-may-eve-work",
+      "title": "제9주년 5월 전야제",
+      "author": null,
+      "composer": null,
+      "genre": "performance"
+    },
+    {
+      "id": "kimdoil2015-followup-ppeol-work",
+      "title": "뻘소리",
+      "author": null,
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "kimdoil2015-followup-amtae-work",
+      "title": "암태도",
+      "author": null,
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "kimdoil2015-followup-island-work",
+      "title": "섬사람들",
+      "author": null,
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "kimdoil2015-followup-wind-work",
+      "title": "풍랑",
+      "author": "주정태",
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "kimdoil2015-followup-otter-work",
+      "title": "수달장군",
+      "author": "고은정",
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "kimdoil2015-followup-flower-shoes-work",
+      "title": "민주 꽃신바람",
+      "author": null,
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "kimdoil2015-followup-numb-work",
+      "title": "불감증",
+      "author": null,
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "kimdoil2015-followup-bean-work",
+      "title": "점아 점아 콩점아",
+      "author": null,
+      "composer": null,
+      "genre": "theatre"
     }
   ],
   "roster_ids": [
@@ -13958,7 +14151,8 @@
     "kimdoil2015-eoullim-1988-members",
     "kimdoil2015-hampeong-cast",
     "kimdoil2015-gaetdol-early-leaders",
-    "kimdoil2015-mokpo-union-leaders"
+    "kimdoil2015-mokpo-union-leaders",
+    "kimdoil2015-handure-mask-instructors"
   ],
   "persons": [],
   "production_credit_ids": [
@@ -14875,7 +15069,9 @@
     "kimdoil-2009-rainbow",
     "kimdoil-2010-spring",
     "venue-theatre-410",
-    "kimdoil-1982-tiger-seoul"
+    "kimdoil-1982-tiger-seoul",
+    "kimdoil2015-mokpo-narak",
+    "kimdoil2015-1989-may-eve"
   ],
   "career_events": [
     {
