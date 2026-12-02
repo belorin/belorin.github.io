@@ -623,7 +623,7 @@
 - 1990년대 민간 극단의 공동제작 및 전국연극제 지역 보호 제도 논쟁 → `gwangju-small-theatre-ecology` § 전국연극제의 관객과 지역 창작 기반 · `ing-20261130-gwangju-theatre-early-networks`
 - 1987~1989 목포극협 연속 수상 및 2008 전국연극제 유통 → `gwangju-small-theatre-ecology` § 전국연극제의 관객과 지역 창작 기반 · `ing-20261130-gwangju-theatre-2002-network`
 
-## 사회와 제도 (143)
+## 사회와 제도 (144)
 
 분류는 첫 반영 문서 기준이다. 여러 분야에 걸친 항목은 한 분류에만 실리므로 분류로 범위를 좁히지 말고 검색한다.
 
@@ -770,6 +770,7 @@
 - 고정 DB 기준 분석 장부와 재현 검증 상태 → `gwangju-theatre-social-network-analysis` § 탐색 분석 장부 — 2026-11-29 · `ing-20261129-gwangju-theatre-ecology-networks`
 - 5인 동시 출연 및 협회 직책 교차 → `gwangju-theatre-social-network-analysis` § NET-06 — 다섯 사람의 반복 결합과 협회라는 외부 층 · `ing-20261129-gwangju-theatre-ecology-networks`
 - 전체 제작진·극단·협회 관계망 후속 실험 → `gwangju-theatre-social-network-analysis` § 분석 재현과 다음 실험 · `ing-20261129-gwangju-theatre-ecology-networks`
+- 기존 분석 재사용·제작진 우선 및 DB 분리 → `gwangju-theatre-social-network-analysis` § 분석 재현과 다음 실험 · `ing-20261129-gwangju-theatre-ecology-networks`
 
 ## 음악 (140)
 
@@ -1061,7 +1062,7 @@
 - 공적 이전소득 증가와 고유가 피해지원금의 영향 → `korea-household-consumption-divergence-2026` § 명목소득은 늘었지만 실질소비는 거의 제자리였다 · `ing-20261124-bottom-economy-q2-budget-divergence`
 - 1분위 적자 축소와 5분위 흑자 확대 및 식료품·주거비 부담 → `korea-household-consumption-divergence-2026` § 평균 69.2% 안에는 125.3%와 60.3%가 함께 있다 · `ing-20261124-bottom-economy-q2-budget-divergence`
 
-## 기술·지식 아카이브 (127)
+## 기술·지식 아카이브 (129)
 
 분류는 첫 반영 문서 기준이다. 여러 분야에 걸친 항목은 한 분류에만 실리므로 분류로 범위를 좁히지 말고 검색한다.
 
@@ -1185,6 +1186,8 @@
 - 클래식·연극·발레의 관측 단위 차이와 공통 정본 → `gwangju-theatre-reverse-archive` § 장르별 연구와 공통 데이터 · `ing-20261129-gwangju-performing-arts-reverse`
 - 역추적 검증·SQLite·연극 연구실·CI 구현 → `gwangju-theatre-reverse-archive` § 구현과 검증 · `ing-20261129-gwangju-performing-arts-reverse`
 - 수집·정규화·검증·파생 분석의 순환 구조 → `gwangju-theatre-reverse-archive` § 구현과 검증 · `ing-20261129-gwangju-performing-arts-reverse`
+- 다음 역추적 우선순위와 전자 프로그램북 재검수 → `gwangju-theatre-reverse-archive` § 초기 조사·개발 계획의 기록 · `ing-20261129-gwangju-performing-arts-reverse`
+- 다음 개발 우선순위 및 검증 절차 → `gwangju-theatre-reverse-archive` § 초기 조사·개발 계획의 기록 · `ing-20261129-gwangju-performing-arts-reverse`
 - 출현 기록 모델의 공연예술 구현 확장 → `credit-observation-archive` § 공연예술 프로그램북으로의 구현 확장 · `ing-20261129-gwangju-performing-arts-reverse`
 - DB 수집과 질적·파생 분석 원고 분리 → `gwangju-theatre-reverse-archive` § 수집에서 분석으로 · `ing-20261129-gwangju-theatre-ecology-networks`
 - 24시간 실험의 결과와 지원권 정정 → `ai-income-field-guide` § 6. 제1차 24시간 실험의 결과와 실패 분석 · `ing-20261129-ai-income-experiment`
@@ -1411,7 +1414,7 @@
 - 장기 Spring 설계와 최소 JDBC H2 구현의 구분 → `raspberry-pi-spring-python-public-lab` § 첫 구현에서 선택한 최소 구성 · `ing-20261116-spring-board-deployment-recovery`
 - 시험 실행 완료와 서비스·공개·MCP 쓰기 미확인 경계 → `spring-board-deployment-paths-and-recovery` § 확인된 결과와 남은 일 · `ing-20261116-spring-board-deployment-recovery`
 
-## 운영 (69)
+## 운영 (66)
 
 분류는 첫 반영 문서 기준이다. 여러 분야에 걸친 항목은 한 분류에만 실리므로 분류로 범위를 좁히지 말고 검색한다.
 
@@ -1480,10 +1483,7 @@
 - 생성량 목표보다 AI의 저술 선택과 폐기 권한을 존중 → `editing-principles` § 축적 이후의 저술: AI에게 맡기는 판단 · `ing-20261102-ai-autonomous-essays`
 - AI 편집의 문장 치환과 실질적 개고 구별 → `editing-principles` § 문장 치환이 개고를 흉내 낼 때 · `ing-20261114-taste-slop-human-authorship-search-costs`
 - 원문 접근과 자발적 발견의 구분 → `wiki-operations-pipeline` § 링크를 건네받은 LLM이 읽는 것 · `ing-20261128-agent-microtask-economy`
-- 다음 역추적 우선순위와 전자 프로그램북 재검수 → `gwangju-performance-archive-memo` § 다음 역추적 · `ing-20261129-gwangju-performing-arts-reverse`
-- 다음 개발 우선순위 및 검증 절차 → `gwangju-performance-archive-memo` § 다음 개발 · `ing-20261129-gwangju-performing-arts-reverse`
 - 다음 세션 역추적·질적 발견의 호출문 → `gwangju-performance-archive-memo` § 다음 세션 호출문 · `ing-20261129-gwangju-performing-arts-reverse`
-- 기존 분석 재사용·제작진 우선 및 DB 분리 → `gwangju-performance-archive-memo` § 분석 재사용과 질적 연구 (2026-11-29) · `ing-20261129-gwangju-theatre-ecology-networks`
 
 ## 문학 (39)
 
