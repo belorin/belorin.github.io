@@ -3,7 +3,8 @@
   "title": "깁스가족",
   "source": {
     "label": "공연 예고 및 공개 제작 자료",
-    "url": "https://www.mcst.go.kr/site/s_culture/culture/cultureView.jsp?pSeq=70507"
+    "url": "https://www.mcst.go.kr/site/s_culture/culture/cultureView.jsp?pSeq=70507",
+    "note": "기존 공개 예고 자료와 사용자 제공 프로그램 이미지의 제작진 대조. 프로그램 원본 이미지는 저장하지 않음."
   },
   "credits": [
     {
@@ -12,15 +13,23 @@
       "role": "연출",
       "entity_type": "person",
       "scope": "production",
-      "person_id": null
+      "person_id": null,
+      "role_source": {
+        "label": "사용자 제공 2026 유피씨어터 《깁스가족》 창작초연 프로그램 이미지 (2026-12-02)",
+        "page": null
+      }
     },
     {
       "id": "2026-up-gips-family-credit-002",
       "name": "임주신",
-      "role": "음악",
+      "role": "음악감독",
       "entity_type": "person",
       "scope": "production",
-      "person_id": null
+      "person_id": null,
+      "role_source": {
+        "label": "사용자 제공 2026 유피씨어터 《깁스가족》 창작초연 프로그램 이미지 (2026-12-02)",
+        "page": null
+      }
     },
     {
       "person_id": null,
