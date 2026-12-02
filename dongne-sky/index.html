@@ -1,0 +1,1031 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<title>동네 하늘</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Jua&display=swap" rel="stylesheet">
+<style>
+/* VOICE: 동네 골목 오락실 — 장난스럽지만 차분하게
+   IDEA: 새의 눈으로 자른 어느 동네의 단면도, 다섯 종의 다섯 가지 소유 법칙
+   PICTURE: 픽셀 단면 하늘 그 자체가 화면, 조작부는 오락기 하판
+   COLOUR and TYPE: 숲 그늘 녹흑 하우징, 종마다 팀 색 / Jua 제목 + 시스템 본문
+   LAYOUT: 세로는 위 화면·아래 조작부, 가로는 전체 화면 위 반투명 버튼 */
+:root{color-scheme:dark;--bg:#0f1714;--ink:#eef2ea;--gold:#ffd447;--card:#17221d}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0;height:100%;background:var(--bg);color:var(--ink);font:15px/1.55 system-ui,-apple-system,"Apple SD Gothic Neo","Noto Sans KR",sans-serif;overflow:hidden;touch-action:none;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none}
+#stage{position:absolute;overflow:hidden;background:#000}
+#stage canvas{position:absolute;inset:0;width:100%;height:100%}
+#game{image-rendering:pixelated;image-rendering:crisp-edges}
+#hud{position:absolute;left:0;right:0;top:0;display:flex;justify-content:space-between;align-items:flex-start;padding:5px 8px;gap:8px;pointer-events:none;font-size:12px;line-height:1.3;text-shadow:0 1px 2px #000c}
+#hud .l{display:flex;flex-direction:column;gap:3px}
+#en{width:76px;height:7px;background:#0009;border-radius:4px;overflow:hidden;border:1px solid #fff5}
+#en i{display:block;height:100%;width:100%;background:linear-gradient(90deg,#ff7d3c,#ffd447)}
+#xp{width:76px;height:4px;background:#0009;border-radius:2px;overflow:hidden}
+#xp i{display:block;height:100%;width:0;background:#9fe3ff}
+#lv{color:#bfeaff;font-weight:700}
+#pow{color:var(--gold);font-weight:700}
+#zone{font-weight:700;text-align:center;flex:1;padding-top:34px}
+.portrait #hud{bottom:0}
+.portrait #zone{position:absolute;left:0;right:0;bottom:22px;padding:0}
+#cnt{color:var(--gold);font-weight:700;white-space:nowrap;text-align:right}
+#msg{position:absolute;left:50%;top:76px;transform:translateX(-50%);max-width:92%;background:#000b;padding:4px 11px;border-radius:12px;font-size:12px;text-align:center;opacity:0;transition:opacity .3s;pointer-events:none}
+#msg.big{top:38%;font:400 22px/1.2 Jua,system-ui,sans-serif;color:var(--gold);padding:10px 18px;border:1px solid #ffd44780;background:#0b120fdd}
+#pad{position:fixed;left:0;right:0;bottom:0;display:flex;justify-content:space-between;align-items:flex-end;gap:8px;padding:12px max(14px,env(safe-area-inset-right)) max(14px,env(safe-area-inset-bottom)) max(14px,env(safe-area-inset-left));pointer-events:none}
+.portrait #pad{align-items:center;background:linear-gradient(#18241e,#0f1714);border-top:1px solid #ffffff14}
+.grp{display:flex;gap:10px;align-items:flex-end}
+button.k{pointer-events:auto;width:62px;height:62px;border-radius:50%;border:1px solid #ffffff45;background:#ffffff1c;color:#fff;font:700 20px/1 system-ui,sans-serif;touch-action:none;-webkit-tap-highlight-color:transparent}
+button.k.big{width:82px;height:82px;font-size:15px;background:#ffd44730;border-color:#ffd447a0}
+button.k.sm{width:52px;height:52px;font-size:16px}
+button.k.on{background:#ffffff5a}
+button.k.big.on{background:#ffd44788}
+.portrait button.k{width:76px;height:76px}.portrait button.k.big{width:104px;height:104px}.portrait button.k.sm{width:62px;height:62px}
+.screen{position:fixed;inset:0;display:flex;background:#0a110ecc;padding:14px;z-index:5;overflow:auto;touch-action:pan-y}
+.hidden{display:none}
+.card{margin:auto;max-width:520px;width:100%;background:var(--card);border:1px solid #ffffff1c;border-radius:16px;padding:20px 20px 18px;box-shadow:0 20px 60px #0008}
+h1,h2{font-family:Jua,system-ui,sans-serif;font-weight:400;margin:0;line-height:1.05;text-wrap:balance}
+h1{font-size:46px;color:var(--gold)}
+h2{font-size:32px;color:var(--gold)}
+.sub{margin:6px 0 4px;opacity:.75;font-size:14px}
+.modes{display:flex;gap:8px;margin:12px 0 0}
+button.md{flex:1;min-height:44px;border-radius:12px;border:1px solid #ffffff26;background:transparent;color:var(--ink);font:600 14px system-ui,sans-serif;cursor:pointer}
+button.md.on{background:#ffffff1a;border-color:#ffffff80}
+.pick{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:10px 0 6px}
+button.sp{display:flex;flex-direction:column;align-items:flex-start;gap:2px;text-align:left;padding:11px 12px;border-radius:14px;border:1px solid #ffffff26;background:#ffffff0d;color:var(--ink);font:13px/1.4 system-ui,sans-serif;cursor:pointer}
+button.sp b{font-family:Jua,system-ui,sans-serif;font-weight:400;font-size:24px}
+button.sp em{font-style:normal;font-size:12px;opacity:.6}
+button.sp:hover,button.sp:focus-visible{border-color:#ffffffaa;outline:none;background:#ffffff1a}
+details{font-size:14px;margin-top:4px}
+summary{cursor:pointer;opacity:.8;min-height:44px;display:flex;align-items:center}
+details ul{margin:4px 0 6px;padding-left:18px}
+details li{margin:3px 0}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0 4px}
+.chip{font-size:13px;padding:3px 10px;border-radius:999px;background:#ffd4471f;color:var(--gold)}
+.chip.dim{background:#ffffff0d;color:#ffffff55}
+#lvO{display:grid;gap:8px;margin-top:12px}
+button.opt{display:grid;grid-template-columns:1fr auto;gap:2px 10px;text-align:left;padding:12px 14px;border-radius:12px;border:1px solid #ffd44766;background:#ffd4470f;color:var(--ink);font:14px/1.4 system-ui,sans-serif;cursor:pointer;min-height:64px}
+button.opt b{font-size:17px;color:var(--gold)}
+button.opt span{grid-column:1;opacity:.8}
+button.opt i{grid-row:1/3;grid-column:2;align-self:center;font-style:normal;color:var(--gold);letter-spacing:2px}
+button.opt:hover,button.opt:focus-visible{background:#ffd44726;outline:none}
+.go{margin-top:12px;width:100%;height:50px;border-radius:12px;border:0;background:var(--gold);color:#1d1606;font:700 17px system-ui,sans-serif;cursor:pointer}
+.go:focus-visible,button.k:focus-visible,button.md:focus-visible{outline:3px solid #fff;outline-offset:2px}
+.row{display:grid;grid-template-columns:104px 1fr 92px;gap:8px;align-items:center;font-size:14px;margin:6px 0}
+.row span{display:flex;align-items:center;gap:6px;white-space:nowrap}
+.row .n{justify-content:flex-end;font-variant-numeric:tabular-nums;font-weight:700}
+.row .pc{opacity:.65}
+.row b{width:10px;height:10px;border-radius:3px;display:inline-block;flex:none}
+.gone{color:#ff8a7a}
+#eS{font-weight:700;color:var(--gold);margin:10px 0 0}
+kbd{font:12px system-ui;background:#ffffff18;border-radius:4px;padding:0 5px}
+@media (max-width:420px){button.sp{padding:9px 10px}button.sp b{font-size:21px}}
+</style>
+</head>
+<body>
+<div id="stage">
+  <canvas id="game"></canvas><canvas id="ui"></canvas>
+  <div id="hud">
+    <div class="l"><div id="en"><i></i></div><span id="clock"></span><div id="xp"><i></i></div><span id="lv">Lv 1</span><span id="pow"></span></div>
+    <div id="zone"></div>
+    <div id="cnt"></div>
+  </div>
+  <div id="msg"></div>
+</div>
+<div id="pad">
+  <div class="grp"><button class="k" id="bL" aria-label="왼쪽">◀</button><button class="k" id="bR" aria-label="오른쪽">▶</button></div>
+  <div class="grp"><button class="k sm" id="bD" aria-label="급강하">▼</button><button class="k big" id="bF">날갯짓</button></div>
+</div>
+
+<div id="ov" class="screen">
+  <div class="card">
+    <h1>동네 하늘</h1>
+    <p class="sub">작은 동네의 공중권을 다투는 다섯 종의 새. 종마다 '내 자리'의 뜻이 달라요.</p>
+    <div class="modes"><button class="md on" data-m="year">사계절 · 8일</button><button class="md" data-m="season">한 철 · 5일</button></div>
+    <div class="pick" id="pick"></div>
+    <details>
+      <summary>어떻게 하나요?</summary>
+      <ul>
+        <li><b>◀ ▶</b> 이동 · <b>날갯짓</b> 누르고 있으면 연속 · <b>▼</b> 급강하, 누르고 있으면 횃대를 지나쳐 내려가요. 키보드 <kbd>←</kbd><kbd>→</kbd> <kbd>Space</kbd> <kbd>↓</kbd></li>
+        <li>빠르게 부딪히면 쫓아내요. 상대가 세거나 무리 지어 있으면 내가 밀려나요. <b style="color:#ff5a4a">!</b> 뜬 새는 곧 덤벼요.</li>
+        <li>밤마다 모든 종의 수가 그 종의 '자리'만큼 다시 정해져요. 0이 된 종은 동네를 떠나요.</li>
+        <li>위쪽 막대는 구역별로 나뉜 동네 지도예요. 칸 하나가 횃대 하나, 흰 눈금이 장악선(80%)이에요. 금색 테두리는 장악한 구역이에요.</li>
+        <li>경험치가 차면 습성을 하나 익혀요. 사계절 모드는 봄·여름·가을·겨울이 이틀씩 흘러요. 철마다 힘이 붙는 종이 다르고, 날씨가 그날 어떤 자리가 값진지를 바꿔요.</li>
+      </ul>
+    </details>
+    <details id="found"><summary id="fSum">발견 기록</summary><div class="chips" id="fList"></div></details>
+    <p class="sub" style="font-size:12px;opacity:.55">지도는 뒷산에서 들판 끝 공사장까지, 한 동네를 옆에서 자른 단면이에요.</p>
+  </div>
+</div>
+
+<div id="lvl" class="screen hidden"><div class="card"><h2 id="lvT">습성 익히기</h2><p class="sub">하나를 고르세요</p><div id="lvO"></div></div></div>
+
+<div id="sum" class="screen hidden">
+  <div class="card">
+    <h2 id="sTitle">1일차 밤</h2>
+    <p class="sub" id="sNote"></p>
+    <div id="sRows"></div>
+    <button class="go" id="bNext">다음 날</button>
+  </div>
+</div>
+
+<div id="end" class="screen hidden">
+  <div class="card">
+    <p class="sub" id="eK">엔딩</p>
+    <h2 id="eT"></h2>
+    <p id="eD" style="margin:10px 0 0"></p>
+    <p id="eS"></p>
+    <button class="go" id="bAgain">처음으로</button>
+  </div>
+</div>
+
+<script>
+{
+const $=id=>document.getElementById(id);
+const cv=$('game'),ctx=cv.getContext('2d'),ui=$('ui'),uctx=ui.getContext('2d');
+let seed=20261201;
+const rnd=()=>{seed=seed+0x6D2B79F5|0;let t=Math.imul(seed^seed>>>15,1|seed);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296;};
+const R=(a,b)=>a+rnd()*(b-a);
+const rand=(a,b)=>a+Math.random()*(b-a);
+const pick=a=>a[Math.floor(Math.random()*a.length)];
+const clamp=(v,a,b)=>v<a?a:v>b?b:v;
+const shuffle=a=>{for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]];}return a;};
+const hx3=c=>[1,3,5].map(i=>parseInt(c.slice(i,i+2),16));
+
+const SP={
+ magpie:{key:'magpie',name:'까치',team:'#ffd447',str:3,r:4,speed:85,bw:7,bh:4,hs:3,tl:6,body:'#15171d',belly:'#f2f2ec',head:'#15171d',wing:'#1d2536',patch:'#f2f2ec',tail:'#2c4c80',beak:'#0b0b0b',eye:'#d9dde4',raid:.22,expand:.35,range:380,rate:.25},
+ crow:{key:'crow',name:'까마귀',team:'#b56dff',str:3.5,r:5,speed:72,bw:9,bh:5,hs:4,tl:4,body:'#101014',belly:'#1b1b24',head:'#101014',wing:'#1c1c28',tail:'#121218',beak:'#07070a',eye:'#c9ccd6',big:true,raid:.2,expand:.3,range:520,rate:.2},
+ sparrow:{key:'sparrow',name:'참새',team:'#e8883a',str:1,r:3,speed:82,bw:4,bh:3,hs:2,tl:2,body:'#8a5a34',belly:'#dccfb9',head:'#7a4526',wing:'#6a4428',tail:'#5a3a22',beak:'#2a2420',cheek:'#151515',raid:.3,expand:.5,range:460,rate:0},
+ azure:{key:'azure',name:'물까치',team:'#5cc8ff',str:1.8,r:4,speed:78,bw:6,bh:3,hs:3,tl:6,body:'#c8c0b5',belly:'#e8e3da',head:'#121212',wing:'#79afe2',tail:'#79afe2',beak:'#121212',eye:'#d9dde4',raid:.25,expand:.3,range:320,rate:.15},
+ bulbul:{key:'bulbul',name:'직박구리',team:'#ff6f9a',str:2.2,r:4,speed:74,bw:6,bh:3,hs:3,tl:4,body:'#6e7277',belly:'#a3a7ac',head:'#868a90',wing:'#5e6267',tail:'#55585d',beak:'#1e1e1e',eye:'#111',cheek:'#8a4b2e',raid:.1,expand:.25,range:300,rate:.15}
+};
+SP.mate=Object.assign({},SP.magpie,{name:'짝',rate:.2});
+SP.young=Object.assign({},SP.magpie,{name:'어린 까치',bw:6,bh:3,tl:4,str:2.2,speed:80,rate:.15,r:3});
+SP.flock=Object.assign({},SP.sparrow,{rate:0});
+SP.azureF=Object.assign({},SP.azure,{speed:84});
+SP.crowF=Object.assign({},SP.crow,{rate:.18});
+SP.bulbulF=Object.assign({},SP.bulbul,{rate:.15});
+const KEYS=['magpie','crow','sparrow','azure','bulbul'];
+function addFruit(t,x,r,n,c){t.p.kind='fruit';for(let i=0;i<n;i++){const a=rnd()*6.28,rr=R(1.5,r);persim.push({x:Math.round(x+Math.cos(a)*rr),y:Math.round(t.cy+Math.sin(a)*rr*.8),alive:true,rt:0,c,tree:t.p});}}
+
+/* ---------- 세계: 뒷산 → 비닐하우스·공사장 단면 ---------- */
+const WW=3200,H=180,GR=160;
+const wc=document.createElement('canvas');wc.width=WW;wc.height=H;const w=wc.getContext('2d');
+const F=(x,y,a,b,c)=>{w.fillStyle=c;w.fillRect(Math.round(x),Math.round(y),Math.round(a),Math.round(b));};
+const perches=[],solids=[],persim=[],litWins=[],lamps=[];
+const gY=new Float32Array(WW+1);
+for(let x=0;x<=WW;x++)gY[x]=x<600?GR-78*Math.exp(-(((x-170)/150)**2)):GR;
+const gAt=x=>gY[clamp(Math.round(x),0,WW)];
+const ZONES=[[0,420,'hill','뒷산'],[420,600,'highway','고속도로'],[600,820,'park','옛터 공원'],[820,1320,'houses','단독주택 골목'],[1320,1620,'aptA','아파트 단지'],[1620,1960,'field','학교 운동장'],[1960,2260,'forest','숲 · 둥지'],[2260,2560,'aptB','아파트 단지'],[2560,2960,'farm','비닐하우스'],[2960,3201,'build','도로 공사장']];
+const zoneAt=x=>ZONES.find(z=>x>=z[0]&&x<z[1])||ZONES[ZONES.length-1];
+function addP(x1,y1,x2,y2,zone,owner=null,sag=0,kind='p'){const p={x1:Math.round(x1),y1:Math.round(y1),x2:Math.round(x2),y2:Math.round(y2),sag,zone,owner,init:owner,gauge:owner?1:0,kind,cx:(x1+x2)/2,occ:null};perches.push(p);return p;}
+const pY=(p,x)=>{const t=clamp((x-p.x1)/Math.max(1,p.x2-p.x1),0,1);return p.y1+(p.y2-p.y1)*t+p.sag*4*t*(1-t);};
+const addS=(x,y,a,b,perch)=>solids.push({x,y,w:a,h:b,perch});
+const shade=(c,f=.75)=>'#'+[1,3,5].map(i=>Math.round(parseInt(c.slice(i,i+2),16)*f).toString(16).padStart(2,'0')).join('');
+
+// 땅
+for(let x=0;x<WW;x++){
+ const gy=Math.round(gY[x]),z=zoneAt(x)[2];let top,mid,soil='#33281f';
+ if(z==='hill'||z==='highway'){top='#5a8a40';mid='#3e6a33';}
+ else if(z==='park'){top='#6a9c4a';mid='#4c7d3a';}
+ else if(z==='houses'){top='#a7a59c';mid='#85837a';soil='#5a554c';}
+ else if(z==='aptA'||z==='aptB'){top='#79a04c';mid='#5c8640';}
+ else if(z==='field'){const tr=(x>=1630&&x<1690)||(x>=1890&&x<1950);top=tr?'#c2604a':'#7cb256';mid=tr?'#9c4a39':((x>>3)%2?'#68a04a':'#5f9443');}
+ else if(z==='forest'){top='#3f6a35';mid='#2d4c29';}
+ else if(z==='farm'){top='#6b8a3a';mid=(x>>2)%2?'#55702f':'#4d6829';}
+ else{top='#b39468';mid='#8f7250';soil='#6b543b';}
+ F(x,gy,1,2,top);F(x,gy+2,1,6,mid);F(x,gy+8,1,H-gy-8,soil);
+}
+function tree(x,base,h,r,zone,owner,pal,branch){
+ pal=pal||['#1f3d25','#2c5a32','#3f7a42','#5c9a52'];
+ F(x-1,base-h,2,h,'#4a3324');
+ const cy=Math.round(base-h-r+3);
+ for(let dy=-r;dy<=r;dy++)for(let dx=-r;dx<=r;dx++){const d=dx*dx+dy*dy;if(d>r*r||(d>r*r-r*1.6&&rnd()<.45))continue;let c=pal[1];if(dx+dy<-r*.7)c=pal[3];else if(dx+dy<-r*.1)c=pal[2];if(dy>r*.45)c=pal[0];if(rnd()<.07)c=pal[0];F(x+dx,cy+dy,1,1,c);}
+ const hw=Math.max(2,Math.round(r*.45));
+ const p=addP(x-hw,cy-r+1,x+hw,cy-r+1,zone,owner,0,'tree');
+ if(branch){const bx=x+r-1,by=cy+3;F(bx,by+1,6,1,'#4a3324');addP(bx+1,by+1,bx+6,by+1,zone,owner,0,'branch');}
+ return{p,cy};
+}
+function wire(x1,x2,y,sag,zone,owner){const p=addP(x1,y,x2,y,zone,owner,sag,'wire');for(let x=x1;x<=x2;x++)F(x,Math.round(pY(p,x)),1,1,'#25272b');return p;}
+function pole(px,zone,owner){F(px,103,2,GR-103,'#7b7c7f');F(px-4,105,10,1,'#55575b');F(px-4,104,1,1,'#dddddd');F(px+5,104,1,1,'#dddddd');addP(px-1,103,px+3,103,zone,owner,0,'pole');}
+
+// 뒷산
+for(let x=14;x<405;x+=R(20,30)){tree(Math.round(x),gAt(x),Math.round(R(10,18)),Math.round(R(7,11)),'hill',null,['#1b3622','#28502f','#376b3c','#4f8a4b']);}
+// 고속도로
+{F(420,124,180,7,'#7a7e84');F(420,124,180,1,'#a7abb1');F(420,130,180,1,'#5d6167');
+ for(const px of [436,512,588]){const g=gAt(px);F(px,131,7,g-131,'#8b8f95');F(px+5,131,2,g-131,'#73777d');}
+ F(420,119,180,1,'#cfd2d6');for(let x=420;x<600;x+=6)F(x,119,1,5,'#9ea2a8');
+ const rail=addP(420,119,599,119,'highway');addS(420,119,180,12,rail);
+ for(const lx of [452,548]){F(lx,95,1,24,'#5d6168');F(lx,95,7,1,'#5d6168');F(lx+5,96,3,1,'#ffe7a0');lamps.push([lx+5,97]);addP(lx-1,95,lx+7,95,'highway');}}
+// 옛터 공원
+{F(606,157,138,4,'#3d6c83');for(let i=0;i<7;i++)F(612+i*19,158,7,1,'#79abc2');
+ for(let x=600;x<612;x+=2)F(x,GR-Math.round(R(3,7)),1,8,'#7f9b4a');
+ for(let x=744;x<752;x+=2)F(x,GR-Math.round(R(3,7)),1,8,'#7f9b4a');
+ {const t=tree(764,GR,16,7,'park',null,['#2c4d22','#3f6b2c','#557f36','#6f9a44']);addFruit(t,764,6,5,'#d8343a');}tree(814,GR,18,8,'park',null);
+ F(752,149,5,11,'#a39d90');F(752,149,5,1,'#c4beb1');
+ F(780,144,1,16,'#6b3d2a');F(797,144,1,16,'#6b3d2a');F(779,144,20,1,'#a3412f');F(778,141,22,3,'#3a3838');F(775,142,3,1,'#3a3838');F(800,142,3,1,'#3a3838');F(781,139,16,2,'#4c4a4a');
+ addP(781,139,797,139,'park');}
+// 단독주택 골목
+let persimTree=null,persim2=null;
+{const walls=['#d9d0bf','#cfc5b2','#e4dece','#c2b6a2','#d6cfc6'],roofs=['#3f8f6b','#cf5a40','#3d6fae','#56a39d','#b9853f','#7a9a4a','#9a4b6a'];
+ let hx=826;
+ while(hx<1300){
+  if((!persimTree&&hx>1030)||(persimTree&&!persim2&&hx>1215)){const first=!persimTree;F(hx,GR-6,28,6,'#b9ad98');const t=tree(hx+14,GR,16,9,'houses',first?'bulbul':null,['#2c4d22','#3f6b2c','#557f36','#6f9a44']);t.p.kind='persim';if(first)persimTree=t.p;else persim2=t.p;
+   for(let i=0;i<6;i++){const a=rnd()*6.28,rr=R(2,7);persim.push({x:Math.round(hx+14+Math.cos(a)*rr),y:Math.round(t.cy+Math.sin(a)*rr*.8),alive:true,rt:0,c:'#f27b22',tree:t.p});}
+   hx+=30;continue;}
+  const wd=Math.round(R(34,48)),wh=Math.round(R(15,23)),wcol=walls[Math.floor(rnd()*walls.length)],rc=roofs[Math.floor(rnd()*roofs.length)],top=GR-wh;
+  F(hx,top,wd,wh,wcol);F(hx+wd-3,top,3,wh,shade(wcol,.85));
+  F(hx+4,top+4,6,5,'#4a5868');F(hx+wd-11,top+4,6,5,'#4a5868');F(hx+4,top+4,6,1,'#6d7e90');F(hx+wd-11,top+4,6,1,'#6d7e90');
+  F(hx+Math.floor(wd/2)-3,GR-10,6,10,'#6a4a34');
+  if(rnd()<.6){for(let i=0;i<6;i++)F(hx-2+i*2,top-1-i,wd+4-i*4,1,i===0?shade(rc):rc);
+   const ry=top-6,rp=addP(hx+8,ry,hx+wd-8,ry,'houses','sparrow',0,'roof');addS(hx,ry,wd,wh+6,rp);}
+  else{F(hx-1,top-2,wd+2,2,rc);const rp=addP(hx,top-2,hx+wd,top-2,'houses','sparrow',0,'roof');addS(hx,top-2,wd,wh+2,rp);
+   if(rnd()<.6){const tx=hx+wd-13;F(tx,top-9,9,7,rnd()<.5?'#3f80c4':'#d9b23a');F(tx,top-9,9,1,'#ffffff');const tp=addP(tx,top-9,tx+9,top-9,'houses','sparrow',0,'tank');addS(tx,top-9,9,7,tp);}}
+  hx+=wd+Math.round(R(4,9));
+ }
+ const PX=[832,922,1012,1102,1192,1282];
+ for(let i=0;i<PX.length-1;i++){wire(PX[i]+2,PX[i+1],105,6,'houses','sparrow');wire(PX[i]+2,PX[i+1],111,5,'houses','sparrow');}
+ for(const px of PX)pole(px,'houses','sparrow');}
+// 아파트
+function apt(x,wd,top,zone){
+ F(x,top,wd,GR-top,'#d7d9dd');F(x+wd-7,top,7,GR-top,'#b8bbc1');F(x,top,wd,2,'#8f959d');F(x+3,top+5,14,2,'#3f8f6b');
+ for(let fy=top+10;fy<GR-10;fy+=6)for(let fx=x+4;fx+5<x+wd-8;fx+=7){F(fx,fy,4,3,'#566476');F(fx-1,fy+3,6,1,'#c3c6cb');if(rnd()<.35)litWins.push([fx,fy]);}
+ F(x,GR-8,wd,8,'#c9ccd1');F(x+Math.round(wd/2)-3,GR-7,6,7,'#4a5562');
+ const hx=Math.round(x+wd/2-8);F(hx,top-7,16,7,'#c5c8ce');F(hx,top-7,16,1,'#e0e2e6');
+ const ax=x+8;F(ax+3,top-16,1,16,'#55595f');F(ax,top-13,7,1,'#55595f');F(ax+1,top-10,5,1,'#55595f');
+ const roof=addP(x,top,x+wd,top,zone,'crow',0,'roof');addS(x,top,wd,GR-top,roof);
+ const hp=addP(hx,top-7,hx+16,top-7,zone,'crow',0,'roof');addS(hx,top-7,16,7,hp);
+ addP(ax,top-13,ax+7,top-13,zone,'crow',0,'antenna');
+}
+apt(1336,80,40,'aptA');apt(1440,72,52,'aptA');
+tree(1542,GR,10,6,'aptA',null);{const t=tree(1570,GR,12,6,'aptA',null,['#2c4d22','#3f6b2c','#557f36','#6f9a44']);addFruit(t,1570,5,4,'#d8343a');}tree(1600,GR,10,6,'aptA',null);
+// 학교 운동장
+for(const gx of [1704,1878]){F(gx,146,1,14,'#eeeeee');F(gx+7,146,1,14,'#eeeeee');F(gx,146,8,1,'#eeeeee');F(gx+1,147,6,1,'#ffffff');addP(gx,146,gx+8,146,'field');}
+for(const nx of [1623,1956]){F(nx,118,1,42,'#7f858c');F(nx-1,118,3,1,'#9aa0a7');addP(nx-1,118,nx+2,118,'field');}
+// 숲 · 둥지
+let nestPerch=null,nestX=0;
+{let fx=1972,mag=false;
+ while(fx<2250){const isNest=!nestPerch&&fx>2090,h=Math.round(R(26,40)),r=Math.round(R(9,12));
+  const t=tree(Math.round(fx),GR,h,r,'forest',isNest||mag?'magpie':'azure',null,rnd()<.5);
+  if(isNest){nestPerch=t.p;nestX=t.p.cx;const nx=Math.round(fx),ny=t.cy-r+4;F(nx-5,ny,10,4,'#5a3b22');F(nx-4,ny-1,8,1,'#6e4a2b');for(let k=0;k<9;k++)F(nx-5+rnd()*10,ny+rnd()*4,1,1,'#3a2414');mag=true;}
+  else mag=false;
+  fx+=R(16,22);}}
+apt(2272,70,46,'aptB');apt(2366,82,34,'aptB');apt(2472,70,50,'aptB');
+{const t=tree(2354,GR,10,5,'aptB',null,['#2c4d22','#3f6b2c','#557f36','#6f9a44']);addFruit(t,2354,4,4,'#d8343a');}
+// 비닐하우스
+{let gx=2574;
+ while(gx<2920){const wd=54,h=20;
+  for(let dx=0;dx<=wd;dx++){const t=(dx-wd/2)/(wd/2),hh=Math.round(h*Math.sqrt(Math.max(0,1-t*t)));if(hh<=0)continue;F(gx+dx,GR-hh,1,hh,dx%9===0?'#a3b5b1':'#dde6e3');F(gx+dx,GR-hh,1,1,'#f5f9f7');}
+  F(gx,GR-3,wd,3,'#b6c4c0');
+  const top=GR-h,edge=GR-Math.round(h*Math.sqrt(1-.16));
+  const gp=addP(gx+Math.round(wd*.3),edge,gx+Math.round(wd*.7),edge,'farm',null,top-edge,'gh');
+  addS(gx+5,GR-Math.round(h*.75),wd-10,Math.round(h*.75),gp);
+  const px=gx+wd+6;F(px,138,1,22,'#6b5a45');addP(px-1,138,px+2,138,'farm',null,0,'post');
+  gx+=wd+12;}
+ const FP=[2568,2700,2832,2964];
+ for(let i=0;i<FP.length-1;i++)wire(FP[i]+2,FP[i+1],106,8,'farm',null);
+ for(const px of FP)pole(px,'farm',null);}
+// 도로 공사장
+{for(let i=0,x=2972;x<3196;i++,x+=7)F(x,153,6,6,i%2?'#ece6dc':'#c9432f');
+ F(3012,146,20,8,'#e2a62c');F(3014,142,9,5,'#e2a62c');F(3015,143,5,3,'#9fc6d8');F(3010,154,24,4,'#3b3b3b');F(3030,138,2,9,'#d08f1e');F(3030,138,12,2,'#d08f1e');F(3040,140,4,5,'#5a5a5a');
+ const ex=addP(3012,142,3023,142,'build',null,0,'mach');addS(3012,142,20,16,ex);
+ F(3100,30,4,GR-30,'#e3b23c');for(let y=32;y<GR;y+=4)F(3100+((y/4)%2?3:0),y,1,2,'#9a7418');
+ F(2992,27,170,3,'#e3b23c');for(let x=2994;x<3160;x+=5)F(x,28,1,1,'#9a7418');
+ F(3142,30,14,6,'#6b6e73');F(3095,32,9,7,'#e9e4da');F(3097,33,5,3,'#7fb1c9');F(3099,20,6,7,'#e3b23c');
+ F(3012,30,1,58,'#3c3c3c');F(3010,88,4,3,'#3c3c3c');
+ addP(2992,27,3162,27,'build',null,0,'jib');addP(3099,20,3105,20,'build',null,0,'tip');addS(3100,30,4,GR-30,null);}
+
+const roost=perches.filter(p=>p.zone==='hill');
+const FN=1400,farH=new Int16Array(FN);for(let i=0;i<FN;i++)farH[i]=Math.round(122+9*Math.sin(i*.012)+6*Math.sin(i*.037+1.3)+3*Math.sin(i*.09+.4));
+const stars=Array.from({length:44},()=>[Math.random()*440,Math.random()*95]);
+const clouds=Array.from({length:7},()=>({x:Math.random()*1600,y:rand(14,62),w:Math.round(rand(18,40))}));
+const cars=[{x:430,v:62,c:'#c94a3a'},{x:500,v:70,c:'#e8e8e8'},{x:560,v:58,c:'#3d6fae'}];
+
+
+
+
+
+for(const p of perches)if(p.init==='sparrow')p.init=null;
+const fruitTrees=perches.filter(p=>p.kind==='persim'||p.kind==='fruit');
+const ZP={};for(const z of ZONES)ZP[z[2]]=perches.filter(p=>p.zone===z[2]).sort((a,b)=>a.cx-b.cx);
+const PERK={hill:'해질녘 까마귀 떼를 무시',highway:'더 빠르게 날기',park:'먹이 회복 +30%',houses:'참새 습격 절반',aptA:'힘 +0.5',field:'운동장 벌레 2배',forest:'밤마다 식구 +1',aptB:'힘 +0.5',farm:'쉼터 회복 +50%',build:'경험치 +50%'};
+const nearestOf=(arr,x)=>arr.slice().sort((a,b)=>Math.abs(a.cx-x)-Math.abs(b.cx-x))[0];
+const PL={
+ magpie:{law:'등기',desc:'횃대를 차지해 영역을 넓혀요. 영역이 곧 식구 수예요.',fam:3,start:()=>nestPerch,ph:{flap:88,cd:.15,auto:.28,lift:150,vmax:118,acc:260,cost:.8},swarm:false},
+ sparrow:{law:'무소유',desc:'땅은 갖지 않아요. 먹이로 무리를 불려요.',fam:5,start:()=>perches.find(p=>p.zone==='houses'&&p.kind==='tank')||ZP.houses[3],ph:{flap:80,cd:.1,auto:.2,lift:95,vmax:108,acc:300,cost:.5},swarm:true},
+ azure:{law:'공동',desc:'혼자서는 못 가져요. 무리가 함께 앉아야 자리가 생기고, 이어진 영역만 셈해요.',fam:5,start:()=>nearestOf(ZP.forest.filter(p=>p.init==='azure'),2000),ph:{flap:86,cd:.14,auto:.26,lift:130,vmax:118,acc:270,cost:.7},swarm:true},
+ crow:{law:'평판',desc:'자리보다 두려움을 모아요. 쫓아낸 만큼 그 종의 수가 줄어요.',fam:2,start:()=>ZP.aptA.find(p=>p.kind==='roof'),ph:{flap:82,cd:.2,auto:.32,lift:175,vmax:112,acc:220,cost:.9},swarm:false},
+ bulbul:{law:'제철',desc:'열매나무만이 진짜 자리예요. 열매를 지키며 철 따라 옮겨 다녀요.',fam:2,start:()=>persimTree,ph:{flap:86,cd:.14,auto:.26,lift:110,vmax:122,acc:280,cost:.7},swarm:false}
+};
+const UPG={
+ magpie:[['wing','힘찬 날갯짓','날갯짓이 더 높이, 덜 지치게',3],['glide','활공','더 멀리 미끄러지고 더 빠르게',3],['claim','빠른 점유','횃대를 더 빨리 내 것으로',3],['rest','쉼터','내 횃대에서 더 빨리, 더 많이 회복',3],['terr','영역 본능','영역 힘이 더 넓고 강하게',3],['mob','모빙','식구가 나를 노리는 새에게 함께 덤벼요',2],['face','얼굴 기억','나를 공격한 종에게 더 강해져요',2],['cache','먹이 숨기기','먹이와 열매로 더 많이 회복',2],['breed','번식력','밤마다 영역에서 식구가 더 잘 늘어요',2],['nest','단단한 둥지','둥지 근처 횃대를 빼앗기 어렵게',2]],
+ sparrow:[['swarm','떼 지어 살기','더 적은 먹이로 새 참새가 합류',3],['quick','재빠름','더 빠르고 가볍게',3],['alarm','경계 울음','덤비는 새의 ! 가 더 오래 떠요',2],['scatter','흩어지기','공격당해도 무리를 덜 잃어요',2],['crowd','떼의 힘','곁에 무리가 많을수록 더 세져요',3],['cache','먹성','먹이로 더 많이 회복',2],['gap','틈새 생활','골목·비닐하우스에서 밤을 보내면 무리가 늘어요',2],['glean','이삭줍기','운동장·비닐하우스에 벌레가 더 많이',2]],
+ azure:[['crowd','떼의 힘','곁에 무리가 많을수록 더 세져요',3],['claim','함께 앉기','무리가 함께 앉은 자리를 더 빨리 차지',3],['wing','힘찬 날갯짓','날갯짓이 더 높이, 덜 지치게',3],['rest','쉼터','내 횃대에서 더 빨리, 더 많이 회복',3],['alarm','경계 울음','덤비는 새의 ! 가 더 오래 떠요',2],['scatter','흩어지기','공격당해도 무리를 덜 잃어요',2],['breed','협동 번식','이어진 영역에서 무리가 더 잘 늘어요',2],['cache','먹이 나누기','먹이로 더 많이 회복',2]],
+ crow:[['beak','큰 부리','더 세게 부딪혀요',3],['fear','겁주기','평판이 더 쌓이고, 2단계부터 곁의 같은 종도 함께 달아나요',2],['face','원한','나를 공격한 종에게 더 강해져요',2],['glide','높이 활공','더 멀리 미끄러지고 더 빠르게',3],['claim','옥상 점령','횃대를 더 빨리 차지',3],['wing','힘찬 날갯짓','날갯짓이 더 높이, 덜 지치게',3],['rest','잠자리','내 횃대에서 더 빨리, 더 많이 회복',3],['cache','쓰레기 뒤지기','먹이로 더 많이 회복',2]],
+ bulbul:[['harvest','제철 감각','열매가 더 빨리 열리고 더 많이 회복',3],['claim','열매나무 점유','열매나무를 더 빨리 차지',3],['quick','파도 비행','더 빠르고 가볍게',3],['mob','텃세','식구가 나를 노리는 새에게 함께 덤벼요',2],['alarm','시끄러운 경계','덤비는 새의 ! 가 더 오래 떠요',2],['rest','쉼터','내 횃대에서 더 빨리, 더 많이 회복',3],['breed','열매 번식','밤마다 식구가 더 잘 늘어요',2],['wing','힘찬 날갯짓','날갯짓이 더 높이, 덜 지치게',3]]
+};
+/* 철 · 날씨 */
+const SEASONS={spring:{n:'봄',tbl:[['clear',.45],['wind',.2],['rain',.2],['fog',.15]]},summer:{n:'여름',tbl:[['clear',.35],['rain',.4],['wind',.15],['fog',.1]]},autumn:{n:'가을',tbl:[['clear',.5],['wind',.3],['fog',.1],['rain',.1]]},winter:{n:'겨울',tbl:[['clear',.35],['snow',.4],['wind',.25]]}};
+const SEASON_MSG={spring:'봄 — 까치가 둥지를 짓는 철. 까치의 점유가 빨라져요',summer:'여름 — 물까치가 예민하고 참새가 잘 불어나는 철',autumn:'가을 — 열매가 익는 철. 직박구리의 제철이에요',winter:'겨울 — 땅의 먹이가 귀하고 까마귀 떼가 커지는 철'};
+const WX={clear:'맑음',rain:'비',wind:'바람',snow:'눈',fog:'안개'};
+const WXHINT={rain:'벌레가 많이 나오지만 쉽게 지쳐요',snow:'땅의 먹이가 귀하고 쉽게 지쳐요',wind:'날 때 바람에 밀려요',fog:'멀리 보이지 않고, 지도에도 남의 자리가 안 보여요'};
+const FARC={spring:'#8fb0b8',summer:'#8aa6b8',autumn:'#a39a8c',winter:'#b4c2cc'};
+const MAPS={
+ spring:{'#1f3d25':'#2f5a2e','#2c5a32':'#4a8a44','#3f7a42':'#6fb05a','#5c9a52':'#f0b6c8','#1b3622':'#2b5229','#28502f':'#447f3e','#376b3c':'#63a152','#4f8a4b':'#eeb0c4','#5a8a40':'#7cbf52','#6a9c4a':'#86c95a','#79a04c':'#86c95a','#7cb256':'#8bd060'},
+ autumn:{'#1f3d25':'#5a2e1a','#2c5a32':'#a24a22','#3f7a42':'#cf7a2c','#5c9a52':'#e8b040','#1b3622':'#4a2a18','#28502f':'#8a4422','#376b3c':'#b8692a','#4f8a4b':'#d89a3a','#2c4d22':'#5a3a1a','#3f6b2c':'#8a5a22','#557f36':'#b07a2a','#6f9a44':'#d0a040','#5a8a40':'#9a9a50','#3e6a33':'#6e6a38','#6a9c4a':'#a0a058','#4c7d3a':'#7a7a40','#79a04c':'#a0a058','#5c8640':'#7a7a40','#7cb256':'#a8b060','#68a04a':'#8f9a50','#5f9443':'#86904a','#3f6a35':'#7a5a30','#2d4c29':'#5a4426','#6b8a3a':'#a08a48','#55702f':'#86703a','#4d6829':'#7a6634'},
+ winter:{'#1f3d25':'#3a332e','#2c5a32':'#4f463e','#3f7a42':'#62584e','#5c9a52':'#eef3f6','#1b3622':'#35302c','#28502f':'#4a423b','#376b3c':'#5e554c','#4f8a4b':'#eef3f6','#2c4d22':'#3a332e','#3f6b2c':'#4f463e','#557f36':'#62584e','#6f9a44':'#eef3f6','#5a8a40':'#f2f6f8','#3e6a33':'#d5dde2','#6a9c4a':'#f2f6f8','#4c7d3a':'#d5dde2','#79a04c':'#f2f6f8','#5c8640':'#d5dde2','#7cb256':'#f2f6f8','#68a04a':'#dfe6ea','#5f9443':'#d5dde2','#3f6a35':'#eef3f6','#2d4c29':'#cfd8de','#6b8a3a':'#eef3f6','#55702f':'#d5dde2','#4d6829':'#cfd8de','#a7a59c':'#eef3f6'}
+};
+const SEAS_CACHE={};
+function seasonCanvas(se){
+ if(SEAS_CACHE[se])return SEAS_CACHE[se];if(se==='summer')return SEAS_CACHE[se]=wc;
+ const c=document.createElement('canvas');c.width=WW;c.height=H;const x=c.getContext('2d');x.drawImage(wc,0,0);
+ const mp=new Map();for(const k in MAPS[se]){const a=hx3(k);mp.set((a[0]<<16)|(a[1]<<8)|a[2],hx3(MAPS[se][k]));}
+ const d=x.getImageData(0,0,WW,H),px=d.data;
+ for(let i=0;i<px.length;i+=4){const v=mp.get((px[i]<<16)|(px[i+1]<<8)|px[i+2]);if(v){px[i]=v[0];px[i+1]=v[1];px[i+2]=v[2];}}
+ x.putImageData(d,0,0);
+ if(se==='winter'){x.fillStyle='#f4f8fa';for(const p of perches){if(p.kind==='roof'||p.kind==='tank'||p.kind==='mach'||p.kind==='pole')x.fillRect(p.x1,p.y1,p.x2-p.x1,1);else if(p.kind==='gh')for(let X=p.x1;X<=p.x2;X++)x.fillRect(X,Math.round(pY(p,X)),1,1);}}
+ return SEAS_CACHE[se]=c;
+}
+/* 발견 기록 */
+const ENDS={
+ magpie:['흩어진 식구','동네 하늘의 주인','골목의 터줏대감','숲 가장자리의 까치','버텨낸 한 철'],
+ sparrow:['혼자 남은 참새','동네 어디에나 참새','골목의 큰 무리','처마 밑 식구들','작은 무리, 긴 한 철'],
+ azure:['흩어진 무리','하나로 이어진 숲','숲의 큰 무리','이어진 가지들','흩어진 둥지들'],
+ crow:['잠자리를 잃은 까마귀','동네의 검은 왕','두려움의 하늘','옥상의 파수꾼','뒷산의 잠자리'],
+ bulbul:['열매 없는 밤','모든 열매의 주인','열매나무의 시끄러운 주인','감나무 한 그루','떠돌이 직박구리']
+};
+const DISC=[['s:spring','봄'],['s:summer','여름'],['s:autumn','가을'],['s:winter','겨울'],['w:rain','비'],['w:wind','바람'],['w:snow','눈'],['w:fog','안개'],['e:harvest','감 풍년'],['e:horde','떼까마귀 대군'],['e:rainbow','무지개'],['e:firstsnow','첫눈'],['end:옛 습지의 하늘','옛 습지의 하늘']]
+ .concat(...KEYS.map(k=>ENDS[k].map(t=>['end:'+t,t])));
+let found={};try{found=JSON.parse(localStorage.getItem('dongne-sky-found')||'{}')||{};}catch(_){found={};}
+function discover(id){if(found[id])return false;found[id]=1;try{localStorage.setItem('dongne-sky-found',JSON.stringify(found));}catch(_){}return true;}
+function renderFound(){const n=DISC.filter(d=>found[d[0]]).length;$('fSum').textContent='발견 기록 '+n+'/'+DISC.length;$('fList').innerHTML=DISC.map(d=>'<span class="chip'+(found[d[0]]?'':' dim')+'">'+(found[d[0]]?d[1]:'???')+'</span>').join('');}
+
+/* ---------- 상태 ---------- */
+let W=320,cssW=320,cssH=180,dpr=1,portrait=false;
+let mode='year',seasonDays=[],weatherDays=[],lastDay=8,dayLen=110;
+let season='summer',weather='clear',windX=0,events={},rainbow=null,rainRolled=false,rainStopped=false,harvestMsg=false;const parts=[];
+let state='title',play='magpie',day=1,elapsed=0,camX=0,time=0,phaseIdx=-1,hungerWarn=false,bugT=0,duskOn=false,nestWarn=0,mastT=0;
+const birds=[],foods=[],texts=[],dusk=[];
+const player={};
+const inp={l:false,r:false,f:false,d:false};
+let sparrowAte=0,pop={},dayPop={},upg={},xp=0,lvl=1,need=3,pendingLv=0,crowHits=0,foodAcc=0,foodToday=0,grudge={},fear={},mastered={},nextEnergy=100;
+const U=id=>upg[id]||0;
+
+/* ---------- 알림: 줄을 세워 하나씩 ---------- */
+const mq=[];let curMsg=null;
+function msg(s,d=3,big=false){if(big)mq.unshift({s,d,big});else{mq.push({s,d,big});while(mq.length>4){const i=mq.findIndex(m=>!m.big);if(i<0)break;mq.splice(i,1);}}}
+function tickMsg(dt){
+ const el=$('msg');
+ if(curMsg){curMsg.d-=dt*(mq.length?1.6:1);if(curMsg.d<=0){curMsg=null;el.style.opacity=0;}}
+ if(!curMsg&&mq.length&&el.style.opacity!=='1'){curMsg=mq.shift();el.textContent=curMsg.s;el.className=curMsg.big?'big':'';el.style.opacity=1;}
+}
+
+/* ---------- 생성 ---------- */
+function nestArea(){const a=perches.filter(p=>p.owner==='magpie'&&Math.abs(p.cx-nestX)<150);return a.length?a:[nestPerch];}
+function homeArea(){
+ if(play==='magpie')return nestArea();
+ if(play==='crow')return roost;
+ if(play==='bulbul'){const a=fruitTrees.filter(q=>q.owner==='bulbul');return a.length?a:fruitTrees;}
+ const a=perches.filter(p=>p.owner===play);return a.length?a:[PL[play].start()];
+}
+function famCount(){let n=0;for(const b of birds)if(b.fam)n++;return n;}
+function homeOf(k,i){
+ const own=perches.filter(p=>p.owner===k);let base;
+ if(k==='crow'){const z=i%2?'aptB':'aptA';base=own.filter(p=>p.zone===z);if(!base.length)base=own;if(!base.length)base=perches.filter(p=>p.zone===z);}
+ else if(k==='bulbul')base=fruitTrees.concat(own);
+ else{base=own.length?own:perches.filter(p=>p.init===k||(k==='sparrow'&&p.zone==='houses'));}
+ if(k==='sparrow')base=base.filter(p=>p.kind!=='persim'&&p.kind!=='fruit');
+ return base.length?base:[pick(perches)];
+}
+function mkRival(k,i){const home=homeOf(k,i),pc=pick(home),x=pc.x1+Math.random()*(pc.x2-pc.x1);
+ return{sp:SP[k],x,y:pY(pc,x),state:'perch',perch:pc,target:null,path:null,timer:1+Math.random()*5,face:Math.random()<.5?1:-1,cd:3+Math.random()*3,anim:Math.random()*9,home,homeX:home.reduce((s,p)=>s+p.cx,0)/home.length,noRaid:0,atkT:0,wT:0,roost:false,sleep:false,eatT:0,tgt:null};}
+function mkSwarm(x,y){const tight=play==='azure';return{fam:true,sp:tight?SP.azureF:SP.flock,x,y,state:'swarm',perch:null,target:null,path:null,face:1,cd:0,anim:Math.random()*9,ox:tight?rand(-20,20):rand(-30,30),oy:tight?rand(-10,6):rand(-16,8),k:tight?rand(3,4.5):rand(2.2,4.2),ph:Math.random()*6,gT:null,hopT:0};}
+function mkGuard(i){const ha=homeArea(),pc=pick(ha),x=pc.x1+Math.random()*(pc.x2-pc.x1),sp=play==='magpie'?(i?SP.young:SP.mate):play==='crow'?SP.crowF:SP.bulbulF;
+ return{fam:true,sp,x,y:pY(pc,x),state:'perch',perch:pc,target:null,path:null,timer:.5+Math.random()*2,face:-1,cd:2,anim:Math.random()*9,sleep:false,foe:null,atkT:0};}
+function spawnAll(){
+ birds.length=0;
+ for(const k of ['crow','sparrow','azure','bulbul','magpie']){
+  const n=pop[k]||0;
+  if(k!==play){for(let i=0;i<n;i++)birds.push(mkRival(k,i));continue;}
+  for(let i=0;i<n;i++)birds.push(PL[play].swarm?mkSwarm(player.x+rand(-20,20),player.y-rand(4,20)):mkGuard(i));
+ }
+}
+function resetPlayer(e){const pc=PL[play].start();
+ Object.assign(player,{sp:SP[play],x:pc.cx,y:pY(pc,pc.cx),vx:0,vy:0,state:'perch',perch:pc,face:-1,energy:e,flapCd:0,hitCd:0,hurt:0,flapAnim:0,fHeld:false,dHeld:false,autoT:0,dirHold:0,look:0,hop:null,bonus:0});}
+
+/* ---------- 도우미 ---------- */
+function say(s,c,x,y){texts.push({s,c,x:x??player.x,y:y??player.y-14,t:1.3});}
+function clearTop(a,b){let m=999;for(const s of solids)if(s.x<b&&s.x+s.w>a)m=Math.min(m,s.y);for(let x=Math.floor(a);x<=b;x+=8)m=Math.min(m,gAt(x)-14);return m;}
+function pathTo(b,x,y){const cr=clamp(Math.min(b.y,y,clearTop(Math.min(b.x,x),Math.max(b.x,x))-10)-8,10,170);
+ return Math.abs(x-b.x)>30?[{x:b.x+(x-b.x)*.2,y:cr},{x:x-(x-b.x)*.15,y:cr},{x,y}]:[{x:(b.x+x)/2,y:Math.min(b.y,y)-8},{x,y}];}
+function flyTo(b,pc,mode='fly'){const tx=pc.x1+(.15+Math.random()*.7)*(pc.x2-pc.x1);b.path=pathTo(b,tx,pY(pc,tx));b.target=pc;b.state=mode;b.perch=null;}
+function followPath(b,dt,mul){
+ if(!b.path||!b.path.length)return true;
+ const tg=b.path[0],dx=tg.x-b.x,dy=tg.y-b.y,dd=Math.hypot(dx,dy),s=b.sp.speed*mul*dt;
+ if(Math.abs(dx)>.5)b.face=dx>0?1:-1;
+ if(dd<=s){b.x=tg.x;b.y=tg.y;b.path.shift();return!b.path.length;}
+ b.x+=dx/dd*s;b.y+=dy/dd*s;return false;
+}
+function chooseTarget(b){
+ const sp=b.sp,k=sp.key,near=p=>Math.abs(p.cx-b.homeX)<sp.range;let c=null;
+ let raid=sp.raid+.05*(day-1);if(k==='sparrow'&&mastered.houses)raid*=.5;
+ if(b.noRaid<=0&&Math.random()<raid){const a=perches.filter(p=>p.owner&&p.owner!==k&&(play==='sparrow'||p.owner===play)&&near(p));if(a.length)c=pick(a);}
+ if(!c&&Math.random()<sp.expand){const a=perches.filter(p=>!p.owner&&near(p)&&p.zone!=='hill');if(a.length)c=pick(a);}
+ if(!c){const a=perches.filter(p=>p.owner===k&&near(p));c=a.length&&Math.random()<.7?pick(a):pick(b.home);}
+ return c;
+}
+function landOn(pc){const p=player;p.state='perch';p.perch=pc;p.vx=0;p.vy=0;p.y=pY(pc,p.x);}
+function takeoff(vy,vx,cost){const p=player;p.state='air';p.perch=null;p.vy=vy;p.vx=vx;p.y-=1;p.flapAnim=.14;p.energy=Math.max(0,p.energy-cost);}
+function knock(b,dmg){const p=player,d=Math.sign(p.x-b.x)||1;p.state='air';p.perch=null;p.vx=d*75;p.vy=-50;p.energy=Math.max(0,p.energy-dmg);p.hurt=.6;}
+function scare(b,from){b.noRaid=8;b.tgt=null;const fx=from?from.x:player.x;const pool=(b.roost?roost:b.home).slice().sort((a,c)=>Math.abs(c.cx-fx)-Math.abs(a.cx-fx));flyTo(b,pool[Math.floor(Math.random()*Math.min(3,pool.length))],'flee');}
+function addFear(b){if(play!=='crow')return;const k=b.sp.key;fear[k]=(fear[k]||0)+1+.5*U('fear');gainXP(1);
+ if(U('fear')>=2)for(const o of birds)if(!o.fam&&o!==b&&o.sp===b.sp&&o.state!=='flee'&&Math.hypot(o.x-b.x,o.y-b.y)<40)scare(o);}
+const fearTotal=()=>Object.values(fear).reduce((a,b)=>a+b,0);
+function territory(x,y,r){let n=0;for(const pc of perches)if(pc.owner===play&&Math.abs(pc.cx-x)<r&&Math.abs(pc.y1-y)<r)n++;return n;}
+function famNear(r,x=player.x,y=player.y){let n=0;for(const b of birds)if(b.fam&&Math.abs(b.x-x)<r&&Math.abs(b.y-y)<r)n++;return n;}
+const zoneStr=()=>(mastered.aptA?.5:0)+(mastered.aptB?.5:0);
+function calcBonus(){
+ const p=player;
+ if(play==='sparrow')return Math.min(6,famNear(45)*(.3+.1*U('crowd')));
+ if(play==='azure')return Math.min(4,famNear(45)*(.5+.15*U('crowd')))+Math.min(1,territory(p.x,p.y,80)*.15)+zoneStr();
+ if(play==='crow')return Math.min(1.5,territory(p.x,p.y,100)*.25)+Math.min(1,fearTotal()*.1)+.5*U('beak')+Math.min(1,famNear(50)*.5)+zoneStr();
+ if(play==='bulbul'){const nf=fruitTrees.some(q=>q.owner==='bulbul'&&Math.abs(q.cx-p.x)<60&&Math.abs(q.y1-p.y)<60);return(nf?1.2:0)+Math.min(1.2,famNear(50)*.4)+zoneStr();}
+ return Math.min(1.5+.5*U('terr'),territory(p.x,p.y,80+20*U('terr'))*(.35+.1*U('terr')))+(Math.abs(p.x-nestX)<120?.5:0)+Math.min(2,famNear(50)*.5)+zoneStr();
+}
+const playerStr=()=>SP[play].str+player.bonus;
+function rivalsNear(x,y,r){let best=null,bd=r;for(const o of birds){if(o.fam||o.state==='flee')continue;const d=Math.hypot(o.x-x,o.y-y);if(d<bd){bd=d;best=o;}}return best;}
+function alliesOf(f){let n=0;for(const o of birds)if(!o.fam&&o!==f&&o.sp===f.sp&&Math.abs(o.x-f.x)<40&&Math.abs(o.y-f.y)<40)n++;return n;}
+function hitFlock(f,a){
+ if(Math.random()<.35*U('scatter')){f.x+=rand(-30,30);f.y=Math.max(10,f.y-20);f.state='swarm';say('휴, 피했다','#ffffff',f.x,f.y-8);return;}
+ const i=birds.indexOf(f);if(i>=0)birds.splice(i,1);if(a&&a.sp.key==='crow')crowHits++;say('-1 '+SP[play].name,'#ff8a7a',f.x,f.y-8);
+}
+function loseFlock(){let best=null,bd=1e9;for(const f of birds)if(f.fam){const d=Math.hypot(f.x-player.x,f.y-player.y);if(d<bd){bd=d;best=f;}}if(best)hitFlock(best,null);}
+function clash(b){
+ const p=player,ai=b.sp.str+alliesOf(b)*.6,ps=playerStr()+(grudge[b.sp.key]?.8*U('face'):0);
+ const onOwn=play!=='sparrow'&&p.state==='perch'&&p.perch.owner===play;
+ const charging=p.state==='air'&&Math.hypot(p.vx,p.vy)>55;
+ if(b.state==='attack'){
+  if((charging||onOwn)&&ps>ai){scare(b);say(onOwn?'자리를 지켰다!':'막아냄!','#ffd447');gainXP(1);addFear(b);}
+  else{knock(b,12);if(b.sp.key==='crow')crowHits++;grudge[b.sp.key]=true;say('공격당함!','#ff8a7a');if(PL[play].swarm)loseFlock();b.tgt=null;flyTo(b,b.roost?pick(roost):pick(b.home));}
+ }else if(charging){
+  if(ps>ai){scare(b);say(b.sp.name+' 쫓아냄!','#ffd447');gainXP(1);addFear(b);}
+  else{knock(b,5);say(b.sp.name+'에게 밀려남','#ffb0a0');}
+ }else return;
+ p.hitCd=.45;b.cd=Math.max(b.cd,1.5);
+}
+function resolveSolids(p){
+ for(const s of solids){
+  const l=p.x-3,r=p.x+3,t=p.y-6,b=p.y;
+  if(r<=s.x||l>=s.x+s.w||b<=s.y||t>=s.y+s.h)continue;
+  const pl=r-s.x,pr=s.x+s.w-l,pu=b-s.y,pd=s.y+s.h-t,m=Math.min(pl,pr,pu,pd);
+  if(m===pu){p.y=s.y;if(s.perch&&p.x>=s.perch.x1-1&&p.x<=s.perch.x2+1){p.x=clamp(p.x,s.perch.x1,s.perch.x2);landOn(s.perch);}else{p.vy=Math.min(p.vy,0);if(s.perch)p.vx=(p.x<s.perch.cx?-1:1)*45;}}
+  else if(m===pd){p.y=s.y+s.h+6;p.vy=Math.max(0,p.vy);}
+  else if(m===pl){p.x=s.x-3;p.vx=Math.min(0,p.vx);}
+  else{p.x=s.x+s.w+3;p.vx=Math.max(0,p.vx);}
+ }
+}
+const rainy=()=>weather==='rain'&&!rainStopped;
+const drainMul=()=>(rainy()?1.3:weather==='snow'?1.4:1)*(season==='winter'?1.15:1);
+const bugMul=()=>(rainy()?2:weather==='snow'?.3:1)*(season==='winter'?.5:1);
+const wxName=()=>weather==='rain'&&rainStopped?'갬':WX[weather];
+const fruitRT=()=>(events.harvest===day?8:season==='autumn'?18:30)*(play==='bulbul'?1-.25*U('harvest'):1);
+function rollWeather(se){let r=Math.random();for(const[w,p]of SEASONS[se].tbl){if(r<p)return w;r-=p;}return'clear';}
+const phaseName=t=>t<.12?'새벽':t<.4?'오전':t<.72?'한낮':t<.9?'해질녘':'밤';
+const seasonNew=()=>day===1||seasonDays[day-2]!==season;
+function phaseMsg(i){
+ if(i===0)return(events.firstsnow===day?'첫눈이 와요! ':'')+(seasonNew()?SEASON_MSG[season]+' · ':'')+'오늘 '+WX[weather]+(WXHINT[weather]?' — '+WXHINT[weather]:'');
+ return['','오전 — 먹이를 찾아 나서요. 운동장·비닐하우스로','한낮 — 비운 자리를 다른 새들이 노려요','해질녘 — 까마귀들이 뒷산으로 돌아가요. 아파트 옥상이 비어요!',{magpie:'밤 — 둥지로 돌아가세요',sparrow:'밤 — 무리를 지키세요',azure:'밤 — 무리와 함께 앉아 있으세요',crow:'밤 — 뒷산 잠자리로',bulbul:'밤 — 내 열매나무로 돌아가세요'}[play]][i];
+}
+
+/* ---------- 날씨 ---------- */
+function partType(){if(rainy())return'rain';if(weather==='snow')return'snow';if(weather==='wind')return'wind';if(season==='spring'||season==='autumn')return'leaf';return null;}
+function initParts(){parts.length=0;const ty=partType(),n=ty==='rain'||ty==='snow'?80:ty==='wind'?30:ty==='leaf'?10:0;for(let i=0;i<n;i++)parts.push({x:Math.random()*440,y:Math.random()*H,v:rand(.6,1.4),c:i%3});}
+function updParts(dt){const ty=partType();for(const q of parts){
+ if(ty==='rain'){q.y+=150*q.v*dt;q.x+=(windX*.6-20)*dt;}
+ else if(ty==='snow'){q.y+=18*q.v*dt;q.x+=(windX*.5+Math.sin(time*2+q.v*9)*8)*dt;}
+ else{q.x+=((windX||12)*1.6*q.v)*dt;q.y+=(10+Math.sin(time*3+q.v*7)*10)*dt;}
+ if(q.y>H){q.y=-3;q.x=Math.random()*W;}if(q.x>W+4)q.x=-4;if(q.x<-4)q.x=W+4;}}
+function drawWeather(){
+ const ty=partType(),LEAF=season==='spring'?['#f2b8c8','#f7d0dc','#eaa0b8']:['#d8742a','#e8b040','#a24a22'];
+ for(const q of parts){
+  if(ty==='rain'){ctx.fillStyle='rgba(190,210,235,.7)';ctx.fillRect(q.x|0,q.y|0,1,3);}
+  else if(ty==='snow'){ctx.fillStyle='#ffffff';ctx.fillRect(q.x|0,q.y|0,q.v>1.2?2:1,q.v>1.2?2:1);}
+  else if(ty==='wind'){ctx.fillStyle=season==='autumn'||season==='spring'?LEAF[q.c]:'rgba(235,235,225,.55)';ctx.fillRect(q.x|0,q.y|0,season==='autumn'||season==='spring'?2:4,1);}
+  else{ctx.fillStyle=LEAF[q.c];ctx.fillRect(q.x|0,q.y|0,2,1);}
+ }
+ if(weather==='fog'){ctx.fillStyle='rgba(226,231,236,.42)';ctx.fillRect(0,0,W,H);}
+}
+function updateWeather(dt,t){
+ if(weather==='rain'&&!rainRolled&&t>=.45){rainRolled=true;if(Math.random()<.6){rainStopped=true;rainbow={x:clamp(player.x+(Math.random()<.5?-1:1)*rand(90,150),80,WW-80),r:56,t:35,got:false};msg('비가 그쳤어요. 무지개가 떴어요!',3.5);discover('e:rainbow');initParts();}}
+ if(rainbow){rainbow.t-=dt;if(rainbow.t<=0)rainbow=null;else if(!rainbow.got){const d=Math.hypot(player.x-rainbow.x,player.y-150);if(Math.abs(d-rainbow.r)<4&&player.y<146){rainbow.got=true;gainXP(5);player.energy=100;say('무지개를 지났다!','#ffe08a');}}}
+ if(events.harvest===day&&!harvestMsg&&t>.1){harvestMsg=true;msg('감 풍년! 열매가 금방 다시 열려요',3.5);discover('e:harvest');}
+}
+
+/* ---------- 경험치 · 습성 ---------- */
+function gainXP(n){xp+=n*(mastered.build?1.5:1);while(xp>=need){xp-=need;lvl++;need=Math.round(3+lvl*1.8);pendingLv++;}}
+function onFood(x,y,fruit){
+ foodToday++;if(play==='bulbul'&&fruit)gainXP(1);
+ if(play!=='sparrow')return;
+ gainXP(1);foodAcc++;const nf=Math.max(1.5,4-.7*U('swarm')-(season==='summer'?.5:0));
+ while(foodAcc>=nf){foodAcc-=nf;if(famCount()<60){birds.push(mkSwarm(x,y-6));say('+1 참새','#ffcf8a',x,y-12);const n=famCount();if(n%10===0)msg('무리 '+n+'마리!',2.5);}}
+}
+function releaseAll(){for(const k in inp)inp[k]=false;for(const b of document.querySelectorAll('button.k'))b.classList.remove('on');}
+function openLevel(){
+ state='levelup';releaseAll();
+ const opts=shuffle(UPG[play].filter(u=>U(u[0])<u[3])).slice(0,3);
+ if(!opts.length){pendingLv--;player.energy=100;state='play';msg('더 익힐 습성이 없어 기운을 채웠어요',2);return;}
+ $('lvT').textContent='습성 익히기 · Lv '+(lvl-pendingLv+1);
+ $('lvO').innerHTML=opts.map(u=>'<button class="opt" data-id="'+u[0]+'"><b>'+u[1]+'</b><span>'+u[2]+'</span><i>'+'●'.repeat(U(u[0]))+'○'.repeat(u[3]-U(u[0]))+'</i></button>').join('');
+ $('lvl').classList.remove('hidden');
+}
+function choose(id){const u=UPG[play].find(v=>v[0]===id);if(!u||state!=='levelup')return;upg[id]=U(id)+1;pendingLv--;$('lvl').classList.add('hidden');state='play';msg(u[1]+' 익힘',2);}
+$('lvO').addEventListener('click',e=>{const b=e.target.closest('.opt');if(b)choose(b.dataset.id);});
+
+/* ---------- 플레이어 ---------- */
+function updatePlayer(dt){
+ const p=player,c=PL[play].ph,dir=(inp.r?1:0)-(inp.l?1:0);
+ const flapF=c.flap*(1+.12*U('wing')+.1*U('quick')),vmax=c.vmax*(1+.08*U('glide')+.1*U('quick'))*(mastered.highway?1.1:1),lift=c.lift*(1+.25*U('glide')),cost=c.cost*(1-.15*U('wing'));
+ if(dir)p.face=dir;
+ p.flapCd-=dt;p.hitCd-=dt;p.hurt-=dt;p.flapAnim-=dt;
+ let flap=false;
+ if(inp.f&&!p.fHeld){flap=true;p.autoT=c.auto;}else if(inp.f){p.autoT-=dt;if(p.autoT<=0){flap=true;p.autoT=c.auto;}}
+ p.fHeld=inp.f;const dPress=inp.d&&!p.dHeld;p.dHeld=inp.d;
+ if(p.state==='perch'){
+  if(play==='sparrow'){if(p.energy<50)p.energy=Math.min(50,p.energy+dt);}
+  else if(p.perch.owner===play&&p.perch.gauge>=.999){const cap=60+15*U('rest');if(p.energy<cap)p.energy=Math.min(cap,p.energy+1.2*(1+.6*U('rest'))*(mastered.farm?1.5:1)*dt);}
+  else p.energy=Math.max(0,p.energy-.12*dt*drainMul());
+  p.y=pY(p.perch,p.x);p.dirHold=dir?p.dirHold+dt:0;
+  if(flap)takeoff(-flapF,dir*40,cost);
+  else if(p.dirHold>.15)takeoff(-45,dir*65,cost);
+  else if(dPress){p.state='air';p.perch=null;p.y+=1;p.vy=40;}
+  return;
+ }
+ if(p.state==='ground'){
+  p.energy=Math.max(0,p.energy-.2*dt*drainMul());p.vx=0;
+  if(flap){p.hop=null;takeoff(-flapF,dir*40,cost);return;}
+  if(!p.hop&&dir)p.hop={t:0,x0:p.x,dx:dir*7};
+  if(p.hop){const h=p.hop;h.t+=dt;const u=Math.min(1,h.t/.2),e=u*u*(3-2*u);p.x=clamp(h.x0+h.dx*e,4,WW-4);p.y=gAt(p.x)-Math.sin(Math.PI*u)*3;
+   const bx=p.x;resolveSolids(p);if(p.state!=='ground'||p.x!==bx||u>=1){p.hop=null;if(p.state==='ground')p.y=gAt(p.x);}}
+  else p.y=gAt(p.x);
+  return;
+ }
+ const dive=inp.d;
+ p.vx+=dir*c.acc*dt;if(!dir)p.vx*=Math.pow(.4,dt);p.vx=clamp(p.vx,-vmax,vmax);
+ p.vy+=(dive?430:230)*dt;
+ if(!dive&&p.vy>0){p.vy-=Math.min(1,Math.abs(p.vx)/110)*lift*dt;if(p.vy<0)p.vy=0;}
+ p.vy=Math.min(p.vy,dive?220:140);
+ if(flap&&p.flapCd<=0){p.vy=Math.min(p.vy*.3,0)-(p.energy>0?flapF:flapF*.4);p.energy=Math.max(0,p.energy-cost);p.flapCd=c.cd;p.flapAnim=.14;}
+ p.energy=Math.max(0,p.energy-.45*dt*drainMul());
+ const oy=p.y;p.x=clamp(p.x+(p.vx+windX*(play==='sparrow'?.9:play==='crow'?.45:.6))*dt,4,WW-4);p.y+=p.vy*dt;
+ if(p.y<8){p.y=8;p.vy=Math.max(p.vy,0);}
+ if(p.vy>=0&&!dive){let best=null,by=1e9;for(const pc of perches){if(p.x<pc.x1-1||p.x>pc.x2+1)continue;const py=pY(pc,p.x);if(oy<=py+.6&&p.y>=py&&py<by){by=py;best=pc;}}
+  if(best){p.x=clamp(p.x,best.x1,best.x2);landOn(best);return;}}
+ resolveSolids(p);
+ if(p.state==='air'){const g=gAt(p.x);if(p.y>=g){p.y=g;p.vy=0;p.vx=0;p.state='ground';}}
+}
+
+/* ---------- 경쟁 종 ---------- */
+const cands=()=>PL[play].swarm?[player].concat(birds.filter(b=>b.fam)):[player];
+function nearestCand(b,list,r,f){let best=null,bd=r;for(const c of list){if(f&&!f(c))continue;const d=Math.hypot(c.x-b.x,c.y-b.y);if(d<bd){bd=d;best=c;}}return best;}
+const onPerchOf=k=>c=>c.state==='perch'&&c.perch&&c.perch.owner===k;
+function updateRival(b,dt,t,cl){
+ const p=player,k=b.sp.key,home=()=>flyTo(b,b.roost?pick(roost):pick(b.home));
+ if(t>=.72&&k==='crow'&&!b.roost){b.roost=true;if(b.state!=='attack'&&b.state!=='windup')flyTo(b,pick(roost));}
+ if(t>=.9&&k!=='crow'&&!b.sleep){b.sleep=true;if(b.state!=='attack'&&b.state!=='windup')flyTo(b,pick(b.home));}
+ const rest=b.roost||b.sleep;
+ if(!rest&&t>=.08&&b.cd<=0&&(b.state==='perch'||b.state==='fly')){
+  let tg=null;
+  if(k==='crow'){tg=nearestCand(b,cl,Math.min(60,W/2-14)*(weather==='fog'?.6:1));if(tg&&Math.random()<.5){tg=null;b.cd=1.5;}}
+  else if(k==='azure'||k==='magpie'){const ag=k==='azure'&&season==='summer';tg=nearestCand(b,cl,(ag?170:130)*(weather==='fog'?.6:1),onPerchOf(k));if(!tg&&b.state==='perch'&&b.perch.owner===k&&!(k==='azure'&&season==='spring'))tg=nearestCand(b,cl,ag?24:16);}
+  else if(k==='bulbul'&&b.state==='perch'&&(b.perch.kind==='persim'||b.perch.kind==='fruit'))tg=nearestCand(b,cl,46);
+  if(tg){b.state='windup';b.wT=.5+.3*U('alarm');b.tgt=tg;b.path=null;b.cd=k==='crow'?6:4;}
+ }
+ if(b.state==='windup'){b.wT-=dt;if(b.perch)b.y=pY(b.perch,b.x);if(b.tgt)b.face=b.tgt.x>b.x?1:-1;if(b.wT<=0){b.state='attack';b.atkT=1.5;b.perch=null;}}
+ else if(b.state==='perch'){
+  b.y=pY(b.perch,b.x);
+  if(b.perch.kind==='persim'||b.perch.kind==='fruit'){b.eatT+=dt;if(b.eatT>7){b.eatT=0;const a=persim.find(q=>q.alive&&q.tree===b.perch);if(a){a.alive=false;a.rt=30;}}}
+  if(!rest){b.timer-=dt;if(b.timer<=0){
+   let f=null;if(k==='sparrow'&&Math.random()<.4){let bd=500;for(const q of foods){const d=Math.abs(q.x-b.x);if(d<bd){bd=d;f=q;}}}
+   if(f){b.gT=f;b.path=pathTo(b,f.x,gAt(f.x));b.target=null;b.state='fly';b.perch=null;}else flyTo(b,chooseTarget(b));}}
+ }else if(b.state==='ground'){
+  b.y=gAt(b.x);const f=b.gT;
+  if(f&&foods.includes(f)){const dx=f.x-b.x;if(Math.abs(dx)>1.5){b.x+=Math.sign(dx)*Math.min(Math.abs(dx),30*dt);b.face=dx>0?1:-1;}else{foods.splice(foods.indexOf(f),1);b.gT=null;sparrowAte++;}}
+  b.timer-=dt;if(b.timer<=0||rest){b.gT=null;flyTo(b,rest?pick(b.home):chooseTarget(b));}
+ }else if(b.state==='attack'){
+  b.atkT-=dt;const tg=b.tgt&&(b.tgt===p||birds.includes(b.tgt))?b.tgt:null;
+  if(!tg||b.atkT<=0){b.tgt=null;home();}
+  else{const dx=tg.x-b.x,dy=tg.y-b.y,dd=Math.hypot(dx,dy)||1,s=b.sp.speed*1.35*dt;b.x+=dx/dd*s;b.y+=dy/dd*s;b.face=dx>0?1:-1;
+   if(tg!==p&&dd<b.sp.r+3){hitFlock(tg,b);b.tgt=null;home();}}
+ }else{
+  if(windX)b.x=clamp(b.x+windX*.35*dt,2,WW-2);
+  if(!b.path||!b.path.length){flyTo(b,chooseTarget(b));}
+  else if(followPath(b,dt,b.state==='flee'?1.4:1)){if(b.target){b.state='perch';b.perch=b.target;b.timer=(k==='sparrow'?rand(2,6):rand(4,10))*(rainy()||weather==='snow'?1.4:1);}else{b.state='ground';b.timer=rand(1.5,3);}}
+ }
+ if(p.hitCd<=0&&Math.hypot(b.x-p.x,b.y-p.y)<b.sp.r+4)clash(b);
+}
+
+/* ---------- 지키는 식구 (까치·까마귀·직박구리) ---------- */
+function famDecideG(b){
+ if(b.sleep){flyTo(b,pick(homeArea()));return;}
+ const own=perches.filter(q=>q.owner===play);
+ const taken=new Set(birds.filter(o=>o.fam&&o!==b).map(o=>o.perch||o.target));
+ let free=own.filter(q=>!taken.has(q)&&q!==player.perch);
+ if(play==='bulbul'){const fr=free.filter(q=>q.kind==='persim'||q.kind==='fruit');if(fr.length&&Math.random()<.7)free=fr;}
+ const hot=free.filter(q=>q.gauge<.999||(q.occ&&Object.keys(q.occ).some(k=>k!==play)));
+ const home=play==='magpie'?free.filter(q=>Math.abs(q.cx-nestX)<200):free;
+ const pc=hot.length&&Math.random()<.75?pick(hot):home.length&&Math.random()<.5?pick(home):free.length?pick(free):own.length?pick(own):pick(homeArea());
+ flyTo(b,pc);
+}
+function famPower(b){let n=0;for(const o of birds)if(o.fam&&o!==b&&Math.abs(o.x-b.x)<45&&Math.abs(o.y-b.y)<45)n++;
+ if(Math.abs(player.x-b.x)<45&&Math.abs(player.y-b.y)<45)n++;return b.sp.str+n*.5+Math.min(1,territory(b.x,b.y,60)*.25);}
+function updateFamG(b,dt,t){
+ const p=player;
+ if(!b.sleep&&(t>=.9||(play==='crow'&&t>=.72))){b.sleep=true;b.foe=null;flyTo(b,pick(homeArea()));}
+ if(b.state==='perch'){
+  b.y=pY(b.perch,b.x);if(b.sleep)return;
+  const mob=play==='crow'?2:U('mob');
+  if(mob&&b.cd<=0){
+   let foe=null;for(const o of birds)if(!o.fam&&(o.state==='windup'||o.state==='attack')&&o.tgt===p&&Math.hypot(o.x-b.x,o.y-b.y)<150){foe=o;break;}
+   if(!foe&&play==='crow')foe=rivalsNear(b.x,b.y,50);
+   if(!foe&&mob>=2)foe=rivalsNear(p.x,p.y-3,60);
+   if(!foe)for(const o of birds)if(!o.fam&&o.state==='perch'&&o.perch===b.perch){foe=o;break;}
+   if(foe){b.state='attack';b.foe=foe;b.atkT=2;b.perch=null;b.path=null;b.cd=play==='crow'?3.5:2.5;return;}
+  }
+  b.timer-=dt;if(b.perch.owner!==play&&b.timer>1)b.timer=1;
+  if(b.timer<=0)famDecideG(b);
+ }else if(b.state==='attack'){
+  const f=b.foe;b.atkT-=dt;
+  if(!f||f.state==='flee'||!birds.includes(f)||b.atkT<=0){b.foe=null;famDecideG(b);return;}
+  const dx=f.x-b.x,dy=f.y-b.y,dd=Math.hypot(dx,dy)||1,s=b.sp.speed*1.45*dt;b.face=dx>0?1:-1;
+  if(dd<b.sp.r+f.sp.r+1){b.foe=null;b.cd=2.5;
+   if(famPower(b)>f.sp.str+alliesOf(f)*.6){scare(f,b);addFear(f);say('식구가 '+f.sp.name+' 쫓아냄','#ffd447',b.x,b.y-12);famDecideG(b);}
+   else{say('식구가 밀려남','#ffb0a0',b.x,b.y-12);flyTo(b,pick(homeArea()),'flee');}
+   return;}
+  b.x+=dx/dd*Math.min(s,dd);b.y+=dy/dd*Math.min(s,dd);
+ }else{
+  if(!b.path||!b.path.length){famDecideG(b);return;}
+  if(followPath(b,dt,b.state==='flee'?1.3:1)){b.state='perch';b.perch=b.target;b.timer=rand(5,9);}
+ }
+}
+
+/* ---------- 함께 나는 무리 (참새·물까치) ---------- */
+function updateSwarm(b,dt){
+ const p=player,far=Math.hypot(b.x-p.x,b.y-p.y)>70;
+ if((b.state==='perch'||b.state==='ground')&&(p.state==='air'||far)){b.state='swarm';b.perch=null;}
+ if(b.state==='fly'&&p.state==='air'){b.state='swarm';b.path=null;b.toGround=false;}
+ if(b.state==='swarm'){
+  const tx=p.x+b.ox,ty=p.y-6+b.oy+Math.sin(time*3+b.ph)*3,kk=Math.min(1,dt*b.k),dx=tx-b.x;
+  b.x+=dx*kk;b.y+=(ty-b.y)*kk;if(Math.abs(dx)>1)b.face=dx>0?1:-1;
+  if(p.state!=='air'&&Math.abs(dx)<16&&Math.abs(ty-b.y)<16&&Math.random()<dt*2.5){
+   const landG=()=>{const x=clamp(p.x+b.ox*.9+rand(-5,5),4,WW-4);b.path=pathTo(b,x,gAt(x));b.target=null;b.state='fly';b.toGround=true;};
+   if(p.state==='ground')landG();
+   else{const nr=perches.filter(q=>Math.abs(q.cx-p.x)<(play==='azure'?40:50)&&Math.abs(q.y1-p.y)<36);if(nr.length)flyTo(b,pick(nr));else landG();}
+  }
+ }else if(b.state==='perch')b.y=pY(b.perch,b.x);
+ else if(b.state==='ground'){
+  if(!b.gT||!foods.includes(b.gT)){b.gT=null;let bd=40;for(const f of foods){const d=Math.abs(f.x-b.x);if(d<bd){bd=d;b.gT=f;}}}
+  const dx=(b.gT?b.gT.x:p.x+b.ox*.7)-b.x;b.hopT+=dt;const u=(b.hopT%.22)/.22;
+  if(Math.abs(dx)>1.5){b.x+=Math.sign(dx)*Math.min(Math.abs(dx),32*dt);b.face=dx>0?1:-1;b.y=gAt(b.x)-Math.sin(Math.PI*u)*2;}else b.y=gAt(b.x);
+  if(b.gT&&Math.abs(b.gT.x-b.x)<2){foods.splice(foods.indexOf(b.gT),1);b.gT=null;onFood(b.x,b.y);}
+ }else if(followPath(b,dt,1.1)){if(b.target){b.state='perch';b.perch=b.target;}else if(b.toGround){b.toGround=false;b.state='ground';b.y=gAt(b.x);}else b.state='swarm';}
+}
+
+/* ---------- 해질녘 · 먹이 · 소유 · 장악 ---------- */
+function updateDusk(dt,t){
+ if(t>=.74&&!duskOn){duskOn=true;const nC=season==='winter'?(events.horde===day?40:24):16;if(events.horde===day){msg('떼까마귀 대군이 몰려와요!',3.5);discover('e:horde');}
+  for(let i=0;i<nC;i++)dusk.push({x:WW+20+Math.random()*320,y:rand(22,82),v:rand(52,68),ph:Math.random()*6});}
+ const p=player;
+ for(let i=dusk.length-1;i>=0;i--){const f=dusk[i];f.x-=f.v*dt;f.y+=Math.sin(time*2.4+f.ph)*.25;if(f.x<120){dusk.splice(i,1);continue;}
+  if(play!=='crow'&&!mastered.hill&&p.hitCd<=0&&Math.abs(f.x-p.x)<7&&Math.abs(f.y-(p.y-3))<6){p.state='air';p.perch=null;p.vx=-60;p.vy=-30;p.energy=Math.max(0,p.energy-6);p.hurt=.5;p.hitCd=.6;say('까마귀 떼!','#d8b6ff');}}
+}
+function updateFood(dt){
+ bugT-=dt;
+ if(bugT<=0){bugT=2.5;const g=1+.5*U('glean'),wm=bugMul(),Z=[[1632,1950,Math.max(1,Math.round(7*g*(mastered.field?2:1)*wm))],[2570,2960,Math.max(1,Math.round(7*g*wm))],[610,820,Math.max(1,Math.round(2*wm))]];
+  if(rainy())Z.push([830,1300,4],[1970,2250,4]);
+  for(const [a,b,m] of Z){if(foods.filter(f=>f.x>=a&&f.x<b).length>=m)continue;
+   for(let k=0;k<6;k++){const x=rand(a,b),y=gAt(x)-1;if(!solids.some(s=>x>s.x-2&&x<s.x+s.w+2&&y>s.y)){foods.push({x,y,t:Math.random()*5});break;}}}}
+ const p=player,mult=(1+.5*U('cache'))*(mastered.park?1.3:1);
+ for(let i=foods.length-1;i>=0;i--){const f=foods[i];f.t+=dt;if(Math.abs(f.x-p.x)<5&&Math.abs(f.y-(p.y-2))<6){foods.splice(i,1);p.energy=Math.min(100,p.energy+9*mult);say('+먹이','#c8f28a');onFood(f.x,f.y,false);}}
+ for(const q of persim){if(!q.alive){q.rt-=dt;if(q.rt<=0)q.alive=true;continue;}
+  if(Math.abs(q.x-p.x)<5&&Math.abs(q.y-(p.y-3))<6){q.alive=false;q.rt=fruitRT();p.energy=Math.min(100,p.energy+20*mult*(events.harvest===day?1.5:1)*(play==='bulbul'?1+.4*U('harvest'):1));say('+열매','#ffb057');onFood(q.x,q.y,true);}}
+}
+function azureNear(pc){let n=0;const near=o=>Math.abs(o.x-pc.cx)<40&&Math.abs(o.y-pc.y1)<40;if(player.state==='perch'&&near(player))n++;for(const b of birds)if(b.fam&&b.state==='perch'&&near(b))n++;return n;}
+function myRate(pc){
+ const sb=season==='spring'?1.3:1,c=1+.4*U('claim');
+ if(play==='magpie')return .3*c*sb;
+ if(play==='crow')return .22*c;
+ if(play==='bulbul')return(pc.kind==='persim'||pc.kind==='fruit'?.45:.12)*c;
+ if(play==='azure'){const n=azureNear(pc);return n>=2?.12*Math.min(4,n)*c:0;}
+ return 0;
+}
+function updateOwn(dt){
+ for(const pc of perches)pc.occ=null;
+ const add=(pc,k,r)=>{(pc.occ||(pc.occ={}))[k]=(pc.occ[k]||0)+r;};
+ if(player.state==='perch')add(player.perch,play,myRate(player.perch));
+ for(const b of birds){if(b.state!=='perch')continue;
+  if(b.fam){if(play==='azure')add(b.perch,'azure',myRate(b.perch)*.5);else if(play==='sparrow')add(b.perch,'sparrow',0);else if(b.perch.owner===play)add(b.perch,play,b.sp.rate);continue;}
+  add(b.perch,b.sp.key,b.sp.rate*(b.sp.key==='magpie'&&season==='spring'?1.3:1));}
+ for(const pc of perches){
+  if(!pc.occ)continue;const ks=Object.keys(pc.occ);if(ks.length!==1)continue;
+  const k=ks[0];let r=pc.occ[k]*dt;if(r<=0)continue;
+  if(pc.owner===k){pc.gauge=Math.min(1,pc.gauge+r);continue;}
+  if(pc.owner===play){if(play==='magpie'){r/=1+.4*territory(pc.cx,pc.y1,60);if(Math.abs(pc.cx-nestX)<100)r*=1-.35*U('nest');
+   if(pc===nestPerch&&nestWarn<=0){nestWarn=10;msg('둥지에 침입자! '+SP[k].name+'가 둥지를 노려요',3);}}}
+  pc.gauge-=r;
+  if(pc.gauge<=0){const prev=pc.owner;pc.owner=k;pc.gauge=.15;const y=pY(pc,pc.cx)-6;
+   if(k===play){say('+횃대','#ffd447',pc.cx,y);if(Math.abs(player.x-pc.cx)<60)gainXP(prev?2:1);}
+   else if(prev===play){say('빼앗김','#ff8a7a',pc.cx,y);if(pc===nestPerch)msg('둥지를 빼앗겼어요! 밤이 오기 전에 되찾으세요',3.5);}}
+ }
+}
+const zoneShare=k=>{const a=ZP[k];return a.length?a.filter(q=>q.owner===play).length/a.length:0;};
+function updateMastery(dt){
+ if(play==='sparrow')return;mastT-=dt;if(mastT>0)return;mastT=.5;
+ for(const z of ZONES){const k=z[2],s=zoneShare(k);
+  if(!mastered[k]&&s>=.8){mastered[k]=true;msg('★ '+z[3]+' 장악 — '+PERK[k],3.5,true);say('★ 장악','#ffd447');gainXP(3);}
+  else if(mastered[k]&&s<.6){mastered[k]=false;msg(z[3]+' 장악이 풀렸어요',3,true);}}
+}
+function update(dt){
+ elapsed+=dt;const t=Math.min(1,elapsed/dayLen);
+ const pi=t<.12?0:t<.4?1:t<.72?2:t<.9?3:4;if(pi!==phaseIdx){phaseIdx=pi;msg(phaseMsg(pi),pi===0?5:3);}
+ nestWarn-=dt;updateWeather(dt,t);
+ player.bonus=calcBonus();updatePlayer(dt);
+ const cl=cands();
+ for(const b of birds.slice()){if(!birds.includes(b))continue;b.anim+=dt;b.cd-=dt;b.noRaid-=dt;
+  if(b.fam){if(PL[play].swarm)updateSwarm(b,dt);else updateFamG(b,dt,t);}else updateRival(b,dt,t,cl);}
+ updateDusk(dt,t);updateFood(dt);updateOwn(dt);updateMastery(dt);
+ if(player.energy<=0&&!hungerWarn){hungerWarn=true;msg('배가 고파 날갯짓이 약해졌어요. 먹이를 찾으세요',3.5);}
+ if(player.energy>20)hungerWarn=false;
+ if(player.state==='air')player.look+=(player.vx*.35-player.look)*Math.min(1,dt*3);
+ camX+=(clamp(player.x-W/2+player.look,0,WW-W)-camX)*Math.min(1,dt*5);
+ if(t>=1){endDay();return;}
+ if(pendingLv>0)openLevel();
+}
+
+/* ---------- 그리기 ---------- */
+const G=(x,y,a,b,c)=>{ctx.fillStyle=c;ctx.fillRect(Math.round(x),Math.round(y),a,b);};
+function drawBird(x,y,sp,face,fr,perched,me){
+ x=Math.round(x);y=Math.round(y);
+ const{bw,bh,hs,tl}=sp,by=y-1-bh,bx=-Math.floor(bw/2);
+ const P=(dx,dy,a,b,c)=>{ctx.fillStyle=c;ctx.fillRect(face>0?x+dx:x-dx-a+1,by+dy,a,b);};
+ if(perched){for(let i=0;i<tl;i++)P(bx-1-i,bh-2+Math.floor(i/2),1,2,sp.tail);}
+ else P(bx-tl,Math.floor(bh/2)-1,tl,2,sp.tail);
+ P(bx,0,bw,bh,sp.body);
+ P(bx+1,Math.ceil(bh/2),bw-2,bh-Math.ceil(bh/2),sp.belly);
+ const hx=bx+bw-1,hy=2-hs;
+ P(hx,hy,hs,hs,sp.head);
+ P(hx+hs,hy+1,sp.big?2:1,1,sp.beak);if(sp.big)P(hx+hs,hy+2,1,1,sp.beak);
+ if(sp.eye)P(hx+hs-2,hy+1,1,1,sp.eye);
+ if(sp.cheek)P(hx,hy+hs-1,1,1,sp.cheek);
+ if(perched){P(bx+1,1,Math.max(2,bw-3),Math.max(1,bh-2),sp.wing);if(sp.patch)P(bx+2,1,2,1,sp.patch);P(0,bh,1,1,'#2b2b2b');}
+ else if(fr===0){P(bx+1,-3,bw-2,3,sp.wing);P(bx+2,-5,Math.max(1,bw-4),2,sp.wing);if(sp.patch)P(bx+2,-4,2,2,sp.patch);}
+ else{P(bx+1,bh-1,bw-2,3,sp.wing);P(bx+2,bh+1,Math.max(1,bw-4),2,sp.wing);if(sp.patch)P(bx+2,bh,2,2,sp.patch);}
+ if(me){ctx.fillStyle='#ffffff';ctx.fillRect(x-1,by+hy-6,3,1);ctx.fillRect(x,by+hy-5,1,1);}
+}
+const SKY=[[0,'#202a4a','#e59572'],[.1,'#6c9fd2','#f1d3b4'],[.2,'#5c98d4','#cde5f3'],[.62,'#5895d0','#d5eaf5'],[.76,'#56689c','#f2b07a'],[.87,'#2f2f58','#d4634d'],[.94,'#0e1329','#272c4b'],[1.01,'#0b0f22','#1e2340']];
+const mix=(a,b,t)=>{const A=hx3(a),B=hx3(b);return'rgb('+A.map((v,i)=>Math.round(v+(B[i]-v)*t)).join(',')+')';};
+function skyAt(t){for(let i=0;i<SKY.length-1;i++){const a=SKY[i],b=SKY[i+1];if(t<=b[0]){const u=(t-a[0])/(b[0]-a[0]);return[mix(a[1],b[1],u),mix(a[2],b[2],u)];}}return['#0b0f22','#1e2340'];}
+const nightF=t=>t<.1?(1-t/.1)*.6:t>.84?Math.min(1,(t-.84)/.1):0;
+const duskF=t=>t>.68&&t<.92?Math.sin((t-.68)/.24*Math.PI):0;
+function render(){
+ const t=state==='title'?.2:Math.min(1,elapsed/dayLen),cx=Math.round(camX);
+ const[st,sb]=skyAt(t),g=ctx.createLinearGradient(0,0,0,H);g.addColorStop(0,st);g.addColorStop(1,sb);ctx.fillStyle=g;ctx.fillRect(0,0,W,H);
+ if(rainy()||weather==='snow'||weather==='fog'){ctx.fillStyle='rgba(120,128,138,.45)';ctx.fillRect(0,0,W,H);}else if(season==='winter'){ctx.fillStyle='rgba(220,230,240,.12)';ctx.fillRect(0,0,W,H);}
+ const nf=nightF(t),df=duskF(t);
+ if(nf>.3){ctx.fillStyle='rgba(255,255,255,'+Math.min(1,(nf-.3)*1.3)+')';for(const s of stars){const x=((s[0]-camX*.05)%W+W)%W;ctx.fillRect(x|0,s[1]|0,1,1);}}
+ ctx.fillStyle=mix(FARC[season],'#1b2138',nf);
+ for(let x=0;x<W;x++){const i=Math.floor(camX*.25)+x,h=farH[((i%FN)+FN)%FN];ctx.fillRect(x,h,1,H-h);}
+ ctx.fillStyle='rgba(255,255,255,'+(.55*(1-nf))+')';
+ for(const c of clouds){const x=Math.round(((c.x-camX*.4)%1600+1600)%1600-200);if(x>-60&&x<W+10){ctx.fillRect(x,c.y,c.w,3);ctx.fillRect(x+4,c.y-2,c.w-10,2);ctx.fillRect(x+8,c.y-4,Math.round(c.w*.4),2);}}
+ ctx.drawImage(seasonCanvas(season),cx,0,W,H,0,0,W,H);
+ for(const c of cars){if(c.x<420||c.x>589)continue;const x=c.x-cx;if(x<-12||x>W)continue;G(x,119,11,4,c.c);G(x+2,116,6,3,c.c);G(x+3,117,4,1,'#bfe3f2');G(x+1,123,2,1,'#111');G(x+8,123,2,1,'#111');}
+ if(df>0){ctx.fillStyle='rgba(255,120,60,'+(.16*df)+')';ctx.fillRect(0,0,W,H);}
+ if(nf>0){ctx.fillStyle='rgba(10,14,44,'+(.55*nf)+')';ctx.fillRect(0,0,W,H);}
+ if(nf>.2){ctx.fillStyle='rgba(255,214,130,'+Math.min(1,nf*1.2)+')';for(const[x,y]of litWins){const sx=x-cx;if(sx>-5&&sx<W)ctx.fillRect(sx,y,4,3);}
+  for(const[x,y]of lamps){const sx=x-cx;if(sx<-10||sx>W+10)continue;ctx.fillStyle='rgba(255,230,160,'+(.22*nf)+')';ctx.fillRect(sx-4,y,10,22);ctx.fillStyle='#ffe9a8';ctx.fillRect(sx,y-1,3,1);}}
+ if(rainbow){ctx.globalAlpha=Math.min(.55,rainbow.t/5*.55);const RB=['#ff6b6b','#ffa94d','#ffe066','#69db7c','#4dabf7','#9775fa'];ctx.lineWidth=1;for(let i=0;i<6;i++){ctx.strokeStyle=RB[i];ctx.beginPath();ctx.arc(rainbow.x-cx,150,rainbow.r-i,Math.PI,2*Math.PI);ctx.stroke();}ctx.globalAlpha=1;}
+ for(const pc of perches){
+  if(!pc.owner||pc.x2<cx-2||pc.x1>cx+W+2)continue;
+  ctx.fillStyle=SP[pc.owner].team;ctx.globalAlpha=.3+.6*pc.gauge;
+  if(!pc.sag)ctx.fillRect(pc.x1-cx,pc.y1+1,pc.x2-pc.x1+1,1);
+  else for(let x=pc.x1;x<=pc.x2;x++)ctx.fillRect(x-cx,Math.round(pY(pc,x))+1,1,1);
+ }
+ ctx.globalAlpha=1;
+ for(const f of foods){const x=f.x-cx;if(x<-2||x>W)continue;G(x,f.y,1,1,'#2a1d10');if((f.t*3|0)%2)G(x,f.y-2,1,1,'#fff6a8');}
+ for(const q of persim)if(q.alive){const x=q.x-cx;if(x>-3&&x<W){G(x,q.y,2,2,q.c||'#f27b22');G(x,q.y,1,1,'#ffd0a0');}}
+ for(const b of birds){const x=b.x-cx;if(x<-20||x>W+20)continue;const fl=!(b.state==='perch'||b.state==='ground'||(b.state==='windup'&&b.perch));
+  drawBird(x,b.y+(fl&&b.state!=='swarm'?Math.sin(b.anim*9)*.6:0),b.sp,b.face,fl?Math.floor(b.anim*(b.sp.bw<5?14:9))%2:0,!fl);}
+ for(const f of dusk){const x=f.x-cx;if(x<-20||x>W+20)continue;drawBird(x,f.y,SP.crow,-1,Math.floor(time*8+f.ph)%2,false);}
+ const p=player;
+ if(p.sp&&!(p.hurt>0&&Math.floor(time*20)%2))drawBird(p.x-cx,p.y,p.sp,p.face,p.state==='air'?(p.flapAnim>0?1:0):0,p.state!=='air',true);
+ drawWeather();
+}
+/* 위쪽 막대: 구역별로 쪼갠 동네 지도 */
+function drawMap(){
+ const total=perches.length,gap=3*dpr,mw=Math.min(cssW*.7,400)*dpr,mh=7*dpr,my=portrait?ui.height-16*dpr:24*dpr,mx=(ui.width-mw)/2,usable=mw-gap*(ZONES.length-1),cz=zoneAt(player.x)[2];
+ let x=mx;
+ for(const z of ZONES){
+  const ps=ZP[z[2]],w=usable*ps.length/total,cw=w/ps.length;
+  uctx.fillStyle='rgba(0,0,0,.55)';uctx.fillRect(x-dpr,my-dpr,w+2*dpr,mh+2*dpr);
+  ps.forEach((pc,i)=>{const o=pc.owner&&(weather!=='fog'||pc.owner===play)?pc.owner:null;uctx.fillStyle=o?SP[o].team:'rgba(255,255,255,.16)';uctx.fillRect(x+i*cw,my,Math.max(dpr,cw-(cw>4*dpr?dpr:0)),mh);});
+  if(play!=='sparrow'){uctx.fillStyle='rgba(255,255,255,.9)';uctx.fillRect(x+w*.8-dpr/2,my-2*dpr,dpr,mh+4*dpr);}
+  if(mastered[z[2]]){uctx.strokeStyle='#ffd447';uctx.lineWidth=1.5*dpr;uctx.strokeRect(x-2*dpr,my-2*dpr,w+4*dpr,mh+4*dpr);}
+  if(z[2]===cz&&state!=='title'){uctx.fillStyle='#ffffff';uctx.fillRect(x,my+mh+3*dpr,w,2*dpr);}
+  x+=w+gap;
+ }
+}
+function renderUI(){
+ const s=cssW/W*dpr,cx=Math.round(camX);
+ uctx.setTransform(1,0,0,1,0,0);uctx.clearRect(0,0,ui.width,ui.height);
+ if(player.sp)drawMap();
+ uctx.font='700 '+(12*dpr)+'px system-ui,sans-serif';uctx.textAlign='center';uctx.lineJoin='round';uctx.lineWidth=3*dpr;uctx.strokeStyle='rgba(0,0,0,.65)';
+ for(const tx of texts){uctx.globalAlpha=Math.min(1,tx.t*2);const X=(tx.x-cx)*s,Y=(tx.y-(1.3-tx.t)*10)*s;uctx.strokeText(tx.s,X,Y);uctx.fillStyle=tx.c;uctx.fillText(tx.s,X,Y);}
+ uctx.globalAlpha=1;
+ uctx.font='900 '+(15*dpr)+'px system-ui,sans-serif';
+ for(const b of birds)if(b.state==='windup'){const X=(b.x-cx)*s,Y=(b.y-b.sp.bh-b.sp.hs-6)*s;uctx.strokeText('!',X,Y);uctx.fillStyle='#ff5a4a';uctx.fillText('!',X,Y);}
+ if(state==='play'&&play!=='sparrow'&&player.state==='perch'){const pc=player.perch;let v,col;
+  if(pc.owner===play){v=pc.gauge;col=SP[play].team;}else{v=pc.owner?1-pc.gauge:1;col='#ffffff';}
+  if(!(pc.owner===play&&pc.gauge>=.999)&&myRate(pc)>0){const X=(player.x-cx)*s,Y=(player.y-17)*s,bw=26*dpr,bh=4*dpr;uctx.fillStyle='rgba(0,0,0,.6)';uctx.fillRect(X-bw/2-dpr,Y-dpr,bw+2*dpr,bh+2*dpr);uctx.fillStyle=col;uctx.fillRect(X-bw/2,Y,bw*v,bh);}}
+ const tgt=play==='magpie'?nestX:play==='crow'&&elapsed/dayLen>=.7?200:null;
+ if(state==='play'&&tgt!==null){const nx=tgt-cx;if(nx<0||nx>W){const left=nx<0,X=left?16*dpr:ui.width-16*dpr,Y=ui.height*.5,d=left?-1:1,lab=play==='magpie'?'둥지':'잠자리';
+  uctx.fillStyle=play==='magpie'&&nestPerch.owner!=='magpie'?'#ff8a7a':SP[play].team;uctx.beginPath();uctx.moveTo(X+d*8*dpr,Y);uctx.lineTo(X-d*2*dpr,Y-7*dpr);uctx.lineTo(X-d*2*dpr,Y+7*dpr);uctx.fill();
+  uctx.font='700 '+(11*dpr)+'px system-ui,sans-serif';uctx.strokeText(lab,X,Y+20*dpr);uctx.fillText(lab,X,Y+20*dpr);}}
+}
+let hudCache='';
+function hudRight(){
+ const own=perches.filter(p=>p.owner===play).length,f=famCount();
+ if(play==='magpie')return'횃대 '+own+' · 식구 '+f;
+ if(play==='sparrow')return'무리 '+f+'마리';
+ if(play==='azure')return'횃대 '+own+' · 무리 '+f;
+ if(play==='crow')return'횃대 '+own+' · 평판 '+Math.floor(fearTotal());
+ return'열매나무 '+fruitTrees.filter(q=>q.owner==='bulbul').length+'/'+fruitTrees.length+' · 식구 '+f;
+}
+function hud(){
+ if(!player.sp||state==='title')return;
+ const t=Math.min(1,elapsed/dayLen),z=zoneAt(player.x),a=ZP[z[2]];
+ let zs=z[3];
+ if(play!=='sparrow'&&a.length){const mine=a.filter(q=>q.owner===play).length,needN=Math.ceil(a.length*.8);zs=mastered[z[2]]?'★ '+z[3]+' '+mine+'/'+a.length:z[3]+' '+mine+'/'+a.length+' · 장악까지 '+Math.max(0,needN-mine);}
+ const cnt=hudRight(),bn=player.bonus.toFixed(1),key=[wxName(),season,Math.round(player.energy),day,phaseName(t),zs,cnt,bn,lvl,Math.floor(xp*10)].join('|');
+ if(key===hudCache)return;hudCache=key;
+ $('en').firstChild.style.width=player.energy+'%';
+ $('clock').textContent=SEASONS[season].n+' '+day+'/'+lastDay+' · '+phaseName(t)+' · '+wxName();
+ $('xp').firstChild.style.width=(xp/need*100)+'%';
+ $('lv').textContent='Lv '+lvl;
+ $('pow').textContent=player.bonus>0?'힘 +'+bn:'';
+ $('zone').textContent=zs;$('cnt').textContent=cnt;
+}
+
+/* ---------- 하루 · 한 해 ---------- */
+function cluster(arr){const seen=new Set();let big=0;for(const q of arr){if(seen.has(q))continue;let c=0;const st=[q];seen.add(q);while(st.length){const a=st.pop();c++;for(const o of arr)if(!seen.has(o)&&Math.abs(o.cx-a.cx)<50&&Math.abs(o.y1-a.y1)<50){seen.add(o);st.push(o);}}big=Math.max(big,c);}return big;}
+function recount(){
+ const own=k=>perches.filter(p=>p.owner===k),fb=k=>play===k&&mastered.forest?1:0;
+ const mp=own('magpie');let dens=0;for(const q of mp){let n=0;for(const o of mp)if(o!==q&&Math.abs(o.cx-q.cx)<60&&Math.abs(o.y1-q.y1)<60)n++;dens+=n>=2?1.5:1;}
+ pop.magpie=play==='magpie'?clamp(1+Math.floor(dens/(5-.8*U('breed')))+fb('magpie'),1,8):mp.length?clamp(Math.round(1+dens/4),1,5):0;
+ const big=cluster(own('azure'));
+ pop.azure=play==='azure'?clamp(Math.floor(big/(2-.35*U('breed')))+fb('azure'),0,12):clamp(Math.floor(big/2),0,10);
+ pop.crow=clamp(Math.round(own('crow').length/3)+(play==='crow'?Math.min(3,Math.floor(fearTotal()/3)):Math.min(2,crowHits))+fb('crow'),0,7);
+ pop.bulbul=clamp(fruitTrees.filter(q=>q.owner==='bulbul').length*2+Math.floor(own('bulbul').length/5)+(play==='bulbul'?U('breed'):0)+fb('bulbul'),0,play==='bulbul'?8:5);
+ if(play==='sparrow')pop.sparrow=famCount()+(U('gap')&&['houses','farm'].includes(zoneAt(player.x)[2])?2*U('gap'):0);
+ else pop.sparrow=clamp(Math.round((dayPop.sparrow||0)*(season==='summer'?.85:.75)+sparrowAte/2),0,16);
+ if(season==='winter'&&dayPop.crow>0&&pop.crow>0)pop.crow=clamp(pop.crow+1+(events.horde===day?1:0),0,7);
+ if(season==='autumn'&&dayPop.bulbul>0&&pop.bulbul>0)pop.bulbul=clamp(pop.bulbul+1,0,8);
+ if(play==='crow')for(const k of KEYS)if(k!=='crow'&&pop[k]>0)pop[k]=Math.max(0,pop[k]-Math.floor((fear[k]||0)/3));
+ const gone=[];
+ for(const k of KEYS){if(k===play||dayPop[k]===0||pop[k]>0)continue;gone.push(k);for(const q of perches)if(q.owner===k){q.owner=null;q.gauge=0;}}
+ return gone;
+}
+function atHome(){
+ const p=player;if(p.state!=='perch')return false;
+ if(play==='magpie')return p.perch===nestPerch;
+ if(play==='crow')return p.perch.zone==='hill';
+ if(play==='azure')return famNear(40)>=2;
+ if(play==='bulbul')return(p.perch.kind==='persim'||p.perch.kind==='fruit')&&p.perch.owner==='bulbul';
+ return true;
+}
+function endDay(){
+ releaseAll();
+ const home=atHome();nextEnergy=home||play==='sparrow'?100:65;
+ if(play==='magpie'&&nestPerch.owner!=='magpie')return ending('lose');
+ if(play==='sparrow'&&famCount()===0)return ending('lose');
+ const gone=recount();
+ if(play!=='sparrow'&&play!=='magpie'&&pop[play]<=0)return ending('lose');
+ const left=KEYS.filter(k=>k!==play&&pop[k]===0).length;
+ if((play==='magpie'||play==='crow')&&left>=2)return ending('early');
+ if(play==='sparrow'&&pop.sparrow>=40)return ending('early');
+ if(play==='azure'&&cluster(perches.filter(p=>p.owner==='azure'))>=40)return ending('early');
+ if(play==='bulbul'&&fruitTrees.every(q=>q.owner==='bulbul'))return ending('early');
+ if(day>=lastDay)return ending('final');
+ state='summary';
+ $('sTitle').textContent=day+'일차 밤 · '+SEASONS[season].n;
+ let note=play==='sparrow'?'오늘 먹이 '+foodToday+'개. ':home?'잘 곳에서 밤을 보냈어요. ':'잘 곳 밖에서 밤을 보내 내일은 에너지 65로 시작해요. ';
+ if(play==='crow')note+='오늘 평판 '+Math.floor(fearTotal())+'. ';
+ if(gone.length)note+=gone.map(k=>SP[k].name).join(', ')+'가 동네를 떠났어요. ';
+ const ns=seasonDays[day];note+='내일: '+(ns!==season?SEASONS[ns].n+'이 와요 · ':'')+WX[weatherDays[day]]+(events.firstsnow===day+1?'(첫눈 예보)':'')+'. ';
+ note+='엔딩까지 '+(lastDay-day)+'일.';
+ $('sNote').textContent=note;
+ $('sRows').innerHTML=KEYS.map(k=>{const own=perches.filter(p=>p.owner===k).length,a=dayPop[k]||0,b=pop[k]||0,me=k===play;
+  const lab=me?(PL[k].swarm?'무리':'식구'):SP[k].name;
+  const n=a===0&&b===0?'<span class="n gone">—</span>':b===0?'<span class="n gone">'+a+' → 떠남</span>':'<span class="n">'+a+' → '+b+'</span>';
+  return'<div class="row"><span><b style="background:'+SP[k].team+'"></b>'+lab+(me?' (나)':'')+'</span><span class="pc">횃대 '+own+'</span>'+n+'</div>';}).join('');
+ $('sum').classList.remove('hidden');$('bNext').focus();
+}
+function ending(kind){
+ state='end';const total=perches.length,mineN=perches.filter(p=>p.owner===play).length,share=mineN/total,n=famCount(),E=ENDS[play];let T,D,S;
+ const alive=KEYS.filter(k=>k!==play&&pop[k]>0).length,top=Math.max(...KEYS.map(k=>perches.filter(p=>p.owner===k).length))/total;
+ const lose={magpie:'둥지를 빼앗긴 채 밤을 맞았어요. 식구들은 다른 동네로 흩어졌어요.',sparrow:'무리를 모두 잃었어요. 참새는 혼자서는 살 수 없어요.',azure:'이어진 자리가 사라져 무리가 흩어졌어요.',crow:'옥상도 두려움도 남지 않았어요.',bulbul:'열매나무를 모두 잃고 동네를 떠나요.'};
+ const early={magpie:'경쟁하던 새 가운데 둘이 동네를 떠났어요. 동네 하늘은 까치의 것이 됐어요.',sparrow:'무리가 '+n+'마리가 됐어요. 누구의 땅도 아니지만, 어디에나 참새가 있어요.',azure:'숲에서 골목까지 하나로 이어진 영역이 생겼어요.',crow:'겁먹은 새 둘이 동네를 떠났어요. 동네의 밤은 까마귀의 것이에요.',bulbul:'동네의 열매나무가 모두 직박구리의 것이 됐어요.'};
+ if(kind==='lose'){T=E[0];D=lose[play];}
+ else if(kind==='early'){T=E[1];D=early[play];}
+ else if(play!=='sparrow'&&alive===4&&top<=.35&&share>=.15){T='옛 습지의 하늘';D='어느 새도 동네를 독차지하지 못했어요. 아주 오래전 이 땅이 습지였던 때처럼, 이 하늘은 여럿의 것으로 남았어요.';}
+ else if(play==='magpie'){if(share>=.5){T=E[1];D='한 해 동안 동네 하늘의 절반 넘게 차지했어요.';}else if(share>=.3){T=E[2];D='동네 곳곳에 까치 횃대가 자리 잡았어요.';}else if(share>=.15){T=E[3];D='둥지를 지키며 숲 언저리에 자리를 지켜 냈어요.';}else{T=E[4];D='크게 넓히진 못했지만 끝까지 버텨 냈어요.';}}
+ else if(play==='sparrow'){if(n>=25){T=E[2];D=n+'마리의 무리를 이뤘어요.';}else if(n>=12){T=E[3];D='처마 밑마다 참새 소리가 들려요.';}else{T=E[4];D='작지만 끝까지 함께한 무리예요.';}}
+ else if(play==='azure'){const c=cluster(perches.filter(p=>p.owner==='azure'));if(c>=32){T=E[2];D='이어진 횃대 '+c+'개, 숲 하나가 통째로 무리의 것이에요.';}else if(c>=20){T=E[3];D='가지와 가지가 이어진 영역을 지켜 냈어요.';}else{T=E[4];D='둥지들이 흩어진 채로 한 해를 넘겼어요.';}}
+ else if(play==='crow'){if(alive<4){T=E[2];D='동네를 떠난 새가 있어요. 남은 새들도 까마귀를 피해 날아요.';}else if(mineN>=12){T=E[3];D='아파트 옥상마다 까마귀가 앉아 동네를 내려다봐요.';}else{T=E[4];D='해 질 녘이면 뒷산으로 돌아가는 무리 속에 있어요.';}}
+ else{const fr=fruitTrees.filter(q=>q.owner==='bulbul').length;if(fr>=3){T=E[2];D='열매나무 '+fr+'그루를 차지하고 시끄럽게 지켜요.';}else if(fr>=1){T=E[3];D='한 그루라도 끝까지 지켜 냈어요.';}else{T=E[4];D='열매를 찾아 동네를 떠돌았어요.';}}
+ S=play==='sparrow'?'무리 '+n+'마리 · Lv '+lvl+' · '+day+'일':'횃대 '+Math.round(share*100)+'% · '+(PL[play].swarm?'무리 ':'식구 ')+(pop[play]||0)+' · Lv '+lvl+' · 장악 구역 '+Object.values(mastered).filter(Boolean).length;
+ const fresh=discover('end:'+T);
+ $('eK').textContent=(kind==='lose'?'끝':kind==='early'?'이른 엔딩':'마지막 밤 · 엔딩')+' · '+SP[play].name+(fresh?' · 새로 발견한 엔딩':'');
+ $('eT').textContent=T;$('eD').textContent=D;$('eS').textContent=S;
+ $('end').classList.remove('hidden');$('bAgain').focus();
+}
+function hideAll(){for(const id of ['ov','sum','lvl','end'])$(id).classList.add('hidden');}
+function startDay(){
+ elapsed=0;phaseIdx=-1;nestWarn=0;hungerWarn=false;duskOn=false;dusk.length=0;foods.length=0;texts.length=0;bugT=0;crowHits=0;grudge={};fear={};mastT=0;foodToday=0;sparrowAte=0;mq.length=0;curMsg=null;$('msg').style.opacity=0;
+ persim.forEach(q=>{q.alive=true;q.rt=0;});
+ season=seasonDays[day-1];discover('s:'+season);seasonCanvas(season);
+ weather=weatherDays[day-1]||'clear';if(weather!=='clear')discover('w:'+weather);if(events.firstsnow===day)discover('e:firstsnow');
+ windX=weather==='wind'?(Math.random()<.5?-1:1)*rand(28,42):0;rainbow=null;rainRolled=false;rainStopped=false;harvestMsg=false;initParts();
+ resetPlayer(nextEnergy);spawnAll();dayPop=Object.assign({},pop);camX=clamp(player.x-W/2,0,WW-W);hideAll();state='play';
+}
+function startGame(p){
+ play=p;
+ if(mode==='year'){seasonDays=['spring','spring','summer','summer','autumn','autumn','winter','winter'];dayLen=110;}
+ else{const s=pick(['spring','summer','autumn','winter']);seasonDays=[s,s,s,s,s];dayLen=120;}
+ lastDay=seasonDays.length;
+ weatherDays=seasonDays.map((s,i)=>i===0&&s!=='winter'?'clear':rollWeather(s));events={};
+ const idx=s=>seasonDays.map((v,i)=>v===s?i+1:0).filter(Boolean);
+ const au=idx('autumn'),wi=idx('winter');
+ if(au.length&&Math.random()<.5)events.harvest=pick(au.length>1?au:au);
+ if(wi.length&&Math.random()<.5)events.horde=pick(wi.length>1?wi.slice(mode==='season'?1:0):wi);
+ if(au.length&&Math.random()<.35){const d=au[au.length-1];weatherDays[d-1]='snow';events.firstsnow=d;}
+ day=1;upg={};xp=0;lvl=1;need=3;pendingLv=0;mastered={};foodAcc=0;nextEnergy=100;
+ pop={magpie:3,crow:4,sparrow:10,azure:6,bulbul:2};pop[p]=PL[p].fam;
+ for(const q of perches){q.owner=q.init;q.gauge=q.owner?1:0;}
+ if(p!=='sparrow')for(const z of ZONES)if(zoneShare(z[2])>=.8)mastered[z[2]]=true;
+ startDay();
+}
+function nextDay(){if(state!=='summary')return;day++;startDay();}
+function toTitle(){hideAll();renderFound();$('ov').classList.remove('hidden');state='title';}
+$('pick').innerHTML=KEYS.map(k=>'<button class="sp" data-p="'+k+'"><b style="color:'+SP[k].team+'">'+SP[k].name+'</b><em>'+PL[k].law+'</em><span>'+PL[k].desc+'</span></button>').join('');
+for(const b of document.querySelectorAll('button.sp'))b.onclick=()=>startGame(b.dataset.p);
+for(const b of document.querySelectorAll('button.md'))b.onclick=()=>{mode=b.dataset.m;for(const o of document.querySelectorAll('button.md'))o.classList.toggle('on',o===b);};
+$('bNext').onclick=nextDay;$('bAgain').onclick=toTitle;
+
+/* ---------- 입력 ---------- */
+const KM={ArrowLeft:'l',KeyA:'l',ArrowRight:'r',KeyD:'r',ArrowUp:'f',KeyW:'f',Space:'f',ArrowDown:'d',KeyS:'d'};
+addEventListener('keydown',e=>{
+ if(state==='levelup'&&/^Digit[123]$/.test(e.code)){const o=document.querySelectorAll('#lvO .opt')[+e.code.slice(5)-1];if(o)choose(o.dataset.id);return;}
+ const k=KM[e.code];if(k&&state==='play'){inp[k]=true;e.preventDefault();}
+ if(e.code==='Enter'){if(state==='summary')nextDay();else if(state==='end')toTitle();}
+});
+addEventListener('keyup',e=>{const k=KM[e.code];if(k){inp[k]=false;e.preventDefault();}});
+addEventListener('blur',releaseAll);
+for(const[id,k]of[['bL','l'],['bR','r'],['bF','f'],['bD','d']]){
+ const el=$(id);
+ const on=e=>{e.preventDefault();if(state!=='play')return;inp[k]=true;el.classList.add('on');try{el.setPointerCapture(e.pointerId);}catch(_){}};
+ const off=()=>{inp[k]=false;el.classList.remove('on');};
+ el.addEventListener('pointerdown',on);el.addEventListener('pointerup',off);el.addEventListener('pointercancel',off);el.addEventListener('lostpointercapture',off);
+ el.addEventListener('contextmenu',e=>e.preventDefault());
+}
+
+/* ---------- 배치 ---------- */
+function layout(){
+ const vw=innerWidth,vh=innerHeight;dpr=Math.min(2,devicePixelRatio||1);
+ portrait=vh>vw*1.05;document.body.classList.toggle('portrait',portrait);
+ const st=$('stage');
+ if(portrait){W=Math.max(150,Math.min(240,Math.round(H*vw/Math.max(200,vh-230))));cssW=vw;cssH=Math.round(vw*H/W);st.style.cssText='left:0;top:0;width:'+cssW+'px;height:'+cssH+'px';$('pad').style.top=cssH+'px';}
+ else{W=Math.max(240,Math.min(420,Math.round(H*vw/vh)));cssH=vh;cssW=Math.round(vh*W/H);if(cssW>vw){cssW=vw;cssH=Math.round(vw*H/W);}
+  st.style.cssText='left:'+Math.round((vw-cssW)/2)+'px;top:'+Math.round((vh-cssH)/2)+'px;width:'+cssW+'px;height:'+cssH+'px';$('pad').style.top='';}
+ cv.width=W;cv.height=H;ui.width=Math.round(cssW*dpr);ui.height=Math.round(cssH*dpr);ctx.imageSmoothingEnabled=false;
+ camX=clamp(camX,0,WW-W);
+}
+addEventListener('resize',layout);
+layout();renderFound();
+play='magpie';pop={magpie:3,crow:4,sparrow:10,azure:6,bulbul:2};resetPlayer(100);spawnAll();camX=clamp(nestX-W/2,0,WW-W);
+
+let last=performance.now();
+function frame(now){
+ const dt=Math.min(.05,(now-last)/1000);last=now;time+=dt;
+ for(const c of clouds)c.x+=(4+windX*.3)*dt;
+ updParts(dt);
+ for(const c of cars){c.x+=c.v*dt;if(c.x>600)c.x=408;}
+ if(state==='play'){update(dt);tickMsg(dt);}
+ for(let i=texts.length-1;i>=0;i--){texts[i].t-=dt;if(texts[i].t<=0)texts.splice(i,1);}
+ render();renderUI();hud();
+ requestAnimationFrame(frame);
+}
+requestAnimationFrame(frame);
+}
+</script>
+</body>
+</html>
