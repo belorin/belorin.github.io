@@ -1,0 +1,41 @@
+{
+  "id": "mokpo-thesis-021",
+  "kind": "production",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000424"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "강대흠(2018) 인쇄 p.22. 공연 사실 및 연도 기록; 세부 일시 미상."
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "title": "곰",
+      "genre": "theatre",
+      "ensemble_ids": [
+        "theatre-seonchang"
+      ],
+      "work_ids": [
+        "mokpo-thesis-021-work"
+      ],
+      "venue": "목포 남부교회",
+      "venue_ids": [
+        "mokpo-nambu-church"
+      ],
+      "session_count_unknown": true,
+      "date": "1966-12",
+      "id": "mokpo-thesis-021-1",
+      "production_id": "mokpo-thesis-021",
+      "session_number": 1,
+      "citation_id": "cite-001"
+    }
+  ]
+}

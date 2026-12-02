@@ -1,0 +1,41 @@
+{
+  "id": "mokpo-thesis-067",
+  "kind": "production",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000424"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "강대흠(2018) 인쇄 p.31. 소극장 개관기념공연."
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "title": "출발",
+      "genre": "theatre",
+      "ensemble_ids": [
+        "mokpo-theatre-tteulak"
+      ],
+      "work_ids": [
+        "thesis-y-work-departure"
+      ],
+      "venue": "목포 뜨락 소극장",
+      "venue_ids": [
+        "mokpo-tteulak-cafe"
+      ],
+      "session_count_unknown": true,
+      "date": "1985",
+      "id": "mokpo-thesis-067-1",
+      "production_id": "mokpo-thesis-067",
+      "session_number": 1,
+      "citation_id": "cite-001"
+    }
+  ]
+}

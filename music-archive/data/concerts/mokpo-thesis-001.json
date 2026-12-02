@@ -1,0 +1,41 @@
+{
+  "id": "mokpo-thesis-001",
+  "kind": "production",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000424"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "강대흠(2018) 인쇄 p.11. 12월 하순. 그늘진 계곡 번안. 준비 주축 명단은 인용문과 본문에서 장병준/홍순태 표기가 다르며 배우로 확정하지 않음."
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "title": "눈 내리는 밤",
+      "genre": "theatre",
+      "ensemble_ids": [
+        "mokpo-art-culture-alliance"
+      ],
+      "work_ids": [
+        "mokpo-thesis-001-work"
+      ],
+      "venue": "목포 평화극장",
+      "venue_ids": [
+        "mokpo-peace-theatre"
+      ],
+      "session_count_unknown": true,
+      "date": "1945-12",
+      "id": "mokpo-thesis-001-1",
+      "production_id": "mokpo-thesis-001",
+      "session_number": 1,
+      "citation_id": "cite-001"
+    }
+  ]
+}

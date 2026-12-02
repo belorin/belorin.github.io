@@ -1,0 +1,42 @@
+{
+  "id": "mokpo-thesis-020",
+  "kind": "production",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000424"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "강대흠(2018) 인쇄 p.22. 목포극협 교류공연 해남 일정."
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "title": "달이 떠오를 때",
+      "genre": "theatre",
+      "ensemble_ids": [
+        "theatre-seonchang"
+      ],
+      "work_ids": [
+        "mokpo-thesis-018-work"
+      ],
+      "venue": "해남극장",
+      "venue_ids": [
+        "haenam-theatre-historic"
+      ],
+      "session_count_unknown": true,
+      "series_number": "제7회 회원극",
+      "date": "1966-06-13",
+      "id": "mokpo-thesis-020-1",
+      "production_id": "mokpo-thesis-020",
+      "session_number": 1,
+      "citation_id": "cite-001"
+    }
+  ]
+}

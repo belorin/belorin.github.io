@@ -1,0 +1,42 @@
+{
+  "id": "mokpo-thesis-016",
+  "kind": "production",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000424"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "강대흠(2018) 인쇄 p.22. 공연 사실 및 연도 기록; 세부 일시 미상."
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "title": "탄갱부",
+      "genre": "theatre",
+      "ensemble_ids": [
+        "theatre-seonchang"
+      ],
+      "work_ids": [
+        "mokpo-thesis-016-work"
+      ],
+      "venue": "목포 유원회관",
+      "venue_ids": [
+        "mokpo-yuwon-hall"
+      ],
+      "session_count_unknown": true,
+      "series_number": "제3회 정기공연",
+      "date": "1964",
+      "id": "mokpo-thesis-016-1",
+      "production_id": "mokpo-thesis-016",
+      "session_number": 1,
+      "citation_id": "cite-001"
+    }
+  ]
+}

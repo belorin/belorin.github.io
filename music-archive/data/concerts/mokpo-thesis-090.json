@@ -1,0 +1,42 @@
+{
+  "id": "mokpo-thesis-090",
+  "kind": "production",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000424"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "강대흠(2018) 인쇄 p.35. 공연 사실 및 연도 기록; 세부 일시 미상."
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "title": "홍당무",
+      "genre": "theatre",
+      "ensemble_ids": [
+        "theatre-seonchang"
+      ],
+      "work_ids": [
+        "thesis-t8-work-carrot"
+      ],
+      "venue": "여수시민회관",
+      "venue_ids": [
+        "yeosu-citizen-hall-historic"
+      ],
+      "session_count_unknown": true,
+      "series_number": "남도한마음축제 축하공연",
+      "date": "1991-10-24",
+      "id": "mokpo-thesis-090-1",
+      "production_id": "mokpo-thesis-090",
+      "session_number": 1,
+      "citation_id": "cite-001"
+    }
+  ]
+}

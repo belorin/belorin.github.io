@@ -1,0 +1,41 @@
+{
+  "id": "mokpo-thesis-071",
+  "kind": "production",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000424"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "강대흠(2018) 인쇄 p.33. 전남도지사 초청 광주 공연. 개별 날짜 미상."
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "title": "불모지",
+      "genre": "theatre",
+      "ensemble_ids": [
+        "theatre-seonchang"
+      ],
+      "work_ids": [
+        "mokpo-thesis-069-work"
+      ],
+      "venue": "남도예술회관",
+      "venue_ids": [
+        "namdo-arts-hall"
+      ],
+      "session_count_unknown": true,
+      "date": "1985",
+      "id": "mokpo-thesis-071-1",
+      "production_id": "mokpo-thesis-071",
+      "session_number": 1,
+      "citation_id": "cite-001"
+    }
+  ]
+}

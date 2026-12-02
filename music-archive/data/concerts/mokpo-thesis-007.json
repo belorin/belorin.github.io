@@ -1,0 +1,41 @@
+{
+  "id": "mokpo-thesis-007",
+  "kind": "production",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000424"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "강대흠(2018) 인쇄 p.19. 목포극협 초청, 제작극회 공연. 하루 2회, 관객 약 3천 명(회고), 극장 700석. 개별 시각 미상."
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "title": "공상도시",
+      "genre": "theatre",
+      "ensemble_ids": [
+        "mokpo-guest-jejak"
+      ],
+      "work_ids": [
+        "mokpo-thesis-007-work"
+      ],
+      "venue": "목포극장",
+      "venue_ids": [
+        "mokpo-theatre-old"
+      ],
+      "session_count_unknown": true,
+      "date": "1959-09-02",
+      "id": "mokpo-thesis-007-1",
+      "production_id": "mokpo-thesis-007",
+      "session_number": 1,
+      "citation_id": "cite-001"
+    }
+  ]
+}
