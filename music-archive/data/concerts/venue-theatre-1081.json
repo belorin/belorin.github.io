@@ -18,6 +18,23 @@
           "value": "공연장 CSV 0기준 행 1081. 1997-03-07~1997-03-07. 시각·실제 개최·출연 미확인. 1997 경연 편성 후보."
         }
       }
+    },
+    {
+      "id": "cite-002",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000210"
+        },
+        "venue_source": {
+          "kind": "url",
+          "source_id": "src-000210"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "공연장 CSV 0기준 행 1081. 1997-03-07~1997-03-07. 시각·실제 개최·출연 미확인. 1997 경연 편성 후보.\n\n김은광, 광주연극사연구, 동신대학교 석사논문, 2008, 인쇄 p.112: 해당 극단·작품이 1997.2.27~3.9 제11회 광주연극제 편성에 포함됨. 개별일은 기존 공연장 CSV와 대조. [src-000388]"
+        }
+      }
     }
   ],
   "concerts": [
@@ -41,7 +58,8 @@
       "conductor": null,
       "soloists": null,
       "performance_status": "historical_schedule_unverified",
-      "citation_id": "cite-001"
+      "citation_id": "cite-002",
+      "series_number": "제11회 광주연극제"
     }
   ]
 }
