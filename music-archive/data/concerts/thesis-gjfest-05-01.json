@@ -14,6 +14,19 @@
           "value": "김은광(2008) 인쇄 p.111 표1 제5회 경연.  날짜 정밀도는 확인 범위만 기록. 실제 회차·출연 미확인."
         }
       }
+    },
+    {
+      "id": "cite-002",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000388"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "김은광(2008) 인쇄 p.111 표1 제5회 경연.  날짜 정밀도는 확인 범위만 기록. 실제 회차·출연 미확인.\n\n김은광(2008) 인쇄 p.111,123: 표1 제5회 정부사 풀이·설재록 작·윤여송 연출과 표4 T4-005 코스모스 1991.4.2 최인석 작·윤여송 연출은 작품·연도·연출 일치로 같은 경연으로 추론. 날짜 정밀화, 참여 관측 합치되 공동제작 계약 및 작가의 상충은 별도 규명. [src-000388]"
+        }
+      }
     }
   ],
   "concerts": [
@@ -21,7 +34,8 @@
       "title": "정부사",
       "genre": "theatre",
       "ensemble_ids": [
-        "theatre-puri-gwangju"
+        "theatre-puri-gwangju",
+        "pureun-theatre"
       ],
       "work_ids": [
         "thesis-fest-work-jeongbusa"
@@ -31,11 +45,11 @@
       "series_number": "제5회 광주연극제",
       "session_count_unknown": true,
       "performance_status": "historical_schedule_unverified",
-      "date": "1991",
+      "date": "1991-04-02",
       "id": "thesis-gjfest-05-01-1",
       "production_id": "thesis-gjfest-05-01",
       "session_number": 1,
-      "citation_id": "cite-001"
+      "citation_id": "cite-002"
     }
   ]
 }

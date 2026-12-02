@@ -14,6 +14,19 @@
           "value": "김은광(2008) 인쇄 p.111 표1 제6회 경연. 코스코스 표기는 코스모스 이형, 조직 연혁에 따라 동일 ID 사용 날짜 정밀도는 확인 범위만 기록. 실제 회차·출연 미확인."
         }
       }
+    },
+    {
+      "id": "cite-002",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000388"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "김은광(2008) 인쇄 p.111 표1 제6회 경연. 코스코스 표기는 코스모스 이형, 조직 연혁에 따라 동일 ID 사용 날짜 정밀도는 확인 범위만 기록. 실제 회차·출연 미확인.\n\n김은광(2008) 인쇄 p.111–112,121,123: 표1 Y·코스모스 공동 명의, 표3 T3-035 1992년 시민회관, 표4 T4-008 1992.3.30 김광림·윤여송. 동일 경연으로 종합하여 날짜와 장소 보강. [src-000388]"
+        }
+      }
     }
   ],
   "concerts": [
@@ -27,16 +40,18 @@
       "work_ids": [
         "yb-theatre-53528-work"
       ],
-      "venue": null,
-      "venue_ids": [],
+      "venue": "광주시민회관",
+      "venue_ids": [
+        "gwangju-civic-hall"
+      ],
       "series_number": "제6회 광주연극제",
       "session_count_unknown": true,
       "performance_status": "historical_schedule_unverified",
-      "date": "1992",
+      "date": "1992-03-30",
       "id": "thesis-gjfest-06-03-1",
       "production_id": "thesis-gjfest-06-03",
       "session_number": 1,
-      "citation_id": "cite-001"
+      "citation_id": "cite-002"
     }
   ]
 }
