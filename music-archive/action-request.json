@@ -1,0 +1,3814 @@
+[
+  {
+    "op": "addSource",
+    "url": "https://m.riss.kr/search/detail/DetailView.do?control_no=d850c7e5e0cd3cf1ffe0bdc3ef48d419&p_mat_type=be54d9b8bc7cdb09",
+    "type": "thesis",
+    "accessed_on": "2026-12-02",
+    "as": "kimdoil"
+  },
+  {
+    "op": "addEnsemble",
+    "value": {
+      "id": "cnu-folk-culture-club",
+      "name": "전남대학교 민속문화연구회",
+      "type": "university_club",
+      "region": "광주"
+    }
+  },
+  {
+    "op": "addEnsemble",
+    "value": {
+      "id": "chosun-univ-mask-club",
+      "name": "조선대학교 탈패",
+      "type": "university_club",
+      "region": "광주"
+    }
+  },
+  {
+    "op": "addEnsemble",
+    "value": {
+      "id": "gwangju-ymca-mask-club",
+      "name": "Y가면극회",
+      "type": "theatre",
+      "region": "광주"
+    }
+  },
+  {
+    "op": "addEnsemble",
+    "value": {
+      "id": "gwangju-ymca-galilee",
+      "name": "문화선교단 갈릴리",
+      "type": "theatre",
+      "region": "광주"
+    }
+  },
+  {
+    "op": "addEnsemble",
+    "value": {
+      "id": "theatre-handure",
+      "name": "놀이패 한두레",
+      "type": "theatre",
+      "region": "서울"
+    }
+  },
+  {
+    "op": "addEnsembleRelation",
+    "value": {
+      "type": "personnel_origin",
+      "a": "theatre-gwangdae-madang",
+      "b": "cnu-folk-culture-club",
+      "status": "reported",
+      "date": "1979",
+      "note": "전남대 탈패가 결성의 중심",
+      "evidence": [
+        {
+          "source_id": "$kimdoil",
+          "note": "인쇄 39쪽"
+        }
+      ]
+    }
+  },
+  {
+    "op": "addEnsembleRelation",
+    "value": {
+      "type": "personnel_origin",
+      "a": "theatre-gwangdae-madang",
+      "b": "cnu-drama-club",
+      "status": "reported",
+      "date": "1979",
+      "note": "전남대 연극반이 결성의 중심",
+      "evidence": [
+        {
+          "source_id": "$kimdoil",
+          "note": "인쇄 39쪽"
+        }
+      ]
+    }
+  },
+  {
+    "op": "addEnsembleRelation",
+    "value": {
+      "type": "personnel_origin",
+      "a": "theatre-gwangdae-madang",
+      "b": "chosun-univ-mask-club",
+      "status": "reported",
+      "date": "1979",
+      "note": "조선대 탈패가 결성의 중심",
+      "evidence": [
+        {
+          "source_id": "$kimdoil",
+          "note": "인쇄 39쪽"
+        }
+      ]
+    }
+  },
+  {
+    "op": "addEnsembleRelation",
+    "value": {
+      "type": "personnel_origin",
+      "a": "theatre-shinmyeong",
+      "b": "gwangju-ymca-galilee",
+      "status": "reported",
+      "date": "1982",
+      "note": "갈릴리와 광대 및 대학 탈패 결합",
+      "evidence": [
+        {
+          "source_id": "$kimdoil",
+          "note": "인쇄 40쪽"
+        }
+      ]
+    }
+  },
+  {
+    "op": "addEnsembleRelation",
+    "value": {
+      "type": "personnel_origin",
+      "a": "theatre-shinmyeong",
+      "b": "cnu-folk-culture-club",
+      "status": "reported",
+      "date": "1985",
+      "note": "대학 탈패 출신들의 입단과 재생산",
+      "evidence": [
+        {
+          "source_id": "$kimdoil",
+          "note": "인쇄 41쪽"
+        }
+      ]
+    }
+  },
+  {
+    "op": "addEnsembleRelation",
+    "value": {
+      "type": "successor_of",
+      "a": "cnu-folk-culture-club",
+      "b": "gwangju-ymca-mask-club",
+      "status": "reported",
+      "date": "1978",
+      "note": "Y가면극회의 활동이 전남대 민속문화연구회 등록으로 이어짐; 동일 조직 개칭 여부는 미확정",
+      "evidence": [
+        {
+          "source_id": "$kimdoil",
+          "note": "인쇄 39쪽"
+        }
+      ]
+    }
+  },
+  {
+    "op": "addEnsembleEvent",
+    "ensemble_id": "theatre-shinmyeong",
+    "field": "leadership",
+    "value": {
+      "name": "윤만식",
+      "role": "대표",
+      "as_of": "1982",
+      "status": "reported",
+      "note": "창립 이후 초기 활동을 이끈 대표; 정확한 임기 미상",
+      "evidence": [
+        {
+          "source_id": "$kimdoil",
+          "note": "인쇄 40쪽"
+        }
+      ]
+    }
+  },
+  {
+    "op": "addEnsembleEvent",
+    "ensemble_id": "theatre-shinmyeong",
+    "field": "leadership",
+    "value": {
+      "name": "김호준",
+      "role": "대표",
+      "as_of": "2011",
+      "status": "reported",
+      "note": "논문 작성 당시",
+      "evidence": [
+        {
+          "source_id": "$kimdoil",
+          "note": "인쇄 45쪽"
+        }
+      ]
+    }
+  },
+  {
+    "op": "addEnsembleEvent",
+    "ensemble_id": "theatre-shinmyeong",
+    "field": "leadership",
+    "value": {
+      "name": "박강의",
+      "role": "예술감독 겸 상임연출",
+      "as_of": "2011",
+      "status": "reported",
+      "note": "논문 작성 당시",
+      "evidence": [
+        {
+          "source_id": "$kimdoil",
+          "note": "인쇄 45쪽"
+        }
+      ]
+    }
+  },
+  {
+    "op": "addEnsembleEvent",
+    "ensemble_id": "cnu-folk-culture-club",
+    "field": "leadership",
+    "value": {
+      "name": "문병화",
+      "role": "회장",
+      "as_of": "1981",
+      "status": "reported",
+      "note": "2011-03-01 인터뷰 각주72",
+      "evidence": [
+        {
+          "source_id": "$kimdoil",
+          "note": "인쇄 40쪽"
+        }
+      ]
+    }
+  },
+  {
+    "op": "addRoster",
+    "value": {
+      "id": "kimdoil-gwangdae-1979-81-members",
+      "ensemble_id": "theatre-gwangdae-madang",
+      "concert_id": null,
+      "season": "1979~1981년 주요 활동 인력",
+      "transcription_review": "source_reviewed",
+      "source": {
+        "label": "김도일, 1980년대 이후 마당극 연구, 조선대학교 박사학위논문, 2011",
+        "url": "https://m.riss.kr/search/detail/DetailView.do?control_no=d850c7e5e0cd3cf1ffe0bdc3ef48d419&p_mat_type=be54d9b8bc7cdb09",
+        "wiki": null,
+        "page": 39,
+        "type": "membership_snapshot",
+        "accessed_on": "2026-12-02",
+        "note": "본문 김정희 중복 기재를 1건으로 정리; 동시 소속·개별 출연은 미확정."
+      },
+      "records": [
+        {
+          "id": "kimdoil-gwangdae-1979-81-members-001",
+          "name": "윤상원",
+          "part": "주요 활동 인물",
+          "role": "주요 활동 인물",
+          "category": "actor",
+          "person_id": null,
+          "attendance": "unverified",
+          "printed_mark": null
+        },
+        {
+          "id": "kimdoil-gwangdae-1979-81-members-002",
+          "name": "윤만식",
+          "part": "주요 활동 인물",
+          "role": "주요 활동 인물",
+          "category": "actor",
+          "person_id": null,
+          "attendance": "unverified",
+          "printed_mark": null
+        },
+        {
+          "id": "kimdoil-gwangdae-1979-81-members-003",
+          "name": "김정희",
+          "part": "주요 활동 인물",
+          "role": "주요 활동 인물",
+          "category": "actor",
+          "person_id": null,
+          "attendance": "unverified",
+          "printed_mark": null
+        },
+        {
+          "id": "kimdoil-gwangdae-1979-81-members-004",
+          "name": "김선출",
+          "part": "주요 활동 인물",
+          "role": "주요 활동 인물",
+          "category": "actor",
+          "person_id": null,
+          "attendance": "unverified",
+          "printed_mark": null
+        },
+        {
+          "id": "kimdoil-gwangdae-1979-81-members-005",
+          "name": "임희숙",
+          "part": "주요 활동 인물",
+          "role": "주요 활동 인물",
+          "category": "actor",
+          "person_id": null,
+          "attendance": "unverified",
+          "printed_mark": null
+        },
+        {
+          "id": "kimdoil-gwangdae-1979-81-members-006",
+          "name": "김태종",
+          "part": "주요 활동 인물",
+          "role": "주요 활동 인물",
+          "category": "actor",
+          "person_id": null,
+          "attendance": "unverified",
+          "printed_mark": null
+        },
+        {
+          "id": "kimdoil-gwangdae-1979-81-members-007",
+          "name": "김윤기",
+          "part": "주요 활동 인물",
+          "role": "주요 활동 인물",
+          "category": "actor",
+          "person_id": null,
+          "attendance": "unverified",
+          "printed_mark": null
+        }
+      ]
+    }
+  },
+  {
+    "op": "addRoster",
+    "value": {
+      "id": "kimdoil-shinmyeong-early-members",
+      "ensemble_id": "theatre-shinmyeong",
+      "concert_id": null,
+      "season": "1982년 창단 및 초기 활동",
+      "transcription_review": "source_reviewed",
+      "source": {
+        "label": "김도일, 1980년대 이후 마당극 연구, 조선대학교 박사학위논문, 2011",
+        "url": "https://m.riss.kr/search/detail/DetailView.do?control_no=d850c7e5e0cd3cf1ffe0bdc3ef48d419&p_mat_type=be54d9b8bc7cdb09",
+        "wiki": null,
+        "page": 40,
+        "type": "membership_snapshot",
+        "accessed_on": "2026-12-02",
+        "note": "김도일 창단 단원 근거는 인쇄 p.10; 대표 및 기획은 p.40. 각 직책 관측 범위 다름."
+      },
+      "records": [
+        {
+          "id": "kimdoil-shinmyeong-early-members-001",
+          "name": "김도일",
+          "part": "창단 단원",
+          "role": "창단 단원",
+          "category": "actor",
+          "person_id": null,
+          "attendance": "unverified",
+          "printed_mark": null
+        },
+        {
+          "id": "kimdoil-shinmyeong-early-members-002",
+          "name": "윤만식",
+          "part": "대표",
+          "role": "대표",
+          "category": "leadership",
+          "person_id": null,
+          "attendance": "unverified",
+          "printed_mark": null
+        },
+        {
+          "id": "kimdoil-shinmyeong-early-members-003",
+          "name": "박선정",
+          "part": "기획",
+          "role": "기획",
+          "category": "staff",
+          "person_id": null,
+          "attendance": "unverified",
+          "printed_mark": null
+        }
+      ]
+    }
+  },
+  {
+    "op": "addRoster",
+    "value": {
+      "id": "kimdoil-shinmyeong-mid1980s-members",
+      "ensemble_id": "theatre-shinmyeong",
+      "concert_id": null,
+      "season": "1985년 전후 및 이후 합류",
+      "transcription_review": "source_reviewed",
+      "source": {
+        "label": "김도일, 1980년대 이후 마당극 연구, 조선대학교 박사학위논문, 2011",
+        "url": "https://m.riss.kr/search/detail/DetailView.do?control_no=d850c7e5e0cd3cf1ffe0bdc3ef48d419&p_mat_type=be54d9b8bc7cdb09",
+        "wiki": null,
+        "page": 41,
+        "type": "membership_snapshot",
+        "accessed_on": "2026-12-02",
+        "note": "단원 합류의 서술이며 동일한 입단일을 의미하지 않음."
+      },
+      "records": [
+        {
+          "id": "kimdoil-shinmyeong-mid1980s-members-001",
+          "name": "정진모",
+          "part": "전남대 민속문화연구회 출신 주요 활동 인물",
+          "role": "전남대 민속문화연구회 출신 주요 활동 인물",
+          "category": "actor",
+          "person_id": null,
+          "attendance": "unverified",
+          "printed_mark": null
+        },
+        {
+          "id": "kimdoil-shinmyeong-mid1980s-members-002",
+          "name": "이태영",
+          "part": "전남대 민속문화연구회 출신 주요 활동 인물",
+          "role": "전남대 민속문화연구회 출신 주요 활동 인물",
+          "category": "actor",
+          "person_id": null,
+          "attendance": "unverified",
+          "printed_mark": null
+        },
+        {
+          "id": "kimdoil-shinmyeong-mid1980s-members-003",
+          "name": "문병화",
+          "part": "전남대 민속문화연구회 출신 주요 활동 인물",
+          "role": "전남대 민속문화연구회 출신 주요 활동 인물",
+          "category": "actor",
+          "person_id": null,
+          "attendance": "unverified",
+          "printed_mark": null
+        },
+        {
+          "id": "kimdoil-shinmyeong-mid1980s-members-004",
+          "name": "이용석",
+          "part": "탈패 출신 합류",
+          "role": "탈패 출신 합류",
+          "category": "actor",
+          "person_id": null,
+          "attendance": "unverified",
+          "printed_mark": null
+        },
+        {
+          "id": "kimdoil-shinmyeong-mid1980s-members-005",
+          "name": "신정근",
+          "part": "탈패 출신 합류",
+          "role": "탈패 출신 합류",
+          "category": "actor",
+          "person_id": null,
+          "attendance": "unverified",
+          "printed_mark": null
+        },
+        {
+          "id": "kimdoil-shinmyeong-mid1980s-members-006",
+          "name": "이승호",
+          "part": "탈패 출신 합류",
+          "role": "탈패 출신 합류",
+          "category": "actor",
+          "person_id": null,
+          "attendance": "unverified",
+          "printed_mark": null
+        },
+        {
+          "id": "kimdoil-shinmyeong-mid1980s-members-007",
+          "name": "김창준",
+          "part": "탈패 출신 합류",
+          "role": "탈패 출신 합류",
+          "category": "actor",
+          "person_id": null,
+          "attendance": "unverified",
+          "printed_mark": null
+        },
+        {
+          "id": "kimdoil-shinmyeong-mid1980s-members-008",
+          "name": "김은희",
+          "part": "탈패 출신 합류",
+          "role": "탈패 출신 합류",
+          "category": "actor",
+          "person_id": null,
+          "attendance": "unverified",
+          "printed_mark": null
+        },
+        {
+          "id": "kimdoil-shinmyeong-mid1980s-members-009",
+          "name": "주상기",
+          "part": "탈패 출신 합류",
+          "role": "탈패 출신 합류",
+          "category": "actor",
+          "person_id": null,
+          "attendance": "unverified",
+          "printed_mark": null
+        },
+        {
+          "id": "kimdoil-shinmyeong-mid1980s-members-010",
+          "name": "김학진",
+          "part": "탈패 출신 합류",
+          "role": "탈패 출신 합류",
+          "category": "actor",
+          "person_id": null,
+          "attendance": "unverified",
+          "printed_mark": null
+        }
+      ]
+    }
+  },
+  {
+    "op": "addRoster",
+    "value": {
+      "id": "kimdoil-shinmyeong-2011-members",
+      "ensemble_id": "theatre-shinmyeong",
+      "concert_id": null,
+      "season": "2011년 논문 작성 시점",
+      "transcription_review": "source_reviewed",
+      "source": {
+        "label": "김도일, 1980년대 이후 마당극 연구, 조선대학교 박사학위논문, 2011",
+        "url": "https://m.riss.kr/search/detail/DetailView.do?control_no=d850c7e5e0cd3cf1ffe0bdc3ef48d419&p_mat_type=be54d9b8bc7cdb09",
+        "wiki": null,
+        "page": 45,
+        "type": "membership_snapshot",
+        "accessed_on": "2026-12-02",
+        "note": "저자가 명시한 당시 단원; 개별 배역·전공은 배정하지 않음."
+      },
+      "records": [
+        {
+          "id": "kimdoil-shinmyeong-2011-members-001",
+          "name": "김호준",
+          "part": "대표",
+          "role": "대표",
+          "category": "leadership",
+          "person_id": null,
+          "attendance": "unverified",
+          "printed_mark": null
+        },
+        {
+          "id": "kimdoil-shinmyeong-2011-members-002",
+          "name": "박강의",
+          "part": "예술감독 겸 상임연출",
+          "role": "예술감독 겸 상임연출",
+          "category": "leadership",
+          "person_id": null,
+          "attendance": "unverified",
+          "printed_mark": null
+        },
+        {
+          "id": "kimdoil-shinmyeong-2011-members-003",
+          "name": "오숙현",
+          "part": "단원",
+          "role": "단원",
+          "category": "actor",
+          "person_id": null,
+          "attendance": "unverified",
+          "printed_mark": null
+        },
+        {
+          "id": "kimdoil-shinmyeong-2011-members-004",
+          "name": "정찬일",
+          "part": "단원",
+          "role": "단원",
+          "category": "actor",
+          "person_id": null,
+          "attendance": "unverified",
+          "printed_mark": null
+        },
+        {
+          "id": "kimdoil-shinmyeong-2011-members-005",
+          "name": "정이영",
+          "part": "단원",
+          "role": "단원",
+          "category": "actor",
+          "person_id": null,
+          "attendance": "unverified",
+          "printed_mark": null
+        },
+        {
+          "id": "kimdoil-shinmyeong-2011-members-006",
+          "name": "김현경",
+          "part": "단원",
+          "role": "단원",
+          "category": "actor",
+          "person_id": null,
+          "attendance": "unverified",
+          "printed_mark": null
+        },
+        {
+          "id": "kimdoil-shinmyeong-2011-members-007",
+          "name": "백민",
+          "part": "단원",
+          "role": "단원",
+          "category": "actor",
+          "person_id": null,
+          "attendance": "unverified",
+          "printed_mark": null
+        },
+        {
+          "id": "kimdoil-shinmyeong-2011-members-008",
+          "name": "곽혜경",
+          "part": "단원",
+          "role": "단원",
+          "category": "actor",
+          "person_id": null,
+          "attendance": "unverified",
+          "printed_mark": null
+        },
+        {
+          "id": "kimdoil-shinmyeong-2011-members-009",
+          "name": "김은숙",
+          "part": "단원",
+          "role": "단원",
+          "category": "actor",
+          "person_id": null,
+          "attendance": "unverified",
+          "printed_mark": null
+        },
+        {
+          "id": "kimdoil-shinmyeong-2011-members-010",
+          "name": "김혜선",
+          "part": "단원",
+          "role": "단원",
+          "category": "actor",
+          "person_id": null,
+          "attendance": "unverified",
+          "printed_mark": null
+        },
+        {
+          "id": "kimdoil-shinmyeong-2011-members-011",
+          "name": "김주미",
+          "part": "단원",
+          "role": "단원",
+          "category": "actor",
+          "person_id": null,
+          "attendance": "unverified",
+          "printed_mark": null
+        }
+      ]
+    }
+  },
+  {
+    "op": "updateConcert",
+    "id": "thesis-body-gwangdae-pig-1979-1",
+    "expect": {
+      "date": "1979",
+      "venue": null,
+      "venue_ids": []
+    },
+    "changes": {
+      "date": "1980-03",
+      "venue": "광주 YMCA 무진관",
+      "venue_ids": [
+        "gwangju-ymca-hall-historic"
+      ]
+    }
+  },
+  {
+    "op": "appendNote",
+    "target": "concert",
+    "id": "thesis-body-gwangdae-pig-1979-1",
+    "text": "김도일(2011) p.39: 1980년 3월 광대 창단공연, YMCA 무진관. 이전 1979년 추정은 결성 시점과 공연 시점을 혼동했을 가능성이 있어 정정; 기존 출처는 보존.",
+    "source": {
+      "url": "https://m.riss.kr/search/detail/DetailView.do?control_no=d850c7e5e0cd3cf1ffe0bdc3ef48d419&p_mat_type=be54d9b8bc7cdb09",
+      "type": "thesis",
+      "accessed_on": "2026-12-02"
+    }
+  },
+  {
+    "op": "updateConcert",
+    "id": "thesis-body-gwangdae-tiger-1981-1",
+    "expect": {
+      "venue": null,
+      "venue_ids": []
+    },
+    "changes": {
+      "venue": "광주 YMCA 무진관",
+      "venue_ids": [
+        "gwangju-ymca-hall-historic"
+      ]
+    }
+  },
+  {
+    "op": "appendNote",
+    "target": "concert",
+    "id": "thesis-body-gwangdae-tiger-1981-1",
+    "text": "김도일(2011) p.39,45: 1981년 5월 김정희 연출, YMCA 무진관; 이후 극회 광대 활동 중단.",
+    "source": {
+      "url": "https://m.riss.kr/search/detail/DetailView.do?control_no=d850c7e5e0cd3cf1ffe0bdc3ef48d419&p_mat_type=be54d9b8bc7cdb09",
+      "type": "thesis",
+      "accessed_on": "2026-12-02"
+    }
+  },
+  {
+    "op": "addProductionCredits",
+    "value": {
+      "id": "thesis-body-gwangdae-tiger-1981",
+      "title": "호랑이 놀이",
+      "transcription_review": "source_reviewed",
+      "host": null,
+      "organizer": null,
+      "producers": [],
+      "sponsors": [],
+      "source": {
+        "label": "김도일, 1980년대 이후 마당극 연구, 조선대학교 박사학위논문, 2011",
+        "url": "https://m.riss.kr/search/detail/DetailView.do?control_no=d850c7e5e0cd3cf1ffe0bdc3ef48d419&p_mat_type=be54d9b8bc7cdb09",
+        "wiki": null,
+        "page": 39,
+        "type": "thesis",
+        "accessed_on": "2026-12-02",
+        "note": "p.45 연보와 일치"
+      },
+      "credits": [
+        {
+          "id": "thesis-body-gwangdae-tiger-1981-credit-1",
+          "scope": "production",
+          "organization": null,
+          "department": null,
+          "role": "연출",
+          "name": "김정희",
+          "entity_type": "person",
+          "person_id": null
+        }
+      ]
+    }
+  },
+  {
+    "op": "updateConcert",
+    "id": "thesis-body-shinmyeong-pig-1982-1",
+    "expect": {
+      "date": "1982-08"
+    },
+    "changes": {
+      "date": "1982"
+    }
+  },
+  {
+    "op": "appendNote",
+    "target": "concert",
+    "id": "thesis-body-shinmyeong-pig-1982-1",
+    "text": "김도일(2011) p.38,40 각주70: 1982년 7월 국립극장 대극장 재공연(김도일 돈철 애비 역 직접 회고); 기존 8월 자료와 상충하므로 연도 앵커로 통합.",
+    "source": {
+      "url": "https://m.riss.kr/search/detail/DetailView.do?control_no=d850c7e5e0cd3cf1ffe0bdc3ef48d419&p_mat_type=be54d9b8bc7cdb09",
+      "type": "thesis",
+      "accessed_on": "2026-12-02"
+    }
+  },
+  {
+    "op": "addProductionCredits",
+    "value": {
+      "id": "thesis-body-shinmyeong-pig-1982",
+      "title": "돼지풀이",
+      "transcription_review": "source_reviewed",
+      "host": null,
+      "organizer": null,
+      "producers": [],
+      "sponsors": [],
+      "source": {
+        "label": "김도일, 1980년대 이후 마당극 연구, 조선대학교 박사학위논문, 2011",
+        "url": "https://m.riss.kr/search/detail/DetailView.do?control_no=d850c7e5e0cd3cf1ffe0bdc3ef48d419&p_mat_type=be54d9b8bc7cdb09",
+        "wiki": null,
+        "page": 40,
+        "type": "thesis",
+        "accessed_on": "2026-12-02",
+        "note": "각주70의 본인 회고"
+      },
+      "credits": [
+        {
+          "id": "thesis-body-shinmyeong-pig-1982-credit-1",
+          "scope": "production",
+          "organization": null,
+          "department": null,
+          "role": "출연(돈철 애비 역)",
+          "name": "김도일",
+          "entity_type": "person",
+          "person_id": null
+        }
+      ]
+    }
+  },
+  {
+    "op": "appendNote",
+    "target": "concert",
+    "id": "thesis-body-shinmyeong-tax-1989-1",
+    "text": "김도일(2011) p.42: 작품명 다른 표기 ‘못내 못내 절대 못내, 부당수세 절대 못내’; 김도일 연출, 화순·진도·해남 등 지역 농민회 공동 기획 순회.",
+    "source": {
+      "url": "https://m.riss.kr/search/detail/DetailView.do?control_no=d850c7e5e0cd3cf1ffe0bdc3ef48d419&p_mat_type=be54d9b8bc7cdb09",
+      "type": "thesis",
+      "accessed_on": "2026-12-02"
+    }
+  },
+  {
+    "op": "addProductionCredits",
+    "value": {
+      "id": "thesis-body-shinmyeong-tax-1989",
+      "title": "못내 못내 수세 못내",
+      "transcription_review": "source_reviewed",
+      "host": null,
+      "organizer": null,
+      "producers": [],
+      "sponsors": [],
+      "source": {
+        "label": "김도일, 1980년대 이후 마당극 연구, 조선대학교 박사학위논문, 2011",
+        "url": "https://m.riss.kr/search/detail/DetailView.do?control_no=d850c7e5e0cd3cf1ffe0bdc3ef48d419&p_mat_type=be54d9b8bc7cdb09",
+        "wiki": null,
+        "page": 42,
+        "type": "thesis",
+        "accessed_on": "2026-12-02",
+        "note": "본문 현장공연 사례"
+      },
+      "credits": [
+        {
+          "id": "thesis-body-shinmyeong-tax-1989-credit-1",
+          "scope": "production",
+          "organization": null,
+          "department": null,
+          "role": "연출",
+          "name": "김도일",
+          "entity_type": "person",
+          "person_id": null
+        }
+      ]
+    }
+  },
+  {
+    "op": "appendNote",
+    "target": "concert",
+    "id": "thesis-body-shinmyeong-honam-line-1999-1",
+    "text": "김도일(2011) p.47: 박강의 작·연출, 1999년 대중극.",
+    "source": {
+      "url": "https://m.riss.kr/search/detail/DetailView.do?control_no=d850c7e5e0cd3cf1ffe0bdc3ef48d419&p_mat_type=be54d9b8bc7cdb09",
+      "type": "thesis",
+      "accessed_on": "2026-12-02"
+    }
+  },
+  {
+    "op": "addProductionCredits",
+    "value": {
+      "id": "thesis-body-shinmyeong-honam-line-1999",
+      "title": "호남선",
+      "transcription_review": "source_reviewed",
+      "host": null,
+      "organizer": null,
+      "producers": [],
+      "sponsors": [],
+      "source": {
+        "label": "김도일, 1980년대 이후 마당극 연구, 조선대학교 박사학위논문, 2011",
+        "url": "https://m.riss.kr/search/detail/DetailView.do?control_no=d850c7e5e0cd3cf1ffe0bdc3ef48d419&p_mat_type=be54d9b8bc7cdb09",
+        "wiki": null,
+        "page": 47,
+        "type": "thesis",
+        "accessed_on": "2026-12-02",
+        "note": "작품 제작 연보"
+      },
+      "credits": [
+        {
+          "id": "thesis-body-shinmyeong-honam-line-1999-credit-1",
+          "scope": "production",
+          "organization": null,
+          "department": null,
+          "role": "작",
+          "name": "박강의",
+          "entity_type": "person",
+          "person_id": null
+        },
+        {
+          "id": "thesis-body-shinmyeong-honam-line-1999-credit-2",
+          "scope": "production",
+          "organization": null,
+          "department": null,
+          "role": "연출",
+          "name": "박강의",
+          "entity_type": "person",
+          "person_id": null
+        }
+      ]
+    }
+  },
+  {
+    "op": "appendNote",
+    "target": "concert",
+    "id": "thesis-body-hyangto-squid-1",
+    "text": "김도일(2011) p.39: 1974년 전후 창작탈춤 공연, 한옥근 작·연출. 기존 창단연도 상충 근거 유지.",
+    "source": {
+      "url": "https://m.riss.kr/search/detail/DetailView.do?control_no=d850c7e5e0cd3cf1ffe0bdc3ef48d419&p_mat_type=be54d9b8bc7cdb09",
+      "type": "thesis",
+      "accessed_on": "2026-12-02"
+    }
+  },
+  {
+    "op": "addWork",
+    "value": {
+      "id": "kimdoil-work-hampeong",
+      "title": "함평고구마",
+      "author": null,
+      "composer": null,
+      "genre": "theatre"
+    }
+  },
+  {
+    "op": "registerPerformance",
+    "value": {
+      "id": "kimdoil-1978-hampeong",
+      "title": "함평고구마",
+      "source": {
+        "url": "https://m.riss.kr/search/detail/DetailView.do?control_no=d850c7e5e0cd3cf1ffe0bdc3ef48d419&p_mat_type=be54d9b8bc7cdb09",
+        "type": "thesis",
+        "accessed_on": "2026-12-02"
+      },
+      "shared": {
+        "genre": "theatre",
+        "ensemble_ids": [
+          "cnu-folk-culture-club",
+          "cnu-drama-club"
+        ],
+        "work_ids": [
+          "kimdoil-work-hampeong"
+        ],
+        "venue": null,
+        "venue_ids": [],
+        "performance_status": "held_reported",
+        "documentation_note": "김도일(2011) 인쇄 p.39. 전남대 민속문화연구회·연극반 공연; 표5의 광대 표기는 후대 계보 구분. p.39 본문 우선."
+      },
+      "sessions": [
+        {
+          "date": "1978",
+          "session_count_unknown": true
+        }
+      ]
+    }
+  },
+  {
+    "op": "addProductionCredits",
+    "value": {
+      "id": "kimdoil-1978-hampeong",
+      "title": "함평고구마",
+      "transcription_review": "source_reviewed",
+      "host": null,
+      "organizer": null,
+      "producers": [],
+      "sponsors": [],
+      "source": {
+        "label": "김도일, 1980년대 이후 마당극 연구, 조선대학교 박사학위논문, 2011",
+        "url": "https://m.riss.kr/search/detail/DetailView.do?control_no=d850c7e5e0cd3cf1ffe0bdc3ef48d419&p_mat_type=be54d9b8bc7cdb09",
+        "wiki": null,
+        "page": 39,
+        "type": "thesis",
+        "accessed_on": "2026-12-02",
+        "note": "논문에서 명시한 제작진; 공동창작 개인은 추정하지 않음."
+      },
+      "credits": [
+        {
+          "id": "kimdoil-1978-hampeong-credit-1",
+          "scope": "production",
+          "organization": null,
+          "department": null,
+          "role": "연출",
+          "name": "박효선",
+          "entity_type": "person",
+          "person_id": null
+        }
+      ]
+    }
+  },
+  {
+    "op": "addWork",
+    "value": {
+      "id": "kimdoil-work-andam",
+      "title": "안담살이 이야기",
+      "author": null,
+      "composer": null,
+      "genre": "theatre"
+    }
+  },
+  {
+    "op": "registerPerformance",
+    "value": {
+      "id": "kimdoil-1982-andam",
+      "title": "안담살이 이야기",
+      "source": {
+        "url": "https://m.riss.kr/search/detail/DetailView.do?control_no=d850c7e5e0cd3cf1ffe0bdc3ef48d419&p_mat_type=be54d9b8bc7cdb09",
+        "type": "thesis",
+        "accessed_on": "2026-12-02"
+      },
+      "shared": {
+        "genre": "theatre",
+        "ensemble_ids": [
+          "theatre-shinmyeong"
+        ],
+        "work_ids": [
+          "kimdoil-work-andam"
+        ],
+        "venue": null,
+        "venue_ids": [],
+        "performance_status": "held_reported",
+        "documentation_note": "김도일(2011) 인쇄 p.45. 창립공연; 공동연출 표기와 p.43 각주77 윤만식 연출을 함께 보존."
+      },
+      "sessions": [
+        {
+          "date": "1982",
+          "session_count_unknown": true
+        }
+      ]
+    }
+  },
+  {
+    "op": "addProductionCredits",
+    "value": {
+      "id": "kimdoil-1982-andam",
+      "title": "안담살이 이야기",
+      "transcription_review": "source_reviewed",
+      "host": null,
+      "organizer": null,
+      "producers": [],
+      "sponsors": [],
+      "source": {
+        "label": "김도일, 1980년대 이후 마당극 연구, 조선대학교 박사학위논문, 2011",
+        "url": "https://m.riss.kr/search/detail/DetailView.do?control_no=d850c7e5e0cd3cf1ffe0bdc3ef48d419&p_mat_type=be54d9b8bc7cdb09",
+        "wiki": null,
+        "page": 45,
+        "type": "thesis",
+        "accessed_on": "2026-12-02",
+        "note": "논문에서 명시한 제작진; 공동창작 개인은 추정하지 않음."
+      },
+      "credits": [
+        {
+          "id": "kimdoil-1982-andam-credit-1",
+          "scope": "production",
+          "organization": null,
+          "department": null,
+          "role": "연출",
+          "name": "윤만식",
+          "entity_type": "person",
+          "person_id": null
+        }
+      ]
+    }
+  },
+  {
+    "op": "addWork",
+    "value": {
+      "id": "kimdoil-work-neok",
+      "title": "넋풀이",
+      "author": null,
+      "composer": null,
+      "genre": "theatre"
+    }
+  },
+  {
+    "op": "registerPerformance",
+    "value": {
+      "id": "kimdoil-1982-neok",
+      "title": "넋풀이",
+      "source": {
+        "url": "https://m.riss.kr/search/detail/DetailView.do?control_no=d850c7e5e0cd3cf1ffe0bdc3ef48d419&p_mat_type=be54d9b8bc7cdb09",
+        "type": "thesis",
+        "accessed_on": "2026-12-02"
+      },
+      "shared": {
+        "genre": "theatre",
+        "ensemble_ids": [
+          "theatre-shinmyeong"
+        ],
+        "work_ids": [
+          "kimdoil-work-neok"
+        ],
+        "venue": null,
+        "venue_ids": [],
+        "performance_status": "held_reported",
+        "documentation_note": "김도일(2011) 인쇄 p.45. p.43 각주77에는 1983년; 연도 상충, 표5 우선."
+      },
+      "sessions": [
+        {
+          "date": "1982",
+          "session_count_unknown": true
+        }
+      ]
+    }
+  },
+  {
+    "op": "addProductionCredits",
+    "value": {
+      "id": "kimdoil-1982-neok",
+      "title": "넋풀이",
+      "transcription_review": "source_reviewed",
+      "host": null,
+      "organizer": null,
+      "producers": [],
+      "sponsors": [],
+      "source": {
+        "label": "김도일, 1980년대 이후 마당극 연구, 조선대학교 박사학위논문, 2011",
+        "url": "https://m.riss.kr/search/detail/DetailView.do?control_no=d850c7e5e0cd3cf1ffe0bdc3ef48d419&p_mat_type=be54d9b8bc7cdb09",
+        "wiki": null,
+        "page": 45,
+        "type": "thesis",
+        "accessed_on": "2026-12-02",
+        "note": "논문에서 명시한 제작진; 공동창작 개인은 추정하지 않음."
+      },
+      "credits": [
+        {
+          "id": "kimdoil-1982-neok-credit-1",
+          "scope": "production",
+          "organization": null,
+          "department": null,
+          "role": "연출",
+          "name": "윤만식",
+          "entity_type": "person",
+          "person_id": null
+        }
+      ]
+    }
+  },
+  {
+    "op": "registerPerformance",
+    "value": {
+      "id": "kimdoil-1983-reinforce",
+      "title": "단독강화",
+      "source": {
+        "url": "https://m.riss.kr/search/detail/DetailView.do?control_no=d850c7e5e0cd3cf1ffe0bdc3ef48d419&p_mat_type=be54d9b8bc7cdb09",
+        "type": "thesis",
+        "accessed_on": "2026-12-02"
+      },
+      "shared": {
+        "genre": "theatre",
+        "ensemble_ids": [
+          "theatre-shinmyeong"
+        ],
+        "work_ids": [
+          "1994-jindallaepine-solo-reinforcement-work"
+        ],
+        "venue": null,
+        "venue_ids": [],
+        "performance_status": "held_reported",
+        "documentation_note": "김도일(2011) 인쇄 p.45. 제작연도 기록; 개별 공연일과 회차 미상."
+      },
+      "sessions": [
+        {
+          "date": "1983",
+          "session_count_unknown": true
+        }
+      ]
+    }
+  },
+  {
+    "op": "addProductionCredits",
+    "value": {
+      "id": "kimdoil-1983-reinforce",
+      "title": "단독강화",
+      "transcription_review": "source_reviewed",
+      "host": null,
+      "organizer": null,
+      "producers": [],
+      "sponsors": [],
+      "source": {
+        "label": "김도일, 1980년대 이후 마당극 연구, 조선대학교 박사학위논문, 2011",
+        "url": "https://m.riss.kr/search/detail/DetailView.do?control_no=d850c7e5e0cd3cf1ffe0bdc3ef48d419&p_mat_type=be54d9b8bc7cdb09",
+        "wiki": null,
+        "page": 45,
+        "type": "thesis",
+        "accessed_on": "2026-12-02",
+        "note": "논문에서 명시한 제작진; 공동창작 개인은 추정하지 않음."
+      },
+      "credits": [
+        {
+          "id": "kimdoil-1983-reinforce-credit-1",
+          "scope": "production",
+          "organization": null,
+          "department": null,
+          "role": "연출",
+          "name": "윤만식",
+          "entity_type": "person",
+          "person_id": null
+        },
+        {
+          "id": "kimdoil-1983-reinforce-credit-2",
+          "scope": "production",
+          "organization": null,
+          "department": null,
+          "role": "작 또는 원작",
+          "name": "선우휘",
+          "entity_type": "person",
+          "person_id": null
+        }
+      ]
+    }
+  },
+  {
+    "op": "addWork",
+    "value": {
+      "id": "kimdoil-work-lips",
+      "title": "그 입술에 파인 그늘",
+      "author": "신동엽",
+      "composer": null,
+      "genre": "theatre"
+    }
+  },
+  {
+    "op": "registerPerformance",
+    "value": {
+      "id": "kimdoil-1984-lips",
+      "title": "그 입술에 파인 그늘",
+      "source": {
+        "url": "https://m.riss.kr/search/detail/DetailView.do?control_no=d850c7e5e0cd3cf1ffe0bdc3ef48d419&p_mat_type=be54d9b8bc7cdb09",
+        "type": "thesis",
+        "accessed_on": "2026-12-02"
+      },
+      "shared": {
+        "genre": "theatre",
+        "ensemble_ids": [
+          "theatre-shinmyeong"
+        ],
+        "work_ids": [
+          "kimdoil-work-lips"
+        ],
+        "venue": null,
+        "venue_ids": [],
+        "performance_status": "held_reported",
+        "documentation_note": "김도일(2011) 인쇄 p.46. p.40 본문 1985년; 표5 1984년 우선."
+      },
+      "sessions": [
+        {
+          "date": "1984",
+          "session_count_unknown": true
+        }
+      ]
+    }
+  },
+  {
+    "op": "addProductionCredits",
+    "value": {
+      "id": "kimdoil-1984-lips",
+      "title": "그 입술에 파인 그늘",
+      "transcription_review": "source_reviewed",
+      "host": null,
+      "organizer": null,
+      "producers": [],
+      "sponsors": [],
+      "source": {
+        "label": "김도일, 1980년대 이후 마당극 연구, 조선대학교 박사학위논문, 2011",
+        "url": "https://m.riss.kr/search/detail/DetailView.do?control_no=d850c7e5e0cd3cf1ffe0bdc3ef48d419&p_mat_type=be54d9b8bc7cdb09",
+        "wiki": null,
+        "page": 46,
+        "type": "thesis",
+        "accessed_on": "2026-12-02",
+        "note": "논문에서 명시한 제작진; 공동창작 개인은 추정하지 않음."
+      },
+      "credits": [
+        {
+          "id": "kimdoil-1984-lips-credit-1",
+          "scope": "production",
+          "organization": null,
+          "department": null,
+          "role": "연출",
+          "name": "윤만식",
+          "entity_type": "person",
+          "person_id": null
+        },
+        {
+          "id": "kimdoil-1984-lips-credit-2",
+          "scope": "production",
+          "organization": null,
+          "department": null,
+          "role": "작 또는 원작",
+          "name": "신동엽",
+          "entity_type": "person",
+          "person_id": null
+        }
+      ]
+    }
+  },
+  {
+    "op": "addWork",
+    "value": {
+      "id": "kimdoil-work-dangje",
+      "title": "당제",
+      "author": "송기숙",
+      "composer": null,
+      "genre": "theatre"
+    }
+  },
+  {
+    "op": "registerPerformance",
+    "value": {
+      "id": "kimdoil-1985-dangje",
+      "title": "당제",
+      "source": {
+        "url": "https://m.riss.kr/search/detail/DetailView.do?control_no=d850c7e5e0cd3cf1ffe0bdc3ef48d419&p_mat_type=be54d9b8bc7cdb09",
+        "type": "thesis",
+        "accessed_on": "2026-12-02"
+      },
+      "shared": {
+        "genre": "theatre",
+        "ensemble_ids": [
+          "theatre-shinmyeong"
+        ],
+        "work_ids": [
+          "kimdoil-work-dangje"
+        ],
+        "venue": null,
+        "venue_ids": [],
+        "performance_status": "held_reported",
+        "documentation_note": "김도일(2011) 인쇄 p.46. 제작연도 기록; 개별 공연일과 회차 미상."
+      },
+      "sessions": [
+        {
+          "date": "1985",
+          "session_count_unknown": true
+        }
+      ]
+    }
+  },
+  {
+    "op": "addProductionCredits",
+    "value": {
+      "id": "kimdoil-1985-dangje",
+      "title": "당제",
+      "transcription_review": "source_reviewed",
+      "host": null,
+      "organizer": null,
+      "producers": [],
+      "sponsors": [],
+      "source": {
+        "label": "김도일, 1980년대 이후 마당극 연구, 조선대학교 박사학위논문, 2011",
+        "url": "https://m.riss.kr/search/detail/DetailView.do?control_no=d850c7e5e0cd3cf1ffe0bdc3ef48d419&p_mat_type=be54d9b8bc7cdb09",
+        "wiki": null,
+        "page": 46,
+        "type": "thesis",
+        "accessed_on": "2026-12-02",
+        "note": "논문에서 명시한 제작진; 공동창작 개인은 추정하지 않음."
+      },
+      "credits": [
+        {
+          "id": "kimdoil-1985-dangje-credit-1",
+          "scope": "production",
+          "organization": null,
+          "department": null,
+          "role": "연출",
+          "name": "윤만식",
+          "entity_type": "person",
+          "person_id": null
+        },
+        {
+          "id": "kimdoil-1985-dangje-credit-2",
+          "scope": "production",
+          "organization": null,
+          "department": null,
+          "role": "작 또는 원작",
+          "name": "송기숙",
+          "entity_type": "person",
+          "person_id": null
+        }
+      ]
+    }
+  },
+  {
+    "op": "addWork",
+    "value": {
+      "id": "kimdoil-work-gwangdae",
+      "title": "광대",
+      "author": null,
+      "composer": null,
+      "genre": "theatre"
+    }
+  },
+  {
+    "op": "registerPerformance",
+    "value": {
+      "id": "kimdoil-1987-gwangdae",
+      "title": "광대",
+      "source": {
+        "url": "https://m.riss.kr/search/detail/DetailView.do?control_no=d850c7e5e0cd3cf1ffe0bdc3ef48d419&p_mat_type=be54d9b8bc7cdb09",
+        "type": "thesis",
+        "accessed_on": "2026-12-02"
+      },
+      "shared": {
+        "genre": "theatre",
+        "ensemble_ids": [
+          "theatre-shinmyeong"
+        ],
+        "work_ids": [
+          "kimdoil-work-gwangdae"
+        ],
+        "venue": null,
+        "venue_ids": [],
+        "performance_status": "held_reported",
+        "documentation_note": "김도일(2011) 인쇄 p.46. p.41 전국 대학 및 사회단체 초청 순회."
+      },
+      "sessions": [
+        {
+          "date": "1987",
+          "session_count_unknown": true
+        }
+      ]
+    }
+  },
+  {
+    "op": "addProductionCredits",
+    "value": {
+      "id": "kimdoil-1987-gwangdae",
+      "title": "광대",
+      "transcription_review": "source_reviewed",
+      "host": null,
+      "organizer": null,
+      "producers": [],
+      "sponsors": [],
+      "source": {
+        "label": "김도일, 1980년대 이후 마당극 연구, 조선대학교 박사학위논문, 2011",
+        "url": "https://m.riss.kr/search/detail/DetailView.do?control_no=d850c7e5e0cd3cf1ffe0bdc3ef48d419&p_mat_type=be54d9b8bc7cdb09",
+        "wiki": null,
+        "page": 46,
+        "type": "thesis",
+        "accessed_on": "2026-12-02",
+        "note": "논문에서 명시한 제작진; 공동창작 개인은 추정하지 않음."
+      },
+      "credits": [
+        {
+          "id": "kimdoil-1987-gwangdae-credit-1",
+          "scope": "production",
+          "organization": null,
+          "department": null,
+          "role": "연출",
+          "name": "윤만식",
+          "entity_type": "person",
+          "person_id": null
+        }
+      ]
+    }
+  },
+  {
+    "op": "addWork",
+    "value": {
+      "id": "kimdoil-work-tiger2",
+      "title": "호랑이 놀이 2",
+      "author": null,
+      "composer": null,
+      "genre": "theatre"
+    }
+  },
+  {
+    "op": "registerPerformance",
+    "value": {
+      "id": "kimdoil-1987-tiger2",
+      "title": "호랑이 놀이 2",
+      "source": {
+        "url": "https://m.riss.kr/search/detail/DetailView.do?control_no=d850c7e5e0cd3cf1ffe0bdc3ef48d419&p_mat_type=be54d9b8bc7cdb09",
+        "type": "thesis",
+        "accessed_on": "2026-12-02"
+      },
+      "shared": {
+        "genre": "theatre",
+        "ensemble_ids": [
+          "theatre-shinmyeong"
+        ],
+        "work_ids": [
+          "kimdoil-work-tiger2"
+        ],
+        "venue": null,
+        "venue_ids": [],
+        "performance_status": "held_reported",
+        "documentation_note": "김도일(2011) 인쇄 p.46. p.41 순회공연."
+      },
+      "sessions": [
+        {
+          "date": "1987",
+          "session_count_unknown": true
+        }
+      ]
+    }
+  },
+  {
+    "op": "addProductionCredits",
+    "value": {
+      "id": "kimdoil-1987-tiger2",
+      "title": "호랑이 놀이 2",
+      "transcription_review": "source_reviewed",
+      "host": null,
+      "organizer": null,
+      "producers": [],
+      "sponsors": [],
+      "source": {
+        "label": "김도일, 1980년대 이후 마당극 연구, 조선대학교 박사학위논문, 2011",
+        "url": "https://m.riss.kr/search/detail/DetailView.do?control_no=d850c7e5e0cd3cf1ffe0bdc3ef48d419&p_mat_type=be54d9b8bc7cdb09",
+        "wiki": null,
+        "page": 46,
+        "type": "thesis",
+        "accessed_on": "2026-12-02",
+        "note": "논문에서 명시한 제작진; 공동창작 개인은 추정하지 않음."
+      },
+      "credits": [
+        {
+          "id": "kimdoil-1987-tiger2-credit-1",
+          "scope": "production",
+          "organization": null,
+          "department": null,
+          "role": "연출",
+          "name": "김도일",
+          "entity_type": "person",
+          "person_id": null
+        }
+      ]
+    }
+  },
+  {
+    "op": "addWork",
+    "value": {
+      "id": "kimdoil-work-rise",
+      "title": "일어서는 사람들",
+      "author": null,
+      "composer": null,
+      "genre": "theatre"
+    }
+  },
+  {
+    "op": "registerPerformance",
+    "value": {
+      "id": "kimdoil-1988-rise",
+      "title": "일어서는 사람들",
+      "source": {
+        "url": "https://m.riss.kr/search/detail/DetailView.do?control_no=d850c7e5e0cd3cf1ffe0bdc3ef48d419&p_mat_type=be54d9b8bc7cdb09",
+        "type": "thesis",
+        "accessed_on": "2026-12-02"
+      },
+      "shared": {
+        "genre": "theatre",
+        "ensemble_ids": [
+          "theatre-shinmyeong"
+        ],
+        "work_ids": [
+          "kimdoil-work-rise"
+        ],
+        "venue": null,
+        "venue_ids": [],
+        "performance_status": "held_reported",
+        "documentation_note": "김도일(2011) 인쇄 p.46. p.41 제1회 민족극한마당 참가, 약 60회 순회·약 3만 관객(집계치)."
+      },
+      "sessions": [
+        {
+          "date": "1988",
+          "session_count_unknown": true
+        }
+      ]
+    }
+  },
+  {
+    "op": "addProductionCredits",
+    "value": {
+      "id": "kimdoil-1988-rise",
+      "title": "일어서는 사람들",
+      "transcription_review": "source_reviewed",
+      "host": null,
+      "organizer": null,
+      "producers": [],
+      "sponsors": [],
+      "source": {
+        "label": "김도일, 1980년대 이후 마당극 연구, 조선대학교 박사학위논문, 2011",
+        "url": "https://m.riss.kr/search/detail/DetailView.do?control_no=d850c7e5e0cd3cf1ffe0bdc3ef48d419&p_mat_type=be54d9b8bc7cdb09",
+        "wiki": null,
+        "page": 46,
+        "type": "thesis",
+        "accessed_on": "2026-12-02",
+        "note": "논문에서 명시한 제작진; 공동창작 개인은 추정하지 않음."
+      },
+      "credits": [
+        {
+          "id": "kimdoil-1988-rise-credit-1",
+          "scope": "production",
+          "organization": null,
+          "department": null,
+          "role": "연출",
+          "name": "김정희",
+          "entity_type": "person",
+          "person_id": null
+        }
+      ]
+    }
+  },
+  {
+    "op": "addWork",
+    "value": {
+      "id": "kimdoil-work-hwangto",
+      "title": "황토바람",
+      "author": null,
+      "composer": null,
+      "genre": "theatre"
+    }
+  },
+  {
+    "op": "registerPerformance",
+    "value": {
+      "id": "kimdoil-1989-hwangto",
+      "title": "황토바람",
+      "source": {
+        "url": "https://m.riss.kr/search/detail/DetailView.do?control_no=d850c7e5e0cd3cf1ffe0bdc3ef48d419&p_mat_type=be54d9b8bc7cdb09",
+        "type": "thesis",
+        "accessed_on": "2026-12-02"
+      },
+      "shared": {
+        "genre": "theatre",
+        "ensemble_ids": [
+          "theatre-shinmyeong"
+        ],
+        "work_ids": [
+          "kimdoil-work-hwangto"
+        ],
+        "venue": null,
+        "venue_ids": [],
+        "performance_status": "held_reported",
+        "documentation_note": "김도일(2011) 인쇄 p.46. 제작연도 기록; 개별 공연일과 회차 미상."
+      },
+      "sessions": [
+        {
+          "date": "1989",
+          "session_count_unknown": true
+        }
+      ]
+    }
+  },
+  {
+    "op": "addProductionCredits",
+    "value": {
+      "id": "kimdoil-1989-hwangto",
+      "title": "황토바람",
+      "transcription_review": "source_reviewed",
+      "host": null,
+      "organizer": null,
+      "producers": [],
+      "sponsors": [],
+      "source": {
+        "label": "김도일, 1980년대 이후 마당극 연구, 조선대학교 박사학위논문, 2011",
+        "url": "https://m.riss.kr/search/detail/DetailView.do?control_no=d850c7e5e0cd3cf1ffe0bdc3ef48d419&p_mat_type=be54d9b8bc7cdb09",
+        "wiki": null,
+        "page": 46,
+        "type": "thesis",
+        "accessed_on": "2026-12-02",
+        "note": "논문에서 명시한 제작진; 공동창작 개인은 추정하지 않음."
+      },
+      "credits": [
+        {
+          "id": "kimdoil-1989-hwangto-credit-1",
+          "scope": "production",
+          "organization": null,
+          "department": null,
+          "role": "연출",
+          "name": "김도일",
+          "entity_type": "person",
+          "person_id": null
+        }
+      ]
+    }
+  },
+  {
+    "op": "addWork",
+    "value": {
+      "id": "kimdoil-work-school",
+      "title": "학교야! 학교야!",
+      "author": null,
+      "composer": null,
+      "genre": "theatre"
+    }
+  },
+  {
+    "op": "registerPerformance",
+    "value": {
+      "id": "kimdoil-1990-school",
+      "title": "학교야! 학교야!",
+      "source": {
+        "url": "https://m.riss.kr/search/detail/DetailView.do?control_no=d850c7e5e0cd3cf1ffe0bdc3ef48d419&p_mat_type=be54d9b8bc7cdb09",
+        "type": "thesis",
+        "accessed_on": "2026-12-02"
+      },
+      "shared": {
+        "genre": "theatre",
+        "ensemble_ids": [
+          "theatre-shinmyeong"
+        ],
+        "work_ids": [
+          "kimdoil-work-school"
+        ],
+        "venue": null,
+        "venue_ids": [],
+        "performance_status": "held_reported",
+        "documentation_note": "김도일(2011) 인쇄 p.46. p.43 각주79에는 1989년; 연도 상충, 표5 우선."
+      },
+      "sessions": [
+        {
+          "date": "1990",
+          "session_count_unknown": true
+        }
+      ]
+    }
+  },
+  {
+    "op": "addProductionCredits",
+    "value": {
+      "id": "kimdoil-1990-school",
+      "title": "학교야! 학교야!",
+      "transcription_review": "source_reviewed",
+      "host": null,
+      "organizer": null,
+      "producers": [],
+      "sponsors": [],
+      "source": {
+        "label": "김도일, 1980년대 이후 마당극 연구, 조선대학교 박사학위논문, 2011",
+        "url": "https://m.riss.kr/search/detail/DetailView.do?control_no=d850c7e5e0cd3cf1ffe0bdc3ef48d419&p_mat_type=be54d9b8bc7cdb09",
+        "wiki": null,
+        "page": 46,
+        "type": "thesis",
+        "accessed_on": "2026-12-02",
+        "note": "논문에서 명시한 제작진; 공동창작 개인은 추정하지 않음."
+      },
+      "credits": [
+        {
+          "id": "kimdoil-1990-school-credit-1",
+          "scope": "production",
+          "organization": null,
+          "department": null,
+          "role": "연출",
+          "name": "김도일",
+          "entity_type": "person",
+          "person_id": null
+        }
+      ]
+    }
+  },
+  {
+    "op": "addWork",
+    "value": {
+      "id": "kimdoil-work-mother",
+      "title": "어머니 당신의 아들",
+      "author": null,
+      "composer": null,
+      "genre": "theatre"
+    }
+  },
+  {
+    "op": "registerPerformance",
+    "value": {
+      "id": "kimdoil-1990-mother",
+      "title": "어머니 당신의 아들",
+      "source": {
+        "url": "https://m.riss.kr/search/detail/DetailView.do?control_no=d850c7e5e0cd3cf1ffe0bdc3ef48d419&p_mat_type=be54d9b8bc7cdb09",
+        "type": "thesis",
+        "accessed_on": "2026-12-02"
+      },
+      "shared": {
+        "genre": "theatre",
+        "ensemble_ids": [
+          "theatre-shinmyeong"
+        ],
+        "work_ids": [
+          "kimdoil-work-mother"
+        ],
+        "venue": null,
+        "venue_ids": [],
+        "performance_status": "held_reported",
+        "documentation_note": "김도일(2011) 인쇄 p.46. 제작연도 기록; 개별 공연일과 회차 미상."
+      },
+      "sessions": [
+        {
+          "date": "1990",
+          "session_count_unknown": true
+        }
+      ]
+    }
+  },
+  {
+    "op": "addProductionCredits",
+    "value": {
+      "id": "kimdoil-1990-mother",
+      "title": "어머니 당신의 아들",
+      "transcription_review": "source_reviewed",
+      "host": null,
+      "organizer": null,
+      "producers": [],
+      "sponsors": [],
+      "source": {
+        "label": "김도일, 1980년대 이후 마당극 연구, 조선대학교 박사학위논문, 2011",
+        "url": "https://m.riss.kr/search/detail/DetailView.do?control_no=d850c7e5e0cd3cf1ffe0bdc3ef48d419&p_mat_type=be54d9b8bc7cdb09",
+        "wiki": null,
+        "page": 46,
+        "type": "thesis",
+        "accessed_on": "2026-12-02",
+        "note": "논문에서 명시한 제작진; 공동창작 개인은 추정하지 않음."
+      },
+      "credits": [
+        {
+          "id": "kimdoil-1990-mother-credit-1",
+          "scope": "production",
+          "organization": null,
+          "department": null,
+          "role": "연출",
+          "name": "김도일",
+          "entity_type": "person",
+          "person_id": null
+        }
+      ]
+    }
+  },
+  {
+    "op": "addWork",
+    "value": {
+      "id": "kimdoil-work-rice",
+      "title": "밥이 지일이여",
+      "author": null,
+      "composer": null,
+      "genre": "theatre"
+    }
+  },
+  {
+    "op": "registerPerformance",
+    "value": {
+      "id": "kimdoil-1990-rice",
+      "title": "밥이 지일이여",
+      "source": {
+        "url": "https://m.riss.kr/search/detail/DetailView.do?control_no=d850c7e5e0cd3cf1ffe0bdc3ef48d419&p_mat_type=be54d9b8bc7cdb09",
+        "type": "thesis",
+        "accessed_on": "2026-12-02"
+      },
+      "shared": {
+        "genre": "theatre",
+        "ensemble_ids": [
+          "theatre-shinmyeong"
+        ],
+        "work_ids": [
+          "kimdoil-work-rice"
+        ],
+        "venue": null,
+        "venue_ids": [],
+        "performance_status": "held_reported",
+        "documentation_note": "김도일(2011) 인쇄 p.46. 제작연도 기록; 개별 공연일과 회차 미상."
+      },
+      "sessions": [
+        {
+          "date": "1990",
+          "session_count_unknown": true
+        }
+      ]
+    }
+  },
+  {
+    "op": "addProductionCredits",
+    "value": {
+      "id": "kimdoil-1990-rice",
+      "title": "밥이 지일이여",
+      "transcription_review": "source_reviewed",
+      "host": null,
+      "organizer": null,
+      "producers": [],
+      "sponsors": [],
+      "source": {
+        "label": "김도일, 1980년대 이후 마당극 연구, 조선대학교 박사학위논문, 2011",
+        "url": "https://m.riss.kr/search/detail/DetailView.do?control_no=d850c7e5e0cd3cf1ffe0bdc3ef48d419&p_mat_type=be54d9b8bc7cdb09",
+        "wiki": null,
+        "page": 46,
+        "type": "thesis",
+        "accessed_on": "2026-12-02",
+        "note": "논문에서 명시한 제작진; 공동창작 개인은 추정하지 않음."
+      },
+      "credits": [
+        {
+          "id": "kimdoil-1990-rice-credit-1",
+          "scope": "production",
+          "organization": null,
+          "department": null,
+          "role": "연출",
+          "name": "김도일",
+          "entity_type": "person",
+          "person_id": null
+        }
+      ]
+    }
+  },
+  {
+    "op": "addWork",
+    "value": {
+      "id": "kimdoil-work-workers",
+      "title": "노동자 그리고 전선",
+      "author": null,
+      "composer": null,
+      "genre": "theatre"
+    }
+  },
+  {
+    "op": "registerPerformance",
+    "value": {
+      "id": "kimdoil-1991-workers",
+      "title": "노동자 그리고 전선",
+      "source": {
+        "url": "https://m.riss.kr/search/detail/DetailView.do?control_no=d850c7e5e0cd3cf1ffe0bdc3ef48d419&p_mat_type=be54d9b8bc7cdb09",
+        "type": "thesis",
+        "accessed_on": "2026-12-02"
+      },
+      "shared": {
+        "genre": "theatre",
+        "ensemble_ids": [
+          "theatre-shinmyeong"
+        ],
+        "work_ids": [
+          "kimdoil-work-workers"
+        ],
+        "venue": null,
+        "venue_ids": [],
+        "performance_status": "held_reported",
+        "documentation_note": "김도일(2011) 인쇄 p.46. 제작연도 기록; 개별 공연일과 회차 미상."
+      },
+      "sessions": [
+        {
+          "date": "1991",
+          "session_count_unknown": true
+        }
+      ]
+    }
+  },
+  {
+    "op": "addProductionCredits",
+    "value": {
+      "id": "kimdoil-1991-workers",
+      "title": "노동자 그리고 전선",
+      "transcription_review": "source_reviewed",
+      "host": null,
+      "organizer": null,
+      "producers": [],
+      "sponsors": [],
+      "source": {
+        "label": "김도일, 1980년대 이후 마당극 연구, 조선대학교 박사학위논문, 2011",
+        "url": "https://m.riss.kr/search/detail/DetailView.do?control_no=d850c7e5e0cd3cf1ffe0bdc3ef48d419&p_mat_type=be54d9b8bc7cdb09",
+        "wiki": null,
+        "page": 46,
+        "type": "thesis",
+        "accessed_on": "2026-12-02",
+        "note": "논문에서 명시한 제작진; 공동창작 개인은 추정하지 않음."
+      },
+      "credits": [
+        {
+          "id": "kimdoil-1991-workers-credit-1",
+          "scope": "production",
+          "organization": null,
+          "department": null,
+          "role": "연출",
+          "name": "김태훈",
+          "entity_type": "person",
+          "person_id": null
+        }
+      ]
+    }
+  },
+  {
+    "op": "addWork",
+    "value": {
+      "id": "kimdoil-work-hope",
+      "title": "희망자를 접수합니다",
+      "author": null,
+      "composer": null,
+      "genre": "theatre"
+    }
+  },
+  {
+    "op": "registerPerformance",
+    "value": {
+      "id": "kimdoil-1992-hope",
+      "title": "희망자를 접수합니다",
+      "source": {
+        "url": "https://m.riss.kr/search/detail/DetailView.do?control_no=d850c7e5e0cd3cf1ffe0bdc3ef48d419&p_mat_type=be54d9b8bc7cdb09",
+        "type": "thesis",
+        "accessed_on": "2026-12-02"
+      },
+      "shared": {
+        "genre": "theatre",
+        "ensemble_ids": [
+          "theatre-shinmyeong"
+        ],
+        "work_ids": [
+          "kimdoil-work-hope"
+        ],
+        "venue": null,
+        "venue_ids": [],
+        "performance_status": "held_reported",
+        "documentation_note": "김도일(2011) 인쇄 p.46. 제작연도 기록; 개별 공연일과 회차 미상."
+      },
+      "sessions": [
+        {
+          "date": "1992",
+          "session_count_unknown": true
+        }
+      ]
+    }
+  },
+  {
+    "op": "addProductionCredits",
+    "value": {
+      "id": "kimdoil-1992-hope",
+      "title": "희망자를 접수합니다",
+      "transcription_review": "source_reviewed",
+      "host": null,
+      "organizer": null,
+      "producers": [],
+      "sponsors": [],
+      "source": {
+        "label": "김도일, 1980년대 이후 마당극 연구, 조선대학교 박사학위논문, 2011",
+        "url": "https://m.riss.kr/search/detail/DetailView.do?control_no=d850c7e5e0cd3cf1ffe0bdc3ef48d419&p_mat_type=be54d9b8bc7cdb09",
+        "wiki": null,
+        "page": 46,
+        "type": "thesis",
+        "accessed_on": "2026-12-02",
+        "note": "논문에서 명시한 제작진; 공동창작 개인은 추정하지 않음."
+      },
+      "credits": [
+        {
+          "id": "kimdoil-1992-hope-credit-1",
+          "scope": "production",
+          "organization": null,
+          "department": null,
+          "role": "연출",
+          "name": "추말숙",
+          "entity_type": "person",
+          "person_id": null
+        }
+      ]
+    }
+  },
+  {
+    "op": "addWork",
+    "value": {
+      "id": "kimdoil-work-cho",
+      "title": "조씨네 마을 사람들",
+      "author": null,
+      "composer": null,
+      "genre": "theatre"
+    }
+  },
+  {
+    "op": "registerPerformance",
+    "value": {
+      "id": "kimdoil-1992-cho",
+      "title": "조씨네 마을 사람들",
+      "source": {
+        "url": "https://m.riss.kr/search/detail/DetailView.do?control_no=d850c7e5e0cd3cf1ffe0bdc3ef48d419&p_mat_type=be54d9b8bc7cdb09",
+        "type": "thesis",
+        "accessed_on": "2026-12-02"
+      },
+      "shared": {
+        "genre": "theatre",
+        "ensemble_ids": [
+          "theatre-shinmyeong"
+        ],
+        "work_ids": [
+          "kimdoil-work-cho"
+        ],
+        "venue": null,
+        "venue_ids": [],
+        "performance_status": "held_reported",
+        "documentation_note": "김도일(2011) 인쇄 p.46. 제작연도 기록; 개별 공연일과 회차 미상."
+      },
+      "sessions": [
+        {
+          "date": "1992",
+          "session_count_unknown": true
+        }
+      ]
+    }
+  },
+  {
+    "op": "addProductionCredits",
+    "value": {
+      "id": "kimdoil-1992-cho",
+      "title": "조씨네 마을 사람들",
+      "transcription_review": "source_reviewed",
+      "host": null,
+      "organizer": null,
+      "producers": [],
+      "sponsors": [],
+      "source": {
+        "label": "김도일, 1980년대 이후 마당극 연구, 조선대학교 박사학위논문, 2011",
+        "url": "https://m.riss.kr/search/detail/DetailView.do?control_no=d850c7e5e0cd3cf1ffe0bdc3ef48d419&p_mat_type=be54d9b8bc7cdb09",
+        "wiki": null,
+        "page": 46,
+        "type": "thesis",
+        "accessed_on": "2026-12-02",
+        "note": "논문에서 명시한 제작진; 공동창작 개인은 추정하지 않음."
+      },
+      "credits": [
+        {
+          "id": "kimdoil-1992-cho-credit-1",
+          "scope": "production",
+          "organization": null,
+          "department": null,
+          "role": "연출",
+          "name": "송점순",
+          "entity_type": "person",
+          "person_id": null
+        },
+        {
+          "id": "kimdoil-1992-cho-credit-2",
+          "scope": "production",
+          "organization": null,
+          "department": null,
+          "role": "연출",
+          "name": "한종근",
+          "entity_type": "person",
+          "person_id": null
+        }
+      ]
+    }
+  },
+  {
+    "op": "addWork",
+    "value": {
+      "id": "kimdoil-work-malsuk",
+      "title": "말숙이와 봉란이",
+      "author": null,
+      "composer": null,
+      "genre": "theatre"
+    }
+  },
+  {
+    "op": "registerPerformance",
+    "value": {
+      "id": "kimdoil-1993-malsuk",
+      "title": "말숙이와 봉란이",
+      "source": {
+        "url": "https://m.riss.kr/search/detail/DetailView.do?control_no=d850c7e5e0cd3cf1ffe0bdc3ef48d419&p_mat_type=be54d9b8bc7cdb09",
+        "type": "thesis",
+        "accessed_on": "2026-12-02"
+      },
+      "shared": {
+        "genre": "theatre",
+        "ensemble_ids": [
+          "theatre-shinmyeong"
+        ],
+        "work_ids": [
+          "kimdoil-work-malsuk"
+        ],
+        "venue": null,
+        "venue_ids": [],
+        "performance_status": "held_reported",
+        "documentation_note": "김도일(2011) 인쇄 p.46. 제작연도 기록; 개별 공연일과 회차 미상."
+      },
+      "sessions": [
+        {
+          "date": "1993",
+          "session_count_unknown": true
+        }
+      ]
+    }
+  },
+  {
+    "op": "addProductionCredits",
+    "value": {
+      "id": "kimdoil-1993-malsuk",
+      "title": "말숙이와 봉란이",
+      "transcription_review": "source_reviewed",
+      "host": null,
+      "organizer": null,
+      "producers": [],
+      "sponsors": [],
+      "source": {
+        "label": "김도일, 1980년대 이후 마당극 연구, 조선대학교 박사학위논문, 2011",
+        "url": "https://m.riss.kr/search/detail/DetailView.do?control_no=d850c7e5e0cd3cf1ffe0bdc3ef48d419&p_mat_type=be54d9b8bc7cdb09",
+        "wiki": null,
+        "page": 46,
+        "type": "thesis",
+        "accessed_on": "2026-12-02",
+        "note": "논문에서 명시한 제작진; 공동창작 개인은 추정하지 않음."
+      },
+      "credits": [
+        {
+          "id": "kimdoil-1993-malsuk-credit-1",
+          "scope": "production",
+          "organization": null,
+          "department": null,
+          "role": "연출",
+          "name": "김창준",
+          "entity_type": "person",
+          "person_id": null
+        }
+      ]
+    }
+  },
+  {
+    "op": "addWork",
+    "value": {
+      "id": "kimdoil-work-siho",
+      "title": "시호시호 이내시호",
+      "author": null,
+      "composer": null,
+      "genre": "theatre"
+    }
+  },
+  {
+    "op": "registerPerformance",
+    "value": {
+      "id": "kimdoil-1994-siho",
+      "title": "시호시호 이내시호",
+      "source": {
+        "url": "https://m.riss.kr/search/detail/DetailView.do?control_no=d850c7e5e0cd3cf1ffe0bdc3ef48d419&p_mat_type=be54d9b8bc7cdb09",
+        "type": "thesis",
+        "accessed_on": "2026-12-02"
+      },
+      "shared": {
+        "genre": "theatre",
+        "ensemble_ids": [
+          "theatre-shinmyeong"
+        ],
+        "work_ids": [
+          "kimdoil-work-siho"
+        ],
+        "venue": null,
+        "venue_ids": [],
+        "performance_status": "held_reported",
+        "documentation_note": "김도일(2011) 인쇄 p.46. 제작연도 기록; 개별 공연일과 회차 미상."
+      },
+      "sessions": [
+        {
+          "date": "1994",
+          "session_count_unknown": true
+        }
+      ]
+    }
+  },
+  {
+    "op": "addProductionCredits",
+    "value": {
+      "id": "kimdoil-1994-siho",
+      "title": "시호시호 이내시호",
+      "transcription_review": "source_reviewed",
+      "host": null,
+      "organizer": null,
+      "producers": [],
+      "sponsors": [],
+      "source": {
+        "label": "김도일, 1980년대 이후 마당극 연구, 조선대학교 박사학위논문, 2011",
+        "url": "https://m.riss.kr/search/detail/DetailView.do?control_no=d850c7e5e0cd3cf1ffe0bdc3ef48d419&p_mat_type=be54d9b8bc7cdb09",
+        "wiki": null,
+        "page": 46,
+        "type": "thesis",
+        "accessed_on": "2026-12-02",
+        "note": "논문에서 명시한 제작진; 공동창작 개인은 추정하지 않음."
+      },
+      "credits": [
+        {
+          "id": "kimdoil-1994-siho-credit-1",
+          "scope": "production",
+          "organization": null,
+          "department": null,
+          "role": "연출",
+          "name": "추말숙",
+          "entity_type": "person",
+          "person_id": null
+        }
+      ]
+    }
+  },
+  {
+    "op": "addWork",
+    "value": {
+      "id": "kimdoil-work-rooster",
+      "title": "목쉰 수탉과 홰치는 암탉",
+      "author": "한종근",
+      "composer": null,
+      "genre": "theatre"
+    }
+  },
+  {
+    "op": "registerPerformance",
+    "value": {
+      "id": "kimdoil-1994-rooster",
+      "title": "목쉰 수탉과 홰치는 암탉",
+      "source": {
+        "url": "https://m.riss.kr/search/detail/DetailView.do?control_no=d850c7e5e0cd3cf1ffe0bdc3ef48d419&p_mat_type=be54d9b8bc7cdb09",
+        "type": "thesis",
+        "accessed_on": "2026-12-02"
+      },
+      "shared": {
+        "genre": "theatre",
+        "ensemble_ids": [
+          "theatre-shinmyeong"
+        ],
+        "work_ids": [
+          "kimdoil-work-rooster"
+        ],
+        "venue": null,
+        "venue_ids": [],
+        "performance_status": "held_reported",
+        "documentation_note": "김도일(2011) 인쇄 p.46. 제작연도 기록; 개별 공연일과 회차 미상."
+      },
+      "sessions": [
+        {
+          "date": "1994",
+          "session_count_unknown": true
+        }
+      ]
+    }
+  },
+  {
+    "op": "addProductionCredits",
+    "value": {
+      "id": "kimdoil-1994-rooster",
+      "title": "목쉰 수탉과 홰치는 암탉",
+      "transcription_review": "source_reviewed",
+      "host": null,
+      "organizer": null,
+      "producers": [],
+      "sponsors": [],
+      "source": {
+        "label": "김도일, 1980년대 이후 마당극 연구, 조선대학교 박사학위논문, 2011",
+        "url": "https://m.riss.kr/search/detail/DetailView.do?control_no=d850c7e5e0cd3cf1ffe0bdc3ef48d419&p_mat_type=be54d9b8bc7cdb09",
+        "wiki": null,
+        "page": 46,
+        "type": "thesis",
+        "accessed_on": "2026-12-02",
+        "note": "논문에서 명시한 제작진; 공동창작 개인은 추정하지 않음."
+      },
+      "credits": [
+        {
+          "id": "kimdoil-1994-rooster-credit-1",
+          "scope": "production",
+          "organization": null,
+          "department": null,
+          "role": "연출",
+          "name": "한종근",
+          "entity_type": "person",
+          "person_id": null
+        },
+        {
+          "id": "kimdoil-1994-rooster-credit-2",
+          "scope": "production",
+          "organization": null,
+          "department": null,
+          "role": "작 또는 원작",
+          "name": "한종근",
+          "entity_type": "person",
+          "person_id": null
+        }
+      ]
+    }
+  },
+  {
+    "op": "addWork",
+    "value": {
+      "id": "kimdoil-work-dangje2",
+      "title": "당제2",
+      "author": "송기숙",
+      "composer": null,
+      "genre": "theatre"
+    }
+  },
+  {
+    "op": "registerPerformance",
+    "value": {
+      "id": "kimdoil-1995-dangje2",
+      "title": "당제2",
+      "source": {
+        "url": "https://m.riss.kr/search/detail/DetailView.do?control_no=d850c7e5e0cd3cf1ffe0bdc3ef48d419&p_mat_type=be54d9b8bc7cdb09",
+        "type": "thesis",
+        "accessed_on": "2026-12-02"
+      },
+      "shared": {
+        "genre": "theatre",
+        "ensemble_ids": [
+          "theatre-shinmyeong"
+        ],
+        "work_ids": [
+          "kimdoil-work-dangje2"
+        ],
+        "venue": null,
+        "venue_ids": [],
+        "performance_status": "held_reported",
+        "documentation_note": "김도일(2011) 인쇄 p.46. 제작연도 기록; 개별 공연일과 회차 미상."
+      },
+      "sessions": [
+        {
+          "date": "1995",
+          "session_count_unknown": true
+        }
+      ]
+    }
+  },
+  {
+    "op": "addProductionCredits",
+    "value": {
+      "id": "kimdoil-1995-dangje2",
+      "title": "당제2",
+      "transcription_review": "source_reviewed",
+      "host": null,
+      "organizer": null,
+      "producers": [],
+      "sponsors": [],
+      "source": {
+        "label": "김도일, 1980년대 이후 마당극 연구, 조선대학교 박사학위논문, 2011",
+        "url": "https://m.riss.kr/search/detail/DetailView.do?control_no=d850c7e5e0cd3cf1ffe0bdc3ef48d419&p_mat_type=be54d9b8bc7cdb09",
+        "wiki": null,
+        "page": 46,
+        "type": "thesis",
+        "accessed_on": "2026-12-02",
+        "note": "논문에서 명시한 제작진; 공동창작 개인은 추정하지 않음."
+      },
+      "credits": [
+        {
+          "id": "kimdoil-1995-dangje2-credit-1",
+          "scope": "production",
+          "organization": null,
+          "department": null,
+          "role": "연출",
+          "name": "윤만식",
+          "entity_type": "person",
+          "person_id": null
+        },
+        {
+          "id": "kimdoil-1995-dangje2-credit-2",
+          "scope": "production",
+          "organization": null,
+          "department": null,
+          "role": "작 또는 원작",
+          "name": "송기숙",
+          "entity_type": "person",
+          "person_id": null
+        }
+      ]
+    }
+  },
+  {
+    "op": "addWork",
+    "value": {
+      "id": "kimdoil-work-note",
+      "title": "쪽빛노트",
+      "author": null,
+      "composer": null,
+      "genre": "theatre"
+    }
+  },
+  {
+    "op": "registerPerformance",
+    "value": {
+      "id": "kimdoil-1995-note",
+      "title": "쪽빛노트",
+      "source": {
+        "url": "https://m.riss.kr/search/detail/DetailView.do?control_no=d850c7e5e0cd3cf1ffe0bdc3ef48d419&p_mat_type=be54d9b8bc7cdb09",
+        "type": "thesis",
+        "accessed_on": "2026-12-02"
+      },
+      "shared": {
+        "genre": "theatre",
+        "ensemble_ids": [
+          "theatre-shinmyeong"
+        ],
+        "work_ids": [
+          "kimdoil-work-note"
+        ],
+        "venue": null,
+        "venue_ids": [],
+        "performance_status": "held_reported",
+        "documentation_note": "김도일(2011) 인쇄 p.46. 제작연도 기록; 개별 공연일과 회차 미상."
+      },
+      "sessions": [
+        {
+          "date": "1995",
+          "session_count_unknown": true
+        }
+      ]
+    }
+  },
+  {
+    "op": "addProductionCredits",
+    "value": {
+      "id": "kimdoil-1995-note",
+      "title": "쪽빛노트",
+      "transcription_review": "source_reviewed",
+      "host": null,
+      "organizer": null,
+      "producers": [],
+      "sponsors": [],
+      "source": {
+        "label": "김도일, 1980년대 이후 마당극 연구, 조선대학교 박사학위논문, 2011",
+        "url": "https://m.riss.kr/search/detail/DetailView.do?control_no=d850c7e5e0cd3cf1ffe0bdc3ef48d419&p_mat_type=be54d9b8bc7cdb09",
+        "wiki": null,
+        "page": 46,
+        "type": "thesis",
+        "accessed_on": "2026-12-02",
+        "note": "논문에서 명시한 제작진; 공동창작 개인은 추정하지 않음."
+      },
+      "credits": [
+        {
+          "id": "kimdoil-1995-note-credit-1",
+          "scope": "production",
+          "organization": null,
+          "department": null,
+          "role": "연출",
+          "name": "박강의",
+          "entity_type": "person",
+          "person_id": null
+        }
+      ]
+    }
+  },
+  {
+    "op": "registerPerformance",
+    "value": {
+      "id": "kimdoil-1996-trio",
+      "title": "숲속나라 꼬마삼총사",
+      "source": {
+        "url": "https://m.riss.kr/search/detail/DetailView.do?control_no=d850c7e5e0cd3cf1ffe0bdc3ef48d419&p_mat_type=be54d9b8bc7cdb09",
+        "type": "thesis",
+        "accessed_on": "2026-12-02"
+      },
+      "shared": {
+        "genre": "theatre",
+        "ensemble_ids": [
+          "theatre-shinmyeong"
+        ],
+        "work_ids": [
+          "yb-theatre-49024-work"
+        ],
+        "venue": null,
+        "venue_ids": [],
+        "performance_status": "held_reported",
+        "documentation_note": "김도일(2011) 인쇄 p.46. 제작연도 기록; 개별 공연일과 회차 미상."
+      },
+      "sessions": [
+        {
+          "date": "1996",
+          "session_count_unknown": true
+        }
+      ]
+    }
+  },
+  {
+    "op": "addProductionCredits",
+    "value": {
+      "id": "kimdoil-1996-trio",
+      "title": "숲속나라 꼬마삼총사",
+      "transcription_review": "source_reviewed",
+      "host": null,
+      "organizer": null,
+      "producers": [],
+      "sponsors": [],
+      "source": {
+        "label": "김도일, 1980년대 이후 마당극 연구, 조선대학교 박사학위논문, 2011",
+        "url": "https://m.riss.kr/search/detail/DetailView.do?control_no=d850c7e5e0cd3cf1ffe0bdc3ef48d419&p_mat_type=be54d9b8bc7cdb09",
+        "wiki": null,
+        "page": 46,
+        "type": "thesis",
+        "accessed_on": "2026-12-02",
+        "note": "논문에서 명시한 제작진; 공동창작 개인은 추정하지 않음."
+      },
+      "credits": [
+        {
+          "id": "kimdoil-1996-trio-credit-1",
+          "scope": "production",
+          "organization": null,
+          "department": null,
+          "role": "연출",
+          "name": "지정남",
+          "entity_type": "person",
+          "person_id": null
+        },
+        {
+          "id": "kimdoil-1996-trio-credit-2",
+          "scope": "production",
+          "organization": null,
+          "department": null,
+          "role": "작 또는 원작",
+          "name": "지정남",
+          "entity_type": "person",
+          "person_id": null
+        }
+      ]
+    }
+  },
+  {
+    "op": "addWork",
+    "value": {
+      "id": "kimdoil-work-dandelion",
+      "title": "민들레합창",
+      "author": null,
+      "composer": null,
+      "genre": "theatre"
+    }
+  },
+  {
+    "op": "registerPerformance",
+    "value": {
+      "id": "kimdoil-1997-dandelion",
+      "title": "민들레합창",
+      "source": {
+        "url": "https://m.riss.kr/search/detail/DetailView.do?control_no=d850c7e5e0cd3cf1ffe0bdc3ef48d419&p_mat_type=be54d9b8bc7cdb09",
+        "type": "thesis",
+        "accessed_on": "2026-12-02"
+      },
+      "shared": {
+        "genre": "theatre",
+        "ensemble_ids": [
+          "theatre-shinmyeong"
+        ],
+        "work_ids": [
+          "kimdoil-work-dandelion"
+        ],
+        "venue": null,
+        "venue_ids": [],
+        "performance_status": "held_reported",
+        "documentation_note": "김도일(2011) 인쇄 p.46. 제작연도 기록; 개별 공연일과 회차 미상."
+      },
+      "sessions": [
+        {
+          "date": "1997",
+          "session_count_unknown": true
+        }
+      ]
+    }
+  },
+  {
+    "op": "addProductionCredits",
+    "value": {
+      "id": "kimdoil-1997-dandelion",
+      "title": "민들레합창",
+      "transcription_review": "source_reviewed",
+      "host": null,
+      "organizer": null,
+      "producers": [],
+      "sponsors": [],
+      "source": {
+        "label": "김도일, 1980년대 이후 마당극 연구, 조선대학교 박사학위논문, 2011",
+        "url": "https://m.riss.kr/search/detail/DetailView.do?control_no=d850c7e5e0cd3cf1ffe0bdc3ef48d419&p_mat_type=be54d9b8bc7cdb09",
+        "wiki": null,
+        "page": 46,
+        "type": "thesis",
+        "accessed_on": "2026-12-02",
+        "note": "논문에서 명시한 제작진; 공동창작 개인은 추정하지 않음."
+      },
+      "credits": [
+        {
+          "id": "kimdoil-1997-dandelion-credit-1",
+          "scope": "production",
+          "organization": null,
+          "department": null,
+          "role": "연출",
+          "name": "추말숙",
+          "entity_type": "person",
+          "person_id": null
+        }
+      ]
+    }
+  },
+  {
+    "op": "registerPerformance",
+    "value": {
+      "id": "kimdoil-1997-rise97",
+      "title": "97 일어서는 사람들",
+      "source": {
+        "url": "https://m.riss.kr/search/detail/DetailView.do?control_no=d850c7e5e0cd3cf1ffe0bdc3ef48d419&p_mat_type=be54d9b8bc7cdb09",
+        "type": "thesis",
+        "accessed_on": "2026-12-02"
+      },
+      "shared": {
+        "genre": "theatre",
+        "ensemble_ids": [
+          "theatre-shinmyeong"
+        ],
+        "work_ids": [
+          "kimdoil-work-rise"
+        ],
+        "venue": null,
+        "venue_ids": [],
+        "performance_status": "held_reported",
+        "documentation_note": "김도일(2011) 인쇄 p.46. 1988 제작의 재구성/재공연; 별도 제작."
+      },
+      "sessions": [
+        {
+          "date": "1997",
+          "session_count_unknown": true
+        }
+      ]
+    }
+  },
+  {
+    "op": "addProductionCredits",
+    "value": {
+      "id": "kimdoil-1997-rise97",
+      "title": "97 일어서는 사람들",
+      "transcription_review": "source_reviewed",
+      "host": null,
+      "organizer": null,
+      "producers": [],
+      "sponsors": [],
+      "source": {
+        "label": "김도일, 1980년대 이후 마당극 연구, 조선대학교 박사학위논문, 2011",
+        "url": "https://m.riss.kr/search/detail/DetailView.do?control_no=d850c7e5e0cd3cf1ffe0bdc3ef48d419&p_mat_type=be54d9b8bc7cdb09",
+        "wiki": null,
+        "page": 46,
+        "type": "thesis",
+        "accessed_on": "2026-12-02",
+        "note": "논문에서 명시한 제작진; 공동창작 개인은 추정하지 않음."
+      },
+      "credits": [
+        {
+          "id": "kimdoil-1997-rise97-credit-1",
+          "scope": "production",
+          "organization": null,
+          "department": null,
+          "role": "연출",
+          "name": "박강의",
+          "entity_type": "person",
+          "person_id": null
+        }
+      ]
+    }
+  },
+  {
+    "op": "addWork",
+    "value": {
+      "id": "kimdoil-work-rose",
+      "title": "유리장미",
+      "author": "고향갑",
+      "composer": null,
+      "genre": "theatre"
+    }
+  },
+  {
+    "op": "registerPerformance",
+    "value": {
+      "id": "kimdoil-1998-rose",
+      "title": "유리장미",
+      "source": {
+        "url": "https://m.riss.kr/search/detail/DetailView.do?control_no=d850c7e5e0cd3cf1ffe0bdc3ef48d419&p_mat_type=be54d9b8bc7cdb09",
+        "type": "thesis",
+        "accessed_on": "2026-12-02"
+      },
+      "shared": {
+        "genre": "theatre",
+        "ensemble_ids": [
+          "theatre-shinmyeong"
+        ],
+        "work_ids": [
+          "kimdoil-work-rose"
+        ],
+        "venue": null,
+        "venue_ids": [],
+        "performance_status": "held_reported",
+        "documentation_note": "김도일(2011) 인쇄 p.47. 제작연도 기록; 개별 공연일과 회차 미상."
+      },
+      "sessions": [
+        {
+          "date": "1998",
+          "session_count_unknown": true
+        }
+      ]
+    }
+  },
+  {
+    "op": "addProductionCredits",
+    "value": {
+      "id": "kimdoil-1998-rose",
+      "title": "유리장미",
+      "transcription_review": "source_reviewed",
+      "host": null,
+      "organizer": null,
+      "producers": [],
+      "sponsors": [],
+      "source": {
+        "label": "김도일, 1980년대 이후 마당극 연구, 조선대학교 박사학위논문, 2011",
+        "url": "https://m.riss.kr/search/detail/DetailView.do?control_no=d850c7e5e0cd3cf1ffe0bdc3ef48d419&p_mat_type=be54d9b8bc7cdb09",
+        "wiki": null,
+        "page": 47,
+        "type": "thesis",
+        "accessed_on": "2026-12-02",
+        "note": "논문에서 명시한 제작진; 공동창작 개인은 추정하지 않음."
+      },
+      "credits": [
+        {
+          "id": "kimdoil-1998-rose-credit-1",
+          "scope": "production",
+          "organization": null,
+          "department": null,
+          "role": "연출",
+          "name": "지정남",
+          "entity_type": "person",
+          "person_id": null
+        },
+        {
+          "id": "kimdoil-1998-rose-credit-2",
+          "scope": "production",
+          "organization": null,
+          "department": null,
+          "role": "작 또는 원작",
+          "name": "고향갑",
+          "entity_type": "person",
+          "person_id": null
+        }
+      ]
+    }
+  },
+  {
+    "op": "addWork",
+    "value": {
+      "id": "kimdoil-work-today",
+      "title": "오늘이 오늘이소서",
+      "author": "박강의",
+      "composer": null,
+      "genre": "theatre"
+    }
+  },
+  {
+    "op": "registerPerformance",
+    "value": {
+      "id": "kimdoil-1999-today",
+      "title": "오늘이 오늘이소서",
+      "source": {
+        "url": "https://m.riss.kr/search/detail/DetailView.do?control_no=d850c7e5e0cd3cf1ffe0bdc3ef48d419&p_mat_type=be54d9b8bc7cdb09",
+        "type": "thesis",
+        "accessed_on": "2026-12-02"
+      },
+      "shared": {
+        "genre": "theatre",
+        "ensemble_ids": [
+          "theatre-shinmyeong"
+        ],
+        "work_ids": [
+          "kimdoil-work-today"
+        ],
+        "venue": null,
+        "venue_ids": [],
+        "performance_status": "held_reported",
+        "documentation_note": "김도일(2011) 인쇄 p.47. 제작연도 기록; 개별 공연일과 회차 미상."
+      },
+      "sessions": [
+        {
+          "date": "1999",
+          "session_count_unknown": true
+        }
+      ]
+    }
+  },
+  {
+    "op": "addProductionCredits",
+    "value": {
+      "id": "kimdoil-1999-today",
+      "title": "오늘이 오늘이소서",
+      "transcription_review": "source_reviewed",
+      "host": null,
+      "organizer": null,
+      "producers": [],
+      "sponsors": [],
+      "source": {
+        "label": "김도일, 1980년대 이후 마당극 연구, 조선대학교 박사학위논문, 2011",
+        "url": "https://m.riss.kr/search/detail/DetailView.do?control_no=d850c7e5e0cd3cf1ffe0bdc3ef48d419&p_mat_type=be54d9b8bc7cdb09",
+        "wiki": null,
+        "page": 47,
+        "type": "thesis",
+        "accessed_on": "2026-12-02",
+        "note": "논문에서 명시한 제작진; 공동창작 개인은 추정하지 않음."
+      },
+      "credits": [
+        {
+          "id": "kimdoil-1999-today-credit-1",
+          "scope": "production",
+          "organization": null,
+          "department": null,
+          "role": "연출",
+          "name": "박강의",
+          "entity_type": "person",
+          "person_id": null
+        },
+        {
+          "id": "kimdoil-1999-today-credit-2",
+          "scope": "production",
+          "organization": null,
+          "department": null,
+          "role": "작 또는 원작",
+          "name": "박강의",
+          "entity_type": "person",
+          "person_id": null
+        }
+      ]
+    }
+  },
+  {
+    "op": "addWork",
+    "value": {
+      "id": "kimdoil-work-bully",
+      "title": "천의삼 왕따기",
+      "author": "지정남",
+      "composer": null,
+      "genre": "theatre"
+    }
+  },
+  {
+    "op": "registerPerformance",
+    "value": {
+      "id": "kimdoil-1999-bully",
+      "title": "천의삼 왕따기",
+      "source": {
+        "url": "https://m.riss.kr/search/detail/DetailView.do?control_no=d850c7e5e0cd3cf1ffe0bdc3ef48d419&p_mat_type=be54d9b8bc7cdb09",
+        "type": "thesis",
+        "accessed_on": "2026-12-02"
+      },
+      "shared": {
+        "genre": "theatre",
+        "ensemble_ids": [
+          "theatre-shinmyeong"
+        ],
+        "work_ids": [
+          "kimdoil-work-bully"
+        ],
+        "venue": null,
+        "venue_ids": [],
+        "performance_status": "held_reported",
+        "documentation_note": "김도일(2011) 인쇄 p.47. 제작연도 기록; 개별 공연일과 회차 미상."
+      },
+      "sessions": [
+        {
+          "date": "1999",
+          "session_count_unknown": true
+        }
+      ]
+    }
+  },
+  {
+    "op": "addProductionCredits",
+    "value": {
+      "id": "kimdoil-1999-bully",
+      "title": "천의삼 왕따기",
+      "transcription_review": "source_reviewed",
+      "host": null,
+      "organizer": null,
+      "producers": [],
+      "sponsors": [],
+      "source": {
+        "label": "김도일, 1980년대 이후 마당극 연구, 조선대학교 박사학위논문, 2011",
+        "url": "https://m.riss.kr/search/detail/DetailView.do?control_no=d850c7e5e0cd3cf1ffe0bdc3ef48d419&p_mat_type=be54d9b8bc7cdb09",
+        "wiki": null,
+        "page": 47,
+        "type": "thesis",
+        "accessed_on": "2026-12-02",
+        "note": "논문에서 명시한 제작진; 공동창작 개인은 추정하지 않음."
+      },
+      "credits": [
+        {
+          "id": "kimdoil-1999-bully-credit-1",
+          "scope": "production",
+          "organization": null,
+          "department": null,
+          "role": "연출",
+          "name": "지정남",
+          "entity_type": "person",
+          "person_id": null
+        },
+        {
+          "id": "kimdoil-1999-bully-credit-2",
+          "scope": "production",
+          "organization": null,
+          "department": null,
+          "role": "작 또는 원작",
+          "name": "지정남",
+          "entity_type": "person",
+          "person_id": null
+        }
+      ]
+    }
+  },
+  {
+    "op": "addWork",
+    "value": {
+      "id": "kimdoil-work-rain",
+      "title": "비내리는 호남선",
+      "author": "장우재",
+      "composer": null,
+      "genre": "theatre"
+    }
+  },
+  {
+    "op": "registerPerformance",
+    "value": {
+      "id": "kimdoil-2000-rain",
+      "title": "비내리는 호남선",
+      "source": {
+        "url": "https://m.riss.kr/search/detail/DetailView.do?control_no=d850c7e5e0cd3cf1ffe0bdc3ef48d419&p_mat_type=be54d9b8bc7cdb09",
+        "type": "thesis",
+        "accessed_on": "2026-12-02"
+      },
+      "shared": {
+        "genre": "theatre",
+        "ensemble_ids": [
+          "theatre-shinmyeong"
+        ],
+        "work_ids": [
+          "kimdoil-work-rain"
+        ],
+        "venue": null,
+        "venue_ids": [],
+        "performance_status": "held_reported",
+        "documentation_note": "김도일(2011) 인쇄 p.47. 제작연도 기록; 개별 공연일과 회차 미상."
+      },
+      "sessions": [
+        {
+          "date": "2000",
+          "session_count_unknown": true
+        }
+      ]
+    }
+  },
+  {
+    "op": "addProductionCredits",
+    "value": {
+      "id": "kimdoil-2000-rain",
+      "title": "비내리는 호남선",
+      "transcription_review": "source_reviewed",
+      "host": null,
+      "organizer": null,
+      "producers": [],
+      "sponsors": [],
+      "source": {
+        "label": "김도일, 1980년대 이후 마당극 연구, 조선대학교 박사학위논문, 2011",
+        "url": "https://m.riss.kr/search/detail/DetailView.do?control_no=d850c7e5e0cd3cf1ffe0bdc3ef48d419&p_mat_type=be54d9b8bc7cdb09",
+        "wiki": null,
+        "page": 47,
+        "type": "thesis",
+        "accessed_on": "2026-12-02",
+        "note": "논문에서 명시한 제작진; 공동창작 개인은 추정하지 않음."
+      },
+      "credits": [
+        {
+          "id": "kimdoil-2000-rain-credit-1",
+          "scope": "production",
+          "organization": null,
+          "department": null,
+          "role": "연출",
+          "name": "지정남",
+          "entity_type": "person",
+          "person_id": null
+        },
+        {
+          "id": "kimdoil-2000-rain-credit-2",
+          "scope": "production",
+          "organization": null,
+          "department": null,
+          "role": "작 또는 원작",
+          "name": "장우재",
+          "entity_type": "person",
+          "person_id": null
+        }
+      ]
+    }
+  },
+  {
+    "op": "registerPerformance",
+    "value": {
+      "id": "kimdoil-2001-lamp",
+      "title": "꽃등 들어 님 오시면",
+      "source": {
+        "url": "https://m.riss.kr/search/detail/DetailView.do?control_no=d850c7e5e0cd3cf1ffe0bdc3ef48d419&p_mat_type=be54d9b8bc7cdb09",
+        "type": "thesis",
+        "accessed_on": "2026-12-02"
+      },
+      "shared": {
+        "genre": "theatre",
+        "ensemble_ids": [
+          "theatre-shinmyeong"
+        ],
+        "work_ids": [
+          "yb-theatre-32095-work"
+        ],
+        "venue": null,
+        "venue_ids": [],
+        "performance_status": "held_reported",
+        "documentation_note": "김도일(2011) 인쇄 p.47. 제작연도 기록; 개별 공연일과 회차 미상."
+      },
+      "sessions": [
+        {
+          "date": "2001",
+          "session_count_unknown": true
+        }
+      ]
+    }
+  },
+  {
+    "op": "addProductionCredits",
+    "value": {
+      "id": "kimdoil-2001-lamp",
+      "title": "꽃등 들어 님 오시면",
+      "transcription_review": "source_reviewed",
+      "host": null,
+      "organizer": null,
+      "producers": [],
+      "sponsors": [],
+      "source": {
+        "label": "김도일, 1980년대 이후 마당극 연구, 조선대학교 박사학위논문, 2011",
+        "url": "https://m.riss.kr/search/detail/DetailView.do?control_no=d850c7e5e0cd3cf1ffe0bdc3ef48d419&p_mat_type=be54d9b8bc7cdb09",
+        "wiki": null,
+        "page": 47,
+        "type": "thesis",
+        "accessed_on": "2026-12-02",
+        "note": "논문에서 명시한 제작진; 공동창작 개인은 추정하지 않음."
+      },
+      "credits": [
+        {
+          "id": "kimdoil-2001-lamp-credit-1",
+          "scope": "production",
+          "organization": null,
+          "department": null,
+          "role": "연출",
+          "name": "박강의",
+          "entity_type": "person",
+          "person_id": null
+        },
+        {
+          "id": "kimdoil-2001-lamp-credit-2",
+          "scope": "production",
+          "organization": null,
+          "department": null,
+          "role": "작 또는 원작",
+          "name": "박강의",
+          "entity_type": "person",
+          "person_id": null
+        }
+      ]
+    }
+  },
+  {
+    "op": "addWork",
+    "value": {
+      "id": "kimdoil-work-nari",
+      "title": "나리노리",
+      "author": "박강의",
+      "composer": null,
+      "genre": "theatre"
+    }
+  },
+  {
+    "op": "registerPerformance",
+    "value": {
+      "id": "kimdoil-2002-nari",
+      "title": "나리노리",
+      "source": {
+        "url": "https://m.riss.kr/search/detail/DetailView.do?control_no=d850c7e5e0cd3cf1ffe0bdc3ef48d419&p_mat_type=be54d9b8bc7cdb09",
+        "type": "thesis",
+        "accessed_on": "2026-12-02"
+      },
+      "shared": {
+        "genre": "theatre",
+        "ensemble_ids": [
+          "theatre-shinmyeong"
+        ],
+        "work_ids": [
+          "kimdoil-work-nari"
+        ],
+        "venue": null,
+        "venue_ids": [],
+        "performance_status": "held_reported",
+        "documentation_note": "김도일(2011) 인쇄 p.47. 제작연도 기록; 개별 공연일과 회차 미상."
+      },
+      "sessions": [
+        {
+          "date": "2002",
+          "session_count_unknown": true
+        }
+      ]
+    }
+  },
+  {
+    "op": "addProductionCredits",
+    "value": {
+      "id": "kimdoil-2002-nari",
+      "title": "나리노리",
+      "transcription_review": "source_reviewed",
+      "host": null,
+      "organizer": null,
+      "producers": [],
+      "sponsors": [],
+      "source": {
+        "label": "김도일, 1980년대 이후 마당극 연구, 조선대학교 박사학위논문, 2011",
+        "url": "https://m.riss.kr/search/detail/DetailView.do?control_no=d850c7e5e0cd3cf1ffe0bdc3ef48d419&p_mat_type=be54d9b8bc7cdb09",
+        "wiki": null,
+        "page": 47,
+        "type": "thesis",
+        "accessed_on": "2026-12-02",
+        "note": "논문에서 명시한 제작진; 공동창작 개인은 추정하지 않음."
+      },
+      "credits": [
+        {
+          "id": "kimdoil-2002-nari-credit-1",
+          "scope": "production",
+          "organization": null,
+          "department": null,
+          "role": "연출",
+          "name": "박강의",
+          "entity_type": "person",
+          "person_id": null
+        },
+        {
+          "id": "kimdoil-2002-nari-credit-2",
+          "scope": "production",
+          "organization": null,
+          "department": null,
+          "role": "작 또는 원작",
+          "name": "박강의",
+          "entity_type": "person",
+          "person_id": null
+        }
+      ]
+    }
+  },
+  {
+    "op": "addWork",
+    "value": {
+      "id": "kimdoil-work-sangsa",
+      "title": "여허라 상사로세",
+      "author": null,
+      "composer": null,
+      "genre": "theatre"
+    }
+  },
+  {
+    "op": "registerPerformance",
+    "value": {
+      "id": "kimdoil-2003-sangsa",
+      "title": "여허라 상사로세",
+      "source": {
+        "url": "https://m.riss.kr/search/detail/DetailView.do?control_no=d850c7e5e0cd3cf1ffe0bdc3ef48d419&p_mat_type=be54d9b8bc7cdb09",
+        "type": "thesis",
+        "accessed_on": "2026-12-02"
+      },
+      "shared": {
+        "genre": "theatre",
+        "ensemble_ids": [
+          "theatre-shinmyeong"
+        ],
+        "work_ids": [
+          "kimdoil-work-sangsa"
+        ],
+        "venue": null,
+        "venue_ids": [],
+        "performance_status": "held_reported",
+        "documentation_note": "김도일(2011) 인쇄 p.47. 제작연도 기록; 개별 공연일과 회차 미상."
+      },
+      "sessions": [
+        {
+          "date": "2003",
+          "session_count_unknown": true
+        }
+      ]
+    }
+  },
+  {
+    "op": "addProductionCredits",
+    "value": {
+      "id": "kimdoil-2003-sangsa",
+      "title": "여허라 상사로세",
+      "transcription_review": "source_reviewed",
+      "host": null,
+      "organizer": null,
+      "producers": [],
+      "sponsors": [],
+      "source": {
+        "label": "김도일, 1980년대 이후 마당극 연구, 조선대학교 박사학위논문, 2011",
+        "url": "https://m.riss.kr/search/detail/DetailView.do?control_no=d850c7e5e0cd3cf1ffe0bdc3ef48d419&p_mat_type=be54d9b8bc7cdb09",
+        "wiki": null,
+        "page": 47,
+        "type": "thesis",
+        "accessed_on": "2026-12-02",
+        "note": "논문에서 명시한 제작진; 공동창작 개인은 추정하지 않음."
+      },
+      "credits": [
+        {
+          "id": "kimdoil-2003-sangsa-credit-1",
+          "scope": "production",
+          "organization": null,
+          "department": null,
+          "role": "연출",
+          "name": "추말숙",
+          "entity_type": "person",
+          "person_id": null
+        }
+      ]
+    }
+  },
+  {
+    "op": "registerPerformance",
+    "value": {
+      "id": "kimdoil-2003-trio03",
+      "title": "숲속나라 꼬마삼총사",
+      "source": {
+        "url": "https://m.riss.kr/search/detail/DetailView.do?control_no=d850c7e5e0cd3cf1ffe0bdc3ef48d419&p_mat_type=be54d9b8bc7cdb09",
+        "type": "thesis",
+        "accessed_on": "2026-12-02"
+      },
+      "shared": {
+        "genre": "theatre",
+        "ensemble_ids": [
+          "theatre-shinmyeong"
+        ],
+        "work_ids": [
+          "yb-theatre-49024-work"
+        ],
+        "venue": null,
+        "venue_ids": [],
+        "performance_status": "held_reported",
+        "documentation_note": "김도일(2011) 인쇄 p.47. 1996 제작과 별도 연출."
+      },
+      "sessions": [
+        {
+          "date": "2003",
+          "session_count_unknown": true
+        }
+      ]
+    }
+  },
+  {
+    "op": "addProductionCredits",
+    "value": {
+      "id": "kimdoil-2003-trio03",
+      "title": "숲속나라 꼬마삼총사",
+      "transcription_review": "source_reviewed",
+      "host": null,
+      "organizer": null,
+      "producers": [],
+      "sponsors": [],
+      "source": {
+        "label": "김도일, 1980년대 이후 마당극 연구, 조선대학교 박사학위논문, 2011",
+        "url": "https://m.riss.kr/search/detail/DetailView.do?control_no=d850c7e5e0cd3cf1ffe0bdc3ef48d419&p_mat_type=be54d9b8bc7cdb09",
+        "wiki": null,
+        "page": 47,
+        "type": "thesis",
+        "accessed_on": "2026-12-02",
+        "note": "논문에서 명시한 제작진; 공동창작 개인은 추정하지 않음."
+      },
+      "credits": [
+        {
+          "id": "kimdoil-2003-trio03-credit-1",
+          "scope": "production",
+          "organization": null,
+          "department": null,
+          "role": "연출",
+          "name": "김호준",
+          "entity_type": "person",
+          "person_id": null
+        },
+        {
+          "id": "kimdoil-2003-trio03-credit-2",
+          "scope": "production",
+          "organization": null,
+          "department": null,
+          "role": "작 또는 원작",
+          "name": "지정남",
+          "entity_type": "person",
+          "person_id": null
+        }
+      ]
+    }
+  },
+  {
+    "op": "addWork",
+    "value": {
+      "id": "kimdoil-work-suwol",
+      "title": "수월레 수월레",
+      "author": null,
+      "composer": null,
+      "genre": "theatre"
+    }
+  },
+  {
+    "op": "registerPerformance",
+    "value": {
+      "id": "kimdoil-2005-suwol",
+      "title": "수월레 수월레",
+      "source": {
+        "url": "https://m.riss.kr/search/detail/DetailView.do?control_no=d850c7e5e0cd3cf1ffe0bdc3ef48d419&p_mat_type=be54d9b8bc7cdb09",
+        "type": "thesis",
+        "accessed_on": "2026-12-02"
+      },
+      "shared": {
+        "genre": "theatre",
+        "ensemble_ids": [
+          "theatre-shinmyeong"
+        ],
+        "work_ids": [
+          "kimdoil-work-suwol"
+        ],
+        "venue": null,
+        "venue_ids": [],
+        "performance_status": "held_reported",
+        "documentation_note": "김도일(2011) 인쇄 p.47. 제작연도 기록; 개별 공연일과 회차 미상."
+      },
+      "sessions": [
+        {
+          "date": "2005",
+          "session_count_unknown": true
+        }
+      ]
+    }
+  },
+  {
+    "op": "addProductionCredits",
+    "value": {
+      "id": "kimdoil-2005-suwol",
+      "title": "수월레 수월레",
+      "transcription_review": "source_reviewed",
+      "host": null,
+      "organizer": null,
+      "producers": [],
+      "sponsors": [],
+      "source": {
+        "label": "김도일, 1980년대 이후 마당극 연구, 조선대학교 박사학위논문, 2011",
+        "url": "https://m.riss.kr/search/detail/DetailView.do?control_no=d850c7e5e0cd3cf1ffe0bdc3ef48d419&p_mat_type=be54d9b8bc7cdb09",
+        "wiki": null,
+        "page": 47,
+        "type": "thesis",
+        "accessed_on": "2026-12-02",
+        "note": "논문에서 명시한 제작진; 공동창작 개인은 추정하지 않음."
+      },
+      "credits": [
+        {
+          "id": "kimdoil-2005-suwol-credit-1",
+          "scope": "production",
+          "organization": null,
+          "department": null,
+          "role": "연출",
+          "name": "박강의",
+          "entity_type": "person",
+          "person_id": null
+        }
+      ]
+    }
+  },
+  {
+    "op": "addWork",
+    "value": {
+      "id": "kimdoil-work-bari",
+      "title": "바리공주 아리랑을 노래하다",
+      "author": "박강의",
+      "composer": null,
+      "genre": "theatre"
+    }
+  },
+  {
+    "op": "registerPerformance",
+    "value": {
+      "id": "kimdoil-2006-bari",
+      "title": "바리공주 아리랑을 노래하다",
+      "source": {
+        "url": "https://m.riss.kr/search/detail/DetailView.do?control_no=d850c7e5e0cd3cf1ffe0bdc3ef48d419&p_mat_type=be54d9b8bc7cdb09",
+        "type": "thesis",
+        "accessed_on": "2026-12-02"
+      },
+      "shared": {
+        "genre": "theatre",
+        "ensemble_ids": [
+          "theatre-shinmyeong"
+        ],
+        "work_ids": [
+          "kimdoil-work-bari"
+        ],
+        "venue": null,
+        "venue_ids": [],
+        "performance_status": "held_reported",
+        "documentation_note": "김도일(2011) 인쇄 p.47. 제작연도 기록; 개별 공연일과 회차 미상."
+      },
+      "sessions": [
+        {
+          "date": "2006",
+          "session_count_unknown": true
+        }
+      ]
+    }
+  },
+  {
+    "op": "addProductionCredits",
+    "value": {
+      "id": "kimdoil-2006-bari",
+      "title": "바리공주 아리랑을 노래하다",
+      "transcription_review": "source_reviewed",
+      "host": null,
+      "organizer": null,
+      "producers": [],
+      "sponsors": [],
+      "source": {
+        "label": "김도일, 1980년대 이후 마당극 연구, 조선대학교 박사학위논문, 2011",
+        "url": "https://m.riss.kr/search/detail/DetailView.do?control_no=d850c7e5e0cd3cf1ffe0bdc3ef48d419&p_mat_type=be54d9b8bc7cdb09",
+        "wiki": null,
+        "page": 47,
+        "type": "thesis",
+        "accessed_on": "2026-12-02",
+        "note": "논문에서 명시한 제작진; 공동창작 개인은 추정하지 않음."
+      },
+      "credits": [
+        {
+          "id": "kimdoil-2006-bari-credit-1",
+          "scope": "production",
+          "organization": null,
+          "department": null,
+          "role": "연출",
+          "name": "박강의",
+          "entity_type": "person",
+          "person_id": null
+        },
+        {
+          "id": "kimdoil-2006-bari-credit-2",
+          "scope": "production",
+          "organization": null,
+          "department": null,
+          "role": "작 또는 원작",
+          "name": "박강의",
+          "entity_type": "person",
+          "person_id": null
+        }
+      ]
+    }
+  },
+  {
+    "op": "addWork",
+    "value": {
+      "id": "kimdoil-work-god",
+      "title": "하느님 우리들의 하느님",
+      "author": "박강의",
+      "composer": null,
+      "genre": "theatre"
+    }
+  },
+  {
+    "op": "registerPerformance",
+    "value": {
+      "id": "kimdoil-2007-god",
+      "title": "하느님 우리들의 하느님",
+      "source": {
+        "url": "https://m.riss.kr/search/detail/DetailView.do?control_no=d850c7e5e0cd3cf1ffe0bdc3ef48d419&p_mat_type=be54d9b8bc7cdb09",
+        "type": "thesis",
+        "accessed_on": "2026-12-02"
+      },
+      "shared": {
+        "genre": "theatre",
+        "ensemble_ids": [
+          "theatre-shinmyeong"
+        ],
+        "work_ids": [
+          "kimdoil-work-god"
+        ],
+        "venue": null,
+        "venue_ids": [],
+        "performance_status": "held_reported",
+        "documentation_note": "김도일(2011) 인쇄 p.47. 제작연도 기록; 개별 공연일과 회차 미상."
+      },
+      "sessions": [
+        {
+          "date": "2007",
+          "session_count_unknown": true
+        }
+      ]
+    }
+  },
+  {
+    "op": "addProductionCredits",
+    "value": {
+      "id": "kimdoil-2007-god",
+      "title": "하느님 우리들의 하느님",
+      "transcription_review": "source_reviewed",
+      "host": null,
+      "organizer": null,
+      "producers": [],
+      "sponsors": [],
+      "source": {
+        "label": "김도일, 1980년대 이후 마당극 연구, 조선대학교 박사학위논문, 2011",
+        "url": "https://m.riss.kr/search/detail/DetailView.do?control_no=d850c7e5e0cd3cf1ffe0bdc3ef48d419&p_mat_type=be54d9b8bc7cdb09",
+        "wiki": null,
+        "page": 47,
+        "type": "thesis",
+        "accessed_on": "2026-12-02",
+        "note": "논문에서 명시한 제작진; 공동창작 개인은 추정하지 않음."
+      },
+      "credits": [
+        {
+          "id": "kimdoil-2007-god-credit-1",
+          "scope": "production",
+          "organization": null,
+          "department": null,
+          "role": "연출",
+          "name": "박강의",
+          "entity_type": "person",
+          "person_id": null
+        },
+        {
+          "id": "kimdoil-2007-god-credit-2",
+          "scope": "production",
+          "organization": null,
+          "department": null,
+          "role": "작 또는 원작",
+          "name": "박강의",
+          "entity_type": "person",
+          "person_id": null
+        }
+      ]
+    }
+  },
+  {
+    "op": "addWork",
+    "value": {
+      "id": "kimdoil-work-rainbow",
+      "title": "무지개 뜨는 교실",
+      "author": "박강의",
+      "composer": null,
+      "genre": "theatre"
+    }
+  },
+  {
+    "op": "registerPerformance",
+    "value": {
+      "id": "kimdoil-2009-rainbow",
+      "title": "무지개 뜨는 교실",
+      "source": {
+        "url": "https://m.riss.kr/search/detail/DetailView.do?control_no=d850c7e5e0cd3cf1ffe0bdc3ef48d419&p_mat_type=be54d9b8bc7cdb09",
+        "type": "thesis",
+        "accessed_on": "2026-12-02"
+      },
+      "shared": {
+        "genre": "theatre",
+        "ensemble_ids": [
+          "theatre-shinmyeong"
+        ],
+        "work_ids": [
+          "kimdoil-work-rainbow"
+        ],
+        "venue": null,
+        "venue_ids": [],
+        "performance_status": "held_reported",
+        "documentation_note": "김도일(2011) 인쇄 p.47. 제작연도 기록; 개별 공연일과 회차 미상."
+      },
+      "sessions": [
+        {
+          "date": "2009",
+          "session_count_unknown": true
+        }
+      ]
+    }
+  },
+  {
+    "op": "addProductionCredits",
+    "value": {
+      "id": "kimdoil-2009-rainbow",
+      "title": "무지개 뜨는 교실",
+      "transcription_review": "source_reviewed",
+      "host": null,
+      "organizer": null,
+      "producers": [],
+      "sponsors": [],
+      "source": {
+        "label": "김도일, 1980년대 이후 마당극 연구, 조선대학교 박사학위논문, 2011",
+        "url": "https://m.riss.kr/search/detail/DetailView.do?control_no=d850c7e5e0cd3cf1ffe0bdc3ef48d419&p_mat_type=be54d9b8bc7cdb09",
+        "wiki": null,
+        "page": 47,
+        "type": "thesis",
+        "accessed_on": "2026-12-02",
+        "note": "논문에서 명시한 제작진; 공동창작 개인은 추정하지 않음."
+      },
+      "credits": [
+        {
+          "id": "kimdoil-2009-rainbow-credit-1",
+          "scope": "production",
+          "organization": null,
+          "department": null,
+          "role": "연출",
+          "name": "박강의",
+          "entity_type": "person",
+          "person_id": null
+        },
+        {
+          "id": "kimdoil-2009-rainbow-credit-2",
+          "scope": "production",
+          "organization": null,
+          "department": null,
+          "role": "작 또는 원작",
+          "name": "박강의",
+          "entity_type": "person",
+          "person_id": null
+        }
+      ]
+    }
+  },
+  {
+    "op": "registerPerformance",
+    "value": {
+      "id": "kimdoil-2010-spring",
+      "title": "언젠가 봄날에",
+      "source": {
+        "url": "https://m.riss.kr/search/detail/DetailView.do?control_no=d850c7e5e0cd3cf1ffe0bdc3ef48d419&p_mat_type=be54d9b8bc7cdb09",
+        "type": "thesis",
+        "accessed_on": "2026-12-02"
+      },
+      "shared": {
+        "genre": "theatre",
+        "ensemble_ids": [
+          "theatre-shinmyeong"
+        ],
+        "work_ids": [
+          "2025-shin-spring-work"
+        ],
+        "venue": null,
+        "venue_ids": [],
+        "performance_status": "held_reported",
+        "documentation_note": "김도일(2011) 인쇄 p.47. 제작연도 기록; 개별 공연일과 회차 미상."
+      },
+      "sessions": [
+        {
+          "date": "2010",
+          "session_count_unknown": true
+        }
+      ]
+    }
+  },
+  {
+    "op": "addProductionCredits",
+    "value": {
+      "id": "kimdoil-2010-spring",
+      "title": "언젠가 봄날에",
+      "transcription_review": "source_reviewed",
+      "host": null,
+      "organizer": null,
+      "producers": [],
+      "sponsors": [],
+      "source": {
+        "label": "김도일, 1980년대 이후 마당극 연구, 조선대학교 박사학위논문, 2011",
+        "url": "https://m.riss.kr/search/detail/DetailView.do?control_no=d850c7e5e0cd3cf1ffe0bdc3ef48d419&p_mat_type=be54d9b8bc7cdb09",
+        "wiki": null,
+        "page": 47,
+        "type": "thesis",
+        "accessed_on": "2026-12-02",
+        "note": "논문에서 명시한 제작진; 공동창작 개인은 추정하지 않음."
+      },
+      "credits": [
+        {
+          "id": "kimdoil-2010-spring-credit-1",
+          "scope": "production",
+          "organization": null,
+          "department": null,
+          "role": "연출",
+          "name": "박강의",
+          "entity_type": "person",
+          "person_id": null
+        },
+        {
+          "id": "kimdoil-2010-spring-credit-2",
+          "scope": "production",
+          "organization": null,
+          "department": null,
+          "role": "작 또는 원작",
+          "name": "박강의",
+          "entity_type": "person",
+          "person_id": null
+        }
+      ]
+    }
+  },
+  {
+    "op": "addWork",
+    "value": {
+      "id": "kimdoil-work-singari",
+      "title": "신가리 성주풀이",
+      "author": null,
+      "composer": null,
+      "genre": "theatre"
+    }
+  },
+  {
+    "op": "registerPerformance",
+    "value": {
+      "id": "kimdoil-1985-singari",
+      "title": "신가리 성주풀이",
+      "source": {
+        "url": "https://m.riss.kr/search/detail/DetailView.do?control_no=d850c7e5e0cd3cf1ffe0bdc3ef48d419&p_mat_type=be54d9b8bc7cdb09",
+        "type": "thesis",
+        "accessed_on": "2026-12-02"
+      },
+      "shared": {
+        "genre": "theatre",
+        "ensemble_ids": [
+          "theatre-shinmyeong"
+        ],
+        "work_ids": [
+          "kimdoil-work-singari"
+        ],
+        "venue": null,
+        "venue_ids": [],
+        "performance_status": "held_reported",
+        "documentation_note": "김도일(2011) 인쇄 p.41. 광주문화큰잔치 참가."
+      },
+      "sessions": [
+        {
+          "date": "1985-04",
+          "session_count_unknown": true
+        }
+      ]
+    }
+  },
+  {
+    "op": "appendNote",
+    "target": "concert",
+    "id": "venue-theatre-410-1",
+    "text": "김도일(2011) 인쇄 p.46: 1994년 신명 제작, 박강의 연출. 기존 1994-07-16 공연 일정과 통합.",
+    "source": {
+      "url": "https://m.riss.kr/search/detail/DetailView.do?control_no=d850c7e5e0cd3cf1ffe0bdc3ef48d419&p_mat_type=be54d9b8bc7cdb09",
+      "type": "thesis",
+      "accessed_on": "2026-12-02"
+    }
+  },
+  {
+    "op": "addProductionCredits",
+    "value": {
+      "id": "venue-theatre-410",
+      "title": "풀잎이야기",
+      "transcription_review": "source_reviewed",
+      "host": null,
+      "organizer": null,
+      "producers": [],
+      "sponsors": [],
+      "source": {
+        "label": "김도일, 1980년대 이후 마당극 연구, 조선대학교 박사학위논문, 2011",
+        "url": "https://m.riss.kr/search/detail/DetailView.do?control_no=d850c7e5e0cd3cf1ffe0bdc3ef48d419&p_mat_type=be54d9b8bc7cdb09",
+        "wiki": null,
+        "page": 46,
+        "type": "thesis",
+        "accessed_on": "2026-12-02",
+        "note": "논문에서 명시한 제작진; 공동창작 개인은 추정하지 않음."
+      },
+      "credits": [
+        {
+          "id": "venue-theatre-410-kimdoil-credit-1",
+          "scope": "production",
+          "organization": null,
+          "department": null,
+          "role": "연출",
+          "name": "박강의",
+          "entity_type": "person",
+          "person_id": null
+        }
+      ]
+    }
+  }
+]
