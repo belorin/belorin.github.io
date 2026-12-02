@@ -14,6 +14,19 @@
           "value": "김도일(2011) 인쇄 p.47. 제작연도 기록; 개별 공연일과 회차 미상."
         }
       }
+    },
+    {
+      "id": "cite-002",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000425"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "김도일(2011) 인쇄 p.47. 제작연도 기록; 개별 공연일과 회차 미상.\n\n김도일(2011) p.53: 2001년 10월 광주문화예술회관 소극장 초연. p.44 안동 국제탈춤 페스티벌, 제1회 진주 논개제 및 제3회 대구 청소년 문화한마당 참가도 서술하나 개별 연도·날짜 미상. [src-000425]"
+        }
+      }
     }
   ],
   "concerts": [
@@ -26,15 +39,17 @@
       "work_ids": [
         "yb-theatre-32095-work"
       ],
-      "venue": null,
-      "venue_ids": [],
+      "venue": "광주문화예술회관 소극장",
+      "venue_ids": [
+        "gwangju-arts-center-small"
+      ],
       "performance_status": "held_reported",
-      "date": "2001",
+      "date": "2001-10",
       "session_count_unknown": true,
       "id": "kimdoil-2001-lamp-1",
       "production_id": "kimdoil-2001-lamp",
       "session_number": 1,
-      "citation_id": "cite-001"
+      "citation_id": "cite-002"
     }
   ]
 }

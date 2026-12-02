@@ -1325,6 +1325,18 @@
               "note": "GOKAMS 예술단체 DB 지정 목록 행: 763, 설립년도 1983"
             }
           ]
+        },
+        {
+          "event": "founded",
+          "date": "1983-12",
+          "status": "reported",
+          "note": "논문의 창단 시점; 기존 1983-11 관측과 한 달 차이, 양쪽 근거 유지.",
+          "evidence": [
+            {
+              "source_id": "src-000425",
+              "note": "인쇄 p.23,25"
+            }
+          ]
         }
       ],
       "leadership": [
@@ -1907,6 +1919,19 @@
               "ensemble": "theatre-gaetdol"
             }
           ]
+        },
+        {
+          "name": "손재호",
+          "role": "목포우수마당극페스티벌 예술감독",
+          "as_of": "2010",
+          "status": "reported",
+          "note": "2010년 유달산 문화의 집 인터뷰. 축제 예술감독이지 극단 대표로 추정하지 않음.",
+          "evidence": [
+            {
+              "source_id": "src-000425",
+              "note": "인쇄 p.33"
+            }
+          ]
         }
       ]
     },
@@ -1962,6 +1987,18 @@
               "note": "인쇄 p.51. 82년 창립 회고. 기존 1978/1982 관측과 함께 보존."
             }
           ]
+        },
+        {
+          "event": "founded",
+          "date": "1982-07",
+          "status": "reported",
+          "note": "인쇄 p.23 및 제1회 민족극 한마당 참가표의 창단 시점; 1978년 전신 활동과 구별.",
+          "evidence": [
+            {
+              "source_id": "src-000425",
+              "note": "인쇄 p.23,25"
+            }
+          ]
         }
       ],
       "leadership": [
@@ -2001,6 +2038,20 @@
             {
               "source_id": "src-000425",
               "note": "인쇄 45쪽"
+            }
+          ]
+        }
+      ],
+      "venue_links": [
+        {
+          "venue_id": "shinmyeong-art-center",
+          "role": "operated",
+          "status": "reported",
+          "note": "1990년대 활동 전환기에 개관. 정기·기획공연, 영화제, 갤러리 대관 등 운영. 정확한 개폐관일 미상.",
+          "evidence": [
+            {
+              "source_id": "src-000425",
+              "note": "인쇄 p.44"
             }
           ]
         }
@@ -4824,6 +4875,62 @@
       "name": "놀이패 한두레",
       "type": "theatre",
       "region": "서울"
+    },
+    {
+      "id": "gwangju-ilkkun-madang",
+      "name": "일꾼마당",
+      "region": "광주",
+      "type": "theatre"
+    },
+    {
+      "id": "national-labor-culture-movement-council",
+      "name": "전국노동자문화운동단체협의회",
+      "region": "전국",
+      "type": "association",
+      "lifecycle": [
+        {
+          "event": "founded",
+          "date": "1988",
+          "status": "reported",
+          "evidence": [
+            {
+              "source_id": "src-000425",
+              "note": "인쇄 p.24"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "national-minjok-theatre-movement-council",
+      "name": "전국민족극운동협의회",
+      "region": "전국",
+      "type": "association",
+      "lifecycle": [
+        {
+          "event": "founded",
+          "date": "1988",
+          "status": "reported",
+          "evidence": [
+            {
+              "source_id": "src-000425",
+              "note": "인쇄 p.32"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "busan-minjok-aesthetics-institute",
+      "name": "민족미학연구소",
+      "region": "부산",
+      "type": "association"
+    },
+    {
+      "id": "japan-hagurumaza",
+      "name": "극단 하구루마좌",
+      "region": "일본",
+      "type": "theatre"
     }
   ],
   "ensemble_relations": [
@@ -5423,6 +5530,21 @@
         {
           "source_id": "src-000425",
           "note": "인쇄 39쪽"
+        }
+      ]
+    },
+    {
+      "id": "er-0042",
+      "type": "affiliated_with",
+      "a": "gwangju-ilkkun-madang",
+      "b": "national-labor-culture-movement-council",
+      "status": "reported",
+      "date": "1988",
+      "note": "창립 참여 지역 노동자 문화패; 이후 가입 기간 미상.",
+      "evidence": [
+        {
+          "source_id": "src-000425",
+          "note": "인쇄 p.24"
         }
       ]
     }
@@ -12684,6 +12806,34 @@
       "author": null,
       "composer": null,
       "genre": "theatre"
+    },
+    {
+      "id": "kimdoil-work-bumibang",
+      "title": "부미방",
+      "author": null,
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "kimdoil-work-sullae",
+      "title": "술래야 술래야",
+      "author": null,
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "kimdoil-work-jinogwi",
+      "title": "진오귀굿",
+      "author": null,
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "kimdoil-work-bongsan",
+      "title": "봉산탈춤",
+      "author": null,
+      "composer": null,
+      "genre": "theatre"
     }
   ],
   "roster_ids": [
@@ -13913,7 +14063,8 @@
     "kimdoil-2007-god",
     "kimdoil-2009-rainbow",
     "kimdoil-2010-spring",
-    "venue-theatre-410"
+    "venue-theatre-410",
+    "kimdoil-1982-tiger-seoul"
   ],
   "career_events": [
     {
@@ -16511,6 +16662,29 @@
         }
       ],
       "note": "목포시 관리·임대 시설. 1996~1999 목포연극협회 임시 사무실·연습실 사용. 공연 개최 근거는 별도 미확인."
+    },
+    {
+      "id": "shinmyeong-art-center",
+      "name": "신명아트센터",
+      "kind": "hall",
+      "parent_id": null,
+      "aliases": [
+        "신명 아트센터"
+      ],
+      "address": null,
+      "latitude": null,
+      "longitude": null,
+      "opened_on": null,
+      "closed_on": null,
+      "seat_capacity": 228,
+      "name_history": [],
+      "sources": [
+        {
+          "url": "https://m.riss.kr/search/detail/DetailView.do?control_no=d850c7e5e0cd3cf1ffe0bdc3ef48d419&p_mat_type=be54d9b8bc7cdb09",
+          "label": "김도일(2011) 인쇄 p.44 각주80",
+          "accessed_on": "2026-12-02"
+        }
+      ]
     }
   ],
   "sources": {
