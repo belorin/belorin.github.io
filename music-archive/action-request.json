@@ -1,0 +1,150 @@
+[
+  {
+    "op": "addConcert",
+    "value": {
+      "id": "2018-dongshin-old-comedian-1",
+      "production_id": "2018-dongshin-old-comedian",
+      "session_number": 1,
+      "date": "2018-12-27",
+      "time": "18:30",
+      "title": "늙은 코미디언 이야기",
+      "genre": "theatre",
+      "ensemble_ids": [
+        "theatre-drama-studio"
+      ],
+      "work_ids": [
+        "1996-national-old-comedian-work"
+      ],
+      "venue": "나주혁신도시 한국방송통신전파진흥원 대극장",
+      "venue_ids": [],
+      "performance_status": "historical_schedule_unverified",
+      "source_url": "https://www.dsu.ac.kr/kr/index.php?idx=12161&mode=view&pCode=news&pg=74",
+      "documentation_note": "동신대 공식 2018-12-21 보도. 동신대학교 LINC+사업단·광주시·나주시·극단 드라마스튜디오 공동 제작. 차두옥 연출, 방송연예학과 재학생 참여(실명 미기재). 두 도시 공연 예고, 실제 출연 및 개최 미확인. 1996·2015 제작과 별개."
+    }
+  },
+  {
+    "op": "addConcert",
+    "value": {
+      "id": "2018-dongshin-old-comedian-2",
+      "production_id": "2018-dongshin-old-comedian",
+      "session_number": 2,
+      "date": "2018-12-30",
+      "time": "16:00",
+      "title": "늙은 코미디언 이야기",
+      "genre": "theatre",
+      "ensemble_ids": [
+        "theatre-drama-studio"
+      ],
+      "work_ids": [
+        "1996-national-old-comedian-work"
+      ],
+      "venue": "궁동예술극장",
+      "venue_ids": [
+        "miro-theater-2"
+      ],
+      "performance_status": "historical_schedule_unverified",
+      "source_url": "https://www.dsu.ac.kr/kr/index.php?idx=12161&mode=view&pCode=news&pg=74",
+      "documentation_note": "동신대 공식 2018-12-21 보도. 동신대학교 LINC+사업단·광주시·나주시·극단 드라마스튜디오 공동 제작. 차두옥 연출, 방송연예학과 재학생 참여(실명 미기재). 두 도시 공연 예고, 실제 출연 및 개최 미확인. 1996·2015 제작과 별개."
+    }
+  },
+  {
+    "op": "addRoster",
+    "value": {
+      "id": "2018-dongshin-old-comedian-cast",
+      "ensemble_id": "theatre-drama-studio",
+      "concert_id": "2018-dongshin-old-comedian-1",
+      "applies_to_concert_ids": [
+        "2018-dongshin-old-comedian-1",
+        "2018-dongshin-old-comedian-2"
+      ],
+      "transcription_review": "source_reviewed",
+      "source": {
+        "label": "공개 공연 기사 및 배우 경력",
+        "wiki": null,
+        "page": null,
+        "type": "online_production_cast",
+        "url": "https://www.dsu.ac.kr/kr/index.php?idx=12161&mode=view&pCode=news&pg=74",
+        "accessed_on": "2026-12-03",
+        "production_id": "2018-dongshin-old-comedian",
+        "note": "동신대 공식 공연 보도 제작 명부. 개별 소속과 회차별 출연 미확인."
+      },
+      "records": [
+        {
+          "id": "2018-dongshin-old-comedian-cast-001",
+          "name": "한중곤",
+          "part": "미표기",
+          "category": "actor",
+          "person_id": null,
+          "attendance": "unverified",
+          "role": null,
+          "printed_mark": null
+        },
+        {
+          "id": "2018-dongshin-old-comedian-cast-002",
+          "name": "윤희철",
+          "part": "미표기",
+          "category": "actor",
+          "person_id": null,
+          "attendance": "unverified",
+          "role": null,
+          "printed_mark": null
+        },
+        {
+          "id": "2018-dongshin-old-comedian-cast-003",
+          "name": "박영국",
+          "part": "미표기",
+          "category": "actor",
+          "person_id": null,
+          "attendance": "unverified",
+          "role": null,
+          "printed_mark": null
+        }
+      ]
+    }
+  },
+  {
+    "op": "addRoster",
+    "value": {
+      "id": "1979-y-painter-yoon-cast",
+      "ensemble_id": "theatre-y",
+      "concert_id": "thesis-y-t3-023-1",
+      "applies_to_concert_ids": [
+        "thesis-y-t3-023-1"
+      ],
+      "transcription_review": "source_reviewed",
+      "source": {
+        "label": "공개 공연 기사 및 배우 경력",
+        "wiki": null,
+        "page": null,
+        "type": "online_production_cast",
+        "url": "https://www.kns.tv/news/articleView.html?idxno=37344",
+        "accessed_on": "2026-12-03",
+        "production_id": "thesis-y-t3-023",
+        "note": "2011년 윤희철 인터뷰의 1979 극단 Y 데뷔작·배역을 기존 김은광 논문 연표와 교차 대조. 특정 회차 실제 출연은 미확인."
+      },
+      "records": [
+        {
+          "id": "1979-y-painter-yoon-cast-001",
+          "name": "윤희철",
+          "part": "환",
+          "category": "actor",
+          "person_id": null,
+          "attendance": "unverified",
+          "role": null,
+          "printed_mark": null
+        }
+      ]
+    }
+  },
+  {
+    "op": "appendNote",
+    "target": "concert",
+    "id": "2011-drama-studio-old-love-1",
+    "text": "2011년 11월 기사에 별도 유스퀘어 4회 공연의 종료 및 나주시민회관 11/29~12/11(12/8 제외) 12회 재공연 예고. 12/23 궁동예술극장 일정과 구별. 윤희철 3대 대표, 2010년 8월 씨디 아트홀 변사극 검사와 여선생 및 대도무문 제작 언급.",
+    "source": {
+      "url": "https://www.kns.tv/news/articleView.html?idxno=37344",
+      "type": "news",
+      "accessed_on": "2026-12-03"
+    }
+  }
+]
