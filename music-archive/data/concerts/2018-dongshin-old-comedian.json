@@ -1,0 +1,61 @@
+{
+  "id": "2018-dongshin-old-comedian",
+  "kind": "production",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000467"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "동신대 공식 2018-12-21 보도. 동신대학교 LINC+사업단·광주시·나주시·극단 드라마스튜디오 공동 제작. 차두옥 연출, 방송연예학과 재학생 참여(실명 미기재). 두 도시 공연 예고, 실제 출연 및 개최 미확인. 1996·2015 제작과 별개."
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "id": "2018-dongshin-old-comedian-1",
+      "production_id": "2018-dongshin-old-comedian",
+      "session_number": 1,
+      "date": "2018-12-27",
+      "time": "18:30",
+      "title": "늙은 코미디언 이야기",
+      "genre": "theatre",
+      "ensemble_ids": [
+        "theatre-drama-studio"
+      ],
+      "work_ids": [
+        "1996-national-old-comedian-work"
+      ],
+      "venue": "나주혁신도시 한국방송통신전파진흥원 대극장",
+      "venue_ids": [],
+      "performance_status": "historical_schedule_unverified",
+      "citation_id": "cite-001"
+    },
+    {
+      "id": "2018-dongshin-old-comedian-2",
+      "production_id": "2018-dongshin-old-comedian",
+      "session_number": 2,
+      "date": "2018-12-30",
+      "time": "16:00",
+      "title": "늙은 코미디언 이야기",
+      "genre": "theatre",
+      "ensemble_ids": [
+        "theatre-drama-studio"
+      ],
+      "work_ids": [
+        "1996-national-old-comedian-work"
+      ],
+      "venue": "궁동예술극장",
+      "venue_ids": [
+        "miro-theater-2"
+      ],
+      "performance_status": "historical_schedule_unverified",
+      "citation_id": "cite-001"
+    }
+  ]
+}
