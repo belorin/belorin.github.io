@@ -3,7 +3,7 @@ import {test} from "node:test";
 import {mkdtempSync,mkdirSync,writeFileSync,rmSync,readFileSync} from "node:fs";
 import {tmpdir} from "node:os";
 import {join} from "node:path";
-import {actionEngine,search} from "./archive-actions.mjs";
+import {actionEngine,search,classifyActions} from "./archive-actions.mjs";
 import {loadCatalog} from "./catalog-loader.mjs";
 function fixture(t){
  const root=mkdtempSync(join(tmpdir(),"archive-action-test-"));t.after(()=>rmSync(root,{recursive:true,force:true}));
@@ -184,4 +184,39 @@ test("ensemble registry actions append observations and number relations",t=>{
  assert.equal(e.run([{op:"addEnsembleRelation",value:{...rel,a:"f",b:"e"}}]).at(-1).id,"er-0001");
  assert.throws(()=>e.run([{op:"addEnsembleRelation",value:{...rel,status:"confirmed"}}]),/differs/);
  assert.equal(e.run([{op:"addEnsembleRelation",value:{...rel,type:"split_from"}}]).at(-1).id,"er-0002");
+});
+
+test("focused research APIs preserve exact scope, history, pagination and identity uncertainty",t=>{
+ const {root}=fixture(t),e=actionEngine(root);
+ e.run([{op:"addEnsemble",value:{id:"e2",name:"다른 극단"}},{op:"addConcert",value:{...concert(1),genre:"theatre",date:"1990-01-01",ensemble_ids:["e","e2"]}},{op:"addConcert",value:{...concert(2),genre:"theatre",date:"1990-01-02",ensemble_ids:["e","e2"]}},{op:"addConcert",value:{...concert(1),id:"q-1",production_id:"q",genre:"theatre",date:"2000-01-01"}},{op:"addRoster",value:{id:"r",ensemble_id:"e",concert_id:"p-1",source:{label:"자료",wiki:null},records:[{id:"r-1",name:"배우",part:"역",category:"actor",profile_note:{works:[{title:"새 작품"}]}},{id:"r-2",name:"다른 배우",part:"역",category:"actor",profile_note:{works:[{title:"다른 작품"}]}}]}},{op:"addRoster",value:{id:"s",ensemble_id:"e",concert_id:"q-1",source:{label:"자료",wiki:null},records:[{id:"s-1",name:"배우",part:"역",category:"actor"}]}}]);
+ const run=(op,opts={})=>e.run([{op,...opts}]).at(-1).id;
+ const base=run("findResearchTasks",{kinds:["missing_cast"],ensemble_id:"e"}).items[0];
+ assert.equal(base.id,"p");
+ assert.equal(classifyActions([{op:"getPersonContext"},{op:"getProductionContext"},{op:"getResearchTask"},{op:"getResearchGoal"}]),"query");
+ const p=run("getProductionContext",{production_id:"p",ensemble_id:"e",sections:["cast","tasks"],limit:1});
+ assert.equal(p.counts.schedules,2);assert.equal(p.cast.total,2);assert.equal(p.cast.shown,1);assert.equal(p.tasks.total,1);assert.equal(p.tasks.items[0].task_key,base.task_key);
+ assert.equal(p.schedules,undefined);
+ const q=run("getResearchTask",{task_key:base.task_key,target_id:"p"});assert.equal(q.task.goal_key,base.goal_key);
+ e.run([{op:"recordResearchOutcome",value:{id:"attempt-p",task_key:base.task_key,goal_key:base.goal_key,status:"not_found",checked_on:"2026-01-01",note:"자료 미확보"}}]);
+ const goal=run("getResearchGoal",{goal_key:base.goal_key,target_id:"p",as_of:"2026-01-02"});
+ assert.equal(goal.current.total,1);assert.equal(goal.attempts.total,1);assert.equal(goal.current.items[0].deferred,true);
+ const person=run("getPersonContext",{name:"배우",sections:["appearances","gaps","tasks"],limit:1});
+ assert.equal(person.appearances.total,2);assert.equal(person.appearances.shown,1);assert.equal(person.gaps.items[0].unobserved_years,9);assert.equal(person.tasks.total,1);assert.equal(person.tasks.items[0].id,"r-1");
+ assert.equal(run("getPersonContext",{name:"배우",from_year:2000}).counts.actor_observations,1);
+ assert.equal(run("getPersonContext",{name:"배우"}).registered_people.length,0);
+ assert.throws(()=>run("getProductionContext",{production_id:"missing"}),/Unknown production_id/);
+ assert.throws(()=>run("getPersonContext",{name:"배우",person_id:"p"}),/exactly one/);
+ e.run([{op:"addRoster",value:{id:"r2",ensemble_id:"e",concert_id:"p-2",source:{label:"자료",wiki:null},records:[{id:"r2-1",name:"배우",part:"역",category:"actor"}]}}]);
+ assert.equal(run("getResearchTask",{task_key:base.task_key,target_id:"p"}).task,null);
+ assert.equal(run("getResearchGoal",{goal_key:base.goal_key,target_id:"p"}).current.total,0);
+ assert.equal(run("getResearchGoal",{goal_key:base.goal_key,target_id:"p"}).attempts.total,1);
+ assert.equal(run("getProductionContext",{production_id:"p",sections:["tasks"]}).tasks.items[0].ensemble_id,"e2");
+});
+test("missing date task outcomes accept real missing date keys",t=>{
+ const {root}=fixture(t),e=actionEngine(root);
+ e.run([{op:"addConcert",value:{...concert(1),date:"1990",genre:"theatre",session_count_unknown:true}}]);
+ const task=e.run([{op:"getProductionContext",production_id:"p",sections:["tasks"]}]).at(-1).id.tasks.items.find(x=>x.kind==="missing_date");
+ assert.ok(task);
+ e.run([{op:"recordResearchOutcome",value:{id:"date-attempt",task_key:task.task_key,goal_key:task.goal_key,status:"not_found",checked_on:"2026-01-01",note:"날짜 미확보"}}]);
+ assert.equal(e.run([{op:"getResearchTask",task_key:task.task_key,target_id:"p"}]).at(-1).id.last_attempt.id,"date-attempt");
 });
