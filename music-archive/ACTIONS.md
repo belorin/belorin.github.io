@@ -171,3 +171,24 @@ findResearchTasks는 기존 task_key(해당 범위의 해시)를 유지하면서
 최적화의 목적은 조사량 자체를 줄이는 것이 아니라 같은 자원으로 더 깊고 넓게 조사하는 것이다. 읽기/쓰기 분리와 캐시·동치 계산은 유지한다. 응답 예산은 기본적으로 권고이며 지정한 페이지/섹션의 내용은 보존한다. 과거 실패/재시도 날짜는 기억과 참고 자료이지 조사 금지 규칙이 아니다. 기본 조회에서 과제를 숨기거나 순서를 바꾸지 않는다. include_deferred:false 및 strict_response_budget:true는 호출자가 명시적으로 선택할 때만 적용한다. 예상 밖의 인물·극단·시대·출처가 발견되면 범위를 자유롭게 넓히고, 기존 과제 목록 밖의 조사 및 원본 열람도 허용한다. 연구자의 자유와 정본의 무결성은 별개다. 출처 검증, 동일인 승인, 쓰기 검증, 자료 이용권 규칙은 계속 유지한다. 다음 단계의 추천 도구는 연구 제어자가 아니라 선택 가능한 도구로 설계하며, 실제 시도 기록이 쌓일 때까지 구현을 보류한다.
 
 `findResearchTasks`에서 `kinds:["missing_date"]`를 선택하면 연·월 단위 공연 기록을 반환한다. 기본 조회 종류와 순서는 바꾸지 않는다.
+
+## 집중 조사 — 특정 배우·제작·과제 직접 조회
+
+기존 탐색 액션은 유지한다. 대상을 결정한 후에는 전체 극단 과제 목록을 다시 요청하지 않는다. 다음 네 읽기 전용 액션은 정본을 변경하지 않으며 공통 응답 예산 옵션을 지원한다.
+
+```json
+[
+  {"op":"getPersonContext","name":"윤희철","from_year":1980,"to_year":2000,"sections":["appearances","gaps","profiles","tasks"],"limit":10},
+  {"op":"getProductionContext","production_id":"EXISTING_PRODUCTION_ID","sections":["cast","tasks"],"limit":10},
+  {"op":"getResearchTask","task_key":"ACTUAL_TASK_KEY","target_id":"EXISTING_PRODUCTION_ID"},
+  {"op":"getResearchGoal","goal_key":"ACTUAL_GOAL_KEY","target_id":"EXISTING_PRODUCTION_ID","history_limit":5}
+]
+```
+
+- `getPersonContext`: name(정규화한 정확한 표기), person_id(명시적으로 연결된 레코드), record_id(그 기록만) 중 하나 필수. 이름 일치는 동일인 확정이 아니다. ensemble_id/from_year/to_year는 선택. sections 기본 appearances, gaps; 선택 profiles, credits, memberships, tasks. tasks는 선택 레코드와 관련된 미확인 약력·역추적만 반환하며 해당 극단의 전체 미확보 명부를 포함하지 않는다. 출연 공백은 전체 필터 결과의 관측 연도 사이에서 계산하고 페이지와 무관하다. 경력 중단이나 최초/최종 활동 확정이 아니며 소속·제작진 활동은 별도 표시한다.
+- `getProductionContext`: production_id(단독 공연이면 해당 ID) 필수. sections 기본 schedules, cast; 선택 credits, sources, tasks. ensemble_id는 해당 단체 명부/과제 범위 제한. 지정 제작의 원본과 연관 명부만 결과에 포함한다. 출처는 원문 인용 구조와 참조 ID를 보존. 공동제작의 각 단체 과제는 독립이다.
+- `getResearchTask`: 실제 task_key 필수. 정확한 현재 과제 하나 또는 null. 이미 바뀐 키는 이전 시도 이력으로 확인하며 null을 해결 확정으로 해석하지 않는다. 연도 필터로 생성한 키라면 동일 필터를 재사용한다.
+- `getResearchGoal`: 실제 goal_key 필수. 현재 과제 범위와 과거 시도를 구별해 반환한다. history_limit/history_offset으로 시도 이력을 별도 페이지화한다. getResearchTask/getResearchGoal은 target_id(해당 제작 ID)와 ensemble_id 등을 함께 제공하면 범위를 더 좁힐 수 있다. 해시 키만으로 원본 경로를 역산할 수는 없다.
+- `findResearchTasks`의 선택적 target_id, task_key, goal_key, record_ids 필터도 지원한다. target_id는 해당 과제 종류의 원래 ID이며, record_ids는 약력 및 역추적 유형에 적용한다. 기존 task_key/goal_key 해시와 정렬, 기본 조회 정책은 유지한다. missing_date도 조사 시도 기록이 가능하다.
+- limit/offset은 각 요청 섹션의 페이지에 적용된다(공백 및 집계는 페이지와 무관). 응답 예산은 기존처럼 권고이며 강제 제한은 명시적으로 선택한다. 별도 영구 검색 색인은 도입하지 않았다. 인물 이름/명부 검색에는 등록부·명부 스캔이 필요하고, 역추적 조회 및 해시 키 단독 조회에는 공통 문맥 생성이 필요할 수 있다. 제작 직접 조회는 전체 공연 파일 읽기를 피한다. 실제 파일 읽기량·응답량은 metrics로 구별한다.
+- GitHub 액션의 전체 결과는 archive-action-result artifact로 확인한다. 작업 로그에는 요약만 표시하며 원본 결과 및 오류는 artifact에 보존한다.
