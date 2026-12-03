@@ -7,9 +7,9 @@ import {spawnSync} from "node:child_process";
 import {performance} from "node:perf_hooks";
 import {isDeepStrictEqual as equal} from "node:util";
 import {loadCatalog,evidenceFields} from "./catalog-loader.mjs";
-import {researchContext,suggestIdentityLinks,identityApproval,findResearchTasks,getResearchContext,suggestProductionMatches,normalizeResearchOutcome,validateResearchOutcomes} from "./research-actions.mjs";
+import {researchContext,suggestIdentityLinks,identityApproval,findResearchTasks,getResearchContext,suggestProductionMatches,normalizeResearchOutcome,validateResearchOutcomes,getResearchTask,getResearchGoal,getProductionContext,getPersonContext} from "./research-actions.mjs";
 const root=dirname(fileURLToPath(import.meta.url));
-const readOps=new Set(["suggestIdentityLinks","findResearchTasks","getResearchContext","suggestProductionMatches"]);
+const readOps=new Set(["suggestIdentityLinks","findResearchTasks","getResearchContext","suggestProductionMatches","getResearchTask","getResearchGoal","getProductionContext","getPersonContext"]);
 const writeOps=new Set(["recordResearchOutcome","appendNote","acceptIdentityLinks","registerPerformance","addSource","addPerson","addWork","addEnsemble","updateEnsemble","addEnsembleEvent","addEnsembleRelation","addVenue","addConcert","updateConcert","addRoster","addRecord","updateRecord","addProductionCredits","addCredit","addIdentityLink","addReverseBatch"]);
 const bytes=x=>Buffer.byteLength(JSON.stringify(x),"utf8");
 function bounded(result,a){
@@ -111,6 +111,10 @@ export function actionEngine(data,metrics=null){
       case "findResearchTasks": return bounded(findResearchTasks(read,a,context()),a);
       case "getResearchContext": return bounded(getResearchContext(read,a,context()),a);
       case "suggestProductionMatches": return bounded(suggestProductionMatches(read,a,context()),a);
+      case "getResearchTask": return bounded(getResearchTask(read,a,derivedContext??undefined),a);
+      case "getResearchGoal": return bounded(getResearchGoal(read,a,derivedContext??undefined),a);
+      case "getProductionContext": return bounded(getProductionContext(read,a),a);
+      case "getPersonContext": return bounded(getPersonContext(read,a,derivedContext??undefined),a);
       case "recordResearchOutcome":{
         const outcome=normalizeResearchOutcome(v),ledger=read("research-outcomes.json");
         append(ledger.attempts,outcome);
