@@ -1,0 +1,137 @@
+[
+  {
+    "op": "addRoster",
+    "value": {
+      "id": "1993-gjfest-maninbo-yoon-cast",
+      "ensemble_id": "theatre-drama-studio",
+      "concert_id": "thesis-gjfest-07-03-1",
+      "applies_to_concert_ids": [
+        "thesis-gjfest-07-03-1"
+      ],
+      "transcription_review": "source_reviewed",
+      "source": {
+        "label": "2011년 윤희철 인터뷰의 광주연극제 수상 경력",
+        "wiki": null,
+        "page": null,
+        "type": "online_production_cast",
+        "url": "https://www.kns.tv/news/articleView.html?idxno=37344",
+        "accessed_on": "2026-12-03",
+        "production_id": "thesis-gjfest-07-03",
+        "note": "윤희철의 광주연극제 만인보 최우수연기상 회고와 김은광 2008 논문 및 기존 제7회 광주연극제 제작을 대조. 지역 예선에 귀속하는 근거이며 전국 본선 출연은 소급하지 않음. 제작 단체 명의 상충 및 개별 배역·회차 미확인."
+      },
+      "records": [
+        {
+          "id": "1993-gjfest-maninbo-yoon-cast-001",
+          "name": "윤희철",
+          "part": "미표기",
+          "category": "actor",
+          "person_id": null,
+          "attendance": "unverified",
+          "role": null,
+          "printed_mark": null
+        }
+      ]
+    }
+  },
+  {
+    "op": "appendNote",
+    "target": "roster",
+    "id": "1979-y-painter-yoon-cast",
+    "text": "2011년 인터뷰에 따르면 1980 제30회 진주 개천예술제 상화 상화 최우수연기상, 광주연극제 만인보·깡통꽃·행복한 가족 최우수연기상, 전남연극제 농토·돼지비계·옥수동에 서면 압구정이 보인다 최우수연기상 경력. 1980 공연은 기존 제작 매칭 없음(단체·일자·배역 미확인). 2023 대전 질투 공연 약력도 1980 수상과 2006·2011 전국연극제 연기상을 기재. 개인 수상 경력 관측이지 모든 개별 제작/회차 귀속 확정은 아님.",
+    "source": {
+      "url": "https://www.kns.tv/news/articleView.html?idxno=37344",
+      "type": "news",
+      "accessed_on": "2026-12-03"
+    }
+  },
+  {
+    "op": "appendNote",
+    "target": "concert",
+    "id": "venue-theatre-284-1",
+    "text": "2011 윤희철 인터뷰의 1990년대 명작시리즈 밤으로의 긴 여로 출연 회고와 1993.12.17 드라마스튜디오 제작이 일치하는 유력 후보. 독립 배역·해당 제작 출연 직접 명시는 아직 미확보, 정규 명부로 추가하지 않음.",
+    "source": {
+      "url": "https://www.kns.tv/news/articleView.html?idxno=37344",
+      "type": "news",
+      "accessed_on": "2026-12-03"
+    }
+  },
+  {
+    "op": "appendNote",
+    "target": "concert",
+    "id": "thesis-body-drama-studio-castrated-1991-1",
+    "text": "2011 윤희철 인터뷰의 1990년대 거세된 남자 출연 경력과 1991 드라마스튜디오 전국소극장연극제 제작이 부합하는 후보. 마산 초청 회차 실제 출연과 개별 배역은 미확인.",
+    "source": {
+      "url": "https://www.kns.tv/news/articleView.html?idxno=37344",
+      "type": "news",
+      "accessed_on": "2026-12-03"
+    }
+  },
+  {
+    "op": "recordResearchOutcome",
+    "value": {
+      "id": "attempt-20261203-yoon-maninbo-regional",
+      "task_key": "missing_cast-0aefeaddf620e6f498607a5c",
+      "goal_key": "goal-missing_cast-7906473268d172f0ffdb7fe0",
+      "status": "found",
+      "checked_on": "2026-12-03",
+      "note": "2011 인터뷰에서 광주연극제 만인보 최우수연기상 확인, 지역 경연의 윤희철 명부 관측 1건 추가. 전체 출연진과 개별 배역 미확인.",
+      "queries": [
+        "광주 만인보 윤희철 연극 1993"
+      ],
+      "source_ids": [
+        "src-000297"
+      ]
+    }
+  },
+  {
+    "op": "recordResearchOutcome",
+    "value": {
+      "id": "attempt-20261203-yoon-night",
+      "task_key": "missing_cast-97c78e3f6176231be4be0b85",
+      "goal_key": "goal-missing_cast-db04301634455df977b18af3",
+      "status": "found",
+      "checked_on": "2026-12-03",
+      "note": "1990년대 출연 회고 및 기존 1993 제작 유력 후보. 동일 제작·배역의 직접 근거 부족으로 주석만 추가.",
+      "queries": [
+        "광주 드라마스튜디오 윤희철 밤으로의 긴 여로 1993"
+      ],
+      "source_ids": [
+        "src-000297"
+      ]
+    }
+  },
+  {
+    "op": "recordResearchOutcome",
+    "value": {
+      "id": "attempt-20261203-yoon-guardian-national",
+      "task_key": "missing_cast-ac9a88732368bb8cabf1b55c",
+      "goal_key": "goal-missing_cast-a9ca9c7c567be98ca93f9ecd",
+      "status": "found",
+      "checked_on": "2026-12-03",
+      "note": "윤희철의 1990년대 지킴이 출연 경력 확인. 지역 경연·귀환 공연·전국 본선 중 해당 출연 범위 구분 불가, 본선 명부는 미확보.",
+      "queries": [
+        "광주 드라마스튜디오 윤희철 지킴이 1991 한씨연대기 1994 만인보"
+      ],
+      "source_ids": [
+        "src-000297"
+      ]
+    }
+  },
+  {
+    "op": "recordResearchOutcome",
+    "value": {
+      "id": "attempt-20261203-yoon-han",
+      "task_key": "missing_cast-4b76421d9742ed68709e6fe3",
+      "goal_key": "goal-missing_cast-fac0ebfc1af45fcd311b244b",
+      "status": "found",
+      "checked_on": "2026-12-03",
+      "note": "윤희철의 1990년대 한씨연대기 출연 경력 확인. 1992 청춘 및 1994 공동제작 일정 후보 중 귀속 미확인.",
+      "queries": [
+        "광주 드라마스튜디오 윤희철 지킴이 1991 한씨연대기 1994 만인보"
+      ],
+      "source_ids": [
+        "src-000297"
+      ]
+    }
+  }
+]
