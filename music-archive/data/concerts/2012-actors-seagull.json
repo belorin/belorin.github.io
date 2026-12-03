@@ -1,0 +1,63 @@
+{
+  "id": "2012-actors-seagull",
+  "kind": "production",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000463"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "2012-11-28 서울포스트 공연 예고: 12/7~8 양일 공연(기사 발행일 기준), 안톤 체홉 작, 김민호 연출. 날짜별 일정 앵커, 실제 회차 수·시각 미확인."
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "id": "2012-actors-seagull-1",
+      "production_id": "2012-actors-seagull",
+      "session_number": 1,
+      "date": "2012-12-07",
+      "title": "갈매기",
+      "genre": "theatre",
+      "ensemble_ids": [
+        "gwangju-actors-association"
+      ],
+      "work_ids": [
+        "suncheon-city-37-work"
+      ],
+      "venue": "궁동예술극장",
+      "venue_ids": [
+        "miro-theater-2"
+      ],
+      "performance_status": "historical_schedule_unverified",
+      "session_count_unknown": true,
+      "citation_id": "cite-001"
+    },
+    {
+      "id": "2012-actors-seagull-2",
+      "production_id": "2012-actors-seagull",
+      "session_number": 2,
+      "date": "2012-12-08",
+      "title": "갈매기",
+      "genre": "theatre",
+      "ensemble_ids": [
+        "gwangju-actors-association"
+      ],
+      "work_ids": [
+        "suncheon-city-37-work"
+      ],
+      "venue": "궁동예술극장",
+      "venue_ids": [
+        "miro-theater-2"
+      ],
+      "performance_status": "historical_schedule_unverified",
+      "session_count_unknown": true,
+      "citation_id": "cite-001"
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "id": "2021-kkakji-prime-time-jinju",
+  "kind": "production",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000460"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "2021 여름공연예술축제 네 개의 시선, 광주 극단의 진주 초청. 박세환 작·연출, 악사 박석주·김종일·이주엽. 2020 광주 제작과 동일 작품이나 회차별 명부 소급하지 않음. 6/30 일정 교차 근거 https://www.newsis.com/view/NISX20210625_0001489388."
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "id": "2021-kkakji-prime-time-jinju-1",
+      "production_id": "2021-kkakji-prime-time-jinju",
+      "session_number": 1,
+      "date": "2021-06-30",
+      "time": "19:30",
+      "title": "지금이 전성기",
+      "genre": "theatre",
+      "ensemble_ids": [
+        "theatre-kkakji"
+      ],
+      "work_ids": [
+        "smallfest-prime-time"
+      ],
+      "venue": "경남문화예술회관 대공연장",
+      "performance_status": "historical_schedule_unverified",
+      "venue_ids": [],
+      "citation_id": "cite-001"
+    }
+  ]
+}
