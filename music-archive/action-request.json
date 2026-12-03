@@ -1,0 +1,111 @@
+[
+  {
+    "op": "addConcert",
+    "value": {
+      "id": "2011-cheongchun-waiting-bus-1",
+      "production_id": "2011-cheongchun-waiting-bus",
+      "session_number": 1,
+      "date": "2011-04-28",
+      "title": "버스를 기다리며",
+      "genre": "theatre",
+      "ensemble_ids": [
+        "theatre-cheongchun"
+      ],
+      "work_ids": [
+        "2005-jindallaepine-bus-work"
+      ],
+      "venue": "예술극장 통",
+      "venue_ids": [
+        "art-theater-tong"
+      ],
+      "performance_status": "historical_schedule_unverified",
+      "session_count_unknown": true,
+      "source_url": "https://www.gjcf.or.kr/cf/Board/4050/detailView.do",
+      "documentation_note": "광주문화재단 2011-04-11 개관공연 게시 검색 색인: 4/28~5/21 목·금 20:00, 토 17:00·20:00 예정. 시작일 앵커만 등록. 원광연 작, 오설균 연출. 청춘 제작 귀속은 2018 전국연극제 청춘 연혁 https://gongjeon.kr/product/detail.html?cate_no=87&display_group=1&product_no=3202 대조 근거. 개별 회차 실제 출연 미확인."
+    }
+  },
+  {
+    "op": "addRoster",
+    "value": {
+      "id": "2011-cheongchun-waiting-bus-cast",
+      "ensemble_id": "theatre-cheongchun",
+      "concert_id": "2011-cheongchun-waiting-bus-1",
+      "applies_to_concert_ids": [
+        "2011-cheongchun-waiting-bus-1"
+      ],
+      "transcription_review": "source_reviewed",
+      "source": {
+        "label": "광주문화재단 공식 공연 안내 검색 색인",
+        "url": "https://www.gjcf.or.kr/cf/Board/4050/detailView.do",
+        "type": "online_production_cast",
+        "accessed_on": "2026-12-03",
+        "production_id": "2011-cheongchun-waiting-bus",
+        "note": "제작 출연 표기. 직접 페이지 열기 실패, 검색 색인 본문 확인. 개별 회차 실제 출연 및 정규 소속 미확인."
+      },
+      "records": [
+        {
+          "id": "2011-cheongchun-waiting-bus-cast-001",
+          "name": "오설균",
+          "part": "석궁",
+          "category": "actor",
+          "person_id": null,
+          "attendance": "unverified",
+          "role": null,
+          "printed_mark": null
+        },
+        {
+          "id": "2011-cheongchun-waiting-bus-cast-002",
+          "name": "황민형",
+          "part": "남일",
+          "category": "actor",
+          "person_id": null,
+          "attendance": "unverified",
+          "role": null,
+          "printed_mark": null
+        },
+        {
+          "id": "2011-cheongchun-waiting-bus-cast-003",
+          "name": "채희영",
+          "part": "영자",
+          "category": "actor",
+          "person_id": null,
+          "attendance": "unverified",
+          "role": null,
+          "printed_mark": null
+        },
+        {
+          "id": "2011-cheongchun-waiting-bus-cast-004",
+          "name": "김은미",
+          "part": "미소",
+          "category": "actor",
+          "person_id": null,
+          "attendance": "unverified",
+          "role": null,
+          "printed_mark": null
+        },
+        {
+          "id": "2011-cheongchun-waiting-bus-cast-005",
+          "name": "함주희",
+          "part": "동호",
+          "category": "actor",
+          "person_id": null,
+          "attendance": "unverified",
+          "role": null,
+          "printed_mark": null
+        }
+      ]
+    }
+  },
+  {
+    "op": "appendNote",
+    "target": "record",
+    "roster_id": "2022-09-midsummer-cast",
+    "id": "2022-09-midsummer-cast-016",
+    "text": "2015년 무등일보 인터뷰성 공연 기사에서 1984년 극단 드라마스튜디오에서 연극을 시작했다고 보도. 당시 개별 출연작 및 정확한 입단일 미확인.",
+    "source": {
+      "url": "https://www.mdilbo.com/detail/etc/458619",
+      "type": "news",
+      "accessed_on": "2026-12-03"
+    }
+  }
+]
