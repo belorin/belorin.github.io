@@ -7,7 +7,7 @@
 - 요약: 현행 DB·검증 상태, 다음 역추적과 개발 우선순위, 질적 제도사 연구 및 공개 근거 기준을 포함한 다음 세션 호출문.
 - 태그: 공연예술, 작업 메모, 역추적, 개발
 - 수정일: 2026-12-02 · 실제 증보일: 2026-12-02 · 검토: needs_review
-- 관련 문서: `gwangju-theatre-reverse-archive`, `gwangju-city-theatre-institutional-history`, `gwangju-theatre-social-network-analysis`, `gwangju-small-theatre-ecology`
+- 관련 문서: `gwangju-theatre-reverse-archive`, `gwangju-city-theatre-institutional-history`, `gwangju-theatre-social-network-analysis`, `gwangju-small-theatre-ecology`, `raspberry-lab-mcp-integration-log`
 
 ## 절 목차
 
