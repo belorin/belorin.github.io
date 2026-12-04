@@ -1,0 +1,104 @@
+{
+  "id": "ing-20261204-pi-archive-read-path",
+  "processed_on": "2026-12-04",
+  "coverage": "visible-complete",
+  "withheld_count": 0,
+  "items": [
+    {
+      "id": "k01",
+      "kind": "argument",
+      "title": "느린 원인은 저장 형식이 아닌 원격 CI 왕복",
+      "status": "integrated",
+      "targets": [
+        {
+          "doc_id": "raspberry-lab-mcp-integration-log",
+          "section": "저장 위치는 그대로, 실행 위치를 옮긴다"
+        }
+      ]
+    },
+    {
+      "id": "k02",
+      "kind": "concept",
+      "title": "Git JSON 정본·파이 실행·재생성 가능한 SQLite 사본·액션 계약 경계",
+      "status": "integrated",
+      "targets": [
+        {
+          "doc_id": "raspberry-lab-mcp-integration-log",
+          "section": "저장 위치는 그대로, 실행 위치를 옮긴다"
+        }
+      ]
+    },
+    {
+      "id": "k03",
+      "kind": "concept",
+      "title": "DB 정본 전환의 조건",
+      "status": "integrated",
+      "targets": [
+        {
+          "doc_id": "raspberry-lab-mcp-integration-log",
+          "section": "저장 위치는 그대로, 실행 위치를 옮긴다"
+        }
+      ]
+    },
+    {
+      "id": "k04",
+      "kind": "fact",
+      "title": "아카이브 읽기 도구 4종과 응답 측정",
+      "status": "integrated",
+      "targets": [
+        {
+          "doc_id": "raspberry-lab-mcp-integration-log",
+          "section": "공개한 읽기 도구"
+        }
+      ]
+    },
+    {
+      "id": "k05",
+      "kind": "fact",
+      "title": "메모리 상한 조정과 공개 검증 수정",
+      "status": "integrated",
+      "targets": [
+        {
+          "doc_id": "raspberry-lab-mcp-integration-log",
+          "section": "공개한 읽기 도구"
+        }
+      ]
+    },
+    {
+      "id": "k06",
+      "kind": "concept",
+      "title": "사건 기반 재생성과 하루 1회 안전 확인",
+      "status": "integrated",
+      "targets": [
+        {
+          "doc_id": "raspberry-lab-mcp-integration-log",
+          "section": "동기화: 주기적 감시보다 사건에 맞춘 재생성"
+        }
+      ]
+    },
+    {
+      "id": "k07",
+      "kind": "argument",
+      "title": "catalog.json 동반 변경으로 인한 증분 갱신 불채택",
+      "status": "integrated",
+      "targets": [
+        {
+          "doc_id": "raspberry-lab-mcp-integration-log",
+          "section": "동기화: 주기적 감시보다 사건에 맞춘 재생성"
+        }
+      ]
+    },
+    {
+      "id": "k08",
+      "kind": "argument",
+      "title": "쓰기 키 침해 위험과 인증·사용자 분리 선행",
+      "status": "integrated",
+      "targets": [
+        {
+          "doc_id": "raspberry-lab-mcp-integration-log",
+          "section": "쓰기로 넘어가기 전의 문턱"
+        }
+      ]
+    }
+  ]
+}
