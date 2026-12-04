@@ -28,6 +28,16 @@
 - 쓰기 정본을 서버·DB로 옮기지 않는다. 옮길 때는 변경 이력·증분 쓰기·백업·스냅샷 발행 프로토콜을 먼저 설계하고 이중 쓰기를 금지한다.
 - 주소 `/music-archive/`와 모든 JSON ID를 유지한다. `concert`는 역사적 필드명이며 모든 장르의 공연 회차를 뜻한다.
 
+### 라즈베리 파이 실행 경로
+
+느린 원인은 JSON 정본이 아니라 원격 요청마다 거치는 Actions 왕복이므로, 정본은 옮기지 않고 실행만 파이로 옮긴다. 경위와 측정은 [Raspberry Lab 개발 일지](../wiki/raspberry-lab-mcp-integration-log.md)에 있다.
+
+- 파이는 `main`을 fast-forward로만 따라가는 작업본과, 그 커밋에서 `export_sqlite.py`로 만든 SQLite 스냅샷을 둔다. 스냅샷은 위 표의 SQLite와 같은 파생물이다. 직접 고치지 않고, 어긋나면 다시 만든다.
+- Raspberry Lab MCP(`https://lab.kordle.kr/mcp`)의 읽기 도구 `archive_status`·`archive_find`·`archive_research_tasks`·`archive_sql`은 이 작업본의 읽기 액션과 스냅샷만 쓴다. 모든 결과에 `source_commit`을 붙이며, 최신 main이라는 보장은 `archive_status`의 `snapshot_current`로만 판단한다.
+- 사실의 등록·정정은 지금처럼 액션 계약(로컬 CLI 또는 요청 브랜치)으로만 한다. 파이 스냅샷이나 다른 서버 DB에 사실을 쓰지 않는다. 파이에서의 쓰기는 인증된 쓰기 도구가 검증된 뒤 `batch --apply` → 검증 → 커밋·push → 스냅샷 재생성의 한 흐름으로만 연다.
+- 스냅샷은 바뀐 파일만 반영하지 않고 매번 전체를 다시 만든다(파이 4에서 약 6초). 거의 모든 데이터 커밋이 `catalog.json`을 함께 바꾸기 때문이다.
+- DB를 정본으로 바꾸는 조건(전체 검증이 수십 초로 늘어남, 동시 쓰기 충돌이 잦음, 비공개 자료를 같은 구조로 다뤄야 함)이 생기면 위의 변경 이력·증분 쓰기·백업·스냅샷 발행 프로토콜을 먼저 설계한다. 그때도 액션 계약은 유지해 호출하는 쪽이 바뀌지 않게 한다.
+
 ## 2. ID와 정정
 
 - 모든 ID는 안정 ID다. 한번 부여하면 바꾸거나 재사용하지 않는다. manifest의 ID 목록은 **끝에만 추가**한다(순서가 파생 ID를 보존한다).
