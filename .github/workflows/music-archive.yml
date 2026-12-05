@@ -62,6 +62,8 @@ jobs:
       - run: node music-archive/test-reverse-index.mjs
         if: steps.scope.outputs.code == 'true'
       - run: node music-archive/test-venues.mjs
+      - run: node --test music-archive/test-archive-actions.mjs
+        if: steps.scope.outputs.code == 'true' && github.event_name != 'pull_request'
       - run: node --test music-archive/test-archive-actions-integration.mjs music-archive/test-catalog-append-only.mjs
         if: steps.scope.outputs.code == 'true'
       - run: node --check music-archive/venues/app.mjs
