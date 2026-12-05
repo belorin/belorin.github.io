@@ -5771,6 +5771,48 @@
       "name": "리듬사이트",
       "type": "dance",
       "region": "미확인"
+    },
+    {
+      "id": "gang-sookja-opera-line",
+      "name": "강숙자 오페라라인",
+      "type": "music",
+      "region": "광주"
+    },
+    {
+      "id": "gwangju-opera-historic",
+      "name": "광주오페라단",
+      "type": "music",
+      "region": "광주"
+    },
+    {
+      "id": "suncheon-city-choir",
+      "name": "순천시립합창단",
+      "type": "choir",
+      "region": "순천"
+    },
+    {
+      "id": "gwangju-fathers-choir",
+      "name": "광주아버지합창단",
+      "type": "choir",
+      "region": "광주"
+    },
+    {
+      "id": "gwangju-university-choir",
+      "name": "광주대합창단",
+      "type": "choir",
+      "region": "광주"
+    },
+    {
+      "id": "geumseulhoe",
+      "name": "금슬회",
+      "type": "music",
+      "region": "광주"
+    },
+    {
+      "id": "yb-opera-71221-project",
+      "name": "2006 순천 나비부인 제작 출연진",
+      "type": "music",
+      "region": "순천"
     }
   ],
   "ensemble_relations": [
@@ -14583,6 +14625,34 @@
       "author": null,
       "composer": null,
       "genre": "music"
+    },
+    {
+      "id": "menotti-ghost-play",
+      "title": "유령놀이",
+      "author": null,
+      "composer": "메노티",
+      "genre": "music"
+    },
+    {
+      "id": "puccini-madama-butterfly",
+      "title": "나비부인",
+      "author": null,
+      "composer": "자코모 푸치니",
+      "genre": "music"
+    },
+    {
+      "id": "verdi-il-trovatore",
+      "title": "일 트로바토레",
+      "author": null,
+      "composer": "주세페 베르디",
+      "genre": "music"
+    },
+    {
+      "id": "opera-nakrang-princess",
+      "title": "낙랑공주",
+      "author": null,
+      "composer": null,
+      "genre": "music"
     }
   ],
   "roster_ids": [
@@ -14945,7 +15015,10 @@
     "gwangju-opera-2025-20-cast-2",
     "gwangju-opera-2025-20-cast-common",
     "gwangju-opera-2026-21-cast-all",
-    "gwangju-opera-2026-22-cast-all"
+    "gwangju-opera-2026-22-cast-all",
+    "yb-opera-71185-cast",
+    "yb-opera-71196-cast",
+    "yb-opera-71221-cast"
   ],
   "persons": [],
   "production_credit_ids": [
@@ -15894,7 +15967,10 @@
     "gwangju-opera-2023-14",
     "gwangju-opera-2025-19",
     "gwangju-opera-2025-20",
-    "gwangju-opera-2026-21"
+    "gwangju-opera-2026-21",
+    "yb-opera-71185",
+    "yb-opera-71189",
+    "yb-opera-71221"
   ],
   "career_events": [
     {
