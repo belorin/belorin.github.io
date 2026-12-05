@@ -1,0 +1,556 @@
+[
+  {
+    "op": "registerPerformance",
+    "value": {
+      "id": "2026-gwangju-city-opera-la-boheme",
+      "title": "푸치니, 오페라 〈라 보엠〉",
+      "works": [
+        {
+          "id": "puccini-la-boheme",
+          "title": "라 보엠",
+          "composer": "푸치니",
+          "genre": "music"
+        }
+      ],
+      "ensembles": [
+        {
+          "id": "gwangju-city-opera",
+          "name": "전남광주통합특별시립오페라단",
+          "type": "music"
+        },
+        {
+          "id": "gwangju-cbs-youth-choir",
+          "name": "광주CBS소년소녀합창단",
+          "type": "choir"
+        }
+      ],
+      "shared": {
+        "genre": "music",
+        "ensemble_ids": [
+          "gwangju-city-opera",
+          "gso",
+          "gwangju-choir",
+          "gwangju-cbs-youth-choir",
+          "theatre-kkachinol",
+          "camerata-jeonnam"
+        ],
+        "work_ids": [
+          "puccini-la-boheme"
+        ],
+        "venue": "전남광주통합특별시예술의전당 대극장",
+        "venue_ids": [
+          "gwangju-arts-center-grand"
+        ],
+        "series_number": "제23회 정기공연",
+        "performance_status": "historical_schedule_unverified",
+        "documentation_note": "전남광주통합특별시립오페라단 제23회 정기공연 푸치니, 오페라 〈라 보엠〉 프로그램북, p.3 (사용자 제공 사진, 2026-12-05 열람). 12/4 19:30, 12/5 15:00. 주최 전남광주통합특별시예술의전당, 주관 전남광주통합특별시립오페라단. 125분(인터미션 15분), 7세 이상(초등학생 이상). 오케스트라 전남광주통합특별시립교향악단, 합창 전남광주통합특별시립합창단, 어린이합창 광주CBS소년소녀합창단, 연기 극단 까치놀, 반다 (사)카메라타전남. 출연진 및 반다 명부는 회차별 구분 없음. 배역, 반다 악기, 교향악단·합창단·극단 개인 명부는 미표기. 오페라 출연진은 현행 명부 분류상 actor로 기록하되 연기 전담으로 해석하지 않음. 실제 출연 여부 미확인."
+      },
+      "sessions": [
+        {
+          "date": "2026-12-04",
+          "time": "19:30"
+        },
+        {
+          "date": "2026-12-05",
+          "time": "15:00"
+        }
+      ],
+      "rosters": [
+        {
+          "id": "2026-gwangju-city-opera-la-boheme-cast",
+          "ensemble_id": "gwangju-city-opera",
+          "concert_id": "2026-gwangju-city-opera-la-boheme-1",
+          "applies_to_concert_ids": [
+            "2026-gwangju-city-opera-la-boheme-1",
+            "2026-gwangju-city-opera-la-boheme-2"
+          ],
+          "season": null,
+          "source": {
+            "label": "전남광주통합특별시립오페라단 제23회 정기공연 푸치니, 오페라 〈라 보엠〉 프로그램북",
+            "wiki": null,
+            "page": 3,
+            "type": "program_booklet"
+          },
+          "transcription_review": "source_reviewed",
+          "entries": [
+            [
+              "김은경",
+              "오페라 출연진 (배역 미표기)",
+              "actor"
+            ],
+            [
+              "김요한",
+              "오페라 출연진 (배역 미표기)",
+              "actor"
+            ],
+            [
+              "이동민",
+              "오페라 출연진 (배역 미표기)",
+              "actor"
+            ],
+            [
+              "정제학",
+              "오페라 출연진 (배역 미표기)",
+              "actor"
+            ],
+            [
+              "김광현",
+              "오페라 출연진 (배역 미표기)",
+              "actor"
+            ],
+            [
+              "김일동",
+              "오페라 출연진 (배역 미표기)",
+              "actor"
+            ],
+            [
+              "임해철",
+              "오페라 출연진 (배역 미표기)",
+              "actor"
+            ],
+            [
+              "조경욱",
+              "오페라 출연진 (배역 미표기)",
+              "actor"
+            ],
+            [
+              "이요한",
+              "오페라 출연진 (배역 미표기)",
+              "actor"
+            ]
+          ]
+        },
+        {
+          "id": "2026-gwangju-city-opera-la-boheme-banda",
+          "ensemble_id": "camerata-jeonnam",
+          "concert_id": "2026-gwangju-city-opera-la-boheme-1",
+          "applies_to_concert_ids": [
+            "2026-gwangju-city-opera-la-boheme-1",
+            "2026-gwangju-city-opera-la-boheme-2"
+          ],
+          "season": null,
+          "source": {
+            "label": "전남광주통합특별시립오페라단 제23회 정기공연 푸치니, 오페라 〈라 보엠〉 프로그램북",
+            "wiki": null,
+            "page": 3,
+            "type": "program_booklet"
+          },
+          "transcription_review": "source_reviewed",
+          "entries": [
+            [
+              "김은수",
+              "반다 (악기 미표기)",
+              "instrumentalist"
+            ],
+            [
+              "변예지",
+              "반다 (악기 미표기)",
+              "instrumentalist"
+            ],
+            [
+              "윤준",
+              "반다 (악기 미표기)",
+              "instrumentalist"
+            ],
+            [
+              "이다은",
+              "반다 (악기 미표기)",
+              "instrumentalist"
+            ],
+            [
+              "임지민",
+              "반다 (악기 미표기)",
+              "instrumentalist"
+            ],
+            [
+              "정성진",
+              "반다 (악기 미표기)",
+              "instrumentalist"
+            ]
+          ]
+        }
+      ],
+      "credits": {
+        "source": {
+          "label": "전남광주통합특별시립오페라단 제23회 정기공연 푸치니, 오페라 〈라 보엠〉 프로그램북",
+          "wiki": null,
+          "page": 3,
+          "type": "program_booklet"
+        },
+        "transcription_review": "source_reviewed",
+        "credits": [
+          {
+            "id": "2026-gwangju-city-opera-la-boheme-credit-1",
+            "scope": "production",
+            "organization": null,
+            "department": null,
+            "role": "예술감독",
+            "name": "최철",
+            "entity_type": "person",
+            "person_id": null
+          },
+          {
+            "id": "2026-gwangju-city-opera-la-boheme-credit-2",
+            "scope": "production",
+            "organization": null,
+            "department": null,
+            "role": "지휘",
+            "name": "김덕기",
+            "entity_type": "person",
+            "person_id": null
+          },
+          {
+            "id": "2026-gwangju-city-opera-la-boheme-credit-3",
+            "scope": "production",
+            "organization": null,
+            "department": null,
+            "role": "연출",
+            "name": "표현진",
+            "entity_type": "person",
+            "person_id": null
+          },
+          {
+            "id": "2026-gwangju-city-opera-la-boheme-credit-4",
+            "scope": "production",
+            "organization": null,
+            "department": null,
+            "role": "음악코치",
+            "name": "김성근",
+            "entity_type": "person",
+            "person_id": null
+          },
+          {
+            "id": "2026-gwangju-city-opera-la-boheme-credit-5",
+            "scope": "production",
+            "organization": null,
+            "department": null,
+            "role": "피아니스트",
+            "name": "이지혜",
+            "entity_type": "person",
+            "person_id": null
+          },
+          {
+            "id": "2026-gwangju-city-opera-la-boheme-credit-6",
+            "scope": "production",
+            "organization": null,
+            "department": null,
+            "role": "조연출",
+            "name": "장재원",
+            "entity_type": "person",
+            "person_id": null
+          },
+          {
+            "id": "2026-gwangju-city-opera-la-boheme-credit-7",
+            "scope": "production",
+            "organization": null,
+            "department": null,
+            "role": "조연출",
+            "name": "황다인",
+            "entity_type": "person",
+            "person_id": null
+          },
+          {
+            "id": "2026-gwangju-city-opera-la-boheme-credit-8",
+            "scope": "production",
+            "organization": null,
+            "department": null,
+            "role": "무대 디자인",
+            "name": "김현정",
+            "entity_type": "person",
+            "person_id": null
+          },
+          {
+            "id": "2026-gwangju-city-opera-la-boheme-credit-9",
+            "scope": "production",
+            "organization": null,
+            "department": null,
+            "role": "조명 디자인",
+            "name": "한희수",
+            "entity_type": "person",
+            "person_id": null
+          },
+          {
+            "id": "2026-gwangju-city-opera-la-boheme-credit-10",
+            "scope": "production",
+            "organization": null,
+            "department": null,
+            "role": "영상 디자인",
+            "name": "장수호",
+            "entity_type": "person",
+            "person_id": null
+          },
+          {
+            "id": "2026-gwangju-city-opera-la-boheme-credit-11",
+            "scope": "production",
+            "organization": null,
+            "department": null,
+            "role": "음향 디자인",
+            "name": "황성훈",
+            "entity_type": "person",
+            "person_id": null
+          },
+          {
+            "id": "2026-gwangju-city-opera-la-boheme-credit-12",
+            "scope": "production",
+            "organization": null,
+            "department": null,
+            "role": "의상 디자인",
+            "name": "이수진",
+            "entity_type": "person",
+            "person_id": null
+          },
+          {
+            "id": "2026-gwangju-city-opera-la-boheme-credit-13",
+            "scope": "production",
+            "organization": null,
+            "department": null,
+            "role": "분장 디자인",
+            "name": "이정수",
+            "entity_type": "person",
+            "person_id": null
+          },
+          {
+            "id": "2026-gwangju-city-opera-la-boheme-credit-14",
+            "scope": "production",
+            "organization": null,
+            "department": null,
+            "role": "소품 디자인",
+            "name": "남효준",
+            "entity_type": "person",
+            "person_id": null
+          },
+          {
+            "id": "2026-gwangju-city-opera-la-boheme-credit-15",
+            "scope": "production",
+            "organization": null,
+            "department": null,
+            "role": "조명",
+            "name": "구은홍",
+            "entity_type": "person",
+            "person_id": null
+          },
+          {
+            "id": "2026-gwangju-city-opera-la-boheme-credit-16",
+            "scope": "production",
+            "organization": null,
+            "department": null,
+            "role": "조명",
+            "name": "이정훈",
+            "entity_type": "person",
+            "person_id": null
+          },
+          {
+            "id": "2026-gwangju-city-opera-la-boheme-credit-17",
+            "scope": "production",
+            "organization": null,
+            "department": null,
+            "role": "조명",
+            "name": "한병수",
+            "entity_type": "person",
+            "person_id": null
+          },
+          {
+            "id": "2026-gwangju-city-opera-la-boheme-credit-18",
+            "scope": "production",
+            "organization": null,
+            "department": null,
+            "role": "조명",
+            "name": "오창선",
+            "entity_type": "person",
+            "person_id": null
+          },
+          {
+            "id": "2026-gwangju-city-opera-la-boheme-credit-19",
+            "scope": "production",
+            "organization": null,
+            "department": null,
+            "role": "조명",
+            "name": "최영준",
+            "entity_type": "person",
+            "person_id": null
+          },
+          {
+            "id": "2026-gwangju-city-opera-la-boheme-credit-20",
+            "scope": "production",
+            "organization": null,
+            "department": null,
+            "role": "영상",
+            "name": "이지훈",
+            "entity_type": "person",
+            "person_id": null
+          },
+          {
+            "id": "2026-gwangju-city-opera-la-boheme-credit-21",
+            "scope": "production",
+            "organization": null,
+            "department": null,
+            "role": "음향",
+            "name": "김이슬",
+            "entity_type": "person",
+            "person_id": null
+          },
+          {
+            "id": "2026-gwangju-city-opera-la-boheme-credit-22",
+            "scope": "production",
+            "organization": null,
+            "department": null,
+            "role": "자막",
+            "name": "이유림",
+            "entity_type": "person",
+            "person_id": null
+          },
+          {
+            "id": "2026-gwangju-city-opera-la-boheme-credit-23",
+            "scope": "production",
+            "organization": null,
+            "department": null,
+            "role": "소품",
+            "name": "임수경",
+            "entity_type": "person",
+            "person_id": null
+          },
+          {
+            "id": "2026-gwangju-city-opera-la-boheme-credit-24",
+            "scope": "production",
+            "organization": null,
+            "department": null,
+            "role": "소품",
+            "name": "정사빈",
+            "entity_type": "person",
+            "person_id": null
+          },
+          {
+            "id": "2026-gwangju-city-opera-la-boheme-credit-25",
+            "scope": "production",
+            "organization": null,
+            "department": null,
+            "role": "무대",
+            "name": "김성호",
+            "entity_type": "person",
+            "person_id": null
+          },
+          {
+            "id": "2026-gwangju-city-opera-la-boheme-credit-26",
+            "scope": "production",
+            "organization": null,
+            "department": null,
+            "role": "무대",
+            "name": "김영현",
+            "entity_type": "person",
+            "person_id": null
+          },
+          {
+            "id": "2026-gwangju-city-opera-la-boheme-credit-27",
+            "scope": "production",
+            "organization": null,
+            "department": null,
+            "role": "무대",
+            "name": "김종호",
+            "entity_type": "person",
+            "person_id": null
+          },
+          {
+            "id": "2026-gwangju-city-opera-la-boheme-credit-28",
+            "scope": "production",
+            "organization": null,
+            "department": null,
+            "role": "무대",
+            "name": "김평강",
+            "entity_type": "person",
+            "person_id": null
+          },
+          {
+            "id": "2026-gwangju-city-opera-la-boheme-credit-29",
+            "scope": "production",
+            "organization": null,
+            "department": null,
+            "role": "무대",
+            "name": "노유승",
+            "entity_type": "person",
+            "person_id": null
+          },
+          {
+            "id": "2026-gwangju-city-opera-la-boheme-credit-30",
+            "scope": "production",
+            "organization": null,
+            "department": null,
+            "role": "무대",
+            "name": "박준걸",
+            "entity_type": "person",
+            "person_id": null
+          },
+          {
+            "id": "2026-gwangju-city-opera-la-boheme-credit-31",
+            "scope": "production",
+            "organization": null,
+            "department": null,
+            "role": "무대",
+            "name": "양동준",
+            "entity_type": "person",
+            "person_id": null
+          },
+          {
+            "id": "2026-gwangju-city-opera-la-boheme-credit-32",
+            "scope": "production",
+            "organization": null,
+            "department": null,
+            "role": "무대",
+            "name": "유경완",
+            "entity_type": "person",
+            "person_id": null
+          },
+          {
+            "id": "2026-gwangju-city-opera-la-boheme-credit-33",
+            "scope": "production",
+            "organization": null,
+            "department": null,
+            "role": "무대",
+            "name": "유승효",
+            "entity_type": "person",
+            "person_id": null
+          },
+          {
+            "id": "2026-gwangju-city-opera-la-boheme-credit-34",
+            "scope": "production",
+            "organization": null,
+            "department": null,
+            "role": "무대",
+            "name": "임경원",
+            "entity_type": "person",
+            "person_id": null
+          },
+          {
+            "id": "2026-gwangju-city-opera-la-boheme-credit-35",
+            "scope": "production",
+            "organization": null,
+            "department": null,
+            "role": "무대",
+            "name": "임하규",
+            "entity_type": "person",
+            "person_id": null
+          },
+          {
+            "id": "2026-gwangju-city-opera-la-boheme-credit-36",
+            "scope": "production",
+            "organization": null,
+            "department": null,
+            "role": "무대",
+            "name": "임훈성",
+            "entity_type": "person",
+            "person_id": null
+          },
+          {
+            "id": "2026-gwangju-city-opera-la-boheme-credit-37",
+            "scope": "production",
+            "organization": null,
+            "department": null,
+            "role": "무대",
+            "name": "조찬웅",
+            "entity_type": "person",
+            "person_id": null
+          }
+        ]
+      }
+    }
+  }
+]
