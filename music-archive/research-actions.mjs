@@ -3,8 +3,8 @@ import {validArchiveDate,dateGapDays,dateBounds} from "./archive-dates.mjs";
 import {createHash} from "node:crypto";
 import {pairKey,family} from "./identity.mjs";
 import {buildReverseReview} from "./reverse-review.mjs";
+import {normName as norm,titleKey,indexedIds,indexedRosters,lookup as indexLookup} from "./query-index.mjs";
 const check=(ok,msg)=>{if(!ok)throw Error(msg)};
-const norm=x=>typeof x==="string"?x.normalize("NFC").trim().replace(/\s+/g," "):"";
 const uniq=xs=>[...new Set(xs.filter(Boolean))].sort();
 const safe=x=>{check(typeof x==="string"&&/^[a-zA-Z0-9_-]+$/.test(x)&&x!=="index","Invalid ID: "+x);return x};
 const hash=x=>createHash("sha256").update(JSON.stringify(x)).digest("hex").slice(0,24);
@@ -218,7 +218,14 @@ export function getResearchContext(read,o={},ctx=researchContext(read)){
  const tasks=want("tasks")?findResearchTasks(read,{ensemble_id:e.id,limit,as_of:o.as_of,include_deferred:o.include_deferred},ctx):null;
  return {ensemble:{id:e.id,name:e.name,type:e.type??null,region:e.profile?.region??e.region??null},counts:{productions:productions.length,schedules:concerts.filter(c=>c.ensemble_ids.includes(e.id)).length,cast_rosters:cast.length,season_rosters:snapshots.length,actor_name_strings:names.size},...(want("recent_productions")?{recent_productions:recent}:{}),...(want("frequent_actor_names")?{frequent_actor_names:frequent}:{}),...(want("season_snapshots")?{season_snapshots:snapshotRows.slice(0,limit)}:{}),...(want("tasks")?{tasks}:{}),notice:"Printed actor names are not resolved identities or membership. Season snapshots preserve their own scope; partial lists remain partial."};
 }
-const titleKey=x=>norm(x).normalize("NFKC").toLowerCase().replace(/\s*[—–-]\s*\d+\s*회차\s*$/u,"").replace(/[\s\p{P}\p{S}]/gu,"");
+export function indexedProductionContext(read,o,index){
+ const key=titleKey(o.title),cat=read("catalog.json"),manifest=read("concerts/index.json"),reader=groupReader(read,index);
+ const matched=new Set(index.groups.filter(g=>g.titles.some(t=>t===key||t.length>=2&&(t.includes(key)||key.includes(t)))).map(g=>g.id));
+ const concerts=[...manifest.production_ids,...manifest.standalone_ids].filter(id=>matched.has(id)).flatMap(id=>reader.get(id).concerts);
+ const byConcert=new Map(concerts.map(c=>[c.id,c])),byEnsemble=new Map(cat.ensembles.map(e=>[e.id,e]));
+ const rosters=indexedRosters(index,[...byConcert.keys()],cat.roster_ids).map(x=>read("rosters/"+safe(x)+".json"));
+ return {cat,concerts,byConcert,byEnsemble,rosters};
+}
 export function suggestProductionMatches(read,o={},context=researchContext(read)){
  const {cat,concerts,byEnsemble,rosters,byConcert}=context,key=titleKey(o.title);
  check(key.length>=2,"Title of at least two normalized characters required");
@@ -251,43 +258,43 @@ function focusedSections(o,allowed,defaults){
  check(Array.isArray(sections)&&sections.every(x=>allowed.includes(x))&&new Set(sections).size===sections.length,"Unknown or duplicate context section");
  return x=>sections.includes(x);
 }
-function groupReader(read){
+function groupReader(read,index){
  const manifest=read("concerts/index.json"),prod=new Set(manifest.production_ids),single=new Set(manifest.standalone_ids);
  const loaded=new Map();
  const get=key=>{if(!prod.has(key)&&!single.has(key))return null;if(!loaded.has(key))loaded.set(key,read("concerts/"+(prod.has(key)?"":"standalone/")+safe(key)+".json"));return loaded.get(key)};
  const byConcert=key=>{
   if(!key)return null;
   // Prefer conventional IDs but verify membership, then fall back to canonical manifest.
-  const guessed=[key];for(let i=key.lastIndexOf("-");i>0;i=key.lastIndexOf("-",i-1))guessed.push(key.slice(0,i));
+  const guessed=[index?indexLookup(index.concert_group,key):undefined,key].filter(Boolean);for(let i=key.lastIndexOf("-");i>0;i=key.lastIndexOf("-",i-1))guessed.push(key.slice(0,i));
   const tried=new Set();
   for(const g of [...guessed,...prod,...single]){if(tried.has(g))continue;tried.add(g);const found=get(g)?.concerts.find(c=>c.id===key);if(found)return found}
   return null;
  };
  return {get,byConcert};
 }
-function productionScope(read,production_id){
- const cat=read("catalog.json"),g=groupReader(read).get(safe(production_id));
+function productionScope(read,production_id,index){
+ const cat=read("catalog.json"),g=groupReader(read,index).get(safe(production_id));
  check(g,"Unknown production_id: "+production_id);
  const ids=new Set(g.concerts.map(c=>c.id));
- const rosters=cat.roster_ids.map(x=>read("rosters/"+safe(x)+".json")).filter(r=>ids.has(r.concert_id)||(r.applies_to_concert_ids||[]).some(x=>ids.has(x)));
+ const rosters=indexedRosters(index,[...ids],cat.roster_ids).map(x=>read("rosters/"+safe(x)+".json")).filter(r=>ids.has(r.concert_id)||(r.applies_to_concert_ids||[]).some(x=>ids.has(x)));
  return {g,cat,rosters,concerts:g.concerts,byEnsemble:new Map(cat.ensembles.map(e=>[e.id,e]))};
 }
-export function getResearchTask(read,o={},context){
+export function getResearchTask(read,o={},context,index){
  const kind=taskKind(o.task_key);
- const ctx=context??(o.target_id&&["missing_cast","missing_date"].includes(kind)?productionScope(read,o.target_id):researchContext(read));
+ const ctx=context??(o.target_id&&["missing_cast","missing_date"].includes(kind)?productionScope(read,o.target_id,index):researchContext(read));
  const result=findResearchTasks(read,{...o,kinds:[kind],include_deferred:true,limit:1,offset:0},ctx);
  const history=read("research-outcomes.json").attempts.filter(a=>a.task_key===o.task_key&&a.checked_on<=result.as_of).sort((a,b)=>b.checked_on.localeCompare(a.checked_on)||b.id.localeCompare(a.id));
  return {task_key:o.task_key,task:result.items[0]??null,last_attempt:history[0]??null,notice:result.total?"Current task at requested scope.":"No current exact key at requested scope; may be changed, resolved, or outside filters. Not proof of resolution."};
 }
-export function getResearchGoal(read,o={},context){
+export function getResearchGoal(read,o={},context,index){
  const kind=taskKind(o.goal_key,true);
- const ctx=context??(o.target_id&&["missing_cast","missing_date"].includes(kind)?productionScope(read,o.target_id):researchContext(read));
+ const ctx=context??(o.target_id&&["missing_cast","missing_date"].includes(kind)?productionScope(read,o.target_id,index):researchContext(read));
  const current=findResearchTasks(read,{...o,kinds:[kind],include_deferred:true},ctx);
  const attempts=read("research-outcomes.json").attempts.filter(a=>a.goal_key===o.goal_key&&a.checked_on<=current.as_of).sort((a,b)=>b.checked_on.localeCompare(a.checked_on)||b.id.localeCompare(a.id));
  return {goal_key:o.goal_key,current,attempts:page(attempts,{limit:o.history_limit??10,offset:o.history_offset??0}),notice:"Prior scopes remain advisory; absence of a current task does not prove all facts are resolved."};
 }
-export function getProductionContext(read,o={}){
- const ctx=productionScope(read,o.production_id),{cat,g,rosters,concerts}=ctx;
+export function getProductionContext(read,o={},index){
+ const ctx=productionScope(read,o.production_id,index),{cat,g,rosters,concerts}=ctx;
  const want=focusedSections(o,["schedules","cast","credits","sources","tasks"],["schedules","cast"]);
  const p=groupSummary(g.id,concerts),limit=o.limit??20,offset=o.offset??0;
  const ro=rosters.filter(r=>!o.ensemble_id||r.ensemble_id===o.ensemble_id);
@@ -303,7 +310,7 @@ export function getProductionContext(read,o={}){
  ...(want("tasks")?{tasks:findResearchTasks(read,{target_id:g.id,ensemble_id:o.ensemble_id,kinds:["missing_cast","missing_date"],limit,offset,as_of:o.as_of},ctx)}:{}),
  notice:"Roster and schedule observations are not confirmed attendance."};
 }
-export function getPersonContext(read,o={},context){
+export function getPersonContext(read,o={},context,index){
  check([o.name,o.person_id,o.record_id].filter(x=>x!==undefined).length===1,"Specify exactly one of name, person_id, record_id");
  check(o.name===undefined||norm(o.name),"Name required");
  if(o.person_id!==undefined)safe(o.person_id);if(o.record_id!==undefined)safe(o.record_id);
@@ -315,7 +322,7 @@ export function getPersonContext(read,o={},context){
  check((from===null||Number.isInteger(from))&&(to===null||Number.isInteger(to))&&(from===null||to===null||from<=to),"Invalid year range");
  const year=d=>{const m=String(d??"").match(/^\d{4}/);return m?Number(m[0]):null};
  const inRange=d=>{const y=year(d);return (from===null&&to===null)||y!==null&&(from===null||y>=from)&&(to===null||y<=to)};
- const reader=groupReader(read),rosters=context?.rosters??cat.roster_ids.map(x=>read("rosters/"+safe(x)+".json"));
+ const reader=groupReader(read,index),rosters=context?.rosters??indexedIds(index,"roster",o,cat.roster_ids).map(x=>read("rosters/"+safe(x)+".json"));
  const appearances=[],profiles=[],memberships=[],recordIds=[];
  for(const r of rosters){
   if(o.ensemble_id&&r.ensemble_id!==o.ensemble_id)continue;
@@ -336,7 +343,7 @@ export function getPersonContext(read,o={},context){
  const years=[...new Set(appearances.map(x=>year(x.date)).filter(x=>x!==null))].sort((a,b)=>a-b);
  const gaps=years.slice(1).map((y,i)=>({after:years[i],before:y,unobserved_years:y-years[i]-1})).filter(x=>x.unobserved_years>0).sort((a,b)=>b.unobserved_years-a.unobserved_years||a.after-b.after);
  const creditRows=[];
- if(want("credits"))for(const id of cat.production_credit_ids??[]){
+ if(want("credits"))for(const id of indexedIds(index,"credit",o,cat.production_credit_ids??[])){
   const p=read("productions/"+safe(id)+".json");const xs=p.credits.filter(x=>x.entity_type==="person"&&match(x));if(!xs.length)continue;
   const g=reader.get(id),dates=g?.concerts.map(c=>c.date)??[];
   if(o.ensemble_id&&!g?.concerts.some(c=>c.ensemble_ids.includes(o.ensemble_id)))continue;
