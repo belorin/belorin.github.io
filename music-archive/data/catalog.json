@@ -7,6 +7,47 @@
       "type": "orchestra",
       "wiki_ids": [
         "gwangju-symphony-roster"
+      ],
+      "lifecycle": [
+        {
+          "event": "founded",
+          "date": "1976",
+          "status": "reported",
+          "evidence": [
+            {
+              "label": "2026 시립오페라단 제23회 정기공연 〈라 보엠〉 프로그램북",
+              "page": 14
+            }
+          ]
+        }
+      ],
+      "leadership": [
+        {
+          "name": "이병욱",
+          "role": "예술감독 겸 상임지휘자",
+          "as_of": "2026-12-05",
+          "from": "2025-01",
+          "ordinal": 14,
+          "status": "reported",
+          "evidence": [
+            {
+              "label": "2026 시립오페라단 제23회 정기공연 〈라 보엠〉 프로그램북",
+              "page": 14
+            }
+          ]
+        },
+        {
+          "name": "김영언",
+          "role": "부지휘자",
+          "as_of": "2026-12-05",
+          "status": "reported",
+          "evidence": [
+            {
+              "label": "2026 시립오페라단 제23회 정기공연 〈라 보엠〉 프로그램북",
+              "page": 14
+            }
+          ]
+        }
       ]
     },
     {
@@ -31,7 +72,47 @@
       "id": "gwangju-choir",
       "name": "전남광주합창단",
       "type": "choir",
-      "printed_name": "전남광주통합특별시립합창단"
+      "printed_name": "전남광주통합특별시립합창단",
+      "lifecycle": [
+        {
+          "event": "founded",
+          "date": "1976",
+          "status": "reported",
+          "name": "시민합창단",
+          "evidence": [
+            {
+              "label": "2026 시립오페라단 제23회 정기공연 〈라 보엠〉 프로그램북",
+              "page": 15
+            }
+          ]
+        }
+      ],
+      "leadership": [
+        {
+          "name": "임창은",
+          "role": "상임지휘자",
+          "as_of": "2026-12-05",
+          "status": "reported",
+          "evidence": [
+            {
+              "label": "2026 시립오페라단 제23회 정기공연 〈라 보엠〉 프로그램북",
+              "page": 15
+            }
+          ]
+        },
+        {
+          "name": "이준",
+          "role": "부지휘자",
+          "as_of": "2026-12-05",
+          "status": "reported",
+          "evidence": [
+            {
+              "label": "2026 시립오페라단 제23회 정기공연 〈라 보엠〉 프로그램북",
+              "page": 15
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "naju-choir",
@@ -637,7 +718,21 @@
     {
       "id": "theatre-kkachinol",
       "name": "극단 까치놀",
-      "type": "theatre"
+      "type": "theatre",
+      "leadership": [
+        {
+          "name": "이영민",
+          "role": "대표 및 연기지도",
+          "as_of": "2026-12-05",
+          "status": "reported",
+          "evidence": [
+            {
+              "label": "2026 시립오페라단 제23회 정기공연 〈라 보엠〉 프로그램북",
+              "page": 17
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "project-i-am-koryoin",
@@ -5563,12 +5658,76 @@
     {
       "id": "gwangju-city-opera",
       "name": "전남광주통합특별시립오페라단",
-      "type": "music"
+      "type": "music",
+      "lifecycle": [
+        {
+          "event": "founded",
+          "date": "2017-09",
+          "status": "reported",
+          "evidence": [
+            {
+              "label": "2026 시립오페라단 제23회 정기공연 〈라 보엠〉 프로그램북"
+            }
+          ]
+        }
+      ],
+      "leadership": [
+        {
+          "name": "최철",
+          "role": "예술감독",
+          "as_of": "2026-12-05",
+          "status": "reported",
+          "evidence": [
+            {
+              "label": "2026 시립오페라단 제23회 정기공연 〈라 보엠〉 프로그램북"
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "gwangju-cbs-youth-choir",
       "name": "광주CBS소년소녀합창단",
-      "type": "choir"
+      "type": "choir",
+      "lifecycle": [
+        {
+          "event": "founded",
+          "date": "1985",
+          "status": "reported",
+          "evidence": [
+            {
+              "label": "2026 시립오페라단 제23회 정기공연 〈라 보엠〉 프로그램북",
+              "page": 16
+            }
+          ]
+        }
+      ],
+      "leadership": [
+        {
+          "name": "이현숙",
+          "role": "지휘자",
+          "as_of": "2026-12-05",
+          "status": "reported",
+          "evidence": [
+            {
+              "label": "2026 시립오페라단 제23회 정기공연 〈라 보엠〉 프로그램북",
+              "page": 16
+            }
+          ]
+        },
+        {
+          "name": "송희호",
+          "role": "단장",
+          "as_of": "2026-12-05",
+          "status": "reported",
+          "evidence": [
+            {
+              "label": "2026 시립오페라단 제23회 정기공연 〈라 보엠〉 프로그램북",
+              "page": 16
+            }
+          ]
+        }
+      ]
     }
   ],
   "ensemble_relations": [
@@ -14528,7 +14687,11 @@
     "1993-gjfest-maninbo-yoon-cast",
     "2026-hope-swallow-reading-cast",
     "2026-gwangju-city-opera-la-boheme-cast",
-    "2026-gwangju-city-opera-la-boheme-banda"
+    "2026-gwangju-city-opera-la-boheme-banda",
+    "2026-gwangju-city-opera-la-boheme-gso",
+    "2026-gwangju-city-opera-la-boheme-choir",
+    "2026-gwangju-city-opera-la-boheme-cbs-choir",
+    "2026-gwangju-city-opera-la-boheme-kkachinol"
   ],
   "persons": [],
   "production_credit_ids": [
