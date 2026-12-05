@@ -62,8 +62,8 @@ export function getSourceContext(read,o={}){
  const ids=new Set(matched.flatMap(r=>r.source_ids)),identifiers=new Set(matched.flatMap(r=>r.identifiers));
  let changed=true;
  while(changed){changed=false;for(const r of all){if(!matched.includes(r)&&(r.source_ids.some(x=>ids.has(x))||r.identifiers.some(x=>identifiers.has(x)))){matched.push(r);r.source_ids.forEach(x=>ids.add(x));r.identifiers.forEach(x=>identifiers.add(x));changed=true}}}
- const selected=new Set(matched.map(r=>r.id));
- const leads=latestLeads(all.filter(r=>selected.has(r.id)));
+ const selected=new Set(matched.flatMap(r=>r.leads.map(l=>l.id)));
+ const leads=latestLeads(all).filter(l=>selected.has(l.id));
  matched=matched.sort((a,b)=>b.checked_on.localeCompare(a.checked_on)||a.id.localeCompare(b.id));
  return {reviews:page(matched,o),leads:page(leads,o),notice:"Prior review only; scope is not proof of exhaustive coverage. Revisit freely when new questions or evidence arise."};
 }
