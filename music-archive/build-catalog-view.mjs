@@ -17,10 +17,11 @@ const works=new Map(cat.works.map(w=>[w.id,w.title]));
 const path=c=>c.production_id?"concerts/"+c.production_id+".json":"concerts/standalone/"+c.id+".json";
 const byId=new Map(cat.concerts.map(c=>[c.id,c]));
 const byProd=new Map();for(const c of cat.concerts){const p=path(c);if(!byProd.has(p))byProd.set(p,{path:p,concert_ids:[],titles:[],years:[],ensembles:[],works:[],names:[]});const e=byProd.get(p);e.concert_ids.push(c.id);e.titles.push(c.title);e.years.push(c.date.slice(0,4));e.ensembles.push(...c.ensemble_ids.map(id=>ens.get(id)));e.works.push(...c.work_ids.map(id=>works.get(id)))}
+const viewRosters=cat.roster_ids.map(id=>readData("rosters/"+id+".json")),viewProductions=(cat.production_credit_ids||[]).map(id=>readData("productions/"+id+".json"));
 const people=new Map();
 function add(name,ref){if(!name)return;if(!people.has(name))people.set(name,new Set());people.get(name).add(ref)}
-for(const id of cat.roster_ids){const r=readData("rosters/"+id+".json");for(const x of r.records){add(x.name,"rosters/"+id+".json");for(const cid of r.applies_to_concert_ids||[r.concert_id]){const c=byId.get(cid);if(c){byProd.get(path(c)).names.push(x.name);add(x.name,path(c))}}}}
-for(const id of cat.production_credit_ids||[]){const r=readData("productions/"+id+".json");for(const x of r.credits){if(x.entity_type==="person"){add(x.name,"productions/"+id+".json");const p="concerts/"+id+".json";if(byProd.has(p)){byProd.get(p).names.push(x.name);add(x.name,p)}}}}
+for(const r of viewRosters){const id=r.id;for(const x of r.records){add(x.name,"rosters/"+id+".json");for(const cid of r.applies_to_concert_ids||[r.concert_id]){const c=byId.get(cid);if(c){byProd.get(path(c)).names.push(x.name);add(x.name,path(c))}}}}
+for(const r of viewProductions){const id=r.id;for(const x of r.credits){if(x.entity_type==="person"){add(x.name,"productions/"+id+".json");const p="concerts/"+id+".json";if(byProd.has(p)){byProd.get(p).names.push(x.name);add(x.name,p)}}}}
 const unique=x=>[...new Set(x.filter(Boolean))];
 write("search-index.json",{version:1,productions:[...byProd.values()].map(e=>Object.fromEntries(Object.entries(e).map(([k,v])=>[k,Array.isArray(v)?unique(v):v]))),names:Object.fromEntries([...people].sort(([a],[b])=>a.localeCompare(b)).map(([k,v])=>[k,[...v]]))});
 const sm=readData("sources/index.json");write("source-lookup.json",Object.fromEntries(sm.source_ids.map(id=>[readData("sources/"+id+".json").url,id])));
@@ -31,7 +32,6 @@ write("reverse-review.view.json",review);
 console.log("Reverse review:",JSON.stringify(review.counts));
 console.log("Repeated production groups:",JSON.stringify(review.productions.filter(g=>g.refs.length>1).map(g=>({id:g.production_id,refs:g.refs.length,observations:g.observation_refs.length}))));
 
-const viewRosters=cat.roster_ids.map(id=>readData("rosters/"+id+".json")),viewProductions=(cat.production_credit_ids||[]).map(id=>readData("productions/"+id+".json"));
 const peopleView=buildPeople(cat,viewRosters,viewProductions,readData("identity-links.json"));
 write("people.view.json",peopleView);
 console.log("Exploratory people groups:",JSON.stringify(peopleView.counts));
