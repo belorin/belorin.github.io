@@ -219,9 +219,10 @@ export function getResearchContext(read,o={},ctx=researchContext(read)){
  return {ensemble:{id:e.id,name:e.name,type:e.type??null,region:e.profile?.region??e.region??null},counts:{productions:productions.length,schedules:concerts.filter(c=>c.ensemble_ids.includes(e.id)).length,cast_rosters:cast.length,season_rosters:snapshots.length,actor_name_strings:names.size},...(want("recent_productions")?{recent_productions:recent}:{}),...(want("frequent_actor_names")?{frequent_actor_names:frequent}:{}),...(want("season_snapshots")?{season_snapshots:snapshotRows.slice(0,limit)}:{}),...(want("tasks")?{tasks}:{}),notice:"Printed actor names are not resolved identities or membership. Season snapshots preserve their own scope; partial lists remain partial."};
 }
 export function indexedProductionContext(read,o,index){
- const key=titleKey(o.title),cat=read("catalog.json"),manifest=read("concerts/index.json"),reader=groupReader(read,index);
+ const key=titleKey(o.title),cat=read("catalog.json"),manifest=read("concerts/index.json");
  const matched=new Set(index.groups.filter(g=>g.titles.some(t=>t===key||t.length>=2&&(t.includes(key)||key.includes(t)))).map(g=>g.id));
- const concerts=[...manifest.production_ids,...manifest.standalone_ids].filter(id=>matched.has(id)).flatMap(id=>reader.get(id).concerts);
+ const paths=[...manifest.production_ids.filter(id=>matched.has(id)).map(id=>"concerts/"+safe(id)+".json"),...manifest.standalone_ids.filter(id=>matched.has(id)).map(id=>"concerts/standalone/"+safe(id)+".json")];
+ const concerts=paths.flatMap(p=>read(p).concerts);
  const byConcert=new Map(concerts.map(c=>[c.id,c])),byEnsemble=new Map(cat.ensembles.map(e=>[e.id,e]));
  const rosters=indexedRosters(index,[...byConcert.keys()],cat.roster_ids).map(x=>read("rosters/"+safe(x)+".json"));
  return {cat,concerts,byConcert,byEnsemble,rosters};
