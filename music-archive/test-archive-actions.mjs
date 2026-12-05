@@ -13,6 +13,7 @@ function fixture(t){
  put("sources/src-000001.json",{id:"src-000001",url:"https://example.org/old",type:null,accessed_on:null});
  put("concerts/index.json",{version:1,production_ids:[],standalone_ids:[],concert_ids:[]});
  put("research-outcomes.json",{version:1,attempts:[]});
+ put("source-reviews.json",{version:1,reviews:[]});
  put("reverse-index/index.json",{version:1,batch_ids:[]});put("reverse-review.json",{version:1,cases:[]});
  return {root,put};
 }
@@ -235,4 +236,23 @@ test("direct concert lookup reads only guessed group and falls back for unconven
  const fallback=actionEngine(root);
  fallback.run([{op:"updateConcert",id:"unconventional-id",changes:{title:"정정"},expect:{title:"작품"}}]);
  assert.deepEqual(fallback.changes().map(x=>x.path),["concerts/different-group.json"]);
+});
+
+test("source review history deduplicates source references and keeps unresolved leads advisory",t=>{
+ const {root,put}=fixture(t),e=actionEngine(root);
+ const rev={id:"book-toc",title:"평론집",identifiers:["ISBN:978-8957863930"],checked_on:"2026-12-06",scope:"목차",note:"본문 미확보",sources:[{url:"https://example.org/book"}],leads:[{id:"lead-a",title:"공연 A",status:"open",note:"날짜 미확인"}]};
+ const initial=e.run([{op:"recordSourceReview",value:rev},{op:"getSourceContext",identifier:"isbn:9788957863930"},{op:"findResearchLeads"}]);
+ assert.equal(initial[1].id.reviews.total,1);
+ assert.equal(initial[2].id.total,1);
+ assert.deepEqual(initial[1].id.leads.items[0].production_ids,[]);
+ e.run([{op:"recordSourceReview",value:rev}]);
+ e.run([{op:"addConcert",value:concert(1)},{op:"recordSourceReview",value:{...rev,id:"book-resolution",sources:[{url:"https://example.org/other-edition"}],leads:[{id:"lead-a",title:"공연 A",status:"registered",production_ids:["p"],note:"정본 연결"}]}}]);
+ const after=e.run([{op:"getSourceContext",url:"https://example.org/book"},{op:"findResearchLeads"},{op:"findResearchLeads",statuses:["registered"]}]).slice(-3);
+ assert.equal(after[0].id.reviews.total,2);
+ assert.equal(after[0].id.leads.items[0].status,"registered");
+ assert.equal(after[1].id.total,0);
+ assert.equal(after[2].id.total,1);
+ assert.throws(()=>e.run([{op:"recordSourceReview",value:{...rev,id:"invalid",leads:[{id:"bad",title:"공연",status:"registered",production_ids:["missing"],note:"bad"}]}}]),/Unknown production/);
+ for(const c of e.changes())if(c.path!=="source-reviews.json")put(c.path,JSON.parse(c.after));
+ // The failed action is confined to this uncommitted test engine, not the canonical data.
 });

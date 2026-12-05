@@ -5,6 +5,7 @@ on:
       - 'music-archive/archive-actions.mjs'
       - 'music-archive/research-actions.mjs'
       - 'music-archive/query-index.mjs'
+      - 'music-archive/source-reviews.mjs'
       - 'music-archive/test-archive-actions.mjs'
       - 'music-archive/test-archive-actions-integration.mjs'
       - '.github/workflows/archive-actions.yml'

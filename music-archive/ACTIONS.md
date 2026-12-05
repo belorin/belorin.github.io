@@ -211,3 +211,21 @@ findResearchTasks는 기존 task_key(해당 범위의 해시)를 유지하면서
 - 기존 Pages 파생물 생성에서 이미 읽은 공연·명부·크레딧을 사용해 query-index.json(파일 경로 탐색용)을 추가한다. 이름, person_id, record_id, 회차→명부, 정규화 제목을 색인화한다. 이름 일치를 동일인 판정으로 사용하지 않으며 결과는 정본 파일을 다시 확인한다.
 - 조회 시 색인 스키마와 깨끗한 Git data tree SHA가 정확히 같은 경우만 사용한다. 다른 리비전, dirty 작업본, 파일 미존재, 형식 오류, 네트워크 오류는 기존 조회로 대체한다. 쓰기/혼합 배치 및 역추적 전체 문맥에는 이 색인을 강제하지 않는다. 로컬의 선택적 ARCHIVE_QUERY_INDEX_FILE은 신뢰하는 배포에서 내려받은 색인 파일 경로다. ARCHIVE_QUERY_INDEX_REMOTE=1은 공개 Pages 색인을 사용한다(짧은 타임아웃); 기본 로컬 CLI는 네트워크에 접근하지 않는다. GitHub 요청 workflow는 기본 로컬 스캔을 유지하며 저장소 변수 ARCHIVE_QUERY_INDEX_REMOTE=1로 원격 조회를 선택할 수 있다. 실측에서 로컬 스캔 자체는 수십 ms이므로 요청마다 원격 색인을 강제로 내려받지 않는다. 파이처럼 반복 조회하는 실행 환경에서는 동일 리비전의 로컬 색인을 재사용하는 편이 낫다.
 - 정본 수정 후 별도 색인 워크플로를 실행하지 않는다. 정상 사이트 배포 때 함께 생성한다. 아직 배포되지 않은 정본은 스캔으로 처리한다. metrics.query_index_used 및 preimage_reparses, files_read로 관측하며 실제 속도는 네트워크와 파일시스템에 따라 다르다.
+
+## 출처 열람·단서 기억 (2026-12-06)
+
+정본에 없다고 미조사로 간주하지 않는다. `data/source-reviews.json`은 과제별 research-outcomes 및 역추적 장부를 대체하지 않는 출처별 조사 기억이다. 사실은 정본으로, 확인한 범위와 잔여 단서는 출처 리뷰로 보존한다. 원문·사진·이용 제한 자료/링크를 복제하지 않는다.
+
+- `getSourceContext`: source_id, url(정확한 URL), identifier("isbn:..." 또는 "doi:..."), query(자료 제목·단서 제목 부분 검색) 중 하나. 알려진 동일 source ID/서지 식별자로 관련 열람 이력을 묶는다. 등록된 적 없는 URL이나 일치하지 않는 서지에는 결과가 없을 수 있다. 이전 열람 범위와 단서의 최신 상태를 함께 반환한다.
+- `recordSourceReview`: value.id(안정 ID), title, checked_on(이번 대조일), scope(실제로 본 범위), note, sources:[{url,type,accessed_on?}] 또는 기존 source_ids, identifiers 선택, leads:[{id,title,status,production_ids,note}]. 같은 ID의 동일 내용은 no-op, 다른 내용은 충돌. 새로운 관측/상태 변경은 새 review ID와 기존 lead ID를 사용한다. 등록된 단서는 실재하는 제작/단독공연 ID를 연결한다. registered는 해당 단서의 정본 반영이며 출처 전체나 모든 배역의 조사 완료를 뜻하지 않는다.
+- `findResearchLeads`: query 선택, statuses 기본 ["open","partial"], human/registered/discarded는 명시 시에만 반환. 모든 조회는 limit/offset 및 기존 권고형 response_budget_bytes 지원. 최신 단서 상태는 checked_on 및 동일 날짜의 장부 추가 순서로 결정. 이력은 삭제하지 않는다.
+- **조사 종료 계약:** (1) 이번 조사 범위에서 열린 archive 관련 PR 및 미처리 단서 중 관련 항목만 확인, (2) 찾은 출처는 기존 리뷰와 대조하되 새로운 범위는 자유롭게 조사, (3) 확인한 사실의 정본 등록과 출처 리뷰를 가능하면 같은 batch에 포함, 미등록 단서는 open/partial/human/discarded와 구체적 사유로 저장, (4) CI 성공 후 main 병합을 확인하고 충돌 시 원 요청을 최신 main에서 재검증하여 회수; 이전 PR은 대체 병합 확인 후 종료, (5) 종료 보고는 main에 실제 반영된 것과 아직 PR/단서 상태인 것을 분리한다. 모든 결과를 대화에만 남겨서는 안 된다. 기계적인 추가 조사 제한, 전수 출처 장부 읽기, 매번 SQLite 생성은 하지 않는다.
+- 기존 자료 회수에서 확인한 일부 리뷰를 초기 이관했다. 이전 대화 전체를 전수 복구했다는 의미는 아니다. 이미 있는 H1/H2/H3·역추적 장부에 중복된 요청을 만들지 않고 해당 상태와 참조를 활용한다.
+
+예시:
+```json
+[
+ {"op":"getSourceContext","identifier":"isbn:9788957863930","limit":10},
+ {"op":"findResearchLeads","query":"파랑새","limit":10}
+]
+```
