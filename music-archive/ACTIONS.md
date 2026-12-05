@@ -192,3 +192,10 @@ findResearchTasks는 기존 task_key(해당 범위의 해시)를 유지하면서
 - `findResearchTasks`의 선택적 target_id, task_key, goal_key, record_ids 필터도 지원한다. target_id는 해당 과제 종류의 원래 ID이며, record_ids는 약력 및 역추적 유형에 적용한다. 기존 task_key/goal_key 해시와 정렬, 기본 조회 정책은 유지한다. missing_date도 조사 시도 기록이 가능하다.
 - limit/offset은 각 요청 섹션의 페이지에 적용된다(공백 및 집계는 페이지와 무관). 응답 예산은 기존처럼 권고이며 강제 제한은 명시적으로 선택한다. 별도 영구 검색 색인은 도입하지 않았다. 인물 이름/명부 검색에는 등록부·명부 스캔이 필요하고, 역추적 조회 및 해시 키 단독 조회에는 공통 문맥 생성이 필요할 수 있다. 제작 직접 조회는 전체 공연 파일 읽기를 피한다. 실제 파일 읽기량·응답량은 metrics로 구별한다.
 - GitHub 액션의 전체 결과는 archive-action-result artifact로 확인한다. 작업 로그에는 요약만 표시하며 원본 결과 및 오류는 artifact에 보존한다.
+
+## 분석용 SQLite 요청 (필요할 때만)
+
+1. 분석 대상 main의 정확한 SHA를 확인한다. 같은 SHA의 기존 `music-archive-sqlite-<SHA>` artifact가 있으면 재사용한다.
+2. 없으면 수동 워크플로 실행 또는 GitHub 전용 요청: 해당 SHA에서 고유 `archive-sqlite/<요청ID>` 브랜치를 만들고 `music-archive/sqlite-request.txt`에 그 40자리 SHA 한 줄만 신규 커밋한다(다른 파일 변경 금지).
+3. `Archive SQLite on-demand request`가 요청 커밋의 부모 SHA와 변경 파일을 검사한 뒤 부모 정본을 checkout하고 검증·export한다. 결과 artifact 이름과 내부 `archive_metadata.source_commit`은 요청 커밋이 아닌 분석 대상 SHA다. 90일 보관. 요청 브랜치는 main에 병합하지 않는다.
+4. 등록·정정·배포·일반 PR 검증에서는 SQLite를 생성하지 않는다. exporter 자체를 점검하는 경우 명시적 `--validate-sqlite` 또는 수동 export를 사용한다.
