@@ -5728,6 +5728,19 @@
           ]
         }
       ]
+    },
+    {
+      "id": "2026-11-acc-may-mothers-cast-group",
+      "name": "2026 오월어머니의 연극 출연진",
+      "type": "project_cast",
+      "region": "광주",
+      "note": "본인으로 등장하는 오월어머니와 전문 배우의 제작 단위 명부. 극단 소속을 뜻하지 않음."
+    },
+    {
+      "id": "theatre-qsign",
+      "name": "극단 큐사인",
+      "type": "theatre",
+      "note": "광주 민들레소극장 공연 제작 확인. 창단 시기·상설 소속·소재지 미확인."
     }
   ],
   "ensemble_relations": [
@@ -14351,6 +14364,20 @@
       "title": "라 보엠",
       "composer": "푸치니",
       "genre": "music"
+    },
+    {
+      "id": "may-mothers-sancheon",
+      "title": "세월은 흘러가도 산천은 안다",
+      "author": "양수근",
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "qsign-strange-frequency",
+      "title": "기묘한 주파수",
+      "author": null,
+      "composer": null,
+      "genre": "theatre"
     }
   ],
   "roster_ids": [
@@ -14691,7 +14718,9 @@
     "2026-gwangju-city-opera-la-boheme-gso",
     "2026-gwangju-city-opera-la-boheme-choir",
     "2026-gwangju-city-opera-la-boheme-cbs-choir",
-    "2026-gwangju-city-opera-la-boheme-kkachinol"
+    "2026-gwangju-city-opera-la-boheme-kkachinol",
+    "2026-11-acc-may-mothers-cast",
+    "2026-12-qsign-frequency-cast"
   ],
   "persons": [],
   "production_credit_ids": [
@@ -15616,7 +15645,9 @@
     "2010-parangsae-little-prince",
     "2025-dream-hati-pilot",
     "2026-hope-swallow-reading",
-    "2026-gwangju-city-opera-la-boheme"
+    "2026-gwangju-city-opera-la-boheme",
+    "2026-11-acc-may-mothers",
+    "2026-12-qsign-frequency"
   ],
   "career_events": [
     {
