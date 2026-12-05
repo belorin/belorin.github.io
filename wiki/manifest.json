@@ -6386,7 +6386,8 @@
         "operations-data-ai-copilot-portfolio",
         "ai-compute-scaling-inference",
         "ai-agent-knowledge-ecology",
-        "one-ps5-local-ai-personality-game"
+        "one-ps5-local-ai-personality-game",
+        "local-ai-companion-steam-landscape"
       ],
       "aliases": [
         "로컬 LLM 운영",
@@ -8248,34 +8249,70 @@
       "path": "wiki/one-ps5-local-ai-personality-game.md",
       "title": "ONE: 단 하나의 생애를 갖는 로컬 AI 게임과 콘솔의 연산 주권",
       "category": "게임",
-      "summary": "PS5의 유휴 연산력, 3,000원 오프라인 AI 게임, 단일 생애와 LoRA 개인화, 백업·분기, 플랫폼 심사와 반증 실험을 담은 기획서.",
+      "summary": "PS5용 3,000원 로컬 AI 게임으로 출발해, 비판적 검토(세이브 구조·인증·규제·경쟁 지형) 끝에 이식 불가능한 단 하나의 생애를 PC 바닥 사양에서 구현하는 기획으로 재정립한 문서.",
       "tags": [
         "PS5",
         "로컬 LLM",
         "LoRA",
         "AI 인격",
         "게임 기획",
-        "연산 주권"
+        "연산 주권",
+        "이식 불가능성",
+        "디지털 소유",
+        "AI 컴패니언 규제",
+        "Steam"
       ],
       "aliases": [
         "ONE AI 게임",
         "콘솔 지능 서버",
-        "영속적 AI 인격"
+        "영속적 AI 인격",
+        "단 하나의 생애 AI",
+        "이식 불가능한 AI 개체"
       ],
       "related": [
         "ai-cloud-ownership-rent",
         "local-llm-industrial-operations",
         "agent-mind-design",
         "agent-commons-cryostasis-continuity",
-        "ps5-storage-anime-live-games"
+        "ps5-storage-anime-live-games",
+        "local-ai-companion-steam-landscape"
       ],
       "publish": true,
       "order": 247,
-      "status": "콘셉트 기획 · 반론 및 플랫폼 검증 대기",
-      "updated": "2026-12-05",
-      "source": "내부 총합 · 외부 자료 재검증 필요",
+      "status": "콘셉트 재정립 · PC 우선 · 반증 실험 설계 완료, 실측 전",
+      "updated": "2026-12-06",
+      "source": "내부 총합 · 일부 외부 조사(2026-12-05~06) · 정책·제품 정보 시점 재검증 필요",
       "review_state": "needs_review",
-      "last_enriched_on": "2026-12-05"
+      "last_enriched_on": "2026-12-06"
+    },
+    {
+      "id": "local-ai-companion-steam-landscape",
+      "path": "wiki/local-ai-companion-steam-landscape.md",
+      "title": "Steam의 로컬 AI 컴패니언 지형: 무구독·오프라인을 내세운 제품들과 리뷰 (2026년 12월)",
+      "category": "게임",
+      "summary": "MateEngine·AI Desktop Pet·Rin 등 로컬 LLM을 동봉한 Steam 컴패니언 제품의 사양·평가·리뷰 불만과, 모두 '도구'로 수렴하는 지형의 빈자리.",
+      "tags": [
+        "로컬 LLM",
+        "AI 컴패니언",
+        "Steam",
+        "데스크톱 펫",
+        "게임 시장"
+      ],
+      "aliases": [
+        "로컬 AI 컴패니언 경쟁작",
+        "오프라인 AI 데스크톱 펫"
+      ],
+      "related": [
+        "one-ps5-local-ai-personality-game",
+        "local-llm-industrial-operations"
+      ],
+      "publish": true,
+      "order": 248,
+      "status": "2026-12 시점 조사 · 리뷰 표본 작음",
+      "updated": "2026-12-06",
+      "source": "Steam 상점 페이지·공개 리뷰 조사(2026-12-05~06) · 수치 시점 재검증 필요",
+      "review_state": "needs_review",
+      "last_enriched_on": "2026-12-06"
     }
   ]
 }
