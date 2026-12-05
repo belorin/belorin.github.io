@@ -5741,6 +5741,12 @@
       "name": "극단 큐사인",
       "type": "theatre",
       "note": "광주 민들레소극장 공연 제작 확인. 창단 시기·상설 소속·소재지 미확인."
+    },
+    {
+      "id": "chosun-univ-ballet",
+      "name": "조선대학교 발레단",
+      "type": "ballet",
+      "region": "광주"
     }
   ],
   "ensemble_relations": [
@@ -14406,6 +14412,62 @@
       "author": "박강의",
       "composer": null,
       "genre": "theatre"
+    },
+    {
+      "id": "arko-work-birds-leave-world",
+      "title": "새들도 세상을 뜨는구나",
+      "author": null,
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "arko-work-rise-albert",
+      "title": "일어나라 알버트",
+      "author": null,
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "arko-ballet-requiem",
+      "title": "레퀴엠",
+      "genre": "ballet",
+      "author": null,
+      "composer": null
+    },
+    {
+      "id": "arko-ballet-don-quixote",
+      "title": "돈키호테",
+      "genre": "ballet",
+      "author": null,
+      "composer": null
+    },
+    {
+      "id": "arko-ballet-esmeralda",
+      "title": "에스메랄다",
+      "genre": "ballet",
+      "author": null,
+      "composer": null
+    },
+    {
+      "id": "arko-ballet-ganggangsullae",
+      "title": "강강술래",
+      "genre": "ballet",
+      "author": null,
+      "composer": null
+    },
+    {
+      "id": "arko-brahms-german-requiem",
+      "title": "독일진혼곡",
+      "genre": "music",
+      "author": null,
+      "composer": "요하네스 브람스"
+    },
+    {
+      "id": "2009-tobagi-die-or-live-work",
+      "title": "죽기살기",
+      "author": null,
+      "composer": null,
+      "genre": "theatre"
     }
   ],
   "roster_ids": [
@@ -14755,7 +14817,9 @@
     "2026-04-pureun-father-jeju-cast",
     "2025-12-pureun-jang-daegu-cast",
     "2015-shin-may-song-cast",
-    "2015-shin-may-song-citizen-cast"
+    "2015-shin-may-song-citizen-cast",
+    "arko-1994-gj-ballet-requiem-cast",
+    "arko-1994-gj-ballet-gala-cast"
   ],
   "persons": [],
   "production_credit_ids": [
@@ -15695,7 +15759,10 @@
     "2008-tobagi-sangjung",
     "2008-tobagi-hullalla",
     "2013-shin-yoon-march",
-    "2015-shin-may-song"
+    "2015-shin-may-song",
+    "arko-1994-gj-ballet-requiem",
+    "arko-1994-chosun-ganggangsullae",
+    "arko-1994-gj-choir-german-requiem"
   ],
   "career_events": [
     {
