@@ -1,0 +1,40 @@
+{
+  "id": "2007-tobagi-cheongsil",
+  "kind": "production",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000187"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "김영학(2011) 『낯선 무대를 찾아서』 공개 목차에 기재된 공연 기간 2007-05-19~2007-05-20. 평론 본문 및 실제 회차별 기록 미열람."
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "title": "청실홍실",
+      "genre": "theatre",
+      "ensemble_ids": [
+        "theatre-tobagi"
+      ],
+      "work_ids": [
+        "tobagi-cheongsil-work"
+      ],
+      "venue": null,
+      "venue_ids": [],
+      "performance_status": "historical_schedule_unverified",
+      "session_count_unknown": true,
+      "date": "2007-05-19",
+      "id": "2007-tobagi-cheongsil-1",
+      "production_id": "2007-tobagi-cheongsil",
+      "session_number": 1,
+      "citation_id": "cite-001"
+    }
+  ]
+}
