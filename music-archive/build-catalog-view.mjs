@@ -2,7 +2,9 @@ import {loadReverseCatalog} from "./reverse-loader.mjs";
 import {buildReverseReview} from "./reverse-review.mjs";
 // Only deployment output, never an editable canonical file.
 import {mkdirSync,writeFileSync} from "node:fs";
-import {resolve} from "node:path";
+import {resolve,dirname} from "node:path";
+import {fileURLToPath} from "node:url";
+import {buildQueryIndex,dataTree} from "./query-index.mjs";
 import {loadFileCatalog,readData} from "./catalog-fs.mjs";
 import {buildPeople} from "./people.mjs";
 import {buildEnsembleView} from "./ensemble-view.mjs";
@@ -32,6 +34,8 @@ write("reverse-review.view.json",review);
 console.log("Reverse review:",JSON.stringify(review.counts));
 console.log("Repeated production groups:",JSON.stringify(review.productions.filter(g=>g.refs.length>1).map(g=>({id:g.production_id,refs:g.refs.length,observations:g.observation_refs.length}))));
 
+const tree=dataTree(dirname(fileURLToPath(import.meta.url)));
+if(tree)write("query-index.json",buildQueryIndex(cat,viewRosters,viewProductions,tree));
 const peopleView=buildPeople(cat,viewRosters,viewProductions,readData("identity-links.json"));
 write("people.view.json",peopleView);
 console.log("Exploratory people groups:",JSON.stringify(peopleView.counts));
