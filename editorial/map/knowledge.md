@@ -3,7 +3,7 @@
 > 자동 생성(`scripts/build-wiki-map.mjs`). 직접 수정하지 않는다. 편집 장부(`editorial/ingestions/`)의 기록을 뒤집은 것이며 새 요약을 담지 않는다.
 > **통째로 읽지 말고 낱말로 검색한다.** 검색에 걸리지 않았다고 미반영이라고 단정하지 않는다. 장부 도입 이전 원고는 여기 없으므로 문서 카드의 절 목차로도 찾는다. 반영 여부의 최종 판정은 해당 절 본문을 읽고 한다.
 
-장부 지식 항목 1722개 · 형식: 표제 → `문서` § 절 · `처리 배치`
+장부 지식 항목 1736개 · 형식: 표제 → `문서` § 절 · `처리 배치`
 
 ## 보류 항목 (41)
 
@@ -1500,7 +1500,7 @@
 - 다음 세션 역추적·질적 발견의 호출문 → `gwangju-performance-archive-memo` § 다음 세션 호출문 · `ing-20261129-gwangju-performing-arts-reverse`
 - 다음 조사에서 기존 분석 재사용 → `gwangju-performance-archive-memo` § 다음 세션 호출문 · `ing-20261202-theatre-network-reuse`
 
-## 게임 (40)
+## 게임 (54)
 
 분류는 첫 반영 문서 기준이다. 여러 분야에 걸친 항목은 한 분류에만 실리므로 분류로 범위를 좁히지 말고 검색한다.
 
@@ -1544,6 +1544,20 @@
 - 콘솔의 기술·인증·네트워크 허용 범위 → `one-ps5-local-ai-personality-game` § 플랫폼 승인이라는 선결 조건 · `ing-20261205-one-local-ai-game`
 - ONE 콘셉트 광고 시안 → `one-ps5-local-ai-personality-game` § 콘셉트 광고 · `ing-20261205-one-local-ai-game`
 - 기획 반증과 최소 검증 → `one-ps5-local-ai-personality-game` § 냉정한 검토를 위한 반론과 중단 기준 · `ing-20261205-one-local-ai-game`
+- PS5 로컬 추론 가능성과 학습의 공학 비용 → `one-ps5-local-ai-personality-game` § 검토 결과: PS5 전제가 무너지는 지점 · `ing-20261206-one-redesign`
+- PS5 세이브 백업 구조와 데이터 소유 → `one-ps5-local-ai-personality-game` § 검토 결과: PS5 전제가 무너지는 지점 · `ing-20261206-one-redesign`
+- 컴패니언 챗봇 규제와 비디오게임 예외 → `one-ps5-local-ai-personality-game` § 검토 결과: PS5 전제가 무너지는 지점 · `ing-20261206-one-redesign`
+- Character.AI 정책 변화와 이용자 반발 → `one-ps5-local-ai-personality-game` § 검토 결과: PS5 전제가 무너지는 지점 · `ing-20261206-one-redesign`
+- 저가 패키지 가격의 손익과 가격 신호 → `one-ps5-local-ai-personality-game` § 3,000원짜리 패키지의 경제성 · `ing-20261206-one-redesign`
+- 질적 차이에서 수적 동일성으로의 유일성 재정립 → `one-ps5-local-ai-personality-game` § 개념의 재정립: 이식 불가능한 단 하나 · `ing-20261206-one-redesign`
+- LLM 성격 측정의 불안정과 승인 학습의 거울화 → `one-ps5-local-ai-personality-game` § 개념의 재정립: 이식 불가능한 단 하나 · `ing-20261206-one-redesign`
+- 소유의 조건과 복제 권리·유일성의 긴장 → `one-ps5-local-ai-personality-game` § 소유와 유일성의 긴장 · `ing-20261206-one-redesign`
+- Steam 라이선스·DRM 없는 배포·엔진 동봉 → `one-ps5-local-ai-personality-game` § 소유와 유일성의 긴장 · `ing-20261206-one-redesign`
+- PC 우선과 바닥 사양 기준의 균일성 → `one-ps5-local-ai-personality-game` § 플랫폼 결론: PC 우선, 바닥 사양 기준 · `ing-20261206-one-redesign`
+- 단 하나의 생애 설계 원칙 → `one-ps5-local-ai-personality-game` § 설계 원칙과 반증 실험 · `ing-20261206-one-redesign`
+- 잡음 기준선과 인간 실험의 반증 설계 → `one-ps5-local-ai-personality-game` § 설계 원칙과 반증 실험 · `ing-20261206-one-redesign`
+- Steam 로컬 AI 컴패니언 제품과 평가 → `local-ai-companion-steam-landscape` § 나머지 다수: 리뷰 수십 개, 복합적 평가 · `ing-20261206-one-redesign`
+- 로컬 AI 컴패니언 지형의 도구화와 빈자리 → `local-ai-companion-steam-landscape` § 지형이 말해 주는 것 · `ing-20261206-one-redesign`
 
 ## 문학 (39)
 

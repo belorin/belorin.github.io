@@ -754,9 +754,12 @@
 - **[게임 한 편에 50GB: 중국 애니풍 라이브서비스와 PS5 저장공간의 경제학](wiki/ps5-storage-anime-live-games.md)** · 별칭: PS5 2TB SSD 확장, PS5 게임 외장 저장장치, 이환 설치 용량, HIKSEMI FUTURE 2TB · 수정: 2026-10-30 · 검토: 대화 기반 기기·용량 비교 · 모델별 스펙 및 실시간 판매가 외부 재검증 필요
   - 원신·명조·젠레스 존 제로·이환 등의 요구 용량을 비교하고, PS5 외장 USB와 내부 M.2 SSD의 기능 차이, HIKSEMI FUTURE 2TB와 고용량 SSD의 구매 판단을 설명한다.
   - [문서 페이지](https://belorin.github.io/notes/ps5-storage-anime-live-games/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/ps5-storage-anime-live-games.md)
-- **[ONE: 단 하나의 생애를 갖는 로컬 AI 게임과 콘솔의 연산 주권](wiki/one-ps5-local-ai-personality-game.md)** · 별칭: ONE AI 게임, 콘솔 지능 서버, 영속적 AI 인격 · 수정: 2026-12-05 · 검토: 콘셉트 기획 · 반론 및 플랫폼 검증 대기
-  - PS5의 유휴 연산력, 3,000원 오프라인 AI 게임, 단일 생애와 LoRA 개인화, 백업·분기, 플랫폼 심사와 반증 실험을 담은 기획서.
+- **[ONE: 단 하나의 생애를 갖는 로컬 AI 게임과 콘솔의 연산 주권](wiki/one-ps5-local-ai-personality-game.md)** · 별칭: ONE AI 게임, 콘솔 지능 서버, 영속적 AI 인격, 단 하나의 생애 AI, 이식 불가능한 AI 개체 · 수정: 2026-12-06 · 검토: 콘셉트 재정립 · PC 우선 · 반증 실험 설계 완료, 실측 전
+  - PS5용 3,000원 로컬 AI 게임으로 출발해, 비판적 검토(세이브 구조·인증·규제·경쟁 지형) 끝에 이식 불가능한 단 하나의 생애를 PC 바닥 사양에서 구현하는 기획으로 재정립한 문서.
   - [문서 페이지](https://belorin.github.io/notes/one-ps5-local-ai-personality-game/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/one-ps5-local-ai-personality-game.md)
+- **[Steam의 로컬 AI 컴패니언 지형: 무구독·오프라인을 내세운 제품들과 리뷰 (2026년 12월)](wiki/local-ai-companion-steam-landscape.md)** · 별칭: 로컬 AI 컴패니언 경쟁작, 오프라인 AI 데스크톱 펫 · 수정: 2026-12-06 · 검토: 2026-12 시점 조사 · 리뷰 표본 작음
+  - MateEngine·AI Desktop Pet·Rin 등 로컬 LLM을 동봉한 Steam 컴패니언 제품의 사양·평가·리뷰 불만과, 모두 '도구'로 수렴하는 지형의 빈자리.
+  - [문서 페이지](https://belorin.github.io/notes/local-ai-companion-steam-landscape/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/local-ai-companion-steam-landscape.md)
 
 ## 과학과 기술
 
