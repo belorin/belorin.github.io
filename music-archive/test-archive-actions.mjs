@@ -220,3 +220,19 @@ test("missing date task outcomes accept real missing date keys",t=>{
  e.run([{op:"recordResearchOutcome",value:{id:"date-attempt",task_key:task.task_key,goal_key:task.goal_key,status:"not_found",checked_on:"2026-01-01",note:"날짜 미확보"}}]);
  assert.equal(e.run([{op:"getResearchTask",task_key:task.task_key,target_id:"p"}]).at(-1).id.last_attempt.id,"date-attempt");
 });
+
+test("direct concert lookup reads only guessed group and falls back for unconventional IDs",t=>{
+ const {root,put}=fixture(t),e=actionEngine(root);
+ const values=Array.from({length:50},(_,i)=>({...concert(1),id:"prod-"+i+"-1",production_id:"prod-"+i}));
+ values.push({...concert(1),id:"unconventional-id",production_id:"different-group"});
+ e.run(values.map(value=>({op:"addConcert",value})));
+ for(const x of e.changes())put(x.path,JSON.parse(x.after));
+ const metrics={files_read:0,read_calls:0,cache_hits:0,file_bytes:0,expanded_actions:0};
+ const direct=actionEngine(root,metrics);
+ direct.run([{op:"updateConcert",id:"prod-49-1",changes:{title:"정정"},expect:{title:"작품"}}]);
+ assert.equal(metrics.files_read,2); // manifest and exact group
+ assert.deepEqual(direct.changes().map(x=>x.path),["concerts/prod-49.json"]);
+ const fallback=actionEngine(root);
+ fallback.run([{op:"updateConcert",id:"unconventional-id",changes:{title:"정정"},expect:{title:"작품"}}]);
+ assert.deepEqual(fallback.changes().map(x=>x.path),["concerts/different-group.json"]);
+});
