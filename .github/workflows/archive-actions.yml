@@ -26,7 +26,7 @@ jobs:
           node-version: '22'
       - run: node --test music-archive/test-archive-actions.mjs
       - run: node music-archive/validate.mjs
-      - name: Staged compact registration / SQLite regression
+      - name: Staged compact registration / JSON regression
         if: github.event_name == 'pull_request'
         run: node --test music-archive/test-archive-actions-integration.mjs
   apply:
@@ -63,7 +63,7 @@ jobs:
             exit 1
           fi
           python3 -c 'import json; d=json.load(open("/tmp/archive-result.json")); print(json.dumps({k:d.get(k) for k in ("ok","mode","actions","metrics")},ensure_ascii=False))'
-          # The batch validates JSON and SQLite on a staged copy before writing.
+          # The batch validates canonical JSON on a staged copy before writing; SQLite is on demand.
       - name: Commit canonical changes to request branch only
         env:
           REQUEST_REF: ${{ github.ref }}
