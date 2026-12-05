@@ -199,3 +199,7 @@ findResearchTasks는 기존 task_key(해당 범위의 해시)를 유지하면서
 2. 없으면 수동 워크플로 실행 또는 GitHub 전용 요청: 해당 SHA에서 고유 `archive-sqlite/<요청ID>` 브랜치를 만들고 `music-archive/sqlite-request.txt`에 그 40자리 SHA 한 줄만 신규 커밋한다(다른 파일 변경 금지).
 3. `Archive SQLite on-demand request`가 요청 커밋의 부모 SHA와 변경 파일을 검사한 뒤 부모 정본을 checkout하고 검증·export한다. 결과 artifact 이름과 내부 `archive_metadata.source_commit`은 요청 커밋이 아닌 분석 대상 SHA다. 90일 보관. 요청 브랜치는 main에 병합하지 않는다.
 4. 등록·정정·배포·일반 PR 검증에서는 SQLite를 생성하지 않는다. exporter 자체를 점검하는 경우 명시적 `--validate-sqlite` 또는 수동 export를 사용한다.
+
+## CI 중복 제거 (2026-12-05)
+
+요청 실행은 액션 엔진의 staged 정본 검증을 사용한다. 매 요청 전에 같은 정본을 다시 검증하거나 프로그램 단위 테스트를 반복하지 않는다. PR/main의 아카이브 CI는 실제 정본 검증·인물/극단/장소의 실데이터 회귀 검사·안정 ID 검사를 유지한다. 프로그램 및 워크플로 변경이나 수동 전체 실행에서만 별도 fixture/통합 테스트를 실행한다. 안정 ID 검사는 manifest 전체와 Git diff에 나타난 기존 공연 파일의 citation prefix만 대조하며 `--full`로 전체 비교할 수 있다. 배포는 게시 전 정본 검증 및 실제 파생물 생성을 유지하되 별도 CI와 중복된 회귀 테스트는 하지 않는다.
