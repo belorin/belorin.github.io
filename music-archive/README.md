@@ -22,7 +22,7 @@
 | `data/reverse-review.json` | 역추적 후보의 통합 판정 | 정본 |
 | `data/research-outcomes.json` | 조사 시도 장부(연구 상태이지 사실이 아님) | 정본 |
 | `catalog.view.json`, `search-index.json`, `source-lookup.json`, `reverse-review.view.json`, `people.view.json`, `ensembles.view.json` | 배포 때 `build-catalog-view.mjs`가 생성 | 파생물 |
-| SQLite (`export_sqlite.py`) | 분석용 관계형 스냅샷, CI artifact로 90일 보관 | 파생물 |
+| SQLite (`export_sqlite.py`) | 요청 시 생성하는 분석용 관계형 스냅샷, 수동 CI artifact로 90일 보관 | 파생물 |
 
 - 파생물은 Git에 커밋하지 않고 손으로 고치지 않으며, 정본 디렉터리에 쓰지 않는다.
 - 쓰기 정본을 서버·DB로 옮기지 않는다. 옮길 때는 변경 이력·증분 쓰기·백업·스냅샷 발행 프로토콜을 먼저 설계하고 이중 쓰기를 금지한다.
@@ -34,8 +34,8 @@
 
 - 파이는 `main`을 fast-forward로만 따라가는 작업본과, 그 커밋에서 `export_sqlite.py`로 만든 SQLite 스냅샷을 둔다. 스냅샷은 위 표의 SQLite와 같은 파생물이다. 직접 고치지 않고, 어긋나면 다시 만든다.
 - Raspberry Lab MCP(`https://lab.kordle.kr/mcp`)의 읽기 도구 `archive_status`·`archive_find`·`archive_research_tasks`·`archive_sql`은 이 작업본의 읽기 액션과 스냅샷만 쓴다. 모든 결과에 `source_commit`을 붙이며, 최신 main이라는 보장은 `archive_status`의 `snapshot_current`로만 판단한다.
-- 사실의 등록·정정은 지금처럼 액션 계약(로컬 CLI 또는 요청 브랜치)으로만 한다. 파이 스냅샷이나 다른 서버 DB에 사실을 쓰지 않는다. 파이에서의 쓰기는 인증된 쓰기 도구가 검증된 뒤 `batch --apply` → 검증 → 커밋·push → 스냅샷 재생성의 한 흐름으로만 연다.
-- 스냅샷은 바뀐 파일만 반영하지 않고 매번 전체를 다시 만든다(파이 4에서 약 6초). 거의 모든 데이터 커밋이 `catalog.json`을 함께 바꾸기 때문이다.
+- 사실의 등록·정정은 지금처럼 액션 계약(로컬 CLI 또는 요청 브랜치)으로만 한다. 파이 스냅샷이나 다른 서버 DB에 사실을 쓰지 않는다. 파이에서의 쓰기는 인증된 쓰기 도구가 검증된 뒤 `batch --apply` → 검증 → 커밋·push (SQLite는 필요할 때만 재생성)의 한 흐름으로만 연다.
+- SQLite는 필요한 시점에만 전체 재생성한다. GitHub의 일반 등록·PR·배포에서는 JSON 검증만 수행하고 분석용 DB를 만들지 않는다. 파이의 자동 재생성도 장기적으로 SQL 조회 시점 또는 명시적 요청으로 제한하며, 파이 운영 코드·스케줄 변경은 별도 적용 및 확인이 필요하다.
 - DB를 정본으로 바꾸는 조건(전체 검증이 수십 초로 늘어남, 동시 쓰기 충돌이 잦음, 비공개 자료를 같은 구조로 다뤄야 함)이 생기면 위의 변경 이력·증분 쓰기·백업·스냅샷 발행 프로토콜을 먼저 설계한다. 그때도 액션 계약은 유지해 호출하는 쪽이 바뀌지 않게 한다.
 
 ## 2. ID와 정정
@@ -155,7 +155,7 @@
 
 - **광주소극장축제**(1998~): 시립극단과 별개의 민간 공연예술 조사 축. `series_number`에 `제N회 광주소극장축제`를 기록하고 협력극장 공연·초청작·기간 앵커는 documentation_note에 적는다. 장르를 연극으로 일괄 분류하지 않으며 공식 편성표의 내부 상충과 개별 개최 확인을 구별한다. 연도별 자료원과 미해결 단서는 작업 메모에 둔다.
 - **분석 연구**는 등록 규칙과 분석 가정을 분리한다.
-  - 대규모 관계망 분석은 최신 main의 CI SQLite artifact를 쓴다. `archive_metadata.source_commit`·스키마·입력 해시를 먼저 확인하고 정본 JSON을 하나씩 읽지 않는다.
+  - 대규모 관계망 분석은 필요할 때 main에서 `Performing arts archive validation`을 수동 실행(`export_sqlite=true`)하여 해당 커밋의 SQLite artifact를 생성하거나, 같은 SHA로 이미 생성한 artifact를 재사용한다. GitHub 도구만 쓰는 에이전트는 ACTIONS.md의 SQLite 요청 브랜치 방식으로도 생성할 수 있다. `archive_metadata.source_commit`·스키마·입력 해시를 먼저 확인하고 정본 JSON을 하나씩 읽지 않는다.
   - 이름·지역·시기·직능 맥락의 잠정 연결을 쓰되 등급과 distinct를 보존하고, 동명 충돌은 분리한다. 결론을 바꾸는 연결만 검증 우선순위로 삼는다. 분석 가정으로 정본 판정을 덮어쓰지 않는다.
   - 공동 제작을 회차·레퍼토리·소속·기관 직책과 구별하고, 심사·수상·지원은 별도 층으로 둔다. 심사위원을 공동 제작자로 세지 않는다.
   - 기존 발견은 [연결망 분석 장부](../wiki/gwangju-theatre-social-network-analysis.md)와 [극단 생태계](../wiki/gwangju-small-theatre-ecology.md)의 분석 ID·발견 키로 확인하고 재보고하지 않는다(예: NET-07에서 재확인된 NET-06-A 2022년까지 5각형, NET-06-B 2026년까지 3각형). 새 제작·직능·기관·소속 변화나 반증이 있을 때만 발전시킨다. 연구 결과는 위키, 사실·근거는 DB, 인간 접근 자료는 인간탐구 장부에 둔다.
@@ -179,7 +179,7 @@ node music-archive/test-people.mjs
 node music-archive/test-ensembles.mjs
 node music-archive/test-reverse-index.mjs
 node music-archive/test-venues.mjs
-python3 music-archive/export_sqlite.py /tmp/music-archive.sqlite
+python3 music-archive/export_sqlite.py /tmp/music-archive.sqlite # SQL 분석 또는 exporter 검증이 필요할 때만
 node music-archive/build-catalog-view.mjs /tmp/archive-view   # 파생물 미리보기
 ```
 

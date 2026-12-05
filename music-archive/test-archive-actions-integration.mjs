@@ -6,11 +6,11 @@ import {dirname,join} from "node:path";
 import {fileURLToPath} from "node:url";
 import {executeBatch,actionEngine} from "./archive-actions.mjs";
 const root=dirname(fileURLToPath(import.meta.url));
-test("staged compact performance passes full JSON and SQLite validation without writing canonical data",async()=>{
+test("staged compact performance passes full JSON validation without SQLite export without writing canonical data",async()=>{
  const c=JSON.parse(readFileSync(join(root,"data/catalog.json"),"utf8"));
  const id="archive-action-integration-fixture";
  const out=await executeBatch(root,[{op:"registerPerformance",value:{id,title:"검증 전용 가상 공연",source:{url:"https://example.invalid/archive-action-fixture"},shared:{genre:"theatre",ensemble_ids:[c.ensembles[0].id],work_ids:[c.works[0].id],venue:null,venue_ids:[],conductor:null,soloists:null,performance_status:"historical_schedule_unverified"},sessions:[{date:"2026-01-01"}],rosters:[{id:id+"-cast",ensemble_id:c.ensembles[0].id,concert_id:id+"-1",source:{label:"검증용",wiki:null},entries:[["가상 배우","역"]]}]}}],false);
- assert.equal(out.ok,true);assert.equal(out.mode,"dry-run");assert.equal(existsSync(join(root,"data/concerts",id+".json")),false);
+ assert.equal(out.ok,true);assert.equal(out.mode,"dry-run");assert.equal(out.metrics.phase_ms.export,undefined);assert(Number.isInteger(out.metrics.phase_ms.validate));assert.equal(existsSync(join(root,"data/concerts",id+".json")),false);
 });
 
 test("research context and candidate reads on the canonical archive stay read-only",()=>{
@@ -27,7 +27,8 @@ test("fast read batch equals staged validation and emits measured bytes",async()
  assert.deepEqual(fast.results,slow.results);
  assert.equal(fast.metrics.kind,"query");
  assert.equal(fast.metrics.phase_ms.export,undefined);
- assert(Number.isInteger(slow.metrics.phase_ms.export));
+ assert.equal(slow.metrics.phase_ms.export,undefined);
+ assert(Number.isInteger(slow.metrics.phase_ms.validate));
  assert.equal(fast.metrics.changed_files,0);
  assert.equal(fast.metrics.model_tokens,null);
  assert(fast.metrics.files_read>0&&fast.metrics.result_bytes>0&&fast.metrics.context_hits>0);
@@ -58,7 +59,7 @@ test("P1 derived context is invalidated across writes",()=>{
 });
 
 import {dateBounds,dateGapDays,definitelyAfter} from "./archive-dates.mjs";
-test("partial historical dates retain precision and validate through SQLite",async()=>{
+test("partial historical dates retain precision and validate through JSON",async()=>{
  const c=JSON.parse(readFileSync(join(root,"data/catalog.json"),"utf8"));
  const id="archive-partial-date-fixture";
  const value={id,title:"검증용 부분 날짜 공연",source:{url:"https://example.invalid/partial-date-fixture"},shared:{genre:"theatre",ensemble_ids:[c.ensembles[0].id],work_ids:[c.works[0].id],venue:null,venue_ids:[],session_count_unknown:true},sessions:[{date:"1994"},{date:"1995-02"}]};

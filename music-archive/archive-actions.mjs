@@ -284,11 +284,13 @@ export async function search(data,kind,query,limit=20){
   }else throw Error("Unknown search kind");
   return {total:rows.length,shown:Math.min(rows.length,limit),matches:rows.slice(0,limit)};
 }
-function validate(stage,metrics){
+function validate(stage,metrics,validateSqlite=false){
   let t=performance.now();
   const r=spawnSync(process.execPath,[join(stage,"validate.mjs")],{encoding:"utf8",maxBuffer:16*1024*1024});
   check(r.status===0,"Validation failed: "+(r.stderr||r.stdout||String(r.error)).slice(-3000));
-  metrics.phase_ms.validate=Math.round(performance.now()-t);t=performance.now();
+  metrics.phase_ms.validate=Math.round(performance.now()-t);
+  if(!validateSqlite)return;
+  t=performance.now();
   const sql=spawnSync(process.env.ARCHIVE_PYTHON||"python3",[join(stage,"export_sqlite.py"),join(stage,"validation.sqlite")],{encoding:"utf8",maxBuffer:16*1024*1024});
   metrics.phase_ms.export=Math.round(performance.now()-t);
   check(sql.status===0,"SQLite validation failed: "+(sql.stderr||sql.stdout||String(sql.error)).slice(-3000));
@@ -301,13 +303,13 @@ function writeChanges(data,changes){
   try{for(const c of changes){const p=join(data,c.path),tmp=p+".archive-action-tmp";mkdirSync(dirname(p),{recursive:true});writeFileSync(tmp,c.after,{flag:"wx"});try{renameSync(tmp,p)}catch(e){rmSync(tmp,{force:true});throw e}done.push(c)}}
   catch(e){for(const c of done.reverse()){const p=join(data,c.path);if(c.before===null)rmSync(p);else writeFileSync(p,c.before)}throw e}
 }
-export async function executeBatch(archiveRoot,actions,apply=false,{forceStagedQuery=false,requestBytes=null}={}){
+export async function executeBatch(archiveRoot,actions,apply=false,{forceStagedQuery=false,requestBytes=null,validateSqlite=false}={}){
   const started=performance.now(), metrics={schema:1,revision:process.env.GITHUB_SHA||null,kind:null,input_actions:Array.isArray(actions)?actions.length:null,expanded_actions:0,request_bytes:requestBytes??bytes(actions),result_bytes:null,files_read:0,read_calls:0,cache_hits:0,file_bytes:0,context_builds:0,context_hits:0,changed_files:0,phase_ms:{},model_tokens:null,status:"failed"};
   const data=join(archiveRoot,"data"), lock=join(archiveRoot,".archive-action-lock");
   let stage,locked=false;
   try{
     metrics.kind=classifyActions(actions);
-    const fast=metrics.kind==="query"&&!forceStagedQuery;
+    const fast=metrics.kind==="query"&&!forceStagedQuery&&!validateSqlite;
     let t=performance.now();
     if(apply&&!fast){mkdirSync(lock);locked=true}
     if(!fast){
@@ -323,7 +325,7 @@ export async function executeBatch(archiveRoot,actions,apply=false,{forceStagedQ
     if(metrics.kind==="query")check(changes.length===0,"Read-only request attempted a data change");
     if(!fast){
       writeChanges(join(stage,"data"),changes);
-      validate(stage,metrics);
+      validate(stage,metrics,validateSqlite);
       t=performance.now();if(apply)writeChanges(data,changes);
       metrics.phase_ms.write=Math.round(performance.now()-t);
     }
@@ -339,7 +341,7 @@ async function main(){
   if(cmd==="find"){check(args.length===2||args.length===3,"find KIND QUERY [LIMIT]");return search(join(root,"data"),args[0],args[1],args[2]===undefined?20:Number(args[2]))}
   if(["suggestIdentityLinks","findResearchTasks","getResearchContext","suggestProductionMatches"].includes(cmd)){check(args.length===1,"Provide options JSON file or -");const o=JSON.parse(readFileSync(args[0]==="-"?0:resolve(args[0]),"utf8"));const e=actionEngine(join(root,"data"));return e.run([{...o,op:cmd}])[0].id}
   if(cmd==="classify"){check(args.length===1,"classify FILE|-");return {kind:classifyActions(JSON.parse(readFileSync(args[0]==="-"?0:resolve(args[0]),"utf8")))}}
-  if(cmd==="batch"){check(args.length===1||args.length===2&&args[1]==="--apply","batch FILE|- [--apply]");const raw=readFileSync(args[0]==="-"?0:resolve(args[0]),"utf8");return executeBatch(root,JSON.parse(raw),args[1]==="--apply",{requestBytes:Buffer.byteLength(raw,"utf8")})}
-  throw Error("Usage: archive-actions.mjs find KIND QUERY [LIMIT] | batch FILE|- [--apply]");
+  if(cmd==="batch"){const flags=args.slice(1);check(args.length>=1&&flags.every(x=>["--apply","--validate-sqlite"].includes(x))&&new Set(flags).size===flags.length,"batch FILE|- [--apply] [--validate-sqlite]");const raw=readFileSync(args[0]==="-"?0:resolve(args[0]),"utf8");return executeBatch(root,JSON.parse(raw),flags.includes("--apply"),{requestBytes:Buffer.byteLength(raw,"utf8"),validateSqlite:flags.includes("--validate-sqlite")})}
+  throw Error("Usage: archive-actions.mjs find KIND QUERY [LIMIT] | batch FILE|- [--apply] [--validate-sqlite]");
 }
 if(process.argv[1]&&resolve(process.argv[1])===fileURLToPath(import.meta.url))try{console.log(JSON.stringify(await main()))}catch(e){console.error(JSON.stringify({ok:false,error:e.message,...(e.metrics?{metrics:e.metrics}:{})}));process.exitCode=1}

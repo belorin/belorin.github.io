@@ -49,7 +49,6 @@ jobs:
           node music-archive/test-identity.mjs
           node music-archive/test-people.mjs
           node music-archive/test-ensembles.mjs
-          python3 music-archive/export_sqlite.py /tmp/music-archive.sqlite
       - name: Commit regenerated files to main
         run: |
           git add -A notes.json AI_INDEX.md ai llms.txt editorial/map editorial/maintenance/queue.md
