@@ -1,0 +1,55 @@
+{
+  "id": "2025-pureun-father",
+  "kind": "production",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000472"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "창단 32주년 공연, 11/6~16 기간 앵커. 평일 19:30, 주말 17:00 공지; 휴연일 미확인. 초기 발표 명단 중 개막 전 하차 1명 제외, 대체 출연진 미확인."
+        }
+      }
+    },
+    {
+      "id": "cite-002",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000472"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "창단 32주년 공연, 11/6~16 기간 앵커. 평일 19:30, 주말 17:00 공지; 휴연일 미확인. 초기 발표 명단 중 개막 전 하차 1명 제외, 대체 출연진 미확인.\n\n공연 전날 출연진 변경 보도가 있어 초기에 발표된 명단 중 하차 배우는 실제 출연 관측에서 제외. 대체 출연자 및 최종 회차별 명단 미확인. [src-000473]"
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "title": "더 파더",
+      "genre": "theatre",
+      "ensemble_ids": [
+        "pureun-theatre"
+      ],
+      "work_ids": [
+        "pureun-father-zeller"
+      ],
+      "venue": "씨어터연바람",
+      "venue_ids": [
+        "theater-yeonbaram"
+      ],
+      "performance_status": "historical_schedule_unverified",
+      "session_count_unknown": true,
+      "date": "2025-11-06",
+      "id": "2025-pureun-father-1",
+      "production_id": "2025-pureun-father",
+      "session_number": 1,
+      "citation_id": "cite-002"
+    }
+  ]
+}
