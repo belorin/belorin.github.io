@@ -49,7 +49,7 @@ CLI를 직접 실행할 수 없어도 GitHub Actions로 동일한 액션을 처�
 
 1. 최신 main으로부터 고유 브랜치 archive-request/<조사ID>를 생성한다.
 2. 위 JSON 배열만 music-archive/action-request.json에 신규 커밋한다. 프로그램 코드를 함께 수정하지 않는다.
-3. Archive action layer 워크플로가 해당 브랜치에서 테스트/전체 정본 검증/액션 실행/SQLite export를 수행한다. 성공하면 봇이 정본 변경과 요청 파일 제거를 한 커밋으로 해당 브랜치에 저장한다. 결과 artifact 및 GitHub Actions 로그를 확인한다. 실패 시 브랜치에는 미처리 요청만 남는다.
+3. Archive action layer 워크플로가 해당 브랜치에서 테스트/전체 정본 검증/액션 실행을 수행한다. 일반 요청에서 SQLite export는 수행하지 않는다. 성공하면 봇이 정본 변경과 요청 파일 제거를 한 커밋으로 해당 브랜치에 저장한다. 결과 artifact 및 GitHub Actions 로그를 확인한다. 실패 시 브랜치에는 미처리 요청만 남는다.
 4. 결과 커밋과 diff를 확인하고 main에 대한 PR을 만든다. main 자동 병합은 하지 않는다. 같은 브랜치에서 미처리 요청을 중복 제출하지 않는다. 오래된 요청 브랜치는 최신 main에서 재실행하고 판정 충돌을 해결한다.
 
 읽기는 기존 배포 검색 색인으로 후보를 좁히되 배포 지연을 고려해 최신 main의 원본을 확인한다. 로컬 또는 GitHub Actions 내부에서만 큰 정본 전체가 검증용으로 로딩된다. 성공 결과/오류 메시지만 모델에 전달하는 것이 목적이다. 토큰 절감량은 추후 실제 같은 조사량의 비교로 측정한다.
@@ -125,7 +125,7 @@ GitHub 요청에서도 {"op":"findResearchTasks",...} 사용 가능. from_year/t
 - `findResearchTasks`: 각 항목에 task_key를 반환한다. 제작·단체·미확보 회차 또는 미확인 약력 작품의 범위가 달라지면 다른 키가 나온다. 전체 조회와 단체별 조회에서 동일한 미확보 범위는 같은 키를 유지하며 공동제작 상대 단체의 과제를 함께 숨기지 않는다. 기존 limit/offset 유지. as_of는 YYYY-MM-DD(기본 UTC 오늘), 보류 과제도 기본 조회하며, include_deferred:false일 때만 제외한다. total은 필터 적용 후 수, all_total은 전체, deferred는 재시도 유예 권고 수.
 - `recordResearchOutcome`: value의 id는 안정적인 조사 시도 ID(같은 내용 재실행은 no-op), task_key는 실제 조회 결과, checked_on은 실제 조사일, status는 not_found/blocked/needs_user/found/retry, note는 결과 및 이유. queries(최대 20개) 및 기존 등록 source_ids(최대 20개)는 선택. not_found는 기본 30일, blocked는 7일 뒤 재조회 권고; retry_on으로 변경 가능. needs_user는 retry_on 없으면 기한 미정 권고, retry로 해제. 새 단서가 있으면 언제든 조사할 수 있다. found는 사실 등록을 대체하지 않고 여전히 부족한 과제는 숨기지 않는다. 조사 실패는 자료의 부재를 확정하지 않는다. 공개 이용 제한 자료 링크나 비공개 정보는 장부에도 남기지 않는다.
 - `appendNote`: target roster/concert/record, id, text, source:{url,type?,accessed_on?}. record는 roster_id 및 기존 profile_note 필수. source URL을 등록하고 메모에 [src-…] 참조를 추가, 기존 문장은 보존한다. 같은 내용 재실행은 중복 추가하지 않는다. concert는 지정 회차의 인용만 분리/재사용하며 다른 공유 회차를 수정하지 않는다. 아직 범용 사건 객체가 아닌 메모 축적용.
-- 모든 액션 batch(dry-run 포함)는 임시 복사본에서 Node 정본 검증과 Python SQLite 내보내기를 통과한 후에만 적용한다. 로컬 Python 3 필요, 기본 실행 파일 python3, Windows 등에서는 ARCHIVE_PYTHON 환경변수로 python 지정 가능. 간략 entries와 addRecord의 printed_mark 기본값은 null.
+- 쓰기 액션 batch(dry-run 포함)는 임시 복사본에서 Node 정본 검증을 통과한 후에만 적용한다. SQLite 내보내기는 기본 생략하며 exporter 검증이 필요한 경우에만 CLI `batch FILE --validate-sqlite` (적용 시 `--apply` 추가) 또는 `executeBatch(...,{validateSqlite:true})`로 요청한다. 이때만 로컬 Python 3가 필요하며 `ARCHIVE_PYTHON`으로 실행 파일을 지정할 수 있다. 정본 기반 분석용 SQLite는 main의 `Performing arts archive validation` 수동 실행(`export_sqlite=true`)으로 생성하거나 동일 SHA의 기존 artifact를 재사용한다. 간략 entries와 addRecord의 printed_mark 기본값은 null.
 
 예시(실제 ID/조회 결과로 교체):
 
@@ -148,9 +148,9 @@ GitHub 요청에서도 {"op":"findResearchTasks",...} 사용 가능. from_year/t
 
 ## 4. 실행 경로와 계측
 
-[전체 설계](optimization-design.md). 기존 요청 형식 유지. getResearchContext/suggestProductionMatches/suggestIdentityLinks/findResearchTasks만으로 구성된 batch는 read-only allowlist에 따라 정본 checkout을 읽고 변경이 없음을 확인한다. 임시 전체 복사/Node 전체 검증/SQLite export/쓰기 lock은 생략한다. 알 수 없는 액션은 실패하고, 쓰기나 혼합 요청은 기존 staged full validation을 유지한다. GitHub 요청은 한 job에서 분류하고 쓰기만 테스트/기준 검증을 수행한다. 요청 제거 커밋을 위해 기존 요청 브랜치 쓰기 권한은 유지한다(main 자동 변경 없음). 원격 query는 커밋 스냅샷 기준이며 로컬에서 동시에 수동 편집하지 않는다. 전체 정본 무결성 보증은 정본 CI의 역할이며 읽기 전용 응답은 전체 검증을 수행했다는 뜻이 아니다.
+[전체 설계](optimization-design.md). 기존 요청 형식 유지. getResearchContext/suggestProductionMatches/suggestIdentityLinks/findResearchTasks만으로 구성된 batch는 read-only allowlist에 따라 정본 checkout을 읽고 변경이 없음을 확인한다. 임시 전체 복사/Node 전체 검증/SQLite export/쓰기 lock은 생략한다. 알 수 없는 액션은 실패하고, 쓰기나 혼합 요청은 staged Node 정본 검증을 유지하고 SQLite export는 명시 요청으로만 수행한다. GitHub 요청은 한 job에서 분류하고 쓰기만 테스트/기준 검증을 수행한다. 요청 제거 커밋을 위해 기존 요청 브랜치 쓰기 권한은 유지한다(main 자동 변경 없음). 원격 query는 커밋 스냅샷 기준이며 로컬에서 동시에 수동 편집하지 않는다. 전체 정본 무결성 보증은 정본 CI의 역할이며 읽기 전용 응답은 전체 검증을 수행했다는 뜻이 아니다.
 
-batch 응답에 metrics 추가: revision(GITHUB_SHA 또는 null), kind, input_actions, expanded_actions(내부 호출 포함), request_bytes(실제 CLI 입력 또는 JSON 직렬화), result_bytes(metrics 제외 JSON 결과), read_calls/files_read/cache_hits/file_bytes(엔진 읽기만), changed_files, phase_ms(stage/compute/validate/export/write), elapsed_ms, status, model_tokens(null: 모델 사용량을 관찰할 수 없음). 실패 시 가능한 범위에서 metrics를 오류 응답에도 포함한다. CI 결과 artifact와 로그를 활용하고 정본에는 실행 지표를 추가하지 않는다. 바이트 수를 토큰 실측으로 해석하지 않는다. 비교 실험용 executeBatch(...,{forceStagedQuery:true}) 옵션은 프로그래밍 인터페이스의 마지막 인자이며 평소에는 사용하지 않는다. 분류 명령: node music-archive/archive-actions.mjs classify REQUEST.json.
+batch 응답에 metrics 추가: revision(GITHUB_SHA 또는 null), kind, input_actions, expanded_actions(내부 호출 포함), request_bytes(실제 CLI 입력 또는 JSON 직렬화), result_bytes(metrics 제외 JSON 결과), read_calls/files_read/cache_hits/file_bytes(엔진 읽기만), changed_files, phase_ms(stage/compute/validate/export/write; export는 명시적으로 실행한 경우만), elapsed_ms, status, model_tokens(null: 모델 사용량을 관찰할 수 없음). 실패 시 가능한 범위에서 metrics를 오류 응답에도 포함한다. CI 결과 artifact와 로그를 활용하고 정본에는 실행 지표를 추가하지 않는다. 바이트 수를 토큰 실측으로 해석하지 않는다. 비교 실험용 executeBatch(...,{forceStagedQuery:true}) 옵션은 프로그래밍 인터페이스의 마지막 인자이며 평소에는 사용하지 않는다. 분류 명령: node music-archive/archive-actions.mjs classify REQUEST.json.
 
 ### 문맥 재사용과 응답 예산
 
