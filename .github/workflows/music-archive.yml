@@ -3,11 +3,15 @@ on:
   pull_request:
     paths:
       - 'music-archive/**'
+      - 'wiki/manifest.json'
+      - '.github/workflows/archive-actions.yml'
       - '.github/workflows/music-archive.yml'
   push:
     branches: [main]
     paths:
       - 'music-archive/**'
+      - 'wiki/manifest.json'
+      - '.github/workflows/archive-actions.yml'
       - '.github/workflows/music-archive.yml'
   workflow_dispatch:
     inputs:
@@ -29,19 +33,47 @@ jobs:
         if: (github.event_name == 'workflow_dispatch' && inputs.export_sqlite) || (github.event_name == 'pull_request' && github.event.pull_request.head.ref == 'archive/catalog-v08')
         with:
           python-version: '3.12'
+      - name: Classify archive changes
+        id: scope
+        env:
+          BEFORE_SHA: ${{ github.event.pull_request.base.sha || github.event.before }}
+        run: |
+          set -euo pipefail
+          # Unknown baselines and explicit manual validation take the full path.
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ] || [ -z "$BEFORE_SHA" ] || [ "$BEFORE_SHA" = "0000000000000000000000000000000000000000" ]; then
+            echo "code=true" >> "$GITHUB_OUTPUT"
+          else
+            git fetch --no-tags origin "$BEFORE_SHA"
+            if git diff --quiet "$BEFORE_SHA" HEAD -- music-archive ':(exclude)music-archive/data/**' ':(exclude)music-archive/*.md' .github/workflows/music-archive.yml .github/workflows/archive-actions.yml; then
+              echo "code=false" >> "$GITHUB_OUTPUT"
+            else
+              echo "code=true" >> "$GITHUB_OUTPUT"
+            fi
+          fi
       - run: node music-archive/validate.mjs
       - run: node music-archive/test-catalog-loader.mjs
+        if: steps.scope.outputs.code == 'true'
       - run: node music-archive/build-catalog-view.mjs "$RUNNER_TEMP/archive-view"
+        if: github.event_name != 'push' || steps.scope.outputs.code == 'true'
       - run: node music-archive/test-identity.mjs
+        if: steps.scope.outputs.code == 'true'
       - run: node music-archive/test-people.mjs
       - run: node music-archive/test-ensembles.mjs
       - run: node music-archive/test-reverse-index.mjs
+        if: steps.scope.outputs.code == 'true'
       - run: node music-archive/test-venues.mjs
-      - run: node --test music-archive/test-archive-actions-integration.mjs
+      - run: node --test music-archive/test-archive-actions.mjs
+        if: steps.scope.outputs.code == 'true' && github.event_name != 'pull_request'
+      - run: node --test music-archive/test-archive-actions-integration.mjs music-archive/test-catalog-append-only.mjs
+        if: steps.scope.outputs.code == 'true'
       - run: node --check music-archive/venues/app.mjs
+        if: steps.scope.outputs.code == 'true'
       - run: node --check music-archive/theatre/app.mjs
+        if: steps.scope.outputs.code == 'true'
       - run: node --check music-archive/people/app.mjs
+        if: steps.scope.outputs.code == 'true'
       - run: node --check music-archive/ensembles/app.mjs
+        if: steps.scope.outputs.code == 'true'
       - name: Generate SQLite only on demand or migration comparison
         if: (github.event_name == 'workflow_dispatch' && inputs.export_sqlite) || (github.event_name == 'pull_request' && github.event.pull_request.head.ref == 'archive/catalog-v08')
         run: python3 music-archive/export_sqlite.py "$RUNNER_TEMP/music-archive.sqlite"
@@ -51,7 +83,6 @@ jobs:
           BEFORE_SHA: ${{ github.event.pull_request.base.sha || github.event.before }}
         run: |
           if [ -z "$BEFORE_SHA" ] || [ "$BEFORE_SHA" = "0000000000000000000000000000000000000000" ]; then exit 0; fi
-          git fetch --no-tags origin "$BEFORE_SHA"
           node music-archive/check-catalog-append-only.mjs "$BEFORE_SHA"
       - name: Compare immutable v0.8 migration baseline
         if: github.event_name == 'pull_request' && github.event.pull_request.head.ref == 'archive/catalog-v08'

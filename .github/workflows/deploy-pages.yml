@@ -45,10 +45,7 @@ jobs:
           node scripts/test-viewer.mjs
           node --check music-archive/app.js
           node music-archive/validate.mjs
-          node music-archive/test-catalog-loader.mjs
-          node music-archive/test-identity.mjs
-          node music-archive/test-people.mjs
-          node music-archive/test-ensembles.mjs
+          # Archive regression tests run in music-archive.yml; keep deployment data validation.
       - name: Commit regenerated files to main
         run: |
           git add -A notes.json AI_INDEX.md ai llms.txt editorial/map editorial/maintenance/queue.md
