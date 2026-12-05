@@ -17,6 +17,7 @@ export function normalizeSourceReview(v){
  check(v&&typeof v==="object"&&!Array.isArray(v)&&Object.keys(v).every(k=>["id","title","source_ids","identifiers","checked_on","scope","note","leads"].includes(k)),"Invalid source review fields");
  check(id(v.id)&&str(v.title,300)&&date(v.checked_on)&&str(v.scope,500)&&str(v.note),"Invalid source review metadata");
  check(list(v.source_ids,x=>typeof x==="string"&&/^src-\d+$/.test(x))&&v.source_ids.length>0&&v.source_ids.length<=30,"Source review requires known source IDs");
+ check(Array.isArray(v.identifiers??[]),"Identifiers must be an array");
  const identifiers=(v.identifiers??[]).map(normalizeIdentifier);
  check(unique(identifiers)&&identifiers.length<=20,"Invalid identifiers");
  check(Array.isArray(v.leads)&&v.leads.length<=100&&unique(v.leads.map(x=>x.id)),"Invalid source review leads");
@@ -61,8 +62,10 @@ export function getSourceContext(read,o={}){
  const ids=new Set(matched.flatMap(r=>r.source_ids)),identifiers=new Set(matched.flatMap(r=>r.identifiers));
  let changed=true;
  while(changed){changed=false;for(const r of all){if(!matched.includes(r)&&(r.source_ids.some(x=>ids.has(x))||r.identifiers.some(x=>identifiers.has(x)))){matched.push(r);r.source_ids.forEach(x=>ids.add(x));r.identifiers.forEach(x=>identifiers.add(x));changed=true}}}
+ const selected=new Set(matched.map(r=>r.id));
+ const leads=latestLeads(all.filter(r=>selected.has(r.id)));
  matched=matched.sort((a,b)=>b.checked_on.localeCompare(a.checked_on)||a.id.localeCompare(b.id));
- return {reviews:page(matched,o),leads:page(latestLeads(matched),o),notice:"Prior review only; scope is not proof of exhaustive coverage. Revisit freely when new questions or evidence arise."};
+ return {reviews:page(matched,o),leads:page(leads,o),notice:"Prior review only; scope is not proof of exhaustive coverage. Revisit freely when new questions or evidence arise."};
 }
 export function findResearchLeads(read,o={}){
  const statusesWanted=o.statuses??["open","partial"];
