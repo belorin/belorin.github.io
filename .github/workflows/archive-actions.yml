@@ -4,6 +4,7 @@ on:
     paths:
       - 'music-archive/archive-actions.mjs'
       - 'music-archive/research-actions.mjs'
+      - 'music-archive/query-index.mjs'
       - 'music-archive/test-archive-actions.mjs'
       - 'music-archive/test-archive-actions-integration.mjs'
       - '.github/workflows/archive-actions.yml'
@@ -42,6 +43,8 @@ jobs:
         with:
           node-version: '22'
       - name: Apply validated batch
+        env:
+          ARCHIVE_QUERY_INDEX_REMOTE: '1'
         run: |
           set -euo pipefail
           if ! node music-archive/archive-actions.mjs batch music-archive/action-request.json --apply > /tmp/archive-result.json 2> /tmp/archive-error.json; then
