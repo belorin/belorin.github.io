@@ -1,0 +1,80 @@
+{
+  "id": "gwangju-opera-2021-7",
+  "kind": "production",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000495"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "광주 기반 단체 서울 공연. 8/27 시각은 변경 공지 반영. 주요 배역 8명만 확인; 더블캐스팅 회차 배정 미확인. 오페라 배역 성악가는 현행 category=actor를 사용하며 연극 배우와 구별. 명부는 발표된 배역/출연 관측으로 실제 출연 확정 아님."
+        }
+      }
+    },
+    {
+      "id": "cite-002",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000495"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "광주 기반 단체 서울 공연. 8/27 시각은 변경 공지 반영. 주요 배역 8명만 확인; 더블캐스팅 회차 배정 미확인. 오페라 배역 성악가는 현행 category=actor를 사용하며 연극 배우와 구별. 명부는 발표된 배역/출연 관측으로 실제 출연 확정 아님.\n\n객석 기사에서 참여 단체 및 김인재 합창지휘 확인. 8/27 공연은 공식 변경 공지에 따라 18:30. 2022 ACC 수요극장 녹화 상영과 별도. [src-000496]"
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "title": "박하사탕",
+      "genre": "music",
+      "ensemble_ids": [
+        "gwangju-city-opera",
+        "gwangju-choir",
+        "orchestra-di-fini",
+        "noi-opera-chorus"
+      ],
+      "work_ids": [
+        "lee-peppermint-candy"
+      ],
+      "venue": "국립극장 해오름극장(서울)",
+      "venue_ids": [],
+      "performance_status": "historical_schedule_unverified",
+      "series_number": "제7회 정기공연",
+      "date": "2021-08-27",
+      "time": "18:30",
+      "id": "gwangju-opera-2021-7-1",
+      "production_id": "gwangju-opera-2021-7",
+      "session_number": 1,
+      "citation_id": "cite-002"
+    },
+    {
+      "title": "박하사탕",
+      "genre": "music",
+      "ensemble_ids": [
+        "gwangju-city-opera",
+        "gwangju-choir",
+        "orchestra-di-fini",
+        "noi-opera-chorus"
+      ],
+      "work_ids": [
+        "lee-peppermint-candy"
+      ],
+      "venue": "국립극장 해오름극장(서울)",
+      "venue_ids": [],
+      "performance_status": "historical_schedule_unverified",
+      "series_number": "제7회 정기공연",
+      "date": "2021-08-28",
+      "time": "15:00",
+      "id": "gwangju-opera-2021-7-2",
+      "production_id": "gwangju-opera-2021-7",
+      "session_number": 2,
+      "citation_id": "cite-001"
+    }
+  ]
+}
