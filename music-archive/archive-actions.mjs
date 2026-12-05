@@ -7,7 +7,8 @@ import {spawnSync} from "node:child_process";
 import {performance} from "node:perf_hooks";
 import {isDeepStrictEqual as equal} from "node:util";
 import {loadCatalog,evidenceFields} from "./catalog-loader.mjs";
-import {researchContext,suggestIdentityLinks,identityApproval,findResearchTasks,getResearchContext,suggestProductionMatches,normalizeResearchOutcome,validateResearchOutcomes,getResearchTask,getResearchGoal,getProductionContext,getPersonContext} from "./research-actions.mjs";
+import {loadQueryIndex} from "./query-index.mjs";
+import {researchContext,suggestIdentityLinks,identityApproval,findResearchTasks,getResearchContext,suggestProductionMatches,normalizeResearchOutcome,validateResearchOutcomes,getResearchTask,getResearchGoal,getProductionContext,getPersonContext,indexedProductionContext} from "./research-actions.mjs";
 const root=dirname(fileURLToPath(import.meta.url));
 const readOps=new Set(["suggestIdentityLinks","findResearchTasks","getResearchContext","suggestProductionMatches","getResearchTask","getResearchGoal","getProductionContext","getPersonContext"]);
 const writeOps=new Set(["recordResearchOutcome","appendNote","acceptIdentityLinks","registerPerformance","addSource","addPerson","addWork","addEnsemble","updateEnsemble","addEnsembleEvent","addEnsembleRelation","addVenue","addConcert","updateConcert","addRoster","addRecord","updateRecord","addProductionCredits","addCredit","addIdentityLink","addReverseBatch"]);
@@ -41,13 +42,14 @@ const patch=(target,changes,expect,blocked=[])=>{
     target[k]=changes[k];
   }
 };
-export function actionEngine(data,metrics=null){
+function freezeJson(value){if(value&&typeof value==="object"){for(const x of Object.values(value))freezeJson(x);Object.freeze(value)}return value}
+export function actionEngine(data,metrics=null,{readOnly=false,queryIndex=null}={}){
   const cache=new Map(), originals=new Map(), aliases=new Map(), results=[];
   const file=p=>join(data,p);
-  const read=p=>{if(metrics)metrics.read_calls++;if(!cache.has(p)){const raw=readFileSync(file(p),"utf8");if(metrics){metrics.files_read++;metrics.file_bytes+=Buffer.byteLength(raw,"utf8")}originals.set(p,raw);cache.set(p,JSON.parse(raw))}else if(metrics)metrics.cache_hits++;return cache.get(p)};
+  const read=p=>{if(metrics)metrics.read_calls++;if(!cache.has(p)){const raw=readFileSync(file(p),"utf8");if(metrics){metrics.files_read++;metrics.file_bytes+=Buffer.byteLength(raw,"utf8")}if(!readOnly)originals.set(p,raw);const parsed=JSON.parse(raw);cache.set(p,readOnly?freezeJson(parsed):parsed)}else if(metrics)metrics.cache_hits++;return cache.get(p)};
   let derivedContext=null;
   const context=()=>{if(!derivedContext){derivedContext=researchContext(read);if(metrics)metrics.context_builds=(metrics.context_builds??0)+1}else if(metrics)metrics.context_hits=(metrics.context_hits??0)+1;return derivedContext};
-  const create=(p,x)=>{check(!existsSync(file(p))&&!cache.has(p),"File already exists: "+p);originals.set(p,null);cache.set(p,x)};
+  const create=(p,x)=>{check(!readOnly,"Read-only engine cannot create files");check(!existsSync(file(p))&&!cache.has(p),"File already exists: "+p);originals.set(p,null);cache.set(p,x)};
   const cat=()=>read("catalog.json"), cm=()=>read("concerts/index.json"), sm=()=>read("sources/index.json");
   const groups=()=>[...cm().production_ids.map(x=>"concerts/"+id(x)+".json"),...cm().standalone_ids.map(x=>"concerts/standalone/"+id(x)+".json")];
   const sourceIds=new Map();
@@ -82,7 +84,10 @@ export function actionEngine(data,metrics=null){
   }
   function findConcert(key){
     id(key);check(cm().concert_ids.includes(key),"Unknown concert: "+key);
-    for(const p of groups()){const g=read(p),c=lookup(g.concerts,key);if(c)return {g,c}}
+    const m=cm(),guesses=[key];for(let i=key.lastIndexOf("-");i>0;i=key.lastIndexOf("-",i-1))guesses.push(key.slice(0,i));
+    const direct=guesses.flatMap(k=>[...(m.production_ids.includes(k)?["concerts/"+k+".json"]:[]),...(m.standalone_ids.includes(k)?["concerts/standalone/"+k+".json"]:[])]);
+    const tried=new Set();for(const p of direct){tried.add(p);const g=read(p),c=lookup(g.concerts,key);if(c)return {g,c}}
+    for(const p of groups()){if(tried.has(p))continue;const g=read(p),c=lookup(g.concerts,key);if(c)return {g,c}}
     throw Error("Missing concert: "+key);
   }
   function split(value){
@@ -104,17 +109,17 @@ export function actionEngine(data,metrics=null){
   function run(a){
     check(obj(a)&&typeof a.op==="string","Invalid action");
     if(metrics)metrics.expanded_actions++;
-    if(writeOps.has(a.op))derivedContext=null;
+    if(writeOps.has(a.op)){check(!readOnly,"Read-only engine cannot execute writes");derivedContext=null;}
     const v=a.value;
     switch(a.op){
       case "suggestIdentityLinks": return bounded(suggestIdentityLinks(read,a,context()),a);
       case "findResearchTasks": return bounded(findResearchTasks(read,a,context()),a);
       case "getResearchContext": return bounded(getResearchContext(read,a,context()),a);
-      case "suggestProductionMatches": return bounded(suggestProductionMatches(read,a,context()),a);
-      case "getResearchTask": return bounded(getResearchTask(read,a,derivedContext??undefined),a);
-      case "getResearchGoal": return bounded(getResearchGoal(read,a,derivedContext??undefined),a);
-      case "getProductionContext": return bounded(getProductionContext(read,a),a);
-      case "getPersonContext": return bounded(getPersonContext(read,a,derivedContext??undefined),a);
+      case "suggestProductionMatches": return bounded(suggestProductionMatches(read,a,queryIndex&&!derivedContext?indexedProductionContext(read,a,queryIndex):context()),a);
+      case "getResearchTask": return bounded(getResearchTask(read,a,derivedContext??undefined,queryIndex),a);
+      case "getResearchGoal": return bounded(getResearchGoal(read,a,derivedContext??undefined,queryIndex),a);
+      case "getProductionContext": return bounded(getProductionContext(read,a,queryIndex),a);
+      case "getPersonContext": return bounded(getPersonContext(read,a,derivedContext??undefined,queryIndex),a);
       case "recordResearchOutcome":{
         const outcome=normalizeResearchOutcome(v),ledger=read("research-outcomes.json");
         append(ledger.attempts,outcome);
@@ -262,7 +267,7 @@ export function actionEngine(data,metrics=null){
   }
   return {
     run(actions){check(Array.isArray(actions)&&actions.length>0&&actions.length<=500,"Expected 1–500 actions");for(const [i,a] of actions.entries()){try{const r=run(resolveAliases(a));if(a.as!==undefined){id(a.as);check(!aliases.has(a.as),"Alias already exists");aliases.set(a.as,r)}results.push({op:a.op,id:r})}catch(e){throw Error("Action "+(i+1)+": "+e.message)}}return results},
-    changes(){return [...cache].filter(([p,v])=>originals.get(p)===null||!equal(JSON.parse(originals.get(p)),v)).map(([p,v])=>({path:p,before:originals.get(p),after:json(v)}))},
+    changes(){if(readOnly)return [];return [...cache].filter(([p,v])=>{if(originals.get(p)===null)return true;if(metrics)metrics.preimage_reparses=(metrics.preimage_reparses??0)+1;return !equal(JSON.parse(originals.get(p)),v)}).map(([p,v])=>({path:p,before:originals.get(p),after:json(v)}))},
     read
   };
 }
@@ -303,8 +308,8 @@ function writeChanges(data,changes){
   try{for(const c of changes){const p=join(data,c.path),tmp=p+".archive-action-tmp";mkdirSync(dirname(p),{recursive:true});writeFileSync(tmp,c.after,{flag:"wx"});try{renameSync(tmp,p)}catch(e){rmSync(tmp,{force:true});throw e}done.push(c)}}
   catch(e){for(const c of done.reverse()){const p=join(data,c.path);if(c.before===null)rmSync(p);else writeFileSync(p,c.before)}throw e}
 }
-export async function executeBatch(archiveRoot,actions,apply=false,{forceStagedQuery=false,requestBytes=null,validateSqlite=false}={}){
-  const started=performance.now(), metrics={schema:1,revision:process.env.GITHUB_SHA||null,kind:null,input_actions:Array.isArray(actions)?actions.length:null,expanded_actions:0,request_bytes:requestBytes??bytes(actions),result_bytes:null,files_read:0,read_calls:0,cache_hits:0,file_bytes:0,context_builds:0,context_hits:0,changed_files:0,phase_ms:{},model_tokens:null,status:"failed"};
+export async function executeBatch(archiveRoot,actions,apply=false,{forceStagedQuery=false,requestBytes=null,validateSqlite=false,queryIndexFile,queryIndexRemote}={}){
+  const started=performance.now(), metrics={schema:1,revision:process.env.GITHUB_SHA||null,kind:null,input_actions:Array.isArray(actions)?actions.length:null,expanded_actions:0,request_bytes:requestBytes??bytes(actions),result_bytes:null,files_read:0,read_calls:0,cache_hits:0,file_bytes:0,context_builds:0,context_hits:0,preimage_reparses:0,query_index_used:false,changed_files:0,phase_ms:{},model_tokens:null,status:"failed"};
   const data=join(archiveRoot,"data"), lock=join(archiveRoot,".archive-action-lock");
   let stage,locked=false;
   try{
@@ -319,7 +324,10 @@ export async function executeBatch(archiveRoot,actions,apply=false,{forceStagedQ
     }
     metrics.phase_ms.stage=Math.round(performance.now()-t);
     t=performance.now();
-    const e=actionEngine(fast?data:join(stage,"data"),metrics),results=e.run(actions),changes=e.changes();
+    const focused=fast&&actions.some(a=>["getProductionContext","getPersonContext","getResearchTask","getResearchGoal","suggestProductionMatches"].includes(a.op));
+    const queryIndex=focused?await loadQueryIndex(archiveRoot,{file:queryIndexFile,remote:queryIndexRemote}):null;
+    metrics.query_index_used=!!queryIndex;
+    const e=actionEngine(fast?data:join(stage,"data"),metrics,{readOnly:fast,queryIndex}),results=e.run(actions),changes=e.changes();
     metrics.phase_ms.compute=Math.round(performance.now()-t);
     metrics.changed_files=changes.length;
     if(metrics.kind==="query")check(changes.length===0,"Read-only request attempted a data change");
@@ -339,7 +347,7 @@ export async function executeBatch(archiveRoot,actions,apply=false,{forceStagedQ
 async function main(){
   const [cmd,...args]=process.argv.slice(2);
   if(cmd==="find"){check(args.length===2||args.length===3,"find KIND QUERY [LIMIT]");return search(join(root,"data"),args[0],args[1],args[2]===undefined?20:Number(args[2]))}
-  if(["suggestIdentityLinks","findResearchTasks","getResearchContext","suggestProductionMatches"].includes(cmd)){check(args.length===1,"Provide options JSON file or -");const o=JSON.parse(readFileSync(args[0]==="-"?0:resolve(args[0]),"utf8"));const e=actionEngine(join(root,"data"));return e.run([{...o,op:cmd}])[0].id}
+  if(["suggestIdentityLinks","findResearchTasks","getResearchContext","suggestProductionMatches"].includes(cmd)){check(args.length===1,"Provide options JSON file or -");const o=JSON.parse(readFileSync(args[0]==="-"?0:resolve(args[0]),"utf8"));const out=await executeBatch(root,[{...o,op:cmd}]);return out.results[0].id}
   if(cmd==="classify"){check(args.length===1,"classify FILE|-");return {kind:classifyActions(JSON.parse(readFileSync(args[0]==="-"?0:resolve(args[0]),"utf8")))}}
   if(cmd==="batch"){const flags=args.slice(1);check(args.length>=1&&flags.every(x=>["--apply","--validate-sqlite"].includes(x))&&new Set(flags).size===flags.length,"batch FILE|- [--apply] [--validate-sqlite]");const raw=readFileSync(args[0]==="-"?0:resolve(args[0]),"utf8");return executeBatch(root,JSON.parse(raw),flags.includes("--apply"),{requestBytes:Buffer.byteLength(raw,"utf8"),validateSqlite:flags.includes("--validate-sqlite")})}
   throw Error("Usage: archive-actions.mjs find KIND QUERY [LIMIT] | batch FILE|- [--apply] [--validate-sqlite]");
