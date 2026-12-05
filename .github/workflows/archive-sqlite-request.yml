@@ -1,0 +1,44 @@
+name: Archive SQLite on-demand request
+on:
+  push:
+    branches:
+      - 'archive-sqlite/**'
+    paths:
+      - 'music-archive/sqlite-request.txt'
+permissions:
+  contents: read
+jobs:
+  export:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Resolve immutable source revision
+        id: revision
+        run: |
+          set -euo pipefail
+          source=$(cat music-archive/sqlite-request.txt)
+          [[ "$source" =~ ^[0-9a-f]{40}$ ]]
+          test "$source" = "$(git rev-parse HEAD^)"
+          test "$(git diff --name-only HEAD^ HEAD)" = "music-archive/sqlite-request.txt"
+          git checkout --detach "$source"
+          echo "sha=$source" >> "$GITHUB_OUTPUT"
+      - name: Validate and export only the requested revision
+        env:
+          SOURCE_SHA: ${{ steps.revision.outputs.sha }}
+        run: |
+          node music-archive/validate.mjs
+          GITHUB_SHA="$SOURCE_SHA" python3 music-archive/export_sqlite.py "$RUNNER_TEMP/music-archive.sqlite"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: music-archive-sqlite-${{ steps.revision.outputs.sha }}
+          path: ${{ runner.temp }}/music-archive.sqlite
+          if-no-files-found: error
+          retention-days: 90
