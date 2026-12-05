@@ -5747,6 +5747,30 @@
       "name": "조선대학교 발레단",
       "type": "ballet",
       "region": "광주"
+    },
+    {
+      "id": "orchestra-di-fini",
+      "name": "오케스트라 디 피니",
+      "type": "orchestra",
+      "region": "미확인"
+    },
+    {
+      "id": "noi-opera-chorus",
+      "name": "노이 오페라 코러스",
+      "type": "choir",
+      "region": "미확인"
+    },
+    {
+      "id": "klang-symphony-orchestra",
+      "name": "클랑 심포니 오케스트라",
+      "type": "orchestra",
+      "region": "광주"
+    },
+    {
+      "id": "tap-rhythm-site",
+      "name": "리듬사이트",
+      "type": "dance",
+      "region": "미확인"
     }
   ],
   "ensemble_relations": [
@@ -14468,6 +14492,97 @@
       "author": null,
       "composer": null,
       "genre": "theatre"
+    },
+    {
+      "id": "verdi-aida",
+      "title": "아이다",
+      "author": null,
+      "composer": "주세페 베르디",
+      "genre": "music"
+    },
+    {
+      "id": "jeong-mangbuun",
+      "title": "망부운",
+      "author": null,
+      "composer": "정율성",
+      "genre": "music"
+    },
+    {
+      "id": "bizet-carmen",
+      "title": "카르멘",
+      "author": null,
+      "composer": "조르주 비제",
+      "genre": "music"
+    },
+    {
+      "id": "verdi-forza",
+      "title": "운명의 힘",
+      "author": null,
+      "composer": "주세페 베르디",
+      "genre": "music"
+    },
+    {
+      "id": "lee-peppermint-candy",
+      "title": "박하사탕",
+      "author": null,
+      "composer": "이건용",
+      "genre": "music"
+    },
+    {
+      "id": "mozart-magic-flute",
+      "title": "마술피리",
+      "author": null,
+      "composer": "볼프강 아마데우스 모차르트",
+      "genre": "music"
+    },
+    {
+      "id": "puccini-turandot",
+      "title": "투란도트",
+      "author": null,
+      "composer": "자코모 푸치니",
+      "genre": "music"
+    },
+    {
+      "id": "donizetti-elixir",
+      "title": "사랑의 묘약",
+      "author": null,
+      "composer": "가에타노 도니체티",
+      "genre": "music"
+    },
+    {
+      "id": "puccini-tosca",
+      "title": "토스카",
+      "author": null,
+      "composer": "자코모 푸치니",
+      "genre": "music"
+    },
+    {
+      "id": "opera-cinderella-unspecified",
+      "title": "신데렐라",
+      "author": null,
+      "composer": null,
+      "genre": "music"
+    },
+    {
+      "id": "verdi-traviata",
+      "title": "라 트라비아타",
+      "author": null,
+      "composer": "주세페 베르디",
+      "genre": "music"
+    },
+    {
+      "id": "mozart-figaro",
+      "title": "피가로의 결혼",
+      "author": null,
+      "composer": "볼프강 아마데우스 모차르트",
+      "genre": "music"
+    },
+    {
+      "id": "opera-yonga",
+      "title": "용아",
+      "author": null,
+      "composer": null,
+      "genre": "music"
     }
   ],
   "roster_ids": [
@@ -14819,7 +14934,18 @@
     "2015-shin-may-song-cast",
     "2015-shin-may-song-citizen-cast",
     "arko-1994-gj-ballet-requiem-cast",
-    "arko-1994-gj-ballet-gala-cast"
+    "arko-1994-gj-ballet-gala-cast",
+    "gwangju-opera-2018-1-cast-all",
+    "gwangju-opera-2021-7-cast-all",
+    "gwangju-opera-2023-14-cast-1",
+    "gwangju-opera-2023-14-cast-2",
+    "gwangju-opera-2023-14-cast-common",
+    "gwangju-opera-2025-19-cast-all",
+    "gwangju-opera-2025-20-cast-1",
+    "gwangju-opera-2025-20-cast-2",
+    "gwangju-opera-2025-20-cast-common",
+    "gwangju-opera-2026-21-cast-all",
+    "gwangju-opera-2026-22-cast-all"
   ],
   "persons": [],
   "production_credit_ids": [
@@ -15762,7 +15888,13 @@
     "2015-shin-may-song",
     "arko-1994-gj-ballet-requiem",
     "arko-1994-chosun-ganggangsullae",
-    "arko-1994-gj-choir-german-requiem"
+    "arko-1994-gj-choir-german-requiem",
+    "gwangju-opera-2018-1",
+    "gwangju-opera-2021-7",
+    "gwangju-opera-2023-14",
+    "gwangju-opera-2025-19",
+    "gwangju-opera-2025-20",
+    "gwangju-opera-2026-21"
   ],
   "career_events": [
     {

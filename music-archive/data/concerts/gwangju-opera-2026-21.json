@@ -1,0 +1,45 @@
+{
+  "id": "gwangju-opera-2026-21",
+  "kind": "production",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000506"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "ACC 공연정보의 배역 및 제작진 확인. 탭댄스 리듬사이트 협업. 오페라 배역 성악가는 현행 category=actor를 사용하며 연극 배우와 구별. 명부는 발표된 배역/출연 관측으로 실제 출연 확정 아님."
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "title": "콘서트 오페라 카르멘",
+      "genre": "music",
+      "ensemble_ids": [
+        "gwangju-city-opera",
+        "camerata-jeonnam",
+        "tap-rhythm-site"
+      ],
+      "work_ids": [
+        "bizet-carmen"
+      ],
+      "venue": "ACC 예술극장 극장2",
+      "venue_ids": [
+        "acc-theater-2"
+      ],
+      "performance_status": "historical_schedule_unverified",
+      "series_number": "제21회 정기공연",
+      "date": "2026-05-16",
+      "time": "19:00",
+      "id": "gwangju-opera-2026-21-1",
+      "production_id": "gwangju-opera-2026-21",
+      "session_number": 1,
+      "citation_id": "cite-001"
+    }
+  ]
+}
