@@ -5559,6 +5559,16 @@
       "region": null,
       "type": "theatre",
       "note": "빛고을인형극제 광주 초청 기록에 한정."
+    },
+    {
+      "id": "gwangju-city-opera",
+      "name": "전남광주통합특별시립오페라단",
+      "type": "music"
+    },
+    {
+      "id": "gwangju-cbs-youth-choir",
+      "name": "광주CBS소년소녀합창단",
+      "type": "choir"
     }
   ],
   "ensemble_relations": [
@@ -14176,6 +14186,12 @@
       "genre": "theatre",
       "author": null,
       "composer": null
+    },
+    {
+      "id": "puccini-la-boheme",
+      "title": "라 보엠",
+      "composer": "푸치니",
+      "genre": "music"
     }
   ],
   "roster_ids": [
@@ -14510,7 +14526,9 @@
     "2018-dongshin-old-comedian-cast",
     "1979-y-painter-yoon-cast",
     "1993-gjfest-maninbo-yoon-cast",
-    "2026-hope-swallow-reading-cast"
+    "2026-hope-swallow-reading-cast",
+    "2026-gwangju-city-opera-la-boheme-cast",
+    "2026-gwangju-city-opera-la-boheme-banda"
   ],
   "persons": [],
   "production_credit_ids": [
@@ -15434,7 +15452,8 @@
     "2009-parangsae-frog-suwon",
     "2010-parangsae-little-prince",
     "2025-dream-hati-pilot",
-    "2026-hope-swallow-reading"
+    "2026-hope-swallow-reading",
+    "2026-gwangju-city-opera-la-boheme"
   ],
   "career_events": [
     {
