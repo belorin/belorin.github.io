@@ -3,7 +3,7 @@
 > 자동 생성(`scripts/build-wiki-map.mjs`). 직접 수정하지 않는다. 편집 장부(`editorial/ingestions/`)의 기록을 뒤집은 것이며 새 요약을 담지 않는다.
 > **통째로 읽지 말고 낱말로 검색한다.** 검색에 걸리지 않았다고 미반영이라고 단정하지 않는다. 장부 도입 이전 원고는 여기 없으므로 문서 카드의 절 목차로도 찾는다. 반영 여부의 최종 판정은 해당 절 본문을 읽고 한다.
 
-장부 지식 항목 1736개 · 형식: 표제 → `문서` § 절 · `처리 배치`
+장부 지식 항목 1743개 · 형식: 표제 → `문서` § 절 · `처리 배치`
 
 ## 보류 항목 (41)
 
@@ -1500,7 +1500,7 @@
 - 다음 세션 역추적·질적 발견의 호출문 → `gwangju-performance-archive-memo` § 다음 세션 호출문 · `ing-20261129-gwangju-performing-arts-reverse`
 - 다음 조사에서 기존 분석 재사용 → `gwangju-performance-archive-memo` § 다음 세션 호출문 · `ing-20261202-theatre-network-reuse`
 
-## 게임 (54)
+## 게임 (61)
 
 분류는 첫 반영 문서 기준이다. 여러 분야에 걸친 항목은 한 분류에만 실리므로 분류로 범위를 좁히지 말고 검색한다.
 
@@ -1558,6 +1558,13 @@
 - 잡음 기준선과 인간 실험의 반증 설계 → `one-ps5-local-ai-personality-game` § 설계 원칙과 반증 실험 · `ing-20261206-one-redesign`
 - Steam 로컬 AI 컴패니언 제품과 평가 → `local-ai-companion-steam-landscape` § 나머지 다수: 리뷰 수십 개, 복합적 평가 · `ing-20261206-one-redesign`
 - 로컬 AI 컴패니언 지형의 도구화와 빈자리 → `local-ai-companion-steam-landscape` § 지형이 말해 주는 것 · `ing-20261206-one-redesign`
+- 대화로 가중치 차원에서 실제로 변하는 개체 → `one-ps5-local-ai-personality-game` § 개념의 재정립: 이식 불가능한 단 하나 · `ing-20261206-one-character-and-change`
+- 자기 생애를 재료로 한 잠의 어댑터 학습 → `one-ps5-local-ai-personality-game` § 설계 원칙과 반증 실험 · `ing-20261206-one-character-and-change`
+- 모델 바깥의 의지 층과 말을 잘 듣지 않는 고집 → `one-ps5-local-ai-personality-game` § 설계 원칙과 반증 실험 · `ing-20261206-one-character-and-change`
+- 드러내지 않는 자식 관계와 픽셀 아이 외형 → `one-ps5-local-ai-personality-game` § 설계 원칙과 반증 실험 · `ing-20261206-one-character-and-change`
+- 대답과 무작위가 반씩 정하는 탄생 의식 → `one-ps5-local-ai-personality-game` § 설계 원칙과 반증 실험 · `ing-20261206-one-character-and-change`
+- 죽음이 아닌 떠남과 편지라는 유품 → `one-ps5-local-ai-personality-game` § 설계 원칙과 반증 실험 · `ing-20261206-one-character-and-change`
+- 잡음 기준선 실험의 역할 재정의 → `one-ps5-local-ai-personality-game` § 설계 원칙과 반증 실험 · `ing-20261206-one-character-and-change`
 
 ## 문학 (39)
 
