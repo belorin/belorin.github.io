@@ -155,7 +155,7 @@
 
 - **광주소극장축제**(1998~): 시립극단과 별개의 민간 공연예술 조사 축. `series_number`에 `제N회 광주소극장축제`를 기록하고 협력극장 공연·초청작·기간 앵커는 documentation_note에 적는다. 장르를 연극으로 일괄 분류하지 않으며 공식 편성표의 내부 상충과 개별 개최 확인을 구별한다. 연도별 자료원과 미해결 단서는 작업 메모에 둔다.
 - **분석 연구**는 등록 규칙과 분석 가정을 분리한다.
-  - 대규모 관계망 분석은 필요할 때 main에서 `Performing arts archive validation`을 수동 실행(`export_sqlite=true`)하여 해당 커밋의 SQLite artifact를 생성하거나, 같은 SHA로 이미 생성한 artifact를 재사용한다. `archive_metadata.source_commit`·스키마·입력 해시를 먼저 확인하고 정본 JSON을 하나씩 읽지 않는다.
+  - 대규모 관계망 분석은 필요할 때 main에서 `Performing arts archive validation`을 수동 실행(`export_sqlite=true`)하여 해당 커밋의 SQLite artifact를 생성하거나, 같은 SHA로 이미 생성한 artifact를 재사용한다. GitHub 도구만 쓰는 에이전트는 ACTIONS.md의 SQLite 요청 브랜치 방식으로도 생성할 수 있다. `archive_metadata.source_commit`·스키마·입력 해시를 먼저 확인하고 정본 JSON을 하나씩 읽지 않는다.
   - 이름·지역·시기·직능 맥락의 잠정 연결을 쓰되 등급과 distinct를 보존하고, 동명 충돌은 분리한다. 결론을 바꾸는 연결만 검증 우선순위로 삼는다. 분석 가정으로 정본 판정을 덮어쓰지 않는다.
   - 공동 제작을 회차·레퍼토리·소속·기관 직책과 구별하고, 심사·수상·지원은 별도 층으로 둔다. 심사위원을 공동 제작자로 세지 않는다.
   - 기존 발견은 [연결망 분석 장부](../wiki/gwangju-theatre-social-network-analysis.md)와 [극단 생태계](../wiki/gwangju-small-theatre-ecology.md)의 분석 ID·발견 키로 확인하고 재보고하지 않는다(예: NET-07에서 재확인된 NET-06-A 2022년까지 5각형, NET-06-B 2026년까지 3각형). 새 제작·직능·기관·소속 변화나 반증이 있을 때만 발전시킨다. 연구 결과는 위키, 사실·근거는 DB, 인간 접근 자료는 인간탐구 장부에 둔다.
