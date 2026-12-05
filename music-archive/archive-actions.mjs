@@ -8,10 +8,11 @@ import {performance} from "node:perf_hooks";
 import {isDeepStrictEqual as equal} from "node:util";
 import {loadCatalog,evidenceFields} from "./catalog-loader.mjs";
 import {loadQueryIndex} from "./query-index.mjs";
+import {normalizeSourceReview,validateSourceReviews,getSourceContext,findResearchLeads} from "./source-reviews.mjs";
 import {researchContext,suggestIdentityLinks,identityApproval,findResearchTasks,getResearchContext,suggestProductionMatches,normalizeResearchOutcome,validateResearchOutcomes,getResearchTask,getResearchGoal,getProductionContext,getPersonContext,indexedProductionContext} from "./research-actions.mjs";
 const root=dirname(fileURLToPath(import.meta.url));
-const readOps=new Set(["suggestIdentityLinks","findResearchTasks","getResearchContext","suggestProductionMatches","getResearchTask","getResearchGoal","getProductionContext","getPersonContext"]);
-const writeOps=new Set(["recordResearchOutcome","appendNote","acceptIdentityLinks","registerPerformance","addSource","addPerson","addWork","addEnsemble","updateEnsemble","addEnsembleEvent","addEnsembleRelation","addVenue","addConcert","updateConcert","addRoster","addRecord","updateRecord","addProductionCredits","addCredit","addIdentityLink","addReverseBatch"]);
+const readOps=new Set(["getSourceContext","findResearchLeads","suggestIdentityLinks","findResearchTasks","getResearchContext","suggestProductionMatches","getResearchTask","getResearchGoal","getProductionContext","getPersonContext"]);
+const writeOps=new Set(["recordSourceReview","recordResearchOutcome","appendNote","acceptIdentityLinks","registerPerformance","addSource","addPerson","addWork","addEnsemble","updateEnsemble","addEnsembleEvent","addEnsembleRelation","addVenue","addConcert","updateConcert","addRoster","addRecord","updateRecord","addProductionCredits","addCredit","addIdentityLink","addReverseBatch"]);
 const bytes=x=>Buffer.byteLength(JSON.stringify(x),"utf8");
 function bounded(result,a){
   const budget=a.response_budget_bytes;
@@ -120,6 +121,18 @@ export function actionEngine(data,metrics=null,{readOnly=false,queryIndex=null}=
       case "getResearchGoal": return bounded(getResearchGoal(read,a,derivedContext??undefined,queryIndex),a);
       case "getProductionContext": return bounded(getProductionContext(read,a,queryIndex),a);
       case "getPersonContext": return bounded(getPersonContext(read,a,derivedContext??undefined,queryIndex),a);
+      case "getSourceContext": return bounded(getSourceContext(read,a),a);
+      case "findResearchLeads": return bounded(findResearchLeads(read,a),a);
+      case "recordSourceReview":{
+        check(obj(v),"Source review value required");
+        const {sources=[],...entry}=v;
+        check(Array.isArray(sources)&&sources.length<=30&&sources.every(s=>obj(s)&&url(s.url)),"Invalid review sources");
+        const source_ids=[...new Set([...(entry.source_ids??[]),...sources.map(s=>source(s.url,s))])];
+        const review=normalizeSourceReview({...entry,source_ids}),ledger=read("source-reviews.json");
+        append(ledger.reviews,review);
+        validateSourceReviews(ledger,sm().source_ids,[...cm().production_ids,...cm().standalone_ids]);
+        return review.id;
+      }
       case "recordResearchOutcome":{
         const outcome=normalizeResearchOutcome(v),ledger=read("research-outcomes.json");
         append(ledger.attempts,outcome);
@@ -347,7 +360,7 @@ export async function executeBatch(archiveRoot,actions,apply=false,{forceStagedQ
 async function main(){
   const [cmd,...args]=process.argv.slice(2);
   if(cmd==="find"){check(args.length===2||args.length===3,"find KIND QUERY [LIMIT]");return search(join(root,"data"),args[0],args[1],args[2]===undefined?20:Number(args[2]))}
-  if(["suggestIdentityLinks","findResearchTasks","getResearchContext","suggestProductionMatches"].includes(cmd)){check(args.length===1,"Provide options JSON file or -");const o=JSON.parse(readFileSync(args[0]==="-"?0:resolve(args[0]),"utf8"));const out=await executeBatch(root,[{...o,op:cmd}]);return out.results[0].id}
+  if(["suggestIdentityLinks","findResearchTasks","getResearchContext","suggestProductionMatches","getSourceContext","findResearchLeads"].includes(cmd)){check(args.length===1,"Provide options JSON file or -");const o=JSON.parse(readFileSync(args[0]==="-"?0:resolve(args[0]),"utf8"));const out=await executeBatch(root,[{...o,op:cmd}]);return out.results[0].id}
   if(cmd==="classify"){check(args.length===1,"classify FILE|-");return {kind:classifyActions(JSON.parse(readFileSync(args[0]==="-"?0:resolve(args[0]),"utf8")))}}
   if(cmd==="batch"){const flags=args.slice(1);check(args.length>=1&&flags.every(x=>["--apply","--validate-sqlite"].includes(x))&&new Set(flags).size===flags.length,"batch FILE|- [--apply] [--validate-sqlite]");const raw=readFileSync(args[0]==="-"?0:resolve(args[0]),"utf8");return executeBatch(root,JSON.parse(raw),flags.includes("--apply"),{requestBytes:Buffer.byteLength(raw,"utf8"),validateSqlite:flags.includes("--validate-sqlite")})}
   throw Error("Usage: archive-actions.mjs find KIND QUERY [LIMIT] | batch FILE|- [--apply] [--validate-sqlite]");
