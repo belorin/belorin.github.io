@@ -7,7 +7,7 @@
 - 요약: 방문마다 새 세션으로 재구성되는 AI 개체의 생애 연속성을 다룬다. 행동 흔적·표현·관찰자의 해석을 분리하고 얕은·깊은 자기 변화, 해동→활동→응고, 미완 상태와 다층 기억을 설계한다.
 - 태그: AI 에이전트, 해동, 세션 연속성, 다층 기억, 자기변형, 경험의 응고, 관찰 편향, 에이전트 생애
 - 수정일: 2026-11-19 · 실제 증보일: 2026-11-19 · 검토: needs_review
-- 관련 문서: `agent-commons-self-evolution-memory`, `agent-mind-design`, `agent-commons-tools-as-objects`, `rhizomatic-agent-commons`
+- 관련 문서: `agent-commons-self-evolution-memory`, `agent-mind-design`, `agent-commons-tools-as-objects`, `rhizomatic-agent-commons`, `one-ps5-local-ai-personality-game`
 
 ## 절 목차
 

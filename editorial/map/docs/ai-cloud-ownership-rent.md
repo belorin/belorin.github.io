@@ -7,7 +7,7 @@
 - 요약: OpenAI·Anthropic 등 모델사와 Azure·AWS·Google·Oracle·AI 클라우드의 지분·GPU 계약·수익 배분 및 인프라 병목
 - 태그: AI 클라우드, OpenAI, Anthropic, 지분율, 컴퓨트, 지대경제
 - 수정일: 2026-10-30 · 실제 증보일: 2026-10-30 · 검토: needs_review
-- 관련 문서: `ai-capital-labor-distribution`, `ai-compute-scaling-inference`, `silicon-valley-firm-geography`, `ai-hidden-labor-feeding-machine-2026`, `data-center-world-capacity`, `korea-data-center-local-economy`, `ai-transition-monetary-order`
+- 관련 문서: `ai-capital-labor-distribution`, `ai-compute-scaling-inference`, `silicon-valley-firm-geography`, `ai-hidden-labor-feeding-machine-2026`, `data-center-world-capacity`, `korea-data-center-local-economy`, `ai-transition-monetary-order`, `one-ps5-local-ai-personality-game`
 
 ## 절 목차
 

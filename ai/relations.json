@@ -15,7 +15,7 @@
     "wiki/manifest.json",
     "wiki/relations.json"
   ],
-  "edge_count": 949,
+  "edge_count": 959,
   "edges": [
     {
       "from": "living-notes",
@@ -3258,6 +3258,12 @@
       "basis": "manifest.related"
     },
     {
+      "from": "ai-cloud-ownership-rent",
+      "to": "one-ps5-local-ai-personality-game",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
       "from": "us-labor-market-geography-2026",
       "to": "ai-economic-transition",
       "type": "related_to",
@@ -3416,6 +3422,12 @@
     {
       "from": "ps5-storage-anime-live-games",
       "to": "anime-urban-live-service-nte-tof",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "ps5-storage-anime-live-games",
+      "to": "one-ps5-local-ai-personality-game",
       "type": "related_to",
       "basis": "manifest.related"
     },
@@ -4058,6 +4070,12 @@
     {
       "from": "local-llm-industrial-operations",
       "to": "ai-agent-knowledge-ecology",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "local-llm-industrial-operations",
+      "to": "one-ps5-local-ai-personality-game",
       "type": "related_to",
       "basis": "manifest.related"
     },
@@ -4722,6 +4740,12 @@
       "basis": "manifest.related"
     },
     {
+      "from": "agent-mind-design",
+      "to": "one-ps5-local-ai-personality-game",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
       "from": "agent-commons-formation-history",
       "to": "rhizomatic-agent-commons",
       "type": "related_to",
@@ -4844,6 +4868,12 @@
     {
       "from": "agent-commons-cryostasis-continuity",
       "to": "rhizomatic-agent-commons",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "agent-commons-cryostasis-continuity",
+      "to": "one-ps5-local-ai-personality-game",
       "type": "related_to",
       "basis": "manifest.related"
     },
@@ -5426,6 +5456,36 @@
     {
       "from": "gwangju-small-theatre-ecology",
       "to": "gwangju-theatre-social-network-analysis",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "one-ps5-local-ai-personality-game",
+      "to": "ai-cloud-ownership-rent",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "one-ps5-local-ai-personality-game",
+      "to": "local-llm-industrial-operations",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "one-ps5-local-ai-personality-game",
+      "to": "agent-mind-design",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "one-ps5-local-ai-personality-game",
+      "to": "agent-commons-cryostasis-continuity",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "one-ps5-local-ai-personality-game",
+      "to": "ps5-storage-anime-live-games",
       "type": "related_to",
       "basis": "manifest.related"
     },

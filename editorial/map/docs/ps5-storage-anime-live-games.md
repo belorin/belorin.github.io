@@ -7,7 +7,7 @@
 - 요약: 원신·명조·젠레스 존 제로·이환 등의 요구 용량을 비교하고, PS5 외장 USB와 내부 M.2 SSD의 기능 차이, HIKSEMI FUTURE 2TB와 고용량 SSD의 구매 판단을 설명한다.
 - 태그: PS5, M.2 SSD, 게임 용량, USB 외장 저장장치, HIKSEMI, 저장공간, 낸드 가격, 무료 게임
 - 수정일: 2026-10-30 · 실제 증보일: 2026-10-30 · 검토: needs_review
-- 관련 문서: `china-anime-game-industry`, `anime-urban-live-service-nte-tof`
+- 관련 문서: `china-anime-game-industry`, `anime-urban-live-service-nte-tof`, `one-ps5-local-ai-personality-game`
 
 ## 절 목차
 
