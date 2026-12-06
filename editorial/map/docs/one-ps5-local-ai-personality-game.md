@@ -2,7 +2,7 @@
 
 > 자동 생성 문서 카드. 직접 수정하지 않는다. 판단은 반드시 아래 원고의 해당 절 본문을 읽고 한다.
 
-- id: `one-ps5-local-ai-personality-game` · 분류: 게임 · 공개 · 원고: [wiki/one-ps5-local-ai-personality-game.md](../../../wiki/one-ps5-local-ai-personality-game.md) · 17,097자 · 절 15개
+- id: `one-ps5-local-ai-personality-game` · 분류: 게임 · 공개 · 원고: [wiki/one-ps5-local-ai-personality-game.md](../../../wiki/one-ps5-local-ai-personality-game.md) · 22,466자 · 절 17개
 - 별칭: ONE AI 게임, 콘솔 지능 서버, 영속적 AI 인격, 단 하나의 생애 AI, 이식 불가능한 AI 개체
 - 요약: PS5용 3,000원 로컬 AI 게임으로 출발해, 비판적 검토(세이브 구조·인증·규제·경쟁 지형) 끝에 이식 불가능한 단 하나의 생애를 PC 바닥 사양에서 구현하는 기획으로 재정립한 문서.
 - 태그: PS5, 로컬 LLM, LoRA, AI 인격, 게임 기획, 연산 주권, 이식 불가능성, 디지털 소유, AI 컴패니언 규제, Steam
@@ -26,9 +26,11 @@
 - 검토 결과: PS5 전제가 무너지는 지점 · L112–126 · 1,669자 · `4869ff7b` — 2026년 12월 6일, 기획의 실패 조건을 찾는 방향으로 외부 자료를 조사했다.
 - 개념의 재정립: 이식 불가능한 단 하나 · L128–140 · 1,520자 · `ae9526d2` — 최초 초안의 고유성은 "같은 모델에서 출발한 두 개체가 서로 다르게 자란다"는 질적 차이였다.
 - 소유와 유일성의 긴장 · L142–150 · 1,185자 · `816ea147` — "구독이 아니라 소유"라는 기획 의도에는 근거가 있다.
-- 플랫폼 결론: PC 우선, 바닥 사양 기준 · L152–163 · 934자 · `cfadf157` — 첫 출시는 PC다.
-- 설계 원칙과 반증 실험 · L165–186 · 2,516자 · `31d8314f` — 새 설계의 원칙은 한 문장이다.
-- 검증 상태 · L188–190 · 277자 · `420ecca8` — 최초 기획의 절들은 대화 기반 총합이다.
+- 플랫폼 결론: PC 우선, 바닥 사양 기준 · L152–163 · 1,127자 · `87cef588` — 첫 출시는 PC다.
+- 설계 원칙과 반증 실험 · L165–186 · 2,603자 · `5b977870` — 새 설계의 원칙은 한 문장이다.
+- v0a 시제품과 첫 실측 · L188–212 · 2,295자 · `9c8603d5` — 2026년 12월 6일, 재정립 뒤의 첫 단계인 v0 시제품 가운데 v0a의 뼈대(대화, 지울 수 없는 생애 기록, 부재 중 일기)를 기획자의 PC에 만들고 처음으로 속도와 메모리를 쟀다.
+- v0b: 깊은 잠, 떠남, 대화에서 생기는 몸 · L214–245 · 2,524자 · `855530b3` — 같은 날 3차로 남은 세 가지를 넣었다.
+- 검증 상태 · L247–249 · 495자 · `58026775` — 최초 기획의 절들은 대화 기반 총합이다.
 
 ## 장부에 기록된 반영 지식
 
@@ -65,6 +67,7 @@
   - Steam 라이선스·DRM 없는 배포·엔진 동봉 · `ing-20261206-one-redesign`
 - **플랫폼 결론: PC 우선, 바닥 사양 기준**
   - PC 우선과 바닥 사양 기준의 균일성 · `ing-20261206-one-redesign`
+  - 기준 시험 PC의 실제 사양 · `ing-20261206-one-v0a-measurement`
 - **설계 원칙과 반증 실험**
   - 단 하나의 생애 설계 원칙 · `ing-20261206-one-redesign`
   - 잡음 기준선과 인간 실험의 반증 설계 · `ing-20261206-one-redesign`
@@ -74,3 +77,25 @@
   - 대답과 무작위가 반씩 정하는 탄생 의식 · `ing-20261206-one-character-and-change`
   - 죽음이 아닌 떠남과 편지라는 유품 · `ing-20261206-one-character-and-change`
   - 잡음 기준선 실험의 역할 재정의 · `ing-20261206-one-character-and-change`
+  - 기획자 결정: 외형은 사람일 필요가 없고 몸은 대화에서 조금씩 생긴다 · `ing-20261206-one-v0b-deep-sleep-departure`
+- **v0a 시제품과 첫 실측**
+  - 기준 시험 PC의 실제 사양 · `ing-20261206-one-v0a-measurement`
+  - 2B급 뇌 후보의 한국어 비교와 Kanana 선택 · `ing-20261206-one-v0a-measurement`
+  - CPU에서의 첫 응답 지연, 생성 속도, 메모리 실측 · `ing-20261206-one-v0a-measurement`
+  - GT 740 Vulkan 추론 실측 · `ing-20261206-one-v0a-measurement`
+  - 모델 바깥 검사와 고정 대사가 작은 모델의 실패를 성격으로 바꿈 · `ing-20261206-one-v0a-measurement`
+  - 동봉 llama.cpp 배포판의 학습 도구 부재와 자가 갱신 명령 · `ing-20261206-one-v0a-measurement`
+  - 탄생 의식·얕은 잠·픽셀 화면의 2차 구현과 시험 · `ing-20261206-one-v0a-measurement`
+- **검증 상태**
+  - 실측 전제를 고친 검증 상태 · `ing-20261206-one-v0a-measurement`
+  - 시뮬레이션 결과의 한계를 적은 검증 상태 · `ing-20261206-one-v0b-deep-sleep-departure`
+- **v0b: 깊은 잠, 떠남, 대화에서 생기는 몸**
+  - 기획자 결정: 외형은 사람일 필요가 없고 몸은 대화에서 조금씩 생긴다 · `ing-20261206-one-v0b-deep-sleep-departure`
+  - 같은 GGUF 위에서 attention LoRA를 직접 미분하는 학습기와 1주기 실측 · `ing-20261206-one-v0b-deep-sleep-departure`
+  - 학습기 메모리가 바닥 사양 8GB를 넘는다는 새 쟁점 · `ing-20261206-one-v0b-deep-sleep-departure`
+  - 작은 모델이 '그대로' 선택지를 늘 고르는 문제와 고침 · `ing-20261206-one-v0b-deep-sleep-departure`
+  - 개발 종 한 생애 시뮬레이션: 독립으로 떠나 편지를 남김 · `ing-20261206-one-v0b-deep-sleep-departure`
+  - 안전 층 1차 규칙의 띄어쓰기 오탐과 위기 유예의 실제 작동 · `ing-20261206-one-v0b-deep-sleep-departure`
+  - 외부 아키텍처 검토가 짚은 네 경계와 고침 · `ing-20261206-one-v0b-deep-sleep-departure`
+  - 학습기 가중치를 8비트 블록으로 담아 전용 메모리 3.8GB로 줄임 · `ing-20261206-one-v0b-deep-sleep-departure`
+  - 독립의 조건에 실제 가중치 학습을 넣을 것인가 · `ing-20261206-one-v0b-deep-sleep-departure`
