@@ -92,6 +92,42 @@
           "section": "검증 상태"
         }
       ]
+    },
+    {
+      "id": "k08",
+      "kind": "fact",
+      "title": "외부 아키텍처 검토가 짚은 네 경계와 고침",
+      "status": "integrated",
+      "targets": [
+        {
+          "doc_id": "one-ps5-local-ai-personality-game",
+          "section": "v0b: 깊은 잠, 떠남, 대화에서 생기는 몸"
+        }
+      ]
+    },
+    {
+      "id": "k09",
+      "kind": "fact",
+      "title": "학습기 가중치를 8비트 블록으로 담아 전용 메모리 3.8GB로 줄임",
+      "status": "integrated",
+      "targets": [
+        {
+          "doc_id": "one-ps5-local-ai-personality-game",
+          "section": "v0b: 깊은 잠, 떠남, 대화에서 생기는 몸"
+        }
+      ]
+    },
+    {
+      "id": "k10",
+      "kind": "question",
+      "title": "독립의 조건에 실제 가중치 학습을 넣을 것인가",
+      "status": "integrated",
+      "targets": [
+        {
+          "doc_id": "one-ps5-local-ai-personality-game",
+          "section": "v0b: 깊은 잠, 떠남, 대화에서 생기는 몸"
+        }
+      ]
     }
   ]
 }
