@@ -1,0 +1,109 @@
+{
+  "id": "ing-20261206-one-v0a-measurement",
+  "processed_on": "2026-12-06",
+  "coverage": "visible-complete",
+  "limit_note": "기획자 PC에서 v0a 시제품을 구현하고 잰 결과. 세부 수치는 design/one/v0a.md에 있음.",
+  "withheld_count": 0,
+  "items": [
+    {
+      "id": "k01",
+      "kind": "fact",
+      "title": "기준 시험 PC의 실제 사양",
+      "status": "integrated",
+      "targets": [
+        {
+          "doc_id": "one-ps5-local-ai-personality-game",
+          "section": "플랫폼 결론: PC 우선, 바닥 사양 기준"
+        },
+        {
+          "doc_id": "one-ps5-local-ai-personality-game",
+          "section": "v0a 시제품과 첫 실측"
+        }
+      ]
+    },
+    {
+      "id": "k02",
+      "kind": "fact",
+      "title": "2B급 뇌 후보의 한국어 비교와 Kanana 선택",
+      "status": "integrated",
+      "targets": [
+        {
+          "doc_id": "one-ps5-local-ai-personality-game",
+          "section": "v0a 시제품과 첫 실측"
+        }
+      ]
+    },
+    {
+      "id": "k03",
+      "kind": "fact",
+      "title": "CPU에서의 첫 응답 지연, 생성 속도, 메모리 실측",
+      "status": "integrated",
+      "targets": [
+        {
+          "doc_id": "one-ps5-local-ai-personality-game",
+          "section": "v0a 시제품과 첫 실측"
+        }
+      ]
+    },
+    {
+      "id": "k04",
+      "kind": "fact",
+      "title": "GT 740 Vulkan 추론 실측",
+      "status": "integrated",
+      "targets": [
+        {
+          "doc_id": "one-ps5-local-ai-personality-game",
+          "section": "v0a 시제품과 첫 실측"
+        }
+      ]
+    },
+    {
+      "id": "k05",
+      "kind": "argument",
+      "title": "모델 바깥 검사와 고정 대사가 작은 모델의 실패를 성격으로 바꿈",
+      "status": "integrated",
+      "targets": [
+        {
+          "doc_id": "one-ps5-local-ai-personality-game",
+          "section": "v0a 시제품과 첫 실측"
+        }
+      ]
+    },
+    {
+      "id": "k06",
+      "kind": "fact",
+      "title": "동봉 llama.cpp 배포판의 학습 도구 부재와 자가 갱신 명령",
+      "status": "integrated",
+      "targets": [
+        {
+          "doc_id": "one-ps5-local-ai-personality-game",
+          "section": "v0a 시제품과 첫 실측"
+        }
+      ]
+    },
+    {
+      "id": "k07",
+      "kind": "fact",
+      "title": "실측 전제를 고친 검증 상태",
+      "status": "integrated",
+      "targets": [
+        {
+          "doc_id": "one-ps5-local-ai-personality-game",
+          "section": "검증 상태"
+        }
+      ]
+    },
+    {
+      "id": "k08",
+      "kind": "fact",
+      "title": "탄생 의식·얕은 잠·픽셀 화면의 2차 구현과 시험",
+      "status": "integrated",
+      "targets": [
+        {
+          "doc_id": "one-ps5-local-ai-personality-game",
+          "section": "v0a 시제품과 첫 실측"
+        }
+      ]
+    }
+  ]
+}
