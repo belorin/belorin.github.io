@@ -1,0 +1,97 @@
+{
+  "id": "ing-20261206-one-v0b-deep-sleep-departure",
+  "processed_on": "2026-12-06",
+  "coverage": "visible-complete",
+  "limit_note": "기획자 PC에서 깊은 잠·떠남·몸을 구현하고 개발 종 시험체로 한 생애를 시뮬레이션한 결과. 세부 수치는 design/one/v0b.md에 있음.",
+  "withheld_count": 0,
+  "items": [
+    {
+      "id": "k01",
+      "kind": "fact",
+      "title": "기획자 결정: 외형은 사람일 필요가 없고 몸은 대화에서 조금씩 생긴다",
+      "status": "integrated",
+      "targets": [
+        {
+          "doc_id": "one-ps5-local-ai-personality-game",
+          "section": "설계 원칙과 반증 실험"
+        },
+        {
+          "doc_id": "one-ps5-local-ai-personality-game",
+          "section": "v0b: 깊은 잠, 떠남, 대화에서 생기는 몸"
+        }
+      ]
+    },
+    {
+      "id": "k02",
+      "kind": "fact",
+      "title": "같은 GGUF 위에서 attention LoRA를 직접 미분하는 학습기와 1주기 실측",
+      "status": "integrated",
+      "targets": [
+        {
+          "doc_id": "one-ps5-local-ai-personality-game",
+          "section": "v0b: 깊은 잠, 떠남, 대화에서 생기는 몸"
+        }
+      ]
+    },
+    {
+      "id": "k03",
+      "kind": "fact",
+      "title": "학습기 메모리가 바닥 사양 8GB를 넘는다는 새 쟁점",
+      "status": "integrated",
+      "targets": [
+        {
+          "doc_id": "one-ps5-local-ai-personality-game",
+          "section": "v0b: 깊은 잠, 떠남, 대화에서 생기는 몸"
+        }
+      ]
+    },
+    {
+      "id": "k04",
+      "kind": "fact",
+      "title": "작은 모델이 '그대로' 선택지를 늘 고르는 문제와 고침",
+      "status": "integrated",
+      "targets": [
+        {
+          "doc_id": "one-ps5-local-ai-personality-game",
+          "section": "v0b: 깊은 잠, 떠남, 대화에서 생기는 몸"
+        }
+      ]
+    },
+    {
+      "id": "k05",
+      "kind": "fact",
+      "title": "개발 종 한 생애 시뮬레이션: 독립으로 떠나 편지를 남김",
+      "status": "integrated",
+      "targets": [
+        {
+          "doc_id": "one-ps5-local-ai-personality-game",
+          "section": "v0b: 깊은 잠, 떠남, 대화에서 생기는 몸"
+        }
+      ]
+    },
+    {
+      "id": "k06",
+      "kind": "fact",
+      "title": "안전 층 1차 규칙의 띄어쓰기 오탐과 위기 유예의 실제 작동",
+      "status": "integrated",
+      "targets": [
+        {
+          "doc_id": "one-ps5-local-ai-personality-game",
+          "section": "v0b: 깊은 잠, 떠남, 대화에서 생기는 몸"
+        }
+      ]
+    },
+    {
+      "id": "k07",
+      "kind": "fact",
+      "title": "시뮬레이션 결과의 한계를 적은 검증 상태",
+      "status": "integrated",
+      "targets": [
+        {
+          "doc_id": "one-ps5-local-ai-personality-game",
+          "section": "검증 상태"
+        }
+      ]
+    }
+  ]
+}
