@@ -1,0 +1,1000 @@
+[
+  {
+    "op": "addEnsemble",
+    "value": {
+      "id": "theatre-dl",
+      "name": "직장인극단 DL",
+      "type": "theatre",
+      "region": "광주",
+      "wiki_ids": [
+        "gwangju-small-theatre-ecology"
+      ]
+    }
+  },
+  {
+    "op": "addEnsemble",
+    "value": {
+      "id": "theatre-hidream",
+      "name": "하이드림",
+      "type": "theatre",
+      "region": "광주",
+      "wiki_ids": [
+        "gwangju-small-theatre-ecology"
+      ]
+    }
+  },
+  {
+    "op": "addEnsemble",
+    "value": {
+      "id": "theatre-actress-spring",
+      "name": "여배우 봄날씨",
+      "type": "theatre",
+      "region": "광주",
+      "wiki_ids": [
+        "gwangju-small-theatre-ecology"
+      ]
+    }
+  },
+  {
+    "op": "addEnsemble",
+    "value": {
+      "id": "theatre-star-cloud-wind-moon",
+      "name": "별구름바람달",
+      "type": "theatre",
+      "region": "광주",
+      "wiki_ids": [
+        "gwangju-small-theatre-ecology"
+      ]
+    }
+  },
+  {
+    "op": "addEnsembleEvent",
+    "ensemble_id": "theatre-dl",
+    "field": "lifecycle",
+    "value": {
+      "event": "founded",
+      "date": "2007",
+      "status": "reported",
+      "evidence": [
+        {
+          "wiki": "gwangju-small-theatre-ecology"
+        }
+      ]
+    }
+  },
+  {
+    "op": "addEnsembleEvent",
+    "ensemble_id": "theatre-dl",
+    "field": "leadership",
+    "value": {
+      "name": "김현중",
+      "role": "단장",
+      "as_of": "2024-07-01",
+      "status": "reported",
+      "evidence": [
+        {
+          "wiki": "gwangju-small-theatre-ecology"
+        }
+      ]
+    }
+  },
+  {
+    "op": "addVenue",
+    "value": {
+      "id": "bitgoeul-gugak-center-hall",
+      "name": "빛고을국악전수관 공연장",
+      "kind": "hall",
+      "parent_id": null,
+      "address": null,
+      "latitude": null,
+      "longitude": null,
+      "opened_on": null,
+      "closed_on": null,
+      "seat_capacity": null,
+      "aliases": [
+        "빛고을국악전수관"
+      ],
+      "name_history": [],
+      "sources": [
+        {
+          "url": "https://quiz.ikbc.co.kr/%EC%83%9D%ED%99%9C/article/view/kbc202410280060",
+          "label": "제10회 광주시민연극제 공연 안내",
+          "accessed_on": "2026-12-09"
+        }
+      ]
+    }
+  },
+  {
+    "op": "addWork",
+    "value": {
+      "id": "civic-chungjang-pocha",
+      "title": "낭만과 사랑이 흐르는 충장포차",
+      "genre": "theatre",
+      "author": null,
+      "composer": null
+    }
+  },
+  {
+    "op": "addWork",
+    "value": {
+      "id": "civic-ipap-flower",
+      "title": "이팝꽃 질 때",
+      "genre": "theatre",
+      "author": null,
+      "composer": null
+    }
+  },
+  {
+    "op": "addWork",
+    "value": {
+      "id": "civic-romance-grey",
+      "title": "로맨스그레이",
+      "genre": "theatre",
+      "author": null,
+      "composer": null
+    }
+  },
+  {
+    "op": "addWork",
+    "value": {
+      "id": "civic-life-span",
+      "title": "안-수명은 어쩌나?",
+      "genre": "theatre",
+      "author": null,
+      "composer": null
+    }
+  },
+  {
+    "op": "addWork",
+    "value": {
+      "id": "civic-misunderstanding",
+      "title": "기막힌 오해",
+      "genre": "theatre",
+      "author": null,
+      "composer": null
+    }
+  },
+  {
+    "op": "addWork",
+    "value": {
+      "id": "dl-punishment-room",
+      "title": "징벌실",
+      "genre": "theatre",
+      "author": null,
+      "composer": null
+    }
+  },
+  {
+    "op": "addWork",
+    "value": {
+      "id": "dl-boracay-family",
+      "title": "보라카이패밀리",
+      "genre": "theatre",
+      "author": null,
+      "composer": null
+    }
+  },
+  {
+    "op": "addWork",
+    "value": {
+      "id": "dl-venice-witch",
+      "title": "베니스의 마녀",
+      "genre": "theatre",
+      "author": null,
+      "composer": null
+    }
+  },
+  {
+    "op": "registerPerformance",
+    "value": {
+      "id": "2024-civicfest-sal-eori",
+      "title": "살어리랏다",
+      "source": {
+        "url": "https://quiz.ikbc.co.kr/%EC%83%9D%ED%99%9C/article/view/kbc202410280060",
+        "type": "news",
+        "accessed_on": "2026-12-09"
+      },
+      "shared": {
+        "genre": "theatre",
+        "ensemble_ids": [
+          "theatre-yesadong"
+        ],
+        "work_ids": [
+          "smallfest-side-sal-eori"
+        ],
+        "documentation_note": "제10회 광주시민연극제 무료 공연 예고. 회차 시각 및 개별 출연 명부 미확보.",
+        "venue": "빛고을국악전수관 공연장",
+        "venue_ids": [
+          "bitgoeul-gugak-center-hall"
+        ],
+        "series_number": "제10회 광주시민연극제",
+        "performance_status": "historical_schedule_unverified"
+      },
+      "sessions": [
+        {
+          "date": "2024-11-01"
+        }
+      ]
+    }
+  },
+  {
+    "op": "registerPerformance",
+    "value": {
+      "id": "2024-civicfest-pocha-hwasahan",
+      "title": "낭만과 사랑이 흐르는 충장포차",
+      "source": {
+        "url": "https://quiz.ikbc.co.kr/%EC%83%9D%ED%99%9C/article/view/kbc202410280060",
+        "type": "news",
+        "accessed_on": "2026-12-09"
+      },
+      "shared": {
+        "genre": "theatre",
+        "ensemble_ids": [
+          "theatre-hwasahan"
+        ],
+        "work_ids": [
+          "civic-chungjang-pocha"
+        ],
+        "documentation_note": "제10회 광주시민연극제 무료 공연 예고. 회차 시각 및 개별 출연 명부 미확보.",
+        "venue": "빛고을국악전수관 공연장",
+        "venue_ids": [
+          "bitgoeul-gugak-center-hall"
+        ],
+        "series_number": "제10회 광주시민연극제",
+        "performance_status": "historical_schedule_unverified"
+      },
+      "sessions": [
+        {
+          "date": "2024-11-02"
+        }
+      ]
+    }
+  },
+  {
+    "op": "registerPerformance",
+    "value": {
+      "id": "2024-civicfest-pocha-dodam",
+      "title": "낭만과 사랑이 흐르는 충장포차",
+      "source": {
+        "url": "https://quiz.ikbc.co.kr/%EC%83%9D%ED%99%9C/article/view/kbc202410280060",
+        "type": "news",
+        "accessed_on": "2026-12-09"
+      },
+      "shared": {
+        "genre": "theatre",
+        "ensemble_ids": [
+          "theatre-dodamdodam"
+        ],
+        "work_ids": [
+          "civic-chungjang-pocha"
+        ],
+        "documentation_note": "제10회 광주시민연극제 무료 공연 예고. 회차 시각 및 개별 출연 명부 미확보.",
+        "venue": "씨어터연바람",
+        "venue_ids": [
+          "theater-yeonbaram"
+        ],
+        "series_number": "제10회 광주시민연극제",
+        "performance_status": "historical_schedule_unverified"
+      },
+      "sessions": [
+        {
+          "date": "2024-11-03"
+        }
+      ]
+    }
+  },
+  {
+    "op": "registerPerformance",
+    "value": {
+      "id": "2024-civicfest-ipap",
+      "title": "이팝꽃 질 때",
+      "source": {
+        "url": "https://quiz.ikbc.co.kr/%EC%83%9D%ED%99%9C/article/view/kbc202410280060",
+        "type": "news",
+        "accessed_on": "2026-12-09"
+      },
+      "shared": {
+        "genre": "theatre",
+        "ensemble_ids": [
+          "theatre-haengbokdream"
+        ],
+        "work_ids": [
+          "civic-ipap-flower"
+        ],
+        "documentation_note": "제10회 광주시민연극제 무료 공연 예고. 회차 시각 및 개별 출연 명부 미확보.",
+        "venue": "씨어터연바람",
+        "venue_ids": [
+          "theater-yeonbaram"
+        ],
+        "series_number": "제10회 광주시민연극제",
+        "performance_status": "historical_schedule_unverified"
+      },
+      "sessions": [
+        {
+          "date": "2024-11-09"
+        }
+      ]
+    }
+  },
+  {
+    "op": "registerPerformance",
+    "value": {
+      "id": "2024-civicfest-romance-grey",
+      "title": "로맨스그레이",
+      "source": {
+        "url": "https://quiz.ikbc.co.kr/%EC%83%9D%ED%99%9C/article/view/kbc202410280060",
+        "type": "news",
+        "accessed_on": "2026-12-09"
+      },
+      "shared": {
+        "genre": "theatre",
+        "ensemble_ids": [
+          "theatre-jeonggeojang"
+        ],
+        "work_ids": [
+          "civic-romance-grey"
+        ],
+        "documentation_note": "제10회 광주시민연극제 무료 공연 예고. 회차 시각 및 개별 출연 명부 미확보.",
+        "venue": "빛고을국악전수관 공연장",
+        "venue_ids": [
+          "bitgoeul-gugak-center-hall"
+        ],
+        "series_number": "제10회 광주시민연극제",
+        "performance_status": "historical_schedule_unverified"
+      },
+      "sessions": [
+        {
+          "date": "2024-11-10"
+        }
+      ]
+    }
+  },
+  {
+    "op": "registerPerformance",
+    "value": {
+      "id": "2025-civicfest-acacia",
+      "title": "아카시아 꽃잎은 떨어지고",
+      "source": {
+        "url": "https://www.ikoreanspirit.com/news/articleView.html?idxno=82330",
+        "type": "news",
+        "accessed_on": "2026-12-09"
+      },
+      "shared": {
+        "genre": "theatre",
+        "ensemble_ids": [
+          "theatre-hidream"
+        ],
+        "work_ids": [
+          "2021-studentfest-gwangju-first-work"
+        ],
+        "documentation_note": "제11회 광주시민연극제 무료 공연 예고. 개별 출연 명부 미확보.",
+        "venue": "광주아트홀",
+        "venue_ids": [
+          "gwangju-art-hall"
+        ],
+        "series_number": "제11회 광주시민연극제",
+        "performance_status": "historical_schedule_unverified"
+      },
+      "sessions": [
+        {
+          "date": "2025-11-07",
+          "time": "19:00"
+        }
+      ]
+    }
+  },
+  {
+    "op": "registerPerformance",
+    "value": {
+      "id": "2025-civicfest-lifespan",
+      "title": "안-수명은 어쩌나?",
+      "source": {
+        "url": "https://www.ikoreanspirit.com/news/articleView.html?idxno=82330",
+        "type": "news",
+        "accessed_on": "2026-12-09"
+      },
+      "shared": {
+        "genre": "theatre",
+        "ensemble_ids": [
+          "theatre-actress-spring"
+        ],
+        "work_ids": [
+          "civic-life-span"
+        ],
+        "documentation_note": "제11회 광주시민연극제 무료 공연 예고. 개별 출연 명부 미확보.",
+        "venue": "광주아트홀",
+        "venue_ids": [
+          "gwangju-art-hall"
+        ],
+        "series_number": "제11회 광주시민연극제",
+        "performance_status": "historical_schedule_unverified"
+      },
+      "sessions": [
+        {
+          "date": "2025-11-08",
+          "time": "15:00"
+        }
+      ]
+    }
+  },
+  {
+    "op": "registerPerformance",
+    "value": {
+      "id": "2025-civicfest-misunderstanding",
+      "title": "기막힌 오해",
+      "source": {
+        "url": "https://www.ikoreanspirit.com/news/articleView.html?idxno=82330",
+        "type": "news",
+        "accessed_on": "2026-12-09"
+      },
+      "shared": {
+        "genre": "theatre",
+        "ensemble_ids": [
+          "theatre-jeonggeojang"
+        ],
+        "work_ids": [
+          "civic-misunderstanding"
+        ],
+        "documentation_note": "제11회 광주시민연극제 무료 공연 예고. 개별 출연 명부 미확보.",
+        "venue": "광주아트홀",
+        "venue_ids": [
+          "gwangju-art-hall"
+        ],
+        "series_number": "제11회 광주시민연극제",
+        "performance_status": "historical_schedule_unverified"
+      },
+      "sessions": [
+        {
+          "date": "2025-11-09",
+          "time": "15:00"
+        }
+      ]
+    }
+  },
+  {
+    "op": "registerPerformance",
+    "value": {
+      "id": "2008-dl-good-doctor",
+      "title": "굿닥터",
+      "source": {
+        "url": "https://www.mdilbo.com/detail/GZEjMs/724249",
+        "type": "news",
+        "accessed_on": "2026-12-09"
+      },
+      "shared": {
+        "genre": "theatre",
+        "ensemble_ids": [
+          "theatre-dl"
+        ],
+        "work_ids": [
+          "thesis-pureun-work-doctor"
+        ],
+        "documentation_note": "2024년 취재에서 첫 공연으로 회고. 정확한 일자·회차수·장소 미확보.",
+        "session_count_unknown": true
+      },
+      "sessions": [
+        {
+          "date": "2008"
+        }
+      ]
+    }
+  },
+  {
+    "op": "registerPerformance",
+    "value": {
+      "id": "2023-dl-punishment",
+      "title": "징벌실",
+      "source": {
+        "url": "https://www.mdilbo.com/detail/GZEjMs/724249",
+        "type": "news",
+        "accessed_on": "2026-12-09"
+      },
+      "shared": {
+        "genre": "theatre",
+        "ensemble_ids": [
+          "theatre-dl"
+        ],
+        "work_ids": [
+          "dl-punishment-room"
+        ],
+        "documentation_note": "2024년 취재에서 20회 정기공연으로 확인. 일자·회차수·장소 미확보.",
+        "session_count_unknown": true,
+        "series_number": "제20회 정기공연"
+      },
+      "sessions": [
+        {
+          "date": "2023"
+        }
+      ]
+    }
+  },
+  {
+    "op": "registerPerformance",
+    "value": {
+      "id": "2024-dl-boracay",
+      "title": "보라카이패밀리",
+      "source": {
+        "url": "https://www.mdilbo.com/detail/GZEjMs/724249",
+        "type": "news",
+        "accessed_on": "2026-12-09"
+      },
+      "shared": {
+        "genre": "theatre",
+        "ensemble_ids": [
+          "theatre-dl"
+        ],
+        "work_ids": [
+          "dl-boracay-family"
+        ],
+        "documentation_note": "7월 6~7일 예정 기간의 시작 앵커. 회차 수와 시각 미확보. 보라카이 브라더스 각색.",
+        "venue": "미로극장2관(궁동예술극장)",
+        "venue_ids": [
+          "miro-theater-2"
+        ],
+        "session_count_unknown": true,
+        "series_number": "제21회 정기공연",
+        "performance_status": "historical_schedule_unverified"
+      },
+      "sessions": [
+        {
+          "date": "2024-07-06"
+        }
+      ],
+      "credits": {
+        "source": {
+          "label": "무등일보 2024-07-01",
+          "url": "https://www.mdilbo.com/detail/GZEjMs/724249",
+          "page": null,
+          "wiki": null,
+          "accessed_on": "2026-12-09"
+        },
+        "transcription_review": "source_reviewed",
+        "credits": [
+          {
+            "id": "2024-dl-boracay-credit-001",
+            "scope": "production",
+            "organization": null,
+            "department": null,
+            "role": "각색",
+            "name": "박정민",
+            "entity_type": "person",
+            "person_id": null
+          },
+          {
+            "id": "2024-dl-boracay-credit-002",
+            "scope": "production",
+            "organization": null,
+            "department": null,
+            "role": "연출",
+            "name": "박정민",
+            "entity_type": "person",
+            "person_id": null
+          },
+          {
+            "id": "2024-dl-boracay-credit-003",
+            "scope": "production",
+            "organization": null,
+            "department": null,
+            "role": "연기 지도",
+            "name": "박정민",
+            "entity_type": "person",
+            "person_id": null
+          }
+        ]
+      }
+    }
+  },
+  {
+    "op": "registerPerformance",
+    "value": {
+      "id": "2025-dl-venice-witch",
+      "title": "베니스의 마녀",
+      "source": {
+        "url": "https://v.daum.net/v/20250721152928515?f=p",
+        "type": "news",
+        "accessed_on": "2026-12-09"
+      },
+      "shared": {
+        "genre": "theatre",
+        "ensemble_ids": [
+          "theatre-dl"
+        ],
+        "work_ids": [
+          "dl-venice-witch"
+        ],
+        "documentation_note": "7월 5~6일 개최 사후 보도. 기간 시작 앵커, 회차 수 미확보. 자발적 후원금 224만원 기부; 관객수와 매출은 미확인.",
+        "venue": "궁동예술극장",
+        "venue_ids": [
+          "miro-theater-2"
+        ],
+        "session_count_unknown": true
+      },
+      "sessions": [
+        {
+          "date": "2025-07-05"
+        }
+      ]
+    }
+  },
+  {
+    "op": "registerPerformance",
+    "value": {
+      "id": "2026-star-cloud-bodo",
+      "title": "보도지침",
+      "source": {
+        "url": "https://www.somoim.co.kr/160feb8f-79f0-45d6-ac74-f5a082b3267f1",
+        "type": "online_performance",
+        "accessed_on": "2026-12-09"
+      },
+      "shared": {
+        "genre": "theatre",
+        "ensemble_ids": [
+          "theatre-star-cloud-wind-moon"
+        ],
+        "work_ids": [
+          "2026-youthfest-2-work"
+        ],
+        "documentation_note": "단체 공개 소개에서 확인한 미래 공연 예정. 장소·시각·배역 미확인."
+      },
+      "sessions": [
+        {
+          "date": "2026-12-12"
+        }
+      ]
+    }
+  },
+  {
+    "op": "appendNote",
+    "target": "concert",
+    "id": "2022-smallfest-side-sal-eori-1",
+    "text": "제8회 광주시민연극제와 제25회 광주소극장축제 협업 편성. 2022-11-14 사후 보도에서 프로젝트 도담도담의 살어리랏다 작품상 및 차화영 최우수연기상 확인.",
+    "source": {
+      "url": "https://www.mdilbo.com/detail/MBEzew/682524",
+      "type": "news",
+      "accessed_on": "2026-12-09"
+    }
+  },
+  {
+    "op": "recordSourceReview",
+    "value": {
+      "id": "review-20261209-civicfest10",
+      "title": "제10회 광주시민연극제",
+      "checked_on": "2026-12-09",
+      "scope": "기사 전체 편성",
+      "note": "5개 제작 등록; 명부 미확보",
+      "sources": [
+        {
+          "url": "https://quiz.ikbc.co.kr/%EC%83%9D%ED%99%9C/article/view/kbc202410280060",
+          "type": "news",
+          "accessed_on": "2026-12-09"
+        }
+      ],
+      "leads": [
+        {
+          "id": "lead-civic24-sal-eori",
+          "title": "살어리랏다",
+          "status": "registered",
+          "production_ids": [
+            "2024-civicfest-sal-eori"
+          ],
+          "note": "편성 확인"
+        },
+        {
+          "id": "lead-civic24-pocha-hwasahan",
+          "title": "낭만과 사랑이 흐르는 충장포차",
+          "status": "registered",
+          "production_ids": [
+            "2024-civicfest-pocha-hwasahan"
+          ],
+          "note": "편성 확인"
+        },
+        {
+          "id": "lead-civic24-pocha-dodam",
+          "title": "낭만과 사랑이 흐르는 충장포차",
+          "status": "registered",
+          "production_ids": [
+            "2024-civicfest-pocha-dodam"
+          ],
+          "note": "편성 확인"
+        },
+        {
+          "id": "lead-civic24-ipap",
+          "title": "이팝꽃 질 때",
+          "status": "registered",
+          "production_ids": [
+            "2024-civicfest-ipap"
+          ],
+          "note": "편성 확인"
+        },
+        {
+          "id": "lead-civic24-romance-grey",
+          "title": "로맨스그레이",
+          "status": "registered",
+          "production_ids": [
+            "2024-civicfest-romance-grey"
+          ],
+          "note": "편성 확인"
+        }
+      ]
+    }
+  },
+  {
+    "op": "recordSourceReview",
+    "value": {
+      "id": "review-20261209-civicfest11",
+      "title": "제11회 광주시민연극제",
+      "checked_on": "2026-12-09",
+      "scope": "기사 전체 편성",
+      "note": "3개 제작 등록; 명부 미확보",
+      "sources": [
+        {
+          "url": "https://www.ikoreanspirit.com/news/articleView.html?idxno=82330",
+          "type": "news",
+          "accessed_on": "2026-12-09"
+        }
+      ],
+      "leads": [
+        {
+          "id": "lead-civic25-acacia",
+          "title": "아카시아 꽃잎은 떨어지고",
+          "status": "registered",
+          "production_ids": [
+            "2025-civicfest-acacia"
+          ],
+          "note": "편성 확인"
+        },
+        {
+          "id": "lead-civic25-lifespan",
+          "title": "안-수명은 어쩌나?",
+          "status": "registered",
+          "production_ids": [
+            "2025-civicfest-lifespan"
+          ],
+          "note": "편성 확인"
+        },
+        {
+          "id": "lead-civic25-misunderstanding",
+          "title": "기막힌 오해",
+          "status": "registered",
+          "production_ids": [
+            "2025-civicfest-misunderstanding"
+          ],
+          "note": "편성 확인"
+        }
+      ]
+    }
+  },
+  {
+    "op": "recordSourceReview",
+    "value": {
+      "id": "review-20261209-dl",
+      "title": "직장인극단 DL 정기공연",
+      "checked_on": "2026-12-09",
+      "scope": "기사 본문과 사진 캡션의 객관적 사실",
+      "note": "2008, 2023, 2024 등록; 제18·19회 연도 미확보",
+      "sources": [
+        {
+          "url": "https://www.mdilbo.com/detail/GZEjMs/724249",
+          "type": "news",
+          "accessed_on": "2026-12-09"
+        }
+      ],
+      "leads": [
+        {
+          "id": "lead-dl-2008",
+          "title": "굿닥터",
+          "status": "registered",
+          "production_ids": [
+            "2008-dl-good-doctor"
+          ],
+          "note": ""
+        },
+        {
+          "id": "lead-dl-2023",
+          "title": "징벌실",
+          "status": "registered",
+          "production_ids": [
+            "2023-dl-punishment"
+          ],
+          "note": ""
+        },
+        {
+          "id": "lead-dl-2024",
+          "title": "보라카이패밀리",
+          "status": "registered",
+          "production_ids": [
+            "2024-dl-boracay"
+          ],
+          "note": ""
+        },
+        {
+          "id": "lead-dl-18",
+          "title": "제18회 아비",
+          "status": "open",
+          "production_ids": [],
+          "note": "연도 미확보"
+        },
+        {
+          "id": "lead-dl-19",
+          "title": "제19회 시유어겐",
+          "status": "open",
+          "production_ids": [],
+          "note": "연도 미확보"
+        }
+      ]
+    }
+  },
+  {
+    "op": "recordSourceReview",
+    "value": {
+      "id": "review-20261209-dl-2025",
+      "title": "베니스의 마녀 사후 보도",
+      "checked_on": "2026-12-09",
+      "scope": "기사 전문",
+      "note": "공연 기간과 후원 관측",
+      "sources": [
+        {
+          "url": "https://v.daum.net/v/20250721152928515?f=p",
+          "type": "news",
+          "accessed_on": "2026-12-09"
+        }
+      ],
+      "leads": [
+        {
+          "id": "lead-dl-2025",
+          "title": "베니스의 마녀",
+          "status": "registered",
+          "production_ids": [
+            "2025-dl-venice-witch"
+          ],
+          "note": ""
+        }
+      ]
+    }
+  },
+  {
+    "op": "recordSourceReview",
+    "value": {
+      "id": "review-20261209-civicfest2",
+      "title": "제2회 시민연극제 리포트",
+      "checked_on": "2026-12-09",
+      "scope": "p.24 본문",
+      "note": "2016-11-11~19, 빛고을국악전수관, 8개 단체의 작품명은 확인되나 개별 단체·일자 대응 미확보.",
+      "sources": [
+        {
+          "url": "https://fliphtml5.com/CHANG_2005/utox/37%ED%98%B8_%282016%EB%85%84_%EA%B2%A8%EC%9A%B8%29/24/",
+          "type": "publication",
+          "accessed_on": "2026-12-09"
+        }
+      ],
+      "leads": [
+        {
+          "id": "lead-civic16-1",
+          "title": "사평역",
+          "status": "open",
+          "production_ids": [],
+          "note": "단체 및 개별 날짜 미확인; 기존 제작 대조 필요"
+        },
+        {
+          "id": "lead-civic16-2",
+          "title": "크리스마스 선물",
+          "status": "open",
+          "production_ids": [],
+          "note": "단체 및 개별 날짜 미확인; 기존 제작 대조 필요"
+        },
+        {
+          "id": "lead-civic16-3",
+          "title": "그녀들만 아는 공소시효",
+          "status": "open",
+          "production_ids": [],
+          "note": "단체 및 개별 날짜 미확인; 기존 제작 대조 필요"
+        },
+        {
+          "id": "lead-civic16-4",
+          "title": "해와달",
+          "status": "open",
+          "production_ids": [],
+          "note": "단체 및 개별 날짜 미확인; 기존 제작 대조 필요"
+        },
+        {
+          "id": "lead-civic16-5",
+          "title": "굿닥터",
+          "status": "open",
+          "production_ids": [],
+          "note": "단체 및 개별 날짜 미확인; 기존 제작 대조 필요"
+        },
+        {
+          "id": "lead-civic16-6",
+          "title": "서서평일대기",
+          "status": "open",
+          "production_ids": [],
+          "note": "단체 및 개별 날짜 미확인; 기존 제작 대조 필요"
+        },
+        {
+          "id": "lead-civic16-7",
+          "title": "마당극 심청전",
+          "status": "open",
+          "production_ids": [],
+          "note": "단체 및 개별 날짜 미확인; 기존 제작 대조 필요"
+        },
+        {
+          "id": "lead-civic16-8",
+          "title": "아름다운 사인",
+          "status": "open",
+          "production_ids": [],
+          "note": "단체 및 개별 날짜 미확인; 기존 제작 대조 필요"
+        }
+      ]
+    }
+  },
+  {
+    "op": "recordSourceReview",
+    "value": {
+      "id": "review-20261209-star-cloud",
+      "title": "별구름바람달 공연 예정",
+      "checked_on": "2026-12-09",
+      "scope": "공개 단체 소개",
+      "note": "12월 12일 공연 예정 확인",
+      "sources": [
+        {
+          "url": "https://www.somoim.co.kr/160feb8f-79f0-45d6-ac74-f5a082b3267f1",
+          "type": "online_performance",
+          "accessed_on": "2026-12-09"
+        }
+      ],
+      "leads": [
+        {
+          "id": "lead-star-cloud-bodo",
+          "title": "보도지침",
+          "status": "registered",
+          "production_ids": [
+            "2026-star-cloud-bodo"
+          ],
+          "note": "개최 후 실제 공연 확인 필요"
+        }
+      ]
+    }
+  },
+  {
+    "op": "recordSourceReview",
+    "value": {
+      "id": "review-20261209-civicfest8",
+      "title": "제8회 시민연극제 사후 보도",
+      "checked_on": "2026-12-09",
+      "scope": "기사 본문",
+      "note": "기존 살어리랏다 제작에 수상 및 협업 맥락 보강. 다른 작품은 소극장축제 기존 편성 대조 필요.",
+      "sources": [
+        {
+          "url": "https://www.mdilbo.com/detail/MBEzew/682524",
+          "type": "news",
+          "accessed_on": "2026-12-09"
+        }
+      ],
+      "leads": [
+        {
+          "id": "lead-civic22-sal",
+          "title": "살어리랏다",
+          "status": "registered",
+          "production_ids": [
+            "2022-smallfest-side-sal-eori"
+          ],
+          "note": ""
+        },
+        {
+          "id": "lead-civic22-ghost",
+          "title": "고스트(그 날의 기억)",
+          "status": "open",
+          "production_ids": [],
+          "note": "기존 소극장축제 제작과 대조"
+        },
+        {
+          "id": "lead-civic22-taxi",
+          "title": "택시드리벌",
+          "status": "open",
+          "production_ids": [],
+          "note": "명시 취소; 기존 편성 대조 후 취소 반영"
+        }
+      ]
+    }
+  }
+]
