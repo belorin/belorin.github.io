@@ -1,0 +1,42 @@
+{
+  "id": "2024-civicfest-ipap",
+  "kind": "production",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000514"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "제10회 광주시민연극제 무료 공연 예고. 회차 시각 및 개별 출연 명부 미확보."
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "title": "이팝꽃 질 때",
+      "genre": "theatre",
+      "ensemble_ids": [
+        "theatre-haengbokdream"
+      ],
+      "work_ids": [
+        "civic-ipap-flower"
+      ],
+      "venue": "씨어터연바람",
+      "venue_ids": [
+        "theater-yeonbaram"
+      ],
+      "series_number": "제10회 광주시민연극제",
+      "performance_status": "historical_schedule_unverified",
+      "date": "2024-11-09",
+      "id": "2024-civicfest-ipap-1",
+      "production_id": "2024-civicfest-ipap",
+      "session_number": 1,
+      "citation_id": "cite-001"
+    }
+  ]
+}

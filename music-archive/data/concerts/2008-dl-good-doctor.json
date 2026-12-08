@@ -1,0 +1,39 @@
+{
+  "id": "2008-dl-good-doctor",
+  "kind": "production",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000516"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "2024년 취재에서 첫 공연으로 회고. 정확한 일자·회차수·장소 미확보."
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "title": "굿닥터",
+      "genre": "theatre",
+      "ensemble_ids": [
+        "theatre-dl"
+      ],
+      "work_ids": [
+        "thesis-pureun-work-doctor"
+      ],
+      "session_count_unknown": true,
+      "venue_ids": [],
+      "venue": null,
+      "date": "2008",
+      "id": "2008-dl-good-doctor-1",
+      "production_id": "2008-dl-good-doctor",
+      "session_number": 1,
+      "citation_id": "cite-001"
+    }
+  ]
+}
