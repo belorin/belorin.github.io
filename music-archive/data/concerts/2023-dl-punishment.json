@@ -1,0 +1,40 @@
+{
+  "id": "2023-dl-punishment",
+  "kind": "production",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000516"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "2024년 취재에서 20회 정기공연으로 확인. 일자·회차수·장소 미확보."
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "title": "징벌실",
+      "genre": "theatre",
+      "ensemble_ids": [
+        "theatre-dl"
+      ],
+      "work_ids": [
+        "dl-punishment-room"
+      ],
+      "session_count_unknown": true,
+      "series_number": "제20회 정기공연",
+      "venue_ids": [],
+      "venue": null,
+      "date": "2023",
+      "id": "2023-dl-punishment-1",
+      "production_id": "2023-dl-punishment",
+      "session_number": 1,
+      "citation_id": "cite-001"
+    }
+  ]
+}
