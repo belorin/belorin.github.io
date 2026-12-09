@@ -6,8 +6,8 @@
 - 별칭: 무력화 측정, 인간 영향력 지표
 - 요약: 원 논문의 지표 후보, RAND의 결정 연합 모형, 노출·침식·고착과 여섯 지표, 밈적 포획, 인간 권력의 연성 극대화와 그 비판.
 - 태그: 무력화 측정, 지표, RAND, 형식 모형, 문화
-- 수정일: 2026-10-23 · 실제 증보일: 2026-10-23 · 검토: needs_review
-- 관련 문서: `ai-human-control-guide`, `gradual-disempowerment`, `llm-disempowerment-patterns`, `ai-goals-hostage-and-bait`, `ai-takeover-human-recourse`
+- 수정일: 2026-12-10 · 실제 증보일: 2026-10-23 · 검토: needs_review
+- 관련 문서: `ai-human-control-guide`, `gradual-disempowerment`, `llm-disempowerment-patterns`, `ai-goals-hostage-and-bait`, `ai-takeover-human-recourse`, `ai-mediated-human-change`, `ai-capital-labor-distribution`, `ai-domination-gradient`
 - 이 문서를 근거로 쓴 해석 원고: `replay-ladder-human-performance`
 
 ## 절 목차

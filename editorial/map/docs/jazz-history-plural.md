@@ -6,8 +6,8 @@
 - 별칭: 재즈의 역사
 - 요약: 뉴올리언스·래그타임·저그 밴드·territory band부터 비밥과 퓨전, 현대의 편성까지 단선적 진보가 아닌 다중 계보로 읽는다.
 - 태그: 재즈사, 뉴올리언스, 지역사, 정전, 편성
-- 수정일: 2026-10-22 · 실제 증보일: 미확인 · 검토: needs_review
-- 관련 문서: `jazz-to-ai`, `brass-band`, `big-band`, `jazz-ensemble-labor`, `jazz-chronological-listening`, `jazz-current-ecosystem`, `classical-canon-mauceri`
+- 수정일: 2026-12-10 · 실제 증보일: 미확인 · 검토: needs_review
+- 관련 문서: `jazz-to-ai`, `brass-band`, `big-band`, `jazz-ensemble-labor`, `jazz-chronological-listening`, `jazz-current-ecosystem`, `classical-canon-mauceri`, `jazz-dialogue`
 
 ## 절 목차
 

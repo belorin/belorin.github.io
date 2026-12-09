@@ -6,8 +6,8 @@
 - 별칭: AI와 민주주의, Why does AI hinder democratization, 민주주의 좁은 회랑
 - 요약: AI가 국가와 시민사회에 비대칭적으로 결합할 때 민주주의의 유지 영역이 좁아지는 조건부 수리모형, 164개국 디지털 능력 자료, 플랫폼·개인화로의 확장을 구분한다.
 - 태그: AI, 민주주의, 좁은 회랑, 국가, 시민사회, 데이터 비대칭
-- 수정일: 2026-10-23 · 실제 증보일: 2026-10-23 · 검토: needs_review
-- 관련 문서: `conversational-ai-persuasion`, `deleuze-control-marx-future`, `contemporary-governing-philosophies`, `gradual-disempowerment`
+- 수정일: 2026-12-10 · 실제 증보일: 2026-10-23 · 검토: needs_review
+- 관련 문서: `conversational-ai-persuasion`, `deleuze-control-marx-future`, `contemporary-governing-philosophies`, `gradual-disempowerment`, `hank-asher-data-fusion-ai`
 
 ## 절 목차
 

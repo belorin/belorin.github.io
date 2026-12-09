@@ -2,56 +2,47 @@
 
 > 자동 생성(`scripts/build-maintenance-queue.mjs`). 직접 수정하지 않는다. 기계가 원고 전체에서 찾은 **신호**일 뿐이며, 무엇을 고칠지는 [정비 절차](../../MAINTENANCE.md)에 따라 원고를 읽고 판단한다.
 
-마지막 정비: **M002** (2026-11-23) · [보고서](reports/M002.md) · 다음 정비 버전: **M003**
+마지막 정비: **M003** (2026-12-10) · [보고서](reports/M003.md) · 다음 정비 버전: **M004**
 
-원고 251개 · 변경 문서 43 · 고립 22 · 한쪽 연결 132 · 보류 41 · 열린 교차 제안 8
+원고 251개 · 변경 문서 62 · 고립 14 · 한쪽 연결 65 · 보류 41 · 열린 교차 제안 9
 
-## 1. 지난 정비 이후 변경된 문서 (43)
+## 1. 지난 정비 이후 변경된 문서 (62)
 
-manifest의 수정일이 2026-11-23 이후(당일 포함)이거나 수정일이 없는 문서. 분류별로 묶었으며, 양이 많으면 분류 단위로 나누어 처리한다.
+manifest의 수정일이 2026-12-10 이후(당일 포함)이거나 수정일이 없는 문서. 분류별로 묶었으며, 양이 많으면 분류 단위로 나누어 처리한다.
 
-- **정치경제** (9): `emmanuel-todd-western-defeat`, `housing-busts-global-korea`, `korea-household-consumption-divergence-2026`, `korea-bottom-economy-2026`, `korea-bottom-economy-concept-compression`, `korea-bottom-economy-reading`, `world-report-evidence`, `world-report-concepts`, `world-report-reading`
-- **AI와 사회** (9): `ai-economic-transition`, `ai-capital-labor-distribution`, `ai-hidden-labor-feeding-machine-2026`, `ai-youth-hiring-productivity-evidence-2026`, `ai-agent-knowledge-ecology`, `rhizomatic-agent-commons`, `agent-commons-self-evolution-memory`, `ai-microtask-market-2026`, `agent-micropayment-economy`
-- **기술·지식 아카이브** (7): `credit-observation-archive`, `local-llm-novel-agent-m1`, `cross-institutional-report-discovery`, `knowledge-press-machine-power`, `agent-market-discovery-observatory`, `ai-income-field-guide`, `gwangju-theatre-reverse-archive`
-- **철학** (3): `deleuze-becoming-new`, `freud-before-anti-oedipus`, `theatrum-mundi-philosophy`
-- **게임** (2): `one-ps5-local-ai-personality-game`, `local-ai-companion-steam-landscape`
-- **과학과 기술** (2): `raspberry-lab-mcp-integration-log`, `coding-agent-year-tools-and-principles`
-- **문학** (2): `hamlet-revenge-theatre-history`, `hamlet-agency-ophelia-criticism`
-- **문화와 역사** (2): `gwangju-city-theatre-institutional-history`, `gwangju-small-theatre-ecology`
-- **운영** (2): `wiki-operations-pipeline`, `gwangju-performance-archive-memo`
-- **음악** (2): `gwangju-symphony-roster`, `camerata-jeonnam-roster`
+- **음악** (19): `double-bass`, `electric-bass`, `rhythm-section`, `big-band`, `brass-band`, `drum-kit`, `jazz-dialogue`, `circus-music-questions`, `jazz-history-plural`, `jazz-live-quartet-case`, `jazz-chronological-listening`, `jazz-career-path`, `silent-film-musician-labor`, `daisuke-soga-conductor-career`, `woodwind-reeds-material-history`, `orchestra-instrument-stereotypes`, `orchestra-repertoire-data-access`, `orchestra-living-composers-canon`, `world-orchestras-repertoire-2026`
+- **AI와 사회** (19): `ai-mediated-human-change`, `ai-human-control-guide`, `gradual-disempowerment`, `disempowerment-measurement`, `llm-disempowerment-patterns`, `conversational-ai-persuasion`, `ai-democracy-narrow-corridor`, `ai-economic-transition`, `ai-compute-scaling-inference`, `ai-hidden-labor-feeding-machine-2026`, `ai-adoption-ceiling-floor`, `owner-aligned-automated-power`, `ai-transition-monetary-order`, `data-center-world-capacity`, `african-ai-annotation-labor-2026`, `ai-agent-knowledge-ecology`, `rhizomatic-agent-commons`, `agent-commons-formation-history`, `agent-commons-self-evolution-memory`
+- **정치경제** (5): `emmanuel-todd-western-defeat`, `todd-budapest-2025-reading`, `todd-dislocation-threats-2025-reading`, `korea-bottom-economy-reading`, `world-report-reading`
+- **사회와 제도** (4): `dousureba-yokatta-family-psychiatry`, `utsunomiya-psychiatric-hospital-reform`, `hormuz-iran-war-naval-power-2026`, `global-bpo-labor-geography`
+- **과학과 기술** (3): `operations-data-ai-copilot-portfolio`, `raspberry-lab-mcp-integration-log`, `coding-agent-year-tools-and-principles`
+- **기술·지식 아카이브** (3): `local-llm-novel-agent-m1`, `knowledge-press-machine-power`, `ai-income-field-guide`
+- **문화** (2): `music-books-supply-attention`, `taste-slop-mass-production`
+- **영화** (2): `hope-global-box-office`, `dwar-netflix-revival`
+- **운영** (2): `living-notes`, `wiki-operations-pipeline`
+- **문화와 역사** (1): `burning-man-community`
 - **미분류** (1): `circus-music-history`
-- **사회와 제도** (1): `gwangju-theatre-social-network-analysis`
-- **철학·사상사** (1): `lacan-anti-oedipus-history`
+- **철학** (1): `human-authorship-creator-preference`
 
-## 2. 들어오는 연결이 없는 문서 (22)
+## 2. 들어오는 연결이 없는 문서 (14)
 
 다른 문서의 관련 문서·본문 링크·확인된 관계 어디에도 등장하지 않는다. 직접 관련 문서가 있는지 본문을 읽고 확인한다.
 
 - `deleuze-cartography-future` 지도와 트레이싱: 들뢰즈적으로 미래를 사유한다는 것 · 미게시
-- `hope-global-box-office` 《호프》 해외 흥행과 선판매: 박스오피스와 투자 회수를 분리해서 읽기
 - `chiikawa-philosophy` 치이카와를 철학적으로 읽기: 욕망·노동·고귀한 거짓말과 일본의 비평 흐름
 - `anne-carson-nobel-first-reactions` 앤 카슨의 2026년 노벨문학상 수상 반응: ‘미쳤다’와 독자가 작품을 만나는 경로
 - `gwangju-building-art-network` 광주의 보이지 않는 길거리 미술관: 아파트·사옥 조형물과 작가·건설 네트워크
-- `dousureba-yokatta-family-psychiatry` 《어떻게 해야 했을까》와 일본 가족의 치료 결정: 1983년부터 2008년까지
-- `utsunomiya-psychiatric-hospital-reform` 우쓰노미야 병원 사건과 일본 정신의료의 40년: 폐쇄병동·감독 실패·개혁의 반복
 - `endgame-natasha-tony-funeral` 《어벤져스: 엔드게임》의 두 죽음: 나타샤의 희생과 토니 스타크의 장례식
 - `korea-dance-musical-tours` 한국에서 기다릴 대형 뮤지컬: 내한 전망과 춤·아크로바틱 취향의 선택법
-- `dwar-netflix-revival` 《디워》의 2026년 넷플릭스 역주행: 플랫폼 내부 확산과 외부 바이럴
 - `replay-ladder-human-performance` 재생 사다리: 기술 전환은 인간 수행의 가치를 어디로 옮기는가
 - `jewish-messianic-claimants-kabbalah` 유대교의 수많은 메시아들: 중세의 구원 운동에서 카발라와 샤브타이 츠비까지
 - `where-novelty-comes-from` 새로움은 어디서 오는가: 다시 도는 형식, 다시 세운 문제, 식지 않은 차이
-- `chabahar-india-strategic-autonomy-2026` 차바하르의 딜레마: 인도는 왜 이란 항구를 포기하기 어려운가
-- `indian-ocean-navies-comparison` 인도양의 함대들: 인도·호주와 해군력을 비교하는 네 가지 척도
-- `hormuz-sea-denial-reopening` 호르무즈의 군사적 개방: 기뢰와 미사일을 넘어 상선을 다시 움직이려면
-- `iran-war-us-force-losses-2026` 2026년 이란전의 미군 증원과 항공기 손실: 무엇이 확인되고 무엇이 남았는가
 - `birth-order-korean-evidence` 출생순서가 성격을 만드는가: 한국 연구와 국제 비교의 증거
 - `upbit-small-capital-trading-experiment` 10만원으로 자동매매는 수익을 낼 수 있는가: 업비트·라즈베리파이·Codex 검증 설계
 - `climate-salvation-calculus-essay` 구원의 계산은 무엇을 변수로 삼는가 · 미게시
 - `swimming-bird-flight-biomechanics` 물속의 인간과 공중의 새: 스트로크·날갯짓·가속·선회의 비례 생체역학
 - `gwangju-bus-transfer-guide` 광주 버스, 어디서 갈아탈까? AI에 물어보는 길찾기 안내
 
-## 3. 한쪽에서만 건 관련 문서 (132)
+## 3. 한쪽에서만 건 관련 문서 (65)
 
 `A → B`는 A의 관련 문서에 B가 있으나 B에는 A가 없다는 뜻이다. 반대 방향도 직접 관련일 때만 맞춘다.
 
@@ -63,74 +54,25 @@ manifest의 수정일이 2026-11-23 이후(당일 포함)이거나 수정일이 
 - `open-questions` → `silent-film-musician-labor`
 - `open-questions` → `circus-music-questions`
 - `open-questions` → `ai-capital-labor-distribution`
-- `jazz-to-ai` → `jazz-dialogue`
-- `jazz-to-ai` → `double-bass`
-- `jazz-to-ai` → `electric-bass`
-- `jazz-to-ai` → `big-band`
-- `jazz-to-ai` → `brass-band`
-- `jazz-to-ai` → `drum-kit`
-- `jazz-to-ai` → `silent-film-musician-labor`
-- `jazz-to-ai` → `jazz-chronological-listening`
-- `jazz-to-ai` → `jazz-career-path`
-- `big-band` → `jazz-chronological-listening`
 - `brass-band` → `jazz-dialogue`
-- `drum-kit` → `jazz-live-quartet-case`
-- `jazz-dialogue` → `jazz-history-plural`
-- `jazz-listening` → `rhythm-section`
-- `jazz-listening` → `jazz-chronological-listening`
-- `circus-music-concepts` → `brass-band`
-- `jazz-ensemble-labor` → `big-band`
-- `jazz-ensemble-labor` → `circus-music-questions`
 - `jazz-chronological-listening` → `jazz-ensemble-labor`
 - `jazz-career-path` → `jazz-live-quartet-case`
 - `jazz-career-path` → `jazz-chronological-listening`
 - `silent-film-musician-labor` → `drum-kit`
-- `ai-mediated-human-change` → `ai-human-control-guide`
-- `ai-mediated-human-change` → `disempowerment-measurement`
-- `ai-mediated-human-change` → `gradual-disempowerment`
 - `ai-mediated-human-change` → `conversational-ai-persuasion`
 - `deleuze-cartography-future` → `deleuze-becoming-new`
 - `deleuze-cartography-future` → `deleuze-negation-history`
 - `deleuze-cartography-future` → `deleuze-control-marx-future`
-- `ai-human-control-guide` → `ai-adoption-ceiling-floor`
-- `ai-human-control-guide` → `ai-transition-monetary-order`
-- `ai-takeover-human-recourse` → `gradual-disempowerment`
-- `ai-conversation-data-access` → `llm-disempowerment-patterns`
-- `ai-democracy-narrow-corridor` → `conversational-ai-persuasion`
 - `ai-democracy-narrow-corridor` → `gradual-disempowerment`
-- `classical-canon-mauceri` → `orchestra-repertoire-data-access`
-- `ai-capital-labor-distribution` → `disempowerment-measurement`
-- `ai-capital-labor-distribution` → `global-bpo-labor-geography`
-- `ai-capital-labor-distribution` → `ai-hidden-labor-feeding-machine-2026`
-- `global-festival-streaming` → `burning-man-community`
-- `public-land-and-blm` → `burning-man-community`
-- `burning-man-institutions` → `burning-man-community`
-- `burning-man-regional-network` → `burning-man-community`
-- `japanese-classical-tv-conductor-image` → `daisuke-soga-conductor-career`
-- `ai-domination-gradient` → `gradual-disempowerment`
-- `ai-domination-gradient` → `disempowerment-measurement`
-- `ai-domination-gradient` → `llm-disempowerment-patterns`
-- `ai-domination-gradient` → `conversational-ai-persuasion`
-- `hank-asher-data-fusion-ai` → `ai-democracy-narrow-corridor`
 - `hank-asher-data-fusion-ai` → `ai-conversation-data-access`
 - `korea-personal-data-lifecycle` → `ai-democracy-narrow-corridor`
 - `korea-personal-data-lifecycle` → `ai-conversation-data-access`
-- `orchestra-repertoire-data-access` → `world-orchestras-repertoire-2026`
-- `korean-orchestras-repertoire-2026` → `orchestra-repertoire-data-access`
-- `korean-orchestras-repertoire-2026` → `orchestra-living-composers-canon`
-- `orchestration-instrument-history` → `woodwind-reeds-material-history`
-- `orchestration-instrument-history` → `orchestra-instrument-stereotypes`
 - `orchestration-instrument-history` → `orchestra-living-composers-canon`
-- `conductors-career-encores` → `daisuke-soga-conductor-career`
-- `conductors-career-encores` → `orchestra-living-composers-canon`
-- `ai-compute-scaling-inference` → `owner-aligned-automated-power`
 - `japan-physical-ai-skill-transfer` → `ai-economic-transition`
-- `music-books-supply-attention` → `human-authorship-creator-preference`
 - `ancient-philosophy-beyond-greece` → `deleuze-becoming-new`
 - `book-preview-credit-sourcing` → `korea-personal-data-lifecycle`
 - `gut-cosmic-horror-worldbuilding` → `gut-fiber-fermentation`
 - `philosophical-systems-after-2000` → `deleuze-becoming-new`
-- `wiki-operations-pipeline` → `living-notes`
 - `replay-ladder-human-performance` → `silent-film-musician-labor`
 - `replay-ladder-human-performance` → `jazz-ensemble-labor`
 - `replay-ladder-human-performance` → `japan-physical-ai-skill-transfer`
@@ -155,52 +97,29 @@ manifest의 수정일이 2026-11-23 이후(당일 포함)이거나 수정일이 
 - `hormuz-iran-war-naval-power-2026` → `south-asia-border-rivalries-2026`
 - `hormuz-iran-war-naval-power-2026` → `black-sea-ukraine-sea-denial`
 - `hormuz-iran-war-naval-power-2026` → `war-escalation-local-to-world`
-- `chabahar-india-strategic-autonomy-2026` → `hormuz-iran-war-naval-power-2026`
-- `indian-ocean-navies-comparison` → `hormuz-iran-war-naval-power-2026`
-- `hormuz-sea-denial-reopening` → `hormuz-iran-war-naval-power-2026`
-- `iran-war-us-force-losses-2026` → `hormuz-iran-war-naval-power-2026`
-- `ai-hidden-labor-feeding-machine-2026` → `data-center-world-capacity`
-- `ai-adoption-ceiling-floor` → `ai-compute-scaling-inference`
-- `owner-aligned-automated-power` → `gradual-disempowerment`
 - `owner-aligned-automated-power` → `ai-democracy-narrow-corridor`
 - `climate-salvation-calculus-essay` → `climate-population-villain-logic`
 - `climate-salvation-calculus-essay` → `ministry-for-the-future-reading`
-- `local-llm-industrial-operations` → `operations-data-ai-copilot-portfolio`
-- `local-llm-industrial-operations` → `ai-compute-scaling-inference`
-- `ai-layoffs-global-remote-restructuring` → `ai-economic-transition`
-- `ai-layoffs-global-remote-restructuring` → `african-ai-annotation-labor-2026`
-- `taste-slop-mass-production` → `ai-mediated-human-change`
 - `human-authorship-creator-preference` → `ai-mediated-human-change`
-- `taste-calculator-foundations` → `music-books-supply-attention`
 - `taste-calculator-foundations` → `ai-mediated-human-change`
-- `taste-calculator-style-algebra` → `taste-slop-mass-production`
 - `raspberry-pi-spring-python-public-lab` → `operations-data-ai-copilot-portfolio`
 - `raspberry-pi-spring-python-public-lab` → `edge-vision-event-monitor-portfolio`
 - `raspberry-pi-spring-python-public-lab` → `rhizomatic-agent-commons`
 - `agent-mind-design` → `ai-mediated-human-change`
-- `agent-commons-formation-history` → `ai-agent-knowledge-ecology`
-- `agent-commons-self-evolution-memory` → `agent-commons-formation-history`
 - `agent-commons-self-evolution-memory` → `wiki-operations-pipeline`
 - `agent-commons-tools-as-objects` → `agent-commons-formation-history`
-- `knowledge-press-machine-power` → `korea-bottom-economy-reading`
-- `knowledge-press-machine-power` → `world-report-reading`
 - `knowledge-press-machine-power` → `wiki-building-history`
 - `knowledge-press-machine-power` → `agent-commons-self-evolution-memory`
 - `coding-agent-year-tools-and-principles` → `wiki-building-history`
 
-## 4. 관련 문서가 없는 문서 (16)
+## 4. 관련 문서가 없는 문서 (11)
 
 - `circus-music-history` undefined
-- `daisuke-soga-conductor-career` 소가 다이스케와 지휘자의 직업 세계: 광주 인연에서 국제 중견 경력까지
-- `hope-global-box-office` 《호프》 해외 흥행과 선판매: 박스오피스와 투자 회수를 분리해서 읽기
 - `chiikawa-philosophy` 치이카와를 철학적으로 읽기: 욕망·노동·고귀한 거짓말과 일본의 비평 흐름
 - `anne-carson-nobel-first-reactions` 앤 카슨의 2026년 노벨문학상 수상 반응: ‘미쳤다’와 독자가 작품을 만나는 경로
 - `gwangju-building-art-network` 광주의 보이지 않는 길거리 미술관: 아파트·사옥 조형물과 작가·건설 네트워크
-- `dousureba-yokatta-family-psychiatry` 《어떻게 해야 했을까》와 일본 가족의 치료 결정: 1983년부터 2008년까지
-- `utsunomiya-psychiatric-hospital-reform` 우쓰노미야 병원 사건과 일본 정신의료의 40년: 폐쇄병동·감독 실패·개혁의 반복
 - `endgame-natasha-tony-funeral` 《어벤져스: 엔드게임》의 두 죽음: 나타샤의 희생과 토니 스타크의 장례식
 - `korea-dance-musical-tours` 한국에서 기다릴 대형 뮤지컬: 내한 전망과 춤·아크로바틱 취향의 선택법
-- `dwar-netflix-revival` 《디워》의 2026년 넷플릭스 역주행: 플랫폼 내부 확산과 외부 바이럴
 - `jewish-messianic-claimants-kabbalah` 유대교의 수많은 메시아들: 중세의 구원 운동에서 카발라와 샤브타이 츠비까지
 - `birth-order-korean-evidence` 출생순서가 성격을 만드는가: 한국 연구와 국제 비교의 증거
 - `upbit-small-capital-trading-experiment` 10만원으로 자동매매는 수익을 낼 수 있는가: 업비트·라즈베리파이·Codex 검증 설계
@@ -271,7 +190,7 @@ manifest의 수정일이 2026-11-23 이후(당일 포함)이거나 수정일이 
 - 협회 선거 및 극단 운영 보도 원문 대조 · `ing-20261129-gwangju-theatre-ecology-networks` — 이전 조사 일부의 직접 기사 링크 및 원문 미확보.
 - 기존 집계와 군집 및 모의실험 재현 · `ing-20261129-gwangju-theatre-ecology-networks` — 코드·시드·실행 출력 없음; 분석 장부에 이전 보고값으로 보존.
 
-## 7. 열린 교차 편집 제안 (8)
+## 7. 열린 교차 편집 제안 (9)
 
 정비에서 승인하지 않는다. 판단 근거를 보고서에 적어 사용자 결정을 요청한다.
 
@@ -283,6 +202,7 @@ manifest의 수정일이 2026-11-23 이후(당일 포함)이거나 수정일이 
 - `link-20261024-chiikawa-plato-deleuze` · proposed · `chiikawa-philosophy` ↔ `deleuze-negation-history`
 - `link-20261024-affect-hate-escalation` · proposed · `hate-escalation-brakes-history` ↔ `post-deleuze-novelty-thinkers`
 - `link-20261103-satanic-panic-hype-evidence` · proposed · `satanic-panic-english-speaking-history` ↔ `information-hype-wow-index`
+- `link-20261210-panic-decline-evidence` · proposed · `hate-escalation-brakes-history` ↔ `satanic-panic-english-speaking-history`
 
 ## 8. 분량 참고
 

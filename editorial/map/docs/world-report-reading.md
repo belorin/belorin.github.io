@@ -6,8 +6,8 @@
 - 별칭: 세계 보고서 독서본
 - 요약: 국제기구 보고서들의 교차점에서 세계에 대한 새로운 이해를 형성하는 독서용 원고.
 - 태그: 세계 보고서, 국제기구, 지식 압착, 교차 발견
-- 수정일: 2026-11-25 · 실제 증보일: 2026-11-25 · 검토: needs_review
-- 관련 문서: `world-report-evidence`, `world-report-concepts`, `cross-institutional-report-discovery`
+- 수정일: 2026-12-10 · 실제 증보일: 2026-11-25 · 검토: needs_review
+- 관련 문서: `world-report-evidence`, `world-report-concepts`, `cross-institutional-report-discovery`, `knowledge-press-machine-power`
 
 ## 절 목차
 

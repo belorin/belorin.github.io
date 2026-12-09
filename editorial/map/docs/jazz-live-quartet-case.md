@@ -6,8 +6,8 @@
 - 별칭: 재즈 4중주 현장 청취
 - 요약: 기타·피아노·콘트라베이스·드럼의 상호작용과 브러시·피치카토·악보·선곡·증폭을 구체적인 익명 공연 관찰로 살핀다.
 - 태그: 라이브, 재즈 4중주, 인터플레이, 공연 음향, 선곡
-- 수정일: 2026-10-22 · 실제 증보일: 미확인 · 검토: needs_review
-- 관련 문서: `jazz-to-ai`, `jazz-dialogue`, `jazz-listening`, `rhythm-section`, `double-bass`, `jazz-chronological-listening`
+- 수정일: 2026-12-10 · 실제 증보일: 미확인 · 검토: needs_review
+- 관련 문서: `jazz-to-ai`, `jazz-dialogue`, `jazz-listening`, `rhythm-section`, `double-bass`, `jazz-chronological-listening`, `drum-kit`
 - 이 문서를 근거로 쓴 해석 원고: `where-novelty-comes-from`
 
 ## 절 목차

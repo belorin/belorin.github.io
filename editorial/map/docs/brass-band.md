@@ -6,8 +6,8 @@
 - 별칭: 브라스 밴드, 뉴올리언스 재즈
 - 요약: 뉴올리언스 관악대의 지역 행사와 초기 재즈의 접점, 실내·야외 편성의 차이와 다중 지역사의 한계를 검토한다.
 - 태그: 브라스 밴드, 뉴올리언스, 군악대
-- 수정일: 2026-10-26 · 실제 증보일: 2026-10-26 · 검토: needs_review
-- 관련 문서: `big-band`, `drum-kit`, `jazz-dialogue`, `circus-music-questions`, `circus-music-research-ledger`, `jazz-history-plural`, `jazz-ensemble-labor`
+- 수정일: 2026-12-10 · 실제 증보일: 2026-10-26 · 검토: needs_review
+- 관련 문서: `big-band`, `drum-kit`, `jazz-dialogue`, `circus-music-questions`, `circus-music-research-ledger`, `jazz-history-plural`, `jazz-ensemble-labor`, `jazz-to-ai`, `circus-music-concepts`
 
 ## 절 목차
 

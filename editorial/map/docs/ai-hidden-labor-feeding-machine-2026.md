@@ -6,8 +6,8 @@
 - 별칭: AI는 인간을 먹고 자란다 이후, Feeding the Machine 2026
 - 요약: 2024년 원서와 2025년 한국어판을 기준으로 LLM 데이터 평가·합성데이터·전문가·검수·물류·창작·데이터센터 노동 변화를 대조
 - 태그: AI 노동, 라벨링, RLHF, BPO, Feeding the Machine
-- 수정일: 2026-11-28 · 실제 증보일: 2026-11-28 · 검토: needs_review
-- 관련 문서: `global-bpo-labor-geography`, `ai-cloud-ownership-rent`, `ai-compute-scaling-inference`, `ai-economic-transition`, `data-center-world-capacity`, `korea-data-center-local-economy`, `physical-cloud-reading-guide`, `african-ai-annotation-labor-2026`, `agent-micropayment-economy`
+- 수정일: 2026-12-10 · 실제 증보일: 2026-11-28 · 검토: needs_review
+- 관련 문서: `global-bpo-labor-geography`, `ai-cloud-ownership-rent`, `ai-compute-scaling-inference`, `ai-economic-transition`, `data-center-world-capacity`, `korea-data-center-local-economy`, `physical-cloud-reading-guide`, `african-ai-annotation-labor-2026`, `agent-micropayment-economy`, `ai-capital-labor-distribution`
 
 ## 절 목차
 

@@ -6,8 +6,8 @@
 - 별칭: 빅밴드
 - 요약: 17인 편성의 관습과 섹션 편곡, 춤 시장·즉흥 독주가 공존하는 대형 재즈 앙상블을 분석한다.
 - 태그: 빅밴드, 스윙, 편곡
-- 수정일: 2026-10-26 · 실제 증보일: 2026-10-26 · 검토: needs_review
-- 관련 문서: `brass-band`, `rhythm-section`, `jazz-dialogue`, `jazz-history-plural`, `jazz-chronological-listening`
+- 수정일: 2026-12-10 · 실제 증보일: 2026-10-26 · 검토: needs_review
+- 관련 문서: `brass-band`, `rhythm-section`, `jazz-dialogue`, `jazz-history-plural`, `jazz-chronological-listening`, `jazz-to-ai`, `jazz-ensemble-labor`
 
 ## 절 목차
 

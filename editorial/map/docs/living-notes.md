@@ -6,8 +6,8 @@
 - 별칭: 열린 노트
 - 요약: 새로움과 생성, 중요도를 판단하는 능력, 음악·철학·AI·역사를 가로지르는 지식의 축적을 설명하는 열린 노트의 선언.
 - 태그: 개인 위키, 새로움, 생성, AI 협업, 지식 축적
-- 수정일: 2026-10-23 · 실제 증보일: 2026-10-23 · 검토: needs_review
-- 관련 문서: `editing-principles`, `open-questions`, `wiki-building-history`, `jazz-dialogue`, `ai-human-control-guide`, `music-books-supply-attention`
+- 수정일: 2026-12-10 · 실제 증보일: 2026-10-23 · 검토: needs_review
+- 관련 문서: `editing-principles`, `open-questions`, `wiki-building-history`, `jazz-dialogue`, `ai-human-control-guide`, `music-books-supply-attention`, `wiki-operations-pipeline`
 - 이 문서를 근거로 쓴 해석 원고: `where-novelty-comes-from`
 
 ## 절 목차

@@ -6,8 +6,8 @@
 - 별칭: 리듬 섹션, 워킹 베이스
 - 요약: 워킹 베이스·컴핑·드럼의 박과 악센트, 코러스 안에서 서로 영향을 주는 반주와 독주의 관계를 설명한다.
 - 태그: 리듬 섹션, 워킹 베이스, 반주
-- 수정일: 2026-10-26 · 실제 증보일: 2026-10-26 · 검토: needs_review
-- 관련 문서: `double-bass`, `electric-bass`, `drum-kit`, `big-band`, `jazz-dialogue`, `jazz-ensemble-labor`, `jazz-live-quartet-case`
+- 수정일: 2026-12-10 · 실제 증보일: 2026-10-26 · 검토: needs_review
+- 관련 문서: `double-bass`, `electric-bass`, `drum-kit`, `big-band`, `jazz-dialogue`, `jazz-ensemble-labor`, `jazz-live-quartet-case`, `jazz-listening`
 
 ## 절 목차
 

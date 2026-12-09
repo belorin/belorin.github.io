@@ -6,8 +6,8 @@
 - 별칭: AI 설득과 민주주의, 대화형 AI 설득
 - 요약: 마이크로타기팅의 약한 효과, 선거 기간 AI 대화 실험, 설득의 지렛대와 정확도의 상충, 의도 없는 방향성, 탐지 가능성과 광고·개인화.
 - 태그: 설득, 민주주의, 마이크로타기팅, 아첨, 개인화
-- 수정일: 2026-10-23 · 실제 증보일: 2026-10-23 · 검토: needs_review
-- 관련 문서: `ai-human-control-guide`, `ai-conversation-data-access`, `llm-disempowerment-patterns`
+- 수정일: 2026-12-10 · 실제 증보일: 2026-10-23 · 검토: needs_review
+- 관련 문서: `ai-human-control-guide`, `ai-conversation-data-access`, `llm-disempowerment-patterns`, `ai-democracy-narrow-corridor`, `ai-domination-gradient`
 
 ## 절 목차
 

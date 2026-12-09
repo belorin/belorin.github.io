@@ -6,8 +6,8 @@
 - 별칭: AI 상한선 하한선, AI 활용 하한선, AI 노호들갑
 - 요약: AI 능력의 미지의 천장과 낮은 사회적 채택을 분리해 기술·조직·노동·재정의 이행 속도를 분석하고 IMF의 노출도와 개인 대응의 한계를 구별한다.
 - 태그: AI 이행기, 상한선, 활용 하한선, 노-호들갑, 노동 노출, IMF
-- 수정일: 2026-10-30 · 실제 증보일: 2026-10-30 · 검토: needs_review
-- 관련 문서: `ai-economic-transition`, `ai-transition-policy-gap`, `ai-capital-labor-distribution`, `ai-compute-scaling-inference`, `owner-aligned-automated-power`
+- 수정일: 2026-12-10 · 실제 증보일: 2026-10-30 · 검토: needs_review
+- 관련 문서: `ai-economic-transition`, `ai-transition-policy-gap`, `ai-capital-labor-distribution`, `ai-compute-scaling-inference`, `owner-aligned-automated-power`, `ai-human-control-guide`
 
 ## 절 목차
 

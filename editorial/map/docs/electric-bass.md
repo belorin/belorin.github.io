@@ -6,8 +6,8 @@
 - 별칭: 전기 베이스, 일렉트릭 베이스
 - 요약: 1951년 Precision Bass의 보급과 증폭된 콘트라베이스와 다른 구조·연주·퓨전의 선택지를 구별한다.
 - 태그: 악기, 전기 베이스, 1951
-- 수정일: 2026-10-26 · 실제 증보일: 2026-10-26 · 검토: needs_review
-- 관련 문서: `double-bass`, `rhythm-section`, `drum-kit`, `jazz-chronological-listening`, `jazz-ensemble-labor`
+- 수정일: 2026-12-10 · 실제 증보일: 2026-10-26 · 검토: needs_review
+- 관련 문서: `double-bass`, `rhythm-section`, `drum-kit`, `jazz-chronological-listening`, `jazz-ensemble-labor`, `jazz-to-ai`
 
 ## 절 목차
 

@@ -6,8 +6,8 @@
 - 별칭: 세계 오케스트라 통계, Classical Access Index
 - 요약: Bachtrack·Operabase·뉴욕 필 공연 DB의 범위, 나라별 오케스트라 수의 함정, 공연장과 30~120분 생활권 접근성 지수 및 2014~2025년 등록 콘서트 추이를 비교한다.
 - 태그: 오케스트라 통계, 레퍼토리 데이터, Bachtrack, KOPIS, 접근성 지수
-- 수정일: 2026-11-10 · 실제 증보일: 2026-10-25 · 검토: needs_review
-- 관련 문서: `orchestra-living-composers-canon`, `world-orchestras-repertoire-2026`, `orchestra-halls-seasons`, `orchestra-repertoire-repeat-performance-autumn-2026`
+- 수정일: 2026-12-10 · 실제 증보일: 2026-10-25 · 검토: needs_review
+- 관련 문서: `orchestra-living-composers-canon`, `world-orchestras-repertoire-2026`, `orchestra-halls-seasons`, `orchestra-repertoire-repeat-performance-autumn-2026`, `classical-canon-mauceri`, `korean-orchestras-repertoire-2026`
 
 ## 절 목차
 

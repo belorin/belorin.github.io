@@ -6,8 +6,8 @@
 - 별칭: 운영 데이터 AI 코파일럿, OpsLens AI, 제조 물류 AI 대시보드, 더미 DB AI 포트폴리오, Operational Data AI Copilot
 - 요약: 제조·물류 합성 DB, KPI 대시보드, 제한된 자연어 질의, 근거 패널, 평가와 무료 호스팅·API 비용 통제를 결합한 공개 웹 AI 포트폴리오 설계.
 - 태그: AI 포트폴리오, Applied AI, 제조 데이터, 물류, 합성 데이터, Postgres, 자연어 질의, Structured Outputs, Text-to-SQL, Next.js, Vercel, Supabase, Neon, 평가
-- 수정일: 2026-11-03 · 실제 증보일: 2026-11-03 · 검토: needs_review
-- 관련 문서: `edge-vision-event-monitor-portfolio`, `manufacturing-optimization-solo-business`
+- 수정일: 2026-12-10 · 실제 증보일: 2026-11-03 · 검토: needs_review
+- 관련 문서: `edge-vision-event-monitor-portfolio`, `manufacturing-optimization-solo-business`, `local-llm-industrial-operations`
 
 ## 절 목차
 

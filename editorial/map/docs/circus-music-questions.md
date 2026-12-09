@@ -6,8 +6,8 @@
 - 별칭: 서커스 음악사
 - 요약: 행진곡·갈롭을 넘어 공연 동작, 악단의 노동, 기계음악, 영화와 현대 서커스를 여섯 분석축으로 연결한다. 확인 사실과 연구 질문을 구분한다.
 - 태그: 서커스 음악, 음악사, 공연기술, 음악 노동, 매체사
-- 수정일: 2026-10-22 · 실제 증보일: 미확인 · 검토: needs_review
-- 관련 문서: `circus-music-concepts`, `circus-music-research-ledger`, `brass-band`, `silent-film-musician-labor`, `jazz-to-ai`
+- 수정일: 2026-12-10 · 실제 증보일: 미확인 · 검토: needs_review
+- 관련 문서: `circus-music-concepts`, `circus-music-research-ledger`, `brass-band`, `silent-film-musician-labor`, `jazz-to-ai`, `jazz-ensemble-labor`
 
 ## 절 목차
 

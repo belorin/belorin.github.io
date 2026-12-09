@@ -6,8 +6,8 @@
 - 별칭: 에마뉘엘 토드 부다페스트 강연, Todd Budapest 2025
 - 요약: 소련 붕괴의 경험, 교육·계층 분리, EU 해체 발언과 국민국가 재등장의 가설을 프랑스어 강연의 순서에 따라 해설한다.
 - 태그: 에마뉘엘 토드, 서구 해체, 미국 패권, 유럽연합, 다극화, 국제정치, 미래 예측
-- 수정일: 2026-11-15 · 실제 증보일: 2026-11-15 · 검토: needs_review
-- 관련 문서: `todd-dislocation-2026`, `todd-dislocation-threats-2025-reading`
+- 수정일: 2026-12-10 · 실제 증보일: 2026-11-15 · 검토: needs_review
+- 관련 문서: `todd-dislocation-2026`, `todd-dislocation-threats-2025-reading`, `emmanuel-todd-western-defeat`
 
 ## 절 목차
 

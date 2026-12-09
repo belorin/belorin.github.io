@@ -6,8 +6,8 @@
 - 별칭: 세계 BPO 시장, BPO 국가별 가격 노동복지
 - 요약: 인도·필리핀·유럽·라틴아메리카·아프리카 BPO 공급국, 업종, 수출·고용·청구단가와 노동권 비교의 통계적 함정
 - 태그: BPO, 아웃소싱, 콜센터, 국제 노동, 데이터 라벨링
-- 수정일: 2026-11-04 · 실제 증보일: 2026-11-04 · 검토: needs_review
-- 관련 문서: `ai-hidden-labor-feeding-machine-2026`, `ai-economic-transition`, `us-labor-market-geography-2026`, `african-ai-annotation-labor-2026`, `ai-layoffs-global-remote-restructuring`
+- 수정일: 2026-12-10 · 실제 증보일: 2026-11-04 · 검토: needs_review
+- 관련 문서: `ai-hidden-labor-feeding-machine-2026`, `ai-economic-transition`, `us-labor-market-geography-2026`, `african-ai-annotation-labor-2026`, `ai-layoffs-global-remote-restructuring`, `ai-capital-labor-distribution`
 
 ## 절 목차
 

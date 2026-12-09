@@ -61,3 +61,4 @@
 ## 교차 편집 제안 (확정 아님)
 
 - `link-20261024-affect-hate-escalation` · proposed · hate-escalation-brakes-history#공통 구조: 관용의 승리보다 증폭장치의 고장 ↔ post-deleuze-novelty-thinkers#브라이언 마수미: 정동과 미디어 정치
+- `link-20261210-panic-decline-evidence` · proposed · hate-escalation-brakes-history#공통 구조: 관용의 승리보다 증폭장치의 고장 ↔ satanic-panic-english-speaking-history#1990년대의 쇠퇴는 무엇이 무너진 결과인가

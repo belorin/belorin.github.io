@@ -6,8 +6,8 @@
 - 별칭: 바닥경제 독서본
 - 요약: 소득의 도착 시기, 고용의 지속성, 신용 접근성과 경제활동 이탈을 연결해 생활의 회복을 설명하는 독서용 원고.
 - 태그: 바닥경제, 생활경제, 경제적 지속성, 지식 압착
-- 수정일: 2026-11-25 · 실제 증보일: 미확인 · 검토: needs_review
-- 관련 문서: `korea-bottom-economy-2026`, `korea-bottom-economy-concept-compression`
+- 수정일: 2026-12-10 · 실제 증보일: 미확인 · 검토: needs_review
+- 관련 문서: `korea-bottom-economy-2026`, `korea-bottom-economy-concept-compression`, `knowledge-press-machine-power`
 
 ## 절 목차
 

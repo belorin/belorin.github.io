@@ -6,8 +6,8 @@
 - 별칭: 재즈 음악가 경력
 - 요약: 가상의 베이시스트를 통해 청소년 앙상블, 음악학교, 사이드맨, 리더 음반, 투어, 비평, 교육의 경력 경로를 설명한다.
 - 태그: 재즈 음악가, 경력, 사이드맨, 음악교육, 투어
-- 수정일: 2026-10-22 · 실제 증보일: 미확인 · 검토: needs_review
-- 관련 문서: `jazz-current-ecosystem`, `jazz-dialogue`, `jazz-live-quartet-case`, `jazz-chronological-listening`
+- 수정일: 2026-12-10 · 실제 증보일: 미확인 · 검토: needs_review
+- 관련 문서: `jazz-current-ecosystem`, `jazz-dialogue`, `jazz-live-quartet-case`, `jazz-chronological-listening`, `jazz-to-ai`
 
 ## 절 목차
 

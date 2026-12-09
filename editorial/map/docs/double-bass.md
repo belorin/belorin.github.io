@@ -6,8 +6,8 @@
 - 별칭: 콘트라베이스, 더블 베이스
 - 요약: 콘트라베이스의 피치카토·아르코·픽업과 공연장의 저음 전달, 다른 저음 악기와의 역사적 역할 분담을 설명한다.
 - 태그: 악기, 콘트라베이스, 픽업
-- 수정일: 2026-10-26 · 실제 증보일: 2026-10-26 · 검토: needs_review
-- 관련 문서: `electric-bass`, `rhythm-section`, `jazz-listening`, `jazz-ensemble-labor`, `jazz-live-quartet-case`
+- 수정일: 2026-12-10 · 실제 증보일: 2026-10-26 · 검토: needs_review
+- 관련 문서: `electric-bass`, `rhythm-section`, `jazz-listening`, `jazz-ensemble-labor`, `jazz-live-quartet-case`, `jazz-to-ai`
 
 ## 절 목차
 

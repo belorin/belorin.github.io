@@ -6,8 +6,8 @@
 - 별칭: 점진적 무력화, Gradual Disempowerment
 - 요약: 경제·국가·문화가 인간의 참여를 필요로 하지 않게 될 때 협상력이 사라지는 논리, 지대 국가 비유, 상호 강화와 정렬된 AI의 문제.
 - 태그: 점진적 무력화, AI 안전, 지대 국가, 민주주의
-- 수정일: 2026-10-23 · 실제 증보일: 2026-10-23 · 검토: needs_review
-- 관련 문서: `ai-human-control-guide`, `disempowerment-measurement`, `llm-disempowerment-patterns`, `ai-goals-hostage-and-bait`, `ai-economic-transition`, `ai-capital-labor-distribution`, `ai-transition-policy-gap`
+- 수정일: 2026-12-10 · 실제 증보일: 2026-10-23 · 검토: needs_review
+- 관련 문서: `ai-human-control-guide`, `disempowerment-measurement`, `llm-disempowerment-patterns`, `ai-goals-hostage-and-bait`, `ai-economic-transition`, `ai-capital-labor-distribution`, `ai-transition-policy-gap`, `ai-mediated-human-change`, `ai-takeover-human-recourse`, `ai-domination-gradient`, `owner-aligned-automated-power`
 - 이 문서를 근거로 쓴 해석 원고: `replay-ladder-human-performance`
 
 ## 절 목차

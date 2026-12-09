@@ -6,8 +6,8 @@
 - 별칭: 1원 수익 실험, AI 돈 벌기 운영 지침, 모험가 길드 의뢰 탐색
 - 요약: 소액 실수익 실험에서 기존 실패를 반복하지 않도록 시장별 장애물, 후보 평가, 실행 절차와 증빙 장부를 제시한다.
 - 태그: 실험, 현상금, 수익, 기계력
-- 수정일: 2026-11-29 · 실제 증보일: 2026-11-29 · 검토: needs_review
-- 관련 문서: `ai-microtask-market-2026`, `agent-micropayment-economy`, `agent-market-discovery-observatory`
+- 수정일: 2026-12-10 · 실제 증보일: 2026-11-29 · 검토: needs_review
+- 관련 문서: `ai-microtask-market-2026`, `agent-micropayment-economy`, `agent-market-discovery-observatory`, `knowledge-press-machine-power`
 
 ## 절 목차
 

@@ -6,8 +6,8 @@
 - 별칭: 아프리카 AI 데이터 주석 노동, 케냐 우간다 나이지리아 데이터 라벨러
 - 요약: 케냐의 대형 하청·발주처 이동, 우간다의 업체 고용과 원격 모집, 나이지리아의 언어 특화 평가를 비교하고 구인공고와 실제 고용·임금의 증거 차이를 구별한다.
 - 태그: AI 데이터 노동, 데이터 주석, 데이터 라벨링, 케냐, 우간다, 나이지리아, BPO, RLHF
-- 수정일: 2026-11-03 · 실제 증보일: 2026-11-03 · 검토: needs_review
-- 관련 문서: `global-bpo-labor-geography`, `ai-hidden-labor-feeding-machine-2026`
+- 수정일: 2026-12-10 · 실제 증보일: 2026-11-03 · 검토: needs_review
+- 관련 문서: `global-bpo-labor-geography`, `ai-hidden-labor-feeding-machine-2026`, `ai-layoffs-global-remote-restructuring`
 
 ## 절 목차
 

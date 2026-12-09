@@ -6,8 +6,8 @@
 - 별칭: AI 통제력 길잡이, AI와 사회 길잡이
 - 요약: 네트워크 장악에서 점진적 무력화, 지배의 농도, 측정, 대화형 설득, 대화 데이터 접근권으로 이어지는 질문의 이동과 관통 논점을 안내한다.
 - 태그: AI와 사회, 무력화, 민주주의, 길잡이
-- 수정일: 2026-10-30 · 실제 증보일: 2026-10-30 · 검토: needs_review
-- 관련 문서: `ai-takeover-human-recourse`, `ai-goals-hostage-and-bait`, `ai-domination-gradient`, `gradual-disempowerment`, `disempowerment-measurement`, `llm-disempowerment-patterns`, `conversational-ai-persuasion`, `ai-conversation-data-access`, `ai-economic-transition`, `ai-capital-labor-distribution`, `ai-adoption-ceiling-floor`, `owner-aligned-automated-power`, `ai-transition-monetary-order`
+- 수정일: 2026-12-10 · 실제 증보일: 2026-10-30 · 검토: needs_review
+- 관련 문서: `ai-takeover-human-recourse`, `ai-goals-hostage-and-bait`, `ai-domination-gradient`, `gradual-disempowerment`, `disempowerment-measurement`, `llm-disempowerment-patterns`, `conversational-ai-persuasion`, `ai-conversation-data-access`, `ai-economic-transition`, `ai-capital-labor-distribution`, `ai-adoption-ceiling-floor`, `owner-aligned-automated-power`, `ai-transition-monetary-order`, `ai-mediated-human-change`
 
 ## 절 목차
 

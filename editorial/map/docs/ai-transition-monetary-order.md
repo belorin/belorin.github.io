@@ -6,8 +6,8 @@
 - 별칭: AI 이중화폐, BIS 통합장부와 AI, AI 이행기 금융질서
 - 요약: 실업·채무·금융안정의 이행기 연쇄, BIS unified ledger와 Project Agorá의 실제 목표, 조건부 이중경제 사고실험, IMF 노동·재정정책의 분모를 구별한다.
 - 태그: BIS, Project Agorá, 토큰화 예금, 이중경제, IMF, AI 실업, 자본소득
-- 수정일: 2026-10-30 · 실제 증보일: 2026-10-30 · 검토: needs_review
-- 관련 문서: `ai-economic-transition`, `ai-capital-labor-distribution`, `ai-transition-policy-gap`, `owner-aligned-automated-power`, `ai-cloud-ownership-rent`
+- 수정일: 2026-12-10 · 실제 증보일: 2026-10-30 · 검토: needs_review
+- 관련 문서: `ai-economic-transition`, `ai-capital-labor-distribution`, `ai-transition-policy-gap`, `owner-aligned-automated-power`, `ai-cloud-ownership-rent`, `ai-human-control-guide`
 
 ## 절 목차
 

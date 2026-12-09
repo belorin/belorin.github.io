@@ -6,8 +6,8 @@
 - 별칭: AI 독재의 최소조건, 소유자 정렬 기계문명, AI 민병단
 - 요약: 강제력의 탈인간화, 핵심 생존노동 자동화, 자율 정비와 교체, 전력·연산·부품 주권을 구별하고 소수 생존형 시나리오와 국가 위험 분류의 논리적 한계를 살핀다.
 - 태그: 자율무력, 피지컬 AI, 기계 자기재생산, 자동권력, 공급망 주권, 정치경제
-- 수정일: 2026-10-30 · 실제 증보일: 2026-10-30 · 검토: needs_review
-- 관련 문서: `ai-adoption-ceiling-floor`, `ai-transition-monetary-order`, `gradual-disempowerment`, `data-center-world-capacity`, `ai-human-control-guide`, `ai-democracy-narrow-corridor`
+- 수정일: 2026-12-10 · 실제 증보일: 2026-10-30 · 검토: needs_review
+- 관련 문서: `ai-adoption-ceiling-floor`, `ai-transition-monetary-order`, `gradual-disempowerment`, `data-center-world-capacity`, `ai-human-control-guide`, `ai-democracy-narrow-corridor`, `ai-compute-scaling-inference`
 
 ## 절 목차
 

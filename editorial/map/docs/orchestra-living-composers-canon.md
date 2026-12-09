@@ -6,8 +6,8 @@
 - 별칭: 살아 있는 작곡가, 현대 클래식 정전
 - 요약: Bachtrack 2022~2025년 생존 작곡가·여성 작곡가 통계, 패르트·윌리엄스와 신작 재연의 차이, 음악기관의 현재성을 분석한다.
 - 태그: 생존 작곡가, 현대 클래식, 정전, 초연, 재연
-- 수정일: 2026-11-10 · 실제 증보일: 2026-10-30 · 검토: needs_review
-- 관련 문서: `classical-canon-mauceri`, `orchestra-repertoire-data-access`, `world-orchestras-repertoire-2026`, `orchestra-composer-conductor-myth`, `living-orchestral-listening-journey`, `orchestra-repertoire-repeat-performance-autumn-2026`
+- 수정일: 2026-12-10 · 실제 증보일: 2026-10-30 · 검토: needs_review
+- 관련 문서: `classical-canon-mauceri`, `orchestra-repertoire-data-access`, `world-orchestras-repertoire-2026`, `orchestra-composer-conductor-myth`, `living-orchestral-listening-journey`, `orchestra-repertoire-repeat-performance-autumn-2026`, `korean-orchestras-repertoire-2026`, `conductors-career-encores`
 
 ## 절 목차
 

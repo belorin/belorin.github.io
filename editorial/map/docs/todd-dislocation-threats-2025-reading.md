@@ -6,8 +6,8 @@
 - 별칭: Dislocation de l'Occident les menaces 한국어 해설, 토드 위계적 분열
 - 요약: 토드의 슬로베니아어판 신서문을 바탕으로 미국의 제국·재산업화 딜레마와 위계적 분열, 비서구 자율성을 해설한다.
 - 태그: 에마뉘엘 토드, 서구 해체, 미국 패권, 유럽연합, 다극화, 국제정치, 미래 예측
-- 수정일: 2026-11-15 · 실제 증보일: 2026-11-15 · 검토: needs_review
-- 관련 문서: `todd-dislocation-2026`, `todd-budapest-2025-reading`
+- 수정일: 2026-12-10 · 실제 증보일: 2026-11-15 · 검토: needs_review
+- 관련 문서: `todd-dislocation-2026`, `todd-budapest-2025-reading`, `emmanuel-todd-western-defeat`
 
 ## 절 목차
 

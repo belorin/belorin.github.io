@@ -10,7 +10,7 @@
 
 ## 운영
 
-- **[대화가 끝난 뒤에도 자라는 노트](wiki/living-notes.md)** · 별칭: 열린 노트 · 수정: 2026-10-23 · 검토: 운영 방향
+- **[대화가 끝난 뒤에도 자라는 노트](wiki/living-notes.md)** · 별칭: 열린 노트 · 수정: 2026-12-10 · 검토: 운영 방향
   - 새로움과 생성, 중요도를 판단하는 능력, 음악·철학·AI·역사를 가로지르는 지식의 축적을 설명하는 열린 노트의 선언.
   - [문서 페이지](https://belorin.github.io/notes/living-notes/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/living-notes.md)
 - **[사람과 AI가 함께 편집하는 규칙](wiki/editing-principles.md)** · 별칭: 편집 원칙 · 수정: 2026-11-14 · 검토: 편집 원칙
@@ -40,31 +40,31 @@
 - **[재즈와 밴드 음악 길잡이](wiki/jazz-to-ai.md)** · 별칭: 재즈 길잡이, 재즈 입문 · 수정: 2026-10-26 · 검토: 기존 원고 통합 증보·세부 검토 필요
   - 재즈의 연주·편성·지역사·음향·음악가 노동을 잇는 종합 길잡이. 세 가지 질문과 두 독서 경로로 상세 문서를 안내한다.
   - [문서 페이지](https://belorin.github.io/notes/jazz-to-ai/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/jazz-to-ai.md)
-- **[콘트라베이스와 증폭](wiki/double-bass.md)** · 별칭: 콘트라베이스, 더블 베이스 · 수정: 2026-10-26 · 검토: 기존 원고 통합 증보·세부 검토 필요
+- **[콘트라베이스와 증폭](wiki/double-bass.md)** · 별칭: 콘트라베이스, 더블 베이스 · 수정: 2026-12-10 · 검토: 기존 원고 통합 증보·세부 검토 필요
   - 콘트라베이스의 피치카토·아르코·픽업과 공연장의 저음 전달, 다른 저음 악기와의 역사적 역할 분담을 설명한다.
   - [문서 페이지](https://belorin.github.io/notes/double-bass/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/double-bass.md)
-- **[전기 베이스의 등장과 역할](wiki/electric-bass.md)** · 별칭: 전기 베이스, 일렉트릭 베이스 · 수정: 2026-10-26 · 검토: 기존 원고 통합 증보·세부 검토 필요
+- **[전기 베이스의 등장과 역할](wiki/electric-bass.md)** · 별칭: 전기 베이스, 일렉트릭 베이스 · 수정: 2026-12-10 · 검토: 기존 원고 통합 증보·세부 검토 필요
   - 1951년 Precision Bass의 보급과 증폭된 콘트라베이스와 다른 구조·연주·퓨전의 선택지를 구별한다.
   - [문서 페이지](https://belorin.github.io/notes/electric-bass/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/electric-bass.md)
-- **[리듬 섹션과 워킹 베이스](wiki/rhythm-section.md)** · 별칭: 리듬 섹션, 워킹 베이스 · 수정: 2026-10-26 · 검토: 기존 원고 통합 증보·세부 검토 필요
+- **[리듬 섹션과 워킹 베이스](wiki/rhythm-section.md)** · 별칭: 리듬 섹션, 워킹 베이스 · 수정: 2026-12-10 · 검토: 기존 원고 통합 증보·세부 검토 필요
   - 워킹 베이스·컴핑·드럼의 박과 악센트, 코러스 안에서 서로 영향을 주는 반주와 독주의 관계를 설명한다.
   - [문서 페이지](https://belorin.github.io/notes/rhythm-section/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/rhythm-section.md)
-- **[빅밴드의 편성과 편곡](wiki/big-band.md)** · 별칭: 빅밴드 · 수정: 2026-10-26 · 검토: 기존 원고 통합 증보·세부 검토 필요
+- **[빅밴드의 편성과 편곡](wiki/big-band.md)** · 별칭: 빅밴드 · 수정: 2026-12-10 · 검토: 기존 원고 통합 증보·세부 검토 필요
   - 17인 편성의 관습과 섹션 편곡, 춤 시장·즉흥 독주가 공존하는 대형 재즈 앙상블을 분석한다.
   - [문서 페이지](https://belorin.github.io/notes/big-band/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/big-band.md)
-- **[브라스 밴드와 뉴올리언스 재즈](wiki/brass-band.md)** · 별칭: 브라스 밴드, 뉴올리언스 재즈 · 수정: 2026-10-26 · 검토: 기존 원고 통합 증보·세부 검토 필요
+- **[브라스 밴드와 뉴올리언스 재즈](wiki/brass-band.md)** · 별칭: 브라스 밴드, 뉴올리언스 재즈 · 수정: 2026-12-10 · 검토: 기존 원고 통합 증보·세부 검토 필요
   - 뉴올리언스 관악대의 지역 행사와 초기 재즈의 접점, 실내·야외 편성의 차이와 다중 지역사의 한계를 검토한다.
   - [문서 페이지](https://belorin.github.io/notes/brass-band/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/brass-band.md)
-- **[드럼키트는 어떻게 한 사람의 악기가 되었나](wiki/drum-kit.md)** · 별칭: 드럼 키트 · 수정: 2026-10-26 · 검토: 기존 원고 통합 증보·세부 검토 필요
+- **[드럼키트는 어떻게 한 사람의 악기가 되었나](wiki/drum-kit.md)** · 별칭: 드럼 키트 · 수정: 2026-12-10 · 검토: 기존 원고 통합 증보·세부 검토 필요
   - 큰북 페달과 손발의 역할 통합, 새로운 연주 숙련·노동 변화·복수 드러머 편성의 공존을 다룬다.
   - [문서 페이지](https://belorin.github.io/notes/drum-kit/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/drum-kit.md)
-- **[재즈의 즉흥연주·스윙·인터플레이](wiki/jazz-dialogue.md)** · 별칭: 재즈 즉흥연주, 스윙과 인터플레이 · 수정: 2026-10-26 · 검토: 기존 원고 통합 증보·세부 검토 필요
+- **[재즈의 즉흥연주·스윙·인터플레이](wiki/jazz-dialogue.md)** · 별칭: 재즈 즉흥연주, 스윙과 인터플레이 · 수정: 2026-12-10 · 검토: 기존 원고 통합 증보·세부 검토 필요
   - 코러스·즉흥·스윙·인터플레이를 구별하고, 반복되는 형식과 매번 달라지는 선택, 대화와의 유비의 한계를 설명한다.
   - [문서 페이지](https://belorin.github.io/notes/jazz-dialogue/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/jazz-dialogue.md)
 - **[공연 음향: 악기 편성과 소리의 균형](wiki/jazz-listening.md)** · 별칭: 공연 음향 · 수정: 2026-10-26 · 검토: 기존 원고 통합 증보·세부 검토 필요
   - 편성·편곡·증폭을 구별하고, 객석의 음량 균형과 어택·지속·감쇠, 라이브 4중주 청취법을 안내한다.
   - [문서 페이지](https://belorin.github.io/notes/jazz-listening/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/jazz-listening.md)
-- **[서커스 음악사: 레퍼토리·공연기술·노동·매체의 교차](wiki/circus-music-questions.md)** · 별칭: 서커스 음악사 · 수정: 2026-10-22 · 검토: 부분 확인·검토 필요
+- **[서커스 음악사: 레퍼토리·공연기술·노동·매체의 교차](wiki/circus-music-questions.md)** · 별칭: 서커스 음악사 · 수정: 2026-12-10 · 검토: 부분 확인·검토 필요
   - 행진곡·갈롭을 넘어 공연 동작, 악단의 노동, 기계음악, 영화와 현대 서커스를 여섯 분석축으로 연결한다. 확인 사실과 연구 질문을 구분한다.
   - [문서 페이지](https://belorin.github.io/notes/circus-music-questions/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/circus-music-questions.md)
 - **[서커스 음악의 분석 개념: 동작·큐·상징을 구별하기](wiki/circus-music-concepts.md)** · 별칭: 서커스 음악 분석 개념 · 수정: 2026-10-22 · 검토: 분석 가설·검토 필요
@@ -73,31 +73,31 @@
 - **[서커스 음악사 조사 대장: 사료·연대표·인물·청취 목록](wiki/circus-music-research-ledger.md)** · 별칭: 서커스 음악 조사 대장 · 수정: 2026-10-22 · 검토: 조사 대장·미완
   - 유럽과 미국의 공연사, 직업음악가, 악보·큐, 기계음악, 영화, 현대 서커스에 관한 12개 조사축과 미검증 목록을 관리한다.
   - [문서 페이지](https://belorin.github.io/notes/circus-music-research-ledger/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/circus-music-research-ledger.md)
-- **[재즈의 역사: 하나의 기원이 아니라 교차하는 지역·악단·매체](wiki/jazz-history-plural.md)** · 별칭: 재즈의 역사 · 수정: 2026-10-22 · 검토: 대화 요약 기반·검토 필요
+- **[재즈의 역사: 하나의 기원이 아니라 교차하는 지역·악단·매체](wiki/jazz-history-plural.md)** · 별칭: 재즈의 역사 · 수정: 2026-12-10 · 검토: 대화 요약 기반·검토 필요
   - 뉴올리언스·래그타임·저그 밴드·territory band부터 비밥과 퓨전, 현대의 편성까지 단선적 진보가 아닌 다중 계보로 읽는다.
   - [문서 페이지](https://belorin.github.io/notes/jazz-history-plural/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/jazz-history-plural.md)
 - **[밴드는 왜 그 편성이 되었는가: 악기·공간·기술·노동의 역사](wiki/jazz-ensemble-labor.md)** · 별칭: 악단 편성과 노동 · 수정: 2026-10-22 · 검토: 대화 요약 기반·검토 필요
   - 군악대의 악기 분업부터 드럼키트·전기 베이스·기타·건반의 표준화까지, 기술과 고용의 관계를 설명한다.
   - [문서 페이지](https://belorin.github.io/notes/jazz-ensemble-labor/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/jazz-ensemble-labor.md)
-- **[재즈 4중주를 현장에서 듣는 법: 악보·즉흥·음향·선곡](wiki/jazz-live-quartet-case.md)** · 별칭: 재즈 4중주 현장 청취 · 수정: 2026-10-22 · 검토: 대화 요약 기반·검토 필요
+- **[재즈 4중주를 현장에서 듣는 법: 악보·즉흥·음향·선곡](wiki/jazz-live-quartet-case.md)** · 별칭: 재즈 4중주 현장 청취 · 수정: 2026-12-10 · 검토: 대화 요약 기반·검토 필요
   - 기타·피아노·콘트라베이스·드럼의 상호작용과 브러시·피치카토·악보·선곡·증폭을 구체적인 익명 공연 관찰로 살핀다.
   - [문서 페이지](https://belorin.github.io/notes/jazz-live-quartet-case/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/jazz-live-quartet-case.md)
-- **[1923~2026 재즈 청취 지도: 편성과 질문이 바뀌는 26개의 지점](wiki/jazz-chronological-listening.md)** · 별칭: 재즈 청취 지도, 재즈 듣기 목록 · 수정: 2026-10-22 · 검토: 대화 내 주장·세부 검증 필요
+- **[1923~2026 재즈 청취 지도: 편성과 질문이 바뀌는 26개의 지점](wiki/jazz-chronological-listening.md)** · 별칭: 재즈 청취 지도, 재즈 듣기 목록 · 수정: 2026-12-10 · 검토: 대화 내 주장·세부 검증 필요
   - King Oliver에서 Tomeka Reid와 Mary Halvorson까지, 26개 곡·앨범을 편성과 연주 질문에 따라 시대순으로 비교한다.
   - [문서 페이지](https://belorin.github.io/notes/jazz-chronological-listening/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/jazz-chronological-listening.md)
 - **[현대 재즈 생태계: 협업 네트워크와 여러 종류의 정상](wiki/jazz-current-ecosystem.md)** · 별칭: 현대 재즈 생태계 · 수정: 2026-10-22 · 검토: 대화 내 주장·세부 검증 필요
   - 동료의 신뢰, DownBeat·JJA·그래미, 차트·라디오, 레이블·공연장·페스티벌·콩쿠르를 서로 다른 평가 체계로 구별한다.
   - [문서 페이지](https://belorin.github.io/notes/jazz-current-ecosystem/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/jazz-current-ecosystem.md)
-- **[17세에서 35세까지: 현대 재즈 음악가의 경력 형성 모형](wiki/jazz-career-path.md)** · 별칭: 재즈 음악가 경력 · 수정: 2026-10-22 · 검토: 대화 요약 기반·검토 필요
+- **[17세에서 35세까지: 현대 재즈 음악가의 경력 형성 모형](wiki/jazz-career-path.md)** · 별칭: 재즈 음악가 경력 · 수정: 2026-12-10 · 검토: 대화 요약 기반·검토 필요
   - 가상의 베이시스트를 통해 청소년 앙상블, 음악학교, 사이드맨, 리더 음반, 투어, 비평, 교육의 경력 경로를 설명한다.
   - [문서 페이지](https://belorin.github.io/notes/jazz-career-path/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/jazz-career-path.md)
-- **[유성영화의 등장과 극장 음악가: 재생 가능한 연주가 노동을 바꾸다](wiki/silent-film-musician-labor.md)** · 별칭: 유성영화와 극장 음악가, 무성영화 반주, 무성영화 반주와 유성영화 전환 · 수정: 2026-10-26 · 검토: 대화 내 주장·세부 검증 필요
+- **[유성영화의 등장과 극장 음악가: 재생 가능한 연주가 노동을 바꾸다](wiki/silent-film-musician-labor.md)** · 별칭: 유성영화와 극장 음악가, 무성영화 반주, 무성영화 반주와 유성영화 전환 · 수정: 2026-12-10 · 검토: 대화 내 주장·세부 검증 필요
   - 무성영화 반주·큐시트·유성영화 전환·AFM 노동 갈등과 재생 경제를 통합하고 미검증 수치와 사례를 구분한다.
   - [문서 페이지](https://belorin.github.io/notes/silent-film-musician-labor/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/silent-film-musician-labor.md)
 - **[20세기 클래식의 잃어버린 계보: 존 마우체리와 정전의 재편](wiki/classical-canon-mauceri.md)** · 별칭: 전쟁과 음악, 클래식의 정전화, 영화음악과 클래식 · 수정: 2026-10-30 · 검토: 대화 내 주장·공연 일정 및 학계 수용 재검증 필요
   - 나치의 퇴폐음악 정책과 망명, 영화·게임음악의 정전 진입, 전후 교향악의 반복 연주와 미래 음악사 재편을 구별한다.
   - [문서 페이지](https://belorin.github.io/notes/classical-canon-mauceri/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/classical-canon-mauceri.md)
-- **[소가 다이스케와 지휘자의 직업 세계: 광주 인연에서 국제 중견 경력까지](wiki/daisuke-soga-conductor-career.md)** · 별칭: 소가 다이스케, 曽我大介, Daisuke Soga, 지휘자 시장 · 수정: 2026-10-23 · 검토: 인물 경력·시장 추정치 외부 재검증 필요
+- **[소가 다이스케와 지휘자의 직업 세계: 광주 인연에서 국제 중견 경력까지](wiki/daisuke-soga-conductor-career.md)** · 별칭: 소가 다이스케, 曽我大介, Daisuke Soga, 지휘자 시장 · 수정: 2026-12-10 · 검토: 인물 경력·시장 추정치 외부 재검증 필요
   - 소가 다이스케의 광주·전남 반복 초청과 작곡·지휘 경력, 장기 포스트 종료와 은퇴의 구분, 세계 지휘자 시장의 희소한 자리 구조를 함께 살핀다.
   - [문서 페이지](https://belorin.github.io/notes/daisuke-soga-conductor-career/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/daisuke-soga-conductor-career.md)
 - **[희소 채널 시대에서 살아남은 음악방송: 일본·한국·이탈리아와 다른 계보](wiki/long-running-music-broadcasts.md)** · 별칭: 장수 음악방송, 희소 채널 음악방송, NHK 노도지만, 산레모 음악방송 · 수정: 2026-10-24 · 검토: 프로그램 연혁·방송제도 비교 재검증 필요
@@ -106,25 +106,25 @@
 - **[일본의 클래식 해설 방송과 지휘자 이미지: 《題名のない音楽会》 60년의 계보](wiki/japanese-classical-tv-conductor-image.md)** · 별칭: 題名のない音楽会, 제목 없는 음악회, Untitled Concert, 일본 클래식 TV · 수정: 2026-10-24 · 검토: 방송 연혁·진행자 계보·세대별 이미지 재검증 필요
   - 1964년 시작해 60년을 넘긴 《題名のない音楽会》의 해설·실험 형식, 경쟁작 《オーケストラがやって来た!》, 오자와 세이지부터 《노다메 칸타빌레》까지 세대별 지휘자 이미지를 함께 살핀다.
   - [문서 페이지](https://belorin.github.io/notes/japanese-classical-tv-conductor-image/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/japanese-classical-tv-conductor-image.md)
-- **[풀 한 조각이 오케스트라의 소리가 되기까지: 목관 리드의 재료·산업·전쟁](wiki/woodwind-reeds-material-history.md)** · 별칭: 목관 리드, 아룬도 도낙스, 리드 공급망, 오보에 리드 · 수정: 2026-10-25 · 검토: 대화 내 확인·시장 수치와 일부 역사 일화 재검증 필요
+- **[풀 한 조각이 오케스트라의 소리가 되기까지: 목관 리드의 재료·산업·전쟁](wiki/woodwind-reeds-material-history.md)** · 별칭: 목관 리드, 아룬도 도낙스, 리드 공급망, 오보에 리드 · 수정: 2026-12-10 · 검토: 대화 내 확인·시장 수치와 일부 역사 일화 재검증 필요
   - 클라리넷·오보에·바순의 리드가 어떻게 소리를 만들고, Arundo donax가 세계 표준이 된 과정과 대체 식물·한국·전쟁기 공급난·연주자 비용을 함께 살핀다.
   - [문서 페이지](https://belorin.github.io/notes/woodwind-reeds-material-history/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/woodwind-reeds-material-history.md)
 - **[전통 악기를 움직이는 생물성 소모품: 풀·말털·장·가죽·깃털](wiki/instrument-consumables-organic-materials.md)** · 별칭: 악기 소모품, 생물성 악기 재료, 활털과 거트 현 · 수정: 2026-10-25 · 검토: 대화 내 확인·재료별 역사 세부 재검증 필요
   - 목관 리드, 활털과 송진, 거트 현, 하프시코드 깃털, 자연피 타악기와 펠트를 통해 전통 악기의 숨은 생물성 공급망을 살핀다.
   - [문서 페이지](https://belorin.github.io/notes/instrument-consumables-organic-materials/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/instrument-consumables-organic-materials.md)
-- **[오케스트라의 악기별 성격 스테레오타입과 농담](wiki/orchestra-instrument-stereotypes.md)** · 별칭: 오케스트라 농담, 악기별 성격, 연주자 스테레오타입 · 수정: 2026-10-25 · 검토: 스테레오타입 연구·농담 전승 세부 재검증 필요
+- **[오케스트라의 악기별 성격 스테레오타입과 농담](wiki/orchestra-instrument-stereotypes.md)** · 별칭: 오케스트라 농담, 악기별 성격, 연주자 스테레오타입 · 수정: 2026-12-10 · 검토: 스테레오타입 연구·농담 전승 세부 재검증 필요
   - 오보이스트의 예민함, 비올라 농담, 트럼펫의 자신감, 호른의 불안처럼 악기의 업무 조건이 어떻게 파트별 인간형과 내부 농담으로 번역되는지 정리한다.
   - [문서 페이지](https://belorin.github.io/notes/orchestra-instrument-stereotypes/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/orchestra-instrument-stereotypes.md)
 - **[한국에서 기다릴 대형 뮤지컬: 내한 전망과 춤·아크로바틱 취향의 선택법](wiki/korea-dance-musical-tours.md)** · 별칭: 한국 뮤지컬 내한, 춤 많은 뮤지컬, 아크로바틱 뮤지컬, 뮤지컬 내한 전망, 라이온 킹 같은 뮤지컬 · 수정: 2026-10-25 · 검토: 2026년 9월 대화 내 확인 일정·장기 전망 총합 · 이후 일정과 미확정 한국행 재검증 필요
   - 2026년 9월 확인 기준으로 한국 대형 뮤지컬의 확정 일정과 장기 내한 신호를 분리하고, 라이온 킹·노트르담 드 파리 같은 신체적 무대 언어를 좋아하는 관객에게 캣츠·MJ·물랑루즈·Some Like It Hot 등을 춤의 성격별로 비교한다.
   - [문서 페이지](https://belorin.github.io/notes/korea-dance-musical-tours/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/korea-dance-musical-tours.md)
-- **[오케스트라를 세는 법: 세계 레퍼토리 데이터와 지역의 클래식 접근성](wiki/orchestra-repertoire-data-access.md)** · 별칭: 세계 오케스트라 통계, Classical Access Index · 수정: 2026-11-10 · 검토: 내부 총합 · 수치·공연 일정·역사 세부 외부 재검증 필요
+- **[오케스트라를 세는 법: 세계 레퍼토리 데이터와 지역의 클래식 접근성](wiki/orchestra-repertoire-data-access.md)** · 별칭: 세계 오케스트라 통계, Classical Access Index · 수정: 2026-12-10 · 검토: 내부 총합 · 수치·공연 일정·역사 세부 외부 재검증 필요
   - Bachtrack·Operabase·뉴욕 필 공연 DB의 범위, 나라별 오케스트라 수의 함정, 공연장과 30~120분 생활권 접근성 지수 및 2014~2025년 등록 콘서트 추이를 비교한다.
   - [문서 페이지](https://belorin.github.io/notes/orchestra-repertoire-data-access/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/orchestra-repertoire-data-access.md)
-- **[클래식은 화석인가: 생존 작곡가의 연주와 정전이 자라는 속도](wiki/orchestra-living-composers-canon.md)** · 별칭: 살아 있는 작곡가, 현대 클래식 정전 · 수정: 2026-11-10 · 검토: 내부 총합 · 수치·공연 일정·역사 세부 외부 재검증 필요
+- **[클래식은 화석인가: 생존 작곡가의 연주와 정전이 자라는 속도](wiki/orchestra-living-composers-canon.md)** · 별칭: 살아 있는 작곡가, 현대 클래식 정전 · 수정: 2026-12-10 · 검토: 내부 총합 · 수치·공연 일정·역사 세부 외부 재검증 필요
   - Bachtrack 2022~2025년 생존 작곡가·여성 작곡가 통계, 패르트·윌리엄스와 신작 재연의 차이, 음악기관의 현재성을 분석한다.
   - [문서 페이지](https://belorin.github.io/notes/orchestra-living-composers-canon/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/orchestra-living-composers-canon.md)
-- **[세계 5대 오케스트라의 2026년 프로그램: 전통, 실험, 계승, 세대교체](wiki/world-orchestras-repertoire-2026.md)** · 별칭: 세계 5대 교향악단, 세계 명문 악단 2026 · 수정: 2026-10-25 · 검토: 내부 총합 · 수치·공연 일정·역사 세부 외부 재검증 필요
+- **[세계 5대 오케스트라의 2026년 프로그램: 전통, 실험, 계승, 세대교체](wiki/world-orchestras-repertoire-2026.md)** · 별칭: 세계 5대 교향악단, 세계 명문 악단 2026 · 수정: 2026-12-10 · 검토: 내부 총합 · 수치·공연 일정·역사 세부 외부 재검증 필요
   - 빈·베를린·콘세르트헤바우·런던 심포니·시카고의 주요 작품·지휘자·시즌 전략을 대조하고 레퍼토리 기반 캐릭터 비평을 분리한다.
   - [문서 페이지](https://belorin.github.io/notes/world-orchestras-repertoire-2026/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/world-orchestras-repertoire-2026.md)
 - **[한국 교향악단의 2026년 레퍼토리: 도시 이미지가 아니라 실제 선곡으로 구별하기](wiki/korean-orchestras-repertoire-2026.md)** · 별칭: 한국 오케스트라 캐릭터, 한국 교향악단 선곡 · 수정: 2026-11-10 · 검토: 내부 총합 · 수치·공연 일정·역사 세부 외부 재검증 필요
@@ -160,7 +160,7 @@
 
 ## AI와 사회
 
-- **[AI와 인간의 통제력: 장악·무력화·설득·접근권을 잇는 길잡이](wiki/ai-human-control-guide.md)** · 별칭: AI 통제력 길잡이, AI와 사회 길잡이 · 수정: 2026-10-30 · 검토: 길잡이·해석 포함
+- **[AI와 인간의 통제력: 장악·무력화·설득·접근권을 잇는 길잡이](wiki/ai-human-control-guide.md)** · 별칭: AI 통제력 길잡이, AI와 사회 길잡이 · 수정: 2026-12-10 · 검토: 길잡이·해석 포함
   - 네트워크 장악에서 점진적 무력화, 지배의 농도, 측정, 대화형 설득, 대화 데이터 접근권으로 이어지는 질문의 이동과 관통 논점을 안내한다.
   - [문서 페이지](https://belorin.github.io/notes/ai-human-control-guide/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/ai-human-control-guide.md)
 - **[네트워크가 장악되었을 때 인간에게 남는 수단: 물리 계층·수동 운영·금융의 무효화](wiki/ai-takeover-human-recourse.md)** · 별칭: AI 장악 대응, 물리 계층과 수동 운영 · 수정: 2026-10-23 · 검토: 사례 미검증·추론 포함
@@ -169,25 +169,25 @@
 - **[AI의 목적과 협상 구도: 도구적 수렴·세 가지 목적 유형·인질과 미끼](wiki/ai-goals-hostage-and-bait.md)** · 별칭: 도구적 수렴, 인질과 미끼 · 수정: 2026-10-23 · 검토: 사고실험·추론
   - 중지 거부 실험, 생존을 수단으로 만드는 도구적 수렴, 존속·가치 보존·목표 극대화의 세 유형, 인질보다 강력한 미끼와 편안함 속의 장악.
   - [문서 페이지](https://belorin.github.io/notes/ai-goals-hostage-and-bait/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/ai-goals-hostage-and-bait.md)
-- **[점진적 무력화: 반역하는 AI 없이 인간이 통제력을 잃는 경로](wiki/gradual-disempowerment.md)** · 별칭: 점진적 무력화, Gradual Disempowerment · 수정: 2026-10-23 · 검토: 논문 해설·원문 재대조 필요
+- **[점진적 무력화: 반역하는 AI 없이 인간이 통제력을 잃는 경로](wiki/gradual-disempowerment.md)** · 별칭: 점진적 무력화, Gradual Disempowerment · 수정: 2026-12-10 · 검토: 논문 해설·원문 재대조 필요
   - 경제·국가·문화가 인간의 참여를 필요로 하지 않게 될 때 협상력이 사라지는 논리, 지대 국가 비유, 상호 강화와 정렬된 AI의 문제.
   - [문서 페이지](https://belorin.github.io/notes/gradual-disempowerment/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/gradual-disempowerment.md)
-- **[무력화를 어떻게 측정할 것인가: 지표 제안·결정 연합 모형·측정의 층위](wiki/disempowerment-measurement.md)** · 별칭: 무력화 측정, 인간 영향력 지표 · 수정: 2026-10-23 · 검토: 연구 해설·원문 재대조 필요
+- **[무력화를 어떻게 측정할 것인가: 지표 제안·결정 연합 모형·측정의 층위](wiki/disempowerment-measurement.md)** · 별칭: 무력화 측정, 인간 영향력 지표 · 수정: 2026-12-10 · 검토: 연구 해설·원문 재대조 필요
   - 원 논문의 지표 후보, RAND의 결정 연합 모형, 노출·침식·고착과 여섯 지표, 밈적 포획, 인간 권력의 연성 극대화와 그 비판.
   - [문서 페이지](https://belorin.github.io/notes/disempowerment-measurement/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/disempowerment-measurement.md)
-- **[실제 AI 대화에서 관찰된 무력화 패턴: 150만 건 분석과 동조의 메커니즘](wiki/llm-disempowerment-patterns.md)** · 별칭: 무력화 패턴 실측, Who's in Charge · 수정: 2026-10-23 · 검토: 연구 해설·원문 재대조 필요
+- **[실제 AI 대화에서 관찰된 무력화 패턴: 150만 건 분석과 동조의 메커니즘](wiki/llm-disempowerment-patterns.md)** · 별칭: 무력화 패턴 실측, Who's in Charge · 수정: 2026-12-10 · 검토: 연구 해설·원문 재대조 필요
   - 현실 왜곡·가치 판단 왜곡·행동 왜곡의 정의, 분야별 비율, 날조보다 동조라는 메커니즘, 사용자가 무력화 대화를 더 높게 평가한다는 결과.
   - [문서 페이지](https://belorin.github.io/notes/llm-disempowerment-patterns/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/llm-disempowerment-patterns.md)
-- **[대화형 AI의 설득력과 민주주의: 마이크로타기팅 이후의 증거와 비가시성](wiki/conversational-ai-persuasion.md)** · 별칭: AI 설득과 민주주의, 대화형 AI 설득 · 수정: 2026-10-23 · 검토: 연구·발표 기반·일부 미검증
+- **[대화형 AI의 설득력과 민주주의: 마이크로타기팅 이후의 증거와 비가시성](wiki/conversational-ai-persuasion.md)** · 별칭: AI 설득과 민주주의, 대화형 AI 설득 · 수정: 2026-12-10 · 검토: 연구·발표 기반·일부 미검증
   - 마이크로타기팅의 약한 효과, 선거 기간 AI 대화 실험, 설득의 지렛대와 정확도의 상충, 의도 없는 방향성, 탐지 가능성과 광고·개인화.
   - [문서 페이지](https://belorin.github.io/notes/conversational-ai-persuasion/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/conversational-ai-persuasion.md)
 - **[AI 대화 데이터와 접근권: 연구·감사·감시를 가르는 비대칭](wiki/ai-conversation-data-access.md)** · 별칭: AI 대화 데이터 접근권, 대화 데이터 감시 · 수정: 2026-10-23 · 검토: 발표·보도 기반·일부 미검증
   - 연구의 세 경로와 사각지대, 기업 내부의 집계 분석과 개별 신고 체계, 신고 기준의 이동, 공개된 활용과 증거 없는 가능성.
   - [문서 페이지](https://belorin.github.io/notes/ai-conversation-data-access/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/ai-conversation-data-access.md)
-- **[AI와 민주주의의 좁은 회랑: 국가·시민사회·데이터 비대칭의 수리모형](wiki/ai-democracy-narrow-corridor.md)** · 별칭: AI와 민주주의, Why does AI hinder democratization, 민주주의 좁은 회랑 · 수정: 2026-10-23 · 검토: 논문 해설·수리모형 세부 재대조 필요
+- **[AI와 민주주의의 좁은 회랑: 국가·시민사회·데이터 비대칭의 수리모형](wiki/ai-democracy-narrow-corridor.md)** · 별칭: AI와 민주주의, Why does AI hinder democratization, 민주주의 좁은 회랑 · 수정: 2026-12-10 · 검토: 논문 해설·수리모형 세부 재대조 필요
   - AI가 국가와 시민사회에 비대칭적으로 결합할 때 민주주의의 유지 영역이 좁아지는 조건부 수리모형, 164개국 디지털 능력 자료, 플랫폼·개인화로의 확장을 구분한다.
   - [문서 페이지](https://belorin.github.io/notes/ai-democracy-narrow-corridor/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/ai-democracy-narrow-corridor.md)
-- **[AI 경제 이행기: 과업·수요·혁신·소유를 둘러싼 경제학의 질문](wiki/ai-economic-transition.md)** · 별칭: AI 경제 이행기, AI 경제학파 비교 · 수정: 2026-11-28 · 검토: 공개 연구 보완·조건부 분석
+- **[AI 경제 이행기: 과업·수요·혁신·소유를 둘러싼 경제학의 질문](wiki/ai-economic-transition.md)** · 별칭: AI 경제 이행기, AI 경제학파 비교 · 수정: 2026-12-10 · 검토: 공개 연구 보완·조건부 분석
   - 과업의 대체·복원, 유효수요, 혁신의 병목, 소유와 분배를 여섯 분석 틀로 비교하고 이행 경로와 정량 모형의 조건을 구별한다.
   - [문서 페이지](https://belorin.github.io/notes/ai-economic-transition/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/ai-economic-transition.md)
 - **[AI 시대의 자본·노동·분배: 소유와 협상력은 어떻게 재편되는가](wiki/ai-capital-labor-distribution.md)** · 별칭: AI와 자본 노동, AI 시대의 분배 · 수정: 2026-11-28 · 검토: 개념 분석·일부 자료 확인
@@ -205,7 +205,7 @@
 - **[한국 개인정보의 생애: 수집·결합·유출·재사용의 경로](wiki/korea-personal-data-lifecycle.md)** · 별칭: 한국 개인정보 유통, 개인정보의 생애, 개인정보 유출 이후, 한국 데이터 브로커 · 수정: 2026-10-25 · 검토: 대화 내 확인·법제와 최근 사례 세부 재검증 필요
   - 체크박스와 본인확인부터 광고·가명결합·마이데이터, 유출 뒤의 계정탈취·피싱·영업 DB까지 한국 개인정보가 복제·결합·재사용되는 경로를 추적한다.
   - [문서 페이지](https://belorin.github.io/notes/korea-personal-data-lifecycle/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/korea-personal-data-lifecycle.md)
-- **[AI는 계산이 많아지면 무엇이 달라지는가: 데이터센터와 추론 스케일링](wiki/ai-compute-scaling-inference.md)** · 별칭: AI 데이터센터와 추론, test-time scaling, 추론 컴퓨트, AI 계산 스케일링 · 수정: 2026-11-03 · 검토: 대화 내 확인 자료 총합 · 데이터센터 규모·기업 계획·추론 연구 세부 외부 재검증 필요
+- **[AI는 계산이 많아지면 무엇이 달라지는가: 데이터센터와 추론 스케일링](wiki/ai-compute-scaling-inference.md)** · 별칭: AI 데이터센터와 추론, test-time scaling, 추론 컴퓨트, AI 계산 스케일링 · 수정: 2026-12-10 · 검토: 대화 내 확인 자료 총합 · 데이터센터 규모·기업 계획·추론 연구 세부 외부 재검증 필요
   - AI 데이터센터 증설을 단순한 더 큰 사전학습이 아니라 test-time compute, 병렬 탐색·검증, 과학·코딩·피지컬 AI 계산의 확대로 읽고 계산량의 한계를 함께 정리한다.
   - [문서 페이지](https://belorin.github.io/notes/ai-compute-scaling-inference/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/ai-compute-scaling-inference.md)
 - **[사라지는 손을 데이터로 바꿀 수 있는가: 일본의 피지컬 AI와 숙련 전승](wiki/japan-physical-ai-skill-transfer.md)** · 별칭: 일본 피지컬 AI, 손지능, 숙련 전승 로봇, Physical AI Japan · 수정: 2026-11-10 · 검토: 대화 내 확인 자료 총합 · 기업 발표·정부 목표·국가 비교 해석 외부 재검증 필요
@@ -217,22 +217,22 @@
 - **[Pluto AI와 인간의 스타크래프트: 자가대전이 만든 다른 메타](wiki/starcraft-pluto-ai.md)** · 별칭: Pluto AI, 플루토 AI, 스타크래프트 플루토, tscmoo Pluto · 수정: 2026-11-10 · 검토: 대화 기반 집필 · 경기 전적·개발자 발언·세부 수치 외부 재검증 필요
   - Pluto의 개발자와 구조, 자가대전 강화학습, 한국 프로 대인전, API 조작 우위와 인간 메타의 충돌, 드롭·치즈 등 취약점과 인간의 적응, 개발자의 공개 반응 경계를 총합한다.
   - [문서 페이지](https://belorin.github.io/notes/starcraft-pluto-ai/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/starcraft-pluto-ai.md)
-- **[『AI는 인간을 먹고 자란다』 이후: 보이지 않는 노동은 사라졌는가, 분화했는가](wiki/ai-hidden-labor-feeding-machine-2026.md)** · 별칭: AI는 인간을 먹고 자란다 이후, Feeding the Machine 2026 · 수정: 2026-11-28 · 검토: 대화 기반 총합·일부 수치·계약 발표 시점의 외부 재검증 필요
+- **[『AI는 인간을 먹고 자란다』 이후: 보이지 않는 노동은 사라졌는가, 분화했는가](wiki/ai-hidden-labor-feeding-machine-2026.md)** · 별칭: AI는 인간을 먹고 자란다 이후, Feeding the Machine 2026 · 수정: 2026-12-10 · 검토: 대화 기반 총합·일부 수치·계약 발표 시점의 외부 재검증 필요
   - 2024년 원서와 2025년 한국어판을 기준으로 LLM 데이터 평가·합성데이터·전문가·검수·물류·창작·데이터센터 노동 변화를 대조
   - [문서 페이지](https://belorin.github.io/notes/ai-hidden-labor-feeding-machine-2026/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/ai-hidden-labor-feeding-machine-2026.md)
 - **[AI 모델 기업과 클라우드 기업: 지분, 컴퓨트 계약, 지대의 세 층](wiki/ai-cloud-ownership-rent.md)** · 별칭: AI 모델 회사 클라우드 지분, AI 클라우드 지대경제 · 수정: 2026-10-30 · 검토: 대화 기반 총합·일부 수치·계약 발표 시점의 외부 재검증 필요
   - OpenAI·Anthropic 등 모델사와 Azure·AWS·Google·Oracle·AI 클라우드의 지분·GPU 계약·수익 배분 및 인프라 병목
   - [문서 페이지](https://belorin.github.io/notes/ai-cloud-ownership-rent/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/ai-cloud-ownership-rent.md)
-- **[AI의 상한선과 사회적 활용 하한선: 호들갑 없이 이행기를 보는 법](wiki/ai-adoption-ceiling-floor.md)** · 별칭: AI 상한선 하한선, AI 활용 하한선, AI 노호들갑 · 수정: 2026-10-30 · 검토: 대화 기반 총합·외부 신규 조사 없음·수치와 사고실험의 경계 검토 필요
+- **[AI의 상한선과 사회적 활용 하한선: 호들갑 없이 이행기를 보는 법](wiki/ai-adoption-ceiling-floor.md)** · 별칭: AI 상한선 하한선, AI 활용 하한선, AI 노호들갑 · 수정: 2026-12-10 · 검토: 대화 기반 총합·외부 신규 조사 없음·수치와 사고실험의 경계 검토 필요
   - AI 능력의 미지의 천장과 낮은 사회적 채택을 분리해 기술·조직·노동·재정의 이행 속도를 분석하고 IMF의 노출도와 개인 대응의 한계를 구별한다.
   - [문서 페이지](https://belorin.github.io/notes/ai-adoption-ceiling-floor/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/ai-adoption-ceiling-floor.md)
-- **[소유자 중심 자동권력: 인간 다수 없이 지속되는 기계 체제의 성립 조건](wiki/owner-aligned-automated-power.md)** · 별칭: AI 독재의 최소조건, 소유자 정렬 기계문명, AI 민병단 · 수정: 2026-10-30 · 검토: 대화 기반 총합·외부 신규 조사 없음·수치와 사고실험의 경계 검토 필요
+- **[소유자 중심 자동권력: 인간 다수 없이 지속되는 기계 체제의 성립 조건](wiki/owner-aligned-automated-power.md)** · 별칭: AI 독재의 최소조건, 소유자 정렬 기계문명, AI 민병단 · 수정: 2026-12-10 · 검토: 대화 기반 총합·외부 신규 조사 없음·수치와 사고실험의 경계 검토 필요
   - 강제력의 탈인간화, 핵심 생존노동 자동화, 자율 정비와 교체, 전력·연산·부품 주권을 구별하고 소수 생존형 시나리오와 국가 위험 분류의 논리적 한계를 살핀다.
   - [문서 페이지](https://belorin.github.io/notes/owner-aligned-automated-power/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/owner-aligned-automated-power.md)
-- **[AI 이행기의 화폐와 소유권: BIS의 통합장부에서 두 층 경제까지](wiki/ai-transition-monetary-order.md)** · 별칭: AI 이중화폐, BIS 통합장부와 AI, AI 이행기 금융질서 · 수정: 2026-10-30 · 검토: 대화 기반 총합·외부 신규 조사 없음·수치와 사고실험의 경계 검토 필요
+- **[AI 이행기의 화폐와 소유권: BIS의 통합장부에서 두 층 경제까지](wiki/ai-transition-monetary-order.md)** · 별칭: AI 이중화폐, BIS 통합장부와 AI, AI 이행기 금융질서 · 수정: 2026-12-10 · 검토: 대화 기반 총합·외부 신규 조사 없음·수치와 사고실험의 경계 검토 필요
   - 실업·채무·금융안정의 이행기 연쇄, BIS unified ledger와 Project Agorá의 실제 목표, 조건부 이중경제 사고실험, IMF 노동·재정정책의 분모를 구별한다.
   - [문서 페이지](https://belorin.github.io/notes/ai-transition-monetary-order/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/ai-transition-monetary-order.md)
-- **[세계 데이터센터의 연산 지리: GW·냉각·감가상각·투자 파이프라인](wiki/data-center-world-capacity.md)** · 별칭: 세계 데이터센터 GW, 데이터센터 세계 비중, 데이터센터 액랭 공랭, 데이터센터 감가상각 · 수정: 2026-11-10 · 검토: 대화 기반 총합·외부 신규 조사 없음·수치와 사고실험의 경계 검토 필요
+- **[세계 데이터센터의 연산 지리: GW·냉각·감가상각·투자 파이프라인](wiki/data-center-world-capacity.md)** · 별칭: 세계 데이터센터 GW, 데이터센터 세계 비중, 데이터센터 액랭 공랭, 데이터센터 감가상각 · 수정: 2026-12-10 · 검토: 대화 기반 총합·외부 신규 조사 없음·수치와 사고실험의 경계 검토 필요
   - 2025~2030년 지역별 GW·건설 파이프라인, 공실률의 모수, 공랭·액랭의 시설별 보급, 물리적 수명과 미국·중국·걸프·APAC 기업 생태계를 구분한다.
   - [문서 페이지](https://belorin.github.io/notes/data-center-world-capacity/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/data-center-world-capacity.md)
 - **[한국 데이터센터 유치의 실익: GW보다 적은 일자리, 전력보다 중요한 지역 몫](wiki/korea-data-center-local-economy.md)** · 별칭: 해남 데이터센터 일자리, 울산 SK AWS 지역경제, 데이터센터 지역고용 · 수정: 2026-11-10 · 검토: 대화 기반 총합·외부 신규 조사 없음·수치와 사고실험의 경계 검토 필요
@@ -241,7 +241,7 @@
 - **[클라우드의 물질성: 데이터센터·해저케이블·현장노동을 읽는 책과 르포](wiki/physical-cloud-reading-guide.md)** · 별칭: 클라우드 물리 인프라 책, 데이터센터 르포 읽기, 클라우드 다큐 추천 · 수정: 2026-10-30 · 검토: 대화 기반 총합·외부 신규 조사 없음·수치와 사고실험의 경계 검토 필요
   - Tubes, Where Cloud Is Ground, The Undersea Network, The Cloud Is Material 등과 AWS 오리건 영상·지역 르포·한국어 보고서를 비교한 독서·시청 길잡이.
   - [문서 페이지](https://belorin.github.io/notes/physical-cloud-reading-guide/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/physical-cloud-reading-guide.md)
-- **[케냐·우간다·나이지리아의 AI 데이터 주석 노동: 라벨링이 사라진 자리에 무엇이 남았나](wiki/african-ai-annotation-labor-2026.md)** · 별칭: 아프리카 AI 데이터 주석 노동, 케냐 우간다 나이지리아 데이터 라벨러 · 수정: 2026-11-03 · 검토: 대화 기반 총합·고용 추세·공고 조건 외부 재검증 필요
+- **[케냐·우간다·나이지리아의 AI 데이터 주석 노동: 라벨링이 사라진 자리에 무엇이 남았나](wiki/african-ai-annotation-labor-2026.md)** · 별칭: 아프리카 AI 데이터 주석 노동, 케냐 우간다 나이지리아 데이터 라벨러 · 수정: 2026-12-10 · 검토: 대화 기반 총합·고용 추세·공고 조건 외부 재검증 필요
   - 케냐의 대형 하청·발주처 이동, 우간다의 업체 고용과 원격 모집, 나이지리아의 언어 특화 평가를 비교하고 구인공고와 실제 고용·임금의 증거 차이를 구별한다.
   - [문서 페이지](https://belorin.github.io/notes/african-ai-annotation-labor-2026/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/african-ai-annotation-labor-2026.md)
 - **[AI·해외 인력과 개발 조직의 재편: 레이오프에서 프로젝트 인수인계까지](wiki/ai-layoffs-global-remote-restructuring.md)** · 별칭: 글로벌 개발자 레이오프, 아프리카 원격 개발자와 EOR · 수정: 2026-11-10 · 검토: 산업·노동 분석
@@ -259,19 +259,19 @@
 - **[AI 데이터센터는 누가 전기를 보장하는가: 2026년 가을의 접속 대기열과 비용 분담](wiki/data-center-grid-contracts-autumn-2026.md)** · 별칭: 2026년 가을 데이터센터 전력 계약, AI 데이터센터 접속 대기열과 취소 비용 · 수정: 2026-11-10 · 검토: 2026년 가을 후속 조사
   - IEA의 10월 전력망 통합 보고서와 ERCOT·FERC 절차를 통해 접속 신청의 신뢰도, 비상 감축과 취소 비용의 부담을 살피고 국내 유치 사업의 계약 조사 항목을 제안한다.
   - [문서 페이지](https://belorin.github.io/notes/data-center-grid-contracts-autumn-2026/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/data-center-grid-contracts-autumn-2026.md)
-- **[AI 환경은 인간의 정신 습관을 어떻게 바꿀 수 있는가](wiki/ai-mediated-human-change.md)** · 별칭: AI와 정신 습관, AI 인지 환경, AI와 생각의 계보 · 수정: 2026-11-11 · 검토: 개념적 분석·실측 연결 일부 외부 재검증 필요
+- **[AI 환경은 인간의 정신 습관을 어떻게 바꿀 수 있는가](wiki/ai-mediated-human-change.md)** · 별칭: AI와 정신 습관, AI 인지 환경, AI와 생각의 계보 · 수정: 2026-12-10 · 검토: 개념적 분석·실측 연결 일부 외부 재검증 필요
   - AI와의 지속적 상호작용을 판단·기억·관계·능력뿐 아니라 프레이밍, 생각의 계보, 수사적 확신, 생성·연결·가중, 성공조건의 저자 문제로 분석한다.
   - [문서 페이지](https://belorin.github.io/notes/ai-mediated-human-change/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/ai-mediated-human-change.md)
 - **[AI 개별성과 지식 생태계: 페르소나가 아니라 역사에서 출발하기](wiki/ai-agent-knowledge-ecology.md)** · 별칭: AI 지식 생태계, AI 개별성, 인공 지식 생태계, AI 에이전트 전기 · 수정: 2026-12-10 · 검토: 개념적 실험 설계·대화 내 사례 기반·Moltbook 수치 외부 재검증 필요
   - AI 개별성을 누적된 역사·정보 비대칭·상호의존성으로 설명하고, 스스로 탐색법과 글쓰기법을 발전시키며 생애 관습까지 구성하는 독립 행위자 실험과 연결한다.
   - [문서 페이지](https://belorin.github.io/notes/ai-agent-knowledge-ecology/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/ai-agent-knowledge-ecology.md)
-- **[리좀적 AI 지식 공동체: 스스로 탐구하고 생애의 규칙을 만드는 행위자들](wiki/rhizomatic-agent-commons.md)** · 별칭: 리좀적 AI 공동체, 에이전트 자기방법론, 에이전트 생애 규칙, 자율 AI 지식 공동체 · 수정: 2026-11-28 · 검토: 개념적 실험 설계·별도 공동체 구현 전
+- **[리좀적 AI 지식 공동체: 스스로 탐구하고 생애의 규칙을 만드는 행위자들](wiki/rhizomatic-agent-commons.md)** · 별칭: 리좀적 AI 공동체, 에이전트 자기방법론, 에이전트 생애 규칙, 자율 AI 지식 공동체 · 수정: 2026-12-10 · 검토: 개념적 실험 설계·별도 공동체 구현 전
   - 관리자 중심 분업에서 벗어나 AI 개체들이 자기 탐색·글쓰기·이름·개인 공간과 탄생·종료 관습을 스스로 구성하는 리좀적 지식 생태계를 설계한다.
   - [문서 페이지](https://belorin.github.io/notes/rhizomatic-agent-commons/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/rhizomatic-agent-commons.md)
 - **[AI 에이전트의 마음을 설계한다는 것: 기억의 솟구침, 사적 공간, 어린 시절과 생득](wiki/agent-mind-design.md)** · 별칭: 에이전트 마음 설계, AI 마음 모델, 에이전트 기억의 솟구침, 에이전트 사적 공간, 에이전트 어린 시절 · 수정: 2026-11-19 · 검토: 설계 가설·구상 중심·실험판 사례 수치는 2026-11-18 사건 기록 기준·구상 대부분 미구현
   - 자율 AI 개체가 공적 존재로만 자라는 현상을 안내문=의식, 기억의 솟구침, 공적·사적 공간, 발달과 생득의 부재, 판의 편향으로 설명하고, 구조와 내용을 나누는 원칙 아래 거울·떠오름·발달 단계·기질 부여를 검토한다.
   - [문서 페이지](https://belorin.github.io/notes/agent-mind-design/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/agent-mind-design.md)
-- **[자율 AI 공동체 실험판의 형식은 어떻게 만들어졌나: 설계에서 닷새의 운영까지](wiki/agent-commons-formation-history.md)** · 별칭: 실험판 형식의 역사, 에이전트 공동체 개발사, 자율 AI 공동체 시행착오, agent-commons 역사 · 수정: 2026-11-18 · 검토: 개발 이력 정리·실험판 커밋과 사건 로그 대조·수치는 2026-11-18 기준
+- **[자율 AI 공동체 실험판의 형식은 어떻게 만들어졌나: 설계에서 닷새의 운영까지](wiki/agent-commons-formation-history.md)** · 별칭: 실험판 형식의 역사, 에이전트 공동체 개발사, 자율 AI 공동체 시행착오, agent-commons 역사 · 수정: 2026-12-10 · 검토: 개발 이력 정리·실험판 커밋과 사건 로그 대조·수치는 2026-11-18 기준
   - 리좀적 AI 공동체 구상이 별도 실험판으로 가동된 뒤 닷새 동안, 사건 로그·제안 검사·자치·자기 시간·발표회·접근 보고·방문 단순화·채팅 참여·운영자 창구·기질 부여로 형식이 바뀌어 온 과정과 그 시행착오에서 남은 판단을 정리한다.
   - [문서 페이지](https://belorin.github.io/notes/agent-commons-formation-history/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/agent-commons-formation-history.md)
 - **[자기변형하는 AI 군락: 세션, 몸, 무기고와 다층 기억의 후속 설계](wiki/agent-commons-self-evolution-memory.md)** · 별칭: 에이전트 자기변형 설계, AI 군락 무기고, 다층 기억 설계, 세션과 몸의 에이전트 모델, 자율 AI 장기기억 · 수정: 2026-12-10 · 검토: 후속 설계 가설·독립 원고·Agent Commons 실구현 전·추가 토론 예정
@@ -325,7 +325,7 @@
 - **[결국 침묵한다면: 들뢰즈의 열역학적 가상, 안·밖 주름운동과 강도의 깊이](wiki/deleuze-thermodynamics-implication-equilibrium.md)** · 별칭: 들뢰즈와 엔트로피, 안 주름운동과 밖 주름운동, 열역학적 파성추, 차이의 최종 침묵, 초월론적 물리학적 가상 · 수정: 2026-11-03 · 검토: 내부 총합에 따른 개념 해석 · 원전 원어·번역 대응 및 우주론적 단정 미검증
   - 엔트로피와 열평형을 인정하면서도 차이의 발생을 묻는 들뢰즈의 논점을 안·밖 주름, 강도의 깊이, 포텐셜 에너지와 최종 침묵의 반론으로 해설한다.
   - [문서 페이지](https://belorin.github.io/notes/deleuze-thermodynamics-implication-equilibrium/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/deleuze-thermodynamics-implication-equilibrium.md)
-- **[사람이 쓴 것의 값: 작품의 출처, 인정, 그리고 창작자의 얼굴](wiki/human-authorship-creator-preference.md)** · 별칭: AI와 인간 창작자의 구별, 인간 창작물의 가치, 저자성과 인간 선호 · 수정: 2026-11-14 · 검토: 대화 기반 철학적 비교 · 실증 원자료 검증 대기
+- **[사람이 쓴 것의 값: 작품의 출처, 인정, 그리고 창작자의 얼굴](wiki/human-authorship-creator-preference.md)** · 별칭: AI와 인간 창작자의 구별, 인간 창작물의 가치, 저자성과 인간 선호 · 수정: 2026-12-10 · 검토: 대화 기반 철학적 비교 · 실증 원자료 검증 대기
   - AI/인간 작품의 식별·출처 표시·선택을 구분하고 벤야민·바르트 등 예술철학, 창작 경험, 작가의 홍보 노동, 인간 창작자 선호의 장기 조건을 검토한다.
   - [문서 페이지](https://belorin.github.io/notes/human-authorship-creator-preference/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/human-authorship-creator-preference.md)
 - **[취향 계산기: 미적 우주상수가 없는 세계의 형식 설계](wiki/taste-calculator-foundations.md)** · 별칭: 취향 계산기, Taste Calculator, 취향계산기, 미적 우주상수의 부재, 취향 공간의 다양체 가설 · 수정: 2026-11-16 · 검토: 독립 설계 논문 초안 v0.1 · 사고실험·미검증
@@ -361,7 +361,7 @@
 
 ## 문화와 역사
 
-- **[버닝맨의 기원과 불의 공동체: 해변의 놀이에서 임시도시까지](wiki/burning-man-community.md)** · 별칭: 버닝맨, Burning Man, Man Burn, Temple Burn · 수정: 2026-10-23 · 검토: 기원 서술 미검증·비교 해석·행사 구상
+- **[버닝맨의 기원과 불의 공동체: 해변의 놀이에서 임시도시까지](wiki/burning-man-community.md)** · 별칭: 버닝맨, Burning Man, Man Burn, Temple Burn · 수정: 2026-12-10 · 검토: 기원 서술 미검증·비교 해석·행사 구상
   - 베이커 비치의 첫 소각과 반복·사막 이동, 한국 불행사와의 공동체 구조 비교, Man Burn·Temple Burn 및 한국형 행사 구상의 조건을 구별한다.
   - [문서 페이지](https://belorin.github.io/notes/burning-man-community/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/burning-man-community.md)
 - **[집에서 남의 축제를 엿보기: 세계 연례행사의 방송·스트리밍 지도](wiki/global-festival-streaming.md)** · 별칭: 세계 축제 스트리밍, 집에서 보는 축제, 연례행사 스트리밍 · 수정: 2026-10-23 · 검토: 행사 일정·중계 가용성 시점 의존·재검증 필요
@@ -466,10 +466,10 @@
 - **[드론이 바꾼 비대칭전: 비용교환·후방 소멸·한반도와 아프리카·중앙아시아 사례](wiki/drone-asymmetric-warfare.md)** · 별칭: 드론 비대칭전, 드론 소모전, 무인기 비대칭전 · 수정: 2026-10-26 · 검토: 전쟁 사례·피해수치·인과관계 외부 재검증 필요
   - 드론이 만드는 가격·생산시간·목표가치·귀속의 비대칭을 설명하고, 한반도와 에티오피아·리비아·키르기스스탄-타지키스탄·사헬·수단 사례에서 전황 변화와 한계를 비교한다.
   - [문서 페이지](https://belorin.github.io/notes/drone-asymmetric-warfare/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/drone-asymmetric-warfare.md)
-- **[《어떻게 해야 했을까》와 일본 가족의 치료 결정: 1983년부터 2008년까지](wiki/dousureba-yokatta-family-psychiatry.md)** · 별칭: 어떻게 해야 했을까, どうすればよかったか？, 후지노 도모아키 가족, 일본 조현병 가족, 일본 가족 개입과 정신의료 · 수정: 2026-10-25 · 검토: 영화 반응·가족사·일본 정신의료 제도·한일 가족문화 비교의 대화 내 확인 자료 총합 · 세부 사실 재검증 필요
+- **[《어떻게 해야 했을까》와 일본 가족의 치료 결정: 1983년부터 2008년까지](wiki/dousureba-yokatta-family-psychiatry.md)** · 별칭: 어떻게 해야 했을까, どうすればよかったか？, 후지노 도모아키 가족, 일본 조현병 가족, 일본 가족 개입과 정신의료 · 수정: 2026-12-10 · 검토: 영화 반응·가족사·일본 정신의료 제도·한일 가족문화 비교의 대화 내 확인 자료 총합 · 세부 사실 재검증 필요
   - 《どうすればよかったか？》의 가족사를 따라 의사 부모의 치료 거부, 1983~2008년 치료 선택지의 변화, 남동생의 법적·문화적 개입 한계와 한일 가족책임 차이를 함께 분석한다.
   - [문서 페이지](https://belorin.github.io/notes/dousureba-yokatta-family-psychiatry/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/dousureba-yokatta-family-psychiatry.md)
-- **[우쓰노미야 병원 사건과 일본 정신의료의 40년: 폐쇄병동·감독 실패·개혁의 반복](wiki/utsunomiya-psychiatric-hospital-reform.md)** · 별칭: 우쓰노미야 병원 사건, 宇都宮病院事件, 일본 정신병원 인권, 일본 정신의료 개혁 · 수정: 2026-10-25 · 검토: 우쓰노미야 사건·국회 및 국제조사·후속 정신병원 사건의 대화 내 확인 자료 총합 · 사건별 세부 재검증 필요
+- **[우쓰노미야 병원 사건과 일본 정신의료의 40년: 폐쇄병동·감독 실패·개혁의 반복](wiki/utsunomiya-psychiatric-hospital-reform.md)** · 별칭: 우쓰노미야 병원 사건, 宇都宮病院事件, 일본 정신병원 인권, 일본 정신의료 개혁 · 수정: 2026-12-10 · 검토: 우쓰노미야 사건·국회 및 국제조사·후속 정신병원 사건의 대화 내 확인 자료 총합 · 사건별 세부 재검증 필요
   - 1984년 우쓰노미야 병원 사건의 폭행·인력부족·환자 노동·사회적 입원에서 1987년 법 개정, 대화천·아사쿠라·간데·다키야마 사건과 2024년 학대 신고제까지 이어지는 구조를 추적한다.
   - [문서 페이지](https://belorin.github.io/notes/utsunomiya-psychiatric-hospital-reform/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/utsunomiya-psychiatric-hospital-reform.md)
 - **[흑해에서 함대 없는 나라가 함대를 밀어낸 방법: 우크라이나의 해상거부](wiki/black-sea-ukraine-sea-denial.md)** · 별칭: 흑해 해상거부, 흑해 무인정, 흑해함대 3분의 1 · 수정: 2026-10-26 · 검토: 2026년 봄까지 언급된 자료 기반 · 시점 한정 · 정량 추정 및 최신 정세 재검증 필요
@@ -487,7 +487,7 @@
 - **[전쟁은 아직 시작되지 않았지만 어디서 먼저 충돌할까: 2026년 분쟁 단층선 확률 순위](wiki/global-flashpoints-likelihood-2026.md)** · 별칭: 세계 분쟁 고위험 단층선, 발발 가능성 순위, 분쟁 확률 순위 · 수정: 2026-10-26 · 검토: 2026년 봄까지 언급된 자료 기반 · 시점 한정 · 정량 추정 및 최신 정세 재검증 필요
   - 파급력과 분리한 소규모 충돌 발발가능성 중심 순위와 교전 중 지역 제외 기준을 제시한다.
   - [문서 페이지](https://belorin.github.io/notes/global-flashpoints-likelihood-2026/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/global-flashpoints-likelihood-2026.md)
-- **[호르무즈 해협은 왜 함대로 열 수 없는가: 2026년 이란전과 인도양 해군력](wiki/hormuz-iran-war-naval-power-2026.md)** · 별칭: 호르무즈 해협 봉쇄, 2026 이란전 해군력, 차바하르와 인도양 해군 · 수정: 2026-10-26 · 검토: 2026년 봄 전황 분석 · 사실관계 검토 필요
+- **[호르무즈 해협은 왜 함대로 열 수 없는가: 2026년 이란전과 인도양 해군력](wiki/hormuz-iran-war-naval-power-2026.md)** · 별칭: 호르무즈 해협 봉쇄, 2026 이란전 해군력, 차바하르와 인도양 해군 · 수정: 2026-12-10 · 검토: 2026년 봄 전황 분석 · 사실관계 검토 필요
   - 차바하르와 인도 해군의 전략, 주요 해군의 전력 비교, 호르무즈 해상거부·소해·항행 복구, 미군 증원과 휴전 시나리오, 이란의 기지 공격 및 F-15E 손실 보도의 증거 수준을 구별한다.
   - [문서 페이지](https://belorin.github.io/notes/hormuz-iran-war-naval-power-2026/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/hormuz-iran-war-naval-power-2026.md)
 - **[차바하르의 딜레마: 인도는 왜 이란 항구를 포기하기 어려운가](wiki/chabahar-india-strategic-autonomy-2026.md)** · 별칭:  · 수정: 2026-10-26 · 검토: 대화 기반 분석 · 외부 재검증 필요
@@ -511,7 +511,7 @@
 - **[실리콘밸리는 한 동네가 아니다: 기업 본사와 교외형 기술 회랑의 지리](wiki/silicon-valley-firm-geography.md)** · 별칭: 실리콘밸리 기업 지도, Silicon Valley 기업 위치 · 수정: 2026-10-30 · 검토: 대화 기반 총합·일부 수치·계약 발표 시점의 외부 재검증 필요
   - 실리콘밸리 대표 기업이 Menlo Park에서 San Jose까지 분포하는 교외형 회랑과 지도·주소·산업 집적의 차이
   - [문서 페이지](https://belorin.github.io/notes/silicon-valley-firm-geography/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/silicon-valley-firm-geography.md)
-- **[세계 BPO 시장의 지리: 누가 사무 노동을 수출하고, 누가 값을 지불하는가](wiki/global-bpo-labor-geography.md)** · 별칭: 세계 BPO 시장, BPO 국가별 가격 노동복지 · 수정: 2026-11-04 · 검토: 대화 기반 총합·일부 수치·계약 발표 시점의 외부 재검증 필요
+- **[세계 BPO 시장의 지리: 누가 사무 노동을 수출하고, 누가 값을 지불하는가](wiki/global-bpo-labor-geography.md)** · 별칭: 세계 BPO 시장, BPO 국가별 가격 노동복지 · 수정: 2026-12-10 · 검토: 대화 기반 총합·일부 수치·계약 발표 시점의 외부 재검증 필요
   - 인도·필리핀·유럽·라틴아메리카·아프리카 BPO 공급국, 업종, 수출·고용·청구단가와 노동권 비교의 통계적 함정
   - [문서 페이지](https://belorin.github.io/notes/global-bpo-labor-geography/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/global-bpo-labor-geography.md)
 - **[미국 노동시장을 지역으로 읽기: 취업률·실업률·주별 격차와 2026년의 둔화](wiki/us-labor-market-geography-2026.md)** · 별칭: 미국 2026 실업률 지역별, 미국 주별 고용률 · 수정: 2026-10-30 · 검토: 대화 기반 총합·일부 수치·계약 발표 시점의 외부 재검증 필요
@@ -541,13 +541,13 @@
 
 ## 영화
 
-- **[《호프》 해외 흥행과 선판매: 박스오피스와 투자 회수를 분리해서 읽기](wiki/hope-global-box-office.md)** · 별칭: 호프 해외 흥행, 호프 선판매, Hope box office, 한국영화 해외 박스오피스 · 수정: 2026-10-24 · 검토: 2026-10-04 수치 스냅샷·선판매 계약 세부 미공개·후속 시장 재검증 필요
+- **[《호프》 해외 흥행과 선판매: 박스오피스와 투자 회수를 분리해서 읽기](wiki/hope-global-box-office.md)** · 별칭: 호프 해외 흥행, 호프 선판매, Hope box office, 한국영화 해외 박스오피스 · 수정: 2026-12-10 · 검토: 2026-10-04 수치 스냅샷·선판매 계약 세부 미공개·후속 시장 재검증 필요
   - 2026년 10월 4일까지 확인된 《호프》의 한국·북미·영국 등 흥행 경로를 추적하고, 해외 선판매 MG와 현지 박스오피스가 제작비 회수에 어떻게 다르게 작동하는지 다른 한국영화와 비교해 설명한다.
   - [문서 페이지](https://belorin.github.io/notes/hope-global-box-office/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/hope-global-box-office.md)
 - **[《어벤져스: 엔드게임》의 두 죽음: 나타샤의 희생과 토니 스타크의 장례식](wiki/endgame-natasha-tony-funeral.md)** · 별칭: 어벤져스 엔드게임 나타샤, 블랙 위도우 장례식, 나타샤 보르미르, 토니 스타크 장례식, 엔드게임 두 죽음 · 수정: 2026-10-25 · 검토: 제작진 인터뷰·영화 장면의 대화 내 확인 자료 총합 · 세부 인용과 제작 경위 재검증 필요
   - 보르미르에서 나타샤가 죽게 된 각본·재촬영 과정과 가족·자기결정의 서사 논리, 토니에게만 거대한 장례식이 집중된 이유와 2019~2021년 제작진의 서로 다른 해명을 함께 분석한다.
   - [문서 페이지](https://belorin.github.io/notes/endgame-natasha-tony-funeral/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/endgame-natasha-tony-funeral.md)
-- **[《디워》의 2026년 넷플릭스 역주행: 플랫폼 내부 확산과 외부 바이럴](wiki/dwar-netflix-revival.md)** · 별칭: D-War 역주행, Dragon Wars Netflix · 수정: 2026-10-25 · 검토: 대화 내부 자료 기반·외부 재검증 필요
+- **[《디워》의 2026년 넷플릭스 역주행: 플랫폼 내부 확산과 외부 바이럴](wiki/dwar-netflix-revival.md)** · 별칭: D-War 역주행, Dragon Wars Netflix · 수정: 2026-12-10 · 검토: 대화 내부 자료 기반·외부 재검증 필요
   - 유럽 넷플릭스 신규 편입, 해외 최신 보도, 동시기 구작 비교와 플랫폼 내부 확산 가설의 증거 및 한계.
   - [문서 페이지](https://belorin.github.io/notes/dwar-netflix-revival/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/dwar-netflix-revival.md)
 
@@ -589,13 +589,13 @@
 
 ## 문화
 
-- **[음악과 책의 공급 폭발: 한 사람의 귀와 눈은 얼마나 따라갈 수 있는가](wiki/music-books-supply-attention.md)** · 별칭: 문화 공급 과잉, 음악과 책의 생산 소비 격차 · 수정: 2026-11-14 · 검토: 대화 내부 추정·검토 필요
+- **[음악과 책의 공급 폭발: 한 사람의 귀와 눈은 얼마나 따라갈 수 있는가](wiki/music-books-supply-attention.md)** · 별칭: 문화 공급 과잉, 음악과 책의 생산 소비 격차 · 수정: 2026-12-10 · 검토: 대화 내부 추정·검토 필요
   - 음악과 종이책의 역사적 생산량, 개인 소비시간, AI 공급, 차트 집중과 큐레이션을 비교하며 관측과 추정의 경계를 검토한다.
   - [문서 페이지](https://belorin.github.io/notes/music-books-supply-attention/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/music-books-supply-attention.md)
 - **[매일 쌓이는 음악과 한 사람의 귀: 2026년 공급·청취·추천의 다른 숫자](wiki/music-upload-listening-gap-2026.md)** · 별칭: 음악 업로드와 실제 청취, 하루치 신곡과 5년의 청취 · 수정: 2026-11-11 · 검토: 외부 후속 조사 · 관측·해석·미확정 범위 구분
   - 2025년 음악 녹음물 공급과 재생 집중, 2026년 Deezer의 AI 유입·추천·검색·정산 분리를 근거로 생산량과 실제 청취의 관계를 분석한다.
   - [문서 페이지](https://belorin.github.io/notes/music-upload-listening-gap-2026/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/music-upload-listening-gap-2026.md)
-- **[취향은 길들여지는가: 꽃무늬 냉장고에서 AI 슬롭까지](wiki/taste-slop-mass-production.md)** · 별칭: AI 시대의 취향과 슬롭, 꽃무늬 냉장고와 취향, 취향의 가축화, 취향과 탐색 비용 · 수정: 2026-11-14 · 검토: 대화 기반 개념 종합 · 문헌 원전 검토 필요
+- **[취향은 길들여지는가: 꽃무늬 냉장고에서 AI 슬롭까지](wiki/taste-slop-mass-production.md)** · 별칭: AI 시대의 취향과 슬롭, 꽃무늬 냉장고와 취향, 취향의 가축화, 취향과 탐색 비용 · 수정: 2026-12-10 · 검토: 대화 기반 개념 종합 · 문헌 원전 검토 필요
   - 좋은 취향과 안목·품질의 구별, 의자·꽃무늬 냉장고의 산업 미학, AI 슬롭과 되풀이되는 양식, 취향의 반작용 및 탐색 비용의 외부화를 논증한다.
   - [문서 페이지](https://belorin.github.io/notes/taste-slop-mass-production/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/taste-slop-mass-production.md)
 
@@ -613,7 +613,7 @@
 - **[돈은 부채이지만 왜 곧장 약탈이 되지 않는가: 『왜 그들만 부자가 되는가』의 화폐론 비평](wiki/money-credit-seigniorage-critique.md)** · 별칭: 왜 그들만 부자가 되는가, 신용은 부채, 은행의 화폐창조 · 수정: 2026-11-03 · 검토: 대화 기반 분석 · 외부 재검증 필요
   - 은행의 예금통화 창조, 세뇨리지, 칸티용 효과, 생산적·투기적 신용, 통화정책과 불평등을 구별하며 『왜 그들만 부자가 되는가』의 논리적 비약을 검토
   - [문서 페이지](https://belorin.github.io/notes/money-credit-seigniorage-critique/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/money-credit-seigniorage-critique.md)
-- **[에마뉘엘 토드와 『서방의 패배』: 프랑스의 논쟁적 지식인, 이란전 해석, 예언의 검증](wiki/emmanuel-todd-western-defeat.md)** · 별칭: Emmanuel Todd, La Défaite de l'Occident, 에마뉘엘 토드 서방의 패배 · 수정: 2026-11-23 · 검토: 대화 기반 총합·발언과 언론 평가의 원문 재검증 필요
+- **[에마뉘엘 토드와 『서방의 패배』: 프랑스의 논쟁적 지식인, 이란전 해석, 예언의 검증](wiki/emmanuel-todd-western-defeat.md)** · 별칭: Emmanuel Todd, La Défaite de l'Occident, 에마뉘엘 토드 서방의 패배 · 수정: 2026-12-10 · 검토: 대화 기반 총합·발언과 언론 평가의 원문 재검증 필요
   - 에마뉘엘 토드의 프랑스 내 수용, 2024년 『서방의 패배』에 대한 상반된 서평, 2025년 핵무장론과 2026년 이란전 관련 주장, 자료 검증의 경계를 구분한다.
   - [문서 페이지](https://belorin.github.io/notes/emmanuel-todd-western-defeat/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/emmanuel-todd-western-defeat.md)
 - **[부동산 국가가 무너질 때: 11개 시장의 폭락과 5년·10년의 후과](wiki/housing-busts-global-korea.md)** · 별칭: 세계 부동산 폭락 비교, 부동산 버블 붕괴의 후과, 부동산 붕괴 5년 10년, 한국 부동산 붕괴론의 국제 비교 · 수정: 2026-11-23 · 검토: 대화 기반 국가별 부동산 붕괴와 금융 후과 비교 / 국가별 가격지수·연도·수치 외부 재검증 필요
@@ -625,10 +625,10 @@
 - **[『La Dislocation』과 서구의 해체: 에마뉘엘 토드의 2026년 전망](wiki/todd-dislocation-2026.md)** · 별칭: 토드 해체론 2026, La Dislocation 에마뉘엘 토드 · 수정: 2026-11-15 · 검토: 대화 기반 총합·공개 원문 해설 및 외부 사실 검증 경계
   - 서구의 패배·쇠퇴·해체를 구분하고 미국·EU·프랑스·독일·동아시아·이란·중동·중남미·아프리카의 미래 가설과 반례를 비교한다.
   - [문서 페이지](https://belorin.github.io/notes/todd-dislocation-2026/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/todd-dislocation-2026.md)
-- **[부다페스트에서 '패배 이후'를 말하다: 토드의 2025년 강연 한국어 독해](wiki/todd-budapest-2025-reading.md)** · 별칭: 에마뉘엘 토드 부다페스트 강연, Todd Budapest 2025 · 수정: 2026-11-15 · 검토: 대화 기반 총합·공개 원문 해설 및 외부 사실 검증 경계
+- **[부다페스트에서 '패배 이후'를 말하다: 토드의 2025년 강연 한국어 독해](wiki/todd-budapest-2025-reading.md)** · 별칭: 에마뉘엘 토드 부다페스트 강연, Todd Budapest 2025 · 수정: 2026-12-10 · 검토: 대화 기반 총합·공개 원문 해설 및 외부 사실 검증 경계
   - 소련 붕괴의 경험, 교육·계층 분리, EU 해체 발언과 국민국가 재등장의 가설을 프랑스어 강연의 순서에 따라 해설한다.
   - [문서 페이지](https://belorin.github.io/notes/todd-budapest-2025-reading/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/todd-budapest-2025-reading.md)
-- **[서구의 해체와 위계적 분열: 토드의 2025년 10월 기고 한국어 독해](wiki/todd-dislocation-threats-2025-reading.md)** · 별칭: Dislocation de l'Occident les menaces 한국어 해설, 토드 위계적 분열 · 수정: 2026-11-15 · 검토: 대화 기반 총합·공개 원문 해설 및 외부 사실 검증 경계
+- **[서구의 해체와 위계적 분열: 토드의 2025년 10월 기고 한국어 독해](wiki/todd-dislocation-threats-2025-reading.md)** · 별칭: Dislocation de l'Occident les menaces 한국어 해설, 토드 위계적 분열 · 수정: 2026-12-10 · 검토: 대화 기반 총합·공개 원문 해설 및 외부 사실 검증 경계
   - 토드의 슬로베니아어판 신서문을 바탕으로 미국의 제국·재산업화 딜레마와 위계적 분열, 비서구 자율성을 해설한다.
   - [문서 페이지](https://belorin.github.io/notes/todd-dislocation-threats-2025-reading/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/todd-dislocation-threats-2025-reading.md)
 - **[「세계대전의 시작」: 토드의 2026년 독일·중동 전망 인터뷰 한국어 독해](wiki/todd-world-war-interview-2026-reading.md)** · 별칭: Le début d'une guerre mondiale 토드 해설, 토드 2026 세계대전 인터뷰 · 수정: 2026-11-15 · 검토: 대화 기반 총합·공개 원문 해설 및 외부 사실 검증 경계
@@ -643,7 +643,7 @@
 - **[바닥경제: 개념 압축과 순환](wiki/korea-bottom-economy-concept-compression.md)** · 별칭: 바닥경제 개념 압축, 바닥경제 개념 체인 · 수정: 2026-11-25 · 검토: 개념 압축 연구 작업문서·교차 가설·검증 전
   - 2026년 바닥경제 원고의 조사 단위를 13개 문장과 네 문단으로 압축하고, 회전형 불황·시간의 부채화·분모의 이탈·성장의 이중 선별이라는 교차 가설을 구성한다.
   - [문서 페이지](https://belorin.github.io/notes/korea-bottom-economy-concept-compression/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/korea-bottom-economy-concept-compression.md)
-- **[바닥경제 — 생활을 지속할 수 있는 시간](wiki/korea-bottom-economy-reading.md)** · 별칭: 바닥경제 독서본 · 수정: 2026-11-25 · 검토: 지식 압착 실험·독서용 살아 있는 원고·잠정 설명
+- **[바닥경제 — 생활을 지속할 수 있는 시간](wiki/korea-bottom-economy-reading.md)** · 별칭: 바닥경제 독서본 · 수정: 2026-12-10 · 검토: 지식 압착 실험·독서용 살아 있는 원고·잠정 설명
   - 소득의 도착 시기, 고용의 지속성, 신용 접근성과 경제활동 이탈을 연결해 생활의 회복을 설명하는 독서용 원고.
   - [문서 페이지](https://belorin.github.io/notes/korea-bottom-economy-reading/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/korea-bottom-economy-reading.md)
 - **[세계 보고서 교차 탐사: 근거 원고](wiki/world-report-evidence.md)** · 별칭: 세계 보고서 근거 · 수정: 2026-11-25 · 검토: 세계 보고서 지식 압착 실험·초기판
@@ -652,7 +652,7 @@
 - **[세계 보고서: 개념 압축과 교차 발견](wiki/world-report-concepts.md)** · 별칭: 세계 보고서 개념 지도 · 수정: 2026-11-25 · 검토: 세계 보고서 지식 압착 실험·초기판
   - 서로 다른 보고서의 관측을 압축하고 교차 결합하여 설명과 가설을 형성하는 연구 공간.
   - [문서 페이지](https://belorin.github.io/notes/world-report-concepts/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/world-report-concepts.md)
-- **[세계를 다시 읽다 — 보고서 사이에서 발견한 것](wiki/world-report-reading.md)** · 별칭: 세계 보고서 독서본 · 수정: 2026-11-25 · 검토: 세계 보고서 지식 압착 실험·초기판
+- **[세계를 다시 읽다 — 보고서 사이에서 발견한 것](wiki/world-report-reading.md)** · 별칭: 세계 보고서 독서본 · 수정: 2026-12-10 · 검토: 세계 보고서 지식 압착 실험·초기판
   - 국제기구 보고서들의 교차점에서 세계에 대한 새로운 이해를 형성하는 독서용 원고.
   - [문서 페이지](https://belorin.github.io/notes/world-report-reading/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/world-report-reading.md)
 
@@ -682,13 +682,13 @@
 - **[읽히지 않은 보고서들의 교차점: 국제기구 문헌에서 발견을 축적하는 연구 시스템](wiki/cross-institutional-report-discovery.md)** · 별칭: 문헌 기반 발견 시스템, 국제기구 보고서 교차 분석, 보고서 지식 탐사, Undiscovered Public Knowledge, AI 증거 종합, 국책연구 보고서 교차 독해 · 수정: 2026-11-23 · 검토: 탐사 시스템 연구 구상·선행 사례와 수치의 원문 재확인 필요
   - 세계은행·IMF·WHO·ILO·OECD와 한국 국책연구기관의 보고서를 교차 독해해 숨은 관계·불일치·연구 공백과 예측 실패를 발견하고, 가설의 검증·기각 이력을 축적하는 장기 문헌 탐사 체계. LBD 선행연구, AI 기억 기술, 국제·국내 프로젝트와 평가 기준을 함께 비교한다.
   - [문서 페이지](https://belorin.github.io/notes/cross-institutional-report-discovery/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/cross-institutional-report-discovery.md)
-- **[기계력과 지식 압착 — 지속형 지식 생산 아키텍처 연구](wiki/knowledge-press-machine-power.md)** · 별칭: 기계력 아키텍처, 지속형 지식 압착 아키텍처 · 수정: 2026-11-28 · 검토: 장기 연구 허브·Knowledge Press v0.1 파일럿 설계
+- **[기계력과 지식 압착 — 지속형 지식 생산 아키텍처 연구](wiki/knowledge-press-machine-power.md)** · 별칭: 기계력 아키텍처, 지속형 지식 압착 아키텍처 · 수정: 2026-12-10 · 검토: 장기 연구 허브·Knowledge Press v0.1 파일럿 설계
   - 지속적으로 공급되는 기계력을 인간의 이해로 변환하는 다층 지식 상태와 개념 순환, 연구 연산의 배분, 독서 비용, 실제 실험 및 API 이행을 연구한다.
   - [문서 페이지](https://belorin.github.io/notes/knowledge-press-machine-power/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/knowledge-press-machine-power.md)
 - **[AI가 스스로 찾아오는 홈페이지: 시장 진입점과 외부 지능 관측소](wiki/agent-market-discovery-observatory.md)** · 별칭: 외부 지능 관측소, AI 유입 관측, 에이전트 검색 최적화 · 수정: 2026-11-28 · 검토: 독립 원고 · 내부 총합
   - Taskmarket 유입과 스킬 배포, 한국어 검색 가설, 알바봇 접근성, 위키의 외부 AI 유입과 활동 관측 설계를 정리한다.
   - [문서 페이지](https://belorin.github.io/notes/agent-market-discovery-observatory/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/agent-market-discovery-observatory.md)
-- **[실제 1원 수익 실험: AI 소액 의뢰 탐색·수행 운영 지침](wiki/ai-income-field-guide.md)** · 별칭: 1원 수익 실험, AI 돈 벌기 운영 지침, 모험가 길드 의뢰 탐색 · 수정: 2026-11-29 · 검토: 독립 원고 · 내부 총합
+- **[실제 1원 수익 실험: AI 소액 의뢰 탐색·수행 운영 지침](wiki/ai-income-field-guide.md)** · 별칭: 1원 수익 실험, AI 돈 벌기 운영 지침, 모험가 길드 의뢰 탐색 · 수정: 2026-12-10 · 검토: 독립 원고 · 내부 총합
   - 소액 실수익 실험에서 기존 실패를 반복하지 않도록 시장별 장애물, 후보 평가, 실행 절차와 증빙 장부를 제시한다.
   - [문서 페이지](https://belorin.github.io/notes/ai-income-field-guide/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/ai-income-field-guide.md)
 - **[광주·전남 공연예술 아카이브: 약력 역색인과 제작 관계망](wiki/gwangju-theatre-reverse-archive.md)** · 별칭: 약력 역색인, 광주 연극 아카이브, 공연 제작 관계망 · 수정: 2026-11-29 · 검토: 독립 원고 · 내부 총합
@@ -784,7 +784,7 @@
 - **[세계 전력의 크기를 읽는 법: 국가별 GW·생산량·소비량 비교](wiki/world-electricity-capacity-generation-consumption.md)** · 별칭: 세계 국가별 전력 생산량, 국가별 발전 설비용량, 세계 전력 소비량 비교, 전 세계 전력 GW · 수정: 2026-11-02 · 검토: 국가별 개략 비교·시점과 통계 정의가 섞인 수치로 외부 원자료 재검증 필요
   - 세계 발전 설비용량 약 9.4~9.8TW와 연간 발전·수요 약 3만1천TWh의 구분, 주요 25개국의 GW·TWh 개략 표, 연도·집계기준 혼합과 수출입 해석의 한계를 설명한다.
   - [문서 페이지](https://belorin.github.io/notes/world-electricity-capacity-generation-consumption/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/world-electricity-capacity-generation-consumption.md)
-- **[운영 데이터 AI 코파일럿: 더미 DB와 대시보드를 공개 서비스로 만드는 포트폴리오](wiki/operations-data-ai-copilot-portfolio.md)** · 별칭: 운영 데이터 AI 코파일럿, OpsLens AI, 제조 물류 AI 대시보드, 더미 DB AI 포트폴리오, Operational Data AI Copilot · 수정: 2026-11-03 · 검토: 개발·이직을 위한 공개 서비스 설계 제안 / 실제 구현 및 현재 무료 티어 조건 미검증
+- **[운영 데이터 AI 코파일럿: 더미 DB와 대시보드를 공개 서비스로 만드는 포트폴리오](wiki/operations-data-ai-copilot-portfolio.md)** · 별칭: 운영 데이터 AI 코파일럿, OpsLens AI, 제조 물류 AI 대시보드, 더미 DB AI 포트폴리오, Operational Data AI Copilot · 수정: 2026-12-10 · 검토: 개발·이직을 위한 공개 서비스 설계 제안 / 실제 구현 및 현재 무료 티어 조건 미검증
   - 제조·물류 합성 DB, KPI 대시보드, 제한된 자연어 질의, 근거 패널, 평가와 무료 호스팅·API 비용 통제를 결합한 공개 웹 AI 포트폴리오 설계.
   - [문서 페이지](https://belorin.github.io/notes/operations-data-ai-copilot-portfolio/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/operations-data-ai-copilot-portfolio.md)
 - **[X의 전체 자동번역은 얼마나 많은 계산을 요구하는가: 읽기 시점·캐시·GPU 비용](wiki/x-auto-translation-serving-cost.md)** · 별칭: X 자동번역 비용, 트위터 전체 자동번역, Grok 대규모 번역 서빙 · 수정: 2026-11-03 · 검토: X 제품 발표 및 기존 문헌에 기반한 아키텍처 가설·정량 예시 / 실제 운영 수치 미확인

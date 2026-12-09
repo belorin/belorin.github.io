@@ -6,8 +6,8 @@
 - 별칭: 재즈 즉흥연주, 스윙과 인터플레이
 - 요약: 코러스·즉흥·스윙·인터플레이를 구별하고, 반복되는 형식과 매번 달라지는 선택, 대화와의 유비의 한계를 설명한다.
 - 태그: 재즈, 즉흥연주, 스윙
-- 수정일: 2026-10-26 · 실제 증보일: 2026-10-26 · 검토: needs_review
-- 관련 문서: `rhythm-section`, `big-band`, `jazz-listening`, `jazz-live-quartet-case`, `jazz-history-plural`, `jazz-current-ecosystem`, `jazz-career-path`
+- 수정일: 2026-12-10 · 실제 증보일: 2026-10-26 · 검토: needs_review
+- 관련 문서: `rhythm-section`, `big-band`, `jazz-listening`, `jazz-live-quartet-case`, `jazz-history-plural`, `jazz-current-ecosystem`, `jazz-career-path`, `jazz-to-ai`
 - 이 문서를 근거로 쓴 해석 원고: `where-novelty-comes-from`
 
 ## 절 목차

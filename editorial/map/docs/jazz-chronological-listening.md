@@ -6,8 +6,8 @@
 - 별칭: 재즈 청취 지도, 재즈 듣기 목록
 - 요약: King Oliver에서 Tomeka Reid와 Mary Halvorson까지, 26개 곡·앨범을 편성과 연주 질문에 따라 시대순으로 비교한다.
 - 태그: 재즈, 청취 가이드, 음반, 재즈사, 2026
-- 수정일: 2026-10-22 · 실제 증보일: 미확인 · 검토: unassessed
-- 관련 문서: `jazz-history-plural`, `jazz-ensemble-labor`, `jazz-live-quartet-case`, `jazz-current-ecosystem`, `electric-bass`
+- 수정일: 2026-12-10 · 실제 증보일: 미확인 · 검토: unassessed
+- 관련 문서: `jazz-history-plural`, `jazz-ensemble-labor`, `jazz-live-quartet-case`, `jazz-current-ecosystem`, `electric-bass`, `jazz-to-ai`, `big-band`, `jazz-listening`
 
 ## 절 목차
 

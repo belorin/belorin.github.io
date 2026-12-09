@@ -6,8 +6,8 @@
 - 별칭: 호르무즈 해협 봉쇄, 2026 이란전 해군력, 차바하르와 인도양 해군
 - 요약: 차바하르와 인도 해군의 전략, 주요 해군의 전력 비교, 호르무즈 해상거부·소해·항행 복구, 미군 증원과 휴전 시나리오, 이란의 기지 공격 및 F-15E 손실 보도의 증거 수준을 구별한다.
 - 태그: 호르무즈, 이란전, 차바하르, 인도 해군, 미군, 해상거부, 비대칭전
-- 수정일: 2026-10-26 · 실제 증보일: 2026-10-26 · 검토: needs_review
-- 관련 문서: `drone-asymmetric-warfare`, `south-asia-border-rivalries-2026`, `black-sea-ukraine-sea-denial`, `war-escalation-local-to-world`
+- 수정일: 2026-12-10 · 실제 증보일: 2026-10-26 · 검토: needs_review
+- 관련 문서: `drone-asymmetric-warfare`, `south-asia-border-rivalries-2026`, `black-sea-ukraine-sea-denial`, `war-escalation-local-to-world`, `chabahar-india-strategic-autonomy-2026`, `indian-ocean-navies-comparison`, `hormuz-sea-denial-reopening`, `iran-war-us-force-losses-2026`
 
 ## 절 목차
 

@@ -6,8 +6,8 @@
 - 별칭: 버닝맨, Burning Man, Man Burn, Temple Burn
 - 요약: 베이커 비치의 첫 소각과 반복·사막 이동, 한국 불행사와의 공동체 구조 비교, Man Burn·Temple Burn 및 한국형 행사 구상의 조건을 구별한다.
 - 태그: 버닝맨, 불 의례, 임시 공동체, 달집태우기, 참여 문화
-- 수정일: 2026-10-23 · 실제 증보일: 2026-10-23 · 검토: needs_review
-- 관련 문서: `romp-etymology`
+- 수정일: 2026-12-10 · 실제 증보일: 2026-10-23 · 검토: needs_review
+- 관련 문서: `romp-etymology`, `global-festival-streaming`, `burning-man-regional-network`, `burning-man-institutions`, `public-land-and-blm`
 
 ## 절 목차
 

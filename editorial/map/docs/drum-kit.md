@@ -6,8 +6,8 @@
 - 별칭: 드럼 키트
 - 요약: 큰북 페달과 손발의 역할 통합, 새로운 연주 숙련·노동 변화·복수 드러머 편성의 공존을 다룬다.
 - 태그: 드럼, 페달, 밴드
-- 수정일: 2026-10-26 · 실제 증보일: 2026-10-26 · 검토: needs_review
-- 관련 문서: `brass-band`, `rhythm-section`, `electric-bass`, `jazz-ensemble-labor`, `jazz-live-quartet-case`
+- 수정일: 2026-12-10 · 실제 증보일: 2026-10-26 · 검토: needs_review
+- 관련 문서: `brass-band`, `rhythm-section`, `electric-bass`, `jazz-ensemble-labor`, `jazz-live-quartet-case`, `jazz-to-ai`
 
 ## 절 목차
 

@@ -6,8 +6,8 @@
 - 별칭: 문화 공급 과잉, 음악과 책의 생산 소비 격차
 - 요약: 음악과 종이책의 역사적 생산량, 개인 소비시간, AI 공급, 차트 집중과 큐레이션을 비교하며 관측과 추정의 경계를 검토한다.
 - 태그: 음악 생산량, 출판, 독서, 청취시간, 주의력, 생성 AI
-- 수정일: 2026-11-14 · 실제 증보일: 2026-11-14 · 검토: needs_review
-- 관련 문서: `living-notes`, `mood-led-music-listening`, `information-hype-wow-index`, `music-upload-listening-gap-2026`, `taste-slop-mass-production`, `human-authorship-creator-preference`
+- 수정일: 2026-12-10 · 실제 증보일: 2026-11-14 · 검토: needs_review
+- 관련 문서: `living-notes`, `mood-led-music-listening`, `information-hype-wow-index`, `music-upload-listening-gap-2026`, `taste-slop-mass-production`, `human-authorship-creator-preference`, `taste-calculator-foundations`
 
 ## 절 목차
 

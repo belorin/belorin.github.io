@@ -6,8 +6,8 @@
 - 별칭: 목관 리드, 아룬도 도낙스, 리드 공급망, 오보에 리드
 - 요약: 클라리넷·오보에·바순의 리드가 어떻게 소리를 만들고, Arundo donax가 세계 표준이 된 과정과 대체 식물·한국·전쟁기 공급난·연주자 비용을 함께 살핀다.
 - 태그: 목관악기, 리드, Arundo donax, 오보에, 클라리넷, 바순, 공급망
-- 수정일: 2026-10-25 · 실제 증보일: 2026-10-25 · 검토: needs_review
-- 관련 문서: `instrument-consumables-organic-materials`, `orchestra-instrument-stereotypes`
+- 수정일: 2026-12-10 · 실제 증보일: 2026-10-25 · 검토: needs_review
+- 관련 문서: `instrument-consumables-organic-materials`, `orchestra-instrument-stereotypes`, `orchestration-instrument-history`
 
 ## 절 목차
 

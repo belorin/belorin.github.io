@@ -6,8 +6,8 @@
 - 별칭: AI 경제 이행기, AI 경제학파 비교
 - 요약: 과업의 대체·복원, 유효수요, 혁신의 병목, 소유와 분배를 여섯 분석 틀로 비교하고 이행 경로와 정량 모형의 조건을 구별한다.
 - 태그: AI와 사회, 경제학, 기술적 실업, 경제학파, 이행기
-- 수정일: 2026-11-28 · 실제 증보일: 2026-11-28 · 검토: needs_review
-- 관련 문서: `ai-capital-labor-distribution`, `ai-class-fiction`, `gradual-disempowerment`, `ai-human-control-guide`, `open-questions`, `ai-transition-policy-gap`, `global-bpo-labor-geography`, `us-labor-market-geography-2026`, `ai-hidden-labor-feeding-machine-2026`, `great-depression-lived-experience-literature`, `ai-adoption-ceiling-floor`, `ai-transition-monetary-order`, `ai-microtask-market-2026`
+- 수정일: 2026-12-10 · 실제 증보일: 2026-11-28 · 검토: needs_review
+- 관련 문서: `ai-capital-labor-distribution`, `ai-class-fiction`, `gradual-disempowerment`, `ai-human-control-guide`, `open-questions`, `ai-transition-policy-gap`, `global-bpo-labor-geography`, `us-labor-market-geography-2026`, `ai-hidden-labor-feeding-machine-2026`, `great-depression-lived-experience-literature`, `ai-adoption-ceiling-floor`, `ai-transition-monetary-order`, `ai-microtask-market-2026`, `ai-layoffs-global-remote-restructuring`
 
 ## 절 목차
 

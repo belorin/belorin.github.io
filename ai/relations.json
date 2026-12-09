@@ -15,7 +15,7 @@
     "wiki/manifest.json",
     "wiki/relations.json"
   ],
-  "edge_count": 974,
+  "edge_count": 1053,
   "edges": [
     {
       "from": "living-notes",
@@ -50,6 +50,12 @@
     {
       "from": "living-notes",
       "to": "music-books-supply-attention",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "living-notes",
+      "to": "wiki-operations-pipeline",
       "type": "related_to",
       "basis": "manifest.related"
     },
@@ -264,6 +270,12 @@
       "basis": "manifest.related"
     },
     {
+      "from": "double-bass",
+      "to": "jazz-to-ai",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
       "from": "electric-bass",
       "to": "double-bass",
       "type": "related_to",
@@ -290,6 +302,12 @@
     {
       "from": "electric-bass",
       "to": "jazz-ensemble-labor",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "electric-bass",
+      "to": "jazz-to-ai",
       "type": "related_to",
       "basis": "manifest.related"
     },
@@ -336,6 +354,12 @@
       "basis": "manifest.related"
     },
     {
+      "from": "rhythm-section",
+      "to": "jazz-listening",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
       "from": "big-band",
       "to": "brass-band",
       "type": "related_to",
@@ -362,6 +386,18 @@
     {
       "from": "big-band",
       "to": "jazz-chronological-listening",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "big-band",
+      "to": "jazz-to-ai",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "big-band",
+      "to": "jazz-ensemble-labor",
       "type": "related_to",
       "basis": "manifest.related"
     },
@@ -408,6 +444,18 @@
       "basis": "manifest.related"
     },
     {
+      "from": "brass-band",
+      "to": "jazz-to-ai",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "brass-band",
+      "to": "circus-music-concepts",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
       "from": "drum-kit",
       "to": "brass-band",
       "type": "related_to",
@@ -434,6 +482,12 @@
     {
       "from": "drum-kit",
       "to": "jazz-live-quartet-case",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "drum-kit",
+      "to": "jazz-to-ai",
       "type": "related_to",
       "basis": "manifest.related"
     },
@@ -476,6 +530,12 @@
     {
       "from": "jazz-dialogue",
       "to": "jazz-career-path",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "jazz-dialogue",
+      "to": "jazz-to-ai",
       "type": "related_to",
       "basis": "manifest.related"
     },
@@ -536,6 +596,12 @@
     {
       "from": "circus-music-questions",
       "to": "jazz-to-ai",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "circus-music-questions",
+      "to": "jazz-ensemble-labor",
       "type": "related_to",
       "basis": "manifest.related"
     },
@@ -630,6 +696,12 @@
       "basis": "manifest.related"
     },
     {
+      "from": "jazz-history-plural",
+      "to": "jazz-dialogue",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
       "from": "jazz-ensemble-labor",
       "to": "jazz-to-ai",
       "type": "related_to",
@@ -726,6 +798,12 @@
       "basis": "manifest.related"
     },
     {
+      "from": "jazz-live-quartet-case",
+      "to": "drum-kit",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
       "from": "jazz-chronological-listening",
       "to": "jazz-history-plural",
       "type": "related_to",
@@ -752,6 +830,24 @@
     {
       "from": "jazz-chronological-listening",
       "to": "electric-bass",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "jazz-chronological-listening",
+      "to": "jazz-to-ai",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "jazz-chronological-listening",
+      "to": "big-band",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "jazz-chronological-listening",
+      "to": "jazz-listening",
       "type": "related_to",
       "basis": "manifest.related"
     },
@@ -806,6 +902,12 @@
     {
       "from": "jazz-career-path",
       "to": "jazz-chronological-listening",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "jazz-career-path",
+      "to": "jazz-to-ai",
       "type": "related_to",
       "basis": "manifest.related"
     },
@@ -848,6 +950,12 @@
     {
       "from": "silent-film-musician-labor",
       "to": "orchestra-composer-conductor-myth",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "silent-film-musician-labor",
+      "to": "jazz-to-ai",
       "type": "related_to",
       "basis": "manifest.related"
     },
@@ -972,6 +1080,12 @@
       "basis": "manifest.related"
     },
     {
+      "from": "ai-human-control-guide",
+      "to": "ai-mediated-human-change",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
       "from": "ai-takeover-human-recourse",
       "to": "ai-human-control-guide",
       "type": "related_to",
@@ -1062,6 +1176,30 @@
       "basis": "manifest.related"
     },
     {
+      "from": "gradual-disempowerment",
+      "to": "ai-mediated-human-change",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "gradual-disempowerment",
+      "to": "ai-takeover-human-recourse",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "gradual-disempowerment",
+      "to": "ai-domination-gradient",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "gradual-disempowerment",
+      "to": "owner-aligned-automated-power",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
       "from": "disempowerment-measurement",
       "to": "ai-human-control-guide",
       "type": "related_to",
@@ -1088,6 +1226,24 @@
     {
       "from": "disempowerment-measurement",
       "to": "ai-takeover-human-recourse",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "disempowerment-measurement",
+      "to": "ai-mediated-human-change",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "disempowerment-measurement",
+      "to": "ai-capital-labor-distribution",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "disempowerment-measurement",
+      "to": "ai-domination-gradient",
       "type": "related_to",
       "basis": "manifest.related"
     },
@@ -1122,6 +1278,18 @@
       "basis": "manifest.related"
     },
     {
+      "from": "llm-disempowerment-patterns",
+      "to": "ai-conversation-data-access",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "llm-disempowerment-patterns",
+      "to": "ai-domination-gradient",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
       "from": "conversational-ai-persuasion",
       "to": "ai-human-control-guide",
       "type": "related_to",
@@ -1136,6 +1304,18 @@
     {
       "from": "conversational-ai-persuasion",
       "to": "llm-disempowerment-patterns",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "conversational-ai-persuasion",
+      "to": "ai-democracy-narrow-corridor",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "conversational-ai-persuasion",
+      "to": "ai-domination-gradient",
       "type": "related_to",
       "basis": "manifest.related"
     },
@@ -1338,6 +1518,12 @@
       "basis": "manifest.related"
     },
     {
+      "from": "ai-democracy-narrow-corridor",
+      "to": "hank-asher-data-fusion-ai",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
       "from": "world-reading-groups",
       "to": "global-reading-club-2026-books",
       "type": "related_to",
@@ -1488,6 +1674,12 @@
       "basis": "manifest.related"
     },
     {
+      "from": "ai-economic-transition",
+      "to": "ai-layoffs-global-remote-restructuring",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
       "from": "ai-capital-labor-distribution",
       "to": "ai-economic-transition",
       "type": "related_to",
@@ -1596,8 +1788,44 @@
       "basis": "manifest.related"
     },
     {
+      "from": "burning-man-community",
+      "to": "global-festival-streaming",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "burning-man-community",
+      "to": "burning-man-regional-network",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "burning-man-community",
+      "to": "burning-man-institutions",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "burning-man-community",
+      "to": "public-land-and-blm",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
       "from": "romp-etymology",
       "to": "burning-man-community",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "daisuke-soga-conductor-career",
+      "to": "conductors-career-encores",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "daisuke-soga-conductor-career",
+      "to": "japanese-classical-tv-conductor-image",
       "type": "related_to",
       "basis": "manifest.related"
     },
@@ -1734,6 +1962,12 @@
       "basis": "manifest.related"
     },
     {
+      "from": "hope-global-box-office",
+      "to": "dwar-netflix-revival",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
       "from": "stalking-harm-and-autonomy",
       "to": "excellent-victim-kwak-aram",
       "type": "related_to",
@@ -1848,6 +2082,18 @@
       "basis": "manifest.related"
     },
     {
+      "from": "dousureba-yokatta-family-psychiatry",
+      "to": "utsunomiya-psychiatric-hospital-reform",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "utsunomiya-psychiatric-hospital-reform",
+      "to": "dousureba-yokatta-family-psychiatry",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
       "from": "woodwind-reeds-material-history",
       "to": "instrument-consumables-organic-materials",
       "type": "related_to",
@@ -1860,6 +2106,12 @@
       "basis": "manifest.related"
     },
     {
+      "from": "woodwind-reeds-material-history",
+      "to": "orchestration-instrument-history",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
       "from": "instrument-consumables-organic-materials",
       "to": "woodwind-reeds-material-history",
       "type": "related_to",
@@ -1868,6 +2120,12 @@
     {
       "from": "orchestra-instrument-stereotypes",
       "to": "woodwind-reeds-material-history",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "orchestra-instrument-stereotypes",
+      "to": "orchestration-instrument-history",
       "type": "related_to",
       "basis": "manifest.related"
     },
@@ -1938,6 +2196,18 @@
       "basis": "manifest.related"
     },
     {
+      "from": "orchestra-repertoire-data-access",
+      "to": "classical-canon-mauceri",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "orchestra-repertoire-data-access",
+      "to": "korean-orchestras-repertoire-2026",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
       "from": "orchestra-living-composers-canon",
       "to": "classical-canon-mauceri",
       "type": "related_to",
@@ -1974,6 +2244,18 @@
       "basis": "manifest.related"
     },
     {
+      "from": "orchestra-living-composers-canon",
+      "to": "korean-orchestras-repertoire-2026",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "orchestra-living-composers-canon",
+      "to": "conductors-career-encores",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
       "from": "world-orchestras-repertoire-2026",
       "to": "orchestra-living-composers-canon",
       "type": "related_to",
@@ -2000,6 +2282,12 @@
     {
       "from": "world-orchestras-repertoire-2026",
       "to": "living-orchestral-listening-journey",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "world-orchestras-repertoire-2026",
+      "to": "orchestra-repertoire-data-access",
       "type": "related_to",
       "basis": "manifest.related"
     },
@@ -2160,6 +2448,18 @@
       "basis": "manifest.related"
     },
     {
+      "from": "ai-compute-scaling-inference",
+      "to": "ai-adoption-ceiling-floor",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "ai-compute-scaling-inference",
+      "to": "local-llm-industrial-operations",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
       "from": "japan-physical-ai-skill-transfer",
       "to": "ai-compute-scaling-inference",
       "type": "related_to",
@@ -2258,6 +2558,12 @@
     {
       "from": "music-books-supply-attention",
       "to": "human-authorship-creator-preference",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "music-books-supply-attention",
+      "to": "taste-calculator-foundations",
       "type": "related_to",
       "basis": "manifest.related"
     },
@@ -2570,6 +2876,12 @@
     {
       "from": "gut-cosmic-horror-worldbuilding",
       "to": "gut-fiber-fermentation",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "dwar-netflix-revival",
+      "to": "hope-global-box-office",
       "type": "related_to",
       "basis": "manifest.related"
     },
@@ -3072,6 +3384,30 @@
       "basis": "manifest.related"
     },
     {
+      "from": "hormuz-iran-war-naval-power-2026",
+      "to": "chabahar-india-strategic-autonomy-2026",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "hormuz-iran-war-naval-power-2026",
+      "to": "indian-ocean-navies-comparison",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "hormuz-iran-war-naval-power-2026",
+      "to": "hormuz-sea-denial-reopening",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "hormuz-iran-war-naval-power-2026",
+      "to": "iran-war-us-force-losses-2026",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
       "from": "chabahar-india-strategic-autonomy-2026",
       "to": "hormuz-iran-war-naval-power-2026",
       "type": "related_to",
@@ -3192,6 +3528,12 @@
       "basis": "manifest.related"
     },
     {
+      "from": "ai-hidden-labor-feeding-machine-2026",
+      "to": "ai-capital-labor-distribution",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
       "from": "global-bpo-labor-geography",
       "to": "ai-hidden-labor-feeding-machine-2026",
       "type": "related_to",
@@ -3218,6 +3560,12 @@
     {
       "from": "global-bpo-labor-geography",
       "to": "ai-layoffs-global-remote-restructuring",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "global-bpo-labor-geography",
+      "to": "ai-capital-labor-distribution",
       "type": "related_to",
       "basis": "manifest.related"
     },
@@ -3468,6 +3816,12 @@
       "basis": "manifest.related"
     },
     {
+      "from": "ai-adoption-ceiling-floor",
+      "to": "ai-human-control-guide",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
       "from": "owner-aligned-automated-power",
       "to": "ai-adoption-ceiling-floor",
       "type": "related_to",
@@ -3504,6 +3858,12 @@
       "basis": "manifest.related"
     },
     {
+      "from": "owner-aligned-automated-power",
+      "to": "ai-compute-scaling-inference",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
       "from": "ai-transition-monetary-order",
       "to": "ai-economic-transition",
       "type": "related_to",
@@ -3530,6 +3890,12 @@
     {
       "from": "ai-transition-monetary-order",
       "to": "ai-cloud-ownership-rent",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "ai-transition-monetary-order",
+      "to": "ai-human-control-guide",
       "type": "related_to",
       "basis": "manifest.related"
     },
@@ -3584,6 +3950,12 @@
     {
       "from": "data-center-world-capacity",
       "to": "data-center-grid-contracts-autumn-2026",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "data-center-world-capacity",
+      "to": "ai-hidden-labor-feeding-machine-2026",
       "type": "related_to",
       "basis": "manifest.related"
     },
@@ -3864,6 +4236,18 @@
       "basis": "manifest.related"
     },
     {
+      "from": "emmanuel-todd-western-defeat",
+      "to": "todd-budapest-2025-reading",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "emmanuel-todd-western-defeat",
+      "to": "todd-dislocation-threats-2025-reading",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
       "from": "global-south-critical-reading-guide",
       "to": "emmanuel-todd-western-defeat",
       "type": "related_to",
@@ -3942,6 +4326,12 @@
       "basis": "manifest.related"
     },
     {
+      "from": "operations-data-ai-copilot-portfolio",
+      "to": "local-llm-industrial-operations",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
       "from": "housing-busts-global-korea",
       "to": "money-credit-seigniorage-critique",
       "type": "related_to",
@@ -3968,6 +4358,12 @@
     {
       "from": "african-ai-annotation-labor-2026",
       "to": "ai-hidden-labor-feeding-machine-2026",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "african-ai-annotation-labor-2026",
+      "to": "ai-layoffs-global-remote-restructuring",
       "type": "related_to",
       "basis": "manifest.related"
     },
@@ -4290,6 +4686,12 @@
       "basis": "manifest.related"
     },
     {
+      "from": "ai-mediated-human-change",
+      "to": "taste-slop-mass-production",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
       "from": "ai-agent-knowledge-ecology",
       "to": "ai-mediated-human-change",
       "type": "related_to",
@@ -4340,6 +4742,12 @@
     {
       "from": "ai-agent-knowledge-ecology",
       "to": "coding-agent-year-tools-and-principles",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "ai-agent-knowledge-ecology",
+      "to": "agent-commons-formation-history",
       "type": "related_to",
       "basis": "manifest.related"
     },
@@ -4398,6 +4806,12 @@
       "basis": "manifest.related"
     },
     {
+      "from": "rhizomatic-agent-commons",
+      "to": "raspberry-lab-mcp-integration-log",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
       "from": "taste-slop-mass-production",
       "to": "human-authorship-creator-preference",
       "type": "related_to",
@@ -4434,6 +4848,12 @@
       "basis": "manifest.related"
     },
     {
+      "from": "taste-slop-mass-production",
+      "to": "taste-calculator-style-algebra",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
       "from": "human-authorship-creator-preference",
       "to": "taste-slop-mass-production",
       "type": "related_to",
@@ -4454,6 +4874,12 @@
     {
       "from": "human-authorship-creator-preference",
       "to": "taste-calculator-foundations",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "human-authorship-creator-preference",
+      "to": "music-books-supply-attention",
       "type": "related_to",
       "basis": "manifest.related"
     },
@@ -4512,6 +4938,12 @@
       "basis": "manifest.related"
     },
     {
+      "from": "todd-budapest-2025-reading",
+      "to": "emmanuel-todd-western-defeat",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
       "from": "todd-dislocation-threats-2025-reading",
       "to": "todd-dislocation-2026",
       "type": "related_to",
@@ -4520,6 +4952,12 @@
     {
       "from": "todd-dislocation-threats-2025-reading",
       "to": "todd-budapest-2025-reading",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "todd-dislocation-threats-2025-reading",
+      "to": "emmanuel-todd-western-defeat",
       "type": "related_to",
       "basis": "manifest.related"
     },
@@ -4716,6 +5154,12 @@
       "basis": "manifest.related"
     },
     {
+      "from": "raspberry-lab-mcp-integration-log",
+      "to": "rhizomatic-agent-commons",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
       "from": "spring-board-deployment-paths-and-recovery",
       "to": "raspberry-pi-spring-python-public-lab",
       "type": "related_to",
@@ -4790,6 +5234,12 @@
     {
       "from": "agent-commons-formation-history",
       "to": "agent-mind-design",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "agent-commons-formation-history",
+      "to": "agent-commons-self-evolution-memory",
       "type": "related_to",
       "basis": "manifest.related"
     },
@@ -5034,6 +5484,12 @@
       "basis": "manifest.related"
     },
     {
+      "from": "korea-bottom-economy-reading",
+      "to": "knowledge-press-machine-power",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
       "from": "world-report-evidence",
       "to": "world-report-concepts",
       "type": "related_to",
@@ -5094,6 +5550,12 @@
       "basis": "manifest.related"
     },
     {
+      "from": "world-report-reading",
+      "to": "knowledge-press-machine-power",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
       "from": "knowledge-press-machine-power",
       "to": "cross-institutional-report-discovery",
       "type": "related_to",
@@ -5144,6 +5606,12 @@
     {
       "from": "knowledge-press-machine-power",
       "to": "agent-market-discovery-observatory",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "knowledge-press-machine-power",
+      "to": "ai-income-field-guide",
       "type": "related_to",
       "basis": "manifest.related"
     },
@@ -5354,6 +5822,12 @@
     {
       "from": "ai-income-field-guide",
       "to": "agent-market-discovery-observatory",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "ai-income-field-guide",
+      "to": "knowledge-press-machine-power",
       "type": "related_to",
       "basis": "manifest.related"
     },
