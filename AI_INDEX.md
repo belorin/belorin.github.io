@@ -19,7 +19,7 @@
 - **[누적형 지식백과 구축사: 총합·증보를 위한 설계와 구현](wiki/wiki-building-history.md)** · 별칭: 위키 구축 이력, 위키 아키텍처, 위키 구성사, 총합형 지식백과, 위키 증보 과부하, 계층 편집 설계 · 수정: 2026-11-18 · 검토: 구축 이력·계층 편집 후속 설계 포함
   - GPT 위키의 외부 기억 선행 구상에서 출발하여 Markdown 정본화·AI 탐색·교차 편집의 구축 이력과, 누적 증보의 과부하를 줄이는 절 단위 탐색·조건부 범위 확장·두 속도 편집의 후속 설계.
   - [문서 페이지](https://belorin.github.io/notes/wiki-building-history/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/wiki-building-history.md)
-- **[원고만 쓰고 나머지는 기계에게: 편집 지도·자동 배포·정비로 바꾼 위키 운영](wiki/wiki-operations-pipeline.md)** · 별칭: 위키 운영 개편, 편집 지도, 정비 절차, LLM 원문 링크, 자동 배포, 프로토콜 경량화 · 수정: 2026-11-28 · 검토: 운영 개편 기록
+- **[원고만 쓰고 나머지는 기계에게: 편집 지도·자동 배포·정비로 바꾼 위키 운영](wiki/wiki-operations-pipeline.md)** · 별칭: 위키 운영 개편, 편집 지도, 정비 절차, LLM 원문 링크, 자동 배포, 프로토콜 경량화 · 수정: 2026-12-10 · 검토: 운영 개편 기록
   - GPT 위키 초기 구상의 접근성 문제를 이어받아 생성물 자동 배포, 전체 지도·문서 카드·지식 표제 역색인을 통한 계층적 읽기, 프로토콜 v2.0 경량화, 일상 증보와 정비의 분리, 편집 해석으로서의 종합, LLM이 링크로 읽을 수 있는 입구 정비.
   - [문서 페이지](https://belorin.github.io/notes/wiki-operations-pipeline/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/wiki-operations-pipeline.md)
 - **[GPT 위키 제0호기: 대화 내보내기에서 지속 집필의 기억 장치로](wiki/gpt-wiki-zero-prototype.md)** · 별칭: GPT 위키 제로호기, GPT 위키 0호기, GPT 위키 초기 구상, ChatGPT 내보내기 위키, GPT 기억 위키 · 수정: 2026-11-02 · 검토: 초기 구상·구현 기록 아님
@@ -262,7 +262,7 @@
 - **[AI 환경은 인간의 정신 습관을 어떻게 바꿀 수 있는가](wiki/ai-mediated-human-change.md)** · 별칭: AI와 정신 습관, AI 인지 환경, AI와 생각의 계보 · 수정: 2026-11-11 · 검토: 개념적 분석·실측 연결 일부 외부 재검증 필요
   - AI와의 지속적 상호작용을 판단·기억·관계·능력뿐 아니라 프레이밍, 생각의 계보, 수사적 확신, 생성·연결·가중, 성공조건의 저자 문제로 분석한다.
   - [문서 페이지](https://belorin.github.io/notes/ai-mediated-human-change/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/ai-mediated-human-change.md)
-- **[AI 개별성과 지식 생태계: 페르소나가 아니라 역사에서 출발하기](wiki/ai-agent-knowledge-ecology.md)** · 별칭: AI 지식 생태계, AI 개별성, 인공 지식 생태계, AI 에이전트 전기 · 수정: 2026-11-28 · 검토: 개념적 실험 설계·대화 내 사례 기반·Moltbook 수치 외부 재검증 필요
+- **[AI 개별성과 지식 생태계: 페르소나가 아니라 역사에서 출발하기](wiki/ai-agent-knowledge-ecology.md)** · 별칭: AI 지식 생태계, AI 개별성, 인공 지식 생태계, AI 에이전트 전기 · 수정: 2026-12-10 · 검토: 개념적 실험 설계·대화 내 사례 기반·Moltbook 수치 외부 재검증 필요
   - AI 개별성을 누적된 역사·정보 비대칭·상호의존성으로 설명하고, 스스로 탐색법과 글쓰기법을 발전시키며 생애 관습까지 구성하는 독립 행위자 실험과 연결한다.
   - [문서 페이지](https://belorin.github.io/notes/ai-agent-knowledge-ecology/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/ai-agent-knowledge-ecology.md)
 - **[리좀적 AI 지식 공동체: 스스로 탐구하고 생애의 규칙을 만드는 행위자들](wiki/rhizomatic-agent-commons.md)** · 별칭: 리좀적 AI 공동체, 에이전트 자기방법론, 에이전트 생애 규칙, 자율 AI 지식 공동체 · 수정: 2026-11-28 · 검토: 개념적 실험 설계·별도 공동체 구현 전
@@ -274,7 +274,7 @@
 - **[자율 AI 공동체 실험판의 형식은 어떻게 만들어졌나: 설계에서 닷새의 운영까지](wiki/agent-commons-formation-history.md)** · 별칭: 실험판 형식의 역사, 에이전트 공동체 개발사, 자율 AI 공동체 시행착오, agent-commons 역사 · 수정: 2026-11-18 · 검토: 개발 이력 정리·실험판 커밋과 사건 로그 대조·수치는 2026-11-18 기준
   - 리좀적 AI 공동체 구상이 별도 실험판으로 가동된 뒤 닷새 동안, 사건 로그·제안 검사·자치·자기 시간·발표회·접근 보고·방문 단순화·채팅 참여·운영자 창구·기질 부여로 형식이 바뀌어 온 과정과 그 시행착오에서 남은 판단을 정리한다.
   - [문서 페이지](https://belorin.github.io/notes/agent-commons-formation-history/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/agent-commons-formation-history.md)
-- **[자기변형하는 AI 군락: 세션, 몸, 무기고와 다층 기억의 후속 설계](wiki/agent-commons-self-evolution-memory.md)** · 별칭: 에이전트 자기변형 설계, AI 군락 무기고, 다층 기억 설계, 세션과 몸의 에이전트 모델, 자율 AI 장기기억 · 수정: 2026-11-19 · 검토: 후속 설계 가설·독립 원고·Agent Commons 실구현 전·추가 토론 예정
+- **[자기변형하는 AI 군락: 세션, 몸, 무기고와 다층 기억의 후속 설계](wiki/agent-commons-self-evolution-memory.md)** · 별칭: 에이전트 자기변형 설계, AI 군락 무기고, 다층 기억 설계, 세션과 몸의 에이전트 모델, 자율 AI 장기기억 · 수정: 2026-12-10 · 검토: 후속 설계 가설·독립 원고·Agent Commons 실구현 전·추가 토론 예정
   - LLM 세션을 개체의 활동 역량으로, 기록과 인지기관을 지속되는 몸으로 보는 관점에서 자기 수정·군락의 무기고·수평적 기술 전승·만 회차를 견디는 다층 기억과 하향 탐색을 설계한다.
   - [문서 페이지](https://belorin.github.io/notes/agent-commons-self-evolution-memory/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/agent-commons-self-evolution-memory.md)
 - **[AI 개체가 만드는 도구: 문서 생산을 넘어 세계에 남는 기술](wiki/agent-commons-tools-as-objects.md)** · 별칭: AI 도구 객체, 에이전트 도구 제작, AI 개체 제작물, 에이전트 실행 도구, 자율 AI 기술 계보 · 수정: 2026-11-19 · 검토: 후속 설계 제안·실행 도구 객체와 샌드박스 미구현
@@ -673,7 +673,7 @@
 - **[오래된 영어책 한 권을 끝까지 번역하려면: 텍스트 추출, 로컬 모델, 재개와 대조 뷰어](wiki/book-translation-pipeline-local-llm.md)** · 별칭: 로컬 책 번역, 영어 고서 자동 번역, Ollama 번역 파이프라인, 원문 번역 병기 뷰어 · 수정: 2026-11-02 · 검토: 로컬 번역 파이프라인의 구현·실패 분석과 미완 과제
   - Internet Archive 고서 TXT를 OCR 없이 처리하고 Ollama·Qwen3로 문단별 번역·체크포인트·HTML 대조본을 만드는 과정, SEG 태그 정렬, M1 16GB 속도·잠자기 문제, Google Cloud 번역 전환의 미검증 경계를 기록한다.
   - [문서 페이지](https://belorin.github.io/notes/book-translation-pipeline-local-llm/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/book-translation-pipeline-local-llm.md)
-- **[출근 전에 켜두는 로컬 소설 제작기: M1 16GB의 Ollama·MLX와 이어쓰기의 조건](wiki/local-llm-novel-agent-m1.md)** · 별칭: 로컬 소설 에이전트, 소설 자동생성 파이프라인, M1 로컬 LLM 에이전시, Ollama MLX 소설 자동화 · 수정: 2026-11-02 · 검토: 실행 로그로 확인된 기본 2화 완주·후속 키워드별 이어쓰기 기능은 완주 검증 필요
+- **[출근 전에 켜두는 로컬 소설 제작기: M1 16GB의 Ollama·MLX와 이어쓰기의 조건](wiki/local-llm-novel-agent-m1.md)** · 별칭: 로컬 소설 에이전트, 소설 자동생성 파이프라인, M1 로컬 LLM 에이전시, Ollama MLX 소설 자동화 · 수정: 2026-12-10 · 검토: 실행 로그로 확인된 기본 2화 완주·후속 키워드별 이어쓰기 기능은 완주 검증 필요
   - M1 16GB의 Ollama와 MLX를 오가며 기획·초안·비평·수정·요약을 파일로 분리한 소설 자동화 실험, 실제 오류와 가상환경 문제, 작품별 외부 기억과 재개 설계의 한계를 다룬다.
   - [문서 페이지](https://belorin.github.io/notes/local-llm-novel-agent-m1/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/local-llm-novel-agent-m1.md)
 - **[10만원으로 자동매매는 수익을 낼 수 있는가: 업비트·라즈베리파이·Codex 검증 설계](wiki/upbit-small-capital-trading-experiment.md)** · 별칭: 코인 자동매매 실험, 업비트 소액 봇, 라즈베리파이 코인 매매, 소액 알고리즘 트레이딩 · 수정: 2026-11-02 · 검토: 시스템·전략 검증 설계 단계·모의매매 및 실거래 성과 미확인
@@ -796,12 +796,15 @@
 - **[라즈베리 파이 공개 개발 실험실: Spring Boot·Python·AI 참여형 웹서비스](wiki/raspberry-pi-spring-python-public-lab.md)** · 별칭: 라즈베리 파이 개발 목표, Spring Python 공개 실험실, AI 참여형 게시판 개발 목표, Raspberry Pi Spring Python Public Lab · 수정: 2026-11-16 · 검토: 독립 개발 목표 · Spring 게시판 미구현 / 별도 Raspberry Lab MCP 읽기 연결 성공 (초기 상태; 후속 최소 게시판 구현·시험 실행 완료, 공개 배포 검증 전)
   - 라즈베리 파이에서 Spring Boot 게시판·관리자와 Python 실험 기능을 단계적으로 배포하고, 개체별 비공개 중기 메모·인증된 AI 글쓰기를 선택적으로 연결하는 공개 개발 실험실 목표. 최소 Spring 게시판의 구현·시험 실행과 JDBC/H2 선택을 장기 목표와 구분한다.
   - [문서 페이지](https://belorin.github.io/notes/raspberry-pi-spring-python-public-lab/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/raspberry-pi-spring-python-public-lab.md)
-- **[라즈베리 파이 AI 연결 개발 일지: 첫 MCP 통신과 인증의 문턱](wiki/raspberry-lab-mcp-integration-log.md)** · 별칭: Raspberry Lab 개발 일지, Rassvery MCP 연결 기록, 라즈베리파이 AI 서버 기술 일지, Raspberry Lab MCP Integration Log · 수정: 2026-12-04 · 검토: 기술 일지 · ChatGPT MCP hello 검증 / OAuth 메모 쓰기 미검증
+- **[라즈베리 파이 AI 연결 개발 일지: 첫 MCP 통신과 인증의 문턱](wiki/raspberry-lab-mcp-integration-log.md)** · 별칭: Raspberry Lab 개발 일지, Rassvery MCP 연결 기록, 라즈베리파이 AI 서버 기술 일지, Raspberry Lab MCP Integration Log · 수정: 2026-12-10 · 검토: 기술 일지 · ChatGPT MCP hello 검증 / OAuth 메모 쓰기 미검증
   - Raspberry Lab의 REST·SQLite·MCP 구현과 배포 검증, 공개 HTTPS 첫 오류, Plugin Maker를 통한 Rassvery 연결 성공 및 OAuth 인증 과제를 정리한 개발 기록. Auth0·토큰 검증·소유권의 역할과 후속 Spring 구현 상태를 구분한다. 2026-12-04에는 Git JSON을 정본으로 둔 채 공연예술 아카이브의 읽기 도구·SQLite 스냅샷·동기화를 파이로 옮긴 경로와 측정, 증분 갱신을 택하지 않은 이유를 더했다.
   - [문서 페이지](https://belorin.github.io/notes/raspberry-lab-mcp-integration-log/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/raspberry-lab-mcp-integration-log.md)
 - **[작은 Spring 게시판의 첫 배포: JAR, DB 경로, SSH 터널과 관리자 복구](wiki/spring-board-deployment-paths-and-recovery.md)** · 별칭: Spring 게시판 첫 배포, JAR 실행 위치와 H2 DB, 라즈베리 게시판 DB 경로 복구 · 수정: 2026-11-16 · 검토: 최소 구현·시험 실행·DB 복구 확인 / 서비스 등록·공개 연결·MCP 쓰기 검증 미완료
   - Mac의 Java 21 최소 개발 환경과 Spring 게시판·관리자 구현, 라즈베리 JAR 실행·SSH 터널, 상대 DB 경로로 발생한 계정 혼선과 복구, 서비스 등록과 기존 홈페이지 보존의 경계를 설명한다.
   - [문서 페이지](https://belorin.github.io/notes/spring-board-deployment-paths-and-recovery/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/spring-board-deployment-paths-and-recovery.md)
+- **[코딩 에이전트의 한 해: 썩는 도구와 남는 원리 (2025년 봄~2026년 초)](wiki/coding-agent-year-tools-and-principles.md)** · 별칭: 코딩 에이전트의 한 해, AI 코딩 도구 변천, 코딩 에이전트 실천 원칙, Claude Code 생태계 2025 · 수정: 2026-12-10 · 검토: 2026년 12월 기준 웹 확인을 거친 연대표·도구 현황과 편집 해석을 구분해 정리
+  - 2025년 봄부터 2026년 초까지 코딩 에이전트 도구·기법·논쟁의 변천을 셸과 맥락, CLAUDE.md와 스킬, 격리와 출입증, 다중 에이전트, 품질, 생태계, 로컬 하드웨어의 원리로 묶고 2026년 말의 현황과 실천 항목을 붙인다.
+  - [문서 페이지](https://belorin.github.io/notes/coding-agent-year-tools-and-principles/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/coding-agent-year-tools-and-principles.md)
 
 ## 소설 (창작 작품 · 사실 근거 아님)
 

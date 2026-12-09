@@ -6,8 +6,8 @@
 - 별칭: 로컬 소설 에이전트, 소설 자동생성 파이프라인, M1 로컬 LLM 에이전시, Ollama MLX 소설 자동화
 - 요약: M1 16GB의 Ollama와 MLX를 오가며 기획·초안·비평·수정·요약을 파일로 분리한 소설 자동화 실험, 실제 오류와 가상환경 문제, 작품별 외부 기억과 재개 설계의 한계를 다룬다.
 - 태그: Ollama, MLX, Qwen3, Devstral, M1 16GB, 소설 자동화, Python, 백엔드 전환, 체크포인트, 이어쓰기
-- 수정일: 2026-11-02 · 실제 증보일: 2026-11-02 · 검토: needs_review
-- 관련 문서: `book-translation-pipeline-local-llm`, `gpt-wiki-zero-prototype`, `stump-and-dream-fragment`, `edge-vision-event-monitor-portfolio`
+- 수정일: 2026-12-10 · 실제 증보일: 2026-11-02 · 검토: needs_review
+- 관련 문서: `book-translation-pipeline-local-llm`, `gpt-wiki-zero-prototype`, `stump-and-dream-fragment`, `edge-vision-event-monitor-portfolio`, `coding-agent-year-tools-and-principles`
 
 ## 절 목차
 

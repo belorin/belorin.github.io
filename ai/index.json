@@ -6,7 +6,7 @@
     "wiki/manifest.json",
     "wiki/relations.json"
   ],
-  "document_count": 247,
+  "document_count": 248,
   "documents": [
     {
       "id": "living-notes",
@@ -3894,7 +3894,7 @@
       "published": true,
       "review_state": "needs_review",
       "review_label": "운영 개편 기록",
-      "last_updated_on": "2026-11-28",
+      "last_updated_on": "2026-12-10",
       "last_enriched_on": "2026-11-28",
       "last_enriched_note": "explicitly_recorded",
       "related_ids": [
@@ -3902,7 +3902,8 @@
         "editing-principles",
         "living-notes",
         "gpt-wiki-zero-prototype",
-        "agent-market-discovery-observatory"
+        "agent-market-discovery-observatory",
+        "coding-agent-year-tools-and-principles"
       ],
       "markdown_url": "https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/wiki-operations-pipeline.md",
       "github_url": "https://github.com/belorin/belorin.github.io/blob/main/wiki/wiki-operations-pipeline.md",
@@ -5837,14 +5838,15 @@
       "published": true,
       "review_state": "needs_review",
       "review_label": "실행 로그로 확인된 기본 2화 완주·후속 키워드별 이어쓰기 기능은 완주 검증 필요",
-      "last_updated_on": "2026-11-02",
+      "last_updated_on": "2026-12-10",
       "last_enriched_on": "2026-11-02",
       "last_enriched_note": "explicitly_recorded",
       "related_ids": [
         "book-translation-pipeline-local-llm",
         "gpt-wiki-zero-prototype",
         "stump-and-dream-fragment",
-        "edge-vision-event-monitor-portfolio"
+        "edge-vision-event-monitor-portfolio",
+        "coding-agent-year-tools-and-principles"
       ],
       "markdown_url": "https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/local-llm-novel-agent-m1.md",
       "github_url": "https://github.com/belorin/belorin.github.io/blob/main/wiki/local-llm-novel-agent-m1.md",
@@ -7091,7 +7093,7 @@
       "published": true,
       "review_state": "needs_review",
       "review_label": "개념적 실험 설계·대화 내 사례 기반·Moltbook 수치 외부 재검증 필요",
-      "last_updated_on": "2026-11-28",
+      "last_updated_on": "2026-12-10",
       "last_enriched_on": "2026-11-18",
       "last_enriched_note": "explicitly_recorded",
       "related_ids": [
@@ -7102,7 +7104,8 @@
         "agent-mind-design",
         "agent-commons-self-evolution-memory",
         "cross-institutional-report-discovery",
-        "agent-market-discovery-observatory"
+        "agent-market-discovery-observatory",
+        "coding-agent-year-tools-and-principles"
       ],
       "markdown_url": "https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/ai-agent-knowledge-ecology.md",
       "github_url": "https://github.com/belorin/belorin.github.io/blob/main/wiki/ai-agent-knowledge-ecology.md",
@@ -7649,14 +7652,15 @@
       "published": true,
       "review_state": "needs_review",
       "review_label": "기술 일지 · ChatGPT MCP hello 검증 / OAuth 메모 쓰기 미검증",
-      "last_updated_on": "2026-12-04",
+      "last_updated_on": "2026-12-10",
       "last_enriched_on": "2026-12-04",
       "last_enriched_note": "explicitly_recorded",
       "related_ids": [
         "raspberry-pi-spring-python-public-lab",
         "spring-board-deployment-paths-and-recovery",
         "agent-market-discovery-observatory",
-        "gwangju-performance-archive-memo"
+        "gwangju-performance-archive-memo",
+        "coding-agent-year-tools-and-principles"
       ],
       "markdown_url": "https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/raspberry-lab-mcp-integration-log.md",
       "github_url": "https://github.com/belorin/belorin.github.io/blob/main/wiki/raspberry-lab-mcp-integration-log.md",
@@ -7805,7 +7809,7 @@
       "published": true,
       "review_state": "needs_review",
       "review_label": "후속 설계 가설·독립 원고·Agent Commons 실구현 전·추가 토론 예정",
-      "last_updated_on": "2026-11-19",
+      "last_updated_on": "2026-12-10",
       "last_enriched_on": "2026-11-18",
       "last_enriched_note": "explicitly_recorded",
       "related_ids": [
@@ -7817,7 +7821,8 @@
         "wiki-operations-pipeline",
         "agent-commons-tools-as-objects",
         "agent-commons-cryostasis-continuity",
-        "cross-institutional-report-discovery"
+        "cross-institutional-report-discovery",
+        "coding-agent-year-tools-and-principles"
       ],
       "markdown_url": "https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/agent-commons-self-evolution-memory.md",
       "github_url": "https://github.com/belorin/belorin.github.io/blob/main/wiki/agent-commons-self-evolution-memory.md",
@@ -8734,6 +8739,51 @@
       "github_url": "https://github.com/belorin/belorin.github.io/blob/main/wiki/local-ai-companion-steam-landscape.md",
       "page_url": "https://belorin.github.io/notes/local-ai-companion-steam-landscape/",
       "app_url": "https://belorin.github.io/#local-ai-companion-steam-landscape"
+    },
+    {
+      "id": "coding-agent-year-tools-and-principles",
+      "title": "코딩 에이전트의 한 해: 썩는 도구와 남는 원리 (2025년 봄~2026년 초)",
+      "aliases": [
+        "코딩 에이전트의 한 해",
+        "AI 코딩 도구 변천",
+        "코딩 에이전트 실천 원칙",
+        "Claude Code 생태계 2025"
+      ],
+      "category": "과학과 기술",
+      "tags": [
+        "코딩 에이전트",
+        "Claude Code",
+        "스킬",
+        "CLAUDE.md",
+        "MCP",
+        "샌드박스",
+        "다중 에이전트",
+        "Ralph",
+        "Gas Town",
+        "evals",
+        "Antigravity",
+        "uv",
+        "로컬 LLM"
+      ],
+      "summary": "2025년 봄부터 2026년 초까지 코딩 에이전트 도구·기법·논쟁의 변천을 셸과 맥락, CLAUDE.md와 스킬, 격리와 출입증, 다중 에이전트, 품질, 생태계, 로컬 하드웨어의 원리로 묶고 2026년 말의 현황과 실천 항목을 붙인다.",
+      "published": true,
+      "review_state": "needs_review",
+      "review_label": "2026년 12월 기준 웹 확인을 거친 연대표·도구 현황과 편집 해석을 구분해 정리",
+      "last_updated_on": "2026-12-10",
+      "last_enriched_on": "2026-12-10",
+      "last_enriched_note": "explicitly_recorded",
+      "related_ids": [
+        "agent-commons-self-evolution-memory",
+        "ai-agent-knowledge-ecology",
+        "wiki-operations-pipeline",
+        "raspberry-lab-mcp-integration-log",
+        "local-llm-novel-agent-m1",
+        "wiki-building-history"
+      ],
+      "markdown_url": "https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/coding-agent-year-tools-and-principles.md",
+      "github_url": "https://github.com/belorin/belorin.github.io/blob/main/wiki/coding-agent-year-tools-and-principles.md",
+      "page_url": "https://belorin.github.io/notes/coding-agent-year-tools-and-principles/",
+      "app_url": "https://belorin.github.io/#coding-agent-year-tools-and-principles"
     }
   ]
 }
