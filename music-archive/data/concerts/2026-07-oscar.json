@@ -27,6 +27,58 @@
           "value": "ACC 공식 공연 명부. 다른 장소의 동일 출장연극 캐스트 변동 미확인; ACC 회차에만 명부 연결. 순회 일정 7/29 광산문화예술회관, 8/8 북구문화센터, 8/22 서빛마루 문화예술회관은 시간/회차 미확인으로 추가 조사.\n\n2026-08-01 광주공연마루 14:00·17:00 회차(2·3회차) 출연진이 1회차와 동일하게 확인됨: 양선아, 윤미란, 김여름, 정일행, 조아라. [src-000521]"
         }
       }
+    },
+    {
+      "id": "cite-003",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000521"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "과거 판단(2026-11-28까지): ACC 회차에만 명부를 연결하고, 다른 장소의 동일 출장연극 캐스트 변동을 미확인으로 둠. 현재 판단(2026-12-10 조사): 동네무대 공개 출연 명단과 광주예술의전당 웹진 2026년 7·8월호가 2026-08-01 광주공연마루 14:00·17:00 회차(2·3회차)의 출연진을 1회차와 동일하게 안내함을 확인함. 광주예술의전당 공연정보 페이지(src-000025)는 7/25 ACC 17:00와 8/1 광주공연마루 14:00·17:00의 일정·시간·장소를 확인하나 출연진은 싣지 않음. 이전 인용 cite-002는 과거 판단 이력으로 보존됨. 이 기록은 공개 배역 명단의 확인이며, 실제 무대 출연 여부는 미확인(attendance unverified 유지)."
+        }
+      }
+    },
+    {
+      "id": "cite-004",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000523"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "2026-07-29 광산문화예술회관 19:30 회차. 동네무대 공연 안내에 출연진 양선아, 윤미란, 김여름, 정일행, 조아라가 실림(배역 미표기). 공개 배역 명단 확인이며 실제 무대 출연 여부는 미확인(attendance unverified)."
+        }
+      }
+    },
+    {
+      "id": "cite-005",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000524"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "2026-08-08 북구문화센터 14:00·17:00 2개 회차. 동네무대 공연 안내에 출연진 양선아(오스카), 윤미란(장미 할머니), 김여름(페기 블루), 정일행(팝콘), 조아라(중국 소녀)가 실림. 공개 배역 명단 확인이며 실제 무대 출연 여부는 미확인(attendance unverified)."
+        }
+      }
+    },
+    {
+      "id": "cite-006",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000525"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "2026-08-22 서빛마루문화예술회관 19:00 회차. 동네무대 공연 안내에 출연진 양선아(오스카), 윤미란(장미할머니), 김여름(페기블루), 정일행(팝콘/의사), 조아라(중국소녀/어머니)가 실림. 서빛마루문화예술회관 공식 기획공연 안내도 같은 날짜·시간·출연진을 확인함. 소요 시간은 서빛마루 안내 기준 70분(순회 보도자료의 60분 표기와 다름). 공개 배역 명단 확인이며 실제 무대 출연 여부는 미확인(attendance unverified)."
+        }
+      }
     }
   ],
   "concerts": [
@@ -76,7 +128,7 @@
       "venue_ids": [
         "gwangju-performance-maru"
       ],
-      "citation_id": "cite-002"
+      "citation_id": "cite-003"
     },
     {
       "id": "2026-07-oscar-3",
@@ -100,7 +152,103 @@
       "venue_ids": [
         "gwangju-performance-maru"
       ],
-      "citation_id": "cite-002"
+      "citation_id": "cite-003"
+    },
+    {
+      "id": "2026-07-oscar-4",
+      "date": "2026-07-29",
+      "time": "19:30",
+      "title": "오스카와 장미할머니 — 4회차",
+      "genre": "theatre",
+      "production_id": "2026-07-oscar",
+      "session_number": 4,
+      "ensemble_ids": [
+        "gwangju-city-theatre"
+      ],
+      "work_ids": [
+        "oscar-pink-lady"
+      ],
+      "venue": "광산문화예술회관",
+      "conductor": null,
+      "soloists": null,
+      "duration_minutes": 60,
+      "performance_status": "historical_schedule_unverified",
+      "venue_ids": [
+        "gwangsan-culture"
+      ],
+      "citation_id": "cite-004"
+    },
+    {
+      "id": "2026-07-oscar-5",
+      "date": "2026-08-08",
+      "time": "14:00",
+      "title": "오스카와 장미할머니 — 5회차",
+      "genre": "theatre",
+      "production_id": "2026-07-oscar",
+      "session_number": 5,
+      "ensemble_ids": [
+        "gwangju-city-theatre"
+      ],
+      "work_ids": [
+        "oscar-pink-lady"
+      ],
+      "venue": "북구문화센터",
+      "conductor": null,
+      "soloists": null,
+      "duration_minutes": 60,
+      "performance_status": "historical_schedule_unverified",
+      "venue_ids": [
+        "bukgu-culture-hall"
+      ],
+      "citation_id": "cite-005"
+    },
+    {
+      "id": "2026-07-oscar-6",
+      "date": "2026-08-08",
+      "time": "17:00",
+      "title": "오스카와 장미할머니 — 6회차",
+      "genre": "theatre",
+      "production_id": "2026-07-oscar",
+      "session_number": 6,
+      "ensemble_ids": [
+        "gwangju-city-theatre"
+      ],
+      "work_ids": [
+        "oscar-pink-lady"
+      ],
+      "venue": "북구문화센터",
+      "conductor": null,
+      "soloists": null,
+      "duration_minutes": 60,
+      "performance_status": "historical_schedule_unverified",
+      "venue_ids": [
+        "bukgu-culture-hall"
+      ],
+      "citation_id": "cite-005"
+    },
+    {
+      "id": "2026-07-oscar-7",
+      "date": "2026-08-22",
+      "time": "19:00",
+      "title": "오스카와 장미할머니 — 7회차",
+      "genre": "theatre",
+      "production_id": "2026-07-oscar",
+      "session_number": 7,
+      "ensemble_ids": [
+        "gwangju-city-theatre"
+      ],
+      "work_ids": [
+        "oscar-pink-lady"
+      ],
+      "venue": "서빛마루문화예술회관",
+      "conductor": null,
+      "soloists": null,
+      "duration_minutes": 70,
+      "performance_status": "historical_schedule_unverified",
+      "venue_ids": [
+        "seobitmaru"
+      ],
+      "citation_id": "cite-006"
     }
   ]
 }
