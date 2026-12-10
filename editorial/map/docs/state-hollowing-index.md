@@ -2,12 +2,12 @@
 
 > 자동 생성 문서 카드. 직접 수정하지 않는다. 판단은 반드시 아래 원고의 해당 절 본문을 읽고 한다.
 
-- id: `state-hollowing-index` · 분류: 정치경제 · 공개 · 원고: [wiki/state-hollowing-index.md](../../../wiki/state-hollowing-index.md) · 7,067자 · 절 15개
+- id: `state-hollowing-index` · 분류: 정치경제 · 공개 · 원고: [wiki/state-hollowing-index.md](../../../wiki/state-hollowing-index.md) · 7,645자 · 절 16개
 - 별칭: 국가 형해화 지수, 좀비 국가 지수, State Hollowing Index, 국가 생명력 지수
 - 요약: 주권의 법적 외형과 기능적 연속성을 구분하고 폭력·행정·화폐·사회 재생산 등 아홉 층의 형해화 지수를 설계한다.
 - 태그: 국가 형해화, 좀비 국가, 실패 국가, 사회 재생산, 국가 취약성, 국가 역량, 디스토피아
-- 수정일: 2026-10-25 · 실제 증보일: 2026-10-25 · 검토: needs_review
-- 관련 문서: `state-hollowing-country-pilot`, `critical-optimism-fragile-order`, `world-crisis-historical-analogies`, `emmanuel-todd-western-defeat`, `todd-dislocation-2026`
+- 수정일: 2026-12-10 · 실제 증보일: 2026-12-10 · 검토: needs_review
+- 관련 문서: `state-hollowing-country-pilot`, `critical-optimism-fragile-order`, `world-crisis-historical-analogies`, `emmanuel-todd-western-defeat`, `todd-dislocation-2026`, `myanmar-civil-war-fragmented-state`, `myanmar-parallel-public-finance`, `myanmar-infrastructure-contested-governance`
 
 ## 절 목차
 
@@ -27,7 +27,8 @@
 - 100점 개념 설계와 중간 단계 · L77–105 · 726자 · `320e77b7` — 아래는 규범적 가중치로 설계된 완성형 제안안이다.
 - 비교의 함정과 보정 원칙 · L107–113 · 515자 · `27007b9c` — 국가가 부유한지보다 그 나라의 공공 기능이 얼마나 연속적이고 보편적인지에 초점을 맞춘다.
 - 시범 측정과 후속 과제 · L115–119 · 355자 · `385dfd47` — 현재 접근 가능한 자료로 이루어진 20개국 코어 시범 적용은 GPI·FSI·물가상승률·정부부채 네 변수만 이용한다.
-- 출처 경계 · L121–130 · 655자 · `fd6cb90a` — FSI, WGI, HDI, ILO 비공식고용, RSF 언론자유, Transparency International의 CPI, WHO의 보건지표, 토드의 영아사망률 …
+- 기능의 소멸과 기능의 분산: 미얀마 사례 · L122–126 · 548자 · `866864d5` — 국가 형해화는 기존 중앙정부의 기능 감소만으로 충분히 설명되지 않을 수 있다.
+- 출처 경계 · L128–137 · 655자 · `fd6cb90a` — FSI, WGI, HDI, ILO 비공식고용, RSF 언론자유, Transparency International의 CPI, WHO의 보건지표, 토드의 영아사망률 …
 
 ## 장부에 기록된 반영 지식
 
@@ -39,6 +40,8 @@
   - 토드 영아사망률과 미확인 대리모 지표의 구분 · `ing-20261025-state-hollowing-critical-optimism`
 - **비교의 함정과 보정 원칙**
   - 빈곤 낙인·중복지표·평균값 편향을 피하는 보정 · `ing-20261025-state-hollowing-critical-optimism`
+- **기능의 소멸과 기능의 분산: 미얀마 사례**
+  - 국가 형해화와 기능 분산의 구분 · `ing-20261210-myanmar-fragmented-governance`
 
 ## 확인된 의미 관계
 

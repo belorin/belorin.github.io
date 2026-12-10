@@ -538,6 +538,9 @@
 - **[반복 결합 구조와 제도적 위계: 광주 연극계의 시간적 다층 연결망](wiki/gwangju-theatre-social-network-analysis.md)** · 별칭: 광주 연극 연결망 분석, 반복 결합 구조, 공연예술 분석 장부 · 수정: 2026-12-02 · 검토: 독립 연구 원고 · 검증 과제 포함
   - 공동 제작 합선 점수, 다층 위계, 반복 결합과 협회 직책의 교차, 분석 장부 및 재현 검증과 범용 수리사회학 연구.
   - [문서 페이지](https://belorin.github.io/notes/gwangju-theatre-social-network-analysis/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/gwangju-theatre-social-network-analysis.md)
+- **[미얀마 내전: 군사적 교착과 국가의 분열·재생성](wiki/myanmar-civil-war-fragmented-state.md)** · 별칭: 미얀마 내전 구조, 미얀마 다중 통치 · 수정: 2026-12-10 · 검토: 내부 총합 · 2026년 자료 원문 재검증 필요
+  - 군부와 민족군·민주화 저항군의 병력·기술·정치적 교착, 지역 통치의 모자이크와 국제 비교.
+  - [문서 페이지](https://belorin.github.io/notes/myanmar-civil-war-fragmented-state/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/myanmar-civil-war-fragmented-state.md)
 
 ## 영화
 
@@ -604,7 +607,7 @@
 - **[파국의 비용은 브레이크가 될 수 있는가: 비극적 완충론과 비판적 낙관주의](wiki/critical-optimism-fragile-order.md)** · 별칭: 비극적 완충론, 비싼 안정, AI 없는 낙관론, 비판적 낙관의 수정해 · 수정: 2026-10-25 · 검토: 현재 접근 가능한 논의와 코어 시범자료 기반 · 외부 재검증 필요
   - AI 구원론을 제외한 비용 피드백·핵 억지·금융 방화벽·에너지 전환과 제도 공동화의 반론으로 최소 낙관의 조건을 검토한다.
   - [문서 페이지](https://belorin.github.io/notes/critical-optimism-fragile-order/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/critical-optimism-fragile-order.md)
-- **[국가는 언제 껍데기가 되는가: 형해화·좀비 국가·생활세계의 디스토피아](wiki/state-hollowing-index.md)** · 별칭: 국가 형해화 지수, 좀비 국가 지수, State Hollowing Index, 국가 생명력 지수 · 수정: 2026-10-25 · 검토: 현재 접근 가능한 논의와 코어 시범자료 기반 · 외부 재검증 필요
+- **[국가는 언제 껍데기가 되는가: 형해화·좀비 국가·생활세계의 디스토피아](wiki/state-hollowing-index.md)** · 별칭: 국가 형해화 지수, 좀비 국가 지수, State Hollowing Index, 국가 생명력 지수 · 수정: 2026-12-10 · 검토: 현재 접근 가능한 논의와 코어 시범자료 기반 · 외부 재검증 필요
   - 주권의 법적 외형과 기능적 연속성을 구분하고 폭력·행정·화폐·사회 재생산 등 아홉 층의 형해화 지수를 설계한다.
   - [문서 페이지](https://belorin.github.io/notes/state-hollowing-index/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/state-hollowing-index.md)
 - **[20개국 국가 형해화 시범 측정: 네 지표로 본 껍데기와 기능의 불일치](wiki/state-hollowing-country-pilot.md)** · 별칭: 국가 형해화 20개국 표, 좀비 국가 코어 v0.1, 국가 공동화 국가별 비교 · 수정: 2026-10-25 · 검토: 현재 접근 가능한 논의와 코어 시범자료 기반 · 외부 재검증 필요
@@ -655,6 +658,9 @@
 - **[세계를 다시 읽다 — 보고서 사이에서 발견한 것](wiki/world-report-reading.md)** · 별칭: 세계 보고서 독서본 · 수정: 2026-12-10 · 검토: 세계 보고서 지식 압착 실험·초기판
   - 국제기구 보고서들의 교차점에서 세계에 대한 새로운 이해를 형성하는 독서용 원고.
   - [문서 페이지](https://belorin.github.io/notes/world-report-reading/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/world-report-reading.md)
+- **[미얀마의 병렬 재정: 예산·공무원·은행·세금의 분열](wiki/myanmar-parallel-public-finance.md)** · 별칭: 미얀마 병렬 재정, 카렌니 임시정부 예산 · 수정: 2026-12-10 · 검토: 내부 총합 · 2026년 자료 원문 재검증 필요
+  - 중앙정부와 지방정부의 예산·급여·연금·은행·세원 배분, 통합 결산과 권리 인정의 문제.
+  - [문서 페이지](https://belorin.github.io/notes/myanmar-parallel-public-finance/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/myanmar-parallel-public-finance.md)
 
 ## 기술·지식 아카이브
 
@@ -805,6 +811,9 @@
 - **[코딩 에이전트의 한 해: 썩는 도구와 남는 원리 (2025년 봄~2026년 초)](wiki/coding-agent-year-tools-and-principles.md)** · 별칭: 코딩 에이전트의 한 해, AI 코딩 도구 변천, 코딩 에이전트 실천 원칙, Claude Code 생태계 2025 · 수정: 2026-12-10 · 검토: 2026년 12월 기준 웹 확인을 거친 연대표·도구 현황과 편집 해석을 구분해 정리
   - 2025년 봄부터 2026년 초까지 코딩 에이전트 도구·기법·논쟁의 변천을 셸과 맥락, CLAUDE.md와 스킬, 격리와 출입증, 다중 에이전트, 품질, 생태계, 로컬 하드웨어의 원리로 묶고 2026년 말의 현황과 실천 항목을 붙인다.
   - [문서 페이지](https://belorin.github.io/notes/coding-agent-year-tools-and-principles/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/coding-agent-year-tools-and-principles.md)
+- **[분열된 국가의 운영체계: 미얀마의 전력·통신·물류·데이터](wiki/myanmar-infrastructure-contested-governance.md)** · 별칭: 미얀마 인프라 운영, 분열 국가의 기술적 비호환성 · 수정: 2026-12-10 · 검토: 내부 총합 · 2026년 자료 원문 재검증 필요
+  - 전력·통신·금융·물류의 중첩 통치와 기술 운영, 이주·전쟁경제·국가 자산의 감가상각.
+  - [문서 페이지](https://belorin.github.io/notes/myanmar-infrastructure-contested-governance/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/myanmar-infrastructure-contested-governance.md)
 
 ## 소설 (창작 작품 · 사실 근거 아님)
 
@@ -816,6 +825,9 @@
 - **[그루터기: 꿈과 무력화의 단편](wiki/stump-and-dream-fragment.md)** · 단편 · 수정: 2026-11-02
   - 마음속 고집의 그루터기가 뿌리째 뽑힌 뒤 의지를 잃는 인물, 꿈속에서 타인의 본모습이 눌려 변하는 감각을 담은 짧은 창작 단편.
   - [문서 페이지](https://belorin.github.io/notes/stump-and-dream-fragment/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/stump-and-dream-fragment.md)
+- **[세 개의 장부를 가진 여자](wiki/three-ledgers-maya.md)** · 단편 · 수정: 2026-12-10
+  - 카렌니의 가상 회계 담당자 마야가 여러 통치체계 속에서 살아가는 한 달.
+  - [문서 페이지](https://belorin.github.io/notes/three-ledgers-maya/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/three-ledgers-maya.md)
 
 ## 종합 (편집 해석 · 사실 근거 아님)
 

@@ -6,7 +6,7 @@
     "wiki/manifest.json",
     "wiki/relations.json"
   ],
-  "document_count": 248,
+  "document_count": 252,
   "documents": [
     {
       "id": "living-notes",
@@ -3255,15 +3255,18 @@
       "published": true,
       "review_state": "needs_review",
       "review_label": "현재 접근 가능한 논의와 코어 시범자료 기반 · 외부 재검증 필요",
-      "last_updated_on": "2026-10-25",
-      "last_enriched_on": "2026-10-25",
+      "last_updated_on": "2026-12-10",
+      "last_enriched_on": "2026-12-10",
       "last_enriched_note": "explicitly_recorded",
       "related_ids": [
         "state-hollowing-country-pilot",
         "critical-optimism-fragile-order",
         "world-crisis-historical-analogies",
         "emmanuel-todd-western-defeat",
-        "todd-dislocation-2026"
+        "todd-dislocation-2026",
+        "myanmar-civil-war-fragmented-state",
+        "myanmar-parallel-public-finance",
+        "myanmar-infrastructure-contested-governance"
       ],
       "markdown_url": "https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/state-hollowing-index.md",
       "github_url": "https://github.com/belorin/belorin.github.io/blob/main/wiki/state-hollowing-index.md",
@@ -8868,6 +8871,135 @@
       "github_url": "https://github.com/belorin/belorin.github.io/blob/main/wiki/coding-agent-year-tools-and-principles.md",
       "page_url": "https://belorin.github.io/notes/coding-agent-year-tools-and-principles/",
       "app_url": "https://belorin.github.io/#coding-agent-year-tools-and-principles"
+    },
+    {
+      "id": "myanmar-civil-war-fragmented-state",
+      "title": "미얀마 내전: 군사적 교착과 국가의 분열·재생성",
+      "aliases": [
+        "미얀마 내전 구조",
+        "미얀마 다중 통치"
+      ],
+      "category": "사회와 제도",
+      "tags": [
+        "미얀마",
+        "내전",
+        "통치권",
+        "민족군",
+        "UN"
+      ],
+      "summary": "군부와 민족군·민주화 저항군의 병력·기술·정치적 교착, 지역 통치의 모자이크와 국제 비교.",
+      "published": true,
+      "review_state": "needs_review",
+      "review_label": "내부 총합 · 2026년 자료 원문 재검증 필요",
+      "last_updated_on": "2026-12-10",
+      "last_enriched_on": "2026-12-10",
+      "last_enriched_note": "explicitly_recorded",
+      "related_ids": [
+        "myanmar-parallel-public-finance",
+        "myanmar-infrastructure-contested-governance",
+        "state-hollowing-index"
+      ],
+      "markdown_url": "https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/myanmar-civil-war-fragmented-state.md",
+      "github_url": "https://github.com/belorin/belorin.github.io/blob/main/wiki/myanmar-civil-war-fragmented-state.md",
+      "page_url": "https://belorin.github.io/notes/myanmar-civil-war-fragmented-state/",
+      "app_url": "https://belorin.github.io/#myanmar-civil-war-fragmented-state"
+    },
+    {
+      "id": "myanmar-parallel-public-finance",
+      "title": "미얀마의 병렬 재정: 예산·공무원·은행·세금의 분열",
+      "aliases": [
+        "미얀마 병렬 재정",
+        "카렌니 임시정부 예산"
+      ],
+      "category": "정치경제",
+      "tags": [
+        "미얀마",
+        "공공재정",
+        "NUG",
+        "카렌니",
+        "중앙은행"
+      ],
+      "summary": "중앙정부와 지방정부의 예산·급여·연금·은행·세원 배분, 통합 결산과 권리 인정의 문제.",
+      "published": true,
+      "review_state": "needs_review",
+      "review_label": "내부 총합 · 2026년 자료 원문 재검증 필요",
+      "last_updated_on": "2026-12-10",
+      "last_enriched_on": "2026-12-10",
+      "last_enriched_note": "explicitly_recorded",
+      "related_ids": [
+        "myanmar-civil-war-fragmented-state",
+        "myanmar-infrastructure-contested-governance",
+        "three-ledgers-maya",
+        "state-hollowing-index"
+      ],
+      "markdown_url": "https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/myanmar-parallel-public-finance.md",
+      "github_url": "https://github.com/belorin/belorin.github.io/blob/main/wiki/myanmar-parallel-public-finance.md",
+      "page_url": "https://belorin.github.io/notes/myanmar-parallel-public-finance/",
+      "app_url": "https://belorin.github.io/#myanmar-parallel-public-finance"
+    },
+    {
+      "id": "myanmar-infrastructure-contested-governance",
+      "title": "분열된 국가의 운영체계: 미얀마의 전력·통신·물류·데이터",
+      "aliases": [
+        "미얀마 인프라 운영",
+        "분열 국가의 기술적 비호환성"
+      ],
+      "category": "과학과 기술",
+      "tags": [
+        "미얀마",
+        "인프라",
+        "전력",
+        "통신",
+        "데이터",
+        "재통합"
+      ],
+      "summary": "전력·통신·금융·물류의 중첩 통치와 기술 운영, 이주·전쟁경제·국가 자산의 감가상각.",
+      "published": true,
+      "review_state": "needs_review",
+      "review_label": "내부 총합 · 2026년 자료 원문 재검증 필요",
+      "last_updated_on": "2026-12-10",
+      "last_enriched_on": "2026-12-10",
+      "last_enriched_note": "explicitly_recorded",
+      "related_ids": [
+        "myanmar-civil-war-fragmented-state",
+        "myanmar-parallel-public-finance",
+        "state-hollowing-index"
+      ],
+      "markdown_url": "https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/myanmar-infrastructure-contested-governance.md",
+      "github_url": "https://github.com/belorin/belorin.github.io/blob/main/wiki/myanmar-infrastructure-contested-governance.md",
+      "page_url": "https://belorin.github.io/notes/myanmar-infrastructure-contested-governance/",
+      "app_url": "https://belorin.github.io/#myanmar-infrastructure-contested-governance"
+    },
+    {
+      "id": "three-ledgers-maya",
+      "title": "세 개의 장부를 가진 여자",
+      "aliases": [
+        "마야의 세 장부"
+      ],
+      "category": "소설",
+      "tags": [
+        "미얀마",
+        "단편소설",
+        "회계",
+        "공무원"
+      ],
+      "summary": "카렌니의 가상 회계 담당자 마야가 여러 통치체계 속에서 살아가는 한 달.",
+      "published": true,
+      "review_state": "needs_review",
+      "review_label": "단편 · 최종 접근 가능 판본",
+      "last_updated_on": "2026-12-10",
+      "last_enriched_on": "2026-12-10",
+      "last_enriched_note": "explicitly_recorded",
+      "related_ids": [
+        "myanmar-parallel-public-finance"
+      ],
+      "kind": "fiction",
+      "fiction_part": "work",
+      "note": "소설. 사실 근거로 인용하지 않는다.",
+      "markdown_url": "https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/three-ledgers-maya.md",
+      "github_url": "https://github.com/belorin/belorin.github.io/blob/main/wiki/three-ledgers-maya.md",
+      "page_url": "https://belorin.github.io/notes/three-ledgers-maya/",
+      "app_url": "https://belorin.github.io/#three-ledgers-maya"
     }
   ]
 }

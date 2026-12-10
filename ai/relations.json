@@ -15,7 +15,7 @@
     "wiki/manifest.json",
     "wiki/relations.json"
   ],
-  "edge_count": 1053,
+  "edge_count": 1067,
   "edges": [
     {
       "from": "living-notes",
@@ -2696,6 +2696,24 @@
     {
       "from": "state-hollowing-index",
       "to": "todd-dislocation-2026",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "state-hollowing-index",
+      "to": "myanmar-civil-war-fragmented-state",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "state-hollowing-index",
+      "to": "myanmar-parallel-public-finance",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "state-hollowing-index",
+      "to": "myanmar-infrastructure-contested-governance",
       "type": "related_to",
       "basis": "manifest.related"
     },
@@ -6050,6 +6068,72 @@
     {
       "from": "coding-agent-year-tools-and-principles",
       "to": "wiki-building-history",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "myanmar-civil-war-fragmented-state",
+      "to": "myanmar-parallel-public-finance",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "myanmar-civil-war-fragmented-state",
+      "to": "myanmar-infrastructure-contested-governance",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "myanmar-civil-war-fragmented-state",
+      "to": "state-hollowing-index",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "myanmar-parallel-public-finance",
+      "to": "myanmar-civil-war-fragmented-state",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "myanmar-parallel-public-finance",
+      "to": "myanmar-infrastructure-contested-governance",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "myanmar-parallel-public-finance",
+      "to": "three-ledgers-maya",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "myanmar-parallel-public-finance",
+      "to": "state-hollowing-index",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "myanmar-infrastructure-contested-governance",
+      "to": "myanmar-civil-war-fragmented-state",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "myanmar-infrastructure-contested-governance",
+      "to": "myanmar-parallel-public-finance",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "myanmar-infrastructure-contested-governance",
+      "to": "state-hollowing-index",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "three-ledgers-maya",
+      "to": "myanmar-parallel-public-finance",
       "type": "related_to",
       "basis": "manifest.related"
     },

@@ -4,23 +4,24 @@
 
 마지막 정비: **M003** (2026-12-10) · [보고서](reports/M003.md) · 다음 정비 버전: **M004**
 
-원고 251개 · 변경 문서 62 · 고립 14 · 한쪽 연결 65 · 보류 41 · 열린 교차 제안 9
+원고 255개 · 변경 문서 67 · 고립 14 · 한쪽 연결 65 · 보류 43 · 열린 교차 제안 9
 
-## 1. 지난 정비 이후 변경된 문서 (62)
+## 1. 지난 정비 이후 변경된 문서 (67)
 
 manifest의 수정일이 2026-12-10 이후(당일 포함)이거나 수정일이 없는 문서. 분류별로 묶었으며, 양이 많으면 분류 단위로 나누어 처리한다.
 
 - **음악** (19): `double-bass`, `electric-bass`, `rhythm-section`, `big-band`, `brass-band`, `drum-kit`, `jazz-dialogue`, `circus-music-questions`, `jazz-history-plural`, `jazz-live-quartet-case`, `jazz-chronological-listening`, `jazz-career-path`, `silent-film-musician-labor`, `daisuke-soga-conductor-career`, `woodwind-reeds-material-history`, `orchestra-instrument-stereotypes`, `orchestra-repertoire-data-access`, `orchestra-living-composers-canon`, `world-orchestras-repertoire-2026`
 - **AI와 사회** (19): `ai-mediated-human-change`, `ai-human-control-guide`, `gradual-disempowerment`, `disempowerment-measurement`, `llm-disempowerment-patterns`, `conversational-ai-persuasion`, `ai-democracy-narrow-corridor`, `ai-economic-transition`, `ai-compute-scaling-inference`, `ai-hidden-labor-feeding-machine-2026`, `ai-adoption-ceiling-floor`, `owner-aligned-automated-power`, `ai-transition-monetary-order`, `data-center-world-capacity`, `african-ai-annotation-labor-2026`, `ai-agent-knowledge-ecology`, `rhizomatic-agent-commons`, `agent-commons-formation-history`, `agent-commons-self-evolution-memory`
-- **정치경제** (5): `emmanuel-todd-western-defeat`, `todd-budapest-2025-reading`, `todd-dislocation-threats-2025-reading`, `korea-bottom-economy-reading`, `world-report-reading`
-- **사회와 제도** (4): `dousureba-yokatta-family-psychiatry`, `utsunomiya-psychiatric-hospital-reform`, `hormuz-iran-war-naval-power-2026`, `global-bpo-labor-geography`
-- **과학과 기술** (3): `operations-data-ai-copilot-portfolio`, `raspberry-lab-mcp-integration-log`, `coding-agent-year-tools-and-principles`
+- **정치경제** (7): `state-hollowing-index`, `emmanuel-todd-western-defeat`, `todd-budapest-2025-reading`, `todd-dislocation-threats-2025-reading`, `korea-bottom-economy-reading`, `world-report-reading`, `myanmar-parallel-public-finance`
+- **사회와 제도** (5): `dousureba-yokatta-family-psychiatry`, `utsunomiya-psychiatric-hospital-reform`, `hormuz-iran-war-naval-power-2026`, `global-bpo-labor-geography`, `myanmar-civil-war-fragmented-state`
+- **과학과 기술** (4): `operations-data-ai-copilot-portfolio`, `raspberry-lab-mcp-integration-log`, `coding-agent-year-tools-and-principles`, `myanmar-infrastructure-contested-governance`
 - **기술·지식 아카이브** (3): `local-llm-novel-agent-m1`, `knowledge-press-machine-power`, `ai-income-field-guide`
 - **문화** (2): `music-books-supply-attention`, `taste-slop-mass-production`
 - **영화** (2): `hope-global-box-office`, `dwar-netflix-revival`
 - **운영** (2): `living-notes`, `wiki-operations-pipeline`
 - **문화와 역사** (1): `burning-man-community`
 - **미분류** (1): `circus-music-history`
+- **소설** (1): `three-ledgers-maya`
 - **철학** (1): `human-authorship-creator-preference`
 
 ## 2. 들어오는 연결이 없는 문서 (14)
@@ -146,7 +147,7 @@ manifest의 수정일이 2026-12-10 이후(당일 포함)이거나 수정일이 
 - `agent-commons-self-evolution-memory` ↔ `agent-commons-cryostasis-continuity` · 0.16 · 연결됨
 - `global-south-critical-reading-guide` ↔ `gpi-foreign-novels-2015-2025` · 0.16
 
-## 6. 보류 항목 (41)
+## 6. 보류 항목 (43)
 
 - 경제 시뮬레이션의 기존 전제·수치·학파별 논증 · `ing-20261023-ai-economic-transition` — 해당 원자료를 확인하지 못해 기존 논증의 복원과 완전 보존 여부를 판정할 수 없음. 새 공개 자료의 보충 분석으로 대체 완료 처리하지 않음.
 - 기존 종합·수정 원고의 상세 내용 대조 · `ing-20261023-ai-economic-transition` — 본문이 아닌 참조 표시만 확인되어 기존 원고의 세부와 현재 증보 사이의 중복·차이를 검수할 수 없음.
@@ -189,6 +190,8 @@ manifest의 수정일이 2026-12-10 이후(당일 포함)이거나 수정일이 
 - 예술단 예산 시계열과 최근 노사 갈등의 구체 경과 · `ing-20261129-gwangju-performing-arts-reverse` — 예산 전사값과 최근 노사갈등의 조사 경과는 복원했으나 예산 원표·일부 개별 보도 및 노동위 결정, 현수막 문구는 미확인.
 - 협회 선거 및 극단 운영 보도 원문 대조 · `ing-20261129-gwangju-theatre-ecology-networks` — 이전 조사 일부의 직접 기사 링크 및 원문 미확보.
 - 기존 집계와 군집 및 모의실험 재현 · `ing-20261129-gwangju-theatre-ecology-networks` — 코드·시드·실행 출력 없음; 분석 장부에 이전 보고값으로 보존.
+- 전력·통신 운영기관의 실제 내부 협약과 데이터 호환성 · `ing-20261210-myanmar-fragmented-governance` — 공개된 내부 절차와 기술협약 원문을 확인하지 못함
+- 2026년 수치와 원문 및 통합 결산의 검증 · `ing-20261210-myanmar-fragmented-governance` — 외부 재조사 없이 기존 자료를 총합했으며 결산서·급여대장·일부 원문 미확인
 
 ## 7. 열린 교차 편집 제안 (9)
 
@@ -213,5 +216,5 @@ manifest의 수정일이 2026-12-10 이후(당일 포함)이거나 수정일이 
 
 ## 9. 분류 참고
 
-분류 26개: AI와 사회 43, 음악 40, 사회와 제도 29, 문화와 역사 27, 철학 18, 정치경제 18, 과학과 기술 14, 기술·지식 아카이브 12, 운영 6, 문학 6, 게임 5, 독서 문화 4, 자연과 과학 4, 영화 3, 문화 3, 생명과학 3, 철학·사상사 3, 정보와 미디어 3, 종합 2, 소설 2, 질문 1, 미분류 1, 언어 1, 창작 1, 철학·심리 1, AI의 글 1
+분류 26개: AI와 사회 43, 음악 40, 사회와 제도 30, 문화와 역사 27, 정치경제 19, 철학 18, 과학과 기술 15, 기술·지식 아카이브 12, 운영 6, 문학 6, 게임 5, 독서 문화 4, 자연과 과학 4, 영화 3, 문화 3, 생명과학 3, 철학·사상사 3, 정보와 미디어 3, 소설 3, 종합 2, 질문 1, 미분류 1, 언어 1, 창작 1, 철학·심리 1, AI의 글 1
 문서가 하나뿐인 분류 6개: 질문, 미분류, 언어, 창작, 철학·심리, AI의 글. 분류 체계 변경은 제안만 한다.
