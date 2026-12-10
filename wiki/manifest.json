@@ -3153,13 +3153,16 @@
         "critical-optimism-fragile-order",
         "world-crisis-historical-analogies",
         "emmanuel-todd-western-defeat",
-        "todd-dislocation-2026"
+        "todd-dislocation-2026",
+        "myanmar-civil-war-fragmented-state",
+        "myanmar-parallel-public-finance",
+        "myanmar-infrastructure-contested-governance"
       ],
       "status": "현재 접근 가능한 논의와 코어 시범자료 기반 · 외부 재검증 필요",
-      "updated": "2026-10-25",
+      "updated": "2026-12-10",
       "source": "내부 총합·외부 미검증",
       "review_state": "needs_review",
-      "last_enriched_on": "2026-10-25"
+      "last_enriched_on": "2026-12-10"
     },
     {
       "path": "wiki/state-hollowing-country-pilot.md",
@@ -8445,6 +8448,126 @@
       "review_state": "needs_review",
       "last_enriched_on": "2026-12-10",
       "updated": "2026-12-10"
+    },
+    {
+      "id": "myanmar-civil-war-fragmented-state",
+      "path": "wiki/myanmar-civil-war-fragmented-state.md",
+      "title": "미얀마 내전: 군사적 교착과 국가의 분열·재생성",
+      "category": "사회와 제도",
+      "summary": "군부와 민족군·민주화 저항군의 병력·기술·정치적 교착, 지역 통치의 모자이크와 국제 비교.",
+      "tags": [
+        "미얀마",
+        "내전",
+        "통치권",
+        "민족군",
+        "UN"
+      ],
+      "aliases": [
+        "미얀마 내전 구조",
+        "미얀마 다중 통치"
+      ],
+      "related": [
+        "myanmar-parallel-public-finance",
+        "myanmar-infrastructure-contested-governance",
+        "state-hollowing-index"
+      ],
+      "publish": true,
+      "order": 250,
+      "status": "내부 총합 · 2026년 자료 원문 재검증 필요",
+      "updated": "2026-12-10",
+      "source": "내부 총합 · 기존 논의의 출처 및 수치 보존 · 외부 추가 조사 없음",
+      "review_state": "needs_review",
+      "last_enriched_on": "2026-12-10"
+    },
+    {
+      "id": "myanmar-parallel-public-finance",
+      "path": "wiki/myanmar-parallel-public-finance.md",
+      "title": "미얀마의 병렬 재정: 예산·공무원·은행·세금의 분열",
+      "category": "정치경제",
+      "summary": "중앙정부와 지방정부의 예산·급여·연금·은행·세원 배분, 통합 결산과 권리 인정의 문제.",
+      "tags": [
+        "미얀마",
+        "공공재정",
+        "NUG",
+        "카렌니",
+        "중앙은행"
+      ],
+      "aliases": [
+        "미얀마 병렬 재정",
+        "카렌니 임시정부 예산"
+      ],
+      "related": [
+        "myanmar-civil-war-fragmented-state",
+        "myanmar-infrastructure-contested-governance",
+        "three-ledgers-maya",
+        "state-hollowing-index"
+      ],
+      "publish": true,
+      "order": 251,
+      "status": "내부 총합 · 2026년 자료 원문 재검증 필요",
+      "updated": "2026-12-10",
+      "source": "내부 총합 · 기존 논의의 출처 및 수치 보존 · 외부 추가 조사 없음",
+      "review_state": "needs_review",
+      "last_enriched_on": "2026-12-10"
+    },
+    {
+      "id": "myanmar-infrastructure-contested-governance",
+      "path": "wiki/myanmar-infrastructure-contested-governance.md",
+      "title": "분열된 국가의 운영체계: 미얀마의 전력·통신·물류·데이터",
+      "category": "과학과 기술",
+      "summary": "전력·통신·금융·물류의 중첩 통치와 기술 운영, 이주·전쟁경제·국가 자산의 감가상각.",
+      "tags": [
+        "미얀마",
+        "인프라",
+        "전력",
+        "통신",
+        "데이터",
+        "재통합"
+      ],
+      "aliases": [
+        "미얀마 인프라 운영",
+        "분열 국가의 기술적 비호환성"
+      ],
+      "related": [
+        "myanmar-civil-war-fragmented-state",
+        "myanmar-parallel-public-finance",
+        "state-hollowing-index"
+      ],
+      "publish": true,
+      "order": 252,
+      "status": "내부 총합 · 2026년 자료 원문 재검증 필요",
+      "updated": "2026-12-10",
+      "source": "내부 총합 · 기존 논의의 출처 및 수치 보존 · 외부 추가 조사 없음",
+      "review_state": "needs_review",
+      "last_enriched_on": "2026-12-10"
+    },
+    {
+      "id": "three-ledgers-maya",
+      "path": "wiki/three-ledgers-maya.md",
+      "title": "세 개의 장부를 가진 여자",
+      "category": "소설",
+      "summary": "카렌니의 가상 회계 담당자 마야가 여러 통치체계 속에서 살아가는 한 달.",
+      "tags": [
+        "미얀마",
+        "단편소설",
+        "회계",
+        "공무원"
+      ],
+      "aliases": [
+        "마야의 세 장부"
+      ],
+      "related": [
+        "myanmar-parallel-public-finance"
+      ],
+      "publish": true,
+      "order": 253,
+      "status": "단편 · 최종 접근 가능 판본",
+      "updated": "2026-12-10",
+      "source": "창작 작품 · 사실 근거 아님",
+      "review_state": "needs_review",
+      "last_enriched_on": "2026-12-10",
+      "kind": "fiction",
+      "fiction_part": "work"
     }
   ]
 }
