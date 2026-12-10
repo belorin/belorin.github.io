@@ -64,7 +64,7 @@
 - **[공연 음향: 악기 편성과 소리의 균형](wiki/jazz-listening.md)** · 별칭: 공연 음향 · 수정: 2026-10-26 · 검토: 기존 원고 통합 증보·세부 검토 필요
   - 편성·편곡·증폭을 구별하고, 객석의 음량 균형과 어택·지속·감쇠, 라이브 4중주 청취법을 안내한다.
   - [문서 페이지](https://belorin.github.io/notes/jazz-listening/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/jazz-listening.md)
-- **[서커스 음악사: 레퍼토리·공연기술·노동·매체의 교차](wiki/circus-music-questions.md)** · 별칭: 서커스 음악사 · 수정: 2026-12-10 · 검토: 부분 확인·검토 필요
+- **[서커스 음악사: 레퍼토리·공연기술·노동·매체의 교차](wiki/circus-music-questions.md)** · 별칭: 서커스 음악사, 서커스 음악의 역사 · 수정: 2026-12-10 · 검토: 부분 확인·검토 필요
   - 행진곡·갈롭을 넘어 공연 동작, 악단의 노동, 기계음악, 영화와 현대 서커스를 여섯 분석축으로 연결한다. 확인 사실과 연구 질문을 구분한다.
   - [문서 페이지](https://belorin.github.io/notes/circus-music-questions/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/circus-music-questions.md)
 - **[서커스 음악의 분석 개념: 동작·큐·상징을 구별하기](wiki/circus-music-concepts.md)** · 별칭: 서커스 음악 분석 개념 · 수정: 2026-10-22 · 검토: 분석 가설·검토 필요

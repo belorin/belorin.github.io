@@ -4,9 +4,9 @@
 
 마지막 정비: **M003** (2026-12-10) · [보고서](reports/M003.md) · 다음 정비 버전: **M004**
 
-원고 255개 · 변경 문서 67 · 고립 14 · 한쪽 연결 65 · 보류 43 · 열린 교차 제안 9
+원고 254개 · 변경 문서 66 · 고립 14 · 한쪽 연결 65 · 보류 43 · 열린 교차 제안 9
 
-## 1. 지난 정비 이후 변경된 문서 (67)
+## 1. 지난 정비 이후 변경된 문서 (66)
 
 manifest의 수정일이 2026-12-10 이후(당일 포함)이거나 수정일이 없는 문서. 분류별로 묶었으며, 양이 많으면 분류 단위로 나누어 처리한다.
 
@@ -20,7 +20,6 @@ manifest의 수정일이 2026-12-10 이후(당일 포함)이거나 수정일이 
 - **영화** (2): `hope-global-box-office`, `dwar-netflix-revival`
 - **운영** (2): `living-notes`, `wiki-operations-pipeline`
 - **문화와 역사** (1): `burning-man-community`
-- **미분류** (1): `circus-music-history`
 - **소설** (1): `three-ledgers-maya`
 - **철학** (1): `human-authorship-creator-preference`
 
@@ -113,9 +112,8 @@ manifest의 수정일이 2026-12-10 이후(당일 포함)이거나 수정일이 
 - `knowledge-press-machine-power` → `agent-commons-self-evolution-memory`
 - `coding-agent-year-tools-and-principles` → `wiki-building-history`
 
-## 4. 관련 문서가 없는 문서 (11)
+## 4. 관련 문서가 없는 문서 (10)
 
-- `circus-music-history` undefined
 - `chiikawa-philosophy` 치이카와를 철학적으로 읽기: 욕망·노동·고귀한 거짓말과 일본의 비평 흐름
 - `anne-carson-nobel-first-reactions` 앤 카슨의 2026년 노벨문학상 수상 반응: ‘미쳤다’와 독자가 작품을 만나는 경로
 - `gwangju-building-art-network` 광주의 보이지 않는 길거리 미술관: 아파트·사옥 조형물과 작가·건설 네트워크
@@ -131,7 +129,6 @@ manifest의 수정일이 2026-12-10 이후(당일 포함)이거나 수정일이 
 
 제목·별칭·소제목의 글자 2-gram 유사도(0~1)다. 중복이 아니라 **대조해 볼 후보**이며, 이미 연결된 쌍도 표시한다.
 
-- `circus-music-questions` ↔ `circus-music-history` · 0.91
 - `world-reading-groups` ↔ `global-reading-club-2026-books` · 0.35 · 연결됨
 - `global-reading-club-2026-books` ↔ `world-book-club-korean-editions` · 0.24 · 연결됨
 - `physical-cloud-reading-guide` ↔ `gpi-foreign-novels-2015-2025` · 0.22
@@ -146,6 +143,7 @@ manifest의 수정일이 2026-12-10 이후(당일 포함)이거나 수정일이 
 - `todd-budapest-2025-reading` ↔ `todd-dislocation-threats-2025-reading` · 0.16 · 연결됨
 - `agent-commons-self-evolution-memory` ↔ `agent-commons-cryostasis-continuity` · 0.16 · 연결됨
 - `global-south-critical-reading-guide` ↔ `gpi-foreign-novels-2015-2025` · 0.16
+- `anne-carson-nobel-first-reactions` ↔ `physical-cloud-reading-guide` · 0.15
 
 ## 6. 보류 항목 (43)
 
@@ -216,5 +214,5 @@ manifest의 수정일이 2026-12-10 이후(당일 포함)이거나 수정일이 
 
 ## 9. 분류 참고
 
-분류 26개: AI와 사회 43, 음악 40, 사회와 제도 30, 문화와 역사 27, 정치경제 19, 철학 18, 과학과 기술 15, 기술·지식 아카이브 12, 운영 6, 문학 6, 게임 5, 독서 문화 4, 자연과 과학 4, 영화 3, 문화 3, 생명과학 3, 철학·사상사 3, 정보와 미디어 3, 소설 3, 종합 2, 질문 1, 미분류 1, 언어 1, 창작 1, 철학·심리 1, AI의 글 1
-문서가 하나뿐인 분류 6개: 질문, 미분류, 언어, 창작, 철학·심리, AI의 글. 분류 체계 변경은 제안만 한다.
+분류 25개: AI와 사회 43, 음악 40, 사회와 제도 30, 문화와 역사 27, 정치경제 19, 철학 18, 과학과 기술 15, 기술·지식 아카이브 12, 운영 6, 문학 6, 게임 5, 독서 문화 4, 자연과 과학 4, 영화 3, 문화 3, 생명과학 3, 철학·사상사 3, 정보와 미디어 3, 소설 3, 종합 2, 질문 1, 언어 1, 창작 1, 철학·심리 1, AI의 글 1
+문서가 하나뿐인 분류 5개: 질문, 언어, 창작, 철학·심리, AI의 글. 분류 체계 변경은 제안만 한다.
