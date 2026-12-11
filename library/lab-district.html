@@ -1,0 +1,61 @@
+<!doctype html><html lang="ko" data-static><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>광주 생활권 지도</title><link rel="stylesheet" href="site.css">
+<script src="vendor/d3.min.js"></script><script src="vendor/plot.umd.min.js"></script>
+<main class="show">
+<div class="hero"><span class="eyebrow">실험실 · 보로노이 생활권</span>
+<h1>광주 생활권 지도: 가장 가까운 도서관으로 나눈 도시</h1>
+<p class="lede">광주의 모든 자리를 가장 가까운 도서관에 맡기면 도시가 관 수만큼의 조각으로 나뉩니다. 조각마다 그 관의 유일본, 광주 밖에서는 100km 넘게 가야 하는 책, 장서와 대출을 칠했습니다. 같은 도시 안에서도 어느 생활권이 대체하기 어려운 서가를 지키는지 보입니다.</p></div>
+<div class="stats" id="stats"></div>
+<section class="card"><h2 id="title">생활권</h2>
+<p class="sub">경계는 실제 행정구역이 아니라 '가장 가까운 관'으로 나눈 선입니다. 바깥 테두리는 광주 관들을 감싸는 영역을 조금 넓힌 것입니다. 같은 자리에 여러 관이 있으면 조각이 아주 작아집니다.</p>
+<div class="controls"><div class="seg" id="metric"></div></div>
+<div class="legend" id="leg"></div>
+<div class="chart" id="map"></div></section>
+<section class="card"><h2>관별 값</h2><div class="scroll"><table class="t" id="tbl"></table></div></section>
+</main>
+<script type="module">
+import { shell, el, num, pct, short, esc, load, stats, legend, table, color, seg, hover, responsive, width } from "./site.js";
+shell();
+const S = await load("spatial");
+const libs = S.gwangju;
+const M = [["uniq", "유일본(권)"], ["far100", "광주 밖 100km+ 책"], ["only_gw", "광주에만 있는 책"], ["rows_", "장서 행"], ["perloan", "행당 대출"]];
+for (const d of libs) d.perloan = d.rows_ ? d.loans / d.rows_ : 0;
+let metric = "uniq";
+function draw() {
+  const W = width("map"), H = Math.min(760, Math.max(460, W * 0.85));
+  const proj = d3.geoMercator().fitExtent([[40, 30], [W - 40, H - 30]], { type: "MultiPoint", coordinates: libs.map((d) => [d.lon, d.lat]) });
+  for (const d of libs) d.p = proj([d.lon, d.lat]);
+  const hull = d3.polygonHull(libs.map((d) => d.p)), cx = d3.mean(hull, (p) => p[0]), cy = d3.mean(hull, (p) => p[1]);
+  const outer = hull.map(([x, y]) => [cx + (x - cx) * 1.25, cy + (y - cy) * 1.25]);
+  const vor = d3.Delaunay.from(libs, (d) => d.p[0], (d) => d.p[1]).voronoi([0, 0, W, H]);
+  const vals = libs.map((d) => d[metric]), max = d3.max(vals);
+  const fill = d3.scaleSequentialSqrt([0, max], d3.interpolateRgb(color("seq-1"), color("seq-9")));
+  const svg = d3.create("svg").attr("viewBox", [0, 0, W, H]).attr("width", W).attr("height", H);
+  const clip = "clipgw" + Math.random().toString(36).slice(2);
+  svg.append("clipPath").attr("id", clip).append("path").attr("d", d3.line().curve(d3.curveCatmullRomClosed)(outer));
+  const g = svg.append("g").attr("clip-path", `url(#${clip})`);
+  const label = M.find((m) => m[0] === metric)[1];
+  libs.forEach((d, i) => {
+    const cell = g.append("path").attr("d", vor.renderCell(i)).attr("fill", fill(d[metric])).attr("stroke", color("bg") || "#fff").attr("stroke-width", 1.5);
+    hover(cell.node(), () => `${d.name}\n${label}: ${metric === "perloan" ? d.perloan.toFixed(2) : num(d[metric])}\n유일본 ${num(d.uniq)} · 100km+ ${num(d.far100)} · 장서 ${num(d.rows_)}행`);
+  });
+  svg.append("path").attr("d", d3.line().curve(d3.curveCatmullRomClosed)(outer)).attr("fill", "none").attr("stroke", color("line")).attr("stroke-width", 1);
+  for (const d of libs) {
+    svg.append("circle").attr("cx", d.p[0]).attr("cy", d.p[1]).attr("r", 3).attr("fill", color("text-primary")).attr("pointer-events", "none");
+    svg.append("text").attr("x", d.p[0] + 5).attr("y", d.p[1] - 5).attr("font-size", 11).attr("fill", color("text-primary")).attr("pointer-events", "none")
+      .attr("paint-order", "stroke").attr("stroke", color("surface") || "#fff").attr("stroke-width", 3).text(short(d.name).replace(/도서관$/, ""));
+  }
+  el("map").replaceChildren(svg.node());
+  el("title").textContent = `생활권별 ${label}`;
+  const ticks = [0, max / 4, max / 2, (3 * max) / 4, max];
+  legend("leg", ticks.map((t) => [fill(t), metric === "perloan" ? t.toFixed(2) : num(Math.round(t))]));
+}
+seg("metric", M, metric, (k) => { metric = k; draw(); });
+responsive(draw);
+const tot = (k) => d3.sum(libs, (d) => d[k]);
+const top = (k) => libs.slice().sort((a, b) => b[k] - a[k])[0];
+stats("stats", [[num(libs.length), "위치를 아는 광주 관"], [num(tot("uniq")), "유일본 합(권)"],
+  [short(top("uniq").name), `유일본이 가장 많은 생활권 (${num(top("uniq").uniq)})`], [short(top("far100").name), "광주 밖 100km+ 책이 가장 많은 관"]]);
+table("tbl", [["관", (d) => d.name], ["유형", (d) => d.type], ["장서 행", (d) => d.rows_, 1], ["유일본", (d) => d.uniq, 1], ["100km+ 책", (d) => d.far100, 1],
+  ["광주에만", (d) => d.only_gw, 1], ["행당 대출", (d) => d.perloan, 1, (v) => v.toFixed(2)]], libs);
+</script>

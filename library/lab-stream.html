@@ -1,0 +1,72 @@
+<!doctype html><html lang="ko" data-static><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>주제의 강</title><link rel="stylesheet" href="site.css">
+<script src="vendor/d3.min.js"></script><script src="vendor/plot.umd.min.js"></script>
+<main class="show">
+<div class="hero"><span class="eyebrow">실험실 · 흐름 그림(streamgraph)</span>
+<h1>주제의 강: 26년 동안 도서관이 들여온 책</h1>
+<p class="lede">전국 공공도서관이 해마다 새로 등록한 종이책을 주제별로 쌓아 흐르는 강처럼 그렸습니다. 강폭은 그해 들어온 권수입니다. '비율'로 바꾸면 무엇이 늘고 줄었는지가 보입니다.</p></div>
+<div class="controls"><div class="seg" id="mode"></div></div>
+<section class="card"><div class="legend" id="leg"></div><div class="chart" id="river"></div>
+<p class="small muted">현재 소장 중인 책 기준이라, 그동안 폐기된 책은 빠져 있습니다. 오래된 해일수록 적게 보이는 까닭입니다. 2026년은 11월까지입니다.</p></section>
+<section class="card"><h2>가장 많이 늘고 줄어든 주제</h2><p class="sub">2005~2009년과 2021~2025년 등록의 주제 비율 비교.</p><div class="chart" id="slope"></div></section>
+</main>
+<script type="module">
+import { shell, el, num, man, pct, load, legend, plot, mount, responsive, width, color, series, seg, KDC, hover as tipOn } from "./site.js";
+shell();
+const raw = (await load("gallery")).stream;
+// 팔레트는 8색까지: 큰 주제 7개 + 나머지(총류·종교·분류 없음)를 '기타'로
+const MAIN = ["8", "3", "9", "4", "5", "6", "1"];
+const key = (k) => (MAIN.includes(k) ? k : "etc");
+const NAME = (k) => (k === "etc" ? "기타(총류·종교·분류 없음)" : `${k} ${KDC[k]}`);
+const KEYS = [...MAIN, "etc"];
+const years = [...new Set(raw.map((d) => d.y))].sort();
+const table = years.map((y) => { const o = { y }; KEYS.forEach((k) => (o[k] = 0)); return o; });
+raw.forEach((d) => { table[years.indexOf(d.y)][key(d.k)] += d.c; });
+const colors = Object.fromEntries(KEYS.map((k, i) => [k, series(i + 1)]));
+legend("leg", KEYS.map((k) => [colors[k], NAME(k)]));
+let mode = "wiggle";
+function draw() {
+  const W = width("river"), H = Math.max(320, Math.min(520, W * 0.5)), m = { t: 10, r: 30, b: 30, l: 24 };
+  const stack = d3.stack().keys(KEYS).order(d3.stackOrderInsideOut).offset(mode === "share" ? d3.stackOffsetExpand : d3.stackOffsetWiggle);
+  const series_ = stack(table);
+  const x = d3.scaleLinear(d3.extent(years), [m.l, W - m.r]);
+  const y = d3.scaleLinear([d3.min(series_, (s) => d3.min(s, (d) => d[0])), d3.max(series_, (s) => d3.max(s, (d) => d[1]))], [H - m.b, m.t]);
+  const area = d3.area().x((d) => x(d.data.y)).y0((d) => y(d[0])).y1((d) => y(d[1])).curve(d3.curveCatmullRom.alpha(0.5));
+  const svg = d3.create("svg").attr("width", W).attr("height", H);
+  let mx = 0;
+  svg.on("mousemove", (e) => { mx = d3.pointer(e)[0]; });
+  svg.append("g").attr("transform", `translate(0,${H - m.b})`).call(d3.axisBottom(x).ticks(W > 700 ? 13 : 6).tickFormat(d3.format("d")))
+    .call((g) => g.select(".domain").remove()).call((g) => g.selectAll("text").attr("fill", color("text-secondary")));
+  for (const s of series_) {
+    const p = svg.append("path").attr("d", area(s)).attr("fill", colors[s.key]).attr("stroke", color("surface-1")).attr("stroke-width", 1);
+    p.on("mouseenter", () => svg.selectAll("path").attr("fill-opacity", function () { return this === p.node() ? 1 : 0.35; }))
+      .on("mouseleave", () => svg.selectAll("path").attr("fill-opacity", 1));
+    tipOn(p.node(), () => {
+      const yr = Math.round(x.invert(mx)), row = table[years.indexOf(yr)];
+      if (!row) return NAME(s.key);
+      const tot = d3.sum(KEYS, (k) => row[k]);
+      return `${NAME(s.key)} · ${yr}년\n${num(row[s.key])}권 (그해 ${pct(row[s.key] / tot)})`;
+    });
+    // 가장 넓은 해에 이름을 단다
+    const best = d3.greatest(s, (d) => d[1] - d[0]);
+    if (y(best[0]) - y(best[1]) > 18) svg.append("text").attr("x", x(best.data.y)).attr("y", (y(best[0]) + y(best[1])) / 2 + 4)
+      .attr("text-anchor", "middle").attr("font-size", 12).attr("font-weight", 600).attr("fill", "#fff").attr("pointer-events", "none").text(NAME(s.key).split("(")[0]);
+  }
+  el("river").replaceChildren(svg.node());
+  // 기울기 그림: 두 시기 비율
+  const share = (a, b) => { const rs = table.filter((r) => r.y >= a && r.y <= b), tot = d3.sum(rs, (r) => d3.sum(KEYS, (k) => r[k]));
+    return Object.fromEntries(KEYS.map((k) => [k, d3.sum(rs, (r) => r[k]) / tot])); };
+  const s0 = share(2005, 2009), s1 = share(2021, 2025);
+  const sl = KEYS.flatMap((k) => [{ k, t: "2005~09", v: s0[k] }, { k, t: "2021~25", v: s1[k] }]);
+  mount("slope", plot({
+    width: Math.min(width("slope"), 560), height: 360, marginLeft: 60, marginRight: 170,
+    x: { domain: ["2005~09", "2021~25"], label: null, padding: 0.15 }, y: { label: "↑ 등록 비율", tickFormat: "%", grid: true },
+    color: { domain: KEYS, range: KEYS.map((k) => colors[k]) },
+    marks: [Plot.line(sl, { x: "t", y: "v", z: "k", stroke: "k", strokeWidth: 2 }), Plot.dot(sl, { x: "t", y: "v", fill: "k", r: 5 }),
+      Plot.text(sl.filter((d) => d.t === "2021~25"), { x: "t", y: "v", text: (d) => `${NAME(d.k).split("(")[0]} ${pct(s1[d.k])} (${(s1[d.k] > s0[d.k] ? "+" : "") + ((s1[d.k] - s0[d.k]) * 100).toFixed(1)}%p)`, dx: 10, textAnchor: "start", fill: "currentColor" }),
+      Plot.tip(sl, Plot.pointer({ x: "t", y: "v", title: (d) => `${NAME(d.k)} · ${d.t}: ${pct(d.v)}` }))],
+  }));
+}
+seg("mode", [["wiggle", "권수(흐름)"], ["share", "비율(100%)"]], mode, (k) => { mode = k; draw(); });
+responsive(draw);
+</script>

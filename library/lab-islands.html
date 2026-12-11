@@ -1,0 +1,74 @@
+<!doctype html><html lang="ko" data-static><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>섬 같은 도서관</title><link rel="stylesheet" href="site.css">
+<script src="vendor/d3.min.js"></script><script src="vendor/plot.umd.min.js"></script>
+<main class="show">
+<div class="hero"><span class="eyebrow">실험실 · 이웃 대비 지도 + 쌍둥이 선</span>
+<h1>섬 같은 도서관: 이웃과 가장 다른 서가</h1>
+<p class="lede">관마다 가장 가까운 도서관 10곳과의 소장 닮음을 평균하고, 같은 시도 관들의 그 값(중앙값)과 견줬습니다. 1보다 한참 작으면 이웃과 서가가 다른 '섬'입니다. 영어·음악·만화처럼 특화된 관, 새로 연 작은 관, 외딴 관이 여기 듭니다. 마우스를 올리면 그 관과 소장이 가장 닮은 관(쌍둥이)을 선으로 잇습니다.</p></div>
+<div class="stats" id="stats"></div>
+<section class="card"><h2>이웃 대비 닮음</h2>
+<p class="sub">파랑일수록 이웃과 다르고(섬), 빨강일수록 이웃과 같은 책을 가진 관입니다(같은 시도 중앙값 = 1). 점 크기는 장서 규모.</p>
+<div class="controls"><select id="region"><option value="">전국</option></select><label class="small"><input type="checkbox" id="lines"> 모든 관의 쌍둥이 잇기</label></div>
+<div class="legend" id="leg"></div>
+<div class="stage" id="stage" style="height:min(84vh,860px)"><canvas id="cv"></canvas><div class="hud" id="hud"></div></div></section>
+<div class="grid2">
+<section class="card"><h2>규모와 섬다움</h2><p class="sub">작은 관일수록 이웃과 겹치는 책이 적어 섬처럼 보이기 쉽습니다. 같은 규모에서 더 아래에 있는 관이 진짜 남다른 관입니다.</p><div class="chart" id="sc"></div></section>
+<section class="card"><h2>가장 섬 같은 관 25</h2><div class="scroll"><table class="t" id="tbl"></table></div></section>
+</div>
+</main>
+<script type="module">
+import { shell, el, num, short, esc, load, stats, legend, table, plot, mount, responsive, width, color, series } from "./site.js";
+shell();
+const S = await load("spatial");
+const isl = S.islands.filter((d) => d.rel != null);
+const loc = new Map(S.spread.libs.map((d) => [d.lib, d]));
+const pts = isl.filter((d) => loc.has(d.lib)).map((d) => ({ ...d, ...loc.get(d.lib) }));
+const byId = new Map(pts.map((d) => [d.lib, d]));
+const fillOf = (d) => { const v = Math.log(d.rel) / Math.log(4); return v < 0 ? d3.interpolateRgb(color("div-mid"), color("div-neg"))(Math.min(1, -v)) : d3.interpolateRgb(color("div-mid"), color("div-pos"))(Math.min(1, v)); };
+legend("leg", [[fillOf({ rel: 0.25 }), "이웃의 ¼ 이하"], [fillOf({ rel: 0.5 }), "½"], [fillOf({ rel: 1 }), "시도 중앙값"], [fillOf({ rel: 2 }), "2배"], [fillOf({ rel: 4 }), "4배 이상"]]);
+const isl2 = pts.filter((d) => d.rel < 0.5);
+stats("stats", [[num(isl2.length), "이웃 닮음이 시도 중앙값의 절반 미만인 관"], [short(pts[0].name), `가장 섬 같은 관 (${pts[0].rel})`],
+  [num(pts.filter((d) => d.twin_km > 100).length), "가장 닮은 관이 100km 넘게 떨어진 관"],
+  [num(Math.round(d3.median(pts, (d) => d.twin_km))) + "km", "관과 그 쌍둥이 사이 거리 중앙값"]]);
+const regions = [...new Set(pts.map((d) => d.region))].sort();
+el("region").innerHTML += regions.map((r) => `<option>${esc(r)}</option>`).join("");
+const cv = el("cv"), ctx = cv.getContext("2d");
+let W = 0, H = 0, hover = null;
+function layout() {
+  const b = el("stage").getBoundingClientRect(), dpr = devicePixelRatio || 1, reg = el("region").value;
+  W = b.width; H = b.height; cv.width = W * dpr; cv.height = H * dpr; ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+  const focus = reg ? pts.filter((d) => d.region === reg) : pts;
+  const proj = d3.geoMercator().fitExtent([[24, 24], [W - 24, H - 24]], { type: "MultiPoint", coordinates: focus.map((d) => [d.lon, d.lat]) });
+  for (const d of pts) d.p = proj([d.lon, d.lat]);
+}
+const rad = (d) => 1.8 + Math.sqrt(d.rows_) / 90;
+function line(a, b, style, w) { ctx.strokeStyle = style; ctx.lineWidth = w; ctx.beginPath(); ctx.moveTo(...a.p); ctx.lineTo(...b.p); ctx.stroke(); }
+function draw() {
+  ctx.clearRect(0, 0, W, H);
+  if (el("lines").checked) for (const d of pts) { const t = byId.get(d.twin); if (t) line(d, t, "rgba(140,150,160,.18)", 0.6); }
+  const order = [...pts].sort((a, b) => b.rel - a.rel);
+  for (const d of order) { ctx.beginPath(); ctx.arc(d.p[0], d.p[1], rad(d), 0, 7); ctx.fillStyle = fillOf(d); ctx.fill(); }
+  if (hover) {
+    const t = byId.get(hover.twin);
+    if (t) { line(hover, t, color("text-primary"), 1.6); ctx.beginPath(); ctx.arc(t.p[0], t.p[1], rad(t) + 3, 0, 7); ctx.strokeStyle = color("text-primary"); ctx.stroke(); }
+    ctx.beginPath(); ctx.arc(hover.p[0], hover.p[1], rad(hover) + 3, 0, 7); ctx.strokeStyle = color("text-primary"); ctx.lineWidth = 2; ctx.stroke();
+    el("hud").textContent = `${hover.name} (${hover.region} ${hover.type}) · 이웃 10곳 평균 닮음 ${hover.nbr} (시도 중앙값의 ${hover.rel}배, 이웃까지 평균 ${hover.nbr_km}km) · 쌍둥이 ${hover.twin_name} ${hover.twin_km}km`;
+  } else el("hud").textContent = "점에 마우스를 올리면 가장 닮은 관과 잇습니다";
+}
+cv.addEventListener("mousemove", (e) => {
+  const b = cv.getBoundingClientRect(), mx = e.clientX - b.left, my = e.clientY - b.top;
+  let best = null, bd = 150; for (const d of pts) { const q = (d.p[0] - mx) ** 2 + (d.p[1] - my) ** 2; if (q < bd) { bd = q; best = d; } }
+  if (best !== hover) { hover = best; draw(); }
+});
+el("region").onchange = () => { layout(); draw(); }; el("lines").onchange = draw;
+new ResizeObserver(() => { layout(); draw(); }).observe(el("stage"));
+function sc() {
+  mount("sc", plot({ width: width("sc"), height: 360, marginLeft: 56, x: { type: "log", label: "장서 행(로그) →", grid: true }, y: { type: "log", label: "↑ 이웃 대비 닮음(로그)", grid: true },
+    marks: [Plot.ruleY([1], { stroke: color("text-muted") }),
+      Plot.dot(pts, { x: "rows_", y: "rel", r: 2.6, fill: (d) => (d.region === "광주" ? series(2) : series(1)), fillOpacity: 0.6 }),
+      Plot.tip(pts, Plot.pointer({ x: "rows_", y: "rel", title: (d) => `${d.name} (${d.region})\n장서 ${num(d.rows_)}행 · 이웃 대비 ${d.rel}배\n쌍둥이 ${d.twin_name} ${d.twin_km}km` }))] }));
+}
+responsive(sc);
+table("tbl", [["관", (d) => d.name], ["시도", (d) => d.region], ["유형", (d) => d.type], ["장서 행", (d) => d.rows_, 1], ["이웃 대비", (d) => d.rel, 1, (v) => v.toFixed(2)],
+  ["가장 닮은 관", (d) => `${short(d.twin_name)} (${d.twin_region})`], ["거리", (d) => d.twin_km, 1, (v) => v + "km"]], pts.slice(0, 25));
+</script>

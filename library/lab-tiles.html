@@ -1,0 +1,54 @@
+<!doctype html><html lang="ko" data-static><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>육각 타일 지도</title><link rel="stylesheet" href="site.css">
+<script src="vendor/d3.min.js"></script><script src="vendor/plot.umd.min.js"></script>
+<main class="show">
+<div class="hero"><span class="eyebrow">실험실 · 타일 카토그램(hex tile map)</span>
+<h1>17개 시도를 같은 크기의 육각형으로</h1>
+<p class="lede">실제 지도에서는 경기·경북이 크고 세종·광주가 작아 보이지만, 여기서는 모든 시도가 같은 크기입니다. 넓이가 아니라 값으로 견주게 하는 지도입니다. 위치는 실제 지리를 대략 따랐습니다.</p></div>
+<div class="controls"><div class="seg" id="m"></div></div>
+<div class="grid2"><section class="card"><div class="chart" id="map"></div><div class="legend" id="leg"></div></section>
+<section class="card"><h2 id="rt">순위</h2><div class="chart" id="rank"></div></section></div>
+</main>
+<script type="module">
+import { shell, el, num, pct, load, legend, plot, mount, responsive, width, color, seg, hover as tipOn } from "./site.js";
+shell();
+const T = (await load("gallery")).tiles;
+const by = Object.fromEntries(T.map((d) => [d.region, d]));
+// 육각 격자 위치(열, 행): 홀수 행은 반 칸 오른쪽
+const POS = { 경기: [1, 0], 강원: [2, 0], 인천: [0, 1], 서울: [1, 1], 충북: [2, 1], 경북: [3, 1], 충남: [0, 2], 세종: [1, 2], 대전: [2, 2],
+  대구: [3, 2], 전북: [1, 3], 경남: [2, 3], 울산: [3, 3], 광주: [0, 4], 전남: [1, 4], 부산: [3, 4], 제주: [0, 5] };
+const M = {
+  uniq_per_lib: ["관당 유일 후보", (v) => num(v)], lpc: ["권당 누적 대출", (v) => v?.toFixed(1)], never: ["한 번도 안 빌린 책", (v) => pct(v, 0)],
+  kids: ["어린이 책 비율", (v) => pct(v, 0)], foreign_: ["외국서 비율", (v) => pct(v, 1)], libs: ["관 수", (v) => num(v)],
+};
+let m = "uniq_per_lib";
+function draw() {
+  const W = Math.min(width("map"), 520), R = W / 9.2, hx = Math.sqrt(3) * R, H = R * 1.5 * 6 + R * 1.2;
+  const vals = T.map((d) => d[m]), sc = d3.scaleLinear(d3.extent(vals), [color("seq-1"), color("seq-9")]);
+  const svg = d3.create("svg").attr("width", W).attr("height", H);
+  const hex = d3.range(6).map((i) => [R * Math.cos(Math.PI / 6 + i * Math.PI / 3), R * Math.sin(Math.PI / 6 + i * Math.PI / 3)]);
+  for (const [name, [c, r]] of Object.entries(POS)) {
+    const d = by[name]; if (!d) continue;
+    const cx = R * 1.2 + c * hx + (r % 2 ? hx / 2 : 0), cy = R * 1.1 + r * R * 1.5, fill = sc(d[m]);
+    const g = svg.append("g").attr("transform", `translate(${cx},${cy})`);
+    const p = g.append("polygon").attr("points", hex.map((q) => q.map((v) => v * 0.95).join(",")).join(" ")).attr("fill", fill)
+      .attr("stroke", name === "광주" ? color("series-2") : color("surface-1")).attr("stroke-width", name === "광주" ? 3 : 2);
+    const ink = d3.lab(fill).l < 55 ? "#fff" : "#172c2a";
+    g.append("text").attr("text-anchor", "middle").attr("y", -4).attr("font-size", R * 0.3).attr("font-weight", 700).attr("fill", ink).text(name);
+    g.append("text").attr("text-anchor", "middle").attr("y", R * 0.32).attr("font-size", R * 0.24).attr("fill", ink).text(M[m][1](d[m]));
+    tipOn(p.node(), `${name} · ${d.libs}관\n관당 유일 ${num(d.uniq_per_lib)} · 권당 대출 ${d.lpc}\n안 빌림 ${pct(d.never)} · 어린이 ${pct(d.kids)} · 외국서 ${pct(d.foreign_)}`);
+  }
+  el("map").replaceChildren(svg.node());
+  legend("leg", [[sc.range()[0], `낮음 ${M[m][1](d3.min(vals))}`], [sc.range()[1], `높음 ${M[m][1](d3.max(vals))}`], [color("series-2"), "광주 테두리"]]);
+  el("rt").textContent = `${M[m][0]} 순위`;
+  const rk = [...T].sort((a, b) => b[m] - a[m]);
+  mount("rank", plot({
+    width: width("rank"), height: rk.length * 22 + 30, marginLeft: 44, marginRight: 50,
+    x: { axis: null }, y: { domain: rk.map((d) => d.region), label: null },
+    marks: [Plot.barX(rk, { x: m, y: "region", fill: (d) => (d.region === "광주" ? color("series-2") : color("series-1")), insetTop: 3, insetBottom: 3, rx: 2 }),
+      Plot.text(rk, { x: m, y: "region", text: (d) => M[m][1](d[m]), dx: 5, textAnchor: "start", fill: "currentColor" })],
+  }));
+}
+seg("m", Object.entries(M).map(([k, v]) => [k, v[0]]), m, (k) => { m = k; draw(); });
+responsive(draw);
+</script>

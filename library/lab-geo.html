@@ -1,0 +1,150 @@
+<!doctype html><html lang="ko" data-static><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>가까우면 닮을까</title><link rel="stylesheet" href="site.css">
+<script src="vendor/d3.min.js"></script><script src="vendor/plot.umd.min.js"></script>
+<main class="show">
+<div class="hero"><span class="eyebrow">실험실 · 점 지도 + 거리 감쇠 곡선 + 지도↔관계망 변신</span>
+<h1>가까운 도서관끼리 닮을까: 소장은 경계를, 취향은 거리를 따른다</h1>
+<p class="lede">전국도서관표준데이터의 좌표로 도서관을 실제 자리에 놓고, 두 관 사이의 거리와 닮음을 맞대었습니다. 장서는 2km 옆 관이라도 시도가 다르면 300km 떨어진 관만큼 다릅니다. 반면 읽는 취향은 시도와 상관없이 가까울수록 닮습니다.</p></div>
+<div class="stats" id="stats"></div>
+
+<section class="card"><h2>지도 위의 도서관, 그리고 닮음의 자리</h2>
+<p class="sub">점 하나가 도서관 하나입니다. '닮음 배치로'를 누르면 같은 점들이 실제 위치를 떠나 소장이 닮은 관끼리 모입니다. 다시 누르면 지도로 돌아옵니다. '가장 닮은 관 잇기'는 관마다 소장이 가장 닮은 관과 선으로 잇습니다. 먼 곳까지 이어진 선이 많을수록 거리가 닮음을 설명하지 못한다는 뜻입니다.</p>
+<div class="controls"><button id="morph" class="pill" style="cursor:pointer;font-size:14px;padding:6px 14px">닮음 배치로 →</button>
+<label class="small"><input type="checkbox" id="twin"> 가장 닮은 관 잇기</label><select id="region"><option value="광주">광주 강조</option></select></div>
+<div class="stage" id="stage" style="height:min(82vh,820px)"><canvas id="cv"></canvas><div class="hud" id="hud"></div></div>
+<p class="small muted" id="locnote"></p></section>
+
+<section class="card"><h2>거리에 따른 닮음</h2>
+<p class="sub">관 쌍을 실제 거리로 나눠 평균 닮음을 그렸습니다. 같은 시도끼리의 쌍과 다른 시도 쌍을 나눴습니다.</p>
+<div class="controls"><div class="seg" id="metric"></div><div class="seg" id="split"></div></div>
+<div class="legend" id="leg"></div><div class="chart" id="decay"></div></section>
+
+<div class="grid2">
+<section class="card"><h2>광주 안 406쌍</h2><p class="sub">광주 29관끼리의 거리와 소장 닮음. 같은 유형(지자체·교육청·어린이)끼리면 주황.</p><div class="chart" id="gw"></div></section>
+<section class="card"><h2>바로 옆 관과 가장 닮은 관</h2><p class="sub">광주 관마다 가장 가까운 관과, 소장이 가장 닮은 관. 둘이 같은 경우는 드뭅니다.</p><div class="scroll"><table class="t" id="twins"></table></div></section>
+</div>
+</main>
+<script type="module">
+import { shell, el, num, pct, short, esc, load, stats, legend, table, plot, mount, responsive, width, color, series, seg } from "./site.js";
+shell();
+const G = await load("gallery");
+const geo = G.geo, info = new Map(G.galaxy.nodes.map((d) => [d.lib, d]));
+const near = new Map(geo.nearest.map((d) => [d.lib, d]));
+const pts = geo.points.filter((p) => info.has(p.lib)).map((p) => ({ ...p, ...info.get(p.lib) }));
+const est = pts.filter((p) => p.how === "시군구 추정").length;
+el("locnote").textContent = `위치: 도서관 정보나루 도서관 정보(위도·경도)를 먼저 쓰고, 거기 없는 관은 전국도서관표준데이터·OpenStreetMap 검색으로 보탰습니다. 위치를 아는 관 ${num(pts.length - est)}곳, 시군구 중심으로 추정한 관 ${num(est)}곳(지도에만 쓰고 거리 분석에서는 뺌). 위치를 못 찾은 관은 그리지 않았습니다.`;
+const c = geo.corr;
+const bins = geo.bins, edges = geo.edges;
+const label = (i) => `${edges[i]}~${edges[i + 1]}km`;
+const at = (b, same, key) => bins.find((d) => d.bin === b && d.same_region === same)?.[key];
+stats("stats", [
+  [`${(at(0, true, "hold") / at(0, false, "hold")).toFixed(1)}배`, "2km 안 관 쌍: 같은 시도의 소장 닮음 ÷ 다른 시도"],
+  [c.hold_other_region.toFixed(3), "다른 시도 쌍: 거리와 소장 닮음의 상관(사실상 0)"],
+  [c.hold_same_region.toFixed(3), "같은 시도 쌍: 거리(로그)와 소장 닮음의 상관"],
+  [c.taste.toFixed(3), "모든 쌍: 거리(로그)와 취향 닮음의 상관"],
+]);
+
+// ---- 지도 ↔ 닮음 배치
+const regions = [...new Set(pts.map((p) => p.region))].sort();
+el("region").innerHTML = regions.map((r) => `<option ${r === "광주" ? "selected" : ""}>${esc(r)}</option>`).join("") + '<option value="">강조 없음</option>';
+const byId = new Map(pts.map((p) => [p.lib, p]));
+const links = G.galaxy.links.filter((l) => byId.has(l.s) && byId.has(l.t)).map((l) => ({ source: l.s, target: l.t }));
+const fx = pts.map((p) => ({ lib: p.lib, rows_: p.rows_ }));
+const sim = d3.forceSimulation(fx).force("link", d3.forceLink(links.map((l) => ({ ...l }))).id((d) => d.lib).distance(8).strength(0.9))
+  .force("charge", d3.forceManyBody().strength(-22).distanceMax(400)).force("x", d3.forceX().strength(0.012)).force("y", d3.forceY().strength(0.012)).stop();
+for (let i = 0; i < 500; i++) sim.tick();
+const fpos = new Map(fx.map((d) => [d.lib, [d.x, d.y]]));
+const cv = el("cv"), ctx = cv.getContext("2d");
+let W = 0, H = 0, t = 0, target = 0, hover = null;
+const r = (d) => 1.4 + Math.sqrt(d.rows_ || 0) / 80;
+function layout() {
+  const b = el("stage").getBoundingClientRect(), dpr = devicePixelRatio || 1;
+  W = b.width; H = b.height; cv.width = W * dpr; cv.height = H * dpr; ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+  const proj = d3.geoMercator().fitExtent([[20, 20], [W - 20, H - 20]], { type: "MultiPoint", coordinates: pts.map((p) => [p.lon, p.lat]) });
+  const fxs = d3.extent(fx, (d) => d.x), fys = d3.extent(fx, (d) => d.y);
+  const k = Math.min((W - 40) / (fxs[1] - fxs[0]), (H - 40) / (fys[1] - fys[0]));
+  for (const p of pts) {
+    p.g = proj([p.lon, p.lat]);
+    const [x, y] = fpos.get(p.lib);
+    p.f = [W / 2 + (x - (fxs[0] + fxs[1]) / 2) * k, H / 2 + (y - (fys[0] + fys[1]) / 2) * k];
+  }
+}
+const ease = d3.easeCubicInOut;
+function pos(p) { const e = ease(t); return [p.g[0] + (p.f[0] - p.g[0]) * e, p.g[1] + (p.f[1] - p.g[1]) * e]; }
+function draw() {
+  const reg = el("region").value;
+  ctx.clearRect(0, 0, W, H);
+  if (el("twin").checked) {
+    ctx.lineWidth = 0.6;
+    for (const p of pts) {
+      const n = near.get(p.lib), q = n && byId.get(n.twin); if (!q) continue;
+      ctx.strokeStyle = reg && p.region === reg ? "rgba(244,114,48,.7)" : "rgba(150,200,190,.22)";
+      const a = pos(p), b = pos(q); ctx.beginPath(); ctx.moveTo(...a); ctx.lineTo(...b); ctx.stroke();
+    }
+  }
+  for (const p of pts) {
+    const [x, y] = pos(p); ctx.beginPath(); ctx.arc(x, y, r(p), 0, 7);
+    ctx.fillStyle = reg && p.region === reg ? series(2) : p.how === "시군구 추정" ? "#3d5f58" : "#6fa79c"; ctx.fill();
+  }
+  if (hover) { const [x, y] = pos(hover); ctx.strokeStyle = "#fff"; ctx.lineWidth = 1.5; ctx.beginPath(); ctx.arc(x, y, r(hover) + 3, 0, 7); ctx.stroke(); }
+  const n = hover && near.get(hover.lib);
+  el("hud").textContent = hover ? `${hover.name} (${hover.region} ${hover.type})${hover.how === "시군구 추정" ? " · 위치 추정" : ""}` +
+    (n ? ` · 가장 가까운 관 ${info.get(n.near)?.name ?? "?"} ${n.near_km}km(닮음 ${n.near_hold}) · 가장 닮은 관 ${info.get(n.twin)?.name ?? "?"} ${n.twin_km}km(닮음 ${n.twin_hold})` : "")
+    : t < 0.5 ? "실제 위치(메르카토르)" : "소장이 닮은 관끼리 모은 배치";
+}
+let anim;
+el("morph").onclick = () => {
+  target = target ? 0 : 1; el("morph").textContent = target ? "← 지도로" : "닮음 배치로 →";
+  const t0 = t, start = performance.now(), dur = matchMedia("(prefers-reduced-motion: reduce)").matches ? 1 : 1600;
+  cancelAnimationFrame(anim);
+  const step = (now) => { t = t0 + (target - t0) * Math.min(1, (now - start) / dur); draw(); if (t !== target) anim = requestAnimationFrame(step); };
+  anim = requestAnimationFrame(step);
+};
+el("twin").onchange = draw; el("region").onchange = draw;
+cv.addEventListener("mousemove", (e) => {
+  const b = cv.getBoundingClientRect(), mx = e.clientX - b.left, my = e.clientY - b.top;
+  let best = null, bd = 100;
+  for (const p of pts) { const [x, y] = pos(p), d = (x - mx) ** 2 + (y - my) ** 2; if (d < bd) { bd = d; best = p; } }
+  if (best !== hover) { hover = best; draw(); }
+});
+const ro = new ResizeObserver(() => { layout(); draw(); }); ro.observe(el("stage"));
+
+// ---- 거리 감쇠
+let metric = "hold", split = "region";
+function decay() {
+  const src = split === "region" ? bins.map((d) => ({ ...d, g: d.same_region ? "같은 시도" : "다른 시도" }))
+    : geo.types.map((d) => ({ ...d, g: d.same_type ? "같은 유형" : "다른 유형" }));
+  const groups = split === "region" ? ["같은 시도", "다른 시도"] : ["같은 유형", "다른 유형"];
+  const data = src.filter((d) => d.n >= 30).map((d) => ({ ...d, x: label(d.bin), v: d[metric] }));
+  legend("leg", [[series(2), groups[0]], [series(1), groups[1]]]);
+  mount("decay", plot({
+    width: width("decay"), height: 360, marginLeft: 60, marginRight: 80, marginBottom: 46,
+    x: { domain: d3.range(edges.length - 1).map(label), label: "두 관 사이 거리 →", tickRotate: -20 },
+    y: { label: `↑ 평균 ${metric === "hold" ? "소장" : "취향"} 닮음`, grid: true, zero: metric === "hold" },
+    color: { domain: groups, range: [series(2), series(1)] },
+    marks: [
+      metric === "taste" ? Plot.ruleY([0], { stroke: color("text-muted") }) : null,
+      Plot.line(data, { x: "x", y: "v", stroke: "g", strokeWidth: 2.5, marker: "circle" }),
+      Plot.text(data.filter((d) => d.bin === Math.max(...data.filter((q) => q.g === d.g).map((q) => q.bin))), { x: "x", y: "v", text: "g", dx: 10, textAnchor: "start", fill: "currentColor", fontWeight: 600 }),
+      Plot.tip(data, Plot.pointer({ x: "x", y: "v", title: (d) => `${d.g} · ${d.x}\n평균 ${metric === "hold" ? "소장" : "취향"} 닮음 ${d.v} · ${num(d.n)}쌍` })),
+    ],
+  }));
+}
+seg("metric", [["hold", "소장 닮음"], ["taste", "읽는 취향 닮음"]], metric, (k) => { metric = k; decay(); });
+seg("split", [["region", "시도로 나눔"], ["type", "유형으로 나눔"]], split, (k) => { split = k; decay(); });
+
+function gwChart() {
+  const d = geo.gwangju.map((p) => ({ ...p, an: info.get(p.a)?.name, bn: info.get(p.b)?.name }));
+  mount("gw", plot({
+    width: width("gw"), height: 320, marginLeft: 56,
+    x: { label: "거리(km) →", grid: true }, y: { label: "↑ 소장 닮음", grid: true },
+    marks: [Plot.dot(d, { x: "km", y: "hold", r: 3.5, fill: (p) => (p.same_type ? series(2) : series(1)), fillOpacity: 0.75 }),
+      Plot.linearRegressionY(d, { x: "km", y: "hold", stroke: color("text-secondary") }),
+      Plot.tip(d, Plot.pointer({ x: "km", y: "hold", title: (p) => `${p.an}\n↔ ${p.bn}\n${p.km}km · 소장 닮음 ${p.hold} · 취향 ${p.taste}` }))],
+  }));
+}
+responsive(() => { decay(); gwChart(); });
+const gwl = pts.filter((p) => p.region === "광주").map((p) => ({ ...p, n: near.get(p.lib) })).filter((p) => p.n);
+table("twins", [["관", (p) => short(p.name)], ["가장 가까운 관", (p) => short(info.get(p.n.near)?.name)], ["거리", (p) => p.n.near_km, 1, (v) => v + "km"],
+  ["가장 닮은 관", (p) => short(info.get(p.n.twin)?.name)], ["거리", (p) => p.n.twin_km, 1, (v) => v + "km"], ["같은 관?", (p) => (p.n.near === p.n.twin ? "예" : "")]], gwl);
+</script>

@@ -1,0 +1,78 @@
+<!doctype html><html lang="ko" data-static><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>실험실</title><link rel="stylesheet" href="site.css">
+<script src="vendor/d3.min.js"></script>
+<main class="show">
+<div class="hero"><span class="eyebrow">실험실 · 같은 장서 데이터로 해 본 열여섯 가지 그림</span>
+<h1>같은 1억 4천만 행, 열여섯 가지 모양</h1>
+<p class="lede">표와 막대 말고 무엇을 할 수 있을까요. 지도, 관계망, 시간, 달력, 흐름, 단위, 타일, 현, 꽃, 산점도, 그리고 도서관의 실제 위치를 붙인 여섯 장. 형식마다 잘 보이는 질문이 다릅니다. 하나씩 눌러 보세요.</p></div>
+<div class="lab-grid" id="grid"></div>
+<p class="foot">그림 형식 이름은 데이터 시각화 분야에서 흔히 쓰는 영어 이름을 함께 적었습니다. 모든 페이지는 마우스를 올리면 자세한 값이 나옵니다.</p>
+</main>
+<script type="module">
+import { shell, el, esc, color, series, href } from "./site.js";
+shell();
+const L = [
+  ["geo", "가까우면 닮을까", "점 지도 · 거리 감쇠 · 변신", "도서관을 실제 자리에 놓고 거리와 닮음을 맞대기. 장서는 시도 경계를, 취향은 거리를 따릅니다."],
+  ["reach", "빌리려면 얼마나", "동심원 거리", "광주 관에 있는 책을 광주 밖에서 빌리려면 몇 km를 가야 하나. 광주 서가를 대신하기 어려운 정도."],
+  ["regional", "지역 책 지수", "표준 거리 · 무게중심 지도", "책마다 소장관이 지도에 얼마나 모였나. 향토사·지역 작가처럼 한 고장에 몰린 책 찾기."],
+  ["islands", "섬 같은 도서관", "이웃 대비 지도 · 쌍둥이 선", "가까운 관 10곳과 서가가 가장 다른 관. 이웃 대신 먼 곳과 닮은 관을 선으로."],
+  ["climate", "주제 기후도", "역거리 보간 면 지도", "관별 주제 비율을 날씨 지도처럼 연속된 면으로. 문학·역사·어린이의 고장."],
+  ["district", "광주 생활권", "보로노이", "광주를 가장 가까운 도서관으로 나눈 조각마다 유일본과 대체 거리를 칠하기."],
+  ["spread", "책이 퍼지는 길", "시간 애니메이션 지도", "베스트셀러 한 권이 첫 등록 뒤 전국 관에 퍼지는 모습을 재생."],
+  ["galaxy", "도서관 은하", "힘 기반 관계망", "1,183관을 소장이 닮은 이웃끼리 끌어당겨 별자리로. 지역이 저절로 모이는지 봅니다."],
+  ["strata", "시간의 지층", "능선 그림(ridgeline)", "광주 29관 서가의 발행년 분포를 겹친 산맥으로. 새 책 관과 옛 책 관이 갈립니다."],
+  ["pulse", "등록의 맥박", "달력 히트맵", "2021년부터 광주에 책이 들어온 모든 날. 개관·기증의 큰 날이 번쩍입니다."],
+  ["stream", "주제의 강", "흐름 그림(streamgraph)", "26년간 전국 도서관이 들여온 책을 주제별 강줄기로. 무엇이 늘고 줄었나."],
+  ["swarm", "유일본 4,135권", "벌떼 그림 · 단위 차트", "광주에만 있는 책을 한 권 한 권 점으로. 찾아보고, 관별로 골라 봅니다."],
+  ["tiles", "육각 타일 지도", "타일 카토그램", "17개 시도를 같은 크기 육각형으로. 넓이 착시 없이 지역을 견줍니다."],
+  ["chord", "둘만 가진 책", "현 그림(chord)", "광주 관 두 곳만 나눠 가진 책을 띠로. 누가 누구와 비밀을 나누나."],
+  ["petals", "서가의 지문", "방사형 작은 그림들", "열 주제를 꽃잎으로 그린 29송이. 꽃 모양으로 관의 성격을 한눈에."],
+  ["scatter", "규모와 개성", "로그 산점도 + 기준 띠", "큰 관일수록 남다를까. 규모에 비해 튀는 관을 찾습니다."],
+];
+// 카드마다 형식을 암시하는 작은 그림(데이터가 아니라 모양 견본)
+const rnd = d3.randomLcg(7);
+function sketch(k) {
+  const W = 300, H = 86, s = d3.create("svg").attr("viewBox", [0, 0, W, H]).attr("preserveAspectRatio", "xMidYMid slice");
+  const c1 = series(1), c2 = series(2), mute = color("line");
+  if (k === "geo") { d3.range(140).forEach(() => { const x = 60 + rnd() * 120 + (rnd() > 0.7 ? 60 : 0), y = 6 + rnd() * 74;
+    s.append("circle").attr("cx", x + (y - 40) * 0.6).attr("cy", y).attr("r", 1.6).attr("fill", rnd() > 0.9 ? c2 : c1); });
+    s.append("path").attr("d", `M200,70 C230,60 250,30 290,20`).attr("stroke", mute).attr("stroke-width", 2).attr("fill", "none"); }
+  if (k === "galaxy") { const pts = d3.range(70).map(() => [rnd() * W, 10 + rnd() * (H - 20)]);
+    pts.forEach((p, i) => { const q = pts[(i * 7) % 70]; s.append("line").attr("x1", p[0]).attr("y1", p[1]).attr("x2", q[0]).attr("y2", q[1]).attr("stroke", mute).attr("stroke-width", 0.6); });
+    pts.forEach((p, i) => s.append("circle").attr("cx", p[0]).attr("cy", p[1]).attr("r", 1.5 + rnd() * 3).attr("fill", i % 9 ? c1 : c2)); }
+  if (k === "strata") d3.range(6).forEach((i) => { const ln = d3.line().curve(d3.curveBasis);
+    const pk = 0.3 + rnd() * 0.6; s.append("path").attr("d", ln(d3.range(0, 1.01, 0.05).map((t) => [t * W, 22 + i * 11 - 26 * Math.exp(-((t - pk) ** 2) / 0.02)]))).attr("fill", "none").attr("stroke", c1).attr("stroke-width", 1.5); });
+  if (k === "pulse") d3.range(7).forEach((r) => d3.range(40).forEach((c) => s.append("rect").attr("x", c * 7.4 + 2).attr("y", r * 11 + 4).attr("width", 6).attr("height", 9).attr("rx", 1.5)
+    .attr("fill", d3.interpolateRgb(color("seq-1"), color("seq-9"))(r === 0 || r === 6 ? rnd() * 0.15 : rnd() ** 2))));
+  if (k === "stream") { const n = 30, layers = d3.range(5).map(() => d3.range(n).map(() => 2 + rnd() * 8));
+    const st = d3.stack().keys(d3.range(5)).offset(d3.stackOffsetWiggle)(d3.range(n).map((i) => Object.fromEntries(layers.map((l, j) => [j, l[i]]))));
+    const y = d3.scaleLinear([d3.min(st, (l) => d3.min(l, (d) => d[0])), d3.max(st, (l) => d3.max(l, (d) => d[1]))], [H - 4, 4]);
+    st.forEach((l, j) => s.append("path").attr("d", d3.area().x((_, i) => (i / (n - 1)) * W).y0((d) => y(d[0])).y1((d) => y(d[1])).curve(d3.curveBasis)(l)).attr("fill", series(j + 1))); }
+  if (k === "swarm") d3.range(160).forEach(() => { const x = W * (0.2 + 0.8 * rnd() ** 0.5); s.append("circle").attr("cx", x).attr("cy", H / 2 + (rnd() - 0.5) * 60 * (x / W)).attr("r", 1.5 + rnd() * 2).attr("fill", rnd() > 0.35 ? c1 : mute); });
+  if (k === "tiles") { const R = 12, hx = Math.sqrt(3) * R; d3.range(4).forEach((r) => d3.range(8).forEach((c) => { if (rnd() < 0.3) return;
+    const cx = 40 + c * hx + (r % 2 ? hx / 2 : 0), cy = 12 + r * R * 1.5; s.append("polygon").attr("points", d3.range(6).map((i) => [cx + R * 0.92 * Math.cos(Math.PI / 6 + i * Math.PI / 3), cy + R * 0.92 * Math.sin(Math.PI / 6 + i * Math.PI / 3)].join(",")).join(" "))
+      .attr("fill", d3.interpolateRgb(color("seq-1"), color("seq-9"))(rnd())); })); }
+  if (k === "chord") { const cx = W / 2, cy = H / 2, R = 38; d3.range(14).forEach(() => { const a = rnd() * 6.28, b = rnd() * 6.28;
+    s.append("path").attr("d", `M${cx + R * Math.cos(a)},${cy + R * Math.sin(a)} Q${cx},${cy} ${cx + R * Math.cos(b)},${cy + R * Math.sin(b)}`).attr("fill", "none").attr("stroke", c1).attr("stroke-opacity", 0.5).attr("stroke-width", 1 + rnd() * 4); });
+    s.append("circle").attr("cx", cx).attr("cy", cy).attr("r", R + 3).attr("fill", "none").attr("stroke", c1).attr("stroke-width", 4); }
+  if (k === "petals") d3.range(5).forEach((f) => { const cx = 30 + f * 60, cy = H / 2; d3.range(10).forEach((i) => { const a = i * 0.628 - 1.57, L = 12 + rnd() * 22;
+    s.append("line").attr("x1", cx).attr("y1", cy).attr("x2", cx + L * Math.cos(a)).attr("y2", cy + L * Math.sin(a)).attr("stroke", L > 23 ? color("div-pos") : color("div-neg")).attr("stroke-width", 5).attr("stroke-linecap", "round"); }); });
+  if (k === "scatter") { s.append("path").attr("d", `M0,${H - 20} C${W / 3},${H - 40} ${(2 * W) / 3},${H - 45} ${W},${H - 60} L${W},${H - 30} C${(2 * W) / 3},${H - 15} ${W / 3},${H - 8} 0,${H - 2}Z`).attr("fill", mute);
+    d3.range(120).forEach(() => { const x = rnd() * W; s.append("circle").attr("cx", x).attr("cy", H - 10 - x / 6 - (rnd() - 0.3) * 30).attr("r", 2).attr("fill", rnd() > 0.92 ? c2 : c1).attr("fill-opacity", 0.6); }); }
+  if (k === "reach") [70, 56, 44, 33, 23, 14].forEach((r, i) => s.append("circle").attr("cx", W / 2).attr("cy", H / 2).attr("r", r * 0.6 + 4).attr("fill", "none")
+    .attr("stroke", i === 0 ? color("div-pos") : d3.interpolateRgb(color("seq-7"), color("seq-3"))(i / 5)).attr("stroke-width", 2 + (i % 3) * 2));
+  if (k === "regional") d3.range(5).forEach((g) => { const cx = 30 + g * 60, cy = 20 + rnd() * 46; d3.range(18).forEach(() => s.append("circle")
+    .attr("cx", cx + (rnd() - 0.5) * (g === 2 ? 90 : 26)).attr("cy", cy + (rnd() - 0.5) * (g === 2 ? 70 : 20)).attr("r", 1.8).attr("fill", g === 2 ? mute : series(g + 1))); });
+  if (k === "islands") { const pts = d3.range(90).map(() => [rnd() * W, 6 + rnd() * (H - 12), rnd()]);
+    s.append("line").attr("x1", pts[0][0]).attr("y1", pts[0][1]).attr("x2", pts[1][0]).attr("y2", pts[1][1]).attr("stroke", color("text-primary")).attr("stroke-width", 1);
+    pts.forEach((p) => s.append("circle").attr("cx", p[0]).attr("cy", p[1]).attr("r", 2.2).attr("fill", p[2] < 0.1 ? color("div-neg") : p[2] > 0.85 ? color("div-pos") : color("div-mid"))); }
+  if (k === "climate") d3.range(30).forEach((c) => d3.range(9).forEach((r) => { const v = (Math.sin(c / 4) + Math.cos(r / 2 + c / 7)) / 4 + 0.5;
+    if (rnd() > 0.12) s.append("rect").attr("x", c * 10).attr("y", r * 10).attr("width", 10).attr("height", 10).attr("fill", d3.interpolateRgb(color("seq-1"), color("seq-9"))(v)); }));
+  if (k === "district") { const pts = d3.range(22).map(() => [20 + rnd() * (W - 40), 8 + rnd() * (H - 16)]); const v = d3.Delaunay.from(pts).voronoi([0, 0, W, H]);
+    pts.forEach((_, i) => s.append("path").attr("d", v.renderCell(i)).attr("fill", d3.interpolateRgb(color("seq-1"), color("seq-7"))(rnd())).attr("stroke", color("surface")).attr("stroke-width", 1.5)); }
+  if (k === "spread") { d3.range(110).forEach(() => { const x = rnd() * W, y = 6 + rnd() * (H - 12), on = x < W * 0.55;
+    s.append("circle").attr("cx", x).attr("cy", y).attr("r", on ? 2.4 : 1.3).attr("fill", on ? (x > W * 0.45 ? series(2) : series(1)) : mute); }); }
+  return s.node().outerHTML;
+}
+el("grid").innerHTML = L.map(([k, t, f, d]) => `<a class="lab-card" href="${href("/lab/" + k)}">${sketch(k)}<span class="form">${esc(f)}</span><b>${esc(t)}</b><p>${esc(d)}</p></a>`).join("");
+</script>

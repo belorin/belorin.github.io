@@ -1,0 +1,90 @@
+<!doctype html><html lang="ko" data-static><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>책 한 권이 퍼지는 길</title><link rel="stylesheet" href="site.css">
+<script src="vendor/d3.min.js"></script><script src="vendor/plot.umd.min.js"></script>
+<main class="show">
+<div class="hero"><span class="eyebrow">실험실 · 시간 애니메이션 지도 + 누적 곡선</span>
+<h1>책 한 권이 전국 도서관에 퍼지는 길</h1>
+<p class="lede">전국 1천 곳 넘는 도서관이 가진 책을 골라, 관마다 그 책을 처음 등록한 날에 점을 켰습니다. 재생을 누르면 출간 뒤 책이 어디서 먼저 들어가고 얼마나 빨리 퍼지는지 볼 수 있습니다. 어린이책과 문학상 수상작, 화제의 소설이 퍼지는 속도와 모양이 서로 다릅니다.</p></div>
+<div class="stats" id="stats"></div>
+<section class="card">
+<div class="controls"><select id="book"></select><button id="play" class="pill" style="cursor:pointer;font-size:14px;padding:6px 14px">▶ 재생</button>
+<input type="range" id="t" min="0" max="1000" value="1000" style="flex:1;min-width:200px"><span class="small" id="date"></span></div>
+<div class="grid2" style="align-items:start">
+<div class="stage" id="stage" style="height:min(80vh,760px)"><canvas id="cv"></canvas><div class="hud" id="hud"></div></div>
+<div><h2>들여놓은 관 수</h2><p class="sub">출간 뒤 경과일에 따른 누적 관 수. 회색 선은 다른 책들입니다.</p><div class="chart" id="curve"></div>
+<h2 style="margin-top:14px">절반이 들여놓기까지</h2><p class="sub">책마다 소장관 절반이 등록을 마친 날까지 걸린 날(출간 연도 첫날부터가 아니라 첫 등록일부터).</p><div class="chart" id="half"></div></div>
+</div>
+<p class="small muted">첫 등록일은 각 관 공개 장서 파일의 등록일 칸입니다. 같은 판(ISBN 하나)만 셌고, 출간 연도보다 이른 등록일은 자료 오류로 보고 뺐습니다. 위치를 아는 관만 그렸습니다.</p></section>
+</main>
+<script type="module">
+import { shell, el, num, esc, load, stats, plot, mount, responsive, width, color, series } from "./site.js";
+shell();
+const S = await load("spatial");
+const libs = new Map(S.spread.libs.map((d) => [d.lib, d]));
+const parse = d3.utcParse("%Y-%m-%d"), fmt = d3.utcFormat("%Y년 %-m월 %-d일");
+const books = S.spread.books.filter((b) => b.events.length >= 300).map((b) => {
+  const ev = b.events.filter(([l]) => libs.has(l)).map(([l, d]) => ({ lib: libs.get(l), d: parse(d) }));
+  const t0 = ev[0].d, days = ev.map((e) => (e.d - t0) / 864e5);
+  return { ...b, ev, t0, days, half: days[Math.floor(days.length / 2)], last: days[days.length - 1] };
+});
+el("book").innerHTML = books.map((b, i) => `<option value="${i}">${esc(b.title.replace(/[:=].*$/, ""))} (${b.pubyear})</option>`).join("");
+let cur = books[0], frac = 1, playing = false, raf;
+const fastest = books.slice().sort((a, b) => a.half - b.half)[0], slowest = books.slice().sort((a, b) => b.half - a.half)[0];
+stats("stats", [[num(books.length), "고른 책(전국 1천여 관 소장)"], [`${Math.round(d3.median(books, (b) => b.half))}일`, "절반의 관에 들어가기까지 걸린 날(중앙값)"],
+  [fastest.title.replace(/[:=].*$/, ""), `가장 빨리 퍼진 책 (${Math.round(fastest.half)}일)`], [slowest.title.replace(/[:=].*$/, ""), `가장 천천히 (${Math.round(slowest.half)}일)`]]);
+const cv = el("cv"), ctx = cv.getContext("2d");
+let W = 0, H = 0, proj;
+function layout() {
+  const b = el("stage").getBoundingClientRect(), dpr = devicePixelRatio || 1;
+  W = b.width; H = b.height; cv.width = W * dpr; cv.height = H * dpr; ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+  proj = d3.geoMercator().fitExtent([[16, 16], [W - 16, H - 16]], { type: "MultiPoint", coordinates: [...libs.values()].map((d) => [d.lon, d.lat]) });
+  for (const d of libs.values()) d.p = proj([d.lon, d.lat]);
+}
+const span = (b) => Math.min(b.last, 3 * 365);
+function draw() {
+  if (!proj) layout();
+  ctx.clearRect(0, 0, W, H);
+  for (const d of libs.values()) { ctx.beginPath(); ctx.arc(d.p[0], d.p[1], 1.2, 0, 7); ctx.fillStyle = color("line"); ctx.fill(); }
+  const now = frac * span(cur);
+  let n = 0;
+  cur.ev.forEach((e, i) => {
+    const age = now - cur.days[i]; if (age < 0) return; n++;
+    const fresh = Math.max(0, 1 - age / 30);
+    ctx.beginPath(); ctx.arc(e.lib.p[0], e.lib.p[1], 2.2 + fresh * 6, 0, 7);
+    ctx.fillStyle = fresh > 0 ? `rgba(244,114,48,${0.35 + 0.6 * fresh})` : series(1); ctx.fill();
+  });
+  const day = new Date(+cur.t0 + now * 864e5);
+  el("date").textContent = `${fmt(day)} · ${num(n)}관`;
+  el("hud").textContent = `${cur.title} — ${cur.author ?? ""} (${cur.pubyear}) · 첫 등록 ${fmt(cur.t0)} · ${num(cur.ev.length)}관`;
+  el("t").value = Math.round(frac * 1000);
+  curveNow?.(now);
+}
+let curveNow;
+function curve() {
+  const data = books.flatMap((b) => b.days.filter((d) => d <= 3 * 365).map((d, i) => ({ b: b.title, d, n: i + 1, me: b === cur })));
+  const svgNode = plot({ width: width("curve"), height: 300, marginLeft: 50, x: { label: "첫 등록 뒤 경과일 →", grid: true, domain: [0, 3 * 365] }, y: { label: "↑ 관 수", grid: true },
+    marks: [Plot.line(data.filter((d) => !d.me), { x: "d", y: "n", z: "b", stroke: color("line"), strokeWidth: 1 }),
+      Plot.line(data.filter((d) => d.me), { x: "d", y: "n", stroke: series(2), strokeWidth: 2.5 }),
+      Plot.ruleX([0], { stroke: color("text-primary"), strokeDasharray: "3 3", className: "nowline" })] });
+  mount("curve", svgNode);
+  const xs = d3.scaleLinear([0, 3 * 365], [50, width("curve") - 20]);
+  const rule = svgNode.querySelector(".nowline line, .nowline");
+  curveNow = (now) => { const l = svgNode.querySelector("g.nowline line") || svgNode.querySelector(".nowline line"); if (l) { const x = xs(Math.min(now, 3 * 365)); l.setAttribute("x1", x); l.setAttribute("x2", x); } };
+  const h = books.map((b) => ({ t: b.title.replace(/[:=].*$/, ""), v: b.half, me: b === cur })).sort((a, b) => a.v - b.v);
+  mount("half", plot({ width: width("half"), height: 22 * h.length + 40, marginLeft: 200, x: { label: "날 →", grid: true }, y: { domain: h.map((d) => d.t), label: null },
+    marks: [Plot.barX(h, { x: "v", y: "t", fill: (d) => (d.me ? series(2) : series(1)) }), Plot.text(h, { x: "v", y: "t", text: (d) => Math.round(d.v) + "일", dx: 4, textAnchor: "start", fill: color("text-secondary") })] }));
+}
+function pick() { cur = books[+el("book").value]; frac = 1; curve(); draw(); }
+el("book").onchange = pick;
+el("t").oninput = () => { frac = +el("t").value / 1000; stop(); draw(); };
+function stop() { playing = false; cancelAnimationFrame(raf); el("play").textContent = "▶ 재생"; }
+el("play").onclick = () => {
+  if (playing) return stop();
+  playing = true; el("play").textContent = "❚❚ 멈춤"; if (frac >= 1) frac = 0;
+  const dur = matchMedia("(prefers-reduced-motion: reduce)").matches ? 1 : 12000; let last = performance.now();
+  const step = (now) => { frac = Math.min(1, frac + (now - last) / dur); last = now; draw(); if (frac < 1 && playing) raf = requestAnimationFrame(step); else stop(); };
+  raf = requestAnimationFrame(step);
+};
+new ResizeObserver(() => { layout(); draw(); }).observe(el("stage"));
+responsive(() => { curve(); draw(); });
+</script>

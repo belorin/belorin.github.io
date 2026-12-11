@@ -1,0 +1,87 @@
+<!doctype html><html lang="ko" data-static><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>빌리려면 얼마나 가야 하나</title><link rel="stylesheet" href="site.css">
+<script src="vendor/d3.min.js"></script><script src="vendor/plot.umd.min.js"></script>
+<main class="show">
+<div class="hero"><span class="eyebrow">실험실 · 동심원 거리 + 분포 막대</span>
+<h1>광주에서 빠지면, 이 책을 빌리러 얼마나 가야 할까</h1>
+<p class="lede">광주 도서관에 있는 책마다, 광주 밖에서 그 책을 가진 가장 가까운 도서관까지의 거리를 쟀습니다(광주 관들의 중심에서 직선거리). 대부분은 담양·나주·화순 같은 이웃 고장 관이 대신할 수 있습니다. 그러나 수만 권은 100km 넘게 가야 하고, 1만여 권은 광주 밖 어디에도 없습니다. 광주 서가가 대신하기 어려운 정도를 거리로 본 것입니다.</p></div>
+<div class="stats" id="stats"></div>
+
+<div class="grid2">
+<section class="card"><h2>광주 밖 가장 가까운 소장관까지</h2><p class="sub">가운데가 광주이고, 고리의 반지름이 실제 거리(km)입니다. 고리 색이 짙을수록 그 거리에서 처음 대신할 관이 나오는 책이 많습니다(로그). 아래쪽 숫자가 책 수, 맨 바깥 붉은 띠는 광주 밖에는 없는 책입니다.</p><div class="chart" id="rings"></div></section>
+<section class="card"><h2>거리 구간별 책 수</h2><p class="sub">같은 값을 막대로. 책은 판을 묶은 대표 책 기준(유효 ISBN이 있는 책)입니다.</p><div class="chart" id="bars"></div>
+<h2 style="margin-top:18px">광주 밖 첫 소장관이 있는 시도</h2><div class="chart" id="whence"></div></section>
+</div>
+
+<section class="card"><h2>멀리 가야 하는데 많이 읽히는 책</h2>
+<p class="sub">광주 밖 가장 가까운 소장관이 100km 넘게 떨어진 책을 전국 대출 순으로. 영어 그림책 시리즈처럼 몇몇 관만 들이는 책이 많습니다.</p>
+<div class="controls"><div class="seg" id="which"></div></div>
+<div class="scroll"><table class="t" id="far"></table></div></section>
+
+<section class="card"><h2>광주 관별</h2><p class="sub">관마다 가진 책 가운데 광주 밖 100km 넘게 가야 하는 책과 광주에만 있는 책의 수.</p><div class="chart" id="perlib"></div></section>
+</main>
+<script type="module">
+import { shell, el, num, pct, short, esc, load, stats, table, plot, mount, responsive, width, color, series, seg, hover, KDC } from "./site.js";
+shell();
+const S = await load("spatial");
+const X = S.reach, E = X.edges;
+const lab = (b) => (b === -1 ? "광주에만" : b === E.length - 1 ? `${E[E.length - 1]}km 넘음` : `${E[b]}~${E[b + 1]}km`);
+const bins = X.bins.map((d) => ({ ...d, label: lab(d.bin) }));
+const all = d3.sum(bins, (d) => d.books), only = bins.find((d) => d.bin === -1)?.books ?? 0;
+const over100 = d3.sum(bins.filter((d) => d.bin >= 4), (d) => d.books);
+stats("stats", [[num(all), "광주 관에 있는 책(대표 책)"], [pct(1 - (only + d3.sum(bins.filter((d) => d.bin >= 2), (d) => d.books)) / all, 0), "30km 안 이웃 고장에서 대신 빌릴 수 있는 몫"],
+  [num(over100), "광주 밖에서는 100km 넘게 가야 하는 책"], [num(only), "광주 밖 어디에도 없는 책"]]);
+
+function rings() {
+  const W = width("rings"), H = Math.min(W, 560), cx = W / 2, cy = H / 2, R = Math.min(W, H) / 2 - 6;
+  const rs = d3.scaleLinear([0, E[E.length - 1] + 50], [12, R - 26]);
+  const shade = d3.scaleLog([1, d3.max(bins, (d) => d.books)], [0.08, 1]);
+  const ramp = (v) => d3.interpolateRgb(color("seq-1"), color("seq-9"))(v);
+  const svg = d3.create("svg").attr("viewBox", [0, 0, W, H]).attr("width", W).attr("height", H);
+  const ringPath = (a, b) => d3.arc()({ innerRadius: a, outerRadius: b, startAngle: 0, endAngle: 2 * Math.PI });
+  const g = svg.append("g").attr("transform", `translate(${cx},${cy})`);
+  // 광주 밖에 없는 책: 맨 바깥 붉은 띠
+  const o = bins.find((d) => d.bin === -1);
+  const oring = g.append("path").attr("d", ringPath(R - 20, R)).attr("fill", color("div-pos"));
+  hover(oring.node(), `광주 밖 어디에도 없음: ${num(o.books)}권 (${pct(o.books / all)})`);
+  for (const d of bins.filter((x) => x.bin >= 0)) {
+    const a = rs(E[d.bin]), b = rs(E[d.bin + 1] ?? E[E.length - 1] + 50);
+    const ring = g.append("path").attr("d", ringPath(a, b - 0.8)).attr("fill", ramp(shade(Math.max(1, d.books))));
+    hover(ring.node(), `${d.label}: ${num(d.books)}권 (${pct(d.books / all)})`);
+  }
+  for (const e of E.slice(1)) g.append("text").attr("y", -rs(e) + 11).attr("text-anchor", "middle").attr("font-size", 10).attr("pointer-events", "none")
+    .attr("fill", color("text-primary")).attr("paint-order", "stroke").attr("stroke", color("surface")).attr("stroke-width", 3).text(e + "km");
+  for (const d of bins.filter((x) => x.bin >= 0)) {
+    const mid = (rs(E[d.bin]) + rs(E[d.bin + 1] ?? E[E.length - 1] + 50)) / 2;
+    g.append("text").attr("y", mid + 4).attr("text-anchor", "middle").attr("font-size", 10.5).attr("font-weight", 600).attr("pointer-events", "none")
+      .attr("fill", color("text-primary")).attr("paint-order", "stroke").attr("stroke", color("surface")).attr("stroke-width", 3).text(num(d.books));
+  }
+  g.append("text").attr("y", R - 6).attr("text-anchor", "middle").attr("font-size", 11).attr("font-weight", 700).attr("fill", "#fff").attr("pointer-events", "none").text(`광주에만 ${num(o.books)}`);
+  g.append("circle").attr("r", 10).attr("fill", series(2));
+  el("rings").replaceChildren(svg.node());
+}
+function bars() {
+  const order = [...bins.filter((d) => d.bin >= 0).sort((a, b) => a.bin - b.bin), ...bins.filter((d) => d.bin === -1)];
+  mount("bars", plot({ width: width("bars"), height: 260, marginBottom: 50, x: { domain: order.map((d) => d.label), label: null, tickRotate: -25 }, y: { type: "log", label: "↑ 책 수(로그)", grid: true },
+    marks: [Plot.barY(order, { x: "label", y: "books", fill: (d) => (d.bin === -1 ? color("div-pos") : series(1)) }),
+      Plot.text(order, { x: "label", y: "books", text: (d) => num(d.books), dy: -6, fill: color("text-secondary") })] }));
+  const w = X.whence.slice(0, 8);
+  mount("whence", plot({ width: width("whence"), height: 220, marginLeft: 40, x: { type: "log", label: "책 수(로그) →", grid: true }, y: { domain: w.map((d) => d.region), label: null },
+    marks: [Plot.barX(w, { x: "books", y: "region", fill: series(1) }), Plot.text(w, { x: "books", y: "region", text: (d) => num(d.books), dx: 4, textAnchor: "start", fill: color("text-secondary") })] }));
+}
+function perLib() {
+  const d = X.per_lib.map((r) => ({ ...r, n: short(r.name) })).sort((a, b) => b.far100 - a.far100);
+  const long = d.flatMap((r) => [{ n: r.n, k: "광주 밖 100km+", v: r.far100, r }, { n: r.n, k: "광주에만", v: r.only_gw, r }]);
+  mount("perlib", plot({ width: width("perlib"), height: 26 * d.length + 40, marginLeft: 210, x: { label: "책 수 →", grid: true }, y: { domain: d.map((r) => r.n), label: null },
+    color: { domain: ["광주 밖 100km+", "광주에만"], range: [series(1), color("div-pos")], legend: true },
+    marks: [Plot.barX(long, { x: "v", y: "n", fill: "k" }), Plot.tip(long, Plot.pointerY({ x: "v", y: "n", title: (x) => `${x.r.name}\n가진 책 ${num(x.r.books)}\n광주 밖 100km+ ${num(x.r.far100)} (${pct(x.r.far100 / x.r.books)})\n광주에만 ${num(x.r.only_gw)}` }))] }));
+}
+responsive(() => { rings(); bars(); perLib(); });
+let which = "far_loaned";
+function farTable() {
+  table("far", [["서명", (d) => d.title], ["저자", (d) => d.author ?? ""], ["주제", (d) => KDC[d.k1] ?? ""], ["광주 소장", (d) => d.gn, 1], ["전국 소장", (d) => d.n, 1],
+    ["가장 가까운 광주 밖 관", (d) => `${short(d.reach_name)} (${d.reach_region})`], ["거리", (d) => d.reach, 1, (v) => v + "km"], ["전국 대출", (d) => d.loans, 1]], X[which]);
+}
+seg("which", [["far_loaned", "100km+ 중 많이 읽힌 책"], ["far", "가장 멀리 가야 하는 책"]], which, (k) => { which = k; farTable(); });
+farTable();
+</script>

@@ -1,0 +1,43 @@
+<!doctype html><html lang="ko" data-static><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>둘만 가진 책</title><link rel="stylesheet" href="site.css">
+<script src="vendor/d3.min.js"></script><script src="vendor/plot.umd.min.js"></script>
+<main class="show">
+<div class="hero"><span class="eyebrow">실험실 · 현 그림(chord diagram)</span>
+<h1>둘만 가진 책: 광주 도서관들이 나눠 가진 비밀</h1>
+<p class="lede">전국에서 딱 두 관만 가진 책이 광주의 두 관에 하나씩 있다면, 두 관 사이에 띠를 하나 그었습니다. 띠가 굵을수록 둘만 아는 책이 많습니다. 원 둘레의 호는 그 관이 광주 안에서 이렇게 나눠 가진 책의 합입니다.</p></div>
+<div class="controls"><div class="seg" id="m"></div><span class="small muted">관 이름이나 호에 마우스를 올리면 그 관의 띠만 남습니다.</span></div>
+<section class="card"><div class="chart" id="ch" style="display:flex;justify-content:center"></div></section>
+<section class="card"><h2>가장 굵은 띠</h2><table class="t" id="top"></table></section>
+</main>
+<script type="module">
+import { shell, el, num, short, load, table, seg, color, width, hover as tipOn } from "./site.js";
+shell();
+const n = await load("network");
+const names = n.matrix.names, M = { only2: n.matrix.only2, sim: n.matrix.sim };
+let m = "only2";
+function draw() {
+  const raw = M[m].map((row, i) => row.map((v, j) => (i === j ? 0 : m === "sim" ? Math.round(v * 1000) : v)));
+  const S = Math.min(width("ch"), 760), R = S / 2 - 120, r0 = R - 14;
+  const chord = d3.chord().padAngle(0.025).sortSubgroups(d3.descending)(raw);
+  const svg = d3.create("svg").attr("width", S).attr("height", S).attr("viewBox", [-S / 2, -S / 2, S, S]);
+  const maxv = d3.max(chord, (c) => c.source.value);
+  const rib = d3.scaleSequential([0, maxv], d3.interpolateRgb(color("seq-3"), color("seq-9")));
+  const ribbons = svg.append("g").attr("fill-opacity", 0.78).selectAll("path").data(chord).join("path")
+    .attr("d", d3.ribbon().radius(r0)).attr("fill", (c) => rib(c.source.value)).attr("stroke", color("surface-1")).attr("stroke-width", 0.5);
+  ribbons.each(function (c) { tipOn(this, `${names[c.source.index]}\n↔ ${names[c.target.index]}\n${m === "only2" ? `둘만 가진 책 ${num(c.source.value)}권` : `소장 유사도 ${(c.source.value / 1000).toFixed(3)}`}`); });
+  const grp = svg.append("g").selectAll("g").data(chord.groups).join("g");
+  grp.append("path").attr("d", d3.arc().innerRadius(r0 + 2).outerRadius(R)).attr("fill", color("series-1"));
+  grp.append("text").each((d) => (d.a = (d.startAngle + d.endAngle) / 2))
+    .attr("transform", (d) => `rotate(${(d.a * 180) / Math.PI - 90}) translate(${R + 6}) ${d.a > Math.PI ? "rotate(180)" : ""}`)
+    .attr("text-anchor", (d) => (d.a > Math.PI ? "end" : "start")).attr("dy", "0.35em").attr("font-size", 11.5)
+    .attr("fill", color("text-primary")).text((d) => short(names[d.index]));
+  const focus = (i) => ribbons.attr("fill-opacity", (c) => (i == null || c.source.index === i || c.target.index === i ? 0.85 : 0.06));
+  grp.on("mouseenter", (e, d) => focus(d.index)).on("mouseleave", () => focus(null));
+  grp.each(function (d) { tipOn(this, `${names[d.index]}\n광주 안 ${m === "only2" ? `둘만 가진 책 합 ${num(d.value)}권` : "유사도 합"}`); });
+  el("ch").replaceChildren(svg.node());
+  const pairs = chord.map((c) => ({ a: names[c.source.index], b: names[c.target.index], v: c.source.value })).sort((x, y) => y.v - x.v).slice(0, 15);
+  table("top", [["관", (d) => d.a], ["관", (d) => d.b], [m === "only2" ? "둘만 가진 책" : "유사도×1000", (d) => d.v, 1]], pairs);
+}
+seg("m", [["only2", "둘만 가진 책"], ["sim", "소장 유사도"]], m, (k) => { m = k; draw(); });
+const ro = new ResizeObserver(() => draw()); ro.observe(el("ch"));
+</script>

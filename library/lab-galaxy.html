@@ -1,0 +1,98 @@
+<!doctype html><html lang="ko" data-static><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>도서관 은하</title><link rel="stylesheet" href="site.css">
+<script src="vendor/d3.min.js"></script><script src="vendor/plot.umd.min.js"></script>
+<main class="show">
+<div class="hero"><span class="eyebrow">실험실 · 힘 기반 관계망(force-directed graph)</span>
+<h1>도서관 은하: 1,183관이 서로를 끌어당긴다</h1>
+<p class="lede">점 하나가 도서관 하나입니다. 관마다 소장이 가장 닮은 세 관과 선으로 이었고, 선이 당기는 힘으로 자리를 잡게 했습니다. 지역을 지도에 놓지 않았는데도 같은 지역끼리 모이는지, 어떤 관이 어디에도 속하지 않는지 보입니다.</p></div>
+<div class="controls"><div class="seg" id="mode"></div><select id="region"><option value="">지역 강조 없음</option></select>
+<span class="small muted">끌어서 움직이고, 휠로 확대합니다. 점에 마우스를 올리면 관 이름이 보입니다.</span></div>
+<div class="legend" id="leg"></div>
+<div class="stage" id="stage"><canvas id="cv"></canvas><div class="hud" id="hud">별자리를 놓는 중…</div></div>
+<section class="card"><h2>읽는 법</h2><p class="sub">점 크기는 장서 행 수, 색은 고른 지표입니다. 선은 '소장이 가장 닮은 이웃'(드문 책을 함께 가진 정도)입니다. 섬처럼 떨어진 무리는 자기들끼리만 닮은 관들(예: 같은 교육청, 영어도서관), 은하 한가운데의 관들은 두루 흔한 장서를 가진 관들입니다.</p>
+<div class="scroll"><table class="t" id="iso"></table></div></section>
+</main>
+<script type="module">
+import { shell, el, num, pct, esc, load, legend, table, seg, color, series } from "./site.js";
+shell();
+const g = (await load("gallery")).galaxy;
+const nodes = g.nodes.map((d) => ({ ...d, share: d.rows_ ? d.uniq / d.rows_ : 0 }));
+const byId = new Map(nodes.map((d) => [d.lib, d]));
+const links = g.links.filter((l) => byId.has(l.s) && byId.has(l.t)).map((l) => ({ source: l.s, target: l.t, w: l.w }));
+const regions = [...new Set(nodes.map((d) => d.region))].sort();
+el("region").innerHTML += regions.map((r) => `<option>${esc(r)}</option>`).join("");
+el("region").value = "광주";
+
+// 배치는 한 번 계산해 둔다(틱 400번)
+const sim = d3.forceSimulation(nodes)
+  .force("link", d3.forceLink(links).id((d) => d.lib).distance(8).strength(0.9))
+  .force("charge", d3.forceManyBody().strength(-22).distanceMax(400))
+  .force("x", d3.forceX().strength(0.012)).force("y", d3.forceY().strength(0.012))
+  .force("collide", d3.forceCollide().radius((d) => r(d) + 0.6)).stop();
+function r(d) { return 1.6 + Math.sqrt(d.rows_ || 0) / 70; }
+for (let i = 0; i < 600; i++) sim.tick();
+
+const metrics = {
+  focus: ["지역 강조", null],
+  share: ["유일 비율", (d) => d.share],
+  lpc: ["권당 대출", (d) => d.lpc],
+  kids: ["어린이 책 비율", (d) => d.kids],
+};
+let mode = "focus";
+const cv = el("cv"), ctx = cv.getContext("2d");
+let t = d3.zoomIdentity, W = 0, H = 0, hover = null;
+function size() {
+  const b = el("stage").getBoundingClientRect(), dpr = devicePixelRatio || 1;
+  W = b.width; H = b.height; cv.width = W * dpr; cv.height = H * dpr; ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+}
+function fill() {
+  const reg = el("region").value;
+  if (mode === "focus") return (d) => (reg && d.region === reg ? series(2) : "#5d8f86");
+  const f = metrics[mode][1], vals = nodes.map(f).filter((v) => v != null).sort(d3.ascending);
+  const sc = d3.scaleSequential([d3.quantile(vals, 0.05), d3.quantile(vals, 0.95)], d3.interpolateRgb("#1e3f63", "#9fd0ff")).clamp(true);
+  legend("leg", [["#1e3f63", `${metrics[mode][0]} 낮음`], ["#9fd0ff", "높음"], ...(reg ? [[series(2), `${reg} 테두리`]] : [])]);
+  return (d) => sc(f(d) ?? 0);
+}
+function draw() {
+  const reg = el("region").value, col = fill();
+  if (mode === "focus") legend("leg", reg ? [[series(2), reg], ["#5d8f86", "그 밖의 관"]] : [["#5d8f86", "도서관"]]);
+  ctx.save(); ctx.clearRect(0, 0, W, H); ctx.translate(W / 2 + t.x, H / 2 + t.y); ctx.scale(t.k, t.k);
+  ctx.lineWidth = 0.5 / t.k; ctx.strokeStyle = "rgba(160,200,190,.16)"; ctx.beginPath();
+  for (const l of links) { ctx.moveTo(l.source.x, l.source.y); ctx.lineTo(l.target.x, l.target.y); }
+  ctx.stroke();
+  for (const d of nodes) {
+    ctx.beginPath(); ctx.arc(d.x, d.y, r(d), 0, 7); ctx.fillStyle = col(d); ctx.globalAlpha = reg && mode === "focus" && d.region !== reg ? 0.55 : 0.95; ctx.fill();
+    if (reg && d.region === reg && mode !== "focus") { ctx.lineWidth = 1.2 / t.k; ctx.strokeStyle = series(2); ctx.stroke(); }
+  }
+  ctx.globalAlpha = 1;
+  if (hover) {
+    ctx.strokeStyle = "#fff"; ctx.lineWidth = 1.2 / t.k; ctx.beginPath();
+    for (const l of links) if (l.source === hover || l.target === hover) { ctx.moveTo(l.source.x, l.source.y); ctx.lineTo(l.target.x, l.target.y); }
+    ctx.stroke(); ctx.beginPath(); ctx.arc(hover.x, hover.y, r(hover) + 2 / t.k, 0, 7); ctx.stroke();
+  }
+  ctx.restore();
+  el("hud").textContent = hover ? `${hover.name} · ${hover.region} ${hover.type} · ${num(hover.rows_)}행 · 유일 ${num(hover.uniq)} (${pct(hover.share, 2)}) · 권당 대출 ${hover.lpc ?? "-"}`
+    : `${num(nodes.length)}관 · 선 ${num(links.length)}개`;
+}
+const zoom = d3.zoom().scaleExtent([0.4, 12]).on("zoom", (e) => { t = e.transform; draw(); });
+d3.select(cv).call(zoom);
+const qt = d3.quadtree(nodes, (d) => d.x, (d) => d.y);
+cv.addEventListener("mousemove", (e) => {
+  const b = cv.getBoundingClientRect(), x = (e.clientX - b.left - W / 2 - t.x) / t.k, y = (e.clientY - b.top - H / 2 - t.y) / t.k;
+  const f = qt.find(x, y, 12 / t.k);
+  if (f !== hover) { hover = f; draw(); }
+});
+seg("mode", Object.entries(metrics).map(([k, v]) => [k, v[0]]), mode, (k) => { mode = k; draw(); });
+el("region").onchange = draw;
+const fit = () => { size(); const ext = [d3.extent(nodes, (d) => d.x), d3.extent(nodes, (d) => d.y)];
+  const k = 0.92 * Math.min(W / (ext[0][1] - ext[0][0]), H / (ext[1][1] - ext[1][0]));
+  d3.select(cv).call(zoom.transform, d3.zoomIdentity.translate(-k * (ext[0][0] + ext[0][1]) / 2, -k * (ext[1][0] + ext[1][1]) / 2).scale(k)); };
+const ro = new ResizeObserver(fit); ro.observe(el("stage"));
+
+// 이웃이 모두 다른 지역인 관(외딴 별)
+const nb = new Map(nodes.map((d) => [d.lib, []]));
+for (const l of links) { nb.get(l.source.lib).push(l.target); nb.get(l.target.lib).push(l.source); }
+const iso = nodes.filter((d) => nb.get(d.lib).length && nb.get(d.lib).every((o) => o.region !== d.region))
+  .map((d) => ({ ...d, nbs: nb.get(d.lib).map((o) => `${o.name}(${o.region})`).join(", ") })).sort((a, b) => b.rows_ - a.rows_).slice(0, 25);
+table("iso", [["관(이웃이 모두 다른 지역)", (d) => d.name], ["지역", (d) => d.region], ["행", (d) => d.rows_, 1], ["닮은 이웃", (d) => d.nbs]], iso);
+</script>

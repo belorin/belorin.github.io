@@ -1,0 +1,49 @@
+<!doctype html><html lang="ko" data-static><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>등록의 맥박</title><link rel="stylesheet" href="site.css">
+<script src="vendor/d3.min.js"></script><script src="vendor/plot.umd.min.js"></script>
+<main class="show">
+<div class="hero"><span class="eyebrow">실험실 · 달력 히트맵(calendar heatmap)</span>
+<h1>등록의 맥박: 광주 도서관에 책이 들어온 날들</h1>
+<p class="lede">2021년부터 광주 29관에 등록된 종이책을 날짜별로 더했습니다. 칸 하나가 하루입니다. 평일마다 고르게 뛰는 맥박 사이로, 개관이나 기증으로 하루에 수천 권이 들어온 날이 번쩍입니다.</p></div>
+<div class="stats" id="stats"></div>
+<section class="card"><div class="chart" id="cal"></div><div class="legend" id="leg"></div></section>
+<div class="grid2">
+<section class="card"><h2>요일마다</h2><p class="sub">요일별 하루 평균 등록 권수.</p><div class="chart" id="dow"></div></section>
+<section class="card"><h2>가장 큰 날</h2><p class="sub">하루 등록 권수가 많은 날.</p><table class="t" id="big"></table></section>
+</div>
+</main>
+<script type="module">
+import { shell, el, num, man, load, stats, legend, table, plot, mount, responsive, width, color } from "./site.js";
+shell();
+const P = (await load("gallery")).pulse.map((d) => ({ ...d, date: new Date(d.d + "T00:00:00") }));
+const DOW = ["일", "월", "화", "수", "목", "금", "토"];
+const total = d3.sum(P, (d) => d.c), days = P.length;
+stats("stats", [[man(total), "2021년 이후 등록된 종이책"], [num(days), "등록이 있었던 날"],
+  [num(Math.round(d3.median(P, (d) => d.c))), "하루 등록 권수(중앙값)"], [num(d3.max(P, (d) => d.c)), "가장 많은 날"]]);
+const sc = () => ({ type: "log", domain: [1, d3.max(P, (d) => d.c)], range: [color("seq-1"), color("seq-9")], interpolate: "rgb" });
+function draw() {
+  const yrs = [...new Set(P.map((d) => d.date.getFullYear()))];
+  const w = width("cal"), cell = Math.max(6, Math.min(15, (w - 60) / 54));
+  mount("cal", plot({
+    width: Math.min(w, cell * 54 + 70), height: yrs.length * (cell * 7 + 22) + 20, marginLeft: 40, marginTop: 10, marginBottom: 10, padding: 0.12,
+    x: { axis: null, domain: d3.range(54) }, y: { tickFormat: (i) => (i % 2 ? DOW[i] : ""), domain: d3.range(7), label: null },
+    fy: { tickFormat: (y) => `${y}`, label: null, padding: 0.12, domain: yrs },
+    color: sc(),
+    marks: [
+      Plot.cell(P, { x: (d) => d3.timeSunday.count(d3.timeYear(d.date), d.date), y: (d) => d.date.getDay(), fy: (d) => d.date.getFullYear(), fill: "c", rx: 2,
+        title: (d) => `${d.d} (${DOW[d.date.getDay()]})\n${num(d.c)}권 · ${d.libs}관` }),
+      Plot.tip(P, Plot.pointer({ x: (d) => d3.timeSunday.count(d3.timeYear(d.date), d.date), y: (d) => d.date.getDay(), fy: (d) => d.date.getFullYear(),
+        title: (d) => `${d.d} (${DOW[d.date.getDay()]})\n${num(d.c)}권 · ${d.libs}관` })),
+    ],
+  }));
+  legend("leg", [[color("seq-1"), "1권"], [color("seq-5"), "수십~수백 권"], [color("seq-9"), `${num(d3.max(P, (d) => d.c))}권`]]);
+  const dw = d3.range(7).map((i) => ({ k: DOW[i], v: d3.mean(P.filter((d) => d.date.getDay() === i), (d) => d.c) || 0 }));
+  mount("dow", plot({
+    width: width("dow"), height: 240, x: { domain: DOW, label: null }, y: { label: "↑ 하루 평균 권수", grid: true },
+    marks: [Plot.barY(dw, { x: "k", y: "v", fill: color("series-1"), rx: 4, insetLeft: 4, insetRight: 4 }),
+      Plot.text(dw, { x: "k", y: "v", text: (d) => num(Math.round(d.v)), dy: -8, fill: "currentColor" }), Plot.ruleY([0])],
+  }));
+}
+responsive(draw);
+table("big", [["날", (d) => d.d], ["요일", (d) => DOW[d.date.getDay()]], ["권", (d) => d.c, 1], ["관", (d) => d.libs, 1]], [...P].sort((a, b) => b.c - a.c).slice(0, 12));
+</script>

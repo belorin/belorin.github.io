@@ -1,0 +1,123 @@
+<!doctype html><html lang="ko" data-static><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>분류 · 기록</title><link rel="stylesheet" href="site.css">
+<script src="vendor/d3.min.js"></script><script src="vendor/plot.umd.min.js"></script>
+<main class="show">
+<div class="hero"><span class="eyebrow" id="stamp">불러오는 중…</span>
+<h1>같은 책, 다른 서가</h1>
+<p class="lede">관마다 장서의 성격이 다르고, 같은 책도 다른 분류번호로 꽂힙니다. 한날 수천 권이 들어오기도 하고, 기록에는 흔적이 남습니다.</p></div>
+<div class="stats" id="stats"></div>
+
+<section class="card"><h2>광주 관마다 무엇을 많이 가졌나</h2>
+<p class="sub">광주 평균 대비 주제 비중입니다. 빨강은 평균보다 많고, 파랑은 적습니다.</p><div class="chart" id="prof"></div>
+<details class="more"><summary>관별 장서 성격 표</summary><div class="scroll"><table class="t" id="proft"></table></div></details></section>
+
+<div class="grid2">
+<section class="card"><h2>자주 엇갈리는 분류</h2>
+<p class="sub">다수가 고른 분류 → 다른 관이 고른 분류. 같은 책(전국 10관 이상)을 기준으로 셉니다.</p><div class="chart" id="pairs"></div></section>
+<section class="card"><h2>광주 관의 '다수와 다른 분류'</h2>
+<p class="sub">그 관의 책 가운데 주류(첫 자리)가 전국 다수와 다른 비율입니다.</p><div class="chart" id="kg"></div></section>
+</div>
+<details class="more card"><summary>주류가 가장 갈리는 책 · 다수와 가장 다르게 분류하는 전국 관</summary>
+<div class="scroll"><table class="t" id="split"></table></div><h3 class="small">다수와 가장 다르게 분류하는 관</h3><table class="t" id="kn"></table></details>
+
+<section class="card"><h2>한날 대량 등록</h2>
+<p class="sub">같은 날 500권 이상, 그 관 종이책의 3% 이상을 등록한 날입니다. 원이 클수록 많이 들어왔고, 진할수록 아직 한 번도 안 빌린 책이 많습니다.</p>
+<div class="chart" id="batch"></div>
+<details class="more"><summary>전국 큰 묶음 · 외국서 묶음</summary><div class="scroll"><table class="t" id="bt"></table></div>
+<h3 class="small">외국서가 절반 이상인 묶음</h3><div class="scroll"><table class="t" id="bf"></table></div>
+<p><a class="dl" href="/lists/전국_대량등록.csv">전국 대량 등록 CSV</a></p></details></section>
+
+<section class="card"><h2>기록 품질</h2>
+<p class="sub" id="qnote"></p>
+<div class="controls"><select id="qk"></select></div><div class="chart" id="q"></div>
+<details class="more"><summary>전국에서 이상 기록이 많은 관 · 이상한 기록 예</summary><div class="scroll"><table class="t" id="qw"></table></div>
+<p><a class="dl" href="/lists/전국_기록품질.csv">전국 관별 기록 품질 CSV</a></p></details></section>
+</main>
+<script type="module">
+import { shell, el, num, pct, short, esc, load, stats, table, plot, mount, responsive, width, color, KDC, ratioColor, seqColor } from "./site.js";
+shell();
+const a = await load("analysis");
+const K = a.kdc, B = a.batches, Q = a.quality, P = a.profile;
+el("stamp").textContent = `분석 ${a.built}`;
+stats("stats", [
+  [pct(K.stats.same_three), "같은 책을 모든 관이 같은 세 자리로 분류"],
+  [pct(K.stats.split_main), "주류(첫 자리)가 갈린 책"],
+  [num(B.stat.batches), `한날 대량 등록 (${num(B.stat.libs)}관)`],
+  [pct(B.stat.never), "대량 등록 책 가운데 한 번도 안 빌린 책"],
+]);
+
+const QK = { dup_isbn: "같은 ISBN 여러 행", pub_after_reg: "등록보다 2년 넘게 늦은 발행", no_kdc: "분류번호 없음", barcode: "880 바코드", no_pub: "발행년 없음", bad_check: "체크디지트 오류(못 고침)", fixed: "체크디지트를 고친 ISBN", many_copies: "한 행 권수 과다", hot_loans: "권당 한 해 52회 초과 대출" };
+el("qnote").textContent = `행 비율입니다. 전국 ${num(Q.total.rows_)}행 기준 평균은 세로선으로 표시합니다.`;
+el("qk").innerHTML = Object.entries(QK).map(([k, t]) => `<option value="${k}">${t}</option>`).join("");
+
+function draw() {
+  // 광주 관 × 주제 배율
+  const libs = P.libraries;
+  const cells = libs.flatMap((l) => Object.keys(KDC).map((k) => ({ lib: short(l.name), full: l.name, k: KDC[k], v: l.kdc_ratio[k], s: l.kdc_share[k] })));
+  mount("prof", plot({
+    width: Math.min(width("prof"), 900), height: libs.length * 22 + 70, marginLeft: 130, marginBottom: 40, padding: 0.06,
+    x: { domain: Object.values(KDC), label: null, axis: "top" }, y: { label: null },
+    color: { ...ratioColor(), legend: true, label: "광주 평균 대비" },
+    marks: [
+      Plot.cell(cells, { x: "k", y: "lib", fill: "v", rx: 2 }),
+      Plot.tip(cells, Plot.pointer({ x: "k", y: "lib", title: (d) => `${d.full} · ${d.k}\n비중 ${pct(d.s)} · 광주 평균의 ${d.v.toFixed(2)}배` })),
+    ],
+  }));
+  const pr = K.pairs.slice(0, 15).map((d) => ({ ...d, label: `${d.major} → ${d.other}` }));
+  mount("pairs", plot({
+    width: width("pairs"), height: pr.length * 24 + 40, marginLeft: 90,
+    x: { label: "엇갈린 관·책 →", grid: true, tickFormat: "~s" }, y: { label: null, domain: pr.map((d) => d.label) },
+    marks: [
+      Plot.barX(pr, { x: "cases", y: "label", fill: color("series-1"), insetTop: 3, insetBottom: 3, rx: 2 }),
+      Plot.tip(pr, Plot.pointerY({ x: "cases", y: "label", title: (d) => `${d.major} → ${d.other}\n${num(d.cases)}건 · 책 ${num(d.books)}종` })),
+    ],
+  }));
+  const kg = [...K.gwangju].sort((p, q) => q.differ_main - p.differ_main);
+  mount("kg", plot({
+    width: width("kg"), height: kg.length * 20 + 40, marginLeft: 120, marginRight: 40,
+    x: { label: "다수와 다른 주류 →", tickFormat: "%", grid: true }, y: { label: null, domain: kg.map((d) => short(d.name)) },
+    marks: [
+      Plot.barX(kg, { x: "differ_main", y: (d) => short(d.name), fill: color("series-1"), insetTop: 3, insetBottom: 3, rx: 2 }),
+      Plot.text(kg, { x: "differ_main", y: (d) => short(d.name), text: (d) => pct(d.differ_main), dx: 5, textAnchor: "start", fill: "currentColor" }),
+      Plot.tip(kg, Plot.pointerY({ x: "differ_main", y: (d) => short(d.name), title: (d) => `${d.name}\n책 ${num(d.books)} · 주류 다름 ${pct(d.differ_main)} · 세 자리 다름 ${pct(d.differ_three)}` })),
+    ],
+  }));
+  // 대량 등록: 광주 묶음을 날짜 × 관으로
+  const bg = B.gwangju.map((d) => ({ ...d, date: new Date(d.day), lib: short(d.name) }));
+  mount("batch", plot({
+    width: width("batch"), height: new Set(bg.map((d) => d.lib)).size * 24 + 50, marginLeft: 130,
+    x: { type: "utc", label: "등록일 →", grid: true }, y: { label: null },
+    r: { range: [3, 18] }, color: { ...seqColor(1), legend: true, label: "한 번도 안 빌린 비율", tickFormat: "%" },
+    marks: [
+      Plot.dot(bg, { x: "date", y: "lib", r: "c", fill: "never", stroke: color("surface-1"), strokeWidth: 1, fillOpacity: 0.9 }),
+      Plot.tip(bg, Plot.pointer({ x: "date", y: "lib", title: (d) => `${d.name}\n${d.day} · ${num(d.c)}권 (그 관의 ${pct(d.share)})\n안 빌림 ${pct(d.never)} · 외국서 ${pct(d.foreign_)} · 어린이 ${pct(d.children)} · 발행 중앙값 ${d.median_pub}` })),
+    ],
+  }));
+  quality();
+}
+function quality() {
+  const k = el("qk").value;
+  const rows = [...Q.gwangju].sort((p, q) => q[k] - p[k]);
+  mount("q", plot({
+    width: width("q"), height: rows.length * 20 + 40, marginLeft: 130, marginRight: 50,
+    x: { label: `${QK[k]} →`, tickFormat: "%", grid: true }, y: { label: null, domain: rows.map((d) => short(d.name)) },
+    marks: [
+      Plot.barX(rows, { x: k, y: (d) => short(d.name), fill: color("series-1"), insetTop: 3, insetBottom: 3, rx: 2 }),
+      Plot.ruleX([Q.total[k]], { stroke: color("text-secondary"), strokeDasharray: "4,3" }),
+      Plot.text(rows, { x: k, y: (d) => short(d.name), text: (d) => pct(d[k]), dx: 5, textAnchor: "start", fill: "currentColor" }),
+      Plot.tip(rows, Plot.pointerY({ x: k, y: (d) => short(d.name), title: (d) => `${d.name}\n${QK[k]} ${pct(d[k])} (전국 ${pct(Q.total[k])})\n${num(d.rows_)}행` })),
+    ],
+  }));
+}
+el("qk").onchange = quality;
+responsive(draw);
+
+table("proft", [["관", (r) => r.name], ["유형", (r) => r.type], ["종", (r) => r.titles, 1], ["권", (r) => r.copies, 1], ["발행 중앙값", (r) => r.median_pub, 1],
+  ["최근 5년", (r) => r.recent5, 1, (v) => pct(v)], ["어린이", (r) => r.children, 1, (v) => pct(v)], ["만화", (r) => r.comics, 1, (v) => pct(v)],
+  ["외국서", (r) => r.foreign_, 1, (v) => pct(v)], ["권당 대출", (r) => r.loans_per_copy, 1], ["안 빌린 책", (r) => r.never, 1, (v) => pct(v)]], P.libraries);
+table("split", [["서명", (r) => r.title], ["저자", (r) => r.author], ["관", (r) => r.libs, 1], ["다수 주류 비율", (r) => r.share1, 1, (v) => pct(v)], ["분포", (r) => r.spread]], K.split);
+table("kn", [["관", (r) => r.name], ["지역", (r) => r.region], ["책", (r) => r.books, 1], ["주류 다름", (r) => r.differ_main, 1, (v) => pct(v)]], K.national);
+table("bt", [["관", (r) => r.name], ["지역", (r) => r.region], ["날", (r) => r.day], ["권", (r) => r.c, 1], ["비율", (r) => r.share, 1, (v) => pct(v)], ["외국서", (r) => r.foreign_, 1, (v) => pct(v)], ["안 빌림", (r) => r.never, 1, (v) => pct(v)]], B.top);
+table("bf", [["관", (r) => r.name], ["지역", (r) => r.region], ["날", (r) => r.day], ["권", (r) => r.c, 1], ["외국서", (r) => r.foreign_, 1, (v) => pct(v)], ["안 빌림", (r) => r.never, 1, (v) => pct(v)]], B.foreign);
+table("qw", [["관", (r) => r.name], ["지역", (r) => r.region], ["행", (r) => r.rows_, 1], ["체크오류", (r) => r.bad_check, 1, (v) => pct(v)], ["바코드", (r) => r.barcode, 1, (v) => pct(v)], ["늦은 발행", (r) => r.pub_after_reg, 1, (v) => pct(v)], ["분류 없음", (r) => r.no_kdc, 1, (v) => pct(v)]], Q.worst);
+</script>

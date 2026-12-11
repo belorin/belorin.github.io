@@ -1,0 +1,84 @@
+<!doctype html><html lang="ko" data-static><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>흔한 책 · 드문 책</title><link rel="stylesheet" href="site.css">
+<script src="vendor/d3.min.js"></script><script src="vendor/plot.umd.min.js"></script>
+<main class="show">
+<div class="hero"><span class="eyebrow" id="stamp">불러오는 중…</span>
+<h1>한 권의 책은 몇 관에 있을까</h1>
+<p class="lede">체크디지트가 맞는 ISBN 기준으로, 책마다 전국 공공도서관 몇 관이 가졌는지 셉니다. 대부분의 책은 드물고, 소장의 대부분은 흔한 책입니다.</p></div>
+<div class="stats" id="stats"></div>
+
+<section class="card"><h2>책의 수와 소장의 수</h2>
+<p class="sub">같은 구간이라도 '책 종류'로 세면 드문 책이 많고, '소장 권수'로 세면 흔한 책이 대부분입니다.</p>
+<div class="controls"><div class="seg" id="unit"></div></div><div class="chart" id="dist"></div></section>
+
+<section class="card"><h2>광주 관마다 얼마나 흔한 책을 가졌나</h2>
+<p class="sub">관 장서를 그 책을 가진 전국 관 수로 나눈 비율입니다. 왼쪽(진한 쪽)일수록 드문 책입니다.</p>
+<div class="legend" id="leg"></div><div class="chart" id="gw"></div></section>
+
+<section class="card"><h2>전국에서 가장 많은 관이 가진 책</h2>
+<p class="sub">ISBN·권 단위입니다.</p><div class="books" id="top"></div>
+<details class="more"><summary>40권 전체와 여러 권짜리 시리즈 보기</summary>
+<h3 class="small">가장 많은 관이 가진 책</h3><div class="scroll"><table class="t" id="topt"></table></div>
+<h3 class="small" id="sernote">시리즈</h3><div class="scroll"><table class="t" id="ser"></table></div>
+<p><a class="dl" href="/lists/전국_시리즈.csv">시리즈 전체 CSV</a></p></details></section>
+</main>
+<script type="module">
+import { shell, el, num, man, pct, short, load, stats, legend, table, plot, mount, responsive, width, bookCard, seg, color } from "./site.js";
+shell();
+const a = await load("analysis");
+const o = a.overlap;
+el("stamp").textContent = `전국 ${num(a.libs)}관 · 분석 ${a.built}`;
+const total = o.dist.reduce((s, d) => s + d.books, 0);
+stats("stats", [
+  [num(total), "ISBN이 맞는 책 종류"],
+  [pct(o.dist[0].books / total), "전국 한 관만 가진 책"],
+  [pct(o.dist.slice(-2).reduce((s, d) => s + d.holdings, 0) / o.dist.reduce((s, d) => s + d.holdings, 0)), "소장 가운데 200관 이상이 가진 책"],
+  [num(o.series_count), "150관 이상이 가진 여러 권짜리 시리즈"],
+]);
+
+let unit = "books";
+function dist() {
+  const sum = o.dist.reduce((s, d) => s + d[unit], 0);
+  mount("dist", plot({
+    width: width("dist"), height: 300, marginLeft: 60, marginBottom: 40,
+    x: { label: "그 책을 가진 전국 관 수", domain: o.buckets, padding: 0.25 },
+    y: { label: unit === "books" ? "↑ 책 종류" : "↑ 소장(행)", grid: true, tickFormat: (d) => man(d) },
+    marks: [
+      Plot.barY(o.dist, { x: "bucket", y: unit, fill: color("series-1"), rx: 4, insetLeft: 1, insetRight: 1 }),
+      Plot.text(o.dist, { x: "bucket", y: unit, text: (d) => pct(d[unit] / sum), dy: -8, fill: "currentColor" }),
+      Plot.tip(o.dist, Plot.pointerX({ x: "bucket", y: unit, title: (d) => `${d.bucket}\n책 ${num(d.books)}종 · 소장 ${num(d.holdings)}` })),
+      Plot.ruleY([0]),
+    ],
+  }));
+}
+seg("unit", [["books", "책 종류로"], ["holdings", "소장 권수로"]], unit, (k) => { unit = k; dist(); });
+
+// 광주 관별: 구간 비율을 순서 있는 파랑 단계로(드문 쪽이 진함)
+const ramp = ["seq-9", "seq-7", "seq-5", "seq-3", "seq-1"];
+const steps = () => {
+  const c = ramp.map(color);
+  return [c[0], c[1], d3.interpolate(c[1], c[2])(0.5), c[2], d3.interpolate(c[2], c[3])(0.5), c[3], c[4]];
+};
+function gw() {
+  const rows = o.gwangju.flatMap((l) => o.buckets.map((b) => ({ lib: short(l.name), full: l.name, b, v: l[b] ?? 0, books: l.books })));
+  const rare = Object.fromEntries(o.gwangju.map((l) => [short(l.name), (l["1관"] ?? 0) + (l["2관"] ?? 0) + (l["3~9관"] ?? 0)]));
+  legend("leg", o.buckets.map((b, i) => [steps()[i], b]));
+  mount("gw", plot({
+    width: width("gw"), height: o.gwangju.length * 22 + 40, marginLeft: 130,
+    x: { label: "장서 비율 →", tickFormat: "%", domain: [0, 1] },
+    y: { label: null, domain: Object.keys(rare).sort((p, q) => rare[q] - rare[p]) },
+    color: { domain: o.buckets, range: steps() },
+    marks: [
+      Plot.barX(rows, Plot.stackX({ x: "v", y: "lib", z: "b", fill: "b", order: o.buckets, insetTop: 2, insetBottom: 2 })),
+      Plot.tip(rows, Plot.pointer(Plot.stackX({ x: "v", y: "lib", z: "b", order: o.buckets,
+        title: (d) => `${d.full} (${num(d.books)}종)\n${d.b}: ${pct(d.v)}` }))),
+    ],
+  }));
+}
+responsive(() => { dist(); gw(); });
+
+el("top").innerHTML = o.top.slice(0, 9).map((r) => bookCard(r.title, r.author, [`${num(r.n)}관`, `대출 ${man(r.loans)}`, r.publisher])).join("");
+table("topt", [["서명", (r) => r.title], ["저자", (r) => r.author], ["관", (r) => r.n, 1], ["대출", (r) => r.loans, 1], ["출판사", (r) => r.publisher], ["발행", (r) => r.pubyear]], o.top);
+el("sernote").textContent = `여러 권으로 된 시리즈 (150관 이상이 가진 권을 서명·첫 저자로 묶음, 전체 ${num(o.series_count)}개 중 60개)`;
+table("ser", [["서명", (r) => r.title], ["저자", (r) => r.author], ["권", (r) => r.volumes], ["ISBN", (r) => r.isbns, 1], ["최대 관", (r) => r.max_n, 1], ["최소 관", (r) => r.min_n, 1], ["대출 합", (r) => r.loans, 1]], o.series);
+</script>
