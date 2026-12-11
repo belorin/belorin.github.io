@@ -1,0 +1,65 @@
+<!doctype html><html lang="ko" data-static data-pages="index unique"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>도서관 장서 지도</title><link rel="stylesheet" href="site.css">
+<script src="vendor/d3.min.js"></script><script src="vendor/plot.umd.min.js"></script>
+<main class="show">
+<div class="hero"><span class="eyebrow" id="stamp">불러오는 중…</span>
+<h1>전국 공공도서관 장서에서 광주만의 책을 찾다</h1>
+<p class="lede">전국 공공도서관의 소장 기록을 한 권 단위로 맞대어, 어느 책이 어디에 몇 관이나 있는지 셉니다. 광주에서만 빌릴 수 있는 책, 흔한 책과 드문 책, 읽히는 책과 서가에 머무는 책을 주제별 페이지로 나눠 보여 줍니다.</p></div>
+<div class="stats" id="stats"></div>
+
+<section class="card"><h2>판정 결과</h2>
+<p class="sub">관마다 최신 장서에서, 전국에 그 관 하나만 가진 책(유일)과 두 관만 가진 책(2관)을 셉니다. 확인필요는 같은 책인지 기록만으로 가릴 수 없는 것입니다.</p>
+<div class="chart" id="verdict"></div></section>
+
+<section class="card"><h2>주제별로 보기</h2><div class="books" id="pages"></div></section>
+
+<section class="card"><h2>지역별 유일 후보</h2>
+<p class="sub">지역의 관들이 가진 유일 후보(도서·비도서 합) 수입니다.</p><div class="chart" id="regions"></div></section>
+<p class="foot" id="foot"></p>
+</main>
+<script type="module">
+import { shell, el, num, man, esc, load, stats, plot, mount, responsive, width, color, ONLY } from "./site.js";
+shell();
+const s = await load("status");
+const r = s.result || {};
+el("stamp").textContent = `${s.at} 기준 묶음`;
+stats("stats", [
+  [num(s.indexed), `판정을 마친 관 (대상 ${num(s.total)})`],
+  [num(r.uniq), "전국 유일 후보(도서·비도서)"],
+  [num(r.rare2), "전국 2관 후보"],
+  [num(r.chk), "확인필요"],
+]);
+const pages = [
+  ["unique", "광주의 유일한 책", "광주의 한 관만 가진 책, 관별로 들여다보기, 드문데 많이 빌린 책"],
+  ["common", "흔한 책 · 드문 책", "한 권의 책은 몇 관에 있을까. 광주 관들의 장서는 얼마나 흔한가"],
+  ["loans", "대출", "가장 많이 읽힌 책, 주제별 대출, 광주에서 유독 읽히는 책, 안 읽힌 책"],
+  ["network", "관계망 · 취향", "소장이 닮은 관과 읽는 취향이 닮은 관, 지역의 주제 색깔"],
+  ["catalog", "분류 · 기록", "관별 주제 구성, 엇갈리는 분류, 한날 대량 등록, 기록 품질"],
+  ["books", "대표 책", "판·번역이 달라 ISBN이 수백 개로 흩어진 같은 작품"],
+];
+el("pages").innerHTML = pages.filter(([k]) => !ONLY || ONLY.includes(k)).map(([k, t, d]) => `<a class="book" href="${k}.html" style="text-decoration:none;color:inherit">
+  <div class="ti">${esc(t)} →</div><div class="au">${esc(d)}</div></a>`).join("");
+const vs = [["유일", r.uniq], ["2관", r.rare2], ["확인필요", r.chk], ["오래된자료만공유", r.staleonly]].filter((d) => d[1] != null).map(([k, v]) => ({ k, v }));
+const reg = Object.entries(s.regions || {}).map(([k, v]) => ({ region: k, libs: v[0], uniq: v[4] })).sort((p, q) => q.uniq - p.uniq);
+function draw() {
+  mount("verdict", plot({
+    width: width("verdict"), height: vs.length * 34 + 40, marginLeft: 120, marginRight: 70,
+    x: { label: "책(기록) 수 →", grid: true, tickFormat: (d) => man(d) }, y: { label: null, domain: vs.map((d) => d.k) },
+    marks: [
+      Plot.barX(vs, { x: "v", y: "k", fill: color("series-1"), insetTop: 5, insetBottom: 5, rx: 3 }),
+      Plot.text(vs, { x: "v", y: "k", text: (d) => num(d.v), dx: 6, textAnchor: "start", fill: "currentColor" }),
+    ],
+  }));
+  mount("regions", plot({
+    width: width("regions"), height: reg.length * 22 + 40, marginLeft: 50, marginRight: 60,
+    x: { label: "유일 후보 →", grid: true, tickFormat: (d) => man(d) }, y: { label: null, domain: reg.map((d) => d.region) },
+    marks: [
+      Plot.barX(reg, { x: "uniq", y: "region", fill: (d) => (d.region === "광주" ? color("series-2") : color("series-1")), insetTop: 3, insetBottom: 3, rx: 2 }),
+      Plot.text(reg, { x: "uniq", y: "region", text: (d) => `${num(d.uniq)} · ${d.libs}관`, dx: 5, textAnchor: "start", fill: "currentColor" }),
+      Plot.tip(reg, Plot.pointerY({ x: "uniq", y: "region", title: (d) => `${d.region}: ${d.libs}관 · 유일 후보 ${num(d.uniq)}` })),
+    ],
+  }));
+}
+responsive(draw);
+el("foot").textContent = "자료: 정보나루 공공도서관 장서·대출 데이터, 국립중앙도서관 국가서지·전거. 전자책은 뺐습니다.";
+</script>

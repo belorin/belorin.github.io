@@ -1,0 +1,107 @@
+<!doctype html><html lang="ko" data-static data-pages="index unique"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>광주의 유일한 책</title><link rel="stylesheet" href="site.css">
+<script src="vendor/d3.min.js"></script><script src="vendor/plot.umd.min.js"></script>
+<main class="show">
+<div class="hero"><span class="eyebrow" id="stamp">불러오는 중…</span>
+<h1>광주에서만 빌릴 수 있는 책</h1>
+<p class="lede">전국 공공도서관 가운데 광주의 한 관만 가진 책입니다. 판이 달라도 같은 책이면 흔한 책으로 봅니다. 전자책은 뺐습니다.</p></div>
+<div class="stats" id="stats"></div>
+
+<section class="card"><h2>관마다 몇 권이나 가졌나</h2>
+<p class="sub">전국에서 그 관 하나만 가진 책의 수입니다. 막대에 마우스를 올리면 자세한 수가 보입니다.</p>
+<div class="controls"><div class="seg" id="metric"><button data-k="unique" aria-pressed="true">전국 유일</button><button data-k="rare2">전국 2관</button><button data-k="gwangju_only_rare">광주에선 여기만 · 전국 2관 이하</button></div></div>
+<div class="legend" id="leg"></div><div class="chart" id="bars"></div></section>
+
+<section class="card"><h2>한 관씩 들여다보기</h2>
+<p class="sub">그 관의 유일한 책 가운데 많이 빌린 책, 그리고 같은 드문 책을 가장 많이 나눠 가진 다른 관입니다.</p>
+<div class="controls"><select id="lib"></select><span class="small muted" id="libnote"></span></div>
+<div class="books" id="ex"></div>
+<details class="more"><summary>광주 안에서만 여기 있는 책 보기</summary><div class="books" id="local" style="margin-top:10px"></div></details>
+<p class="small" id="dl"></p></section>
+
+<section class="card"><h2>드문데 많이 빌린 책</h2>
+<p class="sub">전국 1~2관만 가진 책 가운데 광주 관에서 누적 대출이 많은 책입니다. 권당 한 해 52회를 넘는 기록(기록 오류로 보임)은 뺐습니다.</p>
+<div class="controls"><div class="seg" id="gemcls"></div></div>
+<div class="books" id="gems"></div>
+<details class="more"><summary>전체 표로 보기</summary><div class="scroll"><table class="t" id="gemt"></table></div>
+<p><a class="dl" href="/lists/광주_희귀하지만_많이_빌린_책.csv">전체 목록 CSV</a></p></details></section>
+<p class="foot">유일·2관 판정은 ISBN, 정규화한 서명·저자, 국립중앙도서관 전거, 그리고 사람이 판단한 결과(확인필요 검토)를 함께 씁니다.</p>
+</main>
+<script type="module">
+import { shell, el, num, man, short, esc, load, stats, legend, table, plot, mount, responsive, width, CLASS, classColor } from "./site.js";
+shell();
+const [g, a] = await Promise.all([load("gwangju"), load("analysis").catch(() => null)]);
+const libs = g.libraries;
+const sum = (k, c = "일반") => libs.reduce((s, l) => s + (l[k]?.[c] ?? 0), 0);
+el("stamp").textContent = `광주 ${libs.length}관 · 판정 ${g.indexed} · 정리 ${g.built}`;
+stats("stats", [
+  [num(sum("unique")), "전국에서 광주 한 관만 가진 한국 책"],
+  [num(sum("rare2")), "전국 두 관만 가진 책(광주 관 포함)"],
+  [num(CLASS.slice(1).reduce((s, c) => s + sum("unique", c), 0)), "만화 · 외국 · 비도서 유일"],
+  [num(sum("check")), "같은 책인지 가릴 수 없어 남은 것"],
+]);
+legend("leg", CLASS.map((c) => [classColor(c), c === "외국" ? "외국서" : c]));
+
+let metric = "unique";
+const label = { unique: "전국 유일", rare2: "전국 2관", gwangju_only_rare: "광주에선 여기만 · 전국 2관 이하" };
+function bars() {
+  const rows = libs.flatMap((l) => CLASS.map((c) => ({ lib: short(l.name), full: l.name, cls: c, n: l[metric]?.[c] ?? 0 })));
+  const total = Object.fromEntries(libs.map((l) => [short(l.name), CLASS.reduce((s, c) => s + (l[metric]?.[c] ?? 0), 0)]));
+  mount("bars", plot({
+    width: width("bars"), height: libs.length * 24 + 40, marginLeft: 130, marginRight: 50,
+    x: { label: `${label[metric]} 책 수 →`, grid: true, tickFormat: "~s" },
+    y: { label: null, domain: Object.keys(total).sort((p, q) => total[q] - total[p]) },
+    color: { domain: CLASS, range: CLASS.map(classColor) },
+    marks: [
+      Plot.barX(rows, { x: "n", y: "lib", fill: "cls", insetTop: 3, insetBottom: 3, rx: 2 }),
+      Plot.text(Object.entries(total), { x: (d) => d[1], y: (d) => d[0], text: (d) => num(d[1]), dx: 6, textAnchor: "start", fill: "currentColor" }),
+      Plot.tip(rows, Plot.pointerY({ x: "n", y: "lib", fill: "cls",
+        title: (d) => `${d.full}\n${CLASS.map((c) => `${c} ${num(libs.find((l) => l.name === d.full)[metric]?.[c] ?? 0)}`).join(" · ")}` })),
+      Plot.ruleX([0]),
+    ],
+  }));
+}
+el("metric").onclick = (e) => {
+  const b = e.target.closest("button"); if (!b) return;
+  metric = b.dataset.k;
+  el("metric").querySelectorAll("button").forEach((x) => x.setAttribute("aria-pressed", x === b));
+  bars();
+};
+responsive(bars);
+
+// 한 관씩
+const card = (t, au, pu, y, extra) => `<div class="book"><div class="ti">${esc(t)}</div><div class="au">${esc(au)}</div>
+  <div class="meta">${pu ? `<span class="pill">${esc(pu)}</span>` : ""}${y ? `<span class="pill">${esc(y)}</span>` : ""}${extra}</div></div>`;
+const order = [...libs].sort((p, q) => (q.unique?.["일반"] ?? 0) - (p.unique?.["일반"] ?? 0));
+el("lib").innerHTML = order.map((l, i) => `<option value="${i}">${esc(l.name)} (유일 ${num(l.unique?.["일반"])})</option>`).join("");
+function show() {
+  const l = order[+el("lib").value];
+  el("libnote").textContent = l.partners?.length ? `드문 책을 많이 나눠 가진 관: ${l.partners.slice(0, 3).map(([n, c]) => `${n} ${num(c)}`).join(" · ")}` : "";
+  el("ex").innerHTML = (l.examples || []).map(([t, au, pu, y, c, n]) => card(t, au, pu, y, `<span class="pill">대출 ${num(n)}</span>`)).join("") || '<p class="muted">유일한 책이 없습니다.</p>';
+  el("local").innerHTML = (l.local_examples || []).map(([t, au, pu, y, c, n]) => card(t, au, pu, y, `<span class="pill">대출 ${num(n)}</span>`)).join("");
+  el("dl").innerHTML = `<a class="dl" href="/lists/${l.lib}.csv">이 관의 유일 목록 CSV</a> · <a class="dl" href="/lists/${l.lib}_2관.csv">2관 목록 CSV</a>`;
+}
+el("lib").onchange = show;
+show();
+
+// 드문데 많이 빌린 책
+if (a?.gems) {
+  const classes = ["전체", ...Object.keys(a.gems.by_class)];
+  let cls = "전체";
+  el("gemcls").innerHTML = classes.map((c) => `<button data-c="${c}" aria-pressed="${c === cls}">${c}</button>`).join("");
+  const rows = () => (cls === "전체" ? a.gems.top : a.gems.top.filter((r) => r.cls === cls));
+  const draw = () => {
+    el("gems").innerHTML = rows().slice(0, 12).map((r) => card(r.title, r.author, r.publisher, r.pubyear,
+      `<span class="pill">${esc(short(r.library))}</span><span class="pill">대출 ${num(r.loans)}</span><span class="pill">전국 ${r.national}관</span>`)).join("");
+    table("gemt", [["서명", (r) => r.title], ["저자", (r) => r.author], ["광주 관", (r) => short(r.library)], ["전국 관", (r) => r.national, 1],
+      ["대출", (r) => r.loans, 1], ["권수", (r) => r.copies, 1], ["분류", (r) => r.cls], ["발행", (r) => r.pubyear]], rows());
+  };
+  el("gemcls").onclick = (e) => {
+    const b = e.target.closest("button"); if (!b) return;
+    cls = b.dataset.c;
+    el("gemcls").querySelectorAll("button").forEach((x) => x.setAttribute("aria-pressed", x === b));
+    draw();
+  };
+  draw();
+}
+</script>
