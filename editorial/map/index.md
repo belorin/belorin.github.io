@@ -4,7 +4,7 @@
 > 사용 순서: ① 채팅에서 추출한 지식 항목마다 제목·별칭으로 후보를 찾는다 → ② 후보의 문서 카드 `editorial/map/docs/<id>.md`에서 절 목차와 장부 기록을 본다 → ③ 해당 절 본문을 읽고 대조한다. 전문으로 넓히는 조건은 WIKI_PROTOCOL §4를 따른다.
 > 지도와 카드는 후보를 찾는 도구일 뿐이다. 중복·반영 여부는 원고 본문을 읽고 판정한다.
 
-원고 253개 (미게시 1, 소설 3편 포함) · 종합 2편 · AI의 글 1편 · 절 2,893개 · 장부 지식 항목 1850개
+원고 254개 (미게시 1, 소설 3편 포함) · 종합 2편 · AI의 글 1편 · 절 2,895개 · 장부 지식 항목 1852개
 
 특정 논점이 이미 처리되었는지는 [지식 표제 역색인](knowledge.md)에서 낱말로 **검색**한다(통째로 읽지 않는다). 장부가 없는 원고는 문서 카드의 절 목차로 찾는다.
 
@@ -62,6 +62,10 @@
 
 `bird-vocalization-sparrow` · `climate-population-villain-logic` · `swimming-bird-flight-biomechanics` · `bird-vocal-patterns-neural-code-2026`
 
+## 정보와 미디어 (4) → [분류 지도](categories/%EC%A0%95%EB%B3%B4%EC%99%80-%EB%AF%B8%EB%94%94%EC%96%B4.md)
+
+`information-hype-wow-index` · `substack-independent-newsletters` · `teresa-satans-children-1989` · `world-newspaper-front-pages`
+
 ## 문화 (3) → [분류 지도](categories/%EB%AC%B8%ED%99%94.md)
 
 `music-books-supply-attention` · `music-upload-listening-gap-2026` · `taste-slop-mass-production`
@@ -73,10 +77,6 @@
 ## 영화 (3) → [분류 지도](categories/%EC%98%81%ED%99%94.md)
 
 `hope-global-box-office` · `endgame-natasha-tony-funeral` · `dwar-netflix-revival`
-
-## 정보와 미디어 (3) → [분류 지도](categories/%EC%A0%95%EB%B3%B4%EC%99%80-%EB%AF%B8%EB%94%94%EC%96%B4.md)
-
-`information-hype-wow-index` · `substack-independent-newsletters` · `teresa-satans-children-1989`
 
 ## 철학·사상사 (3) → [분류 지도](categories/%EC%B2%A0%ED%95%99%C2%B7%EC%82%AC%EC%83%81%EC%82%AC.md)
 

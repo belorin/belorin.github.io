@@ -3,7 +3,7 @@
 > 자동 생성(`scripts/build-wiki-map.mjs`). 직접 수정하지 않는다. 편집 장부(`editorial/ingestions/`)의 기록을 뒤집은 것이며 새 요약을 담지 않는다.
 > **통째로 읽지 말고 낱말로 검색한다.** 검색에 걸리지 않았다고 미반영이라고 단정하지 않는다. 장부 도입 이전 원고는 여기 없으므로 문서 카드의 절 목차로도 찾는다. 반영 여부의 최종 판정은 해당 절 본문을 읽고 한다.
 
-장부 지식 항목 1850개 · 형식: 표제 → `문서` § 절 · `처리 배치`
+장부 지식 항목 1852개 · 형식: 표제 → `문서` § 절 · `처리 배치`
 
 ## 보류 항목 (43)
 
@@ -1845,7 +1845,7 @@
 - 국내 제작 담론과 해외 소비 프레임의 차이 → `dwar-netflix-revival` § 한국에서의 기억과 해외에서의 소비 · `ing-20261025-dwar-netflix-revival`
 - 국가별 순위와 추천 노출 검증 설계 → `dwar-netflix-revival` § 미해결 문제와 검증 설계 · `ing-20261025-dwar-netflix-revival`
 
-## 정보와 미디어 (24)
+## 정보와 미디어 (26)
 
 분류는 첫 반영 문서 기준이다. 여러 분야에 걸친 항목은 한 분류에만 실리므로 분류로 범위를 좁히지 말고 검색한다.
 
@@ -1873,6 +1873,8 @@
 - Ray Wyre의 유사 사례 21건 발언과 입증 건수의 구별 → `teresa-satans-children-1989` § Ray Wyre의 '유사한 사례 21건'은 무엇의 증거인가 · `ing-20261103-satanic-panic-teresa`
 - 의학적 학대 증거와 별개의 영아살해·식인 주장 → `teresa-satans-children-1989` § 의료 기록의 존재와 극단적 살해 주장 사이의 도약 · `ing-20261103-satanic-panic-teresa`
 - 원방송·기소장·탈출 기록의 추후 검증 필요성 → `teresa-satans-children-1989` § 남은 공백과 재확인이 필요한 질문 · `ing-20261103-satanic-panic-teresa`
+- 세계 신문 1면 열람 및 뉴스 비교 서비스 다섯 사례 → `world-newspaper-front-pages` § 기존 서비스 · `ing-20261213-world-newspaper-front-pages`
+- 신문 1면 비교 서비스의 중복 가능성과 관심사 측정 및 재배포의 한계 → `world-newspaper-front-pages` § 개발 아이디어와 한계 · `ing-20261213-world-newspaper-front-pages`
 
 ## 문화 (17)
 

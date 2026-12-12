@@ -751,6 +751,9 @@
 - **[1989년 〈Satan's Children〉의 테레사: 방송된 증언, 탈출의 빈칸, 확인되지 않은 재판](wiki/teresa-satans-children-1989.md)** · 별칭: 60 Minutes 사탄의 아이들, 테레사 사탄교 방송, Teresa Satan's Children, 1989 사탄의 아이들, 테레사 나탈리 1989 · 수정: 2026-11-03 · 검토: 1989년 방송 진술의 구분과 후속 검증 한계 정리 / 법원 판결문 및 탈출 경위 미확인
   - 호주 60 Minutes의 영국 소녀 Teresa 증언을 방송 사실과 범죄 주장으로 분해하고 Nan·Alex·Natalie, 탈출과 어머니 재결합, 기소·후속 방송의 상충 기록을 분석한다.
   - [문서 페이지](https://belorin.github.io/notes/teresa-satans-children-1989/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/teresa-satans-children-1989.md)
+- **[세계 신문 1면: 열람 서비스와 국가별 관심사의 비교](wiki/world-newspaper-front-pages.md)** · 별칭: 세계 신문 1면, 신문 1면 아카이브, 국가별 뉴스 비교 · 수정: 2026-12-13 · 검토: 자료 목록 · 기존 조사 정리 · 현행 제공 범위 미재검증
+  - 세계 신문 1면을 열람하고 국가별 주요 화제를 비교할 수 있는 다섯 서비스와 신규 개발의 중복·저작권 문제.
+  - [문서 페이지](https://belorin.github.io/notes/world-newspaper-front-pages/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/world-newspaper-front-pages.md)
 
 ## 게임
 
