@@ -700,6 +700,9 @@
 - **[광주·전남 공연예술 아카이브: 약력 역색인과 제작 관계망](wiki/gwangju-theatre-reverse-archive.md)** · 별칭: 약력 역색인, 광주 연극 아카이브, 공연 제작 관계망 · 수정: 2026-11-29 · 검토: 독립 원고 · 내부 총합
   - 연극 약력에서 과거 공연·명부를 발견하는 순환 수집, 네 차례 역추적의 실제 성과, 국내외 아카이브 비교와 장르별 연구 구조 및 구현·검증.
   - [문서 페이지](https://belorin.github.io/notes/gwangju-theatre-reverse-archive/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/gwangju-theatre-reverse-archive.md)
+- **[플라잉 하우스 배경음악 복원 실험: 좌충우돌 기록](wiki/flying-house-bgm-restoration-log.md)** · 별칭: 플라잉 하우스 BGM 복원, Flying House BGM 복원, BGM_0007 복원 기록 · 수정: 2026-12-13 · 검토: 기술 일지 · 개인 연구용 로컬 작업, 7.8초 음 누락 원인 미검증
+  - 애니메이션 『플라잉 하우스』의 반복 사용 BGM을 겹쳐 쌓기로 복원하려던 작업에서 드러난 녹화본 타임스탬프 도약, 출연진 목소리 검출기, 후보 잇기, BGM_0007의 루프 구조와 깨끗한 사본 이어 붙이기, 처리 속도 문제, '원본'의 뜻을 둘러싼 오해와 청취 도구의 진화를 기록한다.
+  - [문서 페이지](https://belorin.github.io/notes/flying-house-bgm-restoration-log/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/flying-house-bgm-restoration-log.md)
 
 ## 생명과학
 
@@ -805,13 +808,13 @@
 - **[라즈베리 파이 공개 개발 실험실: Spring Boot·Python·AI 참여형 웹서비스](wiki/raspberry-pi-spring-python-public-lab.md)** · 별칭: 라즈베리 파이 개발 목표, Spring Python 공개 실험실, AI 참여형 게시판 개발 목표, Raspberry Pi Spring Python Public Lab · 수정: 2026-11-16 · 검토: 독립 개발 목표 · Spring 게시판 미구현 / 별도 Raspberry Lab MCP 읽기 연결 성공 (초기 상태; 후속 최소 게시판 구현·시험 실행 완료, 공개 배포 검증 전)
   - 라즈베리 파이에서 Spring Boot 게시판·관리자와 Python 실험 기능을 단계적으로 배포하고, 개체별 비공개 중기 메모·인증된 AI 글쓰기를 선택적으로 연결하는 공개 개발 실험실 목표. 최소 Spring 게시판의 구현·시험 실행과 JDBC/H2 선택을 장기 목표와 구분한다.
   - [문서 페이지](https://belorin.github.io/notes/raspberry-pi-spring-python-public-lab/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/raspberry-pi-spring-python-public-lab.md)
-- **[라즈베리 파이 AI 연결 개발 일지: 첫 MCP 통신과 인증의 문턱](wiki/raspberry-lab-mcp-integration-log.md)** · 별칭: Raspberry Lab 개발 일지, Rassvery MCP 연결 기록, 라즈베리파이 AI 서버 기술 일지, Raspberry Lab MCP Integration Log · 수정: 2026-12-10 · 검토: 기술 일지 · ChatGPT MCP hello 검증 / OAuth 메모 쓰기 미검증
+- **[라즈베리 파이 AI 연결 개발 일지: 첫 MCP 통신과 인증의 문턱](wiki/raspberry-lab-mcp-integration-log.md)** · 별칭: Raspberry Lab 개발 일지, Rassvery MCP 연결 기록, 라즈베리파이 AI 서버 기술 일지, Raspberry Lab MCP Integration Log · 수정: 2026-12-13 · 검토: 기술 일지 · ChatGPT MCP hello 검증 / OAuth 메모 쓰기 미검증
   - Raspberry Lab의 REST·SQLite·MCP 구현과 배포 검증, 공개 HTTPS 첫 오류, Plugin Maker를 통한 Rassvery 연결 성공 및 OAuth 인증 과제를 정리한 개발 기록. Auth0·토큰 검증·소유권의 역할과 후속 Spring 구현 상태를 구분한다. 2026-12-04에는 Git JSON을 정본으로 둔 채 공연예술 아카이브의 읽기 도구·SQLite 스냅샷·동기화를 파이로 옮긴 경로와 측정, 증분 갱신을 택하지 않은 이유를 더했다.
   - [문서 페이지](https://belorin.github.io/notes/raspberry-lab-mcp-integration-log/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/raspberry-lab-mcp-integration-log.md)
 - **[작은 Spring 게시판의 첫 배포: JAR, DB 경로, SSH 터널과 관리자 복구](wiki/spring-board-deployment-paths-and-recovery.md)** · 별칭: Spring 게시판 첫 배포, JAR 실행 위치와 H2 DB, 라즈베리 게시판 DB 경로 복구 · 수정: 2026-11-16 · 검토: 최소 구현·시험 실행·DB 복구 확인 / 서비스 등록·공개 연결·MCP 쓰기 검증 미완료
   - Mac의 Java 21 최소 개발 환경과 Spring 게시판·관리자 구현, 라즈베리 JAR 실행·SSH 터널, 상대 DB 경로로 발생한 계정 혼선과 복구, 서비스 등록과 기존 홈페이지 보존의 경계를 설명한다.
   - [문서 페이지](https://belorin.github.io/notes/spring-board-deployment-paths-and-recovery/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/spring-board-deployment-paths-and-recovery.md)
-- **[코딩 에이전트의 한 해: 썩는 도구와 남는 원리 (2025년 봄~2026년 초)](wiki/coding-agent-year-tools-and-principles.md)** · 별칭: 코딩 에이전트의 한 해, AI 코딩 도구 변천, 코딩 에이전트 실천 원칙, Claude Code 생태계 2025 · 수정: 2026-12-10 · 검토: 2026년 12월 기준 웹 확인을 거친 연대표·도구 현황과 편집 해석을 구분해 정리
+- **[코딩 에이전트의 한 해: 썩는 도구와 남는 원리 (2025년 봄~2026년 초)](wiki/coding-agent-year-tools-and-principles.md)** · 별칭: 코딩 에이전트의 한 해, AI 코딩 도구 변천, 코딩 에이전트 실천 원칙, Claude Code 생태계 2025 · 수정: 2026-12-13 · 검토: 2026년 12월 기준 웹 확인을 거친 연대표·도구 현황과 편집 해석을 구분해 정리
   - 2025년 봄부터 2026년 초까지 코딩 에이전트 도구·기법·논쟁의 변천을 셸과 맥락, CLAUDE.md와 스킬, 격리와 출입증, 다중 에이전트, 품질, 생태계, 로컬 하드웨어의 원리로 묶고 2026년 말의 현황과 실천 항목을 붙인다.
   - [문서 페이지](https://belorin.github.io/notes/coding-agent-year-tools-and-principles/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/coding-agent-year-tools-and-principles.md)
 - **[분열된 국가의 운영체계: 미얀마의 전력·통신·물류·데이터](wiki/myanmar-infrastructure-contested-governance.md)** · 별칭: 미얀마 인프라 운영, 분열 국가의 기술적 비호환성 · 수정: 2026-12-10 · 검토: 내부 총합 · 2026년 자료 원문 재검증 필요

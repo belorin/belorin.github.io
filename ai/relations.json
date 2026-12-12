@@ -15,7 +15,7 @@
     "wiki/manifest.json",
     "wiki/relations.json"
   ],
-  "edge_count": 1067,
+  "edge_count": 1071,
   "edges": [
     {
       "from": "living-notes",
@@ -5178,6 +5178,12 @@
       "basis": "manifest.related"
     },
     {
+      "from": "raspberry-lab-mcp-integration-log",
+      "to": "flying-house-bgm-restoration-log",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
       "from": "spring-board-deployment-paths-and-recovery",
       "to": "raspberry-pi-spring-python-public-lab",
       "type": "related_to",
@@ -6072,6 +6078,12 @@
       "basis": "manifest.related"
     },
     {
+      "from": "coding-agent-year-tools-and-principles",
+      "to": "flying-house-bgm-restoration-log",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
       "from": "myanmar-civil-war-fragmented-state",
       "to": "myanmar-parallel-public-finance",
       "type": "related_to",
@@ -6134,6 +6146,18 @@
     {
       "from": "three-ledgers-maya",
       "to": "myanmar-parallel-public-finance",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "flying-house-bgm-restoration-log",
+      "to": "coding-agent-year-tools-and-principles",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "flying-house-bgm-restoration-log",
+      "to": "raspberry-lab-mcp-integration-log",
       "type": "related_to",
       "basis": "manifest.related"
     },

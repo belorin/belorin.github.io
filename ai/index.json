@@ -6,7 +6,7 @@
     "wiki/manifest.json",
     "wiki/relations.json"
   ],
-  "document_count": 253,
+  "document_count": 254,
   "documents": [
     {
       "id": "living-notes",
@@ -7734,7 +7734,7 @@
       "published": true,
       "review_state": "needs_review",
       "review_label": "기술 일지 · ChatGPT MCP hello 검증 / OAuth 메모 쓰기 미검증",
-      "last_updated_on": "2026-12-10",
+      "last_updated_on": "2026-12-13",
       "last_enriched_on": "2026-12-04",
       "last_enriched_note": "explicitly_recorded",
       "related_ids": [
@@ -7743,7 +7743,8 @@
         "agent-market-discovery-observatory",
         "gwangju-performance-archive-memo",
         "coding-agent-year-tools-and-principles",
-        "rhizomatic-agent-commons"
+        "rhizomatic-agent-commons",
+        "flying-house-bgm-restoration-log"
       ],
       "markdown_url": "https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/raspberry-lab-mcp-integration-log.md",
       "github_url": "https://github.com/belorin/belorin.github.io/blob/main/wiki/raspberry-lab-mcp-integration-log.md",
@@ -8857,7 +8858,7 @@
       "published": true,
       "review_state": "needs_review",
       "review_label": "2026년 12월 기준 웹 확인을 거친 연대표·도구 현황과 편집 해석을 구분해 정리",
-      "last_updated_on": "2026-12-10",
+      "last_updated_on": "2026-12-13",
       "last_enriched_on": "2026-12-10",
       "last_enriched_note": "explicitly_recorded",
       "related_ids": [
@@ -8866,7 +8867,8 @@
         "wiki-operations-pipeline",
         "raspberry-lab-mcp-integration-log",
         "local-llm-novel-agent-m1",
-        "wiki-building-history"
+        "wiki-building-history",
+        "flying-house-bgm-restoration-log"
       ],
       "markdown_url": "https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/coding-agent-year-tools-and-principles.md",
       "github_url": "https://github.com/belorin/belorin.github.io/blob/main/wiki/coding-agent-year-tools-and-principles.md",
@@ -9035,6 +9037,45 @@
       "github_url": "https://github.com/belorin/belorin.github.io/blob/main/wiki/kkwaodle-jamo-crossword.md",
       "page_url": "https://belorin.github.io/notes/kkwaodle-jamo-crossword/",
       "app_url": "https://belorin.github.io/#kkwaodle-jamo-crossword"
+    },
+    {
+      "id": "flying-house-bgm-restoration-log",
+      "title": "플라잉 하우스 배경음악 복원 실험: 좌충우돌 기록",
+      "aliases": [
+        "플라잉 하우스 BGM 복원",
+        "Flying House BGM 복원",
+        "BGM_0007 복원 기록"
+      ],
+      "category": "기술·지식 아카이브",
+      "tags": [
+        "기술 일지",
+        "음원 복원",
+        "배경음악",
+        "플라잉 하우스",
+        "오디오 정렬",
+        "화자 검출",
+        "Resemblyzer",
+        "타임스탬프",
+        "비터비",
+        "청취 도구",
+        "예약 작업",
+        "인계"
+      ],
+      "summary": "애니메이션 『플라잉 하우스』의 반복 사용 BGM을 겹쳐 쌓기로 복원하려던 작업에서 드러난 녹화본 타임스탬프 도약, 출연진 목소리 검출기, 후보 잇기, BGM_0007의 루프 구조와 깨끗한 사본 이어 붙이기, 처리 속도 문제, '원본'의 뜻을 둘러싼 오해와 청취 도구의 진화를 기록한다.",
+      "published": true,
+      "review_state": "needs_review",
+      "review_label": "기술 일지 · 개인 연구용 로컬 작업, 7.8초 음 누락 원인 미검증",
+      "last_updated_on": "2026-12-13",
+      "last_enriched_on": "2026-12-13",
+      "last_enriched_note": "explicitly_recorded",
+      "related_ids": [
+        "coding-agent-year-tools-and-principles",
+        "raspberry-lab-mcp-integration-log"
+      ],
+      "markdown_url": "https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/flying-house-bgm-restoration-log.md",
+      "github_url": "https://github.com/belorin/belorin.github.io/blob/main/wiki/flying-house-bgm-restoration-log.md",
+      "page_url": "https://belorin.github.io/notes/flying-house-bgm-restoration-log/",
+      "app_url": "https://belorin.github.io/#flying-house-bgm-restoration-log"
     }
   ]
 }

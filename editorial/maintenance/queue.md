@@ -4,9 +4,9 @@
 
 마지막 정비: **M003** (2026-12-10) · [보고서](reports/M003.md) · 다음 정비 버전: **M004**
 
-원고 255개 · 변경 문서 67 · 고립 15 · 한쪽 연결 65 · 보류 43 · 열린 교차 제안 9
+원고 256개 · 변경 문서 68 · 고립 15 · 한쪽 연결 65 · 보류 43 · 열린 교차 제안 9
 
-## 1. 지난 정비 이후 변경된 문서 (67)
+## 1. 지난 정비 이후 변경된 문서 (68)
 
 manifest의 수정일이 2026-12-10 이후(당일 포함)이거나 수정일이 없는 문서. 분류별로 묶었으며, 양이 많으면 분류 단위로 나누어 처리한다.
 
@@ -15,7 +15,7 @@ manifest의 수정일이 2026-12-10 이후(당일 포함)이거나 수정일이 
 - **정치경제** (7): `state-hollowing-index`, `emmanuel-todd-western-defeat`, `todd-budapest-2025-reading`, `todd-dislocation-threats-2025-reading`, `korea-bottom-economy-reading`, `world-report-reading`, `myanmar-parallel-public-finance`
 - **사회와 제도** (5): `dousureba-yokatta-family-psychiatry`, `utsunomiya-psychiatric-hospital-reform`, `hormuz-iran-war-naval-power-2026`, `global-bpo-labor-geography`, `myanmar-civil-war-fragmented-state`
 - **과학과 기술** (4): `operations-data-ai-copilot-portfolio`, `raspberry-lab-mcp-integration-log`, `coding-agent-year-tools-and-principles`, `myanmar-infrastructure-contested-governance`
-- **기술·지식 아카이브** (3): `local-llm-novel-agent-m1`, `knowledge-press-machine-power`, `ai-income-field-guide`
+- **기술·지식 아카이브** (4): `local-llm-novel-agent-m1`, `knowledge-press-machine-power`, `ai-income-field-guide`, `flying-house-bgm-restoration-log`
 - **문화** (2): `music-books-supply-attention`, `taste-slop-mass-production`
 - **영화** (2): `hope-global-box-office`, `dwar-netflix-revival`
 - **운영** (2): `living-notes`, `wiki-operations-pipeline`
@@ -217,5 +217,5 @@ manifest의 수정일이 2026-12-10 이후(당일 포함)이거나 수정일이 
 
 ## 9. 분류 참고
 
-분류 25개: AI와 사회 43, 음악 40, 사회와 제도 30, 문화와 역사 27, 정치경제 19, 철학 18, 과학과 기술 15, 기술·지식 아카이브 12, 운영 6, 문학 6, 게임 6, 독서 문화 4, 자연과 과학 4, 영화 3, 문화 3, 생명과학 3, 철학·사상사 3, 정보와 미디어 3, 소설 3, 종합 2, 질문 1, 언어 1, 창작 1, 철학·심리 1, AI의 글 1
+분류 25개: AI와 사회 43, 음악 40, 사회와 제도 30, 문화와 역사 27, 정치경제 19, 철학 18, 과학과 기술 15, 기술·지식 아카이브 13, 운영 6, 문학 6, 게임 6, 독서 문화 4, 자연과 과학 4, 영화 3, 문화 3, 생명과학 3, 철학·사상사 3, 정보와 미디어 3, 소설 3, 종합 2, 질문 1, 언어 1, 창작 1, 철학·심리 1, AI의 글 1
 문서가 하나뿐인 분류 5개: 질문, 언어, 창작, 철학·심리, AI의 글. 분류 체계 변경은 제안만 한다.
