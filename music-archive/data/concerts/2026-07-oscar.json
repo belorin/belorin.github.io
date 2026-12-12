@@ -14,6 +14,45 @@
           "value": "ACC 공식 공연 명부. 다른 장소의 동일 출장연극 캐스트 변동 미확인; ACC 회차에만 명부 연결. 순회 일정 7/29 광산문화예술회관, 8/8 북구문화센터, 8/22 서빛마루 문화예술회관은 시간/회차 미확인으로 추가 조사."
         }
       }
+    },
+    {
+      "id": "cite-002",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000546"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "Muse 2026-12-10 순회 안내 조사. 회차 번호는 기존 안정 ID를 보존하기 위한 등록 순번, 실제 개최 미확인."
+        }
+      }
+    },
+    {
+      "id": "cite-003",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000547"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "Muse 2026-12-10 순회 안내 조사. 회차 번호는 기존 안정 ID를 보존하기 위한 등록 순번, 실제 개최 미확인."
+        }
+      }
+    },
+    {
+      "id": "cite-004",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000548"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "Muse 2026-12-10 순회 안내 조사. 회차 번호는 기존 안정 ID를 보존하기 위한 등록 순번, 실제 개최 미확인."
+        }
+      }
     }
   ],
   "concerts": [
@@ -88,6 +127,90 @@
         "gwangju-performance-maru"
       ],
       "citation_id": "cite-001"
+    },
+    {
+      "id": "2026-07-oscar-4",
+      "date": "2026-07-29",
+      "time": "19:30",
+      "title": "오스카와 장미할머니 — 4회차",
+      "genre": "theatre",
+      "production_id": "2026-07-oscar",
+      "session_number": 4,
+      "ensemble_ids": [
+        "gwangju-city-theatre"
+      ],
+      "work_ids": [
+        "oscar-pink-lady"
+      ],
+      "venue": "광산문화예술회관",
+      "venue_ids": [
+        "gwangsan-culture"
+      ],
+      "performance_status": "historical_schedule_unverified",
+      "citation_id": "cite-002"
+    },
+    {
+      "id": "2026-07-oscar-5",
+      "date": "2026-08-08",
+      "time": "14:00",
+      "title": "오스카와 장미할머니 — 5회차",
+      "genre": "theatre",
+      "production_id": "2026-07-oscar",
+      "session_number": 5,
+      "ensemble_ids": [
+        "gwangju-city-theatre"
+      ],
+      "work_ids": [
+        "oscar-pink-lady"
+      ],
+      "venue": "광주북구문화센터 공연장",
+      "venue_ids": [
+        "bukgu-culture-hall"
+      ],
+      "performance_status": "historical_schedule_unverified",
+      "citation_id": "cite-003"
+    },
+    {
+      "id": "2026-07-oscar-6",
+      "date": "2026-08-08",
+      "time": "17:00",
+      "title": "오스카와 장미할머니 — 6회차",
+      "genre": "theatre",
+      "production_id": "2026-07-oscar",
+      "session_number": 6,
+      "ensemble_ids": [
+        "gwangju-city-theatre"
+      ],
+      "work_ids": [
+        "oscar-pink-lady"
+      ],
+      "venue": "광주북구문화센터 공연장",
+      "venue_ids": [
+        "bukgu-culture-hall"
+      ],
+      "performance_status": "historical_schedule_unverified",
+      "citation_id": "cite-003"
+    },
+    {
+      "id": "2026-07-oscar-7",
+      "date": "2026-08-22",
+      "time": "19:00",
+      "title": "오스카와 장미할머니 — 7회차",
+      "genre": "theatre",
+      "production_id": "2026-07-oscar",
+      "session_number": 7,
+      "ensemble_ids": [
+        "gwangju-city-theatre"
+      ],
+      "work_ids": [
+        "oscar-pink-lady"
+      ],
+      "venue": "서빛마루문화예술회관",
+      "venue_ids": [
+        "seobitmaru"
+      ],
+      "performance_status": "historical_schedule_unverified",
+      "citation_id": "cite-004"
     }
   ]
 }
