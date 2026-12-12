@@ -3,7 +3,7 @@
 > 자동 생성(`scripts/build-wiki-map.mjs`). 직접 수정하지 않는다. 편집 장부(`editorial/ingestions/`)의 기록을 뒤집은 것이며 새 요약을 담지 않는다.
 > **통째로 읽지 말고 낱말로 검색한다.** 검색에 걸리지 않았다고 미반영이라고 단정하지 않는다. 장부 도입 이전 원고는 여기 없으므로 문서 카드의 절 목차로도 찾는다. 반영 여부의 최종 판정은 해당 절 본문을 읽고 한다.
 
-장부 지식 항목 1828개 · 형식: 표제 → `문서` § 절 · `처리 배치`
+장부 지식 항목 1838개 · 형식: 표제 → `문서` § 절 · `처리 배치`
 
 ## 보류 항목 (43)
 
@@ -1486,7 +1486,7 @@
 - 세계극장의 구조 변환 → `theatrum-mundi-philosophy` § 세계극장의 구조 변환 · `ing-20261127-hamlet-world-theatre`
 - 들뢰즈의 햄릿: 경첩에서 벗어난 시간 → `theatrum-mundi-philosophy` § 들뢰즈의 햄릿: 경첩에서 벗어난 시간 · `ing-20261127-hamlet-world-theatre`
 
-## 게임 (87)
+## 게임 (97)
 
 분류는 첫 반영 문서 기준이다. 여러 분야에 걸친 항목은 한 분류에만 실리므로 분류로 범위를 좁히지 말고 검색한다.
 
@@ -1577,6 +1577,16 @@
 - 난수 시드 및 후보 선택 확률화 → `kkwaodle-jamo-crossword` § 실행마다 달라지는 문제 · `ing-20261212-kkwaodle-jamo-crossword`
 - 혼합 길이의 빈 구간 제약 오류와 길이 편향 → `kkwaodle-jamo-crossword` § 5~9자 혼합 사전으로의 확장 · `ing-20261212-kkwaodle-jamo-crossword`
 - Codex 구현 순서와 미검증 설계 변수 → `kkwaodle-jamo-crossword` § 다음 구현과 검증 · `ing-20261212-kkwaodle-jamo-crossword`
+- 초기 꼬들의 React 구조와 자모 분해·채점 → `kkwaodle-jamo-crossword` § 꼬들에서 꽈들로: 기존 구현의 구조 · `ing-20261212-kordle-architecture-kkwaodle-play`
+- 단일 전역 정답에서 문제별 길이와 정답으로 일반화 → `kkwaodle-jamo-crossword` § 꼬들에서 꽈들로: 기존 구현의 구조 · `ing-20261212-kordle-architecture-kkwaodle-play`
+- 7×7 최초 제품 구상과 9×9 후속 생성 실험의 구분 → `kkwaodle-jamo-crossword` § 검수 사전과 초기 격자 · `ing-20261212-kordle-architecture-kkwaodle-play`
+- 단어 간 단일 접점 및 교차 그래프 제약의 해석 → `kkwaodle-jamo-crossword` § 배치 모델과 유효성 · `ing-20261212-kordle-architecture-kkwaodle-play`
+- 문제 선택 잠금과 완료·실패 상태 및 진행 복원 → `kkwaodle-jamo-crossword` § 플레이 방식: 선택하면 끝까지 푸는 꽈들 · `ing-20261212-kordle-architecture-kkwaodle-play`
+- 교차 힌트 고정과 실패 정답 공개 정책 → `kkwaodle-jamo-crossword` § 플레이 방식: 선택하면 끝까지 푸는 꽈들 · `ing-20261212-kordle-architecture-kkwaodle-play`
+- 전적 JSON 복사와 붙여넣기 복구 및 일관성 검증 → `kkwaodle-jamo-crossword` § 꼬들의 전적 보존과 공유 코드 · `ing-20261212-kordle-architecture-kkwaodle-play`
+- 문자 치환과 Base64의 가역성 및 보호 한계 → `kkwaodle-jamo-crossword` § 꼬들의 전적 보존과 공유 코드 · `ing-20261212-kordle-architecture-kkwaodle-play`
+- 연속 정답 기호의 3년 구간 확장 → `kkwaodle-jamo-crossword` § 꼬들의 전적 보존과 공유 코드 · `ing-20261212-kordle-architecture-kkwaodle-play`
+- 구형 분석 이벤트의 중복 가능성과 자동 광고 빈 레이아웃 → `kkwaodle-jamo-crossword` § 구형 꼬들의 분석과 광고 배치 · `ing-20261212-kordle-architecture-kkwaodle-play`
 
 ## 운영 (67)
 
