@@ -4,7 +4,7 @@
 > 사용 순서: ① 채팅에서 추출한 지식 항목마다 제목·별칭으로 후보를 찾는다 → ② 후보의 문서 카드 `editorial/map/docs/<id>.md`에서 절 목차와 장부 기록을 본다 → ③ 해당 절 본문을 읽고 대조한다. 전문으로 넓히는 조건은 WIKI_PROTOCOL §4를 따른다.
 > 지도와 카드는 후보를 찾는 도구일 뿐이다. 중복·반영 여부는 원고 본문을 읽고 판정한다.
 
-원고 251개 (미게시 1, 소설 3편 포함) · 종합 2편 · AI의 글 1편 · 절 2,866개 · 장부 지식 항목 1820개
+원고 252개 (미게시 1, 소설 3편 포함) · 종합 2편 · AI의 글 1편 · 절 2,875개 · 장부 지식 항목 1828개
 
 특정 논점이 이미 처리되었는지는 [지식 표제 역색인](knowledge.md)에서 낱말로 **검색**한다(통째로 읽지 않는다). 장부가 없는 원고는 문서 카드의 절 목차로 찾는다.
 
@@ -42,6 +42,10 @@
 
 `credit-observation-archive` · `book-preview-credit-sourcing` · `east-asia-telegraph-network-1880s` · `great-northern-telegraph-east-asia` · `book-translation-pipeline-local-llm` · `local-llm-novel-agent-m1` · `upbit-small-capital-trading-experiment` · `cross-institutional-report-discovery` · `knowledge-press-machine-power` · `agent-market-discovery-observatory` · `ai-income-field-guide` · `gwangju-theatre-reverse-archive`
 
+## 게임 (6) → [분류 지도](categories/%EA%B2%8C%EC%9E%84.md)
+
+`china-anime-game-industry` · `anime-urban-live-service-nte-tof` · `ps5-storage-anime-live-games` · `one-ps5-local-ai-personality-game` · `local-ai-companion-steam-landscape` · `kkwaodle-jamo-crossword`
+
 ## 문학 (6) → [분류 지도](categories/%EB%AC%B8%ED%95%99.md)
 
 `anne-carson-nobel-first-reactions` · `grand-prix-imaginaire-awards` · `gpi-foreign-novels-2015-2025` · `ministry-for-the-future-reading` · `hamlet-revenge-theatre-history` · `hamlet-agency-ophelia-criticism`
@@ -49,10 +53,6 @@
 ## 운영 (6) → [분류 지도](categories/%EC%9A%B4%EC%98%81.md)
 
 `living-notes` · `editing-principles` · `wiki-building-history` · `wiki-operations-pipeline` · `gpt-wiki-zero-prototype` · `gwangju-performance-archive-memo`
-
-## 게임 (5) → [분류 지도](categories/%EA%B2%8C%EC%9E%84.md)
-
-`china-anime-game-industry` · `anime-urban-live-service-nte-tof` · `ps5-storage-anime-live-games` · `one-ps5-local-ai-personality-game` · `local-ai-companion-steam-landscape`
 
 ## 독서 문화 (4) → [분류 지도](categories/%EB%8F%85%EC%84%9C-%EB%AC%B8%ED%99%94.md)
 

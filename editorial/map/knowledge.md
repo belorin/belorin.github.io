@@ -3,7 +3,7 @@
 > 자동 생성(`scripts/build-wiki-map.mjs`). 직접 수정하지 않는다. 편집 장부(`editorial/ingestions/`)의 기록을 뒤집은 것이며 새 요약을 담지 않는다.
 > **통째로 읽지 말고 낱말로 검색한다.** 검색에 걸리지 않았다고 미반영이라고 단정하지 않는다. 장부 도입 이전 원고는 여기 없으므로 문서 카드의 절 목차로도 찾는다. 반영 여부의 최종 판정은 해당 절 본문을 읽고 한다.
 
-장부 지식 항목 1820개 · 형식: 표제 → `문서` § 절 · `처리 배치`
+장부 지식 항목 1828개 · 형식: 표제 → `문서` § 절 · `처리 배치`
 
 ## 보류 항목 (43)
 
@@ -1486,7 +1486,7 @@
 - 세계극장의 구조 변환 → `theatrum-mundi-philosophy` § 세계극장의 구조 변환 · `ing-20261127-hamlet-world-theatre`
 - 들뢰즈의 햄릿: 경첩에서 벗어난 시간 → `theatrum-mundi-philosophy` § 들뢰즈의 햄릿: 경첩에서 벗어난 시간 · `ing-20261127-hamlet-world-theatre`
 
-## 게임 (79)
+## 게임 (87)
 
 분류는 첫 반영 문서 기준이다. 여러 분야에 걸친 항목은 한 분류에만 실리므로 분류로 범위를 좁히지 말고 검색한다.
 
@@ -1569,6 +1569,14 @@
 - 외부 아키텍처 검토가 짚은 네 경계와 고침 → `one-ps5-local-ai-personality-game` § v0b: 깊은 잠, 떠남, 대화에서 생기는 몸 · `ing-20261206-one-v0b-deep-sleep-departure`
 - 학습기 가중치를 8비트 블록으로 담아 전용 메모리 3.8GB로 줄임 → `one-ps5-local-ai-personality-game` § v0b: 깊은 잠, 떠남, 대화에서 생기는 몸 · `ing-20261206-one-v0b-deep-sleep-departure`
 - 독립의 조건에 실제 가중치 학습을 넣을 것인가 → `one-ps5-local-ai-personality-game` § v0b: 깊은 잠, 떠남, 대화에서 생기는 몸 · `ing-20261206-one-v0b-deep-sleep-departure`
+- 자모 단위 교차와 음절 단위 교차의 구분 → `kkwaodle-jamo-crossword` § 한글 크로스워드의 교차 단위 · `ing-20261212-kkwaodle-jamo-crossword`
+- 검수된 6자 사전의 재사용과 9×9 초기 실험 → `kkwaodle-jamo-crossword` § 검수 사전과 초기 격자 · `ing-20261212-kkwaodle-jamo-crossword`
+- 격자와 배치 목록 및 방향별 점유 제약 → `kkwaodle-jamo-crossword` § 배치 모델과 유효성 · `ing-20261212-kkwaodle-jamo-crossword`
+- 재귀 탐색과 후보 위치 색인 및 탐색 상한 → `kkwaodle-jamo-crossword` § 생성 알고리즘과 백트래킹 · `ing-20261212-kkwaodle-jamo-crossword`
+- 반복 자모와 사이드 접촉의 관찰 및 개선 → `kkwaodle-jamo-crossword` § 자모 다양성과 레이아웃 품질 · `ing-20261212-kkwaodle-jamo-crossword`
+- 난수 시드 및 후보 선택 확률화 → `kkwaodle-jamo-crossword` § 실행마다 달라지는 문제 · `ing-20261212-kkwaodle-jamo-crossword`
+- 혼합 길이의 빈 구간 제약 오류와 길이 편향 → `kkwaodle-jamo-crossword` § 5~9자 혼합 사전으로의 확장 · `ing-20261212-kkwaodle-jamo-crossword`
+- Codex 구현 순서와 미검증 설계 변수 → `kkwaodle-jamo-crossword` § 다음 구현과 검증 · `ing-20261212-kkwaodle-jamo-crossword`
 
 ## 운영 (67)
 

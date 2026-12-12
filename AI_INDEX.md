@@ -766,6 +766,9 @@
 - **[Steam의 로컬 AI 컴패니언 지형: 무구독·오프라인을 내세운 제품들과 리뷰 (2026년 12월)](wiki/local-ai-companion-steam-landscape.md)** · 별칭: 로컬 AI 컴패니언 경쟁작, 오프라인 AI 데스크톱 펫 · 수정: 2026-12-06 · 검토: 2026-12 시점 조사 · 리뷰 표본 작음
   - MateEngine·AI Desktop Pet·Rin 등 로컬 LLM을 동봉한 Steam 컴패니언 제품의 사양·평가·리뷰 불만과, 모두 '도구'로 수렴하는 지형의 빈자리.
   - [문서 페이지](https://belorin.github.io/notes/local-ai-companion-steam-landscape/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/local-ai-companion-steam-landscape.md)
+- **[꽈들: 자모 단위 한국어 크로스워드와 문제 생성기](wiki/kkwaodle-jamo-crossword.md)** · 별칭: 꽈들, Kkwaodle, 자모 크로스워드, 꼬들 크로스워드, 꽈들 문제 생성기 · 수정: 2026-12-12 · 검토: 개발 설계 · 동일 길이 초기 실행 관찰 · 혼합 길이 및 성능 검증 필요
+  - 꼬들의 검수 자모 사전을 이용한 십자말 퍼즐의 9×9 배치, 연결 제약, 다양성·무작위성 및 5~9자 혼합 길이 생성기 설계와 오류 검토.
+  - [문서 페이지](https://belorin.github.io/notes/kkwaodle-jamo-crossword/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/kkwaodle-jamo-crossword.md)
 
 ## 과학과 기술
 
