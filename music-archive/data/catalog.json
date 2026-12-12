@@ -5874,6 +5874,20 @@
       "wiki_ids": [
         "gwangju-small-theatre-ecology"
       ]
+    },
+    {
+      "id": "theatre-padosori-yeosu",
+      "name": "극단 파도소리",
+      "type": "theatre",
+      "region": "여수",
+      "note": "2014 제32회 전남연극제 광양시 보도자료의 여수 참가단체. 창단연도 미확인."
+    },
+    {
+      "id": "theatre-pum-suncheon",
+      "name": "극단 품",
+      "type": "theatre",
+      "region": "순천",
+      "note": "2016 제34회 전남연극제 참가단체. 창단연도 및 단체 계보 미확인."
     }
   ],
   "ensemble_relations": [
@@ -14770,6 +14784,62 @@
       "genre": "theatre",
       "author": null,
       "composer": null
+    },
+    {
+      "id": "2014-jnfest-delivery-work",
+      "title": "배달의 기수",
+      "genre": "theatre",
+      "author": null,
+      "composer": null
+    },
+    {
+      "id": "2014-jnfest-missed-bus-work",
+      "title": "버스를 놓치다!",
+      "genre": "theatre",
+      "author": null,
+      "composer": null
+    },
+    {
+      "id": "2014-jnfest-mother-work",
+      "title": "울 엄니",
+      "genre": "theatre",
+      "author": null,
+      "composer": null
+    },
+    {
+      "id": "2014-jnfest-father-not-bird-work",
+      "title": "아빠는 새가 아니다",
+      "genre": "theatre",
+      "author": null,
+      "composer": null
+    },
+    {
+      "id": "2016-jnfest-hyangsuk-work",
+      "title": "향숙이",
+      "genre": "theatre",
+      "author": null,
+      "composer": null
+    },
+    {
+      "id": "2016-jnfest-fathers-work",
+      "title": "아빠들의 소꿉놀이",
+      "genre": "theatre",
+      "author": null,
+      "composer": null
+    },
+    {
+      "id": "2016-jnfest-old-bike-work",
+      "title": "늙은 자전거",
+      "genre": "theatre",
+      "author": null,
+      "composer": null
+    },
+    {
+      "id": "2016-jnfest-homecoming-work",
+      "title": "그들의 귀향",
+      "genre": "theatre",
+      "author": null,
+      "composer": null
     }
   ],
   "roster_ids": [
@@ -15187,7 +15257,14 @@
     "2008-gjfest-csv-jjambbong-cast",
     "2009-gjfest-csv-spring-hunger-cast",
     "2009-gjfest-csv-silent-love-cast",
-    "2003-cheongchun-others-eyes-cast"
+    "2003-cheongchun-others-eyes-cast",
+    "2014-jnfest-delivery-cast",
+    "2014-jnfest-missed-bus-cast",
+    "2014-jnfest-magic-shop-cast",
+    "2014-jnfest-awkward-people-cast",
+    "2014-jnfest-mother-cast",
+    "2016-jnfest-hyangsuk-cast",
+    "2016-jnfest-photo-cast"
   ],
   "persons": [],
   "production_credit_ids": [
@@ -16158,7 +16235,10 @@
     "2015-gjfest-naite",
     "2017-gjfest-maepum",
     "2017-gjfest-dragon-king",
-    "2013-12-othello"
+    "2013-12-othello",
+    "2014-jnfest-delivery",
+    "2014-jnfest-missed-bus",
+    "2016-jnfest-hyangsuk"
   ],
   "career_events": [
     {
@@ -18890,6 +18970,50 @@
           "accessed_on": "2026-12-09"
         }
       ]
+    },
+    {
+      "id": "gwangyang-culture-center",
+      "name": "광양문화예술회관",
+      "kind": "facility",
+      "parent_id": null,
+      "aliases": [
+        "광양문예회관"
+      ],
+      "sources": [
+        {
+          "url": "https://gwangyang.go.kr/board.es?act=view&bid=0057&list_no=86502&mid=a11007000000&tag=",
+          "label": "2014 광양시 전남연극제 보도자료",
+          "accessed_on": "2026-12-13"
+        }
+      ],
+      "name_history": [],
+      "latitude": null,
+      "longitude": null,
+      "seat_capacity": null,
+      "address": null,
+      "opened_on": null,
+      "closed_on": null
+    },
+    {
+      "id": "yeonggwang-arts-center",
+      "name": "영광예술의전당",
+      "kind": "facility",
+      "parent_id": null,
+      "aliases": [],
+      "sources": [
+        {
+          "url": "https://view.asiae.co.kr/article/2016042115250214882",
+          "label": "2016 영광 전남연극제 보도",
+          "accessed_on": "2026-12-13"
+        }
+      ],
+      "name_history": [],
+      "latitude": null,
+      "longitude": null,
+      "seat_capacity": null,
+      "address": null,
+      "opened_on": null,
+      "closed_on": null
     }
   ],
   "sources": {
