@@ -1,0 +1,33 @@
+{
+  "id": "ing-20261213-world-newspaper-front-pages",
+  "processed_on": "2026-12-13",
+  "coverage": "visible-complete",
+  "limit_note": "신문 1면 관련 범위만 정리. 기존 조사 링크 및 제공 범위 재검증 없음.",
+  "withheld_count": 0,
+  "items": [
+    {
+      "id": "k01",
+      "kind": "curation",
+      "title": "세계 신문 1면 열람 및 뉴스 비교 서비스 다섯 사례",
+      "status": "integrated",
+      "targets": [
+        {
+          "doc_id": "world-newspaper-front-pages",
+          "section": "기존 서비스"
+        }
+      ]
+    },
+    {
+      "id": "k02",
+      "kind": "argument",
+      "title": "신문 1면 비교 서비스의 중복 가능성과 관심사 측정 및 재배포의 한계",
+      "status": "integrated",
+      "targets": [
+        {
+          "doc_id": "world-newspaper-front-pages",
+          "section": "개발 아이디어와 한계"
+        }
+      ]
+    }
+  ]
+}
