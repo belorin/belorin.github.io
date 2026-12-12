@@ -18,6 +18,23 @@
           "value": "공공데이터 CSV 0기준 행 4389 (헤더 제외), 날짜·공연명·주최·비고에서 가공. 시각·하루 실제 회차 수 미확인, 일정 앵커. "
         }
       }
+    },
+    {
+      "id": "cite-002",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000210"
+        },
+        "venue_source": {
+          "kind": "url",
+          "source_id": "src-000210"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "공공데이터 CSV 0기준 행 4389 (헤더 제외), 날짜·공연명·주최·비고에서 가공. 시각·하루 실제 회차 수 미확인, 일정 앵커. \n\n뮤즈 2026-12-12 원문 열람 보고와 정본 제작·단체·일정 대조. 독립 원문 재열람 미완료. 수상자만(연기상). 배역명 달내·바우  미확인: \"전체 출연진·배역, DB 등록 여부\" [src-000594]"
+        }
+      }
     }
   ],
   "concerts": [
@@ -28,7 +45,9 @@
       "genre": "theatre",
       "production_id": "2008-gjfest-csv-spring-mountain",
       "session_number": 1,
-      "ensemble_ids": [],
+      "ensemble_ids": [
+        "theatre-eolari"
+      ],
       "work_ids": [
         "2008-gjfest-csv-spring-mountain-work"
       ],
@@ -40,7 +59,7 @@
       "soloists": null,
       "series_number": "제22회 광주연극제",
       "performance_status": "historical_schedule_unverified",
-      "citation_id": "cite-001"
+      "citation_id": "cite-002"
     }
   ]
 }
