@@ -1,0 +1,43 @@
+{
+  "id": "2014-jnfest-missed-bus",
+  "kind": "production",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000579"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "제32회 전남연극제 개별 편성. 광양시 공개 보도자료 색인과 2014-04-01 아시아경제 본문 교차 확인. 별도 본선 및 재공연과 구분.  "
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "title": "버스를 놓치다!",
+      "genre": "theatre",
+      "ensemble_ids": [
+        "theatre-padosori-yeosu"
+      ],
+      "work_ids": [
+        "2014-jnfest-missed-bus-work"
+      ],
+      "venue": "광양문화예술회관",
+      "venue_ids": [
+        "gwangyang-culture-center"
+      ],
+      "series_number": "제32회 전남연극제",
+      "performance_status": "historical_schedule_unverified",
+      "date": "2014-04-04",
+      "time": "19:00",
+      "id": "2014-jnfest-missed-bus-1",
+      "production_id": "2014-jnfest-missed-bus",
+      "session_number": 1,
+      "citation_id": "cite-001"
+    }
+  ]
+}
