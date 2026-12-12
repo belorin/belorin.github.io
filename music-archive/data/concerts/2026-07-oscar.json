@@ -53,6 +53,45 @@
           "value": "Muse 2026-12-10 순회 안내 조사. 회차 번호는 기존 안정 ID를 보존하기 위한 등록 순번, 실제 개최 미확인."
         }
       }
+    },
+    {
+      "id": "cite-005",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000025"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "ACC 공식 공연 명부. 다른 장소의 동일 출장연극 캐스트 변동 미확인; ACC 회차에만 명부 연결. 순회 일정 7/29 광산문화예술회관, 8/8 북구문화센터, 8/22 서빛마루 문화예술회관은 시간/회차 미확인으로 추가 조사.\n\n광주공연마루 공개 출연 명단 5명과 웹진 순회 안내가 일치. 회차별 실제 출연 미확인. [src-000549]"
+        }
+      }
+    },
+    {
+      "id": "cite-006",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000548"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "Muse 2026-12-10 순회 안내 조사. 회차 번호는 기존 안정 ID를 보존하기 위한 등록 순번, 실제 개최 미확인.\n\n서빛마루 안내 소요 시간 70분, 순회 보도자료 60분과 상충. 제작진 임주신은 8/22 작곡, 7/29·8/8 음악감독으로 표기. [src-000548]"
+        }
+      }
+    },
+    {
+      "id": "cite-007",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000025"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "ACC 공식 공연 명부. 다른 장소의 동일 출장연극 캐스트 변동 미확인; ACC 회차에만 명부 연결. 순회 일정 7/29 광산문화예술회관, 8/8 북구문화센터, 8/22 서빛마루 문화예술회관은 시간/회차 미확인으로 추가 조사.\n\n7/16 담양남초등학교 입체낭독극 사전공연은 본 공연과 별도 형식; 시간·행사별 출연진 미확인. 별도 등록 여부는 추가 검토. [src-000558]"
+        }
+      }
     }
   ],
   "concerts": [
@@ -78,7 +117,7 @@
       "venue_ids": [
         "acc-theater-2"
       ],
-      "citation_id": "cite-001"
+      "citation_id": "cite-007"
     },
     {
       "id": "2026-07-oscar-2",
@@ -102,7 +141,7 @@
       "venue_ids": [
         "gwangju-performance-maru"
       ],
-      "citation_id": "cite-001"
+      "citation_id": "cite-005"
     },
     {
       "id": "2026-07-oscar-3",
@@ -126,7 +165,7 @@
       "venue_ids": [
         "gwangju-performance-maru"
       ],
-      "citation_id": "cite-001"
+      "citation_id": "cite-005"
     },
     {
       "id": "2026-07-oscar-4",
@@ -210,7 +249,7 @@
         "seobitmaru"
       ],
       "performance_status": "historical_schedule_unverified",
-      "citation_id": "cite-004"
+      "citation_id": "cite-006"
     }
   ]
 }
