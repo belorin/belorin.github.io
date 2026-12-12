@@ -1,0 +1,1906 @@
+[
+  {
+    "op": "addEnsemble",
+    "value": {
+      "id": "theatre-minye-gwangyang",
+      "name": "극단 민예",
+      "type": "theatre",
+      "region": "광양",
+      "note": "2000·2011 전남연극제 기사에서 광양 단체로 보고됨. 목포 민예 및 백운무대와 동일 조직 여부 미확인."
+    }
+  },
+  {
+    "op": "addEnsemble",
+    "value": {
+      "id": "theatre-dongbaek-yeosu",
+      "name": "극단 동백",
+      "type": "theatre",
+      "region": "여수",
+      "note": "2001 전남연극제 참가 기사 보고. 파도소리와 조직 관계 미확인."
+    }
+  },
+  {
+    "op": "registerPerformance",
+    "value": {
+      "id": "2000-jnfest-sanghwa",
+      "title": "상화와 상화",
+      "source": {
+        "url": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0000006194",
+        "type": "news",
+        "accessed_on": "2026-12-12"
+      },
+      "shared": {
+        "genre": "theatre",
+        "ensemble_ids": [
+          "theatre-padosori-yeosu"
+        ],
+        "work_ids": [],
+        "venue": "여수 진남문예회관",
+        "venue_ids": [
+          "yeosu-jinnam"
+        ],
+        "series_number": "제18회 전남연극제",
+        "performance_status": "held_reported",
+        "documentation_note": "뮤즈 2026-12-12 원문 열람 보고에 근거. 2026-12-13 정본 제목·단체·시기 대조. 원문 독립 재열람 실패. 범위: 수상 기록(최우수단체상·연출상·특별상). 미확인: 연출상 수상자 이름, 출연진, 공연 날짜. "
+      },
+      "sessions": [
+        {
+          "date": "2000-04",
+          "session_count_unknown": true
+        }
+      ]
+    }
+  },
+  {
+    "op": "registerPerformance",
+    "value": {
+      "id": "2000-jnfest-pig-motorbike",
+      "title": "돼지와 오토바이",
+      "source": {
+        "url": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0000006194",
+        "type": "news",
+        "accessed_on": "2026-12-12"
+      },
+      "shared": {
+        "genre": "theatre",
+        "ensemble_ids": [
+          "theatre-yeinbang"
+        ],
+        "work_ids": [],
+        "venue": "여수 진남문예회관",
+        "venue_ids": [
+          "yeosu-jinnam"
+        ],
+        "series_number": "제18회 전남연극제",
+        "performance_status": "held_reported",
+        "documentation_note": "뮤즈 2026-12-12 원문 열람 보고에 근거. 2026-12-13 정본 제목·단체·시기 대조. 원문 독립 재열람 실패. 범위: 수상 기록(우수단체상, 최우수 연기상). 미확인: 출연진 전체. "
+      },
+      "sessions": [
+        {
+          "date": "2000-04",
+          "session_count_unknown": true
+        }
+      ],
+      "rosters": [
+        {
+          "id": "2000-jnfest-pig-motorbike-cast",
+          "ensemble_id": "theatre-yeinbang",
+          "concert_id": "2000-jnfest-pig-motorbike-1",
+          "transcription_review": "pending",
+          "source": {
+            "url": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0000006194",
+            "type": "news",
+            "accessed_on": "2026-12-12",
+            "label": "전남연극제 수상결과 파문(오마이뉴스 2000-04-27)",
+            "wiki": null,
+            "page": null,
+            "production_id": "2000-jnfest-pig-motorbike",
+            "note": "뮤즈 2026-12-12 원문 열람 보고에 근거. 2026-12-13 정본 제목·단체·시기 대조. 원문 독립 재열람 실패. 범위: 수상 기록(우수단체상, 최우수 연기상). 미확인: 출연진 전체. 수상자 또는 부분 출연 명단; 전원·실제 개별 출연 미확정."
+          },
+          "entries": [
+            [
+              "임은희",
+              "미표기",
+              "actor"
+            ]
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "op": "registerPerformance",
+    "value": {
+      "id": "2000-jnfest-jar-motorbike",
+      "title": "독안에든 오토바이",
+      "source": {
+        "url": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0000006194",
+        "type": "news",
+        "accessed_on": "2026-12-12"
+      },
+      "shared": {
+        "genre": "theatre",
+        "ensemble_ids": [
+          "theatre-minye-gwangyang"
+        ],
+        "work_ids": [],
+        "venue": "여수 진남문예회관",
+        "venue_ids": [
+          "yeosu-jinnam"
+        ],
+        "series_number": "제18회 전남연극제",
+        "performance_status": "held_reported",
+        "documentation_note": "뮤즈 2026-12-12 원문 열람 보고에 근거. 2026-12-13 정본 제목·단체·시기 대조. 원문 독립 재열람 실패. 범위: 수상 기록(우수단체상). 상충: 2002년 광양 대표 백운무대와 동일 단체인지 미확인, 합치지 않음. 미확인: 출연진. "
+      },
+      "sessions": [
+        {
+          "date": "2000-04",
+          "session_count_unknown": true
+        }
+      ]
+    }
+  },
+  {
+    "op": "registerPerformance",
+    "value": {
+      "id": "2001-jnfest-pork-fat",
+      "title": "돼지비계",
+      "source": {
+        "url": "https://www.mdilbo.com/detail/22697",
+        "type": "news",
+        "accessed_on": "2026-12-12"
+      },
+      "shared": {
+        "genre": "theatre",
+        "ensemble_ids": [
+          "theatre-geoul-jeonnam-historic"
+        ],
+        "work_ids": [],
+        "venue": "순천문화예술회관",
+        "venue_ids": [],
+        "series_number": "제19회 전남연극제",
+        "performance_status": "held_reported",
+        "documentation_note": "뮤즈 2026-12-12 원문 열람 보고에 근거. 2026-12-13 정본 제목·단체·시기 대조. 원문 독립 재열람 실패. 범위: 전남연극제 최우수상·연출상·최우수 연기상, 전국 본선 무수상. 상충: 2000년 강원 굴렁쇠 동명작은 별개 제작. 미확인: 출연진 전체. "
+      },
+      "sessions": [
+        {
+          "date": "2001-04-12",
+          "session_count_unknown": true
+        }
+      ],
+      "rosters": [
+        {
+          "id": "2001-jnfest-pork-fat-cast",
+          "ensemble_id": "theatre-geoul-jeonnam-historic",
+          "concert_id": "2001-jnfest-pork-fat-1",
+          "transcription_review": "pending",
+          "source": {
+            "url": "https://www.mdilbo.com/detail/29580",
+            "type": "news",
+            "accessed_on": "2026-12-12",
+            "label": "침체의 늪에 빠진 지역 연극계(무등일보 2001-06-13)",
+            "wiki": null,
+            "page": null,
+            "production_id": "2001-jnfest-pork-fat",
+            "note": "뮤즈 2026-12-12 원문 열람 보고에 근거. 2026-12-13 정본 제목·단체·시기 대조. 원문 독립 재열람 실패. 범위: 전남연극제 최우수상·연출상·최우수 연기상, 전국 본선 무수상. 상충: 2000년 강원 굴렁쇠 동명작은 별개 제작. 미확인: 출연진 전체. 수상자 또는 부분 출연 명단; 전원·실제 개별 출연 미확정."
+          },
+          "entries": [
+            [
+              "윤희철",
+              "미표기",
+              "actor"
+            ]
+          ]
+        }
+      ],
+      "credits": {
+        "title": "돼지비계",
+        "transcription_review": "pending",
+        "source": {
+          "url": "https://www.mdilbo.com/detail/22697",
+          "type": "news",
+          "accessed_on": "2026-12-12",
+          "label": "광주·전남 극단 대표작 가린다(무등일보 2001-04-11)",
+          "note": "뮤즈 2026-12-12 원문 열람 보고에 근거. 2026-12-13 정본 제목·단체·시기 대조. 원문 독립 재열람 실패. 범위: 전남연극제 최우수상·연출상·최우수 연기상, 전국 본선 무수상. 상충: 2000년 강원 굴렁쇠 동명작은 별개 제작. 미확인: 출연진 전체. "
+        },
+        "credits": [
+          {
+            "id": "2001-jnfest-pork-fat-credit-001",
+            "name": "오태영",
+            "role": "작",
+            "scope": "production",
+            "entity_type": "person",
+            "person_id": null
+          },
+          {
+            "id": "2001-jnfest-pork-fat-credit-002",
+            "name": "김종호",
+            "role": "연출",
+            "scope": "production",
+            "entity_type": "person",
+            "person_id": null
+          }
+        ]
+      }
+    }
+  },
+  {
+    "op": "registerPerformance",
+    "value": {
+      "id": "2001-jnfest-ad2031",
+      "title": "AD2031 제3의 날들",
+      "source": {
+        "url": "https://www.mdilbo.com/detail/22697",
+        "type": "news",
+        "accessed_on": "2026-12-12"
+      },
+      "shared": {
+        "genre": "theatre",
+        "ensemble_ids": [
+          "theatre-dongbaek-yeosu"
+        ],
+        "work_ids": [],
+        "venue": "순천문화예술회관",
+        "venue_ids": [],
+        "series_number": "제19회 전남연극제",
+        "performance_status": "historical_schedule_unverified",
+        "documentation_note": "뮤즈 2026-12-12 원문 열람 보고에 근거. 2026-12-13 정본 제목·단체·시기 대조. 원문 독립 재열람 실패. 범위: 전남연극제 참가작 예고. 상충: 여수 파도소리와 관계 미확인, 합치지 않음. 미확인: 출연진, 수상 여부. "
+      },
+      "sessions": [
+        {
+          "date": "2001-04-13",
+          "session_count_unknown": true
+        }
+      ],
+      "credits": {
+        "title": "AD2031 제3의 날들",
+        "transcription_review": "pending",
+        "source": {
+          "url": "https://www.mdilbo.com/detail/22697",
+          "type": "news",
+          "accessed_on": "2026-12-12",
+          "label": "광주·전남 극단 대표작 가린다(무등일보 2001-04-11)",
+          "note": "뮤즈 2026-12-12 원문 열람 보고에 근거. 2026-12-13 정본 제목·단체·시기 대조. 원문 독립 재열람 실패. 범위: 전남연극제 참가작 예고. 상충: 여수 파도소리와 관계 미확인, 합치지 않음. 미확인: 출연진, 수상 여부. "
+        },
+        "credits": [
+          {
+            "id": "2001-jnfest-ad2031-credit-001",
+            "name": "장성희",
+            "role": "작",
+            "scope": "production",
+            "entity_type": "person",
+            "person_id": null
+          },
+          {
+            "id": "2001-jnfest-ad2031-credit-002",
+            "name": "송은정",
+            "role": "연출",
+            "scope": "production",
+            "entity_type": "person",
+            "person_id": null
+          }
+        ]
+      }
+    }
+  },
+  {
+    "op": "registerPerformance",
+    "value": {
+      "id": "2001-jnfest-lee-soonrye",
+      "title": "그 여자 이순례",
+      "source": {
+        "url": "https://www.mdilbo.com/detail/22697",
+        "type": "news",
+        "accessed_on": "2026-12-12"
+      },
+      "shared": {
+        "genre": "theatre",
+        "ensemble_ids": [
+          "theatre-miam"
+        ],
+        "work_ids": [],
+        "venue": "순천문화예술회관",
+        "venue_ids": [],
+        "series_number": "제19회 전남연극제",
+        "performance_status": "held_reported",
+        "documentation_note": "뮤즈 2026-12-12 원문 열람 보고에 근거. 2026-12-13 정본 제목·단체·시기 대조. 원문 독립 재열람 실패. 범위: 전남연극제 우수상. 미확인: 출연진. "
+      },
+      "sessions": [
+        {
+          "date": "2001-04-14",
+          "session_count_unknown": true
+        }
+      ],
+      "credits": {
+        "title": "그 여자 이순례",
+        "transcription_review": "pending",
+        "source": {
+          "url": "https://www.mdilbo.com/detail/22697",
+          "type": "news",
+          "accessed_on": "2026-12-12",
+          "label": "광주·전남 극단 대표작 가린다(무등일보 2001-04-11)",
+          "note": "뮤즈 2026-12-12 원문 열람 보고에 근거. 2026-12-13 정본 제목·단체·시기 대조. 원문 독립 재열람 실패. 범위: 전남연극제 우수상. 미확인: 출연진. "
+        },
+        "credits": [
+          {
+            "id": "2001-jnfest-lee-soonrye-credit-001",
+            "name": "김광림",
+            "role": "작",
+            "scope": "production",
+            "entity_type": "person",
+            "person_id": null
+          },
+          {
+            "id": "2001-jnfest-lee-soonrye-credit-002",
+            "name": "박승남",
+            "role": "연출",
+            "scope": "production",
+            "entity_type": "person",
+            "person_id": null
+          }
+        ]
+      }
+    }
+  },
+  {
+    "op": "registerPerformance",
+    "value": {
+      "id": "2001-jnfest-woman-life",
+      "title": "여자는 무엇으로 사는가",
+      "source": {
+        "url": "https://www.mdilbo.com/detail/22697",
+        "type": "news",
+        "accessed_on": "2026-12-12"
+      },
+      "shared": {
+        "genre": "theatre",
+        "ensemble_ids": [
+          "theatre-yeinbang"
+        ],
+        "work_ids": [],
+        "venue": "순천문화예술회관",
+        "venue_ids": [],
+        "series_number": "제19회 전남연극제",
+        "performance_status": "historical_schedule_unverified",
+        "documentation_note": "뮤즈 2026-12-12 원문 열람 보고에 근거. 2026-12-13 정본 제목·단체·시기 대조. 원문 독립 재열람 실패. 범위: 전남연극제 참가작 예고. 미확인: 출연진, 수상 여부. "
+      },
+      "sessions": [
+        {
+          "date": "2001-04-15",
+          "session_count_unknown": true
+        }
+      ],
+      "credits": {
+        "title": "여자는 무엇으로 사는가",
+        "transcription_review": "pending",
+        "source": {
+          "url": "https://www.mdilbo.com/detail/22697",
+          "type": "news",
+          "accessed_on": "2026-12-12",
+          "label": "광주·전남 극단 대표작 가린다(무등일보 2001-04-11)",
+          "note": "뮤즈 2026-12-12 원문 열람 보고에 근거. 2026-12-13 정본 제목·단체·시기 대조. 원문 독립 재열람 실패. 범위: 전남연극제 참가작 예고. 미확인: 출연진, 수상 여부. "
+        },
+        "credits": [
+          {
+            "id": "2001-jnfest-woman-life-credit-001",
+            "name": "박구홍",
+            "role": "작",
+            "scope": "production",
+            "entity_type": "person",
+            "person_id": null
+          },
+          {
+            "id": "2001-jnfest-woman-life-credit-002",
+            "name": "김진호",
+            "role": "연출",
+            "scope": "production",
+            "entity_type": "person",
+            "person_id": null
+          }
+        ]
+      }
+    }
+  },
+  {
+    "op": "registerPerformance",
+    "value": {
+      "id": "2001-jnfest-male-impulse",
+      "title": "남자충동",
+      "source": {
+        "url": "https://www.mdilbo.com/detail/22697",
+        "type": "news",
+        "accessed_on": "2026-12-12"
+      },
+      "shared": {
+        "genre": "theatre",
+        "ensemble_ids": [
+          "theatre-seonchang"
+        ],
+        "work_ids": [],
+        "venue": "순천문화예술회관",
+        "venue_ids": [],
+        "series_number": "제19회 전남연극제",
+        "performance_status": "held_reported",
+        "documentation_note": "뮤즈 2026-12-12 원문 열람 보고에 근거. 2026-12-13 정본 제목·단체·시기 대조. 원문 독립 재열람 실패. 범위: 전남연극제 우수상·최우수 연기상. 상충: 연출 표기 손정환(2001) vs 손종환(2002). 미확인: 공연 날짜(4/16 추정), 출연진 전체. "
+      },
+      "sessions": [
+        {
+          "date": "2001-04",
+          "session_count_unknown": true
+        }
+      ],
+      "rosters": [
+        {
+          "id": "2001-jnfest-male-impulse-cast",
+          "ensemble_id": "theatre-seonchang",
+          "concert_id": "2001-jnfest-male-impulse-1",
+          "transcription_review": "pending",
+          "source": {
+            "url": "https://www.mdilbo.com/detail/23475",
+            "type": "news",
+            "accessed_on": "2026-12-12",
+            "label": "전국연극제 전남 대표(무등일보 2001-04-18)",
+            "wiki": null,
+            "page": null,
+            "production_id": "2001-jnfest-male-impulse",
+            "note": "뮤즈 2026-12-12 원문 열람 보고에 근거. 2026-12-13 정본 제목·단체·시기 대조. 원문 독립 재열람 실패. 범위: 전남연극제 우수상·최우수 연기상. 상충: 연출 표기 손정환(2001) vs 손종환(2002). 미확인: 공연 날짜(4/16 추정), 출연진 전체. 수상자 또는 부분 출연 명단; 전원·실제 개별 출연 미확정."
+          },
+          "entries": [
+            [
+              "강대흠",
+              "미표기",
+              "actor"
+            ]
+          ]
+        }
+      ],
+      "credits": {
+        "title": "남자충동",
+        "transcription_review": "pending",
+        "source": {
+          "url": "https://www.mdilbo.com/detail/22697",
+          "type": "news",
+          "accessed_on": "2026-12-12",
+          "label": "광주·전남 극단 대표작 가린다(무등일보 2001-04-11)",
+          "note": "뮤즈 2026-12-12 원문 열람 보고에 근거. 2026-12-13 정본 제목·단체·시기 대조. 원문 독립 재열람 실패. 범위: 전남연극제 우수상·최우수 연기상. 상충: 연출 표기 손정환(2001) vs 손종환(2002). 미확인: 공연 날짜(4/16 추정), 출연진 전체. "
+        },
+        "credits": [
+          {
+            "id": "2001-jnfest-male-impulse-credit-001",
+            "name": "조광화",
+            "role": "작",
+            "scope": "production",
+            "entity_type": "person",
+            "person_id": null
+          },
+          {
+            "id": "2001-jnfest-male-impulse-credit-002",
+            "name": "손정환",
+            "role": "연출",
+            "scope": "production",
+            "entity_type": "person",
+            "person_id": null
+          }
+        ]
+      }
+    }
+  },
+  {
+    "op": "registerPerformance",
+    "value": {
+      "id": "2002-jnfest-yi-baegun",
+      "title": "이(爾)",
+      "source": {
+        "url": "https://www.mdilbo.com/detail/58296",
+        "type": "news",
+        "accessed_on": "2026-12-12"
+      },
+      "shared": {
+        "genre": "theatre",
+        "ensemble_ids": [
+          "theatre-baegun"
+        ],
+        "work_ids": [],
+        "venue": "광양문예회관",
+        "venue_ids": [
+          "gwangyang-culture-center"
+        ],
+        "series_number": "제20회 전남연극제",
+        "performance_status": "historical_schedule_unverified",
+        "documentation_note": "뮤즈 2026-12-12 원문 열람 보고에 근거. 2026-12-13 정본 제목·단체·시기 대조. 원문 독립 재열람 실패. 범위: 제20회 전남연극제 참가작, 전국 본선 전남 대표·연기상(전남 최우수 추정). 상충: 2000년 광양 민예와 동일 단체인지 미확인. 미확인: 전남연극제 수상 직접 확인, 출연진 전체. 10월 전국 본선과 분리; 본선 수상 배우를 지역 회차 명부에 전용하지 않음."
+      },
+      "sessions": [
+        {
+          "date": "2002-04-18",
+          "session_count_unknown": true
+        }
+      ],
+      "credits": {
+        "title": "이(爾)",
+        "transcription_review": "pending",
+        "source": {
+          "url": "https://www.mdilbo.com/detail/58296",
+          "type": "news",
+          "accessed_on": "2026-12-12",
+          "label": "진솔한 인생얘기 무대통해 재음미(무등일보 2002-04-11)",
+          "note": "뮤즈 2026-12-12 원문 열람 보고에 근거. 2026-12-13 정본 제목·단체·시기 대조. 원문 독립 재열람 실패. 범위: 제20회 전남연극제 참가작, 전국 본선 전남 대표·연기상(전남 최우수 추정). 상충: 2000년 광양 민예와 동일 단체인지 미확인. 미확인: 전남연극제 수상 직접 확인, 출연진 전체. "
+        },
+        "credits": [
+          {
+            "id": "2002-jnfest-yi-baegun-credit-001",
+            "name": "김태웅",
+            "role": "작",
+            "scope": "production",
+            "entity_type": "person",
+            "person_id": null
+          },
+          {
+            "id": "2002-jnfest-yi-baegun-credit-002",
+            "name": "조석주",
+            "role": "연출",
+            "scope": "production",
+            "entity_type": "person",
+            "person_id": null
+          }
+        ]
+      }
+    }
+  },
+  {
+    "op": "updateConcert",
+    "id": "mokpo-thesis-118-1",
+    "expect": {
+      "date": "2002",
+      "venue": null,
+      "venue_ids": []
+    },
+    "changes": {
+      "date": "2002-04-19",
+      "venue": "광양문예회관",
+      "venue_ids": [
+        "gwangyang-culture-center"
+      ]
+    }
+  },
+  {
+    "op": "appendNote",
+    "target": "concert",
+    "id": "mokpo-thesis-118-1",
+    "text": "뮤즈 2026-12-12 원문 열람 보고에 근거. 2026-12-13 정본 제목·단체·시기 대조. 원문 독립 재열람 실패. 범위: 제20회 전남연극제 참가작. 상충: 연출 표기 손종환(2002) vs 손정환(2001). 미확인: 출연진, 수상 여부. 기존 2002년 선창 공연 기록의 날짜와 장소 정밀화.",
+    "source": {
+      "url": "https://www.mdilbo.com/detail/58901",
+      "type": "news",
+      "accessed_on": "2026-12-12"
+    }
+  },
+  {
+    "op": "registerPerformance",
+    "value": {
+      "id": "2002-jnfest-flower-cart",
+      "title": "꽃마차는 달려간다",
+      "source": {
+        "url": "https://www.mdilbo.com/detail/58296",
+        "type": "news",
+        "accessed_on": "2026-12-12"
+      },
+      "shared": {
+        "genre": "theatre",
+        "ensemble_ids": [
+          "theatre-miam"
+        ],
+        "work_ids": [],
+        "venue": "광양문예회관",
+        "venue_ids": [
+          "gwangyang-culture-center"
+        ],
+        "series_number": "제20회 전남연극제",
+        "performance_status": "historical_schedule_unverified",
+        "documentation_note": "뮤즈 2026-12-12 원문 열람 보고에 근거. 2026-12-13 정본 제목·단체·시기 대조. 원문 독립 재열람 실패. 범위: 제20회 전남연극제 참가작, 16:00·19:00 2회. 상충: 광주 터 동명작과 별개 제작. 미확인: 출연진. "
+      },
+      "sessions": [
+        {
+          "date": "2002-04-20",
+          "time": "16:00"
+        },
+        {
+          "date": "2002-04-20",
+          "time": "19:00"
+        }
+      ],
+      "credits": {
+        "title": "꽃마차는 달려간다",
+        "transcription_review": "pending",
+        "source": {
+          "url": "https://www.mdilbo.com/detail/58296",
+          "type": "news",
+          "accessed_on": "2026-12-12",
+          "label": "진솔한 인생얘기 무대통해 재음미(무등일보 2002-04-11)",
+          "note": "뮤즈 2026-12-12 원문 열람 보고에 근거. 2026-12-13 정본 제목·단체·시기 대조. 원문 독립 재열람 실패. 범위: 제20회 전남연극제 참가작, 16:00·19:00 2회. 상충: 광주 터 동명작과 별개 제작. 미확인: 출연진. "
+        },
+        "credits": [
+          {
+            "id": "2002-jnfest-flower-cart-credit-001",
+            "name": "김태수",
+            "role": "작",
+            "scope": "production",
+            "entity_type": "person",
+            "person_id": null
+          },
+          {
+            "id": "2002-jnfest-flower-cart-credit-002",
+            "name": "박승남",
+            "role": "연출",
+            "scope": "production",
+            "entity_type": "person",
+            "person_id": null
+          }
+        ]
+      }
+    }
+  },
+  {
+    "op": "registerPerformance",
+    "value": {
+      "id": "2002-jnfest-oksu",
+      "title": "옥수동에 서면 압구정동이 보인다",
+      "source": {
+        "url": "https://www.mdilbo.com/detail/58296",
+        "type": "news",
+        "accessed_on": "2026-12-12"
+      },
+      "shared": {
+        "genre": "theatre",
+        "ensemble_ids": [
+          "theatre-geoul-jeonnam-historic"
+        ],
+        "work_ids": [],
+        "venue": "광양문예회관",
+        "venue_ids": [
+          "gwangyang-culture-center"
+        ],
+        "series_number": "제20회 전남연극제",
+        "performance_status": "historical_schedule_unverified",
+        "documentation_note": "뮤즈 2026-12-12 원문 열람 보고에 근거. 2026-12-13 정본 제목·단체·시기 대조. 원문 독립 재열람 실패. 범위: 제20회 전남연극제 참가작. 미확인: 출연진. "
+      },
+      "sessions": [
+        {
+          "date": "2002-04-21",
+          "session_count_unknown": true
+        }
+      ],
+      "credits": {
+        "title": "옥수동에 서면 압구정동이 보인다",
+        "transcription_review": "pending",
+        "source": {
+          "url": "https://www.mdilbo.com/detail/58296",
+          "type": "news",
+          "accessed_on": "2026-12-12",
+          "label": "진솔한 인생얘기 무대통해 재음미(무등일보 2002-04-11)",
+          "note": "뮤즈 2026-12-12 원문 열람 보고에 근거. 2026-12-13 정본 제목·단체·시기 대조. 원문 독립 재열람 실패. 범위: 제20회 전남연극제 참가작. 미확인: 출연진. "
+        },
+        "credits": [
+          {
+            "id": "2002-jnfest-oksu-credit-001",
+            "name": "김태수",
+            "role": "작",
+            "scope": "production",
+            "entity_type": "person",
+            "person_id": null
+          },
+          {
+            "id": "2002-jnfest-oksu-credit-002",
+            "name": "김종호",
+            "role": "연출",
+            "scope": "production",
+            "entity_type": "person",
+            "person_id": null
+          }
+        ]
+      }
+    }
+  },
+  {
+    "op": "registerPerformance",
+    "value": {
+      "id": "2002-jnfest-little-grandmother",
+      "title": "작은 할머니",
+      "source": {
+        "url": "https://www.mdilbo.com/detail/58296",
+        "type": "news",
+        "accessed_on": "2026-12-12"
+      },
+      "shared": {
+        "genre": "theatre",
+        "ensemble_ids": [
+          "theatre-padosori-yeosu"
+        ],
+        "work_ids": [],
+        "venue": "광양문예회관",
+        "venue_ids": [
+          "gwangyang-culture-center"
+        ],
+        "series_number": "제20회 전남연극제",
+        "performance_status": "historical_schedule_unverified",
+        "documentation_note": "뮤즈 2026-12-12 원문 열람 보고에 근거. 2026-12-13 정본 제목·단체·시기 대조. 원문 독립 재열람 실패. 범위: 제20회 전남연극제 참가작. 상충: 작가 표기 임인미(무등) vs 엄인희(문화예술지 스니펫). 미확인: 출연진. "
+      },
+      "sessions": [
+        {
+          "date": "2002-04-22",
+          "session_count_unknown": true
+        }
+      ],
+      "credits": {
+        "title": "작은 할머니",
+        "transcription_review": "pending",
+        "source": {
+          "url": "https://www.mdilbo.com/detail/58296",
+          "type": "news",
+          "accessed_on": "2026-12-12",
+          "label": "진솔한 인생얘기 무대통해 재음미(무등일보 2002-04-11)",
+          "note": "뮤즈 2026-12-12 원문 열람 보고에 근거. 2026-12-13 정본 제목·단체·시기 대조. 원문 독립 재열람 실패. 범위: 제20회 전남연극제 참가작. 상충: 작가 표기 임인미(무등) vs 엄인희(문화예술지 스니펫). 미확인: 출연진. "
+        },
+        "credits": [
+          {
+            "id": "2002-jnfest-little-grandmother-credit-001",
+            "name": "강기호",
+            "role": "연출",
+            "scope": "production",
+            "entity_type": "person",
+            "person_id": null
+          }
+        ]
+      }
+    }
+  },
+  {
+    "op": "registerPerformance",
+    "value": {
+      "id": "2002-jnfest-awkward-people",
+      "title": "서툰 사람",
+      "source": {
+        "url": "https://www.mdilbo.com/detail/58296",
+        "type": "news",
+        "accessed_on": "2026-12-12"
+      },
+      "shared": {
+        "genre": "theatre",
+        "ensemble_ids": [
+          "theatre-yeinbang"
+        ],
+        "work_ids": [],
+        "venue": "광양문예회관",
+        "venue_ids": [
+          "gwangyang-culture-center"
+        ],
+        "series_number": "제20회 전남연극제",
+        "performance_status": "historical_schedule_unverified",
+        "documentation_note": "뮤즈 2026-12-12 원문 열람 보고에 근거. 2026-12-13 정본 제목·단체·시기 대조. 원문 독립 재열람 실패. 범위: 제20회 전남연극제 참가작. 상충: 제목 서툰 사람/서툰 사람들 표기 차이. 미확인: 출연진. "
+      },
+      "sessions": [
+        {
+          "date": "2002-04-23",
+          "session_count_unknown": true
+        }
+      ],
+      "credits": {
+        "title": "서툰 사람",
+        "transcription_review": "pending",
+        "source": {
+          "url": "https://www.mdilbo.com/detail/58296",
+          "type": "news",
+          "accessed_on": "2026-12-12",
+          "label": "진솔한 인생얘기 무대통해 재음미(무등일보 2002-04-11)",
+          "note": "뮤즈 2026-12-12 원문 열람 보고에 근거. 2026-12-13 정본 제목·단체·시기 대조. 원문 독립 재열람 실패. 범위: 제20회 전남연극제 참가작. 상충: 제목 서툰 사람/서툰 사람들 표기 차이. 미확인: 출연진. "
+        },
+        "credits": [
+          {
+            "id": "2002-jnfest-awkward-people-credit-001",
+            "name": "장진",
+            "role": "작",
+            "scope": "production",
+            "entity_type": "person",
+            "person_id": null
+          },
+          {
+            "id": "2002-jnfest-awkward-people-credit-002",
+            "name": "김진호",
+            "role": "연출",
+            "scope": "production",
+            "entity_type": "person",
+            "person_id": null
+          }
+        ]
+      }
+    }
+  },
+  {
+    "op": "registerPerformance",
+    "value": {
+      "id": "2005-jnfest-bloom-fall",
+      "title": "피고지고 피고지고",
+      "source": {
+        "url": "https://www.mdilbo.com/detail/159952",
+        "type": "news",
+        "accessed_on": "2026-12-12"
+      },
+      "shared": {
+        "genre": "theatre",
+        "ensemble_ids": [
+          "theatre-yeinbang"
+        ],
+        "work_ids": [],
+        "venue": "나주문예회관",
+        "venue_ids": [],
+        "series_number": "제23회 전남연극제",
+        "performance_status": "historical_schedule_unverified",
+        "documentation_note": "뮤즈 2026-12-12 원문 열람 보고에 근거. 2026-12-13 정본 제목·단체·시기 대조. 원문 독립 재열람 실패. 범위: 제23회 전남연극제 개막 예고. 출연 배우명 없음. 등장인물: 왕오·천축·국전(배역명). 상충: 2007년 광주 청춘 '피고지고 피고지고'와 별개 제작. 미확인: 공연일별 날짜, 출연진·제작진, 수상 결과, DB 등록 여부. 축제 기간 4/21~26, 해당 작품의 일자 미상. 월 단위 앵커로 저장."
+      },
+      "sessions": [
+        {
+          "date": "2005-04",
+          "session_count_unknown": true
+        }
+      ]
+    }
+  },
+  {
+    "op": "registerPerformance",
+    "value": {
+      "id": "2005-jnfest-harmonium",
+      "title": "풍금소리",
+      "source": {
+        "url": "https://www.mdilbo.com/detail/159952",
+        "type": "news",
+        "accessed_on": "2026-12-12"
+      },
+      "shared": {
+        "genre": "theatre",
+        "ensemble_ids": [
+          "theatre-geoul-jeonnam-historic"
+        ],
+        "work_ids": [],
+        "venue": "나주문예회관",
+        "venue_ids": [],
+        "series_number": "제23회 전남연극제",
+        "performance_status": "historical_schedule_unverified",
+        "documentation_note": "뮤즈 2026-12-12 원문 열람 보고에 근거. 2026-12-13 정본 제목·단체·시기 대조. 원문 독립 재열람 실패. 범위: 제23회 전남연극제 개막 예고. 출연 배우명 없음. 등장인물: 천덕이·창호·길녀·신기료 영감·분이(배역명). 상충: 2007년 광주 청춘 '피고지고 피고지고'와 별개 제작. 미확인: 공연일별 날짜, 출연진·제작진, 수상 결과, DB 등록 여부. 축제 기간 4/21~26, 해당 작품의 일자 미상. 월 단위 앵커로 저장."
+      },
+      "sessions": [
+        {
+          "date": "2005-04",
+          "session_count_unknown": true
+        }
+      ]
+    }
+  },
+  {
+    "op": "registerPerformance",
+    "value": {
+      "id": "2005-jnfest-october-song",
+      "title": "시월의 노래",
+      "source": {
+        "url": "https://www.mdilbo.com/detail/159952",
+        "type": "news",
+        "accessed_on": "2026-12-12"
+      },
+      "shared": {
+        "genre": "theatre",
+        "ensemble_ids": [
+          "theatre-padosori-yeosu"
+        ],
+        "work_ids": [],
+        "venue": "나주문예회관",
+        "venue_ids": [],
+        "series_number": "제23회 전남연극제",
+        "performance_status": "historical_schedule_unverified",
+        "documentation_note": "뮤즈 2026-12-12 원문 열람 보고에 근거. 2026-12-13 정본 제목·단체·시기 대조. 원문 독립 재열람 실패. 범위: 제23회 전남연극제 개막 예고. 출연 배우명 없음. 등장인물: 이성준(배역명). 상충: 2007년 광주 청춘 '피고지고 피고지고'와 별개 제작. 미확인: 공연일별 날짜, 출연진·제작진, 수상 결과, DB 등록 여부. 축제 기간 4/21~26, 해당 작품의 일자 미상. 월 단위 앵커로 저장."
+      },
+      "sessions": [
+        {
+          "date": "2005-04",
+          "session_count_unknown": true
+        }
+      ]
+    }
+  },
+  {
+    "op": "registerPerformance",
+    "value": {
+      "id": "2005-jnfest-acacia",
+      "title": "아카시아 흰 꽃은 바람에 날리고",
+      "source": {
+        "url": "https://www.mdilbo.com/detail/159952",
+        "type": "news",
+        "accessed_on": "2026-12-12"
+      },
+      "shared": {
+        "genre": "theatre",
+        "ensemble_ids": [
+          "theatre-baegun"
+        ],
+        "work_ids": [],
+        "venue": "나주문예회관",
+        "venue_ids": [],
+        "series_number": "제23회 전남연극제",
+        "performance_status": "historical_schedule_unverified",
+        "documentation_note": "뮤즈 2026-12-12 원문 열람 보고에 근거. 2026-12-13 정본 제목·단체·시기 대조. 원문 독립 재열람 실패. 범위: 제23회 전남연극제 개막 예고. 출연 배우명 없음. 등장인물: 서일(배역명). 상충: 2007년 광주 청춘 '피고지고 피고지고'와 별개 제작. 미확인: 공연일별 날짜, 출연진·제작진, 수상 결과, DB 등록 여부. 축제 기간 4/21~26, 해당 작품의 일자 미상. 월 단위 앵커로 저장."
+      },
+      "sessions": [
+        {
+          "date": "2005-04",
+          "session_count_unknown": true
+        }
+      ]
+    }
+  },
+  {
+    "op": "registerPerformance",
+    "value": {
+      "id": "2005-jnfest-come-see-me",
+      "title": "날 보러 와요",
+      "source": {
+        "url": "https://www.mdilbo.com/detail/159952",
+        "type": "news",
+        "accessed_on": "2026-12-12"
+      },
+      "shared": {
+        "genre": "theatre",
+        "ensemble_ids": [
+          "theatre-seonchang"
+        ],
+        "work_ids": [],
+        "venue": "나주문예회관",
+        "venue_ids": [],
+        "series_number": "제23회 전남연극제",
+        "performance_status": "historical_schedule_unverified",
+        "documentation_note": "뮤즈 2026-12-12 원문 열람 보고에 근거. 2026-12-13 정본 제목·단체·시기 대조. 원문 독립 재열람 실패. 범위: 제23회 전남연극제 개막 예고. 출연 배우명 없음. 등장인물: 김반장·김형사·박형사·조형사(배역명). 상충: 2007년 광주 청춘 '피고지고 피고지고'와 별개 제작. 미확인: 공연일별 날짜, 출연진·제작진, 수상 결과, DB 등록 여부. 축제 기간 4/21~26, 해당 작품의 일자 미상. 월 단위 앵커로 저장."
+      },
+      "sessions": [
+        {
+          "date": "2005-04",
+          "session_count_unknown": true
+        }
+      ]
+    }
+  },
+  {
+    "op": "registerPerformance",
+    "value": {
+      "id": "2005-jnfest-pine-house",
+      "title": "소나무집 여인아",
+      "source": {
+        "url": "https://www.mdilbo.com/detail/159952",
+        "type": "news",
+        "accessed_on": "2026-12-12"
+      },
+      "shared": {
+        "genre": "theatre",
+        "ensemble_ids": [
+          "theatre-miam"
+        ],
+        "work_ids": [],
+        "venue": "나주문예회관",
+        "venue_ids": [],
+        "series_number": "제23회 전남연극제",
+        "performance_status": "historical_schedule_unverified",
+        "documentation_note": "뮤즈 2026-12-12 원문 열람 보고에 근거. 2026-12-13 정본 제목·단체·시기 대조. 원문 독립 재열람 실패. 범위: 제23회 전남연극제 개막 예고. 출연 배우명 없음. 등장인물: 진여사·구비서(배역명). 상충: 2007년 광주 청춘 '피고지고 피고지고'와 별개 제작. 미확인: 공연일별 날짜, 출연진·제작진, 수상 결과, DB 등록 여부. 축제 기간 4/21~26, 해당 작품의 일자 미상. 월 단위 앵커로 저장."
+      },
+      "sessions": [
+        {
+          "date": "2005-04",
+          "session_count_unknown": true
+        }
+      ]
+    }
+  },
+  {
+    "op": "registerPerformance",
+    "value": {
+      "id": "2011-jnfest-beautiful-farewell",
+      "title": "세상에서 가장 아름다운 이별",
+      "source": {
+        "url": "https://www.mdilbo.com/detail/349904",
+        "type": "news",
+        "accessed_on": "2026-12-12"
+      },
+      "shared": {
+        "genre": "theatre",
+        "ensemble_ids": [
+          "theatre-yeinbang"
+        ],
+        "work_ids": [],
+        "venue": "나주문예회관",
+        "venue_ids": [],
+        "series_number": "제29회 전남연극제",
+        "performance_status": "historical_schedule_unverified",
+        "documentation_note": "뮤즈 2026-12-12 원문 열람 보고에 근거. 2026-12-13 정본 제목·단체·시기 대조. 원문 독립 재열람 실패. 범위: 개막 기사 참가작 명단, 출연진 없음. 미확인: 수상·출연진·정확한 날짜 일부. "
+      },
+      "sessions": [
+        {
+          "date": "2011-04-25",
+          "session_count_unknown": true
+        }
+      ],
+      "credits": {
+        "title": "세상에서 가장 아름다운 이별",
+        "transcription_review": "pending",
+        "source": {
+          "url": "https://www.mdilbo.com/detail/349904",
+          "type": "news",
+          "accessed_on": "2026-12-12",
+          "label": "제29회 전남연극제 나주서 팡파르",
+          "note": "뮤즈 2026-12-12 원문 열람 보고에 근거. 2026-12-13 정본 제목·단체·시기 대조. 원문 독립 재열람 실패. 범위: 개막 기사 참가작 명단, 출연진 없음. 미확인: 수상·출연진·정확한 날짜 일부. "
+        },
+        "credits": [
+          {
+            "id": "2011-jnfest-beautiful-farewell-credit-001",
+            "name": "송수영",
+            "role": "연출",
+            "scope": "production",
+            "entity_type": "person",
+            "person_id": null
+          }
+        ]
+      }
+    }
+  },
+  {
+    "op": "registerPerformance",
+    "value": {
+      "id": "2011-jnfest-comedy-club",
+      "title": "코메디 클럽에서 울다",
+      "source": {
+        "url": "https://www.mdilbo.com/detail/349904",
+        "type": "news",
+        "accessed_on": "2026-12-12"
+      },
+      "shared": {
+        "genre": "theatre",
+        "ensemble_ids": [
+          "theatre-padosori-yeosu"
+        ],
+        "work_ids": [],
+        "venue": "나주문예회관",
+        "venue_ids": [],
+        "series_number": "제29회 전남연극제",
+        "performance_status": "historical_schedule_unverified",
+        "documentation_note": "뮤즈 2026-12-12 원문 열람 보고에 근거. 2026-12-13 정본 제목·단체·시기 대조. 원문 독립 재열람 실패. 범위: 개막 기사 참가작 명단, 출연진 없음. 미확인: 수상·출연진·정확한 날짜 일부. "
+      },
+      "sessions": [
+        {
+          "date": "2011-04-26",
+          "session_count_unknown": true
+        }
+      ],
+      "credits": {
+        "title": "코메디 클럽에서 울다",
+        "transcription_review": "pending",
+        "source": {
+          "url": "https://www.mdilbo.com/detail/349904",
+          "type": "news",
+          "accessed_on": "2026-12-12",
+          "label": "제29회 전남연극제 나주서 팡파르",
+          "note": "뮤즈 2026-12-12 원문 열람 보고에 근거. 2026-12-13 정본 제목·단체·시기 대조. 원문 독립 재열람 실패. 범위: 개막 기사 참가작 명단, 출연진 없음. 미확인: 수상·출연진·정확한 날짜 일부. "
+        },
+        "credits": [
+          {
+            "id": "2011-jnfest-comedy-club-credit-001",
+            "name": "강기호",
+            "role": "연출",
+            "scope": "production",
+            "entity_type": "person",
+            "person_id": null
+          }
+        ]
+      }
+    }
+  },
+  {
+    "op": "registerPerformance",
+    "value": {
+      "id": "2011-jnfest-overhill",
+      "title": "언덕을 넘어서 가자",
+      "source": {
+        "url": "https://www.mdilbo.com/detail/349904",
+        "type": "news",
+        "accessed_on": "2026-12-12"
+      },
+      "shared": {
+        "genre": "theatre",
+        "ensemble_ids": [
+          "theatre-miam"
+        ],
+        "work_ids": [],
+        "venue": "나주문예회관",
+        "venue_ids": [],
+        "series_number": "제29회 전남연극제",
+        "performance_status": "historical_schedule_unverified",
+        "documentation_note": "뮤즈 2026-12-12 원문 열람 보고에 근거. 2026-12-13 정본 제목·단체·시기 대조. 원문 독립 재열람 실패. 범위: 개막 기사 참가작 명단, 출연진 없음. 미확인: 수상·출연진·정확한 날짜 일부. "
+      },
+      "sessions": [
+        {
+          "date": "2011-04-27",
+          "session_count_unknown": true
+        }
+      ],
+      "credits": {
+        "title": "언덕을 넘어서 가자",
+        "transcription_review": "pending",
+        "source": {
+          "url": "https://www.mdilbo.com/detail/349904",
+          "type": "news",
+          "accessed_on": "2026-12-12",
+          "label": "제29회 전남연극제 나주서 팡파르",
+          "note": "뮤즈 2026-12-12 원문 열람 보고에 근거. 2026-12-13 정본 제목·단체·시기 대조. 원문 독립 재열람 실패. 범위: 개막 기사 참가작 명단, 출연진 없음. 미확인: 수상·출연진·정확한 날짜 일부. "
+        },
+        "credits": [
+          {
+            "id": "2011-jnfest-overhill-credit-001",
+            "name": "김필용",
+            "role": "연출",
+            "scope": "production",
+            "entity_type": "person",
+            "person_id": null
+          }
+        ]
+      }
+    }
+  },
+  {
+    "op": "registerPerformance",
+    "value": {
+      "id": "2011-jnfest-kyungsuk",
+      "title": "경숙이 경숙아버지",
+      "source": {
+        "url": "https://www.mdilbo.com/detail/349904",
+        "type": "news",
+        "accessed_on": "2026-12-12"
+      },
+      "shared": {
+        "genre": "theatre",
+        "ensemble_ids": [
+          "theatre-minye-gwangyang"
+        ],
+        "work_ids": [],
+        "venue": "나주문예회관",
+        "venue_ids": [],
+        "series_number": "제29회 전남연극제",
+        "performance_status": "historical_schedule_unverified",
+        "documentation_note": "뮤즈 2026-12-12 원문 열람 보고에 근거. 2026-12-13 정본 제목·단체·시기 대조. 원문 독립 재열람 실패. 범위: 개막 기사 참가작 명단, 출연진 없음. 미확인: 수상·출연진·정확한 날짜 일부. "
+      },
+      "sessions": [
+        {
+          "date": "2011-04",
+          "session_count_unknown": true
+        }
+      ],
+      "credits": {
+        "title": "경숙이 경숙아버지",
+        "transcription_review": "pending",
+        "source": {
+          "url": "https://www.mdilbo.com/detail/349904",
+          "type": "news",
+          "accessed_on": "2026-12-12",
+          "label": "제29회 전남연극제 나주서 팡파르",
+          "note": "뮤즈 2026-12-12 원문 열람 보고에 근거. 2026-12-13 정본 제목·단체·시기 대조. 원문 독립 재열람 실패. 범위: 개막 기사 참가작 명단, 출연진 없음. 미확인: 수상·출연진·정확한 날짜 일부. "
+        },
+        "credits": [
+          {
+            "id": "2011-jnfest-kyungsuk-credit-001",
+            "name": "김종화",
+            "role": "연출",
+            "scope": "production",
+            "entity_type": "person",
+            "person_id": null
+          }
+        ]
+      }
+    }
+  },
+  {
+    "op": "registerPerformance",
+    "value": {
+      "id": "2011-jnfest-limitations",
+      "title": "그녀들만이 아는 공소시효",
+      "source": {
+        "url": "https://www.mdilbo.com/detail/349904",
+        "type": "news",
+        "accessed_on": "2026-12-12"
+      },
+      "shared": {
+        "genre": "theatre",
+        "ensemble_ids": [
+          "theatre-geoul-jeonnam-historic"
+        ],
+        "work_ids": [],
+        "venue": "나주문예회관",
+        "venue_ids": [],
+        "series_number": "제29회 전남연극제",
+        "performance_status": "historical_schedule_unverified",
+        "documentation_note": "뮤즈 2026-12-12 원문 열람 보고에 근거. 2026-12-13 정본 제목·단체·시기 대조. 원문 독립 재열람 실패. 범위: 개막 기사 참가작 명단, 출연진 없음. 미확인: 수상·출연진·정확한 날짜 일부. "
+      },
+      "sessions": [
+        {
+          "date": "2011-04",
+          "session_count_unknown": true
+        }
+      ],
+      "credits": {
+        "title": "그녀들만이 아는 공소시효",
+        "transcription_review": "pending",
+        "source": {
+          "url": "https://www.mdilbo.com/detail/349904",
+          "type": "news",
+          "accessed_on": "2026-12-12",
+          "label": "제29회 전남연극제 나주서 팡파르",
+          "note": "뮤즈 2026-12-12 원문 열람 보고에 근거. 2026-12-13 정본 제목·단체·시기 대조. 원문 독립 재열람 실패. 범위: 개막 기사 참가작 명단, 출연진 없음. 미확인: 수상·출연진·정확한 날짜 일부. "
+        },
+        "credits": [
+          {
+            "id": "2011-jnfest-limitations-credit-001",
+            "name": "김종호",
+            "role": "연출",
+            "scope": "production",
+            "entity_type": "person",
+            "person_id": null
+          }
+        ]
+      }
+    }
+  },
+  {
+    "op": "registerPerformance",
+    "value": {
+      "id": "2011-jnfest-pollack",
+      "title": "북어대가리",
+      "source": {
+        "url": "https://www.mdilbo.com/detail/349904",
+        "type": "news",
+        "accessed_on": "2026-12-12"
+      },
+      "shared": {
+        "genre": "theatre",
+        "ensemble_ids": [
+          "theatre-seonchang"
+        ],
+        "work_ids": [],
+        "venue": "나주문예회관",
+        "venue_ids": [],
+        "series_number": "제29회 전남연극제",
+        "performance_status": "historical_schedule_unverified",
+        "documentation_note": "뮤즈 2026-12-12 원문 열람 보고에 근거. 2026-12-13 정본 제목·단체·시기 대조. 원문 독립 재열람 실패. 범위: 개막 기사 참가작 명단, 출연진 없음. 미확인: 수상·출연진·정확한 날짜 일부. "
+      },
+      "sessions": [
+        {
+          "date": "2011-04-30",
+          "session_count_unknown": true
+        }
+      ],
+      "credits": {
+        "title": "북어대가리",
+        "transcription_review": "pending",
+        "source": {
+          "url": "https://www.mdilbo.com/detail/349904",
+          "type": "news",
+          "accessed_on": "2026-12-12",
+          "label": "제29회 전남연극제 나주서 팡파르",
+          "note": "뮤즈 2026-12-12 원문 열람 보고에 근거. 2026-12-13 정본 제목·단체·시기 대조. 원문 독립 재열람 실패. 범위: 개막 기사 참가작 명단, 출연진 없음. 미확인: 수상·출연진·정확한 날짜 일부. "
+        },
+        "credits": [
+          {
+            "id": "2011-jnfest-pollack-credit-001",
+            "name": "장가람",
+            "role": "연출",
+            "scope": "production",
+            "entity_type": "person",
+            "person_id": null
+          }
+        ]
+      }
+    }
+  },
+  {
+    "op": "registerPerformance",
+    "value": {
+      "id": "2019-jnfest-photo",
+      "title": "오거리사진관",
+      "source": {
+        "url": "https://metroseoul.co.kr/article/2019040700060",
+        "type": "news",
+        "accessed_on": "2026-12-12"
+      },
+      "shared": {
+        "genre": "theatre",
+        "ensemble_ids": [
+          "theatre-mungchideul"
+        ],
+        "work_ids": [],
+        "venue": "순천문화예술회관",
+        "venue_ids": [],
+        "series_number": "제37회 전남연극제",
+        "performance_status": "historical_schedule_unverified",
+        "documentation_note": "뮤즈 2026-12-12 원문 열람 보고에 근거. 2026-12-13 정본 제목·단체·시기 대조. 원문 독립 재열람 실패. 범위: 제37회 전남연극제 공개 일정, 출연진 없음. 상충: 메트로서울 기사가 본선을 '제4회 대한민국연극제'로 표기(실제 제37회, 기사 오류). 미확인: 출연진·제작진 미확인. "
+      },
+      "sessions": [
+        {
+          "date": "2019-04-07",
+          "session_count_unknown": true
+        }
+      ]
+    }
+  },
+  {
+    "op": "registerPerformance",
+    "value": {
+      "id": "2019-jnfest-awkward-people",
+      "title": "서툰 사람들",
+      "source": {
+        "url": "https://metroseoul.co.kr/article/2019040700060",
+        "type": "news",
+        "accessed_on": "2026-12-12"
+      },
+      "shared": {
+        "genre": "theatre",
+        "ensemble_ids": [
+          "theatre-seonchang"
+        ],
+        "work_ids": [],
+        "venue": "순천문화예술회관",
+        "venue_ids": [],
+        "series_number": "제37회 전남연극제",
+        "performance_status": "historical_schedule_unverified",
+        "documentation_note": "뮤즈 2026-12-12 원문 열람 보고에 근거. 2026-12-13 정본 제목·단체·시기 대조. 원문 독립 재열람 실패. 범위: 제37회 전남연극제 공개 일정, 출연진 없음. 미확인: 출연진·제작진 미확인. "
+      },
+      "sessions": [
+        {
+          "date": "2019-04-09",
+          "session_count_unknown": true
+        }
+      ]
+    }
+  },
+  {
+    "op": "registerPerformance",
+    "value": {
+      "id": "2019-jnfest-mayonnaise",
+      "title": "마요네즈",
+      "source": {
+        "url": "https://metroseoul.co.kr/article/2019040700060",
+        "type": "news",
+        "accessed_on": "2026-12-12"
+      },
+      "shared": {
+        "genre": "theatre",
+        "ensemble_ids": [
+          "theatre-miam"
+        ],
+        "work_ids": [],
+        "venue": "순천문화예술회관",
+        "venue_ids": [],
+        "series_number": "제37회 전남연극제",
+        "performance_status": "historical_schedule_unverified",
+        "documentation_note": "뮤즈 2026-12-12 원문 열람 보고에 근거. 2026-12-13 정본 제목·단체·시기 대조. 원문 독립 재열람 실패. 범위: 제37회 전남연극제 공개 일정, 출연진 없음. 미확인: 출연진·제작진 미확인. "
+      },
+      "sessions": [
+        {
+          "date": "2019-04-10",
+          "session_count_unknown": true
+        }
+      ]
+    }
+  },
+  {
+    "op": "registerPerformance",
+    "value": {
+      "id": "2019-jnfest-kyungsuk",
+      "title": "경숙이, 경숙아버지",
+      "source": {
+        "url": "https://metroseoul.co.kr/article/2019040700060",
+        "type": "news",
+        "accessed_on": "2026-12-12"
+      },
+      "shared": {
+        "genre": "theatre",
+        "ensemble_ids": [
+          "theatre-baegun"
+        ],
+        "work_ids": [],
+        "venue": "순천문화예술회관",
+        "venue_ids": [],
+        "series_number": "제37회 전남연극제",
+        "performance_status": "historical_schedule_unverified",
+        "documentation_note": "뮤즈 2026-12-12 원문 열람 보고에 근거. 2026-12-13 정본 제목·단체·시기 대조. 원문 독립 재열람 실패. 범위: 제37회 전남연극제 공개 일정, 출연진 없음. 미확인: 제37회 전남연극제 대상(프라임경제 2019-04-19 스니펫, 원문 미열람). 출연진·제작진 미확인. "
+      },
+      "sessions": [
+        {
+          "date": "2019-04-11",
+          "session_count_unknown": true
+        }
+      ]
+    }
+  },
+  {
+    "op": "registerPerformance",
+    "value": {
+      "id": "2019-jnfest-old-bike",
+      "title": "늙은 자전거",
+      "source": {
+        "url": "https://metroseoul.co.kr/article/2019040700060",
+        "type": "news",
+        "accessed_on": "2026-12-12"
+      },
+      "shared": {
+        "genre": "theatre",
+        "ensemble_ids": [
+          "theatre-ppeol"
+        ],
+        "work_ids": [],
+        "venue": "순천문화예술회관",
+        "venue_ids": [],
+        "series_number": "제37회 전남연극제",
+        "performance_status": "historical_schedule_unverified",
+        "documentation_note": "뮤즈 2026-12-12 원문 열람 보고에 근거. 2026-12-13 정본 제목·단체·시기 대조. 원문 독립 재열람 실패. 범위: 제37회 전남연극제 공개 일정, 출연진 없음. 미확인: 출연진·제작진 미확인. "
+      },
+      "sessions": [
+        {
+          "date": "2019-04-12",
+          "session_count_unknown": true
+        }
+      ]
+    }
+  },
+  {
+    "op": "registerPerformance",
+    "value": {
+      "id": "2019-jnfest-ugly-you",
+      "title": "못생긴 당신",
+      "source": {
+        "url": "https://metroseoul.co.kr/article/2019040700060",
+        "type": "news",
+        "accessed_on": "2026-12-12"
+      },
+      "shared": {
+        "genre": "theatre",
+        "ensemble_ids": [
+          "theatre-yeinbang"
+        ],
+        "work_ids": [],
+        "venue": "순천문화예술회관",
+        "venue_ids": [],
+        "series_number": "제37회 전남연극제",
+        "performance_status": "historical_schedule_unverified",
+        "documentation_note": "뮤즈 2026-12-12 원문 열람 보고에 근거. 2026-12-13 정본 제목·단체·시기 대조. 원문 독립 재열람 실패. 범위: 제37회 전남연극제 공개 일정, 출연진 없음. 미확인: 김진호 2019년 전남연극제 희곡상 2차 자료 단서, 2018년 순천·나주 공연 기록과 동일 제작 여부 미확인. 출연진·제작진 미확인. "
+      },
+      "sessions": [
+        {
+          "date": "2019-04-14",
+          "session_count_unknown": true
+        }
+      ]
+    }
+  },
+  {
+    "op": "recordSourceReview",
+    "value": {
+      "id": "muse-pm05-0dd7196b",
+      "title": "전남연극제 수상결과 파문(오마이뉴스 2000-04-27)",
+      "checked_on": "2026-12-13",
+      "scope": "합본의 원문 열람 보고와 정본 기존 제작·단체·일정 대조",
+      "note": "자료에 명시된 공연 일정과 크레딧을 정본에 반영. 원문 독립 재열람 불가, 실제 출연·미상 세부 정보는 확정하지 않음.",
+      "sources": [
+        {
+          "url": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0000006194",
+          "type": "news",
+          "accessed_on": "2026-12-12"
+        }
+      ],
+      "leads": [
+        {
+          "id": "muse-pm-unmatched-0dd7196b",
+          "title": "상화와 상화 · 2000-04",
+          "status": "registered",
+          "production_ids": [
+            "2000-jnfest-sanghwa"
+          ],
+          "note": "확보된 일정·단체·명칭 및 자료에 명시된 크레딧을 정본에 반영. 미확인 전체 명부·세부일자 및 상충 표기는 별도 조사."
+        },
+        {
+          "id": "muse-pm-unmatched-8b7dcd10",
+          "title": "돼지와 오토바이 · 2000-04",
+          "status": "registered",
+          "production_ids": [
+            "2000-jnfest-pig-motorbike"
+          ],
+          "note": "확보된 일정·단체·명칭 및 자료에 명시된 크레딧을 정본에 반영. 미확인 전체 명부·세부일자 및 상충 표기는 별도 조사."
+        },
+        {
+          "id": "muse-pm-unmatched-dd1b5e3a",
+          "title": "독안에든 오토바이 · 2000-04",
+          "status": "registered",
+          "production_ids": [
+            "2000-jnfest-jar-motorbike"
+          ],
+          "note": "확보된 일정·단체·명칭 및 자료에 명시된 크레딧을 정본에 반영. 미확인 전체 명부·세부일자 및 상충 표기는 별도 조사."
+        }
+      ]
+    }
+  },
+  {
+    "op": "recordSourceReview",
+    "value": {
+      "id": "muse-pm05-1f295e9c",
+      "title": "광주·전남 극단 대표작 가린다(무등일보 2001-04-11)",
+      "checked_on": "2026-12-13",
+      "scope": "합본의 원문 열람 보고와 정본 기존 제작·단체·일정 대조",
+      "note": "자료에 명시된 공연 일정과 크레딧을 정본에 반영. 원문 독립 재열람 불가, 실제 출연·미상 세부 정보는 확정하지 않음.",
+      "sources": [
+        {
+          "url": "https://www.mdilbo.com/detail/22697",
+          "type": "news",
+          "accessed_on": "2026-12-12"
+        },
+        {
+          "url": "https://www.mdilbo.com/detail/23475",
+          "type": "news",
+          "accessed_on": "2026-12-12"
+        },
+        {
+          "url": "https://www.mdilbo.com/detail/29580",
+          "type": "news",
+          "accessed_on": "2026-12-12"
+        }
+      ],
+      "leads": [
+        {
+          "id": "muse-pm-unmatched-1f295e9c",
+          "title": "돼지비계 · 2001-04-12",
+          "status": "registered",
+          "production_ids": [
+            "2001-jnfest-pork-fat"
+          ],
+          "note": "확보된 일정·단체·명칭 및 자료에 명시된 크레딧을 정본에 반영. 미확인 전체 명부·세부일자 및 상충 표기는 별도 조사."
+        },
+        {
+          "id": "muse-pm-unmatched-306fa869",
+          "title": "AD2031 제3의 날들 · 2001-04-13",
+          "status": "registered",
+          "production_ids": [
+            "2001-jnfest-ad2031"
+          ],
+          "note": "확보된 일정·단체·명칭 및 자료에 명시된 크레딧을 정본에 반영. 미확인 전체 명부·세부일자 및 상충 표기는 별도 조사."
+        },
+        {
+          "id": "muse-pm-unmatched-8a8dbd26",
+          "title": "그 여자 이순례 · 2001-04-14",
+          "status": "registered",
+          "production_ids": [
+            "2001-jnfest-lee-soonrye"
+          ],
+          "note": "확보된 일정·단체·명칭 및 자료에 명시된 크레딧을 정본에 반영. 미확인 전체 명부·세부일자 및 상충 표기는 별도 조사."
+        },
+        {
+          "id": "muse-pm-unmatched-e26e47f3",
+          "title": "여자는 무엇으로 사는가 · 2001-04-15",
+          "status": "registered",
+          "production_ids": [
+            "2001-jnfest-woman-life"
+          ],
+          "note": "확보된 일정·단체·명칭 및 자료에 명시된 크레딧을 정본에 반영. 미확인 전체 명부·세부일자 및 상충 표기는 별도 조사."
+        },
+        {
+          "id": "muse-pm-unmatched-101487bc",
+          "title": "남자충동 · 2001-04",
+          "status": "registered",
+          "production_ids": [
+            "2001-jnfest-male-impulse"
+          ],
+          "note": "확보된 일정·단체·명칭 및 자료에 명시된 크레딧을 정본에 반영. 미확인 전체 명부·세부일자 및 상충 표기는 별도 조사."
+        }
+      ]
+    }
+  },
+  {
+    "op": "recordSourceReview",
+    "value": {
+      "id": "muse-pm05-236fbd3a",
+      "title": "진솔한 인생얘기 무대통해 재음미(무등일보 2002-04-11)",
+      "checked_on": "2026-12-13",
+      "scope": "합본의 원문 열람 보고와 정본 기존 제작·단체·일정 대조",
+      "note": "자료에 명시된 공연 일정과 크레딧을 정본에 반영. 원문 독립 재열람 불가, 실제 출연·미상 세부 정보는 확정하지 않음.",
+      "sources": [
+        {
+          "url": "https://www.mdilbo.com/detail/58296",
+          "type": "news",
+          "accessed_on": "2026-12-12"
+        },
+        {
+          "url": "https://www.mdilbo.com/detail/58901",
+          "type": "news",
+          "accessed_on": "2026-12-12"
+        }
+      ],
+      "leads": [
+        {
+          "id": "muse-pm-unmatched-236fbd3a",
+          "title": "이(爾) · 2002-04-18, 2002-10-08",
+          "status": "registered",
+          "production_ids": [
+            "2002-jnfest-yi-baegun"
+          ],
+          "note": "확보된 일정·단체·명칭 및 자료에 명시된 크레딧을 정본에 반영. 미확인 전체 명부·세부일자 및 상충 표기는 별도 조사."
+        },
+        {
+          "id": "muse-pm-2002-baegun-national-cast",
+          "title": "2002 백운무대 이 — 전국연극제 본선",
+          "status": "open",
+          "production_ids": [],
+          "note": "10/8 전주 본선과 연기상 임정찬 단서는 지역 경연과 분리. 본선 직접 출처 확보 후 등록."
+        },
+        {
+          "id": "muse-pm-unmatched-3c0d403a",
+          "title": "이 · 2002-04-19",
+          "status": "registered",
+          "production_ids": [
+            "mokpo-thesis-118"
+          ],
+          "note": "확보된 일정·단체·명칭 및 자료에 명시된 크레딧을 정본에 반영. 미확인 전체 명부·세부일자 및 상충 표기는 별도 조사."
+        },
+        {
+          "id": "muse-pm-unmatched-80002fc3",
+          "title": "꽃마차는 달려간다 · 2002-04-20",
+          "status": "registered",
+          "production_ids": [
+            "2002-jnfest-flower-cart"
+          ],
+          "note": "확보된 일정·단체·명칭 및 자료에 명시된 크레딧을 정본에 반영. 미확인 전체 명부·세부일자 및 상충 표기는 별도 조사."
+        },
+        {
+          "id": "muse-pm-unmatched-9be56ff0",
+          "title": "옥수동에 서면 압구정동이 보인다 · 2002-04-21",
+          "status": "registered",
+          "production_ids": [
+            "2002-jnfest-oksu"
+          ],
+          "note": "확보된 일정·단체·명칭 및 자료에 명시된 크레딧을 정본에 반영. 미확인 전체 명부·세부일자 및 상충 표기는 별도 조사."
+        },
+        {
+          "id": "muse-pm-unmatched-feb0983b",
+          "title": "작은 할머니 · 2002-04-22",
+          "status": "registered",
+          "production_ids": [
+            "2002-jnfest-little-grandmother"
+          ],
+          "note": "확보된 일정·단체·명칭 및 자료에 명시된 크레딧을 정본에 반영. 미확인 전체 명부·세부일자 및 상충 표기는 별도 조사."
+        },
+        {
+          "id": "muse-pm-unmatched-e725b2de",
+          "title": "서툰 사람 · 2002-04-23",
+          "status": "registered",
+          "production_ids": [
+            "2002-jnfest-awkward-people"
+          ],
+          "note": "확보된 일정·단체·명칭 및 자료에 명시된 크레딧을 정본에 반영. 미확인 전체 명부·세부일자 및 상충 표기는 별도 조사."
+        }
+      ]
+    }
+  },
+  {
+    "op": "recordSourceReview",
+    "value": {
+      "id": "muse-pm05-818b1787",
+      "title": "무등일보 〈남도 대표하는 연극인들 ‘한 자리’〉 2005-04-19",
+      "checked_on": "2026-12-13",
+      "scope": "합본의 원문 열람 보고와 정본 기존 제작·단체·일정 대조",
+      "note": "자료에 명시된 공연 일정과 크레딧을 정본에 반영. 원문 독립 재열람 불가, 실제 출연·미상 세부 정보는 확정하지 않음.",
+      "sources": [
+        {
+          "url": "https://www.mdilbo.com/detail/159952",
+          "type": "news",
+          "accessed_on": "2026-12-12"
+        }
+      ],
+      "leads": [
+        {
+          "id": "muse-pm-unmatched-818b1787",
+          "title": "피고지고 피고지고 · 2005-04-21/2005-04-26",
+          "status": "registered",
+          "production_ids": [
+            "2005-jnfest-bloom-fall"
+          ],
+          "note": "확보된 일정·단체·명칭 및 자료에 명시된 크레딧을 정본에 반영. 미확인 전체 명부·세부일자 및 상충 표기는 별도 조사."
+        },
+        {
+          "id": "muse-pm-unmatched-a0610d5f",
+          "title": "풍금소리 · 2005-04-21/2005-04-26",
+          "status": "registered",
+          "production_ids": [
+            "2005-jnfest-harmonium"
+          ],
+          "note": "확보된 일정·단체·명칭 및 자료에 명시된 크레딧을 정본에 반영. 미확인 전체 명부·세부일자 및 상충 표기는 별도 조사."
+        },
+        {
+          "id": "muse-pm-unmatched-061abac2",
+          "title": "시월의 노래 · 2005-04-21/2005-04-26",
+          "status": "registered",
+          "production_ids": [
+            "2005-jnfest-october-song"
+          ],
+          "note": "확보된 일정·단체·명칭 및 자료에 명시된 크레딧을 정본에 반영. 미확인 전체 명부·세부일자 및 상충 표기는 별도 조사."
+        },
+        {
+          "id": "muse-pm-unmatched-7084bcf4",
+          "title": "아카시아 흰 꽃은 바람에 날리고 · 2005-04-21/2005-04-26",
+          "status": "registered",
+          "production_ids": [
+            "2005-jnfest-acacia"
+          ],
+          "note": "확보된 일정·단체·명칭 및 자료에 명시된 크레딧을 정본에 반영. 미확인 전체 명부·세부일자 및 상충 표기는 별도 조사."
+        },
+        {
+          "id": "muse-pm-unmatched-ac404d1c",
+          "title": "날 보러 와요 · 2005-04-21/2005-04-26",
+          "status": "registered",
+          "production_ids": [
+            "2005-jnfest-come-see-me"
+          ],
+          "note": "확보된 일정·단체·명칭 및 자료에 명시된 크레딧을 정본에 반영. 미확인 전체 명부·세부일자 및 상충 표기는 별도 조사."
+        },
+        {
+          "id": "muse-pm-unmatched-6f60e4e5",
+          "title": "소나무집 여인아 · 2005-04-21/2005-04-26",
+          "status": "registered",
+          "production_ids": [
+            "2005-jnfest-pine-house"
+          ],
+          "note": "확보된 일정·단체·명칭 및 자료에 명시된 크레딧을 정본에 반영. 미확인 전체 명부·세부일자 및 상충 표기는 별도 조사."
+        }
+      ]
+    }
+  },
+  {
+    "op": "recordSourceReview",
+    "value": {
+      "id": "muse-pm05-ab4df138",
+      "title": "제29회 전남연극제 나주서 팡파르",
+      "checked_on": "2026-12-13",
+      "scope": "합본의 원문 열람 보고와 정본 기존 제작·단체·일정 대조",
+      "note": "자료에 명시된 공연 일정과 크레딧을 정본에 반영. 원문 독립 재열람 불가, 실제 출연·미상 세부 정보는 확정하지 않음.",
+      "sources": [
+        {
+          "url": "https://www.mdilbo.com/detail/349904",
+          "type": "news",
+          "accessed_on": "2026-12-12"
+        }
+      ],
+      "leads": [
+        {
+          "id": "muse-pm-unmatched-ab4df138",
+          "title": "세상에서 가장 아름다운 이별 · 2011-04-25",
+          "status": "registered",
+          "production_ids": [
+            "2011-jnfest-beautiful-farewell"
+          ],
+          "note": "확보된 일정·단체·명칭 및 자료에 명시된 크레딧을 정본에 반영. 미확인 전체 명부·세부일자 및 상충 표기는 별도 조사."
+        },
+        {
+          "id": "muse-pm-unmatched-5fbcaa3f",
+          "title": "코메디 클럽에서 울다 · 2011-04-26",
+          "status": "registered",
+          "production_ids": [
+            "2011-jnfest-comedy-club"
+          ],
+          "note": "확보된 일정·단체·명칭 및 자료에 명시된 크레딧을 정본에 반영. 미확인 전체 명부·세부일자 및 상충 표기는 별도 조사."
+        },
+        {
+          "id": "muse-pm-unmatched-d665d656",
+          "title": "언덕을 넘어서 가자 · 2011-04-27",
+          "status": "registered",
+          "production_ids": [
+            "2011-jnfest-overhill"
+          ],
+          "note": "확보된 일정·단체·명칭 및 자료에 명시된 크레딧을 정본에 반영. 미확인 전체 명부·세부일자 및 상충 표기는 별도 조사."
+        },
+        {
+          "id": "muse-pm-unmatched-ebbd193f",
+          "title": "경숙이 경숙아버지 · 2011-04",
+          "status": "registered",
+          "production_ids": [
+            "2011-jnfest-kyungsuk"
+          ],
+          "note": "확보된 일정·단체·명칭 및 자료에 명시된 크레딧을 정본에 반영. 미확인 전체 명부·세부일자 및 상충 표기는 별도 조사."
+        },
+        {
+          "id": "muse-pm-unmatched-9ba19560",
+          "title": "그녀들만이 아는 공소시효 · 2011-04",
+          "status": "registered",
+          "production_ids": [
+            "2011-jnfest-limitations"
+          ],
+          "note": "확보된 일정·단체·명칭 및 자료에 명시된 크레딧을 정본에 반영. 미확인 전체 명부·세부일자 및 상충 표기는 별도 조사."
+        },
+        {
+          "id": "muse-pm-unmatched-224fd60c",
+          "title": "북어대가리 · 2011-04-30",
+          "status": "registered",
+          "production_ids": [
+            "2011-jnfest-pollack"
+          ],
+          "note": "확보된 일정·단체·명칭 및 자료에 명시된 크레딧을 정본에 반영. 미확인 전체 명부·세부일자 및 상충 표기는 별도 조사."
+        }
+      ]
+    }
+  },
+  {
+    "op": "recordSourceReview",
+    "value": {
+      "id": "muse-pm05-78d5a2f2",
+      "title": "순천서 14일까지 전남연극제",
+      "checked_on": "2026-12-13",
+      "scope": "합본의 원문 열람 보고와 정본 기존 제작·단체·일정 대조",
+      "note": "자료에 명시된 공연 일정과 크레딧을 정본에 반영. 원문 독립 재열람 불가, 실제 출연·미상 세부 정보는 확정하지 않음.",
+      "sources": [
+        {
+          "url": "https://metroseoul.co.kr/article/2019040700060",
+          "type": "news",
+          "accessed_on": "2026-12-12"
+        }
+      ],
+      "leads": [
+        {
+          "id": "muse-pm-unmatched-78d5a2f2",
+          "title": "오거리사진관 · 2019-04-07",
+          "status": "registered",
+          "production_ids": [
+            "2019-jnfest-photo"
+          ],
+          "note": "확보된 일정·단체·명칭 및 자료에 명시된 크레딧을 정본에 반영. 미확인 전체 명부·세부일자 및 상충 표기는 별도 조사."
+        },
+        {
+          "id": "muse-pm-unmatched-f7263599",
+          "title": "서툰 사람들 · 2019-04-09",
+          "status": "registered",
+          "production_ids": [
+            "2019-jnfest-awkward-people"
+          ],
+          "note": "확보된 일정·단체·명칭 및 자료에 명시된 크레딧을 정본에 반영. 미확인 전체 명부·세부일자 및 상충 표기는 별도 조사."
+        },
+        {
+          "id": "muse-pm-unmatched-9ca1f079",
+          "title": "마요네즈 · 2019-04-10",
+          "status": "registered",
+          "production_ids": [
+            "2019-jnfest-mayonnaise"
+          ],
+          "note": "확보된 일정·단체·명칭 및 자료에 명시된 크레딧을 정본에 반영. 미확인 전체 명부·세부일자 및 상충 표기는 별도 조사."
+        },
+        {
+          "id": "muse-pm-unmatched-48a7dd6f",
+          "title": "경숙이, 경숙아버지 · 2019-04-11",
+          "status": "registered",
+          "production_ids": [
+            "2019-jnfest-kyungsuk"
+          ],
+          "note": "확보된 일정·단체·명칭 및 자료에 명시된 크레딧을 정본에 반영. 미확인 전체 명부·세부일자 및 상충 표기는 별도 조사."
+        },
+        {
+          "id": "muse-pm-unmatched-5a7acb3e",
+          "title": "늙은 자전거 · 2019-04-12",
+          "status": "registered",
+          "production_ids": [
+            "2019-jnfest-old-bike"
+          ],
+          "note": "확보된 일정·단체·명칭 및 자료에 명시된 크레딧을 정본에 반영. 미확인 전체 명부·세부일자 및 상충 표기는 별도 조사."
+        },
+        {
+          "id": "muse-pm-unmatched-ab45020f",
+          "title": "못생긴 당신 · 2019-04-14",
+          "status": "registered",
+          "production_ids": [
+            "2019-jnfest-ugly-you"
+          ],
+          "note": "확보된 일정·단체·명칭 및 자료에 명시된 크레딧을 정본에 반영. 미확인 전체 명부·세부일자 및 상충 표기는 별도 조사."
+        }
+      ]
+    }
+  }
+]
