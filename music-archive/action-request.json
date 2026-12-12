@@ -1,0 +1,881 @@
+[
+  {
+    "op": "appendNote",
+    "target": "concert",
+    "id": "thesis-eolari-t6-partial-028-1",
+    "text": "뮤즈 2026-12-12 원문 열람 보고와 기존 정본 대조. 독립 원문 재검수 미완료. 제작 공통 공개 명단, 여자연기상·남자신인연기상. 작업 목록에 없어 DB 등록 여부 미확인.  미확인: \"DB 등록 여부, 배역 대응\"",
+    "source": {
+      "url": "https://www.mdilbo.com/detail/89451",
+      "type": "news",
+      "accessed_on": "2026-12-12"
+    }
+  },
+  {
+    "op": "addRoster",
+    "value": {
+      "id": "thesis-eolari-t6-partial-028-cast",
+      "ensemble_id": "theatre-eolari",
+      "concert_id": "thesis-eolari-t6-partial-028-1",
+      "transcription_review": "pending",
+      "source": {
+        "url": "https://www.mdilbo.com/detail/89451",
+        "type": "online_production_cast",
+        "accessed_on": "2026-12-12",
+        "label": "봄에 떠나는 화려한 연극나들이(무등일보 2003-03-26)",
+        "production_id": "thesis-eolari-t6-partial-028",
+        "note": "뮤즈 2026-12-12 원문 열람 보고와 기존 정본 대조. 독립 원문 재검수 미완료. 제작 공통 공개 명단, 여자연기상·남자신인연기상. 작업 목록에 없어 DB 등록 여부 미확인.  미확인: \"DB 등록 여부, 배역 대응\" 박영진 처선은 기존 정본의 김은광(2008) p.73 인용.",
+        "wiki": null,
+        "page": null
+      },
+      "records": [
+        {
+          "id": "thesis-eolari-t6-partial-028-cast-001",
+          "name": "이민규",
+          "part": "미표기",
+          "category": "actor",
+          "person_id": null,
+          "attendance": "unverified",
+          "role": null
+        },
+        {
+          "id": "thesis-eolari-t6-partial-028-cast-002",
+          "name": "최보엽",
+          "part": "녹수",
+          "category": "actor",
+          "person_id": null,
+          "attendance": "unverified",
+          "role": null
+        },
+        {
+          "id": "thesis-eolari-t6-partial-028-cast-003",
+          "name": "김진준",
+          "part": "미표기",
+          "category": "actor",
+          "person_id": null,
+          "attendance": "unverified",
+          "role": null
+        },
+        {
+          "id": "thesis-eolari-t6-partial-028-cast-004",
+          "name": "박영진",
+          "part": "처선",
+          "category": "actor",
+          "person_id": null,
+          "attendance": "unverified",
+          "role": null
+        },
+        {
+          "id": "thesis-eolari-t6-partial-028-cast-005",
+          "name": "양정인",
+          "part": "미표기",
+          "category": "actor",
+          "person_id": null,
+          "attendance": "unverified",
+          "role": null
+        },
+        {
+          "id": "thesis-eolari-t6-partial-028-cast-006",
+          "name": "백신진",
+          "part": "미표기",
+          "category": "actor",
+          "person_id": null,
+          "attendance": "unverified",
+          "role": null
+        }
+      ]
+    }
+  },
+  {
+    "op": "updateConcert",
+    "id": "thesis-eolari-t6-partial-028-1",
+    "expect": {
+      "date": "2003-03"
+    },
+    "changes": {
+      "date": "2003-03-30",
+      "venue": "광주문화예술회관 소극장",
+      "venue_ids": [
+        "gwangju-arts-center-small"
+      ]
+    }
+  },
+  {
+    "op": "appendNote",
+    "target": "concert",
+    "id": "2003-gjfest-csv-mongyeon-1",
+    "text": "뮤즈 2026-12-12 원문 열람 보고와 기존 정본 대조. 독립 원문 재검수 미완료. 제작 공통 공개 명단, 최우수상·연출상·남자연기상. 작업 목록에 없어 DB 등록 여부 미확인. 상충: \"이영호 프로필 스니펫은 본인이 남편 역 주연·남우주연상이라고 적어 윤영배 수상 기록과 충돌\" 미확인: \"DB 등록 여부, 전국 본선(2003-06-25 공주) 수상 여부\"",
+    "source": {
+      "url": "https://www.mdilbo.com/detail/89451",
+      "type": "news",
+      "accessed_on": "2026-12-12"
+    }
+  },
+  {
+    "op": "addRecord",
+    "roster_id": "2003-gjfest-csv-mongyeon-cast",
+    "value": {
+      "id": "2003-gjfest-csv-mongyeon-cast-002",
+      "name": "윤영배",
+      "part": "미표기",
+      "category": "actor",
+      "person_id": null,
+      "attendance": "unverified",
+      "role": null
+    }
+  },
+  {
+    "op": "addRecord",
+    "roster_id": "2003-gjfest-csv-mongyeon-cast",
+    "value": {
+      "id": "2003-gjfest-csv-mongyeon-cast-003",
+      "name": "김유진",
+      "part": "미표기",
+      "category": "actor",
+      "person_id": null,
+      "attendance": "unverified",
+      "role": null
+    }
+  },
+  {
+    "op": "addRecord",
+    "roster_id": "2003-gjfest-csv-mongyeon-cast",
+    "value": {
+      "id": "2003-gjfest-csv-mongyeon-cast-004",
+      "name": "오성환",
+      "part": "미표기",
+      "category": "actor",
+      "person_id": null,
+      "attendance": "unverified",
+      "role": null
+    }
+  },
+  {
+    "op": "addRecord",
+    "roster_id": "2003-gjfest-csv-mongyeon-cast",
+    "value": {
+      "id": "2003-gjfest-csv-mongyeon-cast-005",
+      "name": "임지훈",
+      "part": "미표기",
+      "category": "actor",
+      "person_id": null,
+      "attendance": "unverified",
+      "role": null
+    }
+  },
+  {
+    "op": "addRecord",
+    "roster_id": "2003-gjfest-csv-mongyeon-cast",
+    "value": {
+      "id": "2003-gjfest-csv-mongyeon-cast-006",
+      "name": "송준",
+      "part": "미표기",
+      "category": "actor",
+      "person_id": null,
+      "attendance": "unverified",
+      "role": null
+    }
+  },
+  {
+    "op": "addRecord",
+    "roster_id": "2003-gjfest-csv-mongyeon-cast",
+    "value": {
+      "id": "2003-gjfest-csv-mongyeon-cast-007",
+      "name": "성찬호",
+      "part": "미표기",
+      "category": "actor",
+      "person_id": null,
+      "attendance": "unverified",
+      "role": null
+    }
+  },
+  {
+    "op": "appendNote",
+    "target": "roster",
+    "id": "2003-gjfest-csv-mongyeon-cast",
+    "text": "뮤즈 2026-12-12 원문 열람 보고와 기존 정본 대조. 독립 원문 재검수 미완료. 제작 공통 공개 명단, 최우수상·연출상·남자연기상. 작업 목록에 없어 DB 등록 여부 미확인. 상충: \"이영호 프로필 스니펫은 본인이 남편 역 주연·남우주연상이라고 적어 윤영배 수상 기록과 충돌\" 미확인: \"DB 등록 여부, 전국 본선(2003-06-25 공주) 수상 여부\" 윤영배 남편 역과 기존 이영호 남편 역 충돌. 윤영배는 배역 미표기로 추가; 기존 표기 보존.",
+    "source": {
+      "url": "https://www.mdilbo.com/detail/89451",
+      "type": "news",
+      "accessed_on": "2026-12-12"
+    }
+  },
+  {
+    "op": "appendNote",
+    "target": "concert",
+    "id": "yb-theatre-53561-1",
+    "text": "뮤즈 2026-12-12 원문 열람 보고와 기존 정본 대조. 독립 원문 재검수 미완료. 여자 신인연기상 수상자. 작업 목록에 없어 DB 등록 여부 미확인. 상충: \"결산 기사 제목 오기 '심청수는…'\" 미확인: \"공연 날짜, 출연진 전체\"",
+    "source": {
+      "url": "https://www.mdilbo.com/detail/122774",
+      "type": "news",
+      "accessed_on": "2026-12-12"
+    }
+  },
+  {
+    "op": "addRoster",
+    "value": {
+      "id": "yb-theatre-53561-cast",
+      "ensemble_id": "theatre-eolari",
+      "concert_id": "yb-theatre-53561-1",
+      "transcription_review": "pending",
+      "source": {
+        "url": "https://www.mdilbo.com/detail/122774",
+        "type": "online_production_cast",
+        "accessed_on": "2026-12-12",
+        "label": "연극인들 축제 한마당 관객 유혹(무등일보 2004-03-26)",
+        "production_id": "yb-theatre-53561",
+        "note": "뮤즈 2026-12-12 원문 열람 보고와 기존 정본 대조. 독립 원문 재검수 미완료. 여자 신인연기상 수상자. 작업 목록에 없어 DB 등록 여부 미확인. 상충: \"결산 기사 제목 오기 '심청수는…'\" 미확인: \"공연 날짜, 출연진 전체\"",
+        "wiki": null,
+        "page": null
+      },
+      "records": [
+        {
+          "id": "yb-theatre-53561-cast-001",
+          "name": "류미",
+          "part": "미표기",
+          "category": "actor",
+          "person_id": null,
+          "attendance": "unverified",
+          "role": null
+        }
+      ]
+    }
+  },
+  {
+    "op": "appendNote",
+    "target": "concert",
+    "id": "yb-theatre-53563-1",
+    "text": "뮤즈 2026-12-12 원문 열람 보고와 기존 정본 대조. 독립 원문 재검수 미완료. 제18회 광주연극제 참가작 예고. 작업 목록에 없어 DB 등록 여부 미확인.  미확인: \"공연 날짜, 출연진\" 기존 제작과 연결하되 제목 또는 세부 크레딧 상충은 확정하지 않음.",
+    "source": {
+      "url": "https://www.mdilbo.com/detail/122774",
+      "type": "news",
+      "accessed_on": "2026-12-12"
+    }
+  },
+  {
+    "op": "appendNote",
+    "target": "concert",
+    "id": "2005-gjfest-csv-nursing-home-1",
+    "text": "뮤즈 2026-12-12 원문 열람 보고와 기존 정본 대조. 독립 원문 재검수 미완료. 제작 공통 공개 명단으로 보이는 개막 예고 명단, '등이 출연한다'라 완전성 미확인. 김하정은 신인연기상 수상자로도 확인. 상충: \"기존 조사 파일에 없는 공연. 원광연 수상 부문: 무등일보 원문은 무대예술상, 기존 김은광 인용은 희곡상이라 충돌\" 미확인: \"DB 등록 여부·제작 ID, 전체 출연진·배역, 극본가\"",
+    "source": {
+      "url": "https://www.mdilbo.com/detail/157629",
+      "type": "news",
+      "accessed_on": "2026-12-12"
+    }
+  },
+  {
+    "op": "addRecord",
+    "roster_id": "2005-gjfest-csv-nursing-home-cast",
+    "value": {
+      "id": "2005-gjfest-csv-nursing-home-cast-007",
+      "name": "김유철",
+      "part": "미표기",
+      "category": "actor",
+      "person_id": null,
+      "attendance": "unverified",
+      "role": null
+    }
+  },
+  {
+    "op": "appendNote",
+    "target": "roster",
+    "id": "2005-gjfest-csv-nursing-home-cast",
+    "text": "뮤즈 2026-12-12 원문 열람 보고와 기존 정본 대조. 독립 원문 재검수 미완료. 제작 공통 공개 명단으로 보이는 개막 예고 명단, '등이 출연한다'라 완전성 미확인. 김하정은 신인연기상 수상자로도 확인. 상충: \"기존 조사 파일에 없는 공연. 원광연 수상 부문: 무등일보 원문은 무대예술상, 기존 김은광 인용은 희곡상이라 충돌\" 미확인: \"DB 등록 여부·제작 ID, 전체 출연진·배역, 극본가\" 최현진/최연진 표기 충돌로 신규 인물 중복 추가 보류.",
+    "source": {
+      "url": "https://www.mdilbo.com/detail/157629",
+      "type": "news",
+      "accessed_on": "2026-12-12"
+    }
+  },
+  {
+    "op": "appendNote",
+    "target": "concert",
+    "id": "thesis-eolari-t6-49-1",
+    "text": "뮤즈 2026-12-12 원문 열람 보고와 기존 정본 대조. 독립 원문 재검수 미완료. 출연진 없음.  미확인: \"출연진, DB 등록 여부\"",
+    "source": {
+      "url": "https://www.mdilbo.com/detail/231217",
+      "type": "news",
+      "accessed_on": "2026-12-12"
+    }
+  },
+  {
+    "op": "appendNote",
+    "target": "concert",
+    "id": "2012-national-extra-1",
+    "text": "뮤즈 2026-12-12 원문 열람 보고와 기존 정본 대조. 독립 원문 재검수 미완료. 폐막 은상.  ",
+    "source": {
+      "url": "https://www.mdilbo.com/detail/382428",
+      "type": "news",
+      "accessed_on": "2026-12-12"
+    }
+  },
+  {
+    "op": "appendNote",
+    "target": "concert",
+    "id": "2012-national-camel-1",
+    "text": "뮤즈 2026-12-12 원문 열람 보고와 기존 정본 대조. 독립 원문 재검수 미완료. 초청공연 명단.  ",
+    "source": {
+      "url": "https://www.mdilbo.com/detail/382428",
+      "type": "news",
+      "accessed_on": "2026-12-12"
+    }
+  },
+  {
+    "op": "appendNote",
+    "target": "concert",
+    "id": "2026-07-oscar-1",
+    "text": "뮤즈 2026-12-12 원문 열람 보고와 기존 정본 대조. 독립 원문 재검수 미완료. 제작 공통 공개 명단(순회 회차 공통, 기존 조사 파일 2026-07-oscar.md와 일치). 상충: \"2024년 초연 명단과 동일 여부 미확인\" 미확인: \"2024년 초연 출연진\"",
+    "source": {
+      "url": "https://www.acc.go.kr/webzine/index.do?lang=ko&article=1069",
+      "type": "official",
+      "accessed_on": "2026-12-12"
+    }
+  },
+  {
+    "op": "appendNote",
+    "target": "concert",
+    "id": "2010-10-yeinbang-kimchi-gj-1",
+    "text": "뮤즈 2026-12-12 원문 열람 보고와 기존 정본 대조. 독립 원문 재검수 미완료. 제작 공통 공개 명단(주요출연자). 박규상 약력란 병기: 피고지고 피고지고·취선록·서안화차 외 100여편(연도 없음, 자기신고성 약력).  미확인: \"전체 출연진. 약력 작품들의 연도·극단·배역\" 광주 상달/나주 장상달 표기 차이 보존.",
+    "source": {
+      "url": "https://www.kimchimuseum.com/%ec%a0%84%eb%ac%b8%ec%98%88%ec%88%a0%ea%b7%b9%eb%8b%a8-%ec%98%88%ec%9d%b8%eb%b0%a9-%ec%97%b0%ea%b7%b9/",
+      "type": "news",
+      "accessed_on": "2026-12-12"
+    }
+  },
+  {
+    "op": "appendNote",
+    "target": "concert",
+    "id": "2010-10-yeinbang-kimchi-naju-1",
+    "text": "뮤즈 2026-12-12 원문 열람 보고와 기존 정본 대조. 독립 원문 재검수 미완료. 제작 공통 공개 명단(주요출연자). 박규상 약력란 병기: 피고지고 피고지고·취선록·서안화차 외 100여편(연도 없음, 자기신고성 약력).  미확인: \"전체 출연진. 약력 작품들의 연도·극단·배역\" 광주 상달/나주 장상달 표기 차이 보존.",
+    "source": {
+      "url": "https://www.kimchimuseum.com/%ec%a0%84%eb%ac%b8%ec%98%88%ec%88%a0%ea%b7%b9%eb%8b%a8-%ec%98%88%ec%9d%b8%eb%b0%a9-%ec%97%b0%ea%b7%b9/",
+      "type": "news",
+      "accessed_on": "2026-12-12"
+    }
+  },
+  {
+    "op": "addProductionCredits",
+    "value": {
+      "id": "2010-10-yeinbang-kimchi-naju",
+      "title": "김치",
+      "source": {
+        "url": "https://www.kimchimuseum.com/%ec%a0%84%eb%ac%b8%ec%98%88%ec%88%a0%ea%b7%b9%eb%8b%a8-%ec%98%88%ec%9d%b8%eb%b0%a9-%ec%97%b0%ea%b7%b9/",
+        "type": "news",
+        "accessed_on": "2026-12-12",
+        "label": "김치박물관 전문예술극단 예인방 연극 김치",
+        "note": "뮤즈 2026-12-12 원문 열람 보고와 기존 정본 대조. 독립 원문 재검수 미완료. 제작 공통 공개 명단(주요출연자). 박규상 약력란 병기: 피고지고 피고지고·취선록·서안화차 외 100여편(연도 없음, 자기신고성 약력).  미확인: \"전체 출연진. 약력 작품들의 연도·극단·배역\""
+      },
+      "transcription_review": "pending",
+      "credits": [
+        {
+          "id": "2010-10-yeinbang-kimchi-naju-credit-001",
+          "name": "김진호",
+          "role": "작",
+          "scope": "production",
+          "entity_type": "person",
+          "person_id": null
+        },
+        {
+          "id": "2010-10-yeinbang-kimchi-naju-credit-002",
+          "name": "김재형",
+          "role": "총연출",
+          "scope": "production",
+          "entity_type": "person",
+          "person_id": null
+        }
+      ]
+    }
+  },
+  {
+    "op": "appendNote",
+    "target": "concert",
+    "id": "2012-city-christmas-play-1",
+    "text": "뮤즈 2026-12-12 원문 열람 보고와 기존 정본 대조. 독립 원문 재검수 미완료. 제작 공통 공개 명단 부분('등' 포함, 배역 없음). 옴니버스 2편. 상충: \"연도 기사 번호·맥락으로 2012 추정(원문에 연도 없음)\" 미확인: \"배역, 편별 출연 구분\"",
+    "source": {
+      "url": "https://www.mdilbo.com/detail/393910",
+      "type": "news",
+      "accessed_on": "2026-12-12"
+    }
+  },
+  {
+    "op": "addProductionCredits",
+    "value": {
+      "id": "2012-city-christmas-play",
+      "title": "크리스마스에 소꿉놀이를",
+      "source": {
+        "url": "https://www.mdilbo.com/detail/393910",
+        "type": "news",
+        "accessed_on": "2026-12-12",
+        "label": "무등일보 크리스마스 선물 같은 연극 보세요",
+        "note": "뮤즈 2026-12-12 원문 열람 보고와 기존 정본 대조. 독립 원문 재검수 미완료. 제작 공통 공개 명단 부분('등' 포함, 배역 없음). 옴니버스 2편. 상충: \"연도 기사 번호·맥락으로 2012 추정(원문에 연도 없음)\" 미확인: \"배역, 편별 출연 구분\""
+      },
+      "transcription_review": "pending",
+      "credits": [
+        {
+          "id": "2012-city-christmas-play-credit-001",
+          "name": "오세혁",
+          "role": "작",
+          "scope": "production",
+          "entity_type": "person",
+          "person_id": null
+        },
+        {
+          "id": "2012-city-christmas-play-credit-002",
+          "name": "김지훈",
+          "role": "연출(아빠들의 소꿉놀이)",
+          "scope": "production",
+          "entity_type": "person",
+          "person_id": null
+        },
+        {
+          "id": "2012-city-christmas-play-credit-003",
+          "name": "오세혁",
+          "role": "연출(크리스마스에 삼십 만원을 만날 확률)",
+          "scope": "production",
+          "entity_type": "person",
+          "person_id": null
+        }
+      ]
+    }
+  },
+  {
+    "op": "appendNote",
+    "target": "concert",
+    "id": "2022-09-midsummer-1",
+    "text": "뮤즈 2026-12-12 원문 열람 보고와 기존 정본 대조. 독립 원문 재검수 미완료. 제작 공통 공개 명단(프로그램 PDF 19명 중 배역 확인분). 상충: [\"약력란 제목 귀속 단 섞임으로 불확실\"] 미확인: \"나머지 출연자 배역·약력 귀속 이미지 판독 필요\"",
+    "source": {
+      "url": "https://gjart.gwangju.go.kr/srv/download?p_oper=files&M_SYSCODE=gjart&M_PACODE=gjartconcert&M_PANUM=6050&M_FILENUM=18730",
+      "type": "official",
+      "accessed_on": "2026-12-12"
+    }
+  },
+  {
+    "op": "appendNote",
+    "target": "concert",
+    "id": "yb-theatre-72044-gj-1",
+    "text": "뮤즈 2026-12-12 원문 열람 보고와 기존 정본 대조. 독립 원문 재검수 미완료. 제작 공통 공개 명단(기사, '등'으로 열려 전원 아님). 상충: \"작업목록 2006-smallfest-husband와 다른 공연\" 미확인: \"정일행 배역, 나머지 출연자\"",
+    "source": {
+      "url": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0000337028",
+      "type": "news",
+      "accessed_on": "2026-12-12"
+    }
+  },
+  {
+    "op": "addRoster",
+    "value": {
+      "id": "yb-theatre-72044-gj-cast",
+      "ensemble_id": "pureun-theatre",
+      "concert_id": "yb-theatre-72044-gj-1",
+      "transcription_review": "pending",
+      "source": {
+        "url": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0000337028",
+        "type": "online_production_cast",
+        "accessed_on": "2026-12-12",
+        "label": "오마이뉴스 퓨전 마당극 심청",
+        "production_id": "yb-theatre-72044-gj",
+        "note": "뮤즈 2026-12-12 원문 열람 보고와 기존 정본 대조. 독립 원문 재검수 미완료. 제작 공통 공개 명단(기사, '등'으로 열려 전원 아님). 상충: \"작업목록 2006-smallfest-husband와 다른 공연\" 미확인: \"정일행 배역, 나머지 출연자\"",
+        "wiki": null,
+        "page": null
+      },
+      "records": [
+        {
+          "id": "yb-theatre-72044-gj-cast-001",
+          "name": "김창규",
+          "part": "심봉사",
+          "category": "actor",
+          "person_id": null,
+          "attendance": "unverified",
+          "role": null
+        },
+        {
+          "id": "yb-theatre-72044-gj-cast-002",
+          "name": "김안순",
+          "part": "뺑덕",
+          "category": "actor",
+          "person_id": null,
+          "attendance": "unverified",
+          "role": null
+        },
+        {
+          "id": "yb-theatre-72044-gj-cast-003",
+          "name": "양희경",
+          "part": "심청",
+          "category": "actor",
+          "person_id": null,
+          "attendance": "unverified",
+          "role": null
+        },
+        {
+          "id": "yb-theatre-72044-gj-cast-004",
+          "name": "정일행",
+          "part": "미표기",
+          "category": "actor",
+          "person_id": null,
+          "attendance": "unverified",
+          "role": null
+        }
+      ]
+    }
+  },
+  {
+    "op": "appendNote",
+    "target": "concert",
+    "id": "2025-12-acc-moments-1",
+    "text": "뮤즈 2026-12-12 원문 열람 보고와 기존 정본 대조. 독립 원문 재검수 미완료. 특정 회차 공개 캐스팅(1인극, 사이의 무대).  미확인: \"연출 크레딧 확정\" 기존 제작과 연결하되 제목 또는 세부 크레딧 상충은 확정하지 않음.",
+    "source": {
+      "url": "https://www.acc.go.kr/main/performance.do?PID=0102&action=Read&bnkey=EM_0000009194",
+      "type": "official",
+      "accessed_on": "2026-12-12"
+    }
+  },
+  {
+    "op": "recordSourceReview",
+    "value": {
+      "id": "muse-pm08-06525a42",
+      "title": "봄에 떠나는 화려한 연극나들이(무등일보 2003-03-26)",
+      "checked_on": "2026-12-13",
+      "scope": "합본 원문 열람 보고 및 기존 공연·명부·크레딧 대조",
+      "note": "기존 ID 유지. 상충 이름과 회차 귀속은 무리하게 확정하지 않음.",
+      "sources": [
+        {
+          "url": "https://www.mdilbo.com/detail/89451",
+          "type": "news",
+          "accessed_on": "2026-12-12"
+        },
+        {
+          "url": "https://www.mdilbo.com/detail/90079",
+          "type": "news",
+          "accessed_on": "2026-12-12"
+        }
+      ],
+      "leads": [
+        {
+          "id": "muse-pm-unmatched-06525a42",
+          "title": "문제적 인간 연산 · 2003-03-30",
+          "status": "registered",
+          "production_ids": [
+            "thesis-eolari-t6-partial-028"
+          ],
+          "note": "기존 정본 제작·명부 또는 신규 보강 사실과 연결. 전체 출연진 및 개별 참석은 별도 확인."
+        },
+        {
+          "id": "muse-pm-unmatched-f6fc7ccd",
+          "title": "몽연-사랑한 후愛 · 2003-03-31",
+          "status": "partial",
+          "production_ids": [
+            "2003-gjfest-csv-mongyeon"
+          ],
+          "note": "기존 제작 연결·확보 사실 반영. 상충 또는 세부 귀속 미확인만 남김."
+        }
+      ]
+    }
+  },
+  {
+    "op": "recordSourceReview",
+    "value": {
+      "id": "muse-pm08-44777843",
+      "title": "연극인들 축제 한마당 관객 유혹(무등일보 2004-03-26)",
+      "checked_on": "2026-12-13",
+      "scope": "합본 원문 열람 보고 및 기존 공연·명부·크레딧 대조",
+      "note": "기존 ID 유지. 상충 이름과 회차 귀속은 무리하게 확정하지 않음.",
+      "sources": [
+        {
+          "url": "https://www.mdilbo.com/detail/122774",
+          "type": "news",
+          "accessed_on": "2026-12-12"
+        },
+        {
+          "url": "https://www.mdilbo.com/detail/123456",
+          "type": "news",
+          "accessed_on": "2026-12-12"
+        }
+      ],
+      "leads": [
+        {
+          "id": "muse-pm-unmatched-44777843",
+          "title": "심청이는 왜 두 번 인당수에 몸을 던졌는가 · 2004-03",
+          "status": "registered",
+          "production_ids": [
+            "yb-theatre-53561"
+          ],
+          "note": "기존 정본 제작·명부 또는 신규 보강 사실과 연결. 전체 출연진 및 개별 참석은 별도 확인."
+        },
+        {
+          "id": "muse-pm-unmatched-2e84fabd",
+          "title": "늙은 코메디언 이야기 · 2004-03",
+          "status": "partial",
+          "production_ids": [
+            "yb-theatre-53563"
+          ],
+          "note": "기존 제작 연결·확보 사실 반영. 상충 또는 세부 귀속 미확인만 남김."
+        }
+      ]
+    }
+  },
+  {
+    "op": "recordSourceReview",
+    "value": {
+      "id": "muse-pm08-0746017c",
+      "title": "무등일보 〈주연극‘매운 맛’선보인다〉 2005-03-25",
+      "checked_on": "2026-12-13",
+      "scope": "합본 원문 열람 보고 및 기존 공연·명부·크레딧 대조",
+      "note": "기존 ID 유지. 상충 이름과 회차 귀속은 무리하게 확정하지 않음.",
+      "sources": [
+        {
+          "url": "https://www.mdilbo.com/detail/157629",
+          "type": "news",
+          "accessed_on": "2026-12-12"
+        },
+        {
+          "url": "https://www.mdilbo.com/detail/158689",
+          "type": "news",
+          "accessed_on": "2026-12-12"
+        }
+      ],
+      "leads": [
+        {
+          "id": "muse-pm-unmatched-0746017c",
+          "title": "양로원 탈출기 · 2005-03-31",
+          "status": "partial",
+          "production_ids": [
+            "2005-gjfest-csv-nursing-home"
+          ],
+          "note": "기존 제작 연결·확보 사실 반영. 상충 또는 세부 귀속 미확인만 남김."
+        }
+      ]
+    }
+  },
+  {
+    "op": "recordSourceReview",
+    "value": {
+      "id": "muse-pm08-4a0d4c70",
+      "title": "무등일보 〈광주연극제 오늘 개막…5개 작품 경연〉 2007-04-04",
+      "checked_on": "2026-12-13",
+      "scope": "합본 원문 열람 보고 및 기존 공연·명부·크레딧 대조",
+      "note": "기존 ID 유지. 상충 이름과 회차 귀속은 무리하게 확정하지 않음.",
+      "sources": [
+        {
+          "url": "https://www.mdilbo.com/detail/231217",
+          "type": "news",
+          "accessed_on": "2026-12-12"
+        }
+      ],
+      "leads": [
+        {
+          "id": "muse-pm-unmatched-4a0d4c70",
+          "title": "여우누이 · 2007-04-04",
+          "status": "registered",
+          "production_ids": [
+            "thesis-eolari-t6-49"
+          ],
+          "note": "기존 정본 제작·명부 또는 신규 보강 사실과 연결. 전체 출연진 및 개별 참석은 별도 확인."
+        }
+      ]
+    }
+  },
+  {
+    "op": "recordSourceReview",
+    "value": {
+      "id": "muse-pm08-7d7664ab",
+      "title": "전국연극제 성황리 폐막",
+      "checked_on": "2026-12-13",
+      "scope": "합본 원문 열람 보고 및 기존 공연·명부·크레딧 대조",
+      "note": "기존 ID 유지. 상충 이름과 회차 귀속은 무리하게 확정하지 않음.",
+      "sources": [
+        {
+          "url": "https://www.mdilbo.com/detail/382428",
+          "type": "news",
+          "accessed_on": "2026-12-12"
+        }
+      ],
+      "leads": [
+        {
+          "id": "muse-pm-unmatched-7d7664ab",
+          "title": "엑스트라 하우스 · 2012-06",
+          "status": "partial",
+          "production_ids": [
+            "2012-national-extra"
+          ],
+          "note": "기존 제작 연결·확보 사실 반영. 상충 또는 세부 귀속 미확인만 남김."
+        },
+        {
+          "id": "muse-pm-unmatched-96e5bee9",
+          "title": "낙타풀 · 2012-06",
+          "status": "registered",
+          "production_ids": [
+            "2012-national-camel"
+          ],
+          "note": "기존 정본 제작·명부 또는 신규 보강 사실과 연결. 전체 출연진 및 개별 참석은 별도 확인."
+        }
+      ]
+    }
+  },
+  {
+    "op": "recordSourceReview",
+    "value": {
+      "id": "muse-pm08-cf06d87e",
+      "title": "ACC 웹진 오스카와 장미할머니",
+      "checked_on": "2026-12-13",
+      "scope": "합본 원문 열람 보고 및 기존 공연·명부·크레딧 대조",
+      "note": "기존 ID 유지. 상충 이름과 회차 귀속은 무리하게 확정하지 않음.",
+      "sources": [
+        {
+          "url": "https://www.acc.go.kr/webzine/index.do?lang=ko&article=1069",
+          "type": "official",
+          "accessed_on": "2026-12-12"
+        }
+      ],
+      "leads": [
+        {
+          "id": "muse-pm-unmatched-cf06d87e",
+          "title": "오스카와 장미할머니 · 2026-07-25, 2026-07-29, 2026-08-01, 2026-08-08, 2026-08-22",
+          "status": "registered",
+          "production_ids": [
+            "2026-07-oscar"
+          ],
+          "note": "기존 정본 제작·명부 또는 신규 보강 사실과 연결. 전체 출연진 및 개별 참석은 별도 확인."
+        }
+      ]
+    }
+  },
+  {
+    "op": "recordSourceReview",
+    "value": {
+      "id": "muse-pm08-c9c4ffd5",
+      "title": "김치박물관 전문예술극단 예인방 연극 김치",
+      "checked_on": "2026-12-13",
+      "scope": "합본 원문 열람 보고 및 기존 공연·명부·크레딧 대조",
+      "note": "기존 ID 유지. 상충 이름과 회차 귀속은 무리하게 확정하지 않음.",
+      "sources": [
+        {
+          "url": "https://www.kimchimuseum.com/%ec%a0%84%eb%ac%b8%ec%98%88%ec%88%a0%ea%b7%b9%eb%8b%a8-%ec%98%88%ec%9d%b8%eb%b0%a9-%ec%97%b0%ea%b7%b9/",
+          "type": "news",
+          "accessed_on": "2026-12-12"
+        }
+      ],
+      "leads": [
+        {
+          "id": "muse-pm-unmatched-c9c4ffd5",
+          "title": "김치 · 2010-10-12, 2010-10-27",
+          "status": "partial",
+          "production_ids": [
+            "2010-10-yeinbang-kimchi-gj",
+            "2010-10-yeinbang-kimchi-naju"
+          ],
+          "note": "기존 제작 연결·확보 사실 반영. 상충 또는 세부 귀속 미확인만 남김."
+        }
+      ]
+    }
+  },
+  {
+    "op": "recordSourceReview",
+    "value": {
+      "id": "muse-pm08-1c77124c",
+      "title": "무등일보 크리스마스 선물 같은 연극 보세요",
+      "checked_on": "2026-12-13",
+      "scope": "합본 원문 열람 보고 및 기존 공연·명부·크레딧 대조",
+      "note": "기존 ID 유지. 상충 이름과 회차 귀속은 무리하게 확정하지 않음.",
+      "sources": [
+        {
+          "url": "https://www.mdilbo.com/detail/393910",
+          "type": "news",
+          "accessed_on": "2026-12-12"
+        }
+      ],
+      "leads": [
+        {
+          "id": "muse-pm-unmatched-1c77124c",
+          "title": "크리스마스에 소꿉놀이를 · 2012-12-24, 2012-12-25",
+          "status": "registered",
+          "production_ids": [
+            "2012-city-christmas-play"
+          ],
+          "note": "기존 정본 제작·명부 또는 신규 보강 사실과 연결. 전체 출연진 및 개별 참석은 별도 확인."
+        }
+      ]
+    }
+  },
+  {
+    "op": "recordSourceReview",
+    "value": {
+      "id": "muse-pm08-247df3f6",
+      "title": "광주시립극단 한여름밤의 꿈 프로그램 PDF",
+      "checked_on": "2026-12-13",
+      "scope": "합본 원문 열람 보고 및 기존 공연·명부·크레딧 대조",
+      "note": "기존 ID 유지. 상충 이름과 회차 귀속은 무리하게 확정하지 않음.",
+      "sources": [
+        {
+          "url": "https://gjart.gwangju.go.kr/srv/download?p_oper=files&M_SYSCODE=gjart&M_PACODE=gjartconcert&M_PANUM=6050&M_FILENUM=18730",
+          "type": "official",
+          "accessed_on": "2026-12-12"
+        }
+      ],
+      "leads": [
+        {
+          "id": "muse-pm-unmatched-247df3f6",
+          "title": "한여름밤의 꿈 · 2022-09-22, 2022-10-04",
+          "status": "registered",
+          "production_ids": [
+            "2022-09-midsummer"
+          ],
+          "note": "기존 정본 제작·명부 또는 신규 보강 사실과 연결. 전체 출연진 및 개별 참석은 별도 확인."
+        }
+      ]
+    }
+  },
+  {
+    "op": "recordSourceReview",
+    "value": {
+      "id": "muse-pm08-6847e095",
+      "title": "오마이뉴스 퓨전 마당극 심청",
+      "checked_on": "2026-12-13",
+      "scope": "합본 원문 열람 보고 및 기존 공연·명부·크레딧 대조",
+      "note": "기존 ID 유지. 상충 이름과 회차 귀속은 무리하게 확정하지 않음.",
+      "sources": [
+        {
+          "url": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0000337028",
+          "type": "news",
+          "accessed_on": "2026-12-12"
+        }
+      ],
+      "leads": [
+        {
+          "id": "muse-pm-unmatched-6847e095",
+          "title": "심청(퓨전 마당극) · 2006-06-09, 2006-06-10, 2006-06-11",
+          "status": "partial",
+          "production_ids": [
+            "yb-theatre-72044-gj"
+          ],
+          "note": "기존 제작 연결·확보 사실 반영. 상충 또는 세부 귀속 미확인만 남김."
+        }
+      ]
+    }
+  },
+  {
+    "op": "recordSourceReview",
+    "value": {
+      "id": "muse-pm08-203a646b",
+      "title": "ACC 사이의 무대",
+      "checked_on": "2026-12-13",
+      "scope": "합본 원문 열람 보고 및 기존 공연·명부·크레딧 대조",
+      "note": "기존 ID 유지. 상충 이름과 회차 귀속은 무리하게 확정하지 않음.",
+      "sources": [
+        {
+          "url": "https://www.acc.go.kr/main/performance.do?PID=0102&action=Read&bnkey=EM_0000009194",
+          "type": "official",
+          "accessed_on": "2026-12-12"
+        }
+      ],
+      "leads": [
+        {
+          "id": "muse-pm-unmatched-203a646b",
+          "title": "내가 피울 꽃은 노란색 · 2025-12-27",
+          "status": "partial",
+          "production_ids": [
+            "2025-12-acc-moments"
+          ],
+          "note": "기존 제작 연결·확보 사실 반영. 상충 또는 세부 귀속 미확인만 남김."
+        }
+      ]
+    }
+  }
+]
