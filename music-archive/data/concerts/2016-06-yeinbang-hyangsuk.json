@@ -1,0 +1,57 @@
+{
+  "id": "2016-06-yeinbang-hyangsuk",
+  "kind": "production",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000643"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "뉴시스 2016-06-04 기사 직접 확인: 영광 앵콜 6/7 19시 및 청주 본선 6/9 출전 예고. 4월 지역 경연과 분리. 배우·연출은 뮤즈 기사 열람 보고에 근거하며 두 회차별 실제 명부 미확인. 기존 조사 상충: \"기사 오류: 전남연극제를 5월로 표기(실제 4월)\". 미확인: \"전체 출연진, 4월 회차 명단\". "
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "title": "향숙이",
+      "genre": "theatre",
+      "ensemble_ids": [
+        "theatre-yeinbang"
+      ],
+      "work_ids": [],
+      "venue": "영광예술의전당",
+      "venue_ids": [
+        "yeonggwang-arts-center"
+      ],
+      "performance_status": "historical_schedule_unverified",
+      "date": "2016-06-07",
+      "time": "19:00",
+      "id": "2016-06-yeinbang-hyangsuk-1",
+      "production_id": "2016-06-yeinbang-hyangsuk",
+      "session_number": 1,
+      "citation_id": "cite-001"
+    },
+    {
+      "title": "향숙이",
+      "genre": "theatre",
+      "ensemble_ids": [
+        "theatre-yeinbang"
+      ],
+      "work_ids": [],
+      "venue": "청주(대한민국연극제)",
+      "venue_ids": [],
+      "performance_status": "historical_schedule_unverified",
+      "date": "2016-06-09",
+      "session_count_unknown": true,
+      "id": "2016-06-yeinbang-hyangsuk-2",
+      "production_id": "2016-06-yeinbang-hyangsuk",
+      "session_number": 2,
+      "citation_id": "cite-001"
+    }
+  ]
+}
