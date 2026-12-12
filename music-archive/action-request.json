@@ -1,0 +1,924 @@
+[
+  {
+    "op": "addEnsemble",
+    "value": {
+      "id": "theatre-padosori-yeosu",
+      "name": "극단 파도소리",
+      "type": "theatre",
+      "region": "여수",
+      "note": "2014 제32회 전남연극제 광양시 보도자료의 여수 참가단체. 창단연도 미확인."
+    }
+  },
+  {
+    "op": "addEnsemble",
+    "value": {
+      "id": "theatre-pum-suncheon",
+      "name": "극단 품",
+      "type": "theatre",
+      "region": "순천",
+      "note": "2016 제34회 전남연극제 참가단체. 창단연도 및 단체 계보 미확인."
+    }
+  },
+  {
+    "op": "addVenue",
+    "value": {
+      "id": "gwangyang-culture-center",
+      "name": "광양문화예술회관",
+      "kind": "facility",
+      "parent_id": null,
+      "aliases": [
+        "광양문예회관"
+      ],
+      "sources": [
+        {
+          "url": "https://gwangyang.go.kr/board.es?act=view&bid=0057&list_no=86502&mid=a11007000000&tag=",
+          "label": "2014 광양시 전남연극제 보도자료",
+          "accessed_on": "2026-12-13"
+        }
+      ]
+    }
+  },
+  {
+    "op": "addVenue",
+    "value": {
+      "id": "yeonggwang-arts-center",
+      "name": "영광예술의전당",
+      "kind": "facility",
+      "parent_id": null,
+      "aliases": [],
+      "sources": [
+        {
+          "url": "https://view.asiae.co.kr/article/2016042115250214882",
+          "label": "2016 영광 전남연극제 보도",
+          "accessed_on": "2026-12-13"
+        }
+      ]
+    }
+  },
+  {
+    "op": "registerPerformance",
+    "value": {
+      "id": "2014-jnfest-delivery",
+      "title": "배달의 기수",
+      "source": {
+        "url": "https://gwangyang.go.kr/board.es?act=view&bid=0057&list_no=86502&mid=a11007000000&tag=",
+        "type": "official",
+        "accessed_on": "2026-12-13"
+      },
+      "shared": {
+        "genre": "theatre",
+        "ensemble_ids": [
+          "theatre-baegun"
+        ],
+        "work_ids": [
+          "2014-jnfest-delivery-work"
+        ],
+        "venue": "광양문화예술회관",
+        "venue_ids": [
+          "gwangyang-culture-center"
+        ],
+        "series_number": "제32회 전남연극제",
+        "performance_status": "historical_schedule_unverified",
+        "documentation_note": "제32회 전남연극제 개별 편성. 광양시 공개 보도자료 색인과 2014-04-01 아시아경제 본문 교차 확인. 별도 본선 및 재공연과 구분.  "
+      },
+      "sessions": [
+        {
+          "date": "2014-04-03",
+          "time": "19:00"
+        }
+      ],
+      "works": [
+        {
+          "id": "2014-jnfest-delivery-work",
+          "title": "배달의 기수",
+          "genre": "theatre",
+          "author": null,
+          "composer": null
+        }
+      ],
+      "rosters": [
+        {
+          "id": "2014-jnfest-delivery-cast",
+          "ensemble_id": "theatre-baegun",
+          "concert_id": "2014-jnfest-delivery-1",
+          "transcription_review": "pending",
+          "source": {
+            "url": "https://gwangyang.go.kr/board.es?act=view&bid=0057&list_no=86530&mid=a11007000000&nPage=2737&tag=",
+            "type": "news",
+            "accessed_on": "2026-12-13",
+            "label": "광양시 제32회 전남연극제 수상 보도(색인 확인)",
+            "wiki": null,
+            "page": null,
+            "production_id": "2014-jnfest-delivery",
+            "note": "수상자 중 해당 극단의 유일한 출품작과 대응하는 부분 명부. 배역·전체 출연자 미확인."
+          },
+          "entries": [
+            [
+              "김호인",
+              "미표기",
+              "actor"
+            ],
+            [
+              "유숙주",
+              "미표기",
+              "actor"
+            ]
+          ]
+        }
+      ],
+      "credits": {
+        "id": "2014-jnfest-delivery",
+        "title": "배달의 기수",
+        "transcription_review": "pending",
+        "source": {
+          "url": "https://gwangyang.go.kr/board.es?act=view&bid=0057&list_no=86530&mid=a11007000000&nPage=2737&tag=",
+          "type": "news",
+          "accessed_on": "2026-12-13",
+          "label": "대회 수상 및 제작진 보도",
+          "note": "작·연출은 광양시 2015 참가 보도자료 https://gwangyang.go.kr/board.es?act=view&bid=0057&list_no=87775&mid=a11007000000&tag= 에서 교차 확인."
+        },
+        "credits": [
+          {
+            "id": "2014-jnfest-delivery-credit-001",
+            "name": "주광회",
+            "role": "작·연출",
+            "entity_type": "person",
+            "scope": "production",
+            "person_id": null
+          }
+        ]
+      }
+    }
+  },
+  {
+    "op": "registerPerformance",
+    "value": {
+      "id": "2014-jnfest-missed-bus",
+      "title": "버스를 놓치다!",
+      "source": {
+        "url": "https://gwangyang.go.kr/board.es?act=view&bid=0057&list_no=86502&mid=a11007000000&tag=",
+        "type": "official",
+        "accessed_on": "2026-12-13"
+      },
+      "shared": {
+        "genre": "theatre",
+        "ensemble_ids": [
+          "theatre-padosori-yeosu"
+        ],
+        "work_ids": [
+          "2014-jnfest-missed-bus-work"
+        ],
+        "venue": "광양문화예술회관",
+        "venue_ids": [
+          "gwangyang-culture-center"
+        ],
+        "series_number": "제32회 전남연극제",
+        "performance_status": "historical_schedule_unverified",
+        "documentation_note": "제32회 전남연극제 개별 편성. 광양시 공개 보도자료 색인과 2014-04-01 아시아경제 본문 교차 확인. 별도 본선 및 재공연과 구분.  "
+      },
+      "sessions": [
+        {
+          "date": "2014-04-04",
+          "time": "19:00"
+        }
+      ],
+      "works": [
+        {
+          "id": "2014-jnfest-missed-bus-work",
+          "title": "버스를 놓치다!",
+          "genre": "theatre",
+          "author": null,
+          "composer": null
+        }
+      ],
+      "rosters": [
+        {
+          "id": "2014-jnfest-missed-bus-cast",
+          "ensemble_id": "theatre-padosori-yeosu",
+          "concert_id": "2014-jnfest-missed-bus-1",
+          "transcription_review": "pending",
+          "source": {
+            "url": "https://gwangyang.go.kr/board.es?act=view&bid=0057&list_no=86530&mid=a11007000000&nPage=2737&tag=",
+            "type": "news",
+            "accessed_on": "2026-12-13",
+            "label": "광양시 제32회 전남연극제 수상 보도(색인 확인)",
+            "wiki": null,
+            "page": null,
+            "production_id": "2014-jnfest-missed-bus",
+            "note": "수상자 중 해당 극단의 유일한 출품작과 대응하는 부분 명부. 배역·전체 출연자 미확인."
+          },
+          "entries": [
+            [
+              "장일환",
+              "미표기",
+              "actor"
+            ],
+            [
+              "김예지",
+              "미표기",
+              "actor"
+            ]
+          ]
+        }
+      ],
+      "credits": {
+        "id": "2014-jnfest-missed-bus",
+        "title": "버스를 놓치다!",
+        "transcription_review": "pending",
+        "source": {
+          "url": "https://gwangyang.go.kr/board.es?act=view&bid=0057&list_no=86530&mid=a11007000000&nPage=2737&tag=",
+          "type": "news",
+          "accessed_on": "2026-12-13",
+          "label": "대회 수상 및 제작진 보도",
+          "note": "수상 부문에 근거한 직능. 전체 미확인."
+        },
+        "credits": [
+          {
+            "id": "2014-jnfest-missed-bus-credit-001",
+            "name": "강기호",
+            "role": "연출",
+            "entity_type": "person",
+            "scope": "production",
+            "person_id": null
+          }
+        ]
+      }
+    }
+  },
+  {
+    "op": "registerPerformance",
+    "value": {
+      "id": "2014-jnfest-magic-shop",
+      "title": "마술가게",
+      "source": {
+        "url": "https://gwangyang.go.kr/board.es?act=view&bid=0057&list_no=86502&mid=a11007000000&tag=",
+        "type": "official",
+        "accessed_on": "2026-12-13"
+      },
+      "shared": {
+        "genre": "theatre",
+        "ensemble_ids": [
+          "theatre-miam"
+        ],
+        "work_ids": [],
+        "venue": "광양문화예술회관",
+        "venue_ids": [
+          "gwangyang-culture-center"
+        ],
+        "series_number": "제32회 전남연극제",
+        "performance_status": "historical_schedule_unverified",
+        "documentation_note": "제32회 전남연극제 개별 편성. 광양시 공개 보도자료 색인과 2014-04-01 아시아경제 본문 교차 확인. 별도 본선 및 재공연과 구분. 동명 작품의 원작 동일성 미확인, 작품 ID 연결 보류. "
+      },
+      "sessions": [
+        {
+          "date": "2014-04-05",
+          "time": "19:00"
+        }
+      ],
+      "rosters": [
+        {
+          "id": "2014-jnfest-magic-shop-cast",
+          "ensemble_id": "theatre-miam",
+          "concert_id": "2014-jnfest-magic-shop-1",
+          "transcription_review": "pending",
+          "source": {
+            "url": "https://gwangyang.go.kr/board.es?act=view&bid=0057&list_no=86530&mid=a11007000000&nPage=2737&tag=",
+            "type": "news",
+            "accessed_on": "2026-12-13",
+            "label": "광양시 제32회 전남연극제 수상 보도(색인 확인)",
+            "wiki": null,
+            "page": null,
+            "production_id": "2014-jnfest-magic-shop",
+            "note": "수상자 중 해당 극단의 유일한 출품작과 대응하는 부분 명부. 배역·전체 출연자 미확인."
+          },
+          "entries": [
+            [
+              "박재형",
+              "미표기",
+              "actor"
+            ]
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "op": "registerPerformance",
+    "value": {
+      "id": "2014-jnfest-awkward-people",
+      "title": "서툰 사람들",
+      "source": {
+        "url": "https://gwangyang.go.kr/board.es?act=view&bid=0057&list_no=86502&mid=a11007000000&tag=",
+        "type": "official",
+        "accessed_on": "2026-12-13"
+      },
+      "shared": {
+        "genre": "theatre",
+        "ensemble_ids": [
+          "theatre-seonchang"
+        ],
+        "work_ids": [],
+        "venue": "광양문화예술회관",
+        "venue_ids": [
+          "gwangyang-culture-center"
+        ],
+        "series_number": "제32회 전남연극제",
+        "performance_status": "historical_schedule_unverified",
+        "documentation_note": "제32회 전남연극제 개별 편성. 광양시 공개 보도자료 색인과 2014-04-01 아시아경제 본문 교차 확인. 별도 본선 및 재공연과 구분. 동명 작품의 원작 동일성 미확인, 작품 ID 연결 보류. "
+      },
+      "sessions": [
+        {
+          "date": "2014-04-06",
+          "time": "19:00"
+        }
+      ],
+      "rosters": [
+        {
+          "id": "2014-jnfest-awkward-people-cast",
+          "ensemble_id": "theatre-seonchang",
+          "concert_id": "2014-jnfest-awkward-people-1",
+          "transcription_review": "pending",
+          "source": {
+            "url": "https://gwangyang.go.kr/board.es?act=view&bid=0057&list_no=86530&mid=a11007000000&nPage=2737&tag=",
+            "type": "news",
+            "accessed_on": "2026-12-13",
+            "label": "광양시 제32회 전남연극제 수상 보도(색인 확인)",
+            "wiki": null,
+            "page": null,
+            "production_id": "2014-jnfest-awkward-people",
+            "note": "수상자 중 해당 극단의 유일한 출품작과 대응하는 부분 명부. 배역·전체 출연자 미확인."
+          },
+          "entries": [
+            [
+              "정희숙",
+              "미표기",
+              "actor"
+            ]
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "op": "registerPerformance",
+    "value": {
+      "id": "2014-jnfest-mother",
+      "title": "울 엄니",
+      "source": {
+        "url": "https://gwangyang.go.kr/board.es?act=view&bid=0057&list_no=86502&mid=a11007000000&tag=",
+        "type": "official",
+        "accessed_on": "2026-12-13"
+      },
+      "shared": {
+        "genre": "theatre",
+        "ensemble_ids": [
+          "theatre-yeinbang"
+        ],
+        "work_ids": [
+          "2014-jnfest-mother-work"
+        ],
+        "venue": "광양문화예술회관",
+        "venue_ids": [
+          "gwangyang-culture-center"
+        ],
+        "series_number": "제32회 전남연극제",
+        "performance_status": "historical_schedule_unverified",
+        "documentation_note": "제32회 전남연극제 개별 편성. 광양시 공개 보도자료 색인과 2014-04-01 아시아경제 본문 교차 확인. 별도 본선 및 재공연과 구분.  "
+      },
+      "sessions": [
+        {
+          "date": "2014-04-07",
+          "time": "19:00"
+        }
+      ],
+      "works": [
+        {
+          "id": "2014-jnfest-mother-work",
+          "title": "울 엄니",
+          "genre": "theatre",
+          "author": null,
+          "composer": null
+        }
+      ],
+      "rosters": [
+        {
+          "id": "2014-jnfest-mother-cast",
+          "ensemble_id": "theatre-yeinbang",
+          "concert_id": "2014-jnfest-mother-1",
+          "transcription_review": "pending",
+          "source": {
+            "url": "https://gwangyang.go.kr/board.es?act=view&bid=0057&list_no=86530&mid=a11007000000&nPage=2737&tag=",
+            "type": "news",
+            "accessed_on": "2026-12-13",
+            "label": "광양시 제32회 전남연극제 수상 보도(색인 확인)",
+            "wiki": null,
+            "page": null,
+            "production_id": "2014-jnfest-mother",
+            "note": "수상자 중 해당 극단의 유일한 출품작과 대응하는 부분 명부. 배역·전체 출연자 미확인."
+          },
+          "entries": [
+            [
+              "임은희",
+              "미표기",
+              "actor"
+            ]
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "op": "registerPerformance",
+    "value": {
+      "id": "2014-jnfest-father-not-bird",
+      "title": "아빠는 새가 아니다",
+      "source": {
+        "url": "https://gwangyang.go.kr/board.es?act=view&bid=0057&list_no=86502&mid=a11007000000&tag=",
+        "type": "official",
+        "accessed_on": "2026-12-13"
+      },
+      "shared": {
+        "genre": "theatre",
+        "ensemble_ids": [
+          "theatre-geoul-jeonnam-historic"
+        ],
+        "work_ids": [
+          "2014-jnfest-father-not-bird-work"
+        ],
+        "venue": "광양문화예술회관",
+        "venue_ids": [
+          "gwangyang-culture-center"
+        ],
+        "series_number": "제32회 전남연극제",
+        "performance_status": "historical_schedule_unverified",
+        "documentation_note": "제32회 전남연극제 개별 편성. 광양시 공개 보도자료 색인과 2014-04-01 아시아경제 본문 교차 확인. 별도 본선 및 재공연과 구분.  순천 거울은 1990년대~2000년대 순천 활동 자료와 일치하는 기존 전남 거울 ID에 연결(조직 연속성은 추후 재검토 가능)."
+      },
+      "sessions": [
+        {
+          "date": "2014-04-08",
+          "time": "17:00"
+        }
+      ],
+      "works": [
+        {
+          "id": "2014-jnfest-father-not-bird-work",
+          "title": "아빠는 새가 아니다",
+          "genre": "theatre",
+          "author": null,
+          "composer": null
+        }
+      ]
+    }
+  },
+  {
+    "op": "registerPerformance",
+    "value": {
+      "id": "2016-jnfest-hyangsuk",
+      "title": "향숙이",
+      "source": {
+        "url": "https://view.asiae.co.kr/article/2016042115250214882",
+        "type": "news",
+        "accessed_on": "2026-12-13"
+      },
+      "shared": {
+        "genre": "theatre",
+        "ensemble_ids": [
+          "theatre-yeinbang"
+        ],
+        "work_ids": [
+          "2016-jnfest-hyangsuk-work"
+        ],
+        "venue": "영광예술의전당",
+        "venue_ids": [
+          "yeonggwang-arts-center"
+        ],
+        "series_number": "제34회 전남연극제",
+        "performance_status": "held_reported",
+        "documentation_note": "제34회 전남연극제 개별 편성. 2016-04-21 아시아경제 기사와 폐막 보도 대조. 별도 본선 및 재공연과 구분.  "
+      },
+      "sessions": [
+        {
+          "date": "2016-04-19"
+        }
+      ],
+      "works": [
+        {
+          "id": "2016-jnfest-hyangsuk-work",
+          "title": "향숙이",
+          "genre": "theatre",
+          "author": null,
+          "composer": null
+        }
+      ],
+      "rosters": [
+        {
+          "id": "2016-jnfest-hyangsuk-cast",
+          "ensemble_id": "theatre-yeinbang",
+          "concert_id": "2016-jnfest-hyangsuk-1",
+          "transcription_review": "source_reviewed",
+          "source": {
+            "url": "https://www.newsis.com/view/NISX20160425_0014043364?pc_view=1",
+            "type": "news",
+            "accessed_on": "2026-12-13",
+            "label": "뉴시스 폐막 및 아시아경제 개막 보도",
+            "wiki": null,
+            "page": null,
+            "production_id": "2016-jnfest-hyangsuk",
+            "note": "수상 및 개막 기사에 명시된 부분 명부. 전원 미확인. 홍순창은 개막 보도, 임은희·이서영은 폐막 보도."
+          },
+          "entries": [
+            [
+              "홍순창",
+              "미표기",
+              "actor"
+            ],
+            [
+              "임은희",
+              "향숙",
+              "actor"
+            ]
+          ]
+        }
+      ],
+      "credits": {
+        "id": "2016-jnfest-hyangsuk",
+        "title": "향숙이",
+        "transcription_review": "source_reviewed",
+        "source": {
+          "url": "https://www.newsis.com/view/NISX20160425_0014043364?pc_view=1",
+          "type": "news",
+          "accessed_on": "2026-12-13",
+          "label": "대회 수상 및 제작진 보도",
+          "note": "수상 부문에 근거한 직능. 전체 미확인."
+        },
+        "credits": [
+          {
+            "id": "2016-jnfest-hyangsuk-credit-001",
+            "name": "김진호",
+            "role": "극작",
+            "entity_type": "person",
+            "scope": "production",
+            "person_id": null
+          },
+          {
+            "id": "2016-jnfest-hyangsuk-credit-002",
+            "name": "송수영",
+            "role": "연출",
+            "entity_type": "person",
+            "scope": "production",
+            "person_id": null
+          }
+        ]
+      }
+    }
+  },
+  {
+    "op": "registerPerformance",
+    "value": {
+      "id": "2016-jnfest-fathers",
+      "title": "아빠들의 소꿉놀이",
+      "source": {
+        "url": "https://view.asiae.co.kr/article/2016042115250214882",
+        "type": "news",
+        "accessed_on": "2026-12-13"
+      },
+      "shared": {
+        "genre": "theatre",
+        "ensemble_ids": [
+          "theatre-pum-suncheon"
+        ],
+        "work_ids": [
+          "2016-jnfest-fathers-work"
+        ],
+        "venue": "영광예술의전당",
+        "venue_ids": [
+          "yeonggwang-arts-center"
+        ],
+        "series_number": "제34회 전남연극제",
+        "performance_status": "held_reported",
+        "documentation_note": "제34회 전남연극제 개별 편성. 2016-04-21 아시아경제 기사와 폐막 보도 대조. 별도 본선 및 재공연과 구분.  "
+      },
+      "sessions": [
+        {
+          "date": "2016-04-20",
+          "time": "19:00"
+        }
+      ],
+      "works": [
+        {
+          "id": "2016-jnfest-fathers-work",
+          "title": "아빠들의 소꿉놀이",
+          "genre": "theatre",
+          "author": null,
+          "composer": null
+        }
+      ]
+    }
+  },
+  {
+    "op": "registerPerformance",
+    "value": {
+      "id": "2016-jnfest-photo",
+      "title": "오거리 사진관",
+      "source": {
+        "url": "https://view.asiae.co.kr/article/2016042115250214882",
+        "type": "news",
+        "accessed_on": "2026-12-13"
+      },
+      "shared": {
+        "genre": "theatre",
+        "ensemble_ids": [
+          "theatre-padosori-yeosu"
+        ],
+        "work_ids": [],
+        "venue": "영광예술의전당",
+        "venue_ids": [
+          "yeonggwang-arts-center"
+        ],
+        "series_number": "제34회 전남연극제",
+        "performance_status": "held_reported",
+        "documentation_note": "제34회 전남연극제 개별 편성. 2016-04-21 아시아경제 기사와 폐막 보도 대조. 별도 본선 및 재공연과 구분. 동명 작품의 원작 동일성 미확인, 작품 ID 연결 보류. "
+      },
+      "sessions": [
+        {
+          "date": "2016-04-21"
+        }
+      ],
+      "rosters": [
+        {
+          "id": "2016-jnfest-photo-cast",
+          "ensemble_id": "theatre-padosori-yeosu",
+          "concert_id": "2016-jnfest-photo-1",
+          "transcription_review": "source_reviewed",
+          "source": {
+            "url": "https://www.newsis.com/view/NISX20160425_0014043364?pc_view=1",
+            "type": "news",
+            "accessed_on": "2026-12-13",
+            "label": "뉴시스 폐막 및 아시아경제 개막 보도",
+            "wiki": null,
+            "page": null,
+            "production_id": "2016-jnfest-photo",
+            "note": "수상 및 개막 기사에 명시된 부분 명부. 전원 미확인. 홍순창은 개막 보도, 임은희·이서영은 폐막 보도."
+          },
+          "entries": [
+            [
+              "이서영",
+              "어머니",
+              "actor"
+            ]
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "op": "registerPerformance",
+    "value": {
+      "id": "2016-jnfest-old-bike",
+      "title": "늙은 자전거",
+      "source": {
+        "url": "https://view.asiae.co.kr/article/2016042115250214882",
+        "type": "news",
+        "accessed_on": "2026-12-13"
+      },
+      "shared": {
+        "genre": "theatre",
+        "ensemble_ids": [
+          "theatre-baegun"
+        ],
+        "work_ids": [
+          "2016-jnfest-old-bike-work"
+        ],
+        "venue": "영광예술의전당",
+        "venue_ids": [
+          "yeonggwang-arts-center"
+        ],
+        "series_number": "제34회 전남연극제",
+        "performance_status": "historical_schedule_unverified",
+        "documentation_note": "제34회 전남연극제 개별 편성. 2016-04-21 아시아경제 기사와 폐막 보도 대조. 별도 본선 및 재공연과 구분.  "
+      },
+      "sessions": [
+        {
+          "date": "2016-04-23",
+          "time": "19:00"
+        }
+      ],
+      "works": [
+        {
+          "id": "2016-jnfest-old-bike-work",
+          "title": "늙은 자전거",
+          "genre": "theatre",
+          "author": null,
+          "composer": null
+        }
+      ]
+    }
+  },
+  {
+    "op": "registerPerformance",
+    "value": {
+      "id": "2016-jnfest-homecoming",
+      "title": "그들의 귀향",
+      "source": {
+        "url": "https://view.asiae.co.kr/article/2016042115250214882",
+        "type": "news",
+        "accessed_on": "2026-12-13"
+      },
+      "shared": {
+        "genre": "theatre",
+        "ensemble_ids": [
+          "theatre-miam"
+        ],
+        "work_ids": [
+          "2016-jnfest-homecoming-work"
+        ],
+        "venue": "영광예술의전당",
+        "venue_ids": [
+          "yeonggwang-arts-center"
+        ],
+        "series_number": "제34회 전남연극제",
+        "performance_status": "historical_schedule_unverified",
+        "documentation_note": "제34회 전남연극제 개별 편성. 2016-04-21 아시아경제 기사와 폐막 보도 대조. 별도 본선 및 재공연과 구분.  "
+      },
+      "sessions": [
+        {
+          "date": "2016-04-24",
+          "time": "16:00"
+        }
+      ],
+      "works": [
+        {
+          "id": "2016-jnfest-homecoming-work",
+          "title": "그들의 귀향",
+          "genre": "theatre",
+          "author": null,
+          "composer": null
+        }
+      ]
+    }
+  },
+  {
+    "op": "recordSourceReview",
+    "value": {
+      "id": "muse-pm3-2014-jnfest-schedule",
+      "title": "제32회 전남연극제 편성·수상",
+      "checked_on": "2026-12-13",
+      "scope": "광양시 보도자료 색인, 아시아경제 2014-04-01 본문 및 수상 보도 대조",
+      "note": "6개 개별 일정 및 부분 수상 명부 등록. 회차 실제 출연 전체 미확인.",
+      "sources": [
+        {
+          "url": "https://gwangyang.go.kr/board.es?act=view&bid=0057&list_no=86502&mid=a11007000000&tag=",
+          "type": "official",
+          "accessed_on": "2026-12-13"
+        },
+        {
+          "url": "https://gwangyang.go.kr/board.es?act=view&bid=0057&list_no=86530&mid=a11007000000&nPage=2737&tag=",
+          "type": "official",
+          "accessed_on": "2026-12-13"
+        },
+        {
+          "url": "https://view.asiae.co.kr/article/2014040111525057394",
+          "type": "news",
+          "accessed_on": "2026-12-13"
+        },
+        {
+          "url": "https://gwangyang.go.kr/board.es?act=view&bid=0057&list_no=87775&mid=a11007000000&tag=",
+          "type": "official",
+          "accessed_on": "2026-12-13"
+        }
+      ],
+      "leads": [
+        {
+          "id": "muse-pm-2014-jnfest-delivery",
+          "title": "배달의 기수",
+          "status": "registered",
+          "production_ids": [
+            "2014-jnfest-delivery"
+          ],
+          "note": "편성 등록; 전체 명부 미확인"
+        },
+        {
+          "id": "muse-pm-2014-jnfest-missed-bus",
+          "title": "버스를 놓치다!",
+          "status": "registered",
+          "production_ids": [
+            "2014-jnfest-missed-bus"
+          ],
+          "note": "편성 등록; 전체 명부 미확인"
+        },
+        {
+          "id": "muse-pm-2014-jnfest-magic-shop",
+          "title": "마술가게",
+          "status": "registered",
+          "production_ids": [
+            "2014-jnfest-magic-shop"
+          ],
+          "note": "편성 등록; 전체 명부 미확인"
+        },
+        {
+          "id": "muse-pm-2014-jnfest-awkward-people",
+          "title": "서툰 사람들",
+          "status": "registered",
+          "production_ids": [
+            "2014-jnfest-awkward-people"
+          ],
+          "note": "편성 등록; 전체 명부 미확인"
+        },
+        {
+          "id": "muse-pm-2014-jnfest-mother",
+          "title": "울 엄니",
+          "status": "registered",
+          "production_ids": [
+            "2014-jnfest-mother"
+          ],
+          "note": "편성 등록; 전체 명부 미확인"
+        },
+        {
+          "id": "muse-pm-2014-jnfest-father-not-bird",
+          "title": "아빠는 새가 아니다",
+          "status": "registered",
+          "production_ids": [
+            "2014-jnfest-father-not-bird"
+          ],
+          "note": "편성 등록; 전체 명부 미확인"
+        }
+      ]
+    }
+  },
+  {
+    "op": "recordSourceReview",
+    "value": {
+      "id": "muse-pm3-2016-jnfest-schedule",
+      "title": "제34회 전남연극제 편성·수상",
+      "checked_on": "2026-12-13",
+      "scope": "2016-04-21 아시아경제 본문 및 2016-04-25 뉴시스 폐막 기사 직접 재열람",
+      "note": "5개 작품 등록. 22일 선창 작품은 Muse 합본 택시 드라이버와 독립 기사 마술가게가 상충하여 정본 등록 보류. AI 활용 제한이 명시된 출처 링크는 보존하지 않음.",
+      "sources": [
+        {
+          "url": "https://view.asiae.co.kr/article/2016042115250214882",
+          "type": "news",
+          "accessed_on": "2026-12-13"
+        },
+        {
+          "url": "https://www.newsis.com/view/NISX20160425_0014043364?pc_view=1",
+          "type": "news",
+          "accessed_on": "2026-12-13"
+        }
+      ],
+      "leads": [
+        {
+          "id": "muse-pm-2016-jnfest-hyangsuk",
+          "title": "향숙이",
+          "status": "registered",
+          "production_ids": [
+            "2016-jnfest-hyangsuk"
+          ],
+          "note": "편성 등록; 전체 명부 미확인"
+        },
+        {
+          "id": "muse-pm-2016-jnfest-fathers",
+          "title": "아빠들의 소꿉놀이",
+          "status": "registered",
+          "production_ids": [
+            "2016-jnfest-fathers"
+          ],
+          "note": "편성 등록; 전체 명부 미확인"
+        },
+        {
+          "id": "muse-pm-2016-jnfest-photo",
+          "title": "오거리 사진관",
+          "status": "registered",
+          "production_ids": [
+            "2016-jnfest-photo"
+          ],
+          "note": "편성 등록; 전체 명부 미확인"
+        },
+        {
+          "id": "muse-pm-2016-jnfest-old-bike",
+          "title": "늙은 자전거",
+          "status": "registered",
+          "production_ids": [
+            "2016-jnfest-old-bike"
+          ],
+          "note": "편성 등록; 전체 명부 미확인"
+        },
+        {
+          "id": "muse-pm-2016-jnfest-homecoming",
+          "title": "그들의 귀향",
+          "status": "registered",
+          "production_ids": [
+            "2016-jnfest-homecoming"
+          ],
+          "note": "편성 등록; 전체 명부 미확인"
+        },
+        {
+          "id": "muse-pm-2016-jnfest-seonchang-conflict",
+          "title": "2016-04-22 극단 선창 출품작",
+          "status": "open",
+          "production_ids": [],
+          "note": "제목 마술가게/택시 드라이버 상충. 공식 프로그램 또는 폐막 보도 확인 필요."
+        }
+      ]
+    }
+  }
+]
