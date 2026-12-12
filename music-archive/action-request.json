@@ -89,7 +89,11 @@
     "op": "updateConcert",
     "id": "thesis-eolari-t6-partial-028-1",
     "expect": {
-      "date": "2003-03"
+      "date": "2003-03",
+      "venue": "광주문화예술회관",
+      "venue_ids": [
+        "gwangju-arts-center"
+      ]
     },
     "changes": {
       "date": "2003-03-30",
