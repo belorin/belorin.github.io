@@ -14,6 +14,19 @@
           "value": "강대흠(2018) 인쇄 p.41. 공연 사실 및 연도 기록; 세부 일시 미상."
         }
       }
+    },
+    {
+      "id": "cite-002",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000424"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "강대흠(2018) 인쇄 p.41. 공연 사실 및 연도 기록; 세부 일시 미상.\n\n뮤즈 2026-12-12 원문 열람 보고에 근거. 2026-12-13 정본 제목·단체·시기 대조. 원문 독립 재열람 실패. 범위: 제20회 전남연극제 참가작. 상충: 연출 표기 손종환(2002) vs 손정환(2001). 미확인: 출연진, 수상 여부. 기존 2002년 선창 공연 기록의 날짜와 장소 정밀화. [src-000630]"
+        }
+      }
     }
   ],
   "concerts": [
@@ -26,14 +39,16 @@
       "work_ids": [
         "mokpo-thesis-118-work"
       ],
-      "venue": null,
-      "venue_ids": [],
+      "venue": "광양문예회관",
+      "venue_ids": [
+        "gwangyang-culture-center"
+      ],
       "session_count_unknown": true,
-      "date": "2002",
+      "date": "2002-04-19",
       "id": "mokpo-thesis-118-1",
       "production_id": "mokpo-thesis-118",
       "session_number": 1,
-      "citation_id": "cite-001"
+      "citation_id": "cite-002"
     }
   ]
 }
