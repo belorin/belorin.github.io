@@ -14,6 +14,32 @@
           "value": "7월 5~6일 개최 사후 보도. 기간 시작 앵커, 회차 수 미확보. 자발적 후원금 224만원 기부; 관객수와 매출은 미확인."
         }
       }
+    },
+    {
+      "id": "cite-002",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000682"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "Muse 제공 포스터 판독 기록: 2025년 7월 5일 16시·19시, 6일 14시·17시 궁동예술극장 예정. 기존 사후 보도로 공연 기간 확인; 개별 회차 실제 개최·출연 미확인. 기존 사후 보도에 자발적 후원금 224만원 기부 기록, 관객수·매출 미확인."
+        }
+      }
+    },
+    {
+      "id": "cite-003",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000682"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "Muse 제공 포스터 판독 기록: 2025년 7월 5일 16시·19시, 6일 14시·17시 궁동예술극장 예정. 기존 사후 보도로 공연 기간 확인; 개별 회차 실제 개최·출연 미확인."
+        }
+      }
     }
   ],
   "concerts": [
@@ -30,12 +56,76 @@
       "venue_ids": [
         "miro-theater-2"
       ],
-      "session_count_unknown": true,
+      "session_count_unknown": false,
       "date": "2025-07-05",
       "id": "2025-dl-venice-witch-1",
       "production_id": "2025-dl-venice-witch",
       "session_number": 1,
-      "citation_id": "cite-001"
+      "citation_id": "cite-002",
+      "time": "16:00"
+    },
+    {
+      "id": "2025-dl-venice-witch-2",
+      "title": "베니스의 마녀",
+      "genre": "theatre",
+      "ensemble_ids": [
+        "theatre-dl"
+      ],
+      "work_ids": [
+        "dl-venice-witch"
+      ],
+      "venue": "궁동예술극장",
+      "venue_ids": [
+        "miro-theater-2"
+      ],
+      "date": "2025-07-05",
+      "time": "19:00",
+      "production_id": "2025-dl-venice-witch",
+      "session_number": 2,
+      "performance_status": "historical_schedule_unverified",
+      "citation_id": "cite-003"
+    },
+    {
+      "id": "2025-dl-venice-witch-3",
+      "title": "베니스의 마녀",
+      "genre": "theatre",
+      "ensemble_ids": [
+        "theatre-dl"
+      ],
+      "work_ids": [
+        "dl-venice-witch"
+      ],
+      "venue": "궁동예술극장",
+      "venue_ids": [
+        "miro-theater-2"
+      ],
+      "date": "2025-07-06",
+      "time": "14:00",
+      "production_id": "2025-dl-venice-witch",
+      "session_number": 3,
+      "performance_status": "historical_schedule_unverified",
+      "citation_id": "cite-003"
+    },
+    {
+      "id": "2025-dl-venice-witch-4",
+      "title": "베니스의 마녀",
+      "genre": "theatre",
+      "ensemble_ids": [
+        "theatre-dl"
+      ],
+      "work_ids": [
+        "dl-venice-witch"
+      ],
+      "venue": "궁동예술극장",
+      "venue_ids": [
+        "miro-theater-2"
+      ],
+      "date": "2025-07-06",
+      "time": "17:00",
+      "production_id": "2025-dl-venice-witch",
+      "session_number": 4,
+      "performance_status": "historical_schedule_unverified",
+      "citation_id": "cite-003"
     }
   ]
 }
