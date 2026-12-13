@@ -1,0 +1,108 @@
+{
+  "source_zip_sha256": "104d379e61f4162d4cda05abb647d7945f3e10a4c727f636ad71d26e0d187d55",
+  "base_commit": "5647f1aa8e605f39423a4c5a8cfd9d14013fc5ca",
+  "canonical_revision": "88895e688afa4218f6230c058f552bc213789d0b",
+  "method": "Read 31 exact production-credit paths (29 present, 2 absent); compared 56 source actions using exact names, explicit role components, and file-level source URL. No inference of identical person. already_present means requested credit facts and source URL present, not independent source verification. Different URL remains pending. Awards and organization roles not equated to performance credits.",
+  "already_present": [
+    "58110cffb886f1f0a72d5eef",
+    "f9cf71610f5c011b9e3c342b",
+    "8455f2556d6a0cf1d17238aa",
+    "51e9daaca77609b4cb798db0",
+    "bc0159e2cb659cfc6071e821",
+    "5725c0291c6c036dc7c14464",
+    "275df731048ba9136e8f30a3",
+    "d2ca7e8c2dc35f8fce1cfe47",
+    "f27fae5232af868b7eab35be",
+    "9891318a7f57e2bc82f41f69",
+    "acb57416775b4db8ad5e5864",
+    "06686dfaaf427abb610685d6",
+    "88d2a69b76ed18e1781f190a",
+    "7d88b2e736641747d871042a",
+    "a5a0d1ef74fcf4b8205d8633",
+    "e794940e419afbe64a53be14",
+    "0b34e83fc07ded5fe476c59f",
+    "74a9a9565882c6502638bd6f",
+    "ab0d4867f26be02339261530",
+    "6ef5270ac6e2e151fd5a4dda",
+    "3f8bd5459e4cf98f61ef48f3",
+    "50dcb9e69bd6fa65fd6d0aec",
+    "2c408b0182d33208cf7299ff",
+    "708ac5ec33324b6be11407e5",
+    "be7f53a5c39b11c57172f0a7",
+    "da98d69b194416ab0b799be5",
+    "abe513852c9ffe9e7bbe7d83",
+    "66dd6fd5e86a31a53812df86",
+    "154779661eac5dec79da7509",
+    "3bb6de32265cde4f7ce6a970",
+    "d0439b2b43ee1404deb6b32c",
+    "88da3c9c48962ff0ab7394f1"
+  ],
+  "facts_present_source_pending": [
+    "db494a430bb3021a795451ca",
+    "3b227da2c3c6251013ed5958",
+    "eabd537bedf01e919bbfea15",
+    "195139941f43077723dcb056",
+    "26ae5a93c8a6fca1c1946798",
+    "2617d94283c1a6b708dc30f8",
+    "1cc5d143f4790c65033a08fa",
+    "2499af2d675d74bd68ac1523",
+    "ff5b45bf355c25b0555dca0a",
+    "b545cc3fdedd7cc46986ce82",
+    "83eb01a2a38e1145e578580a",
+    "a22d625db9cfda8ef14a494e"
+  ],
+  "deferred": [
+    {
+      "request_id": "bda20a493ed525b7a4abb0d9",
+      "note": "보이체크 서해 각색 추가 근거"
+    },
+    {
+      "request_id": "47c2d08da14d4be9455f9d5b",
+      "note": "보이체크 장봉태 객원연출 추가 근거"
+    },
+    {
+      "request_id": "1cb5d09754340b27ce4454dd",
+      "note": "낭자군 정본 Y·풀이와 전대극회 작 표기 상충, 별도 제작 검토"
+    },
+    {
+      "request_id": "f249699b053dfe336c597c68",
+      "note": "사평역 오성완 작가 표기: 제공 발췌로는 대표만 확인, 원문 접근 실패"
+    },
+    {
+      "request_id": "e1089eafb0f396352242a016",
+      "note": "만선 8/25 별도 제작에 해당하는 근거 필요, 다른 날짜 크레딧 복사 금지"
+    },
+    {
+      "request_id": "6887280e275a9cdabf00c475",
+      "note": "양림 작과 작가 표기 대조"
+    },
+    {
+      "request_id": "27ee97a49b2969f705425025",
+      "note": "오스카 원작과 작 표기 대조"
+    },
+    {
+      "request_id": "b25ea181af137c4f7b240795",
+      "note": "금복음악다방 작·대표 직능 및 적용 범위"
+    },
+    {
+      "request_id": "0828825486a932763c3af76e",
+      "note": "만선 대표 직능의 소속/공연 범위"
+    },
+    {
+      "request_id": "beaeca0bbcff4015670efe6c",
+      "note": "고스트 연출상 수상과 연출 직능 분리"
+    },
+    {
+      "request_id": "8a44a6adb7a0e2c97694e5c3",
+      "note": "장군슈퍼 연출상 수상과 연출 직능 분리"
+    }
+  ],
+  "applied": [
+    {
+      "request_id": "79bcb87e76e2195559a33f0e",
+      "pr": 218,
+      "production_id": "2019-08-vanya",
+      "note": "양승걸 각색·연출 추가, 별도 기사 본문 대조, source review 등록"
+    }
+  ]
+}
