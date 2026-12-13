@@ -1,0 +1,364 @@
+[
+  {
+    "op": "updateConcert",
+    "id": "2025-dl-venice-witch-1",
+    "expect": {
+      "time": null,
+      "session_count_unknown": true
+    },
+    "changes": {
+      "time": "16:00",
+      "session_count_unknown": false
+    },
+    "expectCitation": "cite-001",
+    "evidence": {
+      "source_url": "https://www.instagram.com/p/DKbADtszW0n/",
+      "documentation_note": "Muse 제공 포스터 판독 기록: 2025년 7월 5일 16시·19시, 6일 14시·17시 궁동예술극장 예정. 기존 사후 보도로 공연 기간 확인; 개별 회차 실제 개최·출연 미확인. 기존 사후 보도에 자발적 후원금 224만원 기부 기록, 관객수·매출 미확인."
+    }
+  },
+  {
+    "op": "addConcert",
+    "value": {
+      "id": "2025-dl-venice-witch-2",
+      "title": "베니스의 마녀",
+      "genre": "theatre",
+      "ensemble_ids": [
+        "theatre-dl"
+      ],
+      "work_ids": [
+        "dl-venice-witch"
+      ],
+      "venue": "궁동예술극장",
+      "venue_ids": [
+        "miro-theater-2"
+      ],
+      "date": "2025-07-05",
+      "time": "19:00",
+      "production_id": "2025-dl-venice-witch",
+      "session_number": 2,
+      "source_url": "https://www.instagram.com/p/DKbADtszW0n/",
+      "documentation_note": "Muse 제공 포스터 판독 기록: 2025년 7월 5일 16시·19시, 6일 14시·17시 궁동예술극장 예정. 기존 사후 보도로 공연 기간 확인; 개별 회차 실제 개최·출연 미확인.",
+      "performance_status": "historical_schedule_unverified"
+    }
+  },
+  {
+    "op": "addConcert",
+    "value": {
+      "id": "2025-dl-venice-witch-3",
+      "title": "베니스의 마녀",
+      "genre": "theatre",
+      "ensemble_ids": [
+        "theatre-dl"
+      ],
+      "work_ids": [
+        "dl-venice-witch"
+      ],
+      "venue": "궁동예술극장",
+      "venue_ids": [
+        "miro-theater-2"
+      ],
+      "date": "2025-07-06",
+      "time": "14:00",
+      "production_id": "2025-dl-venice-witch",
+      "session_number": 3,
+      "source_url": "https://www.instagram.com/p/DKbADtszW0n/",
+      "documentation_note": "Muse 제공 포스터 판독 기록: 2025년 7월 5일 16시·19시, 6일 14시·17시 궁동예술극장 예정. 기존 사후 보도로 공연 기간 확인; 개별 회차 실제 개최·출연 미확인.",
+      "performance_status": "historical_schedule_unverified"
+    }
+  },
+  {
+    "op": "addConcert",
+    "value": {
+      "id": "2025-dl-venice-witch-4",
+      "title": "베니스의 마녀",
+      "genre": "theatre",
+      "ensemble_ids": [
+        "theatre-dl"
+      ],
+      "work_ids": [
+        "dl-venice-witch"
+      ],
+      "venue": "궁동예술극장",
+      "venue_ids": [
+        "miro-theater-2"
+      ],
+      "date": "2025-07-06",
+      "time": "17:00",
+      "production_id": "2025-dl-venice-witch",
+      "session_number": 4,
+      "source_url": "https://www.instagram.com/p/DKbADtszW0n/",
+      "documentation_note": "Muse 제공 포스터 판독 기록: 2025년 7월 5일 16시·19시, 6일 14시·17시 궁동예술극장 예정. 기존 사후 보도로 공연 기간 확인; 개별 회차 실제 개최·출연 미확인.",
+      "performance_status": "historical_schedule_unverified"
+    }
+  },
+  {
+    "op": "addRoster",
+    "value": {
+      "id": "2025-dl-venice-witch-cast-survey-20261213",
+      "ensemble_id": "theatre-dl",
+      "concert_id": "2025-dl-venice-witch-1",
+      "applies_to_concert_ids": [
+        "2025-dl-venice-witch-1",
+        "2025-dl-venice-witch-2",
+        "2025-dl-venice-witch-3",
+        "2025-dl-venice-witch-4"
+      ],
+      "transcription_review": "pending",
+      "source": {
+        "label": "직장인극단 DL 23회 정기공연 포스터",
+        "wiki": null,
+        "page": null,
+        "type": "online_production_cast",
+        "url": "https://www.instagram.com/p/DKbADtszW0n/",
+        "accessed_on": "2026-12-13",
+        "production_id": "2025-dl-venice-witch",
+        "note": "Muse 제공 포스터 이미지 확인 기록. 제작 공통 공개 명단 14명, 배역 및 회차별 캐스팅 미표기, 실제 출연 미확인."
+      },
+      "records": [
+        {
+          "id": "2025-dl-venice-witch-cast-survey-20261213-001",
+          "name": "김민아",
+          "part": "배역 미표기",
+          "category": "actor"
+        },
+        {
+          "id": "2025-dl-venice-witch-cast-survey-20261213-002",
+          "name": "김종찬",
+          "part": "배역 미표기",
+          "category": "actor"
+        },
+        {
+          "id": "2025-dl-venice-witch-cast-survey-20261213-003",
+          "name": "명시은",
+          "part": "배역 미표기",
+          "category": "actor"
+        },
+        {
+          "id": "2025-dl-venice-witch-cast-survey-20261213-004",
+          "name": "박희진",
+          "part": "배역 미표기",
+          "category": "actor"
+        },
+        {
+          "id": "2025-dl-venice-witch-cast-survey-20261213-005",
+          "name": "손정진",
+          "part": "배역 미표기",
+          "category": "actor"
+        },
+        {
+          "id": "2025-dl-venice-witch-cast-survey-20261213-006",
+          "name": "양다훈",
+          "part": "배역 미표기",
+          "category": "actor"
+        },
+        {
+          "id": "2025-dl-venice-witch-cast-survey-20261213-007",
+          "name": "양현영",
+          "part": "배역 미표기",
+          "category": "actor"
+        },
+        {
+          "id": "2025-dl-venice-witch-cast-survey-20261213-008",
+          "name": "이경의",
+          "part": "배역 미표기",
+          "category": "actor"
+        },
+        {
+          "id": "2025-dl-venice-witch-cast-survey-20261213-009",
+          "name": "이아름",
+          "part": "배역 미표기",
+          "category": "actor"
+        },
+        {
+          "id": "2025-dl-venice-witch-cast-survey-20261213-010",
+          "name": "조석훈",
+          "part": "배역 미표기",
+          "category": "actor"
+        },
+        {
+          "id": "2025-dl-venice-witch-cast-survey-20261213-011",
+          "name": "주소영",
+          "part": "배역 미표기",
+          "category": "actor"
+        },
+        {
+          "id": "2025-dl-venice-witch-cast-survey-20261213-012",
+          "name": "최애련",
+          "part": "배역 미표기",
+          "category": "actor"
+        },
+        {
+          "id": "2025-dl-venice-witch-cast-survey-20261213-013",
+          "name": "한경아",
+          "part": "배역 미표기",
+          "category": "actor"
+        },
+        {
+          "id": "2025-dl-venice-witch-cast-survey-20261213-014",
+          "name": "한지봉",
+          "part": "배역 미표기",
+          "category": "actor"
+        }
+      ]
+    }
+  },
+  {
+    "op": "addProductionCredits",
+    "value": {
+      "id": "2025-dl-venice-witch",
+      "title": "베니스의 마녀",
+      "transcription_review": "pending",
+      "source": {
+        "label": "직장인극단 DL 베니스의 마녀 포스터",
+        "url": "https://www.instagram.com/p/DKbADtszW0n/",
+        "page": null,
+        "wiki": null,
+        "accessed_on": "2026-12-13",
+        "note": "Muse 제공 포스터 확인 기록. 부분 명단 가능."
+      },
+      "credits": [
+        {
+          "id": "2025-dl-venice-witch-credit-survey-001",
+          "scope": "production",
+          "organization": null,
+          "department": null,
+          "role": "원작 베니스의 상인",
+          "name": "윌리엄 셰익스피어",
+          "entity_type": "person",
+          "person_id": null
+        },
+        {
+          "id": "2025-dl-venice-witch-credit-survey-002",
+          "scope": "production",
+          "organization": null,
+          "department": null,
+          "role": "극작",
+          "name": "박정민",
+          "entity_type": "person",
+          "person_id": null
+        },
+        {
+          "id": "2025-dl-venice-witch-credit-survey-003",
+          "scope": "production",
+          "organization": null,
+          "department": null,
+          "role": "연출",
+          "name": "박정민",
+          "entity_type": "person",
+          "person_id": null
+        },
+        {
+          "id": "2025-dl-venice-witch-credit-survey-004",
+          "scope": "production",
+          "organization": null,
+          "department": null,
+          "role": "총괄기획",
+          "name": "김현중",
+          "entity_type": "person",
+          "person_id": null
+        },
+        {
+          "id": "2025-dl-venice-witch-credit-survey-005",
+          "scope": "production",
+          "organization": null,
+          "department": null,
+          "role": "조명",
+          "name": "김현중",
+          "entity_type": "person",
+          "person_id": null
+        },
+        {
+          "id": "2025-dl-venice-witch-credit-survey-006",
+          "scope": "production",
+          "organization": null,
+          "department": null,
+          "role": "무대",
+          "name": "극단DL",
+          "entity_type": "ensemble",
+          "person_id": null,
+          "ensemble_id": "theatre-dl"
+        },
+        {
+          "id": "2025-dl-venice-witch-credit-survey-007",
+          "scope": "production",
+          "organization": null,
+          "department": null,
+          "role": "음향",
+          "name": "박에스더",
+          "entity_type": "person",
+          "person_id": null
+        },
+        {
+          "id": "2025-dl-venice-witch-credit-survey-008",
+          "scope": "production",
+          "organization": null,
+          "department": null,
+          "role": "진행",
+          "name": "이정수",
+          "entity_type": "person",
+          "person_id": null
+        },
+        {
+          "id": "2025-dl-venice-witch-credit-survey-009",
+          "scope": "production",
+          "organization": null,
+          "department": null,
+          "role": "디자인",
+          "name": "AOG",
+          "entity_type": "vendor",
+          "person_id": null
+        }
+      ]
+    }
+  },
+  {
+    "op": "recordSourceReview",
+    "value": {
+      "id": "muse-b5-review-venice-witch",
+      "title": "직장인극단 DL 베니스의 마녀 포스터",
+      "checked_on": "2026-12-13",
+      "scope": "제공된 Muse 포스터 판독 기록을 검토(직접 재열람 아님). 공연 일정, 배우 및 제작진.",
+      "note": "23회 정기공연, 2025-06-02 게시 포스터. 4회 예정, 제작 공통 공개 명단 14명, 제작진 9개 크레딧.",
+      "sources": [
+        {
+          "url": "https://www.instagram.com/p/DKbADtszW0n/",
+          "type": null,
+          "accessed_on": "2026-12-13"
+        }
+      ],
+      "leads": [
+        {
+          "id": "muse-b5-lead-venice-witch",
+          "title": "베니스의 마녀 잔여 명부 조사",
+          "status": "partial",
+          "production_ids": [
+            "2025-dl-venice-witch"
+          ],
+          "note": "배역 대응 및 개별 회차 출연 미확인."
+        }
+      ]
+    }
+  },
+  {
+    "op": "appendNote",
+    "target": "roster",
+    "id": "2021-cheongchun-home-meal-cast",
+    "text": "Muse 제공 KOPIS 포스터 판독 기록으로 기존 명부 재확인. 2021-11-25~27 예정 기간, 기존 앵커 유지. 오명진·강현구 제작 공통 명단, 종태/상호 배역 대응 미확인.",
+    "source": {
+      "url": "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF182626_211108_0238473.jpg",
+      "type": null,
+      "accessed_on": "2026-12-12"
+    }
+  },
+  {
+    "op": "appendNote",
+    "target": "roster",
+    "id": "2021-cheongchun-old-couple-cast",
+    "text": "Muse 제공 KOPIS 포스터 판독 기록으로 기존 명부 재확인. 2021-12-02~04 예정 기간, 기존 앵커 유지. 오설균·김진희 제작 공통 명단, 이점순/박동만 배역 대응 미확인.",
+    "source": {
+      "url": "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF181640_211025_1020503.jpg",
+      "type": null,
+      "accessed_on": "2026-12-12"
+    }
+  }
+]
