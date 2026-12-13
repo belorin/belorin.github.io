@@ -1,0 +1,44 @@
+[
+  {
+    "op": "addCredit",
+    "production_id": "2019-08-vanya",
+    "value": {
+      "id": "2019-08-vanya-sa-credit-0b1d68",
+      "scope": "production",
+      "organization": null,
+      "department": null,
+      "role": "각색·연출",
+      "name": "양승걸",
+      "entity_type": "person",
+      "person_id": null
+    }
+  },
+  {
+    "op": "recordSourceReview",
+    "value": {
+      "id": "muse-checkpoint-b001-vanya-firstnews",
+      "title": "2019 바냐아저씨 공연 안내 및 양승걸 인터뷰",
+      "checked_on": "2026-12-13",
+      "scope": "퍼스트뉴스 2019-08-12 기사 본문: 8/21~24 궁동예술극장 공연 및 각색·연출 표기 대조",
+      "note": "Muse 요청 79bcb87e76e2195559a33f0e의 연출을 기존 정본 공연 인용 및 별도 기사 본문으로 확인. 기사에는 각색도 명시되어 각색·연출로 기록. 실제 출연 및 동일인 미확정. 기존 제작 크레딧 출처는 Muse 조사 자료로 유지.",
+      "sources": [
+        {
+          "url": "https://firstnews.co.kr/news/articleView.html?idxno=79610",
+          "type": "news",
+          "accessed_on": "2026-12-13"
+        }
+      ],
+      "leads": [
+        {
+          "id": "muse-checkpoint-vanya-crew",
+          "title": "바냐아저씨 양승걸 각색·연출",
+          "status": "registered",
+          "production_ids": [
+            "2019-08-vanya"
+          ],
+          "note": "기존 제작 및 회차 인용에 기재된 직능을 제작 크레딧에도 보강."
+        }
+      ]
+    }
+  }
+]
