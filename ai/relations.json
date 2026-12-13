@@ -15,7 +15,7 @@
     "wiki/manifest.json",
     "wiki/relations.json"
   ],
-  "edge_count": 1071,
+  "edge_count": 1075,
   "edges": [
     {
       "from": "living-notes",
@@ -6084,6 +6084,12 @@
       "basis": "manifest.related"
     },
     {
+      "from": "coding-agent-year-tools-and-principles",
+      "to": "source-grounded-work-principles",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
       "from": "myanmar-civil-war-fragmented-state",
       "to": "myanmar-parallel-public-finance",
       "type": "related_to",
@@ -6158,6 +6164,24 @@
     {
       "from": "flying-house-bgm-restoration-log",
       "to": "raspberry-lab-mcp-integration-log",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "flying-house-bgm-restoration-log",
+      "to": "source-grounded-work-principles",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "source-grounded-work-principles",
+      "to": "flying-house-bgm-restoration-log",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "source-grounded-work-principles",
+      "to": "coding-agent-year-tools-and-principles",
       "type": "related_to",
       "basis": "manifest.related"
     },

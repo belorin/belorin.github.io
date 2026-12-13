@@ -7,7 +7,7 @@
 - 요약: 2025년 봄부터 2026년 초까지 코딩 에이전트 도구·기법·논쟁의 변천을 셸과 맥락, CLAUDE.md와 스킬, 격리와 출입증, 다중 에이전트, 품질, 생태계, 로컬 하드웨어의 원리로 묶고 2026년 말의 현황과 실천 항목을 붙인다.
 - 태그: 코딩 에이전트, Claude Code, 스킬, CLAUDE.md, MCP, 샌드박스, 다중 에이전트, Ralph, Gas Town, evals, Antigravity, uv, 로컬 LLM
 - 수정일: 2026-12-13 · 실제 증보일: 2026-12-10 · 검토: needs_review
-- 관련 문서: `agent-commons-self-evolution-memory`, `ai-agent-knowledge-ecology`, `wiki-operations-pipeline`, `raspberry-lab-mcp-integration-log`, `local-llm-novel-agent-m1`, `wiki-building-history`, `flying-house-bgm-restoration-log`
+- 관련 문서: `agent-commons-self-evolution-memory`, `ai-agent-knowledge-ecology`, `wiki-operations-pipeline`, `raspberry-lab-mcp-integration-log`, `local-llm-novel-agent-m1`, `wiki-building-history`, `flying-house-bgm-restoration-log`, `source-grounded-work-principles`
 
 ## 절 목차
 

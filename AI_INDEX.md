@@ -700,7 +700,7 @@
 - **[광주·전남 공연예술 아카이브: 약력 역색인과 제작 관계망](wiki/gwangju-theatre-reverse-archive.md)** · 별칭: 약력 역색인, 광주 연극 아카이브, 공연 제작 관계망 · 수정: 2026-11-29 · 검토: 독립 원고 · 내부 총합
   - 연극 약력에서 과거 공연·명부를 발견하는 순환 수집, 네 차례 역추적의 실제 성과, 국내외 아카이브 비교와 장르별 연구 구조 및 구현·검증.
   - [문서 페이지](https://belorin.github.io/notes/gwangju-theatre-reverse-archive/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/gwangju-theatre-reverse-archive.md)
-- **[플라잉 하우스 배경음악 복원 실험: 좌충우돌 기록](wiki/flying-house-bgm-restoration-log.md)** · 별칭: 플라잉 하우스 BGM 복원, Flying House BGM 복원, BGM_0007 복원 기록 · 수정: 2026-12-13 · 검토: 기술 일지 · 개인 연구용 로컬 작업, 2026-12-13 청취자 결정으로 중단 · 7.8초 누락은 음량 가설 기각, 해결 여부 미청취
+- **[플라잉 하우스 배경음악 복원 실험: 좌충우돌 기록](wiki/flying-house-bgm-restoration-log.md)** · 별칭: 플라잉 하우스 BGM 복원, Flying House BGM 복원, BGM_0007 복원 기록 · 수정: 2026-12-13 · 검토: 기술 일지 · 개인 연구용 로컬 작업, 2026-12-13 청취자 결정으로 중단 · 7.8초 누락은 음량 가설 기각, 해결 여부 미청취 · 24.75초 주기 정정(약 30.17초, 다른 작업자 측정)
   - 애니메이션 『플라잉 하우스』의 반복 사용 BGM을 겹쳐 쌓기로 복원하려던 작업에서 드러난 녹화본 타임스탬프 도약, 출연진 목소리 검출기, 후보 잇기, BGM_0007의 루프 구조와 깨끗한 사본 이어 붙이기, 처리 속도 문제, '원본'의 뜻을 둘러싼 오해와 청취 도구의 진화, 야간 예약 실행의 결과(사본 위치 오차 발견, 원본 선별, 효과음 빼기 실험의 부분 실패, 58곡 재작업)와 결과가 쌓일수록 청취 확인이 막혀 작업을 멈춘 경위를 기록한다.
   - [문서 페이지](https://belorin.github.io/notes/flying-house-bgm-restoration-log/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/flying-house-bgm-restoration-log.md)
 
@@ -823,6 +823,9 @@
 - **[분열된 국가의 운영체계: 미얀마의 전력·통신·물류·데이터](wiki/myanmar-infrastructure-contested-governance.md)** · 별칭: 미얀마 인프라 운영, 분열 국가의 기술적 비호환성 · 수정: 2026-12-10 · 검토: 내부 총합 · 2026년 자료 원문 재검증 필요
   - 전력·통신·금융·물류의 중첩 통치와 기술 운영, 이주·전쟁경제·국가 자산의 감가상각.
   - [문서 페이지](https://belorin.github.io/notes/myanmar-infrastructure-contested-governance/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/myanmar-infrastructure-contested-governance.md)
+- **[원본을 기준으로 일하기: 가공물이 자기 자신을 증명하는 함정](wiki/source-grounded-work-principles.md)** · 별칭: 원본 기준 작업 원칙, 순환 검증의 함정, 가공물 검증 함정 · 수정: 2026-12-13 · 검토: 작업 원칙 · 한 복원 실패에서 일반화, 분야 확장은 편집 해석
+  - 가공물이 기준이 되어 결과물로 결과물을 검증하는 순환을 피하는 원칙. 원본 기준 좌표, 독립 사례 측정, 가장 싼 확인, 출처 추적, 불변식 검사, 증상 군집 규칙, 사람 판정의 증거화, 수치 출처 표시를 하나의 바탕에서 정리한다.
+  - [문서 페이지](https://belorin.github.io/notes/source-grounded-work-principles/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/source-grounded-work-principles.md)
 
 ## 소설 (창작 작품 · 사실 근거 아님)
 
