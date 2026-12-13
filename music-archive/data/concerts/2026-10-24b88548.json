@@ -1,0 +1,63 @@
+{
+  "id": "2026-10-24b88548",
+  "kind": "production",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000803"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "Muse 제공 조사 원문 열람 기록 기반. 공연 안내 10월 23~24일, 회차수·시각 및 출연진 미확인. 대표 표기를 출연으로 취급하지 않음."
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "title": "트리거",
+      "genre": "theatre",
+      "ensemble_ids": [
+        "theatre-tobagi"
+      ],
+      "work_ids": [
+        "2026-10-24b88548-work"
+      ],
+      "venue": "민들레소극장",
+      "venue_ids": [
+        "mindulle-small"
+      ],
+      "performance_status": "historical_schedule_unverified",
+      "date": "2026-10-23",
+      "session_count_unknown": true,
+      "id": "2026-10-24b88548-1",
+      "production_id": "2026-10-24b88548",
+      "session_number": 1,
+      "citation_id": "cite-001"
+    },
+    {
+      "title": "트리거",
+      "genre": "theatre",
+      "ensemble_ids": [
+        "theatre-tobagi"
+      ],
+      "work_ids": [
+        "2026-10-24b88548-work"
+      ],
+      "venue": "민들레소극장",
+      "venue_ids": [
+        "mindulle-small"
+      ],
+      "performance_status": "historical_schedule_unverified",
+      "date": "2026-10-24",
+      "session_count_unknown": true,
+      "id": "2026-10-24b88548-2",
+      "production_id": "2026-10-24b88548",
+      "session_number": 2,
+      "citation_id": "cite-001"
+    }
+  ]
+}
