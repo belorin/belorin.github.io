@@ -8429,7 +8429,8 @@
         "raspberry-lab-mcp-integration-log",
         "local-llm-novel-agent-m1",
         "wiki-building-history",
-        "flying-house-bgm-restoration-log"
+        "flying-house-bgm-restoration-log",
+        "source-grounded-work-principles"
       ],
       "aliases": [
         "코딩 에이전트의 한 해",
@@ -8600,7 +8601,7 @@
       "order": 255,
       "title": "플라잉 하우스 배경음악 복원 실험: 좌충우돌 기록",
       "category": "기술·지식 아카이브",
-      "status": "기술 일지 · 개인 연구용 로컬 작업, 2026-12-13 청취자 결정으로 중단 · 7.8초 누락은 음량 가설 기각, 해결 여부 미청취",
+      "status": "기술 일지 · 개인 연구용 로컬 작업, 2026-12-13 청취자 결정으로 중단 · 7.8초 누락은 음량 가설 기각, 해결 여부 미청취 · 24.75초 주기 정정(약 30.17초, 다른 작업자 측정)",
       "summary": "애니메이션 『플라잉 하우스』의 반복 사용 BGM을 겹쳐 쌓기로 복원하려던 작업에서 드러난 녹화본 타임스탬프 도약, 출연진 목소리 검출기, 후보 잇기, BGM_0007의 루프 구조와 깨끗한 사본 이어 붙이기, 처리 속도 문제, '원본'의 뜻을 둘러싼 오해와 청취 도구의 진화, 야간 예약 실행의 결과(사본 위치 오차 발견, 원본 선별, 효과음 빼기 실험의 부분 실패, 58곡 재작업)와 결과가 쌓일수록 청취 확인이 막혀 작업을 멈춘 경위를 기록한다.",
       "tags": [
         "기술 일지",
@@ -8622,7 +8623,8 @@
       "source": "내부 작업 기록·직접 실행 측정·청취자 판정 · 세션 앞부분과 앞선 야간 실행은 기록 기준 · 외부 미검증",
       "related": [
         "coding-agent-year-tools-and-principles",
-        "raspberry-lab-mcp-integration-log"
+        "raspberry-lab-mcp-integration-log",
+        "source-grounded-work-principles"
       ],
       "aliases": [
         "플라잉 하우스 BGM 복원",
@@ -8658,6 +8660,40 @@
       "source": "내부 총합 · 기존 조사 링크 · 외부 신규 조사 없음",
       "review_state": "needs_review",
       "last_enriched_on": "2026-12-13"
+    },
+    {
+      "id": "source-grounded-work-principles",
+      "path": "wiki/source-grounded-work-principles.md",
+      "publish": true,
+      "order": 257,
+      "title": "원본을 기준으로 일하기: 가공물이 자기 자신을 증명하는 함정",
+      "category": "과학과 기술",
+      "status": "작업 원칙 · 한 복원 실패에서 일반화, 분야 확장은 편집 해석",
+      "summary": "가공물이 기준이 되어 결과물로 결과물을 검증하는 순환을 피하는 원칙. 원본 기준 좌표, 독립 사례 측정, 가장 싼 확인, 출처 추적, 불변식 검사, 증상 군집 규칙, 사람 판정의 증거화, 수치 출처 표시를 하나의 바탕에서 정리한다.",
+      "tags": [
+        "작업 원칙",
+        "검증",
+        "순환 검증",
+        "원본",
+        "출처 추적",
+        "불변식",
+        "AI 협업",
+        "복원",
+        "데이터 분석"
+      ],
+      "source": "내부 총합 · 한 작업 사례와 청취자 전달 내용 기반 · 외부 미검증",
+      "related": [
+        "flying-house-bgm-restoration-log",
+        "coding-agent-year-tools-and-principles"
+      ],
+      "aliases": [
+        "원본 기준 작업 원칙",
+        "순환 검증의 함정",
+        "가공물 검증 함정"
+      ],
+      "review_state": "needs_review",
+      "last_enriched_on": "2026-12-13",
+      "updated": "2026-12-13"
     }
   ]
 }
