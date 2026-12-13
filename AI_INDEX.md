@@ -289,6 +289,9 @@
 - **[1센트가 기계력을 부르는 세계: AI 발주와 인간 API, 초소액 현상금의 경제](wiki/agent-micropayment-economy.md)** · 별칭: AI 초소액 경제, 인간 API 경제, 접근권 차익거래 · 수정: 2026-11-28 · 검토: 독립 원고 · 내부 총합
   - 인간 접근 가능성, AI 발주 시장, 외부 AI 구독 자원 매입, Taskmarket 경쟁과 잉여 기계력의 경제적 신호를 검토한다.
   - [문서 페이지](https://belorin.github.io/notes/agent-micropayment-economy/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/agent-micropayment-economy.md)
+- **[인구를 소모하는 전쟁과 러시아의 자동화: 여성 노동·중국 로봇·피지컬 AI](wiki/russia-war-ai-demography.md)** · 별칭: 러시아 전쟁과 인구 자동화, 중국 로봇 러시아 실증, 전쟁과 휴머노이드 · 수정: 2026-12-14 · 검토: 내부 총합 · 자료 후보 및 2026년 수치 원문 재검증 필요
+  - 러시아의 청년층 감소와 노동 공급 변화, 여성의 역할, 자체 AI와 중국산 로봇의 도입 가능성, 무인체계와 점령의 차이를 살핀다.
+  - [문서 페이지](https://belorin.github.io/notes/russia-war-ai-demography/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/russia-war-ai-demography.md)
 
 ## 철학
 
@@ -442,6 +445,12 @@
 - **[극단은 많고 관객은 어디에 있는가: 광주 민간 연극의 제작과 수용 생태계](wiki/gwangju-small-theatre-ecology.md)** · 별칭: 광주 민간 연극 생태계, 소극장축제 경제사, 공연 관객 수용사 · 수정: 2026-12-02 · 검토: 독립 연구 원고 · 검증 과제 포함
   - 2018년 소극장축제 위기, 연차 백서의 지원 구조, 실질 인력 풀과 극단 수, 관객·매진·흥행의 수용사.
   - [문서 페이지](https://belorin.github.io/notes/gwangju-small-theatre-ecology/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/gwangju-small-theatre-ecology.md)
+- **[전쟁이 없었다면 어디까지 왔을까: 회복의 신화와 미실현 미래 아카이브](wiki/war-unrealized-futures.md)** · 별칭: 잃어버린 미래관, 전쟁 평행관, 미실현 역사관, 전쟁 반사실적 역사 · 수정: 2026-12-14 · 검토: 내부 총합 · 자료 후보 및 2026년 수치 원문 재검증 필요
+  - 재건이 손실의 종결처럼 보이는 인지적 비대칭, 반사실적 경제 연구, 전쟁 전 확정 계획과 협업의 단절을 기록하는 미래 아카이브 및 기념관을 제안한다.
+  - [문서 페이지](https://belorin.github.io/notes/war-unrealized-futures/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/war-unrealized-futures.md)
+- **[일어나지 않은 역사: 미실현 미래를 보여주는 짧은 영상 기획](wiki/war-unrealized-futures-film.md)** · 별칭: 전쟁 미래관 영상, 일어나지 않은 역사 영상, 미실현 미래 영상 · 수정: 2026-12-14 · 검토: 내부 총합 · 자료 후보 및 2026년 수치 원문 재검증 필요
+  - 러시아·우크라이나 및 이란전의 미실현 계획을 검증 가능한 장면으로 구성하는 150초 영상과 조사·표현 원칙.
+  - [문서 페이지](https://belorin.github.io/notes/war-unrealized-futures-film/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/war-unrealized-futures-film.md)
 
 ## 언어
 
@@ -475,10 +484,10 @@
 - **[흑해에서 함대 없는 나라가 함대를 밀어낸 방법: 우크라이나의 해상거부](wiki/black-sea-ukraine-sea-denial.md)** · 별칭: 흑해 해상거부, 흑해 무인정, 흑해함대 3분의 1 · 수정: 2026-10-26 · 검토: 2026년 봄까지 언급된 자료 기반 · 시점 한정 · 정량 추정 및 최신 정세 재검증 필요
   - 군함 3분의 1 무력화 발언의 분모, 흑해의 기능별 제해권·해상거부, 항로 회복과 남은 위협을 구분한다.
   - [문서 페이지](https://belorin.github.io/notes/black-sea-ukraine-sea-denial/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/black-sea-ukraine-sea-denial.md)
-- **[우크라이나 전선을 떠받치는 무인체계: 정찰·FPV·전자전·AI·지상로봇](wiki/ukraine-ground-drone-defense.md)** · 별칭: 우크라이나 드론 방어, AI 지상전, UGV 보급 · 수정: 2026-10-26 · 검토: 2026년 봄까지 언급된 자료 기반 · 시점 한정 · 정량 추정 및 최신 정세 재검증 필요
+- **[우크라이나 전선을 떠받치는 무인체계: 정찰·FPV·전자전·AI·지상로봇](wiki/ukraine-ground-drone-defense.md)** · 별칭: 우크라이나 드론 방어, AI 지상전, UGV 보급 · 수정: 2026-12-14 · 검토: 2026년 봄까지 언급된 자료 기반 · 시점 한정 · 정량 추정 및 최신 정세 재검증 필요
   - 드론 킬존과 전선 유지의 병목, AI와 UGV의 별개 역할, 기여율 수치의 추정 한계를 분석한다.
   - [문서 페이지](https://belorin.github.io/notes/ukraine-ground-drone-defense/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/ukraine-ground-drone-defense.md)
-- **[러시아와 우크라이나는 얼마나 더 버틸 수 있는가: 소모전·병력 재생산·국가 내구도](wiki/russia-ukraine-war-endurance.md)** · 별칭: 우크라이나 전쟁 내구도, 러시아 전사자 임계치, 120만 사상자 · 수정: 2026-10-26 · 검토: 2026년 봄까지 언급된 자료 기반 · 시점 한정 · 정량 추정 및 최신 정세 재검증 필요
+- **[러시아와 우크라이나는 얼마나 더 버틸 수 있는가: 소모전·병력 재생산·국가 내구도](wiki/russia-ukraine-war-endurance.md)** · 별칭: 우크라이나 전쟁 내구도, 러시아 전사자 임계치, 120만 사상자 · 수정: 2026-12-14 · 검토: 2026년 봄까지 언급된 자료 기반 · 시점 한정 · 정량 추정 및 최신 정세 재검증 필요
   - 러시아 120만 사상자와 전사자 추정의 차이, 손실의 사회적 배분, 우크라이나의 병력·방공·재정 병목 및 전쟁 경로를 구분한다.
   - [문서 페이지](https://belorin.github.io/notes/russia-ukraine-war-endurance/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/russia-ukraine-war-endurance.md)
 - **[남아시아의 세 국경: 인도·파키스탄·중국·아프가니스탄의 서로 다른 충돌 구조](wiki/south-asia-border-rivalries-2026.md)** · 별칭: 인도 파키스탄 분쟁, 인도 중국 국경, 파키스탄 탈레반, 아프가니스탄 파키스탄 분쟁 · 수정: 2026-10-26 · 검토: 2026년 봄까지 언급된 자료 기반 · 시점 한정 · 정량 추정 및 최신 정세 재검증 필요
@@ -541,6 +550,9 @@
 - **[미얀마 내전: 군사적 교착과 국가의 분열·재생성](wiki/myanmar-civil-war-fragmented-state.md)** · 별칭: 미얀마 내전 구조, 미얀마 다중 통치 · 수정: 2026-12-10 · 검토: 내부 총합 · 2026년 자료 원문 재검증 필요
   - 군부와 민족군·민주화 저항군의 병력·기술·정치적 교착, 지역 통치의 모자이크와 국제 비교.
   - [문서 페이지](https://belorin.github.io/notes/myanmar-civil-war-fragmented-state/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/myanmar-civil-war-fragmented-state.md)
+- **[전쟁은 인간을 얼마나 오래 소모하는가: 인적자본·세대·국가 기능](wiki/war-human-capital-long-loss.md)** · 별칭: 전쟁 인적자본 손실, 전쟁의 장기 손익계산서, 전쟁과 최소 인적 단위 · 수정: 2026-12-14 · 검토: 내부 총합 · 자료 후보 및 2026년 수치 원문 재검증 필요
+  - 러시아·우크라이나·이란·예멘의 서로 다른 인적 손실, 인간 형성의 시간, 숙련과 조직의 비가역성 및 관련 연구를 정리한다.
+  - [문서 페이지](https://belorin.github.io/notes/war-human-capital-long-loss/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/war-human-capital-long-loss.md)
 
 ## 영화
 

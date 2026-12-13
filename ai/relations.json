@@ -15,7 +15,7 @@
     "wiki/manifest.json",
     "wiki/relations.json"
   ],
-  "edge_count": 1075,
+  "edge_count": 1089,
   "edges": [
     {
       "from": "living-notes",
@@ -3108,6 +3108,12 @@
       "basis": "manifest.related"
     },
     {
+      "from": "ukraine-ground-drone-defense",
+      "to": "russia-war-ai-demography",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
       "from": "russia-ukraine-war-endurance",
       "to": "ukraine-ground-drone-defense",
       "type": "related_to",
@@ -3122,6 +3128,24 @@
     {
       "from": "russia-ukraine-war-endurance",
       "to": "war-escalation-local-to-world",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "russia-ukraine-war-endurance",
+      "to": "war-human-capital-long-loss",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "russia-ukraine-war-endurance",
+      "to": "russia-war-ai-demography",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "russia-ukraine-war-endurance",
+      "to": "war-unrealized-futures",
       "type": "related_to",
       "basis": "manifest.related"
     },
@@ -6182,6 +6206,66 @@
     {
       "from": "source-grounded-work-principles",
       "to": "coding-agent-year-tools-and-principles",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "war-human-capital-long-loss",
+      "to": "russia-ukraine-war-endurance",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "war-human-capital-long-loss",
+      "to": "war-unrealized-futures",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "war-human-capital-long-loss",
+      "to": "russia-war-ai-demography",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "russia-war-ai-demography",
+      "to": "russia-ukraine-war-endurance",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "russia-war-ai-demography",
+      "to": "war-human-capital-long-loss",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "russia-war-ai-demography",
+      "to": "ukraine-ground-drone-defense",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "war-unrealized-futures",
+      "to": "war-human-capital-long-loss",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "war-unrealized-futures",
+      "to": "war-unrealized-futures-film",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "war-unrealized-futures",
+      "to": "russia-ukraine-war-endurance",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "war-unrealized-futures-film",
+      "to": "war-unrealized-futures",
       "type": "related_to",
       "basis": "manifest.related"
     },

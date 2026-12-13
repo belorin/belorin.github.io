@@ -2,12 +2,12 @@
 
 > 자동 생성 문서 카드. 직접 수정하지 않는다. 판단은 반드시 아래 원고의 해당 절 본문을 읽고 한다.
 
-- id: `russia-ukraine-war-endurance` · 분류: 사회와 제도 · 공개 · 원고: [wiki/russia-ukraine-war-endurance.md](../../../wiki/russia-ukraine-war-endurance.md) · 5,756자 · 절 9개
+- id: `russia-ukraine-war-endurance` · 분류: 사회와 제도 · 공개 · 원고: [wiki/russia-ukraine-war-endurance.md](../../../wiki/russia-ukraine-war-endurance.md) · 6,436자 · 절 10개
 - 별칭: 우크라이나 전쟁 내구도, 러시아 전사자 임계치, 120만 사상자
 - 요약: 러시아 120만 사상자와 전사자 추정의 차이, 손실의 사회적 배분, 우크라이나의 병력·방공·재정 병목 및 전쟁 경로를 구분한다.
 - 태그: 우크라이나전, 러시아 사상자, 전쟁 내구도, 모병, 군수산업, 방공, 소모전
-- 수정일: 2026-10-26 · 실제 증보일: 2026-10-26 · 검토: needs_review
-- 관련 문서: `ukraine-ground-drone-defense`, `black-sea-ukraine-sea-denial`, `war-escalation-local-to-world`
+- 수정일: 2026-12-14 · 실제 증보일: 2026-12-14 · 검토: needs_review
+- 관련 문서: `ukraine-ground-drone-defense`, `black-sea-ukraine-sea-denial`, `war-escalation-local-to-world`, `war-human-capital-long-loss`, `russia-war-ai-demography`, `war-unrealized-futures`
 
 ## 절 목차
 
@@ -21,7 +21,8 @@
 - 우크라이나 내구도의 병목: 전선에는 사람이 필요하다 · L48–54 · 516자 · `9c9725cc` — 우크라이나에서는 상대적으로 좁은 병역자원과 장기복무자의 피로가 큰 병목이다.
 - 가까운 시기의 네 경로와 전망치의 한계 · L56–62 · 556자 · `9605e96d` — 2026년 봄을 기준으로 제시된 시나리오는 장기 소모전, 불완전 휴전, 러시아의 국지적 돌파, 우크라이나의 큰 반격이었다.
 - 가장 중요한 관찰 지표 · L64–68 · 283자 · `04861011` — 러시아에서는 신규 계약병 유입, 모병 보상금, 간부 충원, 군수생산과 에너지 수입, 느린 전진의 지속 가능성을 봐야 한다.
-- 참고된 자료와 검증 경계 · L70–82 · 1,228자 · `b2ff8ac7` — 이 분석은 2025년 말부터 2026년 봄까지 소개된 자료를 정리한 시점 한정 평가다.
+- 2026년 12월의 관찰과 인구의 장기 비용 · L70–74 · 649자 · `19d09ee2` — 2026년 12월에는 러시아의 순점령지 증가 속도가 둔화되고 우크라이나의 국지적 반격이 보고되는 한편, 전력망·난방·민간 인프라의 겨울 피해와 재정 문제가 더 부각되었다는 설명이 제시되었다.
+- 참고된 자료와 검증 경계 · L76–88 · 1,228자 · `b2ff8ac7` — 이 분석은 2025년 말부터 2026년 봄까지 소개된 자료를 정리한 시점 한정 평가다.
 
 ## 장부에 기록된 반영 지식
 
@@ -35,3 +36,5 @@
   - 우크라이나 보병 교대 방공 서방 재정의 내구도 병목 · `ing-20261026-war-resilience-border-faultlines`
 - **가까운 시기의 네 경로와 전망치의 한계**
   - 장기 소모전 휴전 국지돌파 반격의 전망과 비정규화 확률 구분 · `ing-20261026-war-resilience-border-faultlines`
+- **2026년 12월의 관찰과 인구의 장기 비용**
+  - 2026년 12월의 관찰과 인구의 장기 비용 · `ing-20261214-war-unrealized-futures`

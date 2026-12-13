@@ -6,7 +6,7 @@
     "wiki/manifest.json",
     "wiki/relations.json"
   ],
-  "document_count": 256,
+  "document_count": 260,
   "documents": [
     {
       "id": "living-notes",
@@ -4078,13 +4078,14 @@
       "published": true,
       "review_state": "needs_review",
       "review_label": "2026년 봄까지 언급된 자료 기반 · 시점 한정 · 정량 추정 및 최신 정세 재검증 필요",
-      "last_updated_on": "2026-10-26",
-      "last_enriched_on": "2026-10-26",
+      "last_updated_on": "2026-12-14",
+      "last_enriched_on": "2026-12-14",
       "last_enriched_note": "explicitly_recorded",
       "related_ids": [
         "drone-asymmetric-warfare",
         "black-sea-ukraine-sea-denial",
-        "russia-ukraine-war-endurance"
+        "russia-ukraine-war-endurance",
+        "russia-war-ai-demography"
       ],
       "markdown_url": "https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/ukraine-ground-drone-defense.md",
       "github_url": "https://github.com/belorin/belorin.github.io/blob/main/wiki/ukraine-ground-drone-defense.md",
@@ -4113,13 +4114,16 @@
       "published": true,
       "review_state": "needs_review",
       "review_label": "2026년 봄까지 언급된 자료 기반 · 시점 한정 · 정량 추정 및 최신 정세 재검증 필요",
-      "last_updated_on": "2026-10-26",
-      "last_enriched_on": "2026-10-26",
+      "last_updated_on": "2026-12-14",
+      "last_enriched_on": "2026-12-14",
       "last_enriched_note": "explicitly_recorded",
       "related_ids": [
         "ukraine-ground-drone-defense",
         "black-sea-ukraine-sea-denial",
-        "war-escalation-local-to-world"
+        "war-escalation-local-to-world",
+        "war-human-capital-long-loss",
+        "russia-war-ai-demography",
+        "war-unrealized-futures"
       ],
       "markdown_url": "https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/russia-ukraine-war-endurance.md",
       "github_url": "https://github.com/belorin/belorin.github.io/blob/main/wiki/russia-ukraine-war-endurance.md",
@@ -9145,6 +9149,139 @@
       "github_url": "https://github.com/belorin/belorin.github.io/blob/main/wiki/source-grounded-work-principles.md",
       "page_url": "https://belorin.github.io/notes/source-grounded-work-principles/",
       "app_url": "https://belorin.github.io/#source-grounded-work-principles"
+    },
+    {
+      "id": "war-human-capital-long-loss",
+      "title": "전쟁은 인간을 얼마나 오래 소모하는가: 인적자본·세대·국가 기능",
+      "aliases": [
+        "전쟁 인적자본 손실",
+        "전쟁의 장기 손익계산서",
+        "전쟁과 최소 인적 단위"
+      ],
+      "category": "사회와 제도",
+      "tags": [
+        "전쟁",
+        "인적자본",
+        "인구학",
+        "국가역량",
+        "세대간 손실"
+      ],
+      "summary": "러시아·우크라이나·이란·예멘의 서로 다른 인적 손실, 인간 형성의 시간, 숙련과 조직의 비가역성 및 관련 연구를 정리한다.",
+      "published": true,
+      "review_state": "needs_review",
+      "review_label": "내부 총합 · 자료 후보 및 2026년 수치 원문 재검증 필요",
+      "last_updated_on": "2026-12-14",
+      "last_enriched_on": "2026-12-14",
+      "last_enriched_note": "explicitly_recorded",
+      "related_ids": [
+        "russia-ukraine-war-endurance",
+        "war-unrealized-futures",
+        "russia-war-ai-demography"
+      ],
+      "markdown_url": "https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/war-human-capital-long-loss.md",
+      "github_url": "https://github.com/belorin/belorin.github.io/blob/main/wiki/war-human-capital-long-loss.md",
+      "page_url": "https://belorin.github.io/notes/war-human-capital-long-loss/",
+      "app_url": "https://belorin.github.io/#war-human-capital-long-loss"
+    },
+    {
+      "id": "russia-war-ai-demography",
+      "title": "인구를 소모하는 전쟁과 러시아의 자동화: 여성 노동·중국 로봇·피지컬 AI",
+      "aliases": [
+        "러시아 전쟁과 인구 자동화",
+        "중국 로봇 러시아 실증",
+        "전쟁과 휴머노이드"
+      ],
+      "category": "AI와 사회",
+      "tags": [
+        "러시아",
+        "인구",
+        "여성 노동",
+        "피지컬 AI",
+        "로봇",
+        "GigaChat"
+      ],
+      "summary": "러시아의 청년층 감소와 노동 공급 변화, 여성의 역할, 자체 AI와 중국산 로봇의 도입 가능성, 무인체계와 점령의 차이를 살핀다.",
+      "published": true,
+      "review_state": "needs_review",
+      "review_label": "내부 총합 · 자료 후보 및 2026년 수치 원문 재검증 필요",
+      "last_updated_on": "2026-12-14",
+      "last_enriched_on": "2026-12-14",
+      "last_enriched_note": "explicitly_recorded",
+      "related_ids": [
+        "russia-ukraine-war-endurance",
+        "war-human-capital-long-loss",
+        "ukraine-ground-drone-defense"
+      ],
+      "markdown_url": "https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/russia-war-ai-demography.md",
+      "github_url": "https://github.com/belorin/belorin.github.io/blob/main/wiki/russia-war-ai-demography.md",
+      "page_url": "https://belorin.github.io/notes/russia-war-ai-demography/",
+      "app_url": "https://belorin.github.io/#russia-war-ai-demography"
+    },
+    {
+      "id": "war-unrealized-futures",
+      "title": "전쟁이 없었다면 어디까지 왔을까: 회복의 신화와 미실현 미래 아카이브",
+      "aliases": [
+        "잃어버린 미래관",
+        "전쟁 평행관",
+        "미실현 역사관",
+        "전쟁 반사실적 역사"
+      ],
+      "category": "문화와 역사",
+      "tags": [
+        "전쟁",
+        "반사실",
+        "기회비용",
+        "기억",
+        "아카이브",
+        "경제 회복"
+      ],
+      "summary": "재건이 손실의 종결처럼 보이는 인지적 비대칭, 반사실적 경제 연구, 전쟁 전 확정 계획과 협업의 단절을 기록하는 미래 아카이브 및 기념관을 제안한다.",
+      "published": true,
+      "review_state": "needs_review",
+      "review_label": "내부 총합 · 자료 후보 및 2026년 수치 원문 재검증 필요",
+      "last_updated_on": "2026-12-14",
+      "last_enriched_on": "2026-12-14",
+      "last_enriched_note": "explicitly_recorded",
+      "related_ids": [
+        "war-human-capital-long-loss",
+        "war-unrealized-futures-film",
+        "russia-ukraine-war-endurance"
+      ],
+      "markdown_url": "https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/war-unrealized-futures.md",
+      "github_url": "https://github.com/belorin/belorin.github.io/blob/main/wiki/war-unrealized-futures.md",
+      "page_url": "https://belorin.github.io/notes/war-unrealized-futures/",
+      "app_url": "https://belorin.github.io/#war-unrealized-futures"
+    },
+    {
+      "id": "war-unrealized-futures-film",
+      "title": "일어나지 않은 역사: 미실현 미래를 보여주는 짧은 영상 기획",
+      "aliases": [
+        "전쟁 미래관 영상",
+        "일어나지 않은 역사 영상",
+        "미실현 미래 영상"
+      ],
+      "category": "문화와 역사",
+      "tags": [
+        "영상 기획",
+        "전쟁",
+        "문화",
+        "과학",
+        "미실현 미래"
+      ],
+      "summary": "러시아·우크라이나 및 이란전의 미실현 계획을 검증 가능한 장면으로 구성하는 150초 영상과 조사·표현 원칙.",
+      "published": true,
+      "review_state": "needs_review",
+      "review_label": "내부 총합 · 자료 후보 및 2026년 수치 원문 재검증 필요",
+      "last_updated_on": "2026-12-14",
+      "last_enriched_on": "2026-12-14",
+      "last_enriched_note": "explicitly_recorded",
+      "related_ids": [
+        "war-unrealized-futures"
+      ],
+      "markdown_url": "https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/war-unrealized-futures-film.md",
+      "github_url": "https://github.com/belorin/belorin.github.io/blob/main/wiki/war-unrealized-futures-film.md",
+      "page_url": "https://belorin.github.io/notes/war-unrealized-futures-film/",
+      "app_url": "https://belorin.github.io/#war-unrealized-futures-film"
     }
   ]
 }

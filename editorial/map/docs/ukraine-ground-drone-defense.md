@@ -2,12 +2,12 @@
 
 > 자동 생성 문서 카드. 직접 수정하지 않는다. 판단은 반드시 아래 원고의 해당 절 본문을 읽고 한다.
 
-- id: `ukraine-ground-drone-defense` · 분류: 사회와 제도 · 공개 · 원고: [wiki/ukraine-ground-drone-defense.md](../../../wiki/ukraine-ground-drone-defense.md) · 5,208자 · 절 9개
+- id: `ukraine-ground-drone-defense` · 분류: 사회와 제도 · 공개 · 원고: [wiki/ukraine-ground-drone-defense.md](../../../wiki/ukraine-ground-drone-defense.md) · 5,481자 · 절 10개
 - 별칭: 우크라이나 드론 방어, AI 지상전, UGV 보급
 - 요약: 드론 킬존과 전선 유지의 병목, AI와 UGV의 별개 역할, 기여율 수치의 추정 한계를 분석한다.
 - 태그: 우크라이나, FPV, 전자전, AI, UGV, 무인기, 반사실적 평가
-- 수정일: 2026-10-26 · 실제 증보일: 2026-10-26 · 검토: needs_review
-- 관련 문서: `drone-asymmetric-warfare`, `black-sea-ukraine-sea-denial`, `russia-ukraine-war-endurance`
+- 수정일: 2026-12-14 · 실제 증보일: 2026-12-14 · 검토: needs_review
+- 관련 문서: `drone-asymmetric-warfare`, `black-sea-ukraine-sea-denial`, `russia-ukraine-war-endurance`, `russia-war-ai-demography`
 
 ## 절 목차
 
@@ -21,7 +21,8 @@
 - 지상 무인차량: 탄약과 부상자를 옮기는 새로운 보급선 · L35–41 · 478자 · `a0f5fc77` — 공중 드론이 사람의 이동을 위험하게 만들수록 지상 무인차량(UGV)의 효용은 역설적으로 커진다.
 - 반사실적 질문: 무인체계가 없었다면 몇 퍼센트 더 못 버텼을까 · L43–57 · 967자 · `d7c3edfa` — “무인체계가 없다면 현상 유지의 30%가 불가능했을까”라는 질문은 유용하지만, 무엇을 100으로 보는지 먼저 정해야 한다.
 - 러시아도 배웠다: 비대칭 우위에서 상호거부 전장으로 · L59–63 · 315자 · `61aab008` — 우크라이나의 혁신이 오래 독점되지는 않았다.
-- 참고된 자료와 검증 경계 · L65–76 · 1,326자 · `fd03f9e9` — 본문의 제원·공급량과 전술 설명은 2025년~2026년 봄 당시 소개된 자료를 바탕으로 재구성했다.
+- 2026년 말의 지상 로봇과 인간형 로봇 논의 · L65–67 · 241자 · `8ca22079` — 12월까지 보급·후송 임무의 증가와 인간형 로봇 시험, 무인체계만으로 진지를 확보했다는 발표가 소개되었다.
+- 참고된 자료와 검증 경계 · L69–80 · 1,326자 · `fd03f9e9` — 본문의 제원·공급량과 전술 설명은 2025년~2026년 봄 당시 소개된 자료를 바탕으로 재구성했다.
 
 ## 장부에 기록된 반영 지식
 
@@ -35,6 +36,8 @@
   - 무인체계 제거 반사실과 30·40~60% 기여율의 정량 검증 한계 · `ing-20261026-war-resilience-border-faultlines`
 - **러시아도 배웠다: 비대칭 우위에서 상호거부 전장으로**
   - 러시아의 무인체계 학습과 상호 기동거부로의 변화 · `ing-20261026-war-resilience-border-faultlines`
+- **2026년 말의 지상 로봇과 인간형 로봇 논의**
+  - 2026년 말의 지상 로봇과 인간형 로봇 논의 · `ing-20261214-war-unrealized-futures`
 
 ## 확인된 의미 관계
 
