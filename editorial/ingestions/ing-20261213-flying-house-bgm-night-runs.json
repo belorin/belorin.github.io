@@ -1,0 +1,105 @@
+{
+  "id": "ing-20261213-flying-house-bgm-night-runs",
+  "processed_on": "2026-12-13",
+  "coverage": "visible-partial",
+  "limit_note": "앞선 야간 실행 네 번은 그 실행들이 남긴 기록으로만 접근.",
+  "withheld_count": 0,
+  "items": [
+    {
+      "id": "k01",
+      "kind": "fact",
+      "title": "7.8초 누락 음량 가설 기각과 사본 위치 오차 발견",
+      "status": "integrated",
+      "targets": [
+        {
+          "doc_id": "flying-house-bgm-restoration-log",
+          "section": "씹힌 두 음과 '원본'이라는 말"
+        }
+      ]
+    },
+    {
+      "id": "k02",
+      "kind": "question",
+      "title": "BGM_0007 실제 시작점 8.58초 가설(미검증)",
+      "status": "integrated",
+      "targets": [
+        {
+          "doc_id": "flying-house-bgm-restoration-log",
+          "section": "씹힌 두 음과 '원본'이라는 말"
+        }
+      ]
+    },
+    {
+      "id": "k03",
+      "kind": "fact",
+      "title": "크로마 일치도의 약점과 로그-CQT 같은 녹음 판별",
+      "status": "integrated",
+      "targets": [
+        {
+          "doc_id": "flying-house-bgm-restoration-log",
+          "section": "후보 잇기"
+        }
+      ]
+    },
+    {
+      "id": "k04",
+      "kind": "other",
+      "title": "예약 실행 사이의 인계와 지문 목록 대체",
+      "status": "integrated",
+      "targets": [
+        {
+          "doc_id": "flying-house-bgm-restoration-log",
+          "section": "야간 인계"
+        }
+      ]
+    },
+    {
+      "id": "k05",
+      "kind": "fact",
+      "title": "원본 우수 곡 선별과 검출기의 음악 오판",
+      "status": "integrated",
+      "targets": [
+        {
+          "doc_id": "flying-house-bgm-restoration-log",
+          "section": "원본 선별"
+        }
+      ]
+    },
+    {
+      "id": "k06",
+      "kind": "fact",
+      "title": "효과음 모음과 본보기 빼기 실험의 부분 실패",
+      "status": "integrated",
+      "targets": [
+        {
+          "doc_id": "flying-house-bgm-restoration-log",
+          "section": "효과음 모음과 빼기 실험"
+        }
+      ]
+    },
+    {
+      "id": "k07",
+      "kind": "fact",
+      "title": "나머지 58곡 재작업 결과와 검사 한계",
+      "status": "integrated",
+      "targets": [
+        {
+          "doc_id": "flying-house-bgm-restoration-log",
+          "section": "나머지 58곡 재작업"
+        }
+      ]
+    },
+    {
+      "id": "k08",
+      "kind": "argument",
+      "title": "측정 결과의 누적이 사람 청취 확인을 앞지른 문제와 작업 중단",
+      "status": "integrated",
+      "targets": [
+        {
+          "doc_id": "flying-house-bgm-restoration-log",
+          "section": "결과가 많아질수록 헷갈렸다"
+        }
+      ]
+    }
+  ]
+}
