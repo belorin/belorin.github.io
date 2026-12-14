@@ -222,6 +222,15 @@ function renderMarkdown(markdown, docId) {
         renderMarkdown(inner.join('\n'), docId + '-original-' + (++originals)).html + '</div></details>';
       continue;
     }
+    // Trusted, versioned figures only: no arbitrary HTML or remote image embeds.
+    const figure = /^!\[([^\]]+)\]\((https:\/\/belorin\.github\.io\/figures\/(?:[a-z0-9-]+\/)*[a-z0-9-]+\.(?:svg|png|webp|jpe?g))\)$/.exec(value);
+    if (figure) {
+      flushAll();
+      html += '<figure class="wiki-figure"><img loading="lazy" decoding="async" src="' +
+        esc(figure[2]) + '" alt="' + esc(figure[1]) + '"><figcaption>' +
+        esc(figure[1]) + '</figcaption></figure>';
+      continue;
+    }
     const heading = /^(#{2,4})\s+(.+)$/.exec(value);
     const bullet = /^[-*+]\s+(.+)$/.exec(value);
     const numbered = /^\d+\.\s+(.+)$/.exec(value);
