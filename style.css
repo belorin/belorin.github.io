@@ -272,3 +272,8 @@ mark{background:var(--mark);color:inherit;border-radius:2px;padding:0 1px}
 .taste-lab-fullscreen{margin:12px 0 0;font-size:13px;font-weight:650;color:var(--accent)}
 @media(max-width:620px){.taste-lab-panel{padding:12px}.taste-lab-panel iframe{min-height:620px;height:80vh}}
 @media print{.taste-lab-panel{display:none}}
+
+/* Local versioned wiki figures */
+.prose .wiki-figure{margin:18px auto 24px;max-width:560px;text-align:center}
+.prose .wiki-figure img{display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:12px}
+.prose .wiki-figure figcaption{margin-top:7px;font-size:.86em;color:var(--muted);line-height:1.6}
