@@ -3,7 +3,7 @@
 > 자동 생성(`scripts/build-wiki-map.mjs`). 직접 수정하지 않는다. 편집 장부(`editorial/ingestions/`)의 기록을 뒤집은 것이며 새 요약을 담지 않는다.
 > **통째로 읽지 말고 낱말로 검색한다.** 검색에 걸리지 않았다고 미반영이라고 단정하지 않는다. 장부 도입 이전 원고는 여기 없으므로 문서 카드의 절 목차로도 찾는다. 반영 여부의 최종 판정은 해당 절 본문을 읽고 한다.
 
-장부 지식 항목 1920개 · 형식: 표제 → `문서` § 절 · `처리 배치`
+장부 지식 항목 1926개 · 형식: 표제 → `문서` § 절 · `처리 배치`
 
 ## 보류 항목 (44)
 
@@ -1427,7 +1427,7 @@
 - 베토벤 교향곡 제9번 세 단체 공동 참여 인원 집계 → `camerata-jeonnam-roster` § 합동 공연 인원 집계 · `ing-20261126-beethoven9-combined-choirs`
 - 시즌 스냅샷과 연극 제작 추적의 공통 기반 → `gwangju-symphony-roster` § 장르별 연구와 통합 아카이브 · `ing-20261129-gwangju-performing-arts-reverse`
 
-## 철학 (134)
+## 철학 (140)
 
 분류는 첫 반영 문서 기준이다. 여러 분야에 걸친 항목은 한 분류에만 실리므로 분류로 범위를 좁히지 말고 검색한다.
 
@@ -1565,6 +1565,12 @@
 - 분과·기초 수학의 우선순위와 명제 002~006 후보 → `mathematical-theory-of-taste` § 21. 연구 지도와 다음 명제의 후보 · `ing-20261215-taste-observation-method-figures`
 - 모든 불변량이 같지만 공통 종착점이 없는 분기 세계 → `mathematical-theory-of-taste` § 21. 연구 지도와 다음 명제의 후보 · `ing-20261215-taste-observation-method-figures`
 - 수학 설명 그림의 원본 SVG와 조작형 HTML 보존 → `mathematical-theory-of-taste` § 21. 연구 지도와 다음 명제의 후보 · `ing-20261215-taste-observation-method-figures`
+- 기록의 깊이 도식 → `mathematical-theory-of-taste` § 4. 역사적 존재: A와 B밖에 없는 작은 세계 · `ing-20261215-taste-november-figures`
+- 관측 지평과 계량의 랭크 도식 → `mathematical-theory-of-taste` § 미래를 더 물어보면 차원이 드러난다 · `ing-20261215-taste-november-figures`
+- 겹치는 객체 분석층 도식 → `taste-calculator-foundations` § 2. 객체를 읽는 삼층 구조와 가로지르는 스타일 · `ing-20261215-taste-november-figures`
+- 취향 공간의 세 가지 변화 도식 → `taste-calculator-foundations` § 6. 새로운 차이의 생성: 네 가지를 혼동하지 말 것 · `ing-20261215-taste-november-figures`
+- 첫 번째 화실 절차적 그래픽 → `taste-calculator-adapter` § 설계의 중심 · `ing-20261215-taste-november-figures`
+- 생성 계보 도식 → `taste-calculator-adapter` § 원본과 파생 실험: 무엇을 경험하게 하려 했는가 · `ing-20261215-taste-november-figures`
 
 ## 게임 (97)
 
