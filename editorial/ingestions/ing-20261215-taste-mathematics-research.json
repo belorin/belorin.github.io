@@ -1,8 +1,8 @@
 {
   "id": "ing-20261215-taste-mathematics-research",
   "processed_on": "2026-12-15",
-  "coverage": "visible-complete",
-  "limit_note": "공개 가능한 개념과 자료를 중심으로 증보했다. 최근 문헌과 수치는 원문 독립 검증 전의 후보로 보존했으며 관련 독립 원고 전수 대조는 하지 않았다.",
+  "coverage": "visible-partial",
+  "limit_note": "공개 가능한 개념과 자료를 중심으로 증보했으며 초반의 초월차수·도달 불가능성·공간 판별 질문을 별도 절로 보강했다. 초반 원문 전체가 아니라 확인 가능한 논의 및 검색으로 확인한 요지에 근거했다. 최근 문헌은 미검증 후보이며 관련 독립 원고 전수 대조는 하지 않았다.",
   "withheld_count": 1,
   "items": [
     {
@@ -158,6 +158,54 @@
         {
           "doc_id": "mathematical-theory-of-taste",
           "section": "18. 증명과 인간적 해석, 그리고 연구의 외부 판정"
+        }
+      ]
+    },
+    {
+      "id": "k14",
+      "kind": "concept",
+      "title": "초월차수의 정의와 대수적 확장·독립 생성의 구별",
+      "status": "integrated",
+      "targets": [
+        {
+          "doc_id": "mathematical-theory-of-taste",
+          "section": "12.1. 취향의 초월차수: 기존 요소로 생성할 수 없는 차이"
+        }
+      ]
+    },
+    {
+      "id": "k15",
+      "kind": "argument",
+      "title": "고정 주변 공간의 도달 영역과 새 차원의 구별",
+      "status": "integrated",
+      "targets": [
+        {
+          "doc_id": "mathematical-theory-of-taste",
+          "section": "12.2. 한 점에서의 이동과 차원의 출현"
+        }
+      ]
+    },
+    {
+      "id": "k16",
+      "kind": "concept",
+      "title": "소속 판별·공간 비교·구조 이탈의 구별",
+      "status": "integrated",
+      "targets": [
+        {
+          "doc_id": "mathematical-theory-of-taste",
+          "section": "12.3. 소속의 판별식: 좌표보다 공간이 먼저인가"
+        }
+      ]
+    },
+    {
+      "id": "k17",
+      "kind": "example",
+      "title": "서로 다른 차원 정의와 비대수적 곡선의 반례",
+      "status": "integrated",
+      "targets": [
+        {
+          "doc_id": "mathematical-theory-of-taste",
+          "section": "12.4. 차원이라는 이름 아래 무엇을 구별하는가"
         }
       ]
     }
