@@ -104,3 +104,17 @@
   - 소속 판별·공간 비교·구조 이탈의 구별 · `ing-20261215-taste-mathematics-research`
 - **12.4. 차원이라는 이름 아래 무엇을 구별하는가**
   - 서로 다른 차원 정의와 비대수적 곡선의 반례 · `ing-20261215-taste-mathematics-research`
+- **19. 관측 동치: 존재의 차이와 판별할 수 있는 차이**
+  - 존재적 동일성과 관측 동치·몫집합 · `ing-20261215-taste-observation-method-figures`
+  - 이진 관측의 정보 상한·고정 상태 분할의 세분화 · `ing-20261215-taste-observation-method-figures`
+  - 완전 계산과 제한된 입력의 식별 불가능성 · `ing-20261215-taste-observation-method-figures`
+- **19.1. 관측은 동시에 경험이다**
+  - 관측과 상태전이의 혼입·잠재 차이와 구조 생성 · `ing-20261215-taste-observation-method-figures`
+  - 최소·최적 관측과 영구적 비식별 및 관측자 의존성 · `ing-20261215-taste-observation-method-figures`
+- **20. 최소 세계와 완전 계산이라는 연구 방법**
+  - 최소 세계·완전 계산·관측 동치의 연구 방법 · `ing-20261215-taste-observation-method-figures`
+  - 직관의 반증과 수학적 타당성·신규성·실증의 분리 · `ing-20261215-taste-observation-method-figures`
+- **21. 연구 지도와 다음 명제의 후보**
+  - 분과·기초 수학의 우선순위와 명제 002~006 후보 · `ing-20261215-taste-observation-method-figures`
+  - 모든 불변량이 같지만 공통 종착점이 없는 분기 세계 · `ing-20261215-taste-observation-method-figures`
+  - 수학 설명 그림의 원본 SVG와 조작형 HTML 보존 · `ing-20261215-taste-observation-method-figures`

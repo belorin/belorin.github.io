@@ -3,7 +3,7 @@
 > 자동 생성(`scripts/build-wiki-map.mjs`). 직접 수정하지 않는다. 편집 장부(`editorial/ingestions/`)의 기록을 뒤집은 것이며 새 요약을 담지 않는다.
 > **통째로 읽지 말고 낱말로 검색한다.** 검색에 걸리지 않았다고 미반영이라고 단정하지 않는다. 장부 도입 이전 원고는 여기 없으므로 문서 카드의 절 목차로도 찾는다. 반영 여부의 최종 판정은 해당 절 본문을 읽고 한다.
 
-장부 지식 항목 1910개 · 형식: 표제 → `문서` § 절 · `처리 배치`
+장부 지식 항목 1920개 · 형식: 표제 → `문서` § 절 · `처리 배치`
 
 ## 보류 항목 (44)
 
@@ -1427,7 +1427,7 @@
 - 베토벤 교향곡 제9번 세 단체 공동 참여 인원 집계 → `camerata-jeonnam-roster` § 합동 공연 인원 집계 · `ing-20261126-beethoven9-combined-choirs`
 - 시즌 스냅샷과 연극 제작 추적의 공통 기반 → `gwangju-symphony-roster` § 장르별 연구와 통합 아카이브 · `ing-20261129-gwangju-performing-arts-reverse`
 
-## 철학 (124)
+## 철학 (134)
 
 분류는 첫 반영 문서 기준이다. 여러 분야에 걸친 항목은 한 분류에만 실리므로 분류로 범위를 좁히지 말고 검색한다.
 
@@ -1555,6 +1555,16 @@
 - 고정 주변 공간의 도달 영역과 새 차원의 구별 → `mathematical-theory-of-taste` § 12.2. 한 점에서의 이동과 차원의 출현 · `ing-20261215-taste-mathematics-research`
 - 소속 판별·공간 비교·구조 이탈의 구별 → `mathematical-theory-of-taste` § 12.3. 소속의 판별식: 좌표보다 공간이 먼저인가 · `ing-20261215-taste-mathematics-research`
 - 서로 다른 차원 정의와 비대수적 곡선의 반례 → `mathematical-theory-of-taste` § 12.4. 차원이라는 이름 아래 무엇을 구별하는가 · `ing-20261215-taste-mathematics-research`
+- 존재적 동일성과 관측 동치·몫집합 → `mathematical-theory-of-taste` § 19. 관측 동치: 존재의 차이와 판별할 수 있는 차이 · `ing-20261215-taste-observation-method-figures`
+- 이진 관측의 정보 상한·고정 상태 분할의 세분화 → `mathematical-theory-of-taste` § 19. 관측 동치: 존재의 차이와 판별할 수 있는 차이 · `ing-20261215-taste-observation-method-figures`
+- 완전 계산과 제한된 입력의 식별 불가능성 → `mathematical-theory-of-taste` § 19. 관측 동치: 존재의 차이와 판별할 수 있는 차이 · `ing-20261215-taste-observation-method-figures`
+- 관측과 상태전이의 혼입·잠재 차이와 구조 생성 → `mathematical-theory-of-taste` § 19.1. 관측은 동시에 경험이다 · `ing-20261215-taste-observation-method-figures`
+- 최소·최적 관측과 영구적 비식별 및 관측자 의존성 → `mathematical-theory-of-taste` § 19.1. 관측은 동시에 경험이다 · `ing-20261215-taste-observation-method-figures`
+- 최소 세계·완전 계산·관측 동치의 연구 방법 → `mathematical-theory-of-taste` § 20. 최소 세계와 완전 계산이라는 연구 방법 · `ing-20261215-taste-observation-method-figures`
+- 직관의 반증과 수학적 타당성·신규성·실증의 분리 → `mathematical-theory-of-taste` § 20. 최소 세계와 완전 계산이라는 연구 방법 · `ing-20261215-taste-observation-method-figures`
+- 분과·기초 수학의 우선순위와 명제 002~006 후보 → `mathematical-theory-of-taste` § 21. 연구 지도와 다음 명제의 후보 · `ing-20261215-taste-observation-method-figures`
+- 모든 불변량이 같지만 공통 종착점이 없는 분기 세계 → `mathematical-theory-of-taste` § 21. 연구 지도와 다음 명제의 후보 · `ing-20261215-taste-observation-method-figures`
+- 수학 설명 그림의 원본 SVG와 조작형 HTML 보존 → `mathematical-theory-of-taste` § 21. 연구 지도와 다음 명제의 후보 · `ing-20261215-taste-observation-method-figures`
 
 ## 게임 (97)
 
