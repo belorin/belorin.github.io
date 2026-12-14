@@ -211,6 +211,14 @@ assert.equal(markdown('[https://example.org](https://example.org)'), '<p><a href
 assert.equal(markdown('`**그대로** https://example.org`'), '<p><code>**그대로** https://example.org</code></p>');
 assert.ok(!markdown('javascript:alert(1) https://x.test/"onmouseover="1').includes('"onmouseover'));
 
+// Local figures use standard Markdown; arbitrary remote images and raw markup are not embedded.
+assert.equal(markdown('![관측 &amp; 판별](https://belorin.github.io/figures/taste/observation.svg)'),
+  '<figure class="wiki-figure"><img loading="lazy" decoding="async" src="https://belorin.github.io/figures/taste/observation.svg" alt="관측 &amp;amp; 판별"><figcaption>관측 &amp;amp; 판별</figcaption></figure>');
+assert.ok(!markdown('![외부](https://example.org/x.svg)').includes('<img'));
+assert.ok(!markdown('![경로 이탈](https://belorin.github.io/figures/../evil.svg)').includes('<img'));
+assert.ok(!markdown('![외부](javascript:alert(1))').includes('<img'));
+assert.ok(fs.existsSync('figures/taste/observation.svg'));
+
 // Search: all words must match; title hits come first; body hits show the passage.
 const searchFor = text => { nodes.get('#search').value = text; visit('#all'); return html(); };
 const titles = text => [...searchFor(text).matchAll(/<h2><a href="#([a-z0-9-]+)">/g)].map(m => m[1]);
