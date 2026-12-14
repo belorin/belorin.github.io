@@ -14,6 +14,8 @@
 
 **직접 경험하기:** [취향 실험실 0.2 — 브라우저에서 실행](https://belorin.github.io/taste-lab/). 위키의 이 문서를 열면 접어 놓은 실험판을 본문에서 펼칠 수 있다. 현재의 실행판은 10가지 SVG 양식으로 포스터를 만들며, 사용자의 반응에 따른 다음 생성과 두 모형의 **사전 예측·감상 후 대조**를 시험한다. 작품과 반응 기록은 사용 중인 브라우저에 보존되며 JSON으로 내보낼 수 있다. 완성형 이미지 생성 LLM과의 직접 연결은 이후 단계다.
 
+![그림: 첫 번째 화실 STUDY 001 — 초기 구상의 절차적 그래픽을 재구성한 정적 도식](https://belorin.github.io/figures/taste/first-studio.svg)
+
 ### 원본과 파생 실험: 무엇을 경험하게 하려 했는가
 
 [원본 취향 실험실 0.2](https://belorin.github.io/taste-lab/)는 서로 다른 완성품을 먼저 펼치고, 자유로운 반응을 다음 생성에 연결하기 위해 만들었다. 취향을 묻는 설문부터 시작하면 아직 본 적 없는 작품을 좋아할 가능성이 빠진다. 첫 전시를 앞세운 이유다. 현재 구현은 미리 정의한 10가지 SVG 양식에서 작품을 만들고 두 예측 모형을 비교한다. 새로운 미적 체제 자체를 발명하는 생성기는 아직 갖추지 못했다.
@@ -25,6 +27,8 @@
 **「같은 작품, 다른 도착」**은 작품 목록이 같아도 경험 순서와 기록에 따라 다음 반응이 달라질 수 있다는 수리취향학의 문제를 감상 절차로 옮기려는 시도다. 기준작을 본 뒤 A와 B를 지나 같은 기준작으로 돌아와 인상을 남긴다. 수정판은 동일한 작품을 AB와 BA 순서로 제공하며, 별도 계산 패널에서 가상 상태의 전이를 보여준다. 다만 감상 기록과 전이 모형 사이에는 아직 추정·검증의 연결이 없다. 화면의 작품이 실제로 그 전이를 일으킨다는 근거도 없다. 체험 부분과 수학 예제를 나란히 배치한 단계에 머물렀다. [H1](https://github.com/belorin/belorin.github.io/blob/81fcef3c9f895c792d508b48fe88ac6bc3bd693e/taste-lab/expeditions/versions/history-v1.html) · [H2](https://github.com/belorin/belorin.github.io/blob/81fcef3c9f895c792d508b48fe88ac6bc3bd693e/taste-lab/expeditions/versions/history-v2.html).
 
 파생 실험의 보존 목적은 성공한 구현의 전시보다 **어떤 질문을 실행하려 했고, 구현이 그 질문의 어디에 못 미쳤는지 확인할 수 있게 하는 것**이다. [짧은 관찰 기록](https://github.com/belorin/belorin.github.io/blob/81fcef3c9f895c792d508b48fe88ac6bc3bd693e/taste-lab/expeditions/OBSERVATIONS.md)에는 후보 선택 편향, 순서와 작품 변화의 혼입, 재귀 분기의 자원 문제를 남겼다. 수학 계산과 DOM 동작을 검사하고 SVG를 렌더링했으나, 실제 브라우저와 모바일 동작은 확인하지 못했다.
+
+![그림: 작품 생성의 역사와 분기 (11월 대화 도식 재구성)](https://belorin.github.io/figures/taste/generation-history.svg)
 
 ## 1. 먼저 완성품을, 다음에 취향의 차원을
 
