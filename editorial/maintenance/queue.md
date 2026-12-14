@@ -4,9 +4,9 @@
 
 마지막 정비: **M003** (2026-12-10) · [보고서](reports/M003.md) · 다음 정비 버전: **M004**
 
-원고 262개 · 변경 문서 76 · 고립 16 · 한쪽 연결 65 · 보류 44 · 열린 교차 제안 9
+원고 262개 · 변경 문서 77 · 고립 16 · 한쪽 연결 65 · 보류 44 · 열린 교차 제안 9
 
-## 1. 지난 정비 이후 변경된 문서 (76)
+## 1. 지난 정비 이후 변경된 문서 (77)
 
 manifest의 수정일이 2026-12-10 이후(당일 포함)이거나 수정일이 없는 문서. 분류별로 묶었으며, 양이 많으면 분류 단위로 나누어 처리한다.
 
@@ -20,10 +20,10 @@ manifest의 수정일이 2026-12-10 이후(당일 포함)이거나 수정일이 
 - **문화** (2): `music-books-supply-attention`, `taste-slop-mass-production`
 - **영화** (2): `hope-global-box-office`, `dwar-netflix-revival`
 - **운영** (2): `living-notes`, `wiki-operations-pipeline`
+- **철학** (2): `human-authorship-creator-preference`, `mathematical-theory-of-taste`
 - **게임** (1): `kkwaodle-jamo-crossword`
 - **소설** (1): `three-ledgers-maya`
 - **정보와 미디어** (1): `world-newspaper-front-pages`
-- **철학** (1): `human-authorship-creator-preference`
 
 ## 2. 들어오는 연결이 없는 문서 (16)
 

@@ -3,10 +3,10 @@
 > 자동 생성 문서 카드. 직접 수정하지 않는다. 판단은 반드시 아래 원고의 해당 절 본문을 읽고 한다.
 
 - id: `mathematical-theory-of-taste` · 분류: 철학 · 공개 · 원고: [wiki/mathematical-theory-of-taste.md](../../../wiki/mathematical-theory-of-taste.md) · 22,856자 · 절 21개
-- 별칭: 수리취향학, 취향역학, 취향기하학, 기록적 취향체, Mathematical Theory of Taste
-- 요약: 객체·스타일·취향 상태·반응 공간을 구별하고 취향체를 기록을 포함한 한 점으로 정식화한 뒤, 역사 동치류·비가환 전이·유도 계량·곡률·방향별 도달 비용 및 차원 식별을 다룬다.
+- 별칭: 수리취향학, 취향역학, 취향기하학, 기록적 취향체, Mathematical Theory of Taste, 취향수리학, 취향대수학, 취향 지평, 취향 가소성
+- 요약: 객체·스타일·취향 상태·반응 공간을 구별하고 취향체를 기록을 포함한 한 점으로 정식화한 뒤, 역사 동치류·비가환 전이·유도 계량·곡률·방향별 도달 비용 및 차원 식별을 다룬다. 차원·지평·가소성·안정성, 대수적 독립과 망각, AI 개체군, 지식공간·미적 선호 연구 및 형식 증명의 연구 방법을 증보했다.
 - 태그: 수리취향학, 취향역학, 취향기하학, 취향체, 기록적 존재, 의사거리, 계량 텐서, 이력현상, 비가환성, 도달 가능성, 동역학, 취향 계산기
-- 수정일: 2026-11-16 · 실제 증보일: 2026-11-16 · 검토: needs_review
+- 수정일: 2026-12-15 · 실제 증보일: 2026-12-15 · 검토: needs_review
 - 관련 문서: `taste-calculator-foundations`, `taste-calculator-adapter`, `taste-calculator-style-algebra`
 
 ## 절 목차
@@ -67,3 +67,24 @@
   - 수리취향학과 취향역학의 명명 · `ing-20261115-mathematical-taste-dynamics`
 - **순서와 C의 역할을 실행해 보는 실험**
   - 경험 순서와 C 전이의 실행 예제 및 감상과의 간극 · `ing-20261116-taste-experiment-rationales`
+- **11. 네 가지 기본 개념: 차원·지평·가소성·안정성**
+  - 네 기본 개념과 관측·생성 차원 구별 · `ing-20261215-taste-mathematics-research`
+- **12. 대수적 독립과 공간의 판별**
+  - 대수적 독립과 불변량을 통한 비교차 · `ing-20261215-taste-mathematics-research`
+  - 소속 판별과 유한 관측의 한계 · `ing-20261215-taste-mathematics-research`
+- **13. 영, 망각, 척도의 붕괴와 우회**
+  - 영의 정보 소실·척도 붕괴와 우회 · `ing-20261215-taste-mathematics-research`
+  - 유수·피카르·특이점 해소·재규격화 · `ing-20261215-taste-mathematics-research`
+- **14. 행렬 이후: 취향대수학과 경쟁 모형**
+  - 행렬 변환과 랭크·비가역성 · `ing-20261215-taste-mathematics-research`
+  - 취향 결합과 연산 대수·경쟁 모형 · `ing-20261215-taste-mathematics-research`
+- **15. 단일 취향체와 지능의 생태계**
+  - AI의 형성·개방과 독립적인 모델 생태계 · `ing-20261215-taste-mathematics-research`
+  - 이종 구조·개방형 진화 연구 후보 · `ing-20261215-taste-mathematics-research`
+- **16. 정답 없는 자극과 취향공간의 판별 실험**
+  - AI 투사 검사와 연속 선택 실험 · `ing-20261215-taste-mathematics-research`
+- **17. 지식공간과 선호 연구: 독립적으로 도달한 선행 연구**
+  - 지식공간의 경계·차원·망각·다단계 연구 · `ing-20261215-taste-mathematics-research`
+  - 계산미학·선호통합·비인지 이론 · `ing-20261215-taste-mathematics-research`
+- **18. 증명과 인간적 해석, 그리고 연구의 외부 판정**
+  - 증명·해석·실증의 구별과 외부 검증 · `ing-20261215-taste-mathematics-research`

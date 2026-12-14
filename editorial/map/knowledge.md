@@ -3,7 +3,7 @@
 > 자동 생성(`scripts/build-wiki-map.mjs`). 직접 수정하지 않는다. 편집 장부(`editorial/ingestions/`)의 기록을 뒤집은 것이며 새 요약을 담지 않는다.
 > **통째로 읽지 말고 낱말로 검색한다.** 검색에 걸리지 않았다고 미반영이라고 단정하지 않는다. 장부 도입 이전 원고는 여기 없으므로 문서 카드의 절 목차로도 찾는다. 반영 여부의 최종 판정은 해당 절 본문을 읽고 한다.
 
-장부 지식 항목 1893개 · 형식: 표제 → `문서` § 절 · `처리 배치`
+장부 지식 항목 1906개 · 형식: 표제 → `문서` § 절 · `처리 배치`
 
 ## 보류 항목 (44)
 
@@ -1427,7 +1427,7 @@
 - 베토벤 교향곡 제9번 세 단체 공동 참여 인원 집계 → `camerata-jeonnam-roster` § 합동 공연 인원 집계 · `ing-20261126-beethoven9-combined-choirs`
 - 시즌 스냅샷과 연극 제작 추적의 공통 기반 → `gwangju-symphony-roster` § 장르별 연구와 통합 아카이브 · `ing-20261129-gwangju-performing-arts-reverse`
 
-## 철학 (107)
+## 철학 (120)
 
 분류는 첫 반영 문서 기준이다. 여러 분야에 걸친 항목은 한 분류에만 실리므로 분류로 범위를 좁히지 말고 검색한다.
 
@@ -1538,6 +1538,19 @@
 - 버틀러: 수행하는 주체는 이미 완성되어 있는가 → `theatrum-mundi-philosophy` § 버틀러: 수행하는 주체는 이미 완성되어 있는가 · `ing-20261127-hamlet-world-theatre`
 - 세계극장의 구조 변환 → `theatrum-mundi-philosophy` § 세계극장의 구조 변환 · `ing-20261127-hamlet-world-theatre`
 - 들뢰즈의 햄릿: 경첩에서 벗어난 시간 → `theatrum-mundi-philosophy` § 들뢰즈의 햄릿: 경첩에서 벗어난 시간 · `ing-20261127-hamlet-world-theatre`
+- 네 기본 개념과 관측·생성 차원 구별 → `mathematical-theory-of-taste` § 11. 네 가지 기본 개념: 차원·지평·가소성·안정성 · `ing-20261215-taste-mathematics-research`
+- 대수적 독립과 불변량을 통한 비교차 → `mathematical-theory-of-taste` § 12. 대수적 독립과 공간의 판별 · `ing-20261215-taste-mathematics-research`
+- 소속 판별과 유한 관측의 한계 → `mathematical-theory-of-taste` § 12. 대수적 독립과 공간의 판별 · `ing-20261215-taste-mathematics-research`
+- 영의 정보 소실·척도 붕괴와 우회 → `mathematical-theory-of-taste` § 13. 영, 망각, 척도의 붕괴와 우회 · `ing-20261215-taste-mathematics-research`
+- 유수·피카르·특이점 해소·재규격화 → `mathematical-theory-of-taste` § 13. 영, 망각, 척도의 붕괴와 우회 · `ing-20261215-taste-mathematics-research`
+- 행렬 변환과 랭크·비가역성 → `mathematical-theory-of-taste` § 14. 행렬 이후: 취향대수학과 경쟁 모형 · `ing-20261215-taste-mathematics-research`
+- 취향 결합과 연산 대수·경쟁 모형 → `mathematical-theory-of-taste` § 14. 행렬 이후: 취향대수학과 경쟁 모형 · `ing-20261215-taste-mathematics-research`
+- AI의 형성·개방과 독립적인 모델 생태계 → `mathematical-theory-of-taste` § 15. 단일 취향체와 지능의 생태계 · `ing-20261215-taste-mathematics-research`
+- 이종 구조·개방형 진화 연구 후보 → `mathematical-theory-of-taste` § 15. 단일 취향체와 지능의 생태계 · `ing-20261215-taste-mathematics-research`
+- AI 투사 검사와 연속 선택 실험 → `mathematical-theory-of-taste` § 16. 정답 없는 자극과 취향공간의 판별 실험 · `ing-20261215-taste-mathematics-research`
+- 지식공간의 경계·차원·망각·다단계 연구 → `mathematical-theory-of-taste` § 17. 지식공간과 선호 연구: 독립적으로 도달한 선행 연구 · `ing-20261215-taste-mathematics-research`
+- 계산미학·선호통합·비인지 이론 → `mathematical-theory-of-taste` § 17. 지식공간과 선호 연구: 독립적으로 도달한 선행 연구 · `ing-20261215-taste-mathematics-research`
+- 증명·해석·실증의 구별과 외부 검증 → `mathematical-theory-of-taste` § 18. 증명과 인간적 해석, 그리고 연구의 외부 판정 · `ing-20261215-taste-mathematics-research`
 
 ## 게임 (97)
 
