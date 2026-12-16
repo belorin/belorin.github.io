@@ -2976,6 +2976,18 @@
               "note": "인쇄 p.55. 1984.10 창단, 기존 강남진 약력 1985 창단과 상충. 별도 조직으로 분리하지 않음."
             }
           ]
+        },
+        {
+          "event": "founded",
+          "date": "1984-10-11",
+          "status": "reported",
+          "note": "소극장 동시 개관. 기존 1984-10 논문 관측을 일 단위로 보강, 1985 약력 창단 관측 유지.",
+          "evidence": [
+            {
+              "source_id": "src-001885",
+              "note": "p.144–145, 사용자 제공 실물 사진 직접 확인. URL은 서지 참조."
+            }
+          ]
         }
       ],
       "leadership": [
@@ -3001,6 +3013,46 @@
               "source_id": "src-000388",
               "accessed_on": "2026-12-02",
               "note": "인쇄 p.55. 1991년 10월 기사 문맥에서 대표로 명시."
+            }
+          ]
+        },
+        {
+          "name": "강남진",
+          "role": "창단자",
+          "from": "1984-10-11",
+          "status": "reported",
+          "evidence": [
+            {
+              "source_id": "src-001885",
+              "note": "p.144–145, 사용자 제공 실물 사진 직접 확인. URL은 서지 참조."
+            }
+          ]
+        },
+        {
+          "name": "윤영배",
+          "role": "대표",
+          "as_of": "2003",
+          "status": "reported",
+          "note": "소극장 폐관 이후 대표를 맡아 2003년까지 활동했다는 서술. 정확한 취임·이임일 미상.",
+          "evidence": [
+            {
+              "source_id": "src-001885",
+              "note": "p.144–145, 사용자 제공 실물 사진 직접 확인. URL은 서지 참조."
+            }
+          ]
+        }
+      ],
+      "venue_links": [
+        {
+          "venue_id": "drama-studio-small-theatre-historic",
+          "role": "operated",
+          "from": "1984-10-11",
+          "to": "1994",
+          "status": "reported",
+          "evidence": [
+            {
+              "source_id": "src-001885",
+              "note": "p.144–145, 사용자 제공 실물 사진 직접 확인. URL은 서지 참조."
             }
           ]
         }
@@ -15026,6 +15078,27 @@
       "author": "문정연",
       "composer": null,
       "genre": "theatre"
+    },
+    {
+      "id": "book-drama-studio-1985-next-work",
+      "title": "그 다음",
+      "author": "테렌스 맥널리",
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "book-drama-studio-1986-olhwe-work",
+      "title": "올훼의 죽음",
+      "author": "이강백",
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "book-drama-studio-1990-tiger-work",
+      "title": "금강산 호랑이",
+      "author": null,
+      "composer": null,
+      "genre": "theatre"
     }
   ],
   "roster_ids": [
@@ -16962,7 +17035,9 @@
     "2025-11-woyzeck",
     "2019-08-vanya",
     "2018-smallfest-roof-women",
-    "2026-12-parangsae-butterfly-dream"
+    "2026-12-parangsae-butterfly-dream",
+    "book-drama-studio-1985-next",
+    "book-drama-studio-1986-olhwe"
   ],
   "career_events": [
     {
@@ -19738,6 +19813,28 @@
       "address": null,
       "opened_on": null,
       "closed_on": null
+    },
+    {
+      "id": "drama-studio-small-theatre-historic",
+      "name": "드라마스튜디오 소극장",
+      "kind": "hall",
+      "parent_id": null,
+      "address": null,
+      "latitude": null,
+      "longitude": null,
+      "opened_on": "1984-10-11",
+      "closed_on": "1994",
+      "seat_capacity": null,
+      "aliases": [],
+      "name_history": [],
+      "sources": [
+        {
+          "url": "https://pedia.watcha.com/ko/contents/bymBGbO",
+          "label": "박규상 『광주연극사』(문학들, 2009) p.144–145 (실물 사진)",
+          "accessed_on": "2026-12-16"
+        }
+      ],
+      "note": "건물 3층 43평, 극단·연극학원 병용 공간이라는 자료 관측. 주소·객석·정확한 폐관일 미상."
     }
   ],
   "sources": {
