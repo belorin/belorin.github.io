@@ -769,8 +769,8 @@
 - **[세계 신문 1면: 열람 서비스와 국가별 관심사의 비교](wiki/world-newspaper-front-pages.md)** · 별칭: 세계 신문 1면, 신문 1면 아카이브, 국가별 뉴스 비교 · 수정: 2026-12-13 · 검토: 자료 목록 · 기존 조사 정리 · 현행 제공 범위 미재검증
   - 세계 신문 1면을 열람하고 국가별 주요 화제를 비교할 수 있는 다섯 서비스와 신규 개발의 중복·저작권 문제.
   - [문서 페이지](https://belorin.github.io/notes/world-newspaper-front-pages/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/world-newspaper-front-pages.md)
-- **[세계 일면 한 장 지도: 계산 층과 판단 층을 나눈 압축 화면](wiki/world-frontpage-map.md)** · 별칭: 세계 일면 지도, 오늘 세계 일면 한 장으로, 일면 대응분석 · 수정: 2026-12-16 · 검토: 버전 1 공개 · 2026-12-16판 1회 · 사건 묶기 AI 판단
-  - 세계 28개 신문 일면을 신문×사건 표의 대응분석으로 한 화면에 펼치고, 빈도로 안 보이는 빈자리와 반전을 AI 판단 층으로 따로 표시한 독립 페이지와 그 방법·한계.
+- **[세계 일면 한 장 지도: 계산 층과 판단 층을 나눈 압축 화면](wiki/world-frontpage-map.md)** · 별칭: 세계 일면 지도, 오늘 세계 일면 한 장으로, 일면 대응분석 · 수정: 2026-12-16 · 검토: 버전 1 공개 · 세 장 구성 · 2026-12-16판 1회 · 사건 묶기 AI 판단
+  - 세계 28개 신문 일면을 대응분석으로 한 화면에 펼친 지도와, 같은 사건의 신문별 초점 비교, 한 지역만 크게 다룬 사건의 추가 조사로 이어지는 세 장짜리 페이지와 그 방법·한계.
   - [문서 페이지](https://belorin.github.io/notes/world-frontpage-map/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/world-frontpage-map.md)
 
 ## 게임
