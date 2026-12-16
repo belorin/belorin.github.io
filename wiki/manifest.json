@@ -48,7 +48,7 @@
       "title": "사람과 AI가 함께 편집하는 규칙",
       "category": "운영",
       "status": "편집 원칙",
-      "updated": "2026-11-14",
+      "updated": "2026-12-16",
       "summary": "누적 위키의 편집 원칙과 읽기 비용, 근거·해석의 구분, AI 자율 저술의 두 방식과 질적 판단, 기술적 검증과 창작적 자율성의 경계를 다룬다.",
       "tags": [
         "편집 원칙",
@@ -67,7 +67,8 @@
         "wiki-building-history",
         "wiki-operations-pipeline",
         "gpt-wiki-zero-prototype",
-        "punctum-test"
+        "punctum-test",
+        "philosophy-reading-ai-map"
       ],
       "aliases": [
         "편집 원칙"
@@ -2141,7 +2142,7 @@
       "title": "앤 카슨의 2026년 노벨문학상 수상 반응: ‘미쳤다’와 독자가 작품을 만나는 경로",
       "category": "문학",
       "status": "2026년 수상 직후 보도 재인용 · RÚV 영상·영어 축어록 원문 재대조 필요",
-      "updated": "2026-10-24",
+      "updated": "2026-12-16",
       "summary": "앤 카슨의 노벨문학상 수상 직후 'crazy' 반응과 독자들이 작품을 접하고 읽게 되는 경로에 관한 발언을 인터뷰별로 구분하고, 원문·의역·편집상 독해의 경계를 정리한다.",
       "tags": [
         "앤 카슨",
@@ -2153,7 +2154,9 @@
         "출판"
       ],
       "source": "내부 총합 · 대화 내 보도 재인용 · 영상 및 축어록 외부 재대조 필요",
-      "related": [],
+      "related": [
+        "carson-autobiography-of-red"
+      ],
       "aliases": [
         "앤 카슨 노벨상 인터뷰",
         "Anne Carson Nobel reaction",
@@ -8937,6 +8940,66 @@
         "AI 개발자 벙커 보도"
       ],
       "review_state": "unassessed",
+      "last_enriched_on": "2026-12-16"
+    },
+    {
+      "path": "wiki/carson-autobiography-of-red.md",
+      "publish": true,
+      "order": 265,
+      "id": "carson-autobiography-of-red",
+      "title": "괴물이 쓰는 정정문: 앤 카슨의 『빨강의 자서전』",
+      "category": "문학",
+      "status": "내부 총합 · 해석과 독해 사례 중심",
+      "updated": "2026-12-16",
+      "summary": "게리온의 서술권과 팔리노드의 형식을 중심으로, 신화의 파편과 사진, 첫사랑과 화산이 『빨강의 자서전』에서 어떤 일을 하는지 읽는다.",
+      "tags": [
+        "앤 카슨",
+        "스테시코로스",
+        "게리온",
+        "팔리노드",
+        "운문소설",
+        "사진"
+      ],
+      "source": "내부 총합 · 외부 원문 별도 대조 없음",
+      "related": [
+        "anne-carson-nobel-first-reactions"
+      ],
+      "aliases": [
+        "빨강의 자서전",
+        "Autobiography of Red",
+        "괴물이 쓰는 정정문"
+      ],
+      "review_state": "needs_review",
+      "last_enriched_on": "2026-12-16"
+    },
+    {
+      "path": "wiki/philosophy-reading-ai-map.md",
+      "publish": true,
+      "order": 266,
+      "id": "philosophy-reading-ai-map",
+      "title": "철학책의 숲과 AI의 지도: 결론을 아는 것과 읽어 나가는 것",
+      "category": "철학",
+      "status": "내부 총합 · 해석과 독해 사례 중심",
+      "updated": "2026-12-16",
+      "summary": "철학책의 결론을 아는 일과 문장의 순서를 따라 읽는 일을 구별하고, 『차이와 반복』의 두 독해를 통해 AI 해설이 어디까지 도움이 되는지 살핀다.",
+      "tags": [
+        "철학 독서",
+        "AI",
+        "비트겐슈타인",
+        "들뢰즈",
+        "차이와 반복",
+        "요약"
+      ],
+      "source": "내부 총합 · 외부 원문 별도 대조 없음",
+      "related": [
+        "editing-principles"
+      ],
+      "aliases": [
+        "철학책의 숲",
+        "철학책과 AI 요약",
+        "철학책의 숲과 AI의 지도"
+      ],
+      "review_state": "needs_review",
       "last_enriched_on": "2026-12-16"
     }
   ]

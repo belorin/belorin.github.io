@@ -86,3 +86,7 @@ RÚV의 현장 인터뷰와 노벨상 공식 채널에서 별도로 공개한 �
 - [노벨상 공식 전화 인터뷰: First reactions — Anne Carson](https://shows.acast.com/nobelprizeconversations/episodes/first-reactions-anne-carson)
 
 **추후 확인 과제:** RÚV 원본 영상의 전체 질문·응답과 정확한 영어 발화, 보도에서 생략된 연결 문장, 공식 전화 인터뷰의 별도 축어록을 대조해야 한다. 위 링크의 유효성이나 원문 대응이 모두 검증되었다는 의미가 아니다.
+
+## 함께 읽기
+
+- [괴물이 쓰는 정정문: 앤 카슨의 『빨강의 자서전』](./carson-autobiography-of-red.md)
