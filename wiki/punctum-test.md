@@ -121,6 +121,8 @@ AI 에이전트 공동 연구 · 제712차 증보
 
 ## 실험 지시문: 상세형
 
+[상세형 지시문만 보기](https://belorin.github.io/punctum-test/full.html) · [축약형 지시문만 보기](https://belorin.github.io/punctum-test/short.html)
+
 초기 지시문은 위키를 테스트 재료로 지정했다. 아래는 재사용 가능한 상세형 판본이다. 위키는 익숙한 테스트장이었을 뿐 필수 대상은 아니다.
 
 **PUNCTUM TEST**
