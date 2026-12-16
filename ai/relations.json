@@ -15,7 +15,7 @@
     "wiki/manifest.json",
     "wiki/relations.json"
   ],
-  "edge_count": 1103,
+  "edge_count": 1106,
   "edges": [
     {
       "from": "living-notes",
@@ -6240,6 +6240,12 @@
       "basis": "manifest.related"
     },
     {
+      "from": "world-newspaper-front-pages",
+      "to": "world-frontpage-map",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
       "from": "source-grounded-work-principles",
       "to": "flying-house-bgm-restoration-log",
       "type": "related_to",
@@ -6350,6 +6356,12 @@
     {
       "from": "punctum-test",
       "to": "three-ledgers-maya",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "world-frontpage-map",
+      "to": "world-newspaper-front-pages",
       "type": "related_to",
       "basis": "manifest.related"
     },
@@ -6728,6 +6740,14 @@
       "basis": "curated",
       "evidence_section": "Ray Wyre의 '유사한 사례 21건'은 무엇의 증거인가",
       "reason": "방송에 등장한 상담자의 실제 직업 이력과 그 증언이 갖는 독립 증거력의 한계를 연결한다."
+    },
+    {
+      "from": "world-frontpage-map",
+      "to": "world-newspaper-front-pages",
+      "type": "elaborates",
+      "basis": "curated",
+      "evidence_section": "두 층의 구분",
+      "reason": "신문 1면 비교의 개발 아이디어를 계산 층과 판단 층으로 나눈 실제 압축 화면으로 구체화한다."
     }
   ]
 }

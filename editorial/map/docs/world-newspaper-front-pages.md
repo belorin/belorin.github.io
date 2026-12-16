@@ -7,7 +7,7 @@
 - 요약: 세계 신문 1면을 열람하고 국가별 주요 화제를 비교할 수 있는 다섯 서비스와 신규 개발의 중복·저작권 문제.
 - 태그: 신문, 신문 1면, 뉴스 아카이브, 의제 비교
 - 수정일: 2026-12-13 · 실제 증보일: 2026-12-13 · 검토: needs_review
-- 관련 문서: `punctum-test`
+- 관련 문서: `punctum-test`, `world-frontpage-map`
 
 ## 절 목차
 
@@ -23,3 +23,7 @@
   - 세계 신문 1면 열람 및 뉴스 비교 서비스 다섯 사례 · `ing-20261213-world-newspaper-front-pages`
 - **개발 아이디어와 한계**
   - 신문 1면 비교 서비스의 중복 가능성과 관심사 측정 및 재배포의 한계 · `ing-20261213-world-newspaper-front-pages`
+
+## 확인된 의미 관계
+
+- ← `world-frontpage-map` · elaborates · 근거 절(world-frontpage-map): 두 층의 구분
