@@ -1,0 +1,177 @@
+{
+  "id": "ing-20261216-caigentan-proust-luca",
+  "processed_on": "2026-12-16",
+  "coverage": "visible-partial",
+  "limit_note": "세 주제에 해당하는 발화만 처리. 편지 인용과 인물 동일성, 선집의 개별 조목 및 일부 작품 인용은 미확인.",
+  "withheld_count": 0,
+  "items": [
+    {
+      "id": "k01",
+      "kind": "example",
+      "title": "유재건의 『고금법어』에 채록된 『채근담』",
+      "status": "integrated",
+      "targets": [
+        {
+          "doc_id": "caigentan-joseon-reading",
+          "section": "유재건은 왜 격언을 다시 묶었나"
+        }
+      ]
+    },
+    {
+      "id": "k02",
+      "kind": "argument",
+      "title": "격언의 채록과 독서 인구의 구별",
+      "status": "integrated",
+      "targets": [
+        {
+          "doc_id": "caigentan-joseon-reading",
+          "section": "유재건은 왜 격언을 다시 묶었나"
+        }
+      ]
+    },
+    {
+      "id": "k03",
+      "kind": "fact",
+      "title": "만한합벽본의 유통과 이재우의 서문",
+      "status": "integrated",
+      "targets": [
+        {
+          "doc_id": "caigentan-joseon-reading",
+          "section": "이재우의 서문은 어떤 흔적인가"
+        }
+      ]
+    },
+    {
+      "id": "k04",
+      "kind": "curation",
+      "title": "한용운의 번역과 확인 가능한 일본어판",
+      "status": "integrated",
+      "targets": [
+        {
+          "doc_id": "caigentan-joseon-reading",
+          "section": "이름 붙은 번역서와 아직 비어 있는 편지"
+        }
+      ]
+    },
+    {
+      "id": "k05",
+      "kind": "question",
+      "title": "조선 후기 편지의 직접 인용과 채록 조목 대조",
+      "status": "pending",
+      "targets": [],
+      "reason": "개별 편지의 발신자·문장과 선집 원문의 조목 위치를 확인하지 못했다."
+    },
+    {
+      "id": "k06",
+      "kind": "fact",
+      "title": "로베르 프루스트판과 콜브의 연대순 서간집",
+      "status": "integrated",
+      "targets": [
+        {
+          "doc_id": "proust-letters-dates",
+          "section": "여섯 권과 스물한 권"
+        }
+      ]
+    },
+    {
+      "id": "k07",
+      "kind": "argument",
+      "title": "완간된 서간집과 전체 서간의 구별",
+      "status": "integrated",
+      "targets": [
+        {
+          "doc_id": "proust-letters-dates",
+          "section": "여섯 권과 스물한 권"
+        }
+      ]
+    },
+    {
+      "id": "k08",
+      "kind": "fact",
+      "title": "Corr-Proust의 날짜 괄호와 봉투의 독립 식별",
+      "status": "integrated",
+      "targets": [
+        {
+          "doc_id": "proust-letters-dates",
+          "section": "디지털판은 인쇄본의 스캔이 아니다"
+        }
+      ]
+    },
+    {
+      "id": "k09",
+      "kind": "concept",
+      "title": "서간 검색에서 발신자·수신자·언급 인물의 구별",
+      "status": "integrated",
+      "targets": [
+        {
+          "doc_id": "proust-letters-dates",
+          "section": "사람을 찾을 때는 이름 다음에 방향을 본다"
+        }
+      ]
+    },
+    {
+      "id": "k10",
+      "kind": "question",
+      "title": "동명·유사 철자의 인물과 관련 편지",
+      "status": "pending",
+      "targets": [],
+      "reason": "발신·수신 기록과 동일 인물을 확인할 자료가 부족하다."
+    },
+    {
+      "id": "k11",
+      "kind": "curation",
+      "title": "루카와 트로스트의 공동 문서 및 루카의 초기 출판",
+      "status": "integrated",
+      "targets": [
+        {
+          "doc_id": "gherasim-luca-voice-and-camera",
+          "section": "루마니아에서 실험한 것"
+        }
+      ]
+    },
+    {
+      "id": "k12",
+      "kind": "example",
+      "title": "『Madeleine』과 같은 크기의 사각형을 잇는 큐보마니아",
+      "status": "integrated",
+      "targets": [
+        {
+          "doc_id": "gherasim-luca-voice-and-camera",
+          "section": "루마니아에서 실험한 것"
+        }
+      ]
+    },
+    {
+      "id": "k13",
+      "kind": "argument",
+      "title": "「Passionnément」에서 음절의 반복과 발화의 시간",
+      "status": "integrated",
+      "targets": [
+        {
+          "doc_id": "gherasim-luca-voice-and-camera",
+          "section": "말이 완성되기 전의 소리"
+        }
+      ]
+    },
+    {
+      "id": "k14",
+      "kind": "fact",
+      "title": "상글라의 텔레비전 리사이틀과 루마 카메라",
+      "status": "integrated",
+      "targets": [
+        {
+          "doc_id": "gherasim-luca-voice-and-camera",
+          "section": "무대 위의 시와 화면 속의 시"
+        }
+      ]
+    },
+    {
+      "id": "k15",
+      "kind": "question",
+      "title": "루카의 기존 번역 인용문과 원문 대조",
+      "status": "pending",
+      "targets": [],
+      "reason": "작품·판본·정확한 문구를 확인하지 못한 인용은 싣지 않았다."
+    }
+  ]
+}
