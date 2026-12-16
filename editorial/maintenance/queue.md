@@ -47,7 +47,7 @@ manifest의 수정일이 2026-12-10 이후(당일 포함)이거나 수정일이 
 - `alharthi-celestial-bodies-omani-reception` 부커상 이전, 오만은 조카 알하르티의 『천체』를 어떻게 읽었나
 - `caigentan-joseon-reading` 조선의 독자는 『채근담』에서 무엇을 골라 옮겼나
 - `gherasim-luca-voice-and-camera` 게라심 루카의 시를 카메라로 읽기
-- `documents-that-dont-know-each-other` 서로 모르는 문서들: 위키를 한 번에 읽을 때 보이는 연결과 빈자리 · 미게시
+- `documents-that-dont-know-each-other` 서로 모르는 문서들: 위키를 한 번에 읽을 때 보이는 연결과 빈자리
 
 ## 3. 한쪽에서만 건 관련 문서 (105)
 

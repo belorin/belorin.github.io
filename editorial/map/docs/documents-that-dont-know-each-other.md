@@ -2,7 +2,7 @@
 
 > 자동 생성 문서 카드. 직접 수정하지 않는다. 판단은 반드시 아래 원고의 해당 절 본문을 읽고 한다.
 
-- id: `documents-that-dont-know-each-other` · 분류: 종합 · **미게시** · 원고: [wiki/documents-that-dont-know-each-other.md](../../../wiki/documents-that-dont-know-each-other.md) · 13,400자 · 절 17개
+- id: `documents-that-dont-know-each-other` · 분류: 종합 · 공개 · 원고: [wiki/documents-that-dont-know-each-other.md](../../../wiki/documents-that-dont-know-each-other.md) · 13,400자 · 절 17개
 - 별칭: 서로 모르는 문서들, 위키 전체 읽기, 숨은 연결과 빈자리
 - 요약: 위키 전체를 한꺼번에 읽어, 서로 링크하지 않은 문서들이 같은 문제를 푸는 여덟 곳과 여러 문서가 둘레만 도는 다섯 질문을 근거 절과 함께 짚는 교차 종합.
 - 태그: 종합, 위키, 연결, 빈자리, 편집 해석

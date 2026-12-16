@@ -15,7 +15,7 @@
     "wiki/manifest.json",
     "wiki/relations.json"
   ],
-  "edge_count": 1126,
+  "edge_count": 1163,
   "edges": [
     {
       "from": "living-notes",
@@ -6476,6 +6476,228 @@
     {
       "from": "korea-frontpage-map",
       "to": "world-newspaper-front-pages",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "documents-that-dont-know-each-other",
+      "to": "open-questions",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "documents-that-dont-know-each-other",
+      "to": "one-ps5-local-ai-personality-game",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "documents-that-dont-know-each-other",
+      "to": "agent-commons-formation-history",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "documents-that-dont-know-each-other",
+      "to": "agent-mind-design",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "documents-that-dont-know-each-other",
+      "to": "agent-commons-cryostasis-continuity",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "documents-that-dont-know-each-other",
+      "to": "critical-optimism-fragile-order",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "documents-that-dont-know-each-other",
+      "to": "korea-bottom-economy-concept-compression",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "documents-that-dont-know-each-other",
+      "to": "world-report-concepts",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "documents-that-dont-know-each-other",
+      "to": "war-unrealized-futures",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "documents-that-dont-know-each-other",
+      "to": "state-hollowing-index",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "documents-that-dont-know-each-other",
+      "to": "taste-calculator-style-algebra",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "documents-that-dont-know-each-other",
+      "to": "music-upload-listening-gap-2026",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "documents-that-dont-know-each-other",
+      "to": "flying-house-bgm-restoration-log",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "documents-that-dont-know-each-other",
+      "to": "hate-escalation-brakes-history",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "documents-that-dont-know-each-other",
+      "to": "coding-agent-year-tools-and-principles",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "documents-that-dont-know-each-other",
+      "to": "hank-asher-data-fusion-ai",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "documents-that-dont-know-each-other",
+      "to": "gwangju-theatre-social-network-analysis",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "documents-that-dont-know-each-other",
+      "to": "gwangju-building-art-network",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "documents-that-dont-know-each-other",
+      "to": "jewish-messianic-claimants-kabbalah",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "documents-that-dont-know-each-other",
+      "to": "hormuz-sea-denial-reopening",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "documents-that-dont-know-each-other",
+      "to": "wildfire-liability-insurance-risk-society",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "documents-that-dont-know-each-other",
+      "to": "space-assets-law-debris-kessler",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "documents-that-dont-know-each-other",
+      "to": "data-center-grid-contracts-autumn-2026",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "documents-that-dont-know-each-other",
+      "to": "chiikawa-philosophy",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "documents-that-dont-know-each-other",
+      "to": "post-deleuze-novelty-thinkers",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "documents-that-dont-know-each-other",
+      "to": "editing-principles",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "documents-that-dont-know-each-other",
+      "to": "knowledge-press-machine-power",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "documents-that-dont-know-each-other",
+      "to": "ps5-storage-anime-live-games",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "documents-that-dont-know-each-other",
+      "to": "taste-slop-mass-production",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "documents-that-dont-know-each-other",
+      "to": "music-books-supply-attention",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "documents-that-dont-know-each-other",
+      "to": "ai-income-field-guide",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "documents-that-dont-know-each-other",
+      "to": "agent-commons-self-evolution-memory",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "documents-that-dont-know-each-other",
+      "to": "gwangju-bus-transfer-guide",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "documents-that-dont-know-each-other",
+      "to": "credit-observation-archive",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "documents-that-dont-know-each-other",
+      "to": "gwangju-performance-archive-memo",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "documents-that-dont-know-each-other",
+      "to": "gpi-foreign-novels-2015-2025",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "documents-that-dont-know-each-other",
+      "to": "gut-microbiome-colonization",
       "type": "related_to",
       "basis": "manifest.related"
     },
