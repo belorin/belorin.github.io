@@ -7,7 +7,7 @@
 - 요약: 세계 28개 신문 일면을 대응분석으로 한 화면에 펼친 지도와, 같은 사건의 신문별 초점 비교, 한 지역만 크게 다룬 사건의 추가 조사로 이어지는 세 장짜리 페이지와 그 방법·한계.
 - 태그: 신문 1면, 대응분석, 의제 비교, 지역 균형, 데이터 시각화, AI 판단
 - 수정일: 2026-12-16 · 실제 증보일: 2026-12-16 · 검토: needs_review
-- 관련 문서: `world-newspaper-front-pages`
+- 관련 문서: `world-newspaper-front-pages`, `korea-frontpage-map`
 
 ## 절 목차
 
@@ -27,3 +27,4 @@
 ## 확인된 의미 관계
 
 - → `world-newspaper-front-pages` · elaborates · 근거 절(world-frontpage-map): 두 층의 구분
+- ← `korea-frontpage-map` · elaborates · 근거 절(korea-frontpage-map): 묶음과 매체

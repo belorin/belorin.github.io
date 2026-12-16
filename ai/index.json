@@ -6,7 +6,7 @@
     "wiki/manifest.json",
     "wiki/relations.json"
   ],
-  "document_count": 274,
+  "document_count": 275,
   "documents": [
     {
       "id": "living-notes",
@@ -9365,7 +9365,8 @@
       "last_enriched_on": "2026-12-16",
       "last_enriched_note": "explicitly_recorded",
       "related_ids": [
-        "world-newspaper-front-pages"
+        "world-newspaper-front-pages",
+        "korea-frontpage-map"
       ],
       "markdown_url": "https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/world-frontpage-map.md",
       "github_url": "https://github.com/belorin/belorin.github.io/blob/main/wiki/world-frontpage-map.md",
@@ -9739,6 +9740,39 @@
       "github_url": "https://github.com/belorin/belorin.github.io/blob/main/wiki/gherasim-luca-voice-and-camera.md",
       "page_url": "https://belorin.github.io/notes/gherasim-luca-voice-and-camera/",
       "app_url": "https://belorin.github.io/#gherasim-luca-voice-and-camera"
+    },
+    {
+      "id": "korea-frontpage-map",
+      "title": "한국 일면 한 장 지도: 지역 대신 언론 묶음으로 본 압축 화면",
+      "aliases": [
+        "한국 일면 지도",
+        "오늘 한국 일면 한 장으로",
+        "한국판 일면 지도"
+      ],
+      "category": "정보와 미디어",
+      "tags": [
+        "신문 1면",
+        "대응분석",
+        "의제 비교",
+        "언론 진영",
+        "데이터 시각화",
+        "AI 판단"
+      ],
+      "summary": "한국 매체 14곳을 보수·진보·경제·지역·방송 다섯 묶음에 같은 무게로 나눠 일면을 대응분석 지도와 묶음 비중표로 압축하고, 같은 사건의 다른 제목과 한 묶음이 비운 소식을 판단 층으로 짚은 한 장짜리 페이지와 그 방법·한계.",
+      "published": true,
+      "review_state": "needs_review",
+      "review_label": "버전 1 공개 · 2026-12-16판 1회 · 인쇄 1면 일부는 위쪽 절반만 확인 · 사건 묶기 AI 판단",
+      "last_updated_on": "2026-12-16",
+      "last_enriched_on": "2026-12-16",
+      "last_enriched_note": "explicitly_recorded",
+      "related_ids": [
+        "world-frontpage-map",
+        "world-newspaper-front-pages"
+      ],
+      "markdown_url": "https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/korea-frontpage-map.md",
+      "github_url": "https://github.com/belorin/belorin.github.io/blob/main/wiki/korea-frontpage-map.md",
+      "page_url": "https://belorin.github.io/notes/korea-frontpage-map/",
+      "app_url": "https://belorin.github.io/#korea-frontpage-map"
     }
   ]
 }

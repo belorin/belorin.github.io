@@ -15,7 +15,7 @@
     "wiki/manifest.json",
     "wiki/relations.json"
   ],
-  "edge_count": 1122,
+  "edge_count": 1126,
   "edges": [
     {
       "from": "living-notes",
@@ -6396,6 +6396,12 @@
       "basis": "manifest.related"
     },
     {
+      "from": "world-frontpage-map",
+      "to": "korea-frontpage-map",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
       "from": "ai-doom-sincerity-2026",
       "to": "ai-human-control-guide",
       "type": "related_to",
@@ -6458,6 +6464,18 @@
     {
       "from": "proust-letters-dates",
       "to": "louise-neuburger-bergson",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "korea-frontpage-map",
+      "to": "world-frontpage-map",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "korea-frontpage-map",
+      "to": "world-newspaper-front-pages",
       "type": "related_to",
       "basis": "manifest.related"
     },
@@ -6844,6 +6862,14 @@
       "basis": "curated",
       "evidence_section": "두 층의 구분",
       "reason": "신문 1면 비교의 개발 아이디어를 계산 층과 판단 층으로 나눈 실제 압축 화면으로 구체화한다."
+    },
+    {
+      "from": "korea-frontpage-map",
+      "to": "world-frontpage-map",
+      "type": "elaborates",
+      "basis": "curated",
+      "evidence_section": "묶음과 매체",
+      "reason": "세계판의 지역 균형 대응분석을 한국 안에서 언론 묶음 균형으로 바꿔 적용한다."
     }
   ]
 }

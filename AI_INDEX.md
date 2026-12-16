@@ -805,6 +805,9 @@
 - **[세계 일면 한 장 지도: 계산 층과 판단 층을 나눈 압축 화면](wiki/world-frontpage-map.md)** · 별칭: 세계 일면 지도, 오늘 세계 일면 한 장으로, 일면 대응분석 · 수정: 2026-12-16 · 검토: 버전 1 공개 · 세 장 구성 · 2026-12-16판 1회 · 사건 묶기 AI 판단
   - 세계 28개 신문 일면을 대응분석으로 한 화면에 펼친 지도와, 같은 사건의 신문별 초점 비교, 한 지역만 크게 다룬 사건의 추가 조사로 이어지는 세 장짜리 페이지와 그 방법·한계.
   - [문서 페이지](https://belorin.github.io/notes/world-frontpage-map/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/world-frontpage-map.md)
+- **[한국 일면 한 장 지도: 지역 대신 언론 묶음으로 본 압축 화면](wiki/korea-frontpage-map.md)** · 별칭: 한국 일면 지도, 오늘 한국 일면 한 장으로, 한국판 일면 지도 · 수정: 2026-12-16 · 검토: 버전 1 공개 · 2026-12-16판 1회 · 인쇄 1면 일부는 위쪽 절반만 확인 · 사건 묶기 AI 판단
+  - 한국 매체 14곳을 보수·진보·경제·지역·방송 다섯 묶음에 같은 무게로 나눠 일면을 대응분석 지도와 묶음 비중표로 압축하고, 같은 사건의 다른 제목과 한 묶음이 비운 소식을 판단 층으로 짚은 한 장짜리 페이지와 그 방법·한계.
+  - [문서 페이지](https://belorin.github.io/notes/korea-frontpage-map/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/korea-frontpage-map.md)
 
 ## 게임
 

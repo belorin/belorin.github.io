@@ -4,9 +4,9 @@
 
 마지막 정비: **M003** (2026-12-10) · [보고서](reports/M003.md) · 다음 정비 버전: **M004**
 
-원고 276개 · 변경 문서 94 · 고립 19 · 한쪽 연결 67 · 보류 47 · 열린 교차 제안 9
+원고 277개 · 변경 문서 95 · 고립 19 · 한쪽 연결 68 · 보류 47 · 열린 교차 제안 9
 
-## 1. 지난 정비 이후 변경된 문서 (94)
+## 1. 지난 정비 이후 변경된 문서 (95)
 
 manifest의 수정일이 2026-12-10 이후(당일 포함)이거나 수정일이 없는 문서. 분류별로 묶었으며, 양이 많으면 분류 단위로 나누어 처리한다.
 
@@ -20,10 +20,10 @@ manifest의 수정일이 2026-12-10 이후(당일 포함)이거나 수정일이 
 - **기술·지식 아카이브** (4): `local-llm-novel-agent-m1`, `knowledge-press-machine-power`, `ai-income-field-guide`, `flying-house-bgm-restoration-log`
 - **운영** (4): `living-notes`, `editing-principles`, `wiki-operations-pipeline`, `punctum-test`
 - **철학** (4): `human-authorship-creator-preference`, `mathematical-theory-of-taste`, `theatrum-mundi-philosophy`, `philosophy-reading-ai-map`
+- **정보와 미디어** (3): `world-newspaper-front-pages`, `world-frontpage-map`, `korea-frontpage-map`
 - **게임** (2): `kkwaodle-jamo-crossword`, `halli-galli-what-is-a-board`
 - **문화** (2): `music-books-supply-attention`, `taste-slop-mass-production`
 - **영화** (2): `hope-global-box-office`, `dwar-netflix-revival`
-- **정보와 미디어** (2): `world-newspaper-front-pages`, `world-frontpage-map`
 - **소설** (1): `three-ledgers-maya`
 - **창작** (1): `worldbuilding-via-forum-index`
 
@@ -51,7 +51,7 @@ manifest의 수정일이 2026-12-10 이후(당일 포함)이거나 수정일이 
 - `caigentan-joseon-reading` 조선의 독자는 『채근담』에서 무엇을 골라 옮겼나
 - `gherasim-luca-voice-and-camera` 게라심 루카의 시를 카메라로 읽기
 
-## 3. 한쪽에서만 건 관련 문서 (67)
+## 3. 한쪽에서만 건 관련 문서 (68)
 
 `A → B`는 A의 관련 문서에 B가 있으나 B에는 A가 없다는 뜻이다. 반대 방향도 직접 관련일 때만 맞춘다.
 
@@ -122,6 +122,7 @@ manifest의 수정일이 2026-12-10 이후(당일 포함)이거나 수정일이 
 - `coding-agent-year-tools-and-principles` → `wiki-building-history`
 - `ai-doom-sincerity-2026` → `ai-adoption-ceiling-floor`
 - `ai-doom-sincerity-2026` → `gradual-disempowerment`
+- `korea-frontpage-map` → `world-newspaper-front-pages`
 
 ## 4. 관련 문서가 없는 문서 (15)
 
@@ -145,6 +146,7 @@ manifest의 수정일이 2026-12-10 이후(당일 포함)이거나 수정일이 
 
 제목·별칭·소제목의 글자 2-gram 유사도(0~1)다. 중복이 아니라 **대조해 볼 후보**이며, 이미 연결된 쌍도 표시한다.
 
+- `world-frontpage-map` ↔ `korea-frontpage-map` · 0.55 · 연결됨
 - `world-reading-groups` ↔ `global-reading-club-2026-books` · 0.35 · 연결됨
 - `global-reading-club-2026-books` ↔ `world-book-club-korean-editions` · 0.24 · 연결됨
 - `physical-cloud-reading-guide` ↔ `gpi-foreign-novels-2015-2025` · 0.22
@@ -159,7 +161,6 @@ manifest의 수정일이 2026-12-10 이후(당일 포함)이거나 수정일이 
 - `agent-commons-self-evolution-memory` ↔ `agent-commons-cryostasis-continuity` · 0.16 · 연결됨
 - `global-south-critical-reading-guide` ↔ `gpi-foreign-novels-2015-2025` · 0.16
 - `anne-carson-nobel-first-reactions` ↔ `physical-cloud-reading-guide` · 0.15
-- `mathematical-theory-of-taste` ↔ `taste-calculator-style-algebra` · 0.15 · 연결됨
 
 ## 6. 보류 항목 (47)
 
@@ -234,5 +235,5 @@ manifest의 수정일이 2026-12-10 이후(당일 포함)이거나 수정일이 
 
 ## 9. 분류 참고
 
-분류 25개: AI와 사회 45, 음악 40, 문화와 역사 31, 사회와 제도 31, 철학 19, 정치경제 19, 과학과 기술 16, 기술·지식 아카이브 13, 문학 12, 운영 7, 게임 7, 정보와 미디어 5, 독서 문화 4, 자연과 과학 4, 영화 3, 문화 3, 생명과학 3, 철학·사상사 3, 소설 3, 창작 2, 종합 2, 질문 1, 언어 1, 철학·심리 1, AI의 글 1
+분류 25개: AI와 사회 45, 음악 40, 문화와 역사 31, 사회와 제도 31, 철학 19, 정치경제 19, 과학과 기술 16, 기술·지식 아카이브 13, 문학 12, 운영 7, 게임 7, 정보와 미디어 6, 독서 문화 4, 자연과 과학 4, 영화 3, 문화 3, 생명과학 3, 철학·사상사 3, 소설 3, 창작 2, 종합 2, 질문 1, 언어 1, 철학·심리 1, AI의 글 1
 문서가 하나뿐인 분류 4개: 질문, 언어, 철학·심리, AI의 글. 분류 체계 변경은 제안만 한다.
