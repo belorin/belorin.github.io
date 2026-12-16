@@ -4,7 +4,7 @@
 > 사용 순서: ① 채팅에서 추출한 지식 항목마다 제목·별칭으로 후보를 찾는다 → ② 후보의 문서 카드 `editorial/map/docs/<id>.md`에서 절 목차와 장부 기록을 본다 → ③ 해당 절 본문을 읽고 대조한다. 전문으로 넓히는 조건은 WIKI_PROTOCOL §4를 따른다.
 > 지도와 카드는 후보를 찾는 도구일 뿐이다. 중복·반영 여부는 원고 본문을 읽고 판정한다.
 
-원고 267개 (미게시 1, 소설 3편 포함) · 종합 2편 · AI의 글 1편 · 절 3,014개 · 장부 지식 항목 1964개
+원고 270개 (미게시 1, 소설 3편 포함) · 종합 2편 · AI의 글 1편 · 절 3,023개 · 장부 지식 항목 1974개
 
 특정 논점이 이미 처리되었는지는 [지식 표제 역색인](knowledge.md)에서 낱말로 **검색**한다(통째로 읽지 않는다). 장부가 없는 원고는 문서 카드의 절 목차로 찾는다.
 
@@ -22,9 +22,9 @@
 
 `public-land-and-blm` · `stalking-harm-and-autonomy` · `excellent-victim-kwak-aram` · `europe-russia-escalation-signals-2026` · `drone-asymmetric-warfare` · `dousureba-yokatta-family-psychiatry` · `utsunomiya-psychiatric-hospital-reform` · `black-sea-ukraine-sea-denial` · `ukraine-ground-drone-defense` · `russia-ukraine-war-endurance` · `south-asia-border-rivalries-2026` · `global-flashpoints-likelihood-2026` · `hormuz-iran-war-naval-power-2026` · `chabahar-india-strategic-autonomy-2026` · `indian-ocean-navies-comparison` · `hormuz-sea-denial-reopening` · `iran-war-us-force-losses-2026` · `birth-order-korean-evidence` · `wto-digital-transmission-moratorium` · `silicon-valley-firm-geography` · `global-bpo-labor-geography` · `us-labor-market-geography-2026` · `powerline-wildfire-mitigation-world-korea` · `sancheong-wildfire-2025-prevention` · `wildfire-liability-insurance-risk-society` · `satanic-panic-court-inquiries` · `ray-wyre-sex-offender-treatment` · `gwangju-bus-transfer-guide` · `gwangju-theatre-social-network-analysis` · `myanmar-civil-war-fragmented-state` · `war-human-capital-long-loss`
 
-## 문화와 역사 (29) → [분류 지도](categories/%EB%AC%B8%ED%99%94%EC%99%80-%EC%97%AD%EC%82%AC.md)
+## 문화와 역사 (30) → [분류 지도](categories/%EB%AC%B8%ED%99%94%EC%99%80-%EC%97%AD%EC%82%AC.md)
 
-`burning-man-community` · `global-festival-streaming` · `burning-man-institutions` · `burning-man-regional-network` · `sumer-bible-primeval-history` · `war-escalation-local-to-world` · `hate-escalation-brakes-history` · `gwangju-building-art-network` · `ancient-philosophy-beyond-greece` · `dreyfus-affair-intellectuals` · `world-crisis-historical-analogies` · `venice-biennale-history` · `venice-biennale-sites-pavilions` · `venice-biennale-2026-critical-reception` · `jewish-messianic-claimants-kabbalah` · `luddite-movement-history` · `luddite-executions-memory` · `late-qing-yongying-daily-life` · `qing-tributaries-dissolution` · `ryukyu-disposition-qing-japan` · `roman-industry-gold-standard-history` · `great-depression-lived-experience-literature` · `satanic-panic-english-speaking-history` · `babylon-hymn-digital-reconstruction-2026` · `venice-biennale-autumn-criticism-2026` · `gwangju-city-theatre-institutional-history` · `gwangju-small-theatre-ecology` · `war-unrealized-futures` · `war-unrealized-futures-film`
+`burning-man-community` · `global-festival-streaming` · `burning-man-institutions` · `burning-man-regional-network` · `sumer-bible-primeval-history` · `war-escalation-local-to-world` · `hate-escalation-brakes-history` · `gwangju-building-art-network` · `ancient-philosophy-beyond-greece` · `dreyfus-affair-intellectuals` · `world-crisis-historical-analogies` · `venice-biennale-history` · `venice-biennale-sites-pavilions` · `venice-biennale-2026-critical-reception` · `jewish-messianic-claimants-kabbalah` · `luddite-movement-history` · `luddite-executions-memory` · `late-qing-yongying-daily-life` · `qing-tributaries-dissolution` · `ryukyu-disposition-qing-japan` · `roman-industry-gold-standard-history` · `great-depression-lived-experience-literature` · `satanic-panic-english-speaking-history` · `babylon-hymn-digital-reconstruction-2026` · `venice-biennale-autumn-criticism-2026` · `gwangju-city-theatre-institutional-history` · `gwangju-small-theatre-ecology` · `war-unrealized-futures` · `war-unrealized-futures-film` · `louise-neuburger-bergson`
 
 ## 정치경제 (19) → [분류 지도](categories/%EC%A0%95%EC%B9%98%EA%B2%BD%EC%A0%9C.md)
 
@@ -42,9 +42,9 @@
 
 `credit-observation-archive` · `book-preview-credit-sourcing` · `east-asia-telegraph-network-1880s` · `great-northern-telegraph-east-asia` · `book-translation-pipeline-local-llm` · `local-llm-novel-agent-m1` · `upbit-small-capital-trading-experiment` · `cross-institutional-report-discovery` · `knowledge-press-machine-power` · `agent-market-discovery-observatory` · `ai-income-field-guide` · `gwangju-theatre-reverse-archive` · `flying-house-bgm-restoration-log`
 
-## 문학 (8) → [분류 지도](categories/%EB%AC%B8%ED%95%99.md)
+## 문학 (10) → [분류 지도](categories/%EB%AC%B8%ED%95%99.md)
 
-`anne-carson-nobel-first-reactions` · `grand-prix-imaginaire-awards` · `gpi-foreign-novels-2015-2025` · `ministry-for-the-future-reading` · `hamlet-revenge-theatre-history` · `hamlet-agency-ophelia-criticism` · `carson-autobiography-of-red` · `frankenstein-early-reception-stage`
+`anne-carson-nobel-first-reactions` · `grand-prix-imaginaire-awards` · `gpi-foreign-novels-2015-2025` · `ministry-for-the-future-reading` · `hamlet-revenge-theatre-history` · `hamlet-agency-ophelia-criticism` · `carson-autobiography-of-red` · `frankenstein-early-reception-stage` · `oliver-twist-serial-reviews` · `alharthi-celestial-bodies-omani-reception`
 
 ## 게임 (7) → [분류 지도](categories/%EA%B2%8C%EC%9E%84.md)
 

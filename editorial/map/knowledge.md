@@ -3,7 +3,7 @@
 > 자동 생성(`scripts/build-wiki-map.mjs`). 직접 수정하지 않는다. 편집 장부(`editorial/ingestions/`)의 기록을 뒤집은 것이며 새 요약을 담지 않는다.
 > **통째로 읽지 말고 낱말로 검색한다.** 검색에 걸리지 않았다고 미반영이라고 단정하지 않는다. 장부 도입 이전 원고는 여기 없으므로 문서 카드의 절 목차로도 찾는다. 반영 여부의 최종 판정은 해당 절 본문을 읽고 한다.
 
-장부 지식 항목 1964개 · 형식: 표제 → `문서` § 절 · `처리 배치`
+장부 지식 항목 1974개 · 형식: 표제 → `문서` § 절 · `처리 배치`
 
 ## 보류 항목 (44)
 
@@ -410,7 +410,7 @@
 - AI 개발자 벙커 구매 보도의 확인 범위 → `ai-doom-sincerity-2026` § 벙커 보도는 무엇이 사실인가 · `ing-20261216-ai-doom-sincerity`
 - 원문 미확인 및 엇갈리는 주장 → `ai-doom-sincerity-2026` § 아직 확인하지 못한 것 · `ing-20261216-ai-doom-sincerity`
 
-## 문화와 역사 (238)
+## 문화와 역사 (242)
 
 분류는 첫 반영 문서 기준이다. 여러 분야에 걸친 항목은 한 분류에만 실리므로 분류로 범위를 좁히지 말고 검색한다.
 
@@ -652,6 +652,10 @@
 - 장면 후보와 조사 대상 → `war-unrealized-futures-film` § 장면 후보와 조사 대상 · `ing-20261214-war-unrealized-futures`
 - 150초 구성안 → `war-unrealized-futures-film` § 150초 구성안 · `ing-20261214-war-unrealized-futures`
 - 내레이션의 흐름 → `war-unrealized-futures-film` § 내레이션의 흐름 · `ing-20261214-war-unrealized-futures`
+- 1921년 앙투안 부르델에게 보낸 편지 → `louise-neuburger-bergson` § 1921년: 루이즈가 보낸 편지 · `ing-20261216-oliver-louise-alharthi`
+- 1941년 루이즈의 베르그송 초상 사진 기증 → `louise-neuburger-bergson` § 루이즈 뇌뷔르제: 편지를 쓰고, 초상 사진을 남긴 사람 · `ing-20261216-oliver-louise-alharthi`
+- 권리의 소유자와 반환 청구인의 구분 → `louise-neuburger-bergson` § 1944~1950년: 권리의 소유자와 반환을 청구한 사람 · `ing-20261216-oliver-louise-alharthi`
+- 배우자의 행위와 자료를 출발점으로 삼는 인물 연재 → `louise-neuburger-bergson` § 이 시리즈에서 무엇을 볼 것인가 · `ing-20261216-oliver-louise-alharthi`
 
 ## 사회와 제도 (161)
 
@@ -1772,7 +1776,7 @@
 - 선언형과 최소형 지시문 → `punctum-test` § 실험 지시문: 선언형과 최소형 · `ing-20261216-punctum-test`
 - 독립 세션 비교와 평가의 미확정 상태 → `punctum-test` § 아직 정해지지 않은 것 · `ing-20261216-punctum-test`
 
-## 문학 (48)
+## 문학 (54)
 
 분류는 첫 반영 문서 기준이다. 여러 분야에 걸친 항목은 한 분류에만 실리므로 분류로 범위를 좁히지 말고 검색한다.
 
@@ -1824,6 +1828,12 @@
 - 도덕적 비판과 종교계 규탄의 구분 → `frankenstein-early-reception-stage` § 도덕적 비판과 종교계의 규탄은 같은가 · `ing-20261216-forum-frankenstein-halli-galli`
 - 피콕의 서신과 출판 부수의 증거 범위 → `frankenstein-early-reception-stage` § 책이 회자됐다는 증거와 책이 팔렸다는 증거 · `ing-20261216-forum-frankenstein-halli-galli`
 - 1823년 초연 전단·제2판·셸리의 관극 편지 → `frankenstein-early-reception-stage` § 1823년: 무대에서 다른 관객을 만나다 · `ing-20261216-forum-frankenstein-halli-galli`
+- 연재 중인 1837년의 서평과 빈민법 비판 → `oliver-twist-serial-reviews` § 1837년: 아직 끝나지 않은 소설을 평하다 · `ing-20261216-oliver-louise-alharthi`
+- 장면의 현실성과 단행본 구성의 분리 → `oliver-twist-serial-reviews` § 1838년: 장면과 책 전체를 따로 보다 · `ing-20261216-oliver-louise-alharthi`
+- 연재에서 반복되는 서평과 비평 서지 집계 단위 → `oliver-twist-serial-reviews` § 연재가 언론에 건네준 것 · `ing-20261216-oliver-louise-alharthi`
+- 2010년 오만 현지 문학상과 2012년 아랍어 비평 → `alharthi-celestial-bodies-omani-reception` § 2010~2012년: 현지 문학상과 아랍어 서평 · `ing-20261216-oliver-louise-alharthi`
+- 오만 문예지의 질문과 비평집 출간 → `alharthi-celestial-bodies-omani-reception` § 2019~2020년: 국내에서 무엇을 물었나 · `ing-20261216-oliver-louise-alharthi`
+- 민감한 소재에 대한 질문과 종교계 규탄의 구별 → `alharthi-celestial-bodies-omani-reception` § 종교적 비판은 확인됐나 · `ing-20261216-oliver-louise-alharthi`
 
 ## 독서 문화 (28)
 

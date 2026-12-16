@@ -2,11 +2,12 @@
 
 > 자동 생성 문서 카드. 직접 수정하지 않는다. 판단은 반드시 아래 원고의 해당 절 본문을 읽고 한다.
 
-- id: `frankenstein-early-reception-stage` · 분류: 문학 · 공개 · 원고: [wiki/frankenstein-early-reception-stage.md](../../../wiki/frankenstein-early-reception-stage.md) · 4,020자 · 절 4개
+- id: `frankenstein-early-reception-stage` · 분류: 문학 · 공개 · 원고: [wiki/frankenstein-early-reception-stage.md](../../../wiki/frankenstein-early-reception-stage.md) · 4,119자 · 절 4개
 - 별칭: 프랑켄슈타인 초기 반응, 프랑켄슈타인 당대 비평, Presumption 초연
 - 요약: 1818년 초판과 다섯 편의 당대 서평, 피콕이 전한 독자 반응, 1823년 초연 전단과 셸리의 편지를 비교해 서로 다른 종류의 인기를 구별한다.
 - 태그: 프랑켄슈타인, 메리 셸리, 당대 서평, 독자 수용, 연극 각색, 1823년
 - 수정일: 2026-12-16 · 실제 증보일: 2026-12-16 · 검토: reviewed
+- 관련 문서: `oliver-twist-serial-reviews`
 
 ## 절 목차
 
@@ -16,7 +17,7 @@
 - 1818년: 어떤 대목을 두고 평이 갈렸나 · L5–17 · 1,247자 · `6af4dcda` — 『프랑켄슈타인, 또는 현대의 프로메테우스』는 1818년 1월 1일 런던에서 익명으로 나왔다.
   - 도덕적 비판과 종교계의 규탄은 같은가 · L19–21 · 380자 · `f863bd45` — 창조의 한계를 넘어서는 이야기를 불경하게 읽는 문제, 소설이 독자에게 줄 교훈이 없다고 비판하는 문제, 교회나 종교 단체가 공식적으로 규탄했다는 주장은 구별해야 한다.
 - 책이 회자됐다는 증거와 책이 팔렸다는 증거 · L23–25 · 476자 · `1199616e` — 서평이 여러 잡지에 실렸다는 것은 문학 지면의 관심을 보여 준다.
-- 1823년: 무대에서 다른 관객을 만나다 · L27–33 · 1,301자 · `d2d75084` — 리처드 브린즐리 피크의 《Presumption; or, The Fate of Frankenstein》은 1823년 7월 28일 런던 잉글리시 오페라 하우스에서 초연했다.
+- 1823년: 무대에서 다른 관객을 만나다 · L27–35 · 1,400자 · `bf94005f` — 리처드 브린즐리 피크의 《Presumption; or, The Fate of Frankenstein》은 1823년 7월 28일 런던 잉글리시 오페라 하우스에서 초연했다.
 
 ## 장부에 기록된 반영 지식
 

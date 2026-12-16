@@ -15,7 +15,7 @@
     "wiki/manifest.json",
     "wiki/relations.json"
   ],
-  "edge_count": 1116,
+  "edge_count": 1118,
   "edges": [
     {
       "from": "living-notes",
@@ -6422,6 +6422,18 @@
     {
       "from": "philosophy-reading-ai-map",
       "to": "editing-principles",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "frankenstein-early-reception-stage",
+      "to": "oliver-twist-serial-reviews",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "oliver-twist-serial-reviews",
+      "to": "frankenstein-early-reception-stage",
       "type": "related_to",
       "basis": "manifest.related"
     },

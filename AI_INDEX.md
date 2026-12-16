@@ -460,6 +460,9 @@
 - **[일어나지 않은 역사: 미실현 미래를 보여주는 짧은 영상 기획](wiki/war-unrealized-futures-film.md)** · 별칭: 전쟁 미래관 영상, 일어나지 않은 역사 영상, 미실현 미래 영상 · 수정: 2026-12-14 · 검토: 내부 총합 · 자료 후보 및 2026년 수치 원문 재검증 필요
   - 러시아·우크라이나 및 이란전의 미실현 계획을 검증 가능한 장면으로 구성하는 150초 영상과 조사·표현 원칙.
   - [문서 페이지](https://belorin.github.io/notes/war-unrealized-futures-film/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/war-unrealized-futures-film.md)
+- **[루이즈 뇌뷔르제: 편지를 쓰고, 초상 사진을 남긴 사람](wiki/louise-neuburger-bergson.md)** · 별칭: Louise Neuburger, Louise Bergson, 루이즈 베르그송 · 수정: 2026-12-16 · 검토: 박물관·도서관 소장 목록과 미국 연방 관보 대조
+  - 루이즈 뇌뷔르제가 보낸 편지와 초상 사진 기증, 베르그송 저작의 권리 반환 기록을 통해 그가 한 일과 명의가 남은 일을 구별한다.
+  - [문서 페이지](https://belorin.github.io/notes/louise-neuburger-bergson/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/louise-neuburger-bergson.md)
 
 ## 언어
 
@@ -601,6 +604,12 @@
 - **[『프랑켄슈타인』은 처음부터 인기였나: 1818년의 서평과 1823년의 무대](wiki/frankenstein-early-reception-stage.md)** · 별칭: 프랑켄슈타인 초기 반응, 프랑켄슈타인 당대 비평, Presumption 초연 · 수정: 2026-12-16 · 검토: 초판 소장 기록·당대 서평과 편지·초연 전단 대조
   - 1818년 초판과 다섯 편의 당대 서평, 피콕이 전한 독자 반응, 1823년 초연 전단과 셸리의 편지를 비교해 서로 다른 종류의 인기를 구별한다.
   - [문서 페이지](https://belorin.github.io/notes/frankenstein-early-reception-stage/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/frankenstein-early-reception-stage.md)
+- **[한 권의 소설에 서평이 스무 번 붙는 법: 『올리버 트위스트』의 연재와 비평](wiki/oliver-twist-serial-reviews.md)** · 별칭: 올리버 트위스트 당대 비평, Oliver Twist 초기 서평, 한 권의 소설에 서평이 스무 번 붙는 법 · 수정: 2026-12-16 · 검토: 당대 연재 서평 원문·단행본 서평 발췌·초판 소장 기록 대조
+  - 1837년 연재 중 서평과 1838년의 완간본 서평을 대조해, 연재가 문학적 평가의 단위와 언론 노출을 어떻게 바꿨는지 살핀다.
+  - [문서 페이지](https://belorin.github.io/notes/oliver-twist-serial-reviews/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/oliver-twist-serial-reviews.md)
+- **[부커상 이전, 오만은 조카 알하르티의 『천체』를 어떻게 읽었나](wiki/alharthi-celestial-bodies-omani-reception.md)** · 별칭: Celestial Bodies, 천체 세 자매 이야기, سيدات القمر · 수정: 2026-12-16 · 검토: 오만 문예지 인터뷰·현지 출간 보도·당대 비평 재수록 확인
+  - 조카 알하르티의 『천체』가 맨부커 인터내셔널상 이전에 받은 오만의 인정과 아랍어 서평, 이후의 현지 비평을 구분한다.
+  - [문서 페이지](https://belorin.github.io/notes/alharthi-celestial-bodies-omani-reception/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/alharthi-celestial-bodies-omani-reception.md)
 
 ## 자연과 과학
 
