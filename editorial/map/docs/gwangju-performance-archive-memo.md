@@ -8,6 +8,7 @@
 - 태그: 공연예술, 작업 메모, 역추적, 개발
 - 수정일: 2026-12-02 · 실제 증보일: 2026-12-02 · 검토: needs_review
 - 관련 문서: `gwangju-theatre-reverse-archive`, `gwangju-city-theatre-institutional-history`, `gwangju-theatre-social-network-analysis`, `gwangju-small-theatre-ecology`, `raspberry-lab-mcp-integration-log`
+- 이 문서를 근거로 쓴 해석 원고: `documents-that-dont-know-each-other`
 
 ## 절 목차
 

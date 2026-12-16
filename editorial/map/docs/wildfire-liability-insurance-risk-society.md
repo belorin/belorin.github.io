@@ -8,6 +8,7 @@
 - 태그: 산불 배상, 구상권, 한전 보험, 산불 보험, 입산 통제, 위험사회
 - 수정일: 2026-11-02 · 실제 증보일: 2026-11-02 · 검토: needs_review
 - 관련 문서: `mountain-powerline-undergrounding-economics`, `powerline-wildfire-mitigation-world-korea`, `sancheong-wildfire-2025-prevention`
+- 이 문서를 근거로 쓴 해석 원고: `documents-that-dont-know-each-other`
 
 ## 절 목차
 

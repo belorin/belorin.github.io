@@ -8,6 +8,7 @@
 - 태그: 바닥경제, 개념 압축, 개념 순환, 노동시장, 생활경제, 경제적 지속성
 - 수정일: 2026-11-25 · 실제 증보일: 2026-11-25 · 검토: needs_review
 - 관련 문서: `korea-bottom-economy-2026`, `korea-bottom-economy-reading`, `knowledge-press-machine-power`
+- 이 문서를 근거로 쓴 해석 원고: `documents-that-dont-know-each-other`
 
 ## 절 목차
 

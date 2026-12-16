@@ -8,6 +8,7 @@
 - 태그: 기술 일지, 음원 복원, 배경음악, 플라잉 하우스, 오디오 정렬, 화자 검출, Resemblyzer, 타임스탬프, 비터비, 청취 도구, 예약 작업, 인계, 효과음, 위너 마스크, log-CQT
 - 수정일: 2026-12-13 · 실제 증보일: 2026-12-13 · 검토: needs_review
 - 관련 문서: `coding-agent-year-tools-and-principles`, `raspberry-lab-mcp-integration-log`, `source-grounded-work-principles`
+- 이 문서를 근거로 쓴 해석 원고: `documents-that-dont-know-each-other`
 
 ## 절 목차
 

@@ -8,6 +8,7 @@
 - 태그: PS5, M.2 SSD, 게임 용량, USB 외장 저장장치, HIKSEMI, 저장공간, 낸드 가격, 무료 게임
 - 수정일: 2026-10-30 · 실제 증보일: 2026-10-30 · 검토: needs_review
 - 관련 문서: `china-anime-game-industry`, `anime-urban-live-service-nte-tof`, `one-ps5-local-ai-personality-game`
+- 이 문서를 근거로 쓴 해석 원고: `documents-that-dont-know-each-other`
 
 ## 절 목차
 

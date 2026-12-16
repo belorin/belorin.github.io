@@ -8,6 +8,7 @@
 - 태그: 음악 공급, 청취시간, Deezer, Luminate, IFPI, ISRC, AI 음악, 추천
 - 수정일: 2026-11-11 · 실제 증보일: 2026-11-11 · 검토: reviewed
 - 관련 문서: `music-books-supply-attention`, `taste-slop-mass-production`, `human-authorship-creator-preference`
+- 이 문서를 근거로 쓴 해석 원고: `documents-that-dont-know-each-other`
 
 ## 절 목차
 

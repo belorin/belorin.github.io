@@ -8,6 +8,7 @@
 - 태그: 기계력, 지식 압착, Knowledge Press, 개념 순환, 장기 기억, 자율 연구, 독서 비용
 - 수정일: 2026-12-10 · 실제 증보일: 2026-11-28 · 검토: needs_review
 - 관련 문서: `cross-institutional-report-discovery`, `korea-bottom-economy-concept-compression`, `korea-bottom-economy-reading`, `world-report-concepts`, `world-report-reading`, `wiki-building-history`, `agent-commons-self-evolution-memory`, `agent-micropayment-economy`, `agent-market-discovery-observatory`, `ai-income-field-guide`
+- 이 문서를 근거로 쓴 해석 원고: `documents-that-dont-know-each-other`
 
 ## 절 목차
 

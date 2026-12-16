@@ -8,6 +8,7 @@
 - 태그: PS5, 로컬 LLM, LoRA, AI 인격, 게임 기획, 연산 주권, 이식 불가능성, 디지털 소유, AI 컴패니언 규제, Steam
 - 수정일: 2026-12-06 · 실제 증보일: 2026-12-06 · 검토: needs_review
 - 관련 문서: `ai-cloud-ownership-rent`, `local-llm-industrial-operations`, `agent-mind-design`, `agent-commons-cryostasis-continuity`, `ps5-storage-anime-live-games`, `local-ai-companion-steam-landscape`
+- 이 문서를 근거로 쓴 해석 원고: `documents-that-dont-know-each-other`
 
 ## 절 목차
 

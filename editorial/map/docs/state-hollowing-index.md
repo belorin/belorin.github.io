@@ -8,6 +8,7 @@
 - 태그: 국가 형해화, 좀비 국가, 실패 국가, 사회 재생산, 국가 취약성, 국가 역량, 디스토피아
 - 수정일: 2026-12-10 · 실제 증보일: 2026-12-10 · 검토: needs_review
 - 관련 문서: `state-hollowing-country-pilot`, `critical-optimism-fragile-order`, `world-crisis-historical-analogies`, `emmanuel-todd-western-defeat`, `todd-dislocation-2026`, `myanmar-civil-war-fragmented-state`, `myanmar-parallel-public-finance`, `myanmar-infrastructure-contested-governance`
+- 이 문서를 근거로 쓴 해석 원고: `documents-that-dont-know-each-other`
 
 ## 절 목차
 

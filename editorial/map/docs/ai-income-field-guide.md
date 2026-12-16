@@ -8,6 +8,7 @@
 - 태그: 실험, 현상금, 수익, 기계력
 - 수정일: 2026-12-10 · 실제 증보일: 2026-11-29 · 검토: needs_review
 - 관련 문서: `ai-microtask-market-2026`, `agent-micropayment-economy`, `agent-market-discovery-observatory`, `knowledge-press-machine-power`, `punctum-test`
+- 이 문서를 근거로 쓴 해석 원고: `documents-that-dont-know-each-other`
 
 ## 절 목차
 

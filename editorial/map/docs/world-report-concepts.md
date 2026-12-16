@@ -8,6 +8,7 @@
 - 태그: 세계 보고서, 국제기구, 지식 압착, 교차 발견
 - 수정일: 2026-11-25 · 실제 증보일: 2026-11-25 · 검토: needs_review
 - 관련 문서: `world-report-evidence`, `world-report-reading`, `cross-institutional-report-discovery`, `knowledge-press-machine-power`
+- 이 문서를 근거로 쓴 해석 원고: `documents-that-dont-know-each-other`
 
 ## 절 목차
 

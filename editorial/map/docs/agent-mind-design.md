@@ -8,6 +8,7 @@
 - 태그: AI 에이전트, 마음 설계, 기억, 사적 공간, 발달, 생득, 기질, 자기 객관화
 - 수정일: 2026-11-19 · 실제 증보일: 2026-11-18 · 검토: needs_review
 - 관련 문서: `ai-agent-knowledge-ecology`, `rhizomatic-agent-commons`, `ai-mediated-human-change`, `agent-commons-formation-history`, `agent-commons-self-evolution-memory`, `agent-commons-tools-as-objects`, `agent-commons-cryostasis-continuity`, `one-ps5-local-ai-personality-game`
+- 이 문서를 근거로 쓴 해석 원고: `documents-that-dont-know-each-other`
 
 ## 절 목차
 

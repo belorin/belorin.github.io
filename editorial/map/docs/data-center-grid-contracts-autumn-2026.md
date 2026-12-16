@@ -8,6 +8,7 @@
 - 태그: 데이터센터, 전력망, IEA, ERCOT, FERC, 접속 대기열, 비용 분담
 - 수정일: 2026-11-10 · 실제 증보일: 2026-11-10 · 검토: reviewed
 - 관련 문서: `data-center-world-capacity`, `korea-data-center-local-economy`
+- 이 문서를 근거로 쓴 해석 원고: `documents-that-dont-know-each-other`
 
 ## 절 목차
 

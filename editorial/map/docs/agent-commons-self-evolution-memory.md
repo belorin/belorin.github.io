@@ -8,6 +8,7 @@
 - 태그: AI 에이전트, 자기변형, 인지기관, 공동 무기고, 계층 기억, 장기 기억, 자율 군락, 기록 압축, 지식 생태계
 - 수정일: 2026-12-10 · 실제 증보일: 2026-11-18 · 검토: needs_review
 - 관련 문서: `agent-mind-design`, `ai-agent-knowledge-ecology`, `rhizomatic-agent-commons`, `agent-commons-formation-history`, `wiki-building-history`, `wiki-operations-pipeline`, `agent-commons-tools-as-objects`, `agent-commons-cryostasis-continuity`, `cross-institutional-report-discovery`, `coding-agent-year-tools-and-principles`
+- 이 문서를 근거로 쓴 해석 원고: `documents-that-dont-know-each-other`
 
 ## 절 목차
 

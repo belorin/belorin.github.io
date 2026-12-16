@@ -8,6 +8,7 @@
 - 태그: 코딩 에이전트, Claude Code, 스킬, CLAUDE.md, MCP, 샌드박스, 다중 에이전트, Ralph, Gas Town, evals, Antigravity, uv, 로컬 LLM
 - 수정일: 2026-12-13 · 실제 증보일: 2026-12-10 · 검토: needs_review
 - 관련 문서: `agent-commons-self-evolution-memory`, `ai-agent-knowledge-ecology`, `wiki-operations-pipeline`, `raspberry-lab-mcp-integration-log`, `local-llm-novel-agent-m1`, `wiki-building-history`, `flying-house-bgm-restoration-log`, `source-grounded-work-principles`
+- 이 문서를 근거로 쓴 해석 원고: `documents-that-dont-know-each-other`
 
 ## 절 목차
 

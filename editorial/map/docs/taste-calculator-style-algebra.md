@@ -8,6 +8,7 @@
 - 태그: 취향 계산기, 스타일 대수, 중층구조, 가상 스타일, 형식적 생성, 취향체, 관찰 동치, 관계적 스타일, 대수, 취향 기하학, 미적 다양성
 - 수정일: 2026-11-16 · 실제 증보일: 2026-11-16 · 검토: needs_review
 - 관련 문서: `taste-calculator-foundations`, `mathematical-theory-of-taste`, `taste-calculator-adapter`, `taste-slop-mass-production`
+- 이 문서를 근거로 쓴 해석 원고: `documents-that-dont-know-each-other`
 
 ## 절 목차
 

@@ -8,6 +8,7 @@
 - 태그: 비판적 낙관론, 비극적 완충론, 위기, 파국 회피, 금융 안정, 지정학, 재균형
 - 수정일: 2026-10-25 · 실제 증보일: 2026-10-25 · 검토: needs_review
 - 관련 문서: `world-crisis-historical-analogies`, `state-hollowing-index`, `state-hollowing-country-pilot`, `war-escalation-local-to-world`
+- 이 문서를 근거로 쓴 해석 원고: `documents-that-dont-know-each-other`
 
 ## 절 목차
 

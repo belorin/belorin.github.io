@@ -8,6 +8,7 @@
 - 태그: 크레딧, 판권면, 영화 스탭롤, 인명 데이터베이스, 동명이인, 라즈베리파이
 - 수정일: 2026-11-29 · 실제 증보일: 2026-11-29 · 검토: needs_review
 - 관련 문서: `book-preview-credit-sourcing`, `korea-personal-data-lifecycle`, `gwangju-theatre-reverse-archive`
+- 이 문서를 근거로 쓴 해석 원고: `documents-that-dont-know-each-other`
 
 ## 절 목차
 

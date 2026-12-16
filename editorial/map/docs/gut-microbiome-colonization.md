@@ -8,6 +8,7 @@
 - 태그: 장내미생물, 항생제, 프로바이오틱스, 정착 저항, FMT, 분변미생물 이식, 박테리오파지, 홀로바이온트, 미생물 생태계, 미생물 수
 - 수정일: 2026-10-25 · 실제 증보일: 2026-10-25 · 검토: needs_review
 - 관련 문서: `gut-fiber-fermentation`, `gut-cosmic-horror-worldbuilding`
+- 이 문서를 근거로 쓴 해석 원고: `documents-that-dont-know-each-other`
 
 ## 절 목차
 

@@ -8,6 +8,7 @@
 - 태그: 사회연결망, 연극, 수리사회학, 반복 결합, 다층 네트워크
 - 수정일: 2026-12-02 · 실제 증보일: 2026-12-02 · 검토: needs_review
 - 관련 문서: `gwangju-theatre-reverse-archive`, `gwangju-city-theatre-institutional-history`, `gwangju-performance-archive-memo`, `gwangju-small-theatre-ecology`
+- 이 문서를 근거로 쓴 해석 원고: `documents-that-dont-know-each-other`
 
 ## 절 목차
 

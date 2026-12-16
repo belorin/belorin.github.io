@@ -8,6 +8,7 @@
 - 태그: 음악 생산량, 출판, 독서, 청취시간, 주의력, 생성 AI
 - 수정일: 2026-12-10 · 실제 증보일: 2026-11-14 · 검토: needs_review
 - 관련 문서: `living-notes`, `mood-led-music-listening`, `information-hype-wow-index`, `music-upload-listening-gap-2026`, `taste-slop-mass-production`, `human-authorship-creator-preference`, `taste-calculator-foundations`
+- 이 문서를 근거로 쓴 해석 원고: `documents-that-dont-know-each-other`
 
 ## 절 목차
 

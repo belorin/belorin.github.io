@@ -8,6 +8,7 @@
 - 태그: 전쟁, 반사실, 기회비용, 기억, 아카이브, 경제 회복
 - 수정일: 2026-12-14 · 실제 증보일: 2026-12-14 · 검토: needs_review
 - 관련 문서: `war-human-capital-long-loss`, `war-unrealized-futures-film`, `russia-ukraine-war-endurance`
+- 이 문서를 근거로 쓴 해석 원고: `documents-that-dont-know-each-other`
 
 ## 절 목차
 

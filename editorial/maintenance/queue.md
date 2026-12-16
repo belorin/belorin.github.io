@@ -4,9 +4,9 @@
 
 마지막 정비: **M003** (2026-12-10) · [보고서](reports/M003.md) · 다음 정비 버전: **M004**
 
-원고 277개 · 변경 문서 95 · 고립 19 · 한쪽 연결 68 · 보류 47 · 열린 교차 제안 9
+원고 278개 · 변경 문서 96 · 고립 16 · 한쪽 연결 105 · 보류 47 · 열린 교차 제안 9
 
-## 1. 지난 정비 이후 변경된 문서 (95)
+## 1. 지난 정비 이후 변경된 문서 (96)
 
 manifest의 수정일이 2026-12-10 이후(당일 포함)이거나 수정일이 없는 문서. 분류별로 묶었으며, 양이 많으면 분류 단위로 나누어 처리한다.
 
@@ -25,33 +25,31 @@ manifest의 수정일이 2026-12-10 이후(당일 포함)이거나 수정일이 
 - **문화** (2): `music-books-supply-attention`, `taste-slop-mass-production`
 - **영화** (2): `hope-global-box-office`, `dwar-netflix-revival`
 - **소설** (1): `three-ledgers-maya`
+- **종합** (1): `documents-that-dont-know-each-other`
 - **창작** (1): `worldbuilding-via-forum-index`
 
-## 2. 들어오는 연결이 없는 문서 (19)
+## 2. 들어오는 연결이 없는 문서 (16)
 
 다른 문서의 관련 문서·본문 링크·확인된 관계 어디에도 등장하지 않는다. 직접 관련 문서가 있는지 본문을 읽고 확인한다.
 
 - `deleuze-cartography-future` 지도와 트레이싱: 들뢰즈적으로 미래를 사유한다는 것 · 미게시
-- `chiikawa-philosophy` 치이카와를 철학적으로 읽기: 욕망·노동·고귀한 거짓말과 일본의 비평 흐름
-- `gwangju-building-art-network` 광주의 보이지 않는 길거리 미술관: 아파트·사옥 조형물과 작가·건설 네트워크
 - `endgame-natasha-tony-funeral` 《어벤져스: 엔드게임》의 두 죽음: 나타샤의 희생과 토니 스타크의 장례식
 - `korea-dance-musical-tours` 한국에서 기다릴 대형 뮤지컬: 내한 전망과 춤·아크로바틱 취향의 선택법
 - `replay-ladder-human-performance` 재생 사다리: 기술 전환은 인간 수행의 가치를 어디로 옮기는가
-- `jewish-messianic-claimants-kabbalah` 유대교의 수많은 메시아들: 중세의 구원 운동에서 카발라와 샤브타이 츠비까지
 - `where-novelty-comes-from` 새로움은 어디서 오는가: 다시 도는 형식, 다시 세운 문제, 식지 않은 차이
 - `birth-order-korean-evidence` 출생순서가 성격을 만드는가: 한국 연구와 국제 비교의 증거
 - `upbit-small-capital-trading-experiment` 10만원으로 자동매매는 수익을 낼 수 있는가: 업비트·라즈베리파이·Codex 검증 설계
 - `climate-salvation-calculus-essay` 구원의 계산은 무엇을 변수로 삼는가 · 미게시
 - `swimming-bird-flight-biomechanics` 물속의 인간과 공중의 새: 스트로크·날갯짓·가속·선회의 비례 생체역학
-- `gwangju-bus-transfer-guide` 광주 버스, 어디서 갈아탈까? AI에 물어보는 길찾기 안내
 - `kkwaodle-jamo-crossword` 꽈들: 자모 단위 한국어 크로스워드와 문제 생성기
 - `worldbuilding-via-forum-index` 게시판 목록으로 세계 만들기
 - `halli-galli-what-is-a-board` 할리 갈리에서 무엇이 보드인가
 - `alharthi-celestial-bodies-omani-reception` 부커상 이전, 오만은 조카 알하르티의 『천체』를 어떻게 읽었나
 - `caigentan-joseon-reading` 조선의 독자는 『채근담』에서 무엇을 골라 옮겼나
 - `gherasim-luca-voice-and-camera` 게라심 루카의 시를 카메라로 읽기
+- `documents-that-dont-know-each-other` 서로 모르는 문서들: 위키를 한 번에 읽을 때 보이는 연결과 빈자리 · 미게시
 
-## 3. 한쪽에서만 건 관련 문서 (68)
+## 3. 한쪽에서만 건 관련 문서 (105)
 
 `A → B`는 A의 관련 문서에 B가 있으나 B에는 A가 없다는 뜻이다. 반대 방향도 직접 관련일 때만 맞춘다.
 
@@ -123,6 +121,43 @@ manifest의 수정일이 2026-12-10 이후(당일 포함)이거나 수정일이 
 - `ai-doom-sincerity-2026` → `ai-adoption-ceiling-floor`
 - `ai-doom-sincerity-2026` → `gradual-disempowerment`
 - `korea-frontpage-map` → `world-newspaper-front-pages`
+- `documents-that-dont-know-each-other` → `open-questions`
+- `documents-that-dont-know-each-other` → `one-ps5-local-ai-personality-game`
+- `documents-that-dont-know-each-other` → `agent-commons-formation-history`
+- `documents-that-dont-know-each-other` → `agent-mind-design`
+- `documents-that-dont-know-each-other` → `agent-commons-cryostasis-continuity`
+- `documents-that-dont-know-each-other` → `critical-optimism-fragile-order`
+- `documents-that-dont-know-each-other` → `korea-bottom-economy-concept-compression`
+- `documents-that-dont-know-each-other` → `world-report-concepts`
+- `documents-that-dont-know-each-other` → `war-unrealized-futures`
+- `documents-that-dont-know-each-other` → `state-hollowing-index`
+- `documents-that-dont-know-each-other` → `taste-calculator-style-algebra`
+- `documents-that-dont-know-each-other` → `music-upload-listening-gap-2026`
+- `documents-that-dont-know-each-other` → `flying-house-bgm-restoration-log`
+- `documents-that-dont-know-each-other` → `hate-escalation-brakes-history`
+- `documents-that-dont-know-each-other` → `coding-agent-year-tools-and-principles`
+- `documents-that-dont-know-each-other` → `hank-asher-data-fusion-ai`
+- `documents-that-dont-know-each-other` → `gwangju-theatre-social-network-analysis`
+- `documents-that-dont-know-each-other` → `gwangju-building-art-network`
+- `documents-that-dont-know-each-other` → `jewish-messianic-claimants-kabbalah`
+- `documents-that-dont-know-each-other` → `hormuz-sea-denial-reopening`
+- `documents-that-dont-know-each-other` → `wildfire-liability-insurance-risk-society`
+- `documents-that-dont-know-each-other` → `space-assets-law-debris-kessler`
+- `documents-that-dont-know-each-other` → `data-center-grid-contracts-autumn-2026`
+- `documents-that-dont-know-each-other` → `chiikawa-philosophy`
+- `documents-that-dont-know-each-other` → `post-deleuze-novelty-thinkers`
+- `documents-that-dont-know-each-other` → `editing-principles`
+- `documents-that-dont-know-each-other` → `knowledge-press-machine-power`
+- `documents-that-dont-know-each-other` → `ps5-storage-anime-live-games`
+- `documents-that-dont-know-each-other` → `taste-slop-mass-production`
+- `documents-that-dont-know-each-other` → `music-books-supply-attention`
+- `documents-that-dont-know-each-other` → `ai-income-field-guide`
+- `documents-that-dont-know-each-other` → `agent-commons-self-evolution-memory`
+- `documents-that-dont-know-each-other` → `gwangju-bus-transfer-guide`
+- `documents-that-dont-know-each-other` → `credit-observation-archive`
+- `documents-that-dont-know-each-other` → `gwangju-performance-archive-memo`
+- `documents-that-dont-know-each-other` → `gpi-foreign-novels-2015-2025`
+- `documents-that-dont-know-each-other` → `gut-microbiome-colonization`
 
 ## 4. 관련 문서가 없는 문서 (15)
 
@@ -230,10 +265,10 @@ manifest의 수정일이 2026-12-10 이후(당일 포함)이거나 수정일이 
 
 분량만으로 나누거나 합치지 않는다. 내용상 이유가 있을 때만 보고서에 제안한다. 기준: 10,000자 초과 / 1,500자 미만.
 
-- 긴 문서 (39): `cross-institutional-report-discovery` 113,038자, `mathematical-theory-of-taste` 30,935자, `korea-bottom-economy-2026` 30,460자, `coding-agent-year-tools-and-principles` 28,100자, `one-ps5-local-ai-personality-game` 22,466자, `gwangju-theatre-social-network-analysis` 19,580자, `gwangju-city-theatre-institutional-history` 18,960자, `taste-calculator-style-algebra` 17,367자, `gwangju-small-theatre-ecology` 17,250자, `taste-calculator-foundations` 16,656자, `wiki-building-history` 16,428자, `upbit-small-capital-trading-experiment` 14,973자, `taste-calculator-adapter` 14,497자, `ai-doom-sincerity-2026` 14,438자, `flying-house-bgm-restoration-log` 14,259자, `ai-capital-labor-distribution` 13,446자, `agent-commons-self-evolution-memory` 12,816자, `gwangju-theatre-reverse-archive` 12,433자, `great-depression-lived-experience-literature` 12,392자, `wiki-operations-pipeline` 12,369자, `housing-busts-global-korea` 12,187자, `ai-domination-gradient` 11,991자, `kkwaodle-jamo-crossword` 11,918자, `gwangju-building-art-network` 11,751자, `agent-mind-design` 11,750자, `replay-ladder-human-performance` 11,264자, `korea-personal-data-lifecycle` 11,027자, `living-orchestral-listening-journey` 10,782자, `book-translation-pipeline-local-llm` 10,701자, `starcraft-pluto-ai` 10,465자, `ai-economic-transition` 10,445자, `agent-commons-formation-history` 10,396자, `korea-dance-musical-tours` 10,337자, `wto-digital-transmission-moratorium` 10,289자, `great-northern-telegraph-east-asia` 10,147자, `where-novelty-comes-from` 10,125자, `satanic-panic-court-inquiries` 10,082자, `raspberry-lab-mcp-integration-log` 10,062자, `stalking-harm-and-autonomy` 10,033자
+- 긴 문서 (40): `cross-institutional-report-discovery` 113,038자, `mathematical-theory-of-taste` 30,935자, `korea-bottom-economy-2026` 30,460자, `coding-agent-year-tools-and-principles` 28,100자, `one-ps5-local-ai-personality-game` 22,466자, `gwangju-theatre-social-network-analysis` 19,580자, `gwangju-city-theatre-institutional-history` 18,960자, `taste-calculator-style-algebra` 17,367자, `gwangju-small-theatre-ecology` 17,250자, `taste-calculator-foundations` 16,656자, `wiki-building-history` 16,428자, `upbit-small-capital-trading-experiment` 14,973자, `taste-calculator-adapter` 14,497자, `ai-doom-sincerity-2026` 14,438자, `flying-house-bgm-restoration-log` 14,259자, `ai-capital-labor-distribution` 13,446자, `documents-that-dont-know-each-other` 13,400자, `agent-commons-self-evolution-memory` 12,816자, `gwangju-theatre-reverse-archive` 12,433자, `great-depression-lived-experience-literature` 12,392자, `wiki-operations-pipeline` 12,369자, `housing-busts-global-korea` 12,187자, `ai-domination-gradient` 11,991자, `kkwaodle-jamo-crossword` 11,918자, `gwangju-building-art-network` 11,751자, `agent-mind-design` 11,750자, `replay-ladder-human-performance` 11,264자, `korea-personal-data-lifecycle` 11,027자, `living-orchestral-listening-journey` 10,782자, `book-translation-pipeline-local-llm` 10,701자, `starcraft-pluto-ai` 10,465자, `ai-economic-transition` 10,445자, `agent-commons-formation-history` 10,396자, `korea-dance-musical-tours` 10,337자, `wto-digital-transmission-moratorium` 10,289자, `great-northern-telegraph-east-asia` 10,147자, `where-novelty-comes-from` 10,125자, `satanic-panic-court-inquiries` 10,082자, `raspberry-lab-mcp-integration-log` 10,062자, `stalking-harm-and-autonomy` 10,033자
 - 짧은 문서 (3): `stump-and-dream-fragment` 861자, `world-newspaper-front-pages` 1,060자, `deleuze-cartography-future` 1,291자
 
 ## 9. 분류 참고
 
-분류 25개: AI와 사회 45, 음악 40, 문화와 역사 31, 사회와 제도 31, 철학 19, 정치경제 19, 과학과 기술 16, 기술·지식 아카이브 13, 문학 12, 운영 7, 게임 7, 정보와 미디어 6, 독서 문화 4, 자연과 과학 4, 영화 3, 문화 3, 생명과학 3, 철학·사상사 3, 소설 3, 창작 2, 종합 2, 질문 1, 언어 1, 철학·심리 1, AI의 글 1
+분류 25개: AI와 사회 45, 음악 40, 문화와 역사 31, 사회와 제도 31, 철학 19, 정치경제 19, 과학과 기술 16, 기술·지식 아카이브 13, 문학 12, 운영 7, 게임 7, 정보와 미디어 6, 독서 문화 4, 자연과 과학 4, 영화 3, 문화 3, 생명과학 3, 철학·사상사 3, 종합 3, 소설 3, 창작 2, 질문 1, 언어 1, 철학·심리 1, AI의 글 1
 문서가 하나뿐인 분류 4개: 질문, 언어, 철학·심리, AI의 글. 분류 체계 변경은 제안만 한다.

@@ -8,6 +8,7 @@
 - 태그: 행크 애셔, The Hank Show, 데이터 융합, 팔란티어, 감시, 예측치안, AI 에이전트
 - 수정일: 2026-10-25 · 실제 증보일: 2026-10-25 · 검토: needs_review
 - 관련 문서: `ai-democracy-narrow-corridor`, `ai-conversation-data-access`, `korea-personal-data-lifecycle`
+- 이 문서를 근거로 쓴 해석 원고: `documents-that-dont-know-each-other`
 
 ## 절 목차
 

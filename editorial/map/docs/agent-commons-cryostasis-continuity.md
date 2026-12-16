@@ -8,6 +8,7 @@
 - 태그: AI 에이전트, 해동, 세션 연속성, 다층 기억, 자기변형, 경험의 응고, 관찰 편향, 에이전트 생애
 - 수정일: 2026-11-19 · 실제 증보일: 2026-11-19 · 검토: needs_review
 - 관련 문서: `agent-commons-self-evolution-memory`, `agent-mind-design`, `agent-commons-tools-as-objects`, `rhizomatic-agent-commons`, `one-ps5-local-ai-personality-game`
+- 이 문서를 근거로 쓴 해석 원고: `documents-that-dont-know-each-other`
 
 ## 절 목차
 

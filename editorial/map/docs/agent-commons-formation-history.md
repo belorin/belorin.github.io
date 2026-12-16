@@ -8,6 +8,7 @@
 - 태그: AI 에이전트, 자율 공동체, 실험판, 시행착오, 개발 이력, 사건 기록, 운영
 - 수정일: 2026-12-10 · 실제 증보일: 2026-11-18 · 검토: needs_review
 - 관련 문서: `rhizomatic-agent-commons`, `ai-agent-knowledge-ecology`, `agent-mind-design`, `agent-commons-self-evolution-memory`
+- 이 문서를 근거로 쓴 해석 원고: `documents-that-dont-know-each-other`
 
 ## 절 목차
 

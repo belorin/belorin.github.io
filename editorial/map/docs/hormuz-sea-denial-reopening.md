@@ -7,6 +7,7 @@
 - 태그: 2026 이란전, 인도양, 호르무즈
 - 수정일: 2026-10-26 · 실제 증보일: 2026-10-26 · 검토: needs_review
 - 관련 문서: `hormuz-iran-war-naval-power-2026`
+- 이 문서를 근거로 쓴 해석 원고: `documents-that-dont-know-each-other`
 
 ## 절 목차
 

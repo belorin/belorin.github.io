@@ -8,6 +8,7 @@
 - 태그: 취향, AI 슬롭, 안목, 캠프, 댄디, 대량생산, 문화산업, 탐색 비용, 큐레이션
 - 수정일: 2026-12-10 · 실제 증보일: 2026-11-14 · 검토: needs_review
 - 관련 문서: `human-authorship-creator-preference`, `music-books-supply-attention`, `music-upload-listening-gap-2026`, `ai-mediated-human-change`, `taste-calculator-foundations`, `taste-calculator-adapter`, `taste-calculator-style-algebra`
+- 이 문서를 근거로 쓴 해석 원고: `documents-that-dont-know-each-other`
 
 ## 절 목차
 

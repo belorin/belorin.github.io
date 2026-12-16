@@ -8,6 +8,7 @@
 - 태그: 우주법, 우주파편, 케슬러 증후군, 스타링크
 - 수정일: 2026-10-30 · 실제 증보일: 2026-10-30 · 검토: needs_review
 - 관련 문서: `space-data-center-thermal-economics`
+- 이 문서를 근거로 쓴 해석 원고: `documents-that-dont-know-each-other`
 
 ## 절 목차
 

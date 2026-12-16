@@ -8,6 +8,7 @@
 - 태그: 외국 장편, SF 수상작, 환상문학 독서, 한국어 번역본, Vita Nostra, 기후소설, GPI
 - 수정일: 2026-11-03 · 실제 증보일: 2026-11-03 · 검토: needs_review
 - 관련 문서: `grand-prix-imaginaire-awards`, `ministry-for-the-future-reading`
+- 이 문서를 근거로 쓴 해석 원고: `documents-that-dont-know-each-other`
 
 ## 절 목차
 
