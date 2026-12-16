@@ -15,7 +15,7 @@
     "wiki/manifest.json",
     "wiki/relations.json"
   ],
-  "edge_count": 1118,
+  "edge_count": 1120,
   "edges": [
     {
       "from": "living-notes",
@@ -6434,6 +6434,18 @@
     {
       "from": "oliver-twist-serial-reviews",
       "to": "frankenstein-early-reception-stage",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "louise-neuburger-bergson",
+      "to": "proust-letters-dates",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "proust-letters-dates",
+      "to": "louise-neuburger-bergson",
       "type": "related_to",
       "basis": "manifest.related"
     },

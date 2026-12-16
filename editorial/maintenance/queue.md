@@ -4,20 +4,20 @@
 
 마지막 정비: **M003** (2026-12-10) · [보고서](reports/M003.md) · 다음 정비 버전: **M004**
 
-원고 273개 · 변경 문서 90 · 고립 18 · 한쪽 연결 67 · 보류 44 · 열린 교차 제안 9
+원고 276개 · 변경 문서 93 · 고립 19 · 한쪽 연결 67 · 보류 47 · 열린 교차 제안 9
 
-## 1. 지난 정비 이후 변경된 문서 (90)
+## 1. 지난 정비 이후 변경된 문서 (93)
 
 manifest의 수정일이 2026-12-10 이후(당일 포함)이거나 수정일이 없는 문서. 분류별로 묶었으며, 양이 많으면 분류 단위로 나누어 처리한다.
 
 - **AI와 사회** (21): `ai-mediated-human-change`, `ai-human-control-guide`, `gradual-disempowerment`, `disempowerment-measurement`, `llm-disempowerment-patterns`, `conversational-ai-persuasion`, `ai-democracy-narrow-corridor`, `ai-economic-transition`, `ai-compute-scaling-inference`, `ai-hidden-labor-feeding-machine-2026`, `ai-adoption-ceiling-floor`, `owner-aligned-automated-power`, `ai-transition-monetary-order`, `data-center-world-capacity`, `african-ai-annotation-labor-2026`, `ai-agent-knowledge-ecology`, `rhizomatic-agent-commons`, `agent-commons-formation-history`, `agent-commons-self-evolution-memory`, `russia-war-ai-demography`, `ai-doom-sincerity-2026`
 - **음악** (19): `double-bass`, `electric-bass`, `rhythm-section`, `big-band`, `brass-band`, `drum-kit`, `jazz-dialogue`, `circus-music-questions`, `jazz-history-plural`, `jazz-live-quartet-case`, `jazz-chronological-listening`, `jazz-career-path`, `silent-film-musician-labor`, `daisuke-soga-conductor-career`, `woodwind-reeds-material-history`, `orchestra-instrument-stereotypes`, `orchestra-repertoire-data-access`, `orchestra-living-composers-canon`, `world-orchestras-repertoire-2026`
 - **사회와 제도** (8): `dousureba-yokatta-family-psychiatry`, `utsunomiya-psychiatric-hospital-reform`, `ukraine-ground-drone-defense`, `russia-ukraine-war-endurance`, `hormuz-iran-war-naval-power-2026`, `global-bpo-labor-geography`, `myanmar-civil-war-fragmented-state`, `war-human-capital-long-loss`
+- **문학** (7): `anne-carson-nobel-first-reactions`, `carson-autobiography-of-red`, `frankenstein-early-reception-stage`, `oliver-twist-serial-reviews`, `alharthi-celestial-bodies-omani-reception`, `proust-letters-dates`, `gherasim-luca-voice-and-camera`
 - **정치경제** (7): `state-hollowing-index`, `emmanuel-todd-western-defeat`, `todd-budapest-2025-reading`, `todd-dislocation-threats-2025-reading`, `korea-bottom-economy-reading`, `world-report-reading`, `myanmar-parallel-public-finance`
 - **과학과 기술** (5): `operations-data-ai-copilot-portfolio`, `raspberry-lab-mcp-integration-log`, `coding-agent-year-tools-and-principles`, `myanmar-infrastructure-contested-governance`, `source-grounded-work-principles`
-- **문학** (5): `anne-carson-nobel-first-reactions`, `carson-autobiography-of-red`, `frankenstein-early-reception-stage`, `oliver-twist-serial-reviews`, `alharthi-celestial-bodies-omani-reception`
+- **문화와 역사** (5): `burning-man-community`, `war-unrealized-futures`, `war-unrealized-futures-film`, `louise-neuburger-bergson`, `caigentan-joseon-reading`
 - **기술·지식 아카이브** (4): `local-llm-novel-agent-m1`, `knowledge-press-machine-power`, `ai-income-field-guide`, `flying-house-bgm-restoration-log`
-- **문화와 역사** (4): `burning-man-community`, `war-unrealized-futures`, `war-unrealized-futures-film`, `louise-neuburger-bergson`
 - **운영** (4): `living-notes`, `editing-principles`, `wiki-operations-pipeline`, `punctum-test`
 - **철학** (3): `human-authorship-creator-preference`, `mathematical-theory-of-taste`, `philosophy-reading-ai-map`
 - **게임** (2): `kkwaodle-jamo-crossword`, `halli-galli-what-is-a-board`
@@ -27,7 +27,7 @@ manifest의 수정일이 2026-12-10 이후(당일 포함)이거나 수정일이 
 - **소설** (1): `three-ledgers-maya`
 - **창작** (1): `worldbuilding-via-forum-index`
 
-## 2. 들어오는 연결이 없는 문서 (18)
+## 2. 들어오는 연결이 없는 문서 (19)
 
 다른 문서의 관련 문서·본문 링크·확인된 관계 어디에도 등장하지 않는다. 직접 관련 문서가 있는지 본문을 읽고 확인한다.
 
@@ -47,8 +47,9 @@ manifest의 수정일이 2026-12-10 이후(당일 포함)이거나 수정일이 
 - `kkwaodle-jamo-crossword` 꽈들: 자모 단위 한국어 크로스워드와 문제 생성기
 - `worldbuilding-via-forum-index` 게시판 목록으로 세계 만들기
 - `halli-galli-what-is-a-board` 할리 갈리에서 무엇이 보드인가
-- `louise-neuburger-bergson` 루이즈 뇌뷔르제: 편지를 쓰고, 초상 사진을 남긴 사람
 - `alharthi-celestial-bodies-omani-reception` 부커상 이전, 오만은 조카 알하르티의 『천체』를 어떻게 읽었나
+- `caigentan-joseon-reading` 조선의 독자는 『채근담』에서 무엇을 골라 옮겼나
+- `gherasim-luca-voice-and-camera` 게라심 루카의 시를 카메라로 읽기
 
 ## 3. 한쪽에서만 건 관련 문서 (67)
 
@@ -122,7 +123,7 @@ manifest의 수정일이 2026-12-10 이후(당일 포함)이거나 수정일이 
 - `ai-doom-sincerity-2026` → `ai-adoption-ceiling-floor`
 - `ai-doom-sincerity-2026` → `gradual-disempowerment`
 
-## 4. 관련 문서가 없는 문서 (14)
+## 4. 관련 문서가 없는 문서 (15)
 
 - `chiikawa-philosophy` 치이카와를 철학적으로 읽기: 욕망·노동·고귀한 거짓말과 일본의 비평 흐름
 - `gwangju-building-art-network` 광주의 보이지 않는 길거리 미술관: 아파트·사옥 조형물과 작가·건설 네트워크
@@ -136,8 +137,9 @@ manifest의 수정일이 2026-12-10 이후(당일 포함)이거나 수정일이 
 - `kkwaodle-jamo-crossword` 꽈들: 자모 단위 한국어 크로스워드와 문제 생성기
 - `worldbuilding-via-forum-index` 게시판 목록으로 세계 만들기
 - `halli-galli-what-is-a-board` 할리 갈리에서 무엇이 보드인가
-- `louise-neuburger-bergson` 루이즈 뇌뷔르제: 편지를 쓰고, 초상 사진을 남긴 사람
 - `alharthi-celestial-bodies-omani-reception` 부커상 이전, 오만은 조카 알하르티의 『천체』를 어떻게 읽었나
+- `caigentan-joseon-reading` 조선의 독자는 『채근담』에서 무엇을 골라 옮겼나
+- `gherasim-luca-voice-and-camera` 게라심 루카의 시를 카메라로 읽기
 
 ## 5. 제목·소제목이 비슷한 문서 쌍 (상위 15)
 
@@ -159,7 +161,7 @@ manifest의 수정일이 2026-12-10 이후(당일 포함)이거나 수정일이 
 - `anne-carson-nobel-first-reactions` ↔ `physical-cloud-reading-guide` · 0.15
 - `mathematical-theory-of-taste` ↔ `taste-calculator-style-algebra` · 0.15 · 연결됨
 
-## 6. 보류 항목 (44)
+## 6. 보류 항목 (47)
 
 - 경제 시뮬레이션의 기존 전제·수치·학파별 논증 · `ing-20261023-ai-economic-transition` — 해당 원자료를 확인하지 못해 기존 논증의 복원과 완전 보존 여부를 판정할 수 없음. 새 공개 자료의 보충 분석으로 대체 완료 처리하지 않음.
 - 기존 종합·수정 원고의 상세 내용 대조 · `ing-20261023-ai-economic-transition` — 본문이 아닌 참조 표시만 확인되어 기존 원고의 세부와 현재 증보 사이의 중복·차이를 검수할 수 없음.
@@ -205,6 +207,9 @@ manifest의 수정일이 2026-12-10 이후(당일 포함)이거나 수정일이 
 - 전력·통신 운영기관의 실제 내부 협약과 데이터 호환성 · `ing-20261210-myanmar-fragmented-governance` — 공개된 내부 절차와 기술협약 원문을 확인하지 못함
 - 2026년 수치와 원문 및 통합 결산의 검증 · `ing-20261210-myanmar-fragmented-governance` — 외부 재조사 없이 기존 자료를 총합했으며 결산서·급여대장·일부 원문 미확인
 - 최신 전황 휴전 일정 사망 추정 및 인구 경제 세부 수치 검증 · `ing-20261214-war-unrealized-futures` — 원문 URL 및 동일 기준 시계열 확인이 필요한 개별 수치를 확정 사실로 반영하지 않음
+- 조선 후기 편지의 직접 인용과 채록 조목 대조 · `ing-20261216-caigentan-proust-luca` — 개별 편지의 발신자·문장과 선집 원문의 조목 위치를 확인하지 못했다.
+- 동명·유사 철자의 인물과 관련 편지 · `ing-20261216-caigentan-proust-luca` — 발신·수신 기록과 동일 인물을 확인할 자료가 부족하다.
+- 루카의 기존 번역 인용문과 원문 대조 · `ing-20261216-caigentan-proust-luca` — 작품·판본·정확한 문구를 확인하지 못한 인용은 싣지 않았다.
 
 ## 7. 열린 교차 편집 제안 (9)
 
@@ -229,5 +234,5 @@ manifest의 수정일이 2026-12-10 이후(당일 포함)이거나 수정일이 
 
 ## 9. 분류 참고
 
-분류 25개: AI와 사회 45, 음악 40, 사회와 제도 31, 문화와 역사 30, 철학 19, 정치경제 19, 과학과 기술 16, 기술·지식 아카이브 13, 문학 10, 운영 7, 게임 7, 정보와 미디어 5, 독서 문화 4, 자연과 과학 4, 영화 3, 문화 3, 생명과학 3, 철학·사상사 3, 소설 3, 창작 2, 종합 2, 질문 1, 언어 1, 철학·심리 1, AI의 글 1
+분류 25개: AI와 사회 45, 음악 40, 문화와 역사 31, 사회와 제도 31, 철학 19, 정치경제 19, 과학과 기술 16, 기술·지식 아카이브 13, 문학 12, 운영 7, 게임 7, 정보와 미디어 5, 독서 문화 4, 자연과 과학 4, 영화 3, 문화 3, 생명과학 3, 철학·사상사 3, 소설 3, 창작 2, 종합 2, 질문 1, 언어 1, 철학·심리 1, AI의 글 1
 문서가 하나뿐인 분류 4개: 질문, 언어, 철학·심리, AI의 글. 분류 체계 변경은 제안만 한다.

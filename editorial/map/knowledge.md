@@ -3,9 +3,9 @@
 > 자동 생성(`scripts/build-wiki-map.mjs`). 직접 수정하지 않는다. 편집 장부(`editorial/ingestions/`)의 기록을 뒤집은 것이며 새 요약을 담지 않는다.
 > **통째로 읽지 말고 낱말로 검색한다.** 검색에 걸리지 않았다고 미반영이라고 단정하지 않는다. 장부 도입 이전 원고는 여기 없으므로 문서 카드의 절 목차로도 찾는다. 반영 여부의 최종 판정은 해당 절 본문을 읽고 한다.
 
-장부 지식 항목 1974개 · 형식: 표제 → `문서` § 절 · `처리 배치`
+장부 지식 항목 1989개 · 형식: 표제 → `문서` § 절 · `처리 배치`
 
-## 보류 항목 (44)
+## 보류 항목 (47)
 
 - 경제 시뮬레이션의 기존 전제·수치·학파별 논증 → 반영 위치 없음 · `ing-20261023-ai-economic-transition` · pending — 해당 원자료를 확인하지 못해 기존 논증의 복원과 완전 보존 여부를 판정할 수 없음. 새 공개 자료의 보충 분석으로 대체 완료 처리하지 않음.
 - 기존 종합·수정 원고의 상세 내용 대조 → 반영 위치 없음 · `ing-20261023-ai-economic-transition` · pending — 본문이 아닌 참조 표시만 확인되어 기존 원고의 세부와 현재 증보 사이의 중복·차이를 검수할 수 없음.
@@ -51,6 +51,9 @@
 - 전력·통신 운영기관의 실제 내부 협약과 데이터 호환성 → 반영 위치 없음 · `ing-20261210-myanmar-fragmented-governance` · pending — 공개된 내부 절차와 기술협약 원문을 확인하지 못함
 - 2026년 수치와 원문 및 통합 결산의 검증 → 반영 위치 없음 · `ing-20261210-myanmar-fragmented-governance` · pending — 외부 재조사 없이 기존 자료를 총합했으며 결산서·급여대장·일부 원문 미확인
 - 최신 전황 휴전 일정 사망 추정 및 인구 경제 세부 수치 검증 → 반영 위치 없음 · `ing-20261214-war-unrealized-futures` · pending — 원문 URL 및 동일 기준 시계열 확인이 필요한 개별 수치를 확정 사실로 반영하지 않음
+- 조선 후기 편지의 직접 인용과 채록 조목 대조 → 반영 위치 없음 · `ing-20261216-caigentan-proust-luca` · pending — 개별 편지의 발신자·문장과 선집 원문의 조목 위치를 확인하지 못했다.
+- 동명·유사 철자의 인물과 관련 편지 → 반영 위치 없음 · `ing-20261216-caigentan-proust-luca` · pending — 발신·수신 기록과 동일 인물을 확인할 자료가 부족하다.
+- 루카의 기존 번역 인용문과 원문 대조 → 반영 위치 없음 · `ing-20261216-caigentan-proust-luca` · pending — 작품·판본·정확한 문구를 확인하지 못한 인용은 싣지 않았다.
 
 ## AI와 사회 (353)
 
@@ -410,7 +413,7 @@
 - AI 개발자 벙커 구매 보도의 확인 범위 → `ai-doom-sincerity-2026` § 벙커 보도는 무엇이 사실인가 · `ing-20261216-ai-doom-sincerity`
 - 원문 미확인 및 엇갈리는 주장 → `ai-doom-sincerity-2026` § 아직 확인하지 못한 것 · `ing-20261216-ai-doom-sincerity`
 
-## 문화와 역사 (242)
+## 문화와 역사 (246)
 
 분류는 첫 반영 문서 기준이다. 여러 분야에 걸친 항목은 한 분류에만 실리므로 분류로 범위를 좁히지 말고 검색한다.
 
@@ -656,6 +659,10 @@
 - 1941년 루이즈의 베르그송 초상 사진 기증 → `louise-neuburger-bergson` § 루이즈 뇌뷔르제: 편지를 쓰고, 초상 사진을 남긴 사람 · `ing-20261216-oliver-louise-alharthi`
 - 권리의 소유자와 반환 청구인의 구분 → `louise-neuburger-bergson` § 1944~1950년: 권리의 소유자와 반환을 청구한 사람 · `ing-20261216-oliver-louise-alharthi`
 - 배우자의 행위와 자료를 출발점으로 삼는 인물 연재 → `louise-neuburger-bergson` § 이 시리즈에서 무엇을 볼 것인가 · `ing-20261216-oliver-louise-alharthi`
+- 유재건의 『고금법어』에 채록된 『채근담』 → `caigentan-joseon-reading` § 유재건은 왜 격언을 다시 묶었나 · `ing-20261216-caigentan-proust-luca`
+- 격언의 채록과 독서 인구의 구별 → `caigentan-joseon-reading` § 유재건은 왜 격언을 다시 묶었나 · `ing-20261216-caigentan-proust-luca`
+- 만한합벽본의 유통과 이재우의 서문 → `caigentan-joseon-reading` § 이재우의 서문은 어떤 흔적인가 · `ing-20261216-caigentan-proust-luca`
+- 한용운의 번역과 확인 가능한 일본어판 → `caigentan-joseon-reading` § 이름 붙은 번역서와 아직 비어 있는 편지 · `ing-20261216-caigentan-proust-luca`
 
 ## 사회와 제도 (161)
 
@@ -1776,7 +1783,7 @@
 - 선언형과 최소형 지시문 → `punctum-test` § 실험 지시문: 선언형과 최소형 · `ing-20261216-punctum-test`
 - 독립 세션 비교와 평가의 미확정 상태 → `punctum-test` § 아직 정해지지 않은 것 · `ing-20261216-punctum-test`
 
-## 문학 (54)
+## 문학 (62)
 
 분류는 첫 반영 문서 기준이다. 여러 분야에 걸친 항목은 한 분류에만 실리므로 분류로 범위를 좁히지 말고 검색한다.
 
@@ -1834,6 +1841,14 @@
 - 2010년 오만 현지 문학상과 2012년 아랍어 비평 → `alharthi-celestial-bodies-omani-reception` § 2010~2012년: 현지 문학상과 아랍어 서평 · `ing-20261216-oliver-louise-alharthi`
 - 오만 문예지의 질문과 비평집 출간 → `alharthi-celestial-bodies-omani-reception` § 2019~2020년: 국내에서 무엇을 물었나 · `ing-20261216-oliver-louise-alharthi`
 - 민감한 소재에 대한 질문과 종교계 규탄의 구별 → `alharthi-celestial-bodies-omani-reception` § 종교적 비판은 확인됐나 · `ing-20261216-oliver-louise-alharthi`
+- 로베르 프루스트판과 콜브의 연대순 서간집 → `proust-letters-dates` § 여섯 권과 스물한 권 · `ing-20261216-caigentan-proust-luca`
+- 완간된 서간집과 전체 서간의 구별 → `proust-letters-dates` § 여섯 권과 스물한 권 · `ing-20261216-caigentan-proust-luca`
+- Corr-Proust의 날짜 괄호와 봉투의 독립 식별 → `proust-letters-dates` § 디지털판은 인쇄본의 스캔이 아니다 · `ing-20261216-caigentan-proust-luca`
+- 서간 검색에서 발신자·수신자·언급 인물의 구별 → `proust-letters-dates` § 사람을 찾을 때는 이름 다음에 방향을 본다 · `ing-20261216-caigentan-proust-luca`
+- 루카와 트로스트의 공동 문서 및 루카의 초기 출판 → `gherasim-luca-voice-and-camera` § 루마니아에서 실험한 것 · `ing-20261216-caigentan-proust-luca`
+- 『Madeleine』과 같은 크기의 사각형을 잇는 큐보마니아 → `gherasim-luca-voice-and-camera` § 루마니아에서 실험한 것 · `ing-20261216-caigentan-proust-luca`
+- 「Passionnément」에서 음절의 반복과 발화의 시간 → `gherasim-luca-voice-and-camera` § 말이 완성되기 전의 소리 · `ing-20261216-caigentan-proust-luca`
+- 상글라의 텔레비전 리사이틀과 루마 카메라 → `gherasim-luca-voice-and-camera` § 무대 위의 시와 화면 속의 시 · `ing-20261216-caigentan-proust-luca`
 
 ## 독서 문화 (28)
 
