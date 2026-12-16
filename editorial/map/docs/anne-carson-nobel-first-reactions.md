@@ -2,11 +2,12 @@
 
 > 자동 생성 문서 카드. 직접 수정하지 않는다. 판단은 반드시 아래 원고의 해당 절 본문을 읽고 한다.
 
-- id: `anne-carson-nobel-first-reactions` · 분류: 문학 · 공개 · 원고: [wiki/anne-carson-nobel-first-reactions.md](../../../wiki/anne-carson-nobel-first-reactions.md) · 5,574자 · 절 9개
+- id: `anne-carson-nobel-first-reactions` · 분류: 문학 · 공개 · 원고: [wiki/anne-carson-nobel-first-reactions.md](../../../wiki/anne-carson-nobel-first-reactions.md) · 5,651자 · 절 10개
 - 별칭: 앤 카슨 노벨상 인터뷰, Anne Carson Nobel reaction, 앤 카슨 미쳤다, Anne Carson crazy, 문학 작품의 발견
 - 요약: 앤 카슨의 노벨문학상 수상 직후 'crazy' 반응과 독자들이 작품을 접하고 읽게 되는 경로에 관한 발언을 인터뷰별로 구분하고, 원문·의역·편집상 독해의 경계를 정리한다.
 - 태그: 앤 카슨, Anne Carson, 노벨문학상, 2026 노벨문학상, 인터뷰, 문학의 수용, 출판
-- 수정일: 2026-10-24 · 실제 증보일: 2026-10-24 · 검토: needs_review
+- 수정일: 2026-12-16 · 실제 증보일: 2026-10-24 · 검토: needs_review
+- 관련 문서: `carson-autobiography-of-red`
 
 ## 절 목차
 
@@ -22,6 +23,7 @@
 - 공식 전화 인터뷰는 별개의 자료다 · L64–68 · 395자 · `30657c11` — 노벨상 공식 채널에는 2026년 10월 8일 자로 소개된 약 5분 21초 길이의 전화 인터뷰 《First reactions — Anne Carson》이 있다.
 - 번역과 인용에서 남는 문제 · L70–76 · 555자 · `1ac6fc9f` — ‘미쳤다’의 대상.
 - 자료와 검증 상태 · L78–88 · 813자 · `998d7513` — 아래 링크는 해당 시기의 논의에서 이미 제시된 자료다.
+- 함께 읽기 · L90–92 · 65자 · `ad5d5a4c` — 괴물이 쓰는 정정문: 앤 카슨의 『빨강의 자서전』
 
 ## 장부에 기록된 반영 지식
 

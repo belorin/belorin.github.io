@@ -13,7 +13,7 @@
 - **[대화가 끝난 뒤에도 자라는 노트](wiki/living-notes.md)** · 별칭: 열린 노트 · 수정: 2026-12-10 · 검토: 운영 방향
   - 새로움과 생성, 중요도를 판단하는 능력, 음악·철학·AI·역사를 가로지르는 지식의 축적을 설명하는 열린 노트의 선언.
   - [문서 페이지](https://belorin.github.io/notes/living-notes/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/living-notes.md)
-- **[사람과 AI가 함께 편집하는 규칙](wiki/editing-principles.md)** · 별칭: 편집 원칙 · 수정: 2026-11-14 · 검토: 편집 원칙
+- **[사람과 AI가 함께 편집하는 규칙](wiki/editing-principles.md)** · 별칭: 편집 원칙 · 수정: 2026-12-16 · 검토: 편집 원칙
   - 누적 위키의 편집 원칙과 읽기 비용, 근거·해석의 구분, AI 자율 저술의 두 방식과 질적 판단, 기술적 검증과 창작적 자율성의 경계를 다룬다.
   - [문서 페이지](https://belorin.github.io/notes/editing-principles/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/editing-principles.md)
 - **[누적형 지식백과 구축사: 총합·증보를 위한 설계와 구현](wiki/wiki-building-history.md)** · 별칭: 위키 구축 이력, 위키 아키텍처, 위키 구성사, 총합형 지식백과, 위키 증보 과부하, 계층 편집 설계 · 수정: 2026-11-18 · 검토: 구축 이력·계층 편집 후속 설계 포함
@@ -352,6 +352,9 @@
 - **[세계는 하나의 극장이다: 배역과 가면에서 주체의 생성까지](wiki/theatrum-mundi-philosophy.md)** · 별칭: 세계극장론, Theatrum Mundi, 세계는 하나의 극장, 들뢰즈 극화의 방법, 페르소나와 가면 · 수정: 2026-11-27 · 검토: 독립 원고 · 내부 총합
   - 플라톤·스토아·중세·셰익스피어부터 홉스·스미스·니체·융·고프먼·들뢰즈·버틀러까지 세계극장의 구조 변화를 추적한다.
   - [문서 페이지](https://belorin.github.io/notes/theatrum-mundi-philosophy/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/theatrum-mundi-philosophy.md)
+- **[철학책의 숲과 AI의 지도: 결론을 아는 것과 읽어 나가는 것](wiki/philosophy-reading-ai-map.md)** · 별칭: 철학책의 숲, 철학책과 AI 요약, 철학책의 숲과 AI의 지도 · 수정: 2026-12-16 · 검토: 내부 총합 · 해석과 독해 사례 중심
+  - 철학책의 결론을 아는 일과 문장의 순서를 따라 읽는 일을 구별하고, 『차이와 반복』의 두 독해를 통해 AI 해설이 어디까지 도움이 되는지 살핀다.
+  - [문서 페이지](https://belorin.github.io/notes/philosophy-reading-ai-map/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/philosophy-reading-ai-map.md)
 
 ## 독서 문화
 
@@ -574,7 +577,7 @@
 
 ## 문학
 
-- **[앤 카슨의 2026년 노벨문학상 수상 반응: ‘미쳤다’와 독자가 작품을 만나는 경로](wiki/anne-carson-nobel-first-reactions.md)** · 별칭: 앤 카슨 노벨상 인터뷰, Anne Carson Nobel reaction, 앤 카슨 미쳤다, Anne Carson crazy, 문학 작품의 발견 · 수정: 2026-10-24 · 검토: 2026년 수상 직후 보도 재인용 · RÚV 영상·영어 축어록 원문 재대조 필요
+- **[앤 카슨의 2026년 노벨문학상 수상 반응: ‘미쳤다’와 독자가 작품을 만나는 경로](wiki/anne-carson-nobel-first-reactions.md)** · 별칭: 앤 카슨 노벨상 인터뷰, Anne Carson Nobel reaction, 앤 카슨 미쳤다, Anne Carson crazy, 문학 작품의 발견 · 수정: 2026-12-16 · 검토: 2026년 수상 직후 보도 재인용 · RÚV 영상·영어 축어록 원문 재대조 필요
   - 앤 카슨의 노벨문학상 수상 직후 'crazy' 반응과 독자들이 작품을 접하고 읽게 되는 경로에 관한 발언을 인터뷰별로 구분하고, 원문·의역·편집상 독해의 경계를 정리한다.
   - [문서 페이지](https://belorin.github.io/notes/anne-carson-nobel-first-reactions/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/anne-carson-nobel-first-reactions.md)
 - **[그랑프리 드 리마지네르: 2015~2026 후보와 수상작을 읽는 지도](wiki/grand-prix-imaginaire-awards.md)** · 별칭: 그랑프리 드 리마지네르, Prix de l’Imaginaire, GPI 수상작 2015 2025 · 수정: 2026-11-03 · 검토: 대화 기반 문학상·작품 정보 총합 / 원자료·서지 일부 재검증 필요
@@ -592,6 +595,9 @@
 - **[햄릿은 자신의 삶을 주도하는가: 오필리아, 광기, 언어와 연극의 비평](wiki/hamlet-agency-ophelia-criticism.md)** · 별칭: 햄릿의 수동성, 오필리아와 햄릿의 대칭, 햄릿 비평, 햄릿의 연극적 인간 · 수정: 2026-11-27 · 검토: 독립 원고 · 내부 총합
   - 햄릿의 반응적 행동, 오필리아와 레어티즈의 대칭, 말과 행위의 불일치, 연극적 자아를 분석하고 일곱 가지 비평적 독해와 비교한다.
   - [문서 페이지](https://belorin.github.io/notes/hamlet-agency-ophelia-criticism/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/hamlet-agency-ophelia-criticism.md)
+- **[괴물이 쓰는 정정문: 앤 카슨의 『빨강의 자서전』](wiki/carson-autobiography-of-red.md)** · 별칭: 빨강의 자서전, Autobiography of Red, 괴물이 쓰는 정정문 · 수정: 2026-12-16 · 검토: 내부 총합 · 해석과 독해 사례 중심
+  - 게리온의 서술권과 팔리노드의 형식을 중심으로, 신화의 파편과 사진, 첫사랑과 화산이 『빨강의 자서전』에서 어떤 일을 하는지 읽는다.
+  - [문서 페이지](https://belorin.github.io/notes/carson-autobiography-of-red/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/carson-autobiography-of-red.md)
 
 ## 자연과 과학
 

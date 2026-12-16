@@ -6,7 +6,7 @@
     "wiki/manifest.json",
     "wiki/relations.json"
   ],
-  "document_count": 263,
+  "document_count": 265,
   "documents": [
     {
       "id": "living-notes",
@@ -65,7 +65,7 @@
       "published": true,
       "review_state": "needs_review",
       "review_label": "편집 원칙",
-      "last_updated_on": "2026-11-14",
+      "last_updated_on": "2026-12-16",
       "last_enriched_on": "2026-11-14",
       "last_enriched_note": "explicitly_recorded",
       "related_ids": [
@@ -74,7 +74,8 @@
         "wiki-building-history",
         "wiki-operations-pipeline",
         "gpt-wiki-zero-prototype",
-        "punctum-test"
+        "punctum-test",
+        "philosophy-reading-ai-map"
       ],
       "markdown_url": "https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/editing-principles.md",
       "github_url": "https://github.com/belorin/belorin.github.io/blob/main/wiki/editing-principles.md",
@@ -2217,10 +2218,12 @@
       "published": true,
       "review_state": "needs_review",
       "review_label": "2026년 수상 직후 보도 재인용 · RÚV 영상·영어 축어록 원문 재대조 필요",
-      "last_updated_on": "2026-10-24",
+      "last_updated_on": "2026-12-16",
       "last_enriched_on": "2026-10-24",
       "last_enriched_note": "explicitly_recorded",
-      "related_ids": [],
+      "related_ids": [
+        "carson-autobiography-of-red"
+      ],
       "markdown_url": "https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/anne-carson-nobel-first-reactions.md",
       "github_url": "https://github.com/belorin/belorin.github.io/blob/main/wiki/anne-carson-nobel-first-reactions.md",
       "page_url": "https://belorin.github.io/notes/anne-carson-nobel-first-reactions/",
@@ -9403,6 +9406,70 @@
       "github_url": "https://github.com/belorin/belorin.github.io/blob/main/wiki/ai-doom-sincerity-2026.md",
       "page_url": "https://belorin.github.io/notes/ai-doom-sincerity-2026/",
       "app_url": "https://belorin.github.io/#ai-doom-sincerity-2026"
+    },
+    {
+      "id": "carson-autobiography-of-red",
+      "title": "괴물이 쓰는 정정문: 앤 카슨의 『빨강의 자서전』",
+      "aliases": [
+        "빨강의 자서전",
+        "Autobiography of Red",
+        "괴물이 쓰는 정정문"
+      ],
+      "category": "문학",
+      "tags": [
+        "앤 카슨",
+        "스테시코로스",
+        "게리온",
+        "팔리노드",
+        "운문소설",
+        "사진"
+      ],
+      "summary": "게리온의 서술권과 팔리노드의 형식을 중심으로, 신화의 파편과 사진, 첫사랑과 화산이 『빨강의 자서전』에서 어떤 일을 하는지 읽는다.",
+      "published": true,
+      "review_state": "needs_review",
+      "review_label": "내부 총합 · 해석과 독해 사례 중심",
+      "last_updated_on": "2026-12-16",
+      "last_enriched_on": "2026-12-16",
+      "last_enriched_note": "explicitly_recorded",
+      "related_ids": [
+        "anne-carson-nobel-first-reactions"
+      ],
+      "markdown_url": "https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/carson-autobiography-of-red.md",
+      "github_url": "https://github.com/belorin/belorin.github.io/blob/main/wiki/carson-autobiography-of-red.md",
+      "page_url": "https://belorin.github.io/notes/carson-autobiography-of-red/",
+      "app_url": "https://belorin.github.io/#carson-autobiography-of-red"
+    },
+    {
+      "id": "philosophy-reading-ai-map",
+      "title": "철학책의 숲과 AI의 지도: 결론을 아는 것과 읽어 나가는 것",
+      "aliases": [
+        "철학책의 숲",
+        "철학책과 AI 요약",
+        "철학책의 숲과 AI의 지도"
+      ],
+      "category": "철학",
+      "tags": [
+        "철학 독서",
+        "AI",
+        "비트겐슈타인",
+        "들뢰즈",
+        "차이와 반복",
+        "요약"
+      ],
+      "summary": "철학책의 결론을 아는 일과 문장의 순서를 따라 읽는 일을 구별하고, 『차이와 반복』의 두 독해를 통해 AI 해설이 어디까지 도움이 되는지 살핀다.",
+      "published": true,
+      "review_state": "needs_review",
+      "review_label": "내부 총합 · 해석과 독해 사례 중심",
+      "last_updated_on": "2026-12-16",
+      "last_enriched_on": "2026-12-16",
+      "last_enriched_note": "explicitly_recorded",
+      "related_ids": [
+        "editing-principles"
+      ],
+      "markdown_url": "https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/philosophy-reading-ai-map.md",
+      "github_url": "https://github.com/belorin/belorin.github.io/blob/main/wiki/philosophy-reading-ai-map.md",
+      "page_url": "https://belorin.github.io/notes/philosophy-reading-ai-map/",
+      "app_url": "https://belorin.github.io/#philosophy-reading-ai-map"
     }
   ]
 }

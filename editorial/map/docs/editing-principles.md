@@ -2,12 +2,12 @@
 
 > 자동 생성 문서 카드. 직접 수정하지 않는다. 판단은 반드시 아래 원고의 해당 절 본문을 읽고 한다.
 
-- id: `editing-principles` · 분류: 운영 · 공개 · 원고: [wiki/editing-principles.md](../../../wiki/editing-principles.md) · 7,065자 · 절 16개
+- id: `editing-principles` · 분류: 운영 · 공개 · 원고: [wiki/editing-principles.md](../../../wiki/editing-principles.md) · 7,147자 · 절 17개
 - 별칭: 편집 원칙
 - 요약: 누적 위키의 편집 원칙과 읽기 비용, 근거·해석의 구분, AI 자율 저술의 두 방식과 질적 판단, 기술적 검증과 창작적 자율성의 경계를 다룬다.
 - 태그: 편집 원칙, 정보 보존, 근거, AI 협업, 검증, AI 자율 저술, 에세이, 품질 판단
-- 수정일: 2026-11-14 · 실제 증보일: 2026-11-14 · 검토: needs_review
-- 관련 문서: `living-notes`, `open-questions`, `wiki-building-history`, `wiki-operations-pipeline`, `gpt-wiki-zero-prototype`, `punctum-test`
+- 수정일: 2026-12-16 · 실제 증보일: 2026-11-14 · 검토: needs_review
+- 관련 문서: `living-notes`, `open-questions`, `wiki-building-history`, `wiki-operations-pipeline`, `gpt-wiki-zero-prototype`, `punctum-test`, `philosophy-reading-ai-map`
 - 이 문서를 근거로 쓴 해석 원고: `where-novelty-comes-from`
 
 ## 절 목차
@@ -30,6 +30,7 @@
 - 공개할 수 있는 것만 남긴다 · L82–85 · 227자 · `6db8598c` — 공개 GitHub에는 사적인 대화 전문과 발췌, 개인 대화 링크, 비공개 인적 정보를 보관하지 않는다.
 - 하나의 정본과 검증의 한계 · L87–90 · 276자 · `ce6d8a98` — 본문은 Markdown, 메타데이터와 의미 관계는 해당 정본 파일에 기록한다.
 - 인간의 판단과 AI의 역할 · L92–97 · 544자 · `adb11d8b` — 장기 창작의 정본을 관리하는 경우에는 'AI가 제안한 설정'과 '창작자가 승인한 설정'의 차이도 중요하다.
+- 함께 읽기 · L99–101 · 70자 · `854b53e2` — 철학책의 숲과 AI의 지도: 결론을 아는 것과 읽어 나가는 것
 
 ## 장부에 기록된 반영 지식
 

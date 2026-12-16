@@ -15,7 +15,7 @@
     "wiki/manifest.json",
     "wiki/relations.json"
   ],
-  "edge_count": 1112,
+  "edge_count": 1116,
   "edges": [
     {
       "from": "living-notes",
@@ -98,6 +98,12 @@
     {
       "from": "editing-principles",
       "to": "punctum-test",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "editing-principles",
+      "to": "philosophy-reading-ai-map",
       "type": "related_to",
       "basis": "manifest.related"
     },
@@ -2108,6 +2114,12 @@
     {
       "from": "drone-asymmetric-warfare",
       "to": "ukraine-ground-drone-defense",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "anne-carson-nobel-first-reactions",
+      "to": "carson-autobiography-of-red",
       "type": "related_to",
       "basis": "manifest.related"
     },
@@ -6398,6 +6410,18 @@
     {
       "from": "ai-doom-sincerity-2026",
       "to": "gradual-disempowerment",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "carson-autobiography-of-red",
+      "to": "anne-carson-nobel-first-reactions",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "philosophy-reading-ai-map",
+      "to": "editing-principles",
       "type": "related_to",
       "basis": "manifest.related"
     },
