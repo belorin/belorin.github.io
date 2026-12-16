@@ -3,7 +3,7 @@
 > 자동 생성(`scripts/build-wiki-map.mjs`). 직접 수정하지 않는다. 편집 장부(`editorial/ingestions/`)의 기록을 뒤집은 것이며 새 요약을 담지 않는다.
 > **통째로 읽지 말고 낱말로 검색한다.** 검색에 걸리지 않았다고 미반영이라고 단정하지 않는다. 장부 도입 이전 원고는 여기 없으므로 문서 카드의 절 목차로도 찾는다. 반영 여부의 최종 판정은 해당 절 본문을 읽고 한다.
 
-장부 지식 항목 1926개 · 형식: 표제 → `문서` § 절 · `처리 배치`
+장부 지식 항목 1936개 · 형식: 표제 → `문서` § 절 · `처리 배치`
 
 ## 보류 항목 (44)
 
@@ -1674,7 +1674,7 @@
 - 연속 정답 기호의 3년 구간 확장 → `kkwaodle-jamo-crossword` § 꼬들의 전적 보존과 공유 코드 · `ing-20261212-kordle-architecture-kkwaodle-play`
 - 구형 분석 이벤트의 중복 가능성과 자동 광고 빈 레이아웃 → `kkwaodle-jamo-crossword` § 구형 꼬들의 분석과 광고 배치 · `ing-20261212-kordle-architecture-kkwaodle-play`
 
-## 운영 (67)
+## 운영 (77)
 
 분류는 첫 반영 문서 기준이다. 여러 분야에 걸친 항목은 한 분류에만 실리므로 분류로 범위를 좁히지 말고 검색한다.
 
@@ -1745,6 +1745,16 @@
 - 원문 접근과 자발적 발견의 구분 → `wiki-operations-pipeline` § 링크를 건네받은 LLM이 읽는 것 · `ing-20261128-agent-microtask-economy`
 - 다음 세션 역추적·질적 발견의 호출문 → `gwangju-performance-archive-memo` § 다음 세션 호출문 · `ing-20261129-gwangju-performing-arts-reverse`
 - 다음 조사에서 기존 분석 재사용 → `gwangju-performance-archive-memo` § 다음 세션 호출문 · `ing-20261202-theatre-network-reuse`
+- 지식 축적과 문화적 창발의 구분 → `punctum-test` § 지식을 늘리는 일에서 다른 일을 시작하기 · `ing-20261216-punctum-test`
+- 푼크툼과 생성의 창작적 변용 → `punctum-test` § 지식을 늘리는 일에서 다른 일을 시작하기 · `ing-20261216-punctum-test`
+- 위키 원료의 첫 순회 창작 여섯 편 → `punctum-test` § 첫 번째 순회: 위키를 원료로 · `ing-20261216-punctum-test`
+- 신문 1면 순회 창작과 대비 도표 → `punctum-test` § 두 번째 순회: 세계의 신문 1면 · `ing-20261216-punctum-test`
+- 생성 이미지와 간결한 도표의 표현력 차이 → `punctum-test` § 이미지 생성과 매체 판단 · `ing-20261216-punctum-test`
+- 규칙 축적과 망각 및 어텐션의 문제 → `punctum-test` § 망각과 어텐션 · `ing-20261216-punctum-test`
+- 새 세션에서 지시문 압축이 맥락을 잃는 문제 → `punctum-test` § 망각과 어텐션 · `ing-20261216-punctum-test`
+- 상세형 지시문과 초기 평가 설계 → `punctum-test` § 실험 지시문: 상세형 · `ing-20261216-punctum-test`
+- 선언형과 최소형 지시문 → `punctum-test` § 실험 지시문: 선언형과 최소형 · `ing-20261216-punctum-test`
+- 독립 세션 비교와 평가의 미확정 상태 → `punctum-test` § 아직 정해지지 않은 것 · `ing-20261216-punctum-test`
 
 ## 문학 (39)
 

@@ -15,7 +15,7 @@
     "wiki/manifest.json",
     "wiki/relations.json"
   ],
-  "edge_count": 1089,
+  "edge_count": 1103,
   "edges": [
     {
       "from": "living-notes",
@@ -60,6 +60,12 @@
       "basis": "manifest.related"
     },
     {
+      "from": "living-notes",
+      "to": "punctum-test",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
       "from": "editing-principles",
       "to": "living-notes",
       "type": "related_to",
@@ -86,6 +92,12 @@
     {
       "from": "editing-principles",
       "to": "gpt-wiki-zero-prototype",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "editing-principles",
+      "to": "punctum-test",
       "type": "related_to",
       "basis": "manifest.related"
     },
@@ -960,6 +972,12 @@
       "basis": "manifest.related"
     },
     {
+      "from": "silent-film-musician-labor",
+      "to": "punctum-test",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
       "from": "wiki-building-history",
       "to": "living-notes",
       "type": "related_to",
@@ -1376,6 +1394,12 @@
     {
       "from": "deleuze-becoming-new",
       "to": "theatrum-mundi-philosophy",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "deleuze-becoming-new",
+      "to": "punctum-test",
       "type": "related_to",
       "basis": "manifest.related"
     },
@@ -5880,6 +5904,12 @@
       "basis": "manifest.related"
     },
     {
+      "from": "ai-income-field-guide",
+      "to": "punctum-test",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
       "from": "gwangju-theatre-reverse-archive",
       "to": "credit-observation-archive",
       "type": "related_to",
@@ -6180,6 +6210,12 @@
       "basis": "manifest.related"
     },
     {
+      "from": "three-ledgers-maya",
+      "to": "punctum-test",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
       "from": "flying-house-bgm-restoration-log",
       "to": "coding-agent-year-tools-and-principles",
       "type": "related_to",
@@ -6194,6 +6230,12 @@
     {
       "from": "flying-house-bgm-restoration-log",
       "to": "source-grounded-work-principles",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "world-newspaper-front-pages",
+      "to": "punctum-test",
       "type": "related_to",
       "basis": "manifest.related"
     },
@@ -6266,6 +6308,48 @@
     {
       "from": "war-unrealized-futures-film",
       "to": "war-unrealized-futures",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "punctum-test",
+      "to": "editing-principles",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "punctum-test",
+      "to": "living-notes",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "punctum-test",
+      "to": "world-newspaper-front-pages",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "punctum-test",
+      "to": "deleuze-becoming-new",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "punctum-test",
+      "to": "silent-film-musician-labor",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "punctum-test",
+      "to": "ai-income-field-guide",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "punctum-test",
+      "to": "three-ledgers-maya",
       "type": "related_to",
       "basis": "manifest.related"
     },

@@ -28,6 +28,9 @@
 - **[공연예술 아카이브 — 다음 작업 메모](wiki/gwangju-performance-archive-memo.md)** · 별칭: 공연예술 작업 메모, 연극 아카이브 다음 작업 · 수정: 2026-12-02 · 검토: 갱신형 작업 메모
   - 현행 DB·검증 상태, 다음 역추적과 개발 우선순위, 질적 제도사 연구 및 공개 근거 기준을 포함한 다음 세션 호출문.
   - [문서 페이지](https://belorin.github.io/notes/gwangju-performance-archive-memo/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/gwangju-performance-archive-memo.md)
+- **[푼크툼 테스트: 축적에서 창발로, 나를 찔러라](wiki/punctum-test.md)** · 별칭: Punctum Test, 푼크툼 테스트, 품크툰 테스트, 푼크툰 테스트 · 수정: 2026-12-16 · 검토: 창작 실험 · 평가 미확정
+  - 지식 증보와 다른 문화적 창발 실험, 두 차례 순회의 창작품, 생성 이미지의 실패와 망각·어텐션, 상세형·선언형·최소형 지시문 비교.
+  - [문서 페이지](https://belorin.github.io/notes/punctum-test/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/punctum-test.md)
 
 ## 질문
 

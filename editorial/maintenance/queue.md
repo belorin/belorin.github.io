@@ -4,9 +4,9 @@
 
 마지막 정비: **M003** (2026-12-10) · [보고서](reports/M003.md) · 다음 정비 버전: **M004**
 
-원고 262개 · 변경 문서 77 · 고립 16 · 한쪽 연결 65 · 보류 44 · 열린 교차 제안 9
+원고 263개 · 변경 문서 78 · 고립 15 · 한쪽 연결 65 · 보류 44 · 열린 교차 제안 9
 
-## 1. 지난 정비 이후 변경된 문서 (77)
+## 1. 지난 정비 이후 변경된 문서 (78)
 
 manifest의 수정일이 2026-12-10 이후(당일 포함)이거나 수정일이 없는 문서. 분류별로 묶었으며, 양이 많으면 분류 단위로 나누어 처리한다.
 
@@ -17,15 +17,15 @@ manifest의 수정일이 2026-12-10 이후(당일 포함)이거나 수정일이 
 - **과학과 기술** (5): `operations-data-ai-copilot-portfolio`, `raspberry-lab-mcp-integration-log`, `coding-agent-year-tools-and-principles`, `myanmar-infrastructure-contested-governance`, `source-grounded-work-principles`
 - **기술·지식 아카이브** (4): `local-llm-novel-agent-m1`, `knowledge-press-machine-power`, `ai-income-field-guide`, `flying-house-bgm-restoration-log`
 - **문화와 역사** (3): `burning-man-community`, `war-unrealized-futures`, `war-unrealized-futures-film`
+- **운영** (3): `living-notes`, `wiki-operations-pipeline`, `punctum-test`
 - **문화** (2): `music-books-supply-attention`, `taste-slop-mass-production`
 - **영화** (2): `hope-global-box-office`, `dwar-netflix-revival`
-- **운영** (2): `living-notes`, `wiki-operations-pipeline`
 - **철학** (2): `human-authorship-creator-preference`, `mathematical-theory-of-taste`
 - **게임** (1): `kkwaodle-jamo-crossword`
 - **소설** (1): `three-ledgers-maya`
 - **정보와 미디어** (1): `world-newspaper-front-pages`
 
-## 2. 들어오는 연결이 없는 문서 (16)
+## 2. 들어오는 연결이 없는 문서 (15)
 
 다른 문서의 관련 문서·본문 링크·확인된 관계 어디에도 등장하지 않는다. 직접 관련 문서가 있는지 본문을 읽고 확인한다.
 
@@ -44,7 +44,6 @@ manifest의 수정일이 2026-12-10 이후(당일 포함)이거나 수정일이 
 - `swimming-bird-flight-biomechanics` 물속의 인간과 공중의 새: 스트로크·날갯짓·가속·선회의 비례 생체역학
 - `gwangju-bus-transfer-guide` 광주 버스, 어디서 갈아탈까? AI에 물어보는 길찾기 안내
 - `kkwaodle-jamo-crossword` 꽈들: 자모 단위 한국어 크로스워드와 문제 생성기
-- `world-newspaper-front-pages` 세계 신문 1면: 열람 서비스와 국가별 관심사의 비교
 
 ## 3. 한쪽에서만 건 관련 문서 (65)
 
@@ -116,7 +115,7 @@ manifest의 수정일이 2026-12-10 이후(당일 포함)이거나 수정일이 
 - `knowledge-press-machine-power` → `agent-commons-self-evolution-memory`
 - `coding-agent-year-tools-and-principles` → `wiki-building-history`
 
-## 4. 관련 문서가 없는 문서 (12)
+## 4. 관련 문서가 없는 문서 (11)
 
 - `chiikawa-philosophy` 치이카와를 철학적으로 읽기: 욕망·노동·고귀한 거짓말과 일본의 비평 흐름
 - `anne-carson-nobel-first-reactions` 앤 카슨의 2026년 노벨문학상 수상 반응: ‘미쳤다’와 독자가 작품을 만나는 경로
@@ -129,7 +128,6 @@ manifest의 수정일이 2026-12-10 이후(당일 포함)이거나 수정일이 
 - `swimming-bird-flight-biomechanics` 물속의 인간과 공중의 새: 스트로크·날갯짓·가속·선회의 비례 생체역학
 - `gwangju-bus-transfer-guide` 광주 버스, 어디서 갈아탈까? AI에 물어보는 길찾기 안내
 - `kkwaodle-jamo-crossword` 꽈들: 자모 단위 한국어 크로스워드와 문제 생성기
-- `world-newspaper-front-pages` 세계 신문 1면: 열람 서비스와 국가별 관심사의 비교
 
 ## 5. 제목·소제목이 비슷한 문서 쌍 (상위 15)
 
@@ -221,5 +219,5 @@ manifest의 수정일이 2026-12-10 이후(당일 포함)이거나 수정일이 
 
 ## 9. 분류 참고
 
-분류 25개: AI와 사회 44, 음악 40, 사회와 제도 31, 문화와 역사 29, 정치경제 19, 철학 18, 과학과 기술 16, 기술·지식 아카이브 13, 운영 6, 문학 6, 게임 6, 독서 문화 4, 자연과 과학 4, 정보와 미디어 4, 영화 3, 문화 3, 생명과학 3, 철학·사상사 3, 소설 3, 종합 2, 질문 1, 언어 1, 창작 1, 철학·심리 1, AI의 글 1
+분류 25개: AI와 사회 44, 음악 40, 사회와 제도 31, 문화와 역사 29, 정치경제 19, 철학 18, 과학과 기술 16, 기술·지식 아카이브 13, 운영 7, 문학 6, 게임 6, 독서 문화 4, 자연과 과학 4, 정보와 미디어 4, 영화 3, 문화 3, 생명과학 3, 철학·사상사 3, 소설 3, 종합 2, 질문 1, 언어 1, 창작 1, 철학·심리 1, AI의 글 1
 문서가 하나뿐인 분류 5개: 질문, 언어, 창작, 철학·심리, AI의 글. 분류 체계 변경은 제안만 한다.

@@ -7,7 +7,7 @@
 - 요약: 누적 위키의 편집 원칙과 읽기 비용, 근거·해석의 구분, AI 자율 저술의 두 방식과 질적 판단, 기술적 검증과 창작적 자율성의 경계를 다룬다.
 - 태그: 편집 원칙, 정보 보존, 근거, AI 협업, 검증, AI 자율 저술, 에세이, 품질 판단
 - 수정일: 2026-11-14 · 실제 증보일: 2026-11-14 · 검토: needs_review
-- 관련 문서: `living-notes`, `open-questions`, `wiki-building-history`, `wiki-operations-pipeline`, `gpt-wiki-zero-prototype`
+- 관련 문서: `living-notes`, `open-questions`, `wiki-building-history`, `wiki-operations-pipeline`, `gpt-wiki-zero-prototype`, `punctum-test`
 - 이 문서를 근거로 쓴 해석 원고: `where-novelty-comes-from`
 
 ## 절 목차

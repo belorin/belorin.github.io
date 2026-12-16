@@ -7,7 +7,7 @@
 - 요약: 카렌니의 가상 회계 담당자 마야가 여러 통치체계 속에서 살아가는 한 달.
 - 태그: 미얀마, 단편소설, 회계, 공무원
 - 수정일: 2026-12-10 · 실제 증보일: 2026-12-10 · 검토: needs_review
-- 관련 문서: `myanmar-parallel-public-finance`
+- 관련 문서: `myanmar-parallel-public-finance`, `punctum-test`
 - **소설(작품)**: 창작 작품이다. 사실 근거로 인용하지 않으며 대화 지식을 증보할 대상이 아니다(FICTION.md).
 
 ## 절 목차
