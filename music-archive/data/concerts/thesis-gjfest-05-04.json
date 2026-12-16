@@ -14,6 +14,19 @@
           "value": "김은광(2008) 인쇄 p.111 표1 제5회 경연.  날짜 정밀도는 확인 범위만 기록. 실제 회차·출연 미확인."
         }
       }
+    },
+    {
+      "id": "cite-002",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000388"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "김은광(2008) 인쇄 p.111 표1 제5회 경연.  날짜 정밀도는 확인 범위만 기록. 실제 회차·출연 미확인.\n\n박규상, 『광주연극사』(문학들, 2009), p.283 부록 광주연극제 연혁 및 수상내용. 사용자 제공 실물 페이지 직접 판독; URL은 서지 참조이며 본문은 사진 확인. 예후, 만선, 천승세 작, 정상섭 연출. 시민회관. [src-001885]"
+        }
+      }
     }
   ],
   "concerts": [
@@ -26,8 +39,10 @@
       "work_ids": [
         "thesis-fest-work-manseon"
       ],
-      "venue": null,
-      "venue_ids": [],
+      "venue": "시민회관",
+      "venue_ids": [
+        "gwangju-civic-hall"
+      ],
       "series_number": "제5회 광주연극제",
       "session_count_unknown": true,
       "performance_status": "historical_schedule_unverified",
@@ -35,7 +50,7 @@
       "id": "thesis-gjfest-05-04-1",
       "production_id": "thesis-gjfest-05-04",
       "session_number": 1,
-      "citation_id": "cite-001"
+      "citation_id": "cite-002"
     }
   ]
 }

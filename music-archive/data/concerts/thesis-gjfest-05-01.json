@@ -27,6 +27,19 @@
           "value": "김은광(2008) 인쇄 p.111 표1 제5회 경연.  날짜 정밀도는 확인 범위만 기록. 실제 회차·출연 미확인.\n\n김은광(2008) 인쇄 p.111,123: 표1 제5회 정부사 풀이·설재록 작·윤여송 연출과 표4 T4-005 코스모스 1991.4.2 최인석 작·윤여송 연출은 작품·연도·연출 일치로 같은 경연으로 추론. 날짜 정밀화, 참여 관측 합치되 공동제작 계약 및 작가의 상충은 별도 규명. [src-000388]"
         }
       }
+    },
+    {
+      "id": "cite-003",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000388"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "김은광(2008) 인쇄 p.111 표1 제5회 경연.  날짜 정밀도는 확인 범위만 기록. 실제 회차·출연 미확인.\n\n김은광(2008) 인쇄 p.111,123: 표1 제5회 정부사 풀이·설재록 작·윤여송 연출과 표4 T4-005 코스모스 1991.4.2 최인석 작·윤여송 연출은 작품·연도·연출 일치로 같은 경연으로 추론. 날짜 정밀화, 참여 관측 합치되 공동제작 계약 및 작가의 상충은 별도 규명. [src-000388]\n\n박규상, 『광주연극사』(문학들, 2009), p.283 부록 광주연극제 연혁 및 수상내용. 사용자 제공 실물 페이지 직접 판독; URL은 서지 참조이며 본문은 사진 확인. 풀이, 정부사, 설재록 작, 윤여송 연출. 시민회관. 책에는 코스모스 명의 미기재; 기존 논문 관측과 함께 보존. [src-001885]"
+        }
+      }
     }
   ],
   "concerts": [
@@ -40,8 +53,10 @@
       "work_ids": [
         "thesis-fest-work-jeongbusa"
       ],
-      "venue": null,
-      "venue_ids": [],
+      "venue": "시민회관",
+      "venue_ids": [
+        "gwangju-civic-hall"
+      ],
       "series_number": "제5회 광주연극제",
       "session_count_unknown": true,
       "performance_status": "historical_schedule_unverified",
@@ -49,7 +64,7 @@
       "id": "thesis-gjfest-05-01-1",
       "production_id": "thesis-gjfest-05-01",
       "session_number": 1,
-      "citation_id": "cite-002"
+      "citation_id": "cite-003"
     }
   ]
 }
