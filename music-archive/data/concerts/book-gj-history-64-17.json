@@ -1,0 +1,76 @@
+{
+  "id": "book-gj-history-64-17",
+  "kind": "production",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-001885"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "박규상 『광주연극사』(문학들, 2009) p.64, 사용자 제공 실물 사진 직접 판독; URL은 서지 참조. 1954-05-04 ~ 종료일 미기재 일정 앵커, 실제 회차 수 미상. 이효봉 번극(원문 표기). 5.8~11 광주 일정."
+        }
+      }
+    },
+    {
+      "id": "cite-002",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-001885"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "박규상 『광주연극사』(문학들, 2009) p.64, 사용자 제공 실물 표. 나는 자유를 선택하였다; 순회 일정 1954-05-08~1954-05-11. 실제 회차 수 미상. 이효봉 번극(원문 표기). 5.8~11 광주 일정."
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "title": "나는 자유를 선택하였다",
+      "genre": "theatre",
+      "ensemble_ids": [
+        "book-1950s-freedom"
+      ],
+      "work_ids": [
+        "book-gj-history-64-17-work"
+      ],
+      "venue": "목포평화극장",
+      "venue_ids": [
+        "mokpo-pyeonghwa-theatre-historic"
+      ],
+      "performance_status": "historical_schedule_unverified",
+      "date": "1954-05-04",
+      "session_count_unknown": true,
+      "id": "book-gj-history-64-17-1",
+      "production_id": "book-gj-history-64-17",
+      "session_number": 1,
+      "citation_id": "cite-001"
+    },
+    {
+      "title": "나는 자유를 선택하였다",
+      "genre": "theatre",
+      "ensemble_ids": [
+        "book-1950s-freedom"
+      ],
+      "work_ids": [
+        "book-gj-history-64-17-work"
+      ],
+      "venue": "광주극장",
+      "venue_ids": [
+        "gwangju-theatre-historic"
+      ],
+      "performance_status": "historical_schedule_unverified",
+      "date": "1954-05-08",
+      "session_count_unknown": true,
+      "id": "book-gj-history-64-17-2",
+      "production_id": "book-gj-history-64-17",
+      "session_number": 2,
+      "citation_id": "cite-002"
+    }
+  ]
+}
