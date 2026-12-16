@@ -31,7 +31,8 @@
         "jazz-dialogue",
         "ai-human-control-guide",
         "music-books-supply-attention",
-        "wiki-operations-pipeline"
+        "wiki-operations-pipeline",
+        "punctum-test"
       ],
       "aliases": [
         "열린 노트"
@@ -65,7 +66,8 @@
         "open-questions",
         "wiki-building-history",
         "wiki-operations-pipeline",
-        "gpt-wiki-zero-prototype"
+        "gpt-wiki-zero-prototype",
+        "punctum-test"
       ],
       "aliases": [
         "편집 원칙"
@@ -721,7 +723,8 @@
         "circus-music-research-ledger",
         "classical-canon-mauceri",
         "orchestra-composer-conductor-myth",
-        "jazz-to-ai"
+        "jazz-to-ai",
+        "punctum-test"
       ],
       "aliases": [
         "유성영화와 극장 음악가",
@@ -800,7 +803,8 @@
         "deleuze-number-intensity-spatium",
         "freud-before-anti-oedipus",
         "rhizomatic-agent-commons",
-        "theatrum-mundi-philosophy"
+        "theatrum-mundi-philosophy",
+        "punctum-test"
       ],
       "order": 32
     },
@@ -8163,7 +8167,8 @@
         "ai-microtask-market-2026",
         "agent-micropayment-economy",
         "agent-market-discovery-observatory",
-        "knowledge-press-machine-power"
+        "knowledge-press-machine-power",
+        "punctum-test"
       ],
       "path": "wiki/ai-income-field-guide.md",
       "publish": true,
@@ -8558,7 +8563,8 @@
         "마야의 세 장부"
       ],
       "related": [
-        "myanmar-parallel-public-finance"
+        "myanmar-parallel-public-finance",
+        "punctum-test"
       ],
       "publish": true,
       "order": 253,
@@ -8660,7 +8666,9 @@
         "신문 1면 아카이브",
         "국가별 뉴스 비교"
       ],
-      "related": [],
+      "related": [
+        "punctum-test"
+      ],
       "publish": true,
       "order": 256,
       "status": "자료 목록 · 기존 조사 정리 · 현행 제공 범위 미재검증",
@@ -8827,6 +8835,42 @@
       ],
       "review_state": "needs_review",
       "last_enriched_on": "2026-12-14"
+    },
+    {
+      "id": "punctum-test",
+      "path": "wiki/punctum-test.md",
+      "title": "푼크툼 테스트: 축적에서 창발로, 나를 찔러라",
+      "category": "운영",
+      "summary": "지식 증보와 다른 문화적 창발 실험, 두 차례 순회의 창작품, 생성 이미지의 실패와 망각·어텐션, 상세형·선언형·최소형 지시문 비교.",
+      "tags": [
+        "푼크툼",
+        "창발",
+        "AI 창작",
+        "어텐션",
+        "프롬프트"
+      ],
+      "aliases": [
+        "Punctum Test",
+        "푼크툼 테스트",
+        "품크툰 테스트",
+        "푼크툰 테스트"
+      ],
+      "related": [
+        "editing-principles",
+        "living-notes",
+        "world-newspaper-front-pages",
+        "deleuze-becoming-new",
+        "silent-film-musician-labor",
+        "ai-income-field-guide",
+        "three-ledgers-maya"
+      ],
+      "publish": true,
+      "order": 262,
+      "status": "창작 실험 · 평가 미확정",
+      "updated": "2026-12-16",
+      "source": "내부 총합 · 창작 시제품 · 외부 신규 조사 없음",
+      "review_state": "needs_review",
+      "last_enriched_on": "2026-12-16"
     }
   ]
 }
