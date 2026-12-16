@@ -15,7 +15,7 @@
     "wiki/manifest.json",
     "wiki/relations.json"
   ],
-  "edge_count": 1120,
+  "edge_count": 1122,
   "edges": [
     {
       "from": "living-notes",
@@ -5802,6 +5802,12 @@
       "basis": "manifest.related"
     },
     {
+      "from": "theatrum-mundi-philosophy",
+      "to": "philosophy-reading-ai-map",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
       "from": "ai-microtask-market-2026",
       "to": "ai-economic-transition",
       "type": "related_to",
@@ -6422,6 +6428,12 @@
     {
       "from": "philosophy-reading-ai-map",
       "to": "editing-principles",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "philosophy-reading-ai-map",
+      "to": "theatrum-mundi-philosophy",
       "type": "related_to",
       "basis": "manifest.related"
     },

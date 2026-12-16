@@ -4,9 +4,9 @@
 
 마지막 정비: **M003** (2026-12-10) · [보고서](reports/M003.md) · 다음 정비 버전: **M004**
 
-원고 276개 · 변경 문서 93 · 고립 19 · 한쪽 연결 67 · 보류 47 · 열린 교차 제안 9
+원고 276개 · 변경 문서 94 · 고립 19 · 한쪽 연결 67 · 보류 47 · 열린 교차 제안 9
 
-## 1. 지난 정비 이후 변경된 문서 (93)
+## 1. 지난 정비 이후 변경된 문서 (94)
 
 manifest의 수정일이 2026-12-10 이후(당일 포함)이거나 수정일이 없는 문서. 분류별로 묶었으며, 양이 많으면 분류 단위로 나누어 처리한다.
 
@@ -19,7 +19,7 @@ manifest의 수정일이 2026-12-10 이후(당일 포함)이거나 수정일이 
 - **문화와 역사** (5): `burning-man-community`, `war-unrealized-futures`, `war-unrealized-futures-film`, `louise-neuburger-bergson`, `caigentan-joseon-reading`
 - **기술·지식 아카이브** (4): `local-llm-novel-agent-m1`, `knowledge-press-machine-power`, `ai-income-field-guide`, `flying-house-bgm-restoration-log`
 - **운영** (4): `living-notes`, `editing-principles`, `wiki-operations-pipeline`, `punctum-test`
-- **철학** (3): `human-authorship-creator-preference`, `mathematical-theory-of-taste`, `philosophy-reading-ai-map`
+- **철학** (4): `human-authorship-creator-preference`, `mathematical-theory-of-taste`, `theatrum-mundi-philosophy`, `philosophy-reading-ai-map`
 - **게임** (2): `kkwaodle-jamo-crossword`, `halli-galli-what-is-a-board`
 - **문화** (2): `music-books-supply-attention`, `taste-slop-mass-production`
 - **영화** (2): `hope-global-box-office`, `dwar-netflix-revival`
@@ -230,7 +230,7 @@ manifest의 수정일이 2026-12-10 이후(당일 포함)이거나 수정일이 
 분량만으로 나누거나 합치지 않는다. 내용상 이유가 있을 때만 보고서에 제안한다. 기준: 10,000자 초과 / 1,500자 미만.
 
 - 긴 문서 (39): `cross-institutional-report-discovery` 113,038자, `mathematical-theory-of-taste` 30,935자, `korea-bottom-economy-2026` 30,460자, `coding-agent-year-tools-and-principles` 28,100자, `one-ps5-local-ai-personality-game` 22,466자, `gwangju-theatre-social-network-analysis` 19,580자, `gwangju-city-theatre-institutional-history` 18,960자, `taste-calculator-style-algebra` 17,367자, `gwangju-small-theatre-ecology` 17,250자, `taste-calculator-foundations` 16,656자, `wiki-building-history` 16,428자, `upbit-small-capital-trading-experiment` 14,973자, `taste-calculator-adapter` 14,497자, `ai-doom-sincerity-2026` 14,438자, `flying-house-bgm-restoration-log` 14,259자, `ai-capital-labor-distribution` 13,446자, `agent-commons-self-evolution-memory` 12,816자, `gwangju-theatre-reverse-archive` 12,433자, `great-depression-lived-experience-literature` 12,392자, `wiki-operations-pipeline` 12,369자, `housing-busts-global-korea` 12,187자, `ai-domination-gradient` 11,991자, `kkwaodle-jamo-crossword` 11,918자, `gwangju-building-art-network` 11,751자, `agent-mind-design` 11,750자, `replay-ladder-human-performance` 11,264자, `korea-personal-data-lifecycle` 11,027자, `living-orchestral-listening-journey` 10,782자, `book-translation-pipeline-local-llm` 10,701자, `starcraft-pluto-ai` 10,465자, `ai-economic-transition` 10,445자, `agent-commons-formation-history` 10,396자, `korea-dance-musical-tours` 10,337자, `wto-digital-transmission-moratorium` 10,289자, `great-northern-telegraph-east-asia` 10,147자, `where-novelty-comes-from` 10,125자, `satanic-panic-court-inquiries` 10,082자, `raspberry-lab-mcp-integration-log` 10,062자, `stalking-harm-and-autonomy` 10,033자
-- 짧은 문서 (4): `stump-and-dream-fragment` 861자, `world-newspaper-front-pages` 1,060자, `deleuze-cartography-future` 1,291자, `worldbuilding-via-forum-index` 1,437자
+- 짧은 문서 (3): `stump-and-dream-fragment` 861자, `world-newspaper-front-pages` 1,060자, `deleuze-cartography-future` 1,291자
 
 ## 9. 분류 참고
 

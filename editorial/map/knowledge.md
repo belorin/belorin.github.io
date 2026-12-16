@@ -3,7 +3,7 @@
 > 자동 생성(`scripts/build-wiki-map.mjs`). 직접 수정하지 않는다. 편집 장부(`editorial/ingestions/`)의 기록을 뒤집은 것이며 새 요약을 담지 않는다.
 > **통째로 읽지 말고 낱말로 검색한다.** 검색에 걸리지 않았다고 미반영이라고 단정하지 않는다. 장부 도입 이전 원고는 여기 없으므로 문서 카드의 절 목차로도 찾는다. 반영 여부의 최종 판정은 해당 절 본문을 읽고 한다.
 
-장부 지식 항목 1989개 · 형식: 표제 → `문서` § 절 · `처리 배치`
+장부 지식 항목 1999개 · 형식: 표제 → `문서` § 절 · `처리 배치`
 
 ## 보류 항목 (47)
 
@@ -1303,7 +1303,7 @@
 - 채무·권리·장부 통합 → `myanmar-parallel-public-finance` § 통합 결산과 주민의 권리 · `ing-20261210-myanmar-fragmented-governance`
 - 국가 형해화와 기능 분산의 구분 → `state-hollowing-index` § 기능의 소멸과 기능의 분산: 미얀마 사례 · `ing-20261210-myanmar-fragmented-governance`
 
-## 철학 (143)
+## 철학 (147)
 
 분류는 첫 반영 문서 기준이다. 여러 분야에 걸친 항목은 한 분류에만 실리므로 분류로 범위를 좁히지 말고 검색한다.
 
@@ -1450,6 +1450,10 @@
 - 철학 문장의 배열과 논증의 효과 → `philosophy-reading-ai-map` § 한 문장이 놓인 자리 · `ing-20261216-carson-philosophy-reading`
 - 『차이와 반복』에서 외상과 반복을 읽는 두 방식 → `philosophy-reading-ai-map` § 같은 단어를 읽고 다른 길로 갈 때 · `ing-20261216-carson-philosophy-reading`
 - AI의 개념 지도와 원문 대조 → `philosophy-reading-ai-map` § 지도를 유용하게 쓰는 법 · `ing-20261216-carson-philosophy-reading`
+- 헐벗은 반복과 옷 입은 반복의 방향 → `philosophy-reading-ai-map` § 헐벗은 반복과 옷 입은 반복 · `ing-20261216-older-reading-concept-additions`
+- 반복의 원본·반복되는 것·반복의 주체 구분 → `philosophy-reading-ai-map` § 헐벗은 반복과 옷 입은 반복 · `ing-20261216-older-reading-concept-additions`
+- 억압과 반복의 선후 및 전이에서의 반복 → `philosophy-reading-ai-map` § 헐벗은 반복과 옷 입은 반복 · `ing-20261216-older-reading-concept-additions`
+- 철학 개념을 일상 비유에 바로 대입할 때의 맥락 오류 → `philosophy-reading-ai-map` § 지도를 유용하게 쓰는 법 · `ing-20261216-older-reading-concept-additions`
 
 ## 음악 (140)
 
@@ -1596,7 +1600,7 @@
 - 베토벤 교향곡 제9번 세 단체 공동 참여 인원 집계 → `camerata-jeonnam-roster` § 합동 공연 인원 집계 · `ing-20261126-beethoven9-combined-choirs`
 - 시즌 스냅샷과 연극 제작 추적의 공통 기반 → `gwangju-symphony-roster` § 장르별 연구와 통합 아카이브 · `ing-20261129-gwangju-performing-arts-reverse`
 
-## 게임 (100)
+## 게임 (101)
 
 분류는 첫 반영 문서 기준이다. 여러 분야에 걸친 항목은 한 분류에만 실리므로 분류로 범위를 좁히지 말고 검색한다.
 
@@ -1700,6 +1704,7 @@
 - 할리 갈리에서 종을 칠 수 있는 상태 → `halli-galli-what-is-a-board` § 할리 갈리에서 무엇이 보드인가 · `ing-20261216-forum-frankenstein-halli-galli`
 - 물리적 판과 규칙이 정하는 공개 상태 → `halli-galli-what-is-a-board` § 판을 함께 읽는 상태로 볼 때 · `ing-20261216-forum-frankenstein-halli-galli`
 - 가족 유사성과 목적에 따라 정하는 게임의 범주 → `halli-galli-what-is-a-board` § 가족 유사성이 해 주는 일 · `ing-20261216-forum-frankenstein-halli-galli`
+- 공개된 판과 게임의 전체 상태의 구분 → `halli-galli-what-is-a-board` § 판을 함께 읽는 상태로 볼 때 · `ing-20261216-older-reading-concept-additions`
 
 ## 운영 (77)
 
@@ -1783,7 +1788,7 @@
 - 선언형과 최소형 지시문 → `punctum-test` § 실험 지시문: 선언형과 최소형 · `ing-20261216-punctum-test`
 - 독립 세션 비교와 평가의 미확정 상태 → `punctum-test` § 아직 정해지지 않은 것 · `ing-20261216-punctum-test`
 
-## 문학 (62)
+## 문학 (66)
 
 분류는 첫 반영 문서 기준이다. 여러 분야에 걸친 항목은 한 분류에만 실리므로 분류로 범위를 좁히지 말고 검색한다.
 
@@ -1849,6 +1854,10 @@
 - 『Madeleine』과 같은 크기의 사각형을 잇는 큐보마니아 → `gherasim-luca-voice-and-camera` § 루마니아에서 실험한 것 · `ing-20261216-caigentan-proust-luca`
 - 「Passionnément」에서 음절의 반복과 발화의 시간 → `gherasim-luca-voice-and-camera` § 말이 완성되기 전의 소리 · `ing-20261216-caigentan-proust-luca`
 - 상글라의 텔레비전 리사이틀과 루마 카메라 → `gherasim-luca-voice-and-camera` § 무대 위의 시와 화면 속의 시 · `ing-20261216-caigentan-proust-luca`
+- 팔리노드가 바꾸는 사건의 중요도 → `carson-autobiography-of-red` § 스테시코로스의 단편과 팔리노드 · `ing-20261216-older-reading-concept-additions`
+- 실연의 문체와 욕망의 간격을 따라 읽는 카슨 번역 → `carson-autobiography-of-red` § 이어 읽기 · `ing-20261216-older-reading-concept-additions`
+- 당대 서평 검색어와 원문·발췌·후대 연구의 구분 → `oliver-twist-serial-reviews` § 당대 서평을 찾는 검색어 · `ing-20261216-older-reading-concept-additions`
+- 비평가·인터뷰어와 종교적 비판의 발화자 귀속 → `alharthi-celestial-bodies-omani-reception` § 종교적 비판은 확인됐나 · `ing-20261216-older-reading-concept-additions`
 
 ## 독서 문화 (28)
 
@@ -2066,6 +2075,20 @@
 - 생산성·전환 속도·소득 지원과 참여의 연구 질문 → `open-questions` § 기술은 인간의 일과 숙련을 어떻게 바꾸는가; `ai-human-control-guide` § 이 주제를 읽는 순서 · `ing-20261023-ai-economic-transition`
 - 뉴스의 본래 충격과 유통 과장의 측정 구분 → `open-questions` § 무엇이 중요한 질문인가 · `ing-20261026-information-hype-wow-index`
 
+## 창작 (9)
+
+분류는 첫 반영 문서 기준이다. 여러 분야에 걸친 항목은 한 분류에만 실리므로 분류로 범위를 좁히지 말고 검색한다.
+
+- 세계 해설 선행의 몰입 한계와 사건 중심 서사 개편 → `gut-cosmic-horror-worldbuilding` § 최초 구상의 성과와 한계: 젖은 별의 도시 · `ing-20261025-fruit-gut-horror`
+- 룸·아라·무오·렌·세르와 탐험 동료의 서사적 역할 → `gut-cosmic-horror-worldbuilding` § 인물의 동기와 곁가지의 배치 · `ing-20261025-fruit-gut-horror`
+- 고장·단서·위험·상류 탐험·귀환으로 이어지는 공포서사 → `gut-cosmic-horror-worldbuilding` § 사건으로 전진하는 다섯 단계 · `ing-20261025-fruit-gut-horror`
+- 항생제·파지·미생물 분열을 판타지의 세계 법칙으로 번안 → `gut-cosmic-horror-worldbuilding` § 생물학에서 가져오되 문학적으로 비틀 부분 · `ing-20261025-fruit-gut-horror`
+- 세계가 더 큰 숙주의 내부라는 무관심의 공포와 암시적 결말 → `gut-cosmic-horror-worldbuilding` § 러브크래프트식 공포가 요구하는 주인공의 위치 · `ing-20261025-fruit-gut-horror`
+- 게시판 목록을 먼저 만드는 창작 → `worldbuilding-via-forum-index` § 본문보다 목록을 먼저 · `ing-20261216-forum-frankenstein-halli-galli`
+- 선택한 글의 본문과 답글을 만드는 단계 → `worldbuilding-via-forum-index` § 한 줄을 골라 열기 · `ing-20261216-forum-frankenstein-halli-galli`
+- 가상 게시판이 보여 주는 세계의 범위 → `worldbuilding-via-forum-index` § 게시판에서도 세계는 일부만 보인다 · `ing-20261216-forum-frankenstein-halli-galli`
+- 게시물 식별자 유지와 선택한 글의 확장 → `worldbuilding-via-forum-index` § 길게 써도 같은 글이어야 한다 · `ing-20261216-older-reading-concept-additions`
+
 ## 언어 (8)
 
 분류는 첫 반영 문서 기준이다. 여러 분야에 걸친 항목은 한 분류에만 실리므로 분류로 범위를 좁히지 말고 검색한다.
@@ -2078,19 +2101,6 @@
 - 초기 버닝맨을 romp로 표현하는 번역과 해석 → `romp-etymology` § 초기 버닝맨을 설명하는 말 · `ing-20261023-burning-man-romp`
 - rump의 별개 의미와 어원 → `romp-etymology` § rump와의 구분 · `ing-20261023-burning-man-romp`
 - 기원 사료·사전 원문·용례 연대의 검토 상태 → `romp-etymology` § 검토 상태; `burning-man-community` § 검토 상태 · `ing-20261023-burning-man-romp`
-
-## 창작 (8)
-
-분류는 첫 반영 문서 기준이다. 여러 분야에 걸친 항목은 한 분류에만 실리므로 분류로 범위를 좁히지 말고 검색한다.
-
-- 세계 해설 선행의 몰입 한계와 사건 중심 서사 개편 → `gut-cosmic-horror-worldbuilding` § 최초 구상의 성과와 한계: 젖은 별의 도시 · `ing-20261025-fruit-gut-horror`
-- 룸·아라·무오·렌·세르와 탐험 동료의 서사적 역할 → `gut-cosmic-horror-worldbuilding` § 인물의 동기와 곁가지의 배치 · `ing-20261025-fruit-gut-horror`
-- 고장·단서·위험·상류 탐험·귀환으로 이어지는 공포서사 → `gut-cosmic-horror-worldbuilding` § 사건으로 전진하는 다섯 단계 · `ing-20261025-fruit-gut-horror`
-- 항생제·파지·미생물 분열을 판타지의 세계 법칙으로 번안 → `gut-cosmic-horror-worldbuilding` § 생물학에서 가져오되 문학적으로 비틀 부분 · `ing-20261025-fruit-gut-horror`
-- 세계가 더 큰 숙주의 내부라는 무관심의 공포와 암시적 결말 → `gut-cosmic-horror-worldbuilding` § 러브크래프트식 공포가 요구하는 주인공의 위치 · `ing-20261025-fruit-gut-horror`
-- 게시판 목록을 먼저 만드는 창작 → `worldbuilding-via-forum-index` § 본문보다 목록을 먼저 · `ing-20261216-forum-frankenstein-halli-galli`
-- 선택한 글의 본문과 답글을 만드는 단계 → `worldbuilding-via-forum-index` § 한 줄을 골라 열기 · `ing-20261216-forum-frankenstein-halli-galli`
-- 가상 게시판이 보여 주는 세계의 범위 → `worldbuilding-via-forum-index` § 게시판에서도 세계는 일부만 보인다 · `ing-20261216-forum-frankenstein-halli-galli`
 
 ## 철학·심리 (7)
 

@@ -349,7 +349,7 @@
 - **[취향 계산기의 스타일 대수: 생성 가능한 양식과 가상 취향체](wiki/taste-calculator-style-algebra.md)** · 별칭: 스타일 대수, 취향체 중층구조, Style Algebra, Taste Calculator Style Algebra, 생성 가능한 스타일 공간 · 수정: 2026-11-16 · 검토: 독립 설계 기초 논문 0.1 · 수학적 내부 예제 제시 · 실증 미검증
   - 객체의 하층·중층·상층과 이를 가로지르는 스타일을 구분하고 판정 대수와 별도의 생성 규칙, 선형독립 판정과 자유도의 차이, 관찰·가능 동치, 가상 취향체를 연구하는 형식 설계 문서.
   - [문서 페이지](https://belorin.github.io/notes/taste-calculator-style-algebra/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/taste-calculator-style-algebra.md)
-- **[세계는 하나의 극장이다: 배역과 가면에서 주체의 생성까지](wiki/theatrum-mundi-philosophy.md)** · 별칭: 세계극장론, Theatrum Mundi, 세계는 하나의 극장, 들뢰즈 극화의 방법, 페르소나와 가면 · 수정: 2026-11-27 · 검토: 독립 원고 · 내부 총합
+- **[세계는 하나의 극장이다: 배역과 가면에서 주체의 생성까지](wiki/theatrum-mundi-philosophy.md)** · 별칭: 세계극장론, Theatrum Mundi, 세계는 하나의 극장, 들뢰즈 극화의 방법, 페르소나와 가면 · 수정: 2026-12-16 · 검토: 독립 원고 · 내부 총합
   - 플라톤·스토아·중세·셰익스피어부터 홉스·스미스·니체·융·고프먼·들뢰즈·버틀러까지 세계극장의 구조 변화를 추적한다.
   - [문서 페이지](https://belorin.github.io/notes/theatrum-mundi-philosophy/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/theatrum-mundi-philosophy.md)
 - **[철학책의 숲과 AI의 지도: 결론을 아는 것과 읽어 나가는 것](wiki/philosophy-reading-ai-map.md)** · 별칭: 철학책의 숲, 철학책과 AI 요약, 철학책의 숲과 AI의 지도 · 수정: 2026-12-16 · 검토: 내부 총합 · 해석과 독해 사례 중심
