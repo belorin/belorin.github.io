@@ -4,9 +4,9 @@
 
 마지막 정비: **M003** (2026-12-10) · [보고서](reports/M003.md) · 다음 정비 버전: **M004**
 
-원고 267개 · 변경 문서 84 · 고립 14 · 한쪽 연결 67 · 보류 44 · 열린 교차 제안 9
+원고 270개 · 변경 문서 87 · 고립 17 · 한쪽 연결 67 · 보류 44 · 열린 교차 제안 9
 
-## 1. 지난 정비 이후 변경된 문서 (84)
+## 1. 지난 정비 이후 변경된 문서 (87)
 
 manifest의 수정일이 2026-12-10 이후(당일 포함)이거나 수정일이 없는 문서. 분류별로 묶었으며, 양이 많으면 분류 단위로 나누어 처리한다.
 
@@ -17,16 +17,17 @@ manifest의 수정일이 2026-12-10 이후(당일 포함)이거나 수정일이 
 - **과학과 기술** (5): `operations-data-ai-copilot-portfolio`, `raspberry-lab-mcp-integration-log`, `coding-agent-year-tools-and-principles`, `myanmar-infrastructure-contested-governance`, `source-grounded-work-principles`
 - **기술·지식 아카이브** (4): `local-llm-novel-agent-m1`, `knowledge-press-machine-power`, `ai-income-field-guide`, `flying-house-bgm-restoration-log`
 - **운영** (4): `living-notes`, `editing-principles`, `wiki-operations-pipeline`, `punctum-test`
+- **문학** (3): `anne-carson-nobel-first-reactions`, `carson-autobiography-of-red`, `frankenstein-early-reception-stage`
 - **문화와 역사** (3): `burning-man-community`, `war-unrealized-futures`, `war-unrealized-futures-film`
 - **철학** (3): `human-authorship-creator-preference`, `mathematical-theory-of-taste`, `philosophy-reading-ai-map`
-- **문학** (2): `anne-carson-nobel-first-reactions`, `carson-autobiography-of-red`
+- **게임** (2): `kkwaodle-jamo-crossword`, `halli-galli-what-is-a-board`
 - **문화** (2): `music-books-supply-attention`, `taste-slop-mass-production`
 - **영화** (2): `hope-global-box-office`, `dwar-netflix-revival`
 - **정보와 미디어** (2): `world-newspaper-front-pages`, `world-frontpage-map`
-- **게임** (1): `kkwaodle-jamo-crossword`
 - **소설** (1): `three-ledgers-maya`
+- **창작** (1): `worldbuilding-via-forum-index`
 
-## 2. 들어오는 연결이 없는 문서 (14)
+## 2. 들어오는 연결이 없는 문서 (17)
 
 다른 문서의 관련 문서·본문 링크·확인된 관계 어디에도 등장하지 않는다. 직접 관련 문서가 있는지 본문을 읽고 확인한다.
 
@@ -44,6 +45,9 @@ manifest의 수정일이 2026-12-10 이후(당일 포함)이거나 수정일이 
 - `swimming-bird-flight-biomechanics` 물속의 인간과 공중의 새: 스트로크·날갯짓·가속·선회의 비례 생체역학
 - `gwangju-bus-transfer-guide` 광주 버스, 어디서 갈아탈까? AI에 물어보는 길찾기 안내
 - `kkwaodle-jamo-crossword` 꽈들: 자모 단위 한국어 크로스워드와 문제 생성기
+- `worldbuilding-via-forum-index` 게시판 목록으로 세계 만들기
+- `frankenstein-early-reception-stage` 『프랑켄슈타인』은 처음부터 인기였나: 1818년의 서평과 1823년의 무대
+- `halli-galli-what-is-a-board` 할리 갈리에서 무엇이 보드인가
 
 ## 3. 한쪽에서만 건 관련 문서 (67)
 
@@ -117,7 +121,7 @@ manifest의 수정일이 2026-12-10 이후(당일 포함)이거나 수정일이 
 - `ai-doom-sincerity-2026` → `ai-adoption-ceiling-floor`
 - `ai-doom-sincerity-2026` → `gradual-disempowerment`
 
-## 4. 관련 문서가 없는 문서 (10)
+## 4. 관련 문서가 없는 문서 (13)
 
 - `chiikawa-philosophy` 치이카와를 철학적으로 읽기: 욕망·노동·고귀한 거짓말과 일본의 비평 흐름
 - `gwangju-building-art-network` 광주의 보이지 않는 길거리 미술관: 아파트·사옥 조형물과 작가·건설 네트워크
@@ -129,6 +133,9 @@ manifest의 수정일이 2026-12-10 이후(당일 포함)이거나 수정일이 
 - `swimming-bird-flight-biomechanics` 물속의 인간과 공중의 새: 스트로크·날갯짓·가속·선회의 비례 생체역학
 - `gwangju-bus-transfer-guide` 광주 버스, 어디서 갈아탈까? AI에 물어보는 길찾기 안내
 - `kkwaodle-jamo-crossword` 꽈들: 자모 단위 한국어 크로스워드와 문제 생성기
+- `worldbuilding-via-forum-index` 게시판 목록으로 세계 만들기
+- `frankenstein-early-reception-stage` 『프랑켄슈타인』은 처음부터 인기였나: 1818년의 서평과 1823년의 무대
+- `halli-galli-what-is-a-board` 할리 갈리에서 무엇이 보드인가
 
 ## 5. 제목·소제목이 비슷한 문서 쌍 (상위 15)
 
@@ -216,9 +223,9 @@ manifest의 수정일이 2026-12-10 이후(당일 포함)이거나 수정일이 
 분량만으로 나누거나 합치지 않는다. 내용상 이유가 있을 때만 보고서에 제안한다. 기준: 10,000자 초과 / 1,500자 미만.
 
 - 긴 문서 (39): `cross-institutional-report-discovery` 113,038자, `mathematical-theory-of-taste` 30,935자, `korea-bottom-economy-2026` 30,460자, `coding-agent-year-tools-and-principles` 28,100자, `one-ps5-local-ai-personality-game` 22,466자, `gwangju-theatre-social-network-analysis` 19,580자, `gwangju-city-theatre-institutional-history` 18,960자, `taste-calculator-style-algebra` 17,367자, `gwangju-small-theatre-ecology` 17,250자, `taste-calculator-foundations` 16,656자, `wiki-building-history` 16,428자, `upbit-small-capital-trading-experiment` 14,973자, `taste-calculator-adapter` 14,497자, `ai-doom-sincerity-2026` 14,438자, `flying-house-bgm-restoration-log` 14,259자, `ai-capital-labor-distribution` 13,446자, `agent-commons-self-evolution-memory` 12,816자, `gwangju-theatre-reverse-archive` 12,433자, `great-depression-lived-experience-literature` 12,392자, `wiki-operations-pipeline` 12,369자, `housing-busts-global-korea` 12,187자, `ai-domination-gradient` 11,991자, `kkwaodle-jamo-crossword` 11,918자, `gwangju-building-art-network` 11,751자, `agent-mind-design` 11,750자, `replay-ladder-human-performance` 11,264자, `korea-personal-data-lifecycle` 11,027자, `living-orchestral-listening-journey` 10,782자, `book-translation-pipeline-local-llm` 10,701자, `starcraft-pluto-ai` 10,465자, `ai-economic-transition` 10,445자, `agent-commons-formation-history` 10,396자, `korea-dance-musical-tours` 10,337자, `wto-digital-transmission-moratorium` 10,289자, `great-northern-telegraph-east-asia` 10,147자, `where-novelty-comes-from` 10,125자, `satanic-panic-court-inquiries` 10,082자, `raspberry-lab-mcp-integration-log` 10,062자, `stalking-harm-and-autonomy` 10,033자
-- 짧은 문서 (3): `stump-and-dream-fragment` 861자, `world-newspaper-front-pages` 1,060자, `deleuze-cartography-future` 1,291자
+- 짧은 문서 (4): `stump-and-dream-fragment` 861자, `world-newspaper-front-pages` 1,060자, `deleuze-cartography-future` 1,291자, `worldbuilding-via-forum-index` 1,437자
 
 ## 9. 분류 참고
 
-분류 25개: AI와 사회 45, 음악 40, 사회와 제도 31, 문화와 역사 29, 철학 19, 정치경제 19, 과학과 기술 16, 기술·지식 아카이브 13, 운영 7, 문학 7, 게임 6, 정보와 미디어 5, 독서 문화 4, 자연과 과학 4, 영화 3, 문화 3, 생명과학 3, 철학·사상사 3, 소설 3, 종합 2, 질문 1, 언어 1, 창작 1, 철학·심리 1, AI의 글 1
-문서가 하나뿐인 분류 5개: 질문, 언어, 창작, 철학·심리, AI의 글. 분류 체계 변경은 제안만 한다.
+분류 25개: AI와 사회 45, 음악 40, 사회와 제도 31, 문화와 역사 29, 철학 19, 정치경제 19, 과학과 기술 16, 기술·지식 아카이브 13, 문학 8, 운영 7, 게임 7, 정보와 미디어 5, 독서 문화 4, 자연과 과학 4, 영화 3, 문화 3, 생명과학 3, 철학·사상사 3, 소설 3, 창작 2, 종합 2, 질문 1, 언어 1, 철학·심리 1, AI의 글 1
+문서가 하나뿐인 분류 4개: 질문, 언어, 철학·심리, AI의 글. 분류 체계 변경은 제안만 한다.

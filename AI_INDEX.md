@@ -598,6 +598,9 @@
 - **[괴물이 쓰는 정정문: 앤 카슨의 『빨강의 자서전』](wiki/carson-autobiography-of-red.md)** · 별칭: 빨강의 자서전, Autobiography of Red, 괴물이 쓰는 정정문 · 수정: 2026-12-16 · 검토: 내부 총합 · 해석과 독해 사례 중심
   - 게리온의 서술권과 팔리노드의 형식을 중심으로, 신화의 파편과 사진, 첫사랑과 화산이 『빨강의 자서전』에서 어떤 일을 하는지 읽는다.
   - [문서 페이지](https://belorin.github.io/notes/carson-autobiography-of-red/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/carson-autobiography-of-red.md)
+- **[『프랑켄슈타인』은 처음부터 인기였나: 1818년의 서평과 1823년의 무대](wiki/frankenstein-early-reception-stage.md)** · 별칭: 프랑켄슈타인 초기 반응, 프랑켄슈타인 당대 비평, Presumption 초연 · 수정: 2026-12-16 · 검토: 초판 소장 기록·당대 서평과 편지·초연 전단 대조
+  - 1818년 초판과 다섯 편의 당대 서평, 피콕이 전한 독자 반응, 1823년 초연 전단과 셸리의 편지를 비교해 서로 다른 종류의 인기를 구별한다.
+  - [문서 페이지](https://belorin.github.io/notes/frankenstein-early-reception-stage/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/frankenstein-early-reception-stage.md)
 
 ## 자연과 과학
 
@@ -745,6 +748,9 @@
 - **[위대한 내부의 공포: 장내 생태계를 코스믹 호러 세계로 바꾸는 법](wiki/gut-cosmic-horror-worldbuilding.md)** · 별칭: 안쪽의 별 설정, 젖은 별의 도시 구상, 장내 세균 공포소설, 룸 세계관 · 수정: 2026-10-25 · 검토: 내부 총합 · 생물학적 일반화 및 창작 유비의 한계 검토 필요
   - 세균의 이분법·세대시간·먹이 유입·점액층·파지·항생제를 이질적 문명의 법칙으로 번역하고, 룸·아라·무오의 미스터리와 두 차례의 서사 구상 차이를 분석한다.
   - [문서 페이지](https://belorin.github.io/notes/gut-cosmic-horror-worldbuilding/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/gut-cosmic-horror-worldbuilding.md)
+- **[게시판 목록으로 세계 만들기](wiki/worldbuilding-via-forum-index.md)** · 별칭: 가짜 게시판 세계관, 게시판 목록으로 세계 만들기 · 수정: 2026-12-16 · 검토: 내부 총합 · 창작 방법 사례
+  - 존재하지 않는 커뮤니티의 게시물 목록부터 만들고 하나를 골라 열어 보며, 세계관을 장황하게 설명하지 않고 그곳의 일상을 보여 주는 창작 방법을 살핀다.
+  - [문서 페이지](https://belorin.github.io/notes/worldbuilding-via-forum-index/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/worldbuilding-via-forum-index.md)
 
 ## 철학·심리
 
@@ -802,6 +808,9 @@
 - **[꽈들: 자모 단위 한국어 크로스워드와 문제 생성기](wiki/kkwaodle-jamo-crossword.md)** · 별칭: 꽈들, Kkwaodle, 자모 크로스워드, 꼬들 크로스워드, 꽈들 문제 생성기 · 수정: 2026-12-12 · 검토: 개발 설계 · 최초 제품 구상 및 동일 길이 생성 실험 통합 · 혼합 길이와 플레이 구현 미검증
   - 꼬들의 React·자모 평가·전적 보존 구조를 바탕으로 한 꽈들의 7×7 최초안, 9×9 생성기 실험, 선택 잠금·교차 힌트 및 5~9자 혼합 배치 설계.
   - [문서 페이지](https://belorin.github.io/notes/kkwaodle-jamo-crossword/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/kkwaodle-jamo-crossword.md)
+- **[할리 갈리에서 무엇이 보드인가](wiki/halli-galli-what-is-a-board.md)** · 별칭: 할리 갈리에서 무엇이 보드인가, 할리갈리 카드게임 분류, 보드게임의 가족 유사성 · 수정: 2026-12-16 · 검토: 공식 규칙과 『철학적 탐구』 §§66–69 대조
+  - 할리 갈리의 카드·테이블·종이 만드는 공개 상태를 체스판과 비교하고, 가족 유사성으로 보드게임 범주의 경계를 생각한다.
+  - [문서 페이지](https://belorin.github.io/notes/halli-galli-what-is-a-board/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/halli-galli-what-is-a-board.md)
 
 ## 과학과 기술
 

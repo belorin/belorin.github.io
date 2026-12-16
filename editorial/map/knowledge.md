@@ -3,7 +3,7 @@
 > 자동 생성(`scripts/build-wiki-map.mjs`). 직접 수정하지 않는다. 편집 장부(`editorial/ingestions/`)의 기록을 뒤집은 것이며 새 요약을 담지 않는다.
 > **통째로 읽지 말고 낱말로 검색한다.** 검색에 걸리지 않았다고 미반영이라고 단정하지 않는다. 장부 도입 이전 원고는 여기 없으므로 문서 카드의 절 목차로도 찾는다. 반영 여부의 최종 판정은 해당 절 본문을 읽고 한다.
 
-장부 지식 항목 1954개 · 형식: 표제 → `문서` § 절 · `처리 배치`
+장부 지식 항목 1964개 · 형식: 표제 → `문서` § 절 · `처리 배치`
 
 ## 보류 항목 (44)
 
@@ -1585,7 +1585,7 @@
 - 베토벤 교향곡 제9번 세 단체 공동 참여 인원 집계 → `camerata-jeonnam-roster` § 합동 공연 인원 집계 · `ing-20261126-beethoven9-combined-choirs`
 - 시즌 스냅샷과 연극 제작 추적의 공통 기반 → `gwangju-symphony-roster` § 장르별 연구와 통합 아카이브 · `ing-20261129-gwangju-performing-arts-reverse`
 
-## 게임 (97)
+## 게임 (100)
 
 분류는 첫 반영 문서 기준이다. 여러 분야에 걸친 항목은 한 분류에만 실리므로 분류로 범위를 좁히지 말고 검색한다.
 
@@ -1686,6 +1686,9 @@
 - 문자 치환과 Base64의 가역성 및 보호 한계 → `kkwaodle-jamo-crossword` § 꼬들의 전적 보존과 공유 코드 · `ing-20261212-kordle-architecture-kkwaodle-play`
 - 연속 정답 기호의 3년 구간 확장 → `kkwaodle-jamo-crossword` § 꼬들의 전적 보존과 공유 코드 · `ing-20261212-kordle-architecture-kkwaodle-play`
 - 구형 분석 이벤트의 중복 가능성과 자동 광고 빈 레이아웃 → `kkwaodle-jamo-crossword` § 구형 꼬들의 분석과 광고 배치 · `ing-20261212-kordle-architecture-kkwaodle-play`
+- 할리 갈리에서 종을 칠 수 있는 상태 → `halli-galli-what-is-a-board` § 할리 갈리에서 무엇이 보드인가 · `ing-20261216-forum-frankenstein-halli-galli`
+- 물리적 판과 규칙이 정하는 공개 상태 → `halli-galli-what-is-a-board` § 판을 함께 읽는 상태로 볼 때 · `ing-20261216-forum-frankenstein-halli-galli`
+- 가족 유사성과 목적에 따라 정하는 게임의 범주 → `halli-galli-what-is-a-board` § 가족 유사성이 해 주는 일 · `ing-20261216-forum-frankenstein-halli-galli`
 
 ## 운영 (77)
 
@@ -1769,7 +1772,7 @@
 - 선언형과 최소형 지시문 → `punctum-test` § 실험 지시문: 선언형과 최소형 · `ing-20261216-punctum-test`
 - 독립 세션 비교와 평가의 미확정 상태 → `punctum-test` § 아직 정해지지 않은 것 · `ing-20261216-punctum-test`
 
-## 문학 (44)
+## 문학 (48)
 
 분류는 첫 반영 문서 기준이다. 여러 분야에 걸친 항목은 한 분류에만 실리므로 분류로 범위를 좁히지 말고 검색한다.
 
@@ -1817,6 +1820,10 @@
 - 사진 프레임으로 쓰는 3인칭 자서전 → `carson-autobiography-of-red` § 사진으로 자서전을 쓴다는 것 · `ing-20261216-carson-philosophy-reading`
 - 사랑의 비대칭과 화산을 보는 거리 → `carson-autobiography-of-red` § 같은 사랑을 다른 크기로 산다 · `ing-20261216-carson-philosophy-reading`
 - 카슨 작품을 이어 읽는 네 갈래 → `carson-autobiography-of-red` § 이어 읽기 · `ing-20261216-carson-philosophy-reading`
+- 1818년 익명 초판과 다섯 편의 서평 → `frankenstein-early-reception-stage` § 1818년: 어떤 대목을 두고 평이 갈렸나 · `ing-20261216-forum-frankenstein-halli-galli`
+- 도덕적 비판과 종교계 규탄의 구분 → `frankenstein-early-reception-stage` § 도덕적 비판과 종교계의 규탄은 같은가 · `ing-20261216-forum-frankenstein-halli-galli`
+- 피콕의 서신과 출판 부수의 증거 범위 → `frankenstein-early-reception-stage` § 책이 회자됐다는 증거와 책이 팔렸다는 증거 · `ing-20261216-forum-frankenstein-halli-galli`
+- 1823년 초연 전단·제2판·셸리의 관극 편지 → `frankenstein-early-reception-stage` § 1823년: 무대에서 다른 관객을 만나다 · `ing-20261216-forum-frankenstein-halli-galli`
 
 ## 독서 문화 (28)
 
@@ -2047,6 +2054,19 @@
 - rump의 별개 의미와 어원 → `romp-etymology` § rump와의 구분 · `ing-20261023-burning-man-romp`
 - 기원 사료·사전 원문·용례 연대의 검토 상태 → `romp-etymology` § 검토 상태; `burning-man-community` § 검토 상태 · `ing-20261023-burning-man-romp`
 
+## 창작 (8)
+
+분류는 첫 반영 문서 기준이다. 여러 분야에 걸친 항목은 한 분류에만 실리므로 분류로 범위를 좁히지 말고 검색한다.
+
+- 세계 해설 선행의 몰입 한계와 사건 중심 서사 개편 → `gut-cosmic-horror-worldbuilding` § 최초 구상의 성과와 한계: 젖은 별의 도시 · `ing-20261025-fruit-gut-horror`
+- 룸·아라·무오·렌·세르와 탐험 동료의 서사적 역할 → `gut-cosmic-horror-worldbuilding` § 인물의 동기와 곁가지의 배치 · `ing-20261025-fruit-gut-horror`
+- 고장·단서·위험·상류 탐험·귀환으로 이어지는 공포서사 → `gut-cosmic-horror-worldbuilding` § 사건으로 전진하는 다섯 단계 · `ing-20261025-fruit-gut-horror`
+- 항생제·파지·미생물 분열을 판타지의 세계 법칙으로 번안 → `gut-cosmic-horror-worldbuilding` § 생물학에서 가져오되 문학적으로 비틀 부분 · `ing-20261025-fruit-gut-horror`
+- 세계가 더 큰 숙주의 내부라는 무관심의 공포와 암시적 결말 → `gut-cosmic-horror-worldbuilding` § 러브크래프트식 공포가 요구하는 주인공의 위치 · `ing-20261025-fruit-gut-horror`
+- 게시판 목록을 먼저 만드는 창작 → `worldbuilding-via-forum-index` § 본문보다 목록을 먼저 · `ing-20261216-forum-frankenstein-halli-galli`
+- 선택한 글의 본문과 답글을 만드는 단계 → `worldbuilding-via-forum-index` § 한 줄을 골라 열기 · `ing-20261216-forum-frankenstein-halli-galli`
+- 가상 게시판이 보여 주는 세계의 범위 → `worldbuilding-via-forum-index` § 게시판에서도 세계는 일부만 보인다 · `ing-20261216-forum-frankenstein-halli-galli`
+
 ## 철학·심리 (7)
 
 분류는 첫 반영 문서 기준이다. 여러 분야에 걸친 항목은 한 분류에만 실리므로 분류로 범위를 좁히지 말고 검색한다.
@@ -2058,16 +2078,6 @@
 - 수면 기억·정서·TMR·AI 꿈 보고 분석 → `freud-dreams-modern-science` § 기억, 정서, 창의성과 꿈 공학 · `ing-20261026-dreams-lacan-philosophy-power`
 - 악몽 치료와 정신역동적 꿈 작업 → `freud-dreams-modern-science` § 치료실의 꿈과 악몽 · `ing-20261026-dreams-lacan-philosophy-power`
 - 무의식·자아·초자아·원초아의 현대적 해석 → `freud-dreams-modern-science` § 이드·자아·초자아와 무의식은 지금 어디에 있는가 · `ing-20261026-dreams-lacan-philosophy-power`
-
-## 창작 (5)
-
-분류는 첫 반영 문서 기준이다. 여러 분야에 걸친 항목은 한 분류에만 실리므로 분류로 범위를 좁히지 말고 검색한다.
-
-- 세계 해설 선행의 몰입 한계와 사건 중심 서사 개편 → `gut-cosmic-horror-worldbuilding` § 최초 구상의 성과와 한계: 젖은 별의 도시 · `ing-20261025-fruit-gut-horror`
-- 룸·아라·무오·렌·세르와 탐험 동료의 서사적 역할 → `gut-cosmic-horror-worldbuilding` § 인물의 동기와 곁가지의 배치 · `ing-20261025-fruit-gut-horror`
-- 고장·단서·위험·상류 탐험·귀환으로 이어지는 공포서사 → `gut-cosmic-horror-worldbuilding` § 사건으로 전진하는 다섯 단계 · `ing-20261025-fruit-gut-horror`
-- 항생제·파지·미생물 분열을 판타지의 세계 법칙으로 번안 → `gut-cosmic-horror-worldbuilding` § 생물학에서 가져오되 문학적으로 비틀 부분 · `ing-20261025-fruit-gut-horror`
-- 세계가 더 큰 숙주의 내부라는 무관심의 공포와 암시적 결말 → `gut-cosmic-horror-worldbuilding` § 러브크래프트식 공포가 요구하는 주인공의 위치 · `ing-20261025-fruit-gut-horror`
 
 ## 소설 (3)
 
