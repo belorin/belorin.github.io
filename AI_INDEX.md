@@ -295,6 +295,9 @@
 - **[인구를 소모하는 전쟁과 러시아의 자동화: 여성 노동·중국 로봇·피지컬 AI](wiki/russia-war-ai-demography.md)** · 별칭: 러시아 전쟁과 인구 자동화, 중국 로봇 러시아 실증, 전쟁과 휴머노이드 · 수정: 2026-12-14 · 검토: 내부 총합 · 자료 후보 및 2026년 수치 원문 재검증 필요
   - 러시아의 청년층 감소와 노동 공급 변화, 여성의 역할, 자체 AI와 중국산 로봇의 도입 가능성, 무인체계와 점령의 차이를 살핀다.
   - [문서 페이지](https://belorin.github.io/notes/russia-war-ai-demography/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/russia-war-ai-demography.md)
+- **[2026년 AI 업계 종말론은 어디까지 진심인가: 발언·비용·내부 위치로 본 판정](wiki/ai-doom-sincerity-2026.md)** · 별칭: AI 종말론 진정성 2026, AI 개발자 벙커 보도 · 수정: 2026-12-16 · 검토: 외부 보도 교차 확인 · 판정은 해석 · 일부 원문 미열람
+  - 2026년 AI 기업 경영진과 연구자의 종말론 발언을 말에 따른 비용, 반대 방향 행동, 퇴사자의 내부 위치로 판정하고, AI 개발자 벙커 보도의 사실 범위를 가린다.
+  - [문서 페이지](https://belorin.github.io/notes/ai-doom-sincerity-2026/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/ai-doom-sincerity-2026.md)
 
 ## 철학
 

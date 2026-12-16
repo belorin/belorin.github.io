@@ -3,7 +3,7 @@
 > 자동 생성(`scripts/build-wiki-map.mjs`). 직접 수정하지 않는다. 편집 장부(`editorial/ingestions/`)의 기록을 뒤집은 것이며 새 요약을 담지 않는다.
 > **통째로 읽지 말고 낱말로 검색한다.** 검색에 걸리지 않았다고 미반영이라고 단정하지 않는다. 장부 도입 이전 원고는 여기 없으므로 문서 카드의 절 목차로도 찾는다. 반영 여부의 최종 판정은 해당 절 본문을 읽고 한다.
 
-장부 지식 항목 1936개 · 형식: 표제 → `문서` § 절 · `처리 배치`
+장부 지식 항목 1946개 · 형식: 표제 → `문서` § 절 · `처리 배치`
 
 ## 보류 항목 (44)
 
@@ -52,7 +52,7 @@
 - 2026년 수치와 원문 및 통합 결산의 검증 → 반영 위치 없음 · `ing-20261210-myanmar-fragmented-governance` · pending — 외부 재조사 없이 기존 자료를 총합했으며 결산서·급여대장·일부 원문 미확인
 - 최신 전황 휴전 일정 사망 추정 및 인구 경제 세부 수치 검증 → 반영 위치 없음 · `ing-20261214-war-unrealized-futures` · pending — 원문 URL 및 동일 기준 시계열 확인이 필요한 개별 수치를 확정 사실로 반영하지 않음
 
-## AI와 사회 (343)
+## AI와 사회 (353)
 
 분류는 첫 반영 문서 기준이다. 여러 분야에 걸친 항목은 한 분류에만 실리므로 분류로 범위를 좁히지 말고 검색한다.
 
@@ -399,6 +399,16 @@
 - AI와 노동력 부족 → `russia-war-ai-demography` § AI와 노동력 부족 · `ing-20261214-war-unrealized-futures`
 - 중국의 실증 시장이 될 수 있는가 → `russia-war-ai-demography` § 중국의 실증 시장이 될 수 있는가 · `ing-20261214-war-unrealized-futures`
 - 로봇의 군사적 역할과 점령의 한계 → `russia-war-ai-demography` § 로봇의 군사적 역할과 점령의 한계 · `ing-20261214-war-unrealized-futures`
+- 말의 세기가 아니라 말에 따른 비용으로 진정성을 판정하는 기준 → `ai-doom-sincerity-2026` § 판정 기준 · `ing-20261216-ai-doom-sincerity`
+- 2026년 경영진의 종말론 발언과 같은 해 반대 방향 행동 → `ai-doom-sincerity-2026` § 경영진: 말은 커졌고 약속은 줄었다 · `ing-20261216-ai-doom-sincerity`
+- 감속 제안이 '다 같이 멈추면' 조건에 묶여 비용이 들지 않는 구조 → `ai-doom-sincerity-2026` § 정부의 반응 · `ing-20261216-ai-doom-sincerity`
+- 안전 문제로 퇴사한 연구자들과 치른 대가 → `ai-doom-sincerity-2026` § 연구자와 직원: 대가를 치른 사람은 모두 떠난 사람이다 · `ing-20261216-ai-doom-sincerity`
+- 퇴사자의 내부 직무와 최신 모델 접근 여부 → `ai-doom-sincerity-2026` § 퇴사자들은 안에서 무엇을 봤는가 · `ing-20261216-ai-doom-sincerity`
+- 종말론을 마케팅·규제 포획으로 보는 비판 → `ai-doom-sincerity-2026` § 마케팅으로 보는 쪽 · `ing-20261216-ai-doom-sincerity`
+- 실제 손해와 사고 기록을 근거로 한 반론 → `ai-doom-sincerity-2026` § 순수한 마케팅은 아니라고 보는 쪽 · `ing-20261216-ai-doom-sincerity`
+- 비용과 반대 행동 두 축의 발언자 분포 → `ai-doom-sincerity-2026` § 분포 · `ing-20261216-ai-doom-sincerity`
+- AI 개발자 벙커 구매 보도의 확인 범위 → `ai-doom-sincerity-2026` § 벙커 보도는 무엇이 사실인가 · `ing-20261216-ai-doom-sincerity`
+- 원문 미확인 및 엇갈리는 주장 → `ai-doom-sincerity-2026` § 아직 확인하지 못한 것 · `ing-20261216-ai-doom-sincerity`
 
 ## 문화와 역사 (238)
 

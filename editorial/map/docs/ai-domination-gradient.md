@@ -2,12 +2,12 @@
 
 > 자동 생성 문서 카드. 직접 수정하지 않는다. 판단은 반드시 아래 원고의 해당 절 본문을 읽고 한다.
 
-- id: `ai-domination-gradient` · 분류: AI와 사회 · 공개 · 원고: [wiki/ai-domination-gradient.md](../../../wiki/ai-domination-gradient.md) · 11,931자 · 절 22개
+- id: `ai-domination-gradient` · 분류: AI와 사회 · 공개 · 원고: [wiki/ai-domination-gradient.md](../../../wiki/ai-domination-gradient.md) · 11,991자 · 절 22개
 - 별칭: AI 지배의 농도, 매끄러운 지배, AI 인지 인프라, AI 지배는 이미 시작되었다
 - 요약: AI 지배를 미래의 쿠데타가 아니라 현재부터 짙어질 수 있는 농도로 보고, 매개·의존·지배를 구분하며 맥락적 경사, 여덟 층, 사고 출처, p(doom), 카산드라식 조기 탐지를 검토한다.
 - 태그: AI 지배, 인지 인프라, 맥락적 경사, 주변화, p(doom), 카산드라
 - 수정일: 2026-10-24 · 실제 증보일: 2026-10-24 · 검토: needs_review
-- 관련 문서: `ai-human-control-guide`, `gradual-disempowerment`, `disempowerment-measurement`, `llm-disempowerment-patterns`, `conversational-ai-persuasion`, `ai-mediated-human-change`
+- 관련 문서: `ai-human-control-guide`, `gradual-disempowerment`, `disempowerment-measurement`, `llm-disempowerment-patterns`, `conversational-ai-persuasion`, `ai-mediated-human-change`, `ai-doom-sincerity-2026`
 
 ## 절 목차
 
@@ -35,7 +35,7 @@
 - 메타적 실연: 생각의 지형을 누가 그리는가 · L194–200 · 371자 · `e9717a67` — AI와 인간이 함께 개념을 만들 때 반드시 한쪽이 다른 쪽을 명령하는 것은 아니다.
 - 미해결 질문 · L202–214 · 607자 · `6c67a223` — 이 관점이 실제 이론이 되려면 아직 여러 경계가 정해지지 않았다.
 - 근거와 검증 상태 · L216–224 · 860자 · `d45f2d5e` — 이 글은 외부 자료를 새로 조사하지 않고 기존 위키와 현재 접근 가능한 논의를 총합해 구성했다.
-- 관련 문서 · L226–232 · 306자 · `786b6803` — AI와 인간의 통제력: 장악·무력화·설득·접근권을 잇는 길잡이
+- 관련 문서 · L226–233 · 366자 · `1cad6a69` — AI와 인간의 통제력: 장악·무력화·설득·접근권을 잇는 길잡이
 
 ## 장부에 기록된 반영 지식
 

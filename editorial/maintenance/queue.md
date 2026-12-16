@@ -4,13 +4,13 @@
 
 마지막 정비: **M003** (2026-12-10) · [보고서](reports/M003.md) · 다음 정비 버전: **M004**
 
-원고 264개 · 변경 문서 79 · 고립 15 · 한쪽 연결 65 · 보류 44 · 열린 교차 제안 9
+원고 265개 · 변경 문서 80 · 고립 15 · 한쪽 연결 67 · 보류 44 · 열린 교차 제안 9
 
-## 1. 지난 정비 이후 변경된 문서 (79)
+## 1. 지난 정비 이후 변경된 문서 (80)
 
 manifest의 수정일이 2026-12-10 이후(당일 포함)이거나 수정일이 없는 문서. 분류별로 묶었으며, 양이 많으면 분류 단위로 나누어 처리한다.
 
-- **AI와 사회** (20): `ai-mediated-human-change`, `ai-human-control-guide`, `gradual-disempowerment`, `disempowerment-measurement`, `llm-disempowerment-patterns`, `conversational-ai-persuasion`, `ai-democracy-narrow-corridor`, `ai-economic-transition`, `ai-compute-scaling-inference`, `ai-hidden-labor-feeding-machine-2026`, `ai-adoption-ceiling-floor`, `owner-aligned-automated-power`, `ai-transition-monetary-order`, `data-center-world-capacity`, `african-ai-annotation-labor-2026`, `ai-agent-knowledge-ecology`, `rhizomatic-agent-commons`, `agent-commons-formation-history`, `agent-commons-self-evolution-memory`, `russia-war-ai-demography`
+- **AI와 사회** (21): `ai-mediated-human-change`, `ai-human-control-guide`, `gradual-disempowerment`, `disempowerment-measurement`, `llm-disempowerment-patterns`, `conversational-ai-persuasion`, `ai-democracy-narrow-corridor`, `ai-economic-transition`, `ai-compute-scaling-inference`, `ai-hidden-labor-feeding-machine-2026`, `ai-adoption-ceiling-floor`, `owner-aligned-automated-power`, `ai-transition-monetary-order`, `data-center-world-capacity`, `african-ai-annotation-labor-2026`, `ai-agent-knowledge-ecology`, `rhizomatic-agent-commons`, `agent-commons-formation-history`, `agent-commons-self-evolution-memory`, `russia-war-ai-demography`, `ai-doom-sincerity-2026`
 - **음악** (19): `double-bass`, `electric-bass`, `rhythm-section`, `big-band`, `brass-band`, `drum-kit`, `jazz-dialogue`, `circus-music-questions`, `jazz-history-plural`, `jazz-live-quartet-case`, `jazz-chronological-listening`, `jazz-career-path`, `silent-film-musician-labor`, `daisuke-soga-conductor-career`, `woodwind-reeds-material-history`, `orchestra-instrument-stereotypes`, `orchestra-repertoire-data-access`, `orchestra-living-composers-canon`, `world-orchestras-repertoire-2026`
 - **사회와 제도** (8): `dousureba-yokatta-family-psychiatry`, `utsunomiya-psychiatric-hospital-reform`, `ukraine-ground-drone-defense`, `russia-ukraine-war-endurance`, `hormuz-iran-war-naval-power-2026`, `global-bpo-labor-geography`, `myanmar-civil-war-fragmented-state`, `war-human-capital-long-loss`
 - **정치경제** (7): `state-hollowing-index`, `emmanuel-todd-western-defeat`, `todd-budapest-2025-reading`, `todd-dislocation-threats-2025-reading`, `korea-bottom-economy-reading`, `world-report-reading`, `myanmar-parallel-public-finance`
@@ -45,7 +45,7 @@ manifest의 수정일이 2026-12-10 이후(당일 포함)이거나 수정일이 
 - `gwangju-bus-transfer-guide` 광주 버스, 어디서 갈아탈까? AI에 물어보는 길찾기 안내
 - `kkwaodle-jamo-crossword` 꽈들: 자모 단위 한국어 크로스워드와 문제 생성기
 
-## 3. 한쪽에서만 건 관련 문서 (65)
+## 3. 한쪽에서만 건 관련 문서 (67)
 
 `A → B`는 A의 관련 문서에 B가 있으나 B에는 A가 없다는 뜻이다. 반대 방향도 직접 관련일 때만 맞춘다.
 
@@ -114,6 +114,8 @@ manifest의 수정일이 2026-12-10 이후(당일 포함)이거나 수정일이 
 - `knowledge-press-machine-power` → `wiki-building-history`
 - `knowledge-press-machine-power` → `agent-commons-self-evolution-memory`
 - `coding-agent-year-tools-and-principles` → `wiki-building-history`
+- `ai-doom-sincerity-2026` → `ai-adoption-ceiling-floor`
+- `ai-doom-sincerity-2026` → `gradual-disempowerment`
 
 ## 4. 관련 문서가 없는 문서 (11)
 
@@ -214,10 +216,10 @@ manifest의 수정일이 2026-12-10 이후(당일 포함)이거나 수정일이 
 
 분량만으로 나누거나 합치지 않는다. 내용상 이유가 있을 때만 보고서에 제안한다. 기준: 10,000자 초과 / 1,500자 미만.
 
-- 긴 문서 (38): `cross-institutional-report-discovery` 113,038자, `mathematical-theory-of-taste` 30,935자, `korea-bottom-economy-2026` 30,460자, `coding-agent-year-tools-and-principles` 28,100자, `one-ps5-local-ai-personality-game` 22,466자, `gwangju-theatre-social-network-analysis` 19,580자, `gwangju-city-theatre-institutional-history` 18,960자, `taste-calculator-style-algebra` 17,367자, `gwangju-small-theatre-ecology` 17,250자, `taste-calculator-foundations` 16,656자, `wiki-building-history` 16,428자, `upbit-small-capital-trading-experiment` 14,973자, `taste-calculator-adapter` 14,497자, `flying-house-bgm-restoration-log` 14,259자, `ai-capital-labor-distribution` 13,446자, `agent-commons-self-evolution-memory` 12,816자, `gwangju-theatre-reverse-archive` 12,433자, `great-depression-lived-experience-literature` 12,392자, `wiki-operations-pipeline` 12,369자, `housing-busts-global-korea` 12,187자, `ai-domination-gradient` 11,931자, `kkwaodle-jamo-crossword` 11,918자, `gwangju-building-art-network` 11,751자, `agent-mind-design` 11,750자, `replay-ladder-human-performance` 11,264자, `korea-personal-data-lifecycle` 11,027자, `living-orchestral-listening-journey` 10,782자, `book-translation-pipeline-local-llm` 10,701자, `starcraft-pluto-ai` 10,465자, `ai-economic-transition` 10,445자, `agent-commons-formation-history` 10,396자, `korea-dance-musical-tours` 10,337자, `wto-digital-transmission-moratorium` 10,289자, `great-northern-telegraph-east-asia` 10,147자, `where-novelty-comes-from` 10,125자, `satanic-panic-court-inquiries` 10,082자, `raspberry-lab-mcp-integration-log` 10,062자, `stalking-harm-and-autonomy` 10,033자
+- 긴 문서 (39): `cross-institutional-report-discovery` 113,038자, `mathematical-theory-of-taste` 30,935자, `korea-bottom-economy-2026` 30,460자, `coding-agent-year-tools-and-principles` 28,100자, `one-ps5-local-ai-personality-game` 22,466자, `gwangju-theatre-social-network-analysis` 19,580자, `gwangju-city-theatre-institutional-history` 18,960자, `taste-calculator-style-algebra` 17,367자, `gwangju-small-theatre-ecology` 17,250자, `taste-calculator-foundations` 16,656자, `wiki-building-history` 16,428자, `upbit-small-capital-trading-experiment` 14,973자, `taste-calculator-adapter` 14,497자, `ai-doom-sincerity-2026` 14,438자, `flying-house-bgm-restoration-log` 14,259자, `ai-capital-labor-distribution` 13,446자, `agent-commons-self-evolution-memory` 12,816자, `gwangju-theatre-reverse-archive` 12,433자, `great-depression-lived-experience-literature` 12,392자, `wiki-operations-pipeline` 12,369자, `housing-busts-global-korea` 12,187자, `ai-domination-gradient` 11,991자, `kkwaodle-jamo-crossword` 11,918자, `gwangju-building-art-network` 11,751자, `agent-mind-design` 11,750자, `replay-ladder-human-performance` 11,264자, `korea-personal-data-lifecycle` 11,027자, `living-orchestral-listening-journey` 10,782자, `book-translation-pipeline-local-llm` 10,701자, `starcraft-pluto-ai` 10,465자, `ai-economic-transition` 10,445자, `agent-commons-formation-history` 10,396자, `korea-dance-musical-tours` 10,337자, `wto-digital-transmission-moratorium` 10,289자, `great-northern-telegraph-east-asia` 10,147자, `where-novelty-comes-from` 10,125자, `satanic-panic-court-inquiries` 10,082자, `raspberry-lab-mcp-integration-log` 10,062자, `stalking-harm-and-autonomy` 10,033자
 - 짧은 문서 (3): `stump-and-dream-fragment` 861자, `world-newspaper-front-pages` 1,060자, `deleuze-cartography-future` 1,291자
 
 ## 9. 분류 참고
 
-분류 25개: AI와 사회 44, 음악 40, 사회와 제도 31, 문화와 역사 29, 정치경제 19, 철학 18, 과학과 기술 16, 기술·지식 아카이브 13, 운영 7, 문학 6, 게임 6, 정보와 미디어 5, 독서 문화 4, 자연과 과학 4, 영화 3, 문화 3, 생명과학 3, 철학·사상사 3, 소설 3, 종합 2, 질문 1, 언어 1, 창작 1, 철학·심리 1, AI의 글 1
+분류 25개: AI와 사회 45, 음악 40, 사회와 제도 31, 문화와 역사 29, 정치경제 19, 철학 18, 과학과 기술 16, 기술·지식 아카이브 13, 운영 7, 문학 6, 게임 6, 정보와 미디어 5, 독서 문화 4, 자연과 과학 4, 영화 3, 문화 3, 생명과학 3, 철학·사상사 3, 소설 3, 종합 2, 질문 1, 언어 1, 창작 1, 철학·심리 1, AI의 글 1
 문서가 하나뿐인 분류 5개: 질문, 언어, 창작, 철학·심리, AI의 글. 분류 체계 변경은 제안만 한다.

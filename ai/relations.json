@@ -15,7 +15,7 @@
     "wiki/manifest.json",
     "wiki/relations.json"
   ],
-  "edge_count": 1106,
+  "edge_count": 1112,
   "edges": [
     {
       "from": "living-notes",
@@ -1104,6 +1104,12 @@
       "basis": "manifest.related"
     },
     {
+      "from": "ai-human-control-guide",
+      "to": "ai-doom-sincerity-2026",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
       "from": "ai-takeover-human-recourse",
       "to": "ai-human-control-guide",
       "type": "related_to",
@@ -1982,6 +1988,12 @@
     {
       "from": "ai-domination-gradient",
       "to": "ai-mediated-human-change",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "ai-domination-gradient",
+      "to": "ai-doom-sincerity-2026",
       "type": "related_to",
       "basis": "manifest.related"
     },
@@ -6362,6 +6374,30 @@
     {
       "from": "world-frontpage-map",
       "to": "world-newspaper-front-pages",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "ai-doom-sincerity-2026",
+      "to": "ai-human-control-guide",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "ai-doom-sincerity-2026",
+      "to": "ai-domination-gradient",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "ai-doom-sincerity-2026",
+      "to": "ai-adoption-ceiling-floor",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "ai-doom-sincerity-2026",
+      "to": "gradual-disempowerment",
       "type": "related_to",
       "basis": "manifest.related"
     },
