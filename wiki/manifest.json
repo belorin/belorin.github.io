@@ -8899,7 +8899,8 @@
       ],
       "source": "내부 집계 · 일면 직접 열람 · 외부 미검증",
       "related": [
-        "world-newspaper-front-pages"
+        "world-newspaper-front-pages",
+        "korea-frontpage-map"
       ],
       "aliases": [
         "세계 일면 지도",
@@ -9249,6 +9250,37 @@
       "aliases": [
         "Ghérasim Luca 낭독",
         "게라심 루카의 시와 카메라"
+      ],
+      "review_state": "needs_review",
+      "last_enriched_on": "2026-12-16"
+    },
+    {
+      "path": "wiki/korea-frontpage-map.md",
+      "publish": true,
+      "order": 276,
+      "id": "korea-frontpage-map",
+      "title": "한국 일면 한 장 지도: 지역 대신 언론 묶음으로 본 압축 화면",
+      "category": "정보와 미디어",
+      "status": "버전 1 공개 · 2026-12-16판 1회 · 인쇄 1면 일부는 위쪽 절반만 확인 · 사건 묶기 AI 판단",
+      "updated": "2026-12-16",
+      "summary": "한국 매체 14곳을 보수·진보·경제·지역·방송 다섯 묶음에 같은 무게로 나눠 일면을 대응분석 지도와 묶음 비중표로 압축하고, 같은 사건의 다른 제목과 한 묶음이 비운 소식을 판단 층으로 짚은 한 장짜리 페이지와 그 방법·한계.",
+      "tags": [
+        "신문 1면",
+        "대응분석",
+        "의제 비교",
+        "언론 진영",
+        "데이터 시각화",
+        "AI 판단"
+      ],
+      "source": "내부 집계 · 일면·첫 화면 직접 열람 · 외부 미검증",
+      "related": [
+        "world-frontpage-map",
+        "world-newspaper-front-pages"
+      ],
+      "aliases": [
+        "한국 일면 지도",
+        "오늘 한국 일면 한 장으로",
+        "한국판 일면 지도"
       ],
       "review_state": "needs_review",
       "last_enriched_on": "2026-12-16"
