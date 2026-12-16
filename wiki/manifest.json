@@ -8667,7 +8667,8 @@
         "국가별 뉴스 비교"
       ],
       "related": [
-        "punctum-test"
+        "punctum-test",
+        "world-frontpage-map"
       ],
       "publish": true,
       "order": 256,
@@ -8869,6 +8870,36 @@
       "status": "창작 실험 · 평가 미확정",
       "updated": "2026-12-16",
       "source": "내부 총합 · 창작 시제품 · 외부 신규 조사 없음",
+      "review_state": "needs_review",
+      "last_enriched_on": "2026-12-16"
+    },
+    {
+      "path": "wiki/world-frontpage-map.md",
+      "publish": true,
+      "order": 263,
+      "id": "world-frontpage-map",
+      "title": "세계 일면 한 장 지도: 계산 층과 판단 층을 나눈 압축 화면",
+      "category": "정보와 미디어",
+      "status": "버전 1 공개 · 2026-12-16판 1회 · 사건 묶기 AI 판단",
+      "updated": "2026-12-16",
+      "summary": "세계 28개 신문 일면을 신문×사건 표의 대응분석으로 한 화면에 펼치고, 빈도로 안 보이는 빈자리와 반전을 AI 판단 층으로 따로 표시한 독립 페이지와 그 방법·한계.",
+      "tags": [
+        "신문 1면",
+        "대응분석",
+        "의제 비교",
+        "지역 균형",
+        "데이터 시각화",
+        "AI 판단"
+      ],
+      "source": "내부 집계 · 일면 직접 열람 · 외부 미검증",
+      "related": [
+        "world-newspaper-front-pages"
+      ],
+      "aliases": [
+        "세계 일면 지도",
+        "오늘 세계 일면 한 장으로",
+        "일면 대응분석"
+      ],
       "review_state": "needs_review",
       "last_enriched_on": "2026-12-16"
     }

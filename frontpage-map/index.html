@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>세계 일면 한 장</title>
+<meta name="claude:search" content="2026년 12월 16일 세계 28개 신문 일면을 한 화면에 압축한 지도입니다. 신문과 사건의 표를 대응분석으로 평면에 펼친 계산 층과, 적게 실렸지만 무게가 큰 소식을 짚는 AI 판단 층을 나눠 보여 줍니다. 쓴 신문과 빠진 지역, 수집처의 치우침도 함께 적었습니다.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+:root{color-scheme:light dark;
+ --bg:light-dark(#e9edf0,#16191c);--panel:light-dark(#d5dbe0,#1f2428);--ink:light-dark(#16191c,#eef1f3);
+ --ink2:light-dark(#4b545c,#a6b0b8);--line:light-dark(#9aa3ab,#4a535b);--soft:light-dark(#c4ccd3,#2c3237);
+ --ev:light-dark(#1b64be,#5aa2f0);--evf:light-dark(#257de0,#338ced);--red:light-dark(#c81e12,#ff5a4c);--pt-ring:light-dark(#e9edf0,#16191c)}
+:root[data-theme="light"]{color-scheme:light} :root[data-theme="dark"]{color-scheme:dark}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:13px/1.45 "Pretendard","Inter","Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic",system-ui,sans-serif}
+.wrap{max-width:1500px;margin:0 auto;padding:14px 20px 12px;display:grid;gap:12px;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);grid-template-areas:"hd hd" "map side" "ft ft"}
+header{grid-area:hd;display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 22px;border-bottom:2px solid var(--ink);padding-bottom:8px}
+h1{font:600 24px/1.1 "Inter Tight","Pretendard","Apple SD Gothic Neo","Noto Sans KR",sans-serif;margin:0;letter-spacing:-.01em}
+.meta{color:var(--ink2)}
+.key{margin-left:auto;display:flex;gap:16px;flex-wrap:wrap}
+.key span{display:inline-flex;align-items:center;gap:6px}
+.k-calc{width:14px;height:14px;background:var(--ink)} .k-ai{width:14px;height:14px;border:2px dashed var(--red)}
+section{background:var(--panel);border-radius:6px;padding:12px 14px}
+h2{font:600 15px/1.25 "Inter Tight","Pretendard","Apple SD Gothic Neo","Noto Sans KR",sans-serif;margin:0 0 2px}
+.sub{color:var(--ink2);margin:0 0 8px;font-size:12px}
+.tag{display:inline-block;font-size:11px;font-weight:600;padding:1px 6px;border-radius:3px;margin-right:6px;vertical-align:1px}
+.tag.c{background:var(--ink);color:var(--bg)} .tag.a{border:1.5px dashed var(--red);color:var(--red)}
+#map{grid-area:map;position:relative}
+.readout{position:absolute;right:16px;top:12px;text-align:right}
+.readout b{display:block;font:600 40px/1 "Inter Tight","Inter",sans-serif;letter-spacing:-.02em}
+.readout span{color:var(--ink2);font-size:12px}
+.mapbox{overflow-x:auto}
+svg.map{width:100%;height:auto;display:block;min-width:640px}
+.axis{stroke:var(--line);stroke-width:1} .axl{font-size:11px;fill:var(--ink2)}
+.crowd{fill:var(--soft);fill-opacity:.6;stroke:var(--line);stroke-dasharray:3 3}
+.crowdt{font-size:12px;fill:var(--ink);font-weight:600} .crowds{font-size:11px;fill:var(--ink2)}
+.lead{stroke:var(--line);stroke-width:1}
+.zone{fill:none;stroke:var(--ink2);stroke-dasharray:4 3} .inset{fill:var(--soft);fill-opacity:.35;stroke:var(--line)} .dot{fill:var(--ink2)}
+.o{fill:var(--ink);stroke:var(--pt-ring);stroke-width:2} .o.weak{fill:var(--pt-ring);stroke:var(--ink);stroke-width:1.5}
+.e{fill:var(--evf);stroke:var(--pt-ring);stroke-width:2} .e.weak{fill:var(--pt-ring);stroke:var(--evf);stroke-width:1.5}
+.lo{font-size:12px;font-weight:600;fill:var(--ink)} .le{font-size:12px;fill:var(--ev)}
+svg circle:hover,svg rect.e:hover{stroke-width:3}
+.legend{display:flex;flex-wrap:wrap;gap:4px 16px;color:var(--ink2);font-size:12px;margin:2px 0 10px}
+.legend i{display:inline-block;width:10px;height:10px;margin-right:5px;vertical-align:-1px}
+.li-o{border-radius:50%;background:var(--ink)} .li-e{background:var(--evf);border-radius:2px} .li-w{border-radius:50%;border:1.5px solid var(--ink)}
+.solo{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:4px 14px;border-top:1px solid var(--line);padding-top:8px}
+.solo h4{margin:0 0 3px;font-size:11px;color:var(--ink2);font-weight:600}
+.solo ul,.att{list-style:none;margin:0;padding:0}
+.solo li{display:grid;grid-template-columns:minmax(0,1fr) 34px 20px;align-items:center;gap:4px;font-size:11.5px;line-height:1.55}
+.nm{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.sb{height:6px;background:var(--soft);border-radius:3px;overflow:hidden} .sb b{display:block;height:100%;background:var(--ink2);border-radius:0 3px 3px 0}
+.pc{text-align:right;color:var(--ink2);font-variant-numeric:tabular-nums}
+#side{grid-area:side;display:flex;flex-direction:column;gap:12px}
+.att li{display:grid;grid-template-columns:minmax(0,9.5em) minmax(0,1fr) 30px 64px;align-items:center;gap:8px;padding:2.5px 0}
+.ev{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bar{height:8px;background:var(--soft);border-radius:4px} .bar b{display:block;height:100%;background:var(--evf);border-radius:0 4px 4px 0;min-width:4px}
+.n{text-align:right;font-variant-numeric:tabular-nums;color:var(--ink2)}
+.rg{display:flex;gap:2px} .rg i{width:8px;height:8px;border:1px solid var(--line);border-radius:1px} .rg i.on{background:var(--ink);border-color:var(--ink)}
+.ai{background:transparent;border:2px dashed var(--red);flex:1}
+.ai ol{margin:0;padding:0;list-style:none;display:grid;gap:9px}
+.ai li h3{margin:0 0 2px;font-size:13.5px;font-weight:600}
+.ai p{margin:0;font-size:12.3px}
+.ai .f::before{content:"확인";} .ai .g::before{content:"추론";}
+.ai .f::before,.ai .g::before{display:inline-block;font-size:10.5px;font-weight:600;padding:0 5px;border-radius:3px;margin-right:5px}
+.ai .f::before{background:var(--ink);color:var(--bg)} .ai .g::before{border:1px dashed var(--red);color:var(--red)}
+.ver{font:600 11px/1 system-ui,sans-serif;color:var(--ink2);border:1px solid var(--line);border-radius:3px;padding:2px 5px;vertical-align:3px}
+footer a{color:var(--ev)}
+footer{grid-area:ft;display:grid;grid-template-columns:2.2fr 1fr 1fr;gap:16px;font-size:11.5px;color:var(--ink2);border-top:2px solid var(--ink);padding-top:8px}
+footer h4{margin:0 0 2px;color:var(--ink);font-size:12px} footer p{margin:0} footer b{color:var(--ink);font-weight:600}
+@media (max-width:1100px){.wrap{grid-template-columns:1fr;grid-template-areas:"hd" "map" "side" "ft"} footer{grid-template-columns:1fr} .readout{position:static;text-align:left;margin:4px 0}}
+@media (max-width:640px){.solo{grid-template-columns:repeat(2,minmax(0,1fr))} .att li{grid-template-columns:minmax(0,8em) minmax(0,1fr) 28px} .rg{display:none} .key{margin-left:0}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+ <h1>오늘 세계 일면, 한 장으로 <span class="ver">버전 1</span></h1>
+ <span class="meta">2026년 12월 16일 · 6개 지역 28개 신문 · 일면 기사 143건 중 두 곳 이상이 함께 실은 사건 13건</span>
+ <span class="key"><span><i class="k-calc"></i>계산: 기사를 세고 겹침을 잰 것</span><span><i class="k-ai"></i>AI 판단: 빠진 것과 뒤집힌 것, 근거와 함께</span></span>
+</header>
+
+<section id="map">
+ <h2><span class="tag c">계산</span>누가 같은 이야기를 했나: 주목 지도</h2>
+ <p class="sub">가까이 있는 신문끼리 일면을 비슷하게 짰다는 뜻입니다. 지역마다 무게를 똑같이 줘서 신문 수가 많은 곳이 지도를 끌고 가지 않게 했습니다.</p>
+ <div class="readout"><b>42.5%</b><span>두 축이 담은 정보 (가로 26.7 + 세로 15.8)</span></div>
+ <div class="legend"><span><i class="li-o"></i>신문</span><span><i class="li-e"></i>여러 신문이 함께 실은 사건</span><span><i class="li-w"></i>속이 빈 표시: 이 평면에 30% 미만만 담김, 위치를 믿지 말 것</span></div>
+ <div class="mapbox"><svg viewBox="0 0 860 560" class="map" role="img" aria-label="28개 신문과 13개 공유 사건의 대응분석 지도">
+<line x1="212.7" y1="34" x2="212.7" y2="520" class="axis"/><line x1="40" y1="447.6" x2="840" y2="447.6" class="axis"/>
+<text x="840" y="548" class="axl" text-anchor="end">가로축 26.7% · 오른쪽일수록 이스라엘·팔레스타인 의제 →</text>
+<text x="40" y="20" class="axl">↑ 세로축 15.8% · 위로 갈수록 러시아·우크라이나 전쟁</text>
+<rect x="82.3" y="404.6" width="235.4" height="106.5" class="zone"/>
+<line x1="317.7" y1="404.6" x2="400" y2="66" class="lead"/><line x1="317.7" y1="511.0" x2="400" y2="372" class="lead"/>
+<text x="721.8" y="391.0" class="le">팔레스타인 수감자 사망</text>
+<text x="75.2" y="58.5" class="le">러·우 포로 교환</text>
+<text x="91.8" y="156.2" class="le">우크라이나 전쟁</text>
+<text x="467.0" y="442.0" class="le">EU 칼라스 중동 방문</text>
+<text x="708.8" y="425.5" class="le">서안 정착촌 확대</text>
+<text x="518.9" y="416.4" class="le">가자 보건·구호</text>
+<text x="354.7" y="454.9" class="le">이스라엘 새 정부</text>
+<text x="122.1" y="333.9" class="le">잔게주르 '트럼프 루트'</text>
+<text x="107.0" y="196.2" class="lo">Kyiv Independent</text>
+<text x="650.5" y="403.7" class="lo">Al-Quds</text>
+<text x="117.0" y="253.1" class="lo">TASS</text>
+<text x="597.2" y="434.7" class="lo">Haaretz</text>
+<circle cx="227.5" cy="471.5" r="2" class="dot"/>
+<circle cx="164.0" cy="474.1" r="2" class="dot"/>
+<circle cx="161.5" cy="471.2" r="2" class="dot"/>
+<circle cx="168.1" cy="478.6" r="2" class="dot"/>
+<circle cx="165.1" cy="475.2" r="2" class="dot"/>
+<circle cx="241.7" cy="458.4" r="2" class="dot"/>
+<circle cx="168.1" cy="478.6" r="2" class="dot"/>
+<circle cx="143.1" cy="436.2" r="2" class="dot"/>
+<circle cx="149.8" cy="413.5" r="2" class="dot"/>
+<circle cx="109.0" cy="249.1" r="5" class="o"><title>TASS (러시아, 12/16) · 평면에 담긴 정도 84% · 그 신문만 실은 기사 40%</title></circle>
+<circle cx="99.0" cy="192.2" r="5" class="o"><title>Kyiv Independent (우크라이나, 12/16) · 평면에 담긴 정도 90% · 그 신문만 실은 기사 36%</title></circle>
+<circle cx="589.2" cy="430.7" r="5" class="o"><title>Haaretz (이스라엘, 12/16) · 평면에 담긴 정도 72% · 그 신문만 실은 기사 33%</title></circle>
+<circle cx="676.5" cy="412.8" r="5" class="o"><title>Al-Quds (팔레스타인, 12/16) · 평면에 담긴 정도 88% · 그 신문만 실은 기사 18%</title></circle>
+<circle cx="150.3" cy="428.1" r="2" class="dot"/>
+<circle cx="300.7" cy="467.6" r="2" class="dot"/>
+<circle cx="159.0" cy="468.5" r="2" class="dot"/>
+<circle cx="168.1" cy="478.6" r="2" class="dot"/>
+<circle cx="280.1" cy="447.4" r="2" class="dot"/>
+<circle cx="168.1" cy="478.6" r="2" class="dot"/>
+<circle cx="227.2" cy="483.0" r="2" class="dot"/>
+<circle cx="162.9" cy="472.8" r="2" class="dot"/>
+<circle cx="152.5" cy="461.3" r="2" class="dot"/>
+<circle cx="164.5" cy="465.8" r="2" class="dot"/>
+<circle cx="164.8" cy="474.9" r="2" class="dot"/>
+<circle cx="120.8" cy="454.5" r="2" class="dot"/>
+<circle cx="156.0" cy="465.1" r="2" class="dot"/>
+<circle cx="157.7" cy="467.1" r="2" class="dot"/>
+<circle cx="164.8" cy="474.9" r="2" class="dot"/>
+<circle cx="152.3" cy="442.2" r="2" class="dot"/>
+<rect x="449.9" y="446.4" width="9" height="9" rx="1.5" class="e"><title>이스라엘 새 정부 · 5개 신문</title></rect>
+<rect x="79.3" y="147.7" width="9" height="9" rx="1.5" class="e"><title>우크라이나 전쟁 · 4개 신문</title></rect>
+<rect x="580.9" y="433.5" width="9" height="9" rx="1.5" class="e"><title>EU 칼라스 중동 방문 · 4개 신문</title></rect>
+<circle cx="232.2" cy="504.6" r="2" class="dot"/>
+<circle cx="191.7" cy="440.6" r="2" class="dot"/>
+<circle cx="96.8" cy="451.6" r="2" class="dot"/>
+<rect x="62.7" y="50.0" width="9" height="9" rx="1.5" class="e"><title>러·우 포로 교환 · 2개 신문</title></rect>
+<rect x="109.6" y="325.4" width="9" height="9" rx="1.5" class="e weak"><title>잔게주르 '트럼프 루트' · 2개 신문</title></rect>
+<rect x="750.2" y="403.9" width="9" height="9" rx="1.5" class="e"><title>서안 정착촌 확대 · 2개 신문</title></rect>
+<rect x="781.2" y="395.6" width="9" height="9" rx="1.5" class="e"><title>팔레스타인 수감자 사망 · 2개 신문</title></rect>
+<rect x="605.7" y="407.9" width="9" height="9" rx="1.5" class="e"><title>가자 보건·구호 · 2개 신문</title></rect>
+<circle cx="234.3" cy="461.5" r="2" class="dot"/>
+<circle cx="179.5" cy="465.3" r="2" class="dot"/>
+<rect x="400" y="66" width="440" height="306" rx="6" class="inset"/>
+<text x="400" y="58" class="axl">가운데 구역 확대 (점선 상자)</text>
+<line x1="640.9" y1="70" x2="640.9" y2="368" class="axis"/><line x1="404" y1="194.6" x2="836" y2="194.6" class="axis"/>
+<rect x="534.6" y="220.3" width="39.7" height="55.2" rx="6" class="crowd"/>
+<line x1="586.1" y1="237.0" x2="586.1" y2="216.0" class="lead"/>
+<line x1="449.8" y1="204.2" x2="449.8" y2="216.8" class="lead"/>
+<line x1="785.9" y1="242.4" x2="785.9" y2="229.8" class="lead"/>
+<line x1="561.5" y1="238.1" x2="591.5" y2="259.1" class="lead"/>
+<line x1="489.4" y1="211.0" x2="489.4" y2="232.0" class="lead"/>
+<line x1="688.7" y1="220.4" x2="734.7" y2="252.6" class="lead"/>
+<text x="532.4" y="212.5" class="le">그 신문만 실은 기사</text>
+<text x="459.2" y="185.9" class="le">G20 마이애미</text>
+<text x="410.0" y="228.3" class="le">중국 소비 부진</text>
+<text x="681.1" y="334.7" class="le">인도 아산솔 광산 사고</text>
+<text x="614.3" y="182.0" class="le">라오니 추장 사망</text>
+<text x="684.4" y="244.9" class="le">가자 안정화군</text>
+<text x="545.2" y="117.2" class="lo">Rzeczpospolita</text>
+<text x="754.3" y="226.3" class="lo">Arab News</text>
+<text x="503.2" y="158.3" class="lo">FT</text>
+<text x="591.5" y="270.6" class="lo">Jakarta Post</text>
+<text x="634.9" y="255.6" class="lo">NYT</text>
+<text x="450.2" y="243.5" class="lo">China Daily</text>
+<text x="546.1" y="152.0" class="lo">Hürriyet</text>
+<text x="658.4" y="198.1" class="lo">Ahram Online</text>
+<text x="633.1" y="296.3" class="lo">The Hindu</text>
+<text x="734.7" y="264.1" class="lo">Le Monde</text>
+<text x="528.6" y="291.5" class="crowdt" text-anchor="end">G20과 자국 기사만</text>
+<text x="528.6" y="306.5" class="crowdt" text-anchor="end">실은 14곳</text>
+<text x="528.6" y="321.5" class="crowds" text-anchor="end">이름은 아래 막대에</text>
+<line x1="530.6" y1="287.5" x2="534.6" y2="275.5" class="lead"/>
+<circle cx="665.2" cy="251.6" r="5" class="o weak"><title>NYT (미국, 12/15) · 평면에 담긴 정도 5% · 그 신문만 실은 기사 61%</title></circle>
+<circle cx="560.7" cy="257.8" r="5" class="o"><title>Le Devoir (캐나다, 12/16) · 평면에 담긴 정도 57% · 그 신문만 실은 기사 89%</title></circle>
+<circle cx="556.5" cy="251.0" r="5" class="o"><title>El Universal (멕시코, 12/15) · 평면에 담긴 정도 64% · 그 신문만 실은 기사 82%</title></circle>
+<circle cx="567.4" cy="268.5" r="5" class="o"><title>Clarín (아르헨티나, 12/16) · 평면에 담긴 정도 33% · 그 신문만 실은 기사 100%</title></circle>
+<circle cx="562.4" cy="260.5" r="5" class="o"><title>Estadão (브라질, 12/16) · 평면에 담긴 정도 51% · 그 신문만 실은 기사 92%</title></circle>
+<circle cx="688.7" cy="220.4" r="5" class="o weak"><title>Le Monde (프랑스, 12/16) · 평면에 담긴 정도 1% · 그 신문만 실은 기사 43%</title></circle>
+<circle cx="567.4" cy="268.5" r="5" class="o"><title>El País (스페인, 12/16) · 평면에 담긴 정도 33% · 그 신문만 실은 기사 100%</title></circle>
+<circle cx="526.1" cy="167.4" r="5" class="o weak"><title>FT (영국, 12/16) · 평면에 담긴 정도 11% · 그 신문만 실은 기사 79%</title></circle>
+<circle cx="537.2" cy="113.2" r="5" class="o"><title>Rzeczpospolita (폴란드, 12/16) · 평면에 담긴 정도 30% · 그 신문만 실은 기사 78%</title></circle>
+<circle cx="538.1" cy="148.0" r="5" class="o weak"><title>Hürriyet (튀르키예, 12/16) · 평면에 담긴 정도 4% · 그 신문만 실은 기사 64%</title></circle>
+<circle cx="785.9" cy="242.4" r="5" class="o weak"><title>Arab News (사우디, 12/16) · 평면에 담긴 정도 20% · 그 신문만 실은 기사 73%</title></circle>
+<circle cx="552.4" cy="244.5" r="5" class="o"><title>Punch (나이지리아, 12/16) · 평면에 담긴 정도 52% · 그 신문만 실은 기사 75%</title></circle>
+<circle cx="567.4" cy="268.5" r="5" class="o"><title>Daily Nation (케냐, 12/16) · 평면에 담긴 정도 33% · 그 신문만 실은 기사 100%</title></circle>
+<circle cx="752.1" cy="194.1" r="5" class="o weak"><title>Ahram Online (이집트, 12/15) · 평면에 담긴 정도 4% · 그 신문만 실은 기사 40%</title></circle>
+<circle cx="567.4" cy="268.5" r="5" class="o"><title>News24 (남아공, 12/16) · 평면에 담긴 정도 33% · 그 신문만 실은 기사 100%</title></circle>
+<circle cx="664.8" cy="279.2" r="5" class="o weak"><title>The Hindu (인도, 12/16) · 평면에 담긴 정도 3% · 그 신문만 실은 기사 64%</title></circle>
+<circle cx="558.8" cy="254.8" r="5" class="o"><title>Dawn (파키스탄, 12/16) · 평면에 담긴 정도 63% · 그 신문만 실은 기사 86%</title></circle>
+<circle cx="541.6" cy="227.3" r="5" class="o weak"><title>Straits Times (싱가포르, 12/16) · 평면에 담긴 정도 18% · 그 신문만 실은 기사 57%</title></circle>
+<circle cx="561.5" cy="238.1" r="5" class="o weak"><title>Jakarta Post (인도네시아, 12/16) · 평면에 담긴 정도 7% · 그 신문만 실은 기사 60%</title></circle>
+<circle cx="561.9" cy="259.8" r="5" class="o"><title>Inquirer (필리핀, 12/16) · 평면에 담긴 정도 53% · 그 신문만 실은 기사 91%</title></circle>
+<circle cx="489.4" cy="211.0" r="5" class="o weak"><title>China Daily (중국, 12/16) · 평면에 담긴 정도 5% · 그 신문만 실은 기사 29%</title></circle>
+<circle cx="547.4" cy="236.5" r="5" class="o"><title>동아일보 (한국, 12/16) · 평면에 담긴 정도 31% · 그 신문만 실은 기사 67%</title></circle>
+<circle cx="550.2" cy="241.1" r="5" class="o"><title>요미우리 (일본, 12/16) · 평면에 담긴 정도 42% · 그 신문만 실은 기사 71%</title></circle>
+<circle cx="561.9" cy="259.8" r="5" class="o"><title>SMH (호주, 12/16) · 평면에 담긴 정도 53% · 그 신문만 실은 기사 91%</title></circle>
+<rect x="536.9" y="177.4" width="9" height="9" rx="1.5" class="e weak"><title>G20 마이애미 · 20개 신문</title></rect>
+<rect x="668.6" y="326.2" width="9" height="9" rx="1.5" class="e weak"><title>인도 아산솔 광산 사고 · 2개 신문</title></rect>
+<rect x="601.8" y="173.5" width="9" height="9" rx="1.5" class="e weak"><title>라오니 추장 사망 · 2개 신문</title></rect>
+<rect x="445.3" y="199.7" width="9" height="9" rx="1.5" class="e weak"><title>중국 소비 부진 · 2개 신문</title></rect>
+<rect x="671.9" y="223.3" width="9" height="9" rx="1.5" class="e weak"><title>가자 안정화군 · 2개 신문</title></rect>
+<rect x="581.6" y="232.5" width="9" height="9" rx="1.5" class="e"><title>그 신문만 실은 기사를 모두 한 점으로 묶음</title></rect>
+</svg></div>
+ <div class="solo"><div><h4>미주</h4><ul><li title="아르헨티나 · 12/16"><span class="nm">Clarín</span><span class="sb"><b style="width:100%"></b></span><span class="pc">100</span></li><li title="브라질 · 12/16"><span class="nm">Estadão</span><span class="sb"><b style="width:92%"></b></span><span class="pc">92</span></li><li title="캐나다 · 12/16"><span class="nm">Le Devoir</span><span class="sb"><b style="width:89%"></b></span><span class="pc">89</span></li><li title="멕시코 · 12/15 · 하루 전 판"><span class="nm">El Universal</span><span class="sb"><b style="width:82%"></b></span><span class="pc">82</span></li><li title="미국 · 12/15 · 하루 전 판"><span class="nm">NYT</span><span class="sb"><b style="width:61%"></b></span><span class="pc">61</span></li></ul></div><div><h4>유럽</h4><ul><li title="스페인 · 12/16"><span class="nm">El País</span><span class="sb"><b style="width:100%"></b></span><span class="pc">100</span></li><li title="영국 · 12/16"><span class="nm">FT</span><span class="sb"><b style="width:79%"></b></span><span class="pc">79</span></li><li title="폴란드 · 12/16"><span class="nm">Rzeczpospolita</span><span class="sb"><b style="width:78%"></b></span><span class="pc">78</span></li><li title="프랑스 · 12/16"><span class="nm">Le Monde</span><span class="sb"><b style="width:43%"></b></span><span class="pc">43</span></li><li title="러시아 · 12/16 · 통신사 웹 첫 화면"><span class="nm">TASS</span><span class="sb"><b style="width:40%"></b></span><span class="pc">40</span></li><li title="우크라이나 · 12/16 · 웹 첫 화면"><span class="nm">Kyiv Independent</span><span class="sb"><b style="width:36%"></b></span><span class="pc">36</span></li></ul></div><div><h4>중동</h4><ul><li title="사우디 · 12/16"><span class="nm">Arab News</span><span class="sb"><b style="width:73%"></b></span><span class="pc">73</span></li><li title="튀르키예 · 12/16"><span class="nm">Hürriyet</span><span class="sb"><b style="width:64%"></b></span><span class="pc">64</span></li><li title="이스라엘 · 12/16"><span class="nm">Haaretz</span><span class="sb"><b style="width:33%"></b></span><span class="pc">33</span></li><li title="팔레스타인 · 12/16"><span class="nm">Al-Quds</span><span class="sb"><b style="width:18%"></b></span><span class="pc">18</span></li></ul></div><div><h4>아프리카</h4><ul><li title="케냐 · 12/16"><span class="nm">Daily Nation</span><span class="sb"><b style="width:100%"></b></span><span class="pc">100</span></li><li title="남아공 · 12/16 · 웹 첫 화면"><span class="nm">News24</span><span class="sb"><b style="width:100%"></b></span><span class="pc">100</span></li><li title="나이지리아 · 12/16"><span class="nm">Punch</span><span class="sb"><b style="width:75%"></b></span><span class="pc">75</span></li><li title="이집트 · 12/15 · 웹 첫 화면"><span class="nm">Ahram Online</span><span class="sb"><b style="width:40%"></b></span><span class="pc">40</span></li></ul></div><div><h4>남·동남아</h4><ul><li title="필리핀 · 12/16"><span class="nm">Inquirer</span><span class="sb"><b style="width:91%"></b></span><span class="pc">91</span></li><li title="파키스탄 · 12/16"><span class="nm">Dawn</span><span class="sb"><b style="width:86%"></b></span><span class="pc">86</span></li><li title="인도 · 12/16"><span class="nm">The Hindu</span><span class="sb"><b style="width:64%"></b></span><span class="pc">64</span></li><li title="인도네시아 · 12/16"><span class="nm">Jakarta Post</span><span class="sb"><b style="width:60%"></b></span><span class="pc">60</span></li><li title="싱가포르 · 12/16"><span class="nm">Straits Times</span><span class="sb"><b style="width:57%"></b></span><span class="pc">57</span></li></ul></div><div><h4>동아시아·오세아니아</h4><ul><li title="호주 · 12/16"><span class="nm">SMH</span><span class="sb"><b style="width:91%"></b></span><span class="pc">91</span></li><li title="일본 · 12/16"><span class="nm">요미우리</span><span class="sb"><b style="width:71%"></b></span><span class="pc">71</span></li><li title="한국 · 12/16"><span class="nm">동아일보</span><span class="sb"><b style="width:67%"></b></span><span class="pc">67</span></li><li title="중국 · 12/16"><span class="nm">China Daily</span><span class="sb"><b style="width:29%"></b></span><span class="pc">29</span></li></ul></div></div>
+ <p class="sub" style="margin:6px 0 0">막대: 일면 무게 중 그 신문만 실은 기사의 비중(%). 높을수록 오늘 일면을 자국 이야기로 채웠습니다.</p>
+</section>
+
+<div id="side">
+<section>
+ <h2><span class="tag c">계산</span>여러 지역이 함께 본 사건</h2>
+ <p class="sub">막대는 일면 크기에 지역 균형 가중을 곱한 주목도입니다. 오른쪽 칸은 6개 지역 중 어디서 실렸는지입니다 (미주·유럽·중동·아프리카·남동남아·동아시아 순).</p>
+ <ul class="att"><li><span class="ev">G20 마이애미</span><span class="bar"><b style="width:100%"></b></span><span class="n">20곳</span><span class="rg" title="NYT, Le Devoir, El Universal, Estadão, Le Monde, Rzeczpospolita, TASS, Kyiv Independent, Hürriyet, Punch, Ahram Online, The Hindu, Dawn, Straits Times, Jakarta Post, Inquirer, China Daily, 동아일보, 요미우리, SMH"><i class="on" title="미주"></i><i class="on" title="유럽"></i><i class="on" title="중동"></i><i class="on" title="아프리카"></i><i class="on" title="남·동남아"></i><i class="on" title="동아시아·오세아니아"></i></span></li><li><span class="ev">이스라엘 새 정부</span><span class="bar"><b style="width:25%"></b></span><span class="n">5곳</span><span class="rg" title="NYT, Le Monde, Haaretz, Al-Quds, Arab News"><i class="on" title="미주"></i><i class="on" title="유럽"></i><i class="on" title="중동"></i><i class="" title="아프리카"></i><i class="" title="남·동남아"></i><i class="" title="동아시아·오세아니아"></i></span></li><li><span class="ev">EU 칼라스 중동 방문</span><span class="bar"><b style="width:23%"></b></span><span class="n">4곳</span><span class="rg" title="Haaretz, Al-Quds, Arab News, The Hindu"><i class="" title="미주"></i><i class="" title="유럽"></i><i class="on" title="중동"></i><i class="" title="아프리카"></i><i class="on" title="남·동남아"></i><i class="" title="동아시아·오세아니아"></i></span></li><li><span class="ev">가자 보건·구호</span><span class="bar"><b style="width:15%"></b></span><span class="n">2곳</span><span class="rg" title="Al-Quds, Ahram Online"><i class="" title="미주"></i><i class="" title="유럽"></i><i class="on" title="중동"></i><i class="on" title="아프리카"></i><i class="" title="남·동남아"></i><i class="" title="동아시아·오세아니아"></i></span></li><li><span class="ev">우크라이나 전쟁</span><span class="bar"><b style="width:12%"></b></span><span class="n">4곳</span><span class="rg" title="FT, Rzeczpospolita, TASS, Kyiv Independent"><i class="" title="미주"></i><i class="on" title="유럽"></i><i class="" title="중동"></i><i class="" title="아프리카"></i><i class="" title="남·동남아"></i><i class="" title="동아시아·오세아니아"></i></span></li><li><span class="ev">서안 정착촌 확대</span><span class="bar"><b style="width:12%"></b></span><span class="n">2곳</span><span class="rg" title="Haaretz, Al-Quds"><i class="" title="미주"></i><i class="" title="유럽"></i><i class="on" title="중동"></i><i class="" title="아프리카"></i><i class="" title="남·동남아"></i><i class="" title="동아시아·오세아니아"></i></span></li><li><span class="ev">팔레스타인 수감자 사망</span><span class="bar"><b style="width:12%"></b></span><span class="n">2곳</span><span class="rg" title="Haaretz, Al-Quds"><i class="" title="미주"></i><i class="" title="유럽"></i><i class="on" title="중동"></i><i class="" title="아프리카"></i><i class="" title="남·동남아"></i><i class="" title="동아시아·오세아니아"></i></span></li><li><span class="ev">중국 소비 부진</span><span class="bar"><b style="width:10%"></b></span><span class="n">2곳</span><span class="rg" title="FT, China Daily"><i class="" title="미주"></i><i class="on" title="유럽"></i><i class="" title="중동"></i><i class="" title="아프리카"></i><i class="" title="남·동남아"></i><i class="on" title="동아시아·오세아니아"></i></span></li><li><span class="ev">러·우 포로 교환</span><span class="bar"><b style="width:8%"></b></span><span class="n">2곳</span><span class="rg" title="TASS, Kyiv Independent"><i class="" title="미주"></i><i class="on" title="유럽"></i><i class="" title="중동"></i><i class="" title="아프리카"></i><i class="" title="남·동남아"></i><i class="" title="동아시아·오세아니아"></i></span></li><li><span class="ev">잔게주르 &#x27;트럼프 루트&#x27;</span><span class="bar"><b style="width:8%"></b></span><span class="n">2곳</span><span class="rg" title="TASS, Hürriyet"><i class="" title="미주"></i><i class="on" title="유럽"></i><i class="on" title="중동"></i><i class="" title="아프리카"></i><i class="" title="남·동남아"></i><i class="" title="동아시아·오세아니아"></i></span></li><li><span class="ev">인도 아산솔 광산 사고</span><span class="bar"><b style="width:7%"></b></span><span class="n">2곳</span><span class="rg" title="NYT, The Hindu"><i class="on" title="미주"></i><i class="" title="유럽"></i><i class="" title="중동"></i><i class="" title="아프리카"></i><i class="on" title="남·동남아"></i><i class="" title="동아시아·오세아니아"></i></span></li><li><span class="ev">라오니 추장 사망</span><span class="bar"><b style="width:7%"></b></span><span class="n">2곳</span><span class="rg" title="Le Monde, Hürriyet"><i class="" title="미주"></i><i class="on" title="유럽"></i><i class="on" title="중동"></i><i class="" title="아프리카"></i><i class="" title="남·동남아"></i><i class="" title="동아시아·오세아니아"></i></span></li><li><span class="ev">가자 안정화군</span><span class="bar"><b style="width:5%"></b></span><span class="n">2곳</span><span class="rg" title="Ahram Online, Jakarta Post"><i class="" title="미주"></i><i class="" title="유럽"></i><i class="" title="중동"></i><i class="on" title="아프리카"></i><i class="on" title="남·동남아"></i><i class="" title="동아시아·오세아니아"></i></span></li></ul>
+</section>
+<section class="ai">
+ <h2><span class="tag a">AI 판단</span>적게 실렸지만 무게가 큰 것</h2>
+ <p class="sub">빈도로는 안 보이는 부분입니다. 지면에 적힌 사실(확인)과 제 해석(추론)을 나눴습니다.</p>
+ <ol>
+  <li><h3>걸프로 번지는 공격이 세계 일면에서 빠졌습니다</h3>
+   <p class="f">Arab News: 후티가 리야드를 향해 미사일 1발·드론 6대 발사, 카타르 LNG선 호르무즈서 피격. Ahram: 이집트가 쿠웨이트 공격 규탄. 유럽·미주·동아시아 일면에는 한 줄도 없음.</p>
+   <p class="g">Jakarta Post는 '미국의 대이란 전쟁'을 전제로 쓰고, Straits Times는 성장 전망에 중동 분쟁·유가를 넣었습니다. 지역 사건이 아니라 세계 경제 변수인데 두 곳만 머리에 올렸습니다.</p></li>
+  <li><h3>G20은 한 점이지만 제목은 일곱 갈래</h3>
+   <p class="f">중국 "성장 경로 넓히자" · 한국 "분열 민낯 생중계" · 폴란드 "유럽이 우크라이나의 벽" · 인도네시아 "프라보워, 트럼프 극찬" · 캐나다 "기후 논의 없음" · 브라질 "최종 문안에서 빠짐" · 필리핀 "유럽, 푸틴 성토".</p>
+   <p class="f">러시아·우크라이나 쪽은 같은 발언을 실었습니다. TASS·Kyiv Independent 둘 다 트럼프의 "푸틴은 협상을 원하고 젤렌스키는 아니다"를 첫 화면에 올렸습니다.</p>
+   <p class="g">지도에서는 모두 G20 한 점으로 모이지만, 같은 회의를 서로 다른 이야기로 읽었습니다. 이 차이는 셈으로는 안 잡힙니다.</p></li>
+  <li><h3>한 곳만 실은 큰 소식</h3>
+   <p class="f">튀르키예·러시아만: 6개국 정상이 잔게주르 '트럼프 루트' 회랑 서명(Hürriyet 주요, TASS 단신). Hürriyet만: 트럼프·에르도안의 F-35 판매·제재 해제 합의. El País 단신만: 베네수엘라 정치범 1000명 이상 사면 발표.</p>
+   <p class="g">코카서스·중앙아시아 물류 지도와 남미 정치를 바꿀 수 있는 일인데, 지도에서는 '그 신문만 실은 기사' 묶음에 묻혀 보이지 않습니다.</p></li>
+  <li><h3>러시아의 외국인 모집, 정작 아프리카 일면엔 없음</h3>
+   <p class="f">Jakarta Post: 러시아군에 인신매매된 인도네시아인 귀환. Kyiv Independent: 러시아 업체가 AI로 외국인, 주로 아프리카 구직자를 모병에 끌어들였다는 조사. Punch·Daily Nation·News24 일면에는 없음.</p>
+   <p class="g">두 기사는 따로 묶인 별개 사건이라 지도에선 안 이어집니다. 같은 흐름의 두 끝으로 읽은 것은 제 추론입니다. 피해가 가장 큰 쪽이 가장 조용합니다.</p></li>
+  <li><h3>가자, 같은 땅에 다른 질문</h3>
+   <p class="f">Al-Quds 머리기사는 가자 보건체계 붕괴. Jakarta Post·Ahram은 안정화군 계획. Haaretz 머리기사는 서안 정착촌 2,688채 검토.</p>
+   <p class="g">팔레스타인 신문은 '사람이 버틸 수 있나', 다른 곳은 '누가 관리하나'를 묻고 있습니다. 서방 일면은 이스라엘 새 정부 쪽에 쏠렸습니다.</p></li>
+ </ol>
+</section>
+</div>
+
+<footer>
+ <div><h4>쓴 신문 (괄호 안 날짜가 없으면 12/16판)</h4><p><b>미주</b> NYT(미국, 12/15), Le Devoir(캐나다), El Universal(멕시코, 12/15), Clarín(아르헨티나), Estadão(브라질) · <b>유럽</b> Le Monde(프랑스), El País(스페인), FT(영국), Rzeczpospolita(폴란드), TASS(러시아), Kyiv Independent(우크라이나) · <b>중동</b> Haaretz(이스라엘), Al-Quds(팔레스타인), Hürriyet(튀르키예), Arab News(사우디) · <b>아프리카</b> Punch(나이지리아), Daily Nation(케냐), Ahram Online(이집트, 12/15), News24(남아공) · <b>남·동남아</b> The Hindu(인도), Dawn(파키스탄), Straits Times(싱가포르), Jakarta Post(인도네시아), Inquirer(필리핀) · <b>동아시아·오세아니아</b> China Daily(중국), 동아일보(한국), 요미우리(일본), SMH(호주). Ahram·TASS·Kyiv Independent·News24는 인쇄 일면이 아니라 웹 첫 화면입니다.</p></div>
+ <div><h4>빠진 곳</h4><p><b>이란</b>: Tehran Times·IRNA 서버가 응답하지 않고, 저장본은 2026년 2월 것뿐이라 뺐습니다. 일면 수집처에 러시아·우크라이나·이란이 없어 세 나라는 각 매체 사이트를 직접 열었습니다. 중앙아시아·중미·동유럽 대부분은 아예 못 넣었습니다.</p></div>
+ <div><h4>모은 곳의 치우침과 방법</h4><p>frontpages.com 12/15 세계면 476개 중 미국 53·스페인 46·아일랜드 28, 아프리카는 나이지리아 15·남아공 8·케냐 1. 그래서 지역마다 무게를 같게 줬습니다. 표는 머리기사 3·주요 2·단신 1로 매겼고, 기사를 사건으로 묶은 것은 AI가 지면을 읽고 한 일입니다. <a href="https://belorin.github.io/#world-frontpage-map">방법과 한계 자세히</a></p></div>
+</footer>
+</div>
+</body>
+</html>
