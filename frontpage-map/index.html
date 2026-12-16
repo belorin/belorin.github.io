@@ -65,6 +65,9 @@ svg circle:hover,svg rect.e:hover{stroke-width:3}
 .ai .f::before{background:var(--ink);color:var(--bg)} .ai .g::before{border:1px dashed var(--red);color:var(--red)}
 .ver{font:600 11px/1 system-ui,sans-serif;color:var(--ink2);border:1px solid var(--line);border-radius:3px;padding:2px 5px;vertical-align:3px}
 footer a{color:var(--ev)}
+nav.pg{flex-basis:100%;display:flex;gap:4px;flex-wrap:wrap;order:-1;margin-bottom:2px}
+nav.pg a{font-size:12px;color:var(--ink2);text-decoration:none;padding:3px 9px;border:1px solid var(--line);border-radius:3px}
+nav.pg a[aria-current]{background:var(--ink);color:var(--bg);border-color:var(--ink)} nav.pg a:hover{border-color:var(--ink)}
 footer{grid-area:ft;display:grid;grid-template-columns:2.2fr 1fr 1fr;gap:16px;font-size:11.5px;color:var(--ink2);border-top:2px solid var(--ink);padding-top:8px}
 footer h4{margin:0 0 2px;color:var(--ink);font-size:12px} footer p{margin:0} footer b{color:var(--ink);font-weight:600}
 @media (max-width:1100px){.wrap{grid-template-columns:1fr;grid-template-areas:"hd" "map" "side" "ft"} footer{grid-template-columns:1fr} .readout{position:static;text-align:left;margin:4px 0}}
@@ -74,6 +77,7 @@ footer h4{margin:0 0 2px;color:var(--ink);font-size:12px} footer p{margin:0} foo
 <body>
 <div class="wrap">
 <header>
+<nav class="pg"><a href="./" aria-current="page">한 장 지도</a><a href="cross.html">같은 사건, 다른 제목</a><a href="hotspot.html">한 지역만 뜨거운 곳</a></nav>
  <h1>오늘 세계 일면, 한 장으로 <span class="ver">버전 1</span></h1>
  <span class="meta">2026년 12월 16일 · 6개 지역 28개 신문 · 일면 기사 143건 중 두 곳 이상이 함께 실은 사건 13건</span>
  <span class="key"><span><i class="k-calc"></i>계산: 기사를 세고 겹침을 잰 것</span><span><i class="k-ai"></i>AI 판단: 빠진 것과 뒤집힌 것, 근거와 함께</span></span>
