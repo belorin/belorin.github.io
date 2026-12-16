@@ -230,3 +230,4 @@ AI와 인간이 함께 개념을 만들 때 반드시 한쪽이 다른 쪽을 �
 - [무력화를 어떻게 측정할 것인가](./disempowerment-measurement.md)
 - [실제 AI 대화에서 관찰된 무력화 패턴](./llm-disempowerment-patterns.md)
 - [대화형 AI의 설득력과 민주주의](./conversational-ai-persuasion.md)
+- [2026년 AI 업계 종말론은 어디까지 진심인가](./ai-doom-sincerity-2026.md)
