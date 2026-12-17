@@ -124,6 +124,30 @@
       "status": "pending",
       "targets": [],
       "reason": "극장 연표에는 최초 제작 순서가 나오지만 지연 사유는 확인되지 않는다."
+    },
+    {
+      "id": "k12",
+      "kind": "argument",
+      "title": "《기타맨》의 독백과 공연에서 연주를 기다리는 시간",
+      "status": "integrated",
+      "targets": [
+        {
+          "doc_id": "jon-fosse-first-play-stage-order",
+          "section": "《기타맨》: 늘 하던 노래를 오늘도 부를 것인가"
+        }
+      ]
+    },
+    {
+      "id": "k13",
+      "kind": "example",
+      "title": "《이름》에서 함께 있으면서 말 걸지 않는 가족과 무대의 시선",
+      "status": "integrated",
+      "targets": [
+        {
+          "doc_id": "jon-fosse-first-play-stage-order",
+          "section": "《이름》: 같은 방에 앉혀 놓고 이름을 묻지 않는다"
+        }
+      ]
     }
   ]
 }
