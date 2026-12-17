@@ -4,14 +4,14 @@
 
 마지막 정비: **M004** (2026-12-17) · [보고서](reports/M004.md) · 다음 정비 버전: **M005**
 
-원고 288개 · 변경 문서 20 · 고립 22 · 한쪽 연결 105 · 보류 52 · 열린 교차 제안 9
+원고 288개 · 변경 문서 22 · 고립 22 · 한쪽 연결 105 · 보류 52 · 열린 교차 제안 9
 
-## 1. 지난 정비 이후 변경된 문서 (20)
+## 1. 지난 정비 이후 변경된 문서 (22)
 
 manifest의 수정일이 2026-12-17 이후(당일 포함)이거나 수정일이 없는 문서. 분류별로 묶었으며, 양이 많으면 분류 단위로 나누어 처리한다.
 
-- **문학** (5): `carson-autobiography-of-red`, `alharthi-celestial-bodies-omani-reception`, `proust-letters-dates`, `gherasim-luca-voice-and-camera`, `sapiro-reading-publishing-honoring`
-- **철학** (4): `deleuze-negation-history`, `mathematical-theory-of-taste`, `arendt-modern-world-space`, `artaud-deleuze-cruelty`
+- **문학** (6): `carson-autobiography-of-red`, `frankenstein-early-reception-stage`, `alharthi-celestial-bodies-omani-reception`, `proust-letters-dates`, `gherasim-luca-voice-and-camera`, `sapiro-reading-publishing-honoring`
+- **철학** (5): `deleuze-negation-history`, `mathematical-theory-of-taste`, `philosophy-reading-ai-map`, `arendt-modern-world-space`, `artaud-deleuze-cruelty`
 - **자연과 과학** (3): `why-five-fingers`, `dawkins-extended-phenotype-galls`, `pig-human-genome-kinship`
 - **문화와 역사** (2): `louise-neuburger-bergson`, `caigentan-joseon-reading`
 - **사회와 제도** (2): `snyder-after-no-visible-bruises`, `ueno-women-and-imperial-succession`

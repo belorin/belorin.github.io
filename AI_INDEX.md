@@ -352,7 +352,7 @@
 - **[세계는 하나의 극장이다: 배역과 가면에서 주체의 생성까지](wiki/theatrum-mundi-philosophy.md)** · 별칭: 세계극장론, Theatrum Mundi, 세계는 하나의 극장, 들뢰즈 극화의 방법, 페르소나와 가면 · 수정: 2026-12-16 · 검토: 독립 원고 · 내부 총합
   - 플라톤·스토아·중세·셰익스피어부터 홉스·스미스·니체·융·고프먼·들뢰즈·버틀러까지 세계극장의 구조 변화를 추적한다.
   - [문서 페이지](https://belorin.github.io/notes/theatrum-mundi-philosophy/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/theatrum-mundi-philosophy.md)
-- **[철학책의 숲과 AI의 지도: 결론을 아는 것과 읽어 나가는 것](wiki/philosophy-reading-ai-map.md)** · 별칭: 철학책의 숲, 철학책과 AI 요약, 철학책의 숲과 AI의 지도 · 수정: 2026-12-16 · 검토: 내부 총합 · 해석과 독해 사례 중심
+- **[철학책의 숲과 AI의 지도: 결론을 아는 것과 읽어 나가는 것](wiki/philosophy-reading-ai-map.md)** · 별칭: 철학책의 숲, 철학책과 AI 요약, 철학책의 숲과 AI의 지도 · 수정: 2026-12-17 · 검토: 내부 총합 · 해석과 독해 사례 중심
   - 철학책의 결론을 아는 일과 문장의 순서를 따라 읽는 일을 구별하고, 『차이와 반복』의 두 독해를 통해 AI 해설이 어디까지 도움이 되는지 살핀다.
   - [문서 페이지](https://belorin.github.io/notes/philosophy-reading-ai-map/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/philosophy-reading-ai-map.md)
 - **[아렌트는 원자시대를 어디에서 다뤘나: 『인간의 조건』에서 우주 정복까지](wiki/arendt-modern-world-space.md)** · 별칭: 아렌트의 원자시대, 슈뢰딩거의 날개 달린 사자 · 수정: 2026-12-17 · 검토: 『인간의 조건』 서문·후반부 주석과 1963년 에세이 대조
@@ -619,7 +619,7 @@
 - **[괴물이 쓰는 정정문: 앤 카슨의 『빨강의 자서전』](wiki/carson-autobiography-of-red.md)** · 별칭: 빨강의 자서전, Autobiography of Red, 괴물이 쓰는 정정문 · 수정: 2026-12-17 · 검토: 내부 총합 · 해석과 독해 사례 중심
   - 게리온의 서술권과 팔리노드의 형식을 중심으로, 신화의 파편과 사진, 첫사랑과 화산이 『빨강의 자서전』에서 어떤 일을 하는지 읽는다.
   - [문서 페이지](https://belorin.github.io/notes/carson-autobiography-of-red/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/carson-autobiography-of-red.md)
-- **[『프랑켄슈타인』은 처음부터 인기였나: 1818년의 서평과 1823년의 무대](wiki/frankenstein-early-reception-stage.md)** · 별칭: 프랑켄슈타인 초기 반응, 프랑켄슈타인 당대 비평, Presumption 초연 · 수정: 2026-12-16 · 검토: 초판 소장 기록·당대 서평과 편지·초연 전단 대조
+- **[『프랑켄슈타인』은 처음부터 인기였나: 1818년의 서평과 1823년의 무대](wiki/frankenstein-early-reception-stage.md)** · 별칭: 프랑켄슈타인 초기 반응, 프랑켄슈타인 당대 비평, Presumption 초연 · 수정: 2026-12-17 · 검토: 초판 소장 기록·당대 서평과 편지·초연 전단 대조
   - 1818년 초판과 다섯 편의 당대 서평, 피콕이 전한 독자 반응, 1823년 초연 전단과 셸리의 편지를 비교해 서로 다른 종류의 인기를 구별한다.
   - [문서 페이지](https://belorin.github.io/notes/frankenstein-early-reception-stage/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/frankenstein-early-reception-stage.md)
 - **[한 권의 소설에 서평이 스무 번 붙는 법: 『올리버 트위스트』의 연재와 비평](wiki/oliver-twist-serial-reviews.md)** · 별칭: 올리버 트위스트 당대 비평, Oliver Twist 초기 서평, 한 권의 소설에 서평이 스무 번 붙는 법 · 수정: 2026-12-16 · 검토: 당대 연재 서평 원문·단행본 서평 발췌·초판 소장 기록 대조
