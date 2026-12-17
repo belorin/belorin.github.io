@@ -478,6 +478,9 @@
 - **[오에 유카리는 가족을 어떻게 그렸나](wiki/oe-yukari-family-illustration.md)** · 별칭: 회복하는 가족의 삽화, 오에 유카리의 그림 · 수정: 2026-12-17 · 검토: 고단샤 판본·문고판 후기 및 일본 대학도서관 서지 대조
   - 『회복하는 가족』과 『느슨한 유대』에서 글에 전해진 가족의 기억과 오에 유카리의 그림이 한 책에 놓이는 방식을 읽는다.
   - [문서 페이지](https://belorin.github.io/notes/oe-yukari-family-illustration/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/oe-yukari-family-illustration.md)
+- **[《독서》 창간호는 왜 ‘독서에는 금역이 없다’를 맨 앞에 놓았나](wiki/dushu-1979-reading-without-forbidden-zones.md)** · 별칭: 读书无禁区, 1979년 독서 창간호 · 수정: 2026-12-17 · 검토: 《독서》 창간호 기고문과 리훙린의 후일 인터뷰 대조
+  - 1979년 중국 《독서》 창간호의 제목 수정과 본문을 통해 금서 해제가 어떻게 독자의 자유에 관한 논쟁이 됐는지 읽는다.
+  - [문서 페이지](https://belorin.github.io/notes/dushu-1979-reading-without-forbidden-zones/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/dushu-1979-reading-without-forbidden-zones.md)
 
 ## 언어
 
@@ -643,6 +646,9 @@
 - **[작가의 책을 읽는 것과 그 작가에게 상을 주는 것은 같은가](wiki/sapiro-reading-publishing-honoring.md)** · 별칭: 작가와 작품의 분리, 샤피로의 작가 비교, 지젤 샤피로, 만인의 방 · 수정: 2026-12-17 · 검토: 샤피로 저작의 연구기관 소개와 저자 인터뷰 대조
   - 지젤 샤피로의 논의를 바탕으로 작품 해석, 출판과 유통, 수상과 공적 기념을 구분하고, 서로 다른 문학장의 사례를 비교할 기준을 세운다.
   - [문서 페이지](https://belorin.github.io/notes/sapiro-reading-publishing-honoring/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/sapiro-reading-publishing-honoring.md)
+- **[1951년의 한 서평은 왜 『생의 한가운데』에서 마흔 살 세대를 읽었나](wiki/luise-rinser-mitte-des-lebens-1951-review.md)** · 별칭: Mitte des Lebens 1951 서평, 루이제 린저의 전후 독자 · 수정: 2026-12-17 · 검토: 1951년 《디 차이트》 서평과 피셔 출판사 소개 대조
+  - 1951년 《디 차이트》가 일기·편지·니나의 말이 교차하는 형식에서 동시대 세대의 지난 20년을 읽어낸 이유를 살핀다.
+  - [문서 페이지](https://belorin.github.io/notes/luise-rinser-mitte-des-lebens-1951-review/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/luise-rinser-mitte-des-lebens-1951-review.md)
 
 ## 자연과 과학
 
@@ -682,6 +688,9 @@
 - **[피카소는 왜 큐비즘이 회화 밖으로 나간다고 자처한 적 없다고 했나](wiki/picasso-1923-limits-of-painting.md)** · 별칭: 피카소는 찾지 않는다 발견한다, 피카소 1923년 성명, 큐비즘과 회화의 한계 · 수정: 2026-12-17 · 검토: 1923년 영어 성명과 피카소·브라크 작품 소장 기록 대조
   - 피카소의 1923년 성명에 나온 지갑 비유와 큐비즘 정물을 함께 읽어 그림에서 무엇을 발견한다는 말인지 살핀다.
   - [문서 페이지](https://belorin.github.io/notes/picasso-1923-limits-of-painting/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/picasso-1923-limits-of-painting.md)
+- **[욘 포세의 첫 희곡은 어떻게 세 번째로 무대에 올랐나](wiki/jon-fosse-first-play-stage-order.md)** · 별칭: 욘 포세 프랑스 초연, 누군가 올 거야 공연 순서, Nokon kjem til å kome 초연 · 수정: 2026-12-17 · 검토: 포세의 노벨 강연·노르웨이 극장 기록·프랑스 초연 프로그램 대조
+  - 첫 희곡의 집필 의뢰부터 카이 욘센의 베르겐 공연과 클로드 레지의 1999년 프랑스 초연까지, 세 가지 ‘처음’을 복원한다.
+  - [문서 페이지](https://belorin.github.io/notes/jon-fosse-first-play-stage-order/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/jon-fosse-first-play-stage-order.md)
 
 ## 정치경제
 

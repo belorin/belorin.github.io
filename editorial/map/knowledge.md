@@ -3,9 +3,9 @@
 > 자동 생성(`scripts/build-wiki-map.mjs`). 직접 수정하지 않는다. 편집 장부(`editorial/ingestions/`)의 기록을 뒤집은 것이며 새 요약을 담지 않는다.
 > **통째로 읽지 말고 낱말로 검색한다.** 검색에 걸리지 않았다고 미반영이라고 단정하지 않는다. 장부 도입 이전 원고는 여기 없으므로 문서 카드의 절 목차로도 찾는다. 반영 여부의 최종 판정은 해당 절 본문을 읽고 한다.
 
-장부 지식 항목 2056개 · 형식: 표제 → `문서` § 절 · `처리 배치`
+장부 지식 항목 2067개 · 형식: 표제 → `문서` § 절 · `처리 배치`
 
-## 보류 항목 (54)
+## 보류 항목 (57)
 
 - 경제 시뮬레이션의 기존 전제·수치·학파별 논증 → 반영 위치 없음 · `ing-20261023-ai-economic-transition` · pending — 해당 원자료를 확인하지 못해 기존 논증의 복원과 완전 보존 여부를 판정할 수 없음. 새 공개 자료의 보충 분석으로 대체 완료 처리하지 않음.
 - 기존 종합·수정 원고의 상세 내용 대조 → 반영 위치 없음 · `ing-20261023-ai-economic-transition` · pending — 본문이 아닌 참조 표시만 확인되어 기존 원고의 세부와 현재 증보 사이의 중복·차이를 검수할 수 없음.
@@ -61,6 +61,9 @@
 - 2012년 기사 본문과 근거 논문 연결 → 반영 위치 없음 · `ing-20261217-older-essays-depth` · pending — 공개된 기사 제목과 도입부를 넘어 취재 경로를 확인하지 못했다. 비교용 논문을 기사 출처로 단정하지 않는다.
 - 로런스 해석 원문 간 차이와 집필 분담 → 반영 위치 없음 · `ing-20261217-book-credits-picasso` · pending — 판본별 본문 및 집필 자료 대조 필요
 - 오에 유카리 삽화의 구체적 장면과 배치 → 반영 위치 없음 · `ing-20261217-book-credits-picasso` · pending — 삽화 지면 직접 확인 필요
+- 《디 차이트》 이외의 독일 출간 직후 반응과 독자층 → 반영 위치 없음 · `ing-20261217-dushu-rinser-fosse` · pending — 동시대 독일 서평과 읽힌 범위를 더 확인할 자료가 필요하다.
+- 《디 벨트보헤》의 『생의 한가운데』 서평 전문 → 반영 위치 없음 · `ing-20261217-dushu-rinser-fosse` · pending — 출판사가 인용한 부분만 확인했다.
+- 포세의 첫 희곡이 바로 공연되지 않은 사유 → 반영 위치 없음 · `ing-20261217-dushu-rinser-fosse` · pending — 극장 연표에는 최초 제작 순서가 나오지만 지연 사유는 확인되지 않는다.
 
 ## AI와 사회 (353)
 
@@ -420,7 +423,7 @@
 - AI 개발자 벙커 구매 보도의 확인 범위 → `ai-doom-sincerity-2026` § 벙커 보도는 무엇이 사실인가 · `ing-20261216-ai-doom-sincerity`
 - 원문 미확인 및 엇갈리는 주장 → `ai-doom-sincerity-2026` § 아직 확인하지 못한 것 · `ing-20261216-ai-doom-sincerity`
 
-## 문화와 역사 (252)
+## 문화와 역사 (254)
 
 분류는 첫 반영 문서 기준이다. 여러 분야에 걸친 항목은 한 분류에만 실리므로 분류로 범위를 좁히지 말고 검색한다.
 
@@ -676,6 +679,8 @@
 - 파니 들뢰즈의 루이스 캐럴 번역 → `fanny-deleuze-lawrence-credit` § 로런스 밖의 파니 들뢰즈 · `ing-20261217-book-credits-picasso`
 - 『회복하는 가족』의 글·그림과 유카리의 기억 → `oe-yukari-family-illustration` § 한 가족의 기억이 책에 들어오는 두 경로 · `ing-20261217-book-credits-picasso`
 - 『느슨한 유대』 후기의 그림에 의한 방증 → `oe-yukari-family-illustration` § 회복에서 느슨한 유대로 · `ing-20261217-book-credits-picasso`
+- 창간호 첫 글의 제목 수정 → `dushu-1979-reading-without-forbidden-zones` § 원고의 제목과 잡지의 첫머리 · `ing-20261217-dushu-rinser-fosse`
+- 금서 목록에서 독자의 자유로 → `dushu-1979-reading-without-forbidden-zones` § 책을 다시 파는 일과 읽을 권리 · `ing-20261217-dushu-rinser-fosse`
 
 ## 사회와 제도 (168)
 
@@ -1822,7 +1827,7 @@
 - 선언형과 최소형 지시문 → `punctum-test` § 실험 지시문: 선언형과 최소형 · `ing-20261216-punctum-test`
 - 독립 세션 비교와 평가의 미확정 상태 → `punctum-test` § 아직 정해지지 않은 것 · `ing-20261216-punctum-test`
 
-## 문학 (72)
+## 문학 (75)
 
 분류는 첫 반영 문서 기준이다. 여러 분야에 걸친 항목은 한 분류에만 실리므로 분류로 범위를 좁히지 말고 검색한다.
 
@@ -1898,6 +1903,9 @@
 - 수신일과 추정 집필일, 별도 봉투의 기록 대조 → `proust-letters-dates` § 5월 15일에 받은 편지를 13일이나 14일에 썼다고 보는 이유 · `ing-20261217-older-essays-depth`
 - 「Passionnément」의 음절 반복과 뒤쪽 문장 → `gherasim-luca-voice-and-camera` § 종이 위에서도 끝까지 같은 말이 되풀이되는 것은 아니다 · `ing-20261217-older-essays-depth`
 - 서울도서관 기념 전시 철거와 대출·감사패의 구분 → `sapiro-reading-publishing-honoring` § 서울도서관이 거둔 것은 무엇이었나 · `ing-20261217-older-essays-depth`
+- 1951년 서평의 마흔 살 세대와 1948년 → `luise-rinser-mitte-des-lebens-1951-review` § ‘오늘의 마흔 살’은 누구였나 · `ing-20261217-dushu-rinser-fosse`
+- 일기·편지·니나의 말이 만드는 여러 시점 → `luise-rinser-mitte-des-lebens-1951-review` § 죽은 사람이 남긴 일기를 누가 이어 읽는가 · `ing-20261217-dushu-rinser-fosse`
+- 독일 서평과 스위스 서평의 서로 다른 강조점 → `luise-rinser-mitte-des-lebens-1951-review` § 취리히에서 붙인 다른 강조점 · `ing-20261217-dushu-rinser-fosse`
 
 ## 자연과 과학 (37)
 
@@ -2072,7 +2080,7 @@
 - 세계 신문 1면 열람 및 뉴스 비교 서비스 다섯 사례 → `world-newspaper-front-pages` § 기존 서비스 · `ing-20261213-world-newspaper-front-pages`
 - 신문 1면 비교 서비스의 중복 가능성과 관심사 측정 및 재배포의 한계 → `world-newspaper-front-pages` § 개발 아이디어와 한계 · `ing-20261213-world-newspaper-front-pages`
 
-## 문화 (20)
+## 문화 (23)
 
 분류는 첫 반영 문서 기준이다. 여러 분야에 걸친 항목은 한 분류에만 실리므로 분류로 범위를 좁히지 말고 검색한다.
 
@@ -2096,6 +2104,9 @@
 - 1923년 피카소 성명의 회화 범위와 화면 구성 → `picasso-1923-limits-of-painting` § ‘넘어서다’보다 중요한 동사 · `ing-20261217-book-credits-picasso`
 - 지갑 비유와 두 펠리페 4세 초상 → `picasso-1923-limits-of-painting` § 고개를 숙인 사람과 지갑 · `ing-20261217-book-credits-picasso`
 - 큐비즘의 제작 과정과 완성된 그림의 발견 → `picasso-1923-limits-of-painting` § 완성된 그림을 보는 기준과 그림이 생긴 역사 · `ing-20261217-book-credits-picasso`
+- 노르웨이의 신작 희곡 지원과 첫 희곡 집필 → `jon-fosse-first-play-stage-order` § 첫 장면을 의뢰받아 희곡 한 편을 쓰다 · `ing-20261217-dushu-rinser-fosse`
+- 베르겐 초연 두 편과 첫 희곡의 오슬로 초연 → `jon-fosse-first-play-stage-order` § 베르겐 관객은 나중에 쓴 두 편을 먼저 봤다 · `ing-20261217-dushu-rinser-fosse`
+- 1999년 프랑스 초연의 번역과 제작 → `jon-fosse-first-play-stage-order` § 프랑스 관객은 첫 원고로 포세를 만나다 · `ing-20261217-dushu-rinser-fosse`
 
 ## 생명과학 (15)
 
