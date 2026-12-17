@@ -3,7 +3,7 @@
 > 자동 생성(`scripts/build-wiki-map.mjs`). 직접 수정하지 않는다. 편집 장부(`editorial/ingestions/`)의 기록을 뒤집은 것이며 새 요약을 담지 않는다.
 > **통째로 읽지 말고 낱말로 검색한다.** 검색에 걸리지 않았다고 미반영이라고 단정하지 않는다. 장부 도입 이전 원고는 여기 없으므로 문서 카드의 절 목차로도 찾는다. 반영 여부의 최종 판정은 해당 절 본문을 읽고 한다.
 
-장부 지식 항목 2021개 · 형식: 표제 → `문서` § 절 · `처리 배치`
+장부 지식 항목 2029개 · 형식: 표제 → `문서` § 절 · `처리 배치`
 
 ## 보류 항목 (47)
 
@@ -1001,7 +1001,7 @@
 - 진자 한 박마다 탈진기 접촉부가 번갈아 톱니를 멈추는 원리 → `clock-tick-tock` § 진자는 돌아오고, 바늘은 돌아오지 않는다 · `ing-20261217-clock-snyder`
 - 소리 시작 사이의 규칙적인 간격과 두 음향 사건의 구별 → `clock-tick-tock` § 소리 사이의 시간과 소리의 모양 · `ing-20261217-clock-snyder`
 
-## 철학 (155)
+## 철학 (158)
 
 분류는 첫 반영 문서 기준이다. 여러 분야에 걸친 항목은 한 분류에만 실리므로 분류로 범위를 좁히지 말고 검색한다.
 
@@ -1160,6 +1160,9 @@
 - 근대와 현대 세계의 시대 구분 및 역사 분석의 범위 → `arendt-modern-world-space` § 역사 분석에서 다루지 않는 세계 · `ing-20261217-allegory-arendt-sapiro`
 - 슈뢰딩거의 날개 달린 사자와 일상 언어로 표현하기 어려운 과학 → `arendt-modern-world-space` § 날개 달린 사자와 삼각형 원 · `ing-20261217-allegory-arendt-sapiro`
 - 지구 밖의 관찰점과 인간 행위에 대한 1963년의 논의 → `arendt-modern-world-space` § 1963년: 지구를 밖에서 보는 시점 · `ing-20261217-allegory-arendt-sapiro`
+- 아르토의 잔혹성 개념과 1932년 편지의 출전 → `artaud-deleuze-cruelty` § 아르토에게 잔혹성은 무엇이었나 · `ing-20261217-cruelty-phenotype-pig-genome`
+- 차이의 일방적 구별과 번개·검은 하늘의 관계 → `artaud-deleuze-cruelty` § 번개와 검은 하늘의 일방적 구별 · `ing-20261217-cruelty-phenotype-pig-genome`
+- 재현에 포착되지 않는 차이와 괴물·악의 어휘 → `artaud-deleuze-cruelty` § 괴물과 악이라는 말은 누구의 판단인가; `deleuze-negation-history` § 피비린내와 잔혹함: 긍정은 평화주의가 아니다 · `ing-20261217-cruelty-phenotype-pig-genome`
 
 ## 기술·지식 아카이브 (152)
 
@@ -1876,7 +1879,7 @@
 - 작품 해석과 유통 및 공적 기념의 결정권과 책임 → `sapiro-reading-publishing-honoring` § 읽기, 유통, 기념의 기준 · `ing-20261217-allegory-arendt-sapiro`
 - 인물의 유사성보다 문학 제도가 내린 결정에 따른 사례 비교 → `sapiro-reading-publishing-honoring` § 한국 사례를 놓고 비교할 때 · `ing-20261217-allegory-arendt-sapiro`
 
-## 자연과 과학 (30)
+## 자연과 과학 (35)
 
 분류는 첫 반영 문서 기준이다. 여러 분야에 걸친 항목은 한 분류에만 실리므로 분류로 범위를 좁히지 말고 검색한다.
 
@@ -1910,6 +1913,11 @@
 - 새 연구를 참새 현장 기록에 연결할 때 필요한 종·맥락 구분 → `bird-vocal-patterns-neural-code-2026` § 길에서 듣는 참새에게 적용하려면 · `ing-20261110-autumn-other-followups`
 - 아칸토스테가와 익티오스테가의 손발가락 수 및 페데르페스 표본의 한계 → `why-five-fingers` § 앞다리에 여덟, 뒷다리에 일곱 · `ing-20261217-ueno-five-fingers`
 - 오지형의 계승과 조작 우월성 가설의 구별 및 여섯 번째 손가락의 조작 사례 → `why-five-fingers` § 다섯이 계승된 것과 다섯이 더 유리했던 것 · `ing-20261217-ueno-five-fingers`
+- 몸 밖에서 나타나는 유전적 효과와 확장된 표현형 → `dawkins-extended-phenotype-galls` § 몸 밖까지 이어지는 유전적 효과 · `ing-20261217-cruelty-phenotype-pig-genome`
+- 충영 크기에 기여하는 곤충과 숙주의 유전적 차이 → `dawkins-extended-phenotype-galls` § 혹의 크기를 누가 결정하는가 · `ing-20261217-cruelty-phenotype-pig-genome`
+- 천적의 선택 압력과 세대 간 진화 반응의 구분 → `dawkins-extended-phenotype-galls` § 선택 압력과 진화의 결과는 다르다 · `ing-20261217-cruelty-phenotype-pig-genome`
+- 2012년 돼지 유전체 논문에서 비교한 단백질 위치 → `pig-human-genome-kinship` § 논문에서 센 것은 무엇인가 · `ing-20261217-cruelty-phenotype-pig-genome`
+- 생의학 모델의 유사성과 진화적 친연관계의 구분 → `pig-human-genome-kinship` § 닮았다는 말이 답하는 두 질문 · `ing-20261217-cruelty-phenotype-pig-genome`
 
 ## 영화 (29)
 

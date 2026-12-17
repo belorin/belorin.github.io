@@ -304,7 +304,7 @@
 - **[들뢰즈: 생성과 새로운 것의 철학](wiki/deleuze-becoming-new.md)** · 별칭: 들뢰즈와 생성, 들뢰즈와 미래, 들뢰즈 독서 경로 · 수정: 2026-11-27 · 검토: 개념 종합·현재 적용 해석 포함
   - 고정된 미래상보다 문제·생성·배치의 문법을 남긴 들뢰즈를 2026년의 렌즈로 읽고, 『디알로그』·『천 개의 고원』·통제사회로 이어지는 독서 경로를 정리한다.
   - [문서 페이지](https://belorin.github.io/notes/deleuze-becoming-new/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/deleuze-becoming-new.md)
-- **[차이, 문제, 역사: 『차이와 반복』의 부정 비판과 피비린내 나는 긍정](wiki/deleuze-negation-history.md)** · 별칭: 들뢰즈와 부정, 피비린내와 잔혹함, 차이와 반복의 역사론 · 수정: 2026-11-03 · 검토: 원문 대조 기반 해설·외부 재검토 필요
+- **[차이, 문제, 역사: 『차이와 반복』의 부정 비판과 피비린내 나는 긍정](wiki/deleuze-negation-history.md)** · 별칭: 들뢰즈와 부정, 피비린내와 잔혹함, 차이와 반복의 역사론 · 수정: 2026-12-17 · 검토: 원문 대조 기반 해설·외부 재검토 필요
   - 부정의 과대평가, 문제와 차이의 발생론, 역사의 비목적론, '피비린내와 잔혹함', 아름다운 영혼 비판을 통해 들뢰즈의 긍정이 평화주의가 아님을 정리한다.
   - [문서 페이지](https://belorin.github.io/notes/deleuze-negation-history/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/deleuze-negation-history.md)
 - **[통제사회, 마르크스, 말년의 들뢰즈가 남긴 미래 문제](wiki/deleuze-control-marx-future.md)** · 별칭: 통제사회에 관한 후기, 말년의 들뢰즈, Grandeur de Marx · 수정: 2026-10-23 · 검토: 저작 해설·말년 미래관 해석
@@ -358,6 +358,9 @@
 - **[아렌트는 원자시대를 어디에서 다뤘나: 『인간의 조건』에서 우주 정복까지](wiki/arendt-modern-world-space.md)** · 별칭: 아렌트의 원자시대, 슈뢰딩거의 날개 달린 사자 · 수정: 2026-12-17 · 검토: 『인간의 조건』 서문·후반부 주석과 1963년 에세이 대조
   - 『인간의 조건』 서문의 근대와 현대 세계 구분, 슈뢰딩거의 날개 달린 사자, 1963년 우주 정복 에세이를 이어 읽는다.
   - [문서 페이지](https://belorin.github.io/notes/arendt-modern-world-space/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/arendt-modern-world-space.md)
+- **[번개는 왜 잔혹한가: 아르토에서 들뢰즈로](wiki/artaud-deleuze-cruelty.md)** · 별칭: 아르토의 잔혹성과 들뢰즈의 번개, 잔혹성은 규정 그 자체다 · 수정: 2026-12-17 · 검토: 아르토 프랑스어 초판과 『차이와 반복』 영어 번역 대조
+  - 아르토의 「잔혹성에 관한 편지」와 『차이와 반복』 제1장을 나란히 읽고, 번개와 검은 하늘의 비대칭을 통해 잔혹성과 규정의 관계를 살핀다.
+  - [문서 페이지](https://belorin.github.io/notes/artaud-deleuze-cruelty/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/artaud-deleuze-cruelty.md)
 
 ## 독서 문화
 
@@ -652,6 +655,12 @@
 - **[왜 여섯이 아니라 다섯 손가락일까](wiki/why-five-fingers.md)** · 별칭: 인간 손가락이 다섯인 이유, 왜 손가락은 여섯 개가 아닐까 · 수정: 2026-12-17 · 검토: 화석 논문과 사람의 손 조작 연구 대조
   - 초기 사지동물 화석의 다양한 손발가락 수를 확인하고, 다섯 손가락 기본형의 계승과 다섯 개가 더 유리했다는 가설을 구별한다.
   - [문서 페이지](https://belorin.github.io/notes/why-five-fingers/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/why-five-fingers.md)
+- **[식물 줄기의 혹은 누구의 형질인가: 도킨스의 확장된 표현형](wiki/dawkins-extended-phenotype-galls.md)** · 별칭: 도킨스 확장된 표현형의 검증, 식물의 혹과 파리의 표현형 · 수정: 2026-12-17 · 검토: 도킨스 논문과 충영 연구의 논문 초록 대조
+  - 확장된 표현형이 검증 가능한 주장인지, 미역취속 식물에 혹을 만드는 파리 연구를 통해 유전적 변이·선택 압력·세대 간 변화를 구별한다.
+  - [문서 페이지](https://belorin.github.io/notes/dawkins-extended-phenotype-galls/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/dawkins-extended-phenotype-galls.md)
+- **[‘인간의 조상이 돼지?’라는 기사는 무엇을 잘못 비교했나](wiki/pig-human-genome-kinship.md)** · 별칭: 인간의 조상이 돼지, 2012년 돼지 DNA 기사 · 수정: 2026-12-17 · 검토: 2012년 기사 제목·도입부 및 돼지·유인원 유전체 논문 대조
+  - 2012년 돼지 유전체 기사의 계통 주장과 당시 논문의 단백질 비교를 대조해, 의학 연구에 유용한 닮음과 공통 조상의 가까움을 구별한다.
+  - [문서 페이지](https://belorin.github.io/notes/pig-human-genome-kinship/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/pig-human-genome-kinship.md)
 
 ## 문화
 

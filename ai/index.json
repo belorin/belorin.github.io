@@ -6,7 +6,7 @@
     "wiki/manifest.json",
     "wiki/relations.json"
   ],
-  "document_count": 283,
+  "document_count": 286,
   "documents": [
     {
       "id": "living-notes",
@@ -1165,8 +1165,8 @@
       "published": true,
       "review_state": "needs_review",
       "review_label": "원문 대조 기반 해설·외부 재검토 필요",
-      "last_updated_on": "2026-11-03",
-      "last_enriched_on": "2026-11-03",
+      "last_updated_on": "2026-12-17",
+      "last_enriched_on": "2026-12-17",
       "last_enriched_note": "explicitly_recorded",
       "related_ids": [
         "deleuze-becoming-new",
@@ -1175,7 +1175,8 @@
         "hegel-fichte-schelling-difference",
         "deleuze-unthinkable-fold-thought",
         "freud-before-anti-oedipus",
-        "deleuze-thermodynamics-implication-equilibrium"
+        "deleuze-thermodynamics-implication-equilibrium",
+        "artaud-deleuze-cruelty"
       ],
       "markdown_url": "https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/deleuze-negation-history.md",
       "github_url": "https://github.com/belorin/belorin.github.io/blob/main/wiki/deleuze-negation-history.md",
@@ -10089,6 +10090,92 @@
       "github_url": "https://github.com/belorin/belorin.github.io/blob/main/wiki/why-five-fingers.md",
       "page_url": "https://belorin.github.io/notes/why-five-fingers/",
       "app_url": "https://belorin.github.io/#why-five-fingers"
+    },
+    {
+      "id": "artaud-deleuze-cruelty",
+      "title": "번개는 왜 잔혹한가: 아르토에서 들뢰즈로",
+      "aliases": [
+        "아르토의 잔혹성과 들뢰즈의 번개",
+        "잔혹성은 규정 그 자체다"
+      ],
+      "category": "철학",
+      "tags": [
+        "아르토",
+        "들뢰즈",
+        "차이와 반복",
+        "잔혹극장",
+        "규정"
+      ],
+      "summary": "아르토의 「잔혹성에 관한 편지」와 『차이와 반복』 제1장을 나란히 읽고, 번개와 검은 하늘의 비대칭을 통해 잔혹성과 규정의 관계를 살핀다.",
+      "published": true,
+      "review_state": "needs_review",
+      "review_label": "아르토 프랑스어 초판과 『차이와 반복』 영어 번역 대조",
+      "last_updated_on": "2026-12-17",
+      "last_enriched_on": "2026-12-17",
+      "last_enriched_note": "explicitly_recorded",
+      "related_ids": [
+        "deleuze-negation-history"
+      ],
+      "markdown_url": "https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/artaud-deleuze-cruelty.md",
+      "github_url": "https://github.com/belorin/belorin.github.io/blob/main/wiki/artaud-deleuze-cruelty.md",
+      "page_url": "https://belorin.github.io/notes/artaud-deleuze-cruelty/",
+      "app_url": "https://belorin.github.io/#artaud-deleuze-cruelty"
+    },
+    {
+      "id": "dawkins-extended-phenotype-galls",
+      "title": "식물 줄기의 혹은 누구의 형질인가: 도킨스의 확장된 표현형",
+      "aliases": [
+        "도킨스 확장된 표현형의 검증",
+        "식물의 혹과 파리의 표현형"
+      ],
+      "category": "자연과 과학",
+      "tags": [
+        "리처드 도킨스",
+        "확장된 표현형",
+        "진화생태학",
+        "충영",
+        "자연선택"
+      ],
+      "summary": "확장된 표현형이 검증 가능한 주장인지, 미역취속 식물에 혹을 만드는 파리 연구를 통해 유전적 변이·선택 압력·세대 간 변화를 구별한다.",
+      "published": true,
+      "review_state": "needs_review",
+      "review_label": "도킨스 논문과 충영 연구의 논문 초록 대조",
+      "last_updated_on": "2026-12-17",
+      "last_enriched_on": "2026-12-17",
+      "last_enriched_note": "explicitly_recorded",
+      "related_ids": [],
+      "markdown_url": "https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/dawkins-extended-phenotype-galls.md",
+      "github_url": "https://github.com/belorin/belorin.github.io/blob/main/wiki/dawkins-extended-phenotype-galls.md",
+      "page_url": "https://belorin.github.io/notes/dawkins-extended-phenotype-galls/",
+      "app_url": "https://belorin.github.io/#dawkins-extended-phenotype-galls"
+    },
+    {
+      "id": "pig-human-genome-kinship",
+      "title": "‘인간의 조상이 돼지?’라는 기사는 무엇을 잘못 비교했나",
+      "aliases": [
+        "인간의 조상이 돼지",
+        "2012년 돼지 DNA 기사"
+      ],
+      "category": "자연과 과학",
+      "tags": [
+        "돼지 유전체",
+        "계통학",
+        "과학 보도",
+        "비교유전체",
+        "아미노산"
+      ],
+      "summary": "2012년 돼지 유전체 기사의 계통 주장과 당시 논문의 단백질 비교를 대조해, 의학 연구에 유용한 닮음과 공통 조상의 가까움을 구별한다.",
+      "published": true,
+      "review_state": "needs_review",
+      "review_label": "2012년 기사 제목·도입부 및 돼지·유인원 유전체 논문 대조",
+      "last_updated_on": "2026-12-17",
+      "last_enriched_on": "2026-12-17",
+      "last_enriched_note": "explicitly_recorded",
+      "related_ids": [],
+      "markdown_url": "https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/pig-human-genome-kinship.md",
+      "github_url": "https://github.com/belorin/belorin.github.io/blob/main/wiki/pig-human-genome-kinship.md",
+      "page_url": "https://belorin.github.io/notes/pig-human-genome-kinship/",
+      "app_url": "https://belorin.github.io/#pig-human-genome-kinship"
     }
   ]
 }

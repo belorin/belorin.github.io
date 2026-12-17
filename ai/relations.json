@@ -15,7 +15,7 @@
     "wiki/manifest.json",
     "wiki/relations.json"
   ],
-  "edge_count": 1169,
+  "edge_count": 1171,
   "edges": [
     {
       "from": "living-notes",
@@ -1454,6 +1454,12 @@
     {
       "from": "deleuze-negation-history",
       "to": "deleuze-thermodynamics-implication-equilibrium",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "deleuze-negation-history",
+      "to": "artaud-deleuze-cruelty",
       "type": "related_to",
       "basis": "manifest.related"
     },
@@ -6734,6 +6740,12 @@
     {
       "from": "sapiro-reading-publishing-honoring",
       "to": "dreyfus-affair-intellectuals",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "artaud-deleuze-cruelty",
+      "to": "deleuze-negation-history",
       "type": "related_to",
       "basis": "manifest.related"
     },

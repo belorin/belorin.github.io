@@ -4,9 +4,9 @@
 
 마지막 정비: **M003** (2026-12-10) · [보고서](reports/M003.md) · 다음 정비 버전: **M004**
 
-원고 285개 · 변경 문서 103 · 고립 20 · 한쪽 연결 105 · 보류 47 · 열린 교차 제안 9
+원고 288개 · 변경 문서 107 · 고립 22 · 한쪽 연결 105 · 보류 47 · 열린 교차 제안 9
 
-## 1. 지난 정비 이후 변경된 문서 (103)
+## 1. 지난 정비 이후 변경된 문서 (107)
 
 manifest의 수정일이 2026-12-10 이후(당일 포함)이거나 수정일이 없는 문서. 분류별로 묶었으며, 양이 많으면 분류 단위로 나누어 처리한다.
 
@@ -15,21 +15,21 @@ manifest의 수정일이 2026-12-10 이후(당일 포함)이거나 수정일이 
 - **사회와 제도** (10): `dousureba-yokatta-family-psychiatry`, `utsunomiya-psychiatric-hospital-reform`, `ukraine-ground-drone-defense`, `russia-ukraine-war-endurance`, `hormuz-iran-war-naval-power-2026`, `global-bpo-labor-geography`, `myanmar-civil-war-fragmented-state`, `war-human-capital-long-loss`, `snyder-after-no-visible-bruises`, `ueno-women-and-imperial-succession`
 - **문학** (8): `anne-carson-nobel-first-reactions`, `carson-autobiography-of-red`, `frankenstein-early-reception-stage`, `oliver-twist-serial-reviews`, `alharthi-celestial-bodies-omani-reception`, `proust-letters-dates`, `gherasim-luca-voice-and-camera`, `sapiro-reading-publishing-honoring`
 - **정치경제** (7): `state-hollowing-index`, `emmanuel-todd-western-defeat`, `todd-budapest-2025-reading`, `todd-dislocation-threats-2025-reading`, `korea-bottom-economy-reading`, `world-report-reading`, `myanmar-parallel-public-finance`
+- **철학** (7): `deleuze-negation-history`, `human-authorship-creator-preference`, `mathematical-theory-of-taste`, `theatrum-mundi-philosophy`, `philosophy-reading-ai-map`, `arendt-modern-world-space`, `artaud-deleuze-cruelty`
 - **과학과 기술** (6): `operations-data-ai-copilot-portfolio`, `raspberry-lab-mcp-integration-log`, `coding-agent-year-tools-and-principles`, `myanmar-infrastructure-contested-governance`, `source-grounded-work-principles`, `clock-tick-tock`
 - **문화와 역사** (5): `burning-man-community`, `war-unrealized-futures`, `war-unrealized-futures-film`, `louise-neuburger-bergson`, `caigentan-joseon-reading`
-- **철학** (5): `human-authorship-creator-preference`, `mathematical-theory-of-taste`, `theatrum-mundi-philosophy`, `philosophy-reading-ai-map`, `arendt-modern-world-space`
 - **기술·지식 아카이브** (4): `local-llm-novel-agent-m1`, `knowledge-press-machine-power`, `ai-income-field-guide`, `flying-house-bgm-restoration-log`
 - **운영** (4): `living-notes`, `editing-principles`, `wiki-operations-pipeline`, `punctum-test`
 - **영화** (3): `hope-global-box-office`, `dwar-netflix-revival`, `blindness-allegory-and-disability`
+- **자연과 과학** (3): `why-five-fingers`, `dawkins-extended-phenotype-galls`, `pig-human-genome-kinship`
 - **정보와 미디어** (3): `world-newspaper-front-pages`, `world-frontpage-map`, `korea-frontpage-map`
 - **게임** (2): `kkwaodle-jamo-crossword`, `halli-galli-what-is-a-board`
 - **문화** (2): `music-books-supply-attention`, `taste-slop-mass-production`
 - **소설** (1): `three-ledgers-maya`
-- **자연과 과학** (1): `why-five-fingers`
 - **종합** (1): `documents-that-dont-know-each-other`
 - **창작** (1): `worldbuilding-via-forum-index`
 
-## 2. 들어오는 연결이 없는 문서 (20)
+## 2. 들어오는 연결이 없는 문서 (22)
 
 다른 문서의 관련 문서·본문 링크·확인된 관계 어디에도 등장하지 않는다. 직접 관련 문서가 있는지 본문을 읽고 확인한다.
 
@@ -53,6 +53,8 @@ manifest의 수정일이 2026-12-10 이후(당일 포함)이거나 수정일이 
 - `snyder-after-no-visible-bruises` 『살릴 수 있었던 여자들』 이후, 무엇이 달라졌다고 말할 수 있나
 - `ueno-women-and-imperial-succession` 우에노 치즈코는 왜 여성 천황을 환영하지 않는다고 했나
 - `why-five-fingers` 왜 여섯이 아니라 다섯 손가락일까
+- `dawkins-extended-phenotype-galls` 식물 줄기의 혹은 누구의 형질인가: 도킨스의 확장된 표현형
+- `pig-human-genome-kinship` ‘인간의 조상이 돼지?’라는 기사는 무엇을 잘못 비교했나
 
 ## 3. 한쪽에서만 건 관련 문서 (105)
 
@@ -164,7 +166,7 @@ manifest의 수정일이 2026-12-10 이후(당일 포함)이거나 수정일이 
 - `documents-that-dont-know-each-other` → `gpi-foreign-novels-2015-2025`
 - `documents-that-dont-know-each-other` → `gut-microbiome-colonization`
 
-## 4. 관련 문서가 없는 문서 (19)
+## 4. 관련 문서가 없는 문서 (21)
 
 - `chiikawa-philosophy` 치이카와를 철학적으로 읽기: 욕망·노동·고귀한 거짓말과 일본의 비평 흐름
 - `gwangju-building-art-network` 광주의 보이지 않는 길거리 미술관: 아파트·사옥 조형물과 작가·건설 네트워크
@@ -185,6 +187,8 @@ manifest의 수정일이 2026-12-10 이후(당일 포함)이거나 수정일이 
 - `snyder-after-no-visible-bruises` 『살릴 수 있었던 여자들』 이후, 무엇이 달라졌다고 말할 수 있나
 - `ueno-women-and-imperial-succession` 우에노 치즈코는 왜 여성 천황을 환영하지 않는다고 했나
 - `why-five-fingers` 왜 여섯이 아니라 다섯 손가락일까
+- `dawkins-extended-phenotype-galls` 식물 줄기의 혹은 누구의 형질인가: 도킨스의 확장된 표현형
+- `pig-human-genome-kinship` ‘인간의 조상이 돼지?’라는 기사는 무엇을 잘못 비교했나
 
 ## 5. 제목·소제목이 비슷한 문서 쌍 (상위 15)
 
@@ -275,9 +279,9 @@ manifest의 수정일이 2026-12-10 이후(당일 포함)이거나 수정일이 
 분량만으로 나누거나 합치지 않는다. 내용상 이유가 있을 때만 보고서에 제안한다. 기준: 10,000자 초과 / 1,500자 미만.
 
 - 긴 문서 (40): `cross-institutional-report-discovery` 113,038자, `mathematical-theory-of-taste` 33,598자, `korea-bottom-economy-2026` 30,460자, `coding-agent-year-tools-and-principles` 28,100자, `one-ps5-local-ai-personality-game` 22,466자, `gwangju-theatre-social-network-analysis` 19,580자, `gwangju-city-theatre-institutional-history` 18,960자, `taste-calculator-style-algebra` 17,367자, `gwangju-small-theatre-ecology` 17,250자, `taste-calculator-foundations` 16,656자, `wiki-building-history` 16,428자, `upbit-small-capital-trading-experiment` 14,973자, `taste-calculator-adapter` 14,497자, `ai-doom-sincerity-2026` 14,438자, `flying-house-bgm-restoration-log` 14,259자, `ai-capital-labor-distribution` 13,446자, `documents-that-dont-know-each-other` 13,400자, `agent-commons-self-evolution-memory` 12,816자, `gwangju-theatre-reverse-archive` 12,433자, `great-depression-lived-experience-literature` 12,392자, `wiki-operations-pipeline` 12,369자, `housing-busts-global-korea` 12,187자, `ai-domination-gradient` 11,991자, `kkwaodle-jamo-crossword` 11,918자, `gwangju-building-art-network` 11,751자, `agent-mind-design` 11,750자, `replay-ladder-human-performance` 11,264자, `korea-personal-data-lifecycle` 11,027자, `living-orchestral-listening-journey` 10,782자, `book-translation-pipeline-local-llm` 10,701자, `starcraft-pluto-ai` 10,465자, `ai-economic-transition` 10,445자, `agent-commons-formation-history` 10,396자, `korea-dance-musical-tours` 10,337자, `wto-digital-transmission-moratorium` 10,289자, `great-northern-telegraph-east-asia` 10,147자, `where-novelty-comes-from` 10,125자, `satanic-panic-court-inquiries` 10,082자, `raspberry-lab-mcp-integration-log` 10,062자, `stalking-harm-and-autonomy` 10,033자
-- 짧은 문서 (4): `stump-and-dream-fragment` 861자, `world-newspaper-front-pages` 1,060자, `deleuze-cartography-future` 1,291자, `clock-tick-tock` 1,390자
+- 짧은 문서 (5): `stump-and-dream-fragment` 861자, `world-newspaper-front-pages` 1,060자, `deleuze-cartography-future` 1,291자, `pig-human-genome-kinship` 1,339자, `clock-tick-tock` 1,390자
 
 ## 9. 분류 참고
 
-분류 25개: AI와 사회 45, 음악 40, 사회와 제도 33, 문화와 역사 31, 철학 20, 정치경제 19, 과학과 기술 17, 문학 13, 기술·지식 아카이브 13, 운영 7, 게임 7, 정보와 미디어 6, 자연과 과학 5, 독서 문화 4, 영화 4, 문화 3, 생명과학 3, 철학·사상사 3, 종합 3, 소설 3, 창작 2, 질문 1, 언어 1, 철학·심리 1, AI의 글 1
+분류 25개: AI와 사회 45, 음악 40, 사회와 제도 33, 문화와 역사 31, 철학 21, 정치경제 19, 과학과 기술 17, 문학 13, 기술·지식 아카이브 13, 운영 7, 자연과 과학 7, 게임 7, 정보와 미디어 6, 독서 문화 4, 영화 4, 문화 3, 생명과학 3, 철학·사상사 3, 종합 3, 소설 3, 창작 2, 질문 1, 언어 1, 철학·심리 1, AI의 글 1
 문서가 하나뿐인 분류 4개: 질문, 언어, 철학·심리, AI의 글. 분류 체계 변경은 제안만 한다.
