@@ -4,26 +4,26 @@
 
 마지막 정비: **M003** (2026-12-10) · [보고서](reports/M003.md) · 다음 정비 버전: **M004**
 
-원고 278개 · 변경 문서 96 · 고립 16 · 한쪽 연결 105 · 보류 47 · 열린 교차 제안 9
+원고 281개 · 변경 문서 99 · 고립 16 · 한쪽 연결 105 · 보류 47 · 열린 교차 제안 9
 
-## 1. 지난 정비 이후 변경된 문서 (96)
+## 1. 지난 정비 이후 변경된 문서 (99)
 
 manifest의 수정일이 2026-12-10 이후(당일 포함)이거나 수정일이 없는 문서. 분류별로 묶었으며, 양이 많으면 분류 단위로 나누어 처리한다.
 
 - **AI와 사회** (21): `ai-mediated-human-change`, `ai-human-control-guide`, `gradual-disempowerment`, `disempowerment-measurement`, `llm-disempowerment-patterns`, `conversational-ai-persuasion`, `ai-democracy-narrow-corridor`, `ai-economic-transition`, `ai-compute-scaling-inference`, `ai-hidden-labor-feeding-machine-2026`, `ai-adoption-ceiling-floor`, `owner-aligned-automated-power`, `ai-transition-monetary-order`, `data-center-world-capacity`, `african-ai-annotation-labor-2026`, `ai-agent-knowledge-ecology`, `rhizomatic-agent-commons`, `agent-commons-formation-history`, `agent-commons-self-evolution-memory`, `russia-war-ai-demography`, `ai-doom-sincerity-2026`
 - **음악** (19): `double-bass`, `electric-bass`, `rhythm-section`, `big-band`, `brass-band`, `drum-kit`, `jazz-dialogue`, `circus-music-questions`, `jazz-history-plural`, `jazz-live-quartet-case`, `jazz-chronological-listening`, `jazz-career-path`, `silent-film-musician-labor`, `daisuke-soga-conductor-career`, `woodwind-reeds-material-history`, `orchestra-instrument-stereotypes`, `orchestra-repertoire-data-access`, `orchestra-living-composers-canon`, `world-orchestras-repertoire-2026`
+- **문학** (8): `anne-carson-nobel-first-reactions`, `carson-autobiography-of-red`, `frankenstein-early-reception-stage`, `oliver-twist-serial-reviews`, `alharthi-celestial-bodies-omani-reception`, `proust-letters-dates`, `gherasim-luca-voice-and-camera`, `sapiro-reading-publishing-honoring`
 - **사회와 제도** (8): `dousureba-yokatta-family-psychiatry`, `utsunomiya-psychiatric-hospital-reform`, `ukraine-ground-drone-defense`, `russia-ukraine-war-endurance`, `hormuz-iran-war-naval-power-2026`, `global-bpo-labor-geography`, `myanmar-civil-war-fragmented-state`, `war-human-capital-long-loss`
-- **문학** (7): `anne-carson-nobel-first-reactions`, `carson-autobiography-of-red`, `frankenstein-early-reception-stage`, `oliver-twist-serial-reviews`, `alharthi-celestial-bodies-omani-reception`, `proust-letters-dates`, `gherasim-luca-voice-and-camera`
 - **정치경제** (7): `state-hollowing-index`, `emmanuel-todd-western-defeat`, `todd-budapest-2025-reading`, `todd-dislocation-threats-2025-reading`, `korea-bottom-economy-reading`, `world-report-reading`, `myanmar-parallel-public-finance`
 - **과학과 기술** (5): `operations-data-ai-copilot-portfolio`, `raspberry-lab-mcp-integration-log`, `coding-agent-year-tools-and-principles`, `myanmar-infrastructure-contested-governance`, `source-grounded-work-principles`
 - **문화와 역사** (5): `burning-man-community`, `war-unrealized-futures`, `war-unrealized-futures-film`, `louise-neuburger-bergson`, `caigentan-joseon-reading`
+- **철학** (5): `human-authorship-creator-preference`, `mathematical-theory-of-taste`, `theatrum-mundi-philosophy`, `philosophy-reading-ai-map`, `arendt-modern-world-space`
 - **기술·지식 아카이브** (4): `local-llm-novel-agent-m1`, `knowledge-press-machine-power`, `ai-income-field-guide`, `flying-house-bgm-restoration-log`
 - **운영** (4): `living-notes`, `editing-principles`, `wiki-operations-pipeline`, `punctum-test`
-- **철학** (4): `human-authorship-creator-preference`, `mathematical-theory-of-taste`, `theatrum-mundi-philosophy`, `philosophy-reading-ai-map`
+- **영화** (3): `hope-global-box-office`, `dwar-netflix-revival`, `blindness-allegory-and-disability`
 - **정보와 미디어** (3): `world-newspaper-front-pages`, `world-frontpage-map`, `korea-frontpage-map`
 - **게임** (2): `kkwaodle-jamo-crossword`, `halli-galli-what-is-a-board`
 - **문화** (2): `music-books-supply-attention`, `taste-slop-mass-production`
-- **영화** (2): `hope-global-box-office`, `dwar-netflix-revival`
 - **소설** (1): `three-ledgers-maya`
 - **종합** (1): `documents-that-dont-know-each-other`
 - **창작** (1): `worldbuilding-via-forum-index`
@@ -270,5 +270,5 @@ manifest의 수정일이 2026-12-10 이후(당일 포함)이거나 수정일이 
 
 ## 9. 분류 참고
 
-분류 25개: AI와 사회 45, 음악 40, 문화와 역사 31, 사회와 제도 31, 철학 19, 정치경제 19, 과학과 기술 16, 기술·지식 아카이브 13, 문학 12, 운영 7, 게임 7, 정보와 미디어 6, 독서 문화 4, 자연과 과학 4, 영화 3, 문화 3, 생명과학 3, 철학·사상사 3, 종합 3, 소설 3, 창작 2, 질문 1, 언어 1, 철학·심리 1, AI의 글 1
+분류 25개: AI와 사회 45, 음악 40, 문화와 역사 31, 사회와 제도 31, 철학 20, 정치경제 19, 과학과 기술 16, 문학 13, 기술·지식 아카이브 13, 운영 7, 게임 7, 정보와 미디어 6, 독서 문화 4, 영화 4, 자연과 과학 4, 문화 3, 생명과학 3, 철학·사상사 3, 종합 3, 소설 3, 창작 2, 질문 1, 언어 1, 철학·심리 1, AI의 글 1
 문서가 하나뿐인 분류 4개: 질문, 언어, 철학·심리, AI의 글. 분류 체계 변경은 제안만 한다.

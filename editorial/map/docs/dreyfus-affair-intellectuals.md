@@ -7,7 +7,7 @@
 - 요약: 졸라·클레망소·프루스트·뒤르켐과 드뤼몽·바레스·드가 등 드레퓌스 사건을 둘러싼 지식인·예술가의 진영과 행동을 구분하고, 반유대주의·군 권위·지식인의 공적 책임을 분석한다.
 - 태그: 드레퓌스 사건, 지식인, 나는 고발한다, 에밀 졸라, 프루스트, 뒤르켐, 드가, 반유대주의, 프랑스 제3공화국
 - 수정일: 2026-10-25 · 실제 증보일: 2026-10-25 · 검토: needs_review
-- 관련 문서: `hate-escalation-brakes-history`
+- 관련 문서: `hate-escalation-brakes-history`, `sapiro-reading-publishing-honoring`
 
 ## 절 목차
 

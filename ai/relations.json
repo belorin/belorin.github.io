@@ -15,7 +15,7 @@
     "wiki/manifest.json",
     "wiki/relations.json"
   ],
-  "edge_count": 1163,
+  "edge_count": 1169,
   "edges": [
     {
       "from": "living-notes",
@@ -2660,6 +2660,12 @@
     {
       "from": "dreyfus-affair-intellectuals",
       "to": "hate-escalation-brakes-history",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "dreyfus-affair-intellectuals",
+      "to": "sapiro-reading-publishing-honoring",
       "type": "related_to",
       "basis": "manifest.related"
     },
@@ -6444,8 +6450,20 @@
       "basis": "manifest.related"
     },
     {
+      "from": "philosophy-reading-ai-map",
+      "to": "arendt-modern-world-space",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
       "from": "frankenstein-early-reception-stage",
       "to": "oliver-twist-serial-reviews",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "frankenstein-early-reception-stage",
+      "to": "blindness-allegory-and-disability",
       "type": "related_to",
       "basis": "manifest.related"
     },
@@ -6698,6 +6716,24 @@
     {
       "from": "documents-that-dont-know-each-other",
       "to": "gut-microbiome-colonization",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "blindness-allegory-and-disability",
+      "to": "frankenstein-early-reception-stage",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "arendt-modern-world-space",
+      "to": "philosophy-reading-ai-map",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "sapiro-reading-publishing-honoring",
+      "to": "dreyfus-affair-intellectuals",
       "type": "related_to",
       "basis": "manifest.related"
     },

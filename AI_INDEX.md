@@ -355,6 +355,9 @@
 - **[철학책의 숲과 AI의 지도: 결론을 아는 것과 읽어 나가는 것](wiki/philosophy-reading-ai-map.md)** · 별칭: 철학책의 숲, 철학책과 AI 요약, 철학책의 숲과 AI의 지도 · 수정: 2026-12-16 · 검토: 내부 총합 · 해석과 독해 사례 중심
   - 철학책의 결론을 아는 일과 문장의 순서를 따라 읽는 일을 구별하고, 『차이와 반복』의 두 독해를 통해 AI 해설이 어디까지 도움이 되는지 살핀다.
   - [문서 페이지](https://belorin.github.io/notes/philosophy-reading-ai-map/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/philosophy-reading-ai-map.md)
+- **[아렌트는 원자시대를 어디에서 다뤘나: 『인간의 조건』에서 우주 정복까지](wiki/arendt-modern-world-space.md)** · 별칭: 아렌트의 원자시대, 슈뢰딩거의 날개 달린 사자 · 수정: 2026-12-17 · 검토: 『인간의 조건』 서문·후반부 주석과 1963년 에세이 대조
+  - 『인간의 조건』 서문의 근대와 현대 세계 구분, 슈뢰딩거의 날개 달린 사자, 1963년 우주 정복 에세이를 이어 읽는다.
+  - [문서 페이지](https://belorin.github.io/notes/arendt-modern-world-space/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/arendt-modern-world-space.md)
 
 ## 독서 문화
 
@@ -580,6 +583,9 @@
 - **[《디워》의 2026년 넷플릭스 역주행: 플랫폼 내부 확산과 외부 바이럴](wiki/dwar-netflix-revival.md)** · 별칭: D-War 역주행, Dragon Wars Netflix · 수정: 2026-12-10 · 검토: 대화 내부 자료 기반·외부 재검증 필요
   - 유럽 넷플릭스 신규 편입, 해외 최신 보도, 동시기 구작 비교와 플랫폼 내부 확산 가설의 증거 및 한계.
   - [문서 페이지](https://belorin.github.io/notes/dwar-netflix-revival/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/dwar-netflix-revival.md)
+- **[『눈먼 자들의 도시』: 우화라는 말로 설명되지 않는 것](wiki/blindness-allegory-and-disability.md)** · 별칭: 눈먼 자들의 도시와 시각장애 재현, Blindness 영화 항의 · 수정: 2026-12-17 · 검토: 영화 개봉 당시 단체 성명·회보와 감독 인터뷰 대조
+  - 사라마구 소설과 2008년 영화의 수용을 구분하고, 시각장애인 단체의 반론을 통해 우화의 의도와 화면 속 장애 재현이 충돌하는 지점을 읽는다.
+  - [문서 페이지](https://belorin.github.io/notes/blindness-allegory-and-disability/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/blindness-allegory-and-disability.md)
 
 ## 문학
 
@@ -619,6 +625,9 @@
 - **[게라심 루카의 시를 카메라로 읽기](wiki/gherasim-luca-voice-and-camera.md)** · 별칭: Ghérasim Luca 낭독, 게라심 루카의 시와 카메라 · 수정: 2026-12-16 · 검토: 작품·소장 기록과 프랑스 시네마테크 복원판 해설 대조
   - 게라심 루카의 초현실주의 출판물, 큐보마니아, 「Passionnément」 낭독을 통해 활자·목소리·카메라가 시에 만드는 차이를 읽는다.
   - [문서 페이지](https://belorin.github.io/notes/gherasim-luca-voice-and-camera/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/gherasim-luca-voice-and-camera.md)
+- **[작가의 책을 읽는 것과 그 작가에게 상을 주는 것은 같은가](wiki/sapiro-reading-publishing-honoring.md)** · 별칭: 작가와 작품의 분리, 샤피로의 작가 비교 · 수정: 2026-12-17 · 검토: 샤피로 저작의 연구기관 소개와 저자 인터뷰 대조
+  - 지젤 샤피로의 논의를 바탕으로 작품 해석, 출판과 유통, 수상과 공적 기념을 구분하고, 서로 다른 문학장의 사례를 비교할 기준을 세운다.
+  - [문서 페이지](https://belorin.github.io/notes/sapiro-reading-publishing-honoring/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/sapiro-reading-publishing-honoring.md)
 
 ## 자연과 과학
 

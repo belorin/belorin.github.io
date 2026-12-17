@@ -4,7 +4,7 @@
 > 사용 순서: ① 채팅에서 추출한 지식 항목마다 제목·별칭으로 후보를 찾는다 → ② 후보의 문서 카드 `editorial/map/docs/<id>.md`에서 절 목차와 장부 기록을 본다 → ③ 해당 절 본문을 읽고 대조한다. 전문으로 넓히는 조건은 WIKI_PROTOCOL §4를 따른다.
 > 지도와 카드는 후보를 찾는 도구일 뿐이다. 중복·반영 여부는 원고 본문을 읽고 판정한다.
 
-원고 274개 (미게시 1, 소설 3편 포함) · 종합 3편 · AI의 글 1편 · 절 3,059개 · 장부 지식 항목 2004개
+원고 277개 (미게시 1, 소설 3편 포함) · 종합 3편 · AI의 글 1편 · 절 3,068개 · 장부 지식 항목 2012개
 
 특정 논점이 이미 처리되었는지는 [지식 표제 역색인](knowledge.md)에서 낱말로 **검색**한다(통째로 읽지 않는다). 장부가 없는 원고는 문서 카드의 절 목차로 찾는다.
 
@@ -26,13 +26,13 @@
 
 `public-land-and-blm` · `stalking-harm-and-autonomy` · `excellent-victim-kwak-aram` · `europe-russia-escalation-signals-2026` · `drone-asymmetric-warfare` · `dousureba-yokatta-family-psychiatry` · `utsunomiya-psychiatric-hospital-reform` · `black-sea-ukraine-sea-denial` · `ukraine-ground-drone-defense` · `russia-ukraine-war-endurance` · `south-asia-border-rivalries-2026` · `global-flashpoints-likelihood-2026` · `hormuz-iran-war-naval-power-2026` · `chabahar-india-strategic-autonomy-2026` · `indian-ocean-navies-comparison` · `hormuz-sea-denial-reopening` · `iran-war-us-force-losses-2026` · `birth-order-korean-evidence` · `wto-digital-transmission-moratorium` · `silicon-valley-firm-geography` · `global-bpo-labor-geography` · `us-labor-market-geography-2026` · `powerline-wildfire-mitigation-world-korea` · `sancheong-wildfire-2025-prevention` · `wildfire-liability-insurance-risk-society` · `satanic-panic-court-inquiries` · `ray-wyre-sex-offender-treatment` · `gwangju-bus-transfer-guide` · `gwangju-theatre-social-network-analysis` · `myanmar-civil-war-fragmented-state` · `war-human-capital-long-loss`
 
+## 철학 (20) → [분류 지도](categories/%EC%B2%A0%ED%95%99.md)
+
+`deleuze-becoming-new` · `deleuze-cartography-future` · `post-deleuze-novelty-thinkers` · `deleuze-negation-history` · `deleuze-control-marx-future` · `contemporary-governing-philosophies` · `chiikawa-philosophy` · `deleuze-number-intensity-spatium` · `hegel-fichte-schelling-difference` · `deleuze-unthinkable-fold-thought` · `freud-before-anti-oedipus` · `deleuze-thermodynamics-implication-equilibrium` · `human-authorship-creator-preference` · `taste-calculator-foundations` · `taste-calculator-adapter` · `mathematical-theory-of-taste` · `taste-calculator-style-algebra` · `theatrum-mundi-philosophy` · `philosophy-reading-ai-map` · `arendt-modern-world-space`
+
 ## 정치경제 (19) → [분류 지도](categories/%EC%A0%95%EC%B9%98%EA%B2%BD%EC%A0%9C.md)
 
 `critical-optimism-fragile-order` · `state-hollowing-index` · `state-hollowing-country-pilot` · `money-credit-seigniorage-critique` · `emmanuel-todd-western-defeat` · `housing-busts-global-korea` · `korea-household-consumption-divergence-2026` · `todd-dislocation-2026` · `todd-budapest-2025-reading` · `todd-dislocation-threats-2025-reading` · `todd-world-war-interview-2026-reading` · `todd-asahi-2026-reading` · `korea-bottom-economy-2026` · `korea-bottom-economy-concept-compression` · `korea-bottom-economy-reading` · `world-report-evidence` · `world-report-concepts` · `world-report-reading` · `myanmar-parallel-public-finance`
-
-## 철학 (19) → [분류 지도](categories/%EC%B2%A0%ED%95%99.md)
-
-`deleuze-becoming-new` · `deleuze-cartography-future` · `post-deleuze-novelty-thinkers` · `deleuze-negation-history` · `deleuze-control-marx-future` · `contemporary-governing-philosophies` · `chiikawa-philosophy` · `deleuze-number-intensity-spatium` · `hegel-fichte-schelling-difference` · `deleuze-unthinkable-fold-thought` · `freud-before-anti-oedipus` · `deleuze-thermodynamics-implication-equilibrium` · `human-authorship-creator-preference` · `taste-calculator-foundations` · `taste-calculator-adapter` · `mathematical-theory-of-taste` · `taste-calculator-style-algebra` · `theatrum-mundi-philosophy` · `philosophy-reading-ai-map`
 
 ## 과학과 기술 (16) → [분류 지도](categories/%EA%B3%BC%ED%95%99%EA%B3%BC-%EA%B8%B0%EC%88%A0.md)
 
@@ -42,9 +42,9 @@
 
 `credit-observation-archive` · `book-preview-credit-sourcing` · `east-asia-telegraph-network-1880s` · `great-northern-telegraph-east-asia` · `book-translation-pipeline-local-llm` · `local-llm-novel-agent-m1` · `upbit-small-capital-trading-experiment` · `cross-institutional-report-discovery` · `knowledge-press-machine-power` · `agent-market-discovery-observatory` · `ai-income-field-guide` · `gwangju-theatre-reverse-archive` · `flying-house-bgm-restoration-log`
 
-## 문학 (12) → [분류 지도](categories/%EB%AC%B8%ED%95%99.md)
+## 문학 (13) → [분류 지도](categories/%EB%AC%B8%ED%95%99.md)
 
-`anne-carson-nobel-first-reactions` · `grand-prix-imaginaire-awards` · `gpi-foreign-novels-2015-2025` · `ministry-for-the-future-reading` · `hamlet-revenge-theatre-history` · `hamlet-agency-ophelia-criticism` · `carson-autobiography-of-red` · `frankenstein-early-reception-stage` · `oliver-twist-serial-reviews` · `alharthi-celestial-bodies-omani-reception` · `proust-letters-dates` · `gherasim-luca-voice-and-camera`
+`anne-carson-nobel-first-reactions` · `grand-prix-imaginaire-awards` · `gpi-foreign-novels-2015-2025` · `ministry-for-the-future-reading` · `hamlet-revenge-theatre-history` · `hamlet-agency-ophelia-criticism` · `carson-autobiography-of-red` · `frankenstein-early-reception-stage` · `oliver-twist-serial-reviews` · `alharthi-celestial-bodies-omani-reception` · `proust-letters-dates` · `gherasim-luca-voice-and-camera` · `sapiro-reading-publishing-honoring`
 
 ## 게임 (7) → [분류 지도](categories/%EA%B2%8C%EC%9E%84.md)
 
@@ -62,6 +62,10 @@
 
 `world-reading-groups` · `global-reading-club-2026-books` · `world-book-club-korean-editions` · `global-south-critical-reading-guide`
 
+## 영화 (4) → [분류 지도](categories/%EC%98%81%ED%99%94.md)
+
+`hope-global-box-office` · `endgame-natasha-tony-funeral` · `dwar-netflix-revival` · `blindness-allegory-and-disability`
+
 ## 자연과 과학 (4) → [분류 지도](categories/%EC%9E%90%EC%97%B0%EA%B3%BC-%EA%B3%BC%ED%95%99.md)
 
 `bird-vocalization-sparrow` · `climate-population-villain-logic` · `swimming-bird-flight-biomechanics` · `bird-vocal-patterns-neural-code-2026`
@@ -73,10 +77,6 @@
 ## 생명과학 (3) → [분류 지도](categories/%EC%83%9D%EB%AA%85%EA%B3%BC%ED%95%99.md)
 
 `fruit-flesh-living-cells` · `gut-fiber-fermentation` · `gut-microbiome-colonization`
-
-## 영화 (3) → [분류 지도](categories/%EC%98%81%ED%99%94.md)
-
-`hope-global-box-office` · `endgame-natasha-tony-funeral` · `dwar-netflix-revival`
 
 ## 철학·사상사 (3) → [분류 지도](categories/%EC%B2%A0%ED%95%99%C2%B7%EC%82%AC%EC%83%81%EC%82%AC.md)
 

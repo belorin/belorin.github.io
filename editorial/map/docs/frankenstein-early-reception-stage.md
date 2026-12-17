@@ -7,7 +7,7 @@
 - 요약: 1818년 초판과 다섯 편의 당대 서평, 피콕이 전한 독자 반응, 1823년 초연 전단과 셸리의 편지를 비교해 서로 다른 종류의 인기를 구별한다.
 - 태그: 프랑켄슈타인, 메리 셸리, 당대 서평, 독자 수용, 연극 각색, 1823년
 - 수정일: 2026-12-16 · 실제 증보일: 2026-12-16 · 검토: reviewed
-- 관련 문서: `oliver-twist-serial-reviews`
+- 관련 문서: `oliver-twist-serial-reviews`, `blindness-allegory-and-disability`
 
 ## 절 목차
 
