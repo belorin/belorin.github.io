@@ -21,3 +21,15 @@
 - layers.svg: 객체의 중층구조. 요소·관계적 조직·총체적 형상이 겹치는 분석 지도. 층의 수가 고정된다는 주장이 아니다.
 
 앞의 다섯 그림은 이전 대화의 제목·도식 구조를 확인하여 재작성했고, layers.svg는 중층구조에 대한 이전 논의를 바탕으로 새로 구성했다. SVG 원본 파일 또는 원본 코드를 그대로 회수한 것으로 간주하지 않는다. 예전 대화의 초기 공간 배치(12개 완성품), 취향 계산기 UI 이미지 등의 정확한 원본은 이 배치에 포함하지 않았다. 기존에 보존된 실험 HTML은 taste-lab 및 파생 실험 원본을 참조한다.
+
+## 2026-12-17 근본 미해결 문제 도식
+
+설명에 사용한 채팅 내 SVG 구조를 정적 SVG로 재구성했다. 화면 캡처나 새 일러스트가 아니며, 웹 독립 표시를 위한 색상·여백·레이블 보정만 했다. 실제 관측 자료나 모든 후보의 존재 증명이 아니다.
+
+- [fundamental-reachability-worlds.svg](fundamental-reachability-worlds.svg): 완전 도달·분리·비가역·조건부 세계
+- [fundamental-reachability-regions.svg](fundamental-reachability-regions.svg): 두 취향체의 도달 영역
+- [fundamental-computation-reachability.svg](fundamental-computation-reachability.svg): 계산과 도달의 2비트 후보
+- [fundamental-computation-control.svg](fundamental-computation-control.svg): 계산과 제어의 2비트 후보
+- [fundamental-voluntary-control.svg](fundamental-voluntary-control.svg): 자발적 변화와 외부 제어
+- [fundamental-control-domains.svg](fundamental-control-domains.svg): 제어 대상의 여섯 분류
+- [fundamental-world-cube.svg](fundamental-world-cube.svg): 세 문제의 3비트 큐브
