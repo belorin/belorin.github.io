@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>같은 사건, 다른 제목 · 세계 일면</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="claude:search" content="세계 12개 신문이 함께 실은 사건을 지면별 초점으로 나란히 놓은 페이지입니다. G20 마이애미를 유럽은 트럼프와 푸틴, 동아시아는 시진핑·트럼프 회담으로 읽었습니다.">
+<style>
+:root{color-scheme:light dark;
+ --bg:light-dark(#e9edf0,#16191c);--panel:light-dark(#d5dbe0,#1f2428);--ink:light-dark(#16191c,#eef1f3);
+ --ink2:light-dark(#4b545c,#a6b0b8);--line:light-dark(#9aa3ab,#4a535b);--soft:light-dark(#c4ccd3,#2c3237);
+ --ev:light-dark(#1b64be,#5aa2f0);--evf:light-dark(#257de0,#338ced);--red:light-dark(#c81e12,#ff5a4c);--pt-ring:light-dark(#e9edf0,#16191c)}
+:root[data-theme="light"]{color-scheme:light} :root[data-theme="dark"]{color-scheme:dark}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:13px/1.45 "Pretendard","Inter","Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic",system-ui,sans-serif}
+.wrap{max-width:1500px;margin:0 auto;padding:14px 20px 12px;display:grid;gap:12px;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);grid-template-areas:"hd hd" "map side" "ft ft"}
+header{grid-area:hd;display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 22px;border-bottom:2px solid var(--ink);padding-bottom:8px}
+h1{font:600 24px/1.1 "Inter Tight","Pretendard","Apple SD Gothic Neo","Noto Sans KR",sans-serif;margin:0;letter-spacing:-.01em}
+.meta{color:var(--ink2)}
+.key{margin-left:auto;display:flex;gap:16px;flex-wrap:wrap}
+.key span{display:inline-flex;align-items:center;gap:6px}
+.k-calc{width:14px;height:14px;background:var(--ink)} .k-ai{width:14px;height:14px;border:2px dashed var(--red)}
+section{background:var(--panel);border-radius:6px;padding:12px 14px}
+h2{font:600 15px/1.25 "Inter Tight","Pretendard","Apple SD Gothic Neo","Noto Sans KR",sans-serif;margin:0 0 2px}
+.sub{color:var(--ink2);margin:0 0 8px;font-size:12px}
+.tag{display:inline-block;font-size:11px;font-weight:600;padding:1px 6px;border-radius:3px;margin-right:6px;vertical-align:1px}
+.tag.c{background:var(--ink);color:var(--bg)} .tag.a{border:1.5px dashed var(--red);color:var(--red)}
+#map{grid-area:map;position:relative}
+.readout{position:absolute;right:16px;top:12px;text-align:right}
+.readout b{display:block;font:600 40px/1 "Inter Tight","Inter",sans-serif;letter-spacing:-.02em}
+.readout span{color:var(--ink2);font-size:12px}
+.mapbox{overflow-x:auto}
+svg.map{width:100%;height:auto;display:block;min-width:640px}
+.axis{stroke:var(--line);stroke-width:1} .axl{font-size:11px;fill:var(--ink2)}
+.crowd{fill:var(--soft);fill-opacity:.6;stroke:var(--line);stroke-dasharray:3 3}
+.crowdt{font-size:12px;fill:var(--ink);font-weight:600} .crowds{font-size:11px;fill:var(--ink2)}
+.lead{stroke:var(--line);stroke-width:1}
+.zone{fill:none;stroke:var(--ink2);stroke-dasharray:4 3} .inset{fill:var(--soft);fill-opacity:.35;stroke:var(--line)} .dot{fill:var(--ink2)}
+.o{fill:var(--ink);stroke:var(--pt-ring);stroke-width:2} .o.weak{fill:var(--pt-ring);stroke:var(--ink);stroke-width:1.5}
+.e{fill:var(--evf);stroke:var(--pt-ring);stroke-width:2} .e.weak{fill:var(--pt-ring);stroke:var(--evf);stroke-width:1.5}
+.lo{font-size:12px;font-weight:600;fill:var(--ink)} .le{font-size:12px;fill:var(--ev)}
+svg circle:hover,svg rect.e:hover{stroke-width:3}
+.legend{display:flex;flex-wrap:wrap;gap:4px 16px;color:var(--ink2);font-size:12px;margin:2px 0 10px}
+.legend i{display:inline-block;width:10px;height:10px;margin-right:5px;vertical-align:-1px}
+.li-o{border-radius:50%;background:var(--ink)} .li-e{background:var(--evf);border-radius:2px} .li-w{border-radius:50%;border:1.5px solid var(--ink)}
+.solo{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:4px 14px;border-top:1px solid var(--line);padding-top:8px}
+.solo h4{margin:0 0 3px;font-size:11px;color:var(--ink2);font-weight:600}
+.solo ul,.att{list-style:none;margin:0;padding:0}
+.solo li{display:grid;grid-template-columns:minmax(0,1fr) 34px 20px;align-items:center;gap:4px;font-size:11.5px;line-height:1.55}
+.nm{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.sb{height:6px;background:var(--soft);border-radius:3px;overflow:hidden} .sb b{display:block;height:100%;background:var(--ink2);border-radius:0 3px 3px 0}
+.solo li.bl{opacity:.45} .solo li.bl .sb{background:none;border:1px dashed var(--line)}
+.pc{text-align:right;color:var(--ink2);font-variant-numeric:tabular-nums}
+#side{grid-area:side;display:flex;flex-direction:column;gap:12px}
+.att li{display:grid;grid-template-columns:minmax(0,9.5em) minmax(0,1fr) 30px 64px;align-items:center;gap:8px;padding:2.5px 0}
+.ev{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bar{height:8px;background:var(--soft);border-radius:4px} .bar b{display:block;height:100%;background:var(--evf);border-radius:0 4px 4px 0;min-width:4px}
+.n{text-align:right;font-variant-numeric:tabular-nums;color:var(--ink2)}
+.rg{display:flex;gap:2px} .rg i{width:8px;height:8px;border:1px solid var(--line);border-radius:1px} .rg i.on{background:var(--ink);border-color:var(--ink)}
+.ai{background:transparent;border:2px dashed var(--red);flex:1}
+.ai ol{margin:0;padding:0;list-style:none;display:grid;gap:9px}
+.ai li h3{margin:0 0 2px;font-size:13.5px;font-weight:600}
+.ai p{margin:0;font-size:12.3px}
+.ai .f::before{content:"확인";} .ai .g::before{content:"추론";}
+.ai .f::before,.ai .g::before{display:inline-block;font-size:10.5px;font-weight:600;padding:0 5px;border-radius:3px;margin-right:5px}
+.ai .f::before{background:var(--ink);color:var(--bg)} .ai .g::before{border:1px dashed var(--red);color:var(--red)}
+.ver{font:600 11px/1 system-ui,sans-serif;color:var(--ink2);border:1px solid var(--line);border-radius:3px;padding:2px 5px;vertical-align:3px}
+footer a{color:var(--ev)}
+nav.pg{flex-basis:100%;display:flex;gap:4px;flex-wrap:wrap;order:-1;margin-bottom:2px}
+nav.pg a{font-size:12px;color:var(--ink2);text-decoration:none;padding:3px 9px;border:1px solid var(--line);border-radius:3px}
+nav.pg a[aria-current]{background:var(--ink);color:var(--bg);border-color:var(--ink)} nav.pg a:hover{border-color:var(--ink)}
+footer{grid-area:ft;display:grid;grid-template-columns:2.2fr 1fr 1fr;gap:16px;font-size:11.5px;color:var(--ink2);border-top:2px solid var(--ink);padding-top:8px}
+footer h4{margin:0 0 2px;color:var(--ink);font-size:12px} footer p{margin:0} footer b{color:var(--ink);font-weight:600}
+@media (max-width:1100px){.wrap{grid-template-columns:1fr;grid-template-areas:"hd" "map" "side" "ft"} footer{grid-template-columns:1fr} .readout{position:static;text-align:left;margin:4px 0}}
+@media (max-width:640px){.solo{grid-template-columns:repeat(2,minmax(0,1fr))} .att li{grid-template-columns:minmax(0,8em) minmax(0,1fr) 28px} .rg{display:none} .key{margin-left:0}}
+
+.wrap.sub2{grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);grid-template-areas:"hd hd" "a b" "ft ft"}
+#a{grid-area:a;display:flex;flex-direction:column;gap:12px} #b{grid-area:b;display:flex;flex-direction:column;gap:12px}
+.fm{display:grid;grid-template-columns:7.5em repeat(6,minmax(0,1fr)) 3em;gap:0;font-size:12px;border-top:1px solid var(--line)}
+.fm>div{padding:4px 2px;border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:center}
+.fm .h{font-size:11px;color:var(--ink2);font-weight:600;text-align:center} .fm .r{justify-content:flex-start;font-weight:600}
+.fm .t{justify-content:flex-end;color:var(--ink2);font-variant-numeric:tabular-nums}
+.fm i{display:block;border-radius:50%;background:var(--evf)}
+.hl{list-style:none;margin:0;padding:0;columns:2;column-gap:18px;font-size:12px}
+.hl li{break-inside:avoid;padding:3px 0;border-bottom:1px solid var(--soft)}
+.hl b{font-weight:600} .hl .c{color:var(--ink2)} .ft{display:inline-block;font-size:10.5px;color:var(--ev);margin-left:4px}
+.w{display:inline-block;min-width:1.6em;font-size:10.5px;color:var(--ink2);font-variant-numeric:tabular-nums}
+.ev3{display:grid;gap:5px} .ev3 h3{margin:0;font-size:13.5px} .row{display:grid;grid-template-columns:10em minmax(0,1fr);gap:8px;font-size:12px;padding:3px 0;border-top:1px solid var(--soft)}
+.row .o{fill:none} .row span:first-child{font-weight:600}
+table.pair{width:100%;border-collapse:collapse;font-size:12px} table.pair td,table.pair th{text-align:left;vertical-align:top;padding:4px 6px;border-top:1px solid var(--line)}
+table.pair th{font-size:11px;color:var(--ink2);font-weight:600}
+.ai .f a,.ai .src a{color:var(--ev)} .ai .src{font-size:11px;color:var(--ink2);margin-top:3px}
+.db{display:grid;grid-template-columns:minmax(0,10em) 4.5em minmax(0,1fr) 3.2em;gap:6px;align-items:center;font-size:12px;padding:3px 0;border-top:1px solid var(--soft)}
+.db .tr{position:relative;height:12px;background:var(--soft);border-radius:6px}
+.db .tr b{position:absolute;top:0;height:12px;border-radius:6px;background:var(--evf)} .db .tr s{position:absolute;top:0;height:12px;border-radius:6px;background:var(--ink2)}
+.db .rgn{color:var(--ink2);font-size:11px} .db .gp{text-align:right;font-variant-numeric:tabular-nums;font-weight:600}
+.db.cl span:first-child::after{content:" 묶음";font-size:10px;color:var(--red);border:1px dashed var(--red);border-radius:3px;padding:0 3px;margin-left:4px}
+.ai.big ol{gap:14px} .ai.big li{border-top:1px solid var(--line);padding-top:8px} .ai.big li:first-child{border-top:0;padding-top:0}
+.ai .k{font-size:11.5px;color:var(--ink2);margin:0 0 3px}
+@media (max-width:1100px){.wrap.sub2{grid-template-columns:1fr;grid-template-areas:"hd" "a" "b" "ft"} .hl{columns:1}}
+</style>
+</head>
+<body>
+<div class="wrap sub2">
+<header>
+<nav class="pg"><a href="./">한 장 지도</a><a href="cross.html" aria-current="page">같은 사건, 다른 제목</a><a href="hotspot.html">한 지역만 뜨거운 곳</a></nav>
+<!--days--><nav class="pg days" aria-label="날짜별 판"><span style="font-size:12px;color:var(--ink2);padding:3px 4px 3px 0">날짜별 판</span><a href="../2026-12-17/cross.html" aria-current="page">12월 17일</a><a href="../2026-12-16/cross.html">12월 16일</a></nav><!--/days-->
+ <h1>같은 사건, 다른 제목 <span class="ver">매일 갱신</span></h1>
+ <span class="meta">2026년 12월 17일 · 두 곳 이상이 실은 사건 9건의 지면별 초점</span>
+ <span class="key"><span><i class="k-calc"></i>계산: 기사를 세고 겹침을 잰 것</span><span><i class="k-ai"></i>AI 판단: 빠진 것과 뒤집힌 것, 근거와 함께</span></span>
+</header>
+<div id="a">
+<section>
+ <h2><span class="tag c">계산</span>G20 마이애미: 4곳이 실었지만 무엇을 봤나</h2>
+ <p class="sub">원은 각 지역 일면에서 그 초점이 차지한 무게입니다(지역 안 신문 수로 나눔). 초점 꼬리표는 AI가 지면 문구를 읽고 붙였고, 한 신문에 둘까지 붙였습니다.</p>
+ <div class="fm"><div class="h"></div><div class="h">미주</div><div class="h">유럽</div><div class="h">중동</div><div class="h">아프리카</div><div class="h">남·동남아</div><div class="h">동아시아</div><div class="h">곳</div><div class="r">푸틴·우크라이나</div><div title="미주 0"><span style="color:var(--line)">·</span></div><div title="유럽 50"><i style="width:22px;height:22px"></i></div><div title="중동 0"><span style="color:var(--line)">·</span></div><div title="아프리카 0"><span style="color:var(--line)">·</span></div><div title="남·동남아 0"><span style="color:var(--line)">·</span></div><div title="동아시아 17"><i style="width:15px;height:15px"></i></div><div class="t">2</div><div class="r">미중 관계</div><div title="미주 0"><span style="color:var(--line)">·</span></div><div title="유럽 0"><span style="color:var(--line)">·</span></div><div title="중동 0"><span style="color:var(--line)">·</span></div><div title="아프리카 0"><span style="color:var(--line)">·</span></div><div title="남·동남아 25"><i style="width:17px;height:17px"></i></div><div title="동아시아 17"><i style="width:15px;height:15px"></i></div><div class="t">2</div><div class="r">무역·기술</div><div title="미주 0"><span style="color:var(--line)">·</span></div><div title="유럽 0"><span style="color:var(--line)">·</span></div><div title="중동 0"><span style="color:var(--line)">·</span></div><div title="아프리카 0"><span style="color:var(--line)">·</span></div><div title="남·동남아 0"><span style="color:var(--line)">·</span></div><div title="동아시아 0"><span style="color:var(--line)">·</span></div><div class="t">0</div><div class="r">자국 정상</div><div title="미주 0"><span style="color:var(--line)">·</span></div><div title="유럽 0"><span style="color:var(--line)">·</span></div><div title="중동 0"><span style="color:var(--line)">·</span></div><div title="아프리카 0"><span style="color:var(--line)">·</span></div><div title="남·동남아 25"><i style="width:17px;height:17px"></i></div><div title="동아시아 17"><i style="width:15px;height:15px"></i></div><div class="t">2</div><div class="r">분열</div><div title="미주 0"><span style="color:var(--line)">·</span></div><div title="유럽 0"><span style="color:var(--line)">·</span></div><div title="중동 0"><span style="color:var(--line)">·</span></div><div title="아프리카 0"><span style="color:var(--line)">·</span></div><div title="남·동남아 0"><span style="color:var(--line)">·</span></div><div title="동아시아 17"><i style="width:15px;height:15px"></i></div><div class="t">1</div><div class="r">사진 위주</div><div title="미주 0"><span style="color:var(--line)">·</span></div><div title="유럽 0"><span style="color:var(--line)">·</span></div><div title="중동 0"><span style="color:var(--line)">·</span></div><div title="아프리카 0"><span style="color:var(--line)">·</span></div><div title="남·동남아 0"><span style="color:var(--line)">·</span></div><div title="동아시아 0"><span style="color:var(--line)">·</span></div><div class="t">0</div></div>
+</section>
+<section>
+ <h2><span class="tag c">계산</span>4곳의 G20 일면, 지역 순서로</h2>
+ <p class="sub">원문 제목이 아니라 일면에서 잡은 초점을 한국어로 줄인 것입니다. 머리·주요·단신은 지면에서 차지한 크기입니다.</p>
+ <ul class="hl"><li><b>Le Monde</b> <span class="c">프랑스 · 머리</span><br>트럼프, 푸틴과의 친밀함 과시 (머리기사·만평)<span class="ft">#푸틴·우크라이나</span></li><li><b>Straits Times</b> <span class="c">싱가포르 · 머리</span><br>웡 총리 &quot;AI로 삶을 더 빨리 낫게&quot; (트럼프·시진핑 회담은 따로 주요 기사)<span class="ft">#자국 정상</span><span class="ft">#미중 관계</span></li><li><b>China Daily</b> <span class="c">중국 · 주요</span><br>시진핑 연설 &quot;에너지 안보·혁신&quot; (시진핑·트럼프 회담이 머리기사)<span class="ft">#자국 정상</span><span class="ft">#미중 관계</span></li><li><b>요미우리</b> <span class="c">일본 · 주요</span><br>정상선언에 &#x27;러시아 침공&#x27; 언급 없어, 브라질 서명 거부<span class="ft">#푸틴·우크라이나</span><span class="ft">#분열</span></li></ul>
+</section>
+</div>
+<div id="b">
+<section class="ai">
+ <h2><span class="tag a">AI 판단</span>회의 사흘째, 다자회의가 양자 만남으로 줄었습니다</h2>
+ <p class="sub">위 표와 아래 사건을 함께 읽은 해석입니다.</p>
+ <ol>
+  <li><h3>오늘 판은 G20을 두 정상의 만남으로 읽었습니다</h3>
+   <p class="f">오늘 판을 읽은 12곳 중 G20을 실은 곳은 Le Monde·Straits Times·China Daily·요미우리 4곳입니다. Le Monde 머리기사는 트럼프와 푸틴의 친밀함, 나머지 셋과 FT는 시진핑·트럼프 4번째 회담을 따로 실었습니다.</p>
+   <p class="g">유럽은 미러 관계를, 아시아는 미중 관계를 봅니다. 회의 자체의 결론보다 그 옆에서 누가 누구와 가까워졌는지가 뉴스가 됐습니다.</p></li>
+  <li><h3>같은 회담을 '안정'과 '불안'으로</h3>
+   <p class="f">China Daily는 '전략적 안정'을 머리에 올렸고, Straits Times는 '평온이 이어질까'를 물었으며, 요미우리는 반도체 합의와 대만 논의를 적었습니다.</p>
+   <p class="g">당사국 중국은 성과를, 두 강대국 사이에 낀 싱가포르는 지속 가능성을, 일본은 대만을 물었습니다. 각자 잃을 것이 있는 자리에서 같은 회담을 읽고 있습니다.</p></li>
+  <li><h3>빈칸으로 둔 곳은 아직 말할 수 없습니다</h3>
+   <p class="f">미주·아프리카 신문과 튀르키예·사우디·파키스탄·스페인·폴란드 신문은 12/17자 판을 아직 못 봐 빈칸입니다. 오늘 아침 첫 판에는 이 칸에 전날 판을 섞었지만, 이제는 같은 날짜 판끼리만 비교합니다.</p>
+   <p class="g">이 신문들이 12/17자에서 G20을 어떻게 실었는지는 그 판이 들어온 뒤에야 말할 수 있습니다. 위 표의 미주·아프리카 칸이 비어 있는 것은 무관심이 아니라 아직 안 본 것입니다.</p></li>
+ </ol>
+</section>
+<section class="ev3">
+ <h2><span class="tag c">계산</span>G20 말고 네 곳이 실은 사건</h2>
+ <h3>시진핑·트럼프 회담 (4곳)</h3><div class="row"><span>China Daily <span class="w">머리</span></span><span>4번째 회담, &#x27;전략적 안정&#x27; 강조 · G20 뒤 만찬, 대만·반도체</span></div><div class="row"><span>Straits Times <span class="w">주요</span></span><span>1년 외교를 마무리한 4번째 회담, &#x27;평온이 이어질까&#x27; · 칩 수출과 휴전 연장은 불분명</span></div><div class="row"><span>요미우리 <span class="w">주요</span></span><span>미중 반도체 협력 합의, 대만 문제도 논의한 듯</span></div><div class="row"><span>FT <span class="w">단신</span></span><span>G20 뒤 AI 칩 합의</span></div>
+ </section>
+<section>
+ <h2><span class="tag c">계산</span>두 곳이 함께 실은 사건</h2>
+ <table class="pair"><tr><th>사건</th><th>한쪽</th><th>다른 쪽</th></tr><tr><td><b>시리아 유엔군 피격</b></td><td>Haaretz: 이스라엘군이 네팔 출신 유엔평화유지군 4명 &#x27;오인&#x27; 사살 (머리)</td><td>Al-Quds: 시리아 유엔 본부 공격, 4명 사망·15명 부상 (주요)</td></tr><tr><td><b>이스라엘 반아랍 폭력</b></td><td>Haaretz: 우익 시위대, 일주일 새 세 번째 아랍인 공격 (머리)</td><td>The Hindu: 이스라엘 정부, &#x27;인종주의 폭동&#x27; 대응 다짐 (단신)</td></tr><tr><td><b>서안 정착촌 확대</b></td><td>Haaretz: 셰이크 자라 정착촌 계획 (단신)</td><td>Al-Quds: 아이젠코트 정부가 정착촌 3,104채 승인 (주요)</td></tr><tr><td><b>미국 양자 무역협정</b></td><td>Jakarta Post: 섬유·신발을 보호한 새 협정, 인도·베트남과도 체결 (머리)</td><td>The Hindu: 트럼프 &quot;인도가 미국산 5천억 달러 구매&quot; (주요)</td></tr><tr><td><b>인도네시아 금리 인상</b></td><td>Jakarta Post: 루피아 방어 위한 인상 (주요)</td><td>FT: 단신</td></tr><tr><td><b>세르비아 공장 폭발</b></td><td>Le Monde: 폭약 공장 보안 실패, 러시아 개입 의혹 (주요)</td><td>China Daily: 시진핑 조전 (단신)</td></tr><tr><td><b>콜린카 추모·극우</b></td><td>Le Monde: 추모식과 국민연합 논란 (주요)</td><td>Haaretz: 프랑스 극우, 추모식 참석 (단신)</td></tr></table>
+</section>
+</div>
+<footer><div><h4>읽는 법</h4><p>여기 적은 문구는 원문 제목의 번역이 아니라 일면의 초점을 줄인 요약입니다. 꼬리표와 요약은 AI가 지면을 읽고 붙였으므로 판단이 섞여 있습니다. 원의 크기만 계산입니다.</p></div>
+<div><h4>자료</h4><p>첫 화면과 같은 12개 신문의 2026년 12월 17일자 판만 썼습니다. 그날 판을 아직 못 본 16곳은 빈칸이고, 이름은 첫 화면 하단에 있습니다.</p></div>
+<div><h4>다음</h4><p>한 지역만 크게 다룬 사건은 <a href="hotspot.html">한 지역만 뜨거운 곳</a>에서 따로 조사했습니다.</p></div></footer>
+</div>
+</body>
+</html>
