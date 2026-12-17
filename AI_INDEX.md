@@ -688,8 +688,8 @@
 - **[피카소는 왜 큐비즘이 회화 밖으로 나간다고 자처한 적 없다고 했나](wiki/picasso-1923-limits-of-painting.md)** · 별칭: 피카소는 찾지 않는다 발견한다, 피카소 1923년 성명, 큐비즘과 회화의 한계 · 수정: 2026-12-17 · 검토: 1923년 영어 성명과 피카소·브라크 작품 소장 기록 대조
   - 피카소의 1923년 성명에 나온 지갑 비유와 큐비즘 정물을 함께 읽어 그림에서 무엇을 발견한다는 말인지 살핀다.
   - [문서 페이지](https://belorin.github.io/notes/picasso-1923-limits-of-painting/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/picasso-1923-limits-of-painting.md)
-- **[욘 포세의 첫 희곡은 어떻게 세 번째로 무대에 올랐나](wiki/jon-fosse-first-play-stage-order.md)** · 별칭: 욘 포세 프랑스 초연, 누군가 올 거야 공연 순서, Nokon kjem til å kome 초연 · 수정: 2026-12-17 · 검토: 포세의 노벨 강연·노르웨이 극장 기록·프랑스 초연 프로그램 대조
-  - 첫 희곡의 집필 의뢰부터 카이 욘센의 베르겐 공연과 클로드 레지의 1999년 프랑스 초연까지, 세 가지 ‘처음’을 복원한다.
+- **[욘 포세의 희곡은 왜 읽을 때 밋밋한가: 《기타맨》과 《이름》](wiki/jon-fosse-first-play-stage-order.md)** · 별칭: 욘 포세 프랑스 초연, 누군가 올 거야 공연 순서, Nokon kjem til å kome 초연, 욘 포세의 첫 희곡은 어떻게 세 번째로 무대에 올랐나, 이름 기타맨의 침묵 · 수정: 2026-12-17 · 검토: 한국어판·공연 기록 대조 및 초기 초연 연표 보존
+  - 《기타맨》과 《이름》의 느린 대화와 침묵을 읽고, 배우의 연주·시선·기다림이 만드는 차이와 포세의 노르웨이·프랑스 초연 경로를 살핀다.
   - [문서 페이지](https://belorin.github.io/notes/jon-fosse-first-play-stage-order/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/jon-fosse-first-play-stage-order.md)
 
 ## 정치경제

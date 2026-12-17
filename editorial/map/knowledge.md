@@ -3,7 +3,7 @@
 > 자동 생성(`scripts/build-wiki-map.mjs`). 직접 수정하지 않는다. 편집 장부(`editorial/ingestions/`)의 기록을 뒤집은 것이며 새 요약을 담지 않는다.
 > **통째로 읽지 말고 낱말로 검색한다.** 검색에 걸리지 않았다고 미반영이라고 단정하지 않는다. 장부 도입 이전 원고는 여기 없으므로 문서 카드의 절 목차로도 찾는다. 반영 여부의 최종 판정은 해당 절 본문을 읽고 한다.
 
-장부 지식 항목 2067개 · 형식: 표제 → `문서` § 절 · `처리 배치`
+장부 지식 항목 2069개 · 형식: 표제 → `문서` § 절 · `처리 배치`
 
 ## 보류 항목 (57)
 
@@ -2080,7 +2080,7 @@
 - 세계 신문 1면 열람 및 뉴스 비교 서비스 다섯 사례 → `world-newspaper-front-pages` § 기존 서비스 · `ing-20261213-world-newspaper-front-pages`
 - 신문 1면 비교 서비스의 중복 가능성과 관심사 측정 및 재배포의 한계 → `world-newspaper-front-pages` § 개발 아이디어와 한계 · `ing-20261213-world-newspaper-front-pages`
 
-## 문화 (23)
+## 문화 (25)
 
 분류는 첫 반영 문서 기준이다. 여러 분야에 걸친 항목은 한 분류에만 실리므로 분류로 범위를 좁히지 말고 검색한다.
 
@@ -2107,6 +2107,8 @@
 - 노르웨이의 신작 희곡 지원과 첫 희곡 집필 → `jon-fosse-first-play-stage-order` § 첫 장면을 의뢰받아 희곡 한 편을 쓰다 · `ing-20261217-dushu-rinser-fosse`
 - 베르겐 초연 두 편과 첫 희곡의 오슬로 초연 → `jon-fosse-first-play-stage-order` § 베르겐 관객은 나중에 쓴 두 편을 먼저 봤다 · `ing-20261217-dushu-rinser-fosse`
 - 1999년 프랑스 초연의 번역과 제작 → `jon-fosse-first-play-stage-order` § 프랑스 관객은 첫 원고로 포세를 만나다 · `ing-20261217-dushu-rinser-fosse`
+- 《기타맨》의 독백과 공연에서 연주를 기다리는 시간 → `jon-fosse-first-play-stage-order` § 《기타맨》: 늘 하던 노래를 오늘도 부를 것인가 · `ing-20261217-dushu-rinser-fosse`
+- 《이름》에서 함께 있으면서 말 걸지 않는 가족과 무대의 시선 → `jon-fosse-first-play-stage-order` § 《이름》: 같은 방에 앉혀 놓고 이름을 묻지 않는다 · `ing-20261217-dushu-rinser-fosse`
 
 ## 생명과학 (15)
 

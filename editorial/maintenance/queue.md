@@ -50,7 +50,7 @@ manifest의 수정일이 2026-12-17 이후(당일 포함)이거나 수정일이 
 - `picasso-1923-limits-of-painting` 피카소는 왜 큐비즘이 회화 밖으로 나간다고 자처한 적 없다고 했나
 - `dushu-1979-reading-without-forbidden-zones` 《독서》 창간호는 왜 ‘독서에는 금역이 없다’를 맨 앞에 놓았나
 - `luise-rinser-mitte-des-lebens-1951-review` 1951년의 한 서평은 왜 『생의 한가운데』에서 마흔 살 세대를 읽었나
-- `jon-fosse-first-play-stage-order` 욘 포세의 첫 희곡은 어떻게 세 번째로 무대에 올랐나
+- `jon-fosse-first-play-stage-order` 욘 포세의 희곡은 왜 읽을 때 밋밋한가: 《기타맨》과 《이름》
 
 ## 3. 한쪽에서만 건 관련 문서 (105)
 
@@ -188,7 +188,7 @@ manifest의 수정일이 2026-12-17 이후(당일 포함)이거나 수정일이 
 - `picasso-1923-limits-of-painting` 피카소는 왜 큐비즘이 회화 밖으로 나간다고 자처한 적 없다고 했나
 - `dushu-1979-reading-without-forbidden-zones` 《독서》 창간호는 왜 ‘독서에는 금역이 없다’를 맨 앞에 놓았나
 - `luise-rinser-mitte-des-lebens-1951-review` 1951년의 한 서평은 왜 『생의 한가운데』에서 마흔 살 세대를 읽었나
-- `jon-fosse-first-play-stage-order` 욘 포세의 첫 희곡은 어떻게 세 번째로 무대에 올랐나
+- `jon-fosse-first-play-stage-order` 욘 포세의 희곡은 왜 읽을 때 밋밋한가: 《기타맨》과 《이름》
 
 ## 5. 제목·소제목이 비슷한 문서 쌍 (상위 15)
 
