@@ -3,7 +3,7 @@
 > 자동 생성(`scripts/build-wiki-map.mjs`). 직접 수정하지 않는다. 편집 장부(`editorial/ingestions/`)의 기록을 뒤집은 것이며 새 요약을 담지 않는다.
 > **통째로 읽지 말고 낱말로 검색한다.** 검색에 걸리지 않았다고 미반영이라고 단정하지 않는다. 장부 도입 이전 원고는 여기 없으므로 문서 카드의 절 목차로도 찾는다. 반영 여부의 최종 판정은 해당 절 본문을 읽고 한다.
 
-장부 지식 항목 2012개 · 형식: 표제 → `문서` § 절 · `처리 배치`
+장부 지식 항목 2016개 · 형식: 표제 → `문서` § 절 · `처리 배치`
 
 ## 보류 항목 (47)
 
@@ -664,7 +664,7 @@
 - 만한합벽본의 유통과 이재우의 서문 → `caigentan-joseon-reading` § 이재우의 서문은 어떤 흔적인가 · `ing-20261216-caigentan-proust-luca`
 - 한용운의 번역과 확인 가능한 일본어판 → `caigentan-joseon-reading` § 이름 붙은 번역서와 아직 비어 있는 편지 · `ing-20261216-caigentan-proust-luca`
 
-## 사회와 제도 (161)
+## 사회와 제도 (163)
 
 분류는 첫 반영 문서 기준이다. 여러 분야에 걸친 항목은 한 분류에만 실리므로 분류로 범위를 좁히지 말고 검색한다.
 
@@ -829,8 +829,10 @@
 - 왜 국가 손실이 전쟁의 중단으로 이어지지 않는가 → `war-human-capital-long-loss` § 왜 국가 손실이 전쟁의 중단으로 이어지지 않는가 · `ing-20261214-war-unrealized-futures`
 - 2026년 12월의 관찰과 인구의 장기 비용 → `russia-ukraine-war-endurance` § 2026년 12월의 관찰과 인구의 장기 비용 · `ing-20261214-war-unrealized-futures`
 - 2026년 말의 지상 로봇과 인간형 로봇 논의 → `ukraine-ground-drone-defense` § 2026년 말의 지상 로봇과 인간형 로봇 논의 · `ing-20261214-war-unrealized-futures`
+- 알려진 시설 위치와 제한된 출입·거주자 보호를 구분하는 쉼터 운영 사례 → `snyder-after-no-visible-bruises` § 2024년: 쉼터가 알려져 있어도 보호는 필요하다 · `ing-20261217-clock-snyder`
+- 폭력의 인식, 지원기관의 운영 변화, 실제 안전 효과를 가르는 증거 → `snyder-after-no-visible-bruises` § 바뀐 제도와 달라진 삶을 각각 확인하기 · `ing-20261217-clock-snyder`
 
-## 과학과 기술 (159)
+## 과학과 기술 (161)
 
 분류는 첫 반영 문서 기준이다. 여러 분야에 걸친 항목은 한 분류에만 실리므로 분류로 범위를 좁히지 말고 검색한다.
 
@@ -993,6 +995,8 @@
 - 사람 판정의 증거화와 확인 부담 조절 → `source-grounded-work-principles` § 원칙 7. 사람의 판정은 요청이 아니라 증거다 · `ing-20261213-source-grounded-principles`
 - 수치의 출처 구분 표시 → `source-grounded-work-principles` § 원칙 9. 모든 수치에 출처를 붙이고, 확인 안 된 것을 확신하지 않는다 · `ing-20261213-source-grounded-principles`
 - 전제부터 의심한 재측정 순서 → `source-grounded-work-principles` § 좋은 사례: 전제부터 의심한 순서 · `ing-20261213-source-grounded-principles`
+- 진자 한 박마다 탈진기 접촉부가 번갈아 톱니를 멈추는 원리 → `clock-tick-tock` § 진자는 돌아오고, 바늘은 돌아오지 않는다 · `ing-20261217-clock-snyder`
+- 소리 시작 사이의 규칙적인 간격과 두 음향 사건의 구별 → `clock-tick-tock` § 소리 사이의 시간과 소리의 모양 · `ing-20261217-clock-snyder`
 
 ## 철학 (155)
 

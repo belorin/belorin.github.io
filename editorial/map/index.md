@@ -4,7 +4,7 @@
 > 사용 순서: ① 채팅에서 추출한 지식 항목마다 제목·별칭으로 후보를 찾는다 → ② 후보의 문서 카드 `editorial/map/docs/<id>.md`에서 절 목차와 장부 기록을 본다 → ③ 해당 절 본문을 읽고 대조한다. 전문으로 넓히는 조건은 WIKI_PROTOCOL §4를 따른다.
 > 지도와 카드는 후보를 찾는 도구일 뿐이다. 중복·반영 여부는 원고 본문을 읽고 판정한다.
 
-원고 277개 (미게시 1, 소설 3편 포함) · 종합 3편 · AI의 글 1편 · 절 3,068개 · 장부 지식 항목 2012개
+원고 279개 (미게시 1, 소설 3편 포함) · 종합 3편 · AI의 글 1편 · 절 3,074개 · 장부 지식 항목 2016개
 
 특정 논점이 이미 처리되었는지는 [지식 표제 역색인](knowledge.md)에서 낱말로 **검색**한다(통째로 읽지 않는다). 장부가 없는 원고는 문서 카드의 절 목차로 찾는다.
 
@@ -18,13 +18,13 @@
 
 `jazz-to-ai` · `double-bass` · `electric-bass` · `rhythm-section` · `big-band` · `brass-band` · `drum-kit` · `jazz-dialogue` · `jazz-listening` · `circus-music-questions` · `circus-music-concepts` · `circus-music-research-ledger` · `jazz-history-plural` · `jazz-ensemble-labor` · `jazz-live-quartet-case` · `jazz-chronological-listening` · `jazz-current-ecosystem` · `jazz-career-path` · `silent-film-musician-labor` · `classical-canon-mauceri` · `daisuke-soga-conductor-career` · `long-running-music-broadcasts` · `japanese-classical-tv-conductor-image` · `woodwind-reeds-material-history` · `instrument-consumables-organic-materials` · `orchestra-instrument-stereotypes` · `korea-dance-musical-tours` · `orchestra-repertoire-data-access` · `orchestra-living-composers-canon` · `world-orchestras-repertoire-2026` · `korean-orchestras-repertoire-2026` · `orchestration-instrument-history` · `conductors-career-encores` · `orchestra-halls-seasons` · `mood-led-music-listening` · `orchestra-composer-conductor-myth` · `living-orchestral-listening-journey` · `orchestra-repertoire-repeat-performance-autumn-2026` · `gwangju-symphony-roster` · `camerata-jeonnam-roster`
 
+## 사회와 제도 (32) → [분류 지도](categories/%EC%82%AC%ED%9A%8C%EC%99%80-%EC%A0%9C%EB%8F%84.md)
+
+`public-land-and-blm` · `stalking-harm-and-autonomy` · `excellent-victim-kwak-aram` · `europe-russia-escalation-signals-2026` · `drone-asymmetric-warfare` · `dousureba-yokatta-family-psychiatry` · `utsunomiya-psychiatric-hospital-reform` · `black-sea-ukraine-sea-denial` · `ukraine-ground-drone-defense` · `russia-ukraine-war-endurance` · `south-asia-border-rivalries-2026` · `global-flashpoints-likelihood-2026` · `hormuz-iran-war-naval-power-2026` · `chabahar-india-strategic-autonomy-2026` · `indian-ocean-navies-comparison` · `hormuz-sea-denial-reopening` · `iran-war-us-force-losses-2026` · `birth-order-korean-evidence` · `wto-digital-transmission-moratorium` · `silicon-valley-firm-geography` · `global-bpo-labor-geography` · `us-labor-market-geography-2026` · `powerline-wildfire-mitigation-world-korea` · `sancheong-wildfire-2025-prevention` · `wildfire-liability-insurance-risk-society` · `satanic-panic-court-inquiries` · `ray-wyre-sex-offender-treatment` · `gwangju-bus-transfer-guide` · `gwangju-theatre-social-network-analysis` · `myanmar-civil-war-fragmented-state` · `war-human-capital-long-loss` · `snyder-after-no-visible-bruises`
+
 ## 문화와 역사 (31) → [분류 지도](categories/%EB%AC%B8%ED%99%94%EC%99%80-%EC%97%AD%EC%82%AC.md)
 
 `burning-man-community` · `global-festival-streaming` · `burning-man-institutions` · `burning-man-regional-network` · `sumer-bible-primeval-history` · `war-escalation-local-to-world` · `hate-escalation-brakes-history` · `gwangju-building-art-network` · `ancient-philosophy-beyond-greece` · `dreyfus-affair-intellectuals` · `world-crisis-historical-analogies` · `venice-biennale-history` · `venice-biennale-sites-pavilions` · `venice-biennale-2026-critical-reception` · `jewish-messianic-claimants-kabbalah` · `luddite-movement-history` · `luddite-executions-memory` · `late-qing-yongying-daily-life` · `qing-tributaries-dissolution` · `ryukyu-disposition-qing-japan` · `roman-industry-gold-standard-history` · `great-depression-lived-experience-literature` · `satanic-panic-english-speaking-history` · `babylon-hymn-digital-reconstruction-2026` · `venice-biennale-autumn-criticism-2026` · `gwangju-city-theatre-institutional-history` · `gwangju-small-theatre-ecology` · `war-unrealized-futures` · `war-unrealized-futures-film` · `louise-neuburger-bergson` · `caigentan-joseon-reading`
-
-## 사회와 제도 (31) → [분류 지도](categories/%EC%82%AC%ED%9A%8C%EC%99%80-%EC%A0%9C%EB%8F%84.md)
-
-`public-land-and-blm` · `stalking-harm-and-autonomy` · `excellent-victim-kwak-aram` · `europe-russia-escalation-signals-2026` · `drone-asymmetric-warfare` · `dousureba-yokatta-family-psychiatry` · `utsunomiya-psychiatric-hospital-reform` · `black-sea-ukraine-sea-denial` · `ukraine-ground-drone-defense` · `russia-ukraine-war-endurance` · `south-asia-border-rivalries-2026` · `global-flashpoints-likelihood-2026` · `hormuz-iran-war-naval-power-2026` · `chabahar-india-strategic-autonomy-2026` · `indian-ocean-navies-comparison` · `hormuz-sea-denial-reopening` · `iran-war-us-force-losses-2026` · `birth-order-korean-evidence` · `wto-digital-transmission-moratorium` · `silicon-valley-firm-geography` · `global-bpo-labor-geography` · `us-labor-market-geography-2026` · `powerline-wildfire-mitigation-world-korea` · `sancheong-wildfire-2025-prevention` · `wildfire-liability-insurance-risk-society` · `satanic-panic-court-inquiries` · `ray-wyre-sex-offender-treatment` · `gwangju-bus-transfer-guide` · `gwangju-theatre-social-network-analysis` · `myanmar-civil-war-fragmented-state` · `war-human-capital-long-loss`
 
 ## 철학 (20) → [분류 지도](categories/%EC%B2%A0%ED%95%99.md)
 
@@ -34,9 +34,9 @@
 
 `critical-optimism-fragile-order` · `state-hollowing-index` · `state-hollowing-country-pilot` · `money-credit-seigniorage-critique` · `emmanuel-todd-western-defeat` · `housing-busts-global-korea` · `korea-household-consumption-divergence-2026` · `todd-dislocation-2026` · `todd-budapest-2025-reading` · `todd-dislocation-threats-2025-reading` · `todd-world-war-interview-2026-reading` · `todd-asahi-2026-reading` · `korea-bottom-economy-2026` · `korea-bottom-economy-concept-compression` · `korea-bottom-economy-reading` · `world-report-evidence` · `world-report-concepts` · `world-report-reading` · `myanmar-parallel-public-finance`
 
-## 과학과 기술 (16) → [분류 지도](categories/%EA%B3%BC%ED%95%99%EA%B3%BC-%EA%B8%B0%EC%88%A0.md)
+## 과학과 기술 (17) → [분류 지도](categories/%EA%B3%BC%ED%95%99%EA%B3%BC-%EA%B8%B0%EC%88%A0.md)
 
-`space-data-center-thermal-economics` · `space-assets-law-debris-kessler` · `physical-ai-world-model-quantum-optimization` · `manufacturing-optimization-solo-business` · `mountain-powerline-undergrounding-economics` · `edge-vision-event-monitor-portfolio` · `world-electricity-capacity-generation-consumption` · `operations-data-ai-copilot-portfolio` · `x-auto-translation-serving-cost` · `local-llm-industrial-operations` · `raspberry-pi-spring-python-public-lab` · `raspberry-lab-mcp-integration-log` · `spring-board-deployment-paths-and-recovery` · `coding-agent-year-tools-and-principles` · `myanmar-infrastructure-contested-governance` · `source-grounded-work-principles`
+`space-data-center-thermal-economics` · `space-assets-law-debris-kessler` · `physical-ai-world-model-quantum-optimization` · `manufacturing-optimization-solo-business` · `mountain-powerline-undergrounding-economics` · `edge-vision-event-monitor-portfolio` · `world-electricity-capacity-generation-consumption` · `operations-data-ai-copilot-portfolio` · `x-auto-translation-serving-cost` · `local-llm-industrial-operations` · `raspberry-pi-spring-python-public-lab` · `raspberry-lab-mcp-integration-log` · `spring-board-deployment-paths-and-recovery` · `coding-agent-year-tools-and-principles` · `myanmar-infrastructure-contested-governance` · `source-grounded-work-principles` · `clock-tick-tock`
 
 ## 기술·지식 아카이브 (13) → [분류 지도](categories/%EA%B8%B0%EC%88%A0%C2%B7%EC%A7%80%EC%8B%9D-%EC%95%84%EC%B9%B4%EC%9D%B4%EB%B8%8C.md)
 

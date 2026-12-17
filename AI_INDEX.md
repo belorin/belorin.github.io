@@ -571,6 +571,9 @@
 - **[전쟁은 인간을 얼마나 오래 소모하는가: 인적자본·세대·국가 기능](wiki/war-human-capital-long-loss.md)** · 별칭: 전쟁 인적자본 손실, 전쟁의 장기 손익계산서, 전쟁과 최소 인적 단위 · 수정: 2026-12-14 · 검토: 내부 총합 · 자료 후보 및 2026년 수치 원문 재검증 필요
   - 러시아·우크라이나·이란·예멘의 서로 다른 인적 손실, 인간 형성의 시간, 숙련과 조직의 비가역성 및 관련 연구를 정리한다.
   - [문서 페이지](https://belorin.github.io/notes/war-human-capital-long-loss/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/war-human-capital-long-loss.md)
+- **[『살릴 수 있었던 여자들』 이후, 무엇이 달라졌다고 말할 수 있나](wiki/snyder-after-no-visible-bruises.md)** · 별칭: 살릴 수 있었던 여자들 이후, No Visible Bruises 이후 · 수정: 2026-12-17 · 검토: 저자 공개 대담과 피스하우스 운영 자료 대조
+  - 레이첼 루이즈 스나이더의 출간 이후 발언과 유타의 쉼터 사례를 바탕으로, 폭력의 인식과 운영 변화, 실제 안전 효과를 구별한다.
+  - [문서 페이지](https://belorin.github.io/notes/snyder-after-no-visible-bruises/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/snyder-after-no-visible-bruises.md)
 
 ## 영화
 
@@ -892,6 +895,9 @@
 - **[원본을 기준으로 일하기: 가공물이 자기 자신을 증명하는 함정](wiki/source-grounded-work-principles.md)** · 별칭: 원본 기준 작업 원칙, 순환 검증의 함정, 가공물 검증 함정 · 수정: 2026-12-13 · 검토: 작업 원칙 · 한 복원 실패에서 일반화, 분야 확장은 편집 해석
   - 가공물이 기준이 되어 결과물로 결과물을 검증하는 순환을 피하는 원칙. 원본 기준 좌표, 독립 사례 측정, 가장 싼 확인, 출처 추적, 불변식 검사, 증상 군집 규칙, 사람 판정의 증거화, 수치 출처 표시를 하나의 바탕에서 정리한다.
   - [문서 페이지](https://belorin.github.io/notes/source-grounded-work-principles/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/source-grounded-work-principles.md)
+- **[시계는 왜 ‘째째째째’가 아니라 ‘째각째각’일까](wiki/clock-tick-tock.md)** · 별칭: 시계의 째각째각, 진자시계의 두 소리 · 수정: 2026-12-17 · 검토: 고시계학회 탑시계 안내서 대조
+  - 진자시계에서 톱니를 멈추는 두 접촉부가 교대하는 원리와, 박자의 일정함이 음색의 동일함을 뜻하지 않는 이유를 설명한다.
+  - [문서 페이지](https://belorin.github.io/notes/clock-tick-tock/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/clock-tick-tock.md)
 
 ## 소설 (창작 작품 · 사실 근거 아님)
 
