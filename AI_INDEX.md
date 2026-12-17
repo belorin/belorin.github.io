@@ -343,8 +343,8 @@
 - **[취향 계산기 0.2: 생성형 취향 공간의 LLM 어댑터](wiki/taste-calculator-adapter.md)** · 별칭: 취향 계산기 어댑터, Taste Calculator Adapter, 취향월드 실험 설계, Taste Calculator 0.2 · 수정: 2026-11-16 · 검토: 브라우저 실험판 0.2 공개 · 생성형 이미지 API 미연결
   - 완성품 전시와 자유 반응, 사전 예측의 봉인·사후 대조를 다루는 어댑터 설계와 직접 실행 가능한 SVG 취향 실험실. 생성형 이미지 LLM 연동은 후속 단계다.
   - [문서 페이지](https://belorin.github.io/notes/taste-calculator-adapter/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/taste-calculator-adapter.md)
-- **[수리취향학 0.1: 기록적 취향체의 기하학과 동역학](wiki/mathematical-theory-of-taste.md)** · 별칭: 수리취향학, 취향역학, 취향기하학, 기록적 취향체, Mathematical Theory of Taste, 취향수리학, 취향대수학, 취향 지평, 취향 가소성 · 수정: 2026-12-15 · 검토: 수학적 사고실험과 내부 전이 모형 초안 v0.1 · 외부 실증 미검증
-  - 객체·스타일·취향 상태·반응 공간을 구별하고 취향체를 기록을 포함한 한 점으로 정식화한 뒤, 역사 동치류·비가환 전이·유도 계량·곡률·방향별 도달 비용 및 차원 식별을 다룬다. 차원·지평·가소성·안정성, 대수적 독립과 망각, AI 개체군, 지식공간·미적 선호 연구 및 형식 증명의 연구 방법을 증보했다.
+- **[수리취향학 0.1: 기록적 취향체의 기하학과 동역학](wiki/mathematical-theory-of-taste.md)** · 별칭: 수리취향학, 취향역학, 취향기하학, 기록적 취향체, Mathematical Theory of Taste, 취향수리학, 취향대수학, 취향 지평, 취향 가소성 · 수정: 2026-12-17 · 검토: 수학적 사고실험과 내부 전이 모형 초안 v0.1 · 외부 실증 미검증
+  - 객체·스타일·취향 상태·반응 공간을 구별하고 취향체를 기록을 포함한 한 점으로 정식화한 뒤, 역사 동치류·비가환 전이·유도 계량·곡률·방향별 도달 비용 및 차원 식별을 다룬다. 차원·지평·가소성·안정성, 대수적 독립과 망각, AI 개체군, 지식공간·미적 선호 연구 및 형식 증명의 연구 방법을 증보했다. 도달·완전 계산·완전 제어의 세 근본 미해결 문제, 제어 대상의 비서열적 분류 및 가능성의 비트 조합을 추가했다.
   - [문서 페이지](https://belorin.github.io/notes/mathematical-theory-of-taste/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/mathematical-theory-of-taste.md)
 - **[취향 계산기의 스타일 대수: 생성 가능한 양식과 가상 취향체](wiki/taste-calculator-style-algebra.md)** · 별칭: 스타일 대수, 취향체 중층구조, Style Algebra, Taste Calculator Style Algebra, 생성 가능한 스타일 공간 · 수정: 2026-11-16 · 검토: 독립 설계 기초 논문 0.1 · 수학적 내부 예제 제시 · 실증 미검증
   - 객체의 하층·중층·상층과 이를 가로지르는 스타일을 구분하고 판정 대수와 별도의 생성 규칙, 선형독립 판정과 자유도의 차이, 관찰·가능 동치, 가상 취향체를 연구하는 형식 설계 문서.
