@@ -472,6 +472,12 @@
 - **[유재건은 『채근담』과 조선의 격언을 어떻게 한 책에 놓았나](wiki/caigentan-joseon-reading.md)** · 별칭: 菜根譚 조선 수용, 조선의 채근담 독자 · 수정: 2026-12-17 · 검토: 조선 후기 독서와 편찬 기록 대조
   - 유재건이 명대 격언집의 편제를 빌려 『채근담』과 조선 여항인의 글을 『고금법어』에 배열한 방식을 살핀다.
   - [문서 페이지](https://belorin.github.io/notes/caigentan-joseon-reading/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/caigentan-joseon-reading.md)
+- **[파니 들뢰즈의 이름은 판본마다 어디에 놓였나](wiki/fanny-deleuze-lawrence-credit.md)** · 별칭: 정동의 사유, 파니 들뢰즈의 번역과 서문 · 수정: 2026-12-17 · 검토: 프랑스·일본 국립도서관 서지와 출판사 목차 대조
+  - 1978·2002년 프랑스어판과 1986년 일본판을 대조해 파니 들뢰즈가 번역자·서문 필자·저자로 나타나는 자리를 따라간다.
+  - [문서 페이지](https://belorin.github.io/notes/fanny-deleuze-lawrence-credit/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/fanny-deleuze-lawrence-credit.md)
+- **[오에 유카리는 가족을 어떻게 그렸나](wiki/oe-yukari-family-illustration.md)** · 별칭: 회복하는 가족의 삽화, 오에 유카리의 그림 · 수정: 2026-12-17 · 검토: 고단샤 판본·문고판 후기 및 일본 대학도서관 서지 대조
+  - 『회복하는 가족』과 『느슨한 유대』에서 글에 전해진 가족의 기억과 오에 유카리의 그림이 한 책에 놓이는 방식을 읽는다.
+  - [문서 페이지](https://belorin.github.io/notes/oe-yukari-family-illustration/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/oe-yukari-family-illustration.md)
 
 ## 언어
 
@@ -673,6 +679,9 @@
 - **[취향은 길들여지는가: 꽃무늬 냉장고에서 AI 슬롭까지](wiki/taste-slop-mass-production.md)** · 별칭: AI 시대의 취향과 슬롭, 꽃무늬 냉장고와 취향, 취향의 가축화, 취향과 탐색 비용 · 수정: 2026-12-10 · 검토: 대화 기반 개념 종합 · 문헌 원전 검토 필요
   - 좋은 취향과 안목·품질의 구별, 의자·꽃무늬 냉장고의 산업 미학, AI 슬롭과 되풀이되는 양식, 취향의 반작용 및 탐색 비용의 외부화를 논증한다.
   - [문서 페이지](https://belorin.github.io/notes/taste-slop-mass-production/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/taste-slop-mass-production.md)
+- **[피카소는 왜 큐비즘이 회화 밖으로 나간다고 자처한 적 없다고 했나](wiki/picasso-1923-limits-of-painting.md)** · 별칭: 피카소는 찾지 않는다 발견한다, 피카소 1923년 성명, 큐비즘과 회화의 한계 · 수정: 2026-12-17 · 검토: 1923년 영어 성명과 피카소·브라크 작품 소장 기록 대조
+  - 피카소의 1923년 성명에 나온 지갑 비유와 큐비즘 정물을 함께 읽어 그림에서 무엇을 발견한다는 말인지 살핀다.
+  - [문서 페이지](https://belorin.github.io/notes/picasso-1923-limits-of-painting/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/picasso-1923-limits-of-painting.md)
 
 ## 정치경제
 

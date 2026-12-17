@@ -15,7 +15,7 @@
     "wiki/manifest.json",
     "wiki/relations.json"
   ],
-  "edge_count": 1171,
+  "edge_count": 1177,
   "edges": [
     {
       "from": "living-notes",
@@ -6486,6 +6486,18 @@
       "basis": "manifest.related"
     },
     {
+      "from": "louise-neuburger-bergson",
+      "to": "fanny-deleuze-lawrence-credit",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "louise-neuburger-bergson",
+      "to": "oe-yukari-family-illustration",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
       "from": "proust-letters-dates",
       "to": "louise-neuburger-bergson",
       "type": "related_to",
@@ -6746,6 +6758,30 @@
     {
       "from": "artaud-deleuze-cruelty",
       "to": "deleuze-negation-history",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "fanny-deleuze-lawrence-credit",
+      "to": "louise-neuburger-bergson",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "fanny-deleuze-lawrence-credit",
+      "to": "oe-yukari-family-illustration",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "oe-yukari-family-illustration",
+      "to": "louise-neuburger-bergson",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "oe-yukari-family-illustration",
+      "to": "fanny-deleuze-lawrence-credit",
       "type": "related_to",
       "basis": "manifest.related"
     },

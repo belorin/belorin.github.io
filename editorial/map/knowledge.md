@@ -3,9 +3,9 @@
 > 자동 생성(`scripts/build-wiki-map.mjs`). 직접 수정하지 않는다. 편집 장부(`editorial/ingestions/`)의 기록을 뒤집은 것이며 새 요약을 담지 않는다.
 > **통째로 읽지 말고 낱말로 검색한다.** 검색에 걸리지 않았다고 미반영이라고 단정하지 않는다. 장부 도입 이전 원고는 여기 없으므로 문서 카드의 절 목차로도 찾는다. 반영 여부의 최종 판정은 해당 절 본문을 읽고 한다.
 
-장부 지식 항목 2046개 · 형식: 표제 → `문서` § 절 · `처리 배치`
+장부 지식 항목 2056개 · 형식: 표제 → `문서` § 절 · `처리 배치`
 
-## 보류 항목 (52)
+## 보류 항목 (54)
 
 - 경제 시뮬레이션의 기존 전제·수치·학파별 논증 → 반영 위치 없음 · `ing-20261023-ai-economic-transition` · pending — 해당 원자료를 확인하지 못해 기존 논증의 복원과 완전 보존 여부를 판정할 수 없음. 새 공개 자료의 보충 분석으로 대체 완료 처리하지 않음.
 - 기존 종합·수정 원고의 상세 내용 대조 → 반영 위치 없음 · `ing-20261023-ai-economic-transition` · pending — 본문이 아닌 참조 표시만 확인되어 기존 원고의 세부와 현재 증보 사이의 중복·차이를 검수할 수 없음.
@@ -59,6 +59,8 @@
 - 「Passionnément」 낭독의 개별 쇼트 확인 → 반영 위치 없음 · `ing-20261217-older-essays-depth` · pending — 시 본문과 영상의 공식 설명은 확인했으나 시간대별 화면과 낭독을 대조하지 않았다.
 - 2006년 대담집 본문 및 참여자 전원의 후속 견해 → 반영 위치 없음 · `ing-20261217-older-essays-depth` · pending — 대담집 본문이나 전원에 관한 비교 자료는 확인하지 않았다. 공개된 인터뷰 및 강연 기록 두 건만 반영했다.
 - 2012년 기사 본문과 근거 논문 연결 → 반영 위치 없음 · `ing-20261217-older-essays-depth` · pending — 공개된 기사 제목과 도입부를 넘어 취재 경로를 확인하지 못했다. 비교용 논문을 기사 출처로 단정하지 않는다.
+- 로런스 해석 원문 간 차이와 집필 분담 → 반영 위치 없음 · `ing-20261217-book-credits-picasso` · pending — 판본별 본문 및 집필 자료 대조 필요
+- 오에 유카리 삽화의 구체적 장면과 배치 → 반영 위치 없음 · `ing-20261217-book-credits-picasso` · pending — 삽화 지면 직접 확인 필요
 
 ## AI와 사회 (353)
 
@@ -418,7 +420,7 @@
 - AI 개발자 벙커 구매 보도의 확인 범위 → `ai-doom-sincerity-2026` § 벙커 보도는 무엇이 사실인가 · `ing-20261216-ai-doom-sincerity`
 - 원문 미확인 및 엇갈리는 주장 → `ai-doom-sincerity-2026` § 아직 확인하지 못한 것 · `ing-20261216-ai-doom-sincerity`
 
-## 문화와 역사 (247)
+## 문화와 역사 (252)
 
 분류는 첫 반영 문서 기준이다. 여러 분야에 걸친 항목은 한 분류에만 실리므로 분류로 범위를 좁히지 말고 검색한다.
 
@@ -669,6 +671,11 @@
 - 만한합벽본의 유통과 이재우의 서문 → `caigentan-joseon-reading` § 이재우의 서문은 어떤 흔적인가 · `ing-20261216-caigentan-proust-luca`
 - 한용운의 번역과 확인 가능한 일본어판 → `caigentan-joseon-reading` § 이름 붙은 번역서와 아직 비어 있는 편지 · `ing-20261216-caigentan-proust-luca`
 - 부르델에게 보낸 편지의 청구기호와 예약 열람 범위 → `louise-neuburger-bergson` § 목록으로 알 수 있는 것과 열람해야 알 수 있는 것 · `ing-20261217-older-essays-depth`
+- 1978년 파니 들뢰즈의 번역과 공동 서문 → `fanny-deleuze-lawrence-credit` § 한 권에서 번역과 서문을 맡다 · `ing-20261217-book-credits-picasso`
+- 1986·1993·2002년 로런스 해석의 판본별 책임표시 → `fanny-deleuze-lawrence-credit` § 서문을 읽으러 책을 펼치면 · `ing-20261217-book-credits-picasso`
+- 파니 들뢰즈의 루이스 캐럴 번역 → `fanny-deleuze-lawrence-credit` § 로런스 밖의 파니 들뢰즈 · `ing-20261217-book-credits-picasso`
+- 『회복하는 가족』의 글·그림과 유카리의 기억 → `oe-yukari-family-illustration` § 한 가족의 기억이 책에 들어오는 두 경로 · `ing-20261217-book-credits-picasso`
+- 『느슨한 유대』 후기의 그림에 의한 방증 → `oe-yukari-family-illustration` § 회복에서 느슨한 유대로 · `ing-20261217-book-credits-picasso`
 
 ## 사회와 제도 (168)
 
@@ -2065,7 +2072,7 @@
 - 세계 신문 1면 열람 및 뉴스 비교 서비스 다섯 사례 → `world-newspaper-front-pages` § 기존 서비스 · `ing-20261213-world-newspaper-front-pages`
 - 신문 1면 비교 서비스의 중복 가능성과 관심사 측정 및 재배포의 한계 → `world-newspaper-front-pages` § 개발 아이디어와 한계 · `ing-20261213-world-newspaper-front-pages`
 
-## 문화 (17)
+## 문화 (20)
 
 분류는 첫 반영 문서 기준이다. 여러 분야에 걸친 항목은 한 분류에만 실리므로 분류로 범위를 좁히지 말고 검색한다.
 
@@ -2086,6 +2093,9 @@
 - 생성 비용과 독자의 탐색 비용의 비대칭 → `taste-slop-mass-production` § 취향이 있어도 발견할 수 없다면 · `ing-20261114-taste-slop-human-authorship-search-costs`
 - 미학·관계·문화적 접근 조건의 세 층 구별 → `taste-slop-mass-production` § 좋아할 자유를 유지하려면 무엇을 살펴야 하나 · `ing-20261114-taste-slop-human-authorship-search-costs`
 - 문화 공급 증가와 독자 탐색 비용의 외부화 → `music-books-supply-attention` § 공급이 늘어난 뒤에는 누가 골라내는가 · `ing-20261114-taste-slop-human-authorship-search-costs`
+- 1923년 피카소 성명의 회화 범위와 화면 구성 → `picasso-1923-limits-of-painting` § ‘넘어서다’보다 중요한 동사 · `ing-20261217-book-credits-picasso`
+- 지갑 비유와 두 펠리페 4세 초상 → `picasso-1923-limits-of-painting` § 고개를 숙인 사람과 지갑 · `ing-20261217-book-credits-picasso`
+- 큐비즘의 제작 과정과 완성된 그림의 발견 → `picasso-1923-limits-of-painting` § 완성된 그림을 보는 기준과 그림이 생긴 역사 · `ing-20261217-book-credits-picasso`
 
 ## 생명과학 (15)
 
