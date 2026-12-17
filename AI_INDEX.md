@@ -469,8 +469,8 @@
 - **[루이즈 뇌뷔르제: 편지를 쓰고, 초상 사진을 남긴 사람](wiki/louise-neuburger-bergson.md)** · 별칭: Louise Neuburger, Louise Bergson, 루이즈 베르그송 · 수정: 2026-12-17 · 검토: 박물관·도서관 소장 목록과 미국 연방 관보 대조
   - 루이즈 뇌뷔르제가 보낸 편지와 초상 사진 기증, 베르그송 저작의 권리 반환 기록을 통해 그가 한 일과 명의가 남은 일을 구별한다.
   - [문서 페이지](https://belorin.github.io/notes/louise-neuburger-bergson/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/louise-neuburger-bergson.md)
-- **[조선의 독자는 『채근담』에서 무엇을 골라 옮겼나](wiki/caigentan-joseon-reading.md)** · 별칭: 菜根譚 조선 수용, 조선의 채근담 독자 · 수정: 2026-12-16 · 검토: 조선 후기 독서와 편찬 기록 대조
-  - 이재우의 서문과 유재건의 『고금법어』에서 『채근담』이 조선에 전해진 경로와 독자가 실제로 한 선택을 구분한다.
+- **[유재건은 『채근담』과 조선의 격언을 어떻게 한 책에 놓았나](wiki/caigentan-joseon-reading.md)** · 별칭: 菜根譚 조선 수용, 조선의 채근담 독자 · 수정: 2026-12-17 · 검토: 조선 후기 독서와 편찬 기록 대조
+  - 유재건이 명대 격언집의 편제를 빌려 『채근담』과 조선 여항인의 글을 『고금법어』에 배열한 방식을 살핀다.
   - [문서 페이지](https://belorin.github.io/notes/caigentan-joseon-reading/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/caigentan-joseon-reading.md)
 
 ## 언어

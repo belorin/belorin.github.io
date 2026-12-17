@@ -4,18 +4,18 @@
 
 마지막 정비: **M004** (2026-12-17) · [보고서](reports/M004.md) · 다음 정비 버전: **M005**
 
-원고 288개 · 변경 문서 19 · 고립 22 · 한쪽 연결 105 · 보류 52 · 열린 교차 제안 9
+원고 288개 · 변경 문서 20 · 고립 22 · 한쪽 연결 105 · 보류 52 · 열린 교차 제안 9
 
-## 1. 지난 정비 이후 변경된 문서 (19)
+## 1. 지난 정비 이후 변경된 문서 (20)
 
 manifest의 수정일이 2026-12-17 이후(당일 포함)이거나 수정일이 없는 문서. 분류별로 묶었으며, 양이 많으면 분류 단위로 나누어 처리한다.
 
 - **문학** (5): `carson-autobiography-of-red`, `alharthi-celestial-bodies-omani-reception`, `proust-letters-dates`, `gherasim-luca-voice-and-camera`, `sapiro-reading-publishing-honoring`
 - **철학** (4): `deleuze-negation-history`, `mathematical-theory-of-taste`, `arendt-modern-world-space`, `artaud-deleuze-cruelty`
 - **자연과 과학** (3): `why-five-fingers`, `dawkins-extended-phenotype-galls`, `pig-human-genome-kinship`
+- **문화와 역사** (2): `louise-neuburger-bergson`, `caigentan-joseon-reading`
 - **사회와 제도** (2): `snyder-after-no-visible-bruises`, `ueno-women-and-imperial-succession`
 - **과학과 기술** (1): `clock-tick-tock`
-- **문화와 역사** (1): `louise-neuburger-bergson`
 - **영화** (1): `blindness-allegory-and-disability`
 - **종합** (1): `documents-that-dont-know-each-other`
 - **창작** (1): `worldbuilding-via-forum-index`
@@ -37,7 +37,7 @@ manifest의 수정일이 2026-12-17 이후(당일 포함)이거나 수정일이 
 - `worldbuilding-via-forum-index` 게시판 목록으로 세계 만들기
 - `halli-galli-what-is-a-board` 할리 갈리에서 무엇이 보드인가
 - `alharthi-celestial-bodies-omani-reception` 부커상 이전, 오만은 조카 알하르티의 『천체』를 어떻게 읽었나
-- `caigentan-joseon-reading` 조선의 독자는 『채근담』에서 무엇을 골라 옮겼나
+- `caigentan-joseon-reading` 유재건은 『채근담』과 조선의 격언을 어떻게 한 책에 놓았나
 - `gherasim-luca-voice-and-camera` 게라심 루카의 시를 카메라로 읽기
 - `documents-that-dont-know-each-other` 서로 모르는 문서들: 위키를 한 번에 읽을 때 보이는 연결과 빈자리
 - `clock-tick-tock` 시계는 왜 ‘째째째째’가 아니라 ‘째각째각’일까
@@ -172,7 +172,7 @@ manifest의 수정일이 2026-12-17 이후(당일 포함)이거나 수정일이 
 - `worldbuilding-via-forum-index` 게시판 목록으로 세계 만들기
 - `halli-galli-what-is-a-board` 할리 갈리에서 무엇이 보드인가
 - `alharthi-celestial-bodies-omani-reception` 부커상 이전, 오만은 조카 알하르티의 『천체』를 어떻게 읽었나
-- `caigentan-joseon-reading` 조선의 독자는 『채근담』에서 무엇을 골라 옮겼나
+- `caigentan-joseon-reading` 유재건은 『채근담』과 조선의 격언을 어떻게 한 책에 놓았나
 - `gherasim-luca-voice-and-camera` 게라심 루카의 시를 카메라로 읽기
 - `clock-tick-tock` 시계는 왜 ‘째째째째’가 아니라 ‘째각째각’일까
 - `snyder-after-no-visible-bruises` 『살릴 수 있었던 여자들』 이후, 무엇이 달라졌다고 말할 수 있나
