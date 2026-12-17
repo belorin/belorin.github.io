@@ -3,9 +3,9 @@
 > 자동 생성(`scripts/build-wiki-map.mjs`). 직접 수정하지 않는다. 편집 장부(`editorial/ingestions/`)의 기록을 뒤집은 것이며 새 요약을 담지 않는다.
 > **통째로 읽지 말고 낱말로 검색한다.** 검색에 걸리지 않았다고 미반영이라고 단정하지 않는다. 장부 도입 이전 원고는 여기 없으므로 문서 카드의 절 목차로도 찾는다. 반영 여부의 최종 판정은 해당 절 본문을 읽고 한다.
 
-장부 지식 항목 2029개 · 형식: 표제 → `문서` § 절 · `처리 배치`
+장부 지식 항목 2046개 · 형식: 표제 → `문서` § 절 · `처리 배치`
 
-## 보류 항목 (47)
+## 보류 항목 (52)
 
 - 경제 시뮬레이션의 기존 전제·수치·학파별 논증 → 반영 위치 없음 · `ing-20261023-ai-economic-transition` · pending — 해당 원자료를 확인하지 못해 기존 논증의 복원과 완전 보존 여부를 판정할 수 없음. 새 공개 자료의 보충 분석으로 대체 완료 처리하지 않음.
 - 기존 종합·수정 원고의 상세 내용 대조 → 반영 위치 없음 · `ing-20261023-ai-economic-transition` · pending — 본문이 아닌 참조 표시만 확인되어 기존 원고의 세부와 현재 증보 사이의 중복·차이를 검수할 수 없음.
@@ -54,6 +54,11 @@
 - 조선 후기 편지의 직접 인용과 채록 조목 대조 → 반영 위치 없음 · `ing-20261216-caigentan-proust-luca` · pending — 개별 편지의 발신자·문장과 선집 원문의 조목 위치를 확인하지 못했다.
 - 동명·유사 철자의 인물과 관련 편지 → 반영 위치 없음 · `ing-20261216-caigentan-proust-luca` · pending — 발신·수신 기록과 동일 인물을 확인할 자료가 부족하다.
 - 루카의 기존 번역 인용문과 원문 대조 → 반영 위치 없음 · `ing-20261216-caigentan-proust-luca` · pending — 작품·판본·정확한 문구를 확인하지 못한 인용은 싣지 않았다.
+- 『고금법어』에 실린 『채근담』 개별 조목 대조 → 반영 위치 없음 · `ing-20261217-older-essays-depth` · pending — 동양문고 필사본의 서지와 편찬 연구는 확인했지만 발췌 조목의 원문과 배치를 대조하지 못했다.
+- 1921년 루이즈의 편지 전문 → 반영 위치 없음 · `ing-20261217-older-essays-depth` · pending — 소장처 열람 안내와 청구기호까지 확인했다. 내용과 당사자의 행동은 목록만으로 단정하지 않는다.
+- 「Passionnément」 낭독의 개별 쇼트 확인 → 반영 위치 없음 · `ing-20261217-older-essays-depth` · pending — 시 본문과 영상의 공식 설명은 확인했으나 시간대별 화면과 낭독을 대조하지 않았다.
+- 2006년 대담집 본문 및 참여자 전원의 후속 견해 → 반영 위치 없음 · `ing-20261217-older-essays-depth` · pending — 대담집 본문이나 전원에 관한 비교 자료는 확인하지 않았다. 공개된 인터뷰 및 강연 기록 두 건만 반영했다.
+- 2012년 기사 본문과 근거 논문 연결 → 반영 위치 없음 · `ing-20261217-older-essays-depth` · pending — 공개된 기사 제목과 도입부를 넘어 취재 경로를 확인하지 못했다. 비교용 논문을 기사 출처로 단정하지 않는다.
 
 ## AI와 사회 (353)
 
@@ -413,7 +418,7 @@
 - AI 개발자 벙커 구매 보도의 확인 범위 → `ai-doom-sincerity-2026` § 벙커 보도는 무엇이 사실인가 · `ing-20261216-ai-doom-sincerity`
 - 원문 미확인 및 엇갈리는 주장 → `ai-doom-sincerity-2026` § 아직 확인하지 못한 것 · `ing-20261216-ai-doom-sincerity`
 
-## 문화와 역사 (246)
+## 문화와 역사 (247)
 
 분류는 첫 반영 문서 기준이다. 여러 분야에 걸친 항목은 한 분류에만 실리므로 분류로 범위를 좁히지 말고 검색한다.
 
@@ -663,8 +668,9 @@
 - 격언의 채록과 독서 인구의 구별 → `caigentan-joseon-reading` § 유재건은 왜 격언을 다시 묶었나 · `ing-20261216-caigentan-proust-luca`
 - 만한합벽본의 유통과 이재우의 서문 → `caigentan-joseon-reading` § 이재우의 서문은 어떤 흔적인가 · `ing-20261216-caigentan-proust-luca`
 - 한용운의 번역과 확인 가능한 일본어판 → `caigentan-joseon-reading` § 이름 붙은 번역서와 아직 비어 있는 편지 · `ing-20261216-caigentan-proust-luca`
+- 부르델에게 보낸 편지의 청구기호와 예약 열람 범위 → `louise-neuburger-bergson` § 목록으로 알 수 있는 것과 열람해야 알 수 있는 것 · `ing-20261217-older-essays-depth`
 
-## 사회와 제도 (166)
+## 사회와 제도 (168)
 
 분류는 첫 반영 문서 기준이다. 여러 분야에 걸친 항목은 한 분류에만 실리므로 분류로 범위를 좁히지 말고 검색한다.
 
@@ -834,6 +840,8 @@
 - 2006년 대담집의 실제 참여자와 우에노 편의 목차 → `ueno-women-and-imperial-succession` § 2006년 대담에서 누구를 다시 찾아야 하나 · `ing-20261217-ueno-five-fingers`
 - 황위의 성별 제한을 푸는 것과 세습 제도의 존속을 평가하는 것의 구분 → `ueno-women-and-imperial-succession` § 여성이 황위를 잇는 것과 황위를 세습하는 것 · `ing-20261217-ueno-five-fingers`
 - 상징적 권위에 대한 호감과 제도의 존속을 지지하는 판단의 구분 → `ueno-women-and-imperial-succession` § 제도에 관해 말하지 않기로 했던 이유 · `ing-20261217-ueno-five-fingers`
+- 스나이더가 참여한 가정폭력과 정당방위 연구 취재 → `snyder-after-no-visible-bruises` § 2024년: 떠나지 못한 사정은 법에서 어떻게 읽히나 · `ing-20261217-older-essays-depth`
+- 다카하시의 별도 인터뷰와 고모리 강연의 쟁점 → `ueno-women-and-imperial-succession` § 같은 책에 실렸어도 같은 반대를 한 것은 아니다 · `ing-20261217-older-essays-depth`
 
 ## 과학과 기술 (161)
 
@@ -1001,7 +1009,7 @@
 - 진자 한 박마다 탈진기 접촉부가 번갈아 톱니를 멈추는 원리 → `clock-tick-tock` § 진자는 돌아오고, 바늘은 돌아오지 않는다 · `ing-20261217-clock-snyder`
 - 소리 시작 사이의 규칙적인 간격과 두 음향 사건의 구별 → `clock-tick-tock` § 소리 사이의 시간과 소리의 모양 · `ing-20261217-clock-snyder`
 
-## 철학 (158)
+## 철학 (159)
 
 분류는 첫 반영 문서 기준이다. 여러 분야에 걸친 항목은 한 분류에만 실리므로 분류로 범위를 좁히지 말고 검색한다.
 
@@ -1163,6 +1171,7 @@
 - 아르토의 잔혹성 개념과 1932년 편지의 출전 → `artaud-deleuze-cruelty` § 아르토에게 잔혹성은 무엇이었나 · `ing-20261217-cruelty-phenotype-pig-genome`
 - 차이의 일방적 구별과 번개·검은 하늘의 관계 → `artaud-deleuze-cruelty` § 번개와 검은 하늘의 일방적 구별 · `ing-20261217-cruelty-phenotype-pig-genome`
 - 재현에 포착되지 않는 차이와 괴물·악의 어휘 → `artaud-deleuze-cruelty` § 괴물과 악이라는 말은 누구의 판단인가; `deleuze-negation-history` § 피비린내와 잔혹함: 긍정은 평화주의가 아니다 · `ing-20261217-cruelty-phenotype-pig-genome`
+- 검은 깊이·흰 표면·올라오는 바탕의 논증 → `artaud-deleuze-cruelty` § 바탕이 올라올 때 선은 무엇을 하는가 · `ing-20261217-older-essays-depth`
 
 ## 기술·지식 아카이브 (152)
 
@@ -1806,7 +1815,7 @@
 - 선언형과 최소형 지시문 → `punctum-test` § 실험 지시문: 선언형과 최소형 · `ing-20261216-punctum-test`
 - 독립 세션 비교와 평가의 미확정 상태 → `punctum-test` § 아직 정해지지 않은 것 · `ing-20261216-punctum-test`
 
-## 문학 (68)
+## 문학 (72)
 
 분류는 첫 반영 문서 기준이다. 여러 분야에 걸친 항목은 한 분류에만 실리므로 분류로 범위를 좁히지 말고 검색한다.
 
@@ -1878,8 +1887,12 @@
 - 비평가·인터뷰어와 종교적 비판의 발화자 귀속 → `alharthi-celestial-bodies-omani-reception` § 종교적 비판은 확인됐나 · `ing-20261216-older-reading-concept-additions`
 - 작품 해석과 유통 및 공적 기념의 결정권과 책임 → `sapiro-reading-publishing-honoring` § 읽기, 유통, 기념의 기준 · `ing-20261217-allegory-arendt-sapiro`
 - 인물의 유사성보다 문학 제도가 내린 결정에 따른 사례 비교 → `sapiro-reading-publishing-honoring` § 한국 사례를 놓고 비교할 때 · `ing-20261217-allegory-arendt-sapiro`
+- 영어와 한국어판 사이의 행갈이 비교 → `carson-autobiography-of-red` § 한 문장이 한 행에서 끝나지 않을 때 · `ing-20261217-older-essays-depth`
+- 수신일과 추정 집필일, 별도 봉투의 기록 대조 → `proust-letters-dates` § 5월 15일에 받은 편지를 13일이나 14일에 썼다고 보는 이유 · `ing-20261217-older-essays-depth`
+- 「Passionnément」의 음절 반복과 뒤쪽 문장 → `gherasim-luca-voice-and-camera` § 종이 위에서도 끝까지 같은 말이 되풀이되는 것은 아니다 · `ing-20261217-older-essays-depth`
+- 서울도서관 기념 전시 철거와 대출·감사패의 구분 → `sapiro-reading-publishing-honoring` § 서울도서관이 거둔 것은 무엇이었나 · `ing-20261217-older-essays-depth`
 
-## 자연과 과학 (35)
+## 자연과 과학 (37)
 
 분류는 첫 반영 문서 기준이다. 여러 분야에 걸친 항목은 한 분류에만 실리므로 분류로 범위를 좁히지 말고 검색한다.
 
@@ -1918,8 +1931,10 @@
 - 천적의 선택 압력과 세대 간 진화 반응의 구분 → `dawkins-extended-phenotype-galls` § 선택 압력과 진화의 결과는 다르다 · `ing-20261217-cruelty-phenotype-pig-genome`
 - 2012년 돼지 유전체 논문에서 비교한 단백질 위치 → `pig-human-genome-kinship` § 논문에서 센 것은 무엇인가 · `ing-20261217-cruelty-phenotype-pig-genome`
 - 생의학 모델의 유사성과 진화적 친연관계의 구분 → `pig-human-genome-kinship` § 닮았다는 말이 답하는 두 질문 · `ing-20261217-cruelty-phenotype-pig-genome`
+- 확장된 표현형 논쟁과 혹 연구가 분리한 질문 → `dawkins-extended-phenotype-galls` § 이 개념은 진화생물학에서 어떤 질문으로 남았나 · `ing-20261217-older-essays-depth`
+- 기사 도입부와 해당 논문의 직접 인용 관계 미확인 → `pig-human-genome-kinship` § 닮았다는 말이 답하는 두 질문 · `ing-20261217-older-essays-depth`
 
-## 영화 (29)
+## 영화 (30)
 
 분류는 첫 반영 문서 기준이다. 여러 분야에 걸친 항목은 한 분류에만 실리므로 분류로 범위를 좁히지 말고 검색한다.
 
@@ -1952,6 +1967,7 @@
 - 2008년 영화에 대한 시각장애인 단체의 항의와 원작 수용의 구분 → `blindness-allegory-and-disability` § 소설과 영화의 반응은 따로 기록해야 한다 · `ing-20261217-allegory-arendt-sapiro`
 - 사회 붕괴 우화와 시각장애 재현을 평가하는 기준 → `blindness-allegory-and-disability` § 모두가 갑자기 못 보게 되는 상황과 시각장애인의 삶 · `ing-20261217-allegory-arendt-sapiro`
 - 격리와 물자 부족을 시력 상실 자체의 효과와 구분하는 장면 읽기 → `blindness-allegory-and-disability` § 다시 볼 때 무엇을 확인할까 · `ing-20261217-allegory-arendt-sapiro`
+- 격리 시설의 식량 배급과 장애 재현의 다른 독해 → `blindness-allegory-and-disability` § 식량을 나누는 장면에서 달라지는 원인 · `ing-20261217-older-essays-depth`
 
 ## 독서 문화 (28)
 
@@ -2091,6 +2107,21 @@
 - 분변미생물 이식과 Vowst의 치료 맥락·정착 위험 → `gut-microbiome-colonization` § 분변미생물 이식: 단일 방문객이 아니라 생태계의 일부를 옮기기 · `ing-20261025-fruit-gut-horror`
 - 인간을 각기 다른 내부 생물권을 품은 행성으로 보는 유비 → `gut-microbiome-colonization` § 사람이 하나의 행성이라는 비유의 유효 범위 · `ing-20261025-fruit-gut-horror`
 
+## 창작 (10)
+
+분류는 첫 반영 문서 기준이다. 여러 분야에 걸친 항목은 한 분류에만 실리므로 분류로 범위를 좁히지 말고 검색한다.
+
+- 세계 해설 선행의 몰입 한계와 사건 중심 서사 개편 → `gut-cosmic-horror-worldbuilding` § 최초 구상의 성과와 한계: 젖은 별의 도시 · `ing-20261025-fruit-gut-horror`
+- 룸·아라·무오·렌·세르와 탐험 동료의 서사적 역할 → `gut-cosmic-horror-worldbuilding` § 인물의 동기와 곁가지의 배치 · `ing-20261025-fruit-gut-horror`
+- 고장·단서·위험·상류 탐험·귀환으로 이어지는 공포서사 → `gut-cosmic-horror-worldbuilding` § 사건으로 전진하는 다섯 단계 · `ing-20261025-fruit-gut-horror`
+- 항생제·파지·미생물 분열을 판타지의 세계 법칙으로 번안 → `gut-cosmic-horror-worldbuilding` § 생물학에서 가져오되 문학적으로 비틀 부분 · `ing-20261025-fruit-gut-horror`
+- 세계가 더 큰 숙주의 내부라는 무관심의 공포와 암시적 결말 → `gut-cosmic-horror-worldbuilding` § 러브크래프트식 공포가 요구하는 주인공의 위치 · `ing-20261025-fruit-gut-horror`
+- 게시판 목록을 먼저 만드는 창작 → `worldbuilding-via-forum-index` § 본문보다 목록을 먼저 · `ing-20261216-forum-frankenstein-halli-galli`
+- 선택한 글의 본문과 답글을 만드는 단계 → `worldbuilding-via-forum-index` § 한 줄을 골라 열기 · `ing-20261216-forum-frankenstein-halli-galli`
+- 가상 게시판이 보여 주는 세계의 범위 → `worldbuilding-via-forum-index` § 게시판에서도 세계는 일부만 보인다 · `ing-20261216-forum-frankenstein-halli-galli`
+- 게시물 식별자 유지와 선택한 글의 확장 → `worldbuilding-via-forum-index` § 길게 써도 같은 글이어야 한다 · `ing-20261216-older-reading-concept-additions`
+- 목록의 순번과 고정 글 번호, 그리고 고른 글의 증보 → `worldbuilding-via-forum-index` § 네 번째 줄과 0208번 글 · `ing-20261217-older-essays-depth`
+
 ## 질문 (9)
 
 분류는 첫 반영 문서 기준이다. 여러 분야에 걸친 항목은 한 분류에만 실리므로 분류로 범위를 좁히지 말고 검색한다.
@@ -2104,20 +2135,6 @@
 - 역사적 가능성의 복원과 지식의 서적화 → `open-questions` § 연결된 위키는 언제 한 권의 책이 되는가 · `ing-20261023-editorial-pages-redesign`
 - 생산성·전환 속도·소득 지원과 참여의 연구 질문 → `open-questions` § 기술은 인간의 일과 숙련을 어떻게 바꾸는가; `ai-human-control-guide` § 이 주제를 읽는 순서 · `ing-20261023-ai-economic-transition`
 - 뉴스의 본래 충격과 유통 과장의 측정 구분 → `open-questions` § 무엇이 중요한 질문인가 · `ing-20261026-information-hype-wow-index`
-
-## 창작 (9)
-
-분류는 첫 반영 문서 기준이다. 여러 분야에 걸친 항목은 한 분류에만 실리므로 분류로 범위를 좁히지 말고 검색한다.
-
-- 세계 해설 선행의 몰입 한계와 사건 중심 서사 개편 → `gut-cosmic-horror-worldbuilding` § 최초 구상의 성과와 한계: 젖은 별의 도시 · `ing-20261025-fruit-gut-horror`
-- 룸·아라·무오·렌·세르와 탐험 동료의 서사적 역할 → `gut-cosmic-horror-worldbuilding` § 인물의 동기와 곁가지의 배치 · `ing-20261025-fruit-gut-horror`
-- 고장·단서·위험·상류 탐험·귀환으로 이어지는 공포서사 → `gut-cosmic-horror-worldbuilding` § 사건으로 전진하는 다섯 단계 · `ing-20261025-fruit-gut-horror`
-- 항생제·파지·미생물 분열을 판타지의 세계 법칙으로 번안 → `gut-cosmic-horror-worldbuilding` § 생물학에서 가져오되 문학적으로 비틀 부분 · `ing-20261025-fruit-gut-horror`
-- 세계가 더 큰 숙주의 내부라는 무관심의 공포와 암시적 결말 → `gut-cosmic-horror-worldbuilding` § 러브크래프트식 공포가 요구하는 주인공의 위치 · `ing-20261025-fruit-gut-horror`
-- 게시판 목록을 먼저 만드는 창작 → `worldbuilding-via-forum-index` § 본문보다 목록을 먼저 · `ing-20261216-forum-frankenstein-halli-galli`
-- 선택한 글의 본문과 답글을 만드는 단계 → `worldbuilding-via-forum-index` § 한 줄을 골라 열기 · `ing-20261216-forum-frankenstein-halli-galli`
-- 가상 게시판이 보여 주는 세계의 범위 → `worldbuilding-via-forum-index` § 게시판에서도 세계는 일부만 보인다 · `ing-20261216-forum-frankenstein-halli-galli`
-- 게시물 식별자 유지와 선택한 글의 확장 → `worldbuilding-via-forum-index` § 길게 써도 같은 글이어야 한다 · `ing-20261216-older-reading-concept-additions`
 
 ## 언어 (8)
 

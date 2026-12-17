@@ -4,7 +4,7 @@
 
 마지막 정비: **M003** (2026-12-10) · [보고서](reports/M003.md) · 다음 정비 버전: **M004**
 
-원고 288개 · 변경 문서 107 · 고립 22 · 한쪽 연결 105 · 보류 47 · 열린 교차 제안 9
+원고 288개 · 변경 문서 107 · 고립 22 · 한쪽 연결 105 · 보류 52 · 열린 교차 제안 9
 
 ## 1. 지난 정비 이후 변경된 문서 (107)
 
@@ -210,7 +210,7 @@ manifest의 수정일이 2026-12-10 이후(당일 포함)이거나 수정일이 
 - `global-south-critical-reading-guide` ↔ `gpi-foreign-novels-2015-2025` · 0.16
 - `anne-carson-nobel-first-reactions` ↔ `physical-cloud-reading-guide` · 0.15
 
-## 6. 보류 항목 (47)
+## 6. 보류 항목 (52)
 
 - 경제 시뮬레이션의 기존 전제·수치·학파별 논증 · `ing-20261023-ai-economic-transition` — 해당 원자료를 확인하지 못해 기존 논증의 복원과 완전 보존 여부를 판정할 수 없음. 새 공개 자료의 보충 분석으로 대체 완료 처리하지 않음.
 - 기존 종합·수정 원고의 상세 내용 대조 · `ing-20261023-ai-economic-transition` — 본문이 아닌 참조 표시만 확인되어 기존 원고의 세부와 현재 증보 사이의 중복·차이를 검수할 수 없음.
@@ -259,6 +259,11 @@ manifest의 수정일이 2026-12-10 이후(당일 포함)이거나 수정일이 
 - 조선 후기 편지의 직접 인용과 채록 조목 대조 · `ing-20261216-caigentan-proust-luca` — 개별 편지의 발신자·문장과 선집 원문의 조목 위치를 확인하지 못했다.
 - 동명·유사 철자의 인물과 관련 편지 · `ing-20261216-caigentan-proust-luca` — 발신·수신 기록과 동일 인물을 확인할 자료가 부족하다.
 - 루카의 기존 번역 인용문과 원문 대조 · `ing-20261216-caigentan-proust-luca` — 작품·판본·정확한 문구를 확인하지 못한 인용은 싣지 않았다.
+- 『고금법어』에 실린 『채근담』 개별 조목 대조 · `ing-20261217-older-essays-depth` — 동양문고 필사본의 서지와 편찬 연구는 확인했지만 발췌 조목의 원문과 배치를 대조하지 못했다.
+- 1921년 루이즈의 편지 전문 · `ing-20261217-older-essays-depth` — 소장처 열람 안내와 청구기호까지 확인했다. 내용과 당사자의 행동은 목록만으로 단정하지 않는다.
+- 「Passionnément」 낭독의 개별 쇼트 확인 · `ing-20261217-older-essays-depth` — 시 본문과 영상의 공식 설명은 확인했으나 시간대별 화면과 낭독을 대조하지 않았다.
+- 2006년 대담집 본문 및 참여자 전원의 후속 견해 · `ing-20261217-older-essays-depth` — 대담집 본문이나 전원에 관한 비교 자료는 확인하지 않았다. 공개된 인터뷰 및 강연 기록 두 건만 반영했다.
+- 2012년 기사 본문과 근거 논문 연결 · `ing-20261217-older-essays-depth` — 공개된 기사 제목과 도입부를 넘어 취재 경로를 확인하지 못했다. 비교용 논문을 기사 출처로 단정하지 않는다.
 
 ## 7. 열린 교차 편집 제안 (9)
 
@@ -279,7 +284,7 @@ manifest의 수정일이 2026-12-10 이후(당일 포함)이거나 수정일이 
 분량만으로 나누거나 합치지 않는다. 내용상 이유가 있을 때만 보고서에 제안한다. 기준: 10,000자 초과 / 1,500자 미만.
 
 - 긴 문서 (40): `cross-institutional-report-discovery` 113,038자, `mathematical-theory-of-taste` 33,598자, `korea-bottom-economy-2026` 30,460자, `coding-agent-year-tools-and-principles` 28,100자, `one-ps5-local-ai-personality-game` 22,466자, `gwangju-theatre-social-network-analysis` 19,580자, `gwangju-city-theatre-institutional-history` 18,960자, `taste-calculator-style-algebra` 17,367자, `gwangju-small-theatre-ecology` 17,250자, `taste-calculator-foundations` 16,656자, `wiki-building-history` 16,428자, `upbit-small-capital-trading-experiment` 14,973자, `taste-calculator-adapter` 14,497자, `ai-doom-sincerity-2026` 14,438자, `flying-house-bgm-restoration-log` 14,259자, `ai-capital-labor-distribution` 13,446자, `documents-that-dont-know-each-other` 13,400자, `agent-commons-self-evolution-memory` 12,816자, `gwangju-theatre-reverse-archive` 12,433자, `great-depression-lived-experience-literature` 12,392자, `wiki-operations-pipeline` 12,369자, `housing-busts-global-korea` 12,187자, `ai-domination-gradient` 11,991자, `kkwaodle-jamo-crossword` 11,918자, `gwangju-building-art-network` 11,751자, `agent-mind-design` 11,750자, `replay-ladder-human-performance` 11,264자, `korea-personal-data-lifecycle` 11,027자, `living-orchestral-listening-journey` 10,782자, `book-translation-pipeline-local-llm` 10,701자, `starcraft-pluto-ai` 10,465자, `ai-economic-transition` 10,445자, `agent-commons-formation-history` 10,396자, `korea-dance-musical-tours` 10,337자, `wto-digital-transmission-moratorium` 10,289자, `great-northern-telegraph-east-asia` 10,147자, `where-novelty-comes-from` 10,125자, `satanic-panic-court-inquiries` 10,082자, `raspberry-lab-mcp-integration-log` 10,062자, `stalking-harm-and-autonomy` 10,033자
-- 짧은 문서 (5): `stump-and-dream-fragment` 861자, `world-newspaper-front-pages` 1,060자, `deleuze-cartography-future` 1,291자, `pig-human-genome-kinship` 1,339자, `clock-tick-tock` 1,390자
+- 짧은 문서 (5): `stump-and-dream-fragment` 861자, `world-newspaper-front-pages` 1,060자, `deleuze-cartography-future` 1,291자, `clock-tick-tock` 1,390자, `pig-human-genome-kinship` 1,440자
 
 ## 9. 분류 참고
 

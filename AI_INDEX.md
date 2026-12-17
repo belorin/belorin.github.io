@@ -466,7 +466,7 @@
 - **[일어나지 않은 역사: 미실현 미래를 보여주는 짧은 영상 기획](wiki/war-unrealized-futures-film.md)** · 별칭: 전쟁 미래관 영상, 일어나지 않은 역사 영상, 미실현 미래 영상 · 수정: 2026-12-14 · 검토: 내부 총합 · 자료 후보 및 2026년 수치 원문 재검증 필요
   - 러시아·우크라이나 및 이란전의 미실현 계획을 검증 가능한 장면으로 구성하는 150초 영상과 조사·표현 원칙.
   - [문서 페이지](https://belorin.github.io/notes/war-unrealized-futures-film/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/war-unrealized-futures-film.md)
-- **[루이즈 뇌뷔르제: 편지를 쓰고, 초상 사진을 남긴 사람](wiki/louise-neuburger-bergson.md)** · 별칭: Louise Neuburger, Louise Bergson, 루이즈 베르그송 · 수정: 2026-12-16 · 검토: 박물관·도서관 소장 목록과 미국 연방 관보 대조
+- **[루이즈 뇌뷔르제: 편지를 쓰고, 초상 사진을 남긴 사람](wiki/louise-neuburger-bergson.md)** · 별칭: Louise Neuburger, Louise Bergson, 루이즈 베르그송 · 수정: 2026-12-17 · 검토: 박물관·도서관 소장 목록과 미국 연방 관보 대조
   - 루이즈 뇌뷔르제가 보낸 편지와 초상 사진 기증, 베르그송 저작의 권리 반환 기록을 통해 그가 한 일과 명의가 남은 일을 구별한다.
   - [문서 페이지](https://belorin.github.io/notes/louise-neuburger-bergson/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/louise-neuburger-bergson.md)
 - **[조선의 독자는 『채근담』에서 무엇을 골라 옮겼나](wiki/caigentan-joseon-reading.md)** · 별칭: 菜根譚 조선 수용, 조선의 채근담 독자 · 수정: 2026-12-16 · 검토: 조선 후기 독서와 편찬 기록 대조
@@ -616,7 +616,7 @@
 - **[햄릿은 자신의 삶을 주도하는가: 오필리아, 광기, 언어와 연극의 비평](wiki/hamlet-agency-ophelia-criticism.md)** · 별칭: 햄릿의 수동성, 오필리아와 햄릿의 대칭, 햄릿 비평, 햄릿의 연극적 인간 · 수정: 2026-11-27 · 검토: 독립 원고 · 내부 총합
   - 햄릿의 반응적 행동, 오필리아와 레어티즈의 대칭, 말과 행위의 불일치, 연극적 자아를 분석하고 일곱 가지 비평적 독해와 비교한다.
   - [문서 페이지](https://belorin.github.io/notes/hamlet-agency-ophelia-criticism/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/hamlet-agency-ophelia-criticism.md)
-- **[괴물이 쓰는 정정문: 앤 카슨의 『빨강의 자서전』](wiki/carson-autobiography-of-red.md)** · 별칭: 빨강의 자서전, Autobiography of Red, 괴물이 쓰는 정정문 · 수정: 2026-12-16 · 검토: 내부 총합 · 해석과 독해 사례 중심
+- **[괴물이 쓰는 정정문: 앤 카슨의 『빨강의 자서전』](wiki/carson-autobiography-of-red.md)** · 별칭: 빨강의 자서전, Autobiography of Red, 괴물이 쓰는 정정문 · 수정: 2026-12-17 · 검토: 내부 총합 · 해석과 독해 사례 중심
   - 게리온의 서술권과 팔리노드의 형식을 중심으로, 신화의 파편과 사진, 첫사랑과 화산이 『빨강의 자서전』에서 어떤 일을 하는지 읽는다.
   - [문서 페이지](https://belorin.github.io/notes/carson-autobiography-of-red/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/carson-autobiography-of-red.md)
 - **[『프랑켄슈타인』은 처음부터 인기였나: 1818년의 서평과 1823년의 무대](wiki/frankenstein-early-reception-stage.md)** · 별칭: 프랑켄슈타인 초기 반응, 프랑켄슈타인 당대 비평, Presumption 초연 · 수정: 2026-12-16 · 검토: 초판 소장 기록·당대 서평과 편지·초연 전단 대조
@@ -628,10 +628,10 @@
 - **[부커상 이전, 오만은 조카 알하르티의 『천체』를 어떻게 읽었나](wiki/alharthi-celestial-bodies-omani-reception.md)** · 별칭: Celestial Bodies, 천체 세 자매 이야기, سيدات القمر · 수정: 2026-12-16 · 검토: 오만 문예지 인터뷰·현지 출간 보도·당대 비평 재수록 확인
   - 조카 알하르티의 『천체』가 맨부커 인터내셔널상 이전에 받은 오만의 인정과 아랍어 서평, 이후의 현지 비평을 구분한다.
   - [문서 페이지](https://belorin.github.io/notes/alharthi-celestial-bodies-omani-reception/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/alharthi-celestial-bodies-omani-reception.md)
-- **[날짜 없는 프루스트의 편지는 어떻게 연대순이 됐나](wiki/proust-letters-dates.md)** · 별칭: 프루스트 서간집, Corr-Proust 편지 날짜 · 수정: 2026-12-16 · 검토: 콜브 서간집 편집사·Corr-Proust 편집 방침 확인
+- **[날짜 없는 프루스트의 편지는 어떻게 연대순이 됐나](wiki/proust-letters-dates.md)** · 별칭: 프루스트 서간집, Corr-Proust 편지 날짜 · 수정: 2026-12-17 · 검토: 콜브 서간집 편집사·Corr-Proust 편집 방침 확인
   - 날짜가 없는 프루스트의 편지들을 콜브가 어떻게 연대순으로 편집했는지, 디지털판에서 날짜와 인물을 어떻게 찾는지 살핀다.
   - [문서 페이지](https://belorin.github.io/notes/proust-letters-dates/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/proust-letters-dates.md)
-- **[게라심 루카의 시를 카메라로 읽기](wiki/gherasim-luca-voice-and-camera.md)** · 별칭: Ghérasim Luca 낭독, 게라심 루카의 시와 카메라 · 수정: 2026-12-16 · 검토: 작품·소장 기록과 프랑스 시네마테크 복원판 해설 대조
+- **[게라심 루카의 시를 카메라로 읽기](wiki/gherasim-luca-voice-and-camera.md)** · 별칭: Ghérasim Luca 낭독, 게라심 루카의 시와 카메라 · 수정: 2026-12-17 · 검토: 작품·소장 기록과 프랑스 시네마테크 복원판 해설 대조
   - 게라심 루카의 초현실주의 출판물, 큐보마니아, 「Passionnément」 낭독을 통해 활자·목소리·카메라가 시에 만드는 차이를 읽는다.
   - [문서 페이지](https://belorin.github.io/notes/gherasim-luca-voice-and-camera/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/gherasim-luca-voice-and-camera.md)
 - **[작가의 책을 읽는 것과 그 작가에게 상을 주는 것은 같은가](wiki/sapiro-reading-publishing-honoring.md)** · 별칭: 작가와 작품의 분리, 샤피로의 작가 비교 · 수정: 2026-12-17 · 검토: 샤피로 저작의 연구기관 소개와 저자 인터뷰 대조
@@ -793,7 +793,7 @@
 - **[위대한 내부의 공포: 장내 생태계를 코스믹 호러 세계로 바꾸는 법](wiki/gut-cosmic-horror-worldbuilding.md)** · 별칭: 안쪽의 별 설정, 젖은 별의 도시 구상, 장내 세균 공포소설, 룸 세계관 · 수정: 2026-10-25 · 검토: 내부 총합 · 생물학적 일반화 및 창작 유비의 한계 검토 필요
   - 세균의 이분법·세대시간·먹이 유입·점액층·파지·항생제를 이질적 문명의 법칙으로 번역하고, 룸·아라·무오의 미스터리와 두 차례의 서사 구상 차이를 분석한다.
   - [문서 페이지](https://belorin.github.io/notes/gut-cosmic-horror-worldbuilding/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/gut-cosmic-horror-worldbuilding.md)
-- **[게시판 목록으로 세계 만들기](wiki/worldbuilding-via-forum-index.md)** · 별칭: 가짜 게시판 세계관, 게시판 목록으로 세계 만들기 · 수정: 2026-12-16 · 검토: 내부 총합 · 창작 방법 사례
+- **[게시판 목록으로 세계 만들기](wiki/worldbuilding-via-forum-index.md)** · 별칭: 가짜 게시판 세계관, 게시판 목록으로 세계 만들기 · 수정: 2026-12-17 · 검토: 내부 총합 · 창작 방법 사례
   - 존재하지 않는 커뮤니티의 게시물 목록부터 만들고 하나를 골라 열어 보며, 세계관을 장황하게 설명하지 않고 그곳의 일상을 보여 주는 창작 방법을 살핀다.
   - [문서 페이지](https://belorin.github.io/notes/worldbuilding-via-forum-index/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/worldbuilding-via-forum-index.md)
 

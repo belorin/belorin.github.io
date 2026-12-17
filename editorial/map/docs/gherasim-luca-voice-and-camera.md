@@ -2,11 +2,11 @@
 
 > 자동 생성 문서 카드. 직접 수정하지 않는다. 판단은 반드시 아래 원고의 해당 절 본문을 읽고 한다.
 
-- id: `gherasim-luca-voice-and-camera` · 분류: 문학 · 공개 · 원고: [wiki/gherasim-luca-voice-and-camera.md](../../../wiki/gherasim-luca-voice-and-camera.md) · 2,646자 · 절 3개
+- id: `gherasim-luca-voice-and-camera` · 분류: 문학 · 공개 · 원고: [wiki/gherasim-luca-voice-and-camera.md](../../../wiki/gherasim-luca-voice-and-camera.md) · 3,323자 · 절 4개
 - 별칭: Ghérasim Luca 낭독, 게라심 루카의 시와 카메라
 - 요약: 게라심 루카의 초현실주의 출판물, 큐보마니아, 「Passionnément」 낭독을 통해 활자·목소리·카메라가 시에 만드는 차이를 읽는다.
 - 태그: 게라심 루카, 초현실주의, 낭독, 라울 상글라, 큐보마니아
-- 수정일: 2026-12-16 · 실제 증보일: 2026-12-16 · 검토: needs_review
+- 수정일: 2026-12-17 · 실제 증보일: 2026-12-17 · 검토: needs_review
 
 ## 절 목차
 
@@ -15,7 +15,8 @@
 - (도입부) · L2–3 · 348자 · `b2705c89` — 라울 상글라가 촬영한 낭독에서 게라심 루카는 흰 배경에 검은 옷을 입고 서 있다.
 - 루마니아에서 실험한 것 · L5–9 · 948자 · `1f09c96e` — 루카(1913~1994)는 부쿠레슈티에서 태어난 루마니아 출신 초현실주의 작가다.
 - 말이 완성되기 전의 소리 · L11–15 · 707자 · `2dd4a877` — 시네마테크가 옮긴 루카의 말에는 “En d’autres termes : je m’oralise”가 있다.
-- 무대 위의 시와 화면 속의 시 · L17–21 · 559자 · `66bf85f7` — 상글라의 《Comment s’en sortir sans sortir》는 시네마테크에서 1988년작으로 분류한다.
+  - 종이 위에서도 끝까지 같은 말이 되풀이되는 것은 아니다 · L17–21 · 639자 · `b0548415` — 「Passionnément」의 활자본을 옮긴 자료에서는 처음의 짧은 pas가 부정의 말처럼 읽힐 수 있다.
+- 무대 위의 시와 화면 속의 시 · L23–27 · 559자 · `66bf85f7` — 상글라의 《Comment s’en sortir sans sortir》는 시네마테크에서 1988년작으로 분류한다.
 
 ## 장부에 기록된 반영 지식
 
@@ -26,3 +27,5 @@
   - 「Passionnément」에서 음절의 반복과 발화의 시간 · `ing-20261216-caigentan-proust-luca`
 - **무대 위의 시와 화면 속의 시**
   - 상글라의 텔레비전 리사이틀과 루마 카메라 · `ing-20261216-caigentan-proust-luca`
+- **종이 위에서도 끝까지 같은 말이 되풀이되는 것은 아니다**
+  - 「Passionnément」의 음절 반복과 뒤쪽 문장 · `ing-20261217-older-essays-depth`
