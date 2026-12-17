@@ -4,7 +4,7 @@
 > 사용 순서: ① 채팅에서 추출한 지식 항목마다 제목·별칭으로 후보를 찾는다 → ② 후보의 문서 카드 `editorial/map/docs/<id>.md`에서 절 목차와 장부 기록을 본다 → ③ 해당 절 본문을 읽고 대조한다. 전문으로 넓히는 조건은 WIKI_PROTOCOL §4를 따른다.
 > 지도와 카드는 후보를 찾는 도구일 뿐이다. 중복·반영 여부는 원고 본문을 읽고 판정한다.
 
-원고 279개 (미게시 1, 소설 3편 포함) · 종합 3편 · AI의 글 1편 · 절 3,074개 · 장부 지식 항목 2016개
+원고 281개 (미게시 1, 소설 3편 포함) · 종합 3편 · AI의 글 1편 · 절 3,079개 · 장부 지식 항목 2021개
 
 특정 논점이 이미 처리되었는지는 [지식 표제 역색인](knowledge.md)에서 낱말로 **검색**한다(통째로 읽지 않는다). 장부가 없는 원고는 문서 카드의 절 목차로 찾는다.
 
@@ -18,9 +18,9 @@
 
 `jazz-to-ai` · `double-bass` · `electric-bass` · `rhythm-section` · `big-band` · `brass-band` · `drum-kit` · `jazz-dialogue` · `jazz-listening` · `circus-music-questions` · `circus-music-concepts` · `circus-music-research-ledger` · `jazz-history-plural` · `jazz-ensemble-labor` · `jazz-live-quartet-case` · `jazz-chronological-listening` · `jazz-current-ecosystem` · `jazz-career-path` · `silent-film-musician-labor` · `classical-canon-mauceri` · `daisuke-soga-conductor-career` · `long-running-music-broadcasts` · `japanese-classical-tv-conductor-image` · `woodwind-reeds-material-history` · `instrument-consumables-organic-materials` · `orchestra-instrument-stereotypes` · `korea-dance-musical-tours` · `orchestra-repertoire-data-access` · `orchestra-living-composers-canon` · `world-orchestras-repertoire-2026` · `korean-orchestras-repertoire-2026` · `orchestration-instrument-history` · `conductors-career-encores` · `orchestra-halls-seasons` · `mood-led-music-listening` · `orchestra-composer-conductor-myth` · `living-orchestral-listening-journey` · `orchestra-repertoire-repeat-performance-autumn-2026` · `gwangju-symphony-roster` · `camerata-jeonnam-roster`
 
-## 사회와 제도 (32) → [분류 지도](categories/%EC%82%AC%ED%9A%8C%EC%99%80-%EC%A0%9C%EB%8F%84.md)
+## 사회와 제도 (33) → [분류 지도](categories/%EC%82%AC%ED%9A%8C%EC%99%80-%EC%A0%9C%EB%8F%84.md)
 
-`public-land-and-blm` · `stalking-harm-and-autonomy` · `excellent-victim-kwak-aram` · `europe-russia-escalation-signals-2026` · `drone-asymmetric-warfare` · `dousureba-yokatta-family-psychiatry` · `utsunomiya-psychiatric-hospital-reform` · `black-sea-ukraine-sea-denial` · `ukraine-ground-drone-defense` · `russia-ukraine-war-endurance` · `south-asia-border-rivalries-2026` · `global-flashpoints-likelihood-2026` · `hormuz-iran-war-naval-power-2026` · `chabahar-india-strategic-autonomy-2026` · `indian-ocean-navies-comparison` · `hormuz-sea-denial-reopening` · `iran-war-us-force-losses-2026` · `birth-order-korean-evidence` · `wto-digital-transmission-moratorium` · `silicon-valley-firm-geography` · `global-bpo-labor-geography` · `us-labor-market-geography-2026` · `powerline-wildfire-mitigation-world-korea` · `sancheong-wildfire-2025-prevention` · `wildfire-liability-insurance-risk-society` · `satanic-panic-court-inquiries` · `ray-wyre-sex-offender-treatment` · `gwangju-bus-transfer-guide` · `gwangju-theatre-social-network-analysis` · `myanmar-civil-war-fragmented-state` · `war-human-capital-long-loss` · `snyder-after-no-visible-bruises`
+`public-land-and-blm` · `stalking-harm-and-autonomy` · `excellent-victim-kwak-aram` · `europe-russia-escalation-signals-2026` · `drone-asymmetric-warfare` · `dousureba-yokatta-family-psychiatry` · `utsunomiya-psychiatric-hospital-reform` · `black-sea-ukraine-sea-denial` · `ukraine-ground-drone-defense` · `russia-ukraine-war-endurance` · `south-asia-border-rivalries-2026` · `global-flashpoints-likelihood-2026` · `hormuz-iran-war-naval-power-2026` · `chabahar-india-strategic-autonomy-2026` · `indian-ocean-navies-comparison` · `hormuz-sea-denial-reopening` · `iran-war-us-force-losses-2026` · `birth-order-korean-evidence` · `wto-digital-transmission-moratorium` · `silicon-valley-firm-geography` · `global-bpo-labor-geography` · `us-labor-market-geography-2026` · `powerline-wildfire-mitigation-world-korea` · `sancheong-wildfire-2025-prevention` · `wildfire-liability-insurance-risk-society` · `satanic-panic-court-inquiries` · `ray-wyre-sex-offender-treatment` · `gwangju-bus-transfer-guide` · `gwangju-theatre-social-network-analysis` · `myanmar-civil-war-fragmented-state` · `war-human-capital-long-loss` · `snyder-after-no-visible-bruises` · `ueno-women-and-imperial-succession`
 
 ## 문화와 역사 (31) → [분류 지도](categories/%EB%AC%B8%ED%99%94%EC%99%80-%EC%97%AD%EC%82%AC.md)
 
@@ -58,6 +58,10 @@
 
 `information-hype-wow-index` · `substack-independent-newsletters` · `teresa-satans-children-1989` · `world-newspaper-front-pages` · `world-frontpage-map` · `korea-frontpage-map`
 
+## 자연과 과학 (5) → [분류 지도](categories/%EC%9E%90%EC%97%B0%EA%B3%BC-%EA%B3%BC%ED%95%99.md)
+
+`bird-vocalization-sparrow` · `climate-population-villain-logic` · `swimming-bird-flight-biomechanics` · `bird-vocal-patterns-neural-code-2026` · `why-five-fingers`
+
 ## 독서 문화 (4) → [분류 지도](categories/%EB%8F%85%EC%84%9C-%EB%AC%B8%ED%99%94.md)
 
 `world-reading-groups` · `global-reading-club-2026-books` · `world-book-club-korean-editions` · `global-south-critical-reading-guide`
@@ -65,10 +69,6 @@
 ## 영화 (4) → [분류 지도](categories/%EC%98%81%ED%99%94.md)
 
 `hope-global-box-office` · `endgame-natasha-tony-funeral` · `dwar-netflix-revival` · `blindness-allegory-and-disability`
-
-## 자연과 과학 (4) → [분류 지도](categories/%EC%9E%90%EC%97%B0%EA%B3%BC-%EA%B3%BC%ED%95%99.md)
-
-`bird-vocalization-sparrow` · `climate-population-villain-logic` · `swimming-bird-flight-biomechanics` · `bird-vocal-patterns-neural-code-2026`
 
 ## 문화 (3) → [분류 지도](categories/%EB%AC%B8%ED%99%94.md)
 

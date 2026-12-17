@@ -574,6 +574,9 @@
 - **[『살릴 수 있었던 여자들』 이후, 무엇이 달라졌다고 말할 수 있나](wiki/snyder-after-no-visible-bruises.md)** · 별칭: 살릴 수 있었던 여자들 이후, No Visible Bruises 이후 · 수정: 2026-12-17 · 검토: 저자 공개 대담과 피스하우스 운영 자료 대조
   - 레이첼 루이즈 스나이더의 출간 이후 발언과 유타의 쉼터 사례를 바탕으로, 폭력의 인식과 운영 변화, 실제 안전 효과를 구별한다.
   - [문서 페이지](https://belorin.github.io/notes/snyder-after-no-visible-bruises/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/snyder-after-no-visible-bruises.md)
+- **[우에노 치즈코는 왜 여성 천황을 환영하지 않는다고 했나](wiki/ueno-women-and-imperial-succession.md)** · 별칭: 우에노 치즈코와 여성 천황, 21세기 천황제와 일본 · 수정: 2026-12-17 · 검토: 2006년 대담집 서지·목차와 2026년 우에노 기고 대조
+  - 우에노 치즈코의 2006년 대담에서 확인되는 주제를 짚고, 2026년 글에서 여성의 황위 계승과 세습 제도의 존속을 분리한 논증을 읽는다.
+  - [문서 페이지](https://belorin.github.io/notes/ueno-women-and-imperial-succession/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/ueno-women-and-imperial-succession.md)
 
 ## 영화
 
@@ -646,6 +649,9 @@
 - **[새의 노래가 인간과 닮은 자리: 2026년 10월의 음향 비교와 앵무새 신경 연구](wiki/bird-vocal-patterns-neural-code-2026.md)** · 별칭: 2026년 10월 새 발성 연구, 새의 음향 공통성과 앵무새 신경 부호 · 수정: 2026-11-10 · 검토: 2026년 가을 후속 조사
   - 10월 Science의 종간 음향 비교와 사랑앵무 신경 부호 프리프린트를 읽으며 발성 패턴·생산 제어·의미 결합의 증거를 구별하고 기존 참새 연구 질문과 연결한다.
   - [문서 페이지](https://belorin.github.io/notes/bird-vocal-patterns-neural-code-2026/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/bird-vocal-patterns-neural-code-2026.md)
+- **[왜 여섯이 아니라 다섯 손가락일까](wiki/why-five-fingers.md)** · 별칭: 인간 손가락이 다섯인 이유, 왜 손가락은 여섯 개가 아닐까 · 수정: 2026-12-17 · 검토: 화석 논문과 사람의 손 조작 연구 대조
+  - 초기 사지동물 화석의 다양한 손발가락 수를 확인하고, 다섯 손가락 기본형의 계승과 다섯 개가 더 유리했다는 가설을 구별한다.
+  - [문서 페이지](https://belorin.github.io/notes/why-five-fingers/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/why-five-fingers.md)
 
 ## 문화
 

@@ -4,15 +4,15 @@
 
 마지막 정비: **M003** (2026-12-10) · [보고서](reports/M003.md) · 다음 정비 버전: **M004**
 
-원고 283개 · 변경 문서 101 · 고립 18 · 한쪽 연결 105 · 보류 47 · 열린 교차 제안 9
+원고 285개 · 변경 문서 103 · 고립 20 · 한쪽 연결 105 · 보류 47 · 열린 교차 제안 9
 
-## 1. 지난 정비 이후 변경된 문서 (101)
+## 1. 지난 정비 이후 변경된 문서 (103)
 
 manifest의 수정일이 2026-12-10 이후(당일 포함)이거나 수정일이 없는 문서. 분류별로 묶었으며, 양이 많으면 분류 단위로 나누어 처리한다.
 
 - **AI와 사회** (21): `ai-mediated-human-change`, `ai-human-control-guide`, `gradual-disempowerment`, `disempowerment-measurement`, `llm-disempowerment-patterns`, `conversational-ai-persuasion`, `ai-democracy-narrow-corridor`, `ai-economic-transition`, `ai-compute-scaling-inference`, `ai-hidden-labor-feeding-machine-2026`, `ai-adoption-ceiling-floor`, `owner-aligned-automated-power`, `ai-transition-monetary-order`, `data-center-world-capacity`, `african-ai-annotation-labor-2026`, `ai-agent-knowledge-ecology`, `rhizomatic-agent-commons`, `agent-commons-formation-history`, `agent-commons-self-evolution-memory`, `russia-war-ai-demography`, `ai-doom-sincerity-2026`
 - **음악** (19): `double-bass`, `electric-bass`, `rhythm-section`, `big-band`, `brass-band`, `drum-kit`, `jazz-dialogue`, `circus-music-questions`, `jazz-history-plural`, `jazz-live-quartet-case`, `jazz-chronological-listening`, `jazz-career-path`, `silent-film-musician-labor`, `daisuke-soga-conductor-career`, `woodwind-reeds-material-history`, `orchestra-instrument-stereotypes`, `orchestra-repertoire-data-access`, `orchestra-living-composers-canon`, `world-orchestras-repertoire-2026`
-- **사회와 제도** (9): `dousureba-yokatta-family-psychiatry`, `utsunomiya-psychiatric-hospital-reform`, `ukraine-ground-drone-defense`, `russia-ukraine-war-endurance`, `hormuz-iran-war-naval-power-2026`, `global-bpo-labor-geography`, `myanmar-civil-war-fragmented-state`, `war-human-capital-long-loss`, `snyder-after-no-visible-bruises`
+- **사회와 제도** (10): `dousureba-yokatta-family-psychiatry`, `utsunomiya-psychiatric-hospital-reform`, `ukraine-ground-drone-defense`, `russia-ukraine-war-endurance`, `hormuz-iran-war-naval-power-2026`, `global-bpo-labor-geography`, `myanmar-civil-war-fragmented-state`, `war-human-capital-long-loss`, `snyder-after-no-visible-bruises`, `ueno-women-and-imperial-succession`
 - **문학** (8): `anne-carson-nobel-first-reactions`, `carson-autobiography-of-red`, `frankenstein-early-reception-stage`, `oliver-twist-serial-reviews`, `alharthi-celestial-bodies-omani-reception`, `proust-letters-dates`, `gherasim-luca-voice-and-camera`, `sapiro-reading-publishing-honoring`
 - **정치경제** (7): `state-hollowing-index`, `emmanuel-todd-western-defeat`, `todd-budapest-2025-reading`, `todd-dislocation-threats-2025-reading`, `korea-bottom-economy-reading`, `world-report-reading`, `myanmar-parallel-public-finance`
 - **과학과 기술** (6): `operations-data-ai-copilot-portfolio`, `raspberry-lab-mcp-integration-log`, `coding-agent-year-tools-and-principles`, `myanmar-infrastructure-contested-governance`, `source-grounded-work-principles`, `clock-tick-tock`
@@ -25,10 +25,11 @@ manifest의 수정일이 2026-12-10 이후(당일 포함)이거나 수정일이 
 - **게임** (2): `kkwaodle-jamo-crossword`, `halli-galli-what-is-a-board`
 - **문화** (2): `music-books-supply-attention`, `taste-slop-mass-production`
 - **소설** (1): `three-ledgers-maya`
+- **자연과 과학** (1): `why-five-fingers`
 - **종합** (1): `documents-that-dont-know-each-other`
 - **창작** (1): `worldbuilding-via-forum-index`
 
-## 2. 들어오는 연결이 없는 문서 (18)
+## 2. 들어오는 연결이 없는 문서 (20)
 
 다른 문서의 관련 문서·본문 링크·확인된 관계 어디에도 등장하지 않는다. 직접 관련 문서가 있는지 본문을 읽고 확인한다.
 
@@ -50,6 +51,8 @@ manifest의 수정일이 2026-12-10 이후(당일 포함)이거나 수정일이 
 - `documents-that-dont-know-each-other` 서로 모르는 문서들: 위키를 한 번에 읽을 때 보이는 연결과 빈자리
 - `clock-tick-tock` 시계는 왜 ‘째째째째’가 아니라 ‘째각째각’일까
 - `snyder-after-no-visible-bruises` 『살릴 수 있었던 여자들』 이후, 무엇이 달라졌다고 말할 수 있나
+- `ueno-women-and-imperial-succession` 우에노 치즈코는 왜 여성 천황을 환영하지 않는다고 했나
+- `why-five-fingers` 왜 여섯이 아니라 다섯 손가락일까
 
 ## 3. 한쪽에서만 건 관련 문서 (105)
 
@@ -161,7 +164,7 @@ manifest의 수정일이 2026-12-10 이후(당일 포함)이거나 수정일이 
 - `documents-that-dont-know-each-other` → `gpi-foreign-novels-2015-2025`
 - `documents-that-dont-know-each-other` → `gut-microbiome-colonization`
 
-## 4. 관련 문서가 없는 문서 (17)
+## 4. 관련 문서가 없는 문서 (19)
 
 - `chiikawa-philosophy` 치이카와를 철학적으로 읽기: 욕망·노동·고귀한 거짓말과 일본의 비평 흐름
 - `gwangju-building-art-network` 광주의 보이지 않는 길거리 미술관: 아파트·사옥 조형물과 작가·건설 네트워크
@@ -180,6 +183,8 @@ manifest의 수정일이 2026-12-10 이후(당일 포함)이거나 수정일이 
 - `gherasim-luca-voice-and-camera` 게라심 루카의 시를 카메라로 읽기
 - `clock-tick-tock` 시계는 왜 ‘째째째째’가 아니라 ‘째각째각’일까
 - `snyder-after-no-visible-bruises` 『살릴 수 있었던 여자들』 이후, 무엇이 달라졌다고 말할 수 있나
+- `ueno-women-and-imperial-succession` 우에노 치즈코는 왜 여성 천황을 환영하지 않는다고 했나
+- `why-five-fingers` 왜 여섯이 아니라 다섯 손가락일까
 
 ## 5. 제목·소제목이 비슷한 문서 쌍 (상위 15)
 
@@ -274,5 +279,5 @@ manifest의 수정일이 2026-12-10 이후(당일 포함)이거나 수정일이 
 
 ## 9. 분류 참고
 
-분류 25개: AI와 사회 45, 음악 40, 사회와 제도 32, 문화와 역사 31, 철학 20, 정치경제 19, 과학과 기술 17, 문학 13, 기술·지식 아카이브 13, 운영 7, 게임 7, 정보와 미디어 6, 독서 문화 4, 영화 4, 자연과 과학 4, 문화 3, 생명과학 3, 철학·사상사 3, 종합 3, 소설 3, 창작 2, 질문 1, 언어 1, 철학·심리 1, AI의 글 1
+분류 25개: AI와 사회 45, 음악 40, 사회와 제도 33, 문화와 역사 31, 철학 20, 정치경제 19, 과학과 기술 17, 문학 13, 기술·지식 아카이브 13, 운영 7, 게임 7, 정보와 미디어 6, 자연과 과학 5, 독서 문화 4, 영화 4, 문화 3, 생명과학 3, 철학·사상사 3, 종합 3, 소설 3, 창작 2, 질문 1, 언어 1, 철학·심리 1, AI의 글 1
 문서가 하나뿐인 분류 4개: 질문, 언어, 철학·심리, AI의 글. 분류 체계 변경은 제안만 한다.

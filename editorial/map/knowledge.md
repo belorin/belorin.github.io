@@ -3,7 +3,7 @@
 > 자동 생성(`scripts/build-wiki-map.mjs`). 직접 수정하지 않는다. 편집 장부(`editorial/ingestions/`)의 기록을 뒤집은 것이며 새 요약을 담지 않는다.
 > **통째로 읽지 말고 낱말로 검색한다.** 검색에 걸리지 않았다고 미반영이라고 단정하지 않는다. 장부 도입 이전 원고는 여기 없으므로 문서 카드의 절 목차로도 찾는다. 반영 여부의 최종 판정은 해당 절 본문을 읽고 한다.
 
-장부 지식 항목 2016개 · 형식: 표제 → `문서` § 절 · `처리 배치`
+장부 지식 항목 2021개 · 형식: 표제 → `문서` § 절 · `처리 배치`
 
 ## 보류 항목 (47)
 
@@ -664,7 +664,7 @@
 - 만한합벽본의 유통과 이재우의 서문 → `caigentan-joseon-reading` § 이재우의 서문은 어떤 흔적인가 · `ing-20261216-caigentan-proust-luca`
 - 한용운의 번역과 확인 가능한 일본어판 → `caigentan-joseon-reading` § 이름 붙은 번역서와 아직 비어 있는 편지 · `ing-20261216-caigentan-proust-luca`
 
-## 사회와 제도 (163)
+## 사회와 제도 (166)
 
 분류는 첫 반영 문서 기준이다. 여러 분야에 걸친 항목은 한 분류에만 실리므로 분류로 범위를 좁히지 말고 검색한다.
 
@@ -831,6 +831,9 @@
 - 2026년 말의 지상 로봇과 인간형 로봇 논의 → `ukraine-ground-drone-defense` § 2026년 말의 지상 로봇과 인간형 로봇 논의 · `ing-20261214-war-unrealized-futures`
 - 알려진 시설 위치와 제한된 출입·거주자 보호를 구분하는 쉼터 운영 사례 → `snyder-after-no-visible-bruises` § 2024년: 쉼터가 알려져 있어도 보호는 필요하다 · `ing-20261217-clock-snyder`
 - 폭력의 인식, 지원기관의 운영 변화, 실제 안전 효과를 가르는 증거 → `snyder-after-no-visible-bruises` § 바뀐 제도와 달라진 삶을 각각 확인하기 · `ing-20261217-clock-snyder`
+- 2006년 대담집의 실제 참여자와 우에노 편의 목차 → `ueno-women-and-imperial-succession` § 2006년 대담에서 누구를 다시 찾아야 하나 · `ing-20261217-ueno-five-fingers`
+- 황위의 성별 제한을 푸는 것과 세습 제도의 존속을 평가하는 것의 구분 → `ueno-women-and-imperial-succession` § 여성이 황위를 잇는 것과 황위를 세습하는 것 · `ing-20261217-ueno-five-fingers`
+- 상징적 권위에 대한 호감과 제도의 존속을 지지하는 판단의 구분 → `ueno-women-and-imperial-succession` § 제도에 관해 말하지 않기로 했던 이유 · `ing-20261217-ueno-five-fingers`
 
 ## 과학과 기술 (161)
 
@@ -1873,6 +1876,41 @@
 - 작품 해석과 유통 및 공적 기념의 결정권과 책임 → `sapiro-reading-publishing-honoring` § 읽기, 유통, 기념의 기준 · `ing-20261217-allegory-arendt-sapiro`
 - 인물의 유사성보다 문학 제도가 내린 결정에 따른 사례 비교 → `sapiro-reading-publishing-honoring` § 한국 사례를 놓고 비교할 때 · `ing-20261217-allegory-arendt-sapiro`
 
+## 자연과 과학 (30)
+
+분류는 첫 반영 문서 기준이다. 여러 분야에 걸친 항목은 한 분류에만 실리므로 분류로 범위를 좁히지 말고 검색한다.
+
+- 종 식별·발성 분류·기능 해석·언어 번역의 네 단계 구분 → `bird-vocalization-sparrow` § 식별과 번역 사이에는 몇 단계가 있는가 · `ing-20261025-bird-vocalization-sparrow`
+- 경고음의 기능적 지시성과 집단 대응의 관찰 한계 → `bird-vocalization-sparrow` § 경고음은 단순한 감정 표현을 넘어서는가 · `ing-20261025-bird-vocalization-sparrow`
+- 일본박새의 제한적인 조합적 의미 → `bird-vocalization-sparrow` § 일본박새의 조합적 신호가 갖는 의미 · `ing-20261025-bird-vocalization-sparrow`
+- 금화조 호출 유형과 사회적 맥락의 분석 → `bird-vocalization-sparrow` § 금화조의 호출 유형과 사회적 맥락 · `ing-20261025-bird-vocalization-sparrow`
+- 한국 참새와 집참새의 구별 및 현장 발성의 종류 → `bird-vocalization-sparrow` § 한국의 참새: 무엇을 듣고 있는가 · `ing-20261025-bird-vocalization-sparrow`
+- 참새 아홉 발성 유형 소개 및 A1~A9 매핑의 검증 유보 → `bird-vocalization-sparrow` § 아홉 가지 울음이라는 분류는 무엇을 뜻하는가 · `ing-20261025-bird-vocalization-sparrow`
+- 광주·나주·담양 도시 소음과 참새 발성 변화의 연구 소개 → `bird-vocalization-sparrow` § 도시의 소음은 참새의 발성을 바꾸는가 · `ing-20261025-bird-vocalization-sparrow`
+- 새소리 AI 분석을 행동 맥락 및 재생 실험으로 검증해야 할 이유 → `bird-vocalization-sparrow` § 현장에서 해석하려면 무엇을 함께 기록해야 하는가 · `ing-20261025-bird-vocalization-sparrow`
+- 전쟁 사망자와 탄소배출 감소의 비례 계산 한계 → `climate-population-villain-logic` § 출발점: 전쟁 사망자와 배출량의 잘못된 등식 · `ing-20261026-climate-dystopia`
+- 1.5도 탄소예산과 인구 감소 시나리오의 전제 → `climate-population-villain-logic` § 1.5°C와 탄소예산 · `ing-20261026-climate-dystopia`
+- 기후위기 악역의 계산주의와 도덕적 비약 → `climate-population-villain-logic` § 계산에서 명령으로 건너뛰는 순간 · `ing-20261026-climate-dystopia`
+- 절대속도·몸길이 대비 속도·사이클당 이동거리의 구분 → `swimming-bird-flight-biomechanics` § 비교를 위한 세 가지 척도 · `ing-20261103-swimming-bird-flight-biomechanics`
+- 작은 새의 몸길이 비례속도와 인간 크기 환산 → `swimming-bird-flight-biomechanics` § 절대속도와 몸길이 속도 · `ing-20261103-swimming-bird-flight-biomechanics`
+- 수영 스트로크와 조류 날갯짓의 사이클 분해 → `swimming-bird-flight-biomechanics` § 자유형의 한 사이클과 새의 한 날갯짓 · `ing-20261103-swimming-bird-flight-biomechanics`
+- 팔 당기기와 하강타의 추진 동작 빈도 비교 → `swimming-bird-flight-biomechanics` § 팔 당기기와 하강타: 추진 동작의 빈도 · `ing-20261103-swimming-bird-flight-biomechanics`
+- 자유형 킥과 조류 상승타의 보조·회수·자세 제어 역할 → `swimming-bird-flight-biomechanics` § 다리차기와 상승타: 추진의 빈틈을 어떻게 메우는가 · `ing-20261103-swimming-bird-flight-biomechanics`
+- 수영 블록 출발과 비둘기 네 번 날갯짓 가속의 대비 → `swimming-bird-flight-biomechanics` § 출발: 벽을 미는 인간과 네 번의 날갯짓을 쓰는 비둘기 · `ing-20261103-swimming-bird-flight-biomechanics`
+- 비둘기 착지 감속과 수영의 항력·벽 턴 대비 → `swimming-bird-flight-biomechanics` § 감속과 착지: 공기 중에서 스스로 벽을 만드는 법 · `ing-20261103-swimming-bird-flight-biomechanics`
+- 날갯짓 빈도를 추진과 자세 제어의 갱신 기회로 보는 비교 → `swimming-bird-flight-biomechanics` § 선회와 제어 빈도 · `ing-20261103-swimming-bird-flight-biomechanics`
+- 수중 글라이드와 조류 활공의 에너지·운동량 구조 차이 → `swimming-bird-flight-biomechanics` § 활공: 운동량을 소모하는 시간과 고도를 쓰는 시간 · `ing-20261103-swimming-bird-flight-biomechanics`
+- 속도와 에너지 비용을 동일시할 수 없다는 한계 → `swimming-bird-flight-biomechanics` § 에너지 비용은 속도만으로 판단할 수 없다 · `ing-20261103-swimming-bird-flight-biomechanics`
+- 몸길이 지표의 소형동물 편향과 까치 꼬리·종별 조건의 한계 → `swimming-bird-flight-biomechanics` § 왜 참새가 가장 극적으로 보이는가 · `ing-20261103-swimming-bird-flight-biomechanics`
+- 한국 참새와 집참새 대용 자료의 구분 → `swimming-bird-flight-biomechanics` § 왜 참새가 가장 극적으로 보이는가 · `ing-20261103-swimming-bird-flight-biomechanics`
+- 긴 저빈도 스트로크와 고빈도 날갯짓이라는 운동 전략의 대비 → `swimming-bird-flight-biomechanics` § 인간 수영과 새 비행을 한 문장으로 비교하면 · `ing-20261103-swimming-bird-flight-biomechanics`
+- 367종 새와 52개 인간 언어의 음향 패턴 비교 연구 → `bird-vocal-patterns-neural-code-2026` § 배우지 않는 새도 인간과 닮은 패턴을 보인다 · `ing-20261110-autumn-other-followups`
+- 사랑앵무의 음향 요소 재사용과 희소 신경 부호 프리프린트 → `bird-vocal-patterns-neural-code-2026` § 앵무새는 소리의 작은 조각을 어떻게 다시 쓰는가 · `ing-20261110-autumn-other-followups`
+- 음향 분포·발성 생산·의미 결합의 서로 다른 증거 → `bird-vocal-patterns-neural-code-2026` § 두 연구가 만나는 지점과 갈라지는 지점 · `ing-20261110-autumn-other-followups`
+- 새 연구를 참새 현장 기록에 연결할 때 필요한 종·맥락 구분 → `bird-vocal-patterns-neural-code-2026` § 길에서 듣는 참새에게 적용하려면 · `ing-20261110-autumn-other-followups`
+- 아칸토스테가와 익티오스테가의 손발가락 수 및 페데르페스 표본의 한계 → `why-five-fingers` § 앞다리에 여덟, 뒷다리에 일곱 · `ing-20261217-ueno-five-fingers`
+- 오지형의 계승과 조작 우월성 가설의 구별 및 여섯 번째 손가락의 조작 사례 → `why-five-fingers` § 다섯이 계승된 것과 다섯이 더 유리했던 것 · `ing-20261217-ueno-five-fingers`
+
 ## 영화 (29)
 
 분류는 첫 반영 문서 기준이다. 여러 분야에 걸친 항목은 한 분류에만 실리므로 분류로 범위를 좁히지 말고 검색한다.
@@ -1939,39 +1977,6 @@
 - 미어샤이머 삭스 리븐 촘스키 앤더슨 슈트렉 등 서방 내부 반론가 → `global-south-critical-reading-guide` § 미국·유럽 내부에서 자기 질서를 반박하는 저자들 · `ing-20261102-todd-global-south-critical-reading`
 - 저자별 독서 목적 강점 주의점과 입문 경로 → `global-south-critical-reading-guide` § 어떤 책부터 읽어야 하나: 충격과 신뢰도의 교환 · `ing-20261102-todd-global-south-critical-reading`
 - 호들갑과 음모론을 피하는 여섯 가지 증거 검토 질문 → `global-south-critical-reading-guide` § 호들갑과 음모론을 거르는 여섯 가지 독서 질문 · `ing-20261102-todd-global-south-critical-reading`
-
-## 자연과 과학 (28)
-
-분류는 첫 반영 문서 기준이다. 여러 분야에 걸친 항목은 한 분류에만 실리므로 분류로 범위를 좁히지 말고 검색한다.
-
-- 종 식별·발성 분류·기능 해석·언어 번역의 네 단계 구분 → `bird-vocalization-sparrow` § 식별과 번역 사이에는 몇 단계가 있는가 · `ing-20261025-bird-vocalization-sparrow`
-- 경고음의 기능적 지시성과 집단 대응의 관찰 한계 → `bird-vocalization-sparrow` § 경고음은 단순한 감정 표현을 넘어서는가 · `ing-20261025-bird-vocalization-sparrow`
-- 일본박새의 제한적인 조합적 의미 → `bird-vocalization-sparrow` § 일본박새의 조합적 신호가 갖는 의미 · `ing-20261025-bird-vocalization-sparrow`
-- 금화조 호출 유형과 사회적 맥락의 분석 → `bird-vocalization-sparrow` § 금화조의 호출 유형과 사회적 맥락 · `ing-20261025-bird-vocalization-sparrow`
-- 한국 참새와 집참새의 구별 및 현장 발성의 종류 → `bird-vocalization-sparrow` § 한국의 참새: 무엇을 듣고 있는가 · `ing-20261025-bird-vocalization-sparrow`
-- 참새 아홉 발성 유형 소개 및 A1~A9 매핑의 검증 유보 → `bird-vocalization-sparrow` § 아홉 가지 울음이라는 분류는 무엇을 뜻하는가 · `ing-20261025-bird-vocalization-sparrow`
-- 광주·나주·담양 도시 소음과 참새 발성 변화의 연구 소개 → `bird-vocalization-sparrow` § 도시의 소음은 참새의 발성을 바꾸는가 · `ing-20261025-bird-vocalization-sparrow`
-- 새소리 AI 분석을 행동 맥락 및 재생 실험으로 검증해야 할 이유 → `bird-vocalization-sparrow` § 현장에서 해석하려면 무엇을 함께 기록해야 하는가 · `ing-20261025-bird-vocalization-sparrow`
-- 전쟁 사망자와 탄소배출 감소의 비례 계산 한계 → `climate-population-villain-logic` § 출발점: 전쟁 사망자와 배출량의 잘못된 등식 · `ing-20261026-climate-dystopia`
-- 1.5도 탄소예산과 인구 감소 시나리오의 전제 → `climate-population-villain-logic` § 1.5°C와 탄소예산 · `ing-20261026-climate-dystopia`
-- 기후위기 악역의 계산주의와 도덕적 비약 → `climate-population-villain-logic` § 계산에서 명령으로 건너뛰는 순간 · `ing-20261026-climate-dystopia`
-- 절대속도·몸길이 대비 속도·사이클당 이동거리의 구분 → `swimming-bird-flight-biomechanics` § 비교를 위한 세 가지 척도 · `ing-20261103-swimming-bird-flight-biomechanics`
-- 작은 새의 몸길이 비례속도와 인간 크기 환산 → `swimming-bird-flight-biomechanics` § 절대속도와 몸길이 속도 · `ing-20261103-swimming-bird-flight-biomechanics`
-- 수영 스트로크와 조류 날갯짓의 사이클 분해 → `swimming-bird-flight-biomechanics` § 자유형의 한 사이클과 새의 한 날갯짓 · `ing-20261103-swimming-bird-flight-biomechanics`
-- 팔 당기기와 하강타의 추진 동작 빈도 비교 → `swimming-bird-flight-biomechanics` § 팔 당기기와 하강타: 추진 동작의 빈도 · `ing-20261103-swimming-bird-flight-biomechanics`
-- 자유형 킥과 조류 상승타의 보조·회수·자세 제어 역할 → `swimming-bird-flight-biomechanics` § 다리차기와 상승타: 추진의 빈틈을 어떻게 메우는가 · `ing-20261103-swimming-bird-flight-biomechanics`
-- 수영 블록 출발과 비둘기 네 번 날갯짓 가속의 대비 → `swimming-bird-flight-biomechanics` § 출발: 벽을 미는 인간과 네 번의 날갯짓을 쓰는 비둘기 · `ing-20261103-swimming-bird-flight-biomechanics`
-- 비둘기 착지 감속과 수영의 항력·벽 턴 대비 → `swimming-bird-flight-biomechanics` § 감속과 착지: 공기 중에서 스스로 벽을 만드는 법 · `ing-20261103-swimming-bird-flight-biomechanics`
-- 날갯짓 빈도를 추진과 자세 제어의 갱신 기회로 보는 비교 → `swimming-bird-flight-biomechanics` § 선회와 제어 빈도 · `ing-20261103-swimming-bird-flight-biomechanics`
-- 수중 글라이드와 조류 활공의 에너지·운동량 구조 차이 → `swimming-bird-flight-biomechanics` § 활공: 운동량을 소모하는 시간과 고도를 쓰는 시간 · `ing-20261103-swimming-bird-flight-biomechanics`
-- 속도와 에너지 비용을 동일시할 수 없다는 한계 → `swimming-bird-flight-biomechanics` § 에너지 비용은 속도만으로 판단할 수 없다 · `ing-20261103-swimming-bird-flight-biomechanics`
-- 몸길이 지표의 소형동물 편향과 까치 꼬리·종별 조건의 한계 → `swimming-bird-flight-biomechanics` § 왜 참새가 가장 극적으로 보이는가 · `ing-20261103-swimming-bird-flight-biomechanics`
-- 한국 참새와 집참새 대용 자료의 구분 → `swimming-bird-flight-biomechanics` § 왜 참새가 가장 극적으로 보이는가 · `ing-20261103-swimming-bird-flight-biomechanics`
-- 긴 저빈도 스트로크와 고빈도 날갯짓이라는 운동 전략의 대비 → `swimming-bird-flight-biomechanics` § 인간 수영과 새 비행을 한 문장으로 비교하면 · `ing-20261103-swimming-bird-flight-biomechanics`
-- 367종 새와 52개 인간 언어의 음향 패턴 비교 연구 → `bird-vocal-patterns-neural-code-2026` § 배우지 않는 새도 인간과 닮은 패턴을 보인다 · `ing-20261110-autumn-other-followups`
-- 사랑앵무의 음향 요소 재사용과 희소 신경 부호 프리프린트 → `bird-vocal-patterns-neural-code-2026` § 앵무새는 소리의 작은 조각을 어떻게 다시 쓰는가 · `ing-20261110-autumn-other-followups`
-- 음향 분포·발성 생산·의미 결합의 서로 다른 증거 → `bird-vocal-patterns-neural-code-2026` § 두 연구가 만나는 지점과 갈라지는 지점 · `ing-20261110-autumn-other-followups`
-- 새 연구를 참새 현장 기록에 연결할 때 필요한 종·맥락 구분 → `bird-vocal-patterns-neural-code-2026` § 길에서 듣는 참새에게 적용하려면 · `ing-20261110-autumn-other-followups`
 
 ## 철학·사상사 (27)
 
