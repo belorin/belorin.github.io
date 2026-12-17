@@ -3,10 +3,10 @@
 > 자동 생성 문서 카드. 직접 수정하지 않는다. 판단은 반드시 아래 원고의 해당 절 본문을 읽고 한다.
 
 - id: `alharthi-celestial-bodies-omani-reception` · 분류: 문학 · 공개 · 원고: [wiki/alharthi-celestial-bodies-omani-reception.md](../../../wiki/alharthi-celestial-bodies-omani-reception.md) · 3,799자 · 절 3개
-- 별칭: Celestial Bodies, 천체 세 자매 이야기, سيدات القمر
+- 별칭: Celestial Bodies, 천체 세 자매 이야기, سيدات القمر, 조카 알하르티, Jokha Alharthi, 사이다트 알카마르
 - 요약: 조카 알하르티의 『천체』가 맨부커 인터내셔널상 이전에 받은 오만의 인정과 아랍어 서평, 이후의 현지 비평을 구분한다.
 - 태그: 조카 알하르티, 천체, 오만 문학, 아랍어 문학, 문학상, 독자 수용
-- 수정일: 2026-12-16 · 실제 증보일: 2026-12-16 · 검토: needs_review
+- 수정일: 2026-12-17 · 실제 증보일: 2026-12-16 · 검토: needs_review
 
 ## 절 목차
 

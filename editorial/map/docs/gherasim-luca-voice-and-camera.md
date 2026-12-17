@@ -3,7 +3,7 @@
 > 자동 생성 문서 카드. 직접 수정하지 않는다. 판단은 반드시 아래 원고의 해당 절 본문을 읽고 한다.
 
 - id: `gherasim-luca-voice-and-camera` · 분류: 문학 · 공개 · 원고: [wiki/gherasim-luca-voice-and-camera.md](../../../wiki/gherasim-luca-voice-and-camera.md) · 3,323자 · 절 4개
-- 별칭: Ghérasim Luca 낭독, 게라심 루카의 시와 카메라
+- 별칭: Ghérasim Luca 낭독, 게라심 루카의 시와 카메라, Passionnément, Comment s’en sortir sans sortir
 - 요약: 게라심 루카의 초현실주의 출판물, 큐보마니아, 「Passionnément」 낭독을 통해 활자·목소리·카메라가 시에 만드는 차이를 읽는다.
 - 태그: 게라심 루카, 초현실주의, 낭독, 라울 상글라, 큐보마니아
 - 수정일: 2026-12-17 · 실제 증보일: 2026-12-17 · 검토: needs_review

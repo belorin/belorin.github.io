@@ -2,30 +2,21 @@
 
 > 자동 생성(`scripts/build-maintenance-queue.mjs`). 직접 수정하지 않는다. 기계가 원고 전체에서 찾은 **신호**일 뿐이며, 무엇을 고칠지는 [정비 절차](../../MAINTENANCE.md)에 따라 원고를 읽고 판단한다.
 
-마지막 정비: **M003** (2026-12-10) · [보고서](reports/M003.md) · 다음 정비 버전: **M004**
+마지막 정비: **M004** (2026-12-17) · [보고서](reports/M004.md) · 다음 정비 버전: **M005**
 
-원고 288개 · 변경 문서 107 · 고립 22 · 한쪽 연결 105 · 보류 52 · 열린 교차 제안 9
+원고 288개 · 변경 문서 19 · 고립 22 · 한쪽 연결 105 · 보류 52 · 열린 교차 제안 9
 
-## 1. 지난 정비 이후 변경된 문서 (107)
+## 1. 지난 정비 이후 변경된 문서 (19)
 
-manifest의 수정일이 2026-12-10 이후(당일 포함)이거나 수정일이 없는 문서. 분류별로 묶었으며, 양이 많으면 분류 단위로 나누어 처리한다.
+manifest의 수정일이 2026-12-17 이후(당일 포함)이거나 수정일이 없는 문서. 분류별로 묶었으며, 양이 많으면 분류 단위로 나누어 처리한다.
 
-- **AI와 사회** (21): `ai-mediated-human-change`, `ai-human-control-guide`, `gradual-disempowerment`, `disempowerment-measurement`, `llm-disempowerment-patterns`, `conversational-ai-persuasion`, `ai-democracy-narrow-corridor`, `ai-economic-transition`, `ai-compute-scaling-inference`, `ai-hidden-labor-feeding-machine-2026`, `ai-adoption-ceiling-floor`, `owner-aligned-automated-power`, `ai-transition-monetary-order`, `data-center-world-capacity`, `african-ai-annotation-labor-2026`, `ai-agent-knowledge-ecology`, `rhizomatic-agent-commons`, `agent-commons-formation-history`, `agent-commons-self-evolution-memory`, `russia-war-ai-demography`, `ai-doom-sincerity-2026`
-- **음악** (19): `double-bass`, `electric-bass`, `rhythm-section`, `big-band`, `brass-band`, `drum-kit`, `jazz-dialogue`, `circus-music-questions`, `jazz-history-plural`, `jazz-live-quartet-case`, `jazz-chronological-listening`, `jazz-career-path`, `silent-film-musician-labor`, `daisuke-soga-conductor-career`, `woodwind-reeds-material-history`, `orchestra-instrument-stereotypes`, `orchestra-repertoire-data-access`, `orchestra-living-composers-canon`, `world-orchestras-repertoire-2026`
-- **사회와 제도** (10): `dousureba-yokatta-family-psychiatry`, `utsunomiya-psychiatric-hospital-reform`, `ukraine-ground-drone-defense`, `russia-ukraine-war-endurance`, `hormuz-iran-war-naval-power-2026`, `global-bpo-labor-geography`, `myanmar-civil-war-fragmented-state`, `war-human-capital-long-loss`, `snyder-after-no-visible-bruises`, `ueno-women-and-imperial-succession`
-- **문학** (8): `anne-carson-nobel-first-reactions`, `carson-autobiography-of-red`, `frankenstein-early-reception-stage`, `oliver-twist-serial-reviews`, `alharthi-celestial-bodies-omani-reception`, `proust-letters-dates`, `gherasim-luca-voice-and-camera`, `sapiro-reading-publishing-honoring`
-- **정치경제** (7): `state-hollowing-index`, `emmanuel-todd-western-defeat`, `todd-budapest-2025-reading`, `todd-dislocation-threats-2025-reading`, `korea-bottom-economy-reading`, `world-report-reading`, `myanmar-parallel-public-finance`
-- **철학** (7): `deleuze-negation-history`, `human-authorship-creator-preference`, `mathematical-theory-of-taste`, `theatrum-mundi-philosophy`, `philosophy-reading-ai-map`, `arendt-modern-world-space`, `artaud-deleuze-cruelty`
-- **과학과 기술** (6): `operations-data-ai-copilot-portfolio`, `raspberry-lab-mcp-integration-log`, `coding-agent-year-tools-and-principles`, `myanmar-infrastructure-contested-governance`, `source-grounded-work-principles`, `clock-tick-tock`
-- **문화와 역사** (5): `burning-man-community`, `war-unrealized-futures`, `war-unrealized-futures-film`, `louise-neuburger-bergson`, `caigentan-joseon-reading`
-- **기술·지식 아카이브** (4): `local-llm-novel-agent-m1`, `knowledge-press-machine-power`, `ai-income-field-guide`, `flying-house-bgm-restoration-log`
-- **운영** (4): `living-notes`, `editing-principles`, `wiki-operations-pipeline`, `punctum-test`
-- **영화** (3): `hope-global-box-office`, `dwar-netflix-revival`, `blindness-allegory-and-disability`
+- **문학** (5): `carson-autobiography-of-red`, `alharthi-celestial-bodies-omani-reception`, `proust-letters-dates`, `gherasim-luca-voice-and-camera`, `sapiro-reading-publishing-honoring`
+- **철학** (4): `deleuze-negation-history`, `mathematical-theory-of-taste`, `arendt-modern-world-space`, `artaud-deleuze-cruelty`
 - **자연과 과학** (3): `why-five-fingers`, `dawkins-extended-phenotype-galls`, `pig-human-genome-kinship`
-- **정보와 미디어** (3): `world-newspaper-front-pages`, `world-frontpage-map`, `korea-frontpage-map`
-- **게임** (2): `kkwaodle-jamo-crossword`, `halli-galli-what-is-a-board`
-- **문화** (2): `music-books-supply-attention`, `taste-slop-mass-production`
-- **소설** (1): `three-ledgers-maya`
+- **사회와 제도** (2): `snyder-after-no-visible-bruises`, `ueno-women-and-imperial-succession`
+- **과학과 기술** (1): `clock-tick-tock`
+- **문화와 역사** (1): `louise-neuburger-bergson`
+- **영화** (1): `blindness-allegory-and-disability`
 - **종합** (1): `documents-that-dont-know-each-other`
 - **창작** (1): `worldbuilding-via-forum-index`
 

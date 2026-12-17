@@ -625,16 +625,16 @@
 - **[한 권의 소설에 서평이 스무 번 붙는 법: 『올리버 트위스트』의 연재와 비평](wiki/oliver-twist-serial-reviews.md)** · 별칭: 올리버 트위스트 당대 비평, Oliver Twist 초기 서평, 한 권의 소설에 서평이 스무 번 붙는 법 · 수정: 2026-12-16 · 검토: 당대 연재 서평 원문·단행본 서평 발췌·초판 소장 기록 대조
   - 1837년 연재 중 서평과 1838년의 완간본 서평을 대조해, 연재가 문학적 평가의 단위와 언론 노출을 어떻게 바꿨는지 살핀다.
   - [문서 페이지](https://belorin.github.io/notes/oliver-twist-serial-reviews/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/oliver-twist-serial-reviews.md)
-- **[부커상 이전, 오만은 조카 알하르티의 『천체』를 어떻게 읽었나](wiki/alharthi-celestial-bodies-omani-reception.md)** · 별칭: Celestial Bodies, 천체 세 자매 이야기, سيدات القمر · 수정: 2026-12-16 · 검토: 오만 문예지 인터뷰·현지 출간 보도·당대 비평 재수록 확인
+- **[부커상 이전, 오만은 조카 알하르티의 『천체』를 어떻게 읽었나](wiki/alharthi-celestial-bodies-omani-reception.md)** · 별칭: Celestial Bodies, 천체 세 자매 이야기, سيدات القمر, 조카 알하르티, Jokha Alharthi, 사이다트 알카마르 · 수정: 2026-12-17 · 검토: 오만 문예지 인터뷰·현지 출간 보도·당대 비평 재수록 확인
   - 조카 알하르티의 『천체』가 맨부커 인터내셔널상 이전에 받은 오만의 인정과 아랍어 서평, 이후의 현지 비평을 구분한다.
   - [문서 페이지](https://belorin.github.io/notes/alharthi-celestial-bodies-omani-reception/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/alharthi-celestial-bodies-omani-reception.md)
 - **[날짜 없는 프루스트의 편지는 어떻게 연대순이 됐나](wiki/proust-letters-dates.md)** · 별칭: 프루스트 서간집, Corr-Proust 편지 날짜 · 수정: 2026-12-17 · 검토: 콜브 서간집 편집사·Corr-Proust 편집 방침 확인
   - 날짜가 없는 프루스트의 편지들을 콜브가 어떻게 연대순으로 편집했는지, 디지털판에서 날짜와 인물을 어떻게 찾는지 살핀다.
   - [문서 페이지](https://belorin.github.io/notes/proust-letters-dates/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/proust-letters-dates.md)
-- **[게라심 루카의 시를 카메라로 읽기](wiki/gherasim-luca-voice-and-camera.md)** · 별칭: Ghérasim Luca 낭독, 게라심 루카의 시와 카메라 · 수정: 2026-12-17 · 검토: 작품·소장 기록과 프랑스 시네마테크 복원판 해설 대조
+- **[게라심 루카의 시를 카메라로 읽기](wiki/gherasim-luca-voice-and-camera.md)** · 별칭: Ghérasim Luca 낭독, 게라심 루카의 시와 카메라, Passionnément, Comment s’en sortir sans sortir · 수정: 2026-12-17 · 검토: 작품·소장 기록과 프랑스 시네마테크 복원판 해설 대조
   - 게라심 루카의 초현실주의 출판물, 큐보마니아, 「Passionnément」 낭독을 통해 활자·목소리·카메라가 시에 만드는 차이를 읽는다.
   - [문서 페이지](https://belorin.github.io/notes/gherasim-luca-voice-and-camera/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/gherasim-luca-voice-and-camera.md)
-- **[작가의 책을 읽는 것과 그 작가에게 상을 주는 것은 같은가](wiki/sapiro-reading-publishing-honoring.md)** · 별칭: 작가와 작품의 분리, 샤피로의 작가 비교 · 수정: 2026-12-17 · 검토: 샤피로 저작의 연구기관 소개와 저자 인터뷰 대조
+- **[작가의 책을 읽는 것과 그 작가에게 상을 주는 것은 같은가](wiki/sapiro-reading-publishing-honoring.md)** · 별칭: 작가와 작품의 분리, 샤피로의 작가 비교, 지젤 샤피로, 만인의 방 · 수정: 2026-12-17 · 검토: 샤피로 저작의 연구기관 소개와 저자 인터뷰 대조
   - 지젤 샤피로의 논의를 바탕으로 작품 해석, 출판과 유통, 수상과 공적 기념을 구분하고, 서로 다른 문학장의 사례를 비교할 기준을 세운다.
   - [문서 페이지](https://belorin.github.io/notes/sapiro-reading-publishing-honoring/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/sapiro-reading-publishing-honoring.md)
 
