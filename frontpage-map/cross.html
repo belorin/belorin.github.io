@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <title>같은 사건, 다른 제목 · 세계 일면</title>
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="claude:search" content="세계 24개 신문이 함께 실은 사건을 지면별 초점으로 나란히 놓은 페이지입니다. G20 마이애미를 유럽은 트럼프와 푸틴, 동아시아는 시진핑·트럼프 회담으로 읽었습니다.">
+<meta name="claude:search" content="세계 24개 신문이 함께 실은 사건을 지면별 초점으로 나란히 놓은 페이지입니다. 엡스타인 문서 거부권 무효는 스페인·파키스탄 신문이 먼저 실었고, AI 해킹과 시리아 유엔군 피격은 나라마다 다른 말로 실렸습니다.">
 <style>
 :root{color-scheme:light dark;
  --bg:light-dark(#e9edf0,#16191c);--panel:light-dark(#d5dbe0,#1f2428);--ink:light-dark(#16191c,#eef1f3);
@@ -49,6 +49,7 @@ svg circle:hover,svg rect.e:hover{stroke-width:3}
 .solo li{display:grid;grid-template-columns:minmax(0,1fr) 34px 20px;align-items:center;gap:4px;font-size:11.5px;line-height:1.55}
 .nm{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .sb{height:6px;background:var(--soft);border-radius:3px;overflow:hidden} .sb b{display:block;height:100%;background:var(--ink2);border-radius:0 3px 3px 0}
+.solo li.bl{opacity:.45} .solo li.bl .sb{background:none;border:1px dashed var(--line)}
 .pc{text-align:right;color:var(--ink2);font-variant-numeric:tabular-nums}
 #side{grid-area:side;display:flex;flex-direction:column;gap:12px}
 .att li{display:grid;grid-template-columns:minmax(0,9.5em) minmax(0,1fr) 30px 64px;align-items:center;gap:8px;padding:2.5px 0}
@@ -103,51 +104,47 @@ table.pair th{font-size:11px;color:var(--ink2);font-weight:600}
 <div class="wrap sub2">
 <header>
 <nav class="pg"><a href="./">한 장 지도</a><a href="cross.html" aria-current="page">같은 사건, 다른 제목</a><a href="hotspot.html">한 지역만 뜨거운 곳</a></nav>
-<!--days--><nav class="pg days" aria-label="날짜별 판"><span style="font-size:12px;color:var(--ink2);padding:3px 4px 3px 0">날짜별 판</span><a href="2026-12-17/cross.html" aria-current="page">12월 17일</a><a href="2026-12-16/cross.html">12월 16일</a></nav><!--/days-->
+<!--days--><nav class="pg days" aria-label="날짜별 판"><span style="font-size:12px;color:var(--ink2);padding:3px 4px 3px 0">날짜별 판</span><a href="2026-12-18/cross.html" aria-current="page">12월 18일</a><a href="2026-12-17/cross.html">12월 17일</a><a href="2026-12-16/cross.html">12월 16일</a></nav><!--/days-->
  <h1>같은 사건, 다른 제목 <span class="ver">매일 갱신</span></h1>
- <span class="meta">2026년 12월 17일 · 두 곳 이상이 실은 사건 13건의 지면별 초점</span>
+ <span class="meta">2026년 12월 18일 · 두 곳 이상이 실은 사건 8건의 지면별 초점</span>
  <span class="key"><span><i class="k-calc"></i>계산: 기사를 세고 겹침을 잰 것</span><span><i class="k-ai"></i>AI 판단: 빠진 것과 뒤집힌 것, 근거와 함께</span></span>
 </header>
 <div id="a">
 <section>
- <h2><span class="tag c">계산</span>G20 마이애미: 11곳이 실었지만 무엇을 봤나</h2>
- <p class="sub">원은 각 지역 일면에서 그 초점이 차지한 무게입니다(지역 안 신문 수로 나눔). 초점 꼬리표는 AI가 지면 문구를 읽고 붙였고, 한 신문에 둘까지 붙였습니다. 11곳 중 7곳은 아직 전날 판입니다.</p>
- <div class="fm"><div class="h"></div><div class="h">미주</div><div class="h">유럽</div><div class="h">중동</div><div class="h">아프리카</div><div class="h">남·동남아</div><div class="h">동아시아</div><div class="h">곳</div><div class="r">푸틴·우크라이나</div><div title="미주 0"><span style="color:var(--line)">·</span></div><div title="유럽 33"><i style="width:22px;height:22px"></i></div><div title="중동 0"><span style="color:var(--line)">·</span></div><div title="아프리카 0"><span style="color:var(--line)">·</span></div><div title="남·동남아 0"><span style="color:var(--line)">·</span></div><div title="동아시아 17"><i style="width:17px;height:17px"></i></div><div class="t">3</div><div class="r">미중 관계</div><div title="미주 0"><span style="color:var(--line)">·</span></div><div title="유럽 0"><span style="color:var(--line)">·</span></div><div title="중동 0"><span style="color:var(--line)">·</span></div><div title="아프리카 0"><span style="color:var(--line)">·</span></div><div title="남·동남아 20"><i style="width:18px;height:18px"></i></div><div title="동아시아 17"><i style="width:17px;height:17px"></i></div><div class="t">2</div><div class="r">무역·기술</div><div title="미주 0"><span style="color:var(--line)">·</span></div><div title="유럽 0"><span style="color:var(--line)">·</span></div><div title="중동 0"><span style="color:var(--line)">·</span></div><div title="아프리카 0"><span style="color:var(--line)">·</span></div><div title="남·동남아 0"><span style="color:var(--line)">·</span></div><div title="동아시아 0"><span style="color:var(--line)">·</span></div><div class="t">0</div><div class="r">자국 정상</div><div title="미주 27"><i style="width:20px;height:20px"></i></div><div title="유럽 0"><span style="color:var(--line)">·</span></div><div title="중동 0"><span style="color:var(--line)">·</span></div><div title="아프리카 33"><i style="width:22px;height:22px"></i></div><div title="남·동남아 20"><i style="width:18px;height:18px"></i></div><div title="동아시아 17"><i style="width:17px;height:17px"></i></div><div class="t">6</div><div class="r">분열</div><div title="미주 7"><i style="width:13px;height:13px"></i></div><div title="유럽 8"><i style="width:14px;height:14px"></i></div><div title="중동 0"><span style="color:var(--line)">·</span></div><div title="아프리카 0"><span style="color:var(--line)">·</span></div><div title="남·동남아 0"><span style="color:var(--line)">·</span></div><div title="동아시아 17"><i style="width:17px;height:17px"></i></div><div class="t">3</div><div class="r">사진 위주</div><div title="미주 13"><i style="width:16px;height:16px"></i></div><div title="유럽 0"><span style="color:var(--line)">·</span></div><div title="중동 8"><i style="width:14px;height:14px"></i></div><div title="아프리카 33"><i style="width:22px;height:22px"></i></div><div title="남·동남아 13"><i style="width:16px;height:16px"></i></div><div title="동아시아 0"><span style="color:var(--line)">·</span></div><div class="t">4</div></div>
+ <h2><span class="tag c">계산</span>함께 실린 사건 8건, 어느 지역에서 얼마나</h2>
+ <p class="sub">원은 각 지역 일면에서 그 사건이 차지한 무게입니다(머리 3·주요 2·단신 1을 지역 안 신문 수로 나눔). 오늘은 기사 107건 가운데 두 곳 이상이 함께 실은 것이 8건뿐이고, 세 곳을 넘는 사건이 없습니다.</p>
+ <div class="fm"><div class="h"></div><div class="h">미주</div><div class="h">유럽</div><div class="h">중동</div><div class="h">아프리카</div><div class="h">남·동남아</div><div class="h">동아시아</div><div class="h">곳</div><div class="r">시리아 유엔군 피격</div><div title="미주 0"><span style="color:var(--line)">·</span></div><div title="유럽 0"><span style="color:var(--line)">·</span></div><div title="중동 25"><i style="width:20px;height:20px"></i></div><div title="아프리카 0"><span style="color:var(--line)">·</span></div><div title="남·동남아 7"><i style="width:13px;height:13px"></i></div><div title="동아시아 0"><span style="color:var(--line)">·</span></div><div class="t">3</div><div class="r">우크라이나 외교</div><div title="미주 0"><span style="color:var(--line)">·</span></div><div title="유럽 17"><i style="width:17px;height:17px"></i></div><div title="중동 0"><span style="color:var(--line)">·</span></div><div title="아프리카 0"><span style="color:var(--line)">·</span></div><div title="남·동남아 13"><i style="width:16px;height:16px"></i></div><div title="동아시아 0"><span style="color:var(--line)">·</span></div><div class="t">3</div><div class="r">AI 해킹 위협</div><div title="미주 13"><i style="width:16px;height:16px"></i></div><div title="유럽 0"><span style="color:var(--line)">·</span></div><div title="중동 0"><span style="color:var(--line)">·</span></div><div title="아프리카 0"><span style="color:var(--line)">·</span></div><div title="남·동남아 0"><span style="color:var(--line)">·</span></div><div title="동아시아 25"><i style="width:20px;height:20px"></i></div><div class="t">2</div><div class="r">복스 보조금 사기 수사</div><div title="미주 0"><span style="color:var(--line)">·</span></div><div title="유럽 33"><i style="width:22px;height:22px"></i></div><div title="중동 0"><span style="color:var(--line)">·</span></div><div title="아프리카 0"><span style="color:var(--line)">·</span></div><div title="남·동남아 0"><span style="color:var(--line)">·</span></div><div title="동아시아 0"><span style="color:var(--line)">·</span></div><div class="t">2</div><div class="r">G20 마이애미</div><div title="미주 7"><i style="width:13px;height:13px"></i></div><div title="유럽 0"><span style="color:var(--line)">·</span></div><div title="중동 0"><span style="color:var(--line)">·</span></div><div title="아프리카 0"><span style="color:var(--line)">·</span></div><div title="남·동남아 0"><span style="color:var(--line)">·</span></div><div title="동아시아 25"><i style="width:20px;height:20px"></i></div><div class="t">2</div><div class="r">엡스타인 문서 거부권 무효</div><div title="미주 0"><span style="color:var(--line)">·</span></div><div title="유럽 17"><i style="width:17px;height:17px"></i></div><div title="중동 0"><span style="color:var(--line)">·</span></div><div title="아프리카 0"><span style="color:var(--line)">·</span></div><div title="남·동남아 13"><i style="width:16px;height:16px"></i></div><div title="동아시아 0"><span style="color:var(--line)">·</span></div><div class="t">2</div><div class="r">사라 두테르테 탄핵</div><div title="미주 0"><span style="color:var(--line)">·</span></div><div title="유럽 0"><span style="color:var(--line)">·</span></div><div title="중동 0"><span style="color:var(--line)">·</span></div><div title="아프리카 0"><span style="color:var(--line)">·</span></div><div title="남·동남아 27"><i style="width:20px;height:20px"></i></div><div title="동아시아 0"><span style="color:var(--line)">·</span></div><div class="t">2</div><div class="r">엔비디아 황 의혹</div><div title="미주 13"><i style="width:16px;height:16px"></i></div><div title="유럽 8"><i style="width:14px;height:14px"></i></div><div title="중동 0"><span style="color:var(--line)">·</span></div><div title="아프리카 0"><span style="color:var(--line)">·</span></div><div title="남·동남아 0"><span style="color:var(--line)">·</span></div><div title="동아시아 0"><span style="color:var(--line)">·</span></div><div class="t">2</div></div>
 </section>
-<section>
- <h2><span class="tag c">계산</span>11곳의 G20 일면, 지역 순서로</h2>
- <p class="sub">원문 제목이 아니라 일면에서 잡은 초점을 한국어로 줄인 것입니다. 머리·주요·단신은 지면에서 차지한 크기이고, 날짜가 붙은 곳은 오늘 판이 아직 없어 그날 판을 쓴 것입니다.</p>
- <ul class="hl"><li><b>Le Devoir</b> <span class="c">캐나다 · 단신 · 12/16 판</span><br>카니 총리, 기후 논의가 빠진 것을 개탄<span class="ft">#자국 정상</span></li><li><b>El Universal</b> <span class="c">멕시코 · 주요 · 12/15 판</span><br>셰인바움, 재미 멕시코인의 기여 강조 · 단체 사진<span class="ft">#자국 정상</span><span class="ft">#사진 위주</span></li><li><b>Estadão</b> <span class="c">브라질 · 단신 · 12/16 판</span><br>브라질·캐나다·멕시코가 미국 대응 연대 모색, 브라질은 최종 문안에서 빠짐<span class="ft">#자국 정상</span><span class="ft">#분열</span></li><li><b>Le Monde</b> <span class="c">프랑스 · 머리</span><br>트럼프, 푸틴과의 친밀함 과시 (머리기사·만평)<span class="ft">#푸틴·우크라이나</span></li><li><b>Rzeczpospolita</b> <span class="c">폴란드 · 단신 · 12/16 판</span><br>마이애미에서 트럼프 뜻대로 안 돼, 유럽이 우크라이나 편의 벽<span class="ft">#푸틴·우크라이나</span><span class="ft">#분열</span></li><li><b>Hürriyet</b> <span class="c">튀르키예 · 단신 · 12/16 판</span><br>멜라니아·마크롱 사진<span class="ft">#사진 위주</span></li><li><b>Punch</b> <span class="c">나이지리아 · 주요 · 12/16 판</span><br>도럴 국빈 만찬의 티누부 대통령 사진<span class="ft">#자국 정상</span><span class="ft">#사진 위주</span></li><li><b>Dawn</b> <span class="c">파키스탄 · 주요 · 12/16 판</span><br>정상 만찬 사진: 마크롱·시진핑·트럼프·에르도안<span class="ft">#사진 위주</span></li><li><b>Straits Times</b> <span class="c">싱가포르 · 머리</span><br>웡 총리 &quot;AI로 삶을 더 빨리 낫게&quot; (트럼프·시진핑 회담은 따로 주요 기사)<span class="ft">#자국 정상</span><span class="ft">#미중 관계</span></li><li><b>China Daily</b> <span class="c">중국 · 주요</span><br>시진핑 연설 &quot;에너지 안보·혁신&quot; (시진핑·트럼프 회담이 머리기사)<span class="ft">#자국 정상</span><span class="ft">#미중 관계</span></li><li><b>요미우리</b> <span class="c">일본 · 주요</span><br>정상선언에 &#x27;러시아 침공&#x27; 언급 없어, 브라질 서명 거부<span class="ft">#푸틴·우크라이나</span><span class="ft">#분열</span></li></ul>
+<section class="ev3">
+ <h2><span class="tag c">계산</span>세 곳이 실은 사건 두 개</h2>
+ <h3>우크라이나 외교 (3곳)</h3><div class="row"><span>The Hindu <span class="w">주요</span></span><span>젤렌스키, 모디와 회담 &#x27;우크라이나는 긴장 완화 준비가 돼 있다&#x27;</span></div><div class="row"><span>Le Monde <span class="w">단신</span></span><span>G20 다음 날, 트럼프가 푸틴에게 너그러웠던 만큼 유럽 27개국은 키이우 지지를 다시 다짐</span></div><div class="row"><span>Rzeczpospolita <span class="w">단신 · 12/17 판</span></span><span>트럼프의 압박 속 젤렌스키 (세계면 안내 단신, 17일자)</span></div>
+ <h3>시리아 유엔군 피격 (3곳)</h3><div class="row"><span>Arab News <span class="w">주요</span></span><span>사우디 정부, 시리아 주권을 훼손한 이스라엘 공격 규탄 · 각국 대사들 &#x27;이스라엘군 철수&#x27; 요구</span></div><div class="row"><span>Haaretz <span class="w">단신</span></span><span>사설 &#x27;이스라엘은 지금 시리아에서 나올 수 있고, 나와야 한다&#x27; (어제는 머리기사)</span></div><div class="row"><span>Jakarta Post <span class="w">단신</span></span><span>이스라엘, 유엔평화유지군 4명 사망에 유감 표명 (국제면 안내)</span></div>
 </section>
 </div>
 <div id="b">
 <section class="ai">
- <h2><span class="tag a">AI 판단</span>회의 사흘째, 다자회의가 양자 만남으로 줄었습니다</h2>
- <p class="sub">위 표와 아래 사건을 함께 읽은 해석입니다.</p>
+ <h2><span class="tag a">AI 판단</span>같은 사건을 다르게 고른 자리</h2>
+ <p class="sub">위 표와 아래 짝을 함께 읽은 해석입니다. 지면에 적힌 것(확인)과 제 해석(추론)을 나눴습니다.</p>
  <ol>
-  <li><h3>오늘 판은 G20을 두 정상의 만남으로 읽었습니다</h3>
-   <p class="f">오늘 판을 읽은 12곳 중 G20을 실은 곳은 Le Monde·Straits Times·China Daily·요미우리 4곳입니다. Le Monde 머리기사는 트럼프와 푸틴의 친밀함, 나머지 셋과 FT는 시진핑·트럼프 4번째 회담을 따로 실었습니다.</p>
-   <p class="g">유럽은 미러 관계를, 아시아는 미중 관계를 봅니다. 회의 자체의 결론보다 그 옆에서 누가 누구와 가까워졌는지가 뉴스가 됐습니다.</p></li>
-  <li><h3>같은 회담을 '안정'과 '불안'으로</h3>
-   <p class="f">China Daily는 '전략적 안정'을 머리에 올렸고, Straits Times는 '평온이 이어질까'를 물었으며, 요미우리는 반도체 합의와 대만 논의를 적었습니다.</p>
-   <p class="g">당사국 중국은 성과를, 두 강대국 사이에 낀 싱가포르는 지속 가능성을, 일본은 대만을 물었습니다. 각자 잃을 것이 있는 자리에서 같은 회담을 읽고 있습니다.</p></li>
-  <li><h3>나머지 7곳은 첫날 사진에 멈춰 있습니다</h3>
-   <p class="f">미주·아프리카·튀르키예·폴란드·파키스탄의 G20 기사는 오늘 판이 아직 없어 전날 판(El Universal은 이틀 전 판)을 썼습니다. 이 가운데 넷이 정상 사진을 앞세웠습니다.</p>
-   <p class="g">하루 늦은 판이라 회의 첫날의 '우리 정상이 그 자리에 있었다'가 남아 있습니다. 이들의 오늘 판이 나오면 이 칸은 달라질 수 있습니다.</p></li>
+  <li><h3>엡스타인 문서, 미국보다 먼저 스페인과 파키스탄에</h3>
+   <p class="f">이 법안은 12월 1일 하원(419대 4), 이튿날 상원(만장일치)을 통과해 4일 대통령에게 갔습니다(IBTimes, 14일). El País와 Dawn은 18일자에서 의회가 거부권을 뒤집었다고 적었고, Dawn은 표결이 목요일이었다고 썼습니다.</p>
+   <p class="g">표결이 미국 시간 17일이라, 우리가 가진 NYT 17일자에는 들어갈 수 없었습니다. 미주 칸이 비어 있는 것은 무관심이 아니라 시차로 봅니다.</p>
+   <p class="src">일면 밖 출처: <a href="https://www.ibtimes.co.uk/house-passes-epstein-files-transparency-act-ii-419-4-allowing-lawsuits-doj-calls-it-flawed-1838614">IBTimes (12월 14일)</a></p></li>
+  <li><h3>AI 해킹, 미국은 '안전한 것이 없다', 호주는 '사재기하지 마라'</h3>
+   <p class="f">SMH 머리기사는 버크 내무장관이 AI를 쓴 해킹 위협이 늘어도 생필품을 쌓아 두지 말라고 한 말입니다. NYT 주요 기사는 AI 덕에 병원·학교·정부 기록이 줄줄이 털리는 실태입니다.</p>
+   <p class="g">같은 위협을 미국 신문은 피해 실태로, 호주 신문은 정부가 시민에게 하는 당부로 실었습니다. 두 나라 모두 영어권이고 비슷한 소재를 다뤘지만, 기사 주인공이 해커와 피해자냐 정부냐가 다릅니다.</p></li>
+  <li><h3>시리아 유엔군 피격, 하루 지나 '주권'과 '유감'과 '철수'로</h3>
+   <p class="f">어제는 Haaretz와 Al-Quds만 실었습니다. 오늘 Arab News는 사우디 정부의 규탄과 '시리아 주권 훼손'을, Jakarta Post는 이스라엘의 유감 표명을, Haaretz는 사설로 '시리아에서 나와야 한다'를 실었습니다. Al-Quds 오늘 일면에는 없습니다.</p>
+   <p class="g">사건은 하루 늦게 걸프와 동남아로 번졌고, 실은 쪽마다 붙인 말이 다릅니다. 사우디는 아랍 국가의 주권을, 이스라엘 신문은 자국군의 출구를 말합니다.</p></li>
  </ol>
-</section>
-<section class="ev3">
- <h2><span class="tag c">계산</span>세 곳 이상이 실은 다른 사건</h2>
- <h3>시진핑·트럼프 회담 (4곳)</h3><div class="row"><span>China Daily <span class="w">머리</span></span><span>4번째 회담, &#x27;전략적 안정&#x27; 강조 · G20 뒤 만찬, 대만·반도체</span></div><div class="row"><span>Straits Times <span class="w">주요</span></span><span>1년 외교를 마무리한 4번째 회담, &#x27;평온이 이어질까&#x27; · 칩 수출과 휴전 연장은 불분명</span></div><div class="row"><span>요미우리 <span class="w">주요</span></span><span>미중 반도체 협력 합의, 대만 문제도 논의한 듯</span></div><div class="row"><span>FT <span class="w">단신</span></span><span>G20 뒤 AI 칩 합의</span></div>
- <h3>이스라엘 새 정부 (3곳)</h3><div class="row"><span>NYT <span class="w">주요 · 12/16 판</span></span><span>아이젠코트의 길</span></div><div class="row"><span>Al-Quds <span class="w">단신</span></span><span>미국, 아이젠코트에 가자 계획 수정 수용 압박</span></div><div class="row"><span>Arab News <span class="w">단신 · 12/16 판</span></span><span>10월 7일 조사위가 네타냐후의 정치 경력을 끝낼 수도</span></div>
 </section>
 <section>
  <h2><span class="tag c">계산</span>두 곳이 함께 실은 사건</h2>
- <table class="pair"><tr><th>사건</th><th>한쪽</th><th>다른 쪽</th></tr><tr><td><b>시리아 유엔군 피격</b></td><td>Haaretz: 이스라엘군이 네팔 출신 유엔평화유지군 4명 &#x27;오인&#x27; 사살 (머리)</td><td>Al-Quds: 시리아 유엔 본부 공격, 4명 사망·15명 부상 (주요)</td></tr><tr><td><b>이스라엘 반아랍 폭력</b></td><td>Haaretz: 우익 시위대, 일주일 새 세 번째 아랍인 공격 (머리)</td><td>The Hindu: 이스라엘 정부, &#x27;인종주의 폭동&#x27; 대응 다짐 (단신)</td></tr><tr><td><b>서안 정착촌 확대</b></td><td>Haaretz: 셰이크 자라 정착촌 계획 (단신)</td><td>Al-Quds: 아이젠코트 정부가 정착촌 3,104채 승인 (주요)</td></tr><tr><td><b>미국 양자 무역협정</b></td><td>Jakarta Post: 섬유·신발을 보호한 새 협정, 인도·베트남과도 체결 (머리)</td><td>The Hindu: 트럼프 &quot;인도가 미국산 5천억 달러 구매&quot; (주요)</td></tr><tr><td><b>인도네시아 금리 인상</b></td><td>Jakarta Post: 루피아 방어 위한 인상 (주요)</td><td>FT: 단신</td></tr><tr><td><b>걸프 유조선 공격</b></td><td>FT: 이란이 유조선 공격을 늘려 원유 반출 저지 (단신)</td><td>Arab News(12/16 판): 카타르 LNG선 호르무즈에서 피격 (주요)</td></tr><tr><td><b>EU 칼라스 중동 방문</b></td><td>Al-Quds: &quot;말이 아니라 행동&quot; (단신)</td><td>Arab News(12/16 판): 이스라엘의 &#x27;극단 정책&#x27; 탈피 환영 (주요)</td></tr><tr><td><b>세르비아 공장 폭발</b></td><td>Le Monde: 폭약 공장 보안 실패, 러시아 개입 의혹 (주요)</td><td>China Daily: 시진핑 조전 (단신)</td></tr><tr><td><b>콜린카 추모·극우</b></td><td>Le Monde: 추모식과 국민연합 논란 (주요)</td><td>Haaretz: 프랑스 극우, 추모식 참석 (단신)</td></tr><tr><td><b>우크라이나 전쟁</b></td><td>NYT(12/16 판): G20에서 냉대받은 키이우의 대미 신뢰 약화 (단신)</td><td>Rzeczpospolita(12/16 판): 우크라이나 대사 &quot;미사일·드론 대응 도울 수 있다&quot; (단신)</td></tr></table>
+ <table class="pair"><tr><th>사건</th><th>한쪽</th><th>다른 쪽</th></tr><tr><td><b>엡스타인 문서 거부권 무효</b></td><td>El País: 하원·상원이 압도적 다수로 거부권 무효, 법무부에 공개 강제 (주요)</td><td>Dawn: 공화당 다수 의회가 목요일 트럼프 거부권을 뒤집음 (주요)</td></tr><tr><td><b>사라 두테르테 탄핵</b></td><td>Inquirer: 15대4(기권 1)로 유죄, 파면·공직 금지, 2028년 대선 출마 길 막힘 (전면)</td><td>Straits Times: 필리핀 부통령 탄핵 유죄 (안내 단신)</td></tr><tr><td><b>AI 해킹 위협</b></td><td>SMH: &#x27;사재기하지 마라&#x27;, 버크 장관 &#x27;AI 해킹 위협이 쌓인다&#x27; (머리)</td><td>NYT: &#x27;AI의 도움으로 해커 앞에 안전한 것이 거의 없다&#x27; (주요, 17일자)</td></tr><tr><td><b>엔비디아 황 의혹</b></td><td>NYT: 뉴욕주, 엔비디아에 의혹 관련 문서 요구 (주요, 17일자)</td><td>FT: &#x27;엔비디아 사건&#x27;이 내부 균열을 엶 (단신)</td></tr><tr><td><b>복스 보조금 사기 수사</b></td><td>El País: 경찰이 복스 본부 압수수색, 국민당은 복스와의 협상 지키기 (머리)</td><td>FT: 스페인 극우 복스, 사기 수사로 압수수색 (단신)</td></tr><tr><td><b>G20 마이애미</b></td><td>China Daily: 시진핑 마이애미 순방이 &#x27;결실 많은 정상외교 한 해&#x27;를 마무리 (머리)</td><td>Estadão: G20과 중견국 (단신, 16일자)</td></tr></table>
 </section>
 </div>
-<footer><div><h4>읽는 법</h4><p>여기 적은 문구는 원문 제목의 번역이 아니라 일면의 초점을 줄인 요약입니다. 꼬리표와 요약은 AI가 지면을 읽고 붙였으므로 판단이 섞여 있습니다. 원의 크기만 계산입니다.</p></div>
-<div><h4>자료</h4><p>첫 화면과 같은 24개 신문, 2026년 12월 17일판 12곳과 아직 오늘 판이 없어 전날 판을 쓴 12곳. 쓴 신문과 빠진 곳은 첫 화면 하단에 있습니다.</p></div>
+<footer><div><h4>읽는 법</h4><p>여기 적은 문구는 원문 제목의 번역이 아니라 일면의 초점을 줄인 요약입니다. 요약은 AI가 지면을 읽고 붙였으므로 판단이 섞여 있습니다. 원의 크기만 계산입니다.</p></div>
+<div><h4>자료</h4><p>첫 화면과 같은 24개 신문의 최신판을 썼습니다(날짜가 붙은 곳은 그 판). 아예 못 본 4곳은 빈칸이고, 이름은 첫 화면 하단에 있습니다.</p></div>
 <div><h4>다음</h4><p>한 지역만 크게 다룬 사건은 <a href="hotspot.html">한 지역만 뜨거운 곳</a>에서 따로 조사했습니다.</p></div></footer>
 </div>
 </body>
