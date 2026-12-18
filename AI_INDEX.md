@@ -790,8 +790,8 @@
 - **[광주·전남 공연예술 아카이브: 약력 역색인과 제작 관계망](wiki/gwangju-theatre-reverse-archive.md)** · 별칭: 약력 역색인, 광주 연극 아카이브, 공연 제작 관계망 · 수정: 2026-11-29 · 검토: 독립 원고 · 내부 총합
   - 연극 약력에서 과거 공연·명부를 발견하는 순환 수집, 네 차례 역추적의 실제 성과, 국내외 아카이브 비교와 장르별 연구 구조 및 구현·검증.
   - [문서 페이지](https://belorin.github.io/notes/gwangju-theatre-reverse-archive/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/gwangju-theatre-reverse-archive.md)
-- **[플라잉 하우스 배경음악 복원 실험: 좌충우돌 기록](wiki/flying-house-bgm-restoration-log.md)** · 별칭: 플라잉 하우스 BGM 복원, Flying House BGM 복원, BGM_0007 복원 기록 · 수정: 2026-12-13 · 검토: 기술 일지 · 개인 연구용 로컬 작업, 2026-12-13 청취자 결정으로 중단 · 7.8초 누락은 음량 가설 기각, 해결 여부 미청취 · 24.75초 주기 정정(약 30.17초, 다른 작업자 측정)
-  - 애니메이션 『플라잉 하우스』의 반복 사용 BGM을 겹쳐 쌓기로 복원하려던 작업에서 드러난 녹화본 타임스탬프 도약, 출연진 목소리 검출기, 후보 잇기, BGM_0007의 루프 구조와 깨끗한 사본 이어 붙이기, 처리 속도 문제, '원본'의 뜻을 둘러싼 오해와 청취 도구의 진화, 야간 예약 실행의 결과(사본 위치 오차 발견, 원본 선별, 효과음 빼기 실험의 부분 실패, 58곡 재작업)와 결과가 쌓일수록 청취 확인이 막혀 작업을 멈춘 경위를 기록한다.
+- **[플라잉 하우스 배경음악 복원 실험: 좌충우돌 기록](wiki/flying-house-bgm-restoration-log.md)** · 별칭: 플라잉 하우스 BGM 복원, Flying House BGM 복원, BGM_0007 복원 기록, 날으는 집 BGM 복원 · 수정: 2026-12-18 · 검토: 기술 일지 · 개인 연구용 로컬 작업, 2026-12-13 청취자 결정으로 중단 · 7.8초 누락은 음량 가설 기각, 해결 여부 미청취 · 24.75초 주기 정정(약 30.17초, 다른 작업자 측정) · 후속 작업 12월 15일 41트랙 정리, 발췌와 연결 시안 포함
+  - 52화의 방송 녹음에 남은 배경음악을 복원한 실험 일지. 녹화 시각의 도약과 잘못 잰 반복 주기, 청취 검수가 밀려 중단한 첫 작업부터 악구를 다시 고르고 효과음과 타악기를 가려 41트랙을 묶기까지의 판단과 한계를 기록한다.
   - [문서 페이지](https://belorin.github.io/notes/flying-house-bgm-restoration-log/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/flying-house-bgm-restoration-log.md)
 
 ## 생명과학

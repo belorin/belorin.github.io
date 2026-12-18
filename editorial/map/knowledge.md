@@ -3,7 +3,7 @@
 > 자동 생성(`scripts/build-wiki-map.mjs`). 직접 수정하지 않는다. 편집 장부(`editorial/ingestions/`)의 기록을 뒤집은 것이며 새 요약을 담지 않는다.
 > **통째로 읽지 말고 낱말로 검색한다.** 검색에 걸리지 않았다고 미반영이라고 단정하지 않는다. 장부 도입 이전 원고는 여기 없으므로 문서 카드의 절 목차로도 찾는다. 반영 여부의 최종 판정은 해당 절 본문을 읽고 한다.
 
-장부 지식 항목 2069개 · 형식: 표제 → `문서` § 절 · `처리 배치`
+장부 지식 항목 2073개 · 형식: 표제 → `문서` § 절 · `처리 배치`
 
 ## 보류 항목 (57)
 
@@ -1185,7 +1185,7 @@
 - 재현에 포착되지 않는 차이와 괴물·악의 어휘 → `artaud-deleuze-cruelty` § 괴물과 악이라는 말은 누구의 판단인가; `deleuze-negation-history` § 피비린내와 잔혹함: 긍정은 평화주의가 아니다 · `ing-20261217-cruelty-phenotype-pig-genome`
 - 검은 깊이·흰 표면·올라오는 바탕의 논증 → `artaud-deleuze-cruelty` § 바탕이 올라올 때 선은 무엇을 하는가 · `ing-20261217-older-essays-depth`
 
-## 기술·지식 아카이브 (152)
+## 기술·지식 아카이브 (156)
 
 분류는 첫 반영 문서 기준이다. 여러 분야에 걸친 항목은 한 분류에만 실리므로 분류로 범위를 좁히지 말고 검색한다.
 
@@ -1341,6 +1341,10 @@
 - BGM_0007 반복 주기 정정: 연속 녹음 8화에서 약 30.17초 → `flying-house-bgm-restoration-log` § 결말: 다른 작업자가 3분 만에 푼 문제 · `ing-20261213-source-grounded-principles`
 - 결과물 위 측정에 의한 순환 검증 → `flying-house-bgm-restoration-log` § 결말: 다른 작업자가 3분 만에 푼 문제 · `ing-20261213-source-grounded-principles`
 - 같은 구역 세 증상의 단일 원인 해석 → `flying-house-bgm-restoration-log` § 씹힌 두 음과 '원본'이라는 말 · `ing-20261213-source-grounded-principles`
+- 같은 길이의 두 수정판에서 달라진 악구와 저음 → `flying-house-bgm-restoration-log` § 9초에서 걸렸는데 11.8초에서 갈라졌다 · `ing-20261218-flying-house-first-collection`
+- 다른 선율과 같은 선율을 오가며 효과음과 타격음 구분 → `flying-house-bgm-restoration-log` § 비행음은 줄이고 딱딱거리는 소리는 남긴 이유 · `ing-20261218-flying-house-first-collection`
+- 방송 순서의 역전과 대체 악구의 불확실성 → `flying-house-bgm-restoration-log` § 끝이 먼저 나온 연주와 빌려 온 여섯 초 · `ing-20261218-flying-house-first-collection`
+- 후보 중복과 41트랙의 집계 범위 → `flying-house-bgm-restoration-log` § 후보 27개가 신곡 27곡이 되지 않는 까닭 · `ing-20261218-flying-house-first-collection`
 
 ## 정치경제 (147)
 
