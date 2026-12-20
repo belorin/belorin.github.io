@@ -1,0 +1,40 @@
+{
+  "id": "book-gjjn-shinmyeong-invite-11",
+  "kind": "production",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-001886"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "한옥근, 『광주·전남 연극사』(금호문화, 1994), p.264. 사용자 제공 실물 사진 판독; URL은 서지 확인용. 놀이패 신명 초청공연 11; 원문 날짜 90.4. 초청자는 신명, 출연 단체는 원문 표기. 신명의 출연·공동 제작 여부 미확인. 실제 회차 수·장소·배우 미확인."
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "id": "book-gjjn-shinmyeong-invite-11-1",
+      "production_id": "book-gjjn-shinmyeong-invite-11",
+      "session_number": 1,
+      "series_number": "놀이패 신명 초청공연 11",
+      "title": "백조일손",
+      "genre": "theatre",
+      "date": "1990-04",
+      "ensemble_ids": [
+        "book-gjjn-guest-hallasan"
+      ],
+      "work_ids": [
+        "book-gjjn-guest-work-11"
+      ],
+      "venue_ids": [],
+      "session_count_unknown": true,
+      "performance_status": "historical_schedule_unverified",
+      "citation_id": "cite-001"
+    }
+  ]
+}

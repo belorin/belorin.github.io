@@ -1,0 +1,40 @@
+{
+  "id": "book-gjjn-tobagi-03",
+  "kind": "production",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-001886"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "한옥근, 『광주·전남 연극사』(금호문화, 1994), p.265. 사용자 제공 실물 사진 판독; URL은 서지 확인용. 극단 토박이 3회; 원문 날짜 85.3; 작/구성 가싼 카나파니; 연출 박효선. 연월 범위는 시작월 앵커, 원문 범위 보존. 실제 회차 수·장소·배우 미확인."
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "id": "book-gjjn-tobagi-03-1",
+      "production_id": "book-gjjn-tobagi-03",
+      "session_number": 1,
+      "series_number": "극단 토박이 3회",
+      "title": "하이파에 돌아와서",
+      "genre": "theatre",
+      "date": "1985-03",
+      "ensemble_ids": [
+        "theatre-tobagi"
+      ],
+      "work_ids": [
+        "book-gjjn-tobagi-work-haifa"
+      ],
+      "venue_ids": [],
+      "session_count_unknown": true,
+      "performance_status": "historical_schedule_unverified",
+      "citation_id": "cite-001"
+    }
+  ]
+}
