@@ -1,0 +1,43 @@
+{
+  "id": "book-gjjn-p302-f8-5",
+  "kind": "production",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-001886"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "한옥근 『광주·전남 연극사』(금호문화, 1994), p.302. 사용자 촬영 실물 판독. URL은 서지 참조. 제8회 전국학생연극제, 1963.11.11~13, 동방극장. 참가팀 사레지오고; 참가작 그늘진 마루턱; 작 문도채; 연출 문도채; 출연자 이성진 박홍수 양영진 왕형욱 김광렬; 입상 미기재. 개별 공연일/실제 회차 미확인. 인명 및 제목의 불확실한 표기 (?)는 잠정 판독."
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "id": "book-gjjn-p302-f8-5-1",
+      "production_id": "book-gjjn-p302-f8-5",
+      "session_number": 1,
+      "series_number": "제8회 전국학생연극제",
+      "title": "그늘진 마루턱",
+      "genre": "theatre",
+      "date": "1963-11",
+      "ensemble_ids": [
+        "school-salesio-boys"
+      ],
+      "work_ids": [
+        "book-gjjn-work-p302-f8-5"
+      ],
+      "venue_ids": [
+        "gwangju-dongbang-theatre-historic"
+      ],
+      "venue": "동방극장",
+      "session_count_unknown": true,
+      "performance_status": "historical_schedule_unverified",
+      "citation_id": "cite-001"
+    }
+  ]
+}

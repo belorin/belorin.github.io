@@ -1,0 +1,43 @@
+{
+  "id": "book-gjjn-p302-f7-1",
+  "kind": "production",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-001886"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "한옥근 『광주·전남 연극사』(금호문화, 1994), p.302. 사용자 촬영 실물 판독. URL은 서지 참조. 제7회 전국학생연극제, 1962.11.25~28, 동방극장. 참가팀 광주농고; 참가작 遮斷機는 내려져도; 작 문도채; 연출 금재환; 출연자 양금호 조정규 김맹연 최광우; 입상 미기재. 개별 공연일/실제 회차 미확인. 인명 및 제목의 불확실한 표기 (?)는 잠정 판독."
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "id": "book-gjjn-p302-f7-1-1",
+      "production_id": "book-gjjn-p302-f7-1",
+      "session_number": 1,
+      "series_number": "제7회 전국학생연극제",
+      "title": "遮斷機는 내려져도",
+      "genre": "theatre",
+      "date": "1962-11",
+      "ensemble_ids": [
+        "book-gjjn-fest-team-ad11-c8fc-b18d-ace0"
+      ],
+      "work_ids": [
+        "book-gjjn-work-p302-f7-1"
+      ],
+      "venue_ids": [
+        "gwangju-dongbang-theatre-historic"
+      ],
+      "venue": "동방극장",
+      "session_count_unknown": true,
+      "performance_status": "historical_schedule_unverified",
+      "citation_id": "cite-001"
+    }
+  ]
+}
