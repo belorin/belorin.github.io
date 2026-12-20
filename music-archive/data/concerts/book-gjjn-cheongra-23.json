@@ -1,0 +1,40 @@
+{
+  "id": "book-gjjn-cheongra-23",
+  "kind": "production",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-001886"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "한옥근, 『광주·전남 연극사』(금호문화, 1994), p.275. 사용자 제공 실물 사진 직접 판독; URL은 서지 참조. 청라극회 16회; 원문 날짜 1991년 9월; 작 김동범; 연출 배윤경;  날짜 범위는 시작 앵커; 실제 회차 수·장소·배우 미확인."
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "id": "book-gjjn-cheongra-23-1",
+      "production_id": "book-gjjn-cheongra-23",
+      "session_number": 1,
+      "series_number": "청라극회 16회",
+      "title": "회색병원",
+      "genre": "theatre",
+      "date": "1991-09",
+      "ensemble_ids": [
+        "book-gjjn-chosun-nursing-cheongra"
+      ],
+      "work_ids": [
+        "book-gjjn-work-cheongra-23"
+      ],
+      "venue_ids": [],
+      "session_count_unknown": true,
+      "performance_status": "historical_schedule_unverified",
+      "citation_id": "cite-001"
+    }
+  ]
+}
