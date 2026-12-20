@@ -1,0 +1,36 @@
+{
+  "id": "book-gjjn-city-18",
+  "kind": "production",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "documentation_note": {
+          "kind": "literal",
+          "value": "『광주·전남 연극사』 p.260, 광주시립극단 연표 (사용자 촬영본, 2026-12-20 확인) 원문 18회; 날짜 1986.6; 작 김상렬; 연출 김태욱. 동일 제목·연출의 다른 연월 기록과 별도 일정으로 보존; 동일 제작 여부 미확인. 공연장·배우·실제 회차 수 미상."
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "id": "book-gjjn-city-18-1",
+      "production_id": "book-gjjn-city-18",
+      "session_number": 1,
+      "series_number": "구 광주시립극단 제18회",
+      "title": "배비장전",
+      "genre": "theatre",
+      "date": "1986-06",
+      "ensemble_ids": [
+        "gwangju-city-theatre"
+      ],
+      "work_ids": [
+        "book-gjjn-work-baebijangjeon"
+      ],
+      "venue_ids": [],
+      "session_count_unknown": true,
+      "performance_status": "historical_schedule_unverified",
+      "citation_id": "cite-001"
+    }
+  ]
+}

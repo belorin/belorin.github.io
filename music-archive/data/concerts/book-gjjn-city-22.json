@@ -1,0 +1,36 @@
+{
+  "id": "book-gjjn-city-22",
+  "kind": "production",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "documentation_note": {
+          "kind": "literal",
+          "value": "『광주·전남 연극사』 p.260, 광주시립극단 연표 (사용자 촬영본, 2026-12-20 확인) 원문 22회; 날짜 1986.11; 작 윤대성; 연출 한중곤. 공연장·배우·실제 회차 수 미상."
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "id": "book-gjjn-city-22-1",
+      "production_id": "book-gjjn-city-22",
+      "session_number": 1,
+      "series_number": "구 광주시립극단 제22회",
+      "title": "출세기",
+      "genre": "theatre",
+      "date": "1986-11",
+      "ensemble_ids": [
+        "gwangju-city-theatre"
+      ],
+      "work_ids": [
+        "book-gjjn-work-chulsegi"
+      ],
+      "venue_ids": [],
+      "session_count_unknown": true,
+      "performance_status": "historical_schedule_unverified",
+      "citation_id": "cite-001"
+    }
+  ]
+}

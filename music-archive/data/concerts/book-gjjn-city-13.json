@@ -1,0 +1,36 @@
+{
+  "id": "book-gjjn-city-13",
+  "kind": "production",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "documentation_note": {
+          "kind": "literal",
+          "value": "『광주·전남 연극사』 p.260, 광주시립극단 연표 (사용자 촬영본, 2026-12-20 확인) 원문 13회; 날짜 1985.2; 작 김용락; 연출 김태욱. 공연장·배우·실제 회차 수 미상."
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "id": "book-gjjn-city-13-1",
+      "production_id": "book-gjjn-city-13",
+      "session_number": 1,
+      "series_number": "구 광주시립극단 제13회",
+      "title": "누가 이 슬픈 창녀 영애의 친구가 되어주라",
+      "genre": "theatre",
+      "date": "1985-02",
+      "ensemble_ids": [
+        "gwangju-city-theatre"
+      ],
+      "work_ids": [
+        "book-gjjn-work-yeongae-friend"
+      ],
+      "venue_ids": [],
+      "session_count_unknown": true,
+      "performance_status": "historical_schedule_unverified",
+      "citation_id": "cite-001"
+    }
+  ]
+}
