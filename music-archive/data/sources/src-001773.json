@@ -2,5 +2,30 @@
   "id": "src-001773",
   "url": "https://gjart.gwangju.go.kr/ko/cmd.do?opencode=p0101&bnum=3866&boper=view",
   "type": null,
-  "accessed_on": "2026-12-13"
+  "accessed_on": "2026-12-13",
+  "work_citations": [
+    {
+      "label": "GAC 11시 음악산책 5 - 공병우의 썸머타임(공연연기로 예매자 전체환불조치)",
+      "checked_on": "2026-12-13",
+      "scope": "Muse 합본 5 conflict~conflict6의 상충 검토 보고. 독립 재열람하지 않음. 스니펫·열람 실패·이미지·원문 등 제공 확인 수준을 각 단서에 보존.",
+      "note": "원문·스니펫 등의 출처별 확인 수준과 상충·미확인 항목을 보존. 보고상의 해소는 정본 변경 또는 동일인 확정을 의미하지 않는다. 30개 초과 출처는 단서 본문 참조.",
+      "transcription_review": "pending",
+      "works": [
+        {
+          "id": "muse-b5-conflict-observation-88db7b535b3a3353",
+          "reported_as": "correction",
+          "title": "11시 음악산책 5 - 공병우의 썸머타임",
+          "company_text": "광주문화예술회관",
+          "date_text": "2020-08-26",
+          "venue_text": "광주문화예술회관 소극장",
+          "basis": "공연 연기·예매자 전체환불 공지된 예정 출연 명단, 실제 무대 출연 확인 아님",
+          "cast_text": "공병우(바리톤 노래), 차진엽(춤 연기)",
+          "conflict": "[\"제목에 공연 연기·전체환불 명시. 2020-12-10 공병우의 내 사랑(피아니스트 김민지·무용수 박소영)과 별개 회차, 명단 복사 안 함\"]",
+          "unknown": "[\"연기 후 실제 공연 여부·연기 일정\",\"반주자 등 전체 출연진\"]",
+          "evidence_levels": "original https://gjart.gwangju.go.kr/ko/cmd.do?opencode=p0101&bnum=3866&boper=view",
+          "notice_status": "postponed"
+        }
+      ]
+    }
+  ]
 }

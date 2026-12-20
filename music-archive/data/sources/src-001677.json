@@ -2,5 +2,32 @@
   "id": "src-001677",
   "url": "https://gjart.gwangju.go.kr/srv/download?p_oper=files&M_SYSCODE=gjart&M_PACODE=gjartwebzine&M_PANUM=3441&M_FILENUM=13467",
   "type": null,
-  "accessed_on": "2026-12-13"
+  "accessed_on": "2026-12-13",
+  "work_citations": [
+    {
+      "label": "광주문화예술회관 웹진 그랑께 통권 184호 (2020 그랑께 6월호)",
+      "additional_source_ids": [
+        "src-001678"
+      ],
+      "checked_on": "2026-12-13",
+      "scope": "Muse 합본 5 conflict~conflict6의 상충 검토 보고. 독립 재열람하지 않음. 스니펫·열람 실패·이미지·원문 등 제공 확인 수준을 각 단서에 보존.",
+      "note": "원문·스니펫 등의 출처별 확인 수준과 상충·미확인 항목을 보존. 보고상의 해소는 정본 변경 또는 동일인 확정을 의미하지 않는다. 30개 초과 출처는 단서 본문 참조.",
+      "transcription_review": "pending",
+      "works": [
+        {
+          "id": "muse-b5-conflict-observation-a0615798cdbd60be",
+          "reported_as": "correction",
+          "title": "GAC 기획공연 FOCUS IV 5·18 기념공연 방탄철가방",
+          "company_text": "판소리공장 바닥소리",
+          "date_text": "2020-07-03, 2020-07-04",
+          "venue_text": "광주문화예술회관 소극장",
+          "basis": "취소로 실제 출연 없음, 예정 명단 부분 단서",
+          "conflict": "광주예술의전당 원문: 포커스4 판소리극, 2020-07-03~04, 코로나 확산 방지로 취소. 장르·취소 해소. 최용석 최배달은 입력·스니펫 단계라 cast 확정 안 함",
+          "unknown": "고수 등 반주자·예정 출연 명단 원문",
+          "evidence_levels": "original https://gjart.gwangju.go.kr/srv/download?p_oper=files&M_SYSCODE=gjart&M_PACODE=gjartwebzine&M_PANUM=3441&M_FILENUM=13467 / original https://gjart.gwangju.go.kr/ko/cmd.do?opencode=p01032&boper=view&bnum=3405",
+          "notice_status": "cancelled"
+        }
+      ]
+    }
+  ]
 }

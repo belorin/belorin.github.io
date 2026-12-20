@@ -3,7 +3,8 @@ import {readData} from './catalog-fs.mjs'
 import assert from 'node:assert/strict'
 const base='a9b3fbdea84b4a133bd66f0a375e8975d1222249'
 const before=JSON.parse(execFileSync('git',['show',base+':music-archive/data/source-reviews.json'],{maxBuffer:32e6})).reviews
-const after=readData('source-reviews.json').reviews
+// This audit measures the #241 to #242 interval only.
+const after=JSON.parse(execFileSync('git',['show','428575d8:music-archive/data/source-reviews.json'],{maxBuffer:32e6})).reviews
 const live=new Set(after.flatMap(r=>r.leads.map(l=>l.id)))
 const groups=readData('concerts/index.json').production_ids.map(id=>readData('concerts/'+id+'.json'))
 const notes=new Map(),removed=new Set(),prods=new Set()

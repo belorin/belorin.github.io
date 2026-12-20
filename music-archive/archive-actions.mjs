@@ -8,10 +8,10 @@ import {performance} from "node:perf_hooks";
 import {isDeepStrictEqual as equal} from "node:util";
 import {loadCatalog,evidenceFields} from "./catalog-loader.mjs";
 import {loadQueryIndex} from "./query-index.mjs";
-import {normalizeSourceReview,validateSourceReviews,getSourceContext,findResearchLeads} from "./source-reviews.mjs";
+import {normalizeSourceReview,validateSourceReviews,getSourceContext,findResearchLeads,findSourceWorks} from "./source-reviews.mjs";
 import {researchContext,suggestIdentityLinks,identityApproval,findResearchTasks,getResearchContext,suggestProductionMatches,normalizeResearchOutcome,validateResearchOutcomes,getResearchTask,getResearchGoal,getProductionContext,getPersonContext,indexedProductionContext} from "./research-actions.mjs";
 const root=dirname(fileURLToPath(import.meta.url));
-const readOps=new Set(["getSourceContext","findResearchLeads","suggestIdentityLinks","findResearchTasks","getResearchContext","suggestProductionMatches","getResearchTask","getResearchGoal","getProductionContext","getPersonContext"]);
+const readOps=new Set(["findSourceWorks","getSourceContext","findResearchLeads","suggestIdentityLinks","findResearchTasks","getResearchContext","suggestProductionMatches","getResearchTask","getResearchGoal","getProductionContext","getPersonContext"]);
 const writeOps=new Set(["retireTransferredLeads","recordSourceReview","recordResearchOutcome","appendNote","acceptIdentityLinks","registerPerformance","addSource","addPerson","addWork","addEnsemble","updateEnsemble","addEnsembleEvent","addEnsembleRelation","addVenue","addConcert","updateConcert","addRoster","addRecord","updateRecord","addProductionCredits","addCredit","addIdentityLink","addReverseBatch"]);
 const bytes=x=>Buffer.byteLength(JSON.stringify(x),"utf8");
 function bounded(result,a){
@@ -123,6 +123,7 @@ export function actionEngine(data,metrics=null,{readOnly=false,queryIndex=null}=
       case "getProductionContext": return bounded(getProductionContext(read,a,queryIndex),a);
       case "getPersonContext": return bounded(getPersonContext(read,a,derivedContext??undefined,queryIndex),a);
       case "getSourceContext": return bounded(getSourceContext(read,a),a);
+      case "findSourceWorks": return bounded(findSourceWorks(read,a),a);
       case "findResearchLeads": return bounded(findResearchLeads(read,a),a);
       case "recordSourceReview":{
         check(obj(v),"Source review value required");
@@ -393,7 +394,7 @@ export async function executeBatch(archiveRoot,actions,apply=false,{forceStagedQ
 async function main(){
   const [cmd,...args]=process.argv.slice(2);
   if(cmd==="find"){check(args.length===2||args.length===3,"find KIND QUERY [LIMIT]");return search(join(root,"data"),args[0],args[1],args[2]===undefined?20:Number(args[2]))}
-  if(["suggestIdentityLinks","findResearchTasks","getResearchContext","suggestProductionMatches","getSourceContext","findResearchLeads"].includes(cmd)){check(args.length===1,"Provide options JSON file or -");const o=JSON.parse(readFileSync(args[0]==="-"?0:resolve(args[0]),"utf8"));const out=await executeBatch(root,[{...o,op:cmd}]);return out.results[0].id}
+  if(["suggestIdentityLinks","findResearchTasks","getResearchContext","suggestProductionMatches","getSourceContext","findResearchLeads","findSourceWorks"].includes(cmd)){check(args.length===1,"Provide options JSON file or -");const o=JSON.parse(readFileSync(args[0]==="-"?0:resolve(args[0]),"utf8"));const out=await executeBatch(root,[{...o,op:cmd}]);return out.results[0].id}
   if(cmd==="classify"){check(args.length===1,"classify FILE|-");return {kind:classifyActions(JSON.parse(readFileSync(args[0]==="-"?0:resolve(args[0]),"utf8")))}}
   if(cmd==="batch"){const flags=args.slice(1);check(args.length>=1&&flags.every(x=>["--apply","--validate-sqlite"].includes(x))&&new Set(flags).size===flags.length,"batch FILE|- [--apply] [--validate-sqlite]");const raw=readFileSync(args[0]==="-"?0:resolve(args[0]),"utf8");return executeBatch(root,JSON.parse(raw),flags.includes("--apply"),{requestBytes:Buffer.byteLength(raw,"utf8"),validateSqlite:flags.includes("--validate-sqlite")})}
   throw Error("Usage: archive-actions.mjs find KIND QUERY [LIMIT] | batch FILE|- [--apply] [--validate-sqlite]");

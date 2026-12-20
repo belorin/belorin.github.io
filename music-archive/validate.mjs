@@ -20,6 +20,10 @@ if(rawCatalog.profile_reverse_index?.manifest){
 }
 console.log("Reverse split catalog loaded:",cat.profile_reverse_index?.batches.length||0);
 const sm=read("./data/sources/index.json"),cm=read("./data/concerts/index.json");
+import {validateWorkCitations} from "./source-reviews.mjs";
+const workRefs=new Set(),workSources=new Set(sm.source_ids);
+for(const id of sm.source_ids)validateWorkCitations(read("./data/sources/"+id+".json"),workRefs,workSources);
+console.log("Source work citations validated:",workRefs.size);
 console.log("Research outcomes validated:",validateResearchOutcomes(read("./data/research-outcomes.json"),sm.source_ids));
 console.log("Source reviews validated:",validateSourceReviews(read("./data/source-reviews.json"),sm.source_ids,[...cm.production_ids,...cm.standalone_ids,...(cm.merged_productions??[]).map(m=>m.from)]));
 console.log("Canonical catalog:",{sources:sm.source_ids.length,productions:cm.production_ids.length,merged_productions:(cm.merged_productions??[]).length,standalone:cm.standalone_ids.length,citations:[...cm.production_ids.map(id=>"concerts/"+id+".json"),...cm.standalone_ids.map(id=>"concerts/standalone/"+id+".json")].reduce((n,p)=>n+read("./data/"+p).citations.length,0),works:cat.works.length,persons:cat.persons.length});

@@ -2,5 +2,57 @@
   "id": "src-000554",
   "url": "https://www.mdilbo.com/detail/28573",
   "type": "news",
-  "accessed_on": "2026-12-11"
+  "accessed_on": "2026-12-11",
+  "work_citations": [
+    {
+      "label": "무등일보 연극 용띠위에 개띠 공연 극단 청춘",
+      "checked_on": "2026-12-13",
+      "scope": "Muse 합본 5 배우 역추적 38~67차 원문·이미지 열람 보고 검토. 독립 재열람하지 않음. 아래 관측의 세부 사항이 이 출처 하나로 확정된 것은 아님.",
+      "note": "동일 출처의 조사 관측 및 미확인 사항 보존. 동명이인·제작 동일성·배역·실제 출연은 별도 검증 대상이며 정본 사실로 자동 승격하지 않는다.",
+      "transcription_review": "pending",
+      "works": [
+        {
+          "id": "muse-b5-observation-bcde4f17bc11a88d",
+          "reported_as": "lead",
+          "title": "맹진사댁경사",
+          "date_text": "",
+          "basis": "후속 기사 간접 확인 1명(2001년 이전 출연작으로 소개), 전체 명단 아님",
+          "cast_text": "최경숙",
+          "conflict": "지견숙 역 표기의 귀속 미확정(맹진사댁경사 등장인물에 없는 이름)",
+          "unknown": "연도·극단·장소·배역·전체 명단 미확인"
+        }
+      ]
+    },
+    {
+      "label": "연극 ‘용띠위에 개띠’ 공연 극단 청춘 5일 광주문예회관소극장 (무등일보)",
+      "checked_on": "2026-12-13",
+      "scope": "Muse 합본 5 conflict~conflict6의 상충 검토 보고. 독립 재열람하지 않음. 스니펫·열람 실패·이미지·원문 등 제공 확인 수준을 각 단서에 보존.",
+      "note": "원문·스니펫 등의 출처별 확인 수준과 상충·미확인 항목을 보존. 보고상의 해소는 정본 변경 또는 동일인 확정을 의미하지 않는다. 30개 초과 출처는 단서 본문 참조.",
+      "transcription_review": "pending",
+      "works": [
+        {
+          "id": "muse-b5-conflict-observation-cfea4a745287e19e",
+          "reported_as": "lead",
+          "title": "불좀 꺼주세요",
+          "date_text": "",
+          "basis": "부분(과거 출연작 언급, 배역·회차 미확인)",
+          "cast_text": "임홍석",
+          "conflict": "제목 표기 불좀 꺼주세요(무등일보 원문) vs 불 좀 꺼주세요(타 자료·이만희 작 서울 제작 검색 스니펫) 양쪽 보존. 임홍석 '다 역'은 용띠위에 개띠 배역이라 적용 금지",
+          "unknown": "연도·극단·장소·임홍석 배역·전체 출연진. 필요: 광주 제작 프로그램/기사 원문",
+          "evidence_levels": "original https://www.mdilbo.com/detail/28573"
+        },
+        {
+          "id": "muse-b5-conflict-observation-2fadd3d7867e061d",
+          "reported_as": "lead",
+          "title": "택시 택시",
+          "date_text": "",
+          "basis": "약력 부분 명단(전작 언급만, 제작·회차 미특정, 실제 출연은 약력 기록 기준)",
+          "cast_text": "임홍석",
+          "conflict": "원문은 2001년 극단 청춘 용띠위에 개띠 기사로, 택시 택시는 임홍석의 전작으로만 언급됨. '다 역'은 용띠위에 개띠 배역 표기로 읽히며 택시 택시 배역이 아님.",
+          "unknown": "택시 택시 연도·극단·장소·배역·전체 명단. 필요 자료: 임홍석 약력 원문·공연 안내 기사.",
+          "evidence_levels": "original https://www.mdilbo.com/detail/28573"
+        }
+      ]
+    }
+  ]
 }

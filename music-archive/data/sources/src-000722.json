@@ -2,5 +2,31 @@
   "id": "src-000722",
   "url": "https://gjart.gwangju.go.kr/srv/download?p_oper=files&M_SYSCODE=gjart&M_PACODE=gjartwebzine&M_PANUM=6321&M_FILENUM=19279",
   "type": null,
-  "accessed_on": "2026-12-13"
+  "accessed_on": "2026-12-13",
+  "work_citations": [
+    {
+      "label": "그랑께 2022년 12월호 통권 209호",
+      "additional_source_ids": [
+        "src-001654",
+        "src-001655"
+      ],
+      "checked_on": "2026-12-13",
+      "scope": "Muse 합본 5 conflict~conflict6의 상충 검토 보고. 독립 재열람하지 않음. 스니펫·열람 실패·이미지·원문 등 제공 확인 수준을 각 단서에 보존.",
+      "note": "원문·스니펫 등의 출처별 확인 수준과 상충·미확인 항목을 보존. 보고상의 해소는 정본 변경 또는 동일인 확정을 의미하지 않는다. 30개 초과 출처는 단서 본문 참조.",
+      "transcription_review": "pending",
+      "works": [
+        {
+          "id": "muse-b5-conflict-observation-6e9f83fded5007bf",
+          "reported_as": "correction",
+          "title": "제369회 Symphonic Party",
+          "date_text": "2022-12-23",
+          "basis": "취소 공연, 명단 없음",
+          "conflict": "해소: 제369회 번호 중복은 전당 안내로 설명됨 — 2022-12-23 Symphonic Party는 광주·전남 재난(폭설)으로 취소됐고, 2023 신년음악회가 제369회로 다시 부여됨. 두 공연은 별개이며 이 건은 실제 개최 없음.",
+          "unknown": "취소 전 예정 출연자",
+          "evidence_levels": "original https://gjart.gwangju.go.kr/srv/download?p_oper=files&M_SYSCODE=gjart&M_PACODE=gjartwebzine&M_PANUM=6321&M_FILENUM=19279 / snippet https://gjart.gwangju.go.kr/ko/cmd.do?opencode=p05014&boper=view&bnum=6300",
+          "notice_status": "cancelled"
+        }
+      ]
+    }
+  ]
 }

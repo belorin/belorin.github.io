@@ -197,3 +197,9 @@ node music-archive/build-catalog-view.mjs /tmp/archive-view   # 파생물 미리
 ### 중복 제작 통합
 
 활성 공연 수는 `concerts/index.json`의 `concert_ids` 길이이며, `merged_productions`의 퇴역 ID는 집계에서 제외한다. 통합 전 원본 파일은 같은 경로에 남고, 대표 제작의 인용에 출처를 보강한다. 공개 read model과 연구 조회에는 `production_aliases` 및 `concert_aliases`를 제공한다. 대표에 이미 동일한 인명·직책이 있는 보조 크레딧은 원본 파일로 보존하고 활성 크레딧 목록에서 제외한다. 새로운 통합은 출연명부·제작 크레딧·인용·참조를 먼저 검토한다. 지역 예선과 전국 본선 및 확인된 재공연은 통합하지 않는다.
+
+## 출처에 적힌 작품과 공연 일정
+
+제작은 같은 무대화에 속하는 공연을 묶는다. 공연은 날짜와 시각으로 구분하는 회차다. 회차 수를 모르면 확인한 날짜 정밀도에 맞춰 대표 일정 하나에 `session_count_unknown`을 표시한다. 따라서 공연 수는 실제 상연 횟수와 다를 수 있다.
+
+`data/sources/src-*.json`의 `work_citations`는 약력·작품 목록과 취소·연기 공지의 표기를 출처에 귀속한다. `works`의 인명과 배역은 문헌에 나온 표현이다. 사람이나 공연에 자동 연결하지 않으며 명부·크레딧·공연 수에 포함하지 않는다. `additional_source_ids`는 같은 검토 범위의 대조 자료이며 각 개별 표기의 근거는 `evidence_levels`와 함께 확인한다. `notice_status`는 취소 또는 연기 공지에만 있다. SQLite 내보내기의 `source_work_citation` 뷰와 `findSourceWorks`로 검색한다.
