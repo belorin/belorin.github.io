@@ -261,10 +261,12 @@ function focusedSections(o,allowed,defaults){
 }
 function groupReader(read,index){
  const manifest=read("concerts/index.json"),prod=new Set(manifest.production_ids),single=new Set(manifest.standalone_ids);
+ const merged=manifest.merged_productions??[],productionAliases=new Map(merged.map(m=>[m.from,m.to])),concertAliases=new Map(merged.flatMap(m=>m.concerts.map(c=>[c.from,c.to])));
  const loaded=new Map();
- const get=key=>{if(!prod.has(key)&&!single.has(key))return null;if(!loaded.has(key))loaded.set(key,read("concerts/"+(prod.has(key)?"":"standalone/")+safe(key)+".json"));return loaded.get(key)};
+ const get=key=>{key=productionAliases.get(key)??key;if(!prod.has(key)&&!single.has(key))return null;if(!loaded.has(key))loaded.set(key,read("concerts/"+(prod.has(key)?"":"standalone/")+safe(key)+".json"));return loaded.get(key)};
  const byConcert=key=>{
   if(!key)return null;
+  key=concertAliases.get(key)??key;
   // Prefer conventional IDs but verify membership, then fall back to canonical manifest.
   const guessed=[index?indexLookup(index.concert_group,key):undefined,key].filter(Boolean);for(let i=key.lastIndexOf("-");i>0;i=key.lastIndexOf("-",i-1))guessed.push(key.slice(0,i));
   const tried=new Set();
