@@ -1,0 +1,40 @@
+{
+  "id": "book-gjjn-jnfest-5-musical",
+  "kind": "production",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-001886"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "한옥근 『광주·전남 연극사』(금호문화, 1994), p.294. 사용자 촬영 실물 사진 판독. URL은 서지 참조. 제5회 전남연극제(1987년) 여수 극전극협 《뮤지컬 유랑극단》; 단체 장려상; 개인 연기상:강영란. 원문 여수 극전극협. 개별 일시·장소 미기재."
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "id": "book-gjjn-jnfest-5-musical-1",
+      "production_id": "book-gjjn-jnfest-5-musical",
+      "session_number": 1,
+      "series_number": "제5회 전남연극제",
+      "title": "뮤지컬 유랑극단",
+      "genre": "theatre",
+      "date": "1987",
+      "ensemble_ids": [
+        "book-gjjn-yeosu-geukjeon"
+      ],
+      "work_ids": [
+        "book-gjjn-work-book-gjjn-jnfest-5-musical"
+      ],
+      "venue_ids": [],
+      "session_count_unknown": true,
+      "performance_status": "historical_schedule_unverified",
+      "citation_id": "cite-001"
+    }
+  ]
+}

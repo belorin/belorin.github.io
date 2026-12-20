@@ -1,0 +1,40 @@
+{
+  "id": "book-gjjn-jnfest-5-wind",
+  "kind": "production",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-001886"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "한옥근 『광주·전남 연극사』(금호문화, 1994), p.294. 사용자 촬영 실물 사진 판독. URL은 서지 참조. 제5회 전남연극제(1987년) 목포 극협/선창 《갯바람》; 단체 최우수상; 개인 희곡상:김창일;연기상:강영란;미술상:정안국. 전국 본선과 별도 경연. 강영란은 같은 표에 여수 팀 연기상으로도 기재됨; 동명이인/인쇄 오류 확인. 개별 일시·장소 미기재."
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "id": "book-gjjn-jnfest-5-wind-1",
+      "production_id": "book-gjjn-jnfest-5-wind",
+      "session_number": 1,
+      "series_number": "제5회 전남연극제",
+      "title": "갯바람",
+      "genre": "theatre",
+      "date": "1987",
+      "ensemble_ids": [
+        "theatre-seonchang"
+      ],
+      "work_ids": [
+        "theatre-sea-wind"
+      ],
+      "venue_ids": [],
+      "session_count_unknown": true,
+      "performance_status": "historical_schedule_unverified",
+      "citation_id": "cite-001"
+    }
+  ]
+}

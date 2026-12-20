@@ -1,0 +1,43 @@
+{
+  "id": "book-gjjn-p302-f8-3",
+  "kind": "production",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-001886"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "한옥근 『광주·전남 연극사』(금호문화, 1994), p.302. 사용자 촬영 실물 판독. URL은 서지 참조. 제8회 전국학생연극제, 1963.11.11~13, 동방극장. 참가팀 목포일중; 참가작 위험지대; 작 유진오닐; 연출 정승태; 출연자 이윤선 박경순 김인효 김천기 강홍수 김의; 입상 중등부 단체최고상 연출상. 개별 공연일/실제 회차 미확인. 인명 및 제목의 불확실한 표기 (?)는 잠정 판독."
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "id": "book-gjjn-p302-f8-3-1",
+      "production_id": "book-gjjn-p302-f8-3",
+      "session_number": 1,
+      "series_number": "제8회 전국학생연극제",
+      "title": "위험지대",
+      "genre": "theatre",
+      "date": "1963-11",
+      "ensemble_ids": [
+        "book-gjjn-fest-team-baa9-d3ec-c77c-c911"
+      ],
+      "work_ids": [
+        "book-gjjn-fest-work-p305-f16-6"
+      ],
+      "venue_ids": [
+        "gwangju-dongbang-theatre-historic"
+      ],
+      "venue": "동방극장",
+      "session_count_unknown": true,
+      "performance_status": "historical_schedule_unverified",
+      "citation_id": "cite-001"
+    }
+  ]
+}

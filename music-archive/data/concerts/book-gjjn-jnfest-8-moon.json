@@ -1,0 +1,40 @@
+{
+  "id": "book-gjjn-jnfest-8-moon",
+  "kind": "production",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-001886"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "한옥근 『광주·전남 연극사』(금호문화, 1994), p.295. 사용자 촬영 실물 사진 판독. URL은 서지 참조. 제8회 전남연극제(1990년) 여수 토방 《달집》; 단체 장려상; 개인 연출상:강영란;특별상:김세연. 원문 연출상 구분 중복; 연기상으로 임의 정정하지 않음. 개별 일시·장소 미기재."
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "id": "book-gjjn-jnfest-8-moon-1",
+      "production_id": "book-gjjn-jnfest-8-moon",
+      "session_number": 1,
+      "series_number": "제8회 전남연극제",
+      "title": "달집",
+      "genre": "theatre",
+      "date": "1990",
+      "ensemble_ids": [
+        "book-gjjn-yeosu-tobang"
+      ],
+      "work_ids": [
+        "thesis-body-work-daljip"
+      ],
+      "venue_ids": [],
+      "session_count_unknown": true,
+      "performance_status": "historical_schedule_unverified",
+      "citation_id": "cite-001"
+    }
+  ]
+}

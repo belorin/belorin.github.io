@@ -1,0 +1,43 @@
+{
+  "id": "book-gjjn-p300-f1-5",
+  "kind": "production",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-001886"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "한옥근 『광주·전남 연극사』(금호문화, 1994), p.300. 사용자 촬영 실물 판독. URL은 서지 참조. 제1회 전국학생연극제, 1956.11.28~12.1, 광주극장. 참가팀 광주서중; 참가작 혈적; 작 장용건; 연출 미기재; 출연자 미기재; 입상 미기재. 개별 공연일/실제 회차 미확인. 인명 및 제목의 불확실한 표기 (?)는 잠정 판독."
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "id": "book-gjjn-p300-f1-5-1",
+      "production_id": "book-gjjn-p300-f1-5",
+      "session_number": 1,
+      "series_number": "제1회 전국학생연극제",
+      "title": "혈적",
+      "genre": "theatre",
+      "date": "1956-11",
+      "ensemble_ids": [
+        "book-gjjn-fest-team-ad11-c8fc-c11c-c911"
+      ],
+      "work_ids": [
+        "book-gjjn-work-p300-f1-5"
+      ],
+      "venue_ids": [
+        "gwangju-theatre-historic"
+      ],
+      "venue": "광주극장",
+      "session_count_unknown": true,
+      "performance_status": "historical_schedule_unverified",
+      "citation_id": "cite-001"
+    }
+  ]
+}

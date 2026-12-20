@@ -1,0 +1,43 @@
+{
+  "id": "book-gjjn-p301-f3-2",
+  "kind": "production",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-001886"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "한옥근 『광주·전남 연극사』(금호문화, 1994), p.301. 사용자 촬영 실물 판독. URL은 서지 참조. 제3회 전국학생연극제, 1958년(월일 판독 재확인), 광주극장. 참가팀 사레지오중; 참가작 어부 (말구); 작 우그조니; 연출 마신부; 출연자 박윤세 박남석 최찬 박금선 송규현 방영균; 입상 미기재. 개별 공연일/실제 회차 미확인. 인명 및 제목의 불확실한 표기 (?)는 잠정 판독."
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "id": "book-gjjn-p301-f3-2-1",
+      "production_id": "book-gjjn-p301-f3-2",
+      "session_number": 1,
+      "series_number": "제3회 전국학생연극제",
+      "title": "어부 (말구)",
+      "genre": "theatre",
+      "date": "1958",
+      "ensemble_ids": [
+        "book-gjjn-fest-team-c0ac-b808-c9c0-c624-c911"
+      ],
+      "work_ids": [
+        "book-gjjn-work-p301-f3-2"
+      ],
+      "venue_ids": [
+        "gwangju-theatre-historic"
+      ],
+      "venue": "광주극장",
+      "session_count_unknown": true,
+      "performance_status": "historical_schedule_unverified",
+      "citation_id": "cite-001"
+    }
+  ]
+}

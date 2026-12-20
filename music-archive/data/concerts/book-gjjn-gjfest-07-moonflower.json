@@ -1,0 +1,40 @@
+{
+  "id": "book-gjjn-gjfest-07-moonflower",
+  "kind": "production",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-001886"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "한옥근 『광주·전남 연극사』(금호문화, 1994), p.299. 사용자 촬영 실물 사진 판독. URL은 서지 참조. 제7회 광주연극제(1993년) 풀이 《달맞이꽃》, 작 김병종, 연출 오성환.   기존 1993.5.20~21 코스모스 공연과 별도 경연."
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "id": "book-gjjn-gjfest-07-moonflower-1",
+      "production_id": "book-gjjn-gjfest-07-moonflower",
+      "session_number": 1,
+      "series_number": "제7회 광주연극제",
+      "title": "달맞이꽃",
+      "genre": "theatre",
+      "date": "1993",
+      "ensemble_ids": [
+        "theatre-puri-gwangju"
+      ],
+      "work_ids": [
+        "1999-gjfest-yearbook-moonflower-work"
+      ],
+      "venue_ids": [],
+      "session_count_unknown": true,
+      "performance_status": "historical_schedule_unverified",
+      "citation_id": "cite-001"
+    }
+  ]
+}

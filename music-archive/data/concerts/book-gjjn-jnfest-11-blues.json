@@ -1,0 +1,40 @@
+{
+  "id": "book-gjjn-jnfest-11-blues",
+  "kind": "production",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-001886"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "한옥근 『광주·전남 연극사』(금호문화, 1994), p.297. 사용자 촬영 실물 사진 판독. URL은 서지 참조. 제11회 전남연극제(1993년) 여수 토방 《여수 부르스》; 단체 우수상; 개인 희곡상:김명환;최우수연기상:정태균;특별상:정태균,김세진.  개별 일시·장소 미기재."
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "id": "book-gjjn-jnfest-11-blues-1",
+      "production_id": "book-gjjn-jnfest-11-blues",
+      "session_number": 1,
+      "series_number": "제11회 전남연극제",
+      "title": "여수 부르스",
+      "genre": "theatre",
+      "date": "1993",
+      "ensemble_ids": [
+        "book-gjjn-yeosu-tobang"
+      ],
+      "work_ids": [
+        "book-gjjn-work-book-gjjn-jnfest-11-blues"
+      ],
+      "venue_ids": [],
+      "session_count_unknown": true,
+      "performance_status": "historical_schedule_unverified",
+      "citation_id": "cite-001"
+    }
+  ]
+}

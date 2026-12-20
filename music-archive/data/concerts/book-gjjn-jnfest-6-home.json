@@ -1,0 +1,40 @@
+{
+  "id": "book-gjjn-jnfest-6-home",
+  "kind": "production",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-001886"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "한옥근 『광주·전남 연극사』(금호문화, 1994), p.294. 사용자 촬영 실물 사진 판독. URL은 서지 참조. 제6회 전남연극제(1988년) 순천 거울 《잃어버린 고향》; 단체 우수상; 개인 연출상:조남훈;미술상:강홍순.  개별 일시·장소 미기재."
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "id": "book-gjjn-jnfest-6-home-1",
+      "production_id": "book-gjjn-jnfest-6-home",
+      "session_number": 1,
+      "series_number": "제6회 전남연극제",
+      "title": "잃어버린 고향",
+      "genre": "theatre",
+      "date": "1988",
+      "ensemble_ids": [
+        "theatre-geoul-jeonnam-historic"
+      ],
+      "work_ids": [
+        "book-gjjn-work-book-gjjn-jnfest-6-home"
+      ],
+      "venue_ids": [],
+      "session_count_unknown": true,
+      "performance_status": "historical_schedule_unverified",
+      "citation_id": "cite-001"
+    }
+  ]
+}
