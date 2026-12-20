@@ -15,7 +15,7 @@
     "wiki/manifest.json",
     "wiki/relations.json"
   ],
-  "edge_count": 1185,
+  "edge_count": 1189,
   "edges": [
     {
       "from": "living-notes",
@@ -6816,6 +6816,12 @@
       "basis": "manifest.related"
     },
     {
+      "from": "world-care",
+      "to": "world-care-manifesto",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
       "from": "korea-new-technology-adoption",
       "to": "ai-adoption-ceiling-floor",
       "type": "related_to",
@@ -6830,6 +6836,24 @@
     {
       "from": "steward-economy-transition",
       "to": "ministry-for-the-future-reading",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "steward-economy-transition",
+      "to": "world-care-manifesto",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "world-care-manifesto",
+      "to": "world-care",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "world-care-manifesto",
+      "to": "steward-economy-transition",
       "type": "related_to",
       "basis": "manifest.related"
     },

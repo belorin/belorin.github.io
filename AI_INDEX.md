@@ -364,6 +364,9 @@
 - **[세계-돌봄: 세계가 획득한 가능성을 어떻게 지킬 것인가](wiki/world-care.md)** · 별칭: 세계 돌봄, World-care, 세계-창조와 세계-돌봄 · 수정: 2026-12-20 · 검토: 내부 총합·원자료 재검증 필요
   - 돌봄 윤리와 아렌트의 세계 사랑을 구분하고, 보존·수선·창조 및 미래 세대의 가능성을 살핀다.
   - [문서 페이지](https://belorin.github.io/notes/world-care/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/world-care.md)
+- **[세계-돌봄 선언: 놀수록 부유해지는 세계를 위하여](wiki/world-care-manifesto.md)** · 별칭: 세계 돌봄 선언, 세계-돌봄 매니페스토, 놀수록 부유해지는 세계, 일하지 않는 자, 세계를 지킨다 · 수정: 2026-12-20 · 검토: 대화 기반 집필 · 제안된 제도는 실재하지 않음 · 인용 원문 미대조
+  - 지능 독점에 맞서는 다수의 연대를 위해, 덜 부수고 놀수록 부유해지는 체제를 요구하는 세 겹의 선언. 찌르는 말, 참여 선언, 아홉 테제의 대담론으로 신탁·가능성·지각의 결합·지능의 인클로저·놀이의 복권을 다룬다.
+  - [문서 페이지](https://belorin.github.io/notes/world-care-manifesto/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/world-care-manifesto.md)
 
 ## 독서 문화
 
