@@ -13,7 +13,7 @@ export async function loadFileCatalog({strict=true}={}){
       if(JSON.stringify(actual)!==JSON.stringify(expected))throw Error("Unindexed or missing files: "+dir)
     };
     check("sources",sm.source_ids,["index.json"]);
-    check("concerts",cm.production_ids,["index.json","standalone"]);
+    check("concerts",[...cm.production_ids,...(cm.merged_productions??[]).map(m=>m.from)],["index.json","standalone"]);
     check("concerts/standalone",cm.standalone_ids)
   }
   return cat

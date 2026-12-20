@@ -17,9 +17,18 @@ assert.equal(new Set(withdrawn).size,withdrawn.length,"duplicate withdrawn sourc
 assert(withdrawn.every(id=>oldWithdrawn.includes(id)||beforeSources.source_ids.includes(id)),"withdrawal must refer to existing source");
 assert(withdrawn.every(id=>!afterSources.source_ids.includes(id)),"withdrawn source ID reused");
 prefix(beforeSources.source_ids.filter(id=>!withdrawn.includes(id)),afterSources.source_ids,"source_ids");
-for(const k of ["production_ids","standalone_ids","concert_ids"])prefix(beforeConcerts[k],afterConcerts[k],k);
+const oldMerges=beforeConcerts.merged_productions??[],merges=afterConcerts.merged_productions??[];
+prefix(oldMerges,merges,"merged_productions");
+const retired=new Set(merges.map(m=>m.from)),retiredConcerts=new Set(merges.flatMap(m=>m.concerts.map(c=>c.from)));
+assert.equal(retired.size,merges.length,"duplicate retired production");
+assert(retired.size===0||[...retired].every(id=>!afterConcerts.production_ids.includes(id)&&!afterConcerts.standalone_ids.includes(id)),"retired production ID reused");
+assert([...retiredConcerts].every(id=>!afterConcerts.concert_ids.includes(id)),"retired concert ID reused");
+for(const m of merges.slice(oldMerges.length)){assert(beforeConcerts.production_ids.includes(m.from)&&afterConcerts.production_ids.includes(m.to),"merge must retire existing production into active production");const g=old("concerts/"+m.from+".json");assert.deepEqual(m.concerts.map(c=>c.from).sort(),g.concerts.map(c=>c.id).sort(),"all retired sessions mapped");}
+prefix(beforeConcerts.production_ids.filter(id=>!retired.has(id)),afterConcerts.production_ids,"production_ids");
+prefix(beforeConcerts.concert_ids.filter(id=>!retiredConcerts.has(id)),afterConcerts.concert_ids,"concert_ids");
+prefix(beforeConcerts.standalone_ids,afterConcerts.standalone_ids,"standalone_ids");
 let checked=0,total=0;
-for(const [ids,dir] of [[beforeConcerts.production_ids,"concerts/"],[beforeConcerts.standalone_ids,"concerts/standalone/"]]){
+for(const [ids,dir] of [[[...beforeConcerts.production_ids,...oldMerges.map(m=>m.from)],"concerts/"],[beforeConcerts.standalone_ids,"concerts/standalone/"]]){
   for(const id of ids){const p=dir+id+".json";total++;if(!full&&!changed.has("music-archive/data/"+p))continue;prefix(old(p).citations.map(c=>c.id),readData(p).citations.map(c=>c.id),p+" citations");checked++}
 }
 console.log(`Stable manifest and existing citation ID prefixes verified: ${checked}/${total} existing files checked (${full?"full":"changed only"})`);

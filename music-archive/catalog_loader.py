@@ -23,7 +23,18 @@ def load_catalog(root, strict=True):
     sm,cm=read("sources/index.json"),read("concerts/index.json")
     require(sm["version"]==cm["version"]==1,"manifest versions")
     ss,pp,ii,order=map(ids,(sm["source_ids"],cm["production_ids"],cm["standalone_ids"],cm["concert_ids"]))
-    for folder,expected in [("sources",{"index.json",*(i+".json" for i in ss)}),("concerts",{"index.json","standalone",*(i+".json" for i in pp)}),("concerts/standalone",{i+".json" for i in ii})]:
+    merges=cm.get("merged_productions",[])
+    require(isinstance(merges,list),"merged productions array")
+    production_aliases,concert_aliases={},{}
+    for m in merges:
+        a,b=m["from"],m["to"]
+        require(safe(a) and safe(b) and a not in pp and a not in ii and b in pp and a not in production_aliases and isinstance(m.get("reason"),str) and m["reason"].strip() and re.fullmatch(r"\d{4}-\d{2}-\d{2}",m["merged_on"]) and isinstance(m.get("archived_credit"),bool) and isinstance(m.get("concerts"),list) and m["concerts"],"invalid merged production")
+        production_aliases[a]=b
+        for pair in m["concerts"]:
+            x,y=pair["from"],pair["to"]
+            require(safe(x) and safe(y) and x not in order and y in order and x not in concert_aliases,"invalid merged concert")
+            concert_aliases[x]=y
+    for folder,expected in [("sources",{"index.json",*(i+".json" for i in ss)}),("concerts",{"index.json","standalone",*(i+".json" for i in pp),*(i+".json" for i in production_aliases)}),("concerts/standalone",{i+".json" for i in ii})]:
         require({p.name for p in (root/folder).iterdir()}==expected,"unindexed or missing files "+folder)
     sources={}
     seen=set()
@@ -59,6 +70,16 @@ def load_catalog(root, strict=True):
             require("citation_id" not in v or v["citation_id"] in citations,"citation reference")
             concerts[v["id"]]={**{k:x for k,x in v.items() if k!="citation_id"},**(citations[v["citation_id"]] if "citation_id" in v else {})}
     require(len(order)==len(concerts) and set(order)==set(concerts),"concert order")
+    for m in merges:
+        g=read("concerts/"+m["from"]+".json")
+        require(g["id"]==m["from"] and g["kind"]=="production" and len(g["concerts"])==len(m["concerts"]) and all(any(x["id"]==p["from"] and x.get("production_id")==m["from"] for x in g["concerts"]) and concerts[p["to"]].get("production_id")==m["to"] for p in m["concerts"]),"merged production archive mismatch")
+        for v in g["citations"]:
+            for k,x in v["evidence"].items():
+                require(k in EVIDENCE,"merged evidence field")
+                decode(x,k)
+    if merges:
+        c["production_aliases"]=production_aliases
+        c["concert_aliases"]=concert_aliases
     del c["sources"]
     c["concerts"]=[concerts[i] for i in order]
     return c

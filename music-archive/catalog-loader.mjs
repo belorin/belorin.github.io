@@ -11,6 +11,14 @@ export async function loadCatalog(raw,readJson,{strict=false}={}){
   const [sm,cm]=await Promise.all([readJson(raw.sources.manifest),readJson(raw.concerts.manifest)]);
   check(sm.version===1&&cm.version===1,"manifest versions");
   const sourceIds=list(sm.source_ids,"source IDs"),pids=list(cm.production_ids,"production IDs"),sids=list(cm.standalone_ids,"standalone IDs"),order=list(cm.concert_ids,"concert order");
+  const merges=cm.merged_productions??[];
+  check(Array.isArray(merges),"merged productions array");
+  const productionAliases=Object.create(null),concertAliases=Object.create(null);
+  for(const m of merges){
+    check(obj(m)&&safe(m.from)&&safe(m.to)&&!pids.includes(m.from)&&!sids.includes(m.from)&&pids.includes(m.to)&&!Object.hasOwn(productionAliases,m.from)&&typeof m.reason==="string"&&m.reason.trim()&&/^\d{4}-\d{2}-\d{2}$/.test(m.merged_on)&&typeof m.archived_credit==="boolean"&&Array.isArray(m.concerts)&&m.concerts.length>0,"invalid merged production");
+    productionAliases[m.from]=m.to;
+    for(const pair of m.concerts){check(obj(pair)&&safe(pair.from)&&safe(pair.to)&&!order.includes(pair.from)&&order.includes(pair.to)&&!Object.hasOwn(concertAliases,pair.from),"invalid merged concert");concertAliases[pair.from]=pair.to}
+  }
   const sources=new Map(), urls=new Set();
   for(const [i,s] of (await Promise.all(sourceIds.map(id=>readJson("sources/"+id+".json")))).entries()){
     check(s.id===sourceIds[i]&&url(s.url)&&!urls.has(s.url),"source ID/URL "+sourceIds[i]);sources.set(s.id,s);urls.add(s.url)
@@ -43,8 +51,14 @@ export async function loadCatalog(raw,readJson,{strict=false}={}){
     }
   }
   check(order.length===concerts.size&&order.every(id=>concerts.has(id)),"concert order mismatch");
+  for(const m of merges){
+    const g=await readJson("concerts/"+m.from+".json");
+    check(g.id===m.from&&g.kind==="production"&&Array.isArray(g.concerts)&&g.concerts.length===m.concerts.length&&m.concerts.every(p=>g.concerts.some(c=>c.id===p.from&&c.production_id===m.from)&&concerts.get(p.to)?.production_id===m.to),"merged production archive mismatch "+m.from);
+    check(Array.isArray(g.citations),"merged citations "+m.from);
+    for(const c of g.citations){check(obj(c.evidence),"merged evidence");for(const [k,v] of Object.entries(c.evidence)){check(evidenceFields.includes(k),"merged evidence field");decode(v,k)}}
+  }
   const {sources:_,...rest}=raw;
-  return {...rest,concerts:order.map(id=>concerts.get(id))}
+  return {...rest,concerts:order.map(id=>concerts.get(id)),...(merges.length?{production_aliases:productionAliases,concert_aliases:concertAliases}:{} )}
 }
 // Deployed site has a generated read model, local checkout falls back to split files.
 // A damaged generated file is an error, not a silent fallback.

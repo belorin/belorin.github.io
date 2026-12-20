@@ -2058,7 +2058,6 @@
     "book-gjjn-tobagi-13",
     "book-gjjn-tobagi-14",
     "book-gjjn-iwon-12",
-    "book-gjjn-y-6",
     "book-gjjn-y-9",
     "book-gjjn-y-10",
     "book-gjjn-drama-studio-02",
@@ -2281,8 +2280,6 @@
     "book-gjjn-national-2-adf9-b2e8-20-d604-c7a5",
     "book-gjjn-national-2-adf9-b2e8-20-c608-d6c4",
     "book-gjjn-national-2-bd80-c0b0-20-b808-d37c-d130-b9ac-c2dc-c2a4-d15c",
-    "book-gjjn-national-6-baa9-d3ec-adf9-d611",
-    "book-gjjn-national-7-baa9-d3ec-20-adf9-d611",
     "book-gjjn-national-8-adf9-b2e8-20-ac70-c6b8",
     "book-gjjn-p304-f14-water",
     "book-gjjn-iwon-05a",
@@ -2451,14 +2448,11 @@
     "book-gjjn-p289-miam-9",
     "book-gjjn-p289-miam-10",
     "book-gjjn-p289-miam-11",
-    "book-gjjn-p289-seon-11",
     "book-gjjn-p289-seon-12",
     "book-gjjn-p289-seon-13",
     "book-gjjn-p290-seon-1",
     "book-gjjn-p290-seon-2",
     "book-gjjn-p290-seon-4",
-    "book-gjjn-p290-seon-5",
-    "book-gjjn-p290-seon-8",
     "book-gjjn-p290-seon-9",
     "book-gjjn-p290-seon-11",
     "book-gjjn-p290-seon-12",
@@ -6203,7 +6197,6 @@
     "book-gjjn-tobagi-13-1",
     "book-gjjn-tobagi-14-1",
     "book-gjjn-iwon-12-1",
-    "book-gjjn-y-6-1",
     "book-gjjn-y-9-1",
     "book-gjjn-y-10-1",
     "book-gjjn-drama-studio-02-1",
@@ -6426,8 +6419,6 @@
     "book-gjjn-national-2-adf9-b2e8-20-d604-c7a5-1",
     "book-gjjn-national-2-adf9-b2e8-20-c608-d6c4-1",
     "book-gjjn-national-2-bd80-c0b0-20-b808-d37c-d130-b9ac-c2dc-c2a4-d15c-1",
-    "book-gjjn-national-6-baa9-d3ec-adf9-d611-1",
-    "book-gjjn-national-7-baa9-d3ec-20-adf9-d611-1",
     "book-gjjn-national-8-adf9-b2e8-20-ac70-c6b8-1",
     "book-gjjn-p304-f14-water-1",
     "book-gjjn-iwon-05a-1",
@@ -6596,14 +6587,11 @@
     "book-gjjn-p289-miam-9-1",
     "book-gjjn-p289-miam-10-1",
     "book-gjjn-p289-miam-11-1",
-    "book-gjjn-p289-seon-11-1",
     "book-gjjn-p289-seon-12-1",
     "book-gjjn-p289-seon-13-1",
     "book-gjjn-p290-seon-1-1",
     "book-gjjn-p290-seon-2-1",
     "book-gjjn-p290-seon-4-1",
-    "book-gjjn-p290-seon-5-1",
-    "book-gjjn-p290-seon-8-1",
     "book-gjjn-p290-seon-9-1",
     "book-gjjn-p290-seon-11-1",
     "book-gjjn-p290-seon-12-1",
@@ -6789,5 +6777,85 @@
     "book-gjjn-p284-cnu-25-1",
     "book-gjjn-p284-cnu-26-1",
     "book-gjjn-p284-cnu-27-1"
+  ],
+  "merged_productions": [
+    {
+      "from": "book-gjjn-y-6",
+      "to": "thesis-y-t3-027",
+      "concerts": [
+        {
+          "from": "book-gjjn-y-6-1",
+          "to": "thesis-y-t3-027-1"
+        }
+      ],
+      "merged_on": "2026-12-20",
+      "reason": "1981.12.16–20 일정, 작가·연출·단체 일치",
+      "archived_credit": true
+    },
+    {
+      "from": "book-gjjn-p289-seon-11",
+      "to": "mokpo-thesis-046",
+      "concerts": [
+        {
+          "from": "book-gjjn-p289-seon-11-1",
+          "to": "mokpo-thesis-046-1"
+        }
+      ],
+      "merged_on": "2026-12-20",
+      "reason": "1976.10 동일 단체·제목·월",
+      "archived_credit": false
+    },
+    {
+      "from": "book-gjjn-p290-seon-5",
+      "to": "mokpo-thesis-081",
+      "concerts": [
+        {
+          "from": "book-gjjn-p290-seon-5-1",
+          "to": "mokpo-thesis-081-1"
+        }
+      ],
+      "merged_on": "2026-12-20",
+      "reason": "1989.12 동일 단체·제목·월",
+      "archived_credit": false
+    },
+    {
+      "from": "book-gjjn-p290-seon-8",
+      "to": "mokpo-thesis-088",
+      "concerts": [
+        {
+          "from": "book-gjjn-p290-seon-8-1",
+          "to": "mokpo-thesis-088-1"
+        }
+      ],
+      "merged_on": "2026-12-20",
+      "reason": "1991.5 동일 단체·제목·월; 7월 일정 별도",
+      "archived_credit": false
+    },
+    {
+      "from": "book-gjjn-national-6-baa9-d3ec-adf9-d611",
+      "to": "mokpo-thesis-075",
+      "concerts": [
+        {
+          "from": "book-gjjn-national-6-baa9-d3ec-adf9-d611-1",
+          "to": "mokpo-thesis-075-1"
+        }
+      ],
+      "merged_on": "2026-12-20",
+      "reason": "1988 제6회 전국연극제 동일 작품·단체·수상",
+      "archived_credit": false
+    },
+    {
+      "from": "book-gjjn-national-7-baa9-d3ec-20-adf9-d611",
+      "to": "mokpo-thesis-076",
+      "concerts": [
+        {
+          "from": "book-gjjn-national-7-baa9-d3ec-20-adf9-d611-1",
+          "to": "mokpo-thesis-076-1"
+        }
+      ],
+      "merged_on": "2026-12-20",
+      "reason": "1989 제7회 전국연극제 동일 작품·단체·수상",
+      "archived_credit": false
+    }
   ]
 }

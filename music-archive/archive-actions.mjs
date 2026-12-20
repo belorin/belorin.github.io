@@ -79,6 +79,7 @@ export function actionEngine(data,metrics=null,{readOnly=false,queryIndex=null}=
   function groupFor(c){
     const prod=c.production_id!==undefined, key=id(prod?c.production_id:c.id);
     const p="concerts/"+(prod?"":"standalone/")+key+".json";
+    check(!(cm().merged_productions??[]).some(m=>m.from===key||m.concerts.some(x=>x.from===c.id)),"Retired ID cannot be reused: "+key);
     const ids=prod?cm().production_ids:cm().standalone_ids;
     if(!ids.includes(key)){create(p,{id:key,kind:prod?"production":"standalone",citations:[],concerts:[]});ids.push(key)}
     return read(p);
@@ -130,7 +131,7 @@ export function actionEngine(data,metrics=null,{readOnly=false,queryIndex=null}=
         const source_ids=[...new Set([...(entry.source_ids??[]),...sources.map(s=>source(s.url,s))])];
         const review=normalizeSourceReview({...entry,source_ids}),ledger=read("source-reviews.json");
         append(ledger.reviews,review);
-        validateSourceReviews(ledger,sm().source_ids,[...cm().production_ids,...cm().standalone_ids]);
+        validateSourceReviews(ledger,sm().source_ids,[...cm().production_ids,...cm().standalone_ids,...(cm().merged_productions??[]).map(m=>m.from)]);
         return review.id;
       }
       case "recordResearchOutcome":{
@@ -225,6 +226,7 @@ export function actionEngine(data,metrics=null,{readOnly=false,queryIndex=null}=
       case "addConcert":{
         const {facts,evidence}=split(v);id(facts.id);
         check(facts.title&&typeof facts.date==="string"&&Array.isArray(facts.ensemble_ids)&&Array.isArray(facts.work_ids),"Concert requires title/date/ensemble_ids/work_ids");
+        check(!(cm().merged_productions??[]).some(m=>m.from===facts.production_id||m.concerts.some(x=>x.from===facts.id)),"Retired concert ID cannot be reused");
         const g=cm().concert_ids.includes(facts.id)?findConcert(facts.id).g:groupFor(facts);
         const ref=citation(g,evidence);if(ref)facts.citation_id=ref;
         if(cm().concert_ids.includes(facts.id)){check(equal(need(g.concerts,facts.id),facts),"Existing concert differs: "+facts.id);return facts.id}

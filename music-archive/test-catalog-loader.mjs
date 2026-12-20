@@ -11,3 +11,15 @@ for(const [mutate,pattern] of [[d=>d["concerts/p.json"].concerts[1].citation_id=
   const bad=structuredClone(docs);mutate(bad);await assert.rejects(()=>loadCatalog(raw,p=>bad[p]),pattern)
 }
 console.log("Catalog loader tests passed");
+
+const merged=structuredClone(docs);
+merged["concerts/index.json"].merged_productions=[{from:"old-p",to:"p",concerts:[{from:"old-a",to:"a"}],merged_on:"2026-12-20",reason:"same performance",archived_credit:false}];
+merged["concerts/old-p.json"]={id:"old-p",kind:"production",citations:[],concerts:[{id:"old-a",production_id:"old-p"}]};
+const mergedRead=()=>loadCatalog(raw,p=>merged[p],{strict:true});
+const resolved=await mergedRead();
+assert.equal(resolved.concerts.length,3);
+assert.equal(resolved.production_aliases["old-p"],"p");
+assert.equal(resolved.concert_aliases["old-a"],"a");
+merged["concerts/index.json"].merged_productions[0].concerts[0].to="s";
+await assert.rejects(mergedRead,/merged production archive mismatch/);
+console.log("Merged production count and archive validation passed");
