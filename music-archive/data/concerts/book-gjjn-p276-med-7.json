@@ -1,0 +1,40 @@
+{
+  "id": "book-gjjn-p276-med-7",
+  "kind": "production",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-001886"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "한옥근 『광주·전남 연극사』(금호문화, 1994), p.276. 사용자 촬영 실물 판독; URL은 서지 참조. 조선대학교 의과대학 의대극회 24회; 《유랑극단》; 원문 날짜 1985.9.12~13; 작/구성 이근삼; 연출 김신종.  기간은 시작 앵커, 실제 회차·배우·장소 미확인. 불확실한 표기는 (?) 표시."
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "id": "book-gjjn-p276-med-7-1",
+      "production_id": "book-gjjn-p276-med-7",
+      "session_number": 1,
+      "series_number": "24회",
+      "title": "유랑극단",
+      "genre": "theatre",
+      "date": "1985-09-12",
+      "ensemble_ids": [
+        "book-gjjn-chosun-medical-drama"
+      ],
+      "work_ids": [
+        "book-gjjn-work-p276-med-7"
+      ],
+      "venue_ids": [],
+      "session_count_unknown": true,
+      "performance_status": "historical_schedule_unverified",
+      "citation_id": "cite-001"
+    }
+  ]
+}

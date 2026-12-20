@@ -1,0 +1,40 @@
+{
+  "id": "book-gjjn-p281-de-19",
+  "kind": "production",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-001886"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "한옥근 『광주·전남 연극사』(금호문화, 1994), p.281. 사용자 촬영 실물 판독; URL은 서지 참조. 조선대 치대극회 예학 21회; 《오장군의 발톱》; 원문 날짜 1990.2.22~23; 작/구성 박조열; 연출 조갑주. 회차와 날짜 역전 원문 보존 기간은 시작 앵커, 실제 회차·배우·장소 미확인. 불확실한 표기는 (?) 표시."
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "id": "book-gjjn-p281-de-19-1",
+      "production_id": "book-gjjn-p281-de-19",
+      "session_number": 1,
+      "series_number": "21회",
+      "title": "오장군의 발톱",
+      "genre": "theatre",
+      "date": "1990-02-22",
+      "ensemble_ids": [
+        "book-gjjn-chosun-dental-yehak"
+      ],
+      "work_ids": [
+        "book-gjjn-work-p281-de-19"
+      ],
+      "venue_ids": [],
+      "session_count_unknown": true,
+      "performance_status": "historical_schedule_unverified",
+      "citation_id": "cite-001"
+    }
+  ]
+}

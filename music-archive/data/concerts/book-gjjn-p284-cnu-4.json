@@ -1,0 +1,40 @@
+{
+  "id": "book-gjjn-p284-cnu-4",
+  "kind": "production",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-001886"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "한옥근 『광주·전남 연극사』(금호문화, 1994), p.284. 사용자 촬영 실물 판독; URL은 서지 참조. 전대극회 37회; 《무덤없는 주검》; 원문 날짜 1980.12; 작/구성 J.P사르트르; 연출 최재근.  기간은 시작 앵커, 실제 회차·배우·장소 미확인. 불확실한 표기는 (?) 표시."
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "id": "book-gjjn-p284-cnu-4-1",
+      "production_id": "book-gjjn-p284-cnu-4",
+      "session_number": 1,
+      "series_number": "37회",
+      "title": "무덤없는 주검",
+      "genre": "theatre",
+      "date": "1980-12",
+      "ensemble_ids": [
+        "cnu-drama-club"
+      ],
+      "work_ids": [
+        "book-gjjn-work-p284-cnu-4"
+      ],
+      "venue_ids": [],
+      "session_count_unknown": true,
+      "performance_status": "historical_schedule_unverified",
+      "citation_id": "cite-001"
+    }
+  ]
+}

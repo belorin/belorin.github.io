@@ -1,0 +1,40 @@
+{
+  "id": "book-gjjn-p282-lit-12",
+  "kind": "production",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-001886"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "한옥근 『광주·전남 연극사』(금호문화, 1994), p.282. 사용자 촬영 실물 판독; URL은 서지 참조. 조선대 극문학연구회 12회; 《달집》; 원문 날짜 1989.11; 작/구성 노경식; 연출 김성록.  기간은 시작 앵커, 실제 회차·배우·장소 미확인. 불확실한 표기는 (?) 표시."
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "id": "book-gjjn-p282-lit-12-1",
+      "production_id": "book-gjjn-p282-lit-12",
+      "session_number": 1,
+      "series_number": "12회",
+      "title": "달집",
+      "genre": "theatre",
+      "date": "1989-11",
+      "ensemble_ids": [
+        "book-gjjn-chosun-dramatic-literature"
+      ],
+      "work_ids": [
+        "book-gjjn-work-p288-yein-1"
+      ],
+      "venue_ids": [],
+      "session_count_unknown": true,
+      "performance_status": "historical_schedule_unverified",
+      "citation_id": "cite-001"
+    }
+  ]
+}

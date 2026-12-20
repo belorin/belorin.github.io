@@ -1,0 +1,40 @@
+{
+  "id": "book-gjjn-p281-de-7",
+  "kind": "production",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-001886"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "한옥근 『광주·전남 연극사』(금호문화, 1994), p.281. 사용자 촬영 실물 판독; URL은 서지 참조. 조선대 치대극회 예학 9회; 《쥐 덫》; 원문 날짜 1984.3.22~23; 작/구성 아가사 크리스티; 연출 김문갑.  기간은 시작 앵커, 실제 회차·배우·장소 미확인. 불확실한 표기는 (?) 표시."
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "id": "book-gjjn-p281-de-7-1",
+      "production_id": "book-gjjn-p281-de-7",
+      "session_number": 1,
+      "series_number": "9회",
+      "title": "쥐 덫",
+      "genre": "theatre",
+      "date": "1984-03-22",
+      "ensemble_ids": [
+        "book-gjjn-chosun-dental-yehak"
+      ],
+      "work_ids": [
+        "book-gjjn-work-p287-yein-3"
+      ],
+      "venue_ids": [],
+      "session_count_unknown": true,
+      "performance_status": "historical_schedule_unverified",
+      "citation_id": "cite-001"
+    }
+  ]
+}

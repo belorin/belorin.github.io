@@ -1,0 +1,40 @@
+{
+  "id": "book-gjjn-p277-ph-12",
+  "kind": "production",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-001886"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "한옥근 『광주·전남 연극사』(금호문화, 1994), p.277. 사용자 촬영 실물 판독; URL은 서지 참조. 조선대 약학대학 약대극회 11회; 《임금일》; 원문 날짜 1986.3.21; 작/구성 오태영; 연출 이형승.  기간은 시작 앵커, 실제 회차·배우·장소 미확인. 불확실한 표기는 (?) 표시."
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "id": "book-gjjn-p277-ph-12-1",
+      "production_id": "book-gjjn-p277-ph-12",
+      "session_number": 1,
+      "series_number": "11회",
+      "title": "임금일",
+      "genre": "theatre",
+      "date": "1986-03-21",
+      "ensemble_ids": [
+        "book-gjjn-chosun-pharmacy-drama"
+      ],
+      "work_ids": [
+        "book-gjjn-work-p277-ph-12"
+      ],
+      "venue_ids": [],
+      "session_count_unknown": true,
+      "performance_status": "historical_schedule_unverified",
+      "citation_id": "cite-001"
+    }
+  ]
+}

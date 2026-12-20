@@ -1,0 +1,40 @@
+{
+  "id": "book-gjjn-p284-cnu-25",
+  "kind": "production",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-001886"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "한옥근 『광주·전남 연극사』(금호문화, 1994), p.284. 사용자 촬영 실물 판독; URL은 서지 참조. 전대극회 58회; 《적》; 원문 날짜 1988.10; 작/구성 막심고리끼; 연출 박병욱.  기간은 시작 앵커, 실제 회차·배우·장소 미확인. 불확실한 표기는 (?) 표시."
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "id": "book-gjjn-p284-cnu-25-1",
+      "production_id": "book-gjjn-p284-cnu-25",
+      "session_number": 1,
+      "series_number": "58회",
+      "title": "적",
+      "genre": "theatre",
+      "date": "1988-10",
+      "ensemble_ids": [
+        "cnu-drama-club"
+      ],
+      "work_ids": [
+        "book-gjjn-work-p284-cnu-25"
+      ],
+      "venue_ids": [],
+      "session_count_unknown": true,
+      "performance_status": "historical_schedule_unverified",
+      "citation_id": "cite-001"
+    }
+  ]
+}
