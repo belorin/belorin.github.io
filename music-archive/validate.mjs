@@ -21,8 +21,8 @@ if(rawCatalog.profile_reverse_index?.manifest){
 console.log("Reverse split catalog loaded:",cat.profile_reverse_index?.batches.length||0);
 const sm=read("./data/sources/index.json"),cm=read("./data/concerts/index.json");
 console.log("Research outcomes validated:",validateResearchOutcomes(read("./data/research-outcomes.json"),sm.source_ids));
-console.log("Source reviews validated:",validateSourceReviews(read("./data/source-reviews.json"),sm.source_ids,[...cm.production_ids,...cm.standalone_ids]));
-console.log("Canonical catalog:",{sources:sm.source_ids.length,productions:cm.production_ids.length,standalone:cm.standalone_ids.length,citations:[...cm.production_ids.map(id=>"concerts/"+id+".json"),...cm.standalone_ids.map(id=>"concerts/standalone/"+id+".json")].reduce((n,p)=>n+read("./data/"+p).citations.length,0),works:cat.works.length,persons:cat.persons.length});
+console.log("Source reviews validated:",validateSourceReviews(read("./data/source-reviews.json"),sm.source_ids,[...cm.production_ids,...cm.standalone_ids,...(cm.merged_productions??[]).map(m=>m.from)]));
+console.log("Canonical catalog:",{sources:sm.source_ids.length,productions:cm.production_ids.length,merged_productions:(cm.merged_productions??[]).length,standalone:cm.standalone_ids.length,citations:[...cm.production_ids.map(id=>"concerts/"+id+".json"),...cm.standalone_ids.map(id=>"concerts/standalone/"+id+".json")].reduce((n,p)=>n+read("./data/"+p).citations.length,0),works:cat.works.length,persons:cat.persons.length});
 console.log("Venue registry validated:",validateVenues(cat));
 const rs=cat.roster_ids.map(id=>read("./data/rosters/"+id+".json"));
 console.log("Music archive validated:",validate(cat,rs));
@@ -45,4 +45,4 @@ import {existsSync} from "node:fs";
 // Staged action runs copy only the archive; the wiki manifest check runs in the full checkout.
 const wikiManifest=new URL("../wiki/manifest.json",import.meta.url);
 const wikiIds=existsSync(wikiManifest)?new Set(JSON.parse(readFileSync(wikiManifest,"utf8")).documents.map(d=>d.id)):null;
-console.log("Ensemble registry validated:",validateEnsembles(cat,{sourceIds:new Set(sm.source_ids),wikiIds,rosterIds:new Set(cat.roster_ids),productionIds:new Set([...cm.production_ids,...(cat.production_credit_ids||[])])}));
+console.log("Ensemble registry validated:",validateEnsembles(cat,{sourceIds:new Set(sm.source_ids),wikiIds,rosterIds:new Set(cat.roster_ids),productionIds:new Set([...cm.production_ids,...(cm.merged_productions??[]).map(m=>m.from),...(cat.production_credit_ids||[])])}));
