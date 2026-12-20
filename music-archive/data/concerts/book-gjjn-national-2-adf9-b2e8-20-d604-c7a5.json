@@ -1,0 +1,43 @@
+{
+  "id": "book-gjjn-national-2-adf9-b2e8-20-d604-c7a5",
+  "kind": "production",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-001886"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "한옥근 『광주·전남 연극사』(금호문화, 1994), p.309. 사용자 제공 실물 사진 판독. URL은 서지 참조. 제2회 전국연극제 1984.6.1~12, 광주 남도예술회관; 극단 현장 《상방》 장려상 전라남도지사상;  개별 공연일·배우 미확인. 수상 기록에 근거한 참가 일정 앵커."
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "id": "book-gjjn-national-2-adf9-b2e8-20-d604-c7a5-1",
+      "production_id": "book-gjjn-national-2-adf9-b2e8-20-d604-c7a5",
+      "session_number": 1,
+      "series_number": "제2회 전국연극제",
+      "title": "상방",
+      "genre": "theatre",
+      "date": "1984",
+      "ensemble_ids": [
+        "book-gjjn-fest-team-adf9-b2e8-20-d604-c7a5"
+      ],
+      "work_ids": [
+        "book-gjjn-fest-work-national-2-adf9-b2e8-20-d604-c7a5"
+      ],
+      "venue_ids": [
+        "namdo-arts-hall"
+      ],
+      "session_count_unknown": true,
+      "performance_status": "historical_schedule_unverified",
+      "venue": "남도예술회관",
+      "citation_id": "cite-001"
+    }
+  ]
+}

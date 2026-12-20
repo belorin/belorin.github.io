@@ -1,0 +1,43 @@
+{
+  "id": "book-gjjn-national-2-bd80-c0b0-20-b808-d37c-d130-b9ac-c2dc-c2a4-d15c",
+  "kind": "production",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-001886"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "한옥근 『광주·전남 연극사』(금호문화, 1994), p.309. 사용자 제공 실물 사진 판독. URL은 서지 참조. 제2회 전국연극제 1984.6.1~12, 광주 남도예술회관; 부산 레퍼터리시스템 《박수바람을 타다》 장려상 동아그룹 예음회장상;  개별 공연일·배우 미확인. 수상 기록에 근거한 참가 일정 앵커."
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "id": "book-gjjn-national-2-bd80-c0b0-20-b808-d37c-d130-b9ac-c2dc-c2a4-d15c-1",
+      "production_id": "book-gjjn-national-2-bd80-c0b0-20-b808-d37c-d130-b9ac-c2dc-c2a4-d15c",
+      "session_number": 1,
+      "series_number": "제2회 전국연극제",
+      "title": "박수바람을 타다",
+      "genre": "theatre",
+      "date": "1984",
+      "ensemble_ids": [
+        "book-gjjn-fest-team-bd80-c0b0-20-b808-d37c-d130-b9ac-c2dc-c2a4-d15c"
+      ],
+      "work_ids": [
+        "book-gjjn-fest-work-national-2-bd80-c0b0-20-b808-d37c-d130-b9ac-c2dc-c2a4-d15c"
+      ],
+      "venue_ids": [
+        "namdo-arts-hall"
+      ],
+      "session_count_unknown": true,
+      "performance_status": "historical_schedule_unverified",
+      "venue": "남도예술회관",
+      "citation_id": "cite-001"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "id": "book-gjjn-p307-f20-1",
+  "kind": "production",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-001886"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "한옥근 『광주·전남 연극사』(금호문화, 1994), p.307. 사용자 제공 실물 사진 판독. URL은 서지 참조. 제20회 학생연극제 참가팀 탈무대극회; 참가작 쑥굴레떡; 작 차범석; 연출 박윤모; 출연자란 이철주 조영철 김영환; 입상 단체우수상(일반); 대회 기간 1975.11.3~4, 장소 광주학생회관; 개별 일자 미확인. "
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "id": "book-gjjn-p307-f20-1-1",
+      "production_id": "book-gjjn-p307-f20-1",
+      "session_number": 1,
+      "series_number": "제20회 학생연극제",
+      "title": "쑥굴레떡",
+      "genre": "theatre",
+      "date": "1975-11",
+      "ensemble_ids": [
+        "book-gjjn-fest-team-d0c8-bb34-b300-adf9-d68c"
+      ],
+      "work_ids": [
+        "book-gjjn-fest-work-p307-f20-1"
+      ],
+      "venue_ids": [
+        "gwangju-student-hall"
+      ],
+      "session_count_unknown": true,
+      "performance_status": "historical_schedule_unverified",
+      "venue": "광주학생회관",
+      "citation_id": "cite-001"
+    }
+  ]
+}

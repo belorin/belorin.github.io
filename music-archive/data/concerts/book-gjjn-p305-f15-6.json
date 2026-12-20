@@ -1,0 +1,43 @@
+{
+  "id": "book-gjjn-p305-f15-6",
+  "kind": "production",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-001886"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "한옥근 『광주·전남 연극사』(금호문화, 1994), p.305. 사용자 제공 실물 사진 판독. URL은 서지 참조. 제15회 학생연극제 참가팀 보성봉산극회; 참가작 이열; 작 조성현; 연출 조영택; 출연자란 미기재; 입상 미기재; 대회 기간 1970.11.4~6, 장소 광주학생회관; 개별 일자 미확인. "
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "id": "book-gjjn-p305-f15-6-1",
+      "production_id": "book-gjjn-p305-f15-6",
+      "session_number": 1,
+      "series_number": "제15회 학생연극제",
+      "title": "이열",
+      "genre": "theatre",
+      "date": "1970-11",
+      "ensemble_ids": [
+        "book-gjjn-fest-team-bcf4-c131-bd09-c0b0-adf9-d68c"
+      ],
+      "work_ids": [
+        "book-gjjn-fest-work-p305-f15-6"
+      ],
+      "venue_ids": [
+        "gwangju-student-hall"
+      ],
+      "session_count_unknown": true,
+      "performance_status": "historical_schedule_unverified",
+      "venue": "광주학생회관",
+      "citation_id": "cite-001"
+    }
+  ]
+}

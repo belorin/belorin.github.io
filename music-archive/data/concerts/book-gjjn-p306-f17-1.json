@@ -1,0 +1,43 @@
+{
+  "id": "book-gjjn-p306-f17-1",
+  "kind": "production",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-001886"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "한옥근 『광주·전남 연극사』(금호문화, 1994), p.306. 사용자 제공 실물 사진 판독. URL은 서지 참조. 제17회 학생연극제 참가팀 서울연극학교대학부; 참가작 불모지; 작 차범석; 연출 박찬석; 출연자란 김준희 박연욱 장인철 송경애; 입상 일반부 단체우수상 연기최고상; 대회 기간 1972.11.1~3, 장소 광주학생회관; 개별 일자 미확인. "
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "id": "book-gjjn-p306-f17-1-1",
+      "production_id": "book-gjjn-p306-f17-1",
+      "session_number": 1,
+      "series_number": "제17회 학생연극제",
+      "title": "불모지",
+      "genre": "theatre",
+      "date": "1972-11",
+      "ensemble_ids": [
+        "book-gjjn-fest-team-c11c-c6b8-c5f0-adf9-d559-ad50-b300-d559-bd80"
+      ],
+      "work_ids": [
+        "mokpo-thesis-069-work"
+      ],
+      "venue_ids": [
+        "gwangju-student-hall"
+      ],
+      "session_count_unknown": true,
+      "performance_status": "historical_schedule_unverified",
+      "venue": "광주학생회관",
+      "citation_id": "cite-001"
+    }
+  ]
+}
