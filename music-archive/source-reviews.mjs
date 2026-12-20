@@ -73,3 +73,40 @@ export function findResearchLeads(read,o={}){
  const q=norm(o.query??"");
  return {...page(latestLeads(read("source-reviews.json").reviews).filter(l=>statusesWanted.includes(l.status)&&(!q||norm(l.title+" "+l.note+" "+l.source_title).includes(q))),o),notice:"Advisory queue; human and discarded are excluded by default. No automatic blocking of research."};
 }
+
+// Source-bound work references and schedule notices. These never generate appearances or identity links.
+export function validateWorkCitations(source,seen=new Set(),sourceIds){
+  const sections=source.work_citations??[]
+  check(Array.isArray(sections),"Invalid work citations")
+  for(const group of sections){
+    check(list(group.additional_source_ids??[],x=>/^src-\d+$/.test(x)&&x!==source.id&&(!sourceIds||sourceIds.has(x))),"Invalid additional sources")
+    check(str(group.label,300)&&date(group.checked_on)&&str(group.scope,500)&&str(group.note)&&
+      group.transcription_review==="pending"&&Array.isArray(group.works)&&group.works.length,"Invalid citation scope")
+    for(const w of group.works){
+      check((w.notice_status===undefined||["cancelled","postponed"].includes(w.notice_status))&&id(w.id)&&!seen.has(w.id)&&str(w.title,300)&&str(w.basis)&&str(w.reported_as)&&
+        Object.entries(w).every(([key,v])=>["id","title","reported_as","company_text","date_text","venue_text","basis",
+          "cast_text","crew_text","conflict","unknown","evidence_levels","notice_status"].includes(key)&&typeof v==="string"&&v.length<=2000),
+        "Invalid source work "+w.id)
+      seen.add(w.id)
+    }
+  }
+  return seen
+}
+export function findSourceWorks(read,o={}){
+  const q=norm(o.query)
+  check(q||o.source_id,"Specify query or source_id")
+  const ids=read("sources/index.json").source_ids
+  if(o.source_id)check(ids.includes(o.source_id),"Unknown source")
+  const out=[]
+  for(const sid of o.source_id?[o.source_id]:ids){
+    const s=read("sources/"+sid+".json")
+    for(const section of s.work_citations||[]){
+      const {works,...evidence}=section
+      for(const w of works){
+        if(q&&!norm([section.label,w.title,w.company_text,w.date_text,w.venue_text,w.cast_text,w.crew_text,w.basis,w.conflict,w.unknown,w.notice_status].join(" ")).includes(q))continue
+        out.push({source_id:sid,url:s.url,...evidence,...w})
+      }
+    }
+  }
+  return {...page(out,o),notice:"약력·작품 목록 및 취소·연기 공지의 표기. 특정 제작, 동일인, 실제 출연을 확정하지 않음."}
+}

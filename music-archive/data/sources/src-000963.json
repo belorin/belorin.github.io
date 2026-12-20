@@ -2,5 +2,41 @@
   "id": "src-000963",
   "url": "https://gjart.gwangju.go.kr/srv/download?p_oper=files&M_SYSCODE=gjart&M_PACODE=gjartwebzine&M_PANUM=4307&M_FILENUM=14805",
   "type": null,
-  "accessed_on": "2026-12-13"
+  "accessed_on": "2026-12-13",
+  "work_citations": [
+    {
+      "label": "광주문화예술회관 웹진 그랑께 2021년 1·2월호 통권 190호",
+      "additional_source_ids": [
+        "src-000715",
+        "src-001489",
+        "src-001490",
+        "src-001487",
+        "src-001491",
+        "src-001492",
+        "src-001493",
+        "src-001494",
+        "src-001495",
+        "src-001155",
+        "src-001496",
+        "src-001497"
+      ],
+      "checked_on": "2026-12-13",
+      "scope": "Muse 합본 5 conflict~conflict6의 상충 검토 보고. 독립 재열람하지 않음. 스니펫·열람 실패·이미지·원문 등 제공 확인 수준을 각 단서에 보존.",
+      "note": "원문·스니펫 등의 출처별 확인 수준과 상충·미확인 항목을 보존. 보고상의 해소는 정본 변경 또는 동일인 확정을 의미하지 않는다. 30개 초과 출처는 단서 본문 참조.",
+      "transcription_review": "pending",
+      "works": [
+        {
+          "id": "muse-b5-conflict-observation-05b5c60540c29efb",
+          "reported_as": "correction",
+          "title": "환상음악극 리틀뮤지션",
+          "date_text": "2021-05-11",
+          "basis": "취소/교체 공연, 명단 없음",
+          "conflict": "해소: 190호 예고 리틀뮤지션(2021-05-11)은 193호에서 같은 날짜·시간 매직드로잉 가족극 두들팝으로 교체 표기되고, 기존 조사에서 전당 페이지 '<취소> 리틀뮤지션'이 확인됨. 리틀뮤지션은 실제 개최 없이 취소·교체된 것으로 판정, 두들팝 명단을 복사하지 않음.",
+          "unknown": "취소 사유",
+          "evidence_levels": "original https://gjart.gwangju.go.kr/srv/download?p_oper=files&M_SYSCODE=gjart&M_PACODE=gjartwebzine&M_PANUM=4307&M_FILENUM=14805",
+          "notice_status": "cancelled"
+        }
+      ]
+    }
+  ]
 }

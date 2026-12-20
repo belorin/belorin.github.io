@@ -2,5 +2,102 @@
   "id": "src-000955",
   "url": "https://www.acc.go.kr/main/performance.do?PID=0102&action=Read&bnkey=EM_0000002361",
   "type": "institution",
-  "accessed_on": "2026-12-13"
+  "accessed_on": "2026-12-13",
+  "work_citations": [
+    {
+      "label": "ACC 연극 소 김대웅 프로필",
+      "checked_on": "2026-12-13",
+      "scope": "Muse 합본 5 배우 역추적 38~67차 원문·이미지 열람 보고 검토. 독립 재열람하지 않음. 아래 관측의 세부 사항이 이 출처 하나로 확정된 것은 아님.",
+      "note": "동일 출처의 조사 관측 및 미확인 사항 보존. 동명이인·제작 동일성·배역·실제 출연은 별도 검증 대상이며 정본 사실로 자동 승격하지 않는다.",
+      "transcription_review": "pending",
+      "works": [
+        {
+          "id": "muse-b5-observation-ce8bb286b141cd82",
+          "reported_as": "new",
+          "title": "청춘수업",
+          "date_text": "2012",
+          "venue_text": "두산아트센터",
+          "basis": "ACC 연극 소 페이지 김대웅 프로필 약력 언급",
+          "cast_text": "김대웅",
+          "unknown": "[\"배역\",\"정확한 기간\",\"극단\"]"
+        },
+        {
+          "id": "muse-b5-observation-143d24b0c0192dfc",
+          "reported_as": "new",
+          "title": "청춘인터뷰",
+          "date_text": "2014",
+          "venue_text": "예술의전당 자유소극장",
+          "basis": "ACC 연극 소 페이지 김대웅 프로필 약력 언급",
+          "cast_text": "김대웅",
+          "unknown": "[\"배역\",\"정확한 기간\",\"극단\"]"
+        },
+        {
+          "id": "muse-b5-observation-d3a3e06c24d8fe1e",
+          "reported_as": "new",
+          "title": "쿵짝",
+          "company_text": "공연배달서비스 간다 공동제작 계열",
+          "date_text": "2016",
+          "venue_text": "국립아시아문화전당 외",
+          "basis": "ACC 연극 소 페이지 김대웅 프로필 약력 언급",
+          "cast_text": "김대웅(점순 닭)",
+          "unknown": "[\"정확한 기간\",\"회차\"]"
+        },
+        {
+          "id": "muse-b5-observation-b40e1ec1530a0efb",
+          "reported_as": "new",
+          "title": "쿵짝-얼쑤",
+          "date_text": "2018",
+          "venue_text": "대학로 자유극장",
+          "basis": "ACC 프로필 약력 + 프레스콜 기사 출연 명단 일부",
+          "cast_text": "김대웅(봄봄 나)",
+          "crew_text": "우상욱(연출)",
+          "unknown": "[\"정확한 기간\"]"
+        }
+      ]
+    },
+    {
+      "label": "ACC 공연 상세 연극 소",
+      "checked_on": "2026-12-13",
+      "scope": "Muse 합본 5 배우 웹진·ACC 역추적 w1~w5 원문·이미지 열람 보고 검토. 독립 재열람하지 않음. 아래 관측의 세부 사항이 이 출처 하나로 확정된 것은 아님.",
+      "note": "동일 출처의 조사 관측 및 미확인 사항 보존. 동명이인·제작 동일성·배역·실제 출연은 별도 검증 대상이며 정본 사실로 자동 승격하지 않는다.",
+      "transcription_review": "pending",
+      "works": [
+        {
+          "id": "muse-b5-observation-50402f9e39091ffe",
+          "reported_as": "new",
+          "title": "거울공주 평강이야기",
+          "company_text": "공연배달서비스 간다",
+          "date_text": "2017",
+          "venue_text": "대학로예술극장 소극장",
+          "basis": "제작 공통 공개 명단(기사+ACC 약력)",
+          "cast_text": "조원석(진·퍼커션)",
+          "crew_text": "민준호(작·연출)",
+          "unknown": "공연 시작일 미확인(2017-11-19까지)"
+        },
+        {
+          "id": "muse-b5-observation-1345acb5e15d4a47",
+          "reported_as": "new",
+          "title": "B클래스 (재연)",
+          "company_text": "스탠바이컴퍼니",
+          "date_text": "2018-05-03, 2018-07-15",
+          "venue_text": "대학로 수현재씨어터",
+          "basis": "제작 공통 공개 명단(기사+ACC 약력)",
+          "cast_text": "조원석(치아키)",
+          "crew_text": "오인하(작·연출)"
+        },
+        {
+          "id": "muse-b5-observation-c5aa2f5a498751e4",
+          "reported_as": "new",
+          "title": "우리 노래방 가서… 얘기 좀 할까?",
+          "company_text": "공연배달서비스 간다",
+          "date_text": "2018-08-25, 2018-09-01",
+          "venue_text": "고양아람누리 새라새극장",
+          "basis": "제작 공통 공개 명단(기사+ACC 약력). 마현진도 같은 아들 역으로 약력에 있어 교대/더블 여부 미확인",
+          "cast_text": "조원석(아들)",
+          "crew_text": "민준호(연출)",
+          "unknown": "아들 역 더블캐스팅 여부 미확인"
+        }
+      ]
+    }
+  ]
 }

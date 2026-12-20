@@ -2,5 +2,38 @@
   "id": "src-001249",
   "url": "https://gjart.gwangju.go.kr/srv/download?p_oper=files&M_SYSCODE=gjart&M_PACODE=gjartwebzine&M_PANUM=5457&M_FILENUM=17220",
   "type": "periodical",
-  "accessed_on": "2026-12-13"
+  "accessed_on": "2026-12-13",
+  "work_citations": [
+    {
+      "label": "그랑께 통권 200호 (2022년 1·2월호)",
+      "additional_source_ids": [
+        "src-001515",
+        "src-001536",
+        "src-001537",
+        "src-000685",
+        "src-001538",
+        "src-001260",
+        "src-000627"
+      ],
+      "checked_on": "2026-12-13",
+      "scope": "Muse 합본 5 conflict~conflict6의 상충 검토 보고. 독립 재열람하지 않음. 스니펫·열람 실패·이미지·원문 등 제공 확인 수준을 각 단서에 보존.",
+      "note": "원문·스니펫 등의 출처별 확인 수준과 상충·미확인 항목을 보존. 보고상의 해소는 정본 변경 또는 동일인 확정을 의미하지 않는다. 30개 초과 출처는 단서 본문 참조.",
+      "transcription_review": "pending",
+      "works": [
+        {
+          "id": "muse-b5-conflict-observation-ab9e1e24d1df66c2",
+          "reported_as": "correction",
+          "title": "광주시립창극단 수시공연 풍류 in 광주_북구",
+          "company_text": "광주시립창극단",
+          "date_text": "2022-03-18",
+          "venue_text": "광주북구문화센터",
+          "basis": "개인 명단 없음. 취소된 공연이라 실제 출연 없음",
+          "conflict": "[\"해소: 200호 2.26 예고에서 201호 3.18로 연기됐으나 공식 공연정보가 공연 취소로 표기됨. 오미크론 확산으로 2022-03-18 광주북구문화센터 공연이 취소돼 실제 공연은 없었음\"]",
+          "unknown": "[\"취소 전 예정 출연자 명단\"]",
+          "evidence_levels": "original https://gjart.gwangju.go.kr/srv/download?p_oper=files&M_SYSCODE=gjart&M_PACODE=gjartwebzine&M_PANUM=5457&M_FILENUM=17220 / original https://gjart.gwangju.go.kr/srv/download?p_oper=files&M_SYSCODE=gjart&M_PACODE=gjartwebzine&M_PANUM=5563&M_FILENUM=17384 / snippet https://gjart.gwangju.go.kr/ko/cmd.do?opencode=p05024&boper=view&bnum=5603",
+          "notice_status": "cancelled"
+        }
+      ]
+    }
+  ]
 }

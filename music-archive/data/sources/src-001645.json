@@ -2,5 +2,30 @@
   "id": "src-001645",
   "url": "https://gjart.gwangju.go.kr/ko/cmd.do?opencode=p01032&boper=view&bnum=3899",
   "type": null,
-  "accessed_on": "2026-12-13"
+  "accessed_on": "2026-12-13",
+  "work_citations": [
+    {
+      "label": "광주예술의전당 (공연취소) 알퐁스 도데의 별",
+      "checked_on": "2026-12-13",
+      "scope": "Muse 합본 5 conflict~conflict6의 상충 검토 보고. 독립 재열람하지 않음. 스니펫·열람 실패·이미지·원문 등 제공 확인 수준을 각 단서에 보존.",
+      "note": "원문·스니펫 등의 출처별 확인 수준과 상충·미확인 항목을 보존. 보고상의 해소는 정본 변경 또는 동일인 확정을 의미하지 않는다. 30개 초과 출처는 단서 본문 참조.",
+      "transcription_review": "pending",
+      "works": [
+        {
+          "id": "muse-b5-conflict-observation-41e941b950e78231",
+          "reported_as": "correction",
+          "title": "시각장애인을 위한 라이브 사운드 드라마 알퐁스 도데의 별",
+          "company_text": "경기아트센터",
+          "date_text": "2020-09-24",
+          "venue_text": "광주문화예술회관 소극장",
+          "basis": "명부 없음(취소된 예정 공연)",
+          "crew_text": "알퐁스 도데(원작)",
+          "conflict": "해소(날짜·취소): 원문 기간 2020-09-24(목) 11:00·15:00 소극장, 코로나로 취소, 경기아트센터 제작, 알퐁스 도데 단편 별 원작. 풀 날짜 2020-05-22는 시즌 예고 단계 날짜로 실제 예정일 아님. 구종회 총연출은 스니펫이라 crew 제외.",
+          "unknown": "출연 배우 개인명(취소로 실제 출연 없음), 총연출 원문. 필요 자료: 경기아트센터 원공연 프로그램.",
+          "evidence_levels": "original https://gjart.gwangju.go.kr/ko/cmd.do?opencode=p01032&boper=view&bnum=3899",
+          "notice_status": "cancelled"
+        }
+      ]
+    }
+  ]
 }

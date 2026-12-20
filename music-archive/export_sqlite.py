@@ -120,6 +120,15 @@ def main():
                 raise ValueError("Source roundtrip mismatch: " + rel)
         if {r[0] for r in db.execute("SELECT path FROM source_document")} != expected_paths:
             raise ValueError("Missing source documents")
+        # Biographical work references stay separate from appearances and attributed profiles.
+        db.execute("""CREATE VIEW source_work_citation AS
+          SELECT json_extract(w.value,'$.id') AS id, json_extract(CAST(d.content AS TEXT),'$.id') AS source_id,
+                 json_extract(g.value,'$.label') AS label, json_extract(g.value,'$.checked_on') AS checked_on,
+                 json_extract(w.value,'$.title') AS title, json_extract(w.value,'$.date_text') AS date_text,
+                 json_extract(w.value,'$.cast_text') AS cast_text, json_extract(w.value,'$.crew_text') AS crew_text,
+                 json_extract(w.value,'$.basis') AS basis, json_extract(w.value,'$.notice_status') AS notice_status, w.value AS citation_json
+          FROM source_document d, json_each(CAST(d.content AS TEXT),'$.work_citations') g, json_each(g.value,'$.works') w
+          WHERE d.path LIKE 'sources/src-%.json'""")
         def enrich(table, rows, columns=()):
             db.execute(f"ALTER TABLE {table} ADD COLUMN data_json TEXT")
             for name in columns:

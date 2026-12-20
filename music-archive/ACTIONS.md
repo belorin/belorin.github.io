@@ -233,3 +233,11 @@ findResearchTasks는 기존 task_key(해당 범위의 해시)를 유지하면서
 ### retireTransferredLeads
 
 - `{ "op": "retireTransferredLeads", "value": { "lead_ids": ["existing-registered-lead-id"] } }` — 정본 이관을 마친 조사 단서 정리. 최신 상태가 registered이며 모든 대상 제작이 존재하고, 이전 상태를 포함한 원문 단서·출처 ID·검토 범위가 대표 공연의 인용 메모에 정확히 이관됐음을 검증한 후에만 모든 해당 임시 관측을 삭제한다. 식별자가 있는 출처 리뷰 및 다른 미처리 단서는 유지한다. 미처리 단서나 근거 누락은 배치 전체 실패. 원본 자료 및 출처 레지스트리는 삭제하지 않는다. 최대 100개 단서/액션.
+
+### 출처별 작품 표기 검색
+
+`findSourceWorks`는 `query` 또는 대표 `source_id`가 필요한 읽기 액션이다. 작품·단체·인명·배역·시기·장소·미확인·상충 표현을 검색하며 `offset`과 `limit`으로 나눠 읽는다. 취소 공지는 `cancelled`, 연기 공지는 `postponed`를 검색하고 결과의 `notice_status`를 확인한다. `reported_as`는 제공 자료의 분류이고 현재 작업 상태와 무관하다. 전사가 검수 대기 중인 표기를 특정 회차의 출연 근거로 승격하지 않는다.
+
+```sh
+echo '{"query":"최준서","limit":3}' | node music-archive/archive-actions.mjs findSourceWorks -
+```

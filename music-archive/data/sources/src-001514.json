@@ -2,5 +2,33 @@
   "id": "src-001514",
   "url": "https://gjart.gwangju.go.kr/ko/cmd.do?opencode=p0101&boper=view&bnum=5529",
   "type": null,
-  "accessed_on": "2026-12-13"
+  "accessed_on": "2026-12-13",
+  "work_citations": [
+    {
+      "label": "광주예술의전당 공연취소 안내 제189회 봄이 오면",
+      "additional_source_ids": [
+        "src-001249",
+        "src-001515"
+      ],
+      "checked_on": "2026-12-13",
+      "scope": "Muse 합본 5 conflict~conflict6의 상충 검토 보고. 독립 재열람하지 않음. 스니펫·열람 실패·이미지·원문 등 제공 확인 수준을 각 단서에 보존.",
+      "note": "원문·스니펫 등의 출처별 확인 수준과 상충·미확인 항목을 보존. 보고상의 해소는 정본 변경 또는 동일인 확정을 의미하지 않는다. 30개 초과 출처는 단서 본문 참조.",
+      "transcription_review": "pending",
+      "works": [
+        {
+          "id": "muse-b5-conflict-observation-4a4277cf34e4ccd9",
+          "reported_as": "correction",
+          "title": "광주시립합창단 제189회 정기연주회 봄이 오면",
+          "company_text": "광주시립합창단",
+          "date_text": "2022-03-24",
+          "basis": "독창자 개인 명단 없음. 공연 취소로 실제 출연 없음",
+          "crew_text": "김인재(지휘)",
+          "conflict": "[\"해소: 공식 안내 원문 '(공연취소) 광주시립합창단 제189회 정기연주회 <봄이 오면>', 오미크론 확산으로 3월 24일 공연 취소. 장소(빛고을시민문화관/소극장)·시간(17:00/19:30) 상충은 취소로 실제 공연 없음이 확정돼 보존만 함\",\"지휘는 웹진 본문 김인재(상임지휘자), ARTIST 상자 홍석원은 교향악단 지휘자 표기 혼입으로 보존\"]",
+          "unknown": "[\"독창자 개인 명단\",\"예정 장소·시간의 최종 확정본\"]",
+          "evidence_levels": "original https://gjart.gwangju.go.kr/ko/cmd.do?opencode=p0101&boper=view&bnum=5529 / snippet https://gjart.gwangju.go.kr/srv/download?p_oper=files&M_SYSCODE=gjart&M_PACODE=gjartwebzine&M_PANUM=5457&M_FILENUM=17220 / snippet https://gjart.gwangju.go.kr/srv/download?p_oper=files&M_SYSCODE=gjart&M_PACODE=gjartwebzine&M_PANUM=5563&M_FILENUM=17384",
+          "notice_status": "cancelled"
+        }
+      ]
+    }
+  ]
 }

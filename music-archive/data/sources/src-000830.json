@@ -2,5 +2,39 @@
   "id": "src-000830",
   "url": "https://gjart.gwangju.go.kr/srv/download?p_oper=files&M_SYSCODE=gjart&M_PACODE=gjartwebzine&M_PANUM=3104&M_FILENUM=12632",
   "type": null,
-  "accessed_on": "2026-12-13"
+  "accessed_on": "2026-12-13",
+  "work_citations": [
+    {
+      "label": "그랑께 통권 181호",
+      "additional_source_ids": [
+        "src-001405",
+        "src-001406",
+        "src-001407",
+        "src-001408",
+        "src-001409",
+        "src-001410",
+        "src-001411",
+        "src-001412",
+        "src-001413"
+      ],
+      "checked_on": "2026-12-13",
+      "scope": "Muse 합본 5 conflict~conflict6의 상충 검토 보고. 독립 재열람하지 않음. 스니펫·열람 실패·이미지·원문 등 제공 확인 수준을 각 단서에 보존.",
+      "note": "원문·스니펫 등의 출처별 확인 수준과 상충·미확인 항목을 보존. 보고상의 해소는 정본 변경 또는 동일인 확정을 의미하지 않는다. 30개 초과 출처는 단서 본문 참조.",
+      "transcription_review": "pending",
+      "works": [
+        {
+          "id": "muse-b5-conflict-observation-5b32a3eb977fdf79",
+          "reported_as": "correction",
+          "title": "광주시립소년소녀합창단 제131회 정기공연 봄의 향연",
+          "company_text": "광주시립소년소녀합창단",
+          "date_text": "2020-03-28",
+          "basis": "지휘자·독창자 표기 없음. 예정 공연 기록",
+          "conflict": "[\"해소: 제131회는 봄의 향연(3.28 예정)으로 열리지 않음. 2020-09-12 그래! 꿈을 노래하자도 취소, 실제 제131회는 2020-12-05 캐롤과 성가곡의 밤 소극장\"]",
+          "unknown": "[\"봄의 향연 취소 사유·예정 명단\"]",
+          "evidence_levels": "original https://gjart.gwangju.go.kr/srv/download?p_oper=files&M_SYSCODE=gjart&M_PACODE=gjartwebzine&M_PANUM=3104&M_FILENUM=12632 / snippet https://gjart.gwangju.go.kr/ko/cmd.do?opencode=p05064&boper=view&bnum=4135 / snippet https://gjart.gwangju.go.kr/ko/cmd.do?opencode=p05064&boper=view&bnum=3954",
+          "notice_status": "cancelled"
+        }
+      ]
+    }
+  ]
 }

@@ -2,5 +2,37 @@
   "id": "src-001515",
   "url": "https://gjart.gwangju.go.kr/srv/download?p_oper=files&M_SYSCODE=gjart&M_PACODE=gjartwebzine&M_PANUM=5563&M_FILENUM=17384",
   "type": null,
-  "accessed_on": "2026-12-13"
+  "accessed_on": "2026-12-13",
+  "work_citations": [
+    {
+      "label": "그랑께 통권 201호 (2022년 3월호)",
+      "additional_source_ids": [
+        "src-000685",
+        "src-001539",
+        "src-001540",
+        "src-001541",
+        "src-001249",
+        "src-001542"
+      ],
+      "checked_on": "2026-12-13",
+      "scope": "Muse 합본 5 conflict~conflict6의 상충 검토 보고. 독립 재열람하지 않음. 스니펫·열람 실패·이미지·원문 등 제공 확인 수준을 각 단서에 보존.",
+      "note": "원문·스니펫 등의 출처별 확인 수준과 상충·미확인 항목을 보존. 보고상의 해소는 정본 변경 또는 동일인 확정을 의미하지 않는다. 30개 초과 출처는 단서 본문 참조.",
+      "transcription_review": "pending",
+      "works": [
+        {
+          "id": "muse-b5-conflict-observation-e225b7021a903a6a",
+          "reported_as": "correction",
+          "title": "광주시립국악관현악단 제129회 정기연주회 민족의 숨결 겨레의 노래 3",
+          "company_text": "광주시립국악관현악단",
+          "date_text": "2022-03-23",
+          "venue_text": "빛고을시민문화관",
+          "basis": "공연 취소로 실제 출연 없음",
+          "conflict": "일정·장소 변경 해소 및 취소 확인: 공식 공연정보 스니펫 '(공연취소) 제129회 정기연주회 민족의 숨결, 겨레의 노래 3, 2022-03-23, 빛고을시민문화관, 오미크론 확산으로 취소'. 시즌소개 3.24 ACC는 변경 전 계획. 입력 dates의 3.24는 제거 대상.",
+          "unknown": "[\"예정됐던 협연자 명단\"]",
+          "evidence_levels": "snippet https://gjart.gwangju.go.kr/srv/download?p_oper=files&M_SYSCODE=gjart&M_PACODE=gjartwebzine&M_PANUM=5563&M_FILENUM=17384 / snippet https://gjart.gwangju.go.kr/srv/download?p_oper=files&M_SYSCODE=gjart&M_PACODE=gjartwebzine&M_PANUM=5457&M_FILENUM=17220",
+          "notice_status": "cancelled"
+        }
+      ]
+    }
+  ]
 }
