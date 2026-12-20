@@ -1,0 +1,40 @@
+{
+  "id": "book-gjjn-y-9",
+  "kind": "production",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-001886"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "한옥근, 『광주·전남 연극사』(금호문화, 1994), p.266. 사용자 제공 실물 사진 판독; URL은 서지 확인용. Y극단 30회; 원문 날짜 1991년 10월26~28; 작/구성 일 다리오. 포; 연출 정상섭.  실제 회차 수·장소·배우 미확인."
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "id": "book-gjjn-y-9-1",
+      "production_id": "book-gjjn-y-9",
+      "session_number": 1,
+      "series_number": "Y극단 30회",
+      "title": "안내놔? 못내놔!",
+      "genre": "theatre",
+      "date": "1991-10-26",
+      "ensemble_ids": [
+        "theatre-y"
+      ],
+      "work_ids": [
+        "suncheon-city-05-work"
+      ],
+      "venue_ids": [],
+      "session_count_unknown": true,
+      "performance_status": "historical_schedule_unverified",
+      "citation_id": "cite-001"
+    }
+  ]
+}

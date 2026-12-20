@@ -1,0 +1,40 @@
+{
+  "id": "book-gjjn-tobagi-05",
+  "kind": "production",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-001886"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "한옥근, 『광주·전남 연극사』(금호문화, 1994), p.265. 사용자 제공 실물 사진 판독; URL은 서지 확인용. 극단 토박이 5회; 원문 날짜 87.11; 작/구성 황석영; 연출 박효선. 연월 범위는 시작월 앵커, 원문 범위 보존. 실제 회차 수·장소·배우 미확인."
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "id": "book-gjjn-tobagi-05-1",
+      "production_id": "book-gjjn-tobagi-05",
+      "session_number": 1,
+      "series_number": "극단 토박이 5회",
+      "title": "산국",
+      "genre": "theatre",
+      "date": "1987-11",
+      "ensemble_ids": [
+        "theatre-tobagi"
+      ],
+      "work_ids": [
+        "thesis-simin-work-sanguk"
+      ],
+      "venue_ids": [],
+      "session_count_unknown": true,
+      "performance_status": "historical_schedule_unverified",
+      "citation_id": "cite-001"
+    }
+  ]
+}

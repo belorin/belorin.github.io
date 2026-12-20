@@ -1,0 +1,40 @@
+{
+  "id": "book-gjjn-tobagi-07",
+  "kind": "production",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-001886"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "한옥근, 『광주·전남 연극사』(금호문화, 1994), p.265. 사용자 제공 실물 사진 판독; URL은 서지 확인용. 극단 토박이 9회; 원문 날짜 89.12~90.1; 작/구성 토박이 공동구성; 연출 박효선. 연월 범위는 시작월 앵커, 원문 범위 보존. 실제 회차 수·장소·배우 미확인."
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "id": "book-gjjn-tobagi-07-1",
+      "production_id": "book-gjjn-tobagi-07",
+      "session_number": 1,
+      "series_number": "극단 토박이 9회",
+      "title": "딸들아 일어나라",
+      "genre": "theatre",
+      "date": "1989-12",
+      "ensemble_ids": [
+        "theatre-tobagi"
+      ],
+      "work_ids": [
+        "book-gjjn-tobagi-work-7"
+      ],
+      "venue_ids": [],
+      "session_count_unknown": true,
+      "performance_status": "historical_schedule_unverified",
+      "citation_id": "cite-001"
+    }
+  ]
+}

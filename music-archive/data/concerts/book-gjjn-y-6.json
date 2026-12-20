@@ -1,0 +1,40 @@
+{
+  "id": "book-gjjn-y-6",
+  "kind": "production",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-001886"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "한옥근, 『광주·전남 연극사』(금호문화, 1994), p.266. 사용자 제공 실물 사진 판독; URL은 서지 확인용. Y극단 23회; 원문 날짜 1981년 12월16~20일; 작/구성 황석영; 연출 김기찬.  실제 회차 수·장소·배우 미확인."
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "id": "book-gjjn-y-6-1",
+      "production_id": "book-gjjn-y-6",
+      "session_number": 1,
+      "series_number": "Y극단 23회",
+      "title": "산국",
+      "genre": "theatre",
+      "date": "1981-12-16",
+      "ensemble_ids": [
+        "theatre-y"
+      ],
+      "work_ids": [
+        "thesis-simin-work-sanguk"
+      ],
+      "venue_ids": [],
+      "session_count_unknown": true,
+      "performance_status": "historical_schedule_unverified",
+      "citation_id": "cite-001"
+    }
+  ]
+}
