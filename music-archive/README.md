@@ -40,7 +40,7 @@
 
 ## 2. ID와 정정
 
-- 모든 ID는 안정 ID다. 한번 부여하면 바꾸거나 재사용하지 않는다. manifest의 ID 목록은 **끝에만 추가**한다(순서가 파생 ID를 보존한다).
+- 모든 ID는 안정 ID다. 한번 부여하면 바꾸거나 재사용하지 않는다. manifest의 ID 목록은 **끝에만 추가**한다(순서가 파생 ID를 보존한다). 단, 검증된 중복 제작은 `concerts/index.json`의 `merged_productions`에 원 ID·대표 ID·회차 대응·근거를 추가한 후 활성 목록에서 제외할 수 있다. 원본 파일과 인용은 유지하고 ID는 재사용하지 않는다.
 - 정정과 추가는 삭제 대신 Git 이력과 안정 ID로 추적한다. 오기를 고쳐도 기록 ID는 유지한다.
 - 목록 누락·중복·미등록 파일, 인용 참조 오류, 회차의 인라인 근거, `catalog.concerts` 배열 재삽입은 CI 오류다.
 - 자료·회차·manifest 변경은 원자적인 한 커밋으로 저장한다. push 충돌 시 최신 main을 다시 읽어 재검증한다.
@@ -193,3 +193,7 @@ node music-archive/build-catalog-view.mjs /tmp/archive-view   # 파생물 미리
 - [공연장 연구실](venues/): 공간 연혁과 공연 목록.
 - 브라우저는 배포된 `catalog.view.json`·`people.view.json`·`ensembles.view.json`을 우선 쓰고, 없으면(로컬 개발) 원본 파일에서 복원한다. 파생물이 손상되면 조용히 대체하지 않고 오류로 본다. HTTP로 열어야 한다.
 - `catalog-loader.mjs`·`catalog-fs.mjs`와 Python `catalog_loader.py`는 같은 읽기 계약을 구현한다. SQLite는 관계형 테이블(공연·명부·크레딧·장소·동일인 연결, profile_work·reverse_entry·reverse_link·production_summary 등)과 함께 모든 `data/**/*.json` 원본 바이트를 `source_document`에 보존한다. `profile_work`는 출연 사실이 아니다.
+
+### 중복 제작 통합
+
+활성 공연 수는 `concerts/index.json`의 `concert_ids` 길이이며, `merged_productions`의 퇴역 ID는 집계에서 제외한다. 통합 전 원본 파일은 같은 경로에 남고, 대표 제작의 인용에 출처를 보강한다. 공개 read model과 연구 조회에는 `production_aliases` 및 `concert_aliases`를 제공한다. 대표에 이미 동일한 인명·직책이 있는 보조 크레딧은 원본 파일로 보존하고 활성 크레딧 목록에서 제외한다. 새로운 통합은 출연명부·제작 크레딧·인용·참조를 먼저 검토한다. 지역 예선과 전국 본선 및 확인된 재공연은 통합하지 않는다.
