@@ -1608,6 +1608,18 @@
               "note": "p.141 터 재창단."
             }
           ]
+        },
+        {
+          "event": "founded",
+          "date": "1988-10-20",
+          "status": "reported",
+          "evidence": [
+            {
+              "label": "한옥근, 광주·전남 연극사",
+              "page": 269
+            }
+          ],
+          "note": "원문 날짜. 논문 표8의 유효하지 않은 20-20 표기 및 기존 연도 앵커 보강."
         }
       ],
       "leadership": [
@@ -6383,6 +6395,26 @@
       "name": "놀이패 한라산",
       "type": "theatre",
       "note": "한옥근, 『광주·전남 연극사』(금호문화, 1994), p.264. 사용자 제공 실물 사진 판독; URL은 서지 확인용. 신명 초청공연에 기재된 단체. 정식 조직 동일성은 미확인."
+    },
+    {
+      "id": "book-gjjn-theatre-cosmos",
+      "name": "극단 코스모스",
+      "type": "theatre",
+      "region": "광주",
+      "note": "한옥근 『광주·전남 연극사』(금호문화, 1994), p.269. 사용자 제공 실물 사진 직접 판독; URL은 서지 확인용. 극단별 연표.",
+      "lifecycle": [
+        {
+          "event": "founded",
+          "date": "1990-06",
+          "status": "reported",
+          "evidence": [
+            {
+              "label": "한옥근, 광주·전남 연극사",
+              "page": 269
+            }
+          ]
+        }
+      ]
     }
   ],
   "ensemble_relations": [
@@ -16154,6 +16186,153 @@
       "author": "그림형제",
       "composer": null,
       "genre": "theatre"
+    },
+    {
+      "id": "book-gjjn-work-drama-05",
+      "title": "농토",
+      "author": "윤조병",
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "book-gjjn-work-drama-06",
+      "title": "인형극(헨델과 그레텔외2)",
+      "author": "그림형제",
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "book-gjjn-work-drama-07",
+      "title": "미성년자는 성인이 되고자 한다",
+      "author": "페터한트케",
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "book-gjjn-work-drama-11",
+      "title": "뮤지컬 스크루지",
+      "author": "찰스디킨스",
+      "composer": null,
+      "genre": "musical"
+    },
+    {
+      "id": "book-gjjn-work-drama-12",
+      "title": "인형극 도깨비와 늑대",
+      "author": "임옥봉",
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "book-gjjn-work-drama-13",
+      "title": "방황하는 별들",
+      "author": "윤대성",
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "book-gjjn-work-drama-15",
+      "title": "뮤지컬 보물섬",
+      "author": "스티븐슨",
+      "composer": null,
+      "genre": "musical"
+    },
+    {
+      "id": "book-gjjn-work-drama-19",
+      "title": "유리동물원",
+      "author": "테네시윌리엄스",
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "book-gjjn-work-drama-25",
+      "title": "백설공주",
+      "author": "그림형제",
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "book-gjjn-work-drama-28",
+      "title": "톰소여의 모험",
+      "author": "스티븐슨",
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "book-gjjn-work-drama-34",
+      "title": "I Love 아벨만",
+      "author": "이근삼",
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "book-gjjn-work-drama-36",
+      "title": "호텔보이는 무엇을 보았나",
+      "author": "죠오튼",
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "book-gjjn-work-drama-37",
+      "title": "아동극 아기공룡 둘리",
+      "author": "김수정",
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "book-gjjn-work-drama-40",
+      "title": "우자알버트",
+      "author": "바니사이먼",
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "book-gjjn-work-drama-52",
+      "title": "진소리",
+      "author": null,
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "book-gjjn-work-drama-54",
+      "title": "흑과 백",
+      "author": null,
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "book-gjjn-work-drama-55",
+      "title": "양반전",
+      "author": "유현종",
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "book-gjjn-work-drama-56",
+      "title": "우나발",
+      "author": "김상렬",
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "book-gjjn-work-drama-63",
+      "title": "토선생전",
+      "author": null,
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "book-gjjn-work-teo-04",
+      "title": "진단 89 위기의 여자",
+      "author": "머레이쉬스갈",
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "book-gjjn-work-cosmos-8",
+      "title": "신방자전",
+      "author": null,
+      "composer": null,
+      "genre": "theatre"
     }
   ],
   "roster_ids": [
@@ -18172,7 +18351,54 @@
     "book-gjjn-y-9",
     "book-gjjn-y-10",
     "book-gjjn-drama-studio-02",
-    "book-gjjn-drama-studio-04"
+    "book-gjjn-drama-studio-04",
+    "book-gjjn-drama-05",
+    "book-gjjn-drama-06",
+    "book-gjjn-drama-07",
+    "book-gjjn-drama-08",
+    "book-gjjn-drama-09",
+    "book-gjjn-drama-11",
+    "book-gjjn-drama-12",
+    "book-gjjn-drama-13",
+    "book-gjjn-drama-14",
+    "book-gjjn-drama-15",
+    "book-gjjn-drama-16",
+    "book-gjjn-drama-17",
+    "book-gjjn-drama-18",
+    "book-gjjn-drama-19",
+    "book-gjjn-drama-20",
+    "book-gjjn-drama-21",
+    "book-gjjn-drama-22",
+    "book-gjjn-drama-23",
+    "book-gjjn-drama-25",
+    "book-gjjn-drama-26",
+    "book-gjjn-drama-27",
+    "book-gjjn-drama-28",
+    "book-gjjn-drama-29",
+    "book-gjjn-drama-30",
+    "book-gjjn-drama-31",
+    "book-gjjn-drama-33",
+    "book-gjjn-drama-34",
+    "book-gjjn-drama-35",
+    "book-gjjn-drama-36",
+    "book-gjjn-drama-37",
+    "book-gjjn-drama-38",
+    "book-gjjn-drama-39",
+    "book-gjjn-drama-40",
+    "book-gjjn-drama-55",
+    "book-gjjn-drama-56",
+    "book-gjjn-drama-62",
+    "book-gjjn-drama-63",
+    "book-gjjn-drama-64",
+    "book-gjjn-teo-04",
+    "book-gjjn-cosmos-1",
+    "book-gjjn-cosmos-2",
+    "book-gjjn-cosmos-3",
+    "book-gjjn-cosmos-4",
+    "book-gjjn-cosmos-5",
+    "book-gjjn-cosmos-6",
+    "book-gjjn-cosmos-7",
+    "book-gjjn-cosmos-8"
   ],
   "career_events": [
     {

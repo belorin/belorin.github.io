@@ -1,0 +1,40 @@
+{
+  "id": "book-gjjn-cosmos-3",
+  "kind": "production",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-001886"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "한옥근 『광주·전남 연극사』(금호문화, 1994), p.269. 사용자 제공 실물 사진 직접 판독; URL은 서지 확인용. 극단 코스모스 번호 미기재 합동공연; 원문 날짜 1991.4; 작 설재록; 연출 윤여송; 상대 단체 미기재. 기존 타 단체 공연과 대조 필요. 기간은 시작일/월 앵커; 실제 회차 수·배우·장소 미확인."
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "id": "book-gjjn-cosmos-3-1",
+      "production_id": "book-gjjn-cosmos-3",
+      "session_number": 1,
+      "series_number": "극단 코스모스 번호 미기재 합동공연",
+      "title": "정부사",
+      "genre": "theatre",
+      "date": "1991-04",
+      "ensemble_ids": [
+        "book-gjjn-theatre-cosmos"
+      ],
+      "work_ids": [
+        "thesis-fest-work-jeongbusa"
+      ],
+      "venue_ids": [],
+      "session_count_unknown": true,
+      "performance_status": "historical_schedule_unverified",
+      "citation_id": "cite-001"
+    }
+  ]
+}
