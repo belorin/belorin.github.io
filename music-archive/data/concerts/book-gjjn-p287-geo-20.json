@@ -1,0 +1,40 @@
+{
+  "id": "book-gjjn-p287-geo-20",
+  "kind": "production",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-001886"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "한옥근 『광주·전남 연극사』(금호문화, 1994), p.287. 사용자 제공 실물 사진 판독. URL은 서지 참조. 순천 극단 거울 43회; 《사람의 아들》; 원문 날짜 1993.6.9; 작/구성 이문열; 연출 설재록;  기간은 시작 앵커, 실제 회차·배우 미확인."
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "id": "book-gjjn-p287-geo-20-1",
+      "production_id": "book-gjjn-p287-geo-20",
+      "session_number": 1,
+      "series_number": "43회",
+      "title": "사람의 아들",
+      "genre": "theatre",
+      "date": "1993-06-09",
+      "ensemble_ids": [
+        "theatre-geoul-jeonnam-historic"
+      ],
+      "work_ids": [
+        "thesis-fest-work-son"
+      ],
+      "venue_ids": [],
+      "session_count_unknown": true,
+      "performance_status": "historical_schedule_unverified",
+      "citation_id": "cite-001"
+    }
+  ]
+}

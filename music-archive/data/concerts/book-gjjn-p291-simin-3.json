@@ -1,0 +1,43 @@
+{
+  "id": "book-gjjn-p291-simin-3",
+  "kind": "production",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-001886"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "한옥근 『광주·전남 연극사』(금호문화, 1994), p.291. 사용자 제공 실물 사진 판독. URL은 서지 참조. 시민 소극장 연보; 《화가 이중섭》; 원문 날짜 1982.12; 작/구성 이재현; 연출 안광희; 공연장 사랑방 소극장;  기간은 시작 앵커, 실제 회차·배우 미확인."
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "id": "book-gjjn-p291-simin-3-1",
+      "production_id": "book-gjjn-p291-simin-3",
+      "session_number": 1,
+      "series_number": "소극장 연보",
+      "title": "화가 이중섭",
+      "genre": "theatre",
+      "date": "1982-12",
+      "ensemble_ids": [
+        "theatre-simin"
+      ],
+      "work_ids": [
+        "thesis-simin-work-painter"
+      ],
+      "venue_ids": [
+        "sarangbang-small"
+      ],
+      "venue": "사랑방 소극장",
+      "session_count_unknown": true,
+      "performance_status": "historical_schedule_unverified",
+      "citation_id": "cite-001"
+    }
+  ]
+}

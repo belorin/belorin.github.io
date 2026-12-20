@@ -1,0 +1,40 @@
+{
+  "id": "book-gjjn-p285-cnu-2",
+  "kind": "production",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-001886"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "한옥근 『광주·전남 연극사』(금호문화, 1994), p.285. 사용자 제공 실물 사진 판독. URL은 서지 참조. 전대극회 62회; 《강철과 눈물의 빛》; 원문 날짜 1990.6.8; 작/구성 미기재; 연출 임유진;  기간은 시작 앵커, 실제 회차·배우 미확인."
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "id": "book-gjjn-p285-cnu-2-1",
+      "production_id": "book-gjjn-p285-cnu-2",
+      "session_number": 1,
+      "series_number": "62회",
+      "title": "강철과 눈물의 빛",
+      "genre": "theatre",
+      "date": "1990-06-08",
+      "ensemble_ids": [
+        "cnu-drama-club"
+      ],
+      "work_ids": [
+        "book-gjjn-work-p285-cnu-2"
+      ],
+      "venue_ids": [],
+      "session_count_unknown": true,
+      "performance_status": "historical_schedule_unverified",
+      "citation_id": "cite-001"
+    }
+  ]
+}

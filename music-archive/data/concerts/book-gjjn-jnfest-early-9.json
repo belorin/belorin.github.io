@@ -1,0 +1,40 @@
+{
+  "id": "book-gjjn-jnfest-early-9",
+  "kind": "production",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-001886"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "한옥근 『광주·전남 연극사』(금호문화, 1994), p.293. 사용자 제공 실물 사진 판독. URL은 서지 참조. 제3회 전남연극제 1985년 여수 동백 《갈매기 물에 날으다》; 단체상 미기재; 미술상 정태균.  개별 날짜 및 배역 미확인."
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "id": "book-gjjn-jnfest-early-9-1",
+      "production_id": "book-gjjn-jnfest-early-9",
+      "session_number": 1,
+      "series_number": "제3회 전남연극제",
+      "title": "갈매기 물에 날으다",
+      "genre": "theatre",
+      "date": "1985",
+      "ensemble_ids": [
+        "theatre-dongbaek-yeosu"
+      ],
+      "work_ids": [
+        "book-gjjn-work-jnfest-early-8"
+      ],
+      "venue_ids": [],
+      "session_count_unknown": true,
+      "performance_status": "historical_schedule_unverified",
+      "citation_id": "cite-001"
+    }
+  ]
+}

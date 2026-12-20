@@ -1,0 +1,40 @@
+{
+  "id": "book-gjjn-jnfest-early-13",
+  "kind": "production",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-001886"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "한옥근 『광주·전남 연극사』(금호문화, 1994), p.293. 사용자 제공 실물 사진 판독. URL은 서지 참조. 제4회 전남연극제 1986년 여수 동백 《오매!단풍들것네》; 장려상; 개인상 미기재.  개별 날짜 및 배역 미확인."
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "id": "book-gjjn-jnfest-early-13-1",
+      "production_id": "book-gjjn-jnfest-early-13",
+      "session_number": 1,
+      "series_number": "제4회 전남연극제",
+      "title": "오매!단풍들것네",
+      "genre": "theatre",
+      "date": "1986",
+      "ensemble_ids": [
+        "theatre-dongbaek-yeosu"
+      ],
+      "work_ids": [
+        "book-gjjn-work-jnfest-early-12"
+      ],
+      "venue_ids": [],
+      "session_count_unknown": true,
+      "performance_status": "historical_schedule_unverified",
+      "citation_id": "cite-001"
+    }
+  ]
+}

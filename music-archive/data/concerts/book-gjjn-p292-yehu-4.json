@@ -1,0 +1,40 @@
+{
+  "id": "book-gjjn-p292-yehu-4",
+  "kind": "production",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-001886"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "한옥근 『광주·전남 연극사』(금호문화, 1994), p.292. 사용자 제공 실물 사진 판독. URL은 서지 참조. 극단 예후 4회; 《파수꾼》; 원문 날짜 1981; 작/구성 윤대성; 연출 고연미;  기간은 시작 앵커, 실제 회차·배우 미확인."
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "id": "book-gjjn-p292-yehu-4-1",
+      "production_id": "book-gjjn-p292-yehu-4",
+      "session_number": 1,
+      "series_number": "4회",
+      "title": "파수꾼",
+      "genre": "theatre",
+      "date": "1981",
+      "ensemble_ids": [
+        "theatre-yehu"
+      ],
+      "work_ids": [
+        "book-gjjn-work-p292-yehu-4"
+      ],
+      "venue_ids": [],
+      "session_count_unknown": true,
+      "performance_status": "historical_schedule_unverified",
+      "citation_id": "cite-001"
+    }
+  ]
+}

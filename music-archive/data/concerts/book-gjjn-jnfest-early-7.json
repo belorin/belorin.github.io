@@ -1,0 +1,40 @@
+{
+  "id": "book-gjjn-jnfest-early-7",
+  "kind": "production",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-001886"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "한옥근 『광주·전남 연극사』(금호문화, 1994), p.293. 사용자 제공 실물 사진 판독. URL은 서지 참조. 제3회 전남연극제 1985년 극단 예후 《어디서 무엇이 되어 만나랴》; 장려상; 개인상 미기재.  개별 날짜 및 배역 미확인."
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "id": "book-gjjn-jnfest-early-7-1",
+      "production_id": "book-gjjn-jnfest-early-7",
+      "session_number": 1,
+      "series_number": "제3회 전남연극제",
+      "title": "어디서 무엇이 되어 만나랴",
+      "genre": "theatre",
+      "date": "1985",
+      "ensemble_ids": [
+        "theatre-yehu"
+      ],
+      "work_ids": [
+        "book-gjjn-work-jnfest-early-6"
+      ],
+      "venue_ids": [],
+      "session_count_unknown": true,
+      "performance_status": "historical_schedule_unverified",
+      "citation_id": "cite-001"
+    }
+  ]
+}

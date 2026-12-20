@@ -1,0 +1,40 @@
+{
+  "id": "book-gjjn-jnfest-early-4",
+  "kind": "production",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-001886"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "한옥근 『광주·전남 연극사』(금호문화, 1994), p.293. 사용자 제공 실물 사진 판독. URL은 서지 참조. 제2회 전남연극제 1984년 여수 연극협회 《파도소리》; 단체상 미기재; 미술상 이강영.  개별 날짜 및 배역 미확인."
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "id": "book-gjjn-jnfest-early-4-1",
+      "production_id": "book-gjjn-jnfest-early-4",
+      "session_number": 1,
+      "series_number": "제2회 전남연극제",
+      "title": "파도소리",
+      "genre": "theatre",
+      "date": "1984",
+      "ensemble_ids": [
+        "book-gjjn-yeosu-research"
+      ],
+      "work_ids": [
+        "book-gjjn-work-jnfest-early-3"
+      ],
+      "venue_ids": [],
+      "session_count_unknown": true,
+      "performance_status": "historical_schedule_unverified",
+      "citation_id": "cite-001"
+    }
+  ]
+}

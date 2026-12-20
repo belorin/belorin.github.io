@@ -1,0 +1,40 @@
+{
+  "id": "book-gjjn-p289-miam-11",
+  "kind": "production",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-001886"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "한옥근 『광주·전남 연극사』(금호문화, 1994), p.289. 사용자 제공 실물 사진 판독. URL은 서지 참조. 해남 극단 미암 17회; 《조그만 영토》; 원문 날짜 1993.10; 작/구성 김봉호; 연출 미기재;  기간은 시작 앵커, 실제 회차·배우 미확인."
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "id": "book-gjjn-p289-miam-11-1",
+      "production_id": "book-gjjn-p289-miam-11",
+      "session_number": 1,
+      "series_number": "17회",
+      "title": "조그만 영토",
+      "genre": "theatre",
+      "date": "1993-10",
+      "ensemble_ids": [
+        "theatre-miam"
+      ],
+      "work_ids": [
+        "book-gjjn-work-p289-miam-11"
+      ],
+      "venue_ids": [],
+      "session_count_unknown": true,
+      "performance_status": "historical_schedule_unverified",
+      "citation_id": "cite-001"
+    }
+  ]
+}
