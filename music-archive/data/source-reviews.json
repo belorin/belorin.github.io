@@ -57308,6 +57308,28 @@
           "note": "동일 연도·대회·단체·작품·수상. 참조 이관 후 통합 필요."
         }
       ]
+    },
+    {
+      "id": "review-book-gjjn-20261220-completion-credits",
+      "title": "광주·전남 연극사 사진 재대조: 제작 크레딧 누락 보완",
+      "source_ids": [
+        "src-001886"
+      ],
+      "identifiers": [],
+      "checked_on": "2026-12-20",
+      "scope": "p.265–269, p.307, p.309: 이전 등록 요청의 공연 메모에만 존재했던 이름과 수상자",
+      "note": "기존 제작 크레딧 파일이 없었던 5개 공연에 이름 보강. 예후 만선 연기상 인명은 부분 명부로 저장. 기존 단체 ID 중복 후보는 자동 병합하지 않음.",
+      "leads": [
+        {
+          "id": "book-gjjn-yehu-ensemble-duplicate",
+          "title": "극단 예후 동일 단체 후보",
+          "status": "open",
+          "production_ids": [
+            "book-gjjn-national-2-adf9-b2e8-20-c608-d6c4"
+          ],
+          "note": "1984년 전국연극제 만선 극단 예후 신규 단체 ID와 기존 theatre-yehu 동일 단체 유력. 참조 이관 및 정본 정리 별도 검토."
+        }
+      ]
     }
   ]
 }
