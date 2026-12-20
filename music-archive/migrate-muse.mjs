@@ -78,7 +78,7 @@ console.log('muse/targets/free',muse.length,targets.size,free.length)
 const run=a=>e.run([a]).at(-1).id
 const digest=s=>createHash('sha256').update(s).digest('hex')
 const snapshot=digest(JSON.stringify(reviews))
-if(alias.has('book-gjjn-p290-seon-14') && cm.concert_ids.includes('2020-10-06-muse-28abe4791de9-5')){console.log('Already transferred');process.exit(0)}
+if(alias.has('book-gjjn-p290-seon-14') && cm.concert_ids.includes('2020-10-06-muse-28abe4791de9-5') && cm.production_ids.some(id=>id.endsWith('40f69c'))){console.log('Already transferred');process.exit(0)}
 assert.equal(snapshot,'65fecb747358ea88c1f9b6c82e88778fb9b2e4c5b67ec98f253872e7f65d50dd','Reassess changed review snapshot')
 // Reviewed first observations, grouped by schedule. Suffixes must be unique in this snapshot.
 const selected={
@@ -222,8 +222,8 @@ cm.merged_productions.push({from,to,concerts:[{from:other.id,to:prev.id}],merged
 cm.production_ids=cm.production_ids.filter(x=>x!==from)
 cm.concert_ids=cm.concert_ids.filter(x=>x!==other.id)
 cat.production_credit_ids=cat.production_credit_ids.filter(x=>x!==from)
-function refine(){
-  const links={
+function refine(extra){
+  const links=extra||{
     '02b04b':'2018-yeinbang-hongmae-tour',c6fcec:'2010-gjfest-csv-swallow',b4cbef:'2016-gjfest-family-birth',
     '12660b':'2013-08-jeonwoochi','06f5cf':'2023-08-hello-frankenstein',
     '7c6f59':'2017-05-23-muse-42ca074b8e9e',a1f44e:'2024-03-02-muse-f185084a846b',
@@ -253,6 +253,101 @@ function refine(){
 }
 refine()
 
+// Reviewed programme listings with variant titles and corrected schedules.
+function webzine(){
+  const schedule={
+    '40f69c':['21','22','23','24','24','25'],'3f7b9b':['16 19:30','17 15:00'],
+    '4d2f4a':['09 19:30','10 14:00'],'551bb7':['26 11:00','26 14:00','26 16:30'],
+    '19e6d2':['20 19:30'],d232f2:['20 19:30'],d5e6b7:['14 19:30'],f91b4d:['06 19:00'],'3ac19f':['04 19:30'],'83ecba':['30']
+  }
+  const names={'807e9d':'GAC 기획공연 포커스 Ⅶ 뮤지컬 라흐마니노프','4d2f4a':'광주시립발레단 제128회 정기공연 오월바람',
+    '6719d6':'광주시립교향악단 GSO 11시 클래식 바르샤바의 가을, 1830',b84484:'기획공연 포시즌 미디어아트 뮤지컬 파랑새'}
+  const programme={
+    theatre:'239dfa c7d994 da7f28 f7e928 9006bf cf9567',
+    musical:'7c7db3 a1fa82 42d7e3 807e9d 551bb7 f91b4d b84484',
+    performance:'a08351 fd0d02 11d59c f6971a 45420b',
+    ballet:'a6a1a5 4d2f4a b03ae2 57d6a6 d3f167 afe867 3f7b9b 40f69c',
+    music:'770ee3 f4b8ea 1bbea8 5d7d3a c9eb59 6a429c 0c7e78 38c94b c9aa65 34ec17 19e6d2 d232f2 cf8ba8 3183a4 6719d6 d5e6b7 745483 1b14ef 0f4b47 7d623b 13f9b4 4cdb78 bdcc33 a27168 f9c6de cbec2e 91f7c6 3ac19f 83ecba'
+  }
+  const links={'334211':'2022-06-yanglim-reading','5f0621':'2022-06-yanglim-reading',
+    '8fad3d':'gwangju-opera-2021-7','7b4263':'gwangju-opera-2022-9','97cf9e':'gwangju-opera-2024-15',
+    b87214:'gwangju-opera-2018-2',f19ab4:'gwangju-opera-2020-6',e021b5:'2017-12-kkachinol-memorial'}
+  const variants={c7d994:'a728ab 179d73 5a59ee 02363b be55de ecfd8b',da7f28:'14b011 357fb8',
+    f7e928:'79cddf ce2ffc','9006bf':'cd20ee','7c7db3':'781bc6','45420b':'949916','42d7e3':'c83d58 5dae2c',
+    fd0d02:'7b8cbb',d3f167:'4b83e6',b84484:'a39a62'}
+  const mapped={광주시립교향악단:'gso',광주시립발레단:'gwangju-ballet',광주시립창극단:'gwangju-city-changgeuk',
+    광주시립오페라단:'gwangju-city-opera',광주시립국악관현악단:'gwangju-city-gugak-orchestra',광주시립소년소녀합창단:'gwangju-city-youth-choir'}
+  const ids=[]
+  const items=key=>{
+    const rows=muse.filter(a=>a.l.id.endsWith(key))
+    assert.equal(rows.length,1,key)
+    assert(!targets.has(rows[0].l.id),key)
+    return rows[0]
+  }
+  for(const [genre,list] of Object.entries({...programme,existing:Object.keys(links).join(' ')}))for(const key of list.split(' ')){
+    const {l,r}=items(key),x=parse(l),id=links[key]||x.date+'-muse-'+l.id.slice(-12)
+    const observations=[key,...variants[key]?.split(' ')||[]].map(items)
+    const lines=[]
+    for(const a of observations){
+      assert.equal(parse(a.l).date,x.date)
+      const status={...a.l,status:'registered',production_ids:[id],note:'관측·일정 대조 결과 이관. 미확인 범위 유지.'}
+      const marker={id:'muse-gac-check-'+a.l.id,checked_on:'2026-12-20',title:'웹진 대조',scope:'정본 인용 검수',note:'독립 재열람 아님',source_ids:a.r.source_ids,leads:[status]}
+      reviewsForBatch.push(normalizeSourceReview(marker))
+      for(const o of history.get(a.l.id))lines.push(o.r.title+' ['+o.l.id+' / '+o.l.status+'] '+text(o.r,o.l))
+      lines.push(text(marker,status))
+      ids.push(a.l.id)
+      targets.set(a.l.id,[id])
+      push(byTarget,id,a)
+    }
+    const note=[disclaimer,...lines].join('\n')
+    if(links[key]){
+      const g=read('concerts/'+id+'.json'),c=g.concerts[0]
+      assert(g.concerts.some(c=>c.date===x.date),key)
+      const old=g.citations.find(a=>a.id===c.citation_id).evidence.documentation_note?.value
+      run({op:'updateConcert',id:c.id,expectCitation:c.citation_id,evidence:{documentation_note:[old,note].filter(Boolean).join('\n\n')}})
+      continue
+    }
+    const venue=cat.venues.filter(v=>[v.name,...v.aliases||[]].some(n=>norm(n)===norm(x.venue)))
+    const team=key==='57d6a6'?'gwangju-ballet':mapped[x.org]||cat.ensembles.find(o=>norm(o.name)===x.org)?.id
+    const sessions=schedule[key]?.map(s=>{
+      const [day,time]=s.split(' ')
+      return {date:x.date.slice(0,8)+day,...time?{time}:{}}
+    })||[{date:x.date,session_count_unknown:true}]
+    const source=sources.get(r.source_ids[0])
+    const p={id,title:names[key]||l.title,source,sessions,shared:{genre,ensemble_ids:team?[team]:[],work_ids:[],
+      venue:x.venue,venue_ids:venue.length===1?[venue[0].id]:[],performance_status:'historical_schedule_unverified',
+      documentation_note:(schedule[key]?'공개 일정 기준. ':'기간 시작일 기준. 회차 수 미상. ')+note}}
+    assert(x.venue&&validArchiveDate(x.date),key)
+    const ref={label:r.title,wiki:null,page:null,url:source.url,type:source.type,accessed_on:source.accessed_on,note:'Muse 전사. '+x.scope+' 독립 재열람 전. '+l.id}
+    if(key==='40f69c'){
+      const cast=[['강은혜','보그단 M.플로피뉴'],['강민지','박관우'],['공유민','우건희'],['조희원','이택영']]
+      p.rosters=[0,1,2,3,0,1].map((j,i)=>({id:id+'-cast-'+(i+1),ensemble_id:team,concert_id:id+'-'+(i+1),source:ref,
+        entries:[[cast[j][0],'클라라','dancer'],[cast[j][1],'호두까기 왕자','dancer']]}))
+    }
+    if(['40f69c','3f7b9b','7d623b','d5e6b7'].includes(key)){
+      const staff=l.note.match(/제작진 표기: ([^;]+)/)[1]
+      p.credits={source:ref,credits:staff.split(', ').map((s,i)=>{
+        const [,name,role]=s.match(/^([^()]+)\(([^()]+)\)$/)
+        return {id:id+'-credit-'+(i+1),scope:'production',entity_type:'person',person_id:null,name,role}
+      })}
+    }
+    if(process.argv.includes('--inspect'))console.log(key,p.title,x.venue,team,source.id)
+    run({op:'registerPerformance',value:p})
+    additions.set(id,p)
+  }
+  validateSourceReviews(read('source-reviews.json'),sm.source_ids,[...cm.production_ids,...alias.keys(),...cm.standalone_ids])
+  for(let i=0;i<ids.length;i+=100)run({op:'retireTransferredLeads',value:{lead_ids:ids.slice(i,i+100)}})
+}
+const reviewsForBatch=read('source-reviews.json').reviews
+webzine()
+
+const linkedSchedules={
+  c03af0:'2019-12-12-muse-adaf6442d7e3','080717':'2019-12-12-muse-adaf6442d7e3',
+  '235479':'2018-08-31-muse-419cb1a1fa82','636317':'2018-08-31-muse-419cb1a1fa82',
+  ca4a3c:'2023-06-24-muse-460d14afe867',a1987f:'2016-10-20-muse-1af15938c94b',
+  '1c6928':'2019-04-16-muse-63651734ec17',d42feb:'2019-04-17-muse-af28c511d59c'
+}
+refine(linkedSchedules)
 const changes=e.changes()
 console.log({transferred:targets.size,productions:byTarget.size,added:additions.size,reviewCount:read('source-reviews.json').reviews.length,remaining:read('source-reviews.json').reviews.flatMap(r=>r.leads).length,files:changes.length})
 if(process.argv.includes('--apply')){

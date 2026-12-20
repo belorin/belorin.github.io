@@ -25,6 +25,6 @@ for(const r of before)for(const l of r.leads)if(!live.has(l.id)){
 }
 assert.deepEqual(after,before.map(r=>({...r,leads:r.leads.filter(l=>live.has(l.id))})).filter((r,i)=>r.leads.length||r.identifiers.length||!before[i].leads.length))
 console.log({rows,retired:removed.size,targets:prods.size,emptyReviews:before.length-after.length})
-assert.equal(rows,1542)
-assert.equal(removed.size,1484)
-assert.equal(before.length-after.length,895)
+assert.equal(rows,1631)
+assert.equal(removed.size,1573)
+assert.equal(before.length-after.length,933)
