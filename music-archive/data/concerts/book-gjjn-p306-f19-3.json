@@ -1,0 +1,43 @@
+{
+  "id": "book-gjjn-p306-f19-3",
+  "kind": "production",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-001886"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "한옥근 『광주·전남 연극사』(금호문화, 1994), p.306. 사용자 제공 실물 사진 판독. URL은 서지 참조. 제19회 학생연극제 참가팀 제일상업전수고교; 참가작 부자; 작 미기재; 연출 조철원; 출연자란 이장호 이승주 김복자 장현숙; 입상 미기재; 대회 기간 1974.11.4~5, 장소 광주시민회관; 개별 일자 미확인. "
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "id": "book-gjjn-p306-f19-3-1",
+      "production_id": "book-gjjn-p306-f19-3",
+      "session_number": 1,
+      "series_number": "제19회 학생연극제",
+      "title": "부자",
+      "genre": "theatre",
+      "date": "1974-11",
+      "ensemble_ids": [
+        "book-gjjn-fest-team-c81c-c77c-c0c1-c5c5-c804-c218-ace0-ad50"
+      ],
+      "work_ids": [
+        "book-gjjn-fest-work-p306-f19-3"
+      ],
+      "venue_ids": [
+        "gwangju-civic-hall"
+      ],
+      "session_count_unknown": true,
+      "performance_status": "historical_schedule_unverified",
+      "venue": "광주시민회관",
+      "citation_id": "cite-001"
+    }
+  ]
+}

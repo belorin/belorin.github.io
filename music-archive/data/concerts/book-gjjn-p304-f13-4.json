@@ -1,0 +1,43 @@
+{
+  "id": "book-gjjn-p304-f13-4",
+  "kind": "production",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-001886"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "한옥근 『광주·전남 연극사』(금호문화, 1994), p.304. 사용자 제공 실물 사진 판독. URL은 서지 참조. 제13회 학생연극제 참가팀 화순사평국교; 참가작 숲속의 나라; 작 김이식; 연출 김이식; 출연자란 미기재; 입상 최우수상; 대회 기간 1968.11.1~2, 장소 동방극장; 개별 일자 미확인. "
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "id": "book-gjjn-p304-f13-4-1",
+      "production_id": "book-gjjn-p304-f13-4",
+      "session_number": 1,
+      "series_number": "제13회 학생연극제",
+      "title": "숲속의 나라",
+      "genre": "theatre",
+      "date": "1968-11",
+      "ensemble_ids": [
+        "book-gjjn-fest-team-d654-c21c-c0ac-d3c9-ad6d-ad50"
+      ],
+      "work_ids": [
+        "book-gjjn-fest-work-p304-f13-4"
+      ],
+      "venue_ids": [
+        "gwangju-dongbang-theatre-historic"
+      ],
+      "session_count_unknown": true,
+      "performance_status": "historical_schedule_unverified",
+      "venue": "동방극장",
+      "citation_id": "cite-001"
+    }
+  ]
+}

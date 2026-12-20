@@ -1,0 +1,43 @@
+{
+  "id": "book-gjjn-p305-f15-3",
+  "kind": "production",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-001886"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "한옥근 『광주·전남 연극사』(금호문화, 1994), p.305. 사용자 제공 실물 사진 판독. URL은 서지 참조. 제15회 학생연극제 참가팀 광주사레지오고; 참가작 비안카; 작 톨스토이; 연출 백춘봉; 출연자란 미기재; 입상 종합최고상; 대회 기간 1970.11.4~6, 장소 광주학생회관; 개별 일자 미확인. "
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "id": "book-gjjn-p305-f15-3-1",
+      "production_id": "book-gjjn-p305-f15-3",
+      "session_number": 1,
+      "series_number": "제15회 학생연극제",
+      "title": "비안카",
+      "genre": "theatre",
+      "date": "1970-11",
+      "ensemble_ids": [
+        "school-salesio-boys"
+      ],
+      "work_ids": [
+        "book-gjjn-fest-work-p305-f15-3"
+      ],
+      "venue_ids": [
+        "gwangju-student-hall"
+      ],
+      "session_count_unknown": true,
+      "performance_status": "historical_schedule_unverified",
+      "venue": "광주학생회관",
+      "citation_id": "cite-001"
+    }
+  ]
+}
