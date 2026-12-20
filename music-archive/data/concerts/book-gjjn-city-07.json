@@ -1,0 +1,36 @@
+{
+  "id": "book-gjjn-city-07",
+  "kind": "production",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "documentation_note": {
+          "kind": "literal",
+          "value": "『광주·전남 연극사』 p.260, 광주시립극단 연표 (사용자 촬영본, 2026-12-20 확인) 원문 7회; 날짜 1983.11.7; 작 존파울즈; 연출 이상용. 날짜 마지막 숫자가 연표 회차와 연속 일치(3~12회)하므로 월까지만 채택; 일자는 미확정. 공연장·배우·실제 회차 수 미상."
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "id": "book-gjjn-city-07-1",
+      "production_id": "book-gjjn-city-07",
+      "session_number": 1,
+      "series_number": "구 광주시립극단 제7회",
+      "title": "콜랙터",
+      "genre": "theatre",
+      "date": "1983-11",
+      "ensemble_ids": [
+        "gwangju-city-theatre"
+      ],
+      "work_ids": [
+        "thesis-simin-work-collector"
+      ],
+      "venue_ids": [],
+      "session_count_unknown": true,
+      "performance_status": "historical_schedule_unverified",
+      "citation_id": "cite-001"
+    }
+  ]
+}

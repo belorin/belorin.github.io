@@ -1,0 +1,36 @@
+{
+  "id": "book-gjjn-city-23",
+  "kind": "production",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "documentation_note": {
+          "kind": "literal",
+          "value": "『광주·전남 연극사』 p.260, 광주시립극단 연표 (사용자 촬영본, 2026-12-20 확인) 원문 23회; 날짜 1986.12; 작 레오나드 거쉬; 연출 유희성. 공연장·배우·실제 회차 수 미상."
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "id": "book-gjjn-city-23-1",
+      "production_id": "book-gjjn-city-23",
+      "session_number": 1,
+      "series_number": "구 광주시립극단 제23회",
+      "title": "나비처럼 자유롭게",
+      "genre": "theatre",
+      "date": "1986-12",
+      "ensemble_ids": [
+        "gwangju-city-theatre"
+      ],
+      "work_ids": [
+        "book-gjjn-work-butterflies-free"
+      ],
+      "venue_ids": [],
+      "session_count_unknown": true,
+      "performance_status": "historical_schedule_unverified",
+      "citation_id": "cite-001"
+    }
+  ]
+}
