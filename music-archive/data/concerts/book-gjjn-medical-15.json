@@ -1,0 +1,40 @@
+{
+  "id": "book-gjjn-medical-15",
+  "kind": "production",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-001886"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "한옥근, 『광주·전남 연극사』(금호문화, 1994), p.275. 사용자 제공 실물 사진 직접 판독; URL은 서지 참조. 의대극회 13회; 원문 날짜 1979년 3월 27일; 작 오혜령; 연출 김창원;  날짜 범위는 시작 앵커; 실제 회차 수·장소·배우 미확인."
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "id": "book-gjjn-medical-15-1",
+      "production_id": "book-gjjn-medical-15",
+      "session_number": 1,
+      "series_number": "의대극회 13회",
+      "title": "인간적인 진실로 인간적인",
+      "genre": "theatre",
+      "date": "1979-03-27",
+      "ensemble_ids": [
+        "book-gjjn-chosun-medical-drama"
+      ],
+      "work_ids": [
+        "book-gjjn-work-medical-15"
+      ],
+      "venue_ids": [],
+      "session_count_unknown": true,
+      "performance_status": "historical_schedule_unverified",
+      "citation_id": "cite-001"
+    }
+  ]
+}

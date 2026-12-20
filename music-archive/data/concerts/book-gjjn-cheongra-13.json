@@ -1,0 +1,40 @@
+{
+  "id": "book-gjjn-cheongra-13",
+  "kind": "production",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-001886"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "한옥근, 『광주·전남 연극사』(금호문화, 1994), p.274. 사용자 제공 실물 사진 직접 판독; URL은 서지 참조. 청라극회 10회; 원문 날짜 1985년 9월; 작 폴진텔; 연출 박현;  날짜 범위는 시작 앵커; 실제 회차 수·장소·배우 미확인."
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "id": "book-gjjn-cheongra-13-1",
+      "production_id": "book-gjjn-cheongra-13",
+      "session_number": 1,
+      "series_number": "청라극회 10회",
+      "title": "감마선은 달무늬 얼룩진 금잔화에 어떤 영향을 주었는가?",
+      "genre": "theatre",
+      "date": "1985-09",
+      "ensemble_ids": [
+        "book-gjjn-chosun-nursing-cheongra"
+      ],
+      "work_ids": [
+        "book-gjjn-work-cheongra-13"
+      ],
+      "venue_ids": [],
+      "session_count_unknown": true,
+      "performance_status": "historical_schedule_unverified",
+      "citation_id": "cite-001"
+    }
+  ]
+}

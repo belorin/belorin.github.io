@@ -1,0 +1,40 @@
+{
+  "id": "book-gjjn-medical-18",
+  "kind": "production",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-001886"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "한옥근, 『광주·전남 연극사』(금호문화, 1994), p.275. 사용자 제공 실물 사진 직접 판독; URL은 서지 참조. 의대극회 16회; 원문 날짜 1981년 4월 18일; 작 이재현; 연출 조기창;  날짜 범위는 시작 앵커; 실제 회차 수·장소·배우 미확인."
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "id": "book-gjjn-medical-18-1",
+      "production_id": "book-gjjn-medical-18",
+      "session_number": 1,
+      "series_number": "의대극회 16회",
+      "title": "몽유병 환자",
+      "genre": "theatre",
+      "date": "1981-04-18",
+      "ensemble_ids": [
+        "book-gjjn-chosun-medical-drama"
+      ],
+      "work_ids": [
+        "book-gjjn-work-medical-18"
+      ],
+      "venue_ids": [],
+      "session_count_unknown": true,
+      "performance_status": "historical_schedule_unverified",
+      "citation_id": "cite-001"
+    }
+  ]
+}

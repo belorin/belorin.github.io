@@ -1,0 +1,40 @@
+{
+  "id": "book-gjjn-mokpo-univ-6",
+  "kind": "production",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-001886"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "한옥근, 『광주·전남 연극사』(금호문화, 1994), p.273. 사용자 제공 실물 사진 직접 판독; URL은 서지 참조. 목포대 극예술연구회 6회; 원문 날짜 1984.9; 작 김상렬; 연출 정기복;  날짜 범위는 시작 앵커; 실제 회차 수·장소·배우 미확인."
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "id": "book-gjjn-mokpo-univ-6-1",
+      "production_id": "book-gjjn-mokpo-univ-6",
+      "session_number": 1,
+      "series_number": "목포대 극예술연구회 6회",
+      "title": "어느 수습기자의 죽음",
+      "genre": "theatre",
+      "date": "1984-09",
+      "ensemble_ids": [
+        "book-gjjn-mokpo-univ-drama"
+      ],
+      "work_ids": [
+        "book-gjjn-work-mokpo-univ-6"
+      ],
+      "venue_ids": [],
+      "session_count_unknown": true,
+      "performance_status": "historical_schedule_unverified",
+      "citation_id": "cite-001"
+    }
+  ]
+}
