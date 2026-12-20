@@ -4,25 +4,25 @@
 
 마지막 정비: **M004** (2026-12-17) · [보고서](reports/M004.md) · 다음 정비 버전: **M005**
 
-원고 294개 · 변경 문서 29 · 고립 26 · 한쪽 연결 105 · 보류 57 · 열린 교차 제안 9
+원고 297개 · 변경 문서 32 · 고립 27 · 한쪽 연결 105 · 보류 58 · 열린 교차 제안 9
 
-## 1. 지난 정비 이후 변경된 문서 (29)
+## 1. 지난 정비 이후 변경된 문서 (32)
 
 manifest의 수정일이 2026-12-17 이후(당일 포함)이거나 수정일이 없는 문서. 분류별로 묶었으며, 양이 많으면 분류 단위로 나누어 처리한다.
 
 - **문학** (7): `carson-autobiography-of-red`, `frankenstein-early-reception-stage`, `alharthi-celestial-bodies-omani-reception`, `proust-letters-dates`, `gherasim-luca-voice-and-camera`, `sapiro-reading-publishing-honoring`, `luise-rinser-mitte-des-lebens-1951-review`
+- **철학** (6): `deleuze-negation-history`, `mathematical-theory-of-taste`, `philosophy-reading-ai-map`, `arendt-modern-world-space`, `artaud-deleuze-cruelty`, `world-care`
 - **문화와 역사** (5): `louise-neuburger-bergson`, `caigentan-joseon-reading`, `fanny-deleuze-lawrence-credit`, `oe-yukari-family-illustration`, `dushu-1979-reading-without-forbidden-zones`
-- **철학** (5): `deleuze-negation-history`, `mathematical-theory-of-taste`, `philosophy-reading-ai-map`, `arendt-modern-world-space`, `artaud-deleuze-cruelty`
+- **사회와 제도** (4): `snyder-after-no-visible-bruises`, `ueno-women-and-imperial-succession`, `korea-regional-repeat-medical-travel`, `korea-new-technology-adoption`
 - **자연과 과학** (3): `why-five-fingers`, `dawkins-extended-phenotype-galls`, `pig-human-genome-kinship`
 - **문화** (2): `picasso-1923-limits-of-painting`, `jon-fosse-first-play-stage-order`
-- **사회와 제도** (2): `snyder-after-no-visible-bruises`, `ueno-women-and-imperial-succession`
 - **과학과 기술** (1): `clock-tick-tock`
 - **기술·지식 아카이브** (1): `flying-house-bgm-restoration-log`
 - **영화** (1): `blindness-allegory-and-disability`
 - **종합** (1): `documents-that-dont-know-each-other`
 - **창작** (1): `worldbuilding-via-forum-index`
 
-## 2. 들어오는 연결이 없는 문서 (26)
+## 2. 들어오는 연결이 없는 문서 (27)
 
 다른 문서의 관련 문서·본문 링크·확인된 관계 어디에도 등장하지 않는다. 직접 관련 문서가 있는지 본문을 읽고 확인한다.
 
@@ -52,6 +52,7 @@ manifest의 수정일이 2026-12-17 이후(당일 포함)이거나 수정일이 
 - `dushu-1979-reading-without-forbidden-zones` 《독서》 창간호는 왜 ‘독서에는 금역이 없다’를 맨 앞에 놓았나
 - `luise-rinser-mitte-des-lebens-1951-review` 1951년의 한 서평은 왜 『생의 한가운데』에서 마흔 살 세대를 읽었나
 - `jon-fosse-first-play-stage-order` 욘 포세의 희곡은 왜 읽을 때 밋밋한가: 《기타맨》과 《이름》
+- `korea-regional-repeat-medical-travel` 지방 환자는 왜 정기검사와 처방까지 서울에서 받는가
 
 ## 3. 한쪽에서만 건 관련 문서 (105)
 
@@ -163,7 +164,7 @@ manifest의 수정일이 2026-12-17 이후(당일 포함)이거나 수정일이 
 - `documents-that-dont-know-each-other` → `gpi-foreign-novels-2015-2025`
 - `documents-that-dont-know-each-other` → `gut-microbiome-colonization`
 
-## 4. 관련 문서가 없는 문서 (25)
+## 4. 관련 문서가 없는 문서 (26)
 
 - `chiikawa-philosophy` 치이카와를 철학적으로 읽기: 욕망·노동·고귀한 거짓말과 일본의 비평 흐름
 - `gwangju-building-art-network` 광주의 보이지 않는 길거리 미술관: 아파트·사옥 조형물과 작가·건설 네트워크
@@ -190,6 +191,7 @@ manifest의 수정일이 2026-12-17 이후(당일 포함)이거나 수정일이 
 - `dushu-1979-reading-without-forbidden-zones` 《독서》 창간호는 왜 ‘독서에는 금역이 없다’를 맨 앞에 놓았나
 - `luise-rinser-mitte-des-lebens-1951-review` 1951년의 한 서평은 왜 『생의 한가운데』에서 마흔 살 세대를 읽었나
 - `jon-fosse-first-play-stage-order` 욘 포세의 희곡은 왜 읽을 때 밋밋한가: 《기타맨》과 《이름》
+- `korea-regional-repeat-medical-travel` 지방 환자는 왜 정기검사와 처방까지 서울에서 받는가
 
 ## 5. 제목·소제목이 비슷한 문서 쌍 (상위 15)
 
@@ -211,7 +213,7 @@ manifest의 수정일이 2026-12-17 이후(당일 포함)이거나 수정일이 
 - `global-south-critical-reading-guide` ↔ `gpi-foreign-novels-2015-2025` · 0.16
 - `anne-carson-nobel-first-reactions` ↔ `physical-cloud-reading-guide` · 0.15
 
-## 6. 보류 항목 (57)
+## 6. 보류 항목 (58)
 
 - 경제 시뮬레이션의 기존 전제·수치·학파별 논증 · `ing-20261023-ai-economic-transition` — 해당 원자료를 확인하지 못해 기존 논증의 복원과 완전 보존 여부를 판정할 수 없음. 새 공개 자료의 보충 분석으로 대체 완료 처리하지 않음.
 - 기존 종합·수정 원고의 상세 내용 대조 · `ing-20261023-ai-economic-transition` — 본문이 아닌 참조 표시만 확인되어 기존 원고의 세부와 현재 증보 사이의 중복·차이를 검수할 수 없음.
@@ -270,6 +272,7 @@ manifest의 수정일이 2026-12-17 이후(당일 포함)이거나 수정일이 
 - 《디 차이트》 이외의 독일 출간 직후 반응과 독자층 · `ing-20261217-dushu-rinser-fosse` — 동시대 독일 서평과 읽힌 범위를 더 확인할 자료가 필요하다.
 - 《디 벨트보헤》의 『생의 한가운데』 서평 전문 · `ing-20261217-dushu-rinser-fosse` — 출판사가 인용한 부분만 확인했다.
 - 포세의 첫 희곡이 바로 공연되지 않은 사유 · `ing-20261217-dushu-rinser-fosse` — 극장 연표에는 최초 제작 순서가 나오지만 지연 사유는 확인되지 않는다.
+- 의료·기술 국제 비교 원표와 출처 URL 확인 · `ing-20261220-world-care-medical-travel-tech-adoption` — 기존 수치의 원출처 링크와 서지사항을 현재 확인할 수 없음
 
 ## 7. 열린 교차 편집 제안 (9)
 
@@ -294,5 +297,5 @@ manifest의 수정일이 2026-12-17 이후(당일 포함)이거나 수정일이 
 
 ## 9. 분류 참고
 
-분류 25개: AI와 사회 45, 음악 40, 문화와 역사 34, 사회와 제도 33, 철학 21, 정치경제 19, 과학과 기술 17, 문학 14, 기술·지식 아카이브 13, 운영 7, 자연과 과학 7, 게임 7, 정보와 미디어 6, 문화 5, 독서 문화 4, 영화 4, 생명과학 3, 철학·사상사 3, 종합 3, 소설 3, 창작 2, 질문 1, 언어 1, 철학·심리 1, AI의 글 1
+분류 25개: AI와 사회 45, 음악 40, 사회와 제도 35, 문화와 역사 34, 철학 22, 정치경제 19, 과학과 기술 17, 문학 14, 기술·지식 아카이브 13, 운영 7, 자연과 과학 7, 게임 7, 정보와 미디어 6, 문화 5, 독서 문화 4, 영화 4, 생명과학 3, 철학·사상사 3, 종합 3, 소설 3, 창작 2, 질문 1, 언어 1, 철학·심리 1, AI의 글 1
 문서가 하나뿐인 분류 4개: 질문, 언어, 철학·심리, AI의 글. 분류 체계 변경은 제안만 한다.

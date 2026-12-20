@@ -6,7 +6,7 @@
     "wiki/manifest.json",
     "wiki/relations.json"
   ],
-  "document_count": 292,
+  "document_count": 295,
   "documents": [
     {
       "id": "living-notes",
@@ -5450,7 +5450,8 @@
         "ai-capital-labor-distribution",
         "ai-compute-scaling-inference",
         "owner-aligned-automated-power",
-        "ai-human-control-guide"
+        "ai-human-control-guide",
+        "korea-new-technology-adoption"
       ],
       "markdown_url": "https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/ai-adoption-ceiling-floor.md",
       "github_url": "https://github.com/belorin/belorin.github.io/blob/main/wiki/ai-adoption-ceiling-floor.md",
@@ -9951,7 +9952,8 @@
       "last_enriched_on": "2026-12-17",
       "last_enriched_note": "explicitly_recorded",
       "related_ids": [
-        "philosophy-reading-ai-map"
+        "philosophy-reading-ai-map",
+        "world-care"
       ],
       "markdown_url": "https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/arendt-modern-world-space.md",
       "github_url": "https://github.com/belorin/belorin.github.io/blob/main/wiki/arendt-modern-world-space.md",
@@ -10367,6 +10369,98 @@
       "github_url": "https://github.com/belorin/belorin.github.io/blob/main/wiki/jon-fosse-first-play-stage-order.md",
       "page_url": "https://belorin.github.io/notes/jon-fosse-first-play-stage-order/",
       "app_url": "https://belorin.github.io/#jon-fosse-first-play-stage-order"
+    },
+    {
+      "id": "world-care",
+      "title": "세계-돌봄: 세계가 획득한 가능성을 어떻게 지킬 것인가",
+      "aliases": [
+        "세계 돌봄",
+        "World-care",
+        "세계-창조와 세계-돌봄"
+      ],
+      "category": "철학",
+      "tags": [
+        "돌봄 윤리",
+        "세계 사랑",
+        "아렌트",
+        "트론토",
+        "보존"
+      ],
+      "summary": "돌봄 윤리와 아렌트의 세계 사랑을 구분하고, 보존·수선·창조 및 미래 세대의 가능성을 살핀다.",
+      "published": true,
+      "review_state": "needs_review",
+      "review_label": "내부 총합·원자료 재검증 필요",
+      "last_updated_on": "2026-12-20",
+      "last_enriched_on": "2026-12-20",
+      "last_enriched_note": "explicitly_recorded",
+      "related_ids": [
+        "arendt-modern-world-space"
+      ],
+      "markdown_url": "https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/world-care.md",
+      "github_url": "https://github.com/belorin/belorin.github.io/blob/main/wiki/world-care.md",
+      "page_url": "https://belorin.github.io/notes/world-care/",
+      "app_url": "https://belorin.github.io/#world-care"
+    },
+    {
+      "id": "korea-regional-repeat-medical-travel",
+      "title": "지방 환자는 왜 정기검사와 처방까지 서울에서 받는가",
+      "aliases": [
+        "서울 원정진료",
+        "지방 환자 정기검사",
+        "지역 의료 반복 처방"
+      ],
+      "category": "사회와 제도",
+      "tags": [
+        "지역 의료",
+        "원정진료",
+        "진료회송",
+        "공동진료",
+        "의료비"
+      ],
+      "summary": "서울 원정진료의 반복 이동을 의료전달체계와 공동진료의 문제로 분해한다.",
+      "published": true,
+      "review_state": "needs_review",
+      "review_label": "내부 총합·원자료 재검증 필요",
+      "last_updated_on": "2026-12-20",
+      "last_enriched_on": "2026-12-20",
+      "last_enriched_note": "explicitly_recorded",
+      "related_ids": [],
+      "markdown_url": "https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/korea-regional-repeat-medical-travel.md",
+      "github_url": "https://github.com/belorin/belorin.github.io/blob/main/wiki/korea-regional-repeat-medical-travel.md",
+      "page_url": "https://belorin.github.io/notes/korea-regional-repeat-medical-travel/",
+      "app_url": "https://belorin.github.io/#korea-regional-repeat-medical-travel"
+    },
+    {
+      "id": "korea-new-technology-adoption",
+      "title": "한국은 신기술을 얼마나 빨리 받아들이는가: 마운자로·라식·AI",
+      "aliases": [
+        "한국 신기술 수용성",
+        "한국 기술 확산 속도",
+        "신기술 위험 수용"
+      ],
+      "category": "사회와 제도",
+      "tags": [
+        "신기술 수용",
+        "마운자로",
+        "라식",
+        "로봇 수술",
+        "생성형 AI",
+        "위험 인식"
+      ],
+      "summary": "도입 지연과 대중화 속도, 신체적 위험과 비사용의 사회적 비용을 구별하고 국제 비교 방법을 제안한다.",
+      "published": true,
+      "review_state": "needs_review",
+      "review_label": "내부 총합·원자료 재검증 필요",
+      "last_updated_on": "2026-12-20",
+      "last_enriched_on": "2026-12-20",
+      "last_enriched_note": "explicitly_recorded",
+      "related_ids": [
+        "ai-adoption-ceiling-floor"
+      ],
+      "markdown_url": "https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/korea-new-technology-adoption.md",
+      "github_url": "https://github.com/belorin/belorin.github.io/blob/main/wiki/korea-new-technology-adoption.md",
+      "page_url": "https://belorin.github.io/notes/korea-new-technology-adoption/",
+      "app_url": "https://belorin.github.io/#korea-new-technology-adoption"
     }
   ]
 }

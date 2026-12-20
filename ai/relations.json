@@ -15,7 +15,7 @@
     "wiki/manifest.json",
     "wiki/relations.json"
   ],
-  "edge_count": 1177,
+  "edge_count": 1181,
   "edges": [
     {
       "from": "living-notes",
@@ -3924,6 +3924,12 @@
       "basis": "manifest.related"
     },
     {
+      "from": "ai-adoption-ceiling-floor",
+      "to": "korea-new-technology-adoption",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
       "from": "owner-aligned-automated-power",
       "to": "ai-adoption-ceiling-floor",
       "type": "related_to",
@@ -6750,6 +6756,12 @@
       "basis": "manifest.related"
     },
     {
+      "from": "arendt-modern-world-space",
+      "to": "world-care",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
       "from": "sapiro-reading-publishing-honoring",
       "to": "dreyfus-affair-intellectuals",
       "type": "related_to",
@@ -6782,6 +6794,18 @@
     {
       "from": "oe-yukari-family-illustration",
       "to": "fanny-deleuze-lawrence-credit",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "world-care",
+      "to": "arendt-modern-world-space",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "korea-new-technology-adoption",
+      "to": "ai-adoption-ceiling-floor",
       "type": "related_to",
       "basis": "manifest.related"
     },

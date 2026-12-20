@@ -361,6 +361,9 @@
 - **[번개는 왜 잔혹한가: 아르토에서 들뢰즈로](wiki/artaud-deleuze-cruelty.md)** · 별칭: 아르토의 잔혹성과 들뢰즈의 번개, 잔혹성은 규정 그 자체다 · 수정: 2026-12-17 · 검토: 아르토 프랑스어 초판과 『차이와 반복』 영어 번역 대조
   - 아르토의 「잔혹성에 관한 편지」와 『차이와 반복』 제1장을 나란히 읽고, 번개와 검은 하늘의 비대칭을 통해 잔혹성과 규정의 관계를 살핀다.
   - [문서 페이지](https://belorin.github.io/notes/artaud-deleuze-cruelty/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/artaud-deleuze-cruelty.md)
+- **[세계-돌봄: 세계가 획득한 가능성을 어떻게 지킬 것인가](wiki/world-care.md)** · 별칭: 세계 돌봄, World-care, 세계-창조와 세계-돌봄 · 수정: 2026-12-20 · 검토: 내부 총합·원자료 재검증 필요
+  - 돌봄 윤리와 아렌트의 세계 사랑을 구분하고, 보존·수선·창조 및 미래 세대의 가능성을 살핀다.
+  - [문서 페이지](https://belorin.github.io/notes/world-care/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/world-care.md)
 
 ## 독서 문화
 
@@ -589,6 +592,12 @@
 - **[우에노 치즈코는 왜 여성 천황을 환영하지 않는다고 했나](wiki/ueno-women-and-imperial-succession.md)** · 별칭: 우에노 치즈코와 여성 천황, 21세기 천황제와 일본 · 수정: 2026-12-17 · 검토: 2006년 대담집 서지·목차와 2026년 우에노 기고 대조
   - 우에노 치즈코의 2006년 대담에서 확인되는 주제를 짚고, 2026년 글에서 여성의 황위 계승과 세습 제도의 존속을 분리한 논증을 읽는다.
   - [문서 페이지](https://belorin.github.io/notes/ueno-women-and-imperial-succession/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/ueno-women-and-imperial-succession.md)
+- **[지방 환자는 왜 정기검사와 처방까지 서울에서 받는가](wiki/korea-regional-repeat-medical-travel.md)** · 별칭: 서울 원정진료, 지방 환자 정기검사, 지역 의료 반복 처방 · 수정: 2026-12-20 · 검토: 내부 총합·원자료 재검증 필요
+  - 서울 원정진료의 반복 이동을 의료전달체계와 공동진료의 문제로 분해한다.
+  - [문서 페이지](https://belorin.github.io/notes/korea-regional-repeat-medical-travel/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/korea-regional-repeat-medical-travel.md)
+- **[한국은 신기술을 얼마나 빨리 받아들이는가: 마운자로·라식·AI](wiki/korea-new-technology-adoption.md)** · 별칭: 한국 신기술 수용성, 한국 기술 확산 속도, 신기술 위험 수용 · 수정: 2026-12-20 · 검토: 내부 총합·원자료 재검증 필요
+  - 도입 지연과 대중화 속도, 신체적 위험과 비사용의 사회적 비용을 구별하고 국제 비교 방법을 제안한다.
+  - [문서 페이지](https://belorin.github.io/notes/korea-new-technology-adoption/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/korea-new-technology-adoption.md)
 
 ## 영화
 
