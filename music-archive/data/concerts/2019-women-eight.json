@@ -14,6 +14,19 @@
           "value": "2019-06-21 보도에서 6/22까지 진행한다고 명시. 확인된 종료일 앵커, 시작일·개별 시간·공연장 미확인."
         }
       }
+    },
+    {
+      "id": "cite-002",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000232"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "2019-06-21 보도에서 6/22까지 진행한다고 명시. 확인된 종료일 앵커, 시작일·개별 시간·공연장 미확인.\n\nMuse 합본 5 changes-2026-12-13-conflict.jsonl 마지막 누락 관측. 광주여성연극인연합회, 궁동예술극장, 2019.6.19–22 단서. 종료일 22일/24일 상충; 원문 미확보, 배역·전원·연출 미확인. 기존 6.22 종료일 앵커 유지. 제공 조사 확인 수준: snippet https://www.fnnews.com/news/201906071333554374. 독립 원문 재열람 아님. [src-001889]"
+        }
+      }
     }
   ],
   "concerts": [
@@ -35,7 +48,7 @@
       "conductor": null,
       "soloists": null,
       "performance_status": "historical_schedule_unverified",
-      "citation_id": "cite-001"
+      "citation_id": "cite-002"
     }
   ]
 }
