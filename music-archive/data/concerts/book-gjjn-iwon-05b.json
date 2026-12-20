@@ -1,0 +1,39 @@
+{
+  "id": "book-gjjn-iwon-05b",
+  "kind": "production",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-001886"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "한옥근 『광주·전남 연극사』(1994), p.265 실물 사진 재판독. URL은 서지 참조. 극단 이원 연표 《조롱안의 새떼》 원문 1972.2; 작 한옥근, 연출 김성박. 행 정렬을 재확인하여 날짜 보류 해제. 개별 일자·배우·장소 미확인."
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "id": "book-gjjn-iwon-05b-1",
+      "production_id": "book-gjjn-iwon-05b",
+      "session_number": 1,
+      "title": "조롱안의 새떼",
+      "genre": "theatre",
+      "date": "1972-02",
+      "ensemble_ids": [
+        "theatre-iwon"
+      ],
+      "work_ids": [
+        "thesis-studentfest-work-caged-birds"
+      ],
+      "venue_ids": [],
+      "session_count_unknown": true,
+      "performance_status": "historical_schedule_unverified",
+      "citation_id": "cite-001"
+    }
+  ]
+}
