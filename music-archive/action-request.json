@@ -1,0 +1,2821 @@
+[
+  {
+    "op": "addConcert",
+    "value": {
+      "id": "book-gjjn-jnfest-4-bird-1",
+      "production_id": "book-gjjn-jnfest-4-bird",
+      "session_number": 1,
+      "series_number": "제4회 전남연극제",
+      "title": "울어라 새여",
+      "genre": "theatre",
+      "date": "1986",
+      "ensemble_ids": [
+        "theatre-simin"
+      ],
+      "work_ids": [
+        "thesis-simin-work-bird"
+      ],
+      "venue_ids": [],
+      "session_count_unknown": true,
+      "performance_status": "historical_schedule_unverified",
+      "source_url": "https://donate.snu.ac.kr/download/file/fid/150#page=4",
+      "documentation_note": "한옥근 『광주·전남 연극사』(금호문화, 1994), p.294. 사용자 촬영 실물 사진 판독. URL은 서지 참조. 제4회 전남연극제(1986년) 시민 《울어라 새여》; 개인 희곡상:함수남;연기상:김소희;미술상:이상용. 앞 페이지 회차 표제 없음; 제5회 1987년 직전 기록으로 제4회 1986년 추정. 전국 본선 수상과 구분. 개별 일시·장소 미기재."
+    }
+  },
+  {
+    "op": "addRoster",
+    "value": {
+      "id": "book-gjjn-jnfest-4-bird-book-gjjn-regional-award-cast",
+      "ensemble_id": "theatre-simin",
+      "concert_id": "book-gjjn-jnfest-4-bird-1",
+      "applies_to_concert_ids": [
+        "book-gjjn-jnfest-4-bird-1"
+      ],
+      "transcription_review": "pending",
+      "source": {
+        "label": "한옥근 『광주·전남 연극사』(금호문화, 1994), p.294. 사용자 촬영 실물 사진 판독. URL은 서지 참조.",
+        "wiki": null,
+        "page": 294,
+        "type": "online_production_cast",
+        "url": "https://donate.snu.ac.kr/download/file/fid/150#page=4",
+        "accessed_on": "2026-12-20",
+        "production_id": "book-gjjn-jnfest-4-bird",
+        "note": "지역연극제 연기상 수상표. 부분 출연 기록이며 배역과 실제 회차 미확인. 제4회 전남연극제(1986년) 시민 《울어라 새여》; 개인 희곡상:함수남;연기상:김소희;미술상:이상용. 앞 페이지 회차 표제 없음; 제5회 1987년 직전 기록으로 제4회 1986년 추정. 전국 본선 수상과 구분. 개별 일시·장소 미기재."
+      },
+      "records": [
+        {
+          "id": "book-gjjn-jnfest-4-bird-book-gjjn-regional-award-cast-1",
+          "name": "김소희",
+          "part": "미표기",
+          "category": "actor",
+          "person_id": null,
+          "attendance": "unverified",
+          "role": null,
+          "printed_mark": null
+        }
+      ]
+    }
+  },
+  {
+    "op": "addProductionCredits",
+    "value": {
+      "id": "book-gjjn-jnfest-4-bird",
+      "title": "울어라 새여",
+      "transcription_review": "pending",
+      "source": {
+        "label": "한옥근 『광주·전남 연극사』(금호문화, 1994), p.294. 사용자 촬영 실물 사진 판독. URL은 서지 참조.",
+        "page": 294,
+        "note": "제4회 전남연극제(1986년) 시민 《울어라 새여》; 개인 희곡상:함수남;연기상:김소희;미술상:이상용. 앞 페이지 회차 표제 없음; 제5회 1987년 직전 기록으로 제4회 1986년 추정. 전국 본선 수상과 구분. 개별 일시·장소 미기재. 희곡·연출상에서 직능 확인. 별도 제작진 명단 없음."
+      },
+      "credits": [
+        {
+          "id": "book-gjjn-jnfest-4-bird-book-gjjn-credit-1",
+          "scope": "production",
+          "organization": null,
+          "department": null,
+          "role": "작",
+          "name": "함수남",
+          "entity_type": "person",
+          "person_id": null,
+          "section": "수상표"
+        }
+      ]
+    }
+  },
+  {
+    "op": "appendNote",
+    "target": "concert",
+    "id": "book-gjjn-drama-05-1",
+    "text": "한옥근 『광주·전남 연극사』(금호문화, 1994), p.294. 사용자 촬영 실물 사진 판독. URL은 서지 참조. 제4회 전남연극제(1986년) 드라마스튜디오 《농토》; 개인 연출상:강남진;연기상:고연미. 기존 1986.3 정기공연과 경연 동일 여부 미확인; 날짜 변경 안 함. 개별 일시·장소 미기재.",
+    "source": {
+      "url": "https://donate.snu.ac.kr/download/file/fid/150#page=4",
+      "type": "book",
+      "accessed_on": "2026-12-20"
+    }
+  },
+  {
+    "op": "addRoster",
+    "value": {
+      "id": "book-gjjn-drama-05-book-gjjn-regional-award-cast",
+      "ensemble_id": "theatre-drama-studio",
+      "concert_id": "book-gjjn-drama-05-1",
+      "applies_to_concert_ids": [
+        "book-gjjn-drama-05-1"
+      ],
+      "transcription_review": "pending",
+      "source": {
+        "label": "한옥근 『광주·전남 연극사』(금호문화, 1994), p.294. 사용자 촬영 실물 사진 판독. URL은 서지 참조.",
+        "wiki": null,
+        "page": 294,
+        "type": "online_production_cast",
+        "url": "https://donate.snu.ac.kr/download/file/fid/150#page=4",
+        "accessed_on": "2026-12-20",
+        "production_id": "book-gjjn-drama-05",
+        "note": "지역연극제 연기상 수상표. 부분 출연 기록이며 배역과 실제 회차 미확인. 제4회 전남연극제(1986년) 드라마스튜디오 《농토》; 개인 연출상:강남진;연기상:고연미. 기존 1986.3 정기공연과 경연 동일 여부 미확인; 날짜 변경 안 함. 개별 일시·장소 미기재."
+      },
+      "records": [
+        {
+          "id": "book-gjjn-drama-05-book-gjjn-regional-award-cast-1",
+          "name": "고연미",
+          "part": "미표기",
+          "category": "actor",
+          "person_id": null,
+          "attendance": "unverified",
+          "role": null,
+          "printed_mark": null
+        }
+      ]
+    }
+  },
+  {
+    "op": "addConcert",
+    "value": {
+      "id": "book-gjjn-jnfest-5-wind-1",
+      "production_id": "book-gjjn-jnfest-5-wind",
+      "session_number": 1,
+      "series_number": "제5회 전남연극제",
+      "title": "갯바람",
+      "genre": "theatre",
+      "date": "1987",
+      "ensemble_ids": [
+        "theatre-seonchang"
+      ],
+      "work_ids": [
+        "theatre-sea-wind"
+      ],
+      "venue_ids": [],
+      "session_count_unknown": true,
+      "performance_status": "historical_schedule_unverified",
+      "source_url": "https://donate.snu.ac.kr/download/file/fid/150#page=4",
+      "documentation_note": "한옥근 『광주·전남 연극사』(금호문화, 1994), p.294. 사용자 촬영 실물 사진 판독. URL은 서지 참조. 제5회 전남연극제(1987년) 목포 극협/선창 《갯바람》; 단체 최우수상; 개인 희곡상:김창일;연기상:강영란;미술상:정안국. 전국 본선과 별도 경연. 강영란은 같은 표에 여수 팀 연기상으로도 기재됨; 동명이인/인쇄 오류 확인. 개별 일시·장소 미기재."
+    }
+  },
+  {
+    "op": "addRoster",
+    "value": {
+      "id": "book-gjjn-jnfest-5-wind-book-gjjn-regional-award-cast",
+      "ensemble_id": "theatre-seonchang",
+      "concert_id": "book-gjjn-jnfest-5-wind-1",
+      "applies_to_concert_ids": [
+        "book-gjjn-jnfest-5-wind-1"
+      ],
+      "transcription_review": "pending",
+      "source": {
+        "label": "한옥근 『광주·전남 연극사』(금호문화, 1994), p.294. 사용자 촬영 실물 사진 판독. URL은 서지 참조.",
+        "wiki": null,
+        "page": 294,
+        "type": "online_production_cast",
+        "url": "https://donate.snu.ac.kr/download/file/fid/150#page=4",
+        "accessed_on": "2026-12-20",
+        "production_id": "book-gjjn-jnfest-5-wind",
+        "note": "지역연극제 연기상 수상표. 부분 출연 기록이며 배역과 실제 회차 미확인. 제5회 전남연극제(1987년) 목포 극협/선창 《갯바람》; 단체 최우수상; 개인 희곡상:김창일;연기상:강영란;미술상:정안국. 전국 본선과 별도 경연. 강영란은 같은 표에 여수 팀 연기상으로도 기재됨; 동명이인/인쇄 오류 확인. 개별 일시·장소 미기재."
+      },
+      "records": [
+        {
+          "id": "book-gjjn-jnfest-5-wind-book-gjjn-regional-award-cast-1",
+          "name": "강영란",
+          "part": "미표기",
+          "category": "actor",
+          "person_id": null,
+          "attendance": "unverified",
+          "role": null,
+          "printed_mark": null
+        }
+      ]
+    }
+  },
+  {
+    "op": "addProductionCredits",
+    "value": {
+      "id": "book-gjjn-jnfest-5-wind",
+      "title": "갯바람",
+      "transcription_review": "pending",
+      "source": {
+        "label": "한옥근 『광주·전남 연극사』(금호문화, 1994), p.294. 사용자 촬영 실물 사진 판독. URL은 서지 참조.",
+        "page": 294,
+        "note": "제5회 전남연극제(1987년) 목포 극협/선창 《갯바람》; 단체 최우수상; 개인 희곡상:김창일;연기상:강영란;미술상:정안국. 전국 본선과 별도 경연. 강영란은 같은 표에 여수 팀 연기상으로도 기재됨; 동명이인/인쇄 오류 확인. 개별 일시·장소 미기재. 희곡·연출상에서 직능 확인. 별도 제작진 명단 없음."
+      },
+      "credits": [
+        {
+          "id": "book-gjjn-jnfest-5-wind-book-gjjn-credit-1",
+          "scope": "production",
+          "organization": null,
+          "department": null,
+          "role": "작",
+          "name": "김창일",
+          "entity_type": "person",
+          "person_id": null,
+          "section": "수상표"
+        }
+      ]
+    }
+  },
+  {
+    "op": "addWork",
+    "value": {
+      "id": "book-gjjn-work-book-gjjn-jnfest-5-island",
+      "title": "가막섬",
+      "author": null,
+      "composer": null,
+      "genre": "theatre"
+    }
+  },
+  {
+    "op": "addConcert",
+    "value": {
+      "id": "book-gjjn-jnfest-5-island-1",
+      "production_id": "book-gjjn-jnfest-5-island",
+      "session_number": 1,
+      "series_number": "제5회 전남연극제",
+      "title": "가막섬",
+      "genre": "theatre",
+      "date": "1987",
+      "ensemble_ids": [
+        "theatre-geoul-jeonnam-historic"
+      ],
+      "work_ids": [
+        "book-gjjn-work-book-gjjn-jnfest-5-island"
+      ],
+      "venue_ids": [],
+      "session_count_unknown": true,
+      "performance_status": "historical_schedule_unverified",
+      "source_url": "https://donate.snu.ac.kr/download/file/fid/150#page=4",
+      "documentation_note": "한옥근 『광주·전남 연극사』(금호문화, 1994), p.294. 사용자 촬영 실물 사진 판독. URL은 서지 참조. 제5회 전남연극제(1987년) 순천 거울 《가막섬》; 단체 우수상; 개인 연출상:송연근.  개별 일시·장소 미기재."
+    }
+  },
+  {
+    "op": "addProductionCredits",
+    "value": {
+      "id": "book-gjjn-jnfest-5-island",
+      "title": "가막섬",
+      "transcription_review": "pending",
+      "source": {
+        "label": "한옥근 『광주·전남 연극사』(금호문화, 1994), p.294. 사용자 촬영 실물 사진 판독. URL은 서지 참조.",
+        "page": 294,
+        "note": "제5회 전남연극제(1987년) 순천 거울 《가막섬》; 단체 우수상; 개인 연출상:송연근.  개별 일시·장소 미기재. 희곡·연출상에서 직능 확인. 별도 제작진 명단 없음."
+      },
+      "credits": [
+        {
+          "id": "book-gjjn-jnfest-5-island-book-gjjn-credit-1",
+          "scope": "production",
+          "organization": null,
+          "department": null,
+          "role": "연출",
+          "name": "송연근",
+          "entity_type": "person",
+          "person_id": null,
+          "section": "수상표"
+        }
+      ]
+    }
+  },
+  {
+    "op": "addEnsemble",
+    "value": {
+      "id": "book-gjjn-yeosu-geukjeon",
+      "name": "여수 극전극협",
+      "type": "theatre",
+      "region": "여수",
+      "note": "전남연극제 수상표의 단체명. 여수 극협·극전극협·문예극장·토방 간 조직 동일성은 별도 검증."
+    }
+  },
+  {
+    "op": "addWork",
+    "value": {
+      "id": "book-gjjn-work-book-gjjn-jnfest-5-musical",
+      "title": "뮤지컬 유랑극단",
+      "author": null,
+      "composer": null,
+      "genre": "theatre"
+    }
+  },
+  {
+    "op": "addConcert",
+    "value": {
+      "id": "book-gjjn-jnfest-5-musical-1",
+      "production_id": "book-gjjn-jnfest-5-musical",
+      "session_number": 1,
+      "series_number": "제5회 전남연극제",
+      "title": "뮤지컬 유랑극단",
+      "genre": "theatre",
+      "date": "1987",
+      "ensemble_ids": [
+        "book-gjjn-yeosu-geukjeon"
+      ],
+      "work_ids": [
+        "book-gjjn-work-book-gjjn-jnfest-5-musical"
+      ],
+      "venue_ids": [],
+      "session_count_unknown": true,
+      "performance_status": "historical_schedule_unverified",
+      "source_url": "https://donate.snu.ac.kr/download/file/fid/150#page=4",
+      "documentation_note": "한옥근 『광주·전남 연극사』(금호문화, 1994), p.294. 사용자 촬영 실물 사진 판독. URL은 서지 참조. 제5회 전남연극제(1987년) 여수 극전극협 《뮤지컬 유랑극단》; 단체 장려상; 개인 연기상:강영란. 원문 여수 극전극협. 개별 일시·장소 미기재."
+    }
+  },
+  {
+    "op": "addRoster",
+    "value": {
+      "id": "book-gjjn-jnfest-5-musical-book-gjjn-regional-award-cast",
+      "ensemble_id": "book-gjjn-yeosu-geukjeon",
+      "concert_id": "book-gjjn-jnfest-5-musical-1",
+      "applies_to_concert_ids": [
+        "book-gjjn-jnfest-5-musical-1"
+      ],
+      "transcription_review": "pending",
+      "source": {
+        "label": "한옥근 『광주·전남 연극사』(금호문화, 1994), p.294. 사용자 촬영 실물 사진 판독. URL은 서지 참조.",
+        "wiki": null,
+        "page": 294,
+        "type": "online_production_cast",
+        "url": "https://donate.snu.ac.kr/download/file/fid/150#page=4",
+        "accessed_on": "2026-12-20",
+        "production_id": "book-gjjn-jnfest-5-musical",
+        "note": "지역연극제 연기상 수상표. 부분 출연 기록이며 배역과 실제 회차 미확인. 제5회 전남연극제(1987년) 여수 극전극협 《뮤지컬 유랑극단》; 단체 장려상; 개인 연기상:강영란. 원문 여수 극전극협. 개별 일시·장소 미기재."
+      },
+      "records": [
+        {
+          "id": "book-gjjn-jnfest-5-musical-book-gjjn-regional-award-cast-1",
+          "name": "강영란",
+          "part": "미표기",
+          "category": "actor",
+          "person_id": null,
+          "attendance": "unverified",
+          "role": null,
+          "printed_mark": null
+        }
+      ]
+    }
+  },
+  {
+    "op": "addConcert",
+    "value": {
+      "id": "book-gjjn-jnfest-6-city-1",
+      "production_id": "book-gjjn-jnfest-6-city",
+      "session_number": 1,
+      "series_number": "제6회 전남연극제",
+      "title": "도시탈출",
+      "genre": "theatre",
+      "date": "1988",
+      "ensemble_ids": [
+        "theatre-seonchang"
+      ],
+      "work_ids": [
+        "mokpo-thesis-075-work"
+      ],
+      "venue_ids": [],
+      "session_count_unknown": true,
+      "performance_status": "historical_schedule_unverified",
+      "source_url": "https://donate.snu.ac.kr/download/file/fid/150#page=4",
+      "documentation_note": "한옥근 『광주·전남 연극사』(금호문화, 1994), p.294. 사용자 촬영 실물 사진 판독. URL은 서지 참조. 제6회 전남연극제(1988년) 목포 극협/선창 《도시탈출》; 단체 최우수상; 개인 희곡상:김창일;연기상:김린. 전국 본선 p.310의 도시탈춤 표기와 상충; p.294는 도시탈출이 명확. 개별 일시·장소 미기재."
+    }
+  },
+  {
+    "op": "addRoster",
+    "value": {
+      "id": "book-gjjn-jnfest-6-city-book-gjjn-regional-award-cast",
+      "ensemble_id": "theatre-seonchang",
+      "concert_id": "book-gjjn-jnfest-6-city-1",
+      "applies_to_concert_ids": [
+        "book-gjjn-jnfest-6-city-1"
+      ],
+      "transcription_review": "pending",
+      "source": {
+        "label": "한옥근 『광주·전남 연극사』(금호문화, 1994), p.294. 사용자 촬영 실물 사진 판독. URL은 서지 참조.",
+        "wiki": null,
+        "page": 294,
+        "type": "online_production_cast",
+        "url": "https://donate.snu.ac.kr/download/file/fid/150#page=4",
+        "accessed_on": "2026-12-20",
+        "production_id": "book-gjjn-jnfest-6-city",
+        "note": "지역연극제 연기상 수상표. 부분 출연 기록이며 배역과 실제 회차 미확인. 제6회 전남연극제(1988년) 목포 극협/선창 《도시탈출》; 단체 최우수상; 개인 희곡상:김창일;연기상:김린. 전국 본선 p.310의 도시탈춤 표기와 상충; p.294는 도시탈출이 명확. 개별 일시·장소 미기재."
+      },
+      "records": [
+        {
+          "id": "book-gjjn-jnfest-6-city-book-gjjn-regional-award-cast-1",
+          "name": "김린",
+          "part": "미표기",
+          "category": "actor",
+          "person_id": null,
+          "attendance": "unverified",
+          "role": null,
+          "printed_mark": null
+        }
+      ]
+    }
+  },
+  {
+    "op": "addProductionCredits",
+    "value": {
+      "id": "book-gjjn-jnfest-6-city",
+      "title": "도시탈출",
+      "transcription_review": "pending",
+      "source": {
+        "label": "한옥근 『광주·전남 연극사』(금호문화, 1994), p.294. 사용자 촬영 실물 사진 판독. URL은 서지 참조.",
+        "page": 294,
+        "note": "제6회 전남연극제(1988년) 목포 극협/선창 《도시탈출》; 단체 최우수상; 개인 희곡상:김창일;연기상:김린. 전국 본선 p.310의 도시탈춤 표기와 상충; p.294는 도시탈출이 명확. 개별 일시·장소 미기재. 희곡·연출상에서 직능 확인. 별도 제작진 명단 없음."
+      },
+      "credits": [
+        {
+          "id": "book-gjjn-jnfest-6-city-book-gjjn-credit-1",
+          "scope": "production",
+          "organization": null,
+          "department": null,
+          "role": "작",
+          "name": "김창일",
+          "entity_type": "person",
+          "person_id": null,
+          "section": "수상표"
+        }
+      ]
+    }
+  },
+  {
+    "op": "addWork",
+    "value": {
+      "id": "book-gjjn-work-book-gjjn-jnfest-6-home",
+      "title": "잃어버린 고향",
+      "author": null,
+      "composer": null,
+      "genre": "theatre"
+    }
+  },
+  {
+    "op": "addConcert",
+    "value": {
+      "id": "book-gjjn-jnfest-6-home-1",
+      "production_id": "book-gjjn-jnfest-6-home",
+      "session_number": 1,
+      "series_number": "제6회 전남연극제",
+      "title": "잃어버린 고향",
+      "genre": "theatre",
+      "date": "1988",
+      "ensemble_ids": [
+        "theatre-geoul-jeonnam-historic"
+      ],
+      "work_ids": [
+        "book-gjjn-work-book-gjjn-jnfest-6-home"
+      ],
+      "venue_ids": [],
+      "session_count_unknown": true,
+      "performance_status": "historical_schedule_unverified",
+      "source_url": "https://donate.snu.ac.kr/download/file/fid/150#page=4",
+      "documentation_note": "한옥근 『광주·전남 연극사』(금호문화, 1994), p.294. 사용자 촬영 실물 사진 판독. URL은 서지 참조. 제6회 전남연극제(1988년) 순천 거울 《잃어버린 고향》; 단체 우수상; 개인 연출상:조남훈;미술상:강홍순.  개별 일시·장소 미기재."
+    }
+  },
+  {
+    "op": "addProductionCredits",
+    "value": {
+      "id": "book-gjjn-jnfest-6-home",
+      "title": "잃어버린 고향",
+      "transcription_review": "pending",
+      "source": {
+        "label": "한옥근 『광주·전남 연극사』(금호문화, 1994), p.294. 사용자 촬영 실물 사진 판독. URL은 서지 참조.",
+        "page": 294,
+        "note": "제6회 전남연극제(1988년) 순천 거울 《잃어버린 고향》; 단체 우수상; 개인 연출상:조남훈;미술상:강홍순.  개별 일시·장소 미기재. 희곡·연출상에서 직능 확인. 별도 제작진 명단 없음."
+      },
+      "credits": [
+        {
+          "id": "book-gjjn-jnfest-6-home-book-gjjn-credit-1",
+          "scope": "production",
+          "organization": null,
+          "department": null,
+          "role": "연출",
+          "name": "조남훈",
+          "entity_type": "person",
+          "person_id": null,
+          "section": "수상표"
+        }
+      ]
+    }
+  },
+  {
+    "op": "addWork",
+    "value": {
+      "id": "book-gjjn-work-book-gjjn-jnfest-6-family",
+      "title": "족보",
+      "author": null,
+      "composer": null,
+      "genre": "theatre"
+    }
+  },
+  {
+    "op": "addConcert",
+    "value": {
+      "id": "book-gjjn-jnfest-6-family-1",
+      "production_id": "book-gjjn-jnfest-6-family",
+      "session_number": 1,
+      "series_number": "제6회 전남연극제",
+      "title": "족보",
+      "genre": "theatre",
+      "date": "1988",
+      "ensemble_ids": [
+        "book-gjjn-yeosu-geukjeon"
+      ],
+      "work_ids": [
+        "book-gjjn-work-book-gjjn-jnfest-6-family"
+      ],
+      "venue_ids": [],
+      "session_count_unknown": true,
+      "performance_status": "historical_schedule_unverified",
+      "source_url": "https://donate.snu.ac.kr/download/file/fid/150#page=4",
+      "documentation_note": "한옥근 『광주·전남 연극사』(금호문화, 1994), p.294. 사용자 촬영 실물 사진 판독. URL은 서지 참조. 제6회 전남연극제(1988년) 여수 극전극협 《족보》; 단체 장려상; 개인 연기상:강영란. 단체상 원문 여수 극단극협, 개인상 여수 극전극협. 단체 동일성 미확인. 개별 일시·장소 미기재."
+    }
+  },
+  {
+    "op": "addRoster",
+    "value": {
+      "id": "book-gjjn-jnfest-6-family-book-gjjn-regional-award-cast",
+      "ensemble_id": "book-gjjn-yeosu-geukjeon",
+      "concert_id": "book-gjjn-jnfest-6-family-1",
+      "applies_to_concert_ids": [
+        "book-gjjn-jnfest-6-family-1"
+      ],
+      "transcription_review": "pending",
+      "source": {
+        "label": "한옥근 『광주·전남 연극사』(금호문화, 1994), p.294. 사용자 촬영 실물 사진 판독. URL은 서지 참조.",
+        "wiki": null,
+        "page": 294,
+        "type": "online_production_cast",
+        "url": "https://donate.snu.ac.kr/download/file/fid/150#page=4",
+        "accessed_on": "2026-12-20",
+        "production_id": "book-gjjn-jnfest-6-family",
+        "note": "지역연극제 연기상 수상표. 부분 출연 기록이며 배역과 실제 회차 미확인. 제6회 전남연극제(1988년) 여수 극전극협 《족보》; 단체 장려상; 개인 연기상:강영란. 단체상 원문 여수 극단극협, 개인상 여수 극전극협. 단체 동일성 미확인. 개별 일시·장소 미기재."
+      },
+      "records": [
+        {
+          "id": "book-gjjn-jnfest-6-family-book-gjjn-regional-award-cast-1",
+          "name": "강영란",
+          "part": "미표기",
+          "category": "actor",
+          "person_id": null,
+          "attendance": "unverified",
+          "role": null,
+          "printed_mark": null
+        }
+      ]
+    }
+  },
+  {
+    "op": "addConcert",
+    "value": {
+      "id": "book-gjjn-jnfest-7-fog-1",
+      "production_id": "book-gjjn-jnfest-7-fog",
+      "session_number": 1,
+      "series_number": "제7회 전남연극제",
+      "title": "안개섬",
+      "genre": "theatre",
+      "date": "1989",
+      "ensemble_ids": [
+        "theatre-seonchang"
+      ],
+      "work_ids": [
+        "mokpo-thesis-076-work"
+      ],
+      "venue_ids": [],
+      "session_count_unknown": true,
+      "performance_status": "historical_schedule_unverified",
+      "source_url": "https://donate.snu.ac.kr/download/file/fid/150#page=4",
+      "documentation_note": "한옥근 『광주·전남 연극사』(금호문화, 1994), p.294. 사용자 촬영 실물 사진 판독. URL은 서지 참조. 제7회 전남연극제(1989년) 목포 극협/선창 《안개섬》; 단체 최우수상; 개인 연출상:김창일;연기상:장경미. p.295 개인상 병기. 단체상 원문 목포 목포극장, 개인상 목포 극협; 동일성 추가 확인. 개별 일시·장소 미기재."
+    }
+  },
+  {
+    "op": "addRoster",
+    "value": {
+      "id": "book-gjjn-jnfest-7-fog-book-gjjn-regional-award-cast",
+      "ensemble_id": "theatre-seonchang",
+      "concert_id": "book-gjjn-jnfest-7-fog-1",
+      "applies_to_concert_ids": [
+        "book-gjjn-jnfest-7-fog-1"
+      ],
+      "transcription_review": "pending",
+      "source": {
+        "label": "한옥근 『광주·전남 연극사』(금호문화, 1994), p.294. 사용자 촬영 실물 사진 판독. URL은 서지 참조.",
+        "wiki": null,
+        "page": 294,
+        "type": "online_production_cast",
+        "url": "https://donate.snu.ac.kr/download/file/fid/150#page=4",
+        "accessed_on": "2026-12-20",
+        "production_id": "book-gjjn-jnfest-7-fog",
+        "note": "지역연극제 연기상 수상표. 부분 출연 기록이며 배역과 실제 회차 미확인. 제7회 전남연극제(1989년) 목포 극협/선창 《안개섬》; 단체 최우수상; 개인 연출상:김창일;연기상:장경미. p.295 개인상 병기. 단체상 원문 목포 목포극장, 개인상 목포 극협; 동일성 추가 확인. 개별 일시·장소 미기재."
+      },
+      "records": [
+        {
+          "id": "book-gjjn-jnfest-7-fog-book-gjjn-regional-award-cast-1",
+          "name": "장경미",
+          "part": "미표기",
+          "category": "actor",
+          "person_id": null,
+          "attendance": "unverified",
+          "role": null,
+          "printed_mark": null
+        }
+      ]
+    }
+  },
+  {
+    "op": "addProductionCredits",
+    "value": {
+      "id": "book-gjjn-jnfest-7-fog",
+      "title": "안개섬",
+      "transcription_review": "pending",
+      "source": {
+        "label": "한옥근 『광주·전남 연극사』(금호문화, 1994), p.294. 사용자 촬영 실물 사진 판독. URL은 서지 참조.",
+        "page": 294,
+        "note": "제7회 전남연극제(1989년) 목포 극협/선창 《안개섬》; 단체 최우수상; 개인 연출상:김창일;연기상:장경미. p.295 개인상 병기. 단체상 원문 목포 목포극장, 개인상 목포 극협; 동일성 추가 확인. 개별 일시·장소 미기재. 희곡·연출상에서 직능 확인. 별도 제작진 명단 없음."
+      },
+      "credits": [
+        {
+          "id": "book-gjjn-jnfest-7-fog-book-gjjn-credit-1",
+          "scope": "production",
+          "organization": null,
+          "department": null,
+          "role": "연출",
+          "name": "김창일",
+          "entity_type": "person",
+          "person_id": null,
+          "section": "수상표"
+        }
+      ]
+    }
+  },
+  {
+    "op": "addEnsemble",
+    "value": {
+      "id": "book-gjjn-yeosu-munye",
+      "name": "여수 문예극장",
+      "type": "theatre",
+      "region": "여수",
+      "note": "전남연극제 수상표의 단체명. 여수 극협·극전극협·문예극장·토방 간 조직 동일성은 별도 검증."
+    }
+  },
+  {
+    "op": "addWork",
+    "value": {
+      "id": "book-gjjn-work-book-gjjn-jnfest-7-magpie",
+      "title": "까치교의 우화",
+      "author": null,
+      "composer": null,
+      "genre": "theatre"
+    }
+  },
+  {
+    "op": "addConcert",
+    "value": {
+      "id": "book-gjjn-jnfest-7-magpie-1",
+      "production_id": "book-gjjn-jnfest-7-magpie",
+      "session_number": 1,
+      "series_number": "제7회 전남연극제",
+      "title": "까치교의 우화",
+      "genre": "theatre",
+      "date": "1989",
+      "ensemble_ids": [
+        "book-gjjn-yeosu-munye"
+      ],
+      "work_ids": [
+        "book-gjjn-work-book-gjjn-jnfest-7-magpie"
+      ],
+      "venue_ids": [],
+      "session_count_unknown": true,
+      "performance_status": "historical_schedule_unverified",
+      "source_url": "https://donate.snu.ac.kr/download/file/fid/150#page=4",
+      "documentation_note": "한옥근 『광주·전남 연극사』(금호문화, 1994), p.295. 사용자 촬영 실물 사진 판독. URL은 서지 참조. 제7회 전남연극제(1989년) 여수 문예극장 《까치교의 우화》; 단체 우수상; 개인 미술상:김명환;연기상:황정윤.  개별 일시·장소 미기재."
+    }
+  },
+  {
+    "op": "addRoster",
+    "value": {
+      "id": "book-gjjn-jnfest-7-magpie-book-gjjn-regional-award-cast",
+      "ensemble_id": "book-gjjn-yeosu-munye",
+      "concert_id": "book-gjjn-jnfest-7-magpie-1",
+      "applies_to_concert_ids": [
+        "book-gjjn-jnfest-7-magpie-1"
+      ],
+      "transcription_review": "pending",
+      "source": {
+        "label": "한옥근 『광주·전남 연극사』(금호문화, 1994), p.295. 사용자 촬영 실물 사진 판독. URL은 서지 참조.",
+        "wiki": null,
+        "page": 295,
+        "type": "online_production_cast",
+        "url": "https://donate.snu.ac.kr/download/file/fid/150#page=4",
+        "accessed_on": "2026-12-20",
+        "production_id": "book-gjjn-jnfest-7-magpie",
+        "note": "지역연극제 연기상 수상표. 부분 출연 기록이며 배역과 실제 회차 미확인. 제7회 전남연극제(1989년) 여수 문예극장 《까치교의 우화》; 단체 우수상; 개인 미술상:김명환;연기상:황정윤.  개별 일시·장소 미기재."
+      },
+      "records": [
+        {
+          "id": "book-gjjn-jnfest-7-magpie-book-gjjn-regional-award-cast-1",
+          "name": "황정윤",
+          "part": "미표기",
+          "category": "actor",
+          "person_id": null,
+          "attendance": "unverified",
+          "role": null,
+          "printed_mark": null
+        }
+      ]
+    }
+  },
+  {
+    "op": "addConcert",
+    "value": {
+      "id": "book-gjjn-jnfest-7-government-1",
+      "production_id": "book-gjjn-jnfest-7-government",
+      "session_number": 1,
+      "series_number": "제7회 전남연극제",
+      "title": "정부사",
+      "genre": "theatre",
+      "date": "1989",
+      "ensemble_ids": [
+        "theatre-geoul-jeonnam-historic"
+      ],
+      "work_ids": [
+        "thesis-fest-work-jeongbusa"
+      ],
+      "venue_ids": [],
+      "session_count_unknown": true,
+      "performance_status": "historical_schedule_unverified",
+      "source_url": "https://donate.snu.ac.kr/download/file/fid/150#page=4",
+      "documentation_note": "한옥근 『광주·전남 연극사』(금호문화, 1994), p.295. 사용자 촬영 실물 사진 판독. URL은 서지 참조. 제7회 전남연극제(1989년) 순천 거울 《정부사》; 단체 장려상; 개인 연기상:송연근;희곡상:설재록.  개별 일시·장소 미기재."
+    }
+  },
+  {
+    "op": "addRoster",
+    "value": {
+      "id": "book-gjjn-jnfest-7-government-book-gjjn-regional-award-cast",
+      "ensemble_id": "theatre-geoul-jeonnam-historic",
+      "concert_id": "book-gjjn-jnfest-7-government-1",
+      "applies_to_concert_ids": [
+        "book-gjjn-jnfest-7-government-1"
+      ],
+      "transcription_review": "pending",
+      "source": {
+        "label": "한옥근 『광주·전남 연극사』(금호문화, 1994), p.295. 사용자 촬영 실물 사진 판독. URL은 서지 참조.",
+        "wiki": null,
+        "page": 295,
+        "type": "online_production_cast",
+        "url": "https://donate.snu.ac.kr/download/file/fid/150#page=4",
+        "accessed_on": "2026-12-20",
+        "production_id": "book-gjjn-jnfest-7-government",
+        "note": "지역연극제 연기상 수상표. 부분 출연 기록이며 배역과 실제 회차 미확인. 제7회 전남연극제(1989년) 순천 거울 《정부사》; 단체 장려상; 개인 연기상:송연근;희곡상:설재록.  개별 일시·장소 미기재."
+      },
+      "records": [
+        {
+          "id": "book-gjjn-jnfest-7-government-book-gjjn-regional-award-cast-1",
+          "name": "송연근",
+          "part": "미표기",
+          "category": "actor",
+          "person_id": null,
+          "attendance": "unverified",
+          "role": null,
+          "printed_mark": null
+        }
+      ]
+    }
+  },
+  {
+    "op": "addProductionCredits",
+    "value": {
+      "id": "book-gjjn-jnfest-7-government",
+      "title": "정부사",
+      "transcription_review": "pending",
+      "source": {
+        "label": "한옥근 『광주·전남 연극사』(금호문화, 1994), p.295. 사용자 촬영 실물 사진 판독. URL은 서지 참조.",
+        "page": 295,
+        "note": "제7회 전남연극제(1989년) 순천 거울 《정부사》; 단체 장려상; 개인 연기상:송연근;희곡상:설재록.  개별 일시·장소 미기재. 희곡·연출상에서 직능 확인. 별도 제작진 명단 없음."
+      },
+      "credits": [
+        {
+          "id": "book-gjjn-jnfest-7-government-book-gjjn-credit-1",
+          "scope": "production",
+          "organization": null,
+          "department": null,
+          "role": "작",
+          "name": "설재록",
+          "entity_type": "person",
+          "person_id": null,
+          "section": "수상표"
+        }
+      ]
+    }
+  },
+  {
+    "op": "addWork",
+    "value": {
+      "id": "book-gjjn-work-book-gjjn-jnfest-8-nobody",
+      "title": "어떤 사람도 사라지지 않는다",
+      "author": null,
+      "composer": null,
+      "genre": "theatre"
+    }
+  },
+  {
+    "op": "addConcert",
+    "value": {
+      "id": "book-gjjn-jnfest-8-nobody-1",
+      "production_id": "book-gjjn-jnfest-8-nobody",
+      "session_number": 1,
+      "series_number": "제8회 전남연극제",
+      "title": "어떤 사람도 사라지지 않는다",
+      "genre": "theatre",
+      "date": "1990",
+      "ensemble_ids": [
+        "theatre-geoul-jeonnam-historic"
+      ],
+      "work_ids": [
+        "book-gjjn-work-book-gjjn-jnfest-8-nobody"
+      ],
+      "venue_ids": [],
+      "session_count_unknown": true,
+      "performance_status": "historical_schedule_unverified",
+      "source_url": "https://donate.snu.ac.kr/download/file/fid/150#page=4",
+      "documentation_note": "한옥근 『광주·전남 연극사』(금호문화, 1994), p.295. 사용자 촬영 실물 사진 판독. URL은 서지 참조. 제8회 전남연극제(1990년) 순천 거울 《어떤 사람도 사라지지 않는다》; 단체 최우수상; 개인 연출상:송연근;미술상:한회원;신인연기상:권은경.  개별 일시·장소 미기재."
+    }
+  },
+  {
+    "op": "addRoster",
+    "value": {
+      "id": "book-gjjn-jnfest-8-nobody-book-gjjn-regional-award-cast",
+      "ensemble_id": "theatre-geoul-jeonnam-historic",
+      "concert_id": "book-gjjn-jnfest-8-nobody-1",
+      "applies_to_concert_ids": [
+        "book-gjjn-jnfest-8-nobody-1"
+      ],
+      "transcription_review": "pending",
+      "source": {
+        "label": "한옥근 『광주·전남 연극사』(금호문화, 1994), p.295. 사용자 촬영 실물 사진 판독. URL은 서지 참조.",
+        "wiki": null,
+        "page": 295,
+        "type": "online_production_cast",
+        "url": "https://donate.snu.ac.kr/download/file/fid/150#page=4",
+        "accessed_on": "2026-12-20",
+        "production_id": "book-gjjn-jnfest-8-nobody",
+        "note": "지역연극제 연기상 수상표. 부분 출연 기록이며 배역과 실제 회차 미확인. 제8회 전남연극제(1990년) 순천 거울 《어떤 사람도 사라지지 않는다》; 단체 최우수상; 개인 연출상:송연근;미술상:한회원;신인연기상:권은경.  개별 일시·장소 미기재."
+      },
+      "records": [
+        {
+          "id": "book-gjjn-jnfest-8-nobody-book-gjjn-regional-award-cast-1",
+          "name": "권은경",
+          "part": "미표기",
+          "category": "actor",
+          "person_id": null,
+          "attendance": "unverified",
+          "role": null,
+          "printed_mark": null
+        }
+      ]
+    }
+  },
+  {
+    "op": "addProductionCredits",
+    "value": {
+      "id": "book-gjjn-jnfest-8-nobody",
+      "title": "어떤 사람도 사라지지 않는다",
+      "transcription_review": "pending",
+      "source": {
+        "label": "한옥근 『광주·전남 연극사』(금호문화, 1994), p.295. 사용자 촬영 실물 사진 판독. URL은 서지 참조.",
+        "page": 295,
+        "note": "제8회 전남연극제(1990년) 순천 거울 《어떤 사람도 사라지지 않는다》; 단체 최우수상; 개인 연출상:송연근;미술상:한회원;신인연기상:권은경.  개별 일시·장소 미기재. 희곡·연출상에서 직능 확인. 별도 제작진 명단 없음."
+      },
+      "credits": [
+        {
+          "id": "book-gjjn-jnfest-8-nobody-book-gjjn-credit-1",
+          "scope": "production",
+          "organization": null,
+          "department": null,
+          "role": "연출",
+          "name": "송연근",
+          "entity_type": "person",
+          "person_id": null,
+          "section": "수상표"
+        }
+      ]
+    }
+  },
+  {
+    "op": "addWork",
+    "value": {
+      "id": "book-gjjn-work-book-gjjn-jnfest-8-earth",
+      "title": "숨쉬는 땅 농토",
+      "author": null,
+      "composer": null,
+      "genre": "theatre"
+    }
+  },
+  {
+    "op": "addConcert",
+    "value": {
+      "id": "book-gjjn-jnfest-8-earth-1",
+      "production_id": "book-gjjn-jnfest-8-earth",
+      "session_number": 1,
+      "series_number": "제8회 전남연극제",
+      "title": "숨쉬는 땅 농토",
+      "genre": "theatre",
+      "date": "1990",
+      "ensemble_ids": [
+        "theatre-yeinbang"
+      ],
+      "work_ids": [
+        "book-gjjn-work-book-gjjn-jnfest-8-earth"
+      ],
+      "venue_ids": [],
+      "session_count_unknown": true,
+      "performance_status": "historical_schedule_unverified",
+      "source_url": "https://donate.snu.ac.kr/download/file/fid/150#page=4",
+      "documentation_note": "한옥근 『광주·전남 연극사』(금호문화, 1994), p.295. 사용자 촬영 실물 사진 판독. URL은 서지 참조. 제8회 전남연극제(1990년) 나주 예인방 《숨쉬는 땅 농토》; 단체 우수상; 개인 연출상:윤희철. 원문 연출상 구분이 중복되는 부분 그대로 보존. 개별 일시·장소 미기재."
+    }
+  },
+  {
+    "op": "addProductionCredits",
+    "value": {
+      "id": "book-gjjn-jnfest-8-earth",
+      "title": "숨쉬는 땅 농토",
+      "transcription_review": "pending",
+      "source": {
+        "label": "한옥근 『광주·전남 연극사』(금호문화, 1994), p.295. 사용자 촬영 실물 사진 판독. URL은 서지 참조.",
+        "page": 295,
+        "note": "제8회 전남연극제(1990년) 나주 예인방 《숨쉬는 땅 농토》; 단체 우수상; 개인 연출상:윤희철. 원문 연출상 구분이 중복되는 부분 그대로 보존. 개별 일시·장소 미기재. 희곡·연출상에서 직능 확인. 별도 제작진 명단 없음."
+      },
+      "credits": [
+        {
+          "id": "book-gjjn-jnfest-8-earth-book-gjjn-credit-1",
+          "scope": "production",
+          "organization": null,
+          "department": null,
+          "role": "연출",
+          "name": "윤희철",
+          "entity_type": "person",
+          "person_id": null,
+          "section": "수상표"
+        }
+      ]
+    }
+  },
+  {
+    "op": "addEnsemble",
+    "value": {
+      "id": "book-gjjn-yeosu-tobang",
+      "name": "여수 토방",
+      "type": "theatre",
+      "region": "여수",
+      "note": "전남연극제 수상표의 단체명. 여수 극협·극전극협·문예극장·토방 간 조직 동일성은 별도 검증."
+    }
+  },
+  {
+    "op": "addConcert",
+    "value": {
+      "id": "book-gjjn-jnfest-8-moon-1",
+      "production_id": "book-gjjn-jnfest-8-moon",
+      "session_number": 1,
+      "series_number": "제8회 전남연극제",
+      "title": "달집",
+      "genre": "theatre",
+      "date": "1990",
+      "ensemble_ids": [
+        "book-gjjn-yeosu-tobang"
+      ],
+      "work_ids": [
+        "thesis-body-work-daljip"
+      ],
+      "venue_ids": [],
+      "session_count_unknown": true,
+      "performance_status": "historical_schedule_unverified",
+      "source_url": "https://donate.snu.ac.kr/download/file/fid/150#page=4",
+      "documentation_note": "한옥근 『광주·전남 연극사』(금호문화, 1994), p.295. 사용자 촬영 실물 사진 판독. URL은 서지 참조. 제8회 전남연극제(1990년) 여수 토방 《달집》; 단체 장려상; 개인 연출상:강영란;특별상:김세연. 원문 연출상 구분 중복; 연기상으로 임의 정정하지 않음. 개별 일시·장소 미기재."
+    }
+  },
+  {
+    "op": "addProductionCredits",
+    "value": {
+      "id": "book-gjjn-jnfest-8-moon",
+      "title": "달집",
+      "transcription_review": "pending",
+      "source": {
+        "label": "한옥근 『광주·전남 연극사』(금호문화, 1994), p.295. 사용자 촬영 실물 사진 판독. URL은 서지 참조.",
+        "page": 295,
+        "note": "제8회 전남연극제(1990년) 여수 토방 《달집》; 단체 장려상; 개인 연출상:강영란;특별상:김세연. 원문 연출상 구분 중복; 연기상으로 임의 정정하지 않음. 개별 일시·장소 미기재. 희곡·연출상에서 직능 확인. 별도 제작진 명단 없음."
+      },
+      "credits": [
+        {
+          "id": "book-gjjn-jnfest-8-moon-book-gjjn-credit-1",
+          "scope": "production",
+          "organization": null,
+          "department": null,
+          "role": "연출",
+          "name": "강영란",
+          "entity_type": "person",
+          "person_id": null,
+          "section": "수상표"
+        }
+      ]
+    }
+  },
+  {
+    "op": "appendNote",
+    "target": "concert",
+    "id": "mokpo-thesis-086-1",
+    "text": "한옥근 『광주·전남 연극사』(금호문화, 1994), p.295. 사용자 촬영 실물 사진 판독. URL은 서지 참조. 제8회 전남연극제(1990년) 목포 극협/선창 《만선》; 개인 신인연기상:김재영.  개별 일시·장소 미기재.",
+    "source": {
+      "url": "https://donate.snu.ac.kr/download/file/fid/150#page=4",
+      "type": "book",
+      "accessed_on": "2026-12-20"
+    }
+  },
+  {
+    "op": "addRoster",
+    "value": {
+      "id": "mokpo-thesis-086-book-gjjn-regional-award-cast",
+      "ensemble_id": "theatre-seonchang",
+      "concert_id": "mokpo-thesis-086-1",
+      "applies_to_concert_ids": [
+        "mokpo-thesis-086-1"
+      ],
+      "transcription_review": "pending",
+      "source": {
+        "label": "한옥근 『광주·전남 연극사』(금호문화, 1994), p.295. 사용자 촬영 실물 사진 판독. URL은 서지 참조.",
+        "wiki": null,
+        "page": 295,
+        "type": "online_production_cast",
+        "url": "https://donate.snu.ac.kr/download/file/fid/150#page=4",
+        "accessed_on": "2026-12-20",
+        "production_id": "mokpo-thesis-086",
+        "note": "지역연극제 연기상 수상표. 부분 출연 기록이며 배역과 실제 회차 미확인. 제8회 전남연극제(1990년) 목포 극협/선창 《만선》; 개인 신인연기상:김재영.  개별 일시·장소 미기재."
+      },
+      "records": [
+        {
+          "id": "mokpo-thesis-086-book-gjjn-regional-award-cast-1",
+          "name": "김재영",
+          "part": "미표기",
+          "category": "actor",
+          "person_id": null,
+          "attendance": "unverified",
+          "role": null,
+          "printed_mark": null
+        }
+      ]
+    }
+  },
+  {
+    "op": "addConcert",
+    "value": {
+      "id": "book-gjjn-jnfest-9-moon-1",
+      "production_id": "book-gjjn-jnfest-9-moon",
+      "session_number": 1,
+      "series_number": "제9회 전남연극제",
+      "title": "달집",
+      "genre": "theatre",
+      "date": "1991",
+      "ensemble_ids": [
+        "book-gjjn-yeosu-tobang"
+      ],
+      "work_ids": [
+        "thesis-body-work-daljip"
+      ],
+      "venue_ids": [],
+      "session_count_unknown": true,
+      "performance_status": "historical_schedule_unverified",
+      "source_url": "https://donate.snu.ac.kr/download/file/fid/150#page=4",
+      "documentation_note": "한옥근 『광주·전남 연극사』(금호문화, 1994), p.295. 사용자 촬영 실물 사진 판독. URL은 서지 참조. 제9회 전남연극제(1991년) 여수 토방 《달집》; 단체 최우수상; 개인 미술상:황정윤;연기상:오정식;특별상:김세연. 개인상 p.296. 전국 본선 기록과 별도. 개별 일시·장소 미기재."
+    }
+  },
+  {
+    "op": "addRoster",
+    "value": {
+      "id": "book-gjjn-jnfest-9-moon-book-gjjn-regional-award-cast",
+      "ensemble_id": "book-gjjn-yeosu-tobang",
+      "concert_id": "book-gjjn-jnfest-9-moon-1",
+      "applies_to_concert_ids": [
+        "book-gjjn-jnfest-9-moon-1"
+      ],
+      "transcription_review": "pending",
+      "source": {
+        "label": "한옥근 『광주·전남 연극사』(금호문화, 1994), p.295. 사용자 촬영 실물 사진 판독. URL은 서지 참조.",
+        "wiki": null,
+        "page": 295,
+        "type": "online_production_cast",
+        "url": "https://donate.snu.ac.kr/download/file/fid/150#page=4",
+        "accessed_on": "2026-12-20",
+        "production_id": "book-gjjn-jnfest-9-moon",
+        "note": "지역연극제 연기상 수상표. 부분 출연 기록이며 배역과 실제 회차 미확인. 제9회 전남연극제(1991년) 여수 토방 《달집》; 단체 최우수상; 개인 미술상:황정윤;연기상:오정식;특별상:김세연. 개인상 p.296. 전국 본선 기록과 별도. 개별 일시·장소 미기재."
+      },
+      "records": [
+        {
+          "id": "book-gjjn-jnfest-9-moon-book-gjjn-regional-award-cast-1",
+          "name": "오정식",
+          "part": "미표기",
+          "category": "actor",
+          "person_id": null,
+          "attendance": "unverified",
+          "role": null,
+          "printed_mark": null
+        }
+      ]
+    }
+  },
+  {
+    "op": "appendNote",
+    "target": "concert",
+    "id": "mokpo-thesis-087-1",
+    "text": "한옥근 『광주·전남 연극사』(금호문화, 1994), p.295. 사용자 촬영 실물 사진 판독. URL은 서지 참조. 제9회 전남연극제(1991년) 목포 극협/선창 《샘골토박이》; 단체 우수상; 개인 연출상:오덕표;특별상:박남미. 개인상 p.296. 개별 일시·장소 미기재.",
+    "source": {
+      "url": "https://donate.snu.ac.kr/download/file/fid/150#page=4",
+      "type": "book",
+      "accessed_on": "2026-12-20"
+    }
+  },
+  {
+    "op": "addWork",
+    "value": {
+      "id": "book-gjjn-work-book-gjjn-jnfest-9-wandering",
+      "title": "떠도는 땅",
+      "author": "송연근",
+      "composer": null,
+      "genre": "theatre"
+    }
+  },
+  {
+    "op": "addConcert",
+    "value": {
+      "id": "book-gjjn-jnfest-9-wandering-1",
+      "production_id": "book-gjjn-jnfest-9-wandering",
+      "session_number": 1,
+      "series_number": "제9회 전남연극제",
+      "title": "떠도는 땅",
+      "genre": "theatre",
+      "date": "1991",
+      "ensemble_ids": [
+        "theatre-geoul-jeonnam-historic"
+      ],
+      "work_ids": [
+        "book-gjjn-work-book-gjjn-jnfest-9-wandering"
+      ],
+      "venue_ids": [],
+      "session_count_unknown": true,
+      "performance_status": "historical_schedule_unverified",
+      "source_url": "https://donate.snu.ac.kr/download/file/fid/150#page=4",
+      "documentation_note": "한옥근 『광주·전남 연극사』(금호문화, 1994), p.295. 사용자 촬영 실물 사진 판독. URL은 서지 참조. 제9회 전남연극제(1991년) 순천 거울 《떠도는 땅》; 단체 우수상; 개인 희곡상:송연근;연기상:이정미;신인상:양숙량;특별상:배경배. 개인상 p.296; 신인상 직능 미상. 개별 일시·장소 미기재."
+    }
+  },
+  {
+    "op": "addRoster",
+    "value": {
+      "id": "book-gjjn-jnfest-9-wandering-book-gjjn-regional-award-cast",
+      "ensemble_id": "theatre-geoul-jeonnam-historic",
+      "concert_id": "book-gjjn-jnfest-9-wandering-1",
+      "applies_to_concert_ids": [
+        "book-gjjn-jnfest-9-wandering-1"
+      ],
+      "transcription_review": "pending",
+      "source": {
+        "label": "한옥근 『광주·전남 연극사』(금호문화, 1994), p.295. 사용자 촬영 실물 사진 판독. URL은 서지 참조.",
+        "wiki": null,
+        "page": 295,
+        "type": "online_production_cast",
+        "url": "https://donate.snu.ac.kr/download/file/fid/150#page=4",
+        "accessed_on": "2026-12-20",
+        "production_id": "book-gjjn-jnfest-9-wandering",
+        "note": "지역연극제 연기상 수상표. 부분 출연 기록이며 배역과 실제 회차 미확인. 제9회 전남연극제(1991년) 순천 거울 《떠도는 땅》; 단체 우수상; 개인 희곡상:송연근;연기상:이정미;신인상:양숙량;특별상:배경배. 개인상 p.296; 신인상 직능 미상. 개별 일시·장소 미기재."
+      },
+      "records": [
+        {
+          "id": "book-gjjn-jnfest-9-wandering-book-gjjn-regional-award-cast-1",
+          "name": "이정미",
+          "part": "미표기",
+          "category": "actor",
+          "person_id": null,
+          "attendance": "unverified",
+          "role": null,
+          "printed_mark": null
+        }
+      ]
+    }
+  },
+  {
+    "op": "addProductionCredits",
+    "value": {
+      "id": "book-gjjn-jnfest-9-wandering",
+      "title": "떠도는 땅",
+      "transcription_review": "pending",
+      "source": {
+        "label": "한옥근 『광주·전남 연극사』(금호문화, 1994), p.295. 사용자 촬영 실물 사진 판독. URL은 서지 참조.",
+        "page": 295,
+        "note": "제9회 전남연극제(1991년) 순천 거울 《떠도는 땅》; 단체 우수상; 개인 희곡상:송연근;연기상:이정미;신인상:양숙량;특별상:배경배. 개인상 p.296; 신인상 직능 미상. 개별 일시·장소 미기재. 희곡·연출상에서 직능 확인. 별도 제작진 명단 없음."
+      },
+      "credits": [
+        {
+          "id": "book-gjjn-jnfest-9-wandering-book-gjjn-credit-1",
+          "scope": "production",
+          "organization": null,
+          "department": null,
+          "role": "작",
+          "name": "송연근",
+          "entity_type": "person",
+          "person_id": null,
+          "section": "수상표"
+        }
+      ]
+    }
+  },
+  {
+    "op": "addWork",
+    "value": {
+      "id": "book-gjjn-work-book-gjjn-jnfest-9-farm",
+      "title": "농토",
+      "author": null,
+      "composer": null,
+      "genre": "theatre"
+    }
+  },
+  {
+    "op": "addConcert",
+    "value": {
+      "id": "book-gjjn-jnfest-9-farm-1",
+      "production_id": "book-gjjn-jnfest-9-farm",
+      "session_number": 1,
+      "series_number": "제9회 전남연극제",
+      "title": "농토",
+      "genre": "theatre",
+      "date": "1991",
+      "ensemble_ids": [
+        "theatre-yeinbang"
+      ],
+      "work_ids": [
+        "book-gjjn-work-book-gjjn-jnfest-9-farm"
+      ],
+      "venue_ids": [],
+      "session_count_unknown": true,
+      "performance_status": "historical_schedule_unverified",
+      "source_url": "https://donate.snu.ac.kr/download/file/fid/150#page=4",
+      "documentation_note": "한옥근 『광주·전남 연극사』(금호문화, 1994), p.295. 사용자 촬영 실물 사진 판독. URL은 서지 참조. 제9회 전남연극제(1991년) 나주 예인방 《농토》; 단체 장려상; 개인 연기상:임은희;특별상:김수열. 개인상 p.296. 개별 일시·장소 미기재."
+    }
+  },
+  {
+    "op": "addRoster",
+    "value": {
+      "id": "book-gjjn-jnfest-9-farm-book-gjjn-regional-award-cast",
+      "ensemble_id": "theatre-yeinbang",
+      "concert_id": "book-gjjn-jnfest-9-farm-1",
+      "applies_to_concert_ids": [
+        "book-gjjn-jnfest-9-farm-1"
+      ],
+      "transcription_review": "pending",
+      "source": {
+        "label": "한옥근 『광주·전남 연극사』(금호문화, 1994), p.295. 사용자 촬영 실물 사진 판독. URL은 서지 참조.",
+        "wiki": null,
+        "page": 295,
+        "type": "online_production_cast",
+        "url": "https://donate.snu.ac.kr/download/file/fid/150#page=4",
+        "accessed_on": "2026-12-20",
+        "production_id": "book-gjjn-jnfest-9-farm",
+        "note": "지역연극제 연기상 수상표. 부분 출연 기록이며 배역과 실제 회차 미확인. 제9회 전남연극제(1991년) 나주 예인방 《농토》; 단체 장려상; 개인 연기상:임은희;특별상:김수열. 개인상 p.296. 개별 일시·장소 미기재."
+      },
+      "records": [
+        {
+          "id": "book-gjjn-jnfest-9-farm-book-gjjn-regional-award-cast-1",
+          "name": "임은희",
+          "part": "미표기",
+          "category": "actor",
+          "person_id": null,
+          "attendance": "unverified",
+          "role": null,
+          "printed_mark": null
+        }
+      ]
+    }
+  },
+  {
+    "op": "addWork",
+    "value": {
+      "id": "book-gjjn-work-book-gjjn-jnfest-9-play",
+      "title": "소꼽질의 즐거움",
+      "author": null,
+      "composer": null,
+      "genre": "theatre"
+    }
+  },
+  {
+    "op": "addConcert",
+    "value": {
+      "id": "book-gjjn-jnfest-9-play-1",
+      "production_id": "book-gjjn-jnfest-9-play",
+      "session_number": 1,
+      "series_number": "제9회 전남연극제",
+      "title": "소꼽질의 즐거움",
+      "genre": "theatre",
+      "date": "1991",
+      "ensemble_ids": [
+        "theatre-miam"
+      ],
+      "work_ids": [
+        "book-gjjn-work-book-gjjn-jnfest-9-play"
+      ],
+      "venue_ids": [],
+      "session_count_unknown": true,
+      "performance_status": "historical_schedule_unverified",
+      "source_url": "https://donate.snu.ac.kr/download/file/fid/150#page=4",
+      "documentation_note": "한옥근 『광주·전남 연극사』(금호문화, 1994), p.295. 사용자 촬영 실물 사진 판독. URL은 서지 참조. 제9회 전남연극제(1991년) 해남 미암 《소꼽질의 즐거움》; 단체 특별상; 개인 특별상:박승남. p.296 개인상. 개별 일시·장소 미기재."
+    }
+  },
+  {
+    "op": "appendNote",
+    "target": "concert",
+    "id": "thesis-body-seonchang-flower-1992-1",
+    "text": "한옥근 『광주·전남 연극사』(금호문화, 1994), p.296. 사용자 촬영 실물 사진 판독. URL은 서지 참조. 제10회 전남연극제(1992년) 목포 극협/선창 《꽃며느리》; 단체 최우수상; 개인 연출상:김창일;최우수연기상:한인선;특별상:이종현.  개별 일시·장소 미기재.",
+    "source": {
+      "url": "https://donate.snu.ac.kr/download/file/fid/150#page=4",
+      "type": "book",
+      "accessed_on": "2026-12-20"
+    }
+  },
+  {
+    "op": "addRoster",
+    "value": {
+      "id": "thesis-body-seonchang-flower-1992-book-gjjn-regional-award-cast",
+      "ensemble_id": "theatre-seonchang",
+      "concert_id": "thesis-body-seonchang-flower-1992-1",
+      "applies_to_concert_ids": [
+        "thesis-body-seonchang-flower-1992-1"
+      ],
+      "transcription_review": "pending",
+      "source": {
+        "label": "한옥근 『광주·전남 연극사』(금호문화, 1994), p.296. 사용자 촬영 실물 사진 판독. URL은 서지 참조.",
+        "wiki": null,
+        "page": 296,
+        "type": "online_production_cast",
+        "url": "https://donate.snu.ac.kr/download/file/fid/150#page=4",
+        "accessed_on": "2026-12-20",
+        "production_id": "thesis-body-seonchang-flower-1992",
+        "note": "지역연극제 연기상 수상표. 부분 출연 기록이며 배역과 실제 회차 미확인. 제10회 전남연극제(1992년) 목포 극협/선창 《꽃며느리》; 단체 최우수상; 개인 연출상:김창일;최우수연기상:한인선;특별상:이종현.  개별 일시·장소 미기재."
+      },
+      "records": [
+        {
+          "id": "thesis-body-seonchang-flower-1992-book-gjjn-regional-award-cast-1",
+          "name": "한인선",
+          "part": "미표기",
+          "category": "actor",
+          "person_id": null,
+          "attendance": "unverified",
+          "role": null,
+          "printed_mark": null
+        }
+      ]
+    }
+  },
+  {
+    "op": "addProductionCredits",
+    "value": {
+      "id": "thesis-body-seonchang-flower-1992",
+      "title": "꽃며느리",
+      "transcription_review": "pending",
+      "source": {
+        "label": "한옥근 『광주·전남 연극사』(금호문화, 1994), p.296. 사용자 촬영 실물 사진 판독. URL은 서지 참조.",
+        "page": 296,
+        "note": "제10회 전남연극제(1992년) 목포 극협/선창 《꽃며느리》; 단체 최우수상; 개인 연출상:김창일;최우수연기상:한인선;특별상:이종현.  개별 일시·장소 미기재. 희곡·연출상에서 직능 확인. 별도 제작진 명단 없음."
+      },
+      "credits": [
+        {
+          "id": "thesis-body-seonchang-flower-1992-book-gjjn-credit-1",
+          "scope": "production",
+          "organization": null,
+          "department": null,
+          "role": "연출",
+          "name": "김창일",
+          "entity_type": "person",
+          "person_id": null,
+          "section": "수상표"
+        }
+      ]
+    }
+  },
+  {
+    "op": "addWork",
+    "value": {
+      "id": "book-gjjn-work-book-gjjn-jnfest-10-picnic",
+      "title": "30일간의 야유회",
+      "author": null,
+      "composer": null,
+      "genre": "theatre"
+    }
+  },
+  {
+    "op": "addConcert",
+    "value": {
+      "id": "book-gjjn-jnfest-10-picnic-1",
+      "production_id": "book-gjjn-jnfest-10-picnic",
+      "session_number": 1,
+      "series_number": "제10회 전남연극제",
+      "title": "30일간의 야유회",
+      "genre": "theatre",
+      "date": "1992",
+      "ensemble_ids": [
+        "theatre-geoul-jeonnam-historic"
+      ],
+      "work_ids": [
+        "book-gjjn-work-book-gjjn-jnfest-10-picnic"
+      ],
+      "venue_ids": [],
+      "session_count_unknown": true,
+      "performance_status": "historical_schedule_unverified",
+      "source_url": "https://donate.snu.ac.kr/download/file/fid/150#page=4",
+      "documentation_note": "한옥근 『광주·전남 연극사』(금호문화, 1994), p.296. 사용자 촬영 실물 사진 판독. URL은 서지 참조. 제10회 전남연극제(1992년) 순천 거울 《30일간의 야유회》; 단체 우수상; 개인 미술상:김영;최우수연기상:정경철;특별상:채규선.  개별 일시·장소 미기재."
+    }
+  },
+  {
+    "op": "addRoster",
+    "value": {
+      "id": "book-gjjn-jnfest-10-picnic-book-gjjn-regional-award-cast",
+      "ensemble_id": "theatre-geoul-jeonnam-historic",
+      "concert_id": "book-gjjn-jnfest-10-picnic-1",
+      "applies_to_concert_ids": [
+        "book-gjjn-jnfest-10-picnic-1"
+      ],
+      "transcription_review": "pending",
+      "source": {
+        "label": "한옥근 『광주·전남 연극사』(금호문화, 1994), p.296. 사용자 촬영 실물 사진 판독. URL은 서지 참조.",
+        "wiki": null,
+        "page": 296,
+        "type": "online_production_cast",
+        "url": "https://donate.snu.ac.kr/download/file/fid/150#page=4",
+        "accessed_on": "2026-12-20",
+        "production_id": "book-gjjn-jnfest-10-picnic",
+        "note": "지역연극제 연기상 수상표. 부분 출연 기록이며 배역과 실제 회차 미확인. 제10회 전남연극제(1992년) 순천 거울 《30일간의 야유회》; 단체 우수상; 개인 미술상:김영;최우수연기상:정경철;특별상:채규선.  개별 일시·장소 미기재."
+      },
+      "records": [
+        {
+          "id": "book-gjjn-jnfest-10-picnic-book-gjjn-regional-award-cast-1",
+          "name": "정경철",
+          "part": "미표기",
+          "category": "actor",
+          "person_id": null,
+          "attendance": "unverified",
+          "role": null,
+          "printed_mark": null
+        }
+      ]
+    }
+  },
+  {
+    "op": "addWork",
+    "value": {
+      "id": "book-gjjn-work-book-gjjn-jnfest-10-gull",
+      "title": "무인도 갈매기",
+      "author": "김명환",
+      "composer": null,
+      "genre": "theatre"
+    }
+  },
+  {
+    "op": "addConcert",
+    "value": {
+      "id": "book-gjjn-jnfest-10-gull-1",
+      "production_id": "book-gjjn-jnfest-10-gull",
+      "session_number": 1,
+      "series_number": "제10회 전남연극제",
+      "title": "무인도 갈매기",
+      "genre": "theatre",
+      "date": "1992",
+      "ensemble_ids": [
+        "book-gjjn-yeosu-tobang"
+      ],
+      "work_ids": [
+        "book-gjjn-work-book-gjjn-jnfest-10-gull"
+      ],
+      "venue_ids": [],
+      "session_count_unknown": true,
+      "performance_status": "historical_schedule_unverified",
+      "source_url": "https://donate.snu.ac.kr/download/file/fid/150#page=4",
+      "documentation_note": "한옥근 『광주·전남 연극사』(금호문화, 1994), p.296. 사용자 촬영 실물 사진 판독. URL은 서지 참조. 제10회 전남연극제(1992년) 여수 토방 《무인도 갈매기》; 단체 장려상; 개인 희곡상:김명환;우수연기상:장선덕;특별상:이강영.  개별 일시·장소 미기재."
+    }
+  },
+  {
+    "op": "addRoster",
+    "value": {
+      "id": "book-gjjn-jnfest-10-gull-book-gjjn-regional-award-cast",
+      "ensemble_id": "book-gjjn-yeosu-tobang",
+      "concert_id": "book-gjjn-jnfest-10-gull-1",
+      "applies_to_concert_ids": [
+        "book-gjjn-jnfest-10-gull-1"
+      ],
+      "transcription_review": "pending",
+      "source": {
+        "label": "한옥근 『광주·전남 연극사』(금호문화, 1994), p.296. 사용자 촬영 실물 사진 판독. URL은 서지 참조.",
+        "wiki": null,
+        "page": 296,
+        "type": "online_production_cast",
+        "url": "https://donate.snu.ac.kr/download/file/fid/150#page=4",
+        "accessed_on": "2026-12-20",
+        "production_id": "book-gjjn-jnfest-10-gull",
+        "note": "지역연극제 연기상 수상표. 부분 출연 기록이며 배역과 실제 회차 미확인. 제10회 전남연극제(1992년) 여수 토방 《무인도 갈매기》; 단체 장려상; 개인 희곡상:김명환;우수연기상:장선덕;특별상:이강영.  개별 일시·장소 미기재."
+      },
+      "records": [
+        {
+          "id": "book-gjjn-jnfest-10-gull-book-gjjn-regional-award-cast-1",
+          "name": "장선덕",
+          "part": "미표기",
+          "category": "actor",
+          "person_id": null,
+          "attendance": "unverified",
+          "role": null,
+          "printed_mark": null
+        }
+      ]
+    }
+  },
+  {
+    "op": "addProductionCredits",
+    "value": {
+      "id": "book-gjjn-jnfest-10-gull",
+      "title": "무인도 갈매기",
+      "transcription_review": "pending",
+      "source": {
+        "label": "한옥근 『광주·전남 연극사』(금호문화, 1994), p.296. 사용자 촬영 실물 사진 판독. URL은 서지 참조.",
+        "page": 296,
+        "note": "제10회 전남연극제(1992년) 여수 토방 《무인도 갈매기》; 단체 장려상; 개인 희곡상:김명환;우수연기상:장선덕;특별상:이강영.  개별 일시·장소 미기재. 희곡·연출상에서 직능 확인. 별도 제작진 명단 없음."
+      },
+      "credits": [
+        {
+          "id": "book-gjjn-jnfest-10-gull-book-gjjn-credit-1",
+          "scope": "production",
+          "organization": null,
+          "department": null,
+          "role": "작",
+          "name": "김명환",
+          "entity_type": "person",
+          "person_id": null,
+          "section": "수상표"
+        }
+      ]
+    }
+  },
+  {
+    "op": "addWork",
+    "value": {
+      "id": "book-gjjn-work-book-gjjn-jnfest-10-seed",
+      "title": "그래도 우리는 볍씨를 뿌린다",
+      "author": null,
+      "composer": null,
+      "genre": "theatre"
+    }
+  },
+  {
+    "op": "addConcert",
+    "value": {
+      "id": "book-gjjn-jnfest-10-seed-1",
+      "production_id": "book-gjjn-jnfest-10-seed",
+      "session_number": 1,
+      "series_number": "제10회 전남연극제",
+      "title": "그래도 우리는 볍씨를 뿌린다",
+      "genre": "theatre",
+      "date": "1992",
+      "ensemble_ids": [
+        "theatre-yeinbang"
+      ],
+      "work_ids": [
+        "book-gjjn-work-book-gjjn-jnfest-10-seed"
+      ],
+      "venue_ids": [],
+      "session_count_unknown": true,
+      "performance_status": "historical_schedule_unverified",
+      "source_url": "https://donate.snu.ac.kr/download/file/fid/150#page=4",
+      "documentation_note": "한옥근 『광주·전남 연극사』(금호문화, 1994), p.296. 사용자 촬영 실물 사진 판독. URL은 서지 참조. 제10회 전남연극제(1992년) 나주 예인방 《그래도 우리는 볍씨를 뿌린다》; 단체 장려상; 개인 특별상:김형삼. 특별상은 p.297 첫 행 연속. 개별 일시·장소 미기재."
+    }
+  },
+  {
+    "op": "addWork",
+    "value": {
+      "id": "book-gjjn-work-book-gjjn-jnfest-10-white",
+      "title": "백의 종군",
+      "author": null,
+      "composer": null,
+      "genre": "theatre"
+    }
+  },
+  {
+    "op": "addConcert",
+    "value": {
+      "id": "book-gjjn-jnfest-10-white-1",
+      "production_id": "book-gjjn-jnfest-10-white",
+      "session_number": 1,
+      "series_number": "제10회 전남연극제",
+      "title": "백의 종군",
+      "genre": "theatre",
+      "date": "1992",
+      "ensemble_ids": [
+        "theatre-miam"
+      ],
+      "work_ids": [
+        "book-gjjn-work-book-gjjn-jnfest-10-white"
+      ],
+      "venue_ids": [],
+      "session_count_unknown": true,
+      "performance_status": "historical_schedule_unverified",
+      "source_url": "https://donate.snu.ac.kr/download/file/fid/150#page=4",
+      "documentation_note": "한옥근 『광주·전남 연극사』(금호문화, 1994), p.296. 사용자 촬영 실물 사진 판독. URL은 서지 참조. 제10회 전남연극제(1992년) 해남 미암 《백의 종군》; 개인 우수연기상:고성주;특별상:맹순희.  개별 일시·장소 미기재."
+    }
+  },
+  {
+    "op": "addRoster",
+    "value": {
+      "id": "book-gjjn-jnfest-10-white-book-gjjn-regional-award-cast",
+      "ensemble_id": "theatre-miam",
+      "concert_id": "book-gjjn-jnfest-10-white-1",
+      "applies_to_concert_ids": [
+        "book-gjjn-jnfest-10-white-1"
+      ],
+      "transcription_review": "pending",
+      "source": {
+        "label": "한옥근 『광주·전남 연극사』(금호문화, 1994), p.296. 사용자 촬영 실물 사진 판독. URL은 서지 참조.",
+        "wiki": null,
+        "page": 296,
+        "type": "online_production_cast",
+        "url": "https://donate.snu.ac.kr/download/file/fid/150#page=4",
+        "accessed_on": "2026-12-20",
+        "production_id": "book-gjjn-jnfest-10-white",
+        "note": "지역연극제 연기상 수상표. 부분 출연 기록이며 배역과 실제 회차 미확인. 제10회 전남연극제(1992년) 해남 미암 《백의 종군》; 개인 우수연기상:고성주;특별상:맹순희.  개별 일시·장소 미기재."
+      },
+      "records": [
+        {
+          "id": "book-gjjn-jnfest-10-white-book-gjjn-regional-award-cast-1",
+          "name": "고성주",
+          "part": "미표기",
+          "category": "actor",
+          "person_id": null,
+          "attendance": "unverified",
+          "role": null,
+          "printed_mark": null
+        }
+      ]
+    }
+  },
+  {
+    "op": "addWork",
+    "value": {
+      "id": "book-gjjn-work-book-gjjn-jnfest-11-seed",
+      "title": "그래도 우리는 볍씨를 뿌린다",
+      "author": null,
+      "composer": null,
+      "genre": "theatre"
+    }
+  },
+  {
+    "op": "addConcert",
+    "value": {
+      "id": "book-gjjn-jnfest-11-seed-1",
+      "production_id": "book-gjjn-jnfest-11-seed",
+      "session_number": 1,
+      "series_number": "제11회 전남연극제",
+      "title": "그래도 우리는 볍씨를 뿌린다",
+      "genre": "theatre",
+      "date": "1993",
+      "ensemble_ids": [
+        "theatre-yeinbang"
+      ],
+      "work_ids": [
+        "book-gjjn-work-book-gjjn-jnfest-11-seed"
+      ],
+      "venue_ids": [],
+      "session_count_unknown": true,
+      "performance_status": "historical_schedule_unverified",
+      "source_url": "https://donate.snu.ac.kr/download/file/fid/150#page=4",
+      "documentation_note": "한옥근 『광주·전남 연극사』(금호문화, 1994), p.297. 사용자 촬영 실물 사진 판독. URL은 서지 참조. 제11회 전남연극제(1993년) 나주 예인방 《그래도 우리는 볍씨를 뿌린다》; 단체 최우수상; 개인 연출상:김진호;우수연기상:임은희;특별상:정영주.  개별 일시·장소 미기재."
+    }
+  },
+  {
+    "op": "addRoster",
+    "value": {
+      "id": "book-gjjn-jnfest-11-seed-book-gjjn-regional-award-cast",
+      "ensemble_id": "theatre-yeinbang",
+      "concert_id": "book-gjjn-jnfest-11-seed-1",
+      "applies_to_concert_ids": [
+        "book-gjjn-jnfest-11-seed-1"
+      ],
+      "transcription_review": "pending",
+      "source": {
+        "label": "한옥근 『광주·전남 연극사』(금호문화, 1994), p.297. 사용자 촬영 실물 사진 판독. URL은 서지 참조.",
+        "wiki": null,
+        "page": 297,
+        "type": "online_production_cast",
+        "url": "https://donate.snu.ac.kr/download/file/fid/150#page=4",
+        "accessed_on": "2026-12-20",
+        "production_id": "book-gjjn-jnfest-11-seed",
+        "note": "지역연극제 연기상 수상표. 부분 출연 기록이며 배역과 실제 회차 미확인. 제11회 전남연극제(1993년) 나주 예인방 《그래도 우리는 볍씨를 뿌린다》; 단체 최우수상; 개인 연출상:김진호;우수연기상:임은희;특별상:정영주.  개별 일시·장소 미기재."
+      },
+      "records": [
+        {
+          "id": "book-gjjn-jnfest-11-seed-book-gjjn-regional-award-cast-1",
+          "name": "임은희",
+          "part": "미표기",
+          "category": "actor",
+          "person_id": null,
+          "attendance": "unverified",
+          "role": null,
+          "printed_mark": null
+        }
+      ]
+    }
+  },
+  {
+    "op": "addProductionCredits",
+    "value": {
+      "id": "book-gjjn-jnfest-11-seed",
+      "title": "그래도 우리는 볍씨를 뿌린다",
+      "transcription_review": "pending",
+      "source": {
+        "label": "한옥근 『광주·전남 연극사』(금호문화, 1994), p.297. 사용자 촬영 실물 사진 판독. URL은 서지 참조.",
+        "page": 297,
+        "note": "제11회 전남연극제(1993년) 나주 예인방 《그래도 우리는 볍씨를 뿌린다》; 단체 최우수상; 개인 연출상:김진호;우수연기상:임은희;특별상:정영주.  개별 일시·장소 미기재. 희곡·연출상에서 직능 확인. 별도 제작진 명단 없음."
+      },
+      "credits": [
+        {
+          "id": "book-gjjn-jnfest-11-seed-book-gjjn-credit-1",
+          "scope": "production",
+          "organization": null,
+          "department": null,
+          "role": "연출",
+          "name": "김진호",
+          "entity_type": "person",
+          "person_id": null,
+          "section": "수상표"
+        }
+      ]
+    }
+  },
+  {
+    "op": "addWork",
+    "value": {
+      "id": "book-gjjn-work-book-gjjn-jnfest-11-blues",
+      "title": "여수 부르스",
+      "author": "김명환",
+      "composer": null,
+      "genre": "theatre"
+    }
+  },
+  {
+    "op": "addConcert",
+    "value": {
+      "id": "book-gjjn-jnfest-11-blues-1",
+      "production_id": "book-gjjn-jnfest-11-blues",
+      "session_number": 1,
+      "series_number": "제11회 전남연극제",
+      "title": "여수 부르스",
+      "genre": "theatre",
+      "date": "1993",
+      "ensemble_ids": [
+        "book-gjjn-yeosu-tobang"
+      ],
+      "work_ids": [
+        "book-gjjn-work-book-gjjn-jnfest-11-blues"
+      ],
+      "venue_ids": [],
+      "session_count_unknown": true,
+      "performance_status": "historical_schedule_unverified",
+      "source_url": "https://donate.snu.ac.kr/download/file/fid/150#page=4",
+      "documentation_note": "한옥근 『광주·전남 연극사』(금호문화, 1994), p.297. 사용자 촬영 실물 사진 판독. URL은 서지 참조. 제11회 전남연극제(1993년) 여수 토방 《여수 부르스》; 단체 우수상; 개인 희곡상:김명환;최우수연기상:정태균;특별상:정태균,김세진.  개별 일시·장소 미기재."
+    }
+  },
+  {
+    "op": "addRoster",
+    "value": {
+      "id": "book-gjjn-jnfest-11-blues-book-gjjn-regional-award-cast",
+      "ensemble_id": "book-gjjn-yeosu-tobang",
+      "concert_id": "book-gjjn-jnfest-11-blues-1",
+      "applies_to_concert_ids": [
+        "book-gjjn-jnfest-11-blues-1"
+      ],
+      "transcription_review": "pending",
+      "source": {
+        "label": "한옥근 『광주·전남 연극사』(금호문화, 1994), p.297. 사용자 촬영 실물 사진 판독. URL은 서지 참조.",
+        "wiki": null,
+        "page": 297,
+        "type": "online_production_cast",
+        "url": "https://donate.snu.ac.kr/download/file/fid/150#page=4",
+        "accessed_on": "2026-12-20",
+        "production_id": "book-gjjn-jnfest-11-blues",
+        "note": "지역연극제 연기상 수상표. 부분 출연 기록이며 배역과 실제 회차 미확인. 제11회 전남연극제(1993년) 여수 토방 《여수 부르스》; 단체 우수상; 개인 희곡상:김명환;최우수연기상:정태균;특별상:정태균,김세진.  개별 일시·장소 미기재."
+      },
+      "records": [
+        {
+          "id": "book-gjjn-jnfest-11-blues-book-gjjn-regional-award-cast-1",
+          "name": "정태균",
+          "part": "미표기",
+          "category": "actor",
+          "person_id": null,
+          "attendance": "unverified",
+          "role": null,
+          "printed_mark": null
+        }
+      ]
+    }
+  },
+  {
+    "op": "addProductionCredits",
+    "value": {
+      "id": "book-gjjn-jnfest-11-blues",
+      "title": "여수 부르스",
+      "transcription_review": "pending",
+      "source": {
+        "label": "한옥근 『광주·전남 연극사』(금호문화, 1994), p.297. 사용자 촬영 실물 사진 판독. URL은 서지 참조.",
+        "page": 297,
+        "note": "제11회 전남연극제(1993년) 여수 토방 《여수 부르스》; 단체 우수상; 개인 희곡상:김명환;최우수연기상:정태균;특별상:정태균,김세진.  개별 일시·장소 미기재. 희곡·연출상에서 직능 확인. 별도 제작진 명단 없음."
+      },
+      "credits": [
+        {
+          "id": "book-gjjn-jnfest-11-blues-book-gjjn-credit-1",
+          "scope": "production",
+          "organization": null,
+          "department": null,
+          "role": "작",
+          "name": "김명환",
+          "entity_type": "person",
+          "person_id": null,
+          "section": "수상표"
+        }
+      ]
+    }
+  },
+  {
+    "op": "appendNote",
+    "target": "concert",
+    "id": "mokpo-thesis-094-1",
+    "text": "한옥근 『광주·전남 연극사』(금호문화, 1994), p.297. 사용자 촬영 실물 사진 판독. URL은 서지 참조. 제11회 전남연극제(1993년) 목포 극협/선창 《이방인들》; 단체 장려상; 개인 미술상:김창일;특별상:장가람.  개별 일시·장소 미기재.",
+    "source": {
+      "url": "https://donate.snu.ac.kr/download/file/fid/150#page=4",
+      "type": "book",
+      "accessed_on": "2026-12-20"
+    }
+  },
+  {
+    "op": "addConcert",
+    "value": {
+      "id": "book-gjjn-jnfest-11-son-1",
+      "production_id": "book-gjjn-jnfest-11-son",
+      "session_number": 1,
+      "series_number": "제11회 전남연극제",
+      "title": "사람의 아들",
+      "genre": "theatre",
+      "date": "1993",
+      "ensemble_ids": [
+        "theatre-geoul-jeonnam-historic"
+      ],
+      "work_ids": [
+        "thesis-fest-work-son"
+      ],
+      "venue_ids": [],
+      "session_count_unknown": true,
+      "performance_status": "historical_schedule_unverified",
+      "source_url": "https://donate.snu.ac.kr/download/file/fid/150#page=4",
+      "documentation_note": "한옥근 『광주·전남 연극사』(금호문화, 1994), p.297. 사용자 촬영 실물 사진 판독. URL은 서지 참조. 제11회 전남연극제(1993년) 순천 거울 《사람의 아들》; 단체 장려상; 개인 우수연기상:최성귀;특별상:강홍순.  개별 일시·장소 미기재."
+    }
+  },
+  {
+    "op": "addRoster",
+    "value": {
+      "id": "book-gjjn-jnfest-11-son-book-gjjn-regional-award-cast",
+      "ensemble_id": "theatre-geoul-jeonnam-historic",
+      "concert_id": "book-gjjn-jnfest-11-son-1",
+      "applies_to_concert_ids": [
+        "book-gjjn-jnfest-11-son-1"
+      ],
+      "transcription_review": "pending",
+      "source": {
+        "label": "한옥근 『광주·전남 연극사』(금호문화, 1994), p.297. 사용자 촬영 실물 사진 판독. URL은 서지 참조.",
+        "wiki": null,
+        "page": 297,
+        "type": "online_production_cast",
+        "url": "https://donate.snu.ac.kr/download/file/fid/150#page=4",
+        "accessed_on": "2026-12-20",
+        "production_id": "book-gjjn-jnfest-11-son",
+        "note": "지역연극제 연기상 수상표. 부분 출연 기록이며 배역과 실제 회차 미확인. 제11회 전남연극제(1993년) 순천 거울 《사람의 아들》; 단체 장려상; 개인 우수연기상:최성귀;특별상:강홍순.  개별 일시·장소 미기재."
+      },
+      "records": [
+        {
+          "id": "book-gjjn-jnfest-11-son-book-gjjn-regional-award-cast-1",
+          "name": "최성귀",
+          "part": "미표기",
+          "category": "actor",
+          "person_id": null,
+          "attendance": "unverified",
+          "role": null,
+          "printed_mark": null
+        }
+      ]
+    }
+  },
+  {
+    "op": "addConcert",
+    "value": {
+      "id": "book-gjjn-jnfest-11-manseon-1",
+      "production_id": "book-gjjn-jnfest-11-manseon",
+      "session_number": 1,
+      "series_number": "제11회 전남연극제",
+      "title": "만선",
+      "genre": "theatre",
+      "date": "1993",
+      "ensemble_ids": [
+        "theatre-miam"
+      ],
+      "work_ids": [
+        "thesis-fest-work-manseon"
+      ],
+      "venue_ids": [],
+      "session_count_unknown": true,
+      "performance_status": "historical_schedule_unverified",
+      "source_url": "https://donate.snu.ac.kr/download/file/fid/150#page=4",
+      "documentation_note": "한옥근 『광주·전남 연극사』(금호문화, 1994), p.297. 사용자 촬영 실물 사진 판독. URL은 서지 참조. 제11회 전남연극제(1993년) 해남 미암 《만선》; 개인 최우수연기상:맹순희;특별상:민경오.  개별 일시·장소 미기재."
+    }
+  },
+  {
+    "op": "addRoster",
+    "value": {
+      "id": "book-gjjn-jnfest-11-manseon-book-gjjn-regional-award-cast",
+      "ensemble_id": "theatre-miam",
+      "concert_id": "book-gjjn-jnfest-11-manseon-1",
+      "applies_to_concert_ids": [
+        "book-gjjn-jnfest-11-manseon-1"
+      ],
+      "transcription_review": "pending",
+      "source": {
+        "label": "한옥근 『광주·전남 연극사』(금호문화, 1994), p.297. 사용자 촬영 실물 사진 판독. URL은 서지 참조.",
+        "wiki": null,
+        "page": 297,
+        "type": "online_production_cast",
+        "url": "https://donate.snu.ac.kr/download/file/fid/150#page=4",
+        "accessed_on": "2026-12-20",
+        "production_id": "book-gjjn-jnfest-11-manseon",
+        "note": "지역연극제 연기상 수상표. 부분 출연 기록이며 배역과 실제 회차 미확인. 제11회 전남연극제(1993년) 해남 미암 《만선》; 개인 최우수연기상:맹순희;특별상:민경오.  개별 일시·장소 미기재."
+      },
+      "records": [
+        {
+          "id": "book-gjjn-jnfest-11-manseon-book-gjjn-regional-award-cast-1",
+          "name": "맹순희",
+          "part": "미표기",
+          "category": "actor",
+          "person_id": null,
+          "attendance": "unverified",
+          "role": null,
+          "printed_mark": null
+        }
+      ]
+    }
+  },
+  {
+    "op": "appendNote",
+    "target": "concert",
+    "id": "thesis-gjfest-01-01-1",
+    "text": "한옥근 『광주·전남 연극사』(금호문화, 1994), p.298. 사용자 촬영 실물 사진 판독. URL은 서지 참조. 제1회 광주연극제(1987년) 연극협회 합동공연 《동굴》, 작 김승규, 연출 이상용.  ",
+    "source": {
+      "url": "https://donate.snu.ac.kr/download/file/fid/150#page=4",
+      "type": "book",
+      "accessed_on": "2026-12-20"
+    }
+  },
+  {
+    "op": "appendNote",
+    "target": "concert",
+    "id": "thesis-gjfest-02-01-1",
+    "text": "한옥근 『광주·전남 연극사』(금호문화, 1994), p.298. 사용자 촬영 실물 사진 판독. URL은 서지 참조. 제2회 광주연극제(1988년) 드라마스튜디오 《화가 이중섭》, 작 이재현, 연출 안장섭.  ",
+    "source": {
+      "url": "https://donate.snu.ac.kr/download/file/fid/150#page=4",
+      "type": "book",
+      "accessed_on": "2026-12-20"
+    }
+  },
+  {
+    "op": "appendNote",
+    "target": "concert",
+    "id": "thesis-gjfest-02-02-1",
+    "text": "한옥근 『광주·전남 연극사』(금호문화, 1994), p.298. 사용자 촬영 실물 사진 판독. URL은 서지 참조. 제2회 광주연극제(1988년) 시민 《끝없는 시련》, 작 박운원, 연출 이상용; 최우수상.  ",
+    "source": {
+      "url": "https://donate.snu.ac.kr/download/file/fid/150#page=4",
+      "type": "book",
+      "accessed_on": "2026-12-20"
+    }
+  },
+  {
+    "op": "appendNote",
+    "target": "concert",
+    "id": "thesis-gjfest-03-01-1",
+    "text": "한옥근 『광주·전남 연극사』(금호문화, 1994), p.298. 사용자 촬영 실물 사진 판독. URL은 서지 참조. 제3회 광주연극제(1989년) 풀이 《고도를 기다리며》, 작 S. 베케트, 연출 김진홍.  ",
+    "source": {
+      "url": "https://donate.snu.ac.kr/download/file/fid/150#page=4",
+      "type": "book",
+      "accessed_on": "2026-12-20"
+    }
+  },
+  {
+    "op": "appendNote",
+    "target": "concert",
+    "id": "thesis-teo-t8-005-1",
+    "text": "한옥근 『광주·전남 연극사』(금호문화, 1994), p.298. 사용자 촬영 실물 사진 판독. URL은 서지 참조. 제3회 광주연극제(1989년) 터 《사의 찬미》, 작 윤대성, 연출 노영철; 장려상.  ",
+    "source": {
+      "url": "https://donate.snu.ac.kr/download/file/fid/150#page=4",
+      "type": "book",
+      "accessed_on": "2026-12-20"
+    }
+  },
+  {
+    "op": "appendNote",
+    "target": "concert",
+    "id": "thesis-gjfest-03-03-1",
+    "text": "한옥근 『광주·전남 연극사』(금호문화, 1994), p.298. 사용자 촬영 실물 사진 판독. URL은 서지 참조. 제3회 광주연극제(1989년) 시민 《모닥불 아침이슬》, 작 윤조병, 연출 이상용; 우수상.  ",
+    "source": {
+      "url": "https://donate.snu.ac.kr/download/file/fid/150#page=4",
+      "type": "book",
+      "accessed_on": "2026-12-20"
+    }
+  },
+  {
+    "op": "appendNote",
+    "target": "concert",
+    "id": "thesis-gjfest-03-04-1",
+    "text": "한옥근 『광주·전남 연극사』(금호문화, 1994), p.298. 사용자 촬영 실물 사진 판독. URL은 서지 참조. 제3회 광주연극제(1989년) 드라마스튜디오 《사람의 아들》, 작 이문열, 연출 강남진; 최우수상.  ",
+    "source": {
+      "url": "https://donate.snu.ac.kr/download/file/fid/150#page=4",
+      "type": "book",
+      "accessed_on": "2026-12-20"
+    }
+  },
+  {
+    "op": "appendNote",
+    "target": "concert",
+    "id": "thesis-gjfest-04-01-1",
+    "text": "한옥근 『광주·전남 연극사』(금호문화, 1994), p.298. 사용자 촬영 실물 사진 판독. URL은 서지 참조. 제4회 광주연극제(1990년) 연연극장 《신의 아그네스》, 작 존 필미어, 연출 손성권. 제4회 원문에서 '겨울' 줄바꿈으로 단체/작품 열이 한 줄 어긋나므로 기존 연표와 대조해 대응. ",
+    "source": {
+      "url": "https://donate.snu.ac.kr/download/file/fid/150#page=4",
+      "type": "book",
+      "accessed_on": "2026-12-20"
+    }
+  },
+  {
+    "op": "appendNote",
+    "target": "concert",
+    "id": "thesis-gjfest-04-02-1",
+    "text": "한옥근 『광주·전남 연극사』(금호문화, 1994), p.298. 사용자 촬영 실물 사진 판독. URL은 서지 참조. 제4회 광주연극제(1990년) 예후 《우보시의 어느해 겨울》, 작 신명순, 연출 정상섭. 제4회 원문에서 '겨울' 줄바꿈으로 단체/작품 열이 한 줄 어긋나므로 기존 연표와 대조해 대응. ",
+    "source": {
+      "url": "https://donate.snu.ac.kr/download/file/fid/150#page=4",
+      "type": "book",
+      "accessed_on": "2026-12-20"
+    }
+  },
+  {
+    "op": "appendNote",
+    "target": "concert",
+    "id": "thesis-gjfest-04-03-1",
+    "text": "한옥근 『광주·전남 연극사』(금호문화, 1994), p.298. 사용자 촬영 실물 사진 판독. URL은 서지 참조. 제4회 광주연극제(1990년) 풀이 《칠산리》, 작 이강백, 연출 김진홍. 제4회 원문에서 '겨울' 줄바꿈으로 단체/작품 열이 한 줄 어긋나므로 기존 연표와 대조해 대응. ",
+    "source": {
+      "url": "https://donate.snu.ac.kr/download/file/fid/150#page=4",
+      "type": "book",
+      "accessed_on": "2026-12-20"
+    }
+  },
+  {
+    "op": "appendNote",
+    "target": "concert",
+    "id": "thesis-simin-117-r01-1",
+    "text": "한옥근 『광주·전남 연극사』(금호문화, 1994), p.298. 사용자 촬영 실물 사진 판독. URL은 서지 참조. 제4회 광주연극제(1990년) 시민·Y 《잃어버린 사람들》, 작 이상용, 연출 정철; 최우수상. 제4회 원문에서 '겨울' 줄바꿈으로 단체/작품 열이 한 줄 어긋나므로 기존 연표와 대조해 대응. ",
+    "source": {
+      "url": "https://donate.snu.ac.kr/download/file/fid/150#page=4",
+      "type": "book",
+      "accessed_on": "2026-12-20"
+    }
+  },
+  {
+    "op": "appendNote",
+    "target": "concert",
+    "id": "thesis-teo-t8-009-1",
+    "text": "한옥근 『광주·전남 연극사』(금호문화, 1994), p.298. 사용자 촬영 실물 사진 판독. URL은 서지 참조. 제4회 광주연극제(1990년) 드라마스튜디오·터 《실비명》, 작 정복근, 연출 노영철. 제4회 원문에서 '겨울' 줄바꿈으로 단체/작품 열이 한 줄 어긋나므로 기존 연표와 대조해 대응. ",
+    "source": {
+      "url": "https://donate.snu.ac.kr/download/file/fid/150#page=4",
+      "type": "book",
+      "accessed_on": "2026-12-20"
+    }
+  },
+  {
+    "op": "appendNote",
+    "target": "concert",
+    "id": "thesis-gjfest-05-01-1",
+    "text": "한옥근 『광주·전남 연극사』(금호문화, 1994), p.299. 사용자 촬영 실물 사진 판독. URL은 서지 참조. 제5회 광주연극제(1991년) 풀이 《정부사》, 작 설재록, 연출 윤여송.  ",
+    "source": {
+      "url": "https://donate.snu.ac.kr/download/file/fid/150#page=4",
+      "type": "book",
+      "accessed_on": "2026-12-20"
+    }
+  },
+  {
+    "op": "appendNote",
+    "target": "concert",
+    "id": "thesis-gjfest-05-02-1",
+    "text": "한옥근 『광주·전남 연극사』(금호문화, 1994), p.299. 사용자 촬영 실물 사진 판독. URL은 서지 참조. 제5회 광주연극제(1991년) 드라마스튜디오 《지킴이》, 작 정복근, 연출 강남진; 최우수상.  ",
+    "source": {
+      "url": "https://donate.snu.ac.kr/download/file/fid/150#page=4",
+      "type": "book",
+      "accessed_on": "2026-12-20"
+    }
+  },
+  {
+    "op": "appendNote",
+    "target": "concert",
+    "id": "thesis-simin-117-r02-1",
+    "text": "한옥근 『광주·전남 연극사』(금호문화, 1994), p.299. 사용자 촬영 실물 사진 판독. URL은 서지 참조. 제5회 광주연극제(1991년) 시민·Y 《표류하는 너를 위하여》, 작 정복근, 연출 차영호.  ",
+    "source": {
+      "url": "https://donate.snu.ac.kr/download/file/fid/150#page=4",
+      "type": "book",
+      "accessed_on": "2026-12-20"
+    }
+  },
+  {
+    "op": "appendNote",
+    "target": "concert",
+    "id": "thesis-gjfest-05-04-1",
+    "text": "한옥근 『광주·전남 연극사』(금호문화, 1994), p.299. 사용자 촬영 실물 사진 판독. URL은 서지 참조. 제5회 광주연극제(1991년) 예후 《만선》, 작 천승세, 연출 정상섭.  ",
+    "source": {
+      "url": "https://donate.snu.ac.kr/download/file/fid/150#page=4",
+      "type": "book",
+      "accessed_on": "2026-12-20"
+    }
+  },
+  {
+    "op": "appendNote",
+    "target": "concert",
+    "id": "thesis-gjfest-06-01-1",
+    "text": "한옥근 『광주·전남 연극사』(금호문화, 1994), p.299. 사용자 촬영 실물 사진 판독. URL은 서지 참조. 제6회 광주연극제(1992년) 풀이 《북위 45°》, 작 최인석, 연출 박규상.  ",
+    "source": {
+      "url": "https://donate.snu.ac.kr/download/file/fid/150#page=4",
+      "type": "book",
+      "accessed_on": "2026-12-20"
+    }
+  },
+  {
+    "op": "appendNote",
+    "target": "concert",
+    "id": "thesis-gjfest-06-02-1",
+    "text": "한옥근 『광주·전남 연극사』(금호문화, 1994), p.299. 사용자 촬영 실물 사진 판독. URL은 서지 참조. 제6회 광주연극제(1992년) 드라마스튜디오 《봄날》, 작 이강백, 연출 강남진; 최우수상.  ",
+    "source": {
+      "url": "https://donate.snu.ac.kr/download/file/fid/150#page=4",
+      "type": "book",
+      "accessed_on": "2026-12-20"
+    }
+  },
+  {
+    "op": "appendNote",
+    "target": "concert",
+    "id": "thesis-gjfest-06-03-1",
+    "text": "한옥근 『광주·전남 연극사』(금호문화, 1994), p.299. 사용자 촬영 실물 사진 판독. URL은 서지 참조. 제6회 광주연극제(1992년) Y·코스모스 《그 여자 이순례》, 작 김광림, 연출 윤여송.  원문 Y·코스모스, 기존 pureun-theatre 단체 ID 및 새 코스모스 단체의 동일성 검토.",
+    "source": {
+      "url": "https://donate.snu.ac.kr/download/file/fid/150#page=4",
+      "type": "book",
+      "accessed_on": "2026-12-20"
+    }
+  },
+  {
+    "op": "appendNote",
+    "target": "concert",
+    "id": "thesis-gjfest-06-04-1",
+    "text": "한옥근 『광주·전남 연극사』(금호문화, 1994), p.299. 사용자 촬영 실물 사진 판독. URL은 서지 참조. 제6회 광주연극제(1992년) 예후 《풍금소리》, 작 유노조병, 연출 정상섭.  ",
+    "source": {
+      "url": "https://donate.snu.ac.kr/download/file/fid/150#page=4",
+      "type": "book",
+      "accessed_on": "2026-12-20"
+    }
+  },
+  {
+    "op": "appendNote",
+    "target": "concert",
+    "id": "thesis-gjfest-07-01-1",
+    "text": "한옥근 『광주·전남 연극사』(금호문화, 1994), p.299. 사용자 촬영 실물 사진 판독. URL은 서지 참조. 제7회 광주연극제(1993년) 예후 《길떠나는 가족》, 작 김의경, 연출 정춘.  ",
+    "source": {
+      "url": "https://donate.snu.ac.kr/download/file/fid/150#page=4",
+      "type": "book",
+      "accessed_on": "2026-12-20"
+    }
+  },
+  {
+    "op": "addConcert",
+    "value": {
+      "id": "book-gjjn-gjfest-07-moonflower-1",
+      "production_id": "book-gjjn-gjfest-07-moonflower",
+      "session_number": 1,
+      "series_number": "제7회 광주연극제",
+      "title": "달맞이꽃",
+      "genre": "theatre",
+      "date": "1993",
+      "ensemble_ids": [
+        "theatre-puri-gwangju"
+      ],
+      "work_ids": [
+        "1999-gjfest-yearbook-moonflower-work"
+      ],
+      "venue_ids": [],
+      "session_count_unknown": true,
+      "performance_status": "historical_schedule_unverified",
+      "source_url": "https://donate.snu.ac.kr/download/file/fid/150#page=4",
+      "documentation_note": "한옥근 『광주·전남 연극사』(금호문화, 1994), p.299. 사용자 촬영 실물 사진 판독. URL은 서지 참조. 제7회 광주연극제(1993년) 풀이 《달맞이꽃》, 작 김병종, 연출 오성환.   기존 1993.5.20~21 코스모스 공연과 별도 경연."
+    }
+  },
+  {
+    "op": "addProductionCredits",
+    "value": {
+      "id": "book-gjjn-gjfest-07-moonflower",
+      "title": "달맞이꽃",
+      "transcription_review": "pending",
+      "source": {
+        "label": "한옥근 『광주·전남 연극사』(금호문화, 1994), p.299. 사용자 촬영 실물 사진 판독. URL은 서지 참조.",
+        "page": 299,
+        "note": "제7회 광주연극제(1993년) 풀이 《달맞이꽃》, 작 김병종, 연출 오성환.  "
+      },
+      "credits": [
+        {
+          "id": "book-gjjn-gjfest-07-moonflower-a",
+          "scope": "production",
+          "role": "작",
+          "name": "김병종",
+          "entity_type": "person",
+          "person_id": null
+        },
+        {
+          "id": "book-gjjn-gjfest-07-moonflower-d",
+          "scope": "production",
+          "role": "연출",
+          "name": "오성환",
+          "entity_type": "person",
+          "person_id": null
+        }
+      ]
+    }
+  },
+  {
+    "op": "appendNote",
+    "target": "concert",
+    "id": "thesis-gjfest-07-03-1",
+    "text": "한옥근 『광주·전남 연극사』(금호문화, 1994), p.299. 사용자 촬영 실물 사진 판독. URL은 서지 참조. 제7회 광주연극제(1993년) 드라마스튜디오 《만인보》, 작 고은, 연출 박윤모; 최우수상.  ",
+    "source": {
+      "url": "https://donate.snu.ac.kr/download/file/fid/150#page=4",
+      "type": "book",
+      "accessed_on": "2026-12-20"
+    }
+  },
+  {
+    "op": "recordSourceReview",
+    "value": {
+      "id": "review-book-gjjn-20261220-p294-299",
+      "title": "전남·광주연극제 수상 현황",
+      "checked_on": "2026-12-20",
+      "scope": "p.294–297 전남연극제 제4회 말미~11회, p.298–299 광주연극제 제1~7회",
+      "note": "지역대회와 전국 본선 구별. 수상자 이름을 출연 및 명시 직능으로 최대한 구조화하되 특별상·미술상·신인상 및 작품 불명 개인상은 출처 관측으로 보존. 원문 판독 불확실 및 동일성 미확정 상태. 회차별 날짜는 연도 앵커.",
+      "sources": [
+        {
+          "url": "https://donate.snu.ac.kr/download/file/fid/150#page=4",
+          "type": "book",
+          "accessed_on": "2026-12-20"
+        }
+      ],
+      "leads": [
+        {
+          "id": "book-gjjn-jnfest-4-bird-미술상",
+          "title": "1986 전남연극제 울어라 새여 미술상",
+          "status": "open",
+          "production_ids": [
+            "book-gjjn-jnfest-4-bird"
+          ],
+          "note": "한옥근 『광주·전남 연극사』(금호문화, 1994), p.294. 사용자 촬영 실물 사진 판독. URL은 서지 참조. 시민 이상용 미술상; 직능·배역을 임의 부여하지 않음."
+        },
+        {
+          "id": "book-gjjn-jnfest-5-wind-미술상",
+          "title": "1987 전남연극제 갯바람 미술상",
+          "status": "open",
+          "production_ids": [
+            "book-gjjn-jnfest-5-wind"
+          ],
+          "note": "한옥근 『광주·전남 연극사』(금호문화, 1994), p.294. 사용자 촬영 실물 사진 판독. URL은 서지 참조. 목포 극협/선창 정안국 미술상; 직능·배역을 임의 부여하지 않음."
+        },
+        {
+          "id": "book-gjjn-jnfest-6-home-미술상",
+          "title": "1988 전남연극제 잃어버린 고향 미술상",
+          "status": "open",
+          "production_ids": [
+            "book-gjjn-jnfest-6-home"
+          ],
+          "note": "한옥근 『광주·전남 연극사』(금호문화, 1994), p.294. 사용자 촬영 실물 사진 판독. URL은 서지 참조. 순천 거울 강홍순 미술상; 직능·배역을 임의 부여하지 않음."
+        },
+        {
+          "id": "book-gjjn-jnfest-7-magpie-미술상",
+          "title": "1989 전남연극제 까치교의 우화 미술상",
+          "status": "open",
+          "production_ids": [
+            "book-gjjn-jnfest-7-magpie"
+          ],
+          "note": "한옥근 『광주·전남 연극사』(금호문화, 1994), p.295. 사용자 촬영 실물 사진 판독. URL은 서지 참조. 여수 문예극장 김명환 미술상; 직능·배역을 임의 부여하지 않음."
+        },
+        {
+          "id": "book-gjjn-jnfest-8-nobody-미술상",
+          "title": "1990 전남연극제 어떤 사람도 사라지지 않는다 미술상",
+          "status": "open",
+          "production_ids": [
+            "book-gjjn-jnfest-8-nobody"
+          ],
+          "note": "한옥근 『광주·전남 연극사』(금호문화, 1994), p.295. 사용자 촬영 실물 사진 판독. URL은 서지 참조. 순천 거울 한회원 미술상; 직능·배역을 임의 부여하지 않음."
+        },
+        {
+          "id": "book-gjjn-jnfest-8-moon-특별상",
+          "title": "1990 전남연극제 달집 특별상",
+          "status": "open",
+          "production_ids": [
+            "book-gjjn-jnfest-8-moon"
+          ],
+          "note": "한옥근 『광주·전남 연극사』(금호문화, 1994), p.295. 사용자 촬영 실물 사진 판독. URL은 서지 참조. 여수 토방 김세연 특별상; 직능·배역을 임의 부여하지 않음."
+        },
+        {
+          "id": "book-gjjn-jnfest-9-moon-미술상",
+          "title": "1991 전남연극제 달집 미술상",
+          "status": "open",
+          "production_ids": [
+            "book-gjjn-jnfest-9-moon"
+          ],
+          "note": "한옥근 『광주·전남 연극사』(금호문화, 1994), p.295. 사용자 촬영 실물 사진 판독. URL은 서지 참조. 여수 토방 황정윤 미술상; 직능·배역을 임의 부여하지 않음."
+        },
+        {
+          "id": "book-gjjn-jnfest-9-moon-특별상",
+          "title": "1991 전남연극제 달집 특별상",
+          "status": "open",
+          "production_ids": [
+            "book-gjjn-jnfest-9-moon"
+          ],
+          "note": "한옥근 『광주·전남 연극사』(금호문화, 1994), p.295. 사용자 촬영 실물 사진 판독. URL은 서지 참조. 여수 토방 김세연 특별상; 직능·배역을 임의 부여하지 않음."
+        },
+        {
+          "id": "book-gjjn-jnfest-9-village-특별상",
+          "title": "1991 전남연극제 샘골토박이 특별상",
+          "status": "open",
+          "production_ids": [
+            "mokpo-thesis-087"
+          ],
+          "note": "한옥근 『광주·전남 연극사』(금호문화, 1994), p.295. 사용자 촬영 실물 사진 판독. URL은 서지 참조. 목포 극협/선창 박남미 특별상; 직능·배역을 임의 부여하지 않음."
+        },
+        {
+          "id": "book-gjjn-jnfest-9-wandering-신인상",
+          "title": "1991 전남연극제 떠도는 땅 신인상",
+          "status": "open",
+          "production_ids": [
+            "book-gjjn-jnfest-9-wandering"
+          ],
+          "note": "한옥근 『광주·전남 연극사』(금호문화, 1994), p.295. 사용자 촬영 실물 사진 판독. URL은 서지 참조. 순천 거울 양숙량 신인상; 직능·배역을 임의 부여하지 않음."
+        },
+        {
+          "id": "book-gjjn-jnfest-9-wandering-특별상",
+          "title": "1991 전남연극제 떠도는 땅 특별상",
+          "status": "open",
+          "production_ids": [
+            "book-gjjn-jnfest-9-wandering"
+          ],
+          "note": "한옥근 『광주·전남 연극사』(금호문화, 1994), p.295. 사용자 촬영 실물 사진 판독. URL은 서지 참조. 순천 거울 배경배 특별상; 직능·배역을 임의 부여하지 않음."
+        },
+        {
+          "id": "book-gjjn-jnfest-9-farm-특별상",
+          "title": "1991 전남연극제 농토 특별상",
+          "status": "open",
+          "production_ids": [
+            "book-gjjn-jnfest-9-farm"
+          ],
+          "note": "한옥근 『광주·전남 연극사』(금호문화, 1994), p.295. 사용자 촬영 실물 사진 판독. URL은 서지 참조. 나주 예인방 김수열 특별상; 직능·배역을 임의 부여하지 않음."
+        },
+        {
+          "id": "book-gjjn-jnfest-9-play-특별상",
+          "title": "1991 전남연극제 소꼽질의 즐거움 특별상",
+          "status": "open",
+          "production_ids": [
+            "book-gjjn-jnfest-9-play"
+          ],
+          "note": "한옥근 『광주·전남 연극사』(금호문화, 1994), p.295. 사용자 촬영 실물 사진 판독. URL은 서지 참조. 해남 미암 박승남 특별상; 직능·배역을 임의 부여하지 않음."
+        },
+        {
+          "id": "book-gjjn-jnfest-10-flower-특별상",
+          "title": "1992 전남연극제 꽃며느리 특별상",
+          "status": "open",
+          "production_ids": [
+            "thesis-body-seonchang-flower-1992"
+          ],
+          "note": "한옥근 『광주·전남 연극사』(금호문화, 1994), p.296. 사용자 촬영 실물 사진 판독. URL은 서지 참조. 목포 극협/선창 이종현 특별상; 직능·배역을 임의 부여하지 않음."
+        },
+        {
+          "id": "book-gjjn-jnfest-10-picnic-미술상",
+          "title": "1992 전남연극제 30일간의 야유회 미술상",
+          "status": "open",
+          "production_ids": [
+            "book-gjjn-jnfest-10-picnic"
+          ],
+          "note": "한옥근 『광주·전남 연극사』(금호문화, 1994), p.296. 사용자 촬영 실물 사진 판독. URL은 서지 참조. 순천 거울 김영 미술상; 직능·배역을 임의 부여하지 않음."
+        },
+        {
+          "id": "book-gjjn-jnfest-10-picnic-특별상",
+          "title": "1992 전남연극제 30일간의 야유회 특별상",
+          "status": "open",
+          "production_ids": [
+            "book-gjjn-jnfest-10-picnic"
+          ],
+          "note": "한옥근 『광주·전남 연극사』(금호문화, 1994), p.296. 사용자 촬영 실물 사진 판독. URL은 서지 참조. 순천 거울 채규선 특별상; 직능·배역을 임의 부여하지 않음."
+        },
+        {
+          "id": "book-gjjn-jnfest-10-gull-특별상",
+          "title": "1992 전남연극제 무인도 갈매기 특별상",
+          "status": "open",
+          "production_ids": [
+            "book-gjjn-jnfest-10-gull"
+          ],
+          "note": "한옥근 『광주·전남 연극사』(금호문화, 1994), p.296. 사용자 촬영 실물 사진 판독. URL은 서지 참조. 여수 토방 이강영 특별상; 직능·배역을 임의 부여하지 않음."
+        },
+        {
+          "id": "book-gjjn-jnfest-10-seed-특별상",
+          "title": "1992 전남연극제 그래도 우리는 볍씨를 뿌린다 특별상",
+          "status": "open",
+          "production_ids": [
+            "book-gjjn-jnfest-10-seed"
+          ],
+          "note": "한옥근 『광주·전남 연극사』(금호문화, 1994), p.296. 사용자 촬영 실물 사진 판독. URL은 서지 참조. 나주 예인방 김형삼 특별상; 직능·배역을 임의 부여하지 않음."
+        },
+        {
+          "id": "book-gjjn-jnfest-10-white-특별상",
+          "title": "1992 전남연극제 백의 종군 특별상",
+          "status": "open",
+          "production_ids": [
+            "book-gjjn-jnfest-10-white"
+          ],
+          "note": "한옥근 『광주·전남 연극사』(금호문화, 1994), p.296. 사용자 촬영 실물 사진 판독. URL은 서지 참조. 해남 미암 맹순희 특별상; 직능·배역을 임의 부여하지 않음."
+        },
+        {
+          "id": "book-gjjn-jnfest-11-seed-특별상",
+          "title": "1993 전남연극제 그래도 우리는 볍씨를 뿌린다 특별상",
+          "status": "open",
+          "production_ids": [
+            "book-gjjn-jnfest-11-seed"
+          ],
+          "note": "한옥근 『광주·전남 연극사』(금호문화, 1994), p.297. 사용자 촬영 실물 사진 판독. URL은 서지 참조. 나주 예인방 정영주 특별상; 직능·배역을 임의 부여하지 않음."
+        },
+        {
+          "id": "book-gjjn-jnfest-11-blues-특별상",
+          "title": "1993 전남연극제 여수 부르스 특별상",
+          "status": "open",
+          "production_ids": [
+            "book-gjjn-jnfest-11-blues"
+          ],
+          "note": "한옥근 『광주·전남 연극사』(금호문화, 1994), p.297. 사용자 촬영 실물 사진 판독. URL은 서지 참조. 여수 토방 정태균,김세진 특별상; 직능·배역을 임의 부여하지 않음."
+        },
+        {
+          "id": "book-gjjn-jnfest-11-strangers-미술상",
+          "title": "1993 전남연극제 이방인들 미술상",
+          "status": "open",
+          "production_ids": [
+            "mokpo-thesis-094"
+          ],
+          "note": "한옥근 『광주·전남 연극사』(금호문화, 1994), p.297. 사용자 촬영 실물 사진 판독. URL은 서지 참조. 목포 극협/선창 김창일 미술상; 직능·배역을 임의 부여하지 않음."
+        },
+        {
+          "id": "book-gjjn-jnfest-11-strangers-특별상",
+          "title": "1993 전남연극제 이방인들 특별상",
+          "status": "open",
+          "production_ids": [
+            "mokpo-thesis-094"
+          ],
+          "note": "한옥근 『광주·전남 연극사』(금호문화, 1994), p.297. 사용자 촬영 실물 사진 판독. URL은 서지 참조. 목포 극협/선창 장가람 특별상; 직능·배역을 임의 부여하지 않음."
+        },
+        {
+          "id": "book-gjjn-jnfest-11-son-특별상",
+          "title": "1993 전남연극제 사람의 아들 특별상",
+          "status": "open",
+          "production_ids": [
+            "book-gjjn-jnfest-11-son"
+          ],
+          "note": "한옥근 『광주·전남 연극사』(금호문화, 1994), p.297. 사용자 촬영 실물 사진 판독. URL은 서지 참조. 순천 거울 강홍순 특별상; 직능·배역을 임의 부여하지 않음."
+        },
+        {
+          "id": "book-gjjn-jnfest-11-manseon-특별상",
+          "title": "1993 전남연극제 만선 특별상",
+          "status": "open",
+          "production_ids": [
+            "book-gjjn-jnfest-11-manseon"
+          ],
+          "note": "한옥근 『광주·전남 연극사』(금호문화, 1994), p.297. 사용자 촬영 실물 사진 판독. URL은 서지 참조. 해남 미암 민경오 특별상; 직능·배역을 임의 부여하지 않음."
+        },
+        {
+          "id": "book-gjjn-gjfest-2-연출상-이상용",
+          "title": "1988 광주연극제 연출상 이상용",
+          "status": "open",
+          "production_ids": [
+            "thesis-gjfest-02-01",
+            "thesis-gjfest-02-02"
+          ],
+          "note": "한옥근 『광주·전남 연극사』(금호문화, 1994), p.298. 사용자 촬영 실물 사진 판독. URL은 서지 참조. 제2회 개인상 연출상 이상용. 수상표에서 개인별 작품·단체 미표기; 임의 귀속 금지. 참가작 후보 thesis-gjfest-02-01, thesis-gjfest-02-02."
+        },
+        {
+          "id": "book-gjjn-gjfest-2-연기상-강남진",
+          "title": "1988 광주연극제 연기상 강남진",
+          "status": "open",
+          "production_ids": [
+            "thesis-gjfest-02-01",
+            "thesis-gjfest-02-02"
+          ],
+          "note": "한옥근 『광주·전남 연극사』(금호문화, 1994), p.298. 사용자 촬영 실물 사진 판독. URL은 서지 참조. 제2회 개인상 연기상 강남진. 수상표에서 개인별 작품·단체 미표기; 임의 귀속 금지. 참가작 후보 thesis-gjfest-02-01, thesis-gjfest-02-02."
+        },
+        {
+          "id": "book-gjjn-gjfest-2-연기상-송은미",
+          "title": "1988 광주연극제 연기상 송은미",
+          "status": "open",
+          "production_ids": [
+            "thesis-gjfest-02-01",
+            "thesis-gjfest-02-02"
+          ],
+          "note": "한옥근 『광주·전남 연극사』(금호문화, 1994), p.298. 사용자 촬영 실물 사진 판독. URL은 서지 참조. 제2회 개인상 연기상 송은미. 수상표에서 개인별 작품·단체 미표기; 임의 귀속 금지. 참가작 후보 thesis-gjfest-02-01, thesis-gjfest-02-02."
+        },
+        {
+          "id": "book-gjjn-gjfest-3-연출상-강남진",
+          "title": "1989 광주연극제 연출상 강남진",
+          "status": "open",
+          "production_ids": [
+            "thesis-gjfest-03-01",
+            "thesis-teo-t8-005",
+            "thesis-gjfest-03-03",
+            "thesis-gjfest-03-04"
+          ],
+          "note": "한옥근 『광주·전남 연극사』(금호문화, 1994), p.298. 사용자 촬영 실물 사진 판독. URL은 서지 참조. 제3회 개인상 연출상 강남진. 수상표에서 개인별 작품·단체 미표기; 임의 귀속 금지. 참가작 후보 thesis-gjfest-03-01, thesis-teo-t8-005, thesis-gjfest-03-03, thesis-gjfest-03-04."
+        },
+        {
+          "id": "book-gjjn-gjfest-3-연기상-정상섭",
+          "title": "1989 광주연극제 연기상 정상섭",
+          "status": "open",
+          "production_ids": [
+            "thesis-gjfest-03-01",
+            "thesis-teo-t8-005",
+            "thesis-gjfest-03-03",
+            "thesis-gjfest-03-04"
+          ],
+          "note": "한옥근 『광주·전남 연극사』(금호문화, 1994), p.298. 사용자 촬영 실물 사진 판독. URL은 서지 참조. 제3회 개인상 연기상 정상섭. 수상표에서 개인별 작품·단체 미표기; 임의 귀속 금지. 참가작 후보 thesis-gjfest-03-01, thesis-teo-t8-005, thesis-gjfest-03-03, thesis-gjfest-03-04."
+        },
+        {
+          "id": "book-gjjn-gjfest-3-연기상-전은정",
+          "title": "1989 광주연극제 연기상 전은정",
+          "status": "open",
+          "production_ids": [
+            "thesis-gjfest-03-01",
+            "thesis-teo-t8-005",
+            "thesis-gjfest-03-03",
+            "thesis-gjfest-03-04"
+          ],
+          "note": "한옥근 『광주·전남 연극사』(금호문화, 1994), p.298. 사용자 촬영 실물 사진 판독. URL은 서지 참조. 제3회 개인상 연기상 전은정. 수상표에서 개인별 작품·단체 미표기; 임의 귀속 금지. 참가작 후보 thesis-gjfest-03-01, thesis-teo-t8-005, thesis-gjfest-03-03, thesis-gjfest-03-04."
+        },
+        {
+          "id": "book-gjjn-gjfest-3-미술상-김채중",
+          "title": "1989 광주연극제 미술상 김채중",
+          "status": "open",
+          "production_ids": [
+            "thesis-gjfest-03-01",
+            "thesis-teo-t8-005",
+            "thesis-gjfest-03-03",
+            "thesis-gjfest-03-04"
+          ],
+          "note": "한옥근 『광주·전남 연극사』(금호문화, 1994), p.298. 사용자 촬영 실물 사진 판독. URL은 서지 참조. 제3회 개인상 미술상 김채중. 수상표에서 개인별 작품·단체 미표기; 임의 귀속 금지. 참가작 후보 thesis-gjfest-03-01, thesis-teo-t8-005, thesis-gjfest-03-03, thesis-gjfest-03-04."
+        },
+        {
+          "id": "book-gjjn-gjfest-4-연출상-정상섭",
+          "title": "1990 광주연극제 연출상 정상섭",
+          "status": "open",
+          "production_ids": [
+            "thesis-gjfest-04-01",
+            "thesis-gjfest-04-02",
+            "thesis-gjfest-04-03",
+            "thesis-simin-117-r01",
+            "thesis-teo-t8-009"
+          ],
+          "note": "한옥근 『광주·전남 연극사』(금호문화, 1994), p.298. 사용자 촬영 실물 사진 판독. URL은 서지 참조. 제4회 개인상 연출상 정상섭. 수상표에서 개인별 작품·단체 미표기; 임의 귀속 금지. 참가작 후보 thesis-gjfest-04-01, thesis-gjfest-04-02, thesis-gjfest-04-03, thesis-simin-117-r01, thesis-teo-t8-009."
+        },
+        {
+          "id": "book-gjjn-gjfest-4-연기상-박윤모",
+          "title": "1990 광주연극제 연기상 박윤모",
+          "status": "open",
+          "production_ids": [
+            "thesis-gjfest-04-01",
+            "thesis-gjfest-04-02",
+            "thesis-gjfest-04-03",
+            "thesis-simin-117-r01",
+            "thesis-teo-t8-009"
+          ],
+          "note": "한옥근 『광주·전남 연극사』(금호문화, 1994), p.298. 사용자 촬영 실물 사진 판독. URL은 서지 참조. 제4회 개인상 연기상 박윤모. 수상표에서 개인별 작품·단체 미표기; 임의 귀속 금지. 참가작 후보 thesis-gjfest-04-01, thesis-gjfest-04-02, thesis-gjfest-04-03, thesis-simin-117-r01, thesis-teo-t8-009."
+        },
+        {
+          "id": "book-gjjn-gjfest-4-연기상-김미영",
+          "title": "1990 광주연극제 연기상 김미영",
+          "status": "open",
+          "production_ids": [
+            "thesis-gjfest-04-01",
+            "thesis-gjfest-04-02",
+            "thesis-gjfest-04-03",
+            "thesis-simin-117-r01",
+            "thesis-teo-t8-009"
+          ],
+          "note": "한옥근 『광주·전남 연극사』(금호문화, 1994), p.298. 사용자 촬영 실물 사진 판독. URL은 서지 참조. 제4회 개인상 연기상 김미영. 수상표에서 개인별 작품·단체 미표기; 임의 귀속 금지. 참가작 후보 thesis-gjfest-04-01, thesis-gjfest-04-02, thesis-gjfest-04-03, thesis-simin-117-r01, thesis-teo-t8-009."
+        },
+        {
+          "id": "book-gjjn-gjfest-4-미술상-김충신",
+          "title": "1990 광주연극제 미술상 김충신",
+          "status": "open",
+          "production_ids": [
+            "thesis-gjfest-04-01",
+            "thesis-gjfest-04-02",
+            "thesis-gjfest-04-03",
+            "thesis-simin-117-r01",
+            "thesis-teo-t8-009"
+          ],
+          "note": "한옥근 『광주·전남 연극사』(금호문화, 1994), p.298. 사용자 촬영 실물 사진 판독. URL은 서지 참조. 제4회 개인상 미술상 김충신. 수상표에서 개인별 작품·단체 미표기; 임의 귀속 금지. 참가작 후보 thesis-gjfest-04-01, thesis-gjfest-04-02, thesis-gjfest-04-03, thesis-simin-117-r01, thesis-teo-t8-009."
+        },
+        {
+          "id": "book-gjjn-gjfest-4-신인상-류지영",
+          "title": "1990 광주연극제 신인상 류지영",
+          "status": "open",
+          "production_ids": [
+            "thesis-gjfest-04-01",
+            "thesis-gjfest-04-02",
+            "thesis-gjfest-04-03",
+            "thesis-simin-117-r01",
+            "thesis-teo-t8-009"
+          ],
+          "note": "한옥근 『광주·전남 연극사』(금호문화, 1994), p.298. 사용자 촬영 실물 사진 판독. URL은 서지 참조. 제4회 개인상 신인상 류지영. 수상표에서 개인별 작품·단체 미표기; 임의 귀속 금지. 참가작 후보 thesis-gjfest-04-01, thesis-gjfest-04-02, thesis-gjfest-04-03, thesis-simin-117-r01, thesis-teo-t8-009."
+        },
+        {
+          "id": "book-gjjn-gjfest-4-신인상-이진숙",
+          "title": "1990 광주연극제 신인상 이진숙",
+          "status": "open",
+          "production_ids": [
+            "thesis-gjfest-04-01",
+            "thesis-gjfest-04-02",
+            "thesis-gjfest-04-03",
+            "thesis-simin-117-r01",
+            "thesis-teo-t8-009"
+          ],
+          "note": "한옥근 『광주·전남 연극사』(금호문화, 1994), p.298. 사용자 촬영 실물 사진 판독. URL은 서지 참조. 제4회 개인상 신인상 이진숙. 수상표에서 개인별 작품·단체 미표기; 임의 귀속 금지. 참가작 후보 thesis-gjfest-04-01, thesis-gjfest-04-02, thesis-gjfest-04-03, thesis-simin-117-r01, thesis-teo-t8-009."
+        },
+        {
+          "id": "book-gjjn-gjfest-5-연출상-강남진",
+          "title": "1991 광주연극제 연출상 강남진",
+          "status": "open",
+          "production_ids": [
+            "thesis-gjfest-05-01",
+            "thesis-gjfest-05-02",
+            "thesis-simin-117-r02",
+            "thesis-gjfest-05-04"
+          ],
+          "note": "한옥근 『광주·전남 연극사』(금호문화, 1994), p.299. 사용자 촬영 실물 사진 판독. URL은 서지 참조. 제5회 개인상 연출상 강남진. 수상표에서 개인별 작품·단체 미표기; 임의 귀속 금지. 참가작 후보 thesis-gjfest-05-01, thesis-gjfest-05-02, thesis-simin-117-r02, thesis-gjfest-05-04."
+        },
+        {
+          "id": "book-gjjn-gjfest-5-연기상-박규상",
+          "title": "1991 광주연극제 연기상 박규상",
+          "status": "open",
+          "production_ids": [
+            "thesis-gjfest-05-01",
+            "thesis-gjfest-05-02",
+            "thesis-simin-117-r02",
+            "thesis-gjfest-05-04"
+          ],
+          "note": "한옥근 『광주·전남 연극사』(금호문화, 1994), p.299. 사용자 촬영 실물 사진 판독. URL은 서지 참조. 제5회 개인상 연기상 박규상. 수상표에서 개인별 작품·단체 미표기; 임의 귀속 금지. 참가작 후보 thesis-gjfest-05-01, thesis-gjfest-05-02, thesis-simin-117-r02, thesis-gjfest-05-04."
+        },
+        {
+          "id": "book-gjjn-gjfest-5-연기상-류지영",
+          "title": "1991 광주연극제 연기상 류지영",
+          "status": "open",
+          "production_ids": [
+            "thesis-gjfest-05-01",
+            "thesis-gjfest-05-02",
+            "thesis-simin-117-r02",
+            "thesis-gjfest-05-04"
+          ],
+          "note": "한옥근 『광주·전남 연극사』(금호문화, 1994), p.299. 사용자 촬영 실물 사진 판독. URL은 서지 참조. 제5회 개인상 연기상 류지영. 수상표에서 개인별 작품·단체 미표기; 임의 귀속 금지. 참가작 후보 thesis-gjfest-05-01, thesis-gjfest-05-02, thesis-simin-117-r02, thesis-gjfest-05-04."
+        },
+        {
+          "id": "book-gjjn-gjfest-5-연기상-김미영",
+          "title": "1991 광주연극제 연기상 김미영",
+          "status": "open",
+          "production_ids": [
+            "thesis-gjfest-05-01",
+            "thesis-gjfest-05-02",
+            "thesis-simin-117-r02",
+            "thesis-gjfest-05-04"
+          ],
+          "note": "한옥근 『광주·전남 연극사』(금호문화, 1994), p.299. 사용자 촬영 실물 사진 판독. URL은 서지 참조. 제5회 개인상 연기상 김미영. 수상표에서 개인별 작품·단체 미표기; 임의 귀속 금지. 참가작 후보 thesis-gjfest-05-01, thesis-gjfest-05-02, thesis-simin-117-r02, thesis-gjfest-05-04."
+        },
+        {
+          "id": "book-gjjn-gjfest-5-미술상-최남식",
+          "title": "1991 광주연극제 미술상 최남식",
+          "status": "open",
+          "production_ids": [
+            "thesis-gjfest-05-01",
+            "thesis-gjfest-05-02",
+            "thesis-simin-117-r02",
+            "thesis-gjfest-05-04"
+          ],
+          "note": "한옥근 『광주·전남 연극사』(금호문화, 1994), p.299. 사용자 촬영 실물 사진 판독. URL은 서지 참조. 제5회 개인상 미술상 최남식. 수상표에서 개인별 작품·단체 미표기; 임의 귀속 금지. 참가작 후보 thesis-gjfest-05-01, thesis-gjfest-05-02, thesis-simin-117-r02, thesis-gjfest-05-04."
+        },
+        {
+          "id": "book-gjjn-gjfest-5-신인상-윤영배",
+          "title": "1991 광주연극제 신인상 윤영배",
+          "status": "open",
+          "production_ids": [
+            "thesis-gjfest-05-01",
+            "thesis-gjfest-05-02",
+            "thesis-simin-117-r02",
+            "thesis-gjfest-05-04"
+          ],
+          "note": "한옥근 『광주·전남 연극사』(금호문화, 1994), p.299. 사용자 촬영 실물 사진 판독. URL은 서지 참조. 제5회 개인상 신인상 윤영배. 수상표에서 개인별 작품·단체 미표기; 임의 귀속 금지. 참가작 후보 thesis-gjfest-05-01, thesis-gjfest-05-02, thesis-simin-117-r02, thesis-gjfest-05-04."
+        },
+        {
+          "id": "book-gjjn-gjfest-6-연출상-강남진",
+          "title": "1992 광주연극제 연출상 강남진",
+          "status": "open",
+          "production_ids": [
+            "thesis-gjfest-06-01",
+            "thesis-gjfest-06-02",
+            "thesis-gjfest-06-03",
+            "thesis-gjfest-06-04"
+          ],
+          "note": "한옥근 『광주·전남 연극사』(금호문화, 1994), p.299. 사용자 촬영 실물 사진 판독. URL은 서지 참조. 제6회 개인상 연출상 강남진. 수상표에서 개인별 작품·단체 미표기; 임의 귀속 금지. 참가작 후보 thesis-gjfest-06-01, thesis-gjfest-06-02, thesis-gjfest-06-03, thesis-gjfest-06-04."
+        },
+        {
+          "id": "book-gjjn-gjfest-6-연기상-한종곤",
+          "title": "1992 광주연극제 연기상 한종곤",
+          "status": "open",
+          "production_ids": [
+            "thesis-gjfest-06-01",
+            "thesis-gjfest-06-02",
+            "thesis-gjfest-06-03",
+            "thesis-gjfest-06-04"
+          ],
+          "note": "한옥근 『광주·전남 연극사』(금호문화, 1994), p.299. 사용자 촬영 실물 사진 판독. URL은 서지 참조. 제6회 개인상 연기상 한종곤. 수상표에서 개인별 작품·단체 미표기; 임의 귀속 금지. 참가작 후보 thesis-gjfest-06-01, thesis-gjfest-06-02, thesis-gjfest-06-03, thesis-gjfest-06-04."
+        },
+        {
+          "id": "book-gjjn-gjfest-6-연기상-류지영",
+          "title": "1992 광주연극제 연기상 류지영",
+          "status": "open",
+          "production_ids": [
+            "thesis-gjfest-06-01",
+            "thesis-gjfest-06-02",
+            "thesis-gjfest-06-03",
+            "thesis-gjfest-06-04"
+          ],
+          "note": "한옥근 『광주·전남 연극사』(금호문화, 1994), p.299. 사용자 촬영 실물 사진 판독. URL은 서지 참조. 제6회 개인상 연기상 류지영. 수상표에서 개인별 작품·단체 미표기; 임의 귀속 금지. 참가작 후보 thesis-gjfest-06-01, thesis-gjfest-06-02, thesis-gjfest-06-03, thesis-gjfest-06-04."
+        },
+        {
+          "id": "book-gjjn-gjfest-6-미술상-송진영",
+          "title": "1992 광주연극제 미술상 송진영",
+          "status": "open",
+          "production_ids": [
+            "thesis-gjfest-06-01",
+            "thesis-gjfest-06-02",
+            "thesis-gjfest-06-03",
+            "thesis-gjfest-06-04"
+          ],
+          "note": "한옥근 『광주·전남 연극사』(금호문화, 1994), p.299. 사용자 촬영 실물 사진 판독. URL은 서지 참조. 제6회 개인상 미술상 송진영. 수상표에서 개인별 작품·단체 미표기; 임의 귀속 금지. 참가작 후보 thesis-gjfest-06-01, thesis-gjfest-06-02, thesis-gjfest-06-03, thesis-gjfest-06-04."
+        },
+        {
+          "id": "book-gjjn-gjfest-6-신인상-안순동",
+          "title": "1992 광주연극제 신인상 안순동",
+          "status": "open",
+          "production_ids": [
+            "thesis-gjfest-06-01",
+            "thesis-gjfest-06-02",
+            "thesis-gjfest-06-03",
+            "thesis-gjfest-06-04"
+          ],
+          "note": "한옥근 『광주·전남 연극사』(금호문화, 1994), p.299. 사용자 촬영 실물 사진 판독. URL은 서지 참조. 제6회 개인상 신인상 안순동. 수상표에서 개인별 작품·단체 미표기; 임의 귀속 금지. 참가작 후보 thesis-gjfest-06-01, thesis-gjfest-06-02, thesis-gjfest-06-03, thesis-gjfest-06-04."
+        },
+        {
+          "id": "book-gjjn-gjfest-6-신인상-박은영",
+          "title": "1992 광주연극제 신인상 박은영",
+          "status": "open",
+          "production_ids": [
+            "thesis-gjfest-06-01",
+            "thesis-gjfest-06-02",
+            "thesis-gjfest-06-03",
+            "thesis-gjfest-06-04"
+          ],
+          "note": "한옥근 『광주·전남 연극사』(금호문화, 1994), p.299. 사용자 촬영 실물 사진 판독. URL은 서지 참조. 제6회 개인상 신인상 박은영. 수상표에서 개인별 작품·단체 미표기; 임의 귀속 금지. 참가작 후보 thesis-gjfest-06-01, thesis-gjfest-06-02, thesis-gjfest-06-03, thesis-gjfest-06-04."
+        },
+        {
+          "id": "book-gjjn-p298-gjfest4-rows",
+          "title": "1990 광주연극제 행 밀림",
+          "status": "open",
+          "production_ids": [
+            "thesis-gjfest-04-02",
+            "thesis-gjfest-04-03",
+            "thesis-simin-117-r01",
+            "thesis-teo-t8-009"
+          ],
+          "note": "p.298 우보시의 어느해 겨울의 줄바꿈 이후 단체 열과 작품 열이 어긋남. 기존 김은광 논문과 비교해 풀이 칠산리, 시민·Y 잃어버린 사람들, 드라마스튜디오·터 실비명으로 연결. 원문 배치 그대로의 연결은 별도 검토."
+        },
+        {
+          "id": "book-gjjn-p299-cosmos-identity",
+          "title": "Y·코스모스 공동공연 단체",
+          "status": "open",
+          "production_ids": [
+            "thesis-gjfest-06-03"
+          ],
+          "note": "p.299 《그 여자 이순례》 Y·코스모스 표기. 기존 Y·pureun-theatre 기록과 단체 동일성 및 공동제작 범위 대조 필요."
+        }
+      ]
+    }
+  }
+]
