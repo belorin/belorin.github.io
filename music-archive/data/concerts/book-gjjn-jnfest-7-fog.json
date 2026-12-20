@@ -1,0 +1,40 @@
+{
+  "id": "book-gjjn-jnfest-7-fog",
+  "kind": "production",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-001886"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "한옥근 『광주·전남 연극사』(금호문화, 1994), p.294. 사용자 촬영 실물 사진 판독. URL은 서지 참조. 제7회 전남연극제(1989년) 목포 극협/선창 《안개섬》; 단체 최우수상; 개인 연출상:김창일;연기상:장경미. p.295 개인상 병기. 단체상 원문 목포 목포극장, 개인상 목포 극협; 동일성 추가 확인. 개별 일시·장소 미기재."
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "id": "book-gjjn-jnfest-7-fog-1",
+      "production_id": "book-gjjn-jnfest-7-fog",
+      "session_number": 1,
+      "series_number": "제7회 전남연극제",
+      "title": "안개섬",
+      "genre": "theatre",
+      "date": "1989",
+      "ensemble_ids": [
+        "theatre-seonchang"
+      ],
+      "work_ids": [
+        "mokpo-thesis-076-work"
+      ],
+      "venue_ids": [],
+      "session_count_unknown": true,
+      "performance_status": "historical_schedule_unverified",
+      "citation_id": "cite-001"
+    }
+  ]
+}

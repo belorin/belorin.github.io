@@ -1,0 +1,40 @@
+{
+  "id": "book-gjjn-jnfest-11-manseon",
+  "kind": "production",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-001886"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "한옥근 『광주·전남 연극사』(금호문화, 1994), p.297. 사용자 촬영 실물 사진 판독. URL은 서지 참조. 제11회 전남연극제(1993년) 해남 미암 《만선》; 개인 최우수연기상:맹순희;특별상:민경오.  개별 일시·장소 미기재."
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "id": "book-gjjn-jnfest-11-manseon-1",
+      "production_id": "book-gjjn-jnfest-11-manseon",
+      "session_number": 1,
+      "series_number": "제11회 전남연극제",
+      "title": "만선",
+      "genre": "theatre",
+      "date": "1993",
+      "ensemble_ids": [
+        "theatre-miam"
+      ],
+      "work_ids": [
+        "thesis-fest-work-manseon"
+      ],
+      "venue_ids": [],
+      "session_count_unknown": true,
+      "performance_status": "historical_schedule_unverified",
+      "citation_id": "cite-001"
+    }
+  ]
+}

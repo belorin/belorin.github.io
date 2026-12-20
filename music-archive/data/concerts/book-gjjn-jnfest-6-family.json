@@ -1,0 +1,40 @@
+{
+  "id": "book-gjjn-jnfest-6-family",
+  "kind": "production",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-001886"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "한옥근 『광주·전남 연극사』(금호문화, 1994), p.294. 사용자 촬영 실물 사진 판독. URL은 서지 참조. 제6회 전남연극제(1988년) 여수 극전극협 《족보》; 단체 장려상; 개인 연기상:강영란. 단체상 원문 여수 극단극협, 개인상 여수 극전극협. 단체 동일성 미확인. 개별 일시·장소 미기재."
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "id": "book-gjjn-jnfest-6-family-1",
+      "production_id": "book-gjjn-jnfest-6-family",
+      "session_number": 1,
+      "series_number": "제6회 전남연극제",
+      "title": "족보",
+      "genre": "theatre",
+      "date": "1988",
+      "ensemble_ids": [
+        "book-gjjn-yeosu-geukjeon"
+      ],
+      "work_ids": [
+        "book-gjjn-work-book-gjjn-jnfest-6-family"
+      ],
+      "venue_ids": [],
+      "session_count_unknown": true,
+      "performance_status": "historical_schedule_unverified",
+      "citation_id": "cite-001"
+    }
+  ]
+}

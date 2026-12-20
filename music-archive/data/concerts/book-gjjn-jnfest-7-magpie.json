@@ -1,0 +1,40 @@
+{
+  "id": "book-gjjn-jnfest-7-magpie",
+  "kind": "production",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-001886"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "한옥근 『광주·전남 연극사』(금호문화, 1994), p.295. 사용자 촬영 실물 사진 판독. URL은 서지 참조. 제7회 전남연극제(1989년) 여수 문예극장 《까치교의 우화》; 단체 우수상; 개인 미술상:김명환;연기상:황정윤.  개별 일시·장소 미기재."
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "id": "book-gjjn-jnfest-7-magpie-1",
+      "production_id": "book-gjjn-jnfest-7-magpie",
+      "session_number": 1,
+      "series_number": "제7회 전남연극제",
+      "title": "까치교의 우화",
+      "genre": "theatre",
+      "date": "1989",
+      "ensemble_ids": [
+        "book-gjjn-yeosu-munye"
+      ],
+      "work_ids": [
+        "book-gjjn-work-book-gjjn-jnfest-7-magpie"
+      ],
+      "venue_ids": [],
+      "session_count_unknown": true,
+      "performance_status": "historical_schedule_unverified",
+      "citation_id": "cite-001"
+    }
+  ]
+}
