@@ -6,7 +6,7 @@
     "wiki/manifest.json",
     "wiki/relations.json"
   ],
-  "document_count": 297,
+  "document_count": 298,
   "documents": [
     {
       "id": "living-notes",
@@ -7621,13 +7621,14 @@
       "published": true,
       "review_state": "needs_review",
       "review_label": "수학적 사고실험과 내부 전이 모형 초안 v0.1 · 외부 실증 미검증",
-      "last_updated_on": "2026-12-17",
+      "last_updated_on": "2026-12-21",
       "last_enriched_on": "2026-12-17",
       "last_enriched_note": "explicitly_recorded",
       "related_ids": [
         "taste-calculator-foundations",
         "taste-calculator-adapter",
-        "taste-calculator-style-algebra"
+        "taste-calculator-style-algebra",
+        "taste-paths"
       ],
       "markdown_url": "https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/mathematical-theory-of-taste.md",
       "github_url": "https://github.com/belorin/belorin.github.io/blob/main/wiki/mathematical-theory-of-taste.md",
@@ -10538,6 +10539,34 @@
       "github_url": "https://github.com/belorin/belorin.github.io/blob/main/wiki/world-care-manifesto.md",
       "page_url": "https://belorin.github.io/notes/world-care-manifesto/",
       "app_url": "https://belorin.github.io/#world-care-manifesto"
+    },
+    {
+      "id": "taste-paths",
+      "title": "취향의 길: 같은 작품을 보고도 다른 곳에 도착하는 이유",
+      "aliases": [
+        "취향의 길"
+      ],
+      "category": "철학",
+      "tags": [
+        "취향수리학",
+        "도달 가능성",
+        "비가환성",
+        "최단 경로"
+      ],
+      "summary": "같은 작품을 다른 순서로 경험할 때의 변화, 가까움과 도달 가능성의 차이, 제3의 상태에서의 만남과 사람마다 다른 최소 경로를 네 개의 정적 그래프로 설명한다.",
+      "published": true,
+      "review_state": "needs_review",
+      "review_label": "정적 도해·사고실험",
+      "last_updated_on": "2026-12-21",
+      "last_enriched_on": "2026-12-21",
+      "last_enriched_note": "explicitly_recorded",
+      "related_ids": [
+        "mathematical-theory-of-taste"
+      ],
+      "markdown_url": "https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/taste-paths.md",
+      "github_url": "https://github.com/belorin/belorin.github.io/blob/main/wiki/taste-paths.md",
+      "page_url": "https://belorin.github.io/notes/taste-paths/",
+      "app_url": "https://belorin.github.io/#taste-paths"
     }
   ]
 }

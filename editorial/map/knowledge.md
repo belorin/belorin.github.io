@@ -3,7 +3,7 @@
 > 자동 생성(`scripts/build-wiki-map.mjs`). 직접 수정하지 않는다. 편집 장부(`editorial/ingestions/`)의 기록을 뒤집은 것이며 새 요약을 담지 않는다.
 > **통째로 읽지 말고 낱말로 검색한다.** 검색에 걸리지 않았다고 미반영이라고 단정하지 않는다. 장부 도입 이전 원고는 여기 없으므로 문서 카드의 절 목차로도 찾는다. 반영 여부의 최종 판정은 해당 절 본문을 읽고 한다.
 
-장부 지식 항목 2115개 · 형식: 표제 → `문서` § 절 · `처리 배치`
+장부 지식 항목 2119개 · 형식: 표제 → `문서` § 절 · `처리 배치`
 
 ## 보류 항목 (58)
 
@@ -870,7 +870,7 @@
 - 확산 속도의 비교 연구 → `korea-new-technology-adoption` § 확산 속도의 비교 연구 · `ing-20261220-world-care-medical-travel-tech-adoption`
 - 자료와 검증의 경계 → `korea-new-technology-adoption` § 자료와 검증의 경계 · `ing-20261220-world-care-medical-travel-tech-adoption`
 
-## 철학 (174)
+## 철학 (178)
 
 분류는 첫 반영 문서 기준이다. 여러 분야에 걸친 항목은 한 분류에만 실리므로 분류로 범위를 좁히지 말고 검색한다.
 
@@ -1048,6 +1048,10 @@
 - 여러 전통의 입구: 세계 사랑·서명·경물·청지기 → `world-care-manifesto` § 제8테제. 입구는 여럿이고 정원은 하나다 · `ing-20261220-world-care-manifesto`
 - 이익에서 의미로: 하지 않음은 다수 의제의 입구, 전달의 서사가 도착점 → `world-care-manifesto` § 제9테제. 우리는 씨앗을 심는 사람이다 · `ing-20261220-world-care-manifesto`
 - 지능 배당·세계 연동·발자국 몫 요구 → `world-care-manifesto` § 우리는 요구한다 · `ing-20261220-world-care-manifesto`
+- 같은 두 작품, 다른 도착지 → `taste-paths` § 같은 두 작품, 다른 도착지 · `ing-20261221-taste-paths`
+- 가까운 곳에 가는 길이 없을 때 → `taste-paths` § 가까운 곳에 가는 길이 없을 때 · `ing-20261221-taste-paths`
+- 너에게 가지 않고 너와 만나는 법 → `taste-paths` § 너에게 가지 않고 너와 만나는 법 · `ing-20261221-taste-paths`
+- 같은 만남, 다른 징검돌 → `taste-paths` § 같은 만남, 다른 징검돌 · `ing-20261221-taste-paths`
 
 ## 과학과 기술 (161)
 
