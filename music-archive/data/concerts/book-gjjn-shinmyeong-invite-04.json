@@ -1,0 +1,40 @@
+{
+  "id": "book-gjjn-shinmyeong-invite-04",
+  "kind": "production",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-001886"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "한옥근, 『광주·전남 연극사』(금호문화, 1994), p.263. 사용자 제공 실물 사진 판독; URL은 서지 확인용(본문은 사진). 놀이패 신명 초청공연 4: 원문 날짜 85.2. 초청 단체 진주 물놀이. 신명 출연 미확인. 실제 회차 수·배우·공연장 미확인."
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "id": "book-gjjn-shinmyeong-invite-04-1",
+      "production_id": "book-gjjn-shinmyeong-invite-04",
+      "session_number": 1,
+      "series_number": "놀이패 신명 초청공연 4",
+      "title": "진양살풀이",
+      "genre": "theatre",
+      "date": "1985-02",
+      "ensemble_ids": [
+        "book-gjjn-jinju-mulnori"
+      ],
+      "work_ids": [
+        "book-gjjn-work-jinyang-salpuri"
+      ],
+      "venue_ids": [],
+      "session_count_unknown": true,
+      "performance_status": "historical_schedule_unverified",
+      "citation_id": "cite-001"
+    }
+  ]
+}

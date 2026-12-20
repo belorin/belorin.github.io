@@ -2303,6 +2303,18 @@
               "note": "인쇄 p.76"
             }
           ]
+        },
+        {
+          "event": "founded",
+          "date": "1982",
+          "status": "reported",
+          "evidence": [
+            {
+              "label": "한옥근, 광주·전남 연극사",
+              "page": 263
+            }
+          ],
+          "note": "연표 창단 82. 표기."
         }
       ],
       "leadership": [
@@ -6302,6 +6314,26 @@
       "name": "우리국악단",
       "type": "theatre",
       "note": "박규상 『광주연극사』(문학들, 2009) pp.64–66에 기재된 명칭. 소재지·기존 단체와 동일성 및 상설 여부는 별도 확인."
+    },
+    {
+      "id": "gwangju-city-theatre-puppetry",
+      "name": "광주시립극단 인형극회",
+      "type": "theatre",
+      "region": "광주",
+      "note": "한옥근, 『광주·전남 연극사』(금호문화, 1994), p.261. 사용자 제공 실물 사진 판독; URL은 서지 확인용(본문은 사진). 독립된 연표 제목. 조직 편제 및 창단 시점 미확인."
+    },
+    {
+      "id": "book-gjjn-yeonwoo-stage",
+      "name": "극단 연우무대",
+      "type": "theatre",
+      "note": "한옥근, 『광주·전남 연극사』(금호문화, 1994), p.263. 사용자 제공 실물 사진 판독; URL은 서지 확인용(본문은 사진). 신명 초청공연 연표."
+    },
+    {
+      "id": "book-gjjn-jinju-mulnori",
+      "name": "진주 물놀이",
+      "type": "theatre",
+      "region": "진주",
+      "note": "한옥근, 『광주·전남 연극사』(금호문화, 1994), p.263. 사용자 제공 실물 사진 판독; URL은 서지 확인용(본문은 사진). 초청 단체 원문 표기. 정식 명칭 미확인."
     }
   ],
   "ensemble_relations": [
@@ -7231,6 +7263,20 @@
         {
           "source_id": "src-000427",
           "note": "1988 풀이에서 기획 참여 후 1989 각시탈 창단."
+        }
+      ]
+    },
+    {
+      "id": "er-0064",
+      "a": "gwangju-city-theatre-puppetry",
+      "b": "gwangju-city-theatre",
+      "type": "part_of",
+      "status": "candidate",
+      "note": "연표 제목에 따른 조직 관계 후보. 실제 편제 미확인.",
+      "evidence": [
+        {
+          "label": "한옥근, 광주·전남 연극사",
+          "page": 261
         }
       ]
     }
@@ -15737,6 +15783,167 @@
       "author": "레오나드 거쉬",
       "composer": null,
       "genre": "theatre"
+    },
+    {
+      "id": "book-gjjn-puppet-work-01",
+      "title": "진짜를 찾습니다",
+      "author": null,
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "book-gjjn-puppet-work-02",
+      "title": "사자와 모기",
+      "author": null,
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "book-gjjn-puppet-work-03",
+      "title": "쌍둥이형",
+      "author": null,
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "book-gjjn-puppet-work-04",
+      "title": "도깨비방망이",
+      "author": null,
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "book-gjjn-puppet-work-05",
+      "title": "산타할아버지 오셨네",
+      "author": null,
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "book-gjjn-puppet-work-06",
+      "title": "성냥팔이 소녀",
+      "author": null,
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "book-gjjn-puppet-work-07",
+      "title": "금도끼 은도끼",
+      "author": null,
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "book-gjjn-puppet-work-08",
+      "title": "해님 달님",
+      "author": null,
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "book-gjjn-puppet-work-09",
+      "title": "꼬마 재봉사",
+      "author": null,
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "book-gjjn-puppet-work-10",
+      "title": "감투와 세동무",
+      "author": null,
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "book-gjjn-puppet-work-11",
+      "title": "다정한 세친구",
+      "author": null,
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "book-gjjn-puppet-work-12",
+      "title": "콩쥐팥쥐",
+      "author": null,
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "book-gjjn-puppet-work-13",
+      "title": "백설공주",
+      "author": null,
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "book-gjjn-puppet-work-14",
+      "title": "혹부리 영감",
+      "author": null,
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "book-gjjn-puppet-work-15",
+      "title": "바보온달",
+      "author": null,
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "book-gjjn-puppet-work-16",
+      "title": "개미와 베짱이",
+      "author": null,
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "book-gjjn-puppet-work-17",
+      "title": "양치는 소년",
+      "author": null,
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "book-gjjn-simin-work-26",
+      "title": "뛰뛰그룹",
+      "author": "최상규",
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "book-gjjn-simin-work-34",
+      "title": "엄마의 모습",
+      "author": "캐더린",
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "book-gjjn-shinmyeong-work-dalsori",
+      "title": "달과 소리마당",
+      "author": null,
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "book-gjjn-work-jangsa-dream",
+      "title": "장사의 꿈",
+      "author": null,
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "book-gjjn-work-gangjaengi",
+      "title": "강쟁이 다리쟁이",
+      "author": null,
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "book-gjjn-work-jinyang-salpuri",
+      "title": "진양살풀이",
+      "author": null,
+      "composer": null,
+      "genre": "theatre"
     }
   ],
   "roster_ids": [
@@ -17737,7 +17944,9 @@
     "book-gjjn-city-21",
     "book-gjjn-city-22",
     "book-gjjn-city-23",
-    "book-gjjn-city-24"
+    "book-gjjn-city-24",
+    "book-gjjn-simin-26",
+    "book-gjjn-simin-34"
   ],
   "career_events": [
     {

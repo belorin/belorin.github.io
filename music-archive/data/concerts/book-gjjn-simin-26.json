@@ -1,0 +1,40 @@
+{
+  "id": "book-gjjn-simin-26",
+  "kind": "production",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-001886"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "한옥근, 『광주·전남 연극사』(금호문화, 1994), p.262. 사용자 제공 실물 사진 판독; URL은 서지 확인용(본문은 사진). 극단 시민 제26회: 원문 날짜 1982.6.3~6; 작 최상규; 연출 김영용.  실제 회차 수·배우·공연장 미확인."
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "id": "book-gjjn-simin-26-1",
+      "production_id": "book-gjjn-simin-26",
+      "session_number": 1,
+      "series_number": "극단 시민 제26회",
+      "title": "뛰뛰그룹",
+      "genre": "theatre",
+      "date": "1982-06-03",
+      "ensemble_ids": [
+        "theatre-simin"
+      ],
+      "work_ids": [
+        "book-gjjn-simin-work-26"
+      ],
+      "venue_ids": [],
+      "session_count_unknown": true,
+      "performance_status": "historical_schedule_unverified",
+      "citation_id": "cite-001"
+    }
+  ]
+}

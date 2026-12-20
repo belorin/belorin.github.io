@@ -1,0 +1,40 @@
+{
+  "id": "book-gjjn-shinmyeong-03-special",
+  "kind": "production",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-001886"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "한옥근, 『광주·전남 연극사』(금호문화, 1994), p.263. 사용자 제공 실물 사진 판독; URL은 서지 확인용(본문은 사진). 놀이패 신명 특별공연: 원문 날짜 82.11.  실제 회차 수·배우·공연장 미확인."
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "id": "book-gjjn-shinmyeong-03-special-1",
+      "production_id": "book-gjjn-shinmyeong-03-special",
+      "session_number": 1,
+      "series_number": "놀이패 신명 특별공연",
+      "title": "달과 소리마당",
+      "genre": "theatre",
+      "date": "1982-11",
+      "ensemble_ids": [
+        "theatre-shinmyeong"
+      ],
+      "work_ids": [
+        "book-gjjn-shinmyeong-work-dalsori"
+      ],
+      "venue_ids": [],
+      "session_count_unknown": true,
+      "performance_status": "historical_schedule_unverified",
+      "citation_id": "cite-001"
+    }
+  ]
+}

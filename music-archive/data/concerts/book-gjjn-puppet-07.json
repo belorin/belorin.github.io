@@ -1,0 +1,40 @@
+{
+  "id": "book-gjjn-puppet-07",
+  "kind": "production",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-001886"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "한옥근, 『광주·전남 연극사』(금호문화, 1994), p.261. 사용자 제공 실물 사진 판독; URL은 서지 확인용(본문은 사진). 광주시립극단 인형극회 제7회: 원문 날짜 1986.2. 인형극 편성 단위. 각 작품의 개별 회차 및 미기재 작품명은 추정하지 않음. 동화 제목만으로 다른 각색·제작과 병합하지 않음. 실제 회차 수·배우·공연장 미확인."
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "id": "book-gjjn-puppet-07-1",
+      "production_id": "book-gjjn-puppet-07",
+      "session_number": 1,
+      "series_number": "광주시립극단 인형극회 제7회",
+      "title": "해님 달님",
+      "genre": "theatre",
+      "date": "1986-02",
+      "ensemble_ids": [
+        "gwangju-city-theatre-puppetry"
+      ],
+      "work_ids": [
+        "book-gjjn-puppet-work-08"
+      ],
+      "venue_ids": [],
+      "session_count_unknown": true,
+      "performance_status": "historical_schedule_unverified",
+      "citation_id": "cite-001"
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "id": "book-gjjn-shinmyeong-invite-02",
+  "kind": "production",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-001886"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "한옥근, 『광주·전남 연극사』(금호문화, 1994), p.263. 사용자 제공 실물 사진 판독; URL은 서지 확인용(본문은 사진). 놀이패 신명 초청공연 2: 원문 날짜 84.2. 초청 단체 극단 연우무대. 신명은 초청 맥락이며 출연 미확인. 실제 회차 수·배우·공연장 미확인."
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "id": "book-gjjn-shinmyeong-invite-02-1",
+      "production_id": "book-gjjn-shinmyeong-invite-02",
+      "session_number": 1,
+      "series_number": "놀이패 신명 초청공연 2",
+      "title": "장사의 꿈",
+      "genre": "theatre",
+      "date": "1984-02",
+      "ensemble_ids": [
+        "book-gjjn-yeonwoo-stage"
+      ],
+      "work_ids": [
+        "book-gjjn-work-jangsa-dream"
+      ],
+      "venue_ids": [],
+      "session_count_unknown": true,
+      "performance_status": "historical_schedule_unverified",
+      "citation_id": "cite-001"
+    }
+  ]
+}
