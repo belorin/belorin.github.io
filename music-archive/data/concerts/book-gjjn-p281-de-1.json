@@ -1,0 +1,40 @@
+{
+  "id": "book-gjjn-p281-de-1",
+  "kind": "production",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-001886"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "한옥근 『광주·전남 연극사』(금호문화, 1994), p.281. 사용자 촬영 실물 판독; URL은 서지 참조. 조선대 치대극회 예학 4회; 《부평초》; 원문 날짜 1981.6.6~7; 작/구성 한로단; 연출 차기환.  기간은 시작 앵커, 실제 회차·배우·장소 미확인. 불확실한 표기는 (?) 표시."
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "id": "book-gjjn-p281-de-1-1",
+      "production_id": "book-gjjn-p281-de-1",
+      "session_number": 1,
+      "series_number": "4회",
+      "title": "부평초",
+      "genre": "theatre",
+      "date": "1981-06-06",
+      "ensemble_ids": [
+        "book-gjjn-chosun-dental-yehak"
+      ],
+      "work_ids": [
+        "book-gjjn-work-p281-de-1"
+      ],
+      "venue_ids": [],
+      "session_count_unknown": true,
+      "performance_status": "historical_schedule_unverified",
+      "citation_id": "cite-001"
+    }
+  ]
+}

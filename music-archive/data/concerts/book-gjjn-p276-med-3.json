@@ -1,0 +1,40 @@
+{
+  "id": "book-gjjn-p276-med-3",
+  "kind": "production",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-001886"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "한옥근 『광주·전남 연극사』(금호문화, 1994), p.276. 사용자 촬영 실물 판독; URL은 서지 참조. 조선대학교 의과대학 의대극회 20회; 《신부님 신부님 우리들의 신부님》; 원문 날짜 1983.9.20; 작/구성 죠바니노과레스끼; 연출 임재웅.  기간은 시작 앵커, 실제 회차·배우·장소 미확인. 불확실한 표기는 (?) 표시."
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "id": "book-gjjn-p276-med-3-1",
+      "production_id": "book-gjjn-p276-med-3",
+      "session_number": 1,
+      "series_number": "20회",
+      "title": "신부님 신부님 우리들의 신부님",
+      "genre": "theatre",
+      "date": "1983-09-20",
+      "ensemble_ids": [
+        "book-gjjn-chosun-medical-drama"
+      ],
+      "work_ids": [
+        "book-gjjn-work-p276-med-3"
+      ],
+      "venue_ids": [],
+      "session_count_unknown": true,
+      "performance_status": "historical_schedule_unverified",
+      "citation_id": "cite-001"
+    }
+  ]
+}

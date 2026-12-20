@@ -1,0 +1,40 @@
+{
+  "id": "book-gjjn-p280-de-2",
+  "kind": "production",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-001886"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "한옥근 『광주·전남 연극사』(금호문화, 1994), p.280. 사용자 촬영 실물 판독; URL은 서지 참조. 조선대 치대극회 예학 2회; 《여우》; 원문 날짜 1980.6.6; 작/구성 정복근; 연출 양승오.  기간은 시작 앵커, 실제 회차·배우·장소 미확인. 불확실한 표기는 (?) 표시."
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "id": "book-gjjn-p280-de-2-1",
+      "production_id": "book-gjjn-p280-de-2",
+      "session_number": 1,
+      "series_number": "2회",
+      "title": "여우",
+      "genre": "theatre",
+      "date": "1980-06-06",
+      "ensemble_ids": [
+        "book-gjjn-chosun-dental-yehak"
+      ],
+      "work_ids": [
+        "book-gjjn-work-p280-de-2"
+      ],
+      "venue_ids": [],
+      "session_count_unknown": true,
+      "performance_status": "historical_schedule_unverified",
+      "citation_id": "cite-001"
+    }
+  ]
+}

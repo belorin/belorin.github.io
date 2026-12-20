@@ -1,0 +1,40 @@
+{
+  "id": "book-gjjn-p283-cnu-4",
+  "kind": "production",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-001886"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "한옥근 『광주·전남 연극사』(금호문화, 1994), p.283. 사용자 촬영 실물 판독; URL은 서지 참조. 전대극회 10회; 《오이디푸스왕》; 원문 날짜 1971.6; 작/구성 소포클레스; 연출 김승규.  기간은 시작 앵커, 실제 회차·배우·장소 미확인. 불확실한 표기는 (?) 표시."
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "id": "book-gjjn-p283-cnu-4-1",
+      "production_id": "book-gjjn-p283-cnu-4",
+      "session_number": 1,
+      "series_number": "10회",
+      "title": "오이디푸스왕",
+      "genre": "theatre",
+      "date": "1971-06",
+      "ensemble_ids": [
+        "cnu-drama-club"
+      ],
+      "work_ids": [
+        "book-gjjn-work-p283-cnu-4"
+      ],
+      "venue_ids": [],
+      "session_count_unknown": true,
+      "performance_status": "historical_schedule_unverified",
+      "citation_id": "cite-001"
+    }
+  ]
+}

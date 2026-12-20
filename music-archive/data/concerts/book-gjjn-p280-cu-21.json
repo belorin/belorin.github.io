@@ -1,0 +1,40 @@
+{
+  "id": "book-gjjn-p280-cu-21",
+  "kind": "production",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-001886"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "한옥근 『광주·전남 연극사』(금호문화, 1994), p.280. 사용자 촬영 실물 판독; URL은 서지 참조. 조선대학교 극예술연구회 64회; 《누군들 광대가 아니라》; 원문 날짜 1993.11; 작/구성 박평목; 연출 윤송희.  기간은 시작 앵커, 실제 회차·배우·장소 미확인. 불확실한 표기는 (?) 표시."
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "id": "book-gjjn-p280-cu-21-1",
+      "production_id": "book-gjjn-p280-cu-21",
+      "session_number": 1,
+      "series_number": "64회",
+      "title": "누군들 광대가 아니라",
+      "genre": "theatre",
+      "date": "1993-11",
+      "ensemble_ids": [
+        "chosun-univ-drama-club"
+      ],
+      "work_ids": [
+        "book-gjjn-work-p280-cu-21"
+      ],
+      "venue_ids": [],
+      "session_count_unknown": true,
+      "performance_status": "historical_schedule_unverified",
+      "citation_id": "cite-001"
+    }
+  ]
+}

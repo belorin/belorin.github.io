@@ -1,0 +1,40 @@
+{
+  "id": "book-gjjn-p283-cnu-5",
+  "kind": "production",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-001886"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "한옥근 『광주·전남 연극사』(금호문화, 1994), p.283. 사용자 촬영 실물 판독; URL은 서지 참조. 전대극회 11회; 《무덤파는 사람들외2편》; 원문 날짜 1971.9; 작/구성 K. 우스트라우스트스; 연출 김재형.  기간은 시작 앵커, 실제 회차·배우·장소 미확인. 불확실한 표기는 (?) 표시."
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "id": "book-gjjn-p283-cnu-5-1",
+      "production_id": "book-gjjn-p283-cnu-5",
+      "session_number": 1,
+      "series_number": "11회",
+      "title": "무덤파는 사람들외2편",
+      "genre": "theatre",
+      "date": "1971-09",
+      "ensemble_ids": [
+        "cnu-drama-club"
+      ],
+      "work_ids": [
+        "book-gjjn-work-p283-cnu-5"
+      ],
+      "venue_ids": [],
+      "session_count_unknown": true,
+      "performance_status": "historical_schedule_unverified",
+      "citation_id": "cite-001"
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "id": "book-gjjn-p282-lit-4",
+  "kind": "production",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-001886"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "한옥근 『광주·전남 연극사』(금호문화, 1994), p.282. 사용자 촬영 실물 판독; URL은 서지 참조. 조선대 극문학연구회 4회; 《비어있는 공간》; 원문 날짜 1985.5; 작/구성 임우봉; 연출 임우봉.  기간은 시작 앵커, 실제 회차·배우·장소 미확인. 불확실한 표기는 (?) 표시."
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "id": "book-gjjn-p282-lit-4-1",
+      "production_id": "book-gjjn-p282-lit-4",
+      "session_number": 1,
+      "series_number": "4회",
+      "title": "비어있는 공간",
+      "genre": "theatre",
+      "date": "1985-05",
+      "ensemble_ids": [
+        "book-gjjn-chosun-dramatic-literature"
+      ],
+      "work_ids": [
+        "book-gjjn-work-p282-lit-4"
+      ],
+      "venue_ids": [],
+      "session_count_unknown": true,
+      "performance_status": "historical_schedule_unverified",
+      "citation_id": "cite-001"
+    }
+  ]
+}

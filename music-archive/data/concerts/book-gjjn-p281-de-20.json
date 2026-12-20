@@ -1,0 +1,40 @@
+{
+  "id": "book-gjjn-p281-de-20",
+  "kind": "production",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-001886"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "한옥근 『광주·전남 연극사』(금호문화, 1994), p.281. 사용자 촬영 실물 판독; URL은 서지 참조. 조선대 치대극회 예학 22회; 《칠수와 만수》; 원문 날짜 1991.3.29~30; 작/구성 오종우; 연출 박성규.  기간은 시작 앵커, 실제 회차·배우·장소 미확인. 불확실한 표기는 (?) 표시."
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "id": "book-gjjn-p281-de-20-1",
+      "production_id": "book-gjjn-p281-de-20",
+      "session_number": 1,
+      "series_number": "22회",
+      "title": "칠수와 만수",
+      "genre": "theatre",
+      "date": "1991-03-29",
+      "ensemble_ids": [
+        "book-gjjn-chosun-dental-yehak"
+      ],
+      "work_ids": [
+        "suncheon-city-13-work"
+      ],
+      "venue_ids": [],
+      "session_count_unknown": true,
+      "performance_status": "historical_schedule_unverified",
+      "citation_id": "cite-001"
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "id": "book-gjjn-p281-de-9",
+  "kind": "production",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-001886"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "한옥근 『광주·전남 연극사』(금호문화, 1994), p.281. 사용자 촬영 실물 판독; URL은 서지 참조. 조선대 치대극회 예학 11회; 《무덤없는 주검》; 원문 날짜 1985.5.24; 작/구성 J.P싸르트르; 연출 장갑성.  기간은 시작 앵커, 실제 회차·배우·장소 미확인. 불확실한 표기는 (?) 표시."
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "id": "book-gjjn-p281-de-9-1",
+      "production_id": "book-gjjn-p281-de-9",
+      "session_number": 1,
+      "series_number": "11회",
+      "title": "무덤없는 주검",
+      "genre": "theatre",
+      "date": "1985-05-24",
+      "ensemble_ids": [
+        "book-gjjn-chosun-dental-yehak"
+      ],
+      "work_ids": [
+        "book-gjjn-work-p281-de-9"
+      ],
+      "venue_ids": [],
+      "session_count_unknown": true,
+      "performance_status": "historical_schedule_unverified",
+      "citation_id": "cite-001"
+    }
+  ]
+}

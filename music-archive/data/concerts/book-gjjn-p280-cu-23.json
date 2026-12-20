@@ -1,0 +1,40 @@
+{
+  "id": "book-gjjn-p280-cu-23",
+  "kind": "production",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-001886"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "한옥근 『광주·전남 연극사』(금호문화, 1994), p.280. 사용자 촬영 실물 판독; URL은 서지 참조. 조선대학교 극예술연구회 66회; 《바보각시》; 원문 날짜 1994.10; 작/구성 이윤택; 연출 정일.  기간은 시작 앵커, 실제 회차·배우·장소 미확인. 불확실한 표기는 (?) 표시."
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "id": "book-gjjn-p280-cu-23-1",
+      "production_id": "book-gjjn-p280-cu-23",
+      "session_number": 1,
+      "series_number": "66회",
+      "title": "바보각시",
+      "genre": "theatre",
+      "date": "1994-10",
+      "ensemble_ids": [
+        "chosun-univ-drama-club"
+      ],
+      "work_ids": [
+        "book-gjjn-work-p280-cu-23"
+      ],
+      "venue_ids": [],
+      "session_count_unknown": true,
+      "performance_status": "historical_schedule_unverified",
+      "citation_id": "cite-001"
+    }
+  ]
+}

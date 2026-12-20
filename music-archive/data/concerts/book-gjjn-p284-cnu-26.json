@@ -1,0 +1,40 @@
+{
+  "id": "book-gjjn-p284-cnu-26",
+  "kind": "production",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-001886"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "한옥근 『광주·전남 연극사』(금호문화, 1994), p.284. 사용자 촬영 실물 판독; URL은 서지 참조. 전대극회 59회; 《대결》; 원문 날짜 1989.9; 작/구성 극단한강 공동창작; 연출 배상수.  기간은 시작 앵커, 실제 회차·배우·장소 미확인. 불확실한 표기는 (?) 표시."
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "id": "book-gjjn-p284-cnu-26-1",
+      "production_id": "book-gjjn-p284-cnu-26",
+      "session_number": 1,
+      "series_number": "59회",
+      "title": "대결",
+      "genre": "theatre",
+      "date": "1989-09",
+      "ensemble_ids": [
+        "cnu-drama-club"
+      ],
+      "work_ids": [
+        "book-gjjn-work-p284-cnu-26"
+      ],
+      "venue_ids": [],
+      "session_count_unknown": true,
+      "performance_status": "historical_schedule_unverified",
+      "citation_id": "cite-001"
+    }
+  ]
+}

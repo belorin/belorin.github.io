@@ -1,0 +1,40 @@
+{
+  "id": "book-gjjn-p277-ph-1",
+  "kind": "production",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-001886"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "한옥근 『광주·전남 연극사』(금호문화, 1994), p.277. 사용자 촬영 실물 판독; URL은 서지 참조. 조선대 약학대학 약대극회 1회; 《리투아니아》; 원문 날짜 1981.4.9; 작/구성 루피트부르크; 연출 손성권.  기간은 시작 앵커, 실제 회차·배우·장소 미확인. 불확실한 표기는 (?) 표시."
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "id": "book-gjjn-p277-ph-1-1",
+      "production_id": "book-gjjn-p277-ph-1",
+      "session_number": 1,
+      "series_number": "1회",
+      "title": "리투아니아",
+      "genre": "theatre",
+      "date": "1981-04-09",
+      "ensemble_ids": [
+        "book-gjjn-chosun-pharmacy-drama"
+      ],
+      "work_ids": [
+        "book-gjjn-work-p277-ph-1"
+      ],
+      "venue_ids": [],
+      "session_count_unknown": true,
+      "performance_status": "historical_schedule_unverified",
+      "citation_id": "cite-001"
+    }
+  ]
+}

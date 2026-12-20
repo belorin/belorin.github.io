@@ -1,0 +1,40 @@
+{
+  "id": "book-gjjn-p277-ph-15",
+  "kind": "production",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-001886"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "한옥근 『광주·전남 연극사』(금호문화, 1994), p.277. 사용자 촬영 실물 판독; URL은 서지 참조. 조선대 약학대학 약대극회 워크숍; 《결혼시대》; 원문 날짜 1987.5.22; 작/구성 장범순; 연출 미기재.  기간은 시작 앵커, 실제 회차·배우·장소 미확인. 불확실한 표기는 (?) 표시."
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "id": "book-gjjn-p277-ph-15-1",
+      "production_id": "book-gjjn-p277-ph-15",
+      "session_number": 1,
+      "series_number": "워크숍",
+      "title": "결혼시대",
+      "genre": "theatre",
+      "date": "1987-05-22",
+      "ensemble_ids": [
+        "book-gjjn-chosun-pharmacy-drama"
+      ],
+      "work_ids": [
+        "book-gjjn-work-p277-ph-15"
+      ],
+      "venue_ids": [],
+      "session_count_unknown": true,
+      "performance_status": "historical_schedule_unverified",
+      "citation_id": "cite-001"
+    }
+  ]
+}

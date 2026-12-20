@@ -1,0 +1,40 @@
+{
+  "id": "book-gjjn-p276-med-4",
+  "kind": "production",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-001886"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "한옥근 『광주·전남 연극사』(금호문화, 1994), p.276. 사용자 촬영 실물 판독; URL은 서지 참조. 조선대학교 의과대학 의대극회 21회; 《신기루의 성》; 원문 날짜 1984.3.11; 작/구성 하지찬; 연출 김신종.  기간은 시작 앵커, 실제 회차·배우·장소 미확인. 불확실한 표기는 (?) 표시."
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "id": "book-gjjn-p276-med-4-1",
+      "production_id": "book-gjjn-p276-med-4",
+      "session_number": 1,
+      "series_number": "21회",
+      "title": "신기루의 성",
+      "genre": "theatre",
+      "date": "1984-03-11",
+      "ensemble_ids": [
+        "book-gjjn-chosun-medical-drama"
+      ],
+      "work_ids": [
+        "book-gjjn-work-p276-med-4"
+      ],
+      "venue_ids": [],
+      "session_count_unknown": true,
+      "performance_status": "historical_schedule_unverified",
+      "citation_id": "cite-001"
+    }
+  ]
+}
