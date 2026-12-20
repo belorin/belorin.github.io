@@ -1,0 +1,39 @@
+{
+  "id": "book-gjjn-iwon-06",
+  "kind": "production",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-001886"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "한옥근 『광주·전남 연극사』(1994), p.266 실물 사진 재판독. URL은 서지 참조. 극단 이원 연표 《열대어》 원문 1973; 작 차범석, 연출 김성박. 행 정렬을 재확인하여 날짜 보류 해제. 개별 일자·배우·장소 미확인."
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "id": "book-gjjn-iwon-06-1",
+      "production_id": "book-gjjn-iwon-06",
+      "session_number": 1,
+      "title": "열대어",
+      "genre": "theatre",
+      "date": "1973",
+      "ensemble_ids": [
+        "theatre-iwon"
+      ],
+      "work_ids": [
+        "book-gjjn-work-iwon-tropical"
+      ],
+      "venue_ids": [],
+      "session_count_unknown": true,
+      "performance_status": "historical_schedule_unverified",
+      "citation_id": "cite-001"
+    }
+  ]
+}

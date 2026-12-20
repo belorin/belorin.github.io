@@ -1,0 +1,39 @@
+{
+  "id": "book-gjjn-iwon-05a",
+  "kind": "production",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-001886"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "한옥근 『광주·전남 연극사』(1994), p.265 실물 사진 재판독. URL은 서지 참조. 극단 이원 연표 《국물있사옵니다》 원문 1971.10; 작 이근삼, 연출 한옥근. 행 정렬을 재확인하여 날짜 보류 해제. 개별 일자·배우·장소 미확인."
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "id": "book-gjjn-iwon-05a-1",
+      "production_id": "book-gjjn-iwon-05a",
+      "session_number": 1,
+      "title": "국물있사옵니다",
+      "genre": "theatre",
+      "date": "1971-10",
+      "ensemble_ids": [
+        "theatre-iwon"
+      ],
+      "work_ids": [
+        "book-gjjn-work-iwon-gukmul"
+      ],
+      "venue_ids": [],
+      "session_count_unknown": true,
+      "performance_status": "historical_schedule_unverified",
+      "citation_id": "cite-001"
+    }
+  ]
+}
