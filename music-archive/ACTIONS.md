@@ -229,3 +229,7 @@ findResearchTasks는 기존 task_key(해당 범위의 해시)를 유지하면서
  {"op":"findResearchLeads","query":"파랑새","limit":10}
 ]
 ```
+
+### retireTransferredLeads
+
+- `{ "op": "retireTransferredLeads", "value": { "lead_ids": ["existing-registered-lead-id"] } }` — 정본 이관을 마친 조사 단서 정리. 최신 상태가 registered이며 모든 대상 제작이 존재하고, 이전 상태를 포함한 원문 단서·출처 ID·검토 범위가 대표 공연의 인용 메모에 정확히 이관됐음을 검증한 후에만 모든 해당 임시 관측을 삭제한다. 식별자가 있는 출처 리뷰 및 다른 미처리 단서는 유지한다. 미처리 단서나 근거 누락은 배치 전체 실패. 원본 자료 및 출처 레지스트리는 삭제하지 않는다. 최대 100개 단서/액션.

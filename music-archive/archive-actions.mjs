@@ -12,7 +12,7 @@ import {normalizeSourceReview,validateSourceReviews,getSourceContext,findResearc
 import {researchContext,suggestIdentityLinks,identityApproval,findResearchTasks,getResearchContext,suggestProductionMatches,normalizeResearchOutcome,validateResearchOutcomes,getResearchTask,getResearchGoal,getProductionContext,getPersonContext,indexedProductionContext} from "./research-actions.mjs";
 const root=dirname(fileURLToPath(import.meta.url));
 const readOps=new Set(["getSourceContext","findResearchLeads","suggestIdentityLinks","findResearchTasks","getResearchContext","suggestProductionMatches","getResearchTask","getResearchGoal","getProductionContext","getPersonContext"]);
-const writeOps=new Set(["recordSourceReview","recordResearchOutcome","appendNote","acceptIdentityLinks","registerPerformance","addSource","addPerson","addWork","addEnsemble","updateEnsemble","addEnsembleEvent","addEnsembleRelation","addVenue","addConcert","updateConcert","addRoster","addRecord","updateRecord","addProductionCredits","addCredit","addIdentityLink","addReverseBatch"]);
+const writeOps=new Set(["retireTransferredLeads","recordSourceReview","recordResearchOutcome","appendNote","acceptIdentityLinks","registerPerformance","addSource","addPerson","addWork","addEnsemble","updateEnsemble","addEnsembleEvent","addEnsembleRelation","addVenue","addConcert","updateConcert","addRoster","addRecord","updateRecord","addProductionCredits","addCredit","addIdentityLink","addReverseBatch"]);
 const bytes=x=>Buffer.byteLength(JSON.stringify(x),"utf8");
 function bounded(result,a){
   const budget=a.response_budget_bytes;
@@ -133,6 +133,37 @@ export function actionEngine(data,metrics=null,{readOnly=false,queryIndex=null}=
         append(ledger.reviews,review);
         validateSourceReviews(ledger,sm().source_ids,[...cm().production_ids,...cm().standalone_ids,...(cm().merged_productions??[]).map(m=>m.from)]);
         return review.id;
+      }
+      case "retireTransferredLeads":{
+        check(Array.isArray(v?.lead_ids)&&v.lead_ids.length>0&&v.lead_ids.length<=100&&new Set(v.lead_ids).size===v.lead_ids.length,"Invalid transferred lead IDs");
+        const ledger=read("source-reviews.json"),selected=new Set(v.lead_ids.map(id)),history=new Map(),latest=new Map();
+        for(const review of ledger.reviews)for(const lead of review.leads)if(selected.has(lead.id)){
+          if(!history.has(lead.id))history.set(lead.id,[]);
+          history.get(lead.id).push({review,lead});
+          if(!latest.has(lead.id)||review.checked_on>=latest.get(lead.id).review.checked_on)latest.set(lead.id,{review,lead});
+        }
+        check(latest.size===selected.size,"Unknown transferred lead");
+        const alias=new Map((cm().merged_productions??[]).map(m=>[m.from,m.to]));
+        for(const [key,{lead}] of latest){
+          check(lead.status==="registered"&&lead.production_ids.length,"Only registered leads may be retired: "+key);
+          for(const target of new Set(lead.production_ids.map(p=>alias.get(p)??p))){
+            check(cm().production_ids.includes(target),"Unknown target "+target);
+            const g=read("concerts/"+id(target)+".json");
+            const notes=g.concerts.map(c=>lookup(g.citations,c.citation_id)?.evidence?.documentation_note?.value??"");
+            for(const {review:r,lead:l} of history.get(key)){
+              const transferred="["+r.checked_on+" / "+r.source_ids.map(s=>"["+s+"]").join(" ")+"] "+l.title+": "+l.note+" (자료 범위: "+r.scope+"; 검토: "+r.note+")";
+              check(notes.some(n=>typeof n==="string"&&n.includes(transferred)),"Missing canonical transfer: "+key+" → "+target);
+            }
+          }
+        }
+        let removed=0,reviewsRemoved=0;
+        ledger.reviews=ledger.reviews.flatMap(r=>{
+          const leads=r.leads.filter(l=>!selected.has(l.id));removed+=r.leads.length-leads.length;
+          if(r.leads.length&&leads.length===0&&!r.identifiers.length){reviewsRemoved++;return []}
+          return [{...r,leads}];
+        });
+        validateSourceReviews(ledger,sm().source_ids,[...cm().production_ids,...cm().standalone_ids,...(cm().merged_productions??[]).map(m=>m.from)]);
+        return {retired_leads:selected.size,removed_observations:removed,removed_reviews:reviewsRemoved};
       }
       case "recordResearchOutcome":{
         const outcome=normalizeResearchOutcome(v),ledger=read("research-outcomes.json");
