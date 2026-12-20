@@ -6,7 +6,7 @@
     "wiki/manifest.json",
     "wiki/relations.json"
   ],
-  "document_count": 295,
+  "document_count": 296,
   "documents": [
     {
       "id": "living-notes",
@@ -6290,7 +6290,8 @@
       "last_enriched_note": "explicitly_recorded",
       "related_ids": [
         "grand-prix-imaginaire-awards",
-        "gpi-foreign-novels-2015-2025"
+        "gpi-foreign-novels-2015-2025",
+        "steward-economy-transition"
       ],
       "markdown_url": "https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/ministry-for-the-future-reading.md",
       "github_url": "https://github.com/belorin/belorin.github.io/blob/main/wiki/ministry-for-the-future-reading.md",
@@ -10394,7 +10395,8 @@
       "last_enriched_on": "2026-12-20",
       "last_enriched_note": "explicitly_recorded",
       "related_ids": [
-        "arendt-modern-world-space"
+        "arendt-modern-world-space",
+        "steward-economy-transition"
       ],
       "markdown_url": "https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/world-care.md",
       "github_url": "https://github.com/belorin/belorin.github.io/blob/main/wiki/world-care.md",
@@ -10461,6 +10463,44 @@
       "github_url": "https://github.com/belorin/belorin.github.io/blob/main/wiki/korea-new-technology-adoption.md",
       "page_url": "https://belorin.github.io/notes/korea-new-technology-adoption/",
       "app_url": "https://belorin.github.io/#korea-new-technology-adoption"
+    },
+    {
+      "id": "steward-economy-transition",
+      "title": "관리자 경제로의 회전: 소유에서 신탁으로, 그리고 이행의 가상 압력",
+      "aliases": [
+        "환경 관리자 경제",
+        "신탁 경제",
+        "관리자 체제",
+        "인계 채권",
+        "가상 압력 연대기"
+      ],
+      "category": "정치경제",
+      "tags": [
+        "관리자 경제",
+        "신탁",
+        "자연자본",
+        "움벨트",
+        "에너지 전환",
+        "생물다양성",
+        "기후 클럽",
+        "커먼즈",
+        "SF 시나리오"
+      ],
+      "summary": "경제의 단위를 소유에서 신탁으로 바꾸는 관리자 경제의 기초 개념, 말하지 못하는 수익자와 움벨트, 안보·퇴출 보상·토지 철수의 이행 단계, 국가 유형별 처방, 2030~2070년대 가상 압력 연대기를 현실의 단초와 허구로 구분해 다룬다.",
+      "published": true,
+      "review_state": "needs_review",
+      "review_label": "대화 기반 집필 · 수치·제도 사례 외부 미검증 · 연대기는 허구 포함",
+      "last_updated_on": "2026-12-20",
+      "last_enriched_on": "2026-12-20",
+      "last_enriched_note": "explicitly_recorded",
+      "related_ids": [
+        "world-care",
+        "ministry-for-the-future-reading"
+      ],
+      "markdown_url": "https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/steward-economy-transition.md",
+      "github_url": "https://github.com/belorin/belorin.github.io/blob/main/wiki/steward-economy-transition.md",
+      "page_url": "https://belorin.github.io/notes/steward-economy-transition/",
+      "app_url": "https://belorin.github.io/#steward-economy-transition"
     }
   ]
 }

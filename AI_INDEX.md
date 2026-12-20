@@ -760,6 +760,9 @@
 - **[미얀마의 병렬 재정: 예산·공무원·은행·세금의 분열](wiki/myanmar-parallel-public-finance.md)** · 별칭: 미얀마 병렬 재정, 카렌니 임시정부 예산 · 수정: 2026-12-10 · 검토: 내부 총합 · 2026년 자료 원문 재검증 필요
   - 중앙정부와 지방정부의 예산·급여·연금·은행·세원 배분, 통합 결산과 권리 인정의 문제.
   - [문서 페이지](https://belorin.github.io/notes/myanmar-parallel-public-finance/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/myanmar-parallel-public-finance.md)
+- **[관리자 경제로의 회전: 소유에서 신탁으로, 그리고 이행의 가상 압력](wiki/steward-economy-transition.md)** · 별칭: 환경 관리자 경제, 신탁 경제, 관리자 체제, 인계 채권, 가상 압력 연대기 · 수정: 2026-12-20 · 검토: 대화 기반 집필 · 수치·제도 사례 외부 미검증 · 연대기는 허구 포함
+  - 경제의 단위를 소유에서 신탁으로 바꾸는 관리자 경제의 기초 개념, 말하지 못하는 수익자와 움벨트, 안보·퇴출 보상·토지 철수의 이행 단계, 국가 유형별 처방, 2030~2070년대 가상 압력 연대기를 현실의 단초와 허구로 구분해 다룬다.
+  - [문서 페이지](https://belorin.github.io/notes/steward-economy-transition/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/steward-economy-transition.md)
 
 ## 기술·지식 아카이브
 

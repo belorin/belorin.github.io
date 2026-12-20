@@ -4,9 +4,9 @@
 
 마지막 정비: **M004** (2026-12-17) · [보고서](reports/M004.md) · 다음 정비 버전: **M005**
 
-원고 297개 · 변경 문서 32 · 고립 27 · 한쪽 연결 105 · 보류 58 · 열린 교차 제안 9
+원고 298개 · 변경 문서 33 · 고립 27 · 한쪽 연결 105 · 보류 58 · 열린 교차 제안 10
 
-## 1. 지난 정비 이후 변경된 문서 (32)
+## 1. 지난 정비 이후 변경된 문서 (33)
 
 manifest의 수정일이 2026-12-17 이후(당일 포함)이거나 수정일이 없는 문서. 분류별로 묶었으며, 양이 많으면 분류 단위로 나누어 처리한다.
 
@@ -19,6 +19,7 @@ manifest의 수정일이 2026-12-17 이후(당일 포함)이거나 수정일이 
 - **과학과 기술** (1): `clock-tick-tock`
 - **기술·지식 아카이브** (1): `flying-house-bgm-restoration-log`
 - **영화** (1): `blindness-allegory-and-disability`
+- **정치경제** (1): `steward-economy-transition`
 - **종합** (1): `documents-that-dont-know-each-other`
 - **창작** (1): `worldbuilding-via-forum-index`
 
@@ -274,7 +275,7 @@ manifest의 수정일이 2026-12-17 이후(당일 포함)이거나 수정일이 
 - 포세의 첫 희곡이 바로 공연되지 않은 사유 · `ing-20261217-dushu-rinser-fosse` — 극장 연표에는 최초 제작 순서가 나오지만 지연 사유는 확인되지 않는다.
 - 의료·기술 국제 비교 원표와 출처 URL 확인 · `ing-20261220-world-care-medical-travel-tech-adoption` — 기존 수치의 원출처 링크와 서지사항을 현재 확인할 수 없음
 
-## 7. 열린 교차 편집 제안 (9)
+## 7. 열린 교차 편집 제안 (10)
 
 정비에서 승인하지 않는다. 판단 근거를 보고서에 적어 사용자 결정을 요청한다.
 
@@ -287,6 +288,7 @@ manifest의 수정일이 2026-12-17 이후(당일 포함)이거나 수정일이 
 - `link-20261024-affect-hate-escalation` · proposed · `hate-escalation-brakes-history` ↔ `post-deleuze-novelty-thinkers`
 - `link-20261103-satanic-panic-hype-evidence` · proposed · `satanic-panic-english-speaking-history` ↔ `information-hype-wow-index`
 - `link-20261210-panic-decline-evidence` · proposed · `hate-escalation-brakes-history` ↔ `satanic-panic-english-speaking-history`
+- `link-20261220-world-care-stewardship-handover` · proposed · `world-care` ↔ `steward-economy-transition`
 
 ## 8. 분량 참고
 
@@ -297,5 +299,5 @@ manifest의 수정일이 2026-12-17 이후(당일 포함)이거나 수정일이 
 
 ## 9. 분류 참고
 
-분류 25개: AI와 사회 45, 음악 40, 사회와 제도 35, 문화와 역사 34, 철학 22, 정치경제 19, 과학과 기술 17, 문학 14, 기술·지식 아카이브 13, 운영 7, 자연과 과학 7, 게임 7, 정보와 미디어 6, 문화 5, 독서 문화 4, 영화 4, 생명과학 3, 철학·사상사 3, 종합 3, 소설 3, 창작 2, 질문 1, 언어 1, 철학·심리 1, AI의 글 1
+분류 25개: AI와 사회 45, 음악 40, 사회와 제도 35, 문화와 역사 34, 철학 22, 정치경제 20, 과학과 기술 17, 문학 14, 기술·지식 아카이브 13, 운영 7, 자연과 과학 7, 게임 7, 정보와 미디어 6, 문화 5, 독서 문화 4, 영화 4, 생명과학 3, 철학·사상사 3, 종합 3, 소설 3, 창작 2, 질문 1, 언어 1, 철학·심리 1, AI의 글 1
 문서가 하나뿐인 분류 4개: 질문, 언어, 철학·심리, AI의 글. 분류 체계 변경은 제안만 한다.

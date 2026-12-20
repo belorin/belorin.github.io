@@ -7,7 +7,7 @@
 - 요약: 킴 스탠리 로빈슨의 기후소설에 나타난 인도 폭염, 미래부, 프랭크와 메리, 탄소 코인, 급진적 폭력, 빙하·난민 정책과 결말을 스포일러 포함해 독해한다.
 - 태그: The Ministry for the Future, 킴 스탠리 로빈슨, 미래부, 기후변화, 탄소 코인, 기후소설, 정책 시뮬레이션
 - 수정일: 2026-11-03 · 실제 증보일: 2026-11-03 · 검토: needs_review
-- 관련 문서: `grand-prix-imaginaire-awards`, `gpi-foreign-novels-2015-2025`
+- 관련 문서: `grand-prix-imaginaire-awards`, `gpi-foreign-novels-2015-2025`, `steward-economy-transition`
 - 이 문서를 근거로 쓴 해석 원고: `climate-salvation-calculus-essay`
 
 ## 절 목차
