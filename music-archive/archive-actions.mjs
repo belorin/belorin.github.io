@@ -346,7 +346,7 @@ function validate(stage,metrics,validateSqlite=false){
   metrics.phase_ms.export=Math.round(performance.now()-t);
   check(sql.status===0,"SQLite validation failed: "+(sql.stderr||sql.stdout||String(sql.error)).slice(-3000));
 }
-function writeChanges(data,changes){
+export function writeChanges(data,changes){
   // Local lock protects other action processes, not arbitrary manual editors.
   // Validate all changed file preimages before replacement and rollback on failure.
   for(const c of changes){const p=join(data,c.path);check((existsSync(p)?readFileSync(p,"utf8"):null)===c.before,"Concurrent change: "+c.path)}
