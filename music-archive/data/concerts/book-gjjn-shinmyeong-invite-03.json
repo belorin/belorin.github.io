@@ -1,0 +1,40 @@
+{
+  "id": "book-gjjn-shinmyeong-invite-03",
+  "kind": "production",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-001886"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "한옥근, 『광주·전남 연극사』(금호문화, 1994), p.263. 사용자 제공 실물 사진 판독; URL은 서지 확인용(본문은 사진). 놀이패 신명 초청공연 3: 원문 날짜 84.11. 초청 단체 놀이패 한두레. 제목 판독 재검수 필요. 신명 출연 미확인. 실제 회차 수·배우·공연장 미확인."
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "id": "book-gjjn-shinmyeong-invite-03-1",
+      "production_id": "book-gjjn-shinmyeong-invite-03",
+      "session_number": 1,
+      "series_number": "놀이패 신명 초청공연 3",
+      "title": "강쟁이 다리쟁이",
+      "genre": "theatre",
+      "date": "1984-11",
+      "ensemble_ids": [
+        "theatre-handure"
+      ],
+      "work_ids": [
+        "book-gjjn-work-gangjaengi"
+      ],
+      "venue_ids": [],
+      "session_count_unknown": true,
+      "performance_status": "historical_schedule_unverified",
+      "citation_id": "cite-001"
+    }
+  ]
+}
