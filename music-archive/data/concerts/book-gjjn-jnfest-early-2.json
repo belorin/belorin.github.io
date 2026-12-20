@@ -1,0 +1,40 @@
+{
+  "id": "book-gjjn-jnfest-early-2",
+  "kind": "production",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-001886"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "한옥근 『광주·전남 연극사』(금호문화, 1994), p.293. 사용자 제공 실물 사진 판독. URL은 서지 참조. 제2회 전남연극제 1984년 극단 예후 《만선》; 대상; 희곡상 천승세; 연출상 유석우.  개별 날짜 및 배역 미확인."
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "id": "book-gjjn-jnfest-early-2-1",
+      "production_id": "book-gjjn-jnfest-early-2",
+      "session_number": 1,
+      "series_number": "제2회 전남연극제",
+      "title": "만선",
+      "genre": "theatre",
+      "date": "1984",
+      "ensemble_ids": [
+        "theatre-yehu"
+      ],
+      "work_ids": [
+        "book-gjjn-work-jnfest-early-1"
+      ],
+      "venue_ids": [],
+      "session_count_unknown": true,
+      "performance_status": "historical_schedule_unverified",
+      "citation_id": "cite-001"
+    }
+  ]
+}

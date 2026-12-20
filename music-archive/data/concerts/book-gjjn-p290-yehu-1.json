@@ -1,0 +1,40 @@
+{
+  "id": "book-gjjn-p290-yehu-1",
+  "kind": "production",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-001886"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "한옥근 『광주·전남 연극사』(금호문화, 1994), p.290. 사용자 제공 실물 사진 판독. URL은 서지 참조. 극단 예후 소극장 연보; 《탈의 소리》; 원문 날짜 1979.12; 작/구성 김상렬; 연출 정두성; 공연장 레퍼토리 소극장;  기간은 시작 앵커, 실제 회차·배우 미확인."
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "id": "book-gjjn-p290-yehu-1-1",
+      "production_id": "book-gjjn-p290-yehu-1",
+      "session_number": 1,
+      "series_number": "소극장 연보",
+      "title": "탈의 소리",
+      "genre": "theatre",
+      "date": "1979-12",
+      "ensemble_ids": [
+        "theatre-yehu"
+      ],
+      "work_ids": [
+        "book-gjjn-work-p290-yehu-1"
+      ],
+      "venue_ids": [],
+      "session_count_unknown": true,
+      "performance_status": "historical_schedule_unverified",
+      "citation_id": "cite-001"
+    }
+  ]
+}

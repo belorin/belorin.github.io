@@ -1,0 +1,40 @@
+{
+  "id": "book-gjjn-p287-yein-3",
+  "kind": "production",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-001886"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "한옥근 『광주·전남 연극사』(금호문화, 1994), p.287. 사용자 제공 실물 사진 판독. URL은 서지 참조. 나주 극단 예인방 3회; 《쥐덫》; 원문 날짜 1983.12.22~25; 작/구성 아가사크리스티; 연출 미기재;  기간은 시작 앵커, 실제 회차·배우 미확인."
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "id": "book-gjjn-p287-yein-3-1",
+      "production_id": "book-gjjn-p287-yein-3",
+      "session_number": 1,
+      "series_number": "3회",
+      "title": "쥐덫",
+      "genre": "theatre",
+      "date": "1983-12-22",
+      "ensemble_ids": [
+        "theatre-yeinbang"
+      ],
+      "work_ids": [
+        "book-gjjn-work-p287-yein-3"
+      ],
+      "venue_ids": [],
+      "session_count_unknown": true,
+      "performance_status": "historical_schedule_unverified",
+      "citation_id": "cite-001"
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "id": "book-gjjn-p285-cnu-1",
+  "kind": "production",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-001886"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "한옥근 『광주·전남 연극사』(금호문화, 1994), p.285. 사용자 제공 실물 사진 판독. URL은 서지 참조. 전대극회 61회; 《밑바닥에서》; 원문 날짜 1990.3.12; 작/구성 미기재; 연출 김세근; 선후배 합동공연 기간은 시작 앵커, 실제 회차·배우 미확인."
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "id": "book-gjjn-p285-cnu-1-1",
+      "production_id": "book-gjjn-p285-cnu-1",
+      "session_number": 1,
+      "series_number": "61회",
+      "title": "밑바닥에서",
+      "genre": "theatre",
+      "date": "1990-03-12",
+      "ensemble_ids": [
+        "cnu-drama-club"
+      ],
+      "work_ids": [
+        "book-gjjn-work-p285-cnu-1"
+      ],
+      "venue_ids": [],
+      "session_count_unknown": true,
+      "performance_status": "historical_schedule_unverified",
+      "citation_id": "cite-001"
+    }
+  ]
+}

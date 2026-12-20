@@ -1,0 +1,43 @@
+{
+  "id": "book-gjjn-p291-simin-1",
+  "kind": "production",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-001886"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "한옥근 『광주·전남 연극사』(금호문화, 1994), p.291. 사용자 제공 실물 사진 판독. URL은 서지 참조. 시민 소극장 연보; 《용감한 사형수》; 원문 날짜 1982.5; 작/구성 홀워디홀; 연출 정철; 공연장 사랑방 소극장; 기존 시민 정기 연표와 대조 필요 기간은 시작 앵커, 실제 회차·배우 미확인."
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "id": "book-gjjn-p291-simin-1-1",
+      "production_id": "book-gjjn-p291-simin-1",
+      "session_number": 1,
+      "series_number": "소극장 연보",
+      "title": "용감한 사형수",
+      "genre": "theatre",
+      "date": "1982-05",
+      "ensemble_ids": [
+        "theatre-simin"
+      ],
+      "work_ids": [
+        "book-gjjn-work-p291-simin-1"
+      ],
+      "venue_ids": [
+        "sarangbang-small"
+      ],
+      "venue": "사랑방 소극장",
+      "session_count_unknown": true,
+      "performance_status": "historical_schedule_unverified",
+      "citation_id": "cite-001"
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "id": "book-gjjn-p289-seon-13",
+  "kind": "production",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-001886"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "한옥근 『광주·전남 연극사』(금호문화, 1994), p.289. 사용자 제공 실물 사진 판독. URL은 서지 참조. 목포 극단 선창 13회; 《행선지》; 원문 날짜 1986.9; 작/구성 미기재; 연출 미기재;  기간은 시작 앵커, 실제 회차·배우 미확인."
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "id": "book-gjjn-p289-seon-13-1",
+      "production_id": "book-gjjn-p289-seon-13",
+      "session_number": 1,
+      "series_number": "13회",
+      "title": "행선지",
+      "genre": "theatre",
+      "date": "1986-09",
+      "ensemble_ids": [
+        "theatre-seonchang"
+      ],
+      "work_ids": [
+        "book-gjjn-work-p289-seon-13"
+      ],
+      "venue_ids": [],
+      "session_count_unknown": true,
+      "performance_status": "historical_schedule_unverified",
+      "citation_id": "cite-001"
+    }
+  ]
+}

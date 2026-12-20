@@ -1,0 +1,40 @@
+{
+  "id": "book-gjjn-p288-yein-7",
+  "kind": "production",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-001886"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "한옥근 『광주·전남 연극사』(금호문화, 1994), p.288. 사용자 제공 실물 사진 판독. URL은 서지 참조. 나주 극단 예인방 11회; 《동트는 새벽에 서다》; 원문 날짜 1988.4.3~5; 작/구성 김용락; 연출 미기재;  기간은 시작 앵커, 실제 회차·배우 미확인."
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "id": "book-gjjn-p288-yein-7-1",
+      "production_id": "book-gjjn-p288-yein-7",
+      "session_number": 1,
+      "series_number": "11회",
+      "title": "동트는 새벽에 서다",
+      "genre": "theatre",
+      "date": "1988-04-03",
+      "ensemble_ids": [
+        "theatre-yeinbang"
+      ],
+      "work_ids": [
+        "book-gjjn-work-p288-yein-7"
+      ],
+      "venue_ids": [],
+      "session_count_unknown": true,
+      "performance_status": "historical_schedule_unverified",
+      "citation_id": "cite-001"
+    }
+  ]
+}
