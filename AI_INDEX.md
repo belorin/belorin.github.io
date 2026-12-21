@@ -379,6 +379,9 @@
 - **[인문학의 Lean: 개념의 차이를 검증하고 생성하는 방법은 가능한가](wiki/humanities-lean.md)** · 별칭: 인문학 린, 인문학의 Lean, 개념체인, 사유의 순증분, 개념 치환 시험, 비평적 감산 · 수정: 2026-12-21 · 검토: 연구 구상 · 선행 연구 예비 대조 · 독창성 미확인
   - 인문학적 성취의 순증분, 개념체인, 구조 중첩과 교차 이식, 비평적 감산을 선행 연구와 대조하고 계산 형이상학·계산 해석학·개념 지도학의 구현 및 한계와 후속 실험을 정리한다. AI와 함께하는 무모한 도전에서 선행 연구 감산, 문제 중심 교육, 독립적 검증, 외부 전문가 검토 및 재조합을 반복하고 연구자 자신의 성장도 평가하는 절차를 제안한다.
   - [문서 페이지](https://belorin.github.io/notes/humanities-lean/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/humanities-lean.md)
+- **[문서가 아니라 사유를 축적한다: 인문학적 압축과 재사용의 연구](wiki/humanities-thought-compression.md)** · 별칭: 인문학적 압축 연구소, 사유 보존 검사, 사유의 재사용 · 수정: 2026-12-21 · 검토: 연구 구상 · 예비 조사 · 검증 전
+  - 인문학적 압축의 손실 검사, 실제 선행 기술과 생산물, AIF·SKOS·Archelogos·Mathlib의 부품 구조, 자율 AI 공동체에서 드러난 역사성의 문제 및 후속 공동 연구 실험을 다룬다.
+  - [문서 페이지](https://belorin.github.io/notes/humanities-thought-compression/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/humanities-thought-compression.md)
 
 ## 독서 문화
 

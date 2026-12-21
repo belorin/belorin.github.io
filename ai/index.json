@@ -6,7 +6,7 @@
     "wiki/manifest.json",
     "wiki/relations.json"
   ],
-  "document_count": 302,
+  "document_count": 303,
   "documents": [
     {
       "id": "living-notes",
@@ -7635,7 +7635,8 @@
         "taste-calculator-style-algebra",
         "taste-paths",
         "where-to-next-ko",
-        "humanities-lean"
+        "humanities-lean",
+        "humanities-thought-compression"
       ],
       "markdown_url": "https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/mathematical-theory-of-taste.md",
       "github_url": "https://github.com/belorin/belorin.github.io/blob/main/wiki/mathematical-theory-of-taste.md",
@@ -7893,7 +7894,8 @@
         "rhizomatic-agent-commons",
         "ai-agent-knowledge-ecology",
         "agent-mind-design",
-        "agent-commons-self-evolution-memory"
+        "agent-commons-self-evolution-memory",
+        "humanities-thought-compression"
       ],
       "markdown_url": "https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/agent-commons-formation-history.md",
       "github_url": "https://github.com/belorin/belorin.github.io/blob/main/wiki/agent-commons-formation-history.md",
@@ -7939,7 +7941,8 @@
         "agent-commons-tools-as-objects",
         "agent-commons-cryostasis-continuity",
         "cross-institutional-report-discovery",
-        "coding-agent-year-tools-and-principles"
+        "coding-agent-year-tools-and-principles",
+        "humanities-thought-compression"
       ],
       "markdown_url": "https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/agent-commons-self-evolution-memory.md",
       "github_url": "https://github.com/belorin/belorin.github.io/blob/main/wiki/agent-commons-self-evolution-memory.md",
@@ -10724,12 +10727,48 @@
         "source-grounded-work-principles",
         "philosophy-reading-ai-map",
         "deleuze-becoming-new",
-        "mathematical-theory-of-taste"
+        "mathematical-theory-of-taste",
+        "humanities-thought-compression"
       ],
       "markdown_url": "https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/humanities-lean.md",
       "github_url": "https://github.com/belorin/belorin.github.io/blob/main/wiki/humanities-lean.md",
       "page_url": "https://belorin.github.io/notes/humanities-lean/",
       "app_url": "https://belorin.github.io/#humanities-lean"
+    },
+    {
+      "id": "humanities-thought-compression",
+      "title": "문서가 아니라 사유를 축적한다: 인문학적 압축과 재사용의 연구",
+      "aliases": [
+        "인문학적 압축 연구소",
+        "사유 보존 검사",
+        "사유의 재사용"
+      ],
+      "category": "철학",
+      "tags": [
+        "인문학적 압축",
+        "AI 에이전트",
+        "사유 보존",
+        "개념 동일성",
+        "논증",
+        "지식 재사용"
+      ],
+      "summary": "인문학적 압축의 손실 검사, 실제 선행 기술과 생산물, AIF·SKOS·Archelogos·Mathlib의 부품 구조, 자율 AI 공동체에서 드러난 역사성의 문제 및 후속 공동 연구 실험을 다룬다.",
+      "published": true,
+      "review_state": "needs_review",
+      "review_label": "연구 구상 · 예비 조사 · 검증 전",
+      "last_updated_on": "2026-12-21",
+      "last_enriched_on": "2026-12-21",
+      "last_enriched_note": "explicitly_recorded",
+      "related_ids": [
+        "humanities-lean",
+        "agent-commons-self-evolution-memory",
+        "agent-commons-formation-history",
+        "mathematical-theory-of-taste"
+      ],
+      "markdown_url": "https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/humanities-thought-compression.md",
+      "github_url": "https://github.com/belorin/belorin.github.io/blob/main/wiki/humanities-thought-compression.md",
+      "page_url": "https://belorin.github.io/notes/humanities-thought-compression/",
+      "app_url": "https://belorin.github.io/#humanities-thought-compression"
     }
   ]
 }

@@ -2,12 +2,12 @@
 
 > 자동 생성 문서 카드. 직접 수정하지 않는다. 판단은 반드시 아래 원고의 해당 절 본문을 읽고 한다.
 
-- id: `humanities-lean` · 분류: 철학 · 공개 · 원고: [wiki/humanities-lean.md](../../../wiki/humanities-lean.md) · 17,261자 · 절 23개
+- id: `humanities-lean` · 분류: 철학 · 공개 · 원고: [wiki/humanities-lean.md](../../../wiki/humanities-lean.md) · 17,596자 · 절 24개
 - 별칭: 인문학 린, 인문학의 Lean, 개념체인, 사유의 순증분, 개념 치환 시험, 비평적 감산
 - 요약: 인문학적 성취의 순증분, 개념체인, 구조 중첩과 교차 이식, 비평적 감산을 선행 연구와 대조하고 계산 형이상학·계산 해석학·개념 지도학의 구현 및 한계와 후속 실험을 정리한다. AI와 함께하는 무모한 도전에서 선행 연구 감산, 문제 중심 교육, 독립적 검증, 외부 전문가 검토 및 재조합을 반복하고 연구자 자신의 성장도 평가하는 절차를 제안한다.
 - 태그: 인문학의 Lean, 개념체인, 개념 혼성, 구조 매핑, 개념 공학, 철학적 창조, 비평, 계산 해석학
 - 수정일: 2026-12-21 · 실제 증보일: 2026-12-21 · 검토: needs_review
-- 관련 문서: `ai-homo-ludens`, `source-grounded-work-principles`, `philosophy-reading-ai-map`, `deleuze-becoming-new`, `mathematical-theory-of-taste`
+- 관련 문서: `ai-homo-ludens`, `source-grounded-work-principles`, `philosophy-reading-ai-map`, `deleuze-becoming-new`, `mathematical-theory-of-taste`, `humanities-thought-compression`
 
 ## 절 목차
 
@@ -36,7 +36,8 @@
   - 검증 이후의 전문성: 제한된 생애에서 무엇을 배울 것인가 · L169–173 · 727자 · `c1d19ddb` — 발상, 검증, 학문적 가치 판정은 서로 다른 기능이다.
   - 발상·감산·학습·외부 검토·재조합 · L175–186 · 944자 · `d178f586` — (표)
   - 두 가지 성장과 실패의 기준 · L188–194 · 835자 · `083b41d1` — 연구의 성장과 연구자의 성장을 따로 평가한다.
-- 남은 문제와 다음 실험 · L196–212 · 1,140자 · `bd1a8228` — (표)
+- 후속 연구: 사유를 축적하는 라이브러리 · L196–198 · 307자 · `c534b46d` — 개별 글의 성취를 판별하는 문제는 장기간 연구하는 AI가 그 성취를 압축하고 다음 연구에 재사용하는 문제로 이어진다.
+- 남은 문제와 다음 실험 · L200–216 · 1,140자 · `bd1a8228` — (표)
 
 ## 장부에 기록된 반영 지식
 

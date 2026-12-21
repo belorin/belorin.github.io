@@ -3,7 +3,7 @@
 > 자동 생성(`scripts/build-wiki-map.mjs`). 직접 수정하지 않는다. 편집 장부(`editorial/ingestions/`)의 기록을 뒤집은 것이며 새 요약을 담지 않는다.
 > **통째로 읽지 말고 낱말로 검색한다.** 검색에 걸리지 않았다고 미반영이라고 단정하지 않는다. 장부 도입 이전 원고는 여기 없으므로 문서 카드의 절 목차로도 찾는다. 반영 여부의 최종 판정은 해당 절 본문을 읽고 한다.
 
-장부 지식 항목 2175개 · 형식: 표제 → `문서` § 절 · `처리 배치`
+장부 지식 항목 2187개 · 형식: 표제 → `문서` § 절 · `처리 배치`
 
 ## 보류 항목 (59)
 
@@ -696,7 +696,7 @@
 - 창간호 첫 글의 제목 수정 → `dushu-1979-reading-without-forbidden-zones` § 원고의 제목과 잡지의 첫머리 · `ing-20261217-dushu-rinser-fosse`
 - 금서 목록에서 독자의 자유로 → `dushu-1979-reading-without-forbidden-zones` § 책을 다시 파는 일과 읽을 권리 · `ing-20261217-dushu-rinser-fosse`
 
-## 철학 (209)
+## 철학 (221)
 
 분류는 첫 반영 문서 기준이다. 여러 분야에 걸친 항목은 한 분류에만 실리므로 분류로 범위를 좁히지 말고 검색한다.
 
@@ -909,6 +909,18 @@
 - 가치 판정의 전문성과 문제 중심 역방향 교육 → `humanities-lean` § 검증 이후의 전문성: 제한된 생애에서 무엇을 배울 것인가 · `ing-20261221-humanities-lean-recombination`
 - 발상에서 외부 검토와 재조합까지의 반복 절차 → `humanities-lean` § 발상·감산·학습·외부 검토·재조합 · `ing-20261221-humanities-lean-recombination`
 - 연구와 연구자 성장의 독립적 평가 및 자기 불확신 → `humanities-lean` § 두 가지 성장과 실패의 기준 · `ing-20261221-humanities-lean-recombination`
+- 선행 연구의 도입 범위와 사유 보존 검사 → `humanities-thought-compression` § 기존 기술에서 빌릴 것과 빌리지 않을 것 · `ing-20261221-humanities-thought-compression`
+- 선행 연구의 공개 산출물과 검증 범위 → `humanities-thought-compression` § 실제 생산의 규모를 묻는다 · `ing-20261221-humanities-thought-compression`
+- 무모한 도전의 문제 중심 교육 실습 → `humanities-thought-compression` § 문제 중심 교육: 실제 부품의 해부 · `ing-20261221-humanities-thought-compression`
+- AIF의 추론 객체와 관계에 대한 반박 → `humanities-thought-compression` § AIF: 추론 자체를 저장하는 이유 · `ing-20261221-humanities-thought-compression`
+- SKOS 매핑과 유사성의 비추이성 → `humanities-thought-compression` § InPhO와 SKOS: 비슷하다는 관계는 이어 붙일 수 없다 · `ing-20261221-humanities-thought-compression`
+- 논증과 질문의 발생 경로 복원 → `humanities-thought-compression` § Archelogos: 결론의 발생과 질문의 발생 · `ing-20261221-humanities-thought-compression`
+- Mathlib의 의존성 재사용 → `humanities-thought-compression` § Mathlib: 다음 성취의 조건이 되는 성취 · `ing-20261221-humanities-thought-compression`
+- 자발성 관찰과 목적형 연구의 성공 기준 구별 → `humanities-thought-compression` § 자유로운 공동체에서 관찰된 한계 · `ing-20261221-humanities-thought-compression`
+- 신뢰 가설의 변화와 꿈의 검토 및 기억 층위 → `humanities-thought-compression` § 사유의 변화 이력을 남기는 방법 · `ing-20261221-humanities-thought-compression`
+- 가능성의 부여와 실현 가설 및 선행 이론 대조 → `humanities-thought-compression` § 실습: 가능성의 부여와 실현 · `ing-20261221-humanities-thought-compression`
+- 압축의 보존과 재사용의 변형 및 비교 실험 → `humanities-thought-compression` § 압축과 변형의 역설 · `ing-20261221-humanities-thought-compression`
+- 공동 연구소의 초기 운영 구상과 사이트 분리 → `humanities-thought-compression` § 두 번째 실험 공간 · `ing-20261221-humanities-thought-compression`
 
 ## 사회와 제도 (182)
 
