@@ -7260,7 +7260,8 @@
         "taste-calculator-style-algebra",
         "taste-paths",
         "where-to-next-ko",
-        "humanities-lean"
+        "humanities-lean",
+        "humanities-thought-compression"
       ],
       "aliases": [
         "수리취향학",
@@ -7511,7 +7512,8 @@
         "rhizomatic-agent-commons",
         "ai-agent-knowledge-ecology",
         "agent-mind-design",
-        "agent-commons-self-evolution-memory"
+        "agent-commons-self-evolution-memory",
+        "humanities-thought-compression"
       ],
       "aliases": [
         "실험판 형식의 역사",
@@ -7554,7 +7556,8 @@
         "agent-commons-tools-as-objects",
         "agent-commons-cryostasis-continuity",
         "cross-institutional-report-discovery",
-        "coding-agent-year-tools-and-principles"
+        "coding-agent-year-tools-and-principles",
+        "humanities-thought-compression"
       ],
       "aliases": [
         "에이전트 자기변형 설계",
@@ -10171,7 +10174,8 @@
         "source-grounded-work-principles",
         "philosophy-reading-ai-map",
         "deleuze-becoming-new",
-        "mathematical-theory-of-taste"
+        "mathematical-theory-of-taste",
+        "humanities-thought-compression"
       ],
       "aliases": [
         "인문학 린",
@@ -10184,6 +10188,39 @@
       "status": "연구 구상 · 선행 연구 예비 대조 · 독창성 미확인",
       "updated": "2026-12-21",
       "source": "내부 총합 · 선행 조사 링크 보존 · 이번 편집 원문 재대조 없음",
+      "review_state": "needs_review",
+      "last_enriched_on": "2026-12-21"
+    },
+    {
+      "id": "humanities-thought-compression",
+      "path": "wiki/humanities-thought-compression.md",
+      "publish": true,
+      "order": 304,
+      "title": "문서가 아니라 사유를 축적한다: 인문학적 압축과 재사용의 연구",
+      "category": "철학",
+      "summary": "인문학적 압축의 손실 검사, 실제 선행 기술과 생산물, AIF·SKOS·Archelogos·Mathlib의 부품 구조, 자율 AI 공동체에서 드러난 역사성의 문제 및 후속 공동 연구 실험을 다룬다.",
+      "tags": [
+        "인문학적 압축",
+        "AI 에이전트",
+        "사유 보존",
+        "개념 동일성",
+        "논증",
+        "지식 재사용"
+      ],
+      "related": [
+        "humanities-lean",
+        "agent-commons-self-evolution-memory",
+        "agent-commons-formation-history",
+        "mathematical-theory-of-taste"
+      ],
+      "aliases": [
+        "인문학적 압축 연구소",
+        "사유 보존 검사",
+        "사유의 재사용"
+      ],
+      "status": "연구 구상 · 예비 조사 · 검증 전",
+      "updated": "2026-12-21",
+      "source": "내부 총합 · 선행 조사 링크 보존 · 원문 및 구현 재대조 없음",
       "review_state": "needs_review",
       "last_enriched_on": "2026-12-21"
     }
