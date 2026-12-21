@@ -14,6 +14,19 @@
           "value": "공식 상세 발표 전체 명단. 복수 캐스팅의 회차별 배정은 미표기. 오페라 배역 성악가는 현행 category=actor를 사용하며 연극 배우와 구별. 명부는 발표된 배역/출연 관측으로 실제 출연 확정 아님."
         }
       }
+    },
+    {
+      "id": "cite-002",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000504"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "공식 상세 발표 전체 명단. 복수 캐스팅의 회차별 배정은 미표기. 오페라 배역 성악가는 현행 category=actor를 사용하며 연극 배우와 구별. 명부는 발표된 배역/출연 관측으로 실제 출연 확정 아님.\n\nMuse 보충 F01-073 · 1회 총 공연 시간(분) · 140 · 상세페이지 소요시간 '140분(인터미션 포함)' [src-000504]"
+        }
+      }
     }
   ],
   "concerts": [
@@ -38,7 +51,8 @@
       "id": "gwangju-opera-2025-19-1",
       "production_id": "gwangju-opera-2025-19",
       "session_number": 1,
-      "citation_id": "cite-001"
+      "citation_id": "cite-002",
+      "duration_minutes": 140
     },
     {
       "title": "피가로의 결혼",

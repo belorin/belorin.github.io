@@ -14,6 +14,19 @@
           "value": "2021 제63회 프로그램북 연보 58번. 연출 반무섭. 기간 2019-04-24~4.25. 개별 회차 미상; 과거 장소 미표기. PDF 텍스트 판독, 이미지 검수 대기."
         }
       }
+    },
+    {
+      "id": "cite-002",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000124"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "2021 제63회 프로그램북 연보 58번. 연출 반무섭. 기간 2019-04-24~4.25. 개별 회차 미상; 과거 장소 미표기. PDF 텍스트 판독, 이미지 검수 대기.\n\nMuse 보충 F02-086 · 당일 공연장과 홀 · 순천문화예술회관 대극장 · 기사 본문 “제58회 정기공연 ‘연기가 눈에 들어갈 때’가 오는 25일부터 이틀동안 순천문화예술회관 대극장에서” 기사 일정 4/25~26으로 기준일 4/24와 차이 [src-002014]"
+        }
+      }
     }
   ],
   "concerts": [
@@ -30,14 +43,16 @@
       "work_ids": [
         "suncheon-city-58-work"
       ],
-      "venue": null,
-      "venue_ids": [],
+      "venue": "순천문화예술회관 대극장",
+      "venue_ids": [
+        "suncheon-culture-grand"
+      ],
       "conductor": null,
       "soloists": null,
       "series_number": "제58회 정기공연",
       "performance_status": "held_reported",
       "session_count_unknown": true,
-      "citation_id": "cite-001"
+      "citation_id": "cite-002"
     }
   ]
 }

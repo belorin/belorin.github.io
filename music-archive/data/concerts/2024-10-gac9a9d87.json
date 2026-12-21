@@ -14,6 +14,19 @@
           "value": "Muse 제공 ZIP 웹진 공연 추출 기록. 독립 원문 재열람 아님. 출처 쪽수 4-5. 예정일 앵커로 등록, 실제 개최·개별 출연 및 전체 회차 수 미확인. "
         }
       }
+    },
+    {
+      "id": "cite-002",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000798"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "Muse 제공 ZIP 웹진 공연 추출 기록. 독립 원문 재열람 아님. 출처 쪽수 4-5. 예정일 앵커로 등록, 실제 개최·개별 출연 및 전체 회차 수 미확인. \n\nMuse 보충 F01-196 · 당일 첫 공연 시작 시각 · 19:15 · 공연정보 “기간 2024-10-03(목), 시간 19:15, 장소 잔디광장” [src-001970]"
+        }
+      }
     }
   ],
   "concerts": [
@@ -32,7 +45,8 @@
       "id": "2024-10-gac9a9d87-1",
       "production_id": "2024-10-gac9a9d87",
       "session_number": 1,
-      "citation_id": "cite-001"
+      "citation_id": "cite-002",
+      "time": "19:15"
     }
   ]
 }

@@ -14,6 +14,19 @@
           "value": "ACC 최종 공지: 김선희 출연 불가, 김라희 전회차 대체. 변경 후 회차별 배역표 반영. 오페라 배역 성악가는 현행 category=actor를 사용하며 연극 배우와 구별. 명부는 발표된 배역/출연 관측으로 실제 출연 확정 아님."
         }
       }
+    },
+    {
+      "id": "cite-002",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000501"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "ACC 최종 공지: 김선희 출연 불가, 김라희 전회차 대체. 변경 후 회차별 배역표 반영. 오페라 배역 성악가는 현행 category=actor를 사용하며 연극 배우와 구별. 명부는 발표된 배역/출연 관측으로 실제 출연 확정 아님.\n\nMuse 보충 F01-119 · 1회 총 공연 시간(분) · 90 · 티켓링크 안내 '관람 시간 : 90분(인터미션 15분)' [src-001945]"
+        }
+      }
     }
   ],
   "concerts": [
@@ -40,7 +53,8 @@
       "id": "gwangju-opera-2023-14-1",
       "production_id": "gwangju-opera-2023-14",
       "session_number": 1,
-      "citation_id": "cite-001"
+      "citation_id": "cite-002",
+      "duration_minutes": 90
     },
     {
       "title": "콘체르탄테 토스카",

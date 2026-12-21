@@ -14,6 +14,19 @@
           "source_id": "src-000006"
         }
       }
+    },
+    {
+      "id": "cite-002",
+      "evidence": {
+        "documentation_note": {
+          "kind": "literal",
+          "value": "온라인 공연 안내에 기재된 출연 예정 명단. 실제 무대 출연은 미확인.\n\nMuse 보충 F01-117 · 1회 총 공연 시간(분) · 80 · 상세 상단 '진행 80분(인터미션 15분 포함, 1회)' 휴식 포함 [src-000006]"
+        },
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000006"
+        }
+      }
     }
   ],
   "concerts": [
@@ -34,7 +47,8 @@
       "venue_ids": [
         "acc-theater-2"
       ],
-      "citation_id": "cite-001"
+      "citation_id": "cite-002",
+      "duration_minutes": 80
     }
   ]
 }

@@ -14,6 +14,19 @@
           "value": "Muse 제공 ZIP 웹진 공연 추출 기록. 독립 원문 재열람 아님. 출처 쪽수 26-27. 예정일 앵커로 등록, 실제 개최·개별 출연 및 전체 회차 수 미확인. "
         }
       }
+    },
+    {
+      "id": "cite-002",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000691"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "Muse 제공 ZIP 웹진 공연 추출 기록. 독립 원문 재열람 아님. 출처 쪽수 26-27. 예정일 앵커로 등록, 실제 개최·개별 출연 및 전체 회차 수 미확인. \n\nMuse 보충 F01-189 · 당일 첫 공연 시작 시각 · 19:30 · 웹진 프리뷰 L1297-L1301 \"천변만화(千變萬化)\", \"5.30.(목) 19:30\" [src-000691]"
+        }
+      }
     }
   ],
   "concerts": [
@@ -34,7 +47,8 @@
       "id": "2024-05-gac55994e-1",
       "production_id": "2024-05-gac55994e",
       "session_number": 1,
-      "citation_id": "cite-001"
+      "citation_id": "cite-002",
+      "time": "19:30"
     }
   ]
 }

@@ -14,6 +14,19 @@
           "value": "Muse 제공 ZIP의 GAC 웹진 추출 기록. 독립 원문 재열람 아님. 날짜별 예정일 앵커, 전체 회차수·개별 개최 및 실제 출연 미확인. 총 11명 출연진·제작진 참여, 부분 기명 명단."
         }
       }
+    },
+    {
+      "id": "cite-002",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000724"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "Muse 제공 ZIP의 GAC 웹진 추출 기록. 독립 원문 재열람 아님. 날짜별 예정일 앵커, 전체 회차수·개별 개최 및 실제 출연 미확인. 총 11명 출연진·제작진 참여, 부분 기명 명단.\n\nMuse 보충 F01-213 · 당일 첫 공연 시작 시각 · 16:00 · 웹진 “콘서트 오페라 ‘사랑의 묘약’ 5.21.(목) 16:00 육군화생방학교” [src-001972]"
+        }
+      }
     }
   ],
   "concerts": [
@@ -32,7 +45,8 @@
       "id": "2026-05-gacb23729-1",
       "production_id": "2026-05-gacb23729",
       "session_number": 1,
-      "citation_id": "cite-001"
+      "citation_id": "cite-002",
+      "time": "16:00"
     }
   ]
 }

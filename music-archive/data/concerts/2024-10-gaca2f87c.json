@@ -14,6 +14,19 @@
           "value": "Muse 제공 ZIP의 GAC 웹진 추출 기록. 독립 원문 재열람 아님. 날짜별 예정일 앵커, 전체 회차수·개별 개최 및 실제 출연 미확인. 전막 공연 10.18-19와 별개. 하이라이트 무용수 34명."
         }
       }
+    },
+    {
+      "id": "cite-002",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000798"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "Muse 제공 ZIP의 GAC 웹진 추출 기록. 독립 원문 재열람 아님. 날짜별 예정일 앵커, 전체 회차수·개별 개최 및 실제 출연 미확인. 전막 공연 10.18-19와 별개. 하이라이트 무용수 34명.\n\nMuse 보충 F01-195 · 당일 첫 공연 시작 시각 · 19:45 · 공연정보 “기간 2024-10-03(목), 시간 19:45” 및 “우천으로 본 공연은 취소” [src-001969]"
+        }
+      }
     }
   ],
   "concerts": [
@@ -32,7 +45,8 @@
       "id": "2024-10-gaca2f87c-1",
       "production_id": "2024-10-gaca2f87c",
       "session_number": 1,
-      "citation_id": "cite-001"
+      "citation_id": "cite-002",
+      "time": "19:45"
     }
   ]
 }

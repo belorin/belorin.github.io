@@ -18,6 +18,23 @@
           "value": "8/11~13 기간 앵커."
         }
       }
+    },
+    {
+      "id": "cite-002",
+      "evidence": {
+        "venue_source": {
+          "kind": "url",
+          "source_id": "src-000074"
+        },
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000074"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "8/11~13 기간 앵커.\n\nMuse 보충 F02-125 · 당일 첫 공연 시작 시각 · 19:30 · 공연정보 “기간, 2025.08.11.~2025.08.13., 시간, 월요일 ~ 수요일(19:30), 장소 광주 ｜ 씨어터연바람” [src-001312]"
+        }
+      }
     }
   ],
   "concerts": [
@@ -43,7 +60,8 @@
       "series_number": "제28회 광주소극장축제",
       "performance_status": "historical_schedule_unverified",
       "session_count_unknown": true,
-      "citation_id": "cite-001"
+      "citation_id": "cite-002",
+      "time": "19:30"
     }
   ]
 }

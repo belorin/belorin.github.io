@@ -14,6 +14,19 @@
           "value": "Muse 제공 ZIP 웹진 공연 추출 기록. 독립 원문 재열람 아님. 출처 쪽수 18-19. 예정일 앵커로 등록, 실제 개최·개별 출연 및 전체 회차 수 미확인. "
         }
       }
+    },
+    {
+      "id": "cite-002",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-001261"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "Muse 제공 ZIP 웹진 공연 추출 기록. 독립 원문 재열람 아님. 출처 쪽수 18-19. 예정일 앵커로 등록, 실제 개최·개별 출연 및 전체 회차 수 미확인. \n\nMuse 보충 F01-185 · 당일 첫 공연 시작 시각 · 19:30 · 웹진 2월 달력 L2018 \"광주시립합창단기획연주회신년음악회 / 빛고을시민문화관 19:30\" [src-001261]"
+        }
+      }
     }
   ],
   "concerts": [
@@ -34,7 +47,8 @@
       "id": "2023-02-gac62b02c-1",
       "production_id": "2023-02-gac62b02c",
       "session_number": 1,
-      "citation_id": "cite-001"
+      "citation_id": "cite-002",
+      "time": "19:30"
     }
   ]
 }

@@ -14,6 +14,19 @@
           "value": "Muse 제공 ZIP의 GAC 웹진 추출 기록. 독립 원문 재열람 아님. 날짜별 예정일 앵커, 전체 회차수·개별 개최 및 실제 출연 미확인. 광주시립합창단·일본시민연합합창단·광주남성합창단."
         }
       }
+    },
+    {
+      "id": "cite-002",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000727"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "Muse 제공 ZIP의 GAC 웹진 추출 기록. 독립 원문 재열람 아님. 날짜별 예정일 앵커, 전체 회차수·개별 개최 및 실제 출연 미확인. 광주시립합창단·일본시민연합합창단·광주남성합창단.\n\nMuse 보충 F01-206 · 당일 첫 공연 시작 시각 · 19:30 · 웹진 PREVIEW “9.3.(수) 19:30 광주예술의전당 대극장” [src-000727]"
+        }
+      }
     }
   ],
   "concerts": [
@@ -34,7 +47,8 @@
       "id": "2025-09-gac5d620b-1",
       "production_id": "2025-09-gac5d620b",
       "session_number": 1,
-      "citation_id": "cite-001"
+      "citation_id": "cite-002",
+      "time": "19:30"
     }
   ]
 }

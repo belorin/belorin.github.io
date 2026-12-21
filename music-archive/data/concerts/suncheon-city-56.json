@@ -14,6 +14,19 @@
           "value": "2021 제63회 프로그램북 연보 56번. 연출 반무섭. 기간 2018-05-24~5.25. 개별 회차 미상; 과거 장소 미표기. PDF 텍스트 판독, 이미지 검수 대기."
         }
       }
+    },
+    {
+      "id": "cite-002",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000124"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "2021 제63회 프로그램북 연보 56번. 연출 반무섭. 기간 2018-05-24~5.25. 개별 회차 미상; 과거 장소 미표기. PDF 텍스트 판독, 이미지 검수 대기.\n\nMuse 보충 F02-088 · 당일 공연장과 홀 · 순천문화예술회관 대극장 · 기사 본문 “개막작으로 24~25일 … 순천시립극단의 ‘중앙동 124번지’ … 순천문화예술회관 대극장에서 공연” (2018) [src-002015]"
+        }
+      }
     }
   ],
   "concerts": [
@@ -30,14 +43,16 @@
       "work_ids": [
         "suncheon-city-56-work"
       ],
-      "venue": null,
-      "venue_ids": [],
+      "venue": "순천문화예술회관 대극장",
+      "venue_ids": [
+        "suncheon-culture-grand"
+      ],
       "conductor": null,
       "soloists": null,
       "series_number": "제56회 정기공연",
       "performance_status": "held_reported",
       "session_count_unknown": true,
-      "citation_id": "cite-001"
+      "citation_id": "cite-002"
     }
   ]
 }

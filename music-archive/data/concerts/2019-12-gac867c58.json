@@ -14,6 +14,19 @@
           "value": "Muse 제공 ZIP의 GAC 웹진 추출 기록. 독립 원문 재열람 아님. 날짜별 예정일 앵커, 전체 회차수·개별 개최 및 실제 출연 미확인. 공개 성악 배역 및 통기타 연주자."
         }
       }
+    },
+    {
+      "id": "cite-002",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000812"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "Muse 제공 ZIP의 GAC 웹진 추출 기록. 독립 원문 재열람 아님. 날짜별 예정일 앵커, 전체 회차수·개별 개최 및 실제 출연 미확인. 공개 성악 배역 및 통기타 연주자.\n\nMuse 보충 F01-176 · 당일 첫 공연 시작 시각 · 19:30 · 기사 \"13일 오후 7시 30분 광주문화예술회관 소극장\" [src-001959]"
+        }
+      }
     }
   ],
   "concerts": [
@@ -36,7 +49,8 @@
       "id": "2019-12-gac867c58-1",
       "production_id": "2019-12-gac867c58",
       "session_number": 1,
-      "citation_id": "cite-001"
+      "citation_id": "cite-002",
+      "time": "19:30"
     }
   ]
 }

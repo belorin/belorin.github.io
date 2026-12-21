@@ -14,6 +14,19 @@
           "value": "Muse 제공 GAC 웹진 추출분. 독립 원문 재열람 아님. 날짜별 예정일 앵커. 실제 개최·개별 출연·전체 회차 수 미확인. 9/17 동명 공연과 제작 동일성 미확인."
         }
       }
+    },
+    {
+      "id": "cite-002",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-001260"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "Muse 제공 GAC 웹진 추출분. 독립 원문 재열람 아님. 날짜별 예정일 앵커. 실제 개최·개별 출연·전체 회차 수 미확인. 9/17 동명 공연과 제작 동일성 미확인.\n\nMuse 보충 F01-182 · 당일 첫 공연 시작 시각 · 16:30 · 웹진 프리뷰 L947 \"일시 9월 3일(토) 16:30\", L951 \"장소 광주전통문화관 너덜마당\" [src-001260]"
+        }
+      }
     }
   ],
   "concerts": [
@@ -32,7 +45,8 @@
       "id": "2022-09-gac9a1ceb-1",
       "production_id": "2022-09-gac9a1ceb",
       "session_number": 1,
-      "citation_id": "cite-001"
+      "citation_id": "cite-002",
+      "time": "16:30"
     }
   ]
 }

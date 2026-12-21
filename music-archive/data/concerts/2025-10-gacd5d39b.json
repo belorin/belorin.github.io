@@ -14,6 +14,19 @@
           "value": "Muse 제공 ZIP의 GAC 웹진 추출 기록. 독립 원문 재열람 아님. 날짜별 예정일 앵커, 전체 회차수·개별 개최 및 실제 출연 미확인. "
         }
       }
+    },
+    {
+      "id": "cite-002",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-001255"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "Muse 제공 ZIP의 GAC 웹진 추출 기록. 독립 원문 재열람 아님. 날짜별 예정일 앵커, 전체 회차수·개별 개최 및 실제 출연 미확인. \n\nMuse 보충 F01-207 · 당일 첫 공연 시작 시각 · 19:30 · 웹진 PREVIEW “10.17.(금) 19:30” [src-001255]"
+        }
+      }
     }
   ],
   "concerts": [
@@ -34,7 +47,8 @@
       "id": "2025-10-gacd5d39b-1",
       "production_id": "2025-10-gacd5d39b",
       "session_number": 1,
-      "citation_id": "cite-001"
+      "citation_id": "cite-002",
+      "time": "19:30"
     }
   ]
 }

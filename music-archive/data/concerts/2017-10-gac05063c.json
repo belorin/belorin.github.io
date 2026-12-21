@@ -14,6 +14,19 @@
           "value": "Muse 제공 GAC 웹진 추출분. 독립 원문 재열람 아님. 날짜별 예정일 앵커. 실제 개최·개별 출연·전체 회차 수 미확인. 콜레기움 무지쿰 서울 협연."
         }
       }
+    },
+    {
+      "id": "cite-002",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-001250"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "Muse 제공 GAC 웹진 추출분. 독립 원문 재열람 아님. 날짜별 예정일 앵커. 실제 개최·개별 출연·전체 회차 수 미확인. 콜레기움 무지쿰 서울 협연.\n\nMuse 보충 F01-169 · 당일 첫 공연 시작 시각 · 19:30 · 공식 공연정보 \"기간 2017-10-20(금), 시간 19시30분\" [src-001952]"
+        }
+      }
     }
   ],
   "concerts": [
@@ -34,7 +47,8 @@
       "id": "2017-10-gac05063c-1",
       "production_id": "2017-10-gac05063c",
       "session_number": 1,
-      "citation_id": "cite-001"
+      "citation_id": "cite-002",
+      "time": "19:30"
     }
   ]
 }

@@ -14,6 +14,19 @@
           "value": "2021 제63회 프로그램북 연보 40번. 연출 김민호. 기간 2011-10-06~10.8. 개별 회차 미상; 과거 장소 미표기. PDF 텍스트 판독, 이미지 검수 대기."
         }
       }
+    },
+    {
+      "id": "cite-002",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000124"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "2021 제63회 프로그램북 연보 40번. 연출 김민호. 기간 2011-10-06~10.8. 개별 회차 미상; 과거 장소 미표기. PDF 텍스트 판독, 이미지 검수 대기.\n\nMuse 보충 F02-104 · 당일 공연장과 홀 · 순천문화예술회관 대극장 · 동아일보 기사 “6∼8일 순천문화예술회관 대극장”, “순천시립극단은 6∼8일 순천 문화예술회관 대극장에서 ‘달리고 달린다’를 공연한다” [src-002017]"
+        }
+      }
     }
   ],
   "concerts": [
@@ -30,14 +43,16 @@
       "work_ids": [
         "suncheon-city-40-work"
       ],
-      "venue": null,
-      "venue_ids": [],
+      "venue": "순천문화예술회관 대극장",
+      "venue_ids": [
+        "suncheon-culture-grand"
+      ],
       "conductor": null,
       "soloists": null,
       "series_number": "제40회 정기공연",
       "performance_status": "held_reported",
       "session_count_unknown": true,
-      "citation_id": "cite-001"
+      "citation_id": "cite-002"
     }
   ]
 }
