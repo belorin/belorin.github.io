@@ -377,7 +377,7 @@
   - Spotify 청취 이력에서 장르 사이 전이를 추정한 Sanna Passino 외의 2021년 논문을 초록부터 결론까지 옮겼다. 원문 그림 8장, 표 4개, 수식 14개와 참고문헌을 싣는다.
   - [문서 페이지](https://belorin.github.io/notes/where-to-next-ko/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/where-to-next-ko.md)
 - **[인문학의 Lean: 개념의 차이를 검증하고 생성하는 방법은 가능한가](wiki/humanities-lean.md)** · 별칭: 인문학 린, 인문학의 Lean, 개념체인, 사유의 순증분, 개념 치환 시험, 비평적 감산 · 수정: 2026-12-21 · 검토: 연구 구상 · 선행 연구 예비 대조 · 독창성 미확인
-  - 인문학적 성취의 순증분, 개념체인, 구조 중첩과 교차 이식, 비평적 감산을 선행 연구와 대조하고 계산 형이상학·계산 해석학·개념 지도학의 구현 및 한계와 후속 실험을 정리한다.
+  - 인문학적 성취의 순증분, 개념체인, 구조 중첩과 교차 이식, 비평적 감산을 선행 연구와 대조하고 계산 형이상학·계산 해석학·개념 지도학의 구현 및 한계와 후속 실험을 정리한다. AI와 함께하는 무모한 도전에서 선행 연구 감산, 문제 중심 교육, 독립적 검증, 외부 전문가 검토 및 재조합을 반복하고 연구자 자신의 성장도 평가하는 절차를 제안한다.
   - [문서 페이지](https://belorin.github.io/notes/humanities-lean/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/humanities-lean.md)
 
 ## 독서 문화

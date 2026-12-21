@@ -7,7 +7,7 @@
 - 요약: 객체·스타일·취향 상태·반응 공간을 구별하고 취향체를 기록을 포함한 한 점으로 정식화한 뒤, 역사 동치류·비가환 전이·유도 계량·곡률·방향별 도달 비용 및 차원 식별을 다룬다. 차원·지평·가소성·안정성, 대수적 독립과 망각, AI 개체군, 지식공간·미적 선호 연구 및 형식 증명의 연구 방법을 증보했다. 도달·완전 계산·완전 제어의 세 근본 미해결 문제, 제어 대상의 비서열적 분류 및 가능성의 비트 조합을 추가했다.
 - 태그: 수리취향학, 취향역학, 취향기하학, 취향체, 기록적 존재, 의사거리, 계량 텐서, 이력현상, 비가환성, 도달 가능성, 동역학, 취향 계산기, 완전 계산 가능성, 취향 제어 가능성, 근본 미해결 문제
 - 수정일: 2026-12-21 · 실제 증보일: 2026-12-17 · 검토: needs_review
-- 관련 문서: `taste-calculator-foundations`, `taste-calculator-adapter`, `taste-calculator-style-algebra`, `taste-paths`, `where-to-next-ko`
+- 관련 문서: `taste-calculator-foundations`, `taste-calculator-adapter`, `taste-calculator-style-algebra`, `taste-paths`, `where-to-next-ko`, `humanities-lean`
 
 ## 절 목차
 

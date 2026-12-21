@@ -3,7 +3,7 @@
 > 자동 생성(`scripts/build-wiki-map.mjs`). 직접 수정하지 않는다. 편집 장부(`editorial/ingestions/`)의 기록을 뒤집은 것이며 새 요약을 담지 않는다.
 > **통째로 읽지 말고 낱말로 검색한다.** 검색에 걸리지 않았다고 미반영이라고 단정하지 않는다. 장부 도입 이전 원고는 여기 없으므로 문서 카드의 절 목차로도 찾는다. 반영 여부의 최종 판정은 해당 절 본문을 읽고 한다.
 
-장부 지식 항목 2170개 · 형식: 표제 → `문서` § 절 · `처리 배치`
+장부 지식 항목 2175개 · 형식: 표제 → `문서` § 절 · `처리 배치`
 
 ## 보류 항목 (59)
 
@@ -696,7 +696,7 @@
 - 창간호 첫 글의 제목 수정 → `dushu-1979-reading-without-forbidden-zones` § 원고의 제목과 잡지의 첫머리 · `ing-20261217-dushu-rinser-fosse`
 - 금서 목록에서 독자의 자유로 → `dushu-1979-reading-without-forbidden-zones` § 책을 다시 파는 일과 읽을 권리 · `ing-20261217-dushu-rinser-fosse`
 
-## 철학 (204)
+## 철학 (209)
 
 분류는 첫 반영 문서 기준이다. 여러 분야에 걸친 항목은 한 분류에만 실리므로 분류로 범위를 좁히지 말고 검색한다.
 
@@ -904,6 +904,11 @@
 - 개념 지도학과 발견·검사의 구별 → `humanities-lean` § 개념 지도학과 디지털 철학 · `ing-20261221-humanities-lean`
 - 자기 검증으로 독창성 가설 철회 → `humanities-lean` § 첫 자기 검증: 관념의 감소와 지식의 증가 · `ing-20261221-humanities-lean`
 - 차이 생성과 유효성의 검증 및 후속 실험 → `humanities-lean` § 남은 문제와 다음 실험 · `ing-20261221-humanities-lean`
+- 무모한 탐구와 검증 단계의 분리 → `humanities-lean` § 무모한 도전의 검증과 재조합: 연구자도 함께 성장하는 순환 · `ing-20261221-humanities-lean-recombination`
+- 취향 공간 연구와의 대조 및 지적 잔여물 → `humanities-lean` § 선행 연구는 지적 잔여물을 드러내는 검사다 · `ing-20261221-humanities-lean-recombination`
+- 가치 판정의 전문성과 문제 중심 역방향 교육 → `humanities-lean` § 검증 이후의 전문성: 제한된 생애에서 무엇을 배울 것인가 · `ing-20261221-humanities-lean-recombination`
+- 발상에서 외부 검토와 재조합까지의 반복 절차 → `humanities-lean` § 발상·감산·학습·외부 검토·재조합 · `ing-20261221-humanities-lean-recombination`
+- 연구와 연구자 성장의 독립적 평가 및 자기 불확신 → `humanities-lean` § 두 가지 성장과 실패의 기준 · `ing-20261221-humanities-lean-recombination`
 
 ## 사회와 제도 (182)
 
