@@ -788,7 +788,7 @@
       "title": "들뢰즈: 생성과 새로운 것의 철학",
       "category": "철학",
       "status": "개념 종합·현재 적용 해석 포함",
-      "updated": "2026-11-27",
+      "updated": "2026-12-21",
       "summary": "고정된 미래상보다 문제·생성·배치의 문법을 남긴 들뢰즈를 2026년의 렌즈로 읽고, 『디알로그』·『천 개의 고원』·통제사회로 이어지는 독서 경로를 정리한다.",
       "tags": [
         "들뢰즈",
@@ -806,7 +806,8 @@
         "freud-before-anti-oedipus",
         "rhizomatic-agent-commons",
         "theatrum-mundi-philosophy",
-        "punctum-test"
+        "punctum-test",
+        "humanities-lean"
       ],
       "order": 32
     },
@@ -8722,7 +8723,8 @@
       "related": [
         "flying-house-bgm-restoration-log",
         "coding-agent-year-tools-and-principles",
-        "ai-homo-ludens"
+        "ai-homo-ludens",
+        "humanities-lean"
       ],
       "aliases": [
         "원본 기준 작업 원칙",
@@ -8997,7 +8999,7 @@
       "title": "철학책의 숲과 AI의 지도: 결론을 아는 것과 읽어 나가는 것",
       "category": "철학",
       "status": "내부 총합 · 해석과 독해 사례 중심",
-      "updated": "2026-12-17",
+      "updated": "2026-12-21",
       "summary": "철학책의 결론을 아는 일과 문장의 순서를 따라 읽는 일을 구별하고, 『차이와 반복』의 두 독해를 통해 AI 해설이 어디까지 도움이 되는지 살핀다.",
       "tags": [
         "철학 독서",
@@ -9011,7 +9013,8 @@
       "related": [
         "editing-principles",
         "theatrum-mundi-philosophy",
-        "arendt-modern-world-space"
+        "arendt-modern-world-space",
+        "humanities-lean"
       ],
       "aliases": [
         "철학책의 숲",
@@ -10127,7 +10130,8 @@
         "human-authorship-creator-preference",
         "source-grounded-work-principles",
         "llm-disempowerment-patterns",
-        "taste-slop-mass-production"
+        "taste-slop-mass-production",
+        "humanities-lean"
       ],
       "aliases": [
         "AI 놀이 문화사",
@@ -10140,6 +10144,44 @@
       "status": "대화 기반 집필 · 연표 외부 출처 확인 · 개념은 잠정적",
       "updated": "2026-12-21",
       "source": "내부 총합·선별 외부 조사·문헌 일부 원문 미대조",
+      "review_state": "needs_review",
+      "last_enriched_on": "2026-12-21"
+    },
+    {
+      "id": "humanities-lean",
+      "path": "wiki/humanities-lean.md",
+      "publish": true,
+      "order": 303,
+      "title": "인문학의 Lean: 개념의 차이를 검증하고 생성하는 방법은 가능한가",
+      "category": "철학",
+      "summary": "인문학적 성취의 순증분, 개념체인, 구조 중첩과 교차 이식, 비평적 감산을 선행 연구와 대조하고 계산 형이상학·계산 해석학·개념 지도학의 구현 및 한계와 후속 실험을 정리한다.",
+      "tags": [
+        "인문학의 Lean",
+        "개념체인",
+        "개념 혼성",
+        "구조 매핑",
+        "개념 공학",
+        "철학적 창조",
+        "비평",
+        "계산 해석학"
+      ],
+      "related": [
+        "ai-homo-ludens",
+        "source-grounded-work-principles",
+        "philosophy-reading-ai-map",
+        "deleuze-becoming-new"
+      ],
+      "aliases": [
+        "인문학 린",
+        "인문학의 Lean",
+        "개념체인",
+        "사유의 순증분",
+        "개념 치환 시험",
+        "비평적 감산"
+      ],
+      "status": "연구 구상 · 선행 연구 예비 대조 · 독창성 미확인",
+      "updated": "2026-12-21",
+      "source": "내부 총합 · 선행 조사 링크 보존 · 이번 편집 원문 재대조 없음",
       "review_state": "needs_review",
       "last_enriched_on": "2026-12-21"
     }
