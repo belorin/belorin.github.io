@@ -6,7 +6,7 @@
     "wiki/manifest.json",
     "wiki/relations.json"
   ],
-  "document_count": 298,
+  "document_count": 299,
   "documents": [
     {
       "id": "living-notes",
@@ -7628,7 +7628,8 @@
         "taste-calculator-foundations",
         "taste-calculator-adapter",
         "taste-calculator-style-algebra",
-        "taste-paths"
+        "taste-paths",
+        "where-to-next-ko"
       ],
       "markdown_url": "https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/mathematical-theory-of-taste.md",
       "github_url": "https://github.com/belorin/belorin.github.io/blob/main/wiki/mathematical-theory-of-taste.md",
@@ -10561,12 +10562,42 @@
       "last_enriched_on": "2026-12-21",
       "last_enriched_note": "explicitly_recorded",
       "related_ids": [
-        "mathematical-theory-of-taste"
+        "mathematical-theory-of-taste",
+        "where-to-next-ko"
       ],
       "markdown_url": "https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/taste-paths.md",
       "github_url": "https://github.com/belorin/belorin.github.io/blob/main/wiki/taste-paths.md",
       "page_url": "https://belorin.github.io/notes/taste-paths/",
       "app_url": "https://belorin.github.io/#taste-paths"
+    },
+    {
+      "id": "where-to-next-ko",
+      "title": "다음엔 어디로? 사용자 선호의 동적 모형",
+      "aliases": [
+        "Where To Next?",
+        "선호 전이 모형"
+      ],
+      "category": "철학",
+      "tags": [
+        "취향수리학",
+        "음악 추천",
+        "전이행렬"
+      ],
+      "summary": "Spotify 청취 이력에서 장르 사이 전이를 추정한 Sanna Passino 외의 2021년 논문을 초록부터 결론까지 옮겼다. 원문 그림 8장, 표 4개, 수식 14개와 참고문헌을 싣는다.",
+      "published": true,
+      "review_state": "needs_review",
+      "review_label": "학술 논문 한국어 완역 · 비공식",
+      "last_updated_on": "2026-12-21",
+      "last_enriched_on": "2026-12-21",
+      "last_enriched_note": "explicitly_recorded",
+      "related_ids": [
+        "taste-paths",
+        "mathematical-theory-of-taste"
+      ],
+      "markdown_url": "https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/where-to-next-ko.md",
+      "github_url": "https://github.com/belorin/belorin.github.io/blob/main/wiki/where-to-next-ko.md",
+      "page_url": "https://belorin.github.io/notes/where-to-next-ko/",
+      "app_url": "https://belorin.github.io/#where-to-next-ko"
     }
   ]
 }

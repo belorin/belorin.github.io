@@ -15,7 +15,7 @@
     "wiki/manifest.json",
     "wiki/relations.json"
   ],
-  "edge_count": 1191,
+  "edge_count": 1195,
   "edges": [
     {
       "from": "living-notes",
@@ -5190,6 +5190,12 @@
       "basis": "manifest.related"
     },
     {
+      "from": "mathematical-theory-of-taste",
+      "to": "where-to-next-ko",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
       "from": "taste-calculator-style-algebra",
       "to": "taste-calculator-foundations",
       "type": "related_to",
@@ -6865,6 +6871,24 @@
     },
     {
       "from": "taste-paths",
+      "to": "mathematical-theory-of-taste",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "taste-paths",
+      "to": "where-to-next-ko",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "where-to-next-ko",
+      "to": "taste-paths",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "where-to-next-ko",
       "to": "mathematical-theory-of-taste",
       "type": "related_to",
       "basis": "manifest.related"

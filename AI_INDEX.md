@@ -370,6 +370,9 @@
 - **[취향의 길: 같은 작품을 보고도 다른 곳에 도착하는 이유](wiki/taste-paths.md)** · 별칭: 취향의 길 · 수정: 2026-12-21 · 검토: 정적 도해·사고실험
   - 같은 작품을 다른 순서로 경험할 때의 변화, 가까움과 도달 가능성의 차이, 제3의 상태에서의 만남과 사람마다 다른 최소 경로를 네 개의 정적 그래프로 설명한다.
   - [문서 페이지](https://belorin.github.io/notes/taste-paths/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/taste-paths.md)
+- **[다음엔 어디로? 사용자 선호의 동적 모형](wiki/where-to-next-ko.md)** · 별칭: Where To Next?, 선호 전이 모형 · 수정: 2026-12-21 · 검토: 학술 논문 한국어 완역 · 비공식
+  - Spotify 청취 이력에서 장르 사이 전이를 추정한 Sanna Passino 외의 2021년 논문을 초록부터 결론까지 옮겼다. 원문 그림 8장, 표 4개, 수식 14개와 참고문헌을 싣는다.
+  - [문서 페이지](https://belorin.github.io/notes/where-to-next-ko/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/where-to-next-ko.md)
 
 ## 독서 문화
 
