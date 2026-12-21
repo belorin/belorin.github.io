@@ -2,12 +2,12 @@
 
 > 자동 생성 문서 카드. 직접 수정하지 않는다. 판단은 반드시 아래 원고의 해당 절 본문을 읽고 한다.
 
-- id: `ai-homo-ludens` · 분류: AI와 사회 · 공개 · 원고: [wiki/ai-homo-ludens.md](../../../wiki/ai-homo-ludens.md) · 15,760자 · 절 16개
+- id: `ai-homo-ludens` · 분류: AI와 사회 · 공개 · 원고: [wiki/ai-homo-ludens.md](../../../wiki/ai-homo-ludens.md) · 15,973자 · 절 16개
 - 별칭: AI 놀이 문화사, AI와 호모 루덴스, 놀 수 있는 규모의 민주화, 범용 놀이 매체, 그럴싸 장치, 일상의 Lean
 - 요약: 2015~2026년 AI 놀이 문화의 선별 연표, 놀이 규모의 민주화와 범용 놀이 매체, 재미의 진정성과 결과물의 타당성, 표현과 전문성의 괴리, 일상의 Lean을 통한 탐구 검증을 논한다.
 - 태그: AI, 놀이, 호모 루덴스, 프롬프트 문화, 재미, 그럴싸함, 검증
 - 수정일: 2026-12-21 · 실제 증보일: 2026-12-21 · 검토: needs_review
-- 관련 문서: `ai-mediated-human-change`, `human-authorship-creator-preference`, `source-grounded-work-principles`, `llm-disempowerment-patterns`, `taste-slop-mass-production`
+- 관련 문서: `ai-mediated-human-change`, `human-authorship-creator-preference`, `source-grounded-work-principles`, `llm-disempowerment-patterns`, `taste-slop-mass-production`, `humanities-lean`
 
 ## 절 목차
 
@@ -28,8 +28,8 @@
 - 놀이의 해방과 놀이의 포획 · L112–116 · 360자 · `eef58171` — 생성에 따르는 작은 놀라움이 반복 사용을 유발할 수 있고, 기업은 체류 시간이나 사용량을 늘릴 유인을 가진다.
 - 그럴싸 장치: 표현의 해방과 지식 판별의 변화 · L118–126 · 1,052자 · `c381c016` — AI는 누구에게나 전문적인 외형을 만들어 주는 그럴싸 장치이기도 하다.
 - 놀이의 진정성과 결과물의 진정성 · L128–132 · 482자 · `5fc800a3` — 재미있었는가, 새로운 사실을 확인했는가, 좋은 작품인가, 학문적으로 독창적인가, 실제로 유용한가에는 각기 다른 증거가 필요하다.
-- 일상의 Lean: 탐구의 근본과 핵심을 확인하기 · L134–161 · 1,528자 · `d12346cd` — 수학적 형식 증명을 검증하는 Lean에 비유하여 일상적 탐구를 검증하는 도구를 생각할 수 있다.
-- 자료의 한계와 후속 기록 · L163–165 · 328자 · `4c635012` — 2026년 12월까지의 선별 연표다.
+- 일상의 Lean: 탐구의 근본과 핵심을 확인하기 · L134–163 · 1,741자 · `83f325a3` — 수학적 형식 증명을 검증하는 Lean에 비유하여 일상적 탐구를 검증하는 도구를 생각할 수 있다.
+- 자료의 한계와 후속 기록 · L165–167 · 328자 · `4c635012` — 2026년 12월까지의 선별 연표다.
 
 ## 장부에 기록된 반영 지식
 

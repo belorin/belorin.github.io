@@ -304,7 +304,7 @@
 
 ## 철학
 
-- **[들뢰즈: 생성과 새로운 것의 철학](wiki/deleuze-becoming-new.md)** · 별칭: 들뢰즈와 생성, 들뢰즈와 미래, 들뢰즈 독서 경로 · 수정: 2026-11-27 · 검토: 개념 종합·현재 적용 해석 포함
+- **[들뢰즈: 생성과 새로운 것의 철학](wiki/deleuze-becoming-new.md)** · 별칭: 들뢰즈와 생성, 들뢰즈와 미래, 들뢰즈 독서 경로 · 수정: 2026-12-21 · 검토: 개념 종합·현재 적용 해석 포함
   - 고정된 미래상보다 문제·생성·배치의 문법을 남긴 들뢰즈를 2026년의 렌즈로 읽고, 『디알로그』·『천 개의 고원』·통제사회로 이어지는 독서 경로를 정리한다.
   - [문서 페이지](https://belorin.github.io/notes/deleuze-becoming-new/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/deleuze-becoming-new.md)
 - **[차이, 문제, 역사: 『차이와 반복』의 부정 비판과 피비린내 나는 긍정](wiki/deleuze-negation-history.md)** · 별칭: 들뢰즈와 부정, 피비린내와 잔혹함, 차이와 반복의 역사론 · 수정: 2026-12-17 · 검토: 원문 대조 기반 해설·외부 재검토 필요
@@ -355,7 +355,7 @@
 - **[세계는 하나의 극장이다: 배역과 가면에서 주체의 생성까지](wiki/theatrum-mundi-philosophy.md)** · 별칭: 세계극장론, Theatrum Mundi, 세계는 하나의 극장, 들뢰즈 극화의 방법, 페르소나와 가면 · 수정: 2026-12-16 · 검토: 독립 원고 · 내부 총합
   - 플라톤·스토아·중세·셰익스피어부터 홉스·스미스·니체·융·고프먼·들뢰즈·버틀러까지 세계극장의 구조 변화를 추적한다.
   - [문서 페이지](https://belorin.github.io/notes/theatrum-mundi-philosophy/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/theatrum-mundi-philosophy.md)
-- **[철학책의 숲과 AI의 지도: 결론을 아는 것과 읽어 나가는 것](wiki/philosophy-reading-ai-map.md)** · 별칭: 철학책의 숲, 철학책과 AI 요약, 철학책의 숲과 AI의 지도 · 수정: 2026-12-17 · 검토: 내부 총합 · 해석과 독해 사례 중심
+- **[철학책의 숲과 AI의 지도: 결론을 아는 것과 읽어 나가는 것](wiki/philosophy-reading-ai-map.md)** · 별칭: 철학책의 숲, 철학책과 AI 요약, 철학책의 숲과 AI의 지도 · 수정: 2026-12-21 · 검토: 내부 총합 · 해석과 독해 사례 중심
   - 철학책의 결론을 아는 일과 문장의 순서를 따라 읽는 일을 구별하고, 『차이와 반복』의 두 독해를 통해 AI 해설이 어디까지 도움이 되는지 살핀다.
   - [문서 페이지](https://belorin.github.io/notes/philosophy-reading-ai-map/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/philosophy-reading-ai-map.md)
 - **[아렌트는 원자시대를 어디에서 다뤘나: 『인간의 조건』에서 우주 정복까지](wiki/arendt-modern-world-space.md)** · 별칭: 아렌트의 원자시대, 슈뢰딩거의 날개 달린 사자 · 수정: 2026-12-17 · 검토: 『인간의 조건』 서문·후반부 주석과 1963년 에세이 대조
@@ -376,6 +376,9 @@
 - **[다음엔 어디로? 사용자 선호의 동적 모형](wiki/where-to-next-ko.md)** · 별칭: Where To Next?, 선호 전이 모형 · 수정: 2026-12-21 · 검토: 학술 논문 한국어 완역 · 비공식
   - Spotify 청취 이력에서 장르 사이 전이를 추정한 Sanna Passino 외의 2021년 논문을 초록부터 결론까지 옮겼다. 원문 그림 8장, 표 4개, 수식 14개와 참고문헌을 싣는다.
   - [문서 페이지](https://belorin.github.io/notes/where-to-next-ko/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/where-to-next-ko.md)
+- **[인문학의 Lean: 개념의 차이를 검증하고 생성하는 방법은 가능한가](wiki/humanities-lean.md)** · 별칭: 인문학 린, 인문학의 Lean, 개념체인, 사유의 순증분, 개념 치환 시험, 비평적 감산 · 수정: 2026-12-21 · 검토: 연구 구상 · 선행 연구 예비 대조 · 독창성 미확인
+  - 인문학적 성취의 순증분, 개념체인, 구조 중첩과 교차 이식, 비평적 감산을 선행 연구와 대조하고 계산 형이상학·계산 해석학·개념 지도학의 구현 및 한계와 후속 실험을 정리한다.
+  - [문서 페이지](https://belorin.github.io/notes/humanities-lean/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/humanities-lean.md)
 
 ## 독서 문화
 

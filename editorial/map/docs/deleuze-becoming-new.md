@@ -6,8 +6,8 @@
 - 별칭: 들뢰즈와 생성, 들뢰즈와 미래, 들뢰즈 독서 경로
 - 요약: 고정된 미래상보다 문제·생성·배치의 문법을 남긴 들뢰즈를 2026년의 렌즈로 읽고, 『디알로그』·『천 개의 고원』·통제사회로 이어지는 독서 경로를 정리한다.
 - 태그: 들뢰즈, 생성, 배치, 미래, 독서 경로
-- 수정일: 2026-11-27 · 실제 증보일: 2026-11-27 · 검토: needs_review
-- 관련 문서: `deleuze-negation-history`, `deleuze-control-marx-future`, `post-deleuze-novelty-thinkers`, `deleuze-number-intensity-spatium`, `freud-before-anti-oedipus`, `rhizomatic-agent-commons`, `theatrum-mundi-philosophy`, `punctum-test`
+- 수정일: 2026-12-21 · 실제 증보일: 2026-11-27 · 검토: needs_review
+- 관련 문서: `deleuze-negation-history`, `deleuze-control-marx-future`, `post-deleuze-novelty-thinkers`, `deleuze-number-intensity-spatium`, `freud-before-anti-oedipus`, `rhizomatic-agent-commons`, `theatrum-mundi-philosophy`, `punctum-test`, `humanities-lean`
 - 이 문서를 근거로 쓴 해석 원고: `where-novelty-comes-from`
 
 ## 절 목차

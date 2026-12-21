@@ -15,7 +15,7 @@
     "wiki/manifest.json",
     "wiki/relations.json"
   ],
-  "edge_count": 1211,
+  "edge_count": 1219,
   "edges": [
     {
       "from": "living-notes",
@@ -1418,6 +1418,12 @@
     {
       "from": "deleuze-becoming-new",
       "to": "punctum-test",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "deleuze-becoming-new",
+      "to": "humanities-lean",
       "type": "related_to",
       "basis": "manifest.related"
     },
@@ -6354,6 +6360,12 @@
       "basis": "manifest.related"
     },
     {
+      "from": "source-grounded-work-principles",
+      "to": "humanities-lean",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
       "from": "war-human-capital-long-loss",
       "to": "russia-ukraine-war-endurance",
       "type": "related_to",
@@ -6512,6 +6524,12 @@
     {
       "from": "philosophy-reading-ai-map",
       "to": "arendt-modern-world-space",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "philosophy-reading-ai-map",
+      "to": "humanities-lean",
       "type": "related_to",
       "basis": "manifest.related"
     },
@@ -6986,6 +7004,36 @@
     {
       "from": "ai-homo-ludens",
       "to": "taste-slop-mass-production",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "ai-homo-ludens",
+      "to": "humanities-lean",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "humanities-lean",
+      "to": "ai-homo-ludens",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "humanities-lean",
+      "to": "source-grounded-work-principles",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "humanities-lean",
+      "to": "philosophy-reading-ai-map",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "humanities-lean",
+      "to": "deleuze-becoming-new",
       "type": "related_to",
       "basis": "manifest.related"
     },

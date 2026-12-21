@@ -3,7 +3,7 @@
 > 자동 생성(`scripts/build-wiki-map.mjs`). 직접 수정하지 않는다. 편집 장부(`editorial/ingestions/`)의 기록을 뒤집은 것이며 새 요약을 담지 않는다.
 > **통째로 읽지 말고 낱말로 검색한다.** 검색에 걸리지 않았다고 미반영이라고 단정하지 않는다. 장부 도입 이전 원고는 여기 없으므로 문서 카드의 절 목차로도 찾는다. 반영 여부의 최종 판정은 해당 절 본문을 읽고 한다.
 
-장부 지식 항목 2154개 · 형식: 표제 → `문서` § 절 · `처리 배치`
+장부 지식 항목 2170개 · 형식: 표제 → `문서` § 절 · `처리 배치`
 
 ## 보류 항목 (59)
 
@@ -696,7 +696,7 @@
 - 창간호 첫 글의 제목 수정 → `dushu-1979-reading-without-forbidden-zones` § 원고의 제목과 잡지의 첫머리 · `ing-20261217-dushu-rinser-fosse`
 - 금서 목록에서 독자의 자유로 → `dushu-1979-reading-without-forbidden-zones` § 책을 다시 파는 일과 읽을 권리 · `ing-20261217-dushu-rinser-fosse`
 
-## 철학 (188)
+## 철학 (204)
 
 분류는 첫 반영 문서 기준이다. 여러 분야에 걸친 항목은 한 분류에만 실리므로 분류로 범위를 좁히지 말고 검색한다.
 
@@ -888,6 +888,22 @@
 - 탈노동의 권리와 채권자 비유의 구호 → `world-care-manifesto` § 하나. 찌르는 말; `world-care-manifesto` § 외칠 말; `world-care-political-economy` § 구호에 담긴 비유 · `ing-20261221-world-care-realignment`
 - AI 지구 복원 사고실험과 복원 기준 시점 → `world-care` § 복원은 어느 시점으로 돌아가는 것인가 · `ing-20261221-world-care-realignment`
 - 돌봄의 개방적 정의와 대상 사이의 가치 충돌 → `world-care` § 정의의 개방성과 당장의 과제 · `ing-20261221-world-care-realignment`
+- 탐구의 순증분과 개념의 분해능 → `humanities-lean` § 탐구의 순증분과 개념의 분해능 · `ing-20261221-humanities-lean`
+- 개념체인의 재귀적 정의와 종결 문제 → `humanities-lean` § 개념체인: 정의의 재귀적 분해 · `ing-20261221-humanities-lean`
+- 명료화가 철학적 창조를 대체할 위험 → `humanities-lean` § 명료화의 함정: 비트겐슈타인과 들뢰즈 · `ing-20261221-humanities-lean`
+- 구조 중첩과 네 층위의 차이 → `humanities-lean` § 분해에서 구조 중첩으로 · `ing-20261221-humanities-lean`
+- 교차 이식과 비대칭적 변형 가능성 → `humanities-lean` § 차이의 교차 이식과 연쇄적 변형 · `ing-20261221-humanities-lean`
+- 생산성과 놀이 중심의 시간 가치 비교 → `humanities-lean` § 사례: 생산성에서 놀이로의 이동 · `ing-20261221-humanities-lean`
+- 개념 치환 시험과 비평적 감산의 한계 → `humanities-lean` § 인터넷 글을 비평하는 연산 · `ing-20261221-humanities-lean`
+- 구조 매핑과 대응 가능·불가능 차이 → `humanities-lean` § 구조 매핑과 차이의 정렬 · `ing-20261221-humanities-lean`
+- 개념 혼성과 계산 창의성 → `humanities-lean` § 개념 혼성과 계산 창의성 · `ing-20261221-humanities-lean`
+- 개념 공학과 건설적 비교철학 → `humanities-lean` § 개념 공학과 건설적 비교철학 · `ing-20261221-humanities-lean`
+- 논증 마이닝과 기존 도구 → `humanities-lean` § 논증 마이닝과 비평 도구 · `ing-20261221-humanities-lean`
+- 계산 형이상학과 양상 붕괴 사례 → `humanities-lean` § 계산 형이상학 · `ing-20261221-humanities-lean`
+- 계산 해석학의 반복적 형식화 → `humanities-lean` § 계산 해석학 · `ing-20261221-humanities-lean`
+- 개념 지도학과 발견·검사의 구별 → `humanities-lean` § 개념 지도학과 디지털 철학 · `ing-20261221-humanities-lean`
+- 자기 검증으로 독창성 가설 철회 → `humanities-lean` § 첫 자기 검증: 관념의 감소와 지식의 증가 · `ing-20261221-humanities-lean`
+- 차이 생성과 유효성의 검증 및 후속 실험 → `humanities-lean` § 남은 문제와 다음 실험 · `ing-20261221-humanities-lean`
 
 ## 사회와 제도 (182)
 

@@ -6,7 +6,7 @@
     "wiki/manifest.json",
     "wiki/relations.json"
   ],
-  "document_count": 301,
+  "document_count": 302,
   "documents": [
     {
       "id": "living-notes",
@@ -1127,7 +1127,7 @@
       "published": true,
       "review_state": "needs_review",
       "review_label": "개념 종합·현재 적용 해석 포함",
-      "last_updated_on": "2026-11-27",
+      "last_updated_on": "2026-12-21",
       "last_enriched_on": "2026-11-27",
       "last_enriched_note": "explicitly_recorded",
       "related_ids": [
@@ -1138,7 +1138,8 @@
         "freud-before-anti-oedipus",
         "rhizomatic-agent-commons",
         "theatrum-mundi-philosophy",
-        "punctum-test"
+        "punctum-test",
+        "humanities-lean"
       ],
       "markdown_url": "https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/deleuze-becoming-new.md",
       "github_url": "https://github.com/belorin/belorin.github.io/blob/main/wiki/deleuze-becoming-new.md",
@@ -9177,7 +9178,8 @@
       "related_ids": [
         "flying-house-bgm-restoration-log",
         "coding-agent-year-tools-and-principles",
-        "ai-homo-ludens"
+        "ai-homo-ludens",
+        "humanities-lean"
       ],
       "markdown_url": "https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/source-grounded-work-principles.md",
       "github_url": "https://github.com/belorin/belorin.github.io/blob/main/wiki/source-grounded-work-principles.md",
@@ -9477,13 +9479,14 @@
       "published": true,
       "review_state": "needs_review",
       "review_label": "내부 총합 · 해석과 독해 사례 중심",
-      "last_updated_on": "2026-12-17",
+      "last_updated_on": "2026-12-21",
       "last_enriched_on": "2026-12-16",
       "last_enriched_note": "explicitly_recorded",
       "related_ids": [
         "editing-principles",
         "theatrum-mundi-philosophy",
-        "arendt-modern-world-space"
+        "arendt-modern-world-space",
+        "humanities-lean"
       ],
       "markdown_url": "https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/philosophy-reading-ai-map.md",
       "github_url": "https://github.com/belorin/belorin.github.io/blob/main/wiki/philosophy-reading-ai-map.md",
@@ -10678,12 +10681,53 @@
         "human-authorship-creator-preference",
         "source-grounded-work-principles",
         "llm-disempowerment-patterns",
-        "taste-slop-mass-production"
+        "taste-slop-mass-production",
+        "humanities-lean"
       ],
       "markdown_url": "https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/ai-homo-ludens.md",
       "github_url": "https://github.com/belorin/belorin.github.io/blob/main/wiki/ai-homo-ludens.md",
       "page_url": "https://belorin.github.io/notes/ai-homo-ludens/",
       "app_url": "https://belorin.github.io/#ai-homo-ludens"
+    },
+    {
+      "id": "humanities-lean",
+      "title": "인문학의 Lean: 개념의 차이를 검증하고 생성하는 방법은 가능한가",
+      "aliases": [
+        "인문학 린",
+        "인문학의 Lean",
+        "개념체인",
+        "사유의 순증분",
+        "개념 치환 시험",
+        "비평적 감산"
+      ],
+      "category": "철학",
+      "tags": [
+        "인문학의 Lean",
+        "개념체인",
+        "개념 혼성",
+        "구조 매핑",
+        "개념 공학",
+        "철학적 창조",
+        "비평",
+        "계산 해석학"
+      ],
+      "summary": "인문학적 성취의 순증분, 개념체인, 구조 중첩과 교차 이식, 비평적 감산을 선행 연구와 대조하고 계산 형이상학·계산 해석학·개념 지도학의 구현 및 한계와 후속 실험을 정리한다.",
+      "published": true,
+      "review_state": "needs_review",
+      "review_label": "연구 구상 · 선행 연구 예비 대조 · 독창성 미확인",
+      "last_updated_on": "2026-12-21",
+      "last_enriched_on": "2026-12-21",
+      "last_enriched_note": "explicitly_recorded",
+      "related_ids": [
+        "ai-homo-ludens",
+        "source-grounded-work-principles",
+        "philosophy-reading-ai-map",
+        "deleuze-becoming-new"
+      ],
+      "markdown_url": "https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/humanities-lean.md",
+      "github_url": "https://github.com/belorin/belorin.github.io/blob/main/wiki/humanities-lean.md",
+      "page_url": "https://belorin.github.io/notes/humanities-lean/",
+      "app_url": "https://belorin.github.io/#humanities-lean"
     }
   ]
 }

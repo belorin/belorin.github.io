@@ -7,7 +7,7 @@
 - 요약: 가공물이 기준이 되어 결과물로 결과물을 검증하는 순환을 피하는 원칙. 원본 기준 좌표, 독립 사례 측정, 가장 싼 확인, 출처 추적, 불변식 검사, 증상 군집 규칙, 사람 판정의 증거화, 수치 출처 표시를 하나의 바탕에서 정리한다.
 - 태그: 작업 원칙, 검증, 순환 검증, 원본, 출처 추적, 불변식, AI 협업, 복원, 데이터 분석
 - 수정일: 2026-12-21 · 실제 증보일: 2026-12-13 · 검토: needs_review
-- 관련 문서: `flying-house-bgm-restoration-log`, `coding-agent-year-tools-and-principles`, `ai-homo-ludens`
+- 관련 문서: `flying-house-bgm-restoration-log`, `coding-agent-year-tools-and-principles`, `ai-homo-ludens`, `humanities-lean`
 
 ## 절 목차
 

@@ -6,8 +6,8 @@
 - 별칭: 철학책의 숲, 철학책과 AI 요약, 철학책의 숲과 AI의 지도
 - 요약: 철학책의 결론을 아는 일과 문장의 순서를 따라 읽는 일을 구별하고, 『차이와 반복』의 두 독해를 통해 AI 해설이 어디까지 도움이 되는지 살핀다.
 - 태그: 철학 독서, AI, 비트겐슈타인, 들뢰즈, 차이와 반복, 요약
-- 수정일: 2026-12-17 · 실제 증보일: 2026-12-16 · 검토: needs_review
-- 관련 문서: `editing-principles`, `theatrum-mundi-philosophy`, `arendt-modern-world-space`
+- 수정일: 2026-12-21 · 실제 증보일: 2026-12-16 · 검토: needs_review
+- 관련 문서: `editing-principles`, `theatrum-mundi-philosophy`, `arendt-modern-world-space`, `humanities-lean`
 
 ## 절 목차
 
