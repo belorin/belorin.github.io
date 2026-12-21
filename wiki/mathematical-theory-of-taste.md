@@ -350,6 +350,8 @@ LLM의 임베딩·가중치·주의·비선형 연산은 문맥에 차등 반응
 
 취향의 선행 연구로 실험미학, 수리미학, 수리적 선호이론, 취향 사회학, 계산미학이 있다. [Computing Aesthetic Taste (2026)](https://doi.org/10.1016/j.copsyc.2026.102429)는 고차원 취향공간의 복원이라는 연구 방향을 제시하는 리뷰로 소개됐다. [A Theoretical Framework for How We Learn Aesthetic Values (2020)](https://doi.org/10.3389/fnhum.2020.00345), [Aesthetic Preference for Art (2021)](https://doi.org/10.1038/s41562-021-01124-6), [Modelling Individual Aesthetic Judgements over Time (2023)](https://pmc.ncbi.nlm.nih.gov/articles/PMC10725758/), [Beauty Is in the Eye of Your Cohort (2025)](https://doi.org/10.1016/j.cognition.2024.106036)은 미적 학습과 개인차·가중치·시간 변화를 조사하는 후보 문헌이다. [Ambiguity under Growing Awareness](https://www.sciencedirect.com/science/article/pii/S0022053121000739)는 인지하지 못했던 가능성의 등장과 의사결정 공간 확장을 비교할 자료다.
 
+이 목록과 별도로 원문을 확인한 [《다음엔 어디로?》 한국어 번역](./where-to-next-ko.md)은 실제 소비 기록의 장르별 비중에서 방향 있는 전이행렬을 추정한 연구다. 논문의 상태는 장르별 청취량의 분포이고 전이행렬은 사용자 전체가 공유한다. 개인마다 무엇을 새로 구별할 수 있게 되는지나 어떤 경험이 그 변화를 일으킨 것인지는 별도로 다뤄야 한다.
+
 위상적 사회선택이론은 연속성·대칭성·만장일치 보존 등 조건을 만족하는 선호 통합의 존재를 연구한다. Chichilnisky–Heal의 결과는 특정 가정 아래 공간의 축약 가능성과 통합 가능성을 연결한다. 2024년 Higher Social Choice는 전역 통합이 어려운 경우 국소 규칙에 관한 연구로 소개됐다. 개인·모델의 다수성을 하나로 합치는 문제의 선례로 검토할 가치가 있으나 정확한 정리의 가정부터 원문으로 확인해야 한다. 이 조사로 취향수리학 전체의 독창성을 확정할 수는 없다.
 
 ## 18. 증명과 인간적 해석, 그리고 연구의 외부 판정

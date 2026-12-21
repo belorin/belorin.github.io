@@ -7253,7 +7253,8 @@
         "taste-calculator-foundations",
         "taste-calculator-adapter",
         "taste-calculator-style-algebra",
-        "taste-paths"
+        "taste-paths",
+        "where-to-next-ko"
       ],
       "aliases": [
         "수리취향학",
@@ -10024,10 +10025,38 @@
       ],
       "source": "내부 총합·수학적 사고실험",
       "related": [
-        "mathematical-theory-of-taste"
+        "mathematical-theory-of-taste",
+        "where-to-next-ko"
       ],
       "aliases": [
         "취향의 길"
+      ],
+      "review_state": "needs_review",
+      "last_enriched_on": "2026-12-21"
+    },
+    {
+      "id": "where-to-next-ko",
+      "path": "wiki/where-to-next-ko.md",
+      "publish": true,
+      "order": 300,
+      "title": "다음엔 어디로? 사용자 선호의 동적 모형",
+      "category": "철학",
+      "status": "학술 논문 한국어 완역 · 비공식",
+      "updated": "2026-12-21",
+      "summary": "Spotify 청취 이력에서 장르 사이 전이를 추정한 Sanna Passino 외의 2021년 논문을 초록부터 결론까지 옮겼다. 원문 그림 8장, 표 4개, 수식 14개와 참고문헌을 싣는다.",
+      "tags": [
+        "취향수리학",
+        "음악 추천",
+        "전이행렬"
+      ],
+      "source": "공개 논문 원문 번역 · CC BY 4.0",
+      "related": [
+        "taste-paths",
+        "mathematical-theory-of-taste"
+      ],
+      "aliases": [
+        "Where To Next?",
+        "선호 전이 모형"
       ],
       "review_state": "needs_review",
       "last_enriched_on": "2026-12-21"
