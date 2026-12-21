@@ -1,0 +1,39 @@
+{
+  "id": "2024-sanan-salju-may-gwangju",
+  "kind": "production",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-001931"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "5월 광주 공연에 관한 회고. 출연자 교체가 언급되어 제주·10월 명부를 적용하지 않음. 일자·장소·횟수 미상. https://www.hankookilbo.com/news/article/A2024102514570001670"
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "id": "2024-sanan-salju-may-gwangju-1",
+      "date": "2024-05",
+      "title": "사난살주",
+      "genre": "theatre",
+      "production_id": "2024-sanan-salju-may-gwangju",
+      "session_number": 1,
+      "session_count_unknown": true,
+      "ensemble_ids": [
+        "2024-sanan-salju-cast"
+      ],
+      "work_ids": [
+        "sanan-salju"
+      ],
+      "venue_ids": [],
+      "performance_status": "held_reported",
+      "citation_id": "cite-001"
+    }
+  ]
+}

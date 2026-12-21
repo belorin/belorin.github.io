@@ -1,0 +1,49 @@
+{
+  "id": "yeosu-gugak-regular-43",
+  "kind": "production",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-001898"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "여수시립국악단 연혁 2023-10-26 항목. 연혁에는 만남, 공연장에는 조우. 날짜와 번호 일치 대조 자료 https://www.yeulmaru.org/performance/v/?cate02=&d_info01=2023&d_info02=10&u=1024 명부·개별 실연 미확인."
+        },
+        "venue_source": {
+          "kind": "url",
+          "source_id": "src-001914"
+        },
+        "time_source": {
+          "kind": "url",
+          "source_id": "src-001914"
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "id": "yeosu-gugak-regular-43-1",
+      "production_id": "yeosu-gugak-regular-43",
+      "date": "2023-10-26",
+      "time": "19:00",
+      "title": "여수시립국악단 제43회 정기공연 — 조우",
+      "session_number": 1,
+      "ensemble_ids": [
+        "yeosu-city-gugak"
+      ],
+      "work_ids": [],
+      "venue": "GS칼텍스 예울마루 대극장",
+      "venue_ids": [
+        "yeulmaru-grand"
+      ],
+      "genre": "music",
+      "series_number": "제43회 정기공연",
+      "performance_status": "historical_schedule_unverified",
+      "citation_id": "cite-001"
+    }
+  ]
+}

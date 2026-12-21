@@ -1,0 +1,49 @@
+{
+  "id": "yeosu-choir-regular-81",
+  "kind": "production",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-001897"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "여수시립합창단 연혁 2022-11-10 항목. 대조 자료 https://www.yeosu.go.kr/tour/culture_festa/month_event?idx=1209&mode=view 명부·개별 실연 미확인."
+        },
+        "venue_source": {
+          "kind": "url",
+          "source_id": "src-001912"
+        },
+        "time_source": {
+          "kind": "url",
+          "source_id": "src-001912"
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "id": "yeosu-choir-regular-81-1",
+      "production_id": "yeosu-choir-regular-81",
+      "date": "2022-11-10",
+      "time": "19:30",
+      "title": "여수시립합창단 제81회 정기연주회 — 천지창조",
+      "session_number": 1,
+      "ensemble_ids": [
+        "yeosu-city-choir"
+      ],
+      "work_ids": [],
+      "venue": "GS칼텍스 예울마루 대극장",
+      "venue_ids": [
+        "yeulmaru-grand"
+      ],
+      "genre": "music",
+      "series_number": "제81회 정기연주회",
+      "performance_status": "historical_schedule_unverified",
+      "citation_id": "cite-001"
+    }
+  ]
+}

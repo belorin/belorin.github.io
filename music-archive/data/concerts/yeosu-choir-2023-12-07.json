@@ -1,0 +1,53 @@
+{
+  "id": "yeosu-choir-2023-12-07",
+  "kind": "production",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-001897"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "여수시립합창단·여수시립국악단 연혁 2023-12-07 항목. 두 단체 연혁에 같은 날짜로 등재 대조 자료 https://yeosucc.or.kr/menu.es?mid=a30902000000 추가 근거 https://www.yeulmaru.org/performance/v/?cate02=&d_info01=2023&d_info02=12&u=1046 명부·개별 실연 미확인."
+        },
+        "venue_source": {
+          "kind": "url",
+          "source_id": "src-001915"
+        },
+        "time_source": {
+          "kind": "url",
+          "source_id": "src-001915"
+        },
+        "ensemble_source": {
+          "kind": "url",
+          "source_id": "src-001898"
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "id": "yeosu-choir-2023-12-07-1",
+      "production_id": "yeosu-choir-2023-12-07",
+      "date": "2023-12-07",
+      "time": "19:30",
+      "title": "여수시립합창단·여수시립국악단 예술단 송년음악회 섬섬여수",
+      "session_number": 1,
+      "ensemble_ids": [
+        "yeosu-city-choir",
+        "yeosu-city-gugak"
+      ],
+      "work_ids": [],
+      "venue": "GS칼텍스 예울마루 대극장",
+      "venue_ids": [
+        "yeulmaru-grand"
+      ],
+      "genre": "music",
+      "performance_status": "historical_schedule_unverified",
+      "citation_id": "cite-001"
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "id": "yeosu-choir-regular-80",
+  "kind": "production",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-001897"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "여수시립합창단 연혁 2022-05-19 항목. 대조 자료 https://biz.heraldcorp.com/article/2867335 명부·개별 실연 미확인."
+        },
+        "venue_source": {
+          "kind": "url",
+          "source_id": "src-001911"
+        },
+        "time_source": {
+          "kind": "url",
+          "source_id": "src-001911"
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "id": "yeosu-choir-regular-80-1",
+      "production_id": "yeosu-choir-regular-80",
+      "date": "2022-05-19",
+      "time": "19:30",
+      "title": "여수시립합창단 제80회 정기연주회 — 오월이 전하는 꽃비 (진해루의 결의)",
+      "session_number": 1,
+      "ensemble_ids": [
+        "yeosu-city-choir"
+      ],
+      "work_ids": [],
+      "venue": "GS칼텍스 예울마루 대극장",
+      "venue_ids": [
+        "yeulmaru-grand"
+      ],
+      "genre": "music",
+      "series_number": "제80회 정기연주회",
+      "performance_status": "historical_schedule_unverified",
+      "citation_id": "cite-001"
+    }
+  ]
+}

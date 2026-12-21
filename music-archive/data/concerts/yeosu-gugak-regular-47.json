@@ -1,0 +1,49 @@
+{
+  "id": "yeosu-gugak-regular-47",
+  "kind": "production",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-001920"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "공개 일정 기준. 공지 90분(휴식 포함) 명부·개별 실연 미확인."
+        },
+        "venue_source": {
+          "kind": "url",
+          "source_id": "src-001920"
+        },
+        "time_source": {
+          "kind": "url",
+          "source_id": "src-001920"
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "id": "yeosu-gugak-regular-47-1",
+      "production_id": "yeosu-gugak-regular-47",
+      "date": "2025-11-13",
+      "time": "19:00",
+      "title": "여수시립국악단 제47회 정기공연 — 혼신 - 영웅을 위하여",
+      "session_number": 1,
+      "ensemble_ids": [
+        "yeosu-city-gugak"
+      ],
+      "work_ids": [],
+      "venue": "GS칼텍스 예울마루 대극장",
+      "venue_ids": [
+        "yeulmaru-grand"
+      ],
+      "genre": "music",
+      "series_number": "제47회 정기공연",
+      "performance_status": "historical_schedule_unverified",
+      "citation_id": "cite-001"
+    }
+  ]
+}

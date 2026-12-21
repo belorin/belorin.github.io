@@ -7100,6 +7100,29 @@
       "name": "Incompatible Yet One 공개 출연진 (2005-10-19)",
       "type": "project_cast",
       "note": "해당 제작에 기명된 부분 명단. 고정 단체 소속 미확인."
+    },
+    {
+      "id": "yeosu-city-choir",
+      "name": "여수시립합창단",
+      "type": "choir",
+      "region": "여수"
+    },
+    {
+      "id": "yeosu-city-gugak",
+      "name": "여수시립국악단",
+      "type": "orchestra",
+      "region": "여수"
+    },
+    {
+      "id": "2024-sanan-salju-cast",
+      "name": "2024 사난살주 출연진",
+      "type": "project_cast",
+      "note": "공연별 명부를 위한 제작 단위. 상설 단체 소속이나 회차 간 동일 출연을 뜻하지 않음."
+    },
+    {
+      "id": "theatre-play-hwansang",
+      "name": "극단 play 환상",
+      "type": "theatre"
     }
   ],
   "ensemble_relations": [
@@ -19909,6 +19932,20 @@
       "author": "극단한강 공동창작",
       "composer": null,
       "genre": "theatre"
+    },
+    {
+      "id": "sanan-salju",
+      "title": "사난살주",
+      "author": null,
+      "composer": null,
+      "genre": "theatre"
+    },
+    {
+      "id": "to-my-lennon",
+      "title": "나의 레논에게",
+      "author": "김민선",
+      "composer": null,
+      "genre": "theatre"
     }
   ],
   "roster_ids": [
@@ -20784,7 +20821,11 @@
     "2022-10-07-muse-48017ecf46df-cast-5",
     "2026-muse-0732b045a444-cast",
     "2005-10-19-muse-b9cc5268b5a4-cast",
-    "2005-10-19-muse-47c12e8d2419-cast"
+    "2005-10-19-muse-47c12e8d2419-cast",
+    "2024-sanan-salju-jeju-cast",
+    "2024-sanan-salju-oct-gwangju-cast",
+    "2024-sanan-salju-seoul-cast",
+    "2026-to-my-lennon-cast"
   ],
   "persons": [],
   "production_credit_ids": [
@@ -22897,7 +22938,11 @@
     "2023-12-16-muse-67064e9d8a72",
     "2017-09-03-muse-c621e2a0f86f",
     "2023-02-05-muse-4f4771ce4a37",
-    "2022-05-14-muse-667b2960f1d1"
+    "2022-05-14-muse-667b2960f1d1",
+    "2024-sanan-salju-jeju",
+    "2024-sanan-salju-oct-gwangju",
+    "2024-sanan-salju-seoul",
+    "2026-to-my-lennon"
   ],
   "career_events": [
     {
@@ -25805,6 +25850,132 @@
         }
       ],
       "note": "1950년대 표의 장소명. 현대 시설과의 물리적 동일성 및 정확한 주소 별도 확인."
+    },
+    {
+      "id": "yeulmaru-grand",
+      "name": "GS칼텍스 예울마루 대극장",
+      "kind": "hall",
+      "parent_id": null,
+      "aliases": [],
+      "address": null,
+      "latitude": null,
+      "longitude": null,
+      "opened_on": null,
+      "closed_on": null,
+      "seat_capacity": null,
+      "sources": [
+        {
+          "url": "https://yeosucc.or.kr/menu.es?mid=a30902000000",
+          "label": "공연장 표기",
+          "accessed_on": "2026-12-21"
+        }
+      ],
+      "name_history": []
+    },
+    {
+      "id": "yeulmaru-small",
+      "name": "GS칼텍스 예울마루 소극장",
+      "kind": "hall",
+      "parent_id": null,
+      "aliases": [],
+      "address": null,
+      "latitude": null,
+      "longitude": null,
+      "opened_on": null,
+      "closed_on": null,
+      "seat_capacity": null,
+      "sources": [
+        {
+          "url": "https://www.yeulmaru.org/performance/v/?u=1264",
+          "label": "공연장 표기",
+          "accessed_on": "2026-12-21"
+        }
+      ],
+      "name_history": []
+    },
+    {
+      "id": "jeju-culture-small",
+      "name": "제주문예회관 소극장",
+      "kind": "hall",
+      "parent_id": null,
+      "aliases": [],
+      "address": null,
+      "latitude": null,
+      "longitude": null,
+      "opened_on": null,
+      "closed_on": null,
+      "seat_capacity": null,
+      "sources": [
+        {
+          "url": "https://m.seoul.co.kr/news/society/accident/2024/03/13/20240313500030",
+          "label": "공연장 표기",
+          "accessed_on": "2026-12-21"
+        }
+      ],
+      "name_history": []
+    },
+    {
+      "id": "gj-daegun-culture",
+      "name": "광주 교구청 대건문화관",
+      "kind": "hall",
+      "parent_id": null,
+      "aliases": [],
+      "address": null,
+      "latitude": null,
+      "longitude": null,
+      "opened_on": null,
+      "closed_on": null,
+      "seat_capacity": null,
+      "sources": [
+        {
+          "url": "https://www.hankookilbo.com/news/article/A2024102514570001670",
+          "label": "공연장 표기",
+          "accessed_on": "2026-12-21"
+        }
+      ],
+      "name_history": []
+    },
+    {
+      "id": "seoul-jeongdong-francis",
+      "name": "서울 정동 프란치스코 교육회관",
+      "kind": "hall",
+      "parent_id": null,
+      "aliases": [],
+      "address": null,
+      "latitude": null,
+      "longitude": null,
+      "opened_on": null,
+      "closed_on": null,
+      "seat_capacity": null,
+      "sources": [
+        {
+          "url": "https://www.catholicnews.co.kr/news/articleView.html?idxno=34045",
+          "label": "공연장 표기",
+          "accessed_on": "2026-12-21"
+        }
+      ],
+      "name_history": []
+    },
+    {
+      "id": "seoul-naon",
+      "name": "대학로 나온씨어터",
+      "kind": "hall",
+      "parent_id": null,
+      "aliases": [],
+      "address": null,
+      "latitude": null,
+      "longitude": null,
+      "opened_on": null,
+      "closed_on": null,
+      "seat_capacity": null,
+      "sources": [
+        {
+          "url": "https://stheater.or.kr/perform-ad/?bmode=view&idx=175331019&q=YToyOntzOjEyOiJrZXl3b3JkX3R5cGUiO3M6MzoiYWxsIjtzOjQ6InBhZ2UiO2k6NDt9&t=board",
+          "label": "공연장 표기",
+          "accessed_on": "2026-12-21"
+        }
+      ],
+      "name_history": []
     }
   ],
   "sources": {
