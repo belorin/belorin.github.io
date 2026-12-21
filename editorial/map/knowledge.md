@@ -3,7 +3,7 @@
 > 자동 생성(`scripts/build-wiki-map.mjs`). 직접 수정하지 않는다. 편집 장부(`editorial/ingestions/`)의 기록을 뒤집은 것이며 새 요약을 담지 않는다.
 > **통째로 읽지 말고 낱말로 검색한다.** 검색에 걸리지 않았다고 미반영이라고 단정하지 않는다. 장부 도입 이전 원고는 여기 없으므로 문서 카드의 절 목차로도 찾는다. 반영 여부의 최종 판정은 해당 절 본문을 읽고 한다.
 
-장부 지식 항목 2142개 · 형식: 표제 → `문서` § 절 · `처리 배치`
+장부 지식 항목 2154개 · 형식: 표제 → `문서` § 절 · `처리 배치`
 
 ## 보류 항목 (59)
 
@@ -67,7 +67,7 @@
 - 의료·기술 국제 비교 원표와 출처 URL 확인 → 반영 위치 없음 · `ing-20261220-world-care-medical-travel-tech-adoption` · pending — 기존 수치의 원출처 링크와 서지사항을 현재 확인할 수 없음
 - 생성 포스터 원본 이미지 이관 → 반영 위치 없음 · `ing-20261221-world-care-realignment` · pending — 원본 이미지 파일의 저장소 전송 미완료; 문구는 본문에 반영
 
-## AI와 사회 (353)
+## AI와 사회 (365)
 
 분류는 첫 반영 문서 기준이다. 여러 분야에 걸친 항목은 한 분류에만 실리므로 분류로 범위를 좁히지 말고 검색한다.
 
@@ -424,6 +424,18 @@
 - 비용과 반대 행동 두 축의 발언자 분포 → `ai-doom-sincerity-2026` § 분포 · `ing-20261216-ai-doom-sincerity`
 - AI 개발자 벙커 구매 보도의 확인 범위 → `ai-doom-sincerity-2026` § 벙커 보도는 무엇이 사실인가 · `ing-20261216-ai-doom-sincerity`
 - 원문 미확인 및 엇갈리는 주장 → `ai-doom-sincerity-2026` § 아직 확인하지 못한 것 · `ing-20261216-ai-doom-sincerity`
+- 놀 수 있는 규모의 민주화 → `ai-homo-ludens` § 노동력의 민주화와 놀 수 있는 규모의 변화 · `ing-20261221-ai-homo-ludens`
+- 호모 루덴스와 재미·놀이성의 개념 구별 → `ai-homo-ludens` § 호모 루덴스와 재미 연구 · `ing-20261221-ai-homo-ludens`
+- 2015~2026년 AI 놀이 문화 선별 연표 → `ai-homo-ludens` § AI 놀이의 문화사 연표: 2015~2026년 · `ing-20261221-ai-homo-ludens`
+- AI 사주·지브리 유행과 이용 지표의 한계 → `ai-homo-ludens` § 2025년: 범용 생성 도구가 대중적인 장난감이 되다 · `ing-20261221-ai-homo-ludens`
+- 전승되는 프롬프트와 자기 해석 놀이 → `ai-homo-ludens` § 프롬프트는 전승되는 놀이 규칙이다 · `ing-20261221-ai-homo-ludens`
+- AI 놀이 연구 및 비업무 사용과 오락 통계 구별 → `ai-homo-ludens` § 이미 연구된 놀이, 아직 충분히 분류되지 않은 놀이 · `ing-20261221-ai-homo-ludens`
+- 호모 프롬프투스의 창작 탐색 감소 가설 → `ai-homo-ludens` § 이미 연구된 놀이, 아직 충분히 분류되지 않은 놀이 · `ing-20261221-ai-homo-ludens`
+- 재미 이해·생산·놀이 가능성의 구별 → `ai-homo-ludens` § 재미를 이해하는 능력과 재미있는 도구 · `ing-20261221-ai-homo-ludens`
+- 놀이의 해방과 플랫폼 포획 → `ai-homo-ludens` § 놀이의 해방과 놀이의 포획 · `ing-20261221-ai-homo-ludens`
+- 그럴싸 장치와 사유의 발굴·위조 → `ai-homo-ludens` § 그럴싸 장치: 표현의 해방과 지식 판별의 변화 · `ing-20261221-ai-homo-ludens`
+- 경험과 결과물의 진정성 구별 → `ai-homo-ludens` § 놀이의 진정성과 결과물의 진정성 · `ing-20261221-ai-homo-ludens`
+- 일상의 Lean과 인문학 탐구 성취의 검증 → `ai-homo-ludens` § 일상의 Lean: 탐구의 근본과 핵심을 확인하기 · `ing-20261221-ai-homo-ludens`
 
 ## 문화와 역사 (254)
 

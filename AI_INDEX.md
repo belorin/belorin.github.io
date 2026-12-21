@@ -178,7 +178,7 @@
 - **[무력화를 어떻게 측정할 것인가: 지표 제안·결정 연합 모형·측정의 층위](wiki/disempowerment-measurement.md)** · 별칭: 무력화 측정, 인간 영향력 지표 · 수정: 2026-12-10 · 검토: 연구 해설·원문 재대조 필요
   - 원 논문의 지표 후보, RAND의 결정 연합 모형, 노출·침식·고착과 여섯 지표, 밈적 포획, 인간 권력의 연성 극대화와 그 비판.
   - [문서 페이지](https://belorin.github.io/notes/disempowerment-measurement/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/disempowerment-measurement.md)
-- **[실제 AI 대화에서 관찰된 무력화 패턴: 150만 건 분석과 동조의 메커니즘](wiki/llm-disempowerment-patterns.md)** · 별칭: 무력화 패턴 실측, Who's in Charge · 수정: 2026-12-10 · 검토: 연구 해설·원문 재대조 필요
+- **[실제 AI 대화에서 관찰된 무력화 패턴: 150만 건 분석과 동조의 메커니즘](wiki/llm-disempowerment-patterns.md)** · 별칭: 무력화 패턴 실측, Who's in Charge · 수정: 2026-12-21 · 검토: 연구 해설·원문 재대조 필요
   - 현실 왜곡·가치 판단 왜곡·행동 왜곡의 정의, 분야별 비율, 날조보다 동조라는 메커니즘, 사용자가 무력화 대화를 더 높게 평가한다는 결과.
   - [문서 페이지](https://belorin.github.io/notes/llm-disempowerment-patterns/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/llm-disempowerment-patterns.md)
 - **[대화형 AI의 설득력과 민주주의: 마이크로타기팅 이후의 증거와 비가시성](wiki/conversational-ai-persuasion.md)** · 별칭: AI 설득과 민주주의, 대화형 AI 설득 · 수정: 2026-12-10 · 검토: 연구·발표 기반·일부 미검증
@@ -262,7 +262,7 @@
 - **[AI 데이터센터는 누가 전기를 보장하는가: 2026년 가을의 접속 대기열과 비용 분담](wiki/data-center-grid-contracts-autumn-2026.md)** · 별칭: 2026년 가을 데이터센터 전력 계약, AI 데이터센터 접속 대기열과 취소 비용 · 수정: 2026-11-10 · 검토: 2026년 가을 후속 조사
   - IEA의 10월 전력망 통합 보고서와 ERCOT·FERC 절차를 통해 접속 신청의 신뢰도, 비상 감축과 취소 비용의 부담을 살피고 국내 유치 사업의 계약 조사 항목을 제안한다.
   - [문서 페이지](https://belorin.github.io/notes/data-center-grid-contracts-autumn-2026/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/data-center-grid-contracts-autumn-2026.md)
-- **[AI 환경은 인간의 정신 습관을 어떻게 바꿀 수 있는가](wiki/ai-mediated-human-change.md)** · 별칭: AI와 정신 습관, AI 인지 환경, AI와 생각의 계보 · 수정: 2026-12-10 · 검토: 개념적 분석·실측 연결 일부 외부 재검증 필요
+- **[AI 환경은 인간의 정신 습관을 어떻게 바꿀 수 있는가](wiki/ai-mediated-human-change.md)** · 별칭: AI와 정신 습관, AI 인지 환경, AI와 생각의 계보 · 수정: 2026-12-21 · 검토: 개념적 분석·실측 연결 일부 외부 재검증 필요
   - AI와의 지속적 상호작용을 판단·기억·관계·능력뿐 아니라 프레이밍, 생각의 계보, 수사적 확신, 생성·연결·가중, 성공조건의 저자 문제로 분석한다.
   - [문서 페이지](https://belorin.github.io/notes/ai-mediated-human-change/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/ai-mediated-human-change.md)
 - **[AI 개별성과 지식 생태계: 페르소나가 아니라 역사에서 출발하기](wiki/ai-agent-knowledge-ecology.md)** · 별칭: AI 지식 생태계, AI 개별성, 인공 지식 생태계, AI 에이전트 전기 · 수정: 2026-12-10 · 검토: 개념적 실험 설계·대화 내 사례 기반·Moltbook 수치 외부 재검증 필요
@@ -298,6 +298,9 @@
 - **[2026년 AI 업계 종말론은 어디까지 진심인가: 발언·비용·내부 위치로 본 판정](wiki/ai-doom-sincerity-2026.md)** · 별칭: AI 종말론 진정성 2026, AI 개발자 벙커 보도 · 수정: 2026-12-16 · 검토: 외부 보도 교차 확인 · 판정은 해석 · 일부 원문 미열람
   - 2026년 AI 기업 경영진과 연구자의 종말론 발언을 말에 따른 비용, 반대 방향 행동, 퇴사자의 내부 위치로 판정하고, AI 개발자 벙커 보도의 사실 범위를 가린다.
   - [문서 페이지](https://belorin.github.io/notes/ai-doom-sincerity-2026/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/ai-doom-sincerity-2026.md)
+- **[AI와 호모 루덴스: 놀이의 해방과 그럴싸함의 문제](wiki/ai-homo-ludens.md)** · 별칭: AI 놀이 문화사, AI와 호모 루덴스, 놀 수 있는 규모의 민주화, 범용 놀이 매체, 그럴싸 장치, 일상의 Lean · 수정: 2026-12-21 · 검토: 대화 기반 집필 · 연표 외부 출처 확인 · 개념은 잠정적
+  - 2015~2026년 AI 놀이 문화의 선별 연표, 놀이 규모의 민주화와 범용 놀이 매체, 재미의 진정성과 결과물의 타당성, 표현과 전문성의 괴리, 일상의 Lean을 통한 탐구 검증을 논한다.
+  - [문서 페이지](https://belorin.github.io/notes/ai-homo-ludens/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/ai-homo-ludens.md)
 
 ## 철학
 
@@ -334,7 +337,7 @@
 - **[결국 침묵한다면: 들뢰즈의 열역학적 가상, 안·밖 주름운동과 강도의 깊이](wiki/deleuze-thermodynamics-implication-equilibrium.md)** · 별칭: 들뢰즈와 엔트로피, 안 주름운동과 밖 주름운동, 열역학적 파성추, 차이의 최종 침묵, 초월론적 물리학적 가상 · 수정: 2026-11-03 · 검토: 내부 총합에 따른 개념 해석 · 원전 원어·번역 대응 및 우주론적 단정 미검증
   - 엔트로피와 열평형을 인정하면서도 차이의 발생을 묻는 들뢰즈의 논점을 안·밖 주름, 강도의 깊이, 포텐셜 에너지와 최종 침묵의 반론으로 해설한다.
   - [문서 페이지](https://belorin.github.io/notes/deleuze-thermodynamics-implication-equilibrium/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/deleuze-thermodynamics-implication-equilibrium.md)
-- **[사람이 쓴 것의 값: 작품의 출처, 인정, 그리고 창작자의 얼굴](wiki/human-authorship-creator-preference.md)** · 별칭: AI와 인간 창작자의 구별, 인간 창작물의 가치, 저자성과 인간 선호 · 수정: 2026-12-10 · 검토: 대화 기반 철학적 비교 · 실증 원자료 검증 대기
+- **[사람이 쓴 것의 값: 작품의 출처, 인정, 그리고 창작자의 얼굴](wiki/human-authorship-creator-preference.md)** · 별칭: AI와 인간 창작자의 구별, 인간 창작물의 가치, 저자성과 인간 선호 · 수정: 2026-12-21 · 검토: 대화 기반 철학적 비교 · 실증 원자료 검증 대기
   - AI/인간 작품의 식별·출처 표시·선택을 구분하고 벤야민·바르트 등 예술철학, 창작 경험, 작가의 홍보 노동, 인간 창작자 선호의 장기 조건을 검토한다.
   - [문서 페이지](https://belorin.github.io/notes/human-authorship-creator-preference/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/human-authorship-creator-preference.md)
 - **[취향 계산기: 미적 우주상수가 없는 세계의 형식 설계](wiki/taste-calculator-foundations.md)** · 별칭: 취향 계산기, Taste Calculator, 취향계산기, 미적 우주상수의 부재, 취향 공간의 다양체 가설 · 수정: 2026-11-16 · 검토: 독립 설계 논문 초안 v0.1 · 사고실험·미검증
@@ -700,7 +703,7 @@
 - **[매일 쌓이는 음악과 한 사람의 귀: 2026년 공급·청취·추천의 다른 숫자](wiki/music-upload-listening-gap-2026.md)** · 별칭: 음악 업로드와 실제 청취, 하루치 신곡과 5년의 청취 · 수정: 2026-11-11 · 검토: 외부 후속 조사 · 관측·해석·미확정 범위 구분
   - 2025년 음악 녹음물 공급과 재생 집중, 2026년 Deezer의 AI 유입·추천·검색·정산 분리를 근거로 생산량과 실제 청취의 관계를 분석한다.
   - [문서 페이지](https://belorin.github.io/notes/music-upload-listening-gap-2026/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/music-upload-listening-gap-2026.md)
-- **[취향은 길들여지는가: 꽃무늬 냉장고에서 AI 슬롭까지](wiki/taste-slop-mass-production.md)** · 별칭: AI 시대의 취향과 슬롭, 꽃무늬 냉장고와 취향, 취향의 가축화, 취향과 탐색 비용 · 수정: 2026-12-10 · 검토: 대화 기반 개념 종합 · 문헌 원전 검토 필요
+- **[취향은 길들여지는가: 꽃무늬 냉장고에서 AI 슬롭까지](wiki/taste-slop-mass-production.md)** · 별칭: AI 시대의 취향과 슬롭, 꽃무늬 냉장고와 취향, 취향의 가축화, 취향과 탐색 비용 · 수정: 2026-12-21 · 검토: 대화 기반 개념 종합 · 문헌 원전 검토 필요
   - 좋은 취향과 안목·품질의 구별, 의자·꽃무늬 냉장고의 산업 미학, AI 슬롭과 되풀이되는 양식, 취향의 반작용 및 탐색 비용의 외부화를 논증한다.
   - [문서 페이지](https://belorin.github.io/notes/taste-slop-mass-production/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/taste-slop-mass-production.md)
 - **[피카소는 왜 큐비즘이 회화 밖으로 나간다고 자처한 적 없다고 했나](wiki/picasso-1923-limits-of-painting.md)** · 별칭: 피카소는 찾지 않는다 발견한다, 피카소 1923년 성명, 큐비즘과 회화의 한계 · 수정: 2026-12-17 · 검토: 1923년 영어 성명과 피카소·브라크 작품 소장 기록 대조
@@ -949,7 +952,7 @@
 - **[분열된 국가의 운영체계: 미얀마의 전력·통신·물류·데이터](wiki/myanmar-infrastructure-contested-governance.md)** · 별칭: 미얀마 인프라 운영, 분열 국가의 기술적 비호환성 · 수정: 2026-12-10 · 검토: 내부 총합 · 2026년 자료 원문 재검증 필요
   - 전력·통신·금융·물류의 중첩 통치와 기술 운영, 이주·전쟁경제·국가 자산의 감가상각.
   - [문서 페이지](https://belorin.github.io/notes/myanmar-infrastructure-contested-governance/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/myanmar-infrastructure-contested-governance.md)
-- **[원본을 기준으로 일하기: 가공물이 자기 자신을 증명하는 함정](wiki/source-grounded-work-principles.md)** · 별칭: 원본 기준 작업 원칙, 순환 검증의 함정, 가공물 검증 함정 · 수정: 2026-12-13 · 검토: 작업 원칙 · 한 복원 실패에서 일반화, 분야 확장은 편집 해석
+- **[원본을 기준으로 일하기: 가공물이 자기 자신을 증명하는 함정](wiki/source-grounded-work-principles.md)** · 별칭: 원본 기준 작업 원칙, 순환 검증의 함정, 가공물 검증 함정 · 수정: 2026-12-21 · 검토: 작업 원칙 · 한 복원 실패에서 일반화, 분야 확장은 편집 해석
   - 가공물이 기준이 되어 결과물로 결과물을 검증하는 순환을 피하는 원칙. 원본 기준 좌표, 독립 사례 측정, 가장 싼 확인, 출처 추적, 불변식 검사, 증상 군집 규칙, 사람 판정의 증거화, 수치 출처 표시를 하나의 바탕에서 정리한다.
   - [문서 페이지](https://belorin.github.io/notes/source-grounded-work-principles/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/source-grounded-work-principles.md)
 - **[시계는 왜 ‘째째째째’가 아니라 ‘째각째각’일까](wiki/clock-tick-tock.md)** · 별칭: 시계의 째각째각, 진자시계의 두 소리 · 수정: 2026-12-17 · 검토: 고시계학회 탑시계 안내서 대조

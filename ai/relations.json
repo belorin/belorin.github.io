@@ -15,7 +15,7 @@
     "wiki/manifest.json",
     "wiki/relations.json"
   ],
-  "edge_count": 1201,
+  "edge_count": 1211,
   "edges": [
     {
       "from": "living-notes",
@@ -1316,6 +1316,12 @@
     {
       "from": "llm-disempowerment-patterns",
       "to": "ai-domination-gradient",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "llm-disempowerment-patterns",
+      "to": "ai-homo-ludens",
       "type": "related_to",
       "basis": "manifest.related"
     },
@@ -4806,6 +4812,12 @@
       "basis": "manifest.related"
     },
     {
+      "from": "ai-mediated-human-change",
+      "to": "ai-homo-ludens",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
       "from": "ai-agent-knowledge-ecology",
       "to": "ai-mediated-human-change",
       "type": "related_to",
@@ -4968,6 +4980,12 @@
       "basis": "manifest.related"
     },
     {
+      "from": "taste-slop-mass-production",
+      "to": "ai-homo-ludens",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
       "from": "human-authorship-creator-preference",
       "to": "taste-slop-mass-production",
       "type": "related_to",
@@ -4994,6 +5012,12 @@
     {
       "from": "human-authorship-creator-preference",
       "to": "music-books-supply-attention",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "human-authorship-creator-preference",
+      "to": "ai-homo-ludens",
       "type": "related_to",
       "basis": "manifest.related"
     },
@@ -6324,6 +6348,12 @@
       "basis": "manifest.related"
     },
     {
+      "from": "source-grounded-work-principles",
+      "to": "ai-homo-ludens",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
       "from": "war-human-capital-long-loss",
       "to": "russia-ukraine-war-endurance",
       "type": "related_to",
@@ -6926,6 +6956,36 @@
     {
       "from": "world-care-political-economy",
       "to": "steward-economy-transition",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "ai-homo-ludens",
+      "to": "ai-mediated-human-change",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "ai-homo-ludens",
+      "to": "human-authorship-creator-preference",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "ai-homo-ludens",
+      "to": "source-grounded-work-principles",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "ai-homo-ludens",
+      "to": "llm-disempowerment-patterns",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "ai-homo-ludens",
+      "to": "taste-slop-mass-production",
       "type": "related_to",
       "basis": "manifest.related"
     },

@@ -6,7 +6,7 @@
     "wiki/manifest.json",
     "wiki/relations.json"
   ],
-  "document_count": 300,
+  "document_count": 301,
   "documents": [
     {
       "id": "living-notes",
@@ -1023,7 +1023,7 @@
       "published": true,
       "review_state": "needs_review",
       "review_label": "연구 해설·원문 재대조 필요",
-      "last_updated_on": "2026-12-10",
+      "last_updated_on": "2026-12-21",
       "last_enriched_on": "2026-10-23",
       "last_enriched_note": "explicitly_recorded",
       "related_ids": [
@@ -1033,7 +1033,8 @@
         "conversational-ai-persuasion",
         "ai-mediated-human-change",
         "ai-conversation-data-access",
-        "ai-domination-gradient"
+        "ai-domination-gradient",
+        "ai-homo-ludens"
       ],
       "markdown_url": "https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/llm-disempowerment-patterns.md",
       "github_url": "https://github.com/belorin/belorin.github.io/blob/main/wiki/llm-disempowerment-patterns.md",
@@ -7145,7 +7146,7 @@
       "published": true,
       "review_state": "needs_review",
       "review_label": "개념적 분석·실측 연결 일부 외부 재검증 필요",
-      "last_updated_on": "2026-12-10",
+      "last_updated_on": "2026-12-21",
       "last_enriched_on": "2026-11-11",
       "last_enriched_note": "explicitly_recorded",
       "related_ids": [
@@ -7157,7 +7158,8 @@
         "conversational-ai-persuasion",
         "ai-agent-knowledge-ecology",
         "rhizomatic-agent-commons",
-        "taste-slop-mass-production"
+        "taste-slop-mass-production",
+        "ai-homo-ludens"
       ],
       "markdown_url": "https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/ai-mediated-human-change.md",
       "github_url": "https://github.com/belorin/belorin.github.io/blob/main/wiki/ai-mediated-human-change.md",
@@ -7274,7 +7276,7 @@
       "published": true,
       "review_state": "needs_review",
       "review_label": "대화 기반 개념 종합 · 문헌 원전 검토 필요",
-      "last_updated_on": "2026-12-10",
+      "last_updated_on": "2026-12-21",
       "last_enriched_on": "2026-11-14",
       "last_enriched_note": "explicitly_recorded",
       "related_ids": [
@@ -7284,7 +7286,8 @@
         "ai-mediated-human-change",
         "taste-calculator-foundations",
         "taste-calculator-adapter",
-        "taste-calculator-style-algebra"
+        "taste-calculator-style-algebra",
+        "ai-homo-ludens"
       ],
       "markdown_url": "https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/taste-slop-mass-production.md",
       "github_url": "https://github.com/belorin/belorin.github.io/blob/main/wiki/taste-slop-mass-production.md",
@@ -7315,7 +7318,7 @@
       "published": true,
       "review_state": "needs_review",
       "review_label": "대화 기반 철학적 비교 · 실증 원자료 검증 대기",
-      "last_updated_on": "2026-12-10",
+      "last_updated_on": "2026-12-21",
       "last_enriched_on": "2026-11-14",
       "last_enriched_note": "explicitly_recorded",
       "related_ids": [
@@ -7323,7 +7326,8 @@
         "music-upload-listening-gap-2026",
         "ai-mediated-human-change",
         "taste-calculator-foundations",
-        "music-books-supply-attention"
+        "music-books-supply-attention",
+        "ai-homo-ludens"
       ],
       "markdown_url": "https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/human-authorship-creator-preference.md",
       "github_url": "https://github.com/belorin/belorin.github.io/blob/main/wiki/human-authorship-creator-preference.md",
@@ -9167,12 +9171,13 @@
       "published": true,
       "review_state": "needs_review",
       "review_label": "작업 원칙 · 한 복원 실패에서 일반화, 분야 확장은 편집 해석",
-      "last_updated_on": "2026-12-13",
+      "last_updated_on": "2026-12-21",
       "last_enriched_on": "2026-12-13",
       "last_enriched_note": "explicitly_recorded",
       "related_ids": [
         "flying-house-bgm-restoration-log",
-        "coding-agent-year-tools-and-principles"
+        "coding-agent-year-tools-and-principles",
+        "ai-homo-ludens"
       ],
       "markdown_url": "https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/source-grounded-work-principles.md",
       "github_url": "https://github.com/belorin/belorin.github.io/blob/main/wiki/source-grounded-work-principles.md",
@@ -10639,6 +10644,46 @@
       "github_url": "https://github.com/belorin/belorin.github.io/blob/main/wiki/world-care-political-economy.md",
       "page_url": "https://belorin.github.io/notes/world-care-political-economy/",
       "app_url": "https://belorin.github.io/#world-care-political-economy"
+    },
+    {
+      "id": "ai-homo-ludens",
+      "title": "AI와 호모 루덴스: 놀이의 해방과 그럴싸함의 문제",
+      "aliases": [
+        "AI 놀이 문화사",
+        "AI와 호모 루덴스",
+        "놀 수 있는 규모의 민주화",
+        "범용 놀이 매체",
+        "그럴싸 장치",
+        "일상의 Lean"
+      ],
+      "category": "AI와 사회",
+      "tags": [
+        "AI",
+        "놀이",
+        "호모 루덴스",
+        "프롬프트 문화",
+        "재미",
+        "그럴싸함",
+        "검증"
+      ],
+      "summary": "2015~2026년 AI 놀이 문화의 선별 연표, 놀이 규모의 민주화와 범용 놀이 매체, 재미의 진정성과 결과물의 타당성, 표현과 전문성의 괴리, 일상의 Lean을 통한 탐구 검증을 논한다.",
+      "published": true,
+      "review_state": "needs_review",
+      "review_label": "대화 기반 집필 · 연표 외부 출처 확인 · 개념은 잠정적",
+      "last_updated_on": "2026-12-21",
+      "last_enriched_on": "2026-12-21",
+      "last_enriched_note": "explicitly_recorded",
+      "related_ids": [
+        "ai-mediated-human-change",
+        "human-authorship-creator-preference",
+        "source-grounded-work-principles",
+        "llm-disempowerment-patterns",
+        "taste-slop-mass-production"
+      ],
+      "markdown_url": "https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/ai-homo-ludens.md",
+      "github_url": "https://github.com/belorin/belorin.github.io/blob/main/wiki/ai-homo-ludens.md",
+      "page_url": "https://belorin.github.io/notes/ai-homo-ludens/",
+      "app_url": "https://belorin.github.io/#ai-homo-ludens"
     }
   ]
 }
