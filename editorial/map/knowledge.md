@@ -684,7 +684,7 @@
 - 창간호 첫 글의 제목 수정 → `dushu-1979-reading-without-forbidden-zones` § 원고의 제목과 잡지의 첫머리 · `ing-20261217-dushu-rinser-fosse`
 - 금서 목록에서 독자의 자유로 → `dushu-1979-reading-without-forbidden-zones` § 책을 다시 파는 일과 읽을 권리 · `ing-20261217-dushu-rinser-fosse`
 
-## 철학 (196)
+## 철학 (188)
 
 분류는 첫 반영 문서 기준이다. 여러 분야에 걸친 항목은 한 분류에만 실리므로 분류로 범위를 좁히지 말고 검색한다.
 
@@ -852,13 +852,13 @@
 - 세계-창조와 세계-돌봄 → `world-care` § 세계-창조와 세계-돌봄 · `ing-20261220-world-care-medical-travel-tech-adoption`
 - AI 시대와 돌봄의 비용 → `world-care` § AI 시대와 돌봄의 비용 · `ing-20261220-world-care-medical-travel-tech-adoption`
 - 읽을 자료 → `world-care` § 읽을 자료 · `ing-20261220-world-care-medical-travel-tech-adoption`
-- 세계-돌봄을 노동 이후의 이데올로기로 제안 → `world-care-manifesto` § 제1테제. 노동의 시대는 공백을 남긴다 · `ing-20261220-world-care-manifesto`
+- 세계-돌봄을 노동 이후의 이데올로기로 제안 → `world-care-manifesto` § 제1테제. 노동이 비운 자리에 새 쓸모를 채우지 않는다 · `ing-20261220-world-care-manifesto`
 - 인계의 단위는 상태가 아니라 가능성 → `world-care-manifesto` § 제3테제. 넘겨줄 것은 상태가 아니라 가능성이다 · `ing-20261220-world-care-manifesto`
 - 지각하는 존재와 세계의 결합으로서의 세계-돌봄 → `world-care-manifesto` § 제4테제. 세계는 지각의 결합으로 존재한다 · `ing-20261220-world-care-manifesto`
 - 지능 독점을 공동 기록의 인클로저로 보고 배당을 상속분으로 요구 → `world-care-manifesto` § 제5테제. 지능은 공동의 기록에서 나왔다 · `ing-20261220-world-care-manifesto`
-- 하지 않음을 돌봄으로 보상하고 의무와 권리를 한 행위로 묶음 → `world-care-manifesto` § 제6테제. 놀이는 의무이고, 의무는 권리다 · `ing-20261220-world-care-manifesto`
-- 놀이·수선·소모를 가능성의 순증감으로 셈 → `world-care-manifesto` § 제6테제. 놀이는 의무이고, 의무는 권리다 · `ing-20261220-world-care-manifesto`
-- 떠날 수 없음과 지각자로서의 인간의 자리 → `world-care-manifesto` § 제7테제. 인간의 자리는 대체되지 않는다 · `ing-20261220-world-care-manifesto`
+- 하지 않음을 돌봄으로 보상하고 의무와 권리를 한 행위로 묶음 → `world-care-manifesto` § 제6테제. 놀이는 권리이고, 셈하는 것은 부담이다 · `ing-20261220-world-care-manifesto`
+- 놀이·수선·소모를 가능성의 순증감으로 셈 → `world-care-manifesto` § 제6테제. 놀이는 권리이고, 셈하는 것은 부담이다 · `ing-20261220-world-care-manifesto`
+- 떠날 수 없음과 지각자로서의 인간의 자리 → `world-care-manifesto` § 제7테제. 세계의 방향을 판단하는 것은 인간의 몫이다 · `ing-20261220-world-care-manifesto`
 - 여러 전통의 입구: 세계 사랑·서명·경물·청지기 → `world-care-manifesto` § 제8테제. 입구는 여럿이고 정원은 하나다 · `ing-20261220-world-care-manifesto`
 - 이익에서 의미로: 하지 않음은 다수 의제의 입구, 전달의 서사가 도착점 → `world-care-manifesto` § 제9테제. 우리는 씨앗을 심는 사람이다 · `ing-20261220-world-care-manifesto`
 - 지능 배당·세계 연동·발자국 몫 요구 → `world-care-manifesto` § 우리는 요구한다 · `ing-20261220-world-care-manifesto`
@@ -871,17 +871,9 @@
 - 음악 장르 사이의 방향 있는 전이 → `where-to-next-ko` § 5. Spotify 사례 연구 · `ing-20261221-where-to-next-ko`
 - 청취 기록에서 추정한 장르 징검돌 → `taste-paths` § 같은 만남, 다른 징검돌 · `ing-20261221-where-to-next-ko`
 - 소비 이력에서 전이행렬을 추정한 선행연구 → `mathematical-theory-of-taste` § 17. 지식공간과 선호 연구: 독립적으로 도달한 선행 연구 · `ing-20261221-where-to-next-ko`
-- 노동과 인간의 존엄 분리 → `world-care-manifesto` § 제1테제. 노동의 시대는 공백을 남긴다 · `ing-20261221-world-care-realignment`
-- 놀이 의무와 실제 환경효과의 구분 → `world-care-manifesto` § 제6테제. 놀이는 의무이고, 의무는 권리다 · `ing-20261221-world-care-realignment`
-- 노동 대체 이전의 경제적 권리와 협상력 → `world-care-manifesto` § 넷. 이행기의 정치경제: 생산성의 성과를 돌려받는다 · `ing-20261221-world-care-realignment`
-- 생산성 향상과 자유시간의 분배 → `world-care-manifesto` § 넷. 이행기의 정치경제: 생산성의 성과를 돌려받는다 · `ing-20261221-world-care-realignment`
-- 과잉과 충분함, 선택적 팽창·수축 → `world-care-manifesto` § 다섯. 과잉과 팽창·수축 · `ing-20261221-world-care-realignment`
-- 실제 생태 비용과 교환 척도의 재정렬 → `world-care-manifesto` § 여섯. 재정렬과 세계배당 · `ing-20261221-world-care-realignment`
-- 세계 발자국, 재정렬 화폐, 지능 및 세계배당 → `world-care-manifesto` § 여섯. 재정렬과 세계배당 · `ing-20261221-world-care-realignment`
-- 보존 자산의 축적과 재소모, 필수 소비 보장 → `world-care-manifesto` § 여섯. 재정렬과 세계배당 · `ing-20261221-world-care-realignment`
-- 무존재·돌봄 노동화·과잉·협박 역설 → `world-care-manifesto` § 일곱. 제도를 시험하는 네 가지 역설 · `ing-20261221-world-care-realignment`
-- 기후위기 대응과 열린 장기 목적지 → `world-care-manifesto` § 여덟. 목적지가 아니라 방향을 정한다 · `ing-20261221-world-care-realignment`
-- 탈노동의 권리와 채권자 비유의 구호 → `world-care-manifesto` § 포스터와 짧은 선언 · `ing-20261221-world-care-realignment`
+- 노동과 인간의 존엄 분리 → `world-care-manifesto` § 제1테제. 노동이 비운 자리에 새 쓸모를 채우지 않는다 · `ing-20261221-world-care-realignment`
+- 놀이 의무와 실제 환경효과의 구분 → `world-care-manifesto` § 제6테제. 놀이는 권리이고, 셈하는 것은 부담이다 · `ing-20261221-world-care-realignment`
+- 탈노동의 권리와 채권자 비유의 구호 → `world-care-manifesto` § 하나. 찌르는 말; `world-care-manifesto` § 외칠 말; `world-care-political-economy` § 구호에 담긴 비유 · `ing-20261221-world-care-realignment`
 - AI 지구 복원 사고실험과 복원 기준 시점 → `world-care` § 복원은 어느 시점으로 돌아가는 것인가 · `ing-20261221-world-care-realignment`
 - 돌봄의 개방적 정의와 대상 사이의 가치 충돌 → `world-care` § 정의의 개방성과 당장의 과제 · `ing-20261221-world-care-realignment`
 
@@ -1072,7 +1064,7 @@
 - 확산 속도의 비교 연구 → `korea-new-technology-adoption` § 확산 속도의 비교 연구 · `ing-20261220-world-care-medical-travel-tech-adoption`
 - 자료와 검증의 경계 → `korea-new-technology-adoption` § 자료와 검증의 경계 · `ing-20261220-world-care-medical-travel-tech-adoption`
 
-## 정치경제 (163)
+## 정치경제 (171)
 
 분류는 첫 반영 문서 기준이다. 여러 분야에 걸친 항목은 한 분류에만 실리므로 분류로 범위를 좁히지 말고 검색한다.
 
@@ -1235,6 +1227,14 @@
 - 정원의 상태로 매기는 국가 신용 → `steward-economy-transition` § 국가의 신용을 바꾼다 · `ing-20261220-steward-economy-transition`
 - 2030~2070년대 가상 압력 연대기 → `steward-economy-transition` § 가상 압력 연대기: 2030년대에서 2070년대까지 · `ing-20261220-steward-economy-transition`
 - 앞 단계 도구의 실패에서 열리는 다음 단계 → `steward-economy-transition` § 위기는 다음 제도의 씨앗을 연다 · `ing-20261220-steward-economy-transition`
+- 노동 대체 이전의 경제적 권리와 협상력 → `world-care-political-economy` § 이행기의 정치경제: 생산성의 성과를 돌려받는다; `world-care-manifesto` § 제7테제. 세계의 방향을 판단하는 것은 인간의 몫이다 · `ing-20261221-world-care-realignment`
+- 생산성 향상과 자유시간의 분배 → `world-care-political-economy` § 이행기의 정치경제: 생산성의 성과를 돌려받는다; `world-care-manifesto` § 우리는 요구한다 · `ing-20261221-world-care-realignment`
+- 과잉과 충분함, 선택적 팽창·수축 → `world-care-political-economy` § 과잉과 팽창·수축 · `ing-20261221-world-care-realignment`
+- 실제 생태 비용과 교환 척도의 재정렬 → `world-care-political-economy` § 재정렬과 세계배당 · `ing-20261221-world-care-realignment`
+- 세계 발자국, 재정렬 화폐, 지능 및 세계배당 → `world-care-political-economy` § 재정렬과 세계배당 · `ing-20261221-world-care-realignment`
+- 보존 자산의 축적과 재소모, 필수 소비 보장 → `world-care-political-economy` § 재정렬과 세계배당 · `ing-20261221-world-care-realignment`
+- 무존재·돌봄 노동화·과잉·협박 역설 → `world-care-political-economy` § 제도를 시험하는 네 가지 역설 · `ing-20261221-world-care-realignment`
+- 기후위기 대응과 열린 장기 목적지 → `world-care-political-economy` § 목적지가 아니라 방향을 정한다; `world-care-manifesto` § 제9테제. 우리는 씨앗을 심는 사람이다 · `ing-20261221-world-care-realignment`
 - 야수니 사례와 위협에 보상하는 제도의 역효과 → `steward-economy-transition` § 보존 보상의 협박 역설 · `ing-20261221-world-care-realignment`
 - 보존 상태·이력과 복원 지원의 분리 → `steward-economy-transition` § 보존 보상의 협박 역설 · `ing-20261221-world-care-realignment`
 - 몬트리올 다자기금과 국제 공동자산의 이행 지원 → `steward-economy-transition` § 국가 간 재정렬과 이행 지원 · `ing-20261221-world-care-realignment`

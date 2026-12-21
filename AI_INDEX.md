@@ -365,7 +365,7 @@
   - 돌봄 윤리와 세계 사랑, 가능성의 보존, 생태계 복원의 기준 시점과 변화의 자율성, 기후위기 대응과 장기적 정의의 개방성을 살핀다.
   - [문서 페이지](https://belorin.github.io/notes/world-care/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/world-care.md)
 - **[세계-돌봄 선언: 놀수록 부유해지는 세계를 위하여](wiki/world-care-manifesto.md)** · 별칭: 세계 돌봄 선언, 세계-돌봄 매니페스토, 놀수록 부유해지는 세계, 일하지 않는 자, 세계를 지킨다 · 수정: 2026-12-21 · 검토: 대화 기반 집필 · 제안된 제도는 실재하지 않음 · 인용 원문 미대조
-  - AI 이행기에 노동과 생존권을 분리하고 경제적 유인을 세계 보존에 재정렬한다는 선언. 과잉과 팽창·수축, 세계배당, 돌봄의 역설과 잠정 제도, 포스터 구호를 다룬다.
+  - 지능 독점에 맞서는 다수의 연대를 위해 노동과 생존을 분리하고, 덜 부술수록 부유해지는 체제를 요구하는 세 겹의 선언. 찌르는 말, 참여 선언과 구호, 아홉 테제의 대담론으로 신탁·가능성·지각의 결합·지능의 인클로저·놀이의 권리를 다룬다.
   - [문서 페이지](https://belorin.github.io/notes/world-care-manifesto/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/world-care-manifesto.md)
 - **[취향의 길: 같은 작품을 보고도 다른 곳에 도착하는 이유](wiki/taste-paths.md)** · 별칭: 취향의 길 · 수정: 2026-12-21 · 검토: 정적 도해·사고실험
   - 같은 작품을 다른 순서로 경험할 때의 변화, 가까움과 도달 가능성의 차이, 제3의 상태에서의 만남과 사람마다 다른 최소 경로를 네 개의 정적 그래프로 설명한다.
@@ -772,6 +772,9 @@
 - **[관리자 경제로의 회전: 소유에서 신탁으로, 그리고 이행의 가상 압력](wiki/steward-economy-transition.md)** · 별칭: 환경 관리자 경제, 신탁 경제, 관리자 체제, 인계 채권, 가상 압력 연대기 · 수정: 2026-12-21 · 검토: 대화 기반 집필 · 수치·제도 사례 외부 미검증 · 연대기는 허구 포함
   - 신탁 경제와 움벨트, 에너지·퇴출 보상·토지 철수의 이행, 보존의 협박 역설과 국제 공동기금, 선행 경제사상 및 가상 압력 연대기를 다룬다.
   - [문서 페이지](https://belorin.github.io/notes/steward-economy-transition/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/steward-economy-transition.md)
+- **[세계-돌봄의 정치경제: 이행기, 재정렬, 그리고 네 가지 역설](wiki/world-care-political-economy.md)** · 별칭: 세계-돌봄 정치경제, 재정렬 화폐, 세계배당, 세계 발자국, 네 가지 역설 · 수정: 2026-12-21 · 검토: 대화 기반 집필 · 잠정 개념 · 인용 원문 미대조
+  - 세계-돌봄 선언의 요구가 제도가 될 때의 조건을 따진다. 노동 대체 이전의 경제적 권리와 협상력, 생산성 성과의 시간 분배, 과잉과 팽창·수축, 세계 발자국과 재정렬 화폐·세계배당, 무존재·돌봄 노동화·돌봄 과잉·보존 협박의 네 역설을 다룬다.
+  - [문서 페이지](https://belorin.github.io/notes/world-care-political-economy/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/world-care-political-economy.md)
 
 ## 기술·지식 아카이브
 

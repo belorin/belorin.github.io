@@ -6,7 +6,7 @@
     "wiki/manifest.json",
     "wiki/relations.json"
   ],
-  "document_count": 299,
+  "document_count": 300,
   "documents": [
     {
       "id": "living-notes",
@@ -10399,7 +10399,8 @@
       "related_ids": [
         "arendt-modern-world-space",
         "steward-economy-transition",
-        "world-care-manifesto"
+        "world-care-manifesto",
+        "world-care-political-economy"
       ],
       "markdown_url": "https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/world-care.md",
       "github_url": "https://github.com/belorin/belorin.github.io/blob/main/wiki/world-care.md",
@@ -10499,7 +10500,8 @@
       "related_ids": [
         "world-care",
         "ministry-for-the-future-reading",
-        "world-care-manifesto"
+        "world-care-manifesto",
+        "world-care-political-economy"
       ],
       "markdown_url": "https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/steward-economy-transition.md",
       "github_url": "https://github.com/belorin/belorin.github.io/blob/main/wiki/steward-economy-transition.md",
@@ -10525,7 +10527,7 @@
         "기본소득",
         "AI와 노동"
       ],
-      "summary": "AI 이행기에 노동과 생존권을 분리하고 경제적 유인을 세계 보존에 재정렬한다는 선언. 과잉과 팽창·수축, 세계배당, 돌봄의 역설과 잠정 제도, 포스터 구호를 다룬다.",
+      "summary": "지능 독점에 맞서는 다수의 연대를 위해 노동과 생존을 분리하고, 덜 부술수록 부유해지는 체제를 요구하는 세 겹의 선언. 찌르는 말, 참여 선언과 구호, 아홉 테제의 대담론으로 신탁·가능성·지각의 결합·지능의 인클로저·놀이의 권리를 다룬다.",
       "published": true,
       "review_state": "needs_review",
       "review_label": "대화 기반 집필 · 제안된 제도는 실재하지 않음 · 인용 원문 미대조",
@@ -10534,7 +10536,8 @@
       "last_enriched_note": "explicitly_recorded",
       "related_ids": [
         "world-care",
-        "steward-economy-transition"
+        "steward-economy-transition",
+        "world-care-political-economy"
       ],
       "markdown_url": "https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/world-care-manifesto.md",
       "github_url": "https://github.com/belorin/belorin.github.io/blob/main/wiki/world-care-manifesto.md",
@@ -10598,6 +10601,44 @@
       "github_url": "https://github.com/belorin/belorin.github.io/blob/main/wiki/where-to-next-ko.md",
       "page_url": "https://belorin.github.io/notes/where-to-next-ko/",
       "app_url": "https://belorin.github.io/#where-to-next-ko"
+    },
+    {
+      "id": "world-care-political-economy",
+      "title": "세계-돌봄의 정치경제: 이행기, 재정렬, 그리고 네 가지 역설",
+      "aliases": [
+        "세계-돌봄 정치경제",
+        "재정렬 화폐",
+        "세계배당",
+        "세계 발자국",
+        "네 가지 역설"
+      ],
+      "category": "정치경제",
+      "tags": [
+        "세계-돌봄",
+        "정치경제",
+        "재정렬",
+        "세계배당",
+        "지능 배당",
+        "탈노동",
+        "팽창과 수축",
+        "생태계 서비스 지불"
+      ],
+      "summary": "세계-돌봄 선언의 요구가 제도가 될 때의 조건을 따진다. 노동 대체 이전의 경제적 권리와 협상력, 생산성 성과의 시간 분배, 과잉과 팽창·수축, 세계 발자국과 재정렬 화폐·세계배당, 무존재·돌봄 노동화·돌봄 과잉·보존 협박의 네 역설을 다룬다.",
+      "published": true,
+      "review_state": "needs_review",
+      "review_label": "대화 기반 집필 · 잠정 개념 · 인용 원문 미대조",
+      "last_updated_on": "2026-12-21",
+      "last_enriched_on": "2026-12-21",
+      "last_enriched_note": "explicitly_recorded",
+      "related_ids": [
+        "world-care-manifesto",
+        "world-care",
+        "steward-economy-transition"
+      ],
+      "markdown_url": "https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/world-care-political-economy.md",
+      "github_url": "https://github.com/belorin/belorin.github.io/blob/main/wiki/world-care-political-economy.md",
+      "page_url": "https://belorin.github.io/notes/world-care-political-economy/",
+      "app_url": "https://belorin.github.io/#world-care-political-economy"
     }
   ]
 }

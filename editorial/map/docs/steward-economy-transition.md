@@ -2,12 +2,12 @@
 
 > 자동 생성 문서 카드. 직접 수정하지 않는다. 판단은 반드시 아래 원고의 해당 절 본문을 읽고 한다.
 
-- id: `steward-economy-transition` · 분류: 정치경제 · 공개 · 원고: [wiki/steward-economy-transition.md](../../../wiki/steward-economy-transition.md) · 11,689자 · 절 24개
+- id: `steward-economy-transition` · 분류: 정치경제 · 공개 · 원고: [wiki/steward-economy-transition.md](../../../wiki/steward-economy-transition.md) · 11,764자 · 절 24개
 - 별칭: 환경 관리자 경제, 신탁 경제, 관리자 체제, 인계 채권, 가상 압력 연대기
 - 요약: 신탁 경제와 움벨트, 에너지·퇴출 보상·토지 철수의 이행, 보존의 협박 역설과 국제 공동기금, 선행 경제사상 및 가상 압력 연대기를 다룬다.
 - 태그: 관리자 경제, 신탁, 자연자본, 움벨트, 에너지 전환, 생물다양성, 기후 클럽, 커먼즈, SF 시나리오
 - 수정일: 2026-12-21 · 실제 증보일: 2026-12-21 · 검토: needs_review
-- 관련 문서: `world-care`, `ministry-for-the-future-reading`, `world-care-manifesto`
+- 관련 문서: `world-care`, `ministry-for-the-future-reading`, `world-care-manifesto`, `world-care-political-economy`
 
 ## 절 목차
 
@@ -37,7 +37,7 @@
   - 도착점 (2070년대 이후) · L171–175 · 277자 · `6a82dfee` — 국가의 신용등급은 그 나라가 관리하는 정원의 상태로, 기업의 가치는 땅을 넘겨줄 때의 상태로 매겨진다.
 - 위기는 다음 제도의 씨앗을 연다 · L177–181 · 251자 · `3ffee1e6` — 연대기를 써 놓고 보면 한 가지 패턴이 드러난다.
 - 남은 문제 · L183–187 · 354자 · `b2bd62c7` — 대리인의 포획: 미래 세대와 비인간 존재를 대신해 말하는 대리인은 이해관계에 포획되기 쉽다.
-- 자료의 경계 · L189–193 · 436자 · `e3bb5e60` — 이 글은 하나의 대화에서 나온 개념과 논증을 총합한 것이며, 새 외부 조사는 하지 않았다.
+- 자료의 경계 · L189–193 · 511자 · `7e138df0` — 이 글은 하나의 대화에서 나온 개념과 논증을 총합한 것이며, 새 외부 조사는 하지 않았다.
 
 ## 장부에 기록된 반영 지식
 
