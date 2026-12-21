@@ -18,6 +18,23 @@
           "value": "8/7~16 기간 앵커. 전체 회차 시각 미확인."
         }
       }
+    },
+    {
+      "id": "cite-002",
+      "evidence": {
+        "venue_source": {
+          "kind": "url",
+          "source_id": "src-000074"
+        },
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000074"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "8/7~16 기간 앵커. 전체 회차 시각 미확인.\n\nMuse 보충 F02-117 · 당일 첫 공연 시작 시각 · 19:30 · 극단 청춘 포스터 “August 7–16, 2025 … 7:30 PM weekdays … at Arts Theater Tong” [src-002020]"
+        }
+      }
     }
   ],
   "concerts": [
@@ -43,7 +60,8 @@
       "series_number": "제28회 광주소극장축제",
       "performance_status": "historical_schedule_unverified",
       "session_count_unknown": true,
-      "citation_id": "cite-001"
+      "citation_id": "cite-002",
+      "time": "19:30"
     }
   ]
 }

@@ -18,6 +18,23 @@
           "value": "공식 공연 안내. 피아노 등 협력 인력은 상세 자료 확인 전 미기재."
         }
       }
+    },
+    {
+      "id": "cite-002",
+      "evidence": {
+        "venue_source": {
+          "kind": "url",
+          "source_id": "src-000156"
+        },
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000156"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "공식 공연 안내. 피아노 등 협력 인력은 상세 자료 확인 전 미기재.\n\nMuse 보충 F01-062 · 1회 총 공연 시간(분) · 75 · 상세페이지 소요시간 '75분' [src-000156]"
+        }
+      }
     }
   ],
   "concerts": [
@@ -38,7 +55,8 @@
       ],
       "performance_status": "historical_schedule_unverified",
       "time": "19:30",
-      "citation_id": "cite-001"
+      "citation_id": "cite-002",
+      "duration_minutes": 75
     }
   ]
 }

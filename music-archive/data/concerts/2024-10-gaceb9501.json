@@ -14,6 +14,19 @@
           "value": "Muse 제공 ZIP의 GAC 웹진 추출 기록. 독립 원문 재열람 아님. 날짜별 예정일 앵커, 전체 회차수·개별 개최 및 실제 출연 미확인. "
         }
       }
+    },
+    {
+      "id": "cite-002",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000798"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "Muse 제공 ZIP의 GAC 웹진 추출 기록. 독립 원문 재열람 아님. 날짜별 예정일 앵커, 전체 회차수·개별 개최 및 실제 출연 미확인. \n\nMuse 보충 F01-194 · 당일 첫 공연 시작 시각 · 19:00 · 공연정보 “기간 2024-10-04(금), 시간 19:00” [src-001968]"
+        }
+      }
     }
   ],
   "concerts": [
@@ -32,7 +45,8 @@
       "id": "2024-10-gaceb9501-1",
       "production_id": "2024-10-gaceb9501",
       "session_number": 1,
-      "citation_id": "cite-001"
+      "citation_id": "cite-002",
+      "time": "19:00"
     }
   ]
 }
