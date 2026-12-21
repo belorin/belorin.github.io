@@ -361,11 +361,11 @@
 - **[번개는 왜 잔혹한가: 아르토에서 들뢰즈로](wiki/artaud-deleuze-cruelty.md)** · 별칭: 아르토의 잔혹성과 들뢰즈의 번개, 잔혹성은 규정 그 자체다 · 수정: 2026-12-17 · 검토: 아르토 프랑스어 초판과 『차이와 반복』 영어 번역 대조
   - 아르토의 「잔혹성에 관한 편지」와 『차이와 반복』 제1장을 나란히 읽고, 번개와 검은 하늘의 비대칭을 통해 잔혹성과 규정의 관계를 살핀다.
   - [문서 페이지](https://belorin.github.io/notes/artaud-deleuze-cruelty/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/artaud-deleuze-cruelty.md)
-- **[세계-돌봄: 세계가 획득한 가능성을 어떻게 지킬 것인가](wiki/world-care.md)** · 별칭: 세계 돌봄, World-care, 세계-창조와 세계-돌봄 · 수정: 2026-12-20 · 검토: 내부 총합·원자료 재검증 필요
-  - 돌봄 윤리와 아렌트의 세계 사랑을 구분하고, 보존·수선·창조 및 미래 세대의 가능성을 살핀다.
+- **[세계-돌봄: 세계가 획득한 가능성을 어떻게 지킬 것인가](wiki/world-care.md)** · 별칭: 세계 돌봄, World-care, 세계-창조와 세계-돌봄 · 수정: 2026-12-21 · 검토: 내부 총합·원자료 재검증 필요
+  - 돌봄 윤리와 세계 사랑, 가능성의 보존, 생태계 복원의 기준 시점과 변화의 자율성, 기후위기 대응과 장기적 정의의 개방성을 살핀다.
   - [문서 페이지](https://belorin.github.io/notes/world-care/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/world-care.md)
-- **[세계-돌봄 선언: 놀수록 부유해지는 세계를 위하여](wiki/world-care-manifesto.md)** · 별칭: 세계 돌봄 선언, 세계-돌봄 매니페스토, 놀수록 부유해지는 세계, 일하지 않는 자, 세계를 지킨다 · 수정: 2026-12-20 · 검토: 대화 기반 집필 · 제안된 제도는 실재하지 않음 · 인용 원문 미대조
-  - 지능 독점에 맞서는 다수의 연대를 위해, 덜 부수고 놀수록 부유해지는 체제를 요구하는 세 겹의 선언. 찌르는 말, 참여 선언, 아홉 테제의 대담론으로 신탁·가능성·지각의 결합·지능의 인클로저·놀이의 복권을 다룬다.
+- **[세계-돌봄 선언: 놀수록 부유해지는 세계를 위하여](wiki/world-care-manifesto.md)** · 별칭: 세계 돌봄 선언, 세계-돌봄 매니페스토, 놀수록 부유해지는 세계, 일하지 않는 자, 세계를 지킨다 · 수정: 2026-12-21 · 검토: 대화 기반 집필 · 제안된 제도는 실재하지 않음 · 인용 원문 미대조
+  - AI 이행기에 노동과 생존권을 분리하고 경제적 유인을 세계 보존에 재정렬한다는 선언. 과잉과 팽창·수축, 세계배당, 돌봄의 역설과 잠정 제도, 포스터 구호를 다룬다.
   - [문서 페이지](https://belorin.github.io/notes/world-care-manifesto/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/world-care-manifesto.md)
 - **[취향의 길: 같은 작품을 보고도 다른 곳에 도착하는 이유](wiki/taste-paths.md)** · 별칭: 취향의 길 · 수정: 2026-12-21 · 검토: 정적 도해·사고실험
   - 같은 작품을 다른 순서로 경험할 때의 변화, 가까움과 도달 가능성의 차이, 제3의 상태에서의 만남과 사람마다 다른 최소 경로를 네 개의 정적 그래프로 설명한다.
@@ -769,8 +769,8 @@
 - **[미얀마의 병렬 재정: 예산·공무원·은행·세금의 분열](wiki/myanmar-parallel-public-finance.md)** · 별칭: 미얀마 병렬 재정, 카렌니 임시정부 예산 · 수정: 2026-12-10 · 검토: 내부 총합 · 2026년 자료 원문 재검증 필요
   - 중앙정부와 지방정부의 예산·급여·연금·은행·세원 배분, 통합 결산과 권리 인정의 문제.
   - [문서 페이지](https://belorin.github.io/notes/myanmar-parallel-public-finance/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/myanmar-parallel-public-finance.md)
-- **[관리자 경제로의 회전: 소유에서 신탁으로, 그리고 이행의 가상 압력](wiki/steward-economy-transition.md)** · 별칭: 환경 관리자 경제, 신탁 경제, 관리자 체제, 인계 채권, 가상 압력 연대기 · 수정: 2026-12-20 · 검토: 대화 기반 집필 · 수치·제도 사례 외부 미검증 · 연대기는 허구 포함
-  - 경제의 단위를 소유에서 신탁으로 바꾸는 관리자 경제의 기초 개념, 말하지 못하는 수익자와 움벨트, 안보·퇴출 보상·토지 철수의 이행 단계, 국가 유형별 처방, 2030~2070년대 가상 압력 연대기를 현실의 단초와 허구로 구분해 다룬다.
+- **[관리자 경제로의 회전: 소유에서 신탁으로, 그리고 이행의 가상 압력](wiki/steward-economy-transition.md)** · 별칭: 환경 관리자 경제, 신탁 경제, 관리자 체제, 인계 채권, 가상 압력 연대기 · 수정: 2026-12-21 · 검토: 대화 기반 집필 · 수치·제도 사례 외부 미검증 · 연대기는 허구 포함
+  - 신탁 경제와 움벨트, 에너지·퇴출 보상·토지 철수의 이행, 보존의 협박 역설과 국제 공동기금, 선행 경제사상 및 가상 압력 연대기를 다룬다.
   - [문서 페이지](https://belorin.github.io/notes/steward-economy-transition/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/steward-economy-transition.md)
 
 ## 기술·지식 아카이브
