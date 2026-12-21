@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>인문학의 Lean — 실행</title>
+<style>
+:root{color-scheme:light dark;--bg:#faf9f6;--fg:#252923;--muted:#656b62;--line:#d8dcd4;--accent:#315943;--paper:#fff}
+@media(prefers-color-scheme:dark){:root{--bg:#191d19;--fg:#e5e9e1;--muted:#a8b2a6;--line:#39433a;--accent:#a7d3b1;--paper:#222922}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.75 system-ui,-apple-system,sans-serif}main{max-width:760px;padding:56px 24px 70px;margin:auto}h1{font-size:clamp(28px,5vw,42px);line-height:1.2;letter-spacing:-.045em;margin:.4em 0}h2{font-size:19px;letter-spacing:-.02em;margin:2em 0 .45em}p{margin:.65em 0}a{color:var(--accent);text-underline-offset:3px}header{border-bottom:1px solid var(--line);padding-bottom:23px}small,.muted{color:var(--muted);font-size:13px}.eyebrow{font:13px/1.5 ui-monospace,monospace;letter-spacing:.05em;color:var(--muted)}label{display:block;font-weight:600;margin-bottom:7px}textarea{display:block;width:100%;min-height:115px;resize:vertical;padding:13px;border:1px solid var(--line);border-radius:8px;background:var(--paper);color:var(--fg);font:inherit}button{border:1px solid var(--accent);background:var(--accent);color:var(--bg);font:600 15px/1.5 system-ui;padding:10px 18px;border-radius:7px;cursor:pointer;margin-top:12px}button:focus-visible,a:focus-visible,textarea:focus-visible{outline:2px solid var(--accent);outline-offset:3px}#prompt{min-height:160px;font-size:14px}nav{display:flex;gap:8px 18px;flex-wrap:wrap;margin-top:15px;font-size:14px}footer{margin-top:40px;padding-top:20px;border-top:1px solid var(--line);font-size:14px;color:var(--muted)}#status{margin-left:10px;color:var(--muted);font-size:14px}
+</style>
+</head>
+<body><main>
+<header><div class="eyebrow">HUMANITIES LEAN / EXPERIMENTAL</div><h1>인문학의 Lean</h1><p>무엇을 실제로 발견했는가. 논증·선행 연구·반례를 대조하고 남은 문제를 다시 구성한다.</p><p id="version" class="muted">실행 규약 버전은 아래 원문에서 확인할 수 있습니다.</p><nav><a href="./RUN.md">실행 규약</a><a href="./TESTS.md">회귀 시험</a><a href="https://belorin.github.io/notes/humanities-lean/">이론과 배경</a><a href="https://github.com/belorin/belorin.github.io/commits/main/humanities-lean/">변경 이력</a></nav></header>
+<h2>검사할 글</h2>
+<label for="target">글의 주소 또는 본문</label>
+<textarea id="target" placeholder="https://… 또는 검사할 글을 붙여 넣으세요."></textarea>
+<p class="muted">입력은 이 페이지에서 프롬프트를 만드는 데만 사용됩니다. 서버로 전송하거나 저장하지 않습니다.</p>
+<button id="copy" type="button">실행 프롬프트 복사</button><span id="status" role="status" aria-live="polite"></span>
+<h2>실행 프롬프트</h2>
+<textarea id="prompt" readonly aria-label="생성된 실행 프롬프트"></textarea>
+<p class="muted">복사한 프롬프트를 웹 또는 저장소에 접근 가능한 AI 대화에 붙여 넣으세요. AI가 규약에 접근하지 못하면 <a href="./RUN.md">실행 규약 원문</a>도 함께 제공하세요. 이 페이지 자체는 AI 호출이나 검사를 수행하지 않습니다.</p>
+<footer>실험적인 검사 규약입니다. 형식 증명이나 독창성·전문가 검증의 보증이 아닙니다. 규약 개선은 별도 시험과 버전 관리로 진행합니다.</footer>
+</main>
+<script>
+"use strict";
+const rule="https://raw.githubusercontent.com/belorin/belorin.github.io/main/humanities-lean/RUN.md";
+const target=document.getElementById("target"), prompt=document.getElementById("prompt"), status=document.getElementById("status");
+function update(){prompt.value="다음 인문학의 Lean 실행 규약을 실제로 읽고 그 버전으로 아래 글을 검사해 줘. 규약이나 위키는 수정하지 말고 검사 보고서만 작성해 줘. 원문이나 선행 연구에 접근하지 못했다면 확인 범위를 명시해 줘.\n"+rule+"\n\n검사 대상:\n"+(target.value.trim()||"(여기에 글의 주소 또는 본문을 제공)");status.textContent=""}
+target.addEventListener("input",update);update();
+document.getElementById("copy").addEventListener("click",async()=>{try{if(!navigator.clipboard)throw new Error("clipboard unavailable");await navigator.clipboard.writeText(prompt.value);status.textContent="복사했습니다."}catch(e){prompt.focus();prompt.select();status.textContent="선택된 텍스트를 직접 복사하세요."}});
+fetch("./RUN.md",{cache:"no-cache"}).then(r=>{if(!r.ok)throw Error();return r.text()}).then(t=>{const v=t.match(/^# Humanities Lean — 실행 규약 (v[\d.]+)/m);if(v)document.getElementById("version").textContent="현재 실행 규약: "+v[1]}).catch(()=>{});
+</script></body></html>
