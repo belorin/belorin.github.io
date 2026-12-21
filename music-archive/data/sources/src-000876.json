@@ -2,5 +2,54 @@
   "id": "src-000876",
   "url": "https://www.arko.or.kr/zine/artspaper90_07/19900715.htm",
   "type": null,
-  "accessed_on": "2026-12-13"
+  "accessed_on": "2026-12-13",
+  "work_citations": [
+    {
+      "label": "문화예술 1990년 7월호 제8회 전국연극제 총평",
+      "checked_on": "2026-12-13",
+      "scope": "제공된 Muse 합본 5 배우 역추적 13~37차 원문·이미지 열람 보고 검토. 독립 재열람하지 않음. 아래 관측의 세부 사항이 이 출처 하나로 확정된 것은 아님.",
+      "note": "동일 출처의 조사 관측과 미확인 사항을 묶어 보존. 동명이인·제작 동일성·배역·실제 출연은 별도 검증 대상이며 정본 사실로 자동 승격하지 않는다.",
+      "transcription_review": "pending",
+      "evidence_kind": "series_reference",
+      "works": [
+        {
+          "id": "muse-b5-observation-17a5ebad54fb1671",
+          "reported_as": "lead",
+          "title": "잃어버린 사람들",
+          "company_text": "시민",
+          "date_text": "1990-05-21, 1990-06-04",
+          "venue_text": "춘천(제8회 전국연극제, 극장 미확인)",
+          "basis": "부분 명부(총평 언급, 등장인물 15명 중 2명만 기명, 전원 명단 아님)",
+          "cast_text": "박윤모(영감), 유지영(과부댁)",
+          "crew_text": "이상용(작), 정철(연출)",
+          "conflict": "작업목록 thesis-simin-117-r01(1990-04-01), thesis-y-t3-033(1990-07-10)과 같은 제작인지 미확인. 과제 단서의 연기상은 원문에 없음",
+          "unknown": "전원 명단, 정확한 공연일·극장, 기존 항목과의 동일 제작 여부"
+        }
+      ]
+    },
+    {
+      "label": "ARKO 예술르뽀 제8회 전국연극제",
+      "checked_on": "2026-12-13",
+      "scope": "Muse 합본 5 conflict~conflict6의 상충 검토 보고. 독립 재열람하지 않음. 스니펫·열람 실패·이미지·원문 등 제공 확인 수준을 각 단서에 보존.",
+      "note": "원문·스니펫 등의 출처별 확인 수준과 상충·미확인 항목을 보존. 보고상의 해소는 정본 변경 또는 동일인 확정을 의미하지 않는다. 30개 초과 출처는 단서 본문 참조.",
+      "transcription_review": "pending",
+      "evidence_kind": "series_reference",
+      "works": [
+        {
+          "id": "muse-b5-conflict-observation-6248330327d988bb",
+          "reported_as": "lead",
+          "title": "잃어버린 사람들",
+          "company_text": "시민",
+          "date_text": "1990-05-21~1990-06-04",
+          "venue_text": "춘천",
+          "basis": "평론 기사에서 이름 나온 배우 2명만(등장인물 15명). 전원 명단 아님, 실제 출연은 전국연극제 공연 기준",
+          "cast_text": "박윤모(영감), 유지영(과부댁)",
+          "crew_text": "이상용(작가), 정철(연출), 정인주(미술)",
+          "conflict": "[\"극단 표기는 원문에서 '시민「잃어버린 사람들」광주'. 후보 thesis-simin-117-r01(1990-04-01)·thesis-y-t3-033(1990-07-10)과 동일 제작인지 미확인 — 날짜·극단(Y)이 달라 연결 보류\"]",
+          "unknown": "[\"출연진 전원\",\"공연장 이름(춘천 개최만 확인)\",\"후보 제작과의 동일성 — 필요 자료: 광주연극제 1990년 기록\"]",
+          "evidence_levels": "original https://www.arko.or.kr/zine/artspaper90_07/19900715.htm"
+        }
+      ]
+    }
+  ]
 }

@@ -2,5 +2,31 @@
   "id": "src-001400",
   "url": "https://gjart.gwangju.go.kr/srv/download?p_oper=files&M_SYSCODE=gjart&M_PACODE=gjartwebzine&M_PANUM=1719&M_FILENUM=8690",
   "type": null,
-  "accessed_on": "2026-12-13"
+  "accessed_on": "2026-12-13",
+  "work_citations": [
+    {
+      "label": "그랑께 통권163호 2018년 5월호",
+      "checked_on": "2026-12-13",
+      "scope": "Muse 합본 5 conflict~conflict6의 상충 검토 보고. 독립 재열람하지 않음. 스니펫·열람 실패·이미지·원문 등 제공 확인 수준을 각 단서에 보존.",
+      "note": "원문·스니펫 등의 출처별 확인 수준과 상충·미확인 항목을 보존. 보고상의 해소는 정본 변경 또는 동일인 확정을 의미하지 않는다. 30개 초과 출처는 단서 본문 참조.",
+      "transcription_review": "pending",
+      "evidence_kind": "attribution_unresolved",
+      "additional_source_ids": [
+        "src-001401",
+        "src-001402"
+      ],
+      "works": [
+        {
+          "id": "muse-b5-conflict-observation-96581502e2a90e0e",
+          "reported_as": "lead",
+          "title": "김성환 만담 show 콘서트",
+          "date_text": "2018-05-20",
+          "basis": "명단 미확인(스니펫 이름은 cast/crew에 넣지 않음).",
+          "conflict": "[\"공식 공연 페이지 스니펫은 2018-05-20 14:00, 18:00 대극장으로 포스터 병기와 일치하나 스니펫뿐이라 확정 안 함\"]",
+          "unknown": "[\"원문 대조로 확정할 자료\",\"출연자 명단 원문 확인\"]",
+          "evidence_levels": "image https://gjart.gwangju.go.kr/srv/download?p_oper=files&M_SYSCODE=gjart&M_PACODE=gjartwebzine&M_PANUM=1719&M_FILENUM=8690 / snippet https://gjart.gwangju.go.kr/ko/cmd.do?opencode=p0102&bnum=1640&boper=view"
+        }
+      ]
+    }
+  ]
 }

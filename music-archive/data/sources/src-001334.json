@@ -2,5 +2,29 @@
   "id": "src-001334",
   "url": "https://www.acc.go.kr/main/performance.do?PID=0102&action=Read&bnkey=EM_0000001417",
   "type": null,
-  "accessed_on": "2026-12-13"
+  "accessed_on": "2026-12-13",
+  "work_citations": [
+    {
+      "label": "ACC Mariage Fantastique(시간 초과)",
+      "checked_on": "2026-12-13",
+      "scope": "Muse 합본 5 conflict~conflict6의 상충 검토 보고. 독립 재열람하지 않음. 스니펫·열람 실패·이미지·원문 등 제공 확인 수준을 각 단서에 보존.",
+      "note": "원문·스니펫 등의 출처별 확인 수준과 상충·미확인 항목을 보존. 보고상의 해소는 정본 변경 또는 동일인 확정을 의미하지 않는다. 30개 초과 출처는 단서 본문 참조.",
+      "transcription_review": "pending",
+      "evidence_kind": "access_failure",
+      "works": [
+        {
+          "id": "muse-b5-conflict-observation-91c6a3e8db135134",
+          "reported_as": "failure",
+          "title": "Mariage Fantastique",
+          "company_text": "Theater Tol(벨기에)",
+          "date_text": "2017-05-04~2017-05-07",
+          "venue_text": "아시아문화광장",
+          "basis": "미확인(원문 시간 초과)",
+          "conflict": "[\"진행시간 30분/40분(입력 기록, 재확인 불가)\"]",
+          "unknown": "[\"개인 출연자 전원\",\"중간 회차·회차 수\"]",
+          "evidence_levels": "snippet https://www.acc.go.kr/main/performance.do?PID=0102&action=Read&bnkey=EM_0000001417"
+        }
+      ]
+    }
+  ]
 }

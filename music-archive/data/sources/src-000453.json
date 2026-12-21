@@ -2,5 +2,29 @@
   "id": "src-000453",
   "url": "https://www.acc.go.kr/main/contents.do?PID=030902",
   "type": "institution",
-  "accessed_on": "2026-12-02"
+  "accessed_on": "2026-12-02",
+  "work_citations": [
+    {
+      "label": "ACC 베세토페스티벌 프로그램(원문 열람 429, 검색 결과 대조)",
+      "checked_on": "2026-12-13",
+      "scope": "Muse 합본 5 conflict~conflict6의 상충 검토 보고. 독립 재열람하지 않음. 스니펫·열람 실패·이미지·원문 등 제공 확인 수준을 각 단서에 보존.",
+      "note": "원문·스니펫 등의 출처별 확인 수준과 상충·미확인 항목을 보존. 보고상의 해소는 정본 변경 또는 동일인 확정을 의미하지 않는다. 30개 초과 출처는 단서 본문 참조.",
+      "transcription_review": "pending",
+      "evidence_kind": "attribution_unresolved",
+      "works": [
+        {
+          "id": "muse-b5-conflict-observation-8c80372b055be957",
+          "reported_as": "lead",
+          "title": "오장군의 발톱",
+          "company_text": "libido:",
+          "date_text": "2018-10-13~2018-10-14",
+          "venue_text": "극장1",
+          "basis": "광주 회차 출연자 미확인. 극단은 상주 배우 없이 제작마다 출연·스태프를 새로 구성",
+          "conflict": "[\"단체명 libido:는 검색 결과로 확인. 홈페이지 표기 libidno.net 오기 가능성은 원문 재열람 실패(429)로 보존\"]",
+          "unknown": "[\"출연자 개인명 전원\",\"연출 이와사와 테츠야 원문 대조 — 필요 자료: ACC 프로그램 원문 재열람\"]",
+          "evidence_levels": "snippet https://www.acc.go.kr/main/contents.do?PID=030902"
+        }
+      ]
+    }
+  ]
 }

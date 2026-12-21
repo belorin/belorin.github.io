@@ -2,5 +2,28 @@
   "id": "src-001315",
   "url": "https://gjart.gwangju.go.kr/srv/download?p_oper=files&M_SYSCODE=gjart&M_PACODE=gjartwebzine&M_PANUM=4022&M_FILENUM=14035",
   "type": null,
-  "accessed_on": "2026-12-13"
+  "accessed_on": "2026-12-13",
+  "work_citations": [
+    {
+      "label": "GAC 웹진 기존 출처",
+      "checked_on": "2026-12-13",
+      "scope": "Muse 합본 5 conflict~conflict6의 상충 검토 보고. 독립 재열람하지 않음. 스니펫·열람 실패·이미지·원문 등 제공 확인 수준을 각 단서에 보존.",
+      "note": "원문·스니펫 등의 출처별 확인 수준과 상충·미확인 항목을 보존. 보고상의 해소는 정본 변경 또는 동일인 확정을 의미하지 않는다. 30개 초과 출처는 단서 본문 참조.",
+      "transcription_review": "pending",
+      "evidence_kind": "attribution_unresolved",
+      "works": [
+        {
+          "id": "muse-b5-conflict-observation-e54c12ee1ceb57aa",
+          "reported_as": "lead",
+          "title": "김정·김광석, 두 전설을 노래하다",
+          "company_text": "광주시립합창단",
+          "venue_text": "광주문화예술회관 대극장",
+          "basis": "합창단 개인 명단 없음",
+          "conflict": "[\"해독 제목 '김정·김광석'은 '김정호'에서 호가 빠진 표기로 보이며 기존 등록 '김정호&김광석, 그 전설을 노래하다'(2020-07-15)와 같은 제작 후보. 중복 등록하지 않음\"]",
+          "unknown": "[\"날짜·지휘자\",\"연기·재공연 여부\"]",
+          "evidence_levels": "snippet https://gjart.gwangju.go.kr/srv/download?p_oper=files&M_SYSCODE=gjart&M_PACODE=gjartwebzine&M_PANUM=4022&M_FILENUM=14035"
+        }
+      ]
+    }
+  ]
 }

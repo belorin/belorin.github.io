@@ -124,6 +124,7 @@ def main():
         db.execute("""CREATE VIEW source_work_citation AS
           SELECT json_extract(w.value,'$.id') AS id, json_extract(CAST(d.content AS TEXT),'$.id') AS source_id,
                  json_extract(g.value,'$.label') AS label, json_extract(g.value,'$.checked_on') AS checked_on,
+                 json_extract(g.value,'$.evidence_kind') AS evidence_kind,
                  json_extract(w.value,'$.title') AS title, json_extract(w.value,'$.date_text') AS date_text,
                  json_extract(w.value,'$.cast_text') AS cast_text, json_extract(w.value,'$.crew_text') AS crew_text,
                  json_extract(w.value,'$.basis') AS basis, json_extract(w.value,'$.notice_status') AS notice_status, w.value AS citation_json

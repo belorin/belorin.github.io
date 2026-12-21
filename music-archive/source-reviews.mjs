@@ -75,10 +75,12 @@ export function findResearchLeads(read,o={}){
 }
 
 // Source-bound work references and schedule notices. These never generate appearances or identity links.
+const evidenceKinds=["access_failure","date_unresolved","attribution_unresolved","award_reference","broadcast","career_reference","series_reference"]
 export function validateWorkCitations(source,seen=new Set(),sourceIds){
   const sections=source.work_citations??[]
   check(Array.isArray(sections),"Invalid work citations")
   for(const group of sections){
+    check(group.evidence_kind===undefined||evidenceKinds.includes(group.evidence_kind),"Unknown evidence kind")
     check(list(group.additional_source_ids??[],x=>/^src-\d+$/.test(x)&&x!==source.id&&(!sourceIds||sourceIds.has(x))),"Invalid additional sources")
     check(str(group.label,300)&&date(group.checked_on)&&str(group.scope,500)&&str(group.note)&&
       group.transcription_review==="pending"&&Array.isArray(group.works)&&group.works.length,"Invalid citation scope")
@@ -94,13 +96,15 @@ export function validateWorkCitations(source,seen=new Set(),sourceIds){
 }
 export function findSourceWorks(read,o={}){
   const q=norm(o.query)
-  check(q||o.source_id,"Specify query or source_id")
+  if(o.evidence_kind!==undefined)check(evidenceKinds.includes(o.evidence_kind),"Unknown evidence kind")
+  check(q||o.source_id||o.evidence_kind,"Specify query, source_id or evidence_kind")
   const ids=read("sources/index.json").source_ids
   if(o.source_id)check(ids.includes(o.source_id),"Unknown source")
   const out=[]
   for(const sid of o.source_id?[o.source_id]:ids){
     const s=read("sources/"+sid+".json")
     for(const section of s.work_citations||[]){
+      if(o.evidence_kind&&section.evidence_kind!==o.evidence_kind)continue
       const {works,...evidence}=section
       for(const w of works){
         if(q&&!norm([section.label,w.title,w.company_text,w.date_text,w.venue_text,w.cast_text,w.crew_text,w.basis,w.conflict,w.unknown,w.notice_status].join(" ")).includes(q))continue
@@ -108,5 +112,5 @@ export function findSourceWorks(read,o={}){
       }
     }
   }
-  return {...page(out,o),notice:"약력·작품 목록 및 취소·연기 공지의 표기. 특정 제작, 동일인, 실제 출연을 확정하지 않음."}
+  return {...page(out,o),notice:"출처 대조 기록. 열람 실패·미확인 표기 포함. 특정 제작, 동일인, 실제 출연을 확정하지 않음."}
 }

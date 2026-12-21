@@ -2,5 +2,75 @@
   "id": "src-000585",
   "url": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0000006194",
   "type": "news",
-  "accessed_on": "2026-12-12"
+  "accessed_on": "2026-12-12",
+  "work_citations": [
+    {
+      "label": "전남연극제 수상결과 파문(오마이뉴스 2000-04-27)",
+      "checked_on": "2026-12-13",
+      "scope": "2026-12-12 오후 조사 합본의 원문/이미지 열람 보고에 대한 구조적 분류; 독립 원문 검증 및 제작 동일성 미완료",
+      "note": "보고된 단서를 출처별로 묶어 별도 장부에 보존. 공연, 명부, 동일인 사실로 확정하지 않음. 이미 등록한 2014·2016 전남연극제 편성과 명시적인 이용 제한 출처는 제외.",
+      "transcription_review": "pending",
+      "evidence_kind": "award_reference",
+      "works": [
+        {
+          "id": "muse-pm-unmatched-3878180e",
+          "title": "(작품명 미확인, 선창 2000 전남연극제 참가작) · 2000-04",
+          "reported_as": "lead",
+          "basis": "초기 전사",
+          "company_text": "선창(목포)",
+          "venue_text": "여수 진남문예회관",
+          "cast_text": "정기복",
+          "unknown": "\"작품명, 출연진\""
+        }
+      ]
+    },
+    {
+      "label": "전남연극제 수상결과 파문(오마이뉴스 2000-04-27)",
+      "checked_on": "2026-12-13",
+      "scope": "제공된 Muse 합본 5 배우 역추적 13~37차 원문·이미지 열람 보고 검토. 독립 재열람하지 않음. 아래 관측의 세부 사항이 이 출처 하나로 확정된 것은 아님.",
+      "note": "동일 출처의 조사 관측과 미확인 사항을 묶어 보존. 동명이인·제작 동일성·배역·실제 출연은 별도 검증 대상이며 정본 사실로 자동 승격하지 않는다.",
+      "transcription_review": "pending",
+      "evidence_kind": "award_reference",
+      "works": [
+        {
+          "id": "muse-b5-observation-f2ffc92adafc46f6",
+          "reported_as": "supplement",
+          "title": "(작품명 미확인, 선창 2000 전남연극제 참가작)",
+          "company_text": "선창(목포)",
+          "date_text": "2000-04",
+          "venue_text": "여수 진남문예회관",
+          "basis": "수상 기사 기준 정기복 1명만. 제18회 전남연극제 2000-04-26 폐막",
+          "cast_text": "정기복(최우수 연기상(배역 미확인))",
+          "conflict": "정기복 동명이인 다수(퍼커션 연주자·약사·사진작가 등), 동일인 근거 없음",
+          "unknown": "작품명, 배역, 출연진 전체, 작·연출, 이 공연 외 정기복 출연작"
+        }
+      ]
+    },
+    {
+      "label": "오마이뉴스 전남연극제 수상결과(원문 열람 429, 기존 기록 대조)",
+      "checked_on": "2026-12-13",
+      "scope": "Muse 합본 5 conflict~conflict6의 상충 검토 보고. 독립 재열람하지 않음. 스니펫·열람 실패·이미지·원문 등 제공 확인 수준을 각 단서에 보존.",
+      "note": "원문·스니펫 등의 출처별 확인 수준과 상충·미확인 항목을 보존. 보고상의 해소는 정본 변경 또는 동일인 확정을 의미하지 않는다. 30개 초과 출처는 단서 본문 참조.",
+      "transcription_review": "pending",
+      "evidence_kind": "award_reference",
+      "additional_source_ids": [
+        "src-001293"
+      ],
+      "works": [
+        {
+          "id": "muse-b5-conflict-observation-d1d9436fcb915e83",
+          "reported_as": "supplement",
+          "title": "(작품명 미확인, 선창 2000 전남연극제 참가작)",
+          "company_text": "선창(목포)",
+          "date_text": "2000-04",
+          "venue_text": "여수 진남문예회관",
+          "basis": "부분(수상 기사 기준 정기복 1명, 배역·전체 명단 미확인, 실제 출연은 수상 기록 기준)",
+          "cast_text": "정기복",
+          "conflict": "해소(부분): 원문이 제18회 전남연극제(여수 진남문예회관, 4/26 폐막)에서 목포 선창 정기복 최우수연기상을 명시. 작품명은 원문에 없어 미확인 유지. 동명이인(퍼커션 등)과 동일인 근거 없음.",
+          "unknown": "작품명, 정기복 배역, 출연진 전체, 작·연출. 필요 자료: 제18회 전남연극제 프로그램·참가작 목록 기사.",
+          "evidence_levels": "original https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0000006194"
+        }
+      ]
+    }
+  ]
 }

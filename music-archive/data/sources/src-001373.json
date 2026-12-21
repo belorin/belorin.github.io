@@ -2,5 +2,33 @@
   "id": "src-001373",
   "url": "https://www.acc.go.kr/en/performance.do?PID=0102&action=Read&bnkey=EM_0000002396",
   "type": null,
-  "accessed_on": "2026-12-13"
+  "accessed_on": "2026-12-13",
+  "work_citations": [
+    {
+      "label": "ACC HereThere",
+      "checked_on": "2026-12-13",
+      "scope": "Muse 합본 5 conflict~conflict6의 상충 검토 보고. 독립 재열람하지 않음. 스니펫·열람 실패·이미지·원문 등 제공 확인 수준을 각 단서에 보존.",
+      "note": "원문·스니펫 등의 출처별 확인 수준과 상충·미확인 항목을 보존. 보고상의 해소는 정본 변경 또는 동일인 확정을 의미하지 않는다. 30개 초과 출처는 단서 본문 참조.",
+      "transcription_review": "pending",
+      "evidence_kind": "date_unresolved",
+      "additional_source_ids": [
+        "src-001374",
+        "src-001375"
+      ],
+      "works": [
+        {
+          "id": "muse-b5-conflict-observation-8676122d93ff0855",
+          "reported_as": "lead",
+          "title": "herethere",
+          "company_text": "아시아무용단",
+          "date_text": "2017-12-02, 2017-12-03",
+          "venue_text": "ACC 예술극장 극장2",
+          "basis": "무용수 개인명 없음. 아시아 10개국 대표 18명 안내(스니펫)",
+          "conflict": "[\"영문 상세 페이지 연도 미확정 단서는 ACC 보도자료 스니펫(배포 2017-11-27, 12월 2~3일 극장2)으로 2017년 공연임이 뒷받침되나 스니펫이라 확정 표기 보존\"]",
+          "unknown": "[\"무용수 개인명 전원\",\"필요 자료: ACC 프로그램 원문 재열람\"]",
+          "evidence_levels": "snippet https://www.acc.go.kr/main/board/board.do?PID=0703&boardID=REFERECEROOM&action=Read&idx=254&searchType=all&searchText=&pageIndex=2 / original https://www.acc.go.kr/en/performance.do?PID=0102&action=Read&bnkey=EM_0000002396"
+        }
+      ]
+    }
+  ]
 }

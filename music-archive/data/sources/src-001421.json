@@ -2,5 +2,33 @@
   "id": "src-001421",
   "url": "https://gjart.gwangju.go.kr/srv/download?p_oper=files&M_SYSCODE=gjart&M_PACODE=gjartwebzine&M_PANUM=8549&M_FILENUM=25359",
   "type": null,
-  "accessed_on": "2026-12-13"
+  "accessed_on": "2026-12-13",
+  "work_citations": [
+    {
+      "label": "그랑께 2025년 3월호 통권 231호",
+      "checked_on": "2026-12-13",
+      "scope": "Muse 합본 5 conflict~conflict6의 상충 검토 보고. 독립 재열람하지 않음. 스니펫·열람 실패·이미지·원문 등 제공 확인 수준을 각 단서에 보존.",
+      "note": "원문·스니펫 등의 출처별 확인 수준과 상충·미확인 항목을 보존. 보고상의 해소는 정본 변경 또는 동일인 확정을 의미하지 않는다. 30개 초과 출처는 단서 본문 참조.",
+      "transcription_review": "pending",
+      "evidence_kind": "series_reference",
+      "additional_source_ids": [
+        "src-001422",
+        "src-001423",
+        "src-001424"
+      ],
+      "works": [
+        {
+          "id": "muse-b5-conflict-observation-9ab10b7f2020b8ab",
+          "reported_as": "correction",
+          "title": "광주시립오페라단 2025 연간 정기공연 오디션",
+          "company_text": "광주시립오페라단",
+          "date_text": "2025",
+          "basis": "오디션 공고라 출연 명단 아님.",
+          "conflict": "[\"웹진의 2월 18일(금)~20일(토) 요일 표기는 오기. 2025-02-18은 화요일, 02-20은 목요일이며 공식 공고 스니펫도 실연심사 2025.2.18.(화)~20.(목)\"]",
+          "unknown": "[\"합격자 명단 원문 확인(이번 검토 범위 밖)\"]",
+          "evidence_levels": "original https://gjart.gwangju.go.kr/srv/download?p_oper=files&M_SYSCODE=gjart&M_PACODE=gjartwebzine&M_PANUM=8549&M_FILENUM=25359 / snippet https://gjart.gwangju.go.kr/ko/cmd.do?opencode=p0601&boper=view&bnum=8542"
+        }
+      ]
+    }
+  ]
 }
