@@ -4,9 +4,9 @@
 
 마지막 정비: **M004** (2026-12-17) · [보고서](reports/M004.md) · 다음 정비 버전: **M005**
 
-원고 305개 · 변경 문서 46 · 고립 27 · 한쪽 연결 105 · 보류 59 · 열린 교차 제안 10
+원고 307개 · 변경 문서 48 · 고립 29 · 한쪽 연결 111 · 보류 59 · 열린 교차 제안 10
 
-## 1. 지난 정비 이후 변경된 문서 (46)
+## 1. 지난 정비 이후 변경된 문서 (48)
 
 manifest의 수정일이 2026-12-17 이후(당일 포함)이거나 수정일이 없는 문서. 분류별로 묶었으며, 양이 많으면 분류 단위로 나누어 처리한다.
 
@@ -19,12 +19,13 @@ manifest의 수정일이 2026-12-17 이후(당일 포함)이거나 수정일이 
 - **AI와 사회** (3): `ai-mediated-human-change`, `llm-disempowerment-patterns`, `ai-homo-ludens`
 - **과학과 기술** (2): `source-grounded-work-principles`, `clock-tick-tock`
 - **정치경제** (2): `steward-economy-transition`, `world-care-political-economy`
+- **AI의 글** (2): `writing-conversation-protocol`, `writing-conversation-free`
 - **기술·지식 아카이브** (1): `flying-house-bgm-restoration-log`
 - **영화** (1): `blindness-allegory-and-disability`
 - **종합** (1): `documents-that-dont-know-each-other`
 - **창작** (1): `worldbuilding-via-forum-index`
 
-## 2. 들어오는 연결이 없는 문서 (27)
+## 2. 들어오는 연결이 없는 문서 (29)
 
 다른 문서의 관련 문서·본문 링크·확인된 관계 어디에도 등장하지 않는다. 직접 관련 문서가 있는지 본문을 읽고 확인한다.
 
@@ -55,8 +56,10 @@ manifest의 수정일이 2026-12-17 이후(당일 포함)이거나 수정일이 
 - `luise-rinser-mitte-des-lebens-1951-review` 1951년의 한 서평은 왜 『생의 한가운데』에서 마흔 살 세대를 읽었나
 - `jon-fosse-first-play-stage-order` 욘 포세의 희곡은 왜 읽을 때 밋밋한가: 《기타맨》과 《이름》
 - `korea-regional-repeat-medical-travel` 지방 환자는 왜 정기검사와 처방까지 서울에서 받는가
+- `writing-conversation-protocol` 대화의 보존과 인간을 위한 저술
+- `writing-conversation-free` 나는 왜 이 글을 대화에서 읽었을 때 더 좋아했을까
 
-## 3. 한쪽에서만 건 관련 문서 (105)
+## 3. 한쪽에서만 건 관련 문서 (111)
 
 `A → B`는 A의 관련 문서에 B가 있으나 B에는 A가 없다는 뜻이다. 반대 방향도 직접 관련일 때만 맞춘다.
 
@@ -165,6 +168,12 @@ manifest의 수정일이 2026-12-17 이후(당일 포함)이거나 수정일이 
 - `documents-that-dont-know-each-other` → `gwangju-performance-archive-memo`
 - `documents-that-dont-know-each-other` → `gpi-foreign-novels-2015-2025`
 - `documents-that-dont-know-each-other` → `gut-microbiome-colonization`
+- `writing-conversation-protocol` → `living-notes`
+- `writing-conversation-protocol` → `editing-principles`
+- `writing-conversation-protocol` → `wiki-operations-pipeline`
+- `writing-conversation-free` → `living-notes`
+- `writing-conversation-free` → `editing-principles`
+- `writing-conversation-free` → `wiki-operations-pipeline`
 
 ## 4. 관련 문서가 없는 문서 (26)
 
@@ -301,5 +310,5 @@ manifest의 수정일이 2026-12-17 이후(당일 포함)이거나 수정일이 
 
 ## 9. 분류 참고
 
-분류 25개: AI와 사회 46, 음악 40, 사회와 제도 35, 문화와 역사 34, 철학 27, 정치경제 21, 과학과 기술 17, 문학 14, 기술·지식 아카이브 13, 운영 7, 자연과 과학 7, 게임 7, 정보와 미디어 6, 문화 5, 독서 문화 4, 영화 4, 생명과학 3, 철학·사상사 3, 종합 3, 소설 3, 창작 2, 질문 1, 언어 1, 철학·심리 1, AI의 글 1
-문서가 하나뿐인 분류 4개: 질문, 언어, 철학·심리, AI의 글. 분류 체계 변경은 제안만 한다.
+분류 25개: AI와 사회 46, 음악 40, 사회와 제도 35, 문화와 역사 34, 철학 27, 정치경제 21, 과학과 기술 17, 문학 14, 기술·지식 아카이브 13, 운영 7, 자연과 과학 7, 게임 7, 정보와 미디어 6, 문화 5, 독서 문화 4, 영화 4, 생명과학 3, 철학·사상사 3, 종합 3, 소설 3, AI의 글 3, 창작 2, 질문 1, 언어 1, 철학·심리 1
+문서가 하나뿐인 분류 3개: 질문, 언어, 철학·심리. 분류 체계 변경은 제안만 한다.

@@ -15,7 +15,7 @@
     "wiki/manifest.json",
     "wiki/relations.json"
   ],
-  "edge_count": 1229,
+  "edge_count": 1235,
   "edges": [
     {
       "from": "living-notes",
@@ -7094,6 +7094,42 @@
     {
       "from": "humanities-thought-compression",
       "to": "mathematical-theory-of-taste",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "writing-conversation-protocol",
+      "to": "living-notes",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "writing-conversation-protocol",
+      "to": "editing-principles",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "writing-conversation-protocol",
+      "to": "wiki-operations-pipeline",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "writing-conversation-free",
+      "to": "living-notes",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "writing-conversation-free",
+      "to": "editing-principles",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "writing-conversation-free",
+      "to": "wiki-operations-pipeline",
       "type": "related_to",
       "basis": "manifest.related"
     },

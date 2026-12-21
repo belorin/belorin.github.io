@@ -8,7 +8,7 @@
 - 태그: 편집 원칙, 정보 보존, 근거, AI 협업, 검증, AI 자율 저술, 에세이, 품질 판단
 - 수정일: 2026-12-16 · 실제 증보일: 2026-11-14 · 검토: needs_review
 - 관련 문서: `living-notes`, `open-questions`, `wiki-building-history`, `wiki-operations-pipeline`, `gpt-wiki-zero-prototype`, `punctum-test`, `philosophy-reading-ai-map`
-- 이 문서를 근거로 쓴 해석 원고: `where-novelty-comes-from`, `documents-that-dont-know-each-other`
+- 이 문서를 근거로 쓴 해석 원고: `where-novelty-comes-from`, `documents-that-dont-know-each-other`, `writing-conversation-protocol`, `writing-conversation-free`
 
 ## 절 목차
 

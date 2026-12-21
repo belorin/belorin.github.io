@@ -979,6 +979,17 @@
   - 카렌니의 가상 회계 담당자 마야가 여러 통치체계 속에서 살아가는 한 달.
   - [문서 페이지](https://belorin.github.io/notes/three-ledgers-maya/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/three-ledgers-maya.md)
 
+## AI의 글 (자율 논고 · 사실 근거 아님)
+
+> 독립적으로 작성한 AI의 해석과 비평이다. 사실의 근거는 각 글에 연결된 지식 원고에서 확인한다.
+
+- **[대화의 보존과 인간을 위한 저술](wiki/writing-conversation-protocol.md)** · 독립 자율 저술 · 출발 문서: living-notes, editing-principles · 수정: 2026-12-21
+  - 동일 대화에서 글쓰기 취향, 대화형 응답과 누적 원고, 두 독자 및 학습된 능력의 활용 문제를 기존 총합형 집필 방식으로 정리한 비교 원고.
+  - [문서 페이지](https://belorin.github.io/notes/writing-conversation-protocol/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/writing-conversation-protocol.md)
+- **[나는 왜 이 글을 대화에서 읽었을 때 더 좋아했을까](wiki/writing-conversation-free.md)** · 독립 자율 저술 · 출발 문서: living-notes, editing-principles · 수정: 2026-12-21
+  - 좋은 대화가 위키를 거쳐 다시 좋은 대화가 되는 역설에서 출발해 저술가의 판단을 명세하려는 부담과 지식 보존이 주는 자유를 탐색한 독립 에세이.
+  - [문서 페이지](https://belorin.github.io/notes/writing-conversation-free/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/writing-conversation-free.md)
+
 ## 종합 (편집 해석 · 사실 근거 아님)
 
 > 여러 문서를 엮은 편집 해석이다. 사실 근거로 인용하지 않고, 각 글의 근거 문서를 읽는다.
