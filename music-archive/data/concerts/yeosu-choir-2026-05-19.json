@@ -1,0 +1,48 @@
+{
+  "id": "yeosu-choir-2026-05-19",
+  "kind": "production",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-001922"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "공개 일정 기준. 6월 제88회 본공연과 구분. 공지 60분 명부·개별 실연 미확인."
+        },
+        "venue_source": {
+          "kind": "url",
+          "source_id": "src-001922"
+        },
+        "time_source": {
+          "kind": "url",
+          "source_id": "src-001922"
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "id": "yeosu-choir-2026-05-19-1",
+      "production_id": "yeosu-choir-2026-05-19",
+      "date": "2026-05-19",
+      "time": "19:30",
+      "title": "여수시립합창단 사전해설콘서트 운명을 바라보는 두개의 시선",
+      "session_number": 1,
+      "ensemble_ids": [
+        "yeosu-city-choir"
+      ],
+      "work_ids": [],
+      "venue": "GS칼텍스 예울마루 소극장",
+      "venue_ids": [
+        "yeulmaru-small"
+      ],
+      "genre": "music",
+      "performance_status": "historical_schedule_unverified",
+      "citation_id": "cite-001"
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "id": "yeosu-gugak-regular-49",
+  "kind": "production",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-001924"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "공개 일정 기준. 여수시립합창단 출연 예고 명부·개별 실연 미확인."
+        },
+        "venue_source": {
+          "kind": "url",
+          "source_id": "src-001924"
+        },
+        "time_source": {
+          "kind": "url",
+          "source_id": "src-001924"
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "id": "yeosu-gugak-regular-49-1",
+      "production_id": "yeosu-gugak-regular-49",
+      "date": "2026-07-02",
+      "time": "19:00",
+      "title": "여수시립국악단 제49회 정기연주회 — 여수문학기행 - 음악으로 여수를 걷다",
+      "session_number": 1,
+      "ensemble_ids": [
+        "yeosu-city-gugak",
+        "yeosu-city-choir"
+      ],
+      "work_ids": [],
+      "venue": "GS칼텍스 예울마루 대극장",
+      "venue_ids": [
+        "yeulmaru-grand"
+      ],
+      "genre": "music",
+      "series_number": "제49회 정기연주회",
+      "performance_status": "historical_schedule_unverified",
+      "citation_id": "cite-001"
+    }
+  ]
+}

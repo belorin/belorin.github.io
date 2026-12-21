@@ -1,0 +1,49 @@
+{
+  "id": "yeosu-gugak-regular-48",
+  "kind": "production",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-001921"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "공개 일정 기준. 김영임 출연 예고 명부·개별 실연 미확인."
+        },
+        "venue_source": {
+          "kind": "url",
+          "source_id": "src-001921"
+        },
+        "time_source": {
+          "kind": "url",
+          "source_id": "src-001921"
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "id": "yeosu-gugak-regular-48-1",
+      "production_id": "yeosu-gugak-regular-48",
+      "date": "2026-04-23",
+      "time": "19:00",
+      "title": "여수시립국악단 제48회 정기연주회 — 불의 소리 바람의 노래",
+      "session_number": 1,
+      "ensemble_ids": [
+        "yeosu-city-gugak"
+      ],
+      "work_ids": [],
+      "venue": "GS칼텍스 예울마루 대극장",
+      "venue_ids": [
+        "yeulmaru-grand"
+      ],
+      "genre": "music",
+      "series_number": "제48회 정기연주회",
+      "performance_status": "historical_schedule_unverified",
+      "citation_id": "cite-001"
+    }
+  ]
+}

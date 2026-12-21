@@ -1,0 +1,50 @@
+{
+  "id": "yeosu-choir-regular-88",
+  "kind": "production",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-001923"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "공개 일정 기준. 순천시립합창단·광양시립소년소녀합창단·군포프라임 필하모닉오케스트라 출연 예고 명부·개별 실연 미확인."
+        },
+        "venue_source": {
+          "kind": "url",
+          "source_id": "src-001923"
+        },
+        "time_source": {
+          "kind": "url",
+          "source_id": "src-001923"
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "id": "yeosu-choir-regular-88-1",
+      "production_id": "yeosu-choir-regular-88",
+      "date": "2026-06-05",
+      "time": "19:30",
+      "title": "여수시립합창단 제88회 정기연주회 — 운명을 바라보는 두 개의 시선",
+      "session_number": 1,
+      "ensemble_ids": [
+        "yeosu-city-choir",
+        "suncheon-city-choir"
+      ],
+      "work_ids": [],
+      "venue": "GS칼텍스 예울마루 대극장",
+      "venue_ids": [
+        "yeulmaru-grand"
+      ],
+      "genre": "music",
+      "series_number": "제88회 정기연주회",
+      "performance_status": "historical_schedule_unverified",
+      "citation_id": "cite-001"
+    }
+  ]
+}
