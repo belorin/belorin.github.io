@@ -6,17 +6,17 @@ import assert from 'node:assert/strict'
 // Offline audit against the pre-transfer main tree. Rebuild the original wording independently.
 const base='eecc74b9e34b36560250df865b94fcd9d8be196a'
 const old=path=>JSON.parse(execFileSync('git',['show',base+':music-archive/data/'+path],{maxBuffer:32e6}))
-const before=old('source-reviews.json').reviews,after=readData('source-reviews.json').reviews
+const before=old('source-reviews.json').reviews,after=JSON.parse(execFileSync('git',['show','b005215b:music-archive/data/source-reviews.json'],{maxBuffer:32e6})).reviews
 const live=new Set(after.flatMap(r=>r.leads.map(l=>l.id)))
 const baselineIds=new Set(before.flatMap(r=>r.leads.map(l=>l.id)))
 const notes=new Map(),works=new Map(),seen=new Set()
 const cm=readData('concerts/index.json'),sm=readData('sources/index.json'),cat=readData('catalog.json')
 assert.deepEqual(sm,old('sources/index.json'))
-const sourceIds=new Set(sm.source_ids)
+const sourceIds=new Set(sm.source_ids),allIds=new Set()
 for(const sid of sourceIds){
   const source=readData('sources/'+sid+'.json')
-  validateWorkCitations(source,seen,sourceIds)
-  for(const g of source.work_citations||[])for(const w of g.works)works.set(w.id,{sid,g,w})
+  validateWorkCitations(source,allIds,sourceIds)
+  for(const g of source.work_citations||[])for(const w of g.works)if(!g.evidence_kind){seen.add(w.id);works.set(w.id,{sid,g,w})}
 }
 const labels={reported_as:'조사 분류',title:'제목',company_text:'단체',date_text:'일정 단서',venue_text:'장소 단서',
   basis:'명부 범위',cast_text:'배우 표기',crew_text:'제작진 표기',conflict:'상충',unknown:'미확인',evidence_levels:'제공 조사 출처별 확인 수준'}
@@ -26,7 +26,7 @@ for(const g of groups)for(const c of g.concerts){
   const n=g.citations.find(x=>x.id===c.citation_id)?.evidence.documentation_note?.value
   if(typeof n!=='string')continue
   for(const m of n.matchAll(/\[([\w-]+) \/ open\]/g)){
-    if(!baselineIds.has(m[1]))continue
+    if(!baselineIds.has(m[1])||live.has(m[1]))continue
     if(notes.has(m[1]))assert.equal(notes.get(m[1]).id,g.id)
     notes.set(m[1],{id:g.id,n})
   }
@@ -64,7 +64,7 @@ const prior=old('catalog.json')
 assert.deepEqual(cat.persons,prior.persons)
 const roster=cat.roster_ids.filter(id=>!prior.roster_ids.includes(id)).map(id=>readData('rosters/'+id+'.json'))
 const credits=cat.production_credit_ids.filter(id=>!prior.production_credit_ids.includes(id)).flatMap(id=>readData('productions/'+id+'.json').credits)
-const cast=roster.flatMap(r=>r.records)
+const cast=roster.filter(r=>destinations.has(r.concert_id.replace(/-\d+$/,''))).flatMap(r=>r.records)
 assert(cast.every(x=>x.person_id===null&&x.attendance==='unverified'))
 assert(credits.every(x=>x.person_id===null))
 const prod=suffix=>groups.find(g=>g.id.endsWith(suffix))
@@ -84,6 +84,6 @@ assert.equal(findSourceWorks(readData,{source_id:s.id,query:'최준서',limit:1}
 assert.throws(()=>validateWorkCitations(s,new Set(),new Set()),/additional sources/)
 assert.throws(()=>validateWorkCitations(s,seen,sourceIds),/Invalid source work/)
 const counts={removed,unique:retired.size,reviews:before.length-after.length,works:seen.size,performances,destinations:destinations.size,
-  added:[...destinations].filter(id=>!original.has(id)).length,cast:cast.length,credits:credits.length}
+  added:[...destinations].filter(id=>!original.has(id)).length,cast:cast.length,credits:credits.filter(c=>destinations.has(c.id.split('-credit-')[0])).length}
 console.log(counts)
 assert.deepEqual(Object.values(counts),[2653,2653,412,2317,336,256,227,94,212])

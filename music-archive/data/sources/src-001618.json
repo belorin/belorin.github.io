@@ -2,5 +2,30 @@
   "id": "src-001618",
   "url": "https://gjart.gwangju.go.kr/ko/cmd.do?opencode=p0101&YYYYMM=2020-05",
   "type": null,
-  "accessed_on": "2026-12-13"
+  "accessed_on": "2026-12-13",
+  "work_citations": [
+    {
+      "label": "광주예술의전당 2020-05 공연일정",
+      "checked_on": "2026-12-13",
+      "scope": "Muse 합본 5 conflict~conflict6의 상충 검토 보고. 독립 재열람하지 않음. 스니펫·열람 실패·이미지·원문 등 제공 확인 수준을 각 단서에 보존.",
+      "note": "원문·스니펫 등의 출처별 확인 수준과 상충·미확인 항목을 보존. 보고상의 해소는 정본 변경 또는 동일인 확정을 의미하지 않는다. 30개 초과 출처는 단서 본문 참조.",
+      "transcription_review": "pending",
+      "evidence_kind": "series_reference",
+      "additional_source_ids": [
+        "src-001619"
+      ],
+      "works": [
+        {
+          "id": "muse-b5-conflict-observation-6b9f02492018a595",
+          "reported_as": "lead",
+          "title": "5·18 민주화운동 40주기 특별기획공연",
+          "date_text": "2020-05-13, 2020-05-15",
+          "basis": "명단 없음(웹진 일정 항목만)",
+          "conflict": "2020-05 공연일정 원문에는 5/18 국악상설 특별공연·교향악단 '광주여 영원히' 등 별개 공연만 있고 5/13·15 특별기획공연 항목과 동일성 확인 불가 — 별개 공연 명단 복사 금지, 보존.",
+          "unknown": "출연자·단체·장소·실제 개최 여부. 필요 자료: 웹진 해당 페이지 이미지 판독·재단 보도자료.",
+          "evidence_levels": "original https://gjart.gwangju.go.kr/ko/cmd.do?opencode=p0101&YYYYMM=2020-05 / image https://gjart.gwangju.go.kr/srv/download?p_oper=files&M_SYSCODE=gjart&M_PACODE=gjartwebzine&M_PANUM=3371&M_FILENUM=13305"
+        }
+      ]
+    }
+  ]
 }

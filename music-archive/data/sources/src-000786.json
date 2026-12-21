@@ -2,5 +2,35 @@
   "id": "src-000786",
   "url": "https://gjart.gwangju.go.kr/srv/download?p_oper=files&M_SYSCODE=gjart&M_PACODE=gjartwebzine&M_PANUM=2124&M_FILENUM=10011",
   "type": null,
-  "accessed_on": "2026-12-13"
+  "accessed_on": "2026-12-13",
+  "work_citations": [
+    {
+      "label": "그랑께 통권167호 2018년 10월호",
+      "checked_on": "2026-12-13",
+      "scope": "Muse 합본 5 conflict~conflict6의 상충 검토 보고. 독립 재열람하지 않음. 스니펫·열람 실패·이미지·원문 등 제공 확인 수준을 각 단서에 보존.",
+      "note": "원문·스니펫 등의 출처별 확인 수준과 상충·미확인 항목을 보존. 보고상의 해소는 정본 변경 또는 동일인 확정을 의미하지 않는다. 30개 초과 출처는 단서 본문 참조.",
+      "transcription_review": "pending",
+      "evidence_kind": "attribution_unresolved",
+      "additional_source_ids": [
+        "src-001461",
+        "src-001462",
+        "src-001463",
+        "src-001464"
+      ],
+      "works": [
+        {
+          "id": "muse-b5-conflict-observation-25cdfd11e5cbf679",
+          "reported_as": "lead",
+          "title": "창극 춘향전 중 옥중비가",
+          "company_text": "광주시립창극단",
+          "date_text": "2018-10-10",
+          "venue_text": "광주문화예술회관 소극장",
+          "basis": "출연 개인명 확정 없음(검색 스니펫 후보만)",
+          "conflict": "[\"통권166호 같은 날짜·장소 축원과 프로그램 다름 보존\",\"검색 스니펫 후보 명단: 도창 유영애, 춘향 이은비, 몽룡 박무성, 월매 정선심, 변학도 장영한, 방자 장호준, 향단 이정주 — 원문 열람 429 실패로 cast에 넣지 않음\"]",
+          "unknown": "[\"출연자·배역 원문 확정\",\"필요 자료: 광주예술의전당 공연 페이지 재열람·프로그램\"]",
+          "evidence_levels": "image https://gjart.gwangju.go.kr/srv/download?p_oper=files&M_SYSCODE=gjart&M_PACODE=gjartwebzine&M_PANUM=2124&M_FILENUM=10011 / snippet https://gjart.gwangju.go.kr/ko/cmd.do?opencode=p05024&boper=view&bnum=2075 / snippet https://gjart.gwangju.go.kr/ko/cmd.do?opencode=p0101&bnum=2075&boper=view"
+        }
+      ]
+    }
+  ]
 }

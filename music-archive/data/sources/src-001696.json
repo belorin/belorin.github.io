@@ -82,6 +82,36 @@
           "evidence_levels": "original https://ewha.biz/2500"
         }
       ]
+    },
+    {
+      "label": "국립오페라단 창단 60주년 기념 오페라 라 보엠",
+      "checked_on": "2026-12-13",
+      "scope": "Muse 합본 5 conflict~conflict6의 상충 검토 보고. 독립 재열람하지 않음. 스니펫·열람 실패·이미지·원문 등 제공 확인 수준을 각 단서에 보존.",
+      "note": "원문·스니펫 등의 출처별 확인 수준과 상충·미확인 항목을 보존. 보고상의 해소는 정본 변경 또는 동일인 확정을 의미하지 않는다. 30개 초과 출처는 단서 본문 참조.",
+      "transcription_review": "pending",
+      "evidence_kind": "access_failure",
+      "works": [
+        {
+          "id": "muse-b5-conflict-observation-fc7a0e53c68500e3",
+          "reported_as": "failure",
+          "title": "오페라 박쥐",
+          "date_text": "",
+          "basis": "명부 미확인(약력 단서만, 실제 출연 미확인)",
+          "conflict": "아이젠슈타인 배역 약력 단서만 있고 제작·연도·단체 미특정. 원문 열람 429로 재확인 실패(반복 요청 안 함). 대구오페라하우스 2026 갈라 단서는 전막 제작 특정 아님.",
+          "unknown": "제작 특정·연도·단체·출연 확인. 필요 자료: 약력 원문 재열람, 해당 제작 프로그램.",
+          "evidence_levels": "snippet https://ewha.biz/2500"
+        },
+        {
+          "id": "muse-b5-conflict-observation-cc92334ca56e5c46",
+          "reported_as": "failure",
+          "title": "오페라 사랑의 묘약",
+          "date_text": "",
+          "basis": "명부 미확인(약력 단서만, 실제 출연 미확인)",
+          "conflict": "벨코레 배역 약력 단서만 있고 제작 미특정. 광주 2023·2025 제작 명단에 이름 없다는 기존 기록 유지. 원문 열람 429 실패(반복 요청 안 함).",
+          "unknown": "제작 특정·연도·단체·출연 확인. 필요 자료: 약력 원문 재열람, 해당 제작 프로그램.",
+          "evidence_levels": "snippet https://ewha.biz/2500"
+        }
+      ]
     }
   ]
 }

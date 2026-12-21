@@ -241,3 +241,7 @@ findResearchTasks는 기존 task_key(해당 범위의 해시)를 유지하면서
 ```sh
 echo '{"query":"최준서","limit":3}' | node music-archive/archive-actions.mjs findSourceWorks -
 ```
+
+### Muse 최종 대조의 출처 기록
+
+`findSourceWorks`의 `evidence_kind`로 출처 기록을 분류해 조회할 수 있다. 예를 들어 `{"op":"findSourceWorks","evidence_kind":"access_failure","limit":20}`은 원문 접근에 실패한 기록을 반환한다. `date_unresolved`는 일정 미확정, `attribution_unresolved`는 작품·단체·인물 등 귀속 미확정, `series_reference`는 복수 일정·시즌·예고 비교, `award_reference`는 수상 기록, `career_reference`는 경력, `broadcast`는 방송 자료다. 이 분류는 공연 등록이나 출연 판정을 뜻하지 않는다. SQLite의 `source_work_citation.evidence_kind`에서도 같은 값으로 조회한다. 이전 이관분은 이 필드가 없으므로 제목이나 사람 이름으로도 검색한다.

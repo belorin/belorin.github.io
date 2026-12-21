@@ -35,6 +35,61 @@
           "notice_status": "cancelled"
         }
       ]
+    },
+    {
+      "label": "그랑께 통권 181호",
+      "checked_on": "2026-12-13",
+      "scope": "Muse 합본 5 conflict~conflict6의 상충 검토 보고. 독립 재열람하지 않음. 스니펫·열람 실패·이미지·원문 등 제공 확인 수준을 각 단서에 보존.",
+      "note": "원문·스니펫 등의 출처별 확인 수준과 상충·미확인 항목을 보존. 보고상의 해소는 정본 변경 또는 동일인 확정을 의미하지 않는다. 30개 초과 출처는 단서 본문 참조.",
+      "transcription_review": "pending",
+      "evidence_kind": "series_reference",
+      "additional_source_ids": [
+        "src-001405",
+        "src-001406",
+        "src-001407",
+        "src-001408",
+        "src-001409",
+        "src-001410",
+        "src-001411",
+        "src-001412",
+        "src-001413"
+      ],
+      "works": [
+        {
+          "id": "muse-b5-conflict-observation-eeecb9c4ee43346e",
+          "reported_as": "lead",
+          "title": "광주시립교향악단 제352회 정기연주회 4·19 60주년 기념음악회 From the New World",
+          "company_text": "광주시립교향악단",
+          "date_text": "2020-04-16",
+          "basis": "명단 미확인(스니펫 이름은 cast/crew에 넣지 않음).",
+          "conflict": "[\"제352회 번호가 이후 취소 공연들(All Brahms 7/17, No.5 8/26)과 송년음악회에 재사용된 정황이 스니펫으로 보임. 4/16 공연 실시 여부 미확인, 동일 공연으로 합치지 않음\"]",
+          "unknown": "[\"원문 대조로 확정할 자료\",\"출연자 명단 원문 확인\"]",
+          "evidence_levels": "original https://gjart.gwangju.go.kr/srv/download?p_oper=files&M_SYSCODE=gjart&M_PACODE=gjartwebzine&M_PANUM=3104&M_FILENUM=12632 / snippet https://gjart.gwangju.go.kr/ko/cmd.do?opencode=p05015&seyear=2020"
+        },
+        {
+          "id": "muse-b5-conflict-observation-8afba74d0dcda60d",
+          "reported_as": "correction",
+          "title": "광주시립국악관현악단 제124회 정기연주회 빛고을 음악회",
+          "company_text": "광주시립국악관현악단",
+          "date_text": "2020-03-26",
+          "basis": "예정 공연 기록, 출연 개인명 없음",
+          "conflict": "[\"해소: 제124회는 빛고을 음악회(3.26 예정)가 아니라 2020-12-15 송년음악회 소극장으로 개최\",\"장사익은 미정 표기였고 2021 제125회 정기연주회 초청으로 이어짐. 2020 출연으로 기록 안 함\"]",
+          "unknown": "[\"빛고을 음악회 예정 명단\"]",
+          "evidence_levels": "original https://gjart.gwangju.go.kr/srv/download?p_oper=files&M_SYSCODE=gjart&M_PACODE=gjartwebzine&M_PANUM=3104&M_FILENUM=12632 / snippet https://gjart.gwangju.go.kr/ko/cmd.do?opencode=p05045&boper=view&bnum=4148&&pnum"
+        },
+        {
+          "id": "muse-b5-conflict-observation-09c40a1901056305",
+          "reported_as": "lead",
+          "title": "광주시립극단 제15회 정기공연 맹진사댁 경사",
+          "company_text": "광주시립극단",
+          "date_text": "2020-04-23, 2020-04-24, 2020-04-25",
+          "venue_text": "광주문화예술회관 소극장",
+          "basis": "명단 없음",
+          "conflict": "보존: 제15회 정기공연은 실제로 연극적 환상(2020-12-10~12)으로 게재됨. 맹진사댁 경사 개최·취소·대체 여부 원문 없음. 양쪽 보존.",
+          "unknown": "개최 여부, 출연·연출",
+          "evidence_levels": "original https://gjart.gwangju.go.kr/srv/download?p_oper=files&M_SYSCODE=gjart&M_PACODE=gjartwebzine&M_PANUM=3104&M_FILENUM=12632"
+        }
+      ]
     }
   ]
 }

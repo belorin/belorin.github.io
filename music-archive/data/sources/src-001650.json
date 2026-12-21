@@ -2,5 +2,30 @@
   "id": "src-001650",
   "url": "https://www.acc.go.kr/main/performance.do?PID=0102&action=Read&bnkey=EM_0000000161",
   "type": null,
-  "accessed_on": "2026-12-13"
+  "accessed_on": "2026-12-13",
+  "work_citations": [
+    {
+      "label": "ACC 공연 상세 bnkey 161 다마스커스",
+      "checked_on": "2026-12-13",
+      "scope": "Muse 합본 5 conflict~conflict6의 상충 검토 보고. 독립 재열람하지 않음. 스니펫·열람 실패·이미지·원문 등 제공 확인 수준을 각 단서에 보존.",
+      "note": "원문·스니펫 등의 출처별 확인 수준과 상충·미확인 항목을 보존. 보고상의 해소는 정본 변경 또는 동일인 확정을 의미하지 않는다. 30개 초과 출처는 단서 본문 참조.",
+      "transcription_review": "pending",
+      "evidence_kind": "attribution_unresolved",
+      "additional_source_ids": [
+        "src-001651"
+      ],
+      "works": [
+        {
+          "id": "muse-b5-conflict-observation-4bcbb2bab430784a",
+          "reported_as": "lead",
+          "title": "다마스커스 (Damascus)",
+          "date_text": "2015-09-13, 2015-09-14",
+          "basis": "본문 서술(명시 명단 아님, 스니펫 확인이라 cast 비움)",
+          "conflict": "[\"아자데 샤미리(Azade Shahmiri) 한글 표기는 기존 기록에만 있고 원문 대조 못 함 — ACC 원문 열람 시간초과로 실패, 반복 요청 안 함\",\"단체 미확인으로 project_cast 분리 유지, 스니펫상 개념·퍼포먼스 Azade Shahmiri 개인 작업\"]",
+          "unknown": "[\"장소·단체 동일성·한글 표기 — 필요 자료: ACC 상세 원문 재열람(시간초과 해소 후)\"]",
+          "evidence_levels": "snippet https://www.acc.go.kr/main/performance.do?PID=0102&action=Read&bnkey=EM_0000000161 / snippet https://en.wikipedia.org/wiki/Azade_Shahmiri"
+        }
+      ]
+    }
+  ]
 }

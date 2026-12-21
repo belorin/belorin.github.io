@@ -2,5 +2,67 @@
   "id": "src-000710",
   "url": "https://www.mdilbo.com/detail/377885",
   "type": null,
-  "accessed_on": "2026-12-13"
+  "accessed_on": "2026-12-13",
+  "work_citations": [
+    {
+      "label": "무등일보 연극 임대아파트 광주 무대 올라",
+      "checked_on": "2026-12-13",
+      "scope": "제공된 Muse 합본 5 배우 역추적 8~12차의 원문·이미지 열람 보고를 전사·정리. 직접 재열람하지 않았으며 아래 단서별 세부 사항 모두가 이 출처 하나로 확정된 것은 아님.",
+      "note": "동일 출처의 조사 관측을 묶어 보존. 실제 출연, 동명이인, 제작 동일성 및 배역은 단서별 명시된 범위 이상으로 확정하지 않는다. 이 리뷰는 공연 정본 등록과 구별된다.",
+      "transcription_review": "pending",
+      "evidence_kind": "date_unresolved",
+      "works": [
+        {
+          "id": "muse-b5-observation-1c40a87395379e0f",
+          "reported_as": "lead",
+          "title": "임대아파트",
+          "company_text": "극단 사람사이",
+          "venue_text": "궁동예술극장",
+          "basis": "공개 명단 부분('등이 출연', 실제 출연 미확인). 무등일보 원문 재열람으로 극단 사람사이·19~29일 공연·송정우 연출 확정(기존 스니펫에서 original 상향), 기사에 연도 없음. 작업목록에 없음, 신규 후보이나 연도 미확인이라 단서",
+          "cast_text": "장은진, 정태석, 김은미, 박유정, 황민형",
+          "crew_text": "송정우(연출)",
+          "conflict": "2006년 초연작의 앵콜 공연이라는 서술만 있고 이번 공연 연도 미표기",
+          "unknown": "공연 연도, 배역, 명단 완전성"
+        },
+        {
+          "id": "muse-b5-observation-a4cbdf197235fbdd",
+          "reported_as": "lead",
+          "title": "임대아파트",
+          "company_text": "극단 사람사이",
+          "venue_text": "궁동예술극장",
+          "basis": "공개 명단 부분('등이 출연', 실제 출연 미확인). 19~29일 공연, 기사에 연도 없음(2006 초연작 앵콜 서술만). 기존 조사 재확인",
+          "cast_text": "장은진, 정태석, 김은미, 박유정, 황민형",
+          "crew_text": "송정우(연출)",
+          "unknown": "공연 연도·정태석 배역"
+        }
+      ]
+    },
+    {
+      "label": "무등일보 연극 '임대아파트' 광주 무대 올라",
+      "checked_on": "2026-12-13",
+      "scope": "Muse 합본 5 conflict~conflict6의 상충 검토 보고. 독립 재열람하지 않음. 스니펫·열람 실패·이미지·원문 등 제공 확인 수준을 각 단서에 보존.",
+      "note": "원문·스니펫 등의 출처별 확인 수준과 상충·미확인 항목을 보존. 보고상의 해소는 정본 변경 또는 동일인 확정을 의미하지 않는다. 30개 초과 출처는 단서 본문 참조.",
+      "transcription_review": "pending",
+      "evidence_kind": "date_unresolved",
+      "additional_source_ids": [
+        "src-000948"
+      ],
+      "works": [
+        {
+          "id": "muse-b5-conflict-observation-11ef91b4d03c771c",
+          "reported_as": "supplement",
+          "title": "임대아파트",
+          "company_text": "극단 사람사이",
+          "date_text": "",
+          "venue_text": "궁동예술극장",
+          "basis": "제작 공통 공개 명단 부분(예고 기사 '장은진과 정태석, 김은미, 박유정, 황민형 등 출연', 배역 없음, 실제 출연 미확인)",
+          "cast_text": "장은진, 정태석, 김은미, 박유정, 황민형",
+          "crew_text": "송정우(연출)",
+          "conflict": "해소: 무등일보 원문이 극단 사람사이, 19일부터 29일까지 궁동예술극장, 송정우 연출, 장은진·정태석·김은미·박유정·황민형 등 출연을 명시해 보류 5명 전원 원문 확정. 연도는 원문 본문에 없고 스니펫상 2012-04-19~29 광주 공연과 정합하나 스니펫이라 dates 확정 안 함.",
+          "unknown": "연도 원문 확정·배역 대응·명단 외 출연자. 필요 자료: 기사 발행일·포스터.",
+          "evidence_levels": "original https://www.mdilbo.com/detail/377885 / snippet https://en.namu.wiki/w/%EC%9E%84%EB%8C%80%EC%95%84%ED%8C%8C%ED%8A%B8(%EC%97%B0%EA%B7%B9)"
+        }
+      ]
+    }
+  ]
 }

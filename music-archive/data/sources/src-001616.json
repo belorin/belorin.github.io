@@ -2,5 +2,32 @@
   "id": "src-001616",
   "url": "https://www.acc.go.kr/main/performance.do?PID=0102&action=Read&bnkey=EM_0000000140",
   "type": null,
-  "accessed_on": "2026-12-13"
+  "accessed_on": "2026-12-13",
+  "work_citations": [
+    {
+      "label": "ACC 공연 상세 신체(이번 열람 시간초과, 기존 원문 확인 기록)",
+      "checked_on": "2026-12-13",
+      "scope": "Muse 합본 5 conflict~conflict6의 상충 검토 보고. 독립 재열람하지 않음. 스니펫·열람 실패·이미지·원문 등 제공 확인 수준을 각 단서에 보존.",
+      "note": "원문·스니펫 등의 출처별 확인 수준과 상충·미확인 항목을 보존. 보고상의 해소는 정본 변경 또는 동일인 확정을 의미하지 않는다. 30개 초과 출처는 단서 본문 참조.",
+      "transcription_review": "pending",
+      "evidence_kind": "attribution_unresolved",
+      "additional_source_ids": [
+        "src-001617"
+      ],
+      "works": [
+        {
+          "id": "muse-b5-conflict-observation-a00d2bae1fba783c",
+          "reported_as": "lead",
+          "title": "신체 (Sharira)",
+          "date_text": "2015-09-08, 2015-09-09",
+          "basis": "부분 명단(보도 기준 출연 2명, 제작 공통 전원인지 미확인)",
+          "cast_text": "Tishani Doshi, Shaji John",
+          "crew_text": "Chandralekha(안무(원작자))",
+          "conflict": "ACC 원문 재열람은 시간초과로 실패해 반복 요청 안 함(기존 원문 확인 기록 유지). 찬드랄레카(Chandralekha) 한글 표기·장소 세부·연주자(군데차 형제 등) 이 회차 출연 여부 미해소, 로마자 원표기 유지.",
+          "unknown": "출연 무용수 전원·연주자·장소 세부·한글 표기. 필요 자료: ACC 개관축제 프로그램·The Hindu 원문.",
+          "evidence_levels": "original https://www.acc.go.kr/main/performance.do?PID=0102&action=Read&bnkey=EM_0000000140 / snippet https://www.thehindu.com/features/friday-review/dance/asia-cultural-center-south-korea-was-where-the-llate-dancer-chandralekhas-sharira-was-staged/article7869773.ece"
+        }
+      ]
+    }
+  ]
 }

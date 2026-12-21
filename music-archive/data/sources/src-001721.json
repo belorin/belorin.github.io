@@ -2,5 +2,31 @@
   "id": "src-001721",
   "url": "https://www.acc.go.kr/main/performance.do?PID=0102&action=Read&bnkey=EM_0000001761",
   "type": null,
-  "accessed_on": "2026-12-13"
+  "accessed_on": "2026-12-13",
+  "work_citations": [
+    {
+      "label": "ACC 공연 상세 거문고 스페이스(이번 열람 시간초과, 기존 원문 확인 기록)",
+      "checked_on": "2026-12-13",
+      "scope": "Muse 합본 5 conflict~conflict6의 상충 검토 보고. 독립 재열람하지 않음. 스니펫·열람 실패·이미지·원문 등 제공 확인 수준을 각 단서에 보존.",
+      "note": "원문·스니펫 등의 출처별 확인 수준과 상충·미확인 항목을 보존. 보고상의 해소는 정본 변경 또는 동일인 확정을 의미하지 않는다. 30개 초과 출처는 단서 본문 참조.",
+      "transcription_review": "pending",
+      "evidence_kind": "attribution_unresolved",
+      "additional_source_ids": [
+        "src-001329"
+      ],
+      "works": [
+        {
+          "id": "muse-b5-conflict-observation-3207be1ec4b9d180",
+          "reported_as": "lead",
+          "title": "ACT Festival 2017-전야제 <거문고 스페이스>",
+          "date_text": "2017-10-26",
+          "venue_text": "예술극장 극장1",
+          "basis": "명부 미확인('주요 출연진' 표기라 전원 여부 미확인, 실제 출연 미확인)",
+          "conflict": "이번 원문 재열람 시간초과로 반복 요청 안 함. 스니펫 단서: 연출·음악 허윤정, 기술감독 곽동엽, 기간 2017/10/26-28 — 스니펫이라 crew 확정 안 함. 로마자 표기 ADHD 한글 표기 미확인, 원표기 유지. 오픈 스테이지 17:00·본 공연 19:00.",
+          "unknown": "출연진 전원·ADHD 정체·한글 표기·단체. 필요 자료: ACC 상세 원문 재열람·ACT Festival 2017 프로그램.",
+          "evidence_levels": "original https://www.acc.go.kr/main/performance.do?PID=0102&action=Read&bnkey=EM_0000001761 / snippet https://www.acc.go.kr/main/contents.do?PID=05050203"
+        }
+      ]
+    }
+  ]
 }

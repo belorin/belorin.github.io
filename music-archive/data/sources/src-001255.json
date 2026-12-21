@@ -2,5 +2,31 @@
   "id": "src-001255",
   "url": "https://gjart.gwangju.go.kr/srv/download?p_oper=files&M_SYSCODE=gjart&M_PACODE=gjartwebzine&M_PANUM=9373&M_FILENUM=26612",
   "type": "periodical",
-  "accessed_on": "2026-12-13"
+  "accessed_on": "2026-12-13",
+  "work_citations": [
+    {
+      "label": "광주예술의전당 웹진 그랑께 2025년 10월호 (통권 237호)",
+      "checked_on": "2026-12-13",
+      "scope": "Muse 합본 5 conflict~conflict6의 상충 검토 보고. 독립 재열람하지 않음. 스니펫·열람 실패·이미지·원문 등 제공 확인 수준을 각 단서에 보존.",
+      "note": "원문·스니펫 등의 출처별 확인 수준과 상충·미확인 항목을 보존. 보고상의 해소는 정본 변경 또는 동일인 확정을 의미하지 않는다. 30개 초과 출처는 단서 본문 참조.",
+      "transcription_review": "pending",
+      "evidence_kind": "career_reference",
+      "additional_source_ids": [
+        "src-000727"
+      ],
+      "works": [
+        {
+          "id": "muse-b5-conflict-observation-10573d149f56beac",
+          "reported_as": "supplement",
+          "title": "조재경 약력·추가 출연 조사",
+          "date_text": "",
+          "basis": "부분(솔로 성부만 확인)",
+          "cast_text": "조재경(바리톤)",
+          "conflict": "솔로 성부는 바리톤으로 보강: 2025 웹진 스니펫에 '벨코레(Bar.) 조재경', '바리톤 조재경' 표기. 합창 베이스 파트 표기는 합창 파트 배치일 수 있어 양쪽 보존하고 동일인 여부 자체는 광주 활동 맥락으로 유지.",
+          "unknown": "학력·소속·수상 약력, 합창 베이스 파트 표기의 제작·연도 특정",
+          "evidence_levels": "snippet https://gjart.gwangju.go.kr/srv/download?p_oper=files&M_SYSCODE=gjart&M_PACODE=gjartwebzine&M_PANUM=9373&M_FILENUM=26612 / snippet https://gjart.gwangju.go.kr/srv/download?p_oper=files&M_SYSCODE=gjart&M_PACODE=gjartwebzine&M_PANUM=9271&M_FILENUM=26380"
+        }
+      ]
+    }
+  ]
 }

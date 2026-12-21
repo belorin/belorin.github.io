@@ -2,5 +2,28 @@
   "id": "src-001680",
   "url": "https://www.acc.go.kr/main/performance.do?PID=0102&action=Read&bnkey=EM_0000001416",
   "type": null,
-  "accessed_on": "2026-12-13"
+  "accessed_on": "2026-12-13",
+  "work_citations": [
+    {
+      "label": "ACC 미실 낭독콘서트",
+      "checked_on": "2026-12-13",
+      "scope": "Muse 합본 5 conflict~conflict6의 상충 검토 보고. 독립 재열람하지 않음. 스니펫·열람 실패·이미지·원문 등 제공 확인 수준을 각 단서에 보존.",
+      "note": "원문·스니펫 등의 출처별 확인 수준과 상충·미확인 항목을 보존. 보고상의 해소는 정본 변경 또는 동일인 확정을 의미하지 않는다. 30개 초과 출처는 단서 본문 참조.",
+      "transcription_review": "pending",
+      "evidence_kind": "access_failure",
+      "works": [
+        {
+          "id": "muse-b5-conflict-observation-29942d1eb26d7dda",
+          "reported_as": "failure",
+          "title": "미실 낭독콘서트(제목 헤더 미표시)",
+          "date_text": "",
+          "venue_text": "예술극장 극장1",
+          "basis": "명단 미확인(원문 열람 실패)",
+          "conflict": "ACC 원문 열람 시간초과로 실패(반복 요청하지 않음). 웹 검색에서 미실 낭독콘서트 특정 자료를 찾지 못했고, 영영이별 영이별(박정자)은 별도 프로그램으로 보이나 동일 제작 여부 판단 불가. 양쪽 보존.",
+          "unknown": "[\"공식 제목·공연일·출연자\",\"영영이별 영이별과의 동일 제작 여부\",\"단체 동일성\"]",
+          "evidence_levels": "snippet https://www.acc.go.kr/main/performance.do?PID=0102&action=Read&bnkey=EM_0000001416"
+        }
+      ]
+    }
+  ]
 }

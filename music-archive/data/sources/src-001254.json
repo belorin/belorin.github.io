@@ -2,5 +2,49 @@
   "id": "src-001254",
   "url": "https://gjart.gwangju.go.kr/srv/download?p_oper=files&M_SYSCODE=gjart&M_PACODE=gjartwebzine&M_PANUM=8488&M_FILENUM=25358",
   "type": "periodical",
-  "accessed_on": "2026-12-13"
+  "accessed_on": "2026-12-13",
+  "work_citations": [
+    {
+      "label": "광주예술의전당 웹진 그랑께 2025년 신년호(1-2월호 통합본) (통권 230호)",
+      "checked_on": "2026-12-13",
+      "scope": "Muse 합본 5 conflict~conflict6의 상충 검토 보고. 독립 재열람하지 않음. 스니펫·열람 실패·이미지·원문 등 제공 확인 수준을 각 단서에 보존.",
+      "note": "원문·스니펫 등의 출처별 확인 수준과 상충·미확인 항목을 보존. 보고상의 해소는 정본 변경 또는 동일인 확정을 의미하지 않는다. 30개 초과 출처는 단서 본문 참조.",
+      "transcription_review": "pending",
+      "evidence_kind": "series_reference",
+      "additional_source_ids": [
+        "src-001504",
+        "src-001505",
+        "src-000702",
+        "src-001506"
+      ],
+      "works": [
+        {
+          "id": "muse-b5-conflict-observation-0f93baa235c9caf2",
+          "reported_as": "correction",
+          "title": "광주시립합창단 2025 상반기 공연",
+          "company_text": "광주시립합창단",
+          "date_text": "2025-03-13, 2025-04-10, 2025-04-11, 2025-05-23, 2025-05-24, 2025-06-11, 2025-06-27",
+          "basis": "상반기 공연 묶음 안내, 독창자 명단 없음",
+          "crew_text": "임창은(상임지휘자)",
+          "conflict": "[\"해소: 상임지휘자는 임창은(2024-06-24 취임). 본문 임상은 지휘자 표기는 오기\"]",
+          "unknown": "[\"공연별 독창자 명단\"]",
+          "evidence_levels": "original https://gjart.gwangju.go.kr/srv/download?p_oper=files&M_SYSCODE=gjart&M_PACODE=gjartwebzine&M_PANUM=8488&M_FILENUM=25358 / snippet https://www.gwangju.go.kr/boardView.do?pageId=www789&boardId=BD_0000000027&seq=17937"
+        },
+        {
+          "id": "muse-b5-conflict-observation-2d144174b8961426",
+          "reported_as": "correction",
+          "title": "광주시립발레단 2025 상반기 공연",
+          "company_text": "광주시립발레단",
+          "date_text": "2025-03-21, 2025-03-22, 2025-05-16, 2025-05-17, 2025-05-31",
+          "venue_text": "빛고을시민문화관·광주예술의전당 대극장·서울 예술의전당",
+          "basis": "제작 공통 공개 명단(기존 웹진 추출 기록 대조, 실제 출연 미확인)",
+          "cast_text": "광주시립발레단(출연)",
+          "crew_text": "박경숙(예술감독·해설), 주재만(안무(Divine, 2023년 창작))",
+          "conflict": "[\"해소: Divine 일정 본문 5.17-18은 오기, 일정표 5.16-17이 맞음. 문체부 원문 제140회 정기공연 DIVINE 2025.05.16~05.17 확인. 이 항목은 상반기 시즌 소개 묶음이라 개별 공연과 구분 필요\"]",
+          "unknown": "[\"무용수 개인 명단\",\"실제 출연 여부\"]",
+          "evidence_levels": "original https://gjart.gwangju.go.kr/srv/download?p_oper=files&M_SYSCODE=gjart&M_PACODE=gjartwebzine&M_PANUM=8488&M_FILENUM=25358 / original https://www.mcst.go.kr/site/s_culture/culture/cultureView.jsp?pSeq=51490"
+        }
+      ]
+    }
+  ]
 }

@@ -2,5 +2,35 @@
   "id": "src-001262",
   "url": "https://gjart.gwangju.go.kr/srv/download?p_oper=files&M_SYSCODE=gjart&M_PACODE=gjartwebzine&M_PANUM=6655&M_FILENUM=20019",
   "type": "periodical",
-  "accessed_on": "2026-12-13"
+  "accessed_on": "2026-12-13",
+  "work_citations": [
+    {
+      "label": "그랑께 2023년 5월호 통권 213호",
+      "checked_on": "2026-12-13",
+      "scope": "Muse 합본 5 conflict~conflict6의 상충 검토 보고. 독립 재열람하지 않음. 스니펫·열람 실패·이미지·원문 등 제공 확인 수준을 각 단서에 보존.",
+      "note": "원문·스니펫 등의 출처별 확인 수준과 상충·미확인 항목을 보존. 보고상의 해소는 정본 변경 또는 동일인 확정을 의미하지 않는다. 30개 초과 출처는 단서 본문 참조.",
+      "transcription_review": "pending",
+      "evidence_kind": "series_reference",
+      "additional_source_ids": [
+        "src-001556",
+        "src-001557",
+        "src-001560",
+        "src-001561",
+        "src-001562",
+        "src-001563"
+      ],
+      "works": [
+        {
+          "id": "muse-b5-conflict-observation-c5d8240811d75a62",
+          "reported_as": "lead",
+          "title": "아트위크 2023 예고",
+          "date_text": "2023-06-15, 2023-06-16, 2023-06-17, 2023-06-18",
+          "basis": "행사 예고, 명단 없음",
+          "conflict": "보존: 아트위크 2023 기간 본문 일부 6/16~18 vs 입력 날짜 6/15~18. 후행 호 리뷰·전당 일정 원문 대조 없이는 확정 불가해 양쪽 보존(날짜만인 쟁점, 후순위).",
+          "unknown": "정확한 개최 기간",
+          "evidence_levels": "original https://gjart.gwangju.go.kr/srv/download?p_oper=files&M_SYSCODE=gjart&M_PACODE=gjartwebzine&M_PANUM=6655&M_FILENUM=20019"
+        }
+      ]
+    }
+  ]
 }
