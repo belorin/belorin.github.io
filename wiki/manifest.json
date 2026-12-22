@@ -6431,7 +6431,7 @@
       "title": "광주 버스, 어디서 갈아탈까? AI에 물어보는 길찾기 안내",
       "category": "사회와 제도",
       "status": "광주 버스 길찾기 안내",
-      "updated": "2026-11-03",
+      "updated": "2026-12-22",
       "summary": "광주 버스 개편 이후 직통과 환승 경로를 AI에 묻는 방법. 옛 정류장명과 현재 승강장 대조, 운행 방향, 같은 승강장 환승을 실제 사례와 정차 순서 색인으로 확인한다.",
       "tags": [
         "광주",
@@ -6440,7 +6440,9 @@
         "길찾기"
       ],
       "source": "광주버스 공개 개편 전후 정류장·노선 자료, 2026년 10월 31일 개편판 및 노선 상세 확인.",
-      "related": [],
+      "related": [
+        "gwangju-urban-flow-observation"
+      ],
       "aliases": [
         "광주 버스 환승 길찾기",
         "광주버스 AI 질문 가이드"
@@ -6914,7 +6916,7 @@
       "title": "취향은 길들여지는가: 꽃무늬 냉장고에서 AI 슬롭까지",
       "category": "문화",
       "status": "대화 기반 개념 종합 · 문헌 원전 검토 필요",
-      "updated": "2026-12-21",
+      "updated": "2026-12-22",
       "summary": "좋은 취향과 안목·품질의 구별, 의자·꽃무늬 냉장고의 산업 미학, AI 슬롭과 되풀이되는 양식, 취향의 반작용 및 탐색 비용의 외부화를 논증한다.",
       "tags": [
         "취향",
@@ -6936,7 +6938,8 @@
         "taste-calculator-foundations",
         "taste-calculator-adapter",
         "taste-calculator-style-algebra",
-        "ai-homo-ludens"
+        "ai-homo-ludens",
+        "human-retronym-ai-vegan"
       ],
       "aliases": [
         "AI 시대의 취향과 슬롭",
@@ -6955,7 +6958,7 @@
       "title": "사람이 쓴 것의 값: 작품의 출처, 인정, 그리고 창작자의 얼굴",
       "category": "철학",
       "status": "대화 기반 철학적 비교 · 실증 원자료 검증 대기",
-      "updated": "2026-12-21",
+      "updated": "2026-12-22",
       "summary": "AI/인간 작품의 식별·출처 표시·선택을 구분하고 벤야민·바르트 등 예술철학, 창작 경험, 작가의 홍보 노동, 인간 창작자 선호의 장기 조건을 검토한다.",
       "tags": [
         "저자성",
@@ -6975,7 +6978,8 @@
         "ai-mediated-human-change",
         "taste-calculator-foundations",
         "music-books-supply-attention",
-        "ai-homo-ludens"
+        "ai-homo-ludens",
+        "human-retronym-ai-vegan"
       ],
       "aliases": [
         "AI와 인간 창작자의 구별",
@@ -6983,7 +6987,7 @@
         "저자성과 인간 선호"
       ],
       "review_state": "needs_review",
-      "last_enriched_on": "2026-11-14"
+      "last_enriched_on": "2026-12-22"
     },
     {
       "id": "todd-dislocation-2026",
@@ -10158,7 +10162,7 @@
       "order": 303,
       "title": "인문학의 Lean: 개념의 차이를 검증하고 생성하는 방법은 가능한가",
       "category": "철학",
-      "summary": "인문학적 성취의 순증분, 개념체인, 구조 중첩과 교차 이식, 비평적 감산을 선행 연구와 대조하고 계산 형이상학·계산 해석학·개념 지도학의 구현 및 한계와 후속 실험을 정리한다. AI와 함께하는 무모한 도전에서 선행 연구 감산, 문제 중심 교육, 독립적 검증, 외부 전문가 검토 및 재조합을 반복하고 연구자 자신의 성장도 평가하는 절차를 제안한다.",
+      "summary": "인문학적 성취의 순증분, 개념체인, 구조 중첩과 교차 이식, 비평적 감산을 선행 연구와 대조하고 계산 형이상학·계산 해석학·개념 지도학의 구현 및 한계와 후속 실험을 정리한다. AI와 함께하는 무모한 도전에서 선행 연구 감산, 문제 중심 교육, 독립적 검증, 외부 전문가 검토 및 재조합을 반복하고 연구자 자신의 성장도 평가하는 절차를 제안한다. 인터넷 글과 위키 자체를 대상으로 이미 알려진 것을 걷어 내고 남는 잔여를 판정하는 '끓이기'의 순서, 두 축과 두 기준선, 판정 칸, 시험 사례와 교차 끓이기를 기록한다.",
       "tags": [
         "인문학의 Lean",
         "개념체인",
@@ -10175,7 +10179,12 @@
         "philosophy-reading-ai-map",
         "deleuze-becoming-new",
         "mathematical-theory-of-taste",
-        "humanities-thought-compression"
+        "humanities-thought-compression",
+        "human-retronym-ai-vegan",
+        "gwangju-urban-flow-observation",
+        "stalking-harm-and-autonomy",
+        "war-unrealized-futures",
+        "wildfire-liability-insurance-risk-society"
       ],
       "aliases": [
         "인문학 린",
@@ -10183,13 +10192,15 @@
         "개념체인",
         "사유의 순증분",
         "개념 치환 시험",
-        "비평적 감산"
+        "비평적 감산",
+        "끓이기",
+        "잔여 판정"
       ],
       "status": "연구 구상 · 선행 연구 예비 대조 · 독창성 미확인",
-      "updated": "2026-12-21",
+      "updated": "2026-12-22",
       "source": "내부 총합 · 선행 조사 링크 보존 · 이번 편집 원문 재대조 없음",
       "review_state": "needs_review",
-      "last_enriched_on": "2026-12-21"
+      "last_enriched_on": "2026-12-22"
     },
     {
       "id": "humanities-thought-compression",
@@ -10287,6 +10298,94 @@
       "source": "동일 대화 소재와 기존 위키 · 외부 조사 없음 · 비교 원고",
       "review_state": "needs_review",
       "last_enriched_on": null
+    },
+    {
+      "id": "human-retronym-ai-vegan",
+      "path": "wiki/human-retronym-ai-vegan.md",
+      "publish": true,
+      "order": 307,
+      "title": "'인간'이라는 레트로님: AI 비건, 비건 AI, 그리고 기록 약탈 이후",
+      "category": "AI와 사회",
+      "summary": "2026년 올해의 단어들을 기존 개념에 대어 걷어 낸 뒤 남는 'AI'의 양식화와 레트로님 '인간'을 출발점으로, 인간수학협회와 AI 비건, 라이선스 데이터 모델, 데이터 윤리와 지능의 소유, 대해적 시대의 총평, 쌓인 기록 이후의 흐름 정보와 말단 취재를 검토한다.",
+      "tags": [
+        "레트로님",
+        "AI 비건",
+        "인간수학협회",
+        "slopaganda",
+        "라이선스 데이터",
+        "Fairly Trained",
+        "Common Pile",
+        "데이터 윤리",
+        "지능의 자본화",
+        "흐름과 재고",
+        "피지컬 AI"
+      ],
+      "related": [
+        "human-authorship-creator-preference",
+        "humanities-lean",
+        "taste-slop-mass-production",
+        "ai-capital-labor-distribution",
+        "ai-cloud-ownership-rent",
+        "world-care-manifesto",
+        "japan-physical-ai-skill-transfer",
+        "world-frontpage-map",
+        "korea-frontpage-map",
+        "luddite-movement-history",
+        "gwangju-urban-flow-observation"
+      ],
+      "aliases": [
+        "인간 레트로님",
+        "AI 비건",
+        "비건 AI",
+        "인간 수학",
+        "대해적 시대 AI",
+        "흐름은 미리 훔칠 수 없다"
+      ],
+      "status": "보도·공개 자료 기반 정리와 편집 해석 · 일부 역사 사례와 선행 개념 미검증",
+      "updated": "2026-12-22",
+      "source": "내부 총합 · 2026-12-21~22 확인 공개 자료 · 일부 배경지식 미검증",
+      "review_state": "needs_review",
+      "last_enriched_on": "2026-12-22"
+    },
+    {
+      "id": "gwangju-urban-flow-observation",
+      "path": "wiki/gwangju-urban-flow-observation.md",
+      "publish": true,
+      "order": 308,
+      "title": "광주의 오늘은 평소와 무엇이 다른가: 공개 교통 데이터로 읽는 도시의 흐름과 재고",
+      "category": "사회와 제도",
+      "summary": "광주의 통합주차·소통 통계·교통카드 통계·교통 CCTV 공개 데이터와 실시간 여부를 정리하고, 흐름과 재고의 구별, 기준선을 뺀 당일의 특수성, 개인 식별 배제, CCTV 집계 방법, 기존 서비스와의 차이, 가장 싼 확인 순서를 검토한다.",
+      "tags": [
+        "광주",
+        "공공데이터",
+        "교통 CCTV",
+        "주차",
+        "교통카드",
+        "흐름과 재고",
+        "도시 관측",
+        "기준선"
+      ],
+      "related": [
+        "gwangju-bus-transfer-guide",
+        "edge-vision-event-monitor-portfolio",
+        "hank-asher-data-fusion-ai",
+        "korea-frontpage-map",
+        "humanities-lean",
+        "korea-bottom-economy-2026",
+        "raspberry-pi-spring-python-public-lab",
+        "human-retronym-ai-vegan"
+      ],
+      "aliases": [
+        "광주 도시 흐름 관측",
+        "광주 오늘의 특수성",
+        "광주 공개 교통 데이터",
+        "도시판 오늘의 일면"
+      ],
+      "status": "구상 · 공개 페이지 확인만 함 · API 실제 호출 미확인",
+      "updated": "2026-12-22",
+      "source": "내부 총합 · 2026-12-22 확인 공공데이터포털 등 공개 페이지 · 실제 호출 미검증",
+      "review_state": "needs_review",
+      "last_enriched_on": "2026-12-22"
     }
   ]
 }
