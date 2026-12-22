@@ -1,0 +1,42 @@
+{
+  "id": "2026-12-22-dot",
+  "kind": "standalone",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-002025"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "공식 공연일정 및 사용자 제공 Dot. 프로그램북 3쪽. 송년음악회. 2026-12-22 공연 시작 전 확인한 일정이며 실제 개최와 개인 참여는 미확인."
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "id": "2026-12-22-dot",
+      "date": "2026-12-22",
+      "time": "19:30",
+      "title": "Dot.",
+      "series_number": "제413회",
+      "ensemble_ids": [
+        "gso"
+      ],
+      "ensemble_labels": {
+        "gso": "전남광주통합특별시립교향악단"
+      },
+      "work_ids": [],
+      "venue": "전남광주통합특별시예술의전당 대극장",
+      "venue_ids": [
+        "gwangju-arts-center-grand"
+      ],
+      "conductor": "김대진",
+      "soloists": null,
+      "citation_id": "cite-001"
+    }
+  ]
+}
