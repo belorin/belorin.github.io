@@ -3,9 +3,9 @@
 > 자동 생성(`scripts/build-wiki-map.mjs`). 직접 수정하지 않는다. 편집 장부(`editorial/ingestions/`)의 기록을 뒤집은 것이며 새 요약을 담지 않는다.
 > **통째로 읽지 말고 낱말로 검색한다.** 검색에 걸리지 않았다고 미반영이라고 단정하지 않는다. 장부 도입 이전 원고는 여기 없으므로 문서 카드의 절 목차로도 찾는다. 반영 여부의 최종 판정은 해당 절 본문을 읽고 한다.
 
-장부 지식 항목 2187개 · 형식: 표제 → `문서` § 절 · `처리 배치`
+장부 지식 항목 2221개 · 형식: 표제 → `문서` § 절 · `처리 배치`
 
-## 보류 항목 (59)
+## 보류 항목 (60)
 
 - 경제 시뮬레이션의 기존 전제·수치·학파별 논증 → 반영 위치 없음 · `ing-20261023-ai-economic-transition` · pending — 해당 원자료를 확인하지 못해 기존 논증의 복원과 완전 보존 여부를 판정할 수 없음. 새 공개 자료의 보충 분석으로 대체 완료 처리하지 않음.
 - 기존 종합·수정 원고의 상세 내용 대조 → 반영 위치 없음 · `ing-20261023-ai-economic-transition` · pending — 본문이 아닌 참조 표시만 확인되어 기존 원고의 세부와 현재 증보 사이의 중복·차이를 검수할 수 없음.
@@ -66,8 +66,9 @@
 - 포세의 첫 희곡이 바로 공연되지 않은 사유 → 반영 위치 없음 · `ing-20261217-dushu-rinser-fosse` · pending — 극장 연표에는 최초 제작 순서가 나오지만 지연 사유는 확인되지 않는다.
 - 의료·기술 국제 비교 원표와 출처 URL 확인 → 반영 위치 없음 · `ing-20261220-world-care-medical-travel-tech-adoption` · pending — 기존 수치의 원출처 링크와 서지사항을 현재 확인할 수 없음
 - 생성 포스터 원본 이미지 이관 → 반영 위치 없음 · `ing-20261221-world-care-realignment` · pending — 원본 이미지 파일의 저장소 전송 미완료; 문구는 본문에 반영
+- 개별 위키 문서의 선행 개념 보강 → 반영 위치 없음 · `ing-20261222-humanities-lean-boiling-runs` · pending — featherbedding 등 대조 개념이 미검증 배경지식이며 해당 원고 본문 수정은 별도 편집 결정이 필요함.
 
-## AI와 사회 (365)
+## AI와 사회 (375)
 
 분류는 첫 반영 문서 기준이다. 여러 분야에 걸친 항목은 한 분류에만 실리므로 분류로 범위를 좁히지 말고 검색한다.
 
@@ -436,6 +437,16 @@
 - 그럴싸 장치와 사유의 발굴·위조 → `ai-homo-ludens` § 그럴싸 장치: 표현의 해방과 지식 판별의 변화 · `ing-20261221-ai-homo-ludens`
 - 경험과 결과물의 진정성 구별 → `ai-homo-ludens` § 놀이의 진정성과 결과물의 진정성 · `ing-20261221-ai-homo-ludens`
 - 일상의 Lean과 인문학 탐구 성취의 검증 → `ai-homo-ludens` § 일상의 Lean: 탐구의 근본과 핵심을 확인하기 · `ing-20261221-ai-homo-ludens`
+- 2026년 올해의 단어들과 기존 개념 대조 → `human-retronym-ai-vegan` § 2026년의 말들을 끓이면 · `ing-20261222-humanities-lean-boiling-runs`
+- 'AI'의 양식화와 레트로님이 된 '인간' → `human-retronym-ai-vegan` § 2026년의 말들을 끓이면; `human-retronym-ai-vegan` § 레트로님이 된 '인간'; `human-authorship-creator-preference` § 긴 싸움일 수도, 짧은 싸움일 수도 있다 · `ing-20261222-humanities-lean-boiling-runs`
+- 인간수학협회의 서약 구조와 AI 비건이라는 호칭 → `human-retronym-ai-vegan` § 인간수학협회와 '인간 수학' · `ing-20261222-humanities-lean-boiling-runs`
+- 신념에 따른 불참으로서의 비건과 원료 거부 → `human-retronym-ai-vegan` § AI 비건: 신념에 따른 불참의 이름 · `ing-20261222-humanities-lean-boiling-runs`
+- Fairly Trained 인증과 Common Pile·Comma 모델 → `human-retronym-ai-vegan` § 비건 AI: 동의받은 데이터만으로 만든 모델 · `ing-20261222-humanities-lean-boiling-runs`
+- 두 서약에 따른 비건 AI 수용의 갈림 → `human-retronym-ai-vegan` § 두 서약이 가르는 것 · `ing-20261222-humanities-lean-boiling-runs`
+- 무단 데이터를 빼도 비슷한 성능의 두 겹 함의 → `human-retronym-ai-vegan` § 빼도 비슷하다는 결과의 씁쓸함 · `ing-20261222-humanities-lean-boiling-runs`
+- 데이터 윤리는 원료값, 지능의 자본화는 소유의 문제 → `human-retronym-ai-vegan` § 빠르든 늦든 같은 곳에 도착한다면 · `ing-20261222-humanities-lean-boiling-runs`
+- 대해적 시대의 총평과 해적의 해군화 → `human-retronym-ai-vegan` § 대해적의 시대 · `ing-20261222-humanities-lean-boiling-runs`
+- 재고와 흐름, 말단 취재의 세 요소와 메모리 바깥의 속도 → `human-retronym-ai-vegan` § 재고의 시대 이후: 흐름은 미리 훔칠 수 없다 · `ing-20261222-humanities-lean-boiling-runs`
 
 ## 문화와 역사 (254)
 
@@ -696,7 +707,7 @@
 - 창간호 첫 글의 제목 수정 → `dushu-1979-reading-without-forbidden-zones` § 원고의 제목과 잡지의 첫머리 · `ing-20261217-dushu-rinser-fosse`
 - 금서 목록에서 독자의 자유로 → `dushu-1979-reading-without-forbidden-zones` § 책을 다시 파는 일과 읽을 권리 · `ing-20261217-dushu-rinser-fosse`
 
-## 철학 (221)
+## 철학 (237)
 
 분류는 첫 반영 문서 기준이다. 여러 분야에 걸친 항목은 한 분류에만 실리므로 분류로 범위를 좁히지 말고 검색한다.
 
@@ -921,8 +932,24 @@
 - 가능성의 부여와 실현 가설 및 선행 이론 대조 → `humanities-thought-compression` § 실습: 가능성의 부여와 실현 · `ing-20261221-humanities-thought-compression`
 - 압축의 보존과 재사용의 변형 및 비교 실험 → `humanities-thought-compression` § 압축과 변형의 역설 · `ing-20261221-humanities-thought-compression`
 - 공동 연구소의 초기 운영 구상과 사이트 분리 → `humanities-thought-compression` § 두 번째 실험 공간 · `ing-20261221-humanities-thought-compression`
+- 잔여를 판정의 핵으로 삼는 끓이기 → `humanities-lean` § 끓이기: 바닥에 남는 잔여로 성취를 읽는다 · `ing-20261222-humanities-lean-boiling-runs`
+- 분해능 커널의 분석철학적 편향 → `humanities-lean` § 분해능을 커널로 세우지 않는 이유 · `ing-20261222-humanities-lean-boiling-runs`
+- 냄비 안의 잔여와 독자에게 낳은 것의 구별 → `humanities-lean` § 분해능을 커널로 세우지 않는 이유 · `ing-20261222-humanities-lean-boiling-runs`
+- 내세운 성취 인용과 잔여에 한정한 정밀 검사 순서 → `humanities-lean` § 끓이는 순서 · `ing-20261222-humanities-lean-boiling-runs`
+- 탄탄함과 새로움의 두 축 → `humanities-lean` § 탄탄함과 새로움은 다른 축이다 · `ing-20261222-humanities-lean-boiling-runs`
+- 사후 자명성과 글을 보지 않은 기준선 → `humanities-lean` § 끓이는 사람이 이미 맛을 보았을 때 · `ing-20261222-humanities-lean-boiling-runs`
+- 잔여 판정의 시효와 끓인 모델 표기 → `humanities-lean` § 끓이는 사람이 이미 맛을 보았을 때 · `ing-20261222-humanities-lean-boiling-runs`
+- 디노이저와 끓이기의 역관계 → `humanities-lean` § 끓이는 사람이 이미 맛을 보았을 때 · `ing-20261222-humanities-lean-boiling-runs`
+- 세계 기준선과 개인 기준선 → `humanities-lean` § 두 기준선: 세계와 나 · `ing-20261222-humanities-lean-boiling-runs`
+- 관계·바뀐 기준·굵기의 판정 칸 → `humanities-lean` § 판정의 칸 · `ing-20261222-humanities-lean-boiling-runs`
+- 전망 글을 내기 목록으로 기록하는 규칙 → `humanities-lean` § 판정의 칸 · `ing-20261222-humanities-lean-boiling-runs`
+- 인터넷 글 네 편의 끓이기 시험 → `humanities-lean` § 시험 사례 · `ing-20261222-humanities-lean-boiling-runs`
+- 검증 가능성 가설과 인간수학협회 반례에 따른 수정 → `humanities-lean` § 교차 끓이기; `human-retronym-ai-vegan` § 인간수학협회와 '인간 수학' · `ing-20261222-humanities-lean-boiling-runs`
+- 위키 개념 문서 끓이기의 증발과 잔여 → `humanities-lean` § 위키를 끓이다 · `ing-20261222-humanities-lean-boiling-runs`
+- 보험이 위기 종료를 판정한다는 잔여의 철회 → `humanities-lean` § 위키를 끓이다 · `ing-20261222-humanities-lean-boiling-runs`
+- 결론은 증발하고 기준 재배치가 남는 패턴 → `humanities-lean` § 시험에서 보인 패턴 · `ing-20261222-humanities-lean-boiling-runs`
 
-## 사회와 제도 (182)
+## 사회와 제도 (189)
 
 분류는 첫 반영 문서 기준이다. 여러 분야에 걸친 항목은 한 분류에만 실리므로 분류로 범위를 좁히지 말고 검색한다.
 
@@ -1108,6 +1135,13 @@
 - 사용하는 위험과 사용하지 않는 위험 → `korea-new-technology-adoption` § 사용하는 위험과 사용하지 않는 위험 · `ing-20261220-world-care-medical-travel-tech-adoption`
 - 확산 속도의 비교 연구 → `korea-new-technology-adoption` § 확산 속도의 비교 연구 · `ing-20261220-world-care-medical-travel-tech-adoption`
 - 자료와 검증의 경계 → `korea-new-technology-adoption` § 자료와 검증의 경계 · `ing-20261220-world-care-medical-travel-tech-adoption`
+- 광주 공개 교통 데이터와 실시간 여부 → `gwangju-urban-flow-observation` § 쓸 수 있는 재료 · `ing-20261222-humanities-lean-boiling-runs`
+- 흐름만으로 알 수 없는 밀집과 재고 추정 → `gwangju-urban-flow-observation` § 흐름만으로는 밀집을 알 수 없다 · `ing-20261222-humanities-lean-boiling-runs`
+- 기준선을 뺀 당일의 특수성과 원인 대조 → `gwangju-urban-flow-observation` § 기준선을 빼고 남는 오늘 · `ing-20261222-humanities-lean-boiling-runs`
+- 집계만 다루고 개인 식별을 배제하는 관측 → `gwangju-urban-flow-observation` § 개인을 보지 않는다 · `ing-20261222-humanities-lean-boiling-runs`
+- CCTV 차량 집계 방법과 강화학습의 부적합 → `gwangju-urban-flow-observation` § CCTV 영상을 읽는 법 · `ing-20261222-humanities-lean-boiling-runs`
+- 기존 주차 정보 서비스와 CCTV 계수 사례 → `gwangju-urban-flow-observation` § 이미 있는 것과 없는 것 · `ing-20261222-humanities-lean-boiling-runs`
+- 가장 싼 확인부터의 순서 → `gwangju-urban-flow-observation` § 가장 싼 확인부터 · `ing-20261222-humanities-lean-boiling-runs`
 
 ## 정치경제 (171)
 

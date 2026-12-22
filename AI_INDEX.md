@@ -301,6 +301,9 @@
 - **[AI와 호모 루덴스: 놀이의 해방과 그럴싸함의 문제](wiki/ai-homo-ludens.md)** · 별칭: AI 놀이 문화사, AI와 호모 루덴스, 놀 수 있는 규모의 민주화, 범용 놀이 매체, 그럴싸 장치, 일상의 Lean · 수정: 2026-12-21 · 검토: 대화 기반 집필 · 연표 외부 출처 확인 · 개념은 잠정적
   - 2015~2026년 AI 놀이 문화의 선별 연표, 놀이 규모의 민주화와 범용 놀이 매체, 재미의 진정성과 결과물의 타당성, 표현과 전문성의 괴리, 일상의 Lean을 통한 탐구 검증을 논한다.
   - [문서 페이지](https://belorin.github.io/notes/ai-homo-ludens/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/ai-homo-ludens.md)
+- **['인간'이라는 레트로님: AI 비건, 비건 AI, 그리고 기록 약탈 이후](wiki/human-retronym-ai-vegan.md)** · 별칭: 인간 레트로님, AI 비건, 비건 AI, 인간 수학, 대해적 시대 AI, 흐름은 미리 훔칠 수 없다 · 수정: 2026-12-22 · 검토: 보도·공개 자료 기반 정리와 편집 해석 · 일부 역사 사례와 선행 개념 미검증
+  - 2026년 올해의 단어들을 기존 개념에 대어 걷어 낸 뒤 남는 'AI'의 양식화와 레트로님 '인간'을 출발점으로, 인간수학협회와 AI 비건, 라이선스 데이터 모델, 데이터 윤리와 지능의 소유, 대해적 시대의 총평, 쌓인 기록 이후의 흐름 정보와 말단 취재를 검토한다.
+  - [문서 페이지](https://belorin.github.io/notes/human-retronym-ai-vegan/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/human-retronym-ai-vegan.md)
 
 ## 철학
 
@@ -337,7 +340,7 @@
 - **[결국 침묵한다면: 들뢰즈의 열역학적 가상, 안·밖 주름운동과 강도의 깊이](wiki/deleuze-thermodynamics-implication-equilibrium.md)** · 별칭: 들뢰즈와 엔트로피, 안 주름운동과 밖 주름운동, 열역학적 파성추, 차이의 최종 침묵, 초월론적 물리학적 가상 · 수정: 2026-11-03 · 검토: 내부 총합에 따른 개념 해석 · 원전 원어·번역 대응 및 우주론적 단정 미검증
   - 엔트로피와 열평형을 인정하면서도 차이의 발생을 묻는 들뢰즈의 논점을 안·밖 주름, 강도의 깊이, 포텐셜 에너지와 최종 침묵의 반론으로 해설한다.
   - [문서 페이지](https://belorin.github.io/notes/deleuze-thermodynamics-implication-equilibrium/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/deleuze-thermodynamics-implication-equilibrium.md)
-- **[사람이 쓴 것의 값: 작품의 출처, 인정, 그리고 창작자의 얼굴](wiki/human-authorship-creator-preference.md)** · 별칭: AI와 인간 창작자의 구별, 인간 창작물의 가치, 저자성과 인간 선호 · 수정: 2026-12-21 · 검토: 대화 기반 철학적 비교 · 실증 원자료 검증 대기
+- **[사람이 쓴 것의 값: 작품의 출처, 인정, 그리고 창작자의 얼굴](wiki/human-authorship-creator-preference.md)** · 별칭: AI와 인간 창작자의 구별, 인간 창작물의 가치, 저자성과 인간 선호 · 수정: 2026-12-22 · 검토: 대화 기반 철학적 비교 · 실증 원자료 검증 대기
   - AI/인간 작품의 식별·출처 표시·선택을 구분하고 벤야민·바르트 등 예술철학, 창작 경험, 작가의 홍보 노동, 인간 창작자 선호의 장기 조건을 검토한다.
   - [문서 페이지](https://belorin.github.io/notes/human-authorship-creator-preference/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/human-authorship-creator-preference.md)
 - **[취향 계산기: 미적 우주상수가 없는 세계의 형식 설계](wiki/taste-calculator-foundations.md)** · 별칭: 취향 계산기, Taste Calculator, 취향계산기, 미적 우주상수의 부재, 취향 공간의 다양체 가설 · 수정: 2026-11-16 · 검토: 독립 설계 논문 초안 v0.1 · 사고실험·미검증
@@ -376,8 +379,8 @@
 - **[다음엔 어디로? 사용자 선호의 동적 모형](wiki/where-to-next-ko.md)** · 별칭: Where To Next?, 선호 전이 모형 · 수정: 2026-12-21 · 검토: 학술 논문 한국어 완역 · 비공식
   - Spotify 청취 이력에서 장르 사이 전이를 추정한 Sanna Passino 외의 2021년 논문을 초록부터 결론까지 옮겼다. 원문 그림 8장, 표 4개, 수식 14개와 참고문헌을 싣는다.
   - [문서 페이지](https://belorin.github.io/notes/where-to-next-ko/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/where-to-next-ko.md)
-- **[인문학의 Lean: 개념의 차이를 검증하고 생성하는 방법은 가능한가](wiki/humanities-lean.md)** · 별칭: 인문학 린, 인문학의 Lean, 개념체인, 사유의 순증분, 개념 치환 시험, 비평적 감산 · 수정: 2026-12-21 · 검토: 연구 구상 · 선행 연구 예비 대조 · 독창성 미확인
-  - 인문학적 성취의 순증분, 개념체인, 구조 중첩과 교차 이식, 비평적 감산을 선행 연구와 대조하고 계산 형이상학·계산 해석학·개념 지도학의 구현 및 한계와 후속 실험을 정리한다. AI와 함께하는 무모한 도전에서 선행 연구 감산, 문제 중심 교육, 독립적 검증, 외부 전문가 검토 및 재조합을 반복하고 연구자 자신의 성장도 평가하는 절차를 제안한다.
+- **[인문학의 Lean: 개념의 차이를 검증하고 생성하는 방법은 가능한가](wiki/humanities-lean.md)** · 별칭: 인문학 린, 인문학의 Lean, 개념체인, 사유의 순증분, 개념 치환 시험, 비평적 감산, 끓이기, 잔여 판정 · 수정: 2026-12-22 · 검토: 연구 구상 · 선행 연구 예비 대조 · 독창성 미확인
+  - 인문학적 성취의 순증분, 개념체인, 구조 중첩과 교차 이식, 비평적 감산을 선행 연구와 대조하고 계산 형이상학·계산 해석학·개념 지도학의 구현 및 한계와 후속 실험을 정리한다. AI와 함께하는 무모한 도전에서 선행 연구 감산, 문제 중심 교육, 독립적 검증, 외부 전문가 검토 및 재조합을 반복하고 연구자 자신의 성장도 평가하는 절차를 제안한다. 인터넷 글과 위키 자체를 대상으로 이미 알려진 것을 걷어 내고 남는 잔여를 판정하는 '끓이기'의 순서, 두 축과 두 기준선, 판정 칸, 시험 사례와 교차 끓이기를 기록한다.
   - [문서 페이지](https://belorin.github.io/notes/humanities-lean/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/humanities-lean.md)
 - **[문서가 아니라 사유를 축적한다: 인문학적 압축과 재사용의 연구](wiki/humanities-thought-compression.md)** · 별칭: 인문학적 압축 연구소, 사유 보존 검사, 사유의 재사용 · 수정: 2026-12-21 · 검토: 연구 구상 · 예비 조사 · 검증 전
   - 인문학적 압축의 손실 검사, 실제 선행 기술과 생산물, AIF·SKOS·Archelogos·Mathlib의 부품 구조, 자율 AI 공동체에서 드러난 역사성의 문제 및 후속 공동 연구 실험을 다룬다.
@@ -592,7 +595,7 @@
 - **[Ray Wyre: 성범죄자 치료의 선구자와 사탄 의례 학대 논쟁](wiki/ray-wyre-sex-offender-treatment.md)** · 별칭: Ray Wyre 경력, 레이 와이어, 레이 와이어 상담가, Ray Wyre 60 Minutes · 수정: 2026-11-03 · 검토: 인물 경력과 전문직 주장의 구분 / SRA 발언의 독립 형사입증 미확인
   - 영국 성범죄자 치료 전문가 Ray Wyre의 Winson Green·Albany·Gracewell·Wolvercote 경력, 저술과 사후 평가, 1989년 사탄 의례 학대 21건 발언의 증거상 한계를 구분한다.
   - [문서 페이지](https://belorin.github.io/notes/ray-wyre-sex-offender-treatment/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/ray-wyre-sex-offender-treatment.md)
-- **[광주 버스, 어디서 갈아탈까? AI에 물어보는 길찾기 안내](wiki/gwangju-bus-transfer-guide.md)** · 별칭: 광주 버스 환승 길찾기, 광주버스 AI 질문 가이드 · 수정: 2026-11-03 · 검토: 광주 버스 길찾기 안내
+- **[광주 버스, 어디서 갈아탈까? AI에 물어보는 길찾기 안내](wiki/gwangju-bus-transfer-guide.md)** · 별칭: 광주 버스 환승 길찾기, 광주버스 AI 질문 가이드 · 수정: 2026-12-22 · 검토: 광주 버스 길찾기 안내
   - 광주 버스 개편 이후 직통과 환승 경로를 AI에 묻는 방법. 옛 정류장명과 현재 승강장 대조, 운행 방향, 같은 승강장 환승을 실제 사례와 정차 순서 색인으로 확인한다.
   - [문서 페이지](https://belorin.github.io/notes/gwangju-bus-transfer-guide/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/gwangju-bus-transfer-guide.md)
 - **[반복 결합 구조와 제도적 위계: 광주 연극계의 시간적 다층 연결망](wiki/gwangju-theatre-social-network-analysis.md)** · 별칭: 광주 연극 연결망 분석, 반복 결합 구조, 공연예술 분석 장부 · 수정: 2026-12-02 · 검토: 독립 연구 원고 · 검증 과제 포함
@@ -616,6 +619,9 @@
 - **[한국은 신기술을 얼마나 빨리 받아들이는가: 마운자로·라식·AI](wiki/korea-new-technology-adoption.md)** · 별칭: 한국 신기술 수용성, 한국 기술 확산 속도, 신기술 위험 수용 · 수정: 2026-12-20 · 검토: 내부 총합·원자료 재검증 필요
   - 도입 지연과 대중화 속도, 신체적 위험과 비사용의 사회적 비용을 구별하고 국제 비교 방법을 제안한다.
   - [문서 페이지](https://belorin.github.io/notes/korea-new-technology-adoption/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/korea-new-technology-adoption.md)
+- **[광주의 오늘은 평소와 무엇이 다른가: 공개 교통 데이터로 읽는 도시의 흐름과 재고](wiki/gwangju-urban-flow-observation.md)** · 별칭: 광주 도시 흐름 관측, 광주 오늘의 특수성, 광주 공개 교통 데이터, 도시판 오늘의 일면 · 수정: 2026-12-22 · 검토: 구상 · 공개 페이지 확인만 함 · API 실제 호출 미확인
+  - 광주의 통합주차·소통 통계·교통카드 통계·교통 CCTV 공개 데이터와 실시간 여부를 정리하고, 흐름과 재고의 구별, 기준선을 뺀 당일의 특수성, 개인 식별 배제, CCTV 집계 방법, 기존 서비스와의 차이, 가장 싼 확인 순서를 검토한다.
+  - [문서 페이지](https://belorin.github.io/notes/gwangju-urban-flow-observation/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/gwangju-urban-flow-observation.md)
 
 ## 영화
 
@@ -709,7 +715,7 @@
 - **[매일 쌓이는 음악과 한 사람의 귀: 2026년 공급·청취·추천의 다른 숫자](wiki/music-upload-listening-gap-2026.md)** · 별칭: 음악 업로드와 실제 청취, 하루치 신곡과 5년의 청취 · 수정: 2026-11-11 · 검토: 외부 후속 조사 · 관측·해석·미확정 범위 구분
   - 2025년 음악 녹음물 공급과 재생 집중, 2026년 Deezer의 AI 유입·추천·검색·정산 분리를 근거로 생산량과 실제 청취의 관계를 분석한다.
   - [문서 페이지](https://belorin.github.io/notes/music-upload-listening-gap-2026/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/music-upload-listening-gap-2026.md)
-- **[취향은 길들여지는가: 꽃무늬 냉장고에서 AI 슬롭까지](wiki/taste-slop-mass-production.md)** · 별칭: AI 시대의 취향과 슬롭, 꽃무늬 냉장고와 취향, 취향의 가축화, 취향과 탐색 비용 · 수정: 2026-12-21 · 검토: 대화 기반 개념 종합 · 문헌 원전 검토 필요
+- **[취향은 길들여지는가: 꽃무늬 냉장고에서 AI 슬롭까지](wiki/taste-slop-mass-production.md)** · 별칭: AI 시대의 취향과 슬롭, 꽃무늬 냉장고와 취향, 취향의 가축화, 취향과 탐색 비용 · 수정: 2026-12-22 · 검토: 대화 기반 개념 종합 · 문헌 원전 검토 필요
   - 좋은 취향과 안목·품질의 구별, 의자·꽃무늬 냉장고의 산업 미학, AI 슬롭과 되풀이되는 양식, 취향의 반작용 및 탐색 비용의 외부화를 논증한다.
   - [문서 페이지](https://belorin.github.io/notes/taste-slop-mass-production/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/taste-slop-mass-production.md)
 - **[피카소는 왜 큐비즘이 회화 밖으로 나간다고 자처한 적 없다고 했나](wiki/picasso-1923-limits-of-painting.md)** · 별칭: 피카소는 찾지 않는다 발견한다, 피카소 1923년 성명, 큐비즘과 회화의 한계 · 수정: 2026-12-17 · 검토: 1923년 영어 성명과 피카소·브라크 작품 소장 기록 대조

@@ -6,7 +6,7 @@
     "wiki/manifest.json",
     "wiki/relations.json"
   ],
-  "document_count": 305,
+  "document_count": 307,
   "documents": [
     {
       "id": "living-notes",
@@ -6716,10 +6716,12 @@
       "published": true,
       "review_state": "reviewed",
       "review_label": "광주 버스 길찾기 안내",
-      "last_updated_on": "2026-11-03",
+      "last_updated_on": "2026-12-22",
       "last_enriched_on": "2026-11-03",
       "last_enriched_note": "explicitly_recorded",
-      "related_ids": [],
+      "related_ids": [
+        "gwangju-urban-flow-observation"
+      ],
       "markdown_url": "https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/gwangju-bus-transfer-guide.md",
       "github_url": "https://github.com/belorin/belorin.github.io/blob/main/wiki/gwangju-bus-transfer-guide.md",
       "page_url": "https://belorin.github.io/notes/gwangju-bus-transfer-guide/",
@@ -7277,7 +7279,7 @@
       "published": true,
       "review_state": "needs_review",
       "review_label": "대화 기반 개념 종합 · 문헌 원전 검토 필요",
-      "last_updated_on": "2026-12-21",
+      "last_updated_on": "2026-12-22",
       "last_enriched_on": "2026-11-14",
       "last_enriched_note": "explicitly_recorded",
       "related_ids": [
@@ -7288,7 +7290,8 @@
         "taste-calculator-foundations",
         "taste-calculator-adapter",
         "taste-calculator-style-algebra",
-        "ai-homo-ludens"
+        "ai-homo-ludens",
+        "human-retronym-ai-vegan"
       ],
       "markdown_url": "https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/taste-slop-mass-production.md",
       "github_url": "https://github.com/belorin/belorin.github.io/blob/main/wiki/taste-slop-mass-production.md",
@@ -7319,8 +7322,8 @@
       "published": true,
       "review_state": "needs_review",
       "review_label": "대화 기반 철학적 비교 · 실증 원자료 검증 대기",
-      "last_updated_on": "2026-12-21",
-      "last_enriched_on": "2026-11-14",
+      "last_updated_on": "2026-12-22",
+      "last_enriched_on": "2026-12-22",
       "last_enriched_note": "explicitly_recorded",
       "related_ids": [
         "taste-slop-mass-production",
@@ -7328,7 +7331,8 @@
         "ai-mediated-human-change",
         "taste-calculator-foundations",
         "music-books-supply-attention",
-        "ai-homo-ludens"
+        "ai-homo-ludens",
+        "human-retronym-ai-vegan"
       ],
       "markdown_url": "https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/human-authorship-creator-preference.md",
       "github_url": "https://github.com/belorin/belorin.github.io/blob/main/wiki/human-authorship-creator-preference.md",
@@ -10702,7 +10706,9 @@
         "개념체인",
         "사유의 순증분",
         "개념 치환 시험",
-        "비평적 감산"
+        "비평적 감산",
+        "끓이기",
+        "잔여 판정"
       ],
       "category": "철학",
       "tags": [
@@ -10715,12 +10721,12 @@
         "비평",
         "계산 해석학"
       ],
-      "summary": "인문학적 성취의 순증분, 개념체인, 구조 중첩과 교차 이식, 비평적 감산을 선행 연구와 대조하고 계산 형이상학·계산 해석학·개념 지도학의 구현 및 한계와 후속 실험을 정리한다. AI와 함께하는 무모한 도전에서 선행 연구 감산, 문제 중심 교육, 독립적 검증, 외부 전문가 검토 및 재조합을 반복하고 연구자 자신의 성장도 평가하는 절차를 제안한다.",
+      "summary": "인문학적 성취의 순증분, 개념체인, 구조 중첩과 교차 이식, 비평적 감산을 선행 연구와 대조하고 계산 형이상학·계산 해석학·개념 지도학의 구현 및 한계와 후속 실험을 정리한다. AI와 함께하는 무모한 도전에서 선행 연구 감산, 문제 중심 교육, 독립적 검증, 외부 전문가 검토 및 재조합을 반복하고 연구자 자신의 성장도 평가하는 절차를 제안한다. 인터넷 글과 위키 자체를 대상으로 이미 알려진 것을 걷어 내고 남는 잔여를 판정하는 '끓이기'의 순서, 두 축과 두 기준선, 판정 칸, 시험 사례와 교차 끓이기를 기록한다.",
       "published": true,
       "review_state": "needs_review",
       "review_label": "연구 구상 · 선행 연구 예비 대조 · 독창성 미확인",
-      "last_updated_on": "2026-12-21",
-      "last_enriched_on": "2026-12-21",
+      "last_updated_on": "2026-12-22",
+      "last_enriched_on": "2026-12-22",
       "last_enriched_note": "explicitly_recorded",
       "related_ids": [
         "ai-homo-ludens",
@@ -10728,7 +10734,12 @@
         "philosophy-reading-ai-map",
         "deleuze-becoming-new",
         "mathematical-theory-of-taste",
-        "humanities-thought-compression"
+        "humanities-thought-compression",
+        "human-retronym-ai-vegan",
+        "gwangju-urban-flow-observation",
+        "stalking-harm-and-autonomy",
+        "war-unrealized-futures",
+        "wildfire-liability-insurance-risk-society"
       ],
       "markdown_url": "https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/humanities-lean.md",
       "github_url": "https://github.com/belorin/belorin.github.io/blob/main/wiki/humanities-lean.md",
@@ -10839,6 +10850,98 @@
       "github_url": "https://github.com/belorin/belorin.github.io/blob/main/wiki/writing-conversation-free.md",
       "page_url": "https://belorin.github.io/notes/writing-conversation-free/",
       "app_url": "https://belorin.github.io/#writing-conversation-free"
+    },
+    {
+      "id": "human-retronym-ai-vegan",
+      "title": "'인간'이라는 레트로님: AI 비건, 비건 AI, 그리고 기록 약탈 이후",
+      "aliases": [
+        "인간 레트로님",
+        "AI 비건",
+        "비건 AI",
+        "인간 수학",
+        "대해적 시대 AI",
+        "흐름은 미리 훔칠 수 없다"
+      ],
+      "category": "AI와 사회",
+      "tags": [
+        "레트로님",
+        "AI 비건",
+        "인간수학협회",
+        "slopaganda",
+        "라이선스 데이터",
+        "Fairly Trained",
+        "Common Pile",
+        "데이터 윤리",
+        "지능의 자본화",
+        "흐름과 재고",
+        "피지컬 AI"
+      ],
+      "summary": "2026년 올해의 단어들을 기존 개념에 대어 걷어 낸 뒤 남는 'AI'의 양식화와 레트로님 '인간'을 출발점으로, 인간수학협회와 AI 비건, 라이선스 데이터 모델, 데이터 윤리와 지능의 소유, 대해적 시대의 총평, 쌓인 기록 이후의 흐름 정보와 말단 취재를 검토한다.",
+      "published": true,
+      "review_state": "needs_review",
+      "review_label": "보도·공개 자료 기반 정리와 편집 해석 · 일부 역사 사례와 선행 개념 미검증",
+      "last_updated_on": "2026-12-22",
+      "last_enriched_on": "2026-12-22",
+      "last_enriched_note": "explicitly_recorded",
+      "related_ids": [
+        "human-authorship-creator-preference",
+        "humanities-lean",
+        "taste-slop-mass-production",
+        "ai-capital-labor-distribution",
+        "ai-cloud-ownership-rent",
+        "world-care-manifesto",
+        "japan-physical-ai-skill-transfer",
+        "world-frontpage-map",
+        "korea-frontpage-map",
+        "luddite-movement-history",
+        "gwangju-urban-flow-observation"
+      ],
+      "markdown_url": "https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/human-retronym-ai-vegan.md",
+      "github_url": "https://github.com/belorin/belorin.github.io/blob/main/wiki/human-retronym-ai-vegan.md",
+      "page_url": "https://belorin.github.io/notes/human-retronym-ai-vegan/",
+      "app_url": "https://belorin.github.io/#human-retronym-ai-vegan"
+    },
+    {
+      "id": "gwangju-urban-flow-observation",
+      "title": "광주의 오늘은 평소와 무엇이 다른가: 공개 교통 데이터로 읽는 도시의 흐름과 재고",
+      "aliases": [
+        "광주 도시 흐름 관측",
+        "광주 오늘의 특수성",
+        "광주 공개 교통 데이터",
+        "도시판 오늘의 일면"
+      ],
+      "category": "사회와 제도",
+      "tags": [
+        "광주",
+        "공공데이터",
+        "교통 CCTV",
+        "주차",
+        "교통카드",
+        "흐름과 재고",
+        "도시 관측",
+        "기준선"
+      ],
+      "summary": "광주의 통합주차·소통 통계·교통카드 통계·교통 CCTV 공개 데이터와 실시간 여부를 정리하고, 흐름과 재고의 구별, 기준선을 뺀 당일의 특수성, 개인 식별 배제, CCTV 집계 방법, 기존 서비스와의 차이, 가장 싼 확인 순서를 검토한다.",
+      "published": true,
+      "review_state": "needs_review",
+      "review_label": "구상 · 공개 페이지 확인만 함 · API 실제 호출 미확인",
+      "last_updated_on": "2026-12-22",
+      "last_enriched_on": "2026-12-22",
+      "last_enriched_note": "explicitly_recorded",
+      "related_ids": [
+        "gwangju-bus-transfer-guide",
+        "edge-vision-event-monitor-portfolio",
+        "hank-asher-data-fusion-ai",
+        "korea-frontpage-map",
+        "humanities-lean",
+        "korea-bottom-economy-2026",
+        "raspberry-pi-spring-python-public-lab",
+        "human-retronym-ai-vegan"
+      ],
+      "markdown_url": "https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/gwangju-urban-flow-observation.md",
+      "github_url": "https://github.com/belorin/belorin.github.io/blob/main/wiki/gwangju-urban-flow-observation.md",
+      "page_url": "https://belorin.github.io/notes/gwangju-urban-flow-observation/",
+      "app_url": "https://belorin.github.io/#gwangju-urban-flow-observation"
     }
   ]
 }

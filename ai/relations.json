@@ -15,7 +15,7 @@
     "wiki/manifest.json",
     "wiki/relations.json"
   ],
-  "edge_count": 1235,
+  "edge_count": 1262,
   "edges": [
     {
       "from": "living-notes",
@@ -4590,6 +4590,12 @@
       "basis": "manifest.related"
     },
     {
+      "from": "gwangju-bus-transfer-guide",
+      "to": "gwangju-urban-flow-observation",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
       "from": "local-llm-industrial-operations",
       "to": "operations-data-ai-copilot-portfolio",
       "type": "related_to",
@@ -4992,6 +4998,12 @@
       "basis": "manifest.related"
     },
     {
+      "from": "taste-slop-mass-production",
+      "to": "human-retronym-ai-vegan",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
       "from": "human-authorship-creator-preference",
       "to": "taste-slop-mass-production",
       "type": "related_to",
@@ -5024,6 +5036,12 @@
     {
       "from": "human-authorship-creator-preference",
       "to": "ai-homo-ludens",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "human-authorship-creator-preference",
+      "to": "human-retronym-ai-vegan",
       "type": "related_to",
       "basis": "manifest.related"
     },
@@ -7074,6 +7092,36 @@
       "basis": "manifest.related"
     },
     {
+      "from": "humanities-lean",
+      "to": "human-retronym-ai-vegan",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "humanities-lean",
+      "to": "gwangju-urban-flow-observation",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "humanities-lean",
+      "to": "stalking-harm-and-autonomy",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "humanities-lean",
+      "to": "war-unrealized-futures",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "humanities-lean",
+      "to": "wildfire-liability-insurance-risk-society",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
       "from": "humanities-thought-compression",
       "to": "humanities-lean",
       "type": "related_to",
@@ -7130,6 +7178,120 @@
     {
       "from": "writing-conversation-free",
       "to": "wiki-operations-pipeline",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "human-retronym-ai-vegan",
+      "to": "human-authorship-creator-preference",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "human-retronym-ai-vegan",
+      "to": "humanities-lean",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "human-retronym-ai-vegan",
+      "to": "taste-slop-mass-production",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "human-retronym-ai-vegan",
+      "to": "ai-capital-labor-distribution",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "human-retronym-ai-vegan",
+      "to": "ai-cloud-ownership-rent",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "human-retronym-ai-vegan",
+      "to": "world-care-manifesto",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "human-retronym-ai-vegan",
+      "to": "japan-physical-ai-skill-transfer",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "human-retronym-ai-vegan",
+      "to": "world-frontpage-map",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "human-retronym-ai-vegan",
+      "to": "korea-frontpage-map",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "human-retronym-ai-vegan",
+      "to": "luddite-movement-history",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "human-retronym-ai-vegan",
+      "to": "gwangju-urban-flow-observation",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "gwangju-urban-flow-observation",
+      "to": "gwangju-bus-transfer-guide",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "gwangju-urban-flow-observation",
+      "to": "edge-vision-event-monitor-portfolio",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "gwangju-urban-flow-observation",
+      "to": "hank-asher-data-fusion-ai",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "gwangju-urban-flow-observation",
+      "to": "korea-frontpage-map",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "gwangju-urban-flow-observation",
+      "to": "humanities-lean",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "gwangju-urban-flow-observation",
+      "to": "korea-bottom-economy-2026",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "gwangju-urban-flow-observation",
+      "to": "raspberry-pi-spring-python-public-lab",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "gwangju-urban-flow-observation",
+      "to": "human-retronym-ai-vegan",
       "type": "related_to",
       "basis": "manifest.related"
     },

@@ -2,12 +2,12 @@
 
 > 자동 생성 문서 카드. 직접 수정하지 않는다. 판단은 반드시 아래 원고의 해당 절 본문을 읽고 한다.
 
-- id: `human-authorship-creator-preference` · 분류: 철학 · 공개 · 원고: [wiki/human-authorship-creator-preference.md](../../../wiki/human-authorship-creator-preference.md) · 6,296자 · 절 7개
+- id: `human-authorship-creator-preference` · 분류: 철학 · 공개 · 원고: [wiki/human-authorship-creator-preference.md](../../../wiki/human-authorship-creator-preference.md) · 6,694자 · 절 7개
 - 별칭: AI와 인간 창작자의 구별, 인간 창작물의 가치, 저자성과 인간 선호
 - 요약: AI/인간 작품의 식별·출처 표시·선택을 구분하고 벤야민·바르트 등 예술철학, 창작 경험, 작가의 홍보 노동, 인간 창작자 선호의 장기 조건을 검토한다.
 - 태그: 저자성, AI 창작, 인간 창작자, 미학, 아우라, 저자의 죽음, 인정, 장강명, 창작 노동
-- 수정일: 2026-12-21 · 실제 증보일: 2026-11-14 · 검토: needs_review
-- 관련 문서: `taste-slop-mass-production`, `music-upload-listening-gap-2026`, `ai-mediated-human-change`, `taste-calculator-foundations`, `music-books-supply-attention`, `ai-homo-ludens`
+- 수정일: 2026-12-22 · 실제 증보일: 2026-12-22 · 검토: needs_review
+- 관련 문서: `taste-slop-mass-production`, `music-upload-listening-gap-2026`, `ai-mediated-human-change`, `taste-calculator-foundations`, `music-books-supply-attention`, `ai-homo-ludens`, `human-retronym-ai-vegan`
 
 ## 절 목차
 
@@ -19,8 +19,8 @@
 - 만드는 사람의 경험과 관객의 경험 · L33–41 · 732자 · `d09fb7f8` — 완성품을 즐기는 일과 그것을 만드는 일을 즐기는 일은 별개다.
 - 저자의 죽음 뒤에 돌아온 작가의 얼굴 · L43–53 · 1,019자 · `2897838d` — 문학에는 이상한 역전이 있다.
 - AI가 가져간 것은 공통의 작품인가, 공통의 청중인가 · L55–63 · 693자 · `0ea132b0` — 많은 사람이 같은 소설을 읽으면 그 소설은 독해를 비교하는 공통의 외부 대상이 된다.
-- 긴 싸움일 수도, 짧은 싸움일 수도 있다 · L65–75 · 832자 · `ecc73b43` — 인간과 AI의 작품을 감각적으로 구별하는 경쟁은 어떤 장르에서는 빠르게 무의미해질 수 있다.
-- 원전·실증 검토의 경계 · L77–83 · 462자 · `50a33580` — 벤야민, 굿맨, 단토, 바르트, 손택, 듀이, 콜링우드, 헤겔을 잇는 서술은 이번 논의를 설명하기 위해 구성한 철학적 비교다.
+- 긴 싸움일 수도, 짧은 싸움일 수도 있다 · L65–77 · 1,230자 · `de34947b` — 인간과 AI의 작품을 감각적으로 구별하는 경쟁은 어떤 장르에서는 빠르게 무의미해질 수 있다.
+- 원전·실증 검토의 경계 · L79–85 · 462자 · `50a33580` — 벤야민, 굿맨, 단토, 바르트, 손택, 듀이, 콜링우드, 헤겔을 잇는 서술은 이번 논의를 설명하기 위해 구성한 철학적 비교다.
 
 ## 장부에 기록된 반영 지식
 
@@ -36,3 +36,4 @@
   - 개인화된 작품과 공동 문화의 두 방향 · `ing-20261114-taste-slop-human-authorship-search-costs`
 - **긴 싸움일 수도, 짧은 싸움일 수도 있다**
   - 인간 창작자 선호의 장·단기 분화와 관찰 조건 · `ing-20261114-taste-slop-human-authorship-search-costs`
+  - 'AI'의 양식화와 레트로님이 된 '인간' · `ing-20261222-humanities-lean-boiling-runs`
