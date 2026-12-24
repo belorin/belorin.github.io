@@ -18,6 +18,23 @@
           "value": "문예연감 CSV 연번 40654. 편성·인명은 연감 기재 기준, 실제 출연·공연 시각 미확인. 박준상 아리랑 변주곡, 멘델스존 바이올린 협주곡 E단조, 프랑크 교향곡 D단조. 관객 989명(연감)."
         }
       }
+    },
+    {
+      "id": "cite-002",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000219"
+        },
+        "venue_source": {
+          "kind": "url",
+          "source_id": "src-000219"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "문예연감 CSV 연번 40654. 편성·인명은 연감 기재 기준, 실제 출연·공연 시각 미확인. 박준상 아리랑 변주곡, 멘델스존 바이올린 협주곡 E단조, 프랑크 교향곡 D단조. 관객 989명(연감).\n『전남광주통합특별시립교향악단 50년사』(2026) PDF 161쪽, 초청·협업 48번 (표 6행) 「2003 교향악축제」 2003-03-27 19:30 서울예술의전당 콘서트홀\n지휘 김용윤 / 참여·협연 표기 Vn. 이경선 / 곡목 · 박준상, Arirang Variations for Or- chestra · F. Mendelssohn, Violin Concerto in E minor op.64 · C. Franck, Symphony in D minor FWV 48\n인쇄 목록 전사. 실제 출연·동일인 미확정."
+        }
+      }
     }
   ],
   "concerts": [
@@ -41,8 +58,29 @@
         }
       ],
       "performance_status": "historical_schedule_unverified",
-      "citation_id": "cite-001",
-      "series": "교향악축제"
+      "citation_id": "cite-002",
+      "series": "교향악축제",
+      "time": "19:30",
+      "program": [
+        "박준상, Arirang Variations for Orchestra",
+        "F. Mendelssohn, Violin Concerto in E minor op.64",
+        "C. Franck, Symphony in D minor FWV 48"
+      ],
+      "gso50": {
+        "category": "초청·협업",
+        "sequence": "48",
+        "title": "2003 교향악축제",
+        "date_raw": "2003. 3. 27.",
+        "time_raw": "19:30",
+        "venue": "서울예술의전당\n콘서트홀",
+        "conductor_raw": "김용윤",
+        "performers_raw": "Vn. 이경선",
+        "program_raw": "· 박준상, Arirang Variations for Or-\nchestra\n· F. Mendelssohn, Violin Concerto in E\nminor op.64\n· C. Franck, Symphony in D minor\nFWV 48",
+        "page": 161,
+        "row": 6,
+        "date": "2003-03-27",
+        "source_id": "gso50-초청·협업-48"
+      }
     }
   ]
 }

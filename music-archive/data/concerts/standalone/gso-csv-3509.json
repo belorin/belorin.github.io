@@ -22,6 +22,27 @@
           "source_id": "src-000219"
         }
       }
+    },
+    {
+      "id": "cite-002",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000210"
+        },
+        "venue_source": {
+          "kind": "url",
+          "source_id": "src-000210"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "공공데이터 CSV 헤더 제외 0기준 행 3509. 주최 또는 제목으로 광주시향 관련 공연 식별. 제목의 단체명·공백 일부 정리; 곡목 전체, 시각, 출연진, 실제 개최 미확인. 1일 일정 앵커. 문예연감 CSV 연번 58118 대조. 지휘·협연 및 부분 곡목은 연감 기재, 실제 출연 미확인. 멘델스존 핑갈의 동굴 op.26, 베버 바순 협주곡 F장조 op.75 등.\n『전남광주통합특별시립교향악단 50년사』(2026) PDF 63쪽, 정기 218번 (표 4행) 「217회 정기연주회 ‘베를리오즈 환상교향곡’」 2005-04-21 19:30 광주문화예술회관 대극장\n지휘 Ivaylo Krinchev / 참여·협연 표기 Bn. 이우광 / 곡목 · F. Mendelssohn, Overture “The Hebrides, op.26” (“Fin- gal’s Cave”) · C.M. Weber, Concerto for Bassoon in F major op.75 · H. Berlioz, Symphonie fantastique, op.14 (H 48, in C major/minor)\n인쇄 목록 전사. 실제 출연·동일인 미확정."
+        },
+        "ensemble_source": {
+          "kind": "url",
+          "source_id": "src-000219"
+        }
+      }
     }
   ],
   "concerts": [
@@ -38,7 +59,7 @@
       "venue_ids": [
         "gwangju-arts-center-grand"
       ],
-      "conductor": null,
+      "conductor": "Ivaylo Krinchev",
       "soloists": [
         {
           "name": "이우광",
@@ -47,9 +68,30 @@
         }
       ],
       "performance_status": "historical_schedule_unverified",
-      "citation_id": "cite-001",
+      "citation_id": "cite-002",
       "series": "정기연주회",
-      "series_number": "제217회"
+      "series_number": "제217회",
+      "time": "19:30",
+      "program": [
+        "F. Mendelssohn, Overture “The Hebrides, op.26” (“Fingal’s Cave”)",
+        "C.M. Weber, Concerto for Bassoon in F major op.75",
+        "H. Berlioz, Symphonie fantastique, op.14 (H 48, in C major/minor)"
+      ],
+      "gso50": {
+        "category": "정기",
+        "sequence": "218",
+        "title": "217회 정기연주회\n‘베를리오즈 환상교향곡’",
+        "date_raw": "2005. 4. 21.",
+        "time_raw": "19:30",
+        "venue": "광주문화예술회관\n대극장",
+        "conductor_raw": "Ivaylo\nKrinchev",
+        "performers_raw": "Bn. 이우광",
+        "program_raw": "· F. Mendelssohn, Overture\n“The Hebrides, op.26” (“Fin-\ngal’s Cave”)\n· C.M. Weber, Concerto for\nBassoon in F major op.75\n· H. Berlioz, Symphonie\nfantastique, op.14 (H 48, in C\nmajor/minor)",
+        "page": 63,
+        "row": 4,
+        "date": "2005-04-21",
+        "source_id": "gso50-정기-218"
+      }
     }
   ]
 }

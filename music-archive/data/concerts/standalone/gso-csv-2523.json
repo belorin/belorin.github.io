@@ -22,6 +22,27 @@
           "source_id": "src-000219"
         }
       }
+    },
+    {
+      "id": "cite-002",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000210"
+        },
+        "venue_source": {
+          "kind": "url",
+          "source_id": "src-000210"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "공공데이터 CSV 헤더 제외 0기준 행 2523. 주최 또는 제목으로 광주시향 관련 공연 식별. 제목의 단체명·공백 일부 정리; 곡목 전체, 시각, 출연진, 실제 개최 미확인. 1일 일정 앵커. 문예연감 CSV 연번 36102 대조. 지휘·협연 및 부분 곡목은 연감 기재, 실제 출연 미확인. 도흐나니 야상곡 op.10 등.\n『전남광주통합특별시립교향악단 50년사』(2026) PDF 96쪽, 기획 59번 (표 2행) 「실내악 연주회」 2002-05-09 19:30 광주문화 예술회관 소극장\n지휘 임흥규 / 참여·협연 표기 Vn. 석수연 Va. 석지영 Vc. 이승희, 석민정 D.B. 채면석 Fl. 이현경, 강경화 Ob. 송진흥, 송용주 Cl. 박인수, 선창배, 이정석 Bn. 이우광, 이현주 Hn. 이윤범, 박남미 / 곡목 · J. Strauss II, Overture to “Die Fleder- maus” (The Bat), op.362 · E. Dohnányi, Serenade in C major for String Trio, op.10 · J. Brahms, Trio for Clarinet, Cello, and Piano in A minor op.114\n인쇄 목록 전사. 실제 출연·동일인 미확정."
+        },
+        "ensemble_source": {
+          "kind": "url",
+          "source_id": "src-000219"
+        }
+      }
     }
   ],
   "concerts": [
@@ -41,8 +62,29 @@
       "conductor": "임흥규",
       "soloists": null,
       "performance_status": "historical_schedule_unverified",
-      "citation_id": "cite-001",
-      "series": "실내악"
+      "citation_id": "cite-002",
+      "series": "실내악",
+      "time": "19:30",
+      "program": [
+        "J. Strauss II, Overture to “Die Fledermaus” (The Bat), op.362",
+        "E. Dohnányi, Serenade in C major for String Trio, op.10",
+        "J. Brahms, Trio for Clarinet, Cello, and Piano in A minor op.114"
+      ],
+      "gso50": {
+        "category": "기획",
+        "sequence": "59",
+        "title": "실내악 연주회",
+        "date_raw": "2002. 5. 9.",
+        "time_raw": "19:30",
+        "venue": "광주문화\n예술회관\n소극장",
+        "conductor_raw": "임흥규",
+        "performers_raw": "Vn. 석수연\nVa. 석지영\nVc. 이승희, 석민정\nD.B. 채면석\nFl. 이현경, 강경화\nOb. 송진흥, 송용주\nCl. 박인수, 선창배,\n이정석\nBn. 이우광, 이현주\nHn. 이윤범, 박남미",
+        "program_raw": "· J. Strauss II, Overture to “Die Fleder-\nmaus” (The Bat), op.362\n· E. Dohnányi, Serenade in C major for\nString Trio, op.10\n· J. Brahms, Trio for Clarinet, Cello, and\nPiano in A minor op.114",
+        "page": 96,
+        "row": 2,
+        "date": "2002-05-09",
+        "source_id": "gso50-기획-59"
+      }
     }
   ]
 }

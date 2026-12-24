@@ -14,6 +14,19 @@
           "value": "Muse 제공 ZIP의 GAC 웹진 추출 기록. 독립 원문 재열람 아님. 날짜별 예정일 앵커, 전체 회차수·개별 개최 및 실제 출연 미확인. "
         }
       }
+    },
+    {
+      "id": "cite-002",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-001059"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "Muse 제공 ZIP의 GAC 웹진 추출 기록. 독립 원문 재열람 아님. 날짜별 예정일 앵커, 전체 회차수·개별 개최 및 실제 출연 미확인. \n『전남광주통합특별시립교향악단 50년사』(2026) PDF 136쪽, 수시 75번 (표 3행) 「브람스를 좋아하세요」 2018-02-21 19:30 광주문화 예술회관 소극장\n지휘 김영언 / 참여·협연 표기 Fl. 오신정 / 곡목 · F. Suppé, Overture to Operetta “Dichter und Bauer” (Poet and Peasant) · F. Doppler, Concerto in D minor for Two Flutes and Orchestra, op.25 · J. Brahms, Symphony No.3 in F major op.90\n인쇄 목록 전사. 실제 출연·동일인 미확정."
+        }
+      }
     }
   ],
   "concerts": [
@@ -34,7 +47,29 @@
       "id": "2018-02-gacc8af02-1",
       "production_id": "2018-02-gacc8af02",
       "session_number": 1,
-      "citation_id": "cite-001"
+      "citation_id": "cite-002",
+      "time": "19:30",
+      "conductor": "김영언",
+      "program": [
+        "F. Suppé, Overture to Operetta “Dichter und Bauer” (Poet and Peasant)",
+        "F. Doppler, Concerto in D minor for Two Flutes and Orchestra, op.25",
+        "J. Brahms, Symphony No.3 in F major op.90"
+      ],
+      "gso50": {
+        "category": "수시",
+        "sequence": "75",
+        "title": "브람스를 좋아하세요",
+        "date_raw": "2018. 2. 21.",
+        "time_raw": "19:30",
+        "venue": "광주문화\n예술회관\n소극장",
+        "conductor_raw": "김영언",
+        "performers_raw": "Fl. 오신정",
+        "program_raw": "· F. Suppé, Overture to Operetta\n“Dichter und Bauer” (Poet and\nPeasant)\n· F. Doppler, Concerto in D minor for\nTwo Flutes and Orchestra, op.25\n· J. Brahms, Symphony No.3 in F\nmajor op.90",
+        "page": 136,
+        "row": 3,
+        "date": "2018-02-21",
+        "source_id": "gso50-수시-75"
+      }
     }
   ]
 }

@@ -14,6 +14,19 @@
           "value": "Muse 제공 ZIP의 GAC 웹진 추출 기록. 독립 원문 재열람 아님. 날짜별 예정일 앵커, 전체 회차수·개별 개최 및 실제 출연 미확인. "
         }
       }
+    },
+    {
+      "id": "cite-002",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000561"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "Muse 제공 ZIP의 GAC 웹진 추출 기록. 독립 원문 재열람 아님. 날짜별 예정일 앵커, 전체 회차수·개별 개최 및 실제 출연 미확인. \n『전남광주통합특별시립교향악단 50년사』(2026) PDF 119쪽, 기획 211번 (표 4행) 「GSO 체임버 시리즈 Ⅴ ‘Soul in minor’」 2025-08-28 19:30 광주 예술의전당 소극장\n지휘 - / 참여·협연 표기 Vn. 강다영 Va. 조수영 Vc. 이후성 Pf. 김동준 / 곡목 · F. Mendelssohn, Piano Trio No.1 in D minor op.49 · J. Brahms, Piano Quartet No.1 in G minor op.25\n인쇄 목록 전사. 실제 출연·동일인 미확정."
+        }
+      }
     }
   ],
   "concerts": [
@@ -34,7 +47,27 @@
       "id": "2025-08-gac0a5cc7-1",
       "production_id": "2025-08-gac0a5cc7",
       "session_number": 1,
-      "citation_id": "cite-001"
+      "citation_id": "cite-002",
+      "time": "19:30",
+      "program": [
+        "F. Mendelssohn, Piano Trio No.1 in D minor op.49",
+        "J. Brahms, Piano Quartet No.1 in G minor op.25"
+      ],
+      "gso50": {
+        "category": "기획",
+        "sequence": "211",
+        "title": "GSO 체임버 시리즈 Ⅴ\n‘Soul in minor’",
+        "date_raw": "2025. 8. 28.",
+        "time_raw": "19:30",
+        "venue": "광주\n예술의전당\n소극장",
+        "conductor_raw": "-",
+        "performers_raw": "Vn. 강다영\nVa. 조수영\nVc. 이후성\nPf. 김동준",
+        "program_raw": "· F. Mendelssohn, Piano Trio No.1 in D\nminor op.49\n· J. Brahms, Piano Quartet No.1 in G\nminor op.25",
+        "page": 119,
+        "row": 4,
+        "date": "2025-08-28",
+        "source_id": "gso50-기획-211"
+      }
     }
   ]
 }

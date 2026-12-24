@@ -22,6 +22,27 @@
           "source_id": "src-000210"
         }
       }
+    },
+    {
+      "id": "cite-002",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000219"
+        },
+        "venue_source": {
+          "kind": "url",
+          "source_id": "src-000219"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "문예연감 CSV 연번 22890. 편성·인명은 연감 기재 기준, 실제 출연·공연 시각 미확인. 공연장 CSV 2389행 동일 날짜·번호, 제목 베토벤 교향곡 제4번.\n『전남광주통합특별시립교향악단 50년사』(2026) PDF 60쪽, 정기 191번 (표 4행) 「190회 정기연주회」 2001-11-23 19:00 광주문화예술회관 대극장\n지휘 박은성 / 참여·협연 표기 Vn. Grigory Kalinovsky / 곡목 · C.M. Weber, Overture to “Euryanthe”, op.81, J.291 · J. Brahms, Violin Concerto in D major op.77 · L.v. Beethoven, Symphony No.4 in B♭ major op.60\n인쇄 목록 전사. 실제 출연·동일인 미확정."
+        },
+        "ensemble_source": {
+          "kind": "url",
+          "source_id": "src-000210"
+        }
+      }
     }
   ],
   "concerts": [
@@ -47,9 +68,30 @@
         }
       ],
       "performance_status": "historical_schedule_unverified",
-      "citation_id": "cite-001",
+      "citation_id": "cite-002",
       "series": "정기연주회",
-      "series_number": "제190회"
+      "series_number": "제190회",
+      "time": "19:00",
+      "program": [
+        "C.M. Weber, Overture to “Euryanthe”, op.81, J.291",
+        "J. Brahms, Violin Concerto in D major op.77",
+        "L.v. Beethoven, Symphony No.4 in B♭ major op.60"
+      ],
+      "gso50": {
+        "category": "정기",
+        "sequence": "191",
+        "title": "190회 정기연주회",
+        "date_raw": "2001. 11. 23.",
+        "time_raw": "19:00",
+        "venue": "광주문화예술회관\n대극장",
+        "conductor_raw": "박은성",
+        "performers_raw": "Vn. Grigory\nKalinovsky",
+        "program_raw": "· C.M. Weber, Overture to\n“Euryanthe”, op.81, J.291\n· J. Brahms, Violin Concerto in\nD major op.77\n· L.v. Beethoven, Symphony\nNo.4 in B♭ major op.60",
+        "page": 60,
+        "row": 4,
+        "date": "2001-11-23",
+        "source_id": "gso50-정기-191"
+      }
     }
   ]
 }

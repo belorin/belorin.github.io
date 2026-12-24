@@ -1,0 +1,65 @@
+{
+  "id": "gso50-regular-25",
+  "kind": "production",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "documentation_note": {
+          "kind": "literal",
+          "value": "『전남광주통합특별시립교향악단 50년사』(2026) PDF 40쪽, 정기 25번 (표 1행) 「25회 정기연주회」 1981-07-18 19:30 광주시민회관\n지휘 이용일 / 참여·협연 표기 Pf. 정선욱 / 곡목 · B. Smetana, Symphonic Cy- cle “Má vlast” (My Fatherland) · E. Grieg, Piano Concerto in A minor op.16 · L.v. Beethoven, Symphony No.5 in C minor op.67\n인쇄 목록 전사. 실제 출연·동일인 미확정."
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "id": "gso50-regular-25-s1",
+      "date": "1981-07-18",
+      "title": "25회 정기연주회",
+      "genre": "music",
+      "production_id": "gso50-regular-25",
+      "session_number": 1,
+      "ensemble_ids": [
+        "gso"
+      ],
+      "work_ids": [],
+      "venue_ids": [
+        "gwangju-civic-hall"
+      ],
+      "conductor": "이용일",
+      "soloists": [
+        {
+          "name": "정선욱",
+          "role": "Pf.",
+          "status": "unverified"
+        }
+      ],
+      "performance_status": "historical_schedule_unverified",
+      "series_number": "제25회",
+      "time": "19:30",
+      "venue": "광주시민회관",
+      "program": [
+        "B. Smetana, Symphonic Cycle “Má vlast” (My Fatherland)",
+        "E. Grieg, Piano Concerto in A minor op.16",
+        "L.v. Beethoven, Symphony No.5 in C minor op.67"
+      ],
+      "gso50": {
+        "category": "정기",
+        "sequence": "25",
+        "title": "25회 정기연주회",
+        "date_raw": "1981. 7. 18.",
+        "time_raw": "19:30",
+        "venue": "광주시민회관",
+        "conductor_raw": "이용일",
+        "performers_raw": "Pf. 정선욱",
+        "program_raw": "· B. Smetana, Symphonic Cy-\ncle “Má vlast” (My Fatherland)\n· E. Grieg, Piano Concerto in A\nminor op.16\n· L.v. Beethoven, Symphony\nNo.5 in C minor op.67",
+        "page": 40,
+        "row": 1,
+        "date": "1981-07-18",
+        "source_id": "gso50-정기-25"
+      },
+      "citation_id": "cite-001"
+    }
+  ]
+}

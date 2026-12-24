@@ -18,6 +18,23 @@
           "value": "문예연감 CSV 연번 4594. 편성·인명은 연감 기재 기준, 실제 출연·공연 시각 미확인. "
         }
       }
+    },
+    {
+      "id": "cite-002",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000219"
+        },
+        "venue_source": {
+          "kind": "url",
+          "source_id": "src-000219"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "문예연감 CSV 연번 4594. 편성·인명은 연감 기재 기준, 실제 출연·공연 시각 미확인. \n『전남광주통합특별시립교향악단 50년사』(2026) PDF 58쪽, 정기 173번 (표 3행) 「172회 정기연주회」 1999-09-18 19:00 광주문화예술회관 대극장\n장소 표기 차이. 정본 광주문화예술회관, 책 광주문화예술회관 대극장.\n지휘 김용윤 / 참여·협연 표기 Pf. 신수정 / 곡목 · D. Shostakovich, Festive Overture op.96 · L.v. Beethoven, Piano Con- certo No.4 in G major op.58 · J. Brahms, Symphony No.2 in D major op.73\n인쇄 목록 전사. 실제 출연·동일인 미확정."
+        }
+      }
     }
   ],
   "concerts": [
@@ -43,9 +60,30 @@
         }
       ],
       "performance_status": "historical_schedule_unverified",
-      "citation_id": "cite-001",
+      "citation_id": "cite-002",
       "series": "정기연주회",
-      "series_number": "제172회"
+      "series_number": "제172회",
+      "time": "19:00",
+      "program": [
+        "D. Shostakovich, Festive Overture op.96",
+        "L.v. Beethoven, Piano Concerto No.4 in G major op.58",
+        "J. Brahms, Symphony No.2 in D major op.73"
+      ],
+      "gso50": {
+        "category": "정기",
+        "sequence": "173",
+        "title": "172회 정기연주회",
+        "date_raw": "1999. 9. 18.",
+        "time_raw": "19:00",
+        "venue": "광주문화예술회관\n대극장",
+        "conductor_raw": "김용윤",
+        "performers_raw": "Pf. 신수정",
+        "program_raw": "· D. Shostakovich, Festive\nOverture op.96\n· L.v. Beethoven, Piano Con-\ncerto No.4 in G major op.58\n· J. Brahms, Symphony No.2 in\nD major op.73",
+        "page": 58,
+        "row": 3,
+        "date": "1999-09-18",
+        "source_id": "gso50-정기-173"
+      }
     }
   ]
 }

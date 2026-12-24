@@ -18,6 +18,23 @@
           "value": "공공데이터 CSV 헤더 제외 0기준 행 7399. 제목의 단체명·공백·인용부호 일부 정리. 전체 프로그램·시각·출연진·실제 개최 미확인. 1일 일정 앵커."
         }
       }
+    },
+    {
+      "id": "cite-002",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000210"
+        },
+        "venue_source": {
+          "kind": "url",
+          "source_id": "src-000210"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "공공데이터 CSV 헤더 제외 0기준 행 7399. 제목의 단체명·공백·인용부호 일부 정리. 전체 프로그램·시각·출연진·실제 개최 미확인. 1일 일정 앵커.\n『전남광주통합특별시립교향악단 50년사』(2026) PDF 137쪽, 수시 81번 (표 3행) 「살롱음악회 ‘쎄 시 봉’」 2018-12-24 15:00 광주문화 예술회관 소극장\n지휘 리앙 장 / 참여·협연 표기 Vn. 하마노 Picc. 우메즈 Hp. 이명언 / 곡목 · 크리스마스 메들리 (Arr. 강보란) · A. Vivaldi, Concerto for Piccolo in C major RV 443 · J. Brahms, Concerto for Violin and Cello in A minor op.102, I. Allegro · C. Saint-Saëns, Introduction and Rondo Capriccioso, op.28 · C. Saint-Saëns, “Bacchanale” from Opera “Samson et Dalila” · W.A. Mozart, Horn Concerto No.3 in E♭ major K.447 · L. Anderson, “A Christmas Festival”\n인쇄 목록 전사. 실제 출연·동일인 미확정."
+        }
+      }
     }
   ],
   "concerts": [
@@ -34,10 +51,35 @@
       "venue_ids": [
         "gwangju-arts-center-small"
       ],
-      "conductor": null,
+      "conductor": "리앙 장",
       "soloists": null,
       "performance_status": "historical_schedule_unverified",
-      "citation_id": "cite-001"
+      "citation_id": "cite-002",
+      "time": "15:00",
+      "program": [
+        "크리스마스 메들리 (Arr. 강보란)",
+        "A. Vivaldi, Concerto for Piccolo in C major RV 443",
+        "J. Brahms, Concerto for Violin and Cello in A minor op.102, I. Allegro",
+        "C. Saint-Saëns, Introduction and Rondo Capriccioso, op.28",
+        "C. Saint-Saëns, “Bacchanale” from Opera “Samson et Dalila”",
+        "W.A. Mozart, Horn Concerto No.3 in E♭ major K.447",
+        "L. Anderson, “A Christmas Festival”"
+      ],
+      "gso50": {
+        "category": "수시",
+        "sequence": "81",
+        "title": "살롱음악회 ‘쎄 시 봉’",
+        "date_raw": "2018. 12. 24.",
+        "time_raw": "15:00",
+        "venue": "광주문화\n예술회관\n소극장",
+        "conductor_raw": "리앙 장",
+        "performers_raw": "Vn. 하마노\nPicc. 우메즈\nHp. 이명언",
+        "program_raw": "· 크리스마스 메들리 (Arr. 강보란)\n· A. Vivaldi, Concerto for Piccolo in C\nmajor RV 443\n· J. Brahms, Concerto for Violin and\nCello in A minor op.102, I. Allegro\n· C. Saint-Saëns, Introduction and\nRondo Capriccioso, op.28\n· C. Saint-Saëns, “Bacchanale” from\nOpera “Samson et Dalila”\n· W.A. Mozart, Horn Concerto No.3\nin E♭ major K.447\n· L. Anderson, “A Christmas Festival”",
+        "page": 137,
+        "row": 3,
+        "date": "2018-12-24",
+        "source_id": "gso50-수시-81"
+      }
     }
   ]
 }

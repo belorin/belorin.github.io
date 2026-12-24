@@ -18,6 +18,23 @@
           "value": "공공데이터 CSV 헤더 제외 0기준 행 599. 주최 또는 제목으로 광주시향 관련 공연 식별. 제목의 단체명·공백 일부 정리; 곡목 전체, 시각, 출연진, 실제 개최 미확인. 1일 일정 앵커."
         }
       }
+    },
+    {
+      "id": "cite-002",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000210"
+        },
+        "venue_source": {
+          "kind": "url",
+          "source_id": "src-000210"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "공공데이터 CSV 헤더 제외 0기준 행 599. 주최 또는 제목으로 광주시향 관련 공연 식별. 제목의 단체명·공백 일부 정리; 곡목 전체, 시각, 출연진, 실제 개최 미확인. 1일 일정 앵커.\n『전남광주통합특별시립교향악단 50년사』(2026) PDF 92쪽, 기획 39번 (표 3행) 「22회 청소년 협주곡 연주회」 1995-04-27 19:30 광주문화 예술회관 소극장\n지휘 이종기 / 참여·협연 표기 Cl. 박현주, 류연경 Vn. 임지현, 이수연 Fl. 김희윤 Pf. 선수정 / 곡목 · W.A. Mozart, Overture to The Abduc- tion from the Seraglio, K.384 · C.M. Weber, Clarinet Concerto No.2 in E♭ major op.74 · F. Mendelssohn, Violin Concerto in E minor op.64 · W.A. Mozart, Flute Concerto No.2 in D major K.314 · C.M. Weber, Clarinet Concertino in E♭ major op.26 · É. Lalo, Symphonie espagnole (Spanish Symphony), op.21 · F. Chopin, Piano Concerto No.1 in E minor op.11\n인쇄 목록 전사. 실제 출연·동일인 미확정."
+        }
+      }
     }
   ],
   "concerts": [
@@ -34,11 +51,36 @@
       "venue_ids": [
         "gwangju-arts-center-small"
       ],
-      "conductor": null,
+      "conductor": "이종기",
       "soloists": null,
       "performance_status": "historical_schedule_unverified",
-      "citation_id": "cite-001",
-      "series": "청소년·협주곡"
+      "citation_id": "cite-002",
+      "series": "청소년·협주곡",
+      "time": "19:30",
+      "program": [
+        "W.A. Mozart, Overture to The Abduction from the Seraglio, K.384",
+        "C.M. Weber, Clarinet Concerto No.2 in E♭ major op.74",
+        "F. Mendelssohn, Violin Concerto in E minor op.64",
+        "W.A. Mozart, Flute Concerto No.2 in D major K.314",
+        "C.M. Weber, Clarinet Concertino in E♭ major op.26",
+        "É. Lalo, Symphonie espagnole (Spanish Symphony), op.21",
+        "F. Chopin, Piano Concerto No.1 in E minor op.11"
+      ],
+      "gso50": {
+        "category": "기획",
+        "sequence": "39",
+        "title": "22회 청소년 협주곡\n연주회",
+        "date_raw": "1995. 4. 27.",
+        "time_raw": "19:30",
+        "venue": "광주문화\n예술회관\n소극장",
+        "conductor_raw": "이종기",
+        "performers_raw": "Cl. 박현주, 류연경\nVn. 임지현, 이수연\nFl. 김희윤\nPf. 선수정",
+        "program_raw": "· W.A. Mozart, Overture to The Abduc-\ntion from the Seraglio, K.384\n· C.M. Weber, Clarinet Concerto No.2 in\nE♭ major op.74\n· F. Mendelssohn, Violin Concerto in E\nminor op.64\n· W.A. Mozart, Flute Concerto No.2 in D\nmajor K.314\n· C.M. Weber, Clarinet Concertino in E♭\nmajor op.26\n· É. Lalo, Symphonie espagnole (Spanish\nSymphony), op.21\n· F. Chopin, Piano Concerto No.1 in E\nminor op.11",
+        "page": 92,
+        "row": 3,
+        "date": "1995-04-27",
+        "source_id": "gso50-기획-39"
+      }
     }
   ]
 }

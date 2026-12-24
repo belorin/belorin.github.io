@@ -1,0 +1,53 @@
+{
+  "id": "gso50-planned-7",
+  "kind": "production",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "documentation_note": {
+          "kind": "literal",
+          "value": "『전남광주통합특별시립교향악단 50년사』(2026) PDF 87쪽, 기획 7번 (표 7행) 「2회 ‘KBS 청소년 협주곡의 밤’」 1986-05-15 20:00 광주시민회관\n지휘 이용일 / 참여·협연 표기 동수정 외 3명 / 곡목 미상\n인쇄 목록 전사. 실제 출연·동일인 미확정."
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "id": "gso50-planned-7-s1",
+      "date": "1986-05-15",
+      "title": "2회 ‘KBS 청소년 협주곡의 밤’",
+      "genre": "music",
+      "production_id": "gso50-planned-7",
+      "session_number": 1,
+      "ensemble_ids": [
+        "gso"
+      ],
+      "work_ids": [],
+      "venue_ids": [
+        "gwangju-civic-hall"
+      ],
+      "conductor": "이용일",
+      "soloists": null,
+      "performance_status": "historical_schedule_unverified",
+      "time": "20:00",
+      "venue": "광주시민회관",
+      "gso50": {
+        "category": "기획",
+        "sequence": "7",
+        "title": "2회 ‘KBS 청소년\n협주곡의 밤’",
+        "date_raw": "1986. 5. 15.",
+        "time_raw": "20:00",
+        "venue": "광주시민회관",
+        "conductor_raw": "이용일",
+        "performers_raw": "동수정 외 3명",
+        "program_raw": "미상",
+        "page": 87,
+        "row": 7,
+        "date": "1986-05-15",
+        "source_id": "gso50-기획-7"
+      },
+      "citation_id": "cite-001"
+    }
+  ]
+}

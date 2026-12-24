@@ -18,6 +18,23 @@
           "value": "공공데이터 CSV 헤더 제외 0기준 행 8077. 제목의 단체명·공백·인용부호 일부 정리. 전체 프로그램·시각·출연진·실제 개최 미확인. 1일 일정 앵커."
         }
       }
+    },
+    {
+      "id": "cite-002",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000210"
+        },
+        "venue_source": {
+          "kind": "url",
+          "source_id": "src-000210"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "공공데이터 CSV 헤더 제외 0기준 행 8077. 제목의 단체명·공백·인용부호 일부 정리. 전체 프로그램·시각·출연진·실제 개최 미확인. 1일 일정 앵커.\n『전남광주통합특별시립교향악단 50년사』(2026) PDF 116쪽, 기획 183번 (표 1행) 「GSO 오티움 콘서트 Ⅲ ‘South vs North’」 2023-06-30 11:00 광주 예술의전당 소극장\n지휘 김영언 / 참여·협연 표기 Va. 김상진 / 곡목 · E. Grieg, “Peer Gynt” Suite No.1, op.46 N. Paganini, Guitar Quartet No.15 in A minor MS 33 (Arranged for Viola and Orchestra) · G. Verdi, “Nabucco” Overture · J. Sibelius, “Finlandia,” Tone Poem, op.26\n인쇄 목록 전사. 실제 출연·동일인 미확정."
+        }
+      }
     }
   ],
   "concerts": [
@@ -34,11 +51,32 @@
       "venue_ids": [
         "gwangju-arts-center-small"
       ],
-      "conductor": null,
+      "conductor": "김영언",
       "soloists": null,
       "performance_status": "historical_schedule_unverified",
-      "citation_id": "cite-001",
-      "series": "오티움 콘서트"
+      "citation_id": "cite-002",
+      "series": "오티움 콘서트",
+      "time": "11:00",
+      "program": [
+        "E. Grieg, “Peer Gynt” Suite No.1, op.46 N. Paganini, Guitar Quartet No.15 in A minor MS 33 (Arranged for Viola and Orchestra)",
+        "G. Verdi, “Nabucco” Overture",
+        "J. Sibelius, “Finlandia,” Tone Poem, op.26"
+      ],
+      "gso50": {
+        "category": "기획",
+        "sequence": "183",
+        "title": "GSO 오티움 콘서트 Ⅲ\n‘South vs North’",
+        "date_raw": "2023. 6. 30.",
+        "time_raw": "11:00",
+        "venue": "광주\n예술의전당\n소극장",
+        "conductor_raw": "김영언",
+        "performers_raw": "Va. 김상진",
+        "program_raw": "· E. Grieg, “Peer Gynt” Suite No.1, op.46\nN. Paganini, Guitar Quartet No.15 in A\nminor MS 33 (Arranged for Viola and\nOrchestra)\n· G. Verdi, “Nabucco” Overture\n· J. Sibelius, “Finlandia,” Tone Poem,\nop.26",
+        "page": 116,
+        "row": 1,
+        "date": "2023-06-30",
+        "source_id": "gso50-기획-183"
+      }
     }
   ]
 }

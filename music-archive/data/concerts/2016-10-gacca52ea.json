@@ -14,6 +14,19 @@
           "value": "Muse 제공 ZIP의 GAC 웹진 추출 기록. 독립 원문 재열람 아님. 날짜별 예정일 앵커, 전체 회차수·개별 개최 및 실제 출연 미확인. "
         }
       }
+    },
+    {
+      "id": "cite-002",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000811"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "Muse 제공 ZIP의 GAC 웹진 추출 기록. 독립 원문 재열람 아님. 날짜별 예정일 앵커, 전체 회차수·개별 개최 및 실제 출연 미확인. \n『전남광주통합특별시립교향악단 50년사』(2026) PDF 76쪽, 정기 319번 (표 9행) 「319회 정기연주회 ‘전람회의 그림’」 2016-10-11 19:30 광주문화예술회관 대극장\n지휘 조규진 / 참여·협연 표기 Va. 김상진 / 곡목 · C.M. Weber, Invitation to the Dance, op.65 · P.I. Tchaikovsky, Variations on a Rococo Theme, op.33 · M. Mussorgsky, “Pictures at an Exhibition”\n인쇄 목록 전사. 실제 출연·동일인 미확정."
+        }
+      }
     }
   ],
   "concerts": [
@@ -34,7 +47,37 @@
       "id": "2016-10-gacca52ea-1",
       "production_id": "2016-10-gacca52ea",
       "session_number": 1,
-      "citation_id": "cite-001"
+      "citation_id": "cite-002",
+      "series_number": "제319회",
+      "time": "19:30",
+      "conductor": "조규진",
+      "soloists": [
+        {
+          "name": "김상진",
+          "role": "Va.",
+          "status": "unverified"
+        }
+      ],
+      "program": [
+        "C.M. Weber, Invitation to the Dance, op.65",
+        "P.I. Tchaikovsky, Variations on a Rococo Theme, op.33",
+        "M. Mussorgsky, “Pictures at an Exhibition”"
+      ],
+      "gso50": {
+        "category": "정기",
+        "sequence": "319",
+        "title": "319회 정기연주회\n‘전람회의 그림’",
+        "date_raw": "2016. 10. 11.",
+        "time_raw": "19:30",
+        "venue": "광주문화예술회관\n대극장",
+        "conductor_raw": "조규진",
+        "performers_raw": "Va. 김상진",
+        "program_raw": "· C.M. Weber, Invitation to the\nDance, op.65\n· P.I. Tchaikovsky, Variations\non a Rococo Theme, op.33\n· M. Mussorgsky, “Pictures at\nan Exhibition”",
+        "page": 76,
+        "row": 9,
+        "date": "2016-10-11",
+        "source_id": "gso50-정기-319"
+      }
     }
   ]
 }

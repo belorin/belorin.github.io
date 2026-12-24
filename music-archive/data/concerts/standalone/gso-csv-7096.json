@@ -18,6 +18,23 @@
           "value": "공공데이터 CSV 헤더 제외 0기준 행 7096. 제목의 단체명·공백·인용부호 일부 정리. 전체 프로그램·시각·출연진·실제 개최 미확인. 1일 일정 앵커."
         }
       }
+    },
+    {
+      "id": "cite-002",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000210"
+        },
+        "venue_source": {
+          "kind": "url",
+          "source_id": "src-000210"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "공공데이터 CSV 헤더 제외 0기준 행 7096. 제목의 단체명·공백·인용부호 일부 정리. 전체 프로그램·시각·출연진·실제 개최 미확인. 1일 일정 앵커.\n『전남광주통합특별시립교향악단 50년사』(2026) PDF 78쪽, 정기 331번 (표 2행) 「331회 정기연주회 2018 신년음악회 ‘신세계’」 2018-01-25 19:30 광주문화예술회관 대극장\n지휘 김홍재 / 참여·협연 표기 Pf. Sergei Tarasov / 곡목 · J. Strauss II, An der schönen, blauen Donau, op.314 · P.I. Tchaikovsky, Piano Con- certo No.1 in B♭ minor op.23 · A. Dvořák, Symphony No.9 in E minor op.95, “From the New World”\n인쇄 목록 전사. 실제 출연·동일인 미확정."
+        }
+      }
     }
   ],
   "concerts": [
@@ -34,11 +51,33 @@
       "venue_ids": [
         "gwangju-arts-center-grand"
       ],
-      "conductor": null,
+      "conductor": "김홍재",
       "soloists": null,
       "performance_status": "historical_schedule_unverified",
-      "citation_id": "cite-001",
-      "series": "정기연주회"
+      "citation_id": "cite-002",
+      "series": "정기연주회",
+      "series_number": "제331회",
+      "time": "19:30",
+      "program": [
+        "J. Strauss II, An der schönen, blauen Donau, op.314",
+        "P.I. Tchaikovsky, Piano Concerto No.1 in B♭ minor op.23",
+        "A. Dvořák, Symphony No.9 in E minor op.95, “From the New World”"
+      ],
+      "gso50": {
+        "category": "정기",
+        "sequence": "331",
+        "title": "331회 정기연주회\n2018 신년음악회\n‘신세계’",
+        "date_raw": "2018. 1. 25.",
+        "time_raw": "19:30",
+        "venue": "광주문화예술회관\n대극장",
+        "conductor_raw": "김홍재",
+        "performers_raw": "Pf. Sergei Tarasov",
+        "program_raw": "· J. Strauss II, An der schönen,\nblauen Donau, op.314\n· P.I. Tchaikovsky, Piano Con-\ncerto No.1 in B♭ minor op.23\n· A. Dvořák, Symphony No.9 in\nE minor op.95, “From the New\nWorld”",
+        "page": 78,
+        "row": 2,
+        "date": "2018-01-25",
+        "source_id": "gso50-정기-331"
+      }
     }
   ]
 }

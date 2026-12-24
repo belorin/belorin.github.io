@@ -1,0 +1,65 @@
+{
+  "id": "gso50-regular-9",
+  "kind": "production",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "documentation_note": {
+          "kind": "literal",
+          "value": "『전남광주통합특별시립교향악단 50년사』(2026) PDF 38쪽, 정기 9번 (표 2행) 「9회 정기연주회」 1979-06-07 19:30 광주시민회관\n지휘 이용일 / 참여·협연 표기 Pf. 백낙호 / 곡목 · W.A. Mozart, Overture to “Le Nozze di Figaro”, K.492 · L.v. Beethoven, Piano Con- certo No.5 in E♭ major op.73 “Emperor” · W.A. Mozart, Symphony No.40 in G minor K.550\n인쇄 목록 전사. 실제 출연·동일인 미확정."
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "id": "gso50-regular-9-s1",
+      "date": "1979-06-07",
+      "title": "9회 정기연주회",
+      "genre": "music",
+      "production_id": "gso50-regular-9",
+      "session_number": 1,
+      "ensemble_ids": [
+        "gso"
+      ],
+      "work_ids": [],
+      "venue_ids": [
+        "gwangju-civic-hall"
+      ],
+      "conductor": "이용일",
+      "soloists": [
+        {
+          "name": "백낙호",
+          "role": "Pf.",
+          "status": "unverified"
+        }
+      ],
+      "performance_status": "historical_schedule_unverified",
+      "series_number": "제9회",
+      "time": "19:30",
+      "venue": "광주시민회관",
+      "program": [
+        "W.A. Mozart, Overture to “Le Nozze di Figaro”, K.492",
+        "L.v. Beethoven, Piano Concerto No.5 in E♭ major op.73 “Emperor”",
+        "W.A. Mozart, Symphony No.40 in G minor K.550"
+      ],
+      "gso50": {
+        "category": "정기",
+        "sequence": "9",
+        "title": "9회 정기연주회",
+        "date_raw": "1979. 6. 7.",
+        "time_raw": "19:30",
+        "venue": "광주시민회관",
+        "conductor_raw": "이용일",
+        "performers_raw": "Pf. 백낙호",
+        "program_raw": "· W.A. Mozart, Overture to “Le\nNozze di Figaro”, K.492\n· L.v. Beethoven, Piano Con-\ncerto No.5 in E♭ major op.73\n“Emperor”\n· W.A. Mozart, Symphony\nNo.40 in G minor K.550",
+        "page": 38,
+        "row": 2,
+        "date": "1979-06-07",
+        "source_id": "gso50-정기-9"
+      },
+      "citation_id": "cite-001"
+    }
+  ]
+}

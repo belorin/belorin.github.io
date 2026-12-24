@@ -18,6 +18,23 @@
           "value": "문예연감 CSV 연번 4413. 편성·인명은 연감 기재 기준, 실제 출연·공연 시각 미확인. "
         }
       }
+    },
+    {
+      "id": "cite-002",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000219"
+        },
+        "venue_source": {
+          "kind": "url",
+          "source_id": "src-000219"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "문예연감 CSV 연번 4413. 편성·인명은 연감 기재 기준, 실제 출연·공연 시각 미확인. \n『전남광주통합특별시립교향악단 50년사』(2026) PDF 58쪽, 정기 171번 (표 1행) 「170회 정기연주회」 1999-06-12 19:00 광주문화예술회관 대극장\n지휘 금노상 / 참여·협연 표기 Pf. 박영민 / 곡목 · E. Grieg, Piano Concerto in A minor op.16 · S. Rachmaninoff, Symphony No.2 in E minor op.27\n인쇄 목록 전사. 실제 출연·동일인 미확정."
+        }
+      }
     }
   ],
   "concerts": [
@@ -43,9 +60,29 @@
         }
       ],
       "performance_status": "historical_schedule_unverified",
-      "citation_id": "cite-001",
+      "citation_id": "cite-002",
       "series": "정기연주회",
-      "series_number": "제170회"
+      "series_number": "제170회",
+      "time": "19:00",
+      "program": [
+        "E. Grieg, Piano Concerto in A minor op.16",
+        "S. Rachmaninoff, Symphony No.2 in E minor op.27"
+      ],
+      "gso50": {
+        "category": "정기",
+        "sequence": "171",
+        "title": "170회 정기연주회",
+        "date_raw": "1999. 6. 12.",
+        "time_raw": "19:00",
+        "venue": "광주문화예술회관\n대극장",
+        "conductor_raw": "금노상",
+        "performers_raw": "Pf. 박영민",
+        "program_raw": "· E. Grieg, Piano Concerto in A\nminor op.16\n· S. Rachmaninoff, Symphony\nNo.2 in E minor op.27",
+        "page": 58,
+        "row": 1,
+        "date": "1999-06-12",
+        "source_id": "gso50-정기-171"
+      }
     }
   ]
 }

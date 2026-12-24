@@ -18,12 +18,29 @@
           "value": "공공데이터 CSV 헤더 제외 0기준 행 4673. 주최 또는 제목으로 광주시향 관련 공연 식별. 제목의 단체명·공백 일부 정리; 곡목 전체, 시각, 출연진, 실제 개최 미확인. 1일 일정 앵커."
         }
       }
+    },
+    {
+      "id": "cite-002",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000210"
+        },
+        "venue_source": {
+          "kind": "url",
+          "source_id": "src-000210"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "공공데이터 CSV 헤더 제외 0기준 행 4673. 주최 또는 제목으로 광주시향 관련 공연 식별. 제목의 단체명·공백 일부 정리; 곡목 전체, 시각, 출연진, 실제 개최 미확인. 1일 일정 앵커.\n『전남광주통합특별시립교향악단 50년사』(2026) PDF 131쪽, 수시 51번 (표 2행) 「2009 신춘음악회」 2009-02-20 19:30 광주문화 예술회관 대극장\n기존 CSV 2009-02-02 「광주시향 신춘음악회」. 단체·연도와 회차/곡목·제목 및 장소 대조 후 50년사 날짜 채택.\n지휘 임흥규 / 참여·협연 표기 Sop. 이환희 Vn. 양고운 Tp. 김용배, 기경일, 추선호 / 곡목 · J. Strauss II, “Geschichten aus dem Wienerwald, op.325” · J. Strauss II, “An der schönen blauen Donau, op.314” · 이흥렬, 꽃구름 속에 · G. Bizet, Aria “Ouvre ton cœur” (Serenade) from Opera “Ivan IV” · C. Saint-Saëns, Introduction et Rondo Capriccioso, op.28 · J. Strauss II, “Persischer Marsch, op.289” · J. Strauss I, “Radetzky Marsch, op.228” · Turkish Folk Song “Üsküdar” (Arr. 임흥규) · S. Linda, “Mbube” (Arr. 이준) · M. Theodorakis, “To Tréno Févei Stis Okto” (Arr. 김현옥) · 新井滿 (아라이 만), 千の風になって (Arr. 김현옥) · L. Anderson, “Bugler’s Holiday” · ABBA, “Dancing Queen” (Arr. 김 바로) · E. Levi, “We are the Champions” · 김희조, 민요 모음곡, 경복궁 타령, 아 리랑, 자진방아 타령\n인쇄 목록 전사. 실제 출연·동일인 미확정."
+        }
+      }
     }
   ],
   "concerts": [
     {
       "id": "gso-csv-4673",
-      "date": "2009-02-02",
+      "date": "2009-02-20",
       "title": "광주시향 신춘음악회",
       "genre": "music",
       "ensemble_ids": [
@@ -34,10 +51,43 @@
       "venue_ids": [
         "gwangju-arts-center-grand"
       ],
-      "conductor": null,
+      "conductor": "임흥규",
       "soloists": null,
       "performance_status": "historical_schedule_unverified",
-      "citation_id": "cite-001"
+      "citation_id": "cite-002",
+      "time": "19:30",
+      "program": [
+        "J. Strauss II, “Geschichten aus dem Wienerwald, op.325”",
+        "J. Strauss II, “An der schönen blauen Donau, op.314”",
+        "이흥렬, 꽃구름 속에",
+        "G. Bizet, Aria “Ouvre ton cœur” (Serenade) from Opera “Ivan IV”",
+        "C. Saint-Saëns, Introduction et Rondo Capriccioso, op.28",
+        "J. Strauss II, “Persischer Marsch, op.289”",
+        "J. Strauss I, “Radetzky Marsch, op.228”",
+        "Turkish Folk Song “Üsküdar” (Arr. 임흥규)",
+        "S. Linda, “Mbube” (Arr. 이준)",
+        "M. Theodorakis, “To Tréno Févei Stis Okto” (Arr. 김현옥)",
+        "新井滿 (아라이 만), 千の風になって (Arr. 김현옥)",
+        "L. Anderson, “Bugler’s Holiday”",
+        "ABBA, “Dancing Queen” (Arr. 김 바로)",
+        "E. Levi, “We are the Champions”",
+        "김희조, 민요 모음곡, 경복궁 타령, 아 리랑, 자진방아 타령"
+      ],
+      "gso50": {
+        "category": "수시",
+        "sequence": "51",
+        "title": "2009 신춘음악회",
+        "date_raw": "2009. 2. 20.",
+        "time_raw": "19:30",
+        "venue": "광주문화\n예술회관\n대극장",
+        "conductor_raw": "임흥규",
+        "performers_raw": "Sop. 이환희\nVn. 양고운\nTp. 김용배, 기경일,\n추선호",
+        "program_raw": "· J. Strauss II, “Geschichten aus\ndem Wienerwald, op.325”\n· J. Strauss II, “An der schönen\nblauen Donau, op.314”\n· 이흥렬, 꽃구름 속에\n· G. Bizet, Aria “Ouvre ton cœur”\n(Serenade) from Opera “Ivan IV”\n· C. Saint-Saëns, Introduction et\nRondo Capriccioso, op.28\n· J. Strauss II, “Persischer Marsch,\nop.289”\n· J. Strauss I, “Radetzky Marsch,\nop.228”\n· Turkish Folk Song “Üsküdar” (Arr.\n임흥규)\n· S. Linda, “Mbube” (Arr. 이준)\n· M. Theodorakis, “To Tréno Févei\nStis Okto” (Arr. 김현옥)\n· 新井滿 (아라이 만), 千の風になって\n(Arr. 김현옥)\n· L. Anderson, “Bugler’s Holiday”\n· ABBA, “Dancing Queen” (Arr. 김\n바로)\n· E. Levi, “We are the Champions”\n· 김희조, 민요 모음곡, 경복궁 타령, 아\n리랑, 자진방아 타령",
+        "page": 131,
+        "row": 2,
+        "date": "2009-02-20",
+        "source_id": "gso50-수시-51"
+      }
     }
   ]
 }

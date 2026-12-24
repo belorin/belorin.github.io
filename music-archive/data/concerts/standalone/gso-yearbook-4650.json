@@ -18,6 +18,23 @@
           "value": "문예연감 CSV 연번 4650. 편성·인명은 연감 기재 기준, 실제 출연·공연 시각 미확인. "
         }
       }
+    },
+    {
+      "id": "cite-002",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000219"
+        },
+        "venue_source": {
+          "kind": "url",
+          "source_id": "src-000219"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "문예연감 CSV 연번 4650. 편성·인명은 연감 기재 기준, 실제 출연·공연 시각 미확인. \n『전남광주통합특별시립교향악단 50년사』(2026) PDF 58쪽, 정기 174번 (표 4행) 「173회 정기연주회」 1999-10-30 19:00 광주문화예술회관 대극장\n장소 표기 차이. 정본 광주문화예술회관, 책 광주문화예술회관 대극장.\n지휘 김용윤 / 참여·협연 표기 Pf. 곽노희, 김정아 / 곡목 · F. Liszt, Les Préludes (Sym- phonic Poem No.3, S.97) · W.A. Mozart, Concerto for Two Pianos in E♭ major K.365 (316a) · L.v. Beethoven, Symphony No.7 in A major op.92\n인쇄 목록 전사. 실제 출연·동일인 미확정."
+        }
+      }
     }
   ],
   "concerts": [
@@ -35,11 +52,43 @@
         "gwangju-arts-center"
       ],
       "conductor": "김용윤",
-      "soloists": null,
+      "soloists": [
+        {
+          "name": "곽노희",
+          "role": "Pf.",
+          "status": "unverified"
+        },
+        {
+          "name": "김정아",
+          "role": "Pf.",
+          "status": "unverified"
+        }
+      ],
       "performance_status": "historical_schedule_unverified",
-      "citation_id": "cite-001",
+      "citation_id": "cite-002",
       "series": "정기연주회",
-      "series_number": "제173회"
+      "series_number": "제173회",
+      "time": "19:00",
+      "program": [
+        "F. Liszt, Les Préludes (Symphonic Poem No.3, S.97)",
+        "W.A. Mozart, Concerto for Two Pianos in E♭ major K.365 (316a)",
+        "L.v. Beethoven, Symphony No.7 in A major op.92"
+      ],
+      "gso50": {
+        "category": "정기",
+        "sequence": "174",
+        "title": "173회 정기연주회",
+        "date_raw": "1999. 10. 30.",
+        "time_raw": "19:00",
+        "venue": "광주문화예술회관\n대극장",
+        "conductor_raw": "김용윤",
+        "performers_raw": "Pf. 곽노희, 김정아",
+        "program_raw": "· F. Liszt, Les Préludes (Sym-\nphonic Poem No.3, S.97)\n· W.A. Mozart, Concerto for\nTwo Pianos in E♭ major K.365\n(316a)\n· L.v. Beethoven, Symphony\nNo.7 in A major op.92",
+        "page": 58,
+        "row": 4,
+        "date": "1999-10-30",
+        "source_id": "gso50-정기-174"
+      }
     }
   ]
 }

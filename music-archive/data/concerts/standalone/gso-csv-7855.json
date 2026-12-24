@@ -18,6 +18,23 @@
           "value": "공공데이터 CSV 헤더 제외 0기준 행 7855. 제목의 단체명·공백·인용부호 일부 정리. 전체 프로그램·시각·출연진·실제 개최 미확인. 1일 일정 앵커."
         }
       }
+    },
+    {
+      "id": "cite-002",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000210"
+        },
+        "venue_source": {
+          "kind": "url",
+          "source_id": "src-000210"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "공공데이터 CSV 헤더 제외 0기준 행 7855. 제목의 단체명·공백·인용부호 일부 정리. 전체 프로그램·시각·출연진·실제 개최 미확인. 1일 일정 앵커.\n『전남광주통합특별시립교향악단 50년사』(2026) PDF 81쪽, 정기 357번 (표 4행) 「357회 정기연주회 ‘Healing in Nature’」 2021-08-26 19:30 광주문화예술회관 소극장\n지휘 홍석원 / 참여·협연 표기 Ob. 한이제 / 곡목 · F. Schubert, “Rosamunde” Overture, D.644 · R. V. Williams, Oboe Concer- to in A minor · L.v. Beethoven, Sympho- ny No.6 in F major op.68, “Pastoral”\n인쇄 목록 전사. 실제 출연·동일인 미확정."
+        }
+      }
     }
   ],
   "concerts": [
@@ -34,12 +51,39 @@
       "venue_ids": [
         "gwangju-arts-center-small"
       ],
-      "conductor": null,
-      "soloists": null,
+      "conductor": "홍석원",
+      "soloists": [
+        {
+          "name": "한이제",
+          "role": "Ob.",
+          "status": "unverified"
+        }
+      ],
       "performance_status": "historical_schedule_unverified",
-      "citation_id": "cite-001",
+      "citation_id": "cite-002",
       "series": "정기연주회",
-      "series_number": "제357회"
+      "series_number": "제357회",
+      "time": "19:30",
+      "program": [
+        "F. Schubert, “Rosamunde” Overture, D.644",
+        "R. V. Williams, Oboe Concerto in A minor",
+        "L.v. Beethoven, Symphony No.6 in F major op.68, “Pastoral”"
+      ],
+      "gso50": {
+        "category": "정기",
+        "sequence": "357",
+        "title": "357회 정기연주회\n‘Healing in Nature’",
+        "date_raw": "2021. 8. 26.",
+        "time_raw": "19:30",
+        "venue": "광주문화예술회관\n소극장",
+        "conductor_raw": "홍석원",
+        "performers_raw": "Ob. 한이제",
+        "program_raw": "· F. Schubert, “Rosamunde”\nOverture, D.644\n· R. V. Williams, Oboe Concer-\nto in A minor\n· L.v. Beethoven, Sympho-\nny No.6 in F major op.68,\n“Pastoral”",
+        "page": 81,
+        "row": 4,
+        "date": "2021-08-26",
+        "source_id": "gso50-정기-357"
+      }
     }
   ]
 }

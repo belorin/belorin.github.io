@@ -35,6 +35,23 @@
           "value": "공공데이터 CSV 헤더 제외 0기준 행 5346. 주최 또는 제목으로 광주시향 관련 공연 식별. 제목의 단체명·공백 일부 정리; 곡목 전체, 시각, 출연진, 실제 개최 미확인. 1일 일정 앵커.\n\nMuse 보충 F02-044 · 해당 회차 지휘자 · 크리스티안 루드비히 · 본문 말미: \"루드비히 상임지휘자의 다음 연주회는 오는 5월13일 열린다…베토벤의 교향곡 5번 '운명'\" [src-001997]"
         }
       }
+    },
+    {
+      "id": "cite-003",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000210"
+        },
+        "venue_source": {
+          "kind": "url",
+          "source_id": "src-000210"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "공공데이터 CSV 헤더 제외 0기준 행 5346. 주최 또는 제목으로 광주시향 관련 공연 식별. 제목의 단체명·공백 일부 정리; 곡목 전체, 시각, 출연진, 실제 개최 미확인. 1일 일정 앵커.\n\nMuse 보충 F02-044 · 해당 회차 지휘자 · 크리스티안 루드비히 · 본문 말미: \"루드비히 상임지휘자의 다음 연주회는 오는 5월13일 열린다…베토벤의 교향곡 5번 '운명'\" [src-001997]\n『전남광주통합특별시립교향악단 50년사』(2026) PDF 70쪽, 정기 267번 (표 1행) 「266회 정기연주회 ‘5·18 광주민주화운동 제31주년 기념’」 2011-05-13 20:00 광주문화예술회관 대극장\n지휘 Christian Ludwig / 참여·협연 표기 Pf. 황샹 / 곡목 · L.v. Beethoven, Overture No.3 to Opera “Leonore,” op.72b · L.v. Beethoven, Piano Con- certo No.4 in G major op.58 · L.v. Beethoven, Sympho- nie No. 5 in C minor op.67 (“Schicksal”)\n인쇄 목록 전사. 실제 출연·동일인 미확정."
+        }
+      }
     }
   ],
   "concerts": [
@@ -52,11 +69,38 @@
         "gwangju-arts-center-grand"
       ],
       "conductor": "크리스티안 루드비히",
-      "soloists": null,
+      "soloists": [
+        {
+          "name": "황샹",
+          "role": "Pf.",
+          "status": "unverified"
+        }
+      ],
       "performance_status": "historical_schedule_unverified",
-      "citation_id": "cite-002",
+      "citation_id": "cite-003",
       "series": "정기연주회",
-      "series_number": "제266회"
+      "series_number": "제266회",
+      "time": "20:00",
+      "program": [
+        "L.v. Beethoven, Overture No.3 to Opera “Leonore,” op.72b",
+        "L.v. Beethoven, Piano Concerto No.4 in G major op.58",
+        "L.v. Beethoven, Symphonie No. 5 in C minor op.67 (“Schicksal”)"
+      ],
+      "gso50": {
+        "category": "정기",
+        "sequence": "267",
+        "title": "266회 정기연주회\n‘5·18 광주민주화운동\n제31주년 기념’",
+        "date_raw": "2011. 5. 13.",
+        "time_raw": "20:00",
+        "venue": "광주문화예술회관\n대극장",
+        "conductor_raw": "Christian\nLudwig",
+        "performers_raw": "Pf. 황샹",
+        "program_raw": "· L.v. Beethoven, Overture No.3\nto Opera “Leonore,” op.72b\n· L.v. Beethoven, Piano Con-\ncerto No.4 in G major op.58\n· L.v. Beethoven, Sympho-\nnie No. 5 in C minor op.67\n(“Schicksal”)",
+        "page": 70,
+        "row": 1,
+        "date": "2011-05-13",
+        "source_id": "gso50-정기-267"
+      }
     }
   ]
 }

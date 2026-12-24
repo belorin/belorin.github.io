@@ -18,6 +18,23 @@
           "value": "공공데이터 CSV 헤더 제외 0기준 행 708. 주최 또는 제목으로 광주시향 관련 공연 식별. 제목의 단체명·공백 일부 정리; 곡목 전체, 시각, 출연진, 실제 개최 미확인. 1일 일정 앵커."
         }
       }
+    },
+    {
+      "id": "cite-002",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000210"
+        },
+        "venue_source": {
+          "kind": "url",
+          "source_id": "src-000210"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "공공데이터 CSV 헤더 제외 0기준 행 708. 주최 또는 제목으로 광주시향 관련 공연 식별. 제목의 단체명·공백 일부 정리; 곡목 전체, 시각, 출연진, 실제 개최 미확인. 1일 일정 앵커.\n『전남광주통합특별시립교향악단 50년사』(2026) PDF 92쪽, 기획 41번 (표 5행) 「13회 실내악 연주회」 1995-10-13 19:30 광주문화 예술회관 소극장\n지휘 - / 참여·협연 표기 Vn. 오현미, 노혜경, 박윤경 Va. 최미현, 신정문 Pf. 김은영 Cl. 박인수 Perc. 윤창덕, 김근돈, 채희호, 손만식, 은영아 / 곡목 · J. Beck, Concerto for Timpani and Percussion Ensemble · W.A. Mozart, String Quartet No.15 in D minor K.421 (K.417b) · W.A. Mozart, Trio in E♭ major for Clari- net, Viola, and Piano, K.498, “Kegelstatt” · J.S. Bach, Inventions and Sinfonias, BWV 772–801\n인쇄 목록 전사. 실제 출연·동일인 미확정."
+        }
+      }
     }
   ],
   "concerts": [
@@ -37,8 +54,30 @@
       "conductor": null,
       "soloists": null,
       "performance_status": "historical_schedule_unverified",
-      "citation_id": "cite-001",
-      "series": "실내악"
+      "citation_id": "cite-002",
+      "series": "실내악",
+      "time": "19:30",
+      "program": [
+        "J. Beck, Concerto for Timpani and Percussion Ensemble",
+        "W.A. Mozart, String Quartet No.15 in D minor K.421 (K.417b)",
+        "W.A. Mozart, Trio in E♭ major for Clarinet, Viola, and Piano, K.498, “Kegelstatt”",
+        "J.S. Bach, Inventions and Sinfonias, BWV 772–801"
+      ],
+      "gso50": {
+        "category": "기획",
+        "sequence": "41",
+        "title": "13회 실내악 연주회",
+        "date_raw": "1995. 10. 13.",
+        "time_raw": "19:30",
+        "venue": "광주문화\n예술회관\n소극장",
+        "conductor_raw": "-",
+        "performers_raw": "Vn. 오현미, 노혜경,\n박윤경\nVa. 최미현, 신정문\nPf. 김은영\nCl. 박인수\nPerc. 윤창덕, 김근돈,\n채희호, 손만식,\n은영아",
+        "program_raw": "· J. Beck, Concerto for Timpani and\nPercussion Ensemble\n· W.A. Mozart, String Quartet No.15 in D\nminor K.421 (K.417b)\n· W.A. Mozart, Trio in E♭ major for Clari-\nnet, Viola, and Piano, K.498, “Kegelstatt”\n· J.S. Bach, Inventions and Sinfonias,\nBWV 772–801",
+        "page": 92,
+        "row": 5,
+        "date": "1995-10-13",
+        "source_id": "gso50-기획-41"
+      }
     }
   ]
 }

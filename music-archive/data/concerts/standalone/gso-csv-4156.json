@@ -18,6 +18,23 @@
           "value": "공공데이터 CSV 헤더 제외 0기준 행 4156. 주최 또는 제목으로 광주시향 관련 공연 식별. 제목의 단체명·공백 일부 정리; 곡목 전체, 시각, 출연진, 실제 개최 미확인. 1일 일정 앵커."
         }
       }
+    },
+    {
+      "id": "cite-002",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000210"
+        },
+        "venue_source": {
+          "kind": "url",
+          "source_id": "src-000210"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "공공데이터 CSV 헤더 제외 0기준 행 4156. 주최 또는 제목으로 광주시향 관련 공연 식별. 제목의 단체명·공백 일부 정리; 곡목 전체, 시각, 출연진, 실제 개최 미확인. 1일 일정 앵커.\n『전남광주통합특별시립교향악단 50년사』(2026) PDF 130쪽, 수시 48번 (표 2행) 「가곡과 아리아의 밤 (광주시향을 사랑하는 모임 가족음악회)」 2007-02-22 19:30 광주문화 예술회관 대극장\n지휘 금노상 / 참여·협연 표기 Sop. 유형민 M.Sop. 신은정 Ten. 김백호 Bar. 김제선 Vn. 박행조 Fl. 이상열 / 곡목 · C.M. Weber, Overture to “Der Freischütz” · 이수인, 내 맘의 강물 · 김규환, 님이 오시는지 · 김연준, 청산에 살리라 · 김동진, 진달래꽃 · P.A. Genin, Fantaisie sur le Carna- val de Venise, op.14 · A. Vivaldi, “La Primavera” (The Spring) from Le quattro stagioni, op.8 (The Four Seasons) · C. Gounod, Aria “Ah! je ris de me voir si belle” (“Jewel Song” or “Air des bijoux”) from Opera “Faust” · G. Verdi, Aria “Cortigiani, vil razza dannata” from Opera “Rigoletto” and 4 other works\n인쇄 목록 전사. 실제 출연·동일인 미확정."
+        }
+      }
     }
   ],
   "concerts": [
@@ -34,10 +51,37 @@
       "venue_ids": [
         "gwangju-arts-center-grand"
       ],
-      "conductor": null,
+      "conductor": "금노상",
       "soloists": null,
       "performance_status": "historical_schedule_unverified",
-      "citation_id": "cite-001"
+      "citation_id": "cite-002",
+      "time": "19:30",
+      "program": [
+        "C.M. Weber, Overture to “Der Freischütz”",
+        "이수인, 내 맘의 강물",
+        "김규환, 님이 오시는지",
+        "김연준, 청산에 살리라",
+        "김동진, 진달래꽃",
+        "P.A. Genin, Fantaisie sur le Carnaval de Venise, op.14",
+        "A. Vivaldi, “La Primavera” (The Spring) from Le quattro stagioni, op.8 (The Four Seasons)",
+        "C. Gounod, Aria “Ah! je ris de me voir si belle” (“Jewel Song” or “Air des bijoux”) from Opera “Faust”",
+        "G. Verdi, Aria “Cortigiani, vil razza dannata” from Opera “Rigoletto” and 4 other works"
+      ],
+      "gso50": {
+        "category": "수시",
+        "sequence": "48",
+        "title": "가곡과 아리아의 밤\n(광주시향을 사랑하는\n모임 가족음악회)",
+        "date_raw": "2007. 2. 22.",
+        "time_raw": "19:30",
+        "venue": "광주문화\n예술회관\n대극장",
+        "conductor_raw": "금노상",
+        "performers_raw": "Sop. 유형민\nM.Sop. 신은정\nTen. 김백호\nBar. 김제선\nVn. 박행조\nFl. 이상열",
+        "program_raw": "· C.M. Weber, Overture to “Der\nFreischütz”\n· 이수인, 내 맘의 강물\n· 김규환, 님이 오시는지\n· 김연준, 청산에 살리라\n· 김동진, 진달래꽃\n· P.A. Genin, Fantaisie sur le Carna-\nval de Venise, op.14\n· A. Vivaldi, “La Primavera” (The\nSpring) from Le quattro stagioni,\nop.8 (The Four Seasons)\n· C. Gounod, Aria “Ah! je ris de me\nvoir si belle” (“Jewel Song” or “Air\ndes bijoux”) from Opera “Faust”\n· G. Verdi, Aria “Cortigiani, vil razza\ndannata” from Opera “Rigoletto”\nand 4 other works",
+        "page": 130,
+        "row": 2,
+        "date": "2007-02-22",
+        "source_id": "gso50-수시-48"
+      }
     }
   ]
 }

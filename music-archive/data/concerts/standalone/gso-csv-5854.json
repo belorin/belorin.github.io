@@ -18,6 +18,23 @@
           "value": "공공데이터 CSV 헤더 제외 0기준 행 5854. 제목의 단체명·공백·인용부호 일부 정리. 전체 프로그램·시각·출연진·실제 개최 미확인. 1일 일정 앵커."
         }
       }
+    },
+    {
+      "id": "cite-002",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000210"
+        },
+        "venue_source": {
+          "kind": "url",
+          "source_id": "src-000210"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "공공데이터 CSV 헤더 제외 0기준 행 5854. 제목의 단체명·공백·인용부호 일부 정리. 전체 프로그램·시각·출연진·실제 개최 미확인. 1일 일정 앵커.\n『전남광주통합특별시립교향악단 50년사』(2026) PDF 71쪽, 정기 283번 (표 5행) 「283회 정기연주회 Masterwork Series ‘위대한 베토벤’」 2013-02-22 19:30 광주문화예술회관 대극장\n지휘 김영언 / 참여·협연 표기 Pf. 임효선 / 곡목 · L.v. Beethoven, “Coriolan” Overture, op.62 · S. Rachmaninoff, “Rhapso- dy on a Theme of Paganini,” op.43 · L.v. Beethoven, Symphony No.7 in A major op.92\n인쇄 목록 전사. 실제 출연·동일인 미확정."
+        }
+      }
     }
   ],
   "concerts": [
@@ -34,11 +51,39 @@
       "venue_ids": [
         "gwangju-arts-center-grand"
       ],
-      "conductor": null,
-      "soloists": null,
+      "conductor": "김영언",
+      "soloists": [
+        {
+          "name": "임효선",
+          "role": "Pf.",
+          "status": "unverified"
+        }
+      ],
       "performance_status": "historical_schedule_unverified",
-      "citation_id": "cite-001",
-      "series": "정기연주회"
+      "citation_id": "cite-002",
+      "series": "정기연주회",
+      "series_number": "제283회",
+      "time": "19:30",
+      "program": [
+        "L.v. Beethoven, “Coriolan” Overture, op.62",
+        "S. Rachmaninoff, “Rhapsody on a Theme of Paganini,” op.43",
+        "L.v. Beethoven, Symphony No.7 in A major op.92"
+      ],
+      "gso50": {
+        "category": "정기",
+        "sequence": "283",
+        "title": "283회 정기연주회\nMasterwork Series\n‘위대한 베토벤’",
+        "date_raw": "2013. 2. 22.",
+        "time_raw": "19:30",
+        "venue": "광주문화예술회관\n대극장",
+        "conductor_raw": "김영언",
+        "performers_raw": "Pf. 임효선",
+        "program_raw": "· L.v. Beethoven, “Coriolan”\nOverture, op.62\n· S. Rachmaninoff, “Rhapso-\ndy on a Theme of Paganini,”\nop.43\n· L.v. Beethoven, Symphony\nNo.7 in A major op.92",
+        "page": 71,
+        "row": 5,
+        "date": "2013-02-22",
+        "source_id": "gso50-정기-283"
+      }
     }
   ]
 }

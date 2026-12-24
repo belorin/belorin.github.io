@@ -1,0 +1,64 @@
+{
+  "id": "gso50-regular-366",
+  "kind": "production",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "documentation_note": {
+          "kind": "literal",
+          "value": "『전남광주통합특별시립교향악단 50년사』(2026) PDF 82쪽, 정기 366번 (표 3행) 「365회 정기연주회 ‘자유’」 2022-07-22 19:30 전남대학교 민주마루\n지휘 홍석원 / 참여·협연 표기 Vn. 정주은 / 곡목 · J. Sibelius, Violin Concerto in D minor op.47 · S. Prokofiev, Symphony No.5 in B♭ major op.100\n인쇄 목록 전사. 실제 출연·동일인 미확정."
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "id": "gso50-regular-366-s1",
+      "date": "2022-07-22",
+      "title": "365회 정기연주회 ‘자유’",
+      "genre": "music",
+      "production_id": "gso50-regular-366",
+      "session_number": 1,
+      "ensemble_ids": [
+        "gso"
+      ],
+      "work_ids": [],
+      "venue_ids": [
+        "cnu-minjumaru"
+      ],
+      "conductor": "홍석원",
+      "soloists": [
+        {
+          "name": "정주은",
+          "role": "Vn.",
+          "status": "unverified"
+        }
+      ],
+      "performance_status": "historical_schedule_unverified",
+      "series_number": "제365회",
+      "time": "19:30",
+      "venue": "전남대학교 민주마루",
+      "program": [
+        "J. Sibelius, Violin Concerto in D minor op.47",
+        "S. Prokofiev, Symphony No.5 in B♭ major op.100"
+      ],
+      "gso50": {
+        "category": "정기",
+        "sequence": "366",
+        "title": "365회 정기연주회\n‘자유’",
+        "date_raw": "2022. 7. 22.",
+        "time_raw": "19:30",
+        "venue": "전남대학교\n민주마루",
+        "conductor_raw": "홍석원",
+        "performers_raw": "Vn. 정주은",
+        "program_raw": "· J. Sibelius, Violin Concerto in\nD minor op.47\n· S. Prokofiev, Symphony No.5\nin B♭ major op.100",
+        "page": 82,
+        "row": 3,
+        "date": "2022-07-22",
+        "source_id": "gso50-정기-366"
+      },
+      "citation_id": "cite-001"
+    }
+  ]
+}

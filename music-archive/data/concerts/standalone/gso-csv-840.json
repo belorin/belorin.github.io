@@ -18,6 +18,23 @@
           "value": "공공데이터 CSV 헤더 제외 0기준 행 840. 주최 또는 제목으로 광주시향 관련 공연 식별. 제목의 단체명·공백 일부 정리; 곡목 전체, 시각, 출연진, 실제 개최 미확인. 1일 일정 앵커."
         }
       }
+    },
+    {
+      "id": "cite-002",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000210"
+        },
+        "venue_source": {
+          "kind": "url",
+          "source_id": "src-000210"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "공공데이터 CSV 헤더 제외 0기준 행 840. 주최 또는 제목으로 광주시향 관련 공연 식별. 제목의 단체명·공백 일부 정리; 곡목 전체, 시각, 출연진, 실제 개최 미확인. 1일 일정 앵커.\n『전남광주통합특별시립교향악단 50년사』(2026) PDF 93쪽, 기획 42번 (표 1행) 「24회 청소년 협주곡 연주회」 1996-04-19 19:30 광주문화 예술회관 소극장\n지휘 김봉 / 참여·협연 표기 Vn. 문지경, 신자영 Fl. 박주희 Pf. 배소현 / 곡목 · F. Mendelssohn, Overture The Hebri- des, op.26 · C. Saint-Saëns, Violin Concerto No.3 in B minor op.61 · W.A. Mozart, Flute Concerto No.2 in D major K.314 · F. Mendelssohn, Violin Concerto in E minor op.64 P.I. Tchaikovsky, Piano Concerto No.1 in B♭ minor op.23\n인쇄 목록 전사. 실제 출연·동일인 미확정."
+        }
+      }
     }
   ],
   "concerts": [
@@ -34,11 +51,33 @@
       "venue_ids": [
         "gwangju-arts-center-small"
       ],
-      "conductor": null,
+      "conductor": "김봉",
       "soloists": null,
       "performance_status": "historical_schedule_unverified",
-      "citation_id": "cite-001",
-      "series": "청소년·협주곡"
+      "citation_id": "cite-002",
+      "series": "청소년·협주곡",
+      "time": "19:30",
+      "program": [
+        "F. Mendelssohn, Overture The Hebrides, op.26",
+        "C. Saint-Saëns, Violin Concerto No.3 in B minor op.61",
+        "W.A. Mozart, Flute Concerto No.2 in D major K.314",
+        "F. Mendelssohn, Violin Concerto in E minor op.64 P.I. Tchaikovsky, Piano Concerto No.1 in B♭ minor op.23"
+      ],
+      "gso50": {
+        "category": "기획",
+        "sequence": "42",
+        "title": "24회 청소년 협주곡\n연주회",
+        "date_raw": "1996. 4. 19.",
+        "time_raw": "19:30",
+        "venue": "광주문화\n예술회관\n소극장",
+        "conductor_raw": "김봉",
+        "performers_raw": "Vn. 문지경, 신자영\nFl. 박주희\nPf. 배소현",
+        "program_raw": "· F. Mendelssohn, Overture The Hebri-\ndes, op.26\n· C. Saint-Saëns, Violin Concerto No.3 in\nB minor op.61\n· W.A. Mozart, Flute Concerto No.2 in D\nmajor K.314\n· F. Mendelssohn, Violin Concerto in E\nminor op.64\nP.I. Tchaikovsky, Piano Concerto No.1 in\nB♭ minor op.23",
+        "page": 93,
+        "row": 1,
+        "date": "1996-04-19",
+        "source_id": "gso50-기획-42"
+      }
     }
   ]
 }

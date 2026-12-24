@@ -35,6 +35,23 @@
           "value": "공공데이터 CSV 헤더 제외 0기준 행 8062. 제목의 단체명·공백·인용부호 일부 정리. 전체 프로그램·시각·출연진·실제 개최 미확인. 1일 일정 앵커.\n\nMuse 보충 F02-028 · 해당 회차 지휘자 · 김광현 · 공식 아카이브 '379회 정기연주회 [2023 송년음악회] 지휘 김광현…기간 2023-12-08' [src-001984]"
         }
       }
+    },
+    {
+      "id": "cite-003",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000210"
+        },
+        "venue_source": {
+          "kind": "url",
+          "source_id": "src-000210"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "공공데이터 CSV 헤더 제외 0기준 행 8062. 제목의 단체명·공백·인용부호 일부 정리. 전체 프로그램·시각·출연진·실제 개최 미확인. 1일 일정 앵커.\n\nMuse 보충 F02-028 · 해당 회차 지휘자 · 김광현 · 공식 아카이브 '379회 정기연주회 [2023 송년음악회] 지휘 김광현…기간 2023-12-08' [src-001984]\n『전남광주통합특별시립교향악단 50년사』(2026) PDF 83쪽, 정기 382번 (표 9행) 「379회 정기연주회 ‘2023 송년음악회’」 2023-12-08 19:30 광주예술의전당 대극장\n지휘 김광현 / 참여·협연 표기 Sax. 브랜든 최 / 곡목 · G. Gershwin, “Girl Crazy”: Overture · R. Molinelli, “Four Pictures from New York” · L. Bernstein, “Three Dance Episodes from On the Town” · L. Bernstein, “West Side Story” Symphonic Dances\n인쇄 목록 전사. 실제 출연·동일인 미확정."
+        }
+      }
     }
   ],
   "concerts": [
@@ -54,9 +71,31 @@
       "conductor": "김광현",
       "soloists": null,
       "performance_status": "historical_schedule_unverified",
-      "citation_id": "cite-002",
+      "citation_id": "cite-003",
       "series": "정기연주회",
-      "series_number": "제379회"
+      "series_number": "제379회",
+      "time": "19:30",
+      "program": [
+        "G. Gershwin, “Girl Crazy”: Overture",
+        "R. Molinelli, “Four Pictures from New York”",
+        "L. Bernstein, “Three Dance Episodes from On the Town”",
+        "L. Bernstein, “West Side Story” Symphonic Dances"
+      ],
+      "gso50": {
+        "category": "정기",
+        "sequence": "382",
+        "title": "379회 정기연주회\n‘2023 송년음악회’",
+        "date_raw": "2023. 12. 8.",
+        "time_raw": "19:30",
+        "venue": "광주예술의전당\n대극장",
+        "conductor_raw": "김광현",
+        "performers_raw": "Sax. 브랜든 최",
+        "program_raw": "· G. Gershwin, “Girl Crazy”:\nOverture\n· R. Molinelli, “Four Pictures\nfrom New York”\n· L. Bernstein, “Three Dance\nEpisodes from On the Town”\n· L. Bernstein, “West Side\nStory” Symphonic Dances",
+        "page": 83,
+        "row": 9,
+        "date": "2023-12-08",
+        "source_id": "gso50-정기-382"
+      }
     }
   ]
 }

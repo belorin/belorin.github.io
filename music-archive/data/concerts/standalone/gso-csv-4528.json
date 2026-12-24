@@ -18,6 +18,23 @@
           "value": "공공데이터 CSV 헤더 제외 0기준 행 4528. 주최 또는 제목으로 광주시향 관련 공연 식별. 제목의 단체명·공백 일부 정리; 곡목 전체, 시각, 출연진, 실제 개최 미확인. 1일 일정 앵커."
         }
       }
+    },
+    {
+      "id": "cite-002",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000210"
+        },
+        "venue_source": {
+          "kind": "url",
+          "source_id": "src-000210"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "공공데이터 CSV 헤더 제외 0기준 행 4528. 주최 또는 제목으로 광주시향 관련 공연 식별. 제목의 단체명·공백 일부 정리; 곡목 전체, 시각, 출연진, 실제 개최 미확인. 1일 일정 앵커.\n『전남광주통합특별시립교향악단 50년사』(2026) PDF 130쪽, 수시 49번 (표 3행) 「가을향기 속으로」 2008-09-25 19:30 광주문화 예술회관 대극장\n지휘 임흥규 / 참여·협연 표기 Sop. 신지화 M.Sop. 서은진 Ten. 박현재 Bar. 김기보 / 곡목 · G. Rossini, Overture to Opera “The Barber of Seville” · 최영섭, 그리운 금강산 · G. Rossini, Aria “Nacqui all’affan- no e al pianto...Non più mesta” from Opera “La Cenerentola” · 김동진, 목련화 · G. Rossini, “La Danza” (Tarantella Napoletana) · 조두남, 뱃노래 · G. Bizet, Aria “Chanson du Toréador” from Opera “Carmen” · 채동선, 그리워 · V. Bellini, Aria “Ah! non credea mirarti” from Opera “La sonnam- bula” · P. Mascagni, “Intermezzo” from Opera “Cavalleria Rusticana” · R. Falvo, “Dicitencello Vuje” (Nea- politan Song) · G. Mahler, Song “Das irdische Leben” · A. Lara, “Granada” G.F. Handel, Aria “Lascia ch’io pianga” from Opera “Rinaldo, HWV 7” · G. Verdi, “Libiamo ne’ lieti calici” (Brindisi) from Opera “La traviata”\n인쇄 목록 전사. 실제 출연·동일인 미확정."
+        }
+      }
     }
   ],
   "concerts": [
@@ -34,10 +51,42 @@
       "venue_ids": [
         "gwangju-arts-center-grand"
       ],
-      "conductor": null,
+      "conductor": "임흥규",
       "soloists": null,
       "performance_status": "historical_schedule_unverified",
-      "citation_id": "cite-001"
+      "citation_id": "cite-002",
+      "time": "19:30",
+      "program": [
+        "G. Rossini, Overture to Opera “The Barber of Seville”",
+        "최영섭, 그리운 금강산",
+        "G. Rossini, Aria “Nacqui all’affanno e al pianto...Non più mesta” from Opera “La Cenerentola”",
+        "김동진, 목련화",
+        "G. Rossini, “La Danza” (Tarantella Napoletana)",
+        "조두남, 뱃노래",
+        "G. Bizet, Aria “Chanson du Toréador” from Opera “Carmen”",
+        "채동선, 그리워",
+        "V. Bellini, Aria “Ah! non credea mirarti” from Opera “La sonnambula”",
+        "P. Mascagni, “Intermezzo” from Opera “Cavalleria Rusticana”",
+        "R. Falvo, “Dicitencello Vuje” (Neapolitan Song)",
+        "G. Mahler, Song “Das irdische Leben”",
+        "A. Lara, “Granada” G.F. Handel, Aria “Lascia ch’io pianga” from Opera “Rinaldo, HWV 7”",
+        "G. Verdi, “Libiamo ne’ lieti calici” (Brindisi) from Opera “La traviata”"
+      ],
+      "gso50": {
+        "category": "수시",
+        "sequence": "49",
+        "title": "가을향기 속으로",
+        "date_raw": "2008. 9. 25.",
+        "time_raw": "19:30",
+        "venue": "광주문화\n예술회관\n대극장",
+        "conductor_raw": "임흥규",
+        "performers_raw": "Sop. 신지화\nM.Sop. 서은진\nTen. 박현재\nBar. 김기보",
+        "program_raw": "· G. Rossini, Overture to Opera\n“The Barber of Seville”\n· 최영섭, 그리운 금강산\n· G. Rossini, Aria “Nacqui all’affan-\nno e al pianto...Non più mesta”\nfrom Opera “La Cenerentola”\n· 김동진, 목련화\n· G. Rossini, “La Danza” (Tarantella\nNapoletana)\n· 조두남, 뱃노래\n· G. Bizet, Aria “Chanson du\nToréador” from Opera “Carmen”\n· 채동선, 그리워\n· V. Bellini, Aria “Ah! non credea\nmirarti” from Opera “La sonnam-\nbula”\n· P. Mascagni, “Intermezzo” from\nOpera “Cavalleria Rusticana”\n· R. Falvo, “Dicitencello Vuje” (Nea-\npolitan Song)\n· G. Mahler, Song “Das irdische\nLeben”\n· A. Lara, “Granada”\nG.F. Handel, Aria “Lascia ch’io\npianga” from Opera “Rinaldo, HWV\n7”\n· G. Verdi, “Libiamo ne’ lieti calici”\n(Brindisi) from Opera “La traviata”",
+        "page": 130,
+        "row": 3,
+        "date": "2008-09-25",
+        "source_id": "gso50-수시-49"
+      }
     }
   ]
 }

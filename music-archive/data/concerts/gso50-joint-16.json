@@ -1,0 +1,58 @@
+{
+  "id": "gso50-joint-16",
+  "kind": "production",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "documentation_note": {
+          "kind": "literal",
+          "value": "『전남광주통합특별시립교향악단 50년사』(2026) PDF 158쪽, 초청·협업 16번 (표 1행) 「여수 초청연주회」 1992-09-24 19:00 여수시민회관\n지휘 금노상 / 참여·협연 표기 Pf. 김경옥 / 곡목 · J. Sibelius, Symphonic Poem “Finlan- dia”, op.26 · W.A. Mozart, Piano Concerto No.20 in D minor K.466 · J. Sibelius, Symphony No.2 in D major op.43\n인쇄 목록 전사. 실제 출연·동일인 미확정."
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "id": "gso50-joint-16-s1",
+      "date": "1992-09-24",
+      "title": "여수 초청연주회",
+      "genre": "music",
+      "production_id": "gso50-joint-16",
+      "session_number": 1,
+      "ensemble_ids": [
+        "gso"
+      ],
+      "work_ids": [],
+      "venue_ids": [
+        "yeosu-citizen-hall-historic"
+      ],
+      "conductor": "금노상",
+      "soloists": null,
+      "performance_status": "historical_schedule_unverified",
+      "time": "19:00",
+      "venue": "여수시민회관",
+      "program": [
+        "J. Sibelius, Symphonic Poem “Finlandia”, op.26",
+        "W.A. Mozart, Piano Concerto No.20 in D minor K.466",
+        "J. Sibelius, Symphony No.2 in D major op.43"
+      ],
+      "gso50": {
+        "category": "초청·협업",
+        "sequence": "16",
+        "title": "여수 초청연주회",
+        "date_raw": "1992. 9. 24.",
+        "time_raw": "19:00",
+        "venue": "여수시민회관",
+        "conductor_raw": "금노상",
+        "performers_raw": "Pf. 김경옥",
+        "program_raw": "· J. Sibelius, Symphonic Poem “Finlan-\ndia”, op.26\n· W.A. Mozart, Piano Concerto No.20\nin D minor K.466\n· J. Sibelius, Symphony No.2 in D\nmajor op.43",
+        "page": 158,
+        "row": 1,
+        "date": "1992-09-24",
+        "source_id": "gso50-초청·협업-16"
+      },
+      "citation_id": "cite-001"
+    }
+  ]
+}

@@ -18,6 +18,23 @@
           "value": "공공데이터 CSV 헤더 제외 0기준 행 258. 주최 또는 제목으로 광주시향 관련 공연 식별. 제목의 단체명·공백 일부 정리; 곡목 전체, 시각, 출연진, 실제 개최 미확인. 1일 일정 앵커."
         }
       }
+    },
+    {
+      "id": "cite-002",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000210"
+        },
+        "venue_source": {
+          "kind": "url",
+          "source_id": "src-000210"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "공공데이터 CSV 헤더 제외 0기준 행 258. 주최 또는 제목으로 광주시향 관련 공연 식별. 제목의 단체명·공백 일부 정리; 곡목 전체, 시각, 출연진, 실제 개최 미확인. 1일 일정 앵커.\n『전남광주통합특별시립교향악단 50년사』(2026) PDF 51쪽, 정기 128번 (표 8행) 「128회 정기연주회」 1993-11-18 19:00 광주문화예술회관 대극장\n지휘 임평룡 / 참여·협연 표기 Vn. 윤수영 Sop. 박선영 / 곡목 · G. Mahler, Symphony No.4 in G major · G. Rossini, Overture to L’Ital- iana in Algeri (The Italian Girl in Algiers) · M. Bruch, Violin Concerto No.1 in G minor op.26\n인쇄 목록 전사. 실제 출연·동일인 미확정."
+        }
+      }
     }
   ],
   "concerts": [
@@ -34,10 +51,43 @@
       "venue_ids": [
         "gwangju-arts-center-grand"
       ],
-      "conductor": null,
-      "soloists": null,
+      "conductor": "임평룡",
+      "soloists": [
+        {
+          "name": "윤수영",
+          "role": "Vn.",
+          "status": "unverified"
+        },
+        {
+          "name": "박선영",
+          "role": "Sop.",
+          "status": "unverified"
+        }
+      ],
       "performance_status": "historical_schedule_unverified",
-      "citation_id": "cite-001"
+      "citation_id": "cite-002",
+      "series_number": "제128회",
+      "time": "19:00",
+      "program": [
+        "G. Mahler, Symphony No.4 in G major",
+        "G. Rossini, Overture to L’Italiana in Algeri (The Italian Girl in Algiers)",
+        "M. Bruch, Violin Concerto No.1 in G minor op.26"
+      ],
+      "gso50": {
+        "category": "정기",
+        "sequence": "128",
+        "title": "128회 정기연주회",
+        "date_raw": "1993. 11. 18.",
+        "time_raw": "19:00",
+        "venue": "광주문화예술회관\n대극장",
+        "conductor_raw": "임평룡",
+        "performers_raw": "Vn. 윤수영\nSop. 박선영",
+        "program_raw": "· G. Mahler, Symphony No.4 in\nG major\n· G. Rossini, Overture to L’Ital-\niana in Algeri (The Italian Girl\nin Algiers)\n· M. Bruch, Violin Concerto\nNo.1 in G minor op.26",
+        "page": 51,
+        "row": 8,
+        "date": "1993-11-18",
+        "source_id": "gso50-정기-128"
+      }
     }
   ]
 }

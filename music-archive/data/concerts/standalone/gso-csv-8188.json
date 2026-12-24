@@ -35,6 +35,23 @@
           "value": "공공데이터 CSV 헤더 제외 0기준 행 8188. 제목의 단체명·공백·인용부호 일부 정리. 전체 프로그램·시각·출연진·실제 개최 미확인. 1일 일정 앵커.\n\nMuse 보충 F02-026 · 해당 회차 지휘자 · 홍석원 · GAC 웹진 2024년 4월호 제383회 프리뷰 '4.24(수)…지휘 홍석원' [src-000686]"
         }
       }
+    },
+    {
+      "id": "cite-003",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000210"
+        },
+        "venue_source": {
+          "kind": "url",
+          "source_id": "src-000210"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "공공데이터 CSV 헤더 제외 0기준 행 8188. 제목의 단체명·공백·인용부호 일부 정리. 전체 프로그램·시각·출연진·실제 개최 미확인. 1일 일정 앵커.\n\nMuse 보충 F02-026 · 해당 회차 지휘자 · 홍석원 · GAC 웹진 2024년 4월호 제383회 프리뷰 '4.24(수)…지휘 홍석원' [src-000686]\n『전남광주통합특별시립교향악단 50년사』(2026) PDF 84쪽, 정기 387번 (표 5행) 「383회정기연주회 교향 악축제 프리뷰 ‘Babi Yar’」 2024-04-24 19:30 광주예술의전당 대극장\n지휘 홍석원 / 참여·협연 표기 Pf. 신창용 Bass. 김대영 / 곡목 · D. Shostakovich, Piano Con- certo No.2 in F major op.102 · D. Shostakovich, Symphony No.13 in B♭ minor op.113, “Babi Yar”\n인쇄 목록 전사. 실제 출연·동일인 미확정."
+        }
+      }
     }
   ],
   "concerts": [
@@ -52,11 +69,42 @@
         "gwangju-arts-center-grand"
       ],
       "conductor": "홍석원",
-      "soloists": null,
+      "soloists": [
+        {
+          "name": "신창용",
+          "role": "Pf.",
+          "status": "unverified"
+        },
+        {
+          "name": "김대영",
+          "role": "Bass.",
+          "status": "unverified"
+        }
+      ],
       "performance_status": "historical_schedule_unverified",
-      "citation_id": "cite-002",
+      "citation_id": "cite-003",
       "series": "정기연주회",
-      "series_number": "제383회"
+      "series_number": "제383회",
+      "time": "19:30",
+      "program": [
+        "D. Shostakovich, Piano Concerto No.2 in F major op.102",
+        "D. Shostakovich, Symphony No.13 in B♭ minor op.113, “Babi Yar”"
+      ],
+      "gso50": {
+        "category": "정기",
+        "sequence": "387",
+        "title": "383회정기연주회 교향\n악축제 프리뷰\n‘Babi Yar’",
+        "date_raw": "2024. 4. 24.",
+        "time_raw": "19:30",
+        "venue": "광주예술의전당\n대극장",
+        "conductor_raw": "홍석원",
+        "performers_raw": "Pf. 신창용\nBass. 김대영",
+        "program_raw": "· D. Shostakovich, Piano Con-\ncerto No.2 in F major op.102\n· D. Shostakovich, Symphony\nNo.13 in B♭ minor op.113,\n“Babi Yar”",
+        "page": 84,
+        "row": 5,
+        "date": "2024-04-24",
+        "source_id": "gso50-정기-387"
+      }
     }
   ]
 }

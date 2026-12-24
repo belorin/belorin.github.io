@@ -18,12 +18,29 @@
           "value": "공공데이터 CSV 헤더 제외 0기준 행 6174. 제목의 단체명·공백·인용부호 일부 정리. 전체 프로그램·시각·출연진·실제 개최 미확인. 원문 기간 11-06~11-07의 시작일 앵커, 회차 수 및 공연일 별도 확인."
         }
       }
+    },
+    {
+      "id": "cite-002",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000210"
+        },
+        "venue_source": {
+          "kind": "url",
+          "source_id": "src-000210"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "공공데이터 CSV 헤더 제외 0기준 행 6174. 제목의 단체명·공백·인용부호 일부 정리. 전체 프로그램·시각·출연진·실제 개최 미확인. 원문 기간 11-06~11-07의 시작일 앵커, 회차 수 및 공연일 별도 확인.\n『전남광주통합특별시립교향악단 50년사』(2026) PDF 73쪽, 정기 293번 (표 4행) 「293회 정기연주회 그림자극 ‘불새’」 2014-05-30 19:30 광주문화예술회관 대극장\n기존 CSV 2014-11-06 「광주시향 그림자극 불새」. 단체·연도와 회차/곡목·제목 및 장소 대조 후 50년사 날짜 채택.\n지휘 김영언 / 참여·협연 표기 극단 영 / 곡목 · L.v. Beethoven, Symphony No.2 in D major op.36 · I. Stravinsky, “L’Oiseau de feu” (The Firebird) Suite\n인쇄 목록 전사. 실제 출연·동일인 미확정."
+        }
+      }
     }
   ],
   "concerts": [
     {
       "id": "gso-csv-6174",
-      "date": "2014-11-06",
+      "date": "2014-05-30",
       "title": "광주시향 그림자극 불새",
       "genre": "music",
       "ensemble_ids": [
@@ -34,10 +51,31 @@
       "venue_ids": [
         "gwangju-arts-center-grand"
       ],
-      "conductor": null,
+      "conductor": "김영언",
       "soloists": null,
       "performance_status": "historical_schedule_unverified",
-      "citation_id": "cite-001"
+      "citation_id": "cite-002",
+      "series_number": "제293회",
+      "time": "19:30",
+      "program": [
+        "L.v. Beethoven, Symphony No.2 in D major op.36",
+        "I. Stravinsky, “L’Oiseau de feu” (The Firebird) Suite"
+      ],
+      "gso50": {
+        "category": "정기",
+        "sequence": "293",
+        "title": "293회 정기연주회\n그림자극 ‘불새’",
+        "date_raw": "2014. 5. 30.",
+        "time_raw": "19:30",
+        "venue": "광주문화예술회관\n대극장",
+        "conductor_raw": "김영언",
+        "performers_raw": "극단 영",
+        "program_raw": "· L.v. Beethoven, Symphony\nNo.2 in D major op.36\n· I. Stravinsky, “L’Oiseau de\nfeu” (The Firebird) Suite",
+        "page": 73,
+        "row": 4,
+        "date": "2014-05-30",
+        "source_id": "gso50-정기-293"
+      }
     }
   ]
 }

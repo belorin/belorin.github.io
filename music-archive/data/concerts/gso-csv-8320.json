@@ -52,6 +52,66 @@
           "value": "공공데이터 CSV 헤더 제외 0기준 행 8322. 제목의 단체명·공백·인용부호 일부 정리. 전체 프로그램·시각·출연진·실제 개최 미확인. 1일 일정 앵커. 동일 제목·공연장·연속 일자 편성은 동일 제작 후보로 묶되 일자별 실제 횟수 미확인."
         }
       }
+    },
+    {
+      "id": "cite-004",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000210"
+        },
+        "venue_source": {
+          "kind": "url",
+          "source_id": "src-000210"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "공공데이터 CSV 헤더 제외 0기준 행 8320. 제목의 단체명·공백·인용부호 일부 정리. 전체 프로그램·시각·출연진·실제 개최 미확인. 1일 일정 앵커. 동일 제목·공연장·연속 일자 편성은 동일 제작 후보로 묶되 일자별 실제 횟수 미확인.\n『전남광주통합특별시립교향악단 50년사』(2026) PDF 116쪽, 기획 190번 (표 8행) 「키즈콘서트 ‘Flying Symphony’」 2024-05-03 15:00 광주 예술의전당 소극장\n지휘 김영언 / 참여·협연 표기 Pf. 김동준, 정세화 / 곡목 · C. Saint-Saëns, “Le Carnaval des ani- maux” (“The Carnival of the Animals”) · P.I. Tchaikovsky, “The Nutcracker,” Ballet, op.71, TH 14\n인쇄 목록 전사. 실제 출연·동일인 미확정."
+        }
+      }
+    },
+    {
+      "id": "cite-005",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000210"
+        },
+        "venue_source": {
+          "kind": "url",
+          "source_id": "src-000210"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "공공데이터 CSV 헤더 제외 0기준 행 8321. 제목의 단체명·공백·인용부호 일부 정리. 전체 프로그램·시각·출연진·실제 개최 미확인. 1일 일정 앵커. 동일 제목·공연장·연속 일자 편성은 동일 제작 후보로 묶되 일자별 실제 횟수 미확인.\n『전남광주통합특별시립교향악단 50년사』(2026) PDF 116쪽, 기획 191번 (표 9행) 「키즈콘서트 ‘Flying Symphony’」 2024-05-04 11:00 광주 예술의전당 소극장\n지휘 김영언 / 참여·협연 표기 Pf. 김동준, 정세화 / 곡목 · C. Saint-Saëns, “Le Carnaval des ani- maux” (“The Carnival of the Animals”) · P.I. Tchaikovsky, “The Nutcracker,” Ballet, op.71, TH 14\n인쇄 목록 전사. 실제 출연·동일인 미확정."
+        }
+      }
+    },
+    {
+      "id": "cite-006",
+      "evidence": {
+        "documentation_note": {
+          "kind": "literal",
+          "value": "『전남광주통합특별시립교향악단 50년사』(2026) PDF 116쪽, 기획 191번 (표 9행) 「키즈콘서트 ‘Flying Symphony’」 2024-05-04 15:00 광주 예술의전당 소극장\n지휘 김영언 / 참여·협연 표기 Pf. 김동준, 정세화 / 곡목 · C. Saint-Saëns, “Le Carnaval des ani- maux” (“The Carnival of the Animals”) · P.I. Tchaikovsky, “The Nutcracker,” Ballet, op.71, TH 14\n인쇄 목록 전사. 실제 출연·동일인 미확정."
+        }
+      }
+    },
+    {
+      "id": "cite-007",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000210"
+        },
+        "venue_source": {
+          "kind": "url",
+          "source_id": "src-000210"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "공공데이터 CSV 헤더 제외 0기준 행 8322. 제목의 단체명·공백·인용부호 일부 정리. 전체 프로그램·시각·출연진·실제 개최 미확인. 1일 일정 앵커. 동일 제목·공연장·연속 일자 편성은 동일 제작 후보로 묶되 일자별 실제 횟수 미확인.\n『전남광주통합특별시립교향악단 50년사』(2026) PDF 117쪽, 기획 192번 (표 1행) 「키즈콘서트 ‘Flying Symphony’」 2024-05-05 15:00 광주 예술의전당 소극장\n지휘 김영언 / 참여·협연 표기 Pf. 김동준, 정세화 / 곡목 · C. Saint-Saëns, “Le Carnaval des ani- maux” (“The Carnival of the Animals”) · P.I. Tchaikovsky, “The Nutcracker,” Ballet, op.71, TH 14\n인쇄 목록 전사. 실제 출연·동일인 미확정."
+        }
+      }
     }
   ],
   "concerts": [
@@ -68,12 +128,32 @@
       "venue_ids": [
         "gwangju-arts-center-small"
       ],
-      "conductor": null,
+      "conductor": "김영언",
       "soloists": null,
       "performance_status": "historical_schedule_unverified",
-      "citation_id": "cite-001",
+      "citation_id": "cite-004",
       "production_id": "gso-csv-8320",
-      "session_number": 1
+      "session_number": 1,
+      "time": "15:00",
+      "program": [
+        "C. Saint-Saëns, “Le Carnaval des animaux” (“The Carnival of the Animals”)",
+        "P.I. Tchaikovsky, “The Nutcracker,” Ballet, op.71, TH 14"
+      ],
+      "gso50": {
+        "category": "기획",
+        "sequence": "190",
+        "title": "키즈콘서트\n‘Flying Symphony’",
+        "date_raw": "2024. 5. 3.",
+        "time_raw": "15:00",
+        "venue": "광주\n예술의전당\n소극장",
+        "conductor_raw": "김영언",
+        "performers_raw": "Pf. 김동준, 정세화",
+        "program_raw": "· C. Saint-Saëns, “Le Carnaval des ani-\nmaux” (“The Carnival of the Animals”)\n· P.I. Tchaikovsky, “The Nutcracker,”\nBallet, op.71, TH 14",
+        "page": 116,
+        "row": 8,
+        "date": "2024-05-03",
+        "source_id": "gso50-기획-190"
+      }
     },
     {
       "id": "gso-csv-8321-session",
@@ -88,12 +168,32 @@
       "venue_ids": [
         "gwangju-arts-center-small"
       ],
-      "conductor": null,
+      "conductor": "김영언",
       "soloists": null,
       "performance_status": "historical_schedule_unverified",
-      "citation_id": "cite-002",
+      "citation_id": "cite-005",
       "production_id": "gso-csv-8320",
-      "session_number": 2
+      "session_number": 2,
+      "time": "11:00",
+      "program": [
+        "C. Saint-Saëns, “Le Carnaval des animaux” (“The Carnival of the Animals”)",
+        "P.I. Tchaikovsky, “The Nutcracker,” Ballet, op.71, TH 14"
+      ],
+      "gso50": {
+        "category": "기획",
+        "sequence": "191",
+        "title": "키즈콘서트\n‘Flying Symphony’",
+        "date_raw": "2024. 5. 4.",
+        "time_raw": "11:00\n15:00",
+        "venue": "광주\n예술의전당\n소극장",
+        "conductor_raw": "김영언",
+        "performers_raw": "Pf. 김동준, 정세화",
+        "program_raw": "· C. Saint-Saëns, “Le Carnaval des ani-\nmaux” (“The Carnival of the Animals”)\n· P.I. Tchaikovsky, “The Nutcracker,”\nBallet, op.71, TH 14",
+        "page": 116,
+        "row": 9,
+        "date": "2024-05-04",
+        "source_id": "gso50-기획-191"
+      }
     },
     {
       "id": "gso-csv-8322-session",
@@ -108,12 +208,72 @@
       "venue_ids": [
         "gwangju-arts-center-small"
       ],
-      "conductor": null,
+      "conductor": "김영언",
       "soloists": null,
       "performance_status": "historical_schedule_unverified",
-      "citation_id": "cite-003",
+      "citation_id": "cite-007",
       "production_id": "gso-csv-8320",
-      "session_number": 3
+      "session_number": 3,
+      "time": "15:00",
+      "program": [
+        "C. Saint-Saëns, “Le Carnaval des animaux” (“The Carnival of the Animals”)",
+        "P.I. Tchaikovsky, “The Nutcracker,” Ballet, op.71, TH 14"
+      ],
+      "gso50": {
+        "category": "기획",
+        "sequence": "192",
+        "title": "키즈콘서트\n‘Flying Symphony’",
+        "date_raw": "2024. 5. 5.",
+        "time_raw": "15:00",
+        "venue": "광주\n예술의전당\n소극장",
+        "conductor_raw": "김영언",
+        "performers_raw": "Pf. 김동준, 정세화",
+        "program_raw": "· C. Saint-Saëns, “Le Carnaval des ani-\nmaux” (“The Carnival of the Animals”)\n· P.I. Tchaikovsky, “The Nutcracker,”\nBallet, op.71, TH 14",
+        "page": 117,
+        "row": 1,
+        "date": "2024-05-05",
+        "source_id": "gso50-기획-192"
+      }
+    },
+    {
+      "id": "gso-csv-8320-s4",
+      "date": "2024-05-04",
+      "title": "키즈콘서트 ‘Flying Symphony’",
+      "genre": "music",
+      "production_id": "gso-csv-8320",
+      "session_number": 4,
+      "ensemble_ids": [
+        "gso"
+      ],
+      "work_ids": [],
+      "venue_ids": [
+        "gwangju-arts-center-small"
+      ],
+      "conductor": "김영언",
+      "soloists": null,
+      "performance_status": "historical_schedule_unverified",
+      "time": "15:00",
+      "venue": "광주예술의전당 소극장",
+      "program": [
+        "C. Saint-Saëns, “Le Carnaval des animaux” (“The Carnival of the Animals”)",
+        "P.I. Tchaikovsky, “The Nutcracker,” Ballet, op.71, TH 14"
+      ],
+      "gso50": {
+        "category": "기획",
+        "sequence": "191",
+        "title": "키즈콘서트\n‘Flying Symphony’",
+        "date_raw": "2024. 5. 4.",
+        "time_raw": "11:00\n15:00",
+        "venue": "광주\n예술의전당\n소극장",
+        "conductor_raw": "김영언",
+        "performers_raw": "Pf. 김동준, 정세화",
+        "program_raw": "· C. Saint-Saëns, “Le Carnaval des ani-\nmaux” (“The Carnival of the Animals”)\n· P.I. Tchaikovsky, “The Nutcracker,”\nBallet, op.71, TH 14",
+        "page": 116,
+        "row": 9,
+        "date": "2024-05-04",
+        "source_id": "gso50-기획-191"
+      },
+      "citation_id": "cite-006"
     }
   ]
 }

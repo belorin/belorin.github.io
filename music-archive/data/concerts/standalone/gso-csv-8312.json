@@ -18,6 +18,23 @@
           "value": "공공데이터 CSV 헤더 제외 0기준 행 8312. 제목의 단체명·공백·인용부호 일부 정리. 전체 프로그램·시각·출연진·실제 개최 미확인. 1일 일정 앵커."
         }
       }
+    },
+    {
+      "id": "cite-002",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000210"
+        },
+        "venue_source": {
+          "kind": "url",
+          "source_id": "src-000210"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "공공데이터 CSV 헤더 제외 0기준 행 8312. 제목의 단체명·공백·인용부호 일부 정리. 전체 프로그램·시각·출연진·실제 개최 미확인. 1일 일정 앵커.\n『전남광주통합특별시립교향악단 50년사』(2026) PDF 116쪽, 기획 189번 (표 7행) 「GSO 체임버 시리즈 Ⅲ」 2024-04-12 19:30 광주 예술의전당 소극장\n지휘 - / 참여·협연 표기 Vn. 강다영, 김소연 Va. 조수영 Vc. 이후성 Bn. 박병준 Pf. 홍석원 / 곡목 · G.F. Handel-J.Halvorsen, Passacaglia · B. Garfield, Quartet for Bassoon, violin, viola, cello · A. Vivaldi, Bassoon Concerto in E minor RV 484 · M. Bruch, Piano Quintet in G minor\n인쇄 목록 전사. 실제 출연·동일인 미확정."
+        }
+      }
     }
   ],
   "concerts": [
@@ -37,8 +54,30 @@
       "conductor": null,
       "soloists": null,
       "performance_status": "historical_schedule_unverified",
-      "citation_id": "cite-001",
-      "series": "실내악"
+      "citation_id": "cite-002",
+      "series": "실내악",
+      "time": "19:30",
+      "program": [
+        "G.F. Handel-J.Halvorsen, Passacaglia",
+        "B. Garfield, Quartet for Bassoon, violin, viola, cello",
+        "A. Vivaldi, Bassoon Concerto in E minor RV 484",
+        "M. Bruch, Piano Quintet in G minor"
+      ],
+      "gso50": {
+        "category": "기획",
+        "sequence": "189",
+        "title": "GSO 체임버 시리즈 Ⅲ",
+        "date_raw": "2024. 4. 12.",
+        "time_raw": "19:30",
+        "venue": "광주\n예술의전당\n소극장",
+        "conductor_raw": "-",
+        "performers_raw": "Vn. 강다영, 김소연\nVa. 조수영\nVc. 이후성\nBn. 박병준\nPf. 홍석원",
+        "program_raw": "· G.F. Handel-J.Halvorsen, Passacaglia\n· B. Garfield, Quartet for Bassoon, violin,\nviola, cello\n· A. Vivaldi, Bassoon Concerto in E minor\nRV 484\n· M. Bruch, Piano Quintet in G minor",
+        "page": 116,
+        "row": 7,
+        "date": "2024-04-12",
+        "source_id": "gso50-기획-189"
+      }
     }
   ]
 }

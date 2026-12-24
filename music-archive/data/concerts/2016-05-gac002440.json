@@ -14,6 +14,19 @@
           "value": "Muse 제공 ZIP의 GAC 웹진 추출 기록. 독립 원문 재열람 아님. 날짜별 예정일 앵커, 전체 회차수·개별 개최 및 실제 출연 미확인. 지휘자 미표기."
         }
       }
+    },
+    {
+      "id": "cite-002",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000814"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "Muse 제공 ZIP의 GAC 웹진 추출 기록. 독립 원문 재열람 아님. 날짜별 예정일 앵커, 전체 회차수·개별 개최 및 실제 출연 미확인. 지휘자 미표기.\n『전남광주통합특별시립교향악단 50년사』(2026) PDF 76쪽, 정기 314번 (표 4행) 「314회 정기연주회 ‘시네마 콘서트’」 2016-05-03 19:30 광주문화예술회관 대극장\n지휘 김영언 / 참여·협연 표기 Pf. 이지수 / 곡목 · 이지수, 이지수 영화음악 · 모리꼬네, 모리꼬네 영화음악\n인쇄 목록 전사. 실제 출연·동일인 미확정."
+        }
+      }
     }
   ],
   "concerts": [
@@ -34,7 +47,36 @@
       "id": "2016-05-gac002440-1",
       "production_id": "2016-05-gac002440",
       "session_number": 1,
-      "citation_id": "cite-001"
+      "citation_id": "cite-002",
+      "series_number": "제314회",
+      "time": "19:30",
+      "conductor": "김영언",
+      "soloists": [
+        {
+          "name": "이지수",
+          "role": "Pf.",
+          "status": "unverified"
+        }
+      ],
+      "program": [
+        "이지수, 이지수 영화음악",
+        "모리꼬네, 모리꼬네 영화음악"
+      ],
+      "gso50": {
+        "category": "정기",
+        "sequence": "314",
+        "title": "314회 정기연주회\n‘시네마 콘서트’",
+        "date_raw": "2016. 5. 3.",
+        "time_raw": "19:30",
+        "venue": "광주문화예술회관\n대극장",
+        "conductor_raw": "김영언",
+        "performers_raw": "Pf. 이지수",
+        "program_raw": "· 이지수, 이지수 영화음악\n· 모리꼬네, 모리꼬네 영화음악",
+        "page": 76,
+        "row": 4,
+        "date": "2016-05-03",
+        "source_id": "gso50-정기-314"
+      }
     }
   ]
 }

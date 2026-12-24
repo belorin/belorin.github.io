@@ -18,6 +18,23 @@
           "value": "공공데이터 CSV 헤더 제외 0기준 행 162. 주최 또는 제목으로 광주시향 관련 공연 식별. 제목의 단체명·공백 일부 정리; 곡목 전체, 시각, 출연진, 실제 개최 미확인. 1일 일정 앵커."
         }
       }
+    },
+    {
+      "id": "cite-002",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000210"
+        },
+        "venue_source": {
+          "kind": "url",
+          "source_id": "src-000210"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "공공데이터 CSV 헤더 제외 0기준 행 162. 주최 또는 제목으로 광주시향 관련 공연 식별. 제목의 단체명·공백 일부 정리; 곡목 전체, 시각, 출연진, 실제 개최 미확인. 1일 일정 앵커.\n『전남광주통합특별시립교향악단 50년사』(2026) PDF 51쪽, 정기 124번 (표 4행) 「124회 정기연주회 ‘청소년을 위한 특별연주회’」 1993-05-14 19:30 광주문화예술회관\n장소 표기 차이. 정본 광주문화예술회관 대극장, 책 광주문화예술회관.\n지휘 정재동 / 참여·협연 표기 Vc. 석민정 / 곡목 · A. Dvořák, Symphony No.7 in D minor op.70 · W.A. Mozart, Overture to Idomeneo, K.366 · C. Saint-Saëns, Cello Con- certo No.1 in A minor op.33\n인쇄 목록 전사. 실제 출연·동일인 미확정."
+        }
+      }
     }
   ],
   "concerts": [
@@ -34,11 +51,39 @@
       "venue_ids": [
         "gwangju-arts-center-grand"
       ],
-      "conductor": null,
-      "soloists": null,
+      "conductor": "정재동",
+      "soloists": [
+        {
+          "name": "석민정",
+          "role": "Vc.",
+          "status": "unverified"
+        }
+      ],
       "performance_status": "historical_schedule_unverified",
-      "citation_id": "cite-001",
-      "series": "청소년·협주곡"
+      "citation_id": "cite-002",
+      "series": "청소년·협주곡",
+      "series_number": "제124회",
+      "time": "19:30",
+      "program": [
+        "A. Dvořák, Symphony No.7 in D minor op.70",
+        "W.A. Mozart, Overture to Idomeneo, K.366",
+        "C. Saint-Saëns, Cello Concerto No.1 in A minor op.33"
+      ],
+      "gso50": {
+        "category": "정기",
+        "sequence": "124",
+        "title": "124회 정기연주회\n‘청소년을 위한\n특별연주회’",
+        "date_raw": "1993. 5. 14.",
+        "time_raw": "19:30",
+        "venue": "광주문화예술회관",
+        "conductor_raw": "정재동",
+        "performers_raw": "Vc. 석민정",
+        "program_raw": "· A. Dvořák, Symphony No.7 in\nD minor op.70\n· W.A. Mozart, Overture to\nIdomeneo, K.366\n· C. Saint-Saëns, Cello Con-\ncerto No.1 in A minor op.33",
+        "page": 51,
+        "row": 4,
+        "date": "1993-05-14",
+        "source_id": "gso50-정기-124"
+      }
     }
   ]
 }

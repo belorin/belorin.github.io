@@ -1,0 +1,65 @@
+{
+  "id": "gso50-regular-76",
+  "kind": "production",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "documentation_note": {
+          "kind": "literal",
+          "value": "『전남광주통합특별시립교향악단 50년사』(2026) PDF 46쪽, 정기 76번 (표 4행) 「76회 정기연주회 ‘문화의 달 기념’」 1986-10-23 20:00 광주시민회관\n지휘 Jean Meylan / 참여·협연 표기 Pf. 정환숙 / 곡목 · L.v. Beethoven, Symphony No.6 in F major op.68 “Pas- torale” · F. Schubert, Overture “Rosamunde”, op.26 (D.644) · R. Schumann, Piano Concer- to in A minor op.54\n인쇄 목록 전사. 실제 출연·동일인 미확정."
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "id": "gso50-regular-76-s1",
+      "date": "1986-10-23",
+      "title": "76회 정기연주회 ‘문화의 달 기념’",
+      "genre": "music",
+      "production_id": "gso50-regular-76",
+      "session_number": 1,
+      "ensemble_ids": [
+        "gso"
+      ],
+      "work_ids": [],
+      "venue_ids": [
+        "gwangju-civic-hall"
+      ],
+      "conductor": "Jean Meylan",
+      "soloists": [
+        {
+          "name": "정환숙",
+          "role": "Pf.",
+          "status": "unverified"
+        }
+      ],
+      "performance_status": "historical_schedule_unverified",
+      "series_number": "제76회",
+      "time": "20:00",
+      "venue": "광주시민회관",
+      "program": [
+        "L.v. Beethoven, Symphony No.6 in F major op.68 “Pastorale”",
+        "F. Schubert, Overture “Rosamunde”, op.26 (D.644)",
+        "R. Schumann, Piano Concerto in A minor op.54"
+      ],
+      "gso50": {
+        "category": "정기",
+        "sequence": "76",
+        "title": "76회 정기연주회\n‘문화의 달 기념’",
+        "date_raw": "1986. 10. 23.",
+        "time_raw": "20:00",
+        "venue": "광주시민회관",
+        "conductor_raw": "Jean Meylan",
+        "performers_raw": "Pf. 정환숙",
+        "program_raw": "· L.v. Beethoven, Symphony\nNo.6 in F major op.68 “Pas-\ntorale”\n· F. Schubert, Overture\n“Rosamunde”, op.26 (D.644)\n· R. Schumann, Piano Concer-\nto in A minor op.54",
+        "page": 46,
+        "row": 4,
+        "date": "1986-10-23",
+        "source_id": "gso50-정기-76"
+      },
+      "citation_id": "cite-001"
+    }
+  ]
+}

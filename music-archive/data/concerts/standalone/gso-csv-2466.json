@@ -22,6 +22,27 @@
           "source_id": "src-000219"
         }
       }
+    },
+    {
+      "id": "cite-002",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000210"
+        },
+        "venue_source": {
+          "kind": "url",
+          "source_id": "src-000210"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "공공데이터 CSV 헤더 제외 0기준 행 2466. 주최 또는 제목으로 광주시향 관련 공연 식별. 제목의 단체명·공백 일부 정리; 곡목 전체, 시각, 출연진, 실제 개최 미확인. 1일 일정 앵커. 문예연감 CSV 연번 33371 대조. 지휘·협연 및 부분 곡목은 연감 기재, 실제 출연 미확인. 그리그 피아노 협주곡 A단조 등. 기존 제192회, 연감 제92회 상충.\n『전남광주통합특별시립교향악단 50년사』(2026) PDF 60쪽, 정기 193번 (표 6행) 「192회 정기연주회」 2002-03-22 19:30 광주문화예술회관 대극장\n지휘 김용윤 / 참여·협연 표기 Pf. 김대진 / 곡목 · L.v. Beethoven, Overture to “Egmont”, op.84 · E. Grieg, Piano Concerto in A minor op.16 · R. Schumann, Sympho- ny No.1 in B♭ major op.38, “Spring”\n인쇄 목록 전사. 실제 출연·동일인 미확정."
+        },
+        "ensemble_source": {
+          "kind": "url",
+          "source_id": "src-000219"
+        }
+      }
     }
   ],
   "concerts": [
@@ -47,8 +68,30 @@
         }
       ],
       "performance_status": "historical_schedule_unverified",
-      "citation_id": "cite-001",
-      "series": "정기연주회"
+      "citation_id": "cite-002",
+      "series": "정기연주회",
+      "series_number": "제192회",
+      "time": "19:30",
+      "program": [
+        "L.v. Beethoven, Overture to “Egmont”, op.84",
+        "E. Grieg, Piano Concerto in A minor op.16",
+        "R. Schumann, Symphony No.1 in B♭ major op.38, “Spring”"
+      ],
+      "gso50": {
+        "category": "정기",
+        "sequence": "193",
+        "title": "192회 정기연주회",
+        "date_raw": "2002. 3. 22.",
+        "time_raw": "19:30",
+        "venue": "광주문화예술회관\n대극장",
+        "conductor_raw": "김용윤",
+        "performers_raw": "Pf. 김대진",
+        "program_raw": "· L.v. Beethoven, Overture to\n“Egmont”, op.84\n· E. Grieg, Piano Concerto in A\nminor op.16\n· R. Schumann, Sympho-\nny No.1 in B♭ major op.38,\n“Spring”",
+        "page": 60,
+        "row": 6,
+        "date": "2002-03-22",
+        "source_id": "gso50-정기-193"
+      }
     }
   ]
 }

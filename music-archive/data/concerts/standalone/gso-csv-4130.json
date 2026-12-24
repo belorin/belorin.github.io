@@ -22,6 +22,27 @@
           "source_id": "src-000219"
         }
       }
+    },
+    {
+      "id": "cite-002",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000210"
+        },
+        "venue_source": {
+          "kind": "url",
+          "source_id": "src-000210"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "공공데이터 CSV 헤더 제외 0기준 행 4130. 주최 또는 제목으로 광주시향 관련 공연 식별. 제목의 단체명·공백 일부 정리; 곡목 전체, 시각, 출연진, 실제 개최 미확인. 1일 일정 앵커. 문예연감 CSV 연번 67208 대조. 지휘·협연은 연감 기재, 실제 출연 미확인. \n『전남광주통합특별시립교향악단 50년사』(2026) PDF 65쪽, 정기 232번 (표 2행) 「231회 정기연주회」 2006-12-22 19:30 광주문화예술회관 대극장\n지휘 금노상 / 참여·협연 표기 Sop. 이환희 Ten. 신동호 합창. 광주시립소년 소녀합창단 / 곡목 · L. Anderson, A Christmas Festival (Overture) · P.I. Tchaikovsky, Nutcracker Suite, op.71a (Movements: Ouverture miniature, March, Dance of the Sugar Plum Fairy, Trepak (Russian Dance), Arabian Dance, Chinese Dance, Dance of the Mirlitons (Reed Flutes), Waltz of the Flowers) · A Christmas Choral G. Puccini, Arias and Duet from Act I of Opera “La Bohème” (Che gelida manina (Rodolfo’s Aria), Mi chiamano Mimì (Mimì’s Aria), O soave fanciulla (Love Duet)) · B. Smetana, “Vltava” (The Moldau) from Má vlast (My Fatherland)\n인쇄 목록 전사. 실제 출연·동일인 미확정."
+        },
+        "ensemble_source": {
+          "kind": "url",
+          "source_id": "src-000219"
+        }
+      }
     }
   ],
   "concerts": [
@@ -38,7 +59,7 @@
       "venue_ids": [
         "gwangju-arts-center-grand"
       ],
-      "conductor": null,
+      "conductor": "금노상",
       "soloists": [
         {
           "name": "이환희",
@@ -52,9 +73,31 @@
         }
       ],
       "performance_status": "historical_schedule_unverified",
-      "citation_id": "cite-001",
+      "citation_id": "cite-002",
       "series": "정기연주회",
-      "series_number": "제231회"
+      "series_number": "제231회",
+      "time": "19:30",
+      "program": [
+        "L. Anderson, A Christmas Festival (Overture)",
+        "P.I. Tchaikovsky, Nutcracker Suite, op.71a (Movements: Ouverture miniature, March, Dance of the Sugar Plum Fairy, Trepak (Russian Dance), Arabian Dance, Chinese Dance, Dance of the Mirlitons (Reed Flutes), Waltz of the Flowers)",
+        "A Christmas Choral G. Puccini, Arias and Duet from Act I of Opera “La Bohème” (Che gelida manina (Rodolfo’s Aria), Mi chiamano Mimì (Mimì’s Aria), O soave fanciulla (Love Duet))",
+        "B. Smetana, “Vltava” (The Moldau) from Má vlast (My Fatherland)"
+      ],
+      "gso50": {
+        "category": "정기",
+        "sequence": "232",
+        "title": "231회 정기연주회",
+        "date_raw": "2006. 12. 22.",
+        "time_raw": "19:30",
+        "venue": "광주문화예술회관\n대극장",
+        "conductor_raw": "금노상",
+        "performers_raw": "Sop. 이환희\nTen. 신동호\n합창. 광주시립소년\n소녀합창단",
+        "program_raw": "· L. Anderson, A Christmas\nFestival (Overture)\n· P.I. Tchaikovsky, Nutcracker\nSuite, op.71a (Movements:\nOuverture miniature, March,\nDance of the Sugar Plum\nFairy, Trepak (Russian Dance),\nArabian Dance, Chinese\nDance, Dance of the Mirlitons\n(Reed Flutes), Waltz of the\nFlowers)\n· A Christmas Choral\nG. Puccini, Arias and Duet\nfrom Act I of Opera “La\nBohème” (Che gelida manina\n(Rodolfo’s Aria), Mi chiamano\nMimì (Mimì’s Aria), O soave\nfanciulla (Love Duet))\n· B. Smetana, “Vltava” (The\nMoldau) from Má vlast (My\nFatherland)",
+        "page": 65,
+        "row": 2,
+        "date": "2006-12-22",
+        "source_id": "gso50-정기-232"
+      }
     }
   ]
 }

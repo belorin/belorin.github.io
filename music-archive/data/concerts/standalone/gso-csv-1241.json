@@ -18,6 +18,23 @@
           "value": "공공데이터 CSV 헤더 제외 0기준 행 1241. 주최 또는 제목으로 광주시향 관련 공연 식별. 제목의 단체명·공백 일부 정리; 곡목 전체, 시각, 출연진, 실제 개최 미확인. 1일 일정 앵커."
         }
       }
+    },
+    {
+      "id": "cite-002",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000210"
+        },
+        "venue_source": {
+          "kind": "url",
+          "source_id": "src-000210"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "공공데이터 CSV 헤더 제외 0기준 행 1241. 주최 또는 제목으로 광주시향 관련 공연 식별. 제목의 단체명·공백 일부 정리; 곡목 전체, 시각, 출연진, 실제 개최 미확인. 1일 일정 앵커.\n『전남광주통합특별시립교향악단 50년사』(2026) PDF 56쪽, 정기 159번 (표 2행) 「159회 정기연주회 무등일보 광주시립교향 악단 초청 ‘가을맞이 가곡과 아리아의 향연’」 1997-10-17 19:30 광주문화예술회관 대극장\n지휘 임평룡 / 참여·협연 표기 Sop. 박계, 박수정 M.Sop. 김학남 Ten. 임형선 Bar. 최덕식 Bass. 임철민 / 곡목 · G. Verdi, La forza del destino (Opera) · G. Verdi, “Ah! la pater- na mano” (from Opera “Macbeth”) · 조두남, 산촌 · J. Strauss II, “Mein Herr Marquis” (Operetta “Die Fledermaus”) · 김성태, 동심초 · R. Wagner, “Mögst du, mein Kind” (from Opera “Der flieg- ende Holländer”) · 김성태, 그 집 앞 · G. Bizet, “L’amour est un oiseau rebelle” (Habanera) (from Opera “Carmen”) · 최영섭, 그리운 금강산 · G. Donizetti, “Bella siccome un angelo” (from Opera “Don Pasquale”) · 신동수, 산아 · G. Charpentier, “Depuis le jour” (from Opera “Louise”) · 김동진, 내마음 · G. Verdi, “Libiamo ne’ lieti calici” (Brindisi) (from Opera “La traviata”)\n인쇄 목록 전사. 실제 출연·동일인 미확정."
+        }
+      }
     }
   ],
   "concerts": [
@@ -34,12 +51,60 @@
       "venue_ids": [
         "gwangju-arts-center-grand"
       ],
-      "conductor": null,
-      "soloists": null,
+      "conductor": "임평룡",
+      "soloists": [
+        {
+          "name": "임형선",
+          "role": "Ten.",
+          "status": "unverified"
+        },
+        {
+          "name": "최덕식",
+          "role": "Bar.",
+          "status": "unverified"
+        },
+        {
+          "name": "임철민",
+          "role": "Bass.",
+          "status": "unverified"
+        }
+      ],
       "performance_status": "historical_schedule_unverified",
-      "citation_id": "cite-001",
+      "citation_id": "cite-002",
       "series": "정기연주회",
-      "series_number": "제159회"
+      "series_number": "제159회",
+      "time": "19:30",
+      "program": [
+        "G. Verdi, La forza del destino (Opera)",
+        "G. Verdi, “Ah! la paterna mano” (from Opera “Macbeth”)",
+        "조두남, 산촌",
+        "J. Strauss II, “Mein Herr Marquis” (Operetta “Die Fledermaus”)",
+        "김성태, 동심초",
+        "R. Wagner, “Mögst du, mein Kind” (from Opera “Der fliegende Holländer”)",
+        "김성태, 그 집 앞",
+        "G. Bizet, “L’amour est un oiseau rebelle” (Habanera) (from Opera “Carmen”)",
+        "최영섭, 그리운 금강산",
+        "G. Donizetti, “Bella siccome un angelo” (from Opera “Don Pasquale”)",
+        "신동수, 산아",
+        "G. Charpentier, “Depuis le jour” (from Opera “Louise”)",
+        "김동진, 내마음",
+        "G. Verdi, “Libiamo ne’ lieti calici” (Brindisi) (from Opera “La traviata”)"
+      ],
+      "gso50": {
+        "category": "정기",
+        "sequence": "159",
+        "title": "159회 정기연주회\n무등일보 광주시립교향\n악단 초청 ‘가을맞이\n가곡과 아리아의 향연’",
+        "date_raw": "1997. 10. 17.",
+        "time_raw": "19:30",
+        "venue": "광주문화예술회관\n대극장",
+        "conductor_raw": "임평룡",
+        "performers_raw": "Sop. 박계, 박수정\nM.Sop. 김학남\nTen. 임형선\nBar. 최덕식\nBass. 임철민",
+        "program_raw": "· G. Verdi, La forza del destino\n(Opera)\n· G. Verdi, “Ah! la pater-\nna mano” (from Opera\n“Macbeth”)\n· 조두남, 산촌\n· J. Strauss II, “Mein Herr\nMarquis” (Operetta “Die\nFledermaus”)\n· 김성태, 동심초\n· R. Wagner, “Mögst du, mein\nKind” (from Opera “Der flieg-\nende Holländer”)\n· 김성태, 그 집 앞\n· G. Bizet, “L’amour est un\noiseau rebelle” (Habanera)\n(from Opera “Carmen”)\n· 최영섭, 그리운 금강산\n· G. Donizetti, “Bella siccome\nun angelo” (from Opera “Don\nPasquale”)\n· 신동수, 산아\n· G. Charpentier, “Depuis le\njour” (from Opera “Louise”)\n· 김동진, 내마음\n· G. Verdi, “Libiamo ne’ lieti\ncalici” (Brindisi) (from Opera\n“La traviata”)",
+        "page": 56,
+        "row": 2,
+        "date": "1997-10-17",
+        "source_id": "gso50-정기-159"
+      }
     }
   ]
 }

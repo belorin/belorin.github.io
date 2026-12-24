@@ -18,12 +18,29 @@
           "value": "공공데이터 CSV 헤더 제외 0기준 행 1561. 주최 또는 제목으로 광주시향 관련 공연 식별. 제목의 단체명·공백 일부 정리; 곡목 전체, 시각, 출연진, 실제 개최 미확인. 1일 일정 앵커. 정기연주회 번호 상충/오기 후보, 원문 제목 유지 및 정규 번호 미부여."
         }
       }
+    },
+    {
+      "id": "cite-002",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000210"
+        },
+        "venue_source": {
+          "kind": "url",
+          "source_id": "src-000210"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "공공데이터 CSV 헤더 제외 0기준 행 1561. 주최 또는 제목으로 광주시향 관련 공연 식별. 제목의 단체명·공백 일부 정리; 곡목 전체, 시각, 출연진, 실제 개최 미확인. 1일 일정 앵커. 정기연주회 번호 상충/오기 후보, 원문 제목 유지 및 정규 번호 미부여.\n『전남광주통합특별시립교향악단 50년사』(2026) PDF 57쪽, 정기 168번 (표 5행) 「167회 정기연주회」 1998-11-20 19:00 광주문화예술회관 대극장\n기존 CSV 1998-11-02 「광주시향 제167회 정기연주회」. 단체·연도와 회차/곡목·제목 및 장소 대조 후 50년사 날짜 채택.\n지휘 박은성 / 참여·협연 표기 Pf. 김형규 / 곡목 · C.M. Weber, Overture to “Der Freischütz” · L.v. Beethoven, Piano Con- certo No.1 in C major op.15 · P.I. Tchaikovsky, Symphony No.6 in B minor op.74, “Pathé- tique”\n인쇄 목록 전사. 실제 출연·동일인 미확정."
+        }
+      }
     }
   ],
   "concerts": [
     {
       "id": "gso-csv-1561",
-      "date": "1998-11-02",
+      "date": "1998-11-20",
       "title": "광주시향 제167회 정기연주회",
       "genre": "music",
       "ensemble_ids": [
@@ -34,11 +51,39 @@
       "venue_ids": [
         "gwangju-arts-center-grand"
       ],
-      "conductor": null,
-      "soloists": null,
+      "conductor": "박은성",
+      "soloists": [
+        {
+          "name": "김형규",
+          "role": "Pf.",
+          "status": "unverified"
+        }
+      ],
       "performance_status": "historical_schedule_unverified",
-      "citation_id": "cite-001",
-      "series": "정기연주회"
+      "citation_id": "cite-002",
+      "series": "정기연주회",
+      "series_number": "제167회",
+      "time": "19:00",
+      "program": [
+        "C.M. Weber, Overture to “Der Freischütz”",
+        "L.v. Beethoven, Piano Concerto No.1 in C major op.15",
+        "P.I. Tchaikovsky, Symphony No.6 in B minor op.74, “Pathétique”"
+      ],
+      "gso50": {
+        "category": "정기",
+        "sequence": "168",
+        "title": "167회 정기연주회",
+        "date_raw": "1998. 11. 20.",
+        "time_raw": "19:00",
+        "venue": "광주문화예술회관\n대극장",
+        "conductor_raw": "박은성",
+        "performers_raw": "Pf. 김형규",
+        "program_raw": "· C.M. Weber, Overture to “Der\nFreischütz”\n· L.v. Beethoven, Piano Con-\ncerto No.1 in C major op.15\n· P.I. Tchaikovsky, Symphony\nNo.6 in B minor op.74, “Pathé-\ntique”",
+        "page": 57,
+        "row": 5,
+        "date": "1998-11-20",
+        "source_id": "gso50-정기-168"
+      }
     }
   ]
 }

@@ -18,6 +18,23 @@
           "value": "공공데이터 CSV 헤더 제외 0기준 행 481. 주최 또는 제목으로 광주시향 관련 공연 식별. 제목의 단체명·공백 일부 정리; 곡목 전체, 시각, 출연진, 실제 개최 미확인. 1일 일정 앵커."
         }
       }
+    },
+    {
+      "id": "cite-002",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000210"
+        },
+        "venue_source": {
+          "kind": "url",
+          "source_id": "src-000210"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "공공데이터 CSV 헤더 제외 0기준 행 481. 주최 또는 제목으로 광주시향 관련 공연 식별. 제목의 단체명·공백 일부 정리; 곡목 전체, 시각, 출연진, 실제 개최 미확인. 1일 일정 앵커.\n『전남광주통합특별시립교향악단 50년사』(2026) PDF 92쪽, 기획 37번 (표 1행) 「21회 청소년 협주곡 연주회」 1994-10-26 19:00 광주문화 예술회관 소극장\n지휘 Nikolay Dyadyura / 참여·협연 표기 Pf. 신혜원, 한세원 Fl. 김학수 Vn. 박연진, 배윤진 Vc. 이지현, 김재준 / 곡목 · C. Gounod, Ballet Music from Faust · C. Stamitz, Flute Concerto in G major op.29 · W.A. Mozart, Violin Concerto No.5 in A major K.219 · J. Haydn, Cello Concerto No.1 in C major Hob. VIIb:1 · L.v. Beethoven, Piano Concerto No.3 in C minor op.37 · C. Saint-Saëns, Introduction et Rondo capriccioso, op.28 · J. Haydn, Cello Concerto No.2 in D major Hob. VIIb:2 · L.v. Beethoven, Piano Concerto No.5 in E♭ major op.73 (“Emperor”)\n인쇄 목록 전사. 실제 출연·동일인 미확정."
+        }
+      }
     }
   ],
   "concerts": [
@@ -34,11 +51,37 @@
       "venue_ids": [
         "gwangju-arts-center-small"
       ],
-      "conductor": null,
+      "conductor": "Nikolay Dyadyura",
       "soloists": null,
       "performance_status": "historical_schedule_unverified",
-      "citation_id": "cite-001",
-      "series": "청소년·협주곡"
+      "citation_id": "cite-002",
+      "series": "청소년·협주곡",
+      "time": "19:00",
+      "program": [
+        "C. Gounod, Ballet Music from Faust",
+        "C. Stamitz, Flute Concerto in G major op.29",
+        "W.A. Mozart, Violin Concerto No.5 in A major K.219",
+        "J. Haydn, Cello Concerto No.1 in C major Hob. VIIb:1",
+        "L.v. Beethoven, Piano Concerto No.3 in C minor op.37",
+        "C. Saint-Saëns, Introduction et Rondo capriccioso, op.28",
+        "J. Haydn, Cello Concerto No.2 in D major Hob. VIIb:2",
+        "L.v. Beethoven, Piano Concerto No.5 in E♭ major op.73 (“Emperor”)"
+      ],
+      "gso50": {
+        "category": "기획",
+        "sequence": "37",
+        "title": "21회 청소년 협주곡 연주회",
+        "date_raw": "1994. 10. 26.",
+        "time_raw": "19:00",
+        "venue": "광주문화\n예술회관\n소극장",
+        "conductor_raw": "Nikolay\nDyadyura",
+        "performers_raw": "Pf. 신혜원, 한세원\nFl. 김학수\nVn. 박연진, 배윤진\nVc. 이지현, 김재준",
+        "program_raw": "· C. Gounod, Ballet Music from Faust\n· C. Stamitz, Flute Concerto in G major\nop.29\n· W.A. Mozart, Violin Concerto No.5 in A\nmajor K.219\n· J. Haydn, Cello Concerto No.1 in C\nmajor Hob. VIIb:1\n· L.v. Beethoven, Piano Concerto No.3 in\nC minor op.37\n· C. Saint-Saëns, Introduction et Rondo\ncapriccioso, op.28\n· J. Haydn, Cello Concerto No.2 in D\nmajor Hob. VIIb:2\n· L.v. Beethoven, Piano Concerto No.5 in\nE♭ major op.73 (“Emperor”)",
+        "page": 92,
+        "row": 1,
+        "date": "1994-10-26",
+        "source_id": "gso50-기획-37"
+      }
     }
   ]
 }

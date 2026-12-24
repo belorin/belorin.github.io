@@ -1,0 +1,53 @@
+{
+  "id": "gso50-planned-30",
+  "kind": "production",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "documentation_note": {
+          "kind": "literal",
+          "value": "『전남광주통합특별시립교향악단 50년사』(2026) PDF 91쪽, 기획 30번 (표 5행) 「8회 실내악 연주회」 1991-09-26 14:00 광주시민회관\n지휘 금노상 / 참여·협연 표기 Vn. 유건우 외 13명 / 곡목 미상\n인쇄 목록 전사. 실제 출연·동일인 미확정."
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "id": "gso50-planned-30-s1",
+      "date": "1991-09-26",
+      "title": "8회 실내악 연주회",
+      "genre": "music",
+      "production_id": "gso50-planned-30",
+      "session_number": 1,
+      "ensemble_ids": [
+        "gso"
+      ],
+      "work_ids": [],
+      "venue_ids": [
+        "gwangju-civic-hall"
+      ],
+      "conductor": "금노상",
+      "soloists": null,
+      "performance_status": "historical_schedule_unverified",
+      "time": "14:00",
+      "venue": "광주시민회관",
+      "gso50": {
+        "category": "기획",
+        "sequence": "30",
+        "title": "8회 실내악 연주회",
+        "date_raw": "1991. 9. 26.",
+        "time_raw": "14:00",
+        "venue": "광주시민회관",
+        "conductor_raw": "금노상",
+        "performers_raw": "Vn. 유건우 외 13명",
+        "program_raw": "미상",
+        "page": 91,
+        "row": 5,
+        "date": "1991-09-26",
+        "source_id": "gso50-기획-30"
+      },
+      "citation_id": "cite-001"
+    }
+  ]
+}

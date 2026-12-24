@@ -18,6 +18,23 @@
           "value": "공공데이터 CSV 헤더 제외 0기준 행 62. 주최 또는 제목으로 광주시향 관련 공연 식별. 제목의 단체명·공백 일부 정리; 곡목 전체, 시각, 출연진, 실제 개최 미확인. 1일 일정 앵커."
         }
       }
+    },
+    {
+      "id": "cite-002",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000210"
+        },
+        "venue_source": {
+          "kind": "url",
+          "source_id": "src-000210"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "공공데이터 CSV 헤더 제외 0기준 행 62. 주최 또는 제목으로 광주시향 관련 공연 식별. 제목의 단체명·공백 일부 정리; 곡목 전체, 시각, 출연진, 실제 개최 미확인. 1일 일정 앵커.\n『전남광주통합특별시립교향악단 50년사』(2026) PDF 50쪽, 정기 118번 (표 9행) 「118회 정기연주회 ‘청소년을 위한 특별연주회’」 1992-05-14 19:30 광주문화예술회관\n장소 표기 차이. 정본 광주문화예술회관 대극장, 책 광주문화예술회관.\n지휘 금노상 / 참여·협연 표기 Sop. 박효강, 박성희, 방영수 Bar. 김재선 / 곡목 · R. Wagner, Prelude to Die Meistersinger von Nürnberg · F. Suppé, Overture to Poet and Peasant · 이흥렬, 꽃구름 속에 · W.A. Mozart, Aria “Dove sono i bei momenti” from Le nozze di Figaro (The Marriage of Figaro) · 현제명, 오라 · C.M. Weber, Aria “Wie nahte mir der Schlummer” from Der Freischütz · 김연준, 청산에 살리라 · W.A. Mozart, Aria “Non più andrai” from Le nozze di Figa- ro (The Marriage of Figaro) · 김성태, 동심초 · P. Mascagni, Aria “Voi lo sapete, o mamma” from Cav- alleria rusticana\n인쇄 목록 전사. 실제 출연·동일인 미확정."
+        }
+      }
     }
   ],
   "concerts": [
@@ -34,11 +51,61 @@
       "venue_ids": [
         "gwangju-arts-center-grand"
       ],
-      "conductor": null,
-      "soloists": null,
+      "conductor": "금노상",
+      "soloists": [
+        {
+          "name": "박효강",
+          "role": "Sop.",
+          "status": "unverified"
+        },
+        {
+          "name": "박성희",
+          "role": "Sop.",
+          "status": "unverified"
+        },
+        {
+          "name": "방영수",
+          "role": "Sop.",
+          "status": "unverified"
+        },
+        {
+          "name": "김재선",
+          "role": "Bar.",
+          "status": "unverified"
+        }
+      ],
       "performance_status": "historical_schedule_unverified",
-      "citation_id": "cite-001",
-      "series": "청소년·협주곡"
+      "citation_id": "cite-002",
+      "series": "청소년·협주곡",
+      "series_number": "제118회",
+      "time": "19:30",
+      "program": [
+        "R. Wagner, Prelude to Die Meistersinger von Nürnberg",
+        "F. Suppé, Overture to Poet and Peasant",
+        "이흥렬, 꽃구름 속에",
+        "W.A. Mozart, Aria “Dove sono i bei momenti” from Le nozze di Figaro (The Marriage of Figaro)",
+        "현제명, 오라",
+        "C.M. Weber, Aria “Wie nahte mir der Schlummer” from Der Freischütz",
+        "김연준, 청산에 살리라",
+        "W.A. Mozart, Aria “Non più andrai” from Le nozze di Figaro (The Marriage of Figaro)",
+        "김성태, 동심초",
+        "P. Mascagni, Aria “Voi lo sapete, o mamma” from Cavalleria rusticana"
+      ],
+      "gso50": {
+        "category": "정기",
+        "sequence": "118",
+        "title": "118회 정기연주회\n‘청소년을 위한\n특별연주회’",
+        "date_raw": "1992. 5. 14.",
+        "time_raw": "19:30",
+        "venue": "광주문화예술회관",
+        "conductor_raw": "금노상",
+        "performers_raw": "Sop. 박효강,\n박성희, 방영수\nBar. 김재선",
+        "program_raw": "· R. Wagner, Prelude to Die\nMeistersinger von Nürnberg\n· F. Suppé, Overture to Poet\nand Peasant\n· 이흥렬, 꽃구름 속에\n· W.A. Mozart, Aria “Dove sono\ni bei momenti” from Le nozze\ndi Figaro (The Marriage of\nFigaro)\n· 현제명, 오라\n· C.M. Weber, Aria “Wie nahte\nmir der Schlummer” from Der\nFreischütz\n· 김연준, 청산에 살리라\n· W.A. Mozart, Aria “Non più\nandrai” from Le nozze di Figa-\nro (The Marriage of Figaro)\n· 김성태, 동심초\n· P. Mascagni, Aria “Voi lo\nsapete, o mamma” from Cav-\nalleria rusticana",
+        "page": 50,
+        "row": 9,
+        "date": "1992-05-14",
+        "source_id": "gso50-정기-118"
+      }
     }
   ]
 }

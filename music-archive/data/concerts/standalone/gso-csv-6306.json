@@ -52,12 +52,29 @@
           "value": "공공데이터 CSV 헤더 제외 0기준 행 6306. 제목의 단체명·공백·인용부호 일부 정리. 전체 프로그램·시각·출연진·실제 개최 미확인. 원문 기간 11-02~11-03의 시작일 앵커, 회차 수 및 공연일 별도 확인.\n\nMuse 보충 F02-038 · 해당 회차 지휘자 · 이현세 · 기사 본문 '97회 정기연주회 베를리오즈 환상은 12일…상임지휘자 이현세의 지휘로'; 실제 일정 2014-11-12로 기준일 2014-11-02와 다름 [src-001993]\n재검토 · 11월 2일과 12일 불일치"
         }
       }
+    },
+    {
+      "id": "cite-004",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000210"
+        },
+        "venue_source": {
+          "kind": "url",
+          "source_id": "src-000210"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "공공데이터 CSV 헤더 제외 0기준 행 6306. 제목의 단체명·공백·인용부호 일부 정리. 전체 프로그램·시각·출연진·실제 개최 미확인. 원문 기간 11-02~11-03의 시작일 앵커, 회차 수 및 공연일 별도 확인.\n\nMuse 보충 F02-038 · 해당 회차 지휘자 · 이현세 · 기사 본문 '97회 정기연주회 베를리오즈 환상은 12일…상임지휘자 이현세의 지휘로'; 실제 일정 2014-11-12로 기준일 2014-11-02와 다름 [src-001993]\n재검토 · 11월 2일과 12일 불일치\n『전남광주통합특별시립교향악단 50년사』(2026) PDF 73쪽, 정기 297번 (표 8행) 「297회 정기연주회 ‘베를리오즈 환상’」 2014-11-12 19:30 광주문화예술회관 대극장\n기존 CSV 2014-11-02 「광주시향 제297회 정기연주회 베를리오즈 환상」. 단체·연도와 회차/곡목·제목 및 장소 대조 후 50년사 날짜 채택.\n지휘 이현세 / 참여·협연 표기 Vc. 송영훈 / 곡목 · H. Berlioz, “Marche Hongroise” (Rákóczi March) from Dramatic Legend “La damnation de Faust,” op.24 · P.I. Tchaikovsky, Variations on a Rococo Theme for Cello and Orchestra, op.33 · H. Berlioz, Symphonie fan- tastique, op.14\n인쇄 목록 전사. 실제 출연·동일인 미확정."
+        }
+      }
     }
   ],
   "concerts": [
     {
       "id": "gso-csv-6306",
-      "date": "2014-11-02",
+      "date": "2014-11-12",
       "title": "광주시향 제297회 정기연주회 베를리오즈 환상",
       "genre": "music",
       "ensemble_ids": [
@@ -68,12 +85,39 @@
       "venue_ids": [
         "gwangju-arts-center-grand"
       ],
-      "conductor": null,
-      "soloists": null,
+      "conductor": "이현세",
+      "soloists": [
+        {
+          "name": "송영훈",
+          "role": "Vc.",
+          "status": "unverified"
+        }
+      ],
       "performance_status": "historical_schedule_unverified",
-      "citation_id": "cite-003",
+      "citation_id": "cite-004",
       "series": "정기연주회",
-      "series_number": "제297회"
+      "series_number": "제297회",
+      "time": "19:30",
+      "program": [
+        "H. Berlioz, “Marche Hongroise” (Rákóczi March) from Dramatic Legend “La damnation de Faust,” op.24",
+        "P.I. Tchaikovsky, Variations on a Rococo Theme for Cello and Orchestra, op.33",
+        "H. Berlioz, Symphonie fantastique, op.14"
+      ],
+      "gso50": {
+        "category": "정기",
+        "sequence": "297",
+        "title": "297회 정기연주회\n‘베를리오즈 환상’",
+        "date_raw": "2014. 11. 12.",
+        "time_raw": "19:30",
+        "venue": "광주문화예술회관\n대극장",
+        "conductor_raw": "이현세",
+        "performers_raw": "Vc. 송영훈",
+        "program_raw": "· H. Berlioz, “Marche\nHongroise” (Rákóczi March)\nfrom Dramatic Legend “La\ndamnation de Faust,” op.24\n· P.I. Tchaikovsky, Variations\non a Rococo Theme for Cello\nand Orchestra, op.33\n· H. Berlioz, Symphonie fan-\ntastique, op.14",
+        "page": 73,
+        "row": 8,
+        "date": "2014-11-12",
+        "source_id": "gso50-정기-297"
+      }
     }
   ]
 }

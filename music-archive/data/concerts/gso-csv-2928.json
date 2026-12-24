@@ -1,0 +1,145 @@
+{
+  "id": "gso-csv-2928",
+  "kind": "production",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000210"
+        },
+        "venue_source": {
+          "kind": "url",
+          "source_id": "src-000210"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "공공데이터 CSV 헤더 제외 0기준 행 2928. 주최 또는 제목으로 광주시향 관련 공연 식별. 제목의 단체명·공백 일부 정리; 곡목 전체, 시각, 출연진, 실제 개최 미확인. 1일 일정 앵커. 문예연감 CSV 연번 40893 대조. 지휘·협연 및 부분 곡목은 연감 기재, 실제 출연 미확인. "
+        },
+        "ensemble_source": {
+          "kind": "url",
+          "source_id": "src-000219"
+        }
+      }
+    },
+    {
+      "id": "cite-002",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000210"
+        },
+        "venue_source": {
+          "kind": "url",
+          "source_id": "src-000210"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "공공데이터 CSV 헤더 제외 0기준 행 2928. 주최 또는 제목으로 광주시향 관련 공연 식별. 제목의 단체명·공백 일부 정리; 곡목 전체, 시각, 출연진, 실제 개최 미확인. 1일 일정 앵커. 문예연감 CSV 연번 40893 대조. 지휘·협연 및 부분 곡목은 연감 기재, 실제 출연 미확인. \n『전남광주통합특별시립교향악단 50년사』(2026) PDF 97쪽, 기획 64번 (표 2행) 「8회 팝스콘서트」 2003-07-12 15:00 광주문화 예술회관 대극장\n지휘 임흥규 / 참여·협연 표기 소리. 장사익 Sop. 정애련 피리. 임일우 / 곡목 · R. Strauss, Also sprach Zarathustra, op.30 · 시크릿 가든의 “Nocturne” (Arr. 신동민) · Summer time (Arr. 신동민) · 반달, 찔레꽃, 님은 먼 곳에 등등\n인쇄 목록 전사. 실제 출연·동일인 미확정."
+        },
+        "ensemble_source": {
+          "kind": "url",
+          "source_id": "src-000219"
+        }
+      }
+    },
+    {
+      "id": "cite-003",
+      "evidence": {
+        "documentation_note": {
+          "kind": "literal",
+          "value": "『전남광주통합특별시립교향악단 50년사』(2026) PDF 97쪽, 기획 65번 (표 3행) 「8회 팝스콘서트」 2003-07-12 19:00 광주문화 예술회관 대극장\n지휘 임흥규 / 참여·협연 표기 소리. 장사익 Sop. 정애련 피리. 임일우 / 곡목 · J.Lehmeier, Also sprach Zarathustra, op.30 · 시크릿 가든의 “Nocturne” (Arr. 신동민) · Summer time (Arr. 신동민) · 반달, 찔레꽃, 님은 먼 곳에 등등 · 목포의 눈물 (Arr. 임흥규)\n인쇄 목록 전사. 실제 출연·동일인 미확정."
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "id": "gso-csv-2928",
+      "date": "2003-07-12",
+      "title": "광주시향 제8회 Pop's concert",
+      "genre": "music",
+      "ensemble_ids": [
+        "gso"
+      ],
+      "work_ids": [],
+      "venue": "광주문화예술회관 대극장",
+      "venue_ids": [
+        "gwangju-arts-center-grand"
+      ],
+      "conductor": "임흥규",
+      "soloists": null,
+      "performance_status": "historical_schedule_unverified",
+      "citation_id": "cite-002",
+      "series": "팝스콘서트",
+      "production_id": "gso-csv-2928",
+      "session_number": 1,
+      "time": "15:00",
+      "program": [
+        "R. Strauss, Also sprach Zarathustra, op.30",
+        "시크릿 가든의 “Nocturne” (Arr. 신동민)",
+        "Summer time (Arr. 신동민)",
+        "반달, 찔레꽃, 님은 먼 곳에 등등"
+      ],
+      "gso50": {
+        "category": "기획",
+        "sequence": "64",
+        "title": "8회 팝스콘서트",
+        "date_raw": "2003. 7. 12.",
+        "time_raw": "15:00",
+        "venue": "광주문화\n예술회관\n대극장",
+        "conductor_raw": "임흥규",
+        "performers_raw": "소리. 장사익\nSop. 정애련\n피리. 임일우",
+        "program_raw": "· R. Strauss, Also sprach Zarathustra,\nop.30\n· 시크릿 가든의 “Nocturne” (Arr. 신동민)\n· Summer time (Arr. 신동민)\n· 반달, 찔레꽃, 님은 먼 곳에 등등",
+        "page": 97,
+        "row": 2,
+        "date": "2003-07-12",
+        "source_id": "gso50-기획-64"
+      }
+    },
+    {
+      "id": "gso-csv-2928-s2",
+      "date": "2003-07-12",
+      "title": "8회 팝스콘서트",
+      "genre": "music",
+      "production_id": "gso-csv-2928",
+      "session_number": 2,
+      "ensemble_ids": [
+        "gso"
+      ],
+      "work_ids": [],
+      "venue_ids": [
+        "gwangju-arts-center-grand"
+      ],
+      "conductor": "임흥규",
+      "soloists": null,
+      "performance_status": "historical_schedule_unverified",
+      "time": "19:00",
+      "venue": "광주문화예술회관 대극장",
+      "program": [
+        "J.Lehmeier, Also sprach Zarathustra, op.30",
+        "시크릿 가든의 “Nocturne” (Arr. 신동민)",
+        "Summer time (Arr. 신동민)",
+        "반달, 찔레꽃, 님은 먼 곳에 등등",
+        "목포의 눈물 (Arr. 임흥규)"
+      ],
+      "gso50": {
+        "category": "기획",
+        "sequence": "65",
+        "title": "8회 팝스콘서트",
+        "date_raw": "2003. 7. 12.",
+        "time_raw": "19:00",
+        "venue": "광주문화\n예술회관\n대극장",
+        "conductor_raw": "임흥규",
+        "performers_raw": "소리. 장사익\nSop. 정애련\n피리. 임일우",
+        "program_raw": "· J.Lehmeier, Also sprach Zarathustra,\nop.30\n· 시크릿 가든의 “Nocturne” (Arr. 신동민)\n· Summer time (Arr. 신동민)\n· 반달, 찔레꽃, 님은 먼 곳에 등등\n· 목포의 눈물 (Arr. 임흥규)",
+        "page": 97,
+        "row": 3,
+        "date": "2003-07-12",
+        "source_id": "gso50-기획-65"
+      },
+      "citation_id": "cite-003"
+    }
+  ]
+}

@@ -18,6 +18,23 @@
           "value": "공공데이터 CSV 헤더 제외 0기준 행 4169. 주최 또는 제목으로 광주시향 관련 공연 식별. 제목의 단체명·공백 일부 정리; 곡목 전체, 시각, 출연진, 실제 개최 미확인. 1일 일정 앵커."
         }
       }
+    },
+    {
+      "id": "cite-002",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000210"
+        },
+        "venue_source": {
+          "kind": "url",
+          "source_id": "src-000210"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "공공데이터 CSV 헤더 제외 0기준 행 4169. 주최 또는 제목으로 광주시향 관련 공연 식별. 제목의 단체명·공백 일부 정리; 곡목 전체, 시각, 출연진, 실제 개최 미확인. 1일 일정 앵커.\n『전남광주통합특별시립교향악단 50년사』(2026) PDF 101쪽, 기획 83번 (표 1행) 「4회 해설이 있는 화요음악회」 2007-03-08 11:00 광주문화 예술회관 소극장\n지휘 임흥규 / 참여·협연 표기 연주. 광주시립교향악단 Sop. 유형민 M.Sop. 신은정 Ten. 김백호 Bar. 김제선 / 곡목 · W.A. Mozart, Divertimento in B♭ major K.137 (Salzburg Symphony No.2) · 조두남, 뱃노래 · E. di Capua “’O sole mio” · 김순애, 그대 있음에 · V. di Chiara, La Spagnola · A. Vivaldi, “La Primavera” (The Spring) from Le quattro stagioni, op.8 (The Four Seasons) · 임세연, 하망연 외 4곡\n인쇄 목록 전사. 실제 출연·동일인 미확정."
+        }
+      }
     }
   ],
   "concerts": [
@@ -34,10 +51,35 @@
       "venue_ids": [
         "gwangju-arts-center-small"
       ],
-      "conductor": null,
+      "conductor": "임흥규",
       "soloists": null,
       "performance_status": "historical_schedule_unverified",
-      "citation_id": "cite-001"
+      "citation_id": "cite-002",
+      "time": "11:00",
+      "program": [
+        "W.A. Mozart, Divertimento in B♭ major K.137 (Salzburg Symphony No.2)",
+        "조두남, 뱃노래",
+        "E. di Capua “’O sole mio”",
+        "김순애, 그대 있음에",
+        "V. di Chiara, La Spagnola",
+        "A. Vivaldi, “La Primavera” (The Spring) from Le quattro stagioni, op.8 (The Four Seasons)",
+        "임세연, 하망연 외 4곡"
+      ],
+      "gso50": {
+        "category": "기획",
+        "sequence": "83",
+        "title": "4회 해설이 있는\n화요음악회",
+        "date_raw": "2007. 3. 8.",
+        "time_raw": "11:00",
+        "venue": "광주문화\n예술회관\n소극장",
+        "conductor_raw": "임흥규",
+        "performers_raw": "연주.\n광주시립교향악단\nSop. 유형민\nM.Sop. 신은정\nTen. 김백호\nBar. 김제선",
+        "program_raw": "· W.A. Mozart, Divertimento in B♭ major\nK.137 (Salzburg Symphony No.2)\n· 조두남, 뱃노래\n· E. di Capua “’O sole mio”\n· 김순애, 그대 있음에\n· V. di Chiara, La Spagnola\n· A. Vivaldi, “La Primavera” (The Spring)\nfrom Le quattro stagioni, op.8 (The Four\nSeasons)\n· 임세연, 하망연 외 4곡",
+        "page": 101,
+        "row": 1,
+        "date": "2007-03-08",
+        "source_id": "gso50-기획-83"
+      }
     }
   ]
 }

@@ -18,12 +18,29 @@
           "value": "공공데이터 CSV 헤더 제외 0기준 행 6823. 제목의 단체명·공백·인용부호 일부 정리. 전체 프로그램·시각·출연진·실제 개최 미확인. 1일 일정 앵커."
         }
       }
+    },
+    {
+      "id": "cite-002",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000210"
+        },
+        "venue_source": {
+          "kind": "url",
+          "source_id": "src-000210"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "공공데이터 CSV 헤더 제외 0기준 행 6823. 제목의 단체명·공백·인용부호 일부 정리. 전체 프로그램·시각·출연진·실제 개최 미확인. 1일 일정 앵커.\n『전남광주통합특별시립교향악단 50년사』(2026) PDF 108쪽, 기획 121번 (표 1행) 「11시 음악회 ‘스토리텔링 콘서트’」 2016-12-09 19:30 광주문화 예술회관 소극장\n기존 CSV 2016-07-06 「광주시향 11시음악회 스토리텔링 콘서트」. 단체·연도와 회차/곡목·제목 및 장소 대조 후 50년사 날짜 채택.\n지휘 박준성 / 참여·협연 표기 Fl. 조성현 / 곡목 · C.M. Weber, Overture to Opera “Ober- on,” J.306 · W.A. Mozart, Flute Concerto No.2 in D major K.314 (285d) · M. Ravel, Ma Mère l’Oye (Mother Goose) Suite · H. Berlioz, Le carnaval romain (Roman Carnival) Overture, op.9\n인쇄 목록 전사. 실제 출연·동일인 미확정."
+        }
+      }
     }
   ],
   "concerts": [
     {
       "id": "gso-csv-6823",
-      "date": "2016-07-06",
+      "date": "2016-12-09",
       "title": "광주시향 11시음악회 스토리텔링 콘서트",
       "genre": "music",
       "ensemble_ids": [
@@ -34,10 +51,32 @@
       "venue_ids": [
         "gwangju-arts-center-small"
       ],
-      "conductor": null,
+      "conductor": "박준성",
       "soloists": null,
       "performance_status": "historical_schedule_unverified",
-      "citation_id": "cite-001"
+      "citation_id": "cite-002",
+      "time": "19:30",
+      "program": [
+        "C.M. Weber, Overture to Opera “Oberon,” J.306",
+        "W.A. Mozart, Flute Concerto No.2 in D major K.314 (285d)",
+        "M. Ravel, Ma Mère l’Oye (Mother Goose) Suite",
+        "H. Berlioz, Le carnaval romain (Roman Carnival) Overture, op.9"
+      ],
+      "gso50": {
+        "category": "기획",
+        "sequence": "121",
+        "title": "11시 음악회\n‘스토리텔링 콘서트’",
+        "date_raw": "2016. 12. 9.",
+        "time_raw": "19:30",
+        "venue": "광주문화\n예술회관\n소극장",
+        "conductor_raw": "박준성",
+        "performers_raw": "Fl. 조성현",
+        "program_raw": "· C.M. Weber, Overture to Opera “Ober-\non,” J.306\n· W.A. Mozart, Flute Concerto No.2 in D\nmajor K.314 (285d)\n· M. Ravel, Ma Mère l’Oye (Mother\nGoose) Suite\n· H. Berlioz, Le carnaval romain (Roman\nCarnival) Overture, op.9",
+        "page": 108,
+        "row": 1,
+        "date": "2016-12-09",
+        "source_id": "gso50-기획-121"
+      }
     }
   ]
 }

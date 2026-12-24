@@ -14,6 +14,19 @@
           "value": "Muse 제공 ZIP의 GAC 웹진 추출 기록. 독립 원문 재열람 아님. 날짜별 예정일 앵커, 전체 회차수·개별 개최 및 실제 출연 미확인. "
         }
       }
+    },
+    {
+      "id": "cite-002",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000561"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "Muse 제공 ZIP의 GAC 웹진 추출 기록. 독립 원문 재열람 아님. 날짜별 예정일 앵커, 전체 회차수·개별 개최 및 실제 출연 미확인. \n『전남광주통합특별시립교향악단 50년사』(2026) PDF 85쪽, 정기 402번 (표 8행) 「397회 정기연주회 ‘Brilliant Colours’」 2025-07-25 19:30 광주예술의전당 대극장\n지휘 이병욱 / 참여·협연 표기 Vn. 이수빈 / 곡목 · G. Bizet, Carmen Overture E. Lalo, Symphonie espagnole op.21 · M. Mussorgsky, Pictures at an Exhibition (Arr. Ravel)\n인쇄 목록 전사. 실제 출연·동일인 미확정."
+        }
+      }
     }
   ],
   "concerts": [
@@ -34,7 +47,36 @@
       "id": "2025-07-gac18cf75-1",
       "production_id": "2025-07-gac18cf75",
       "session_number": 1,
-      "citation_id": "cite-001"
+      "citation_id": "cite-002",
+      "series_number": "제397회",
+      "time": "19:30",
+      "conductor": "이병욱",
+      "soloists": [
+        {
+          "name": "이수빈",
+          "role": "Vn.",
+          "status": "unverified"
+        }
+      ],
+      "program": [
+        "G. Bizet, Carmen Overture E. Lalo, Symphonie espagnole op.21",
+        "M. Mussorgsky, Pictures at an Exhibition (Arr. Ravel)"
+      ],
+      "gso50": {
+        "category": "정기",
+        "sequence": "402",
+        "title": "397회 정기연주회\n‘Brilliant Colours’",
+        "date_raw": "2025. 7. 25.",
+        "time_raw": "19:30",
+        "venue": "광주예술의전당\n대극장",
+        "conductor_raw": "이병욱",
+        "performers_raw": "Vn. 이수빈",
+        "program_raw": "· G. Bizet, Carmen Overture\nE. Lalo, Symphonie espagnole\nop.21\n· M. Mussorgsky, Pictures at\nan Exhibition (Arr. Ravel)",
+        "page": 85,
+        "row": 8,
+        "date": "2025-07-25",
+        "source_id": "gso50-정기-402"
+      }
     }
   ]
 }

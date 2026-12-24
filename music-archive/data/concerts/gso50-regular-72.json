@@ -1,0 +1,65 @@
+{
+  "id": "gso50-regular-72",
+  "kind": "production",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "documentation_note": {
+          "kind": "literal",
+          "value": "『전남광주통합특별시립교향악단 50년사』(2026) PDF 45쪽, 정기 72번 (표 8행) 「72회 정기연주회」 1986-06-19 20:00 광주시민회관\n지휘 박종혁 / 참여·협연 표기 Vn. 김농학 / 곡목 · L.v. Beethoven, Symphony No.8 in F major op.93 · G. Rossini, Overture to The Barber of Seville · M. Bruch, Violin Concerto No.1 in G minor op.26\n인쇄 목록 전사. 실제 출연·동일인 미확정."
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "id": "gso50-regular-72-s1",
+      "date": "1986-06-19",
+      "title": "72회 정기연주회",
+      "genre": "music",
+      "production_id": "gso50-regular-72",
+      "session_number": 1,
+      "ensemble_ids": [
+        "gso"
+      ],
+      "work_ids": [],
+      "venue_ids": [
+        "gwangju-civic-hall"
+      ],
+      "conductor": "박종혁",
+      "soloists": [
+        {
+          "name": "김농학",
+          "role": "Vn.",
+          "status": "unverified"
+        }
+      ],
+      "performance_status": "historical_schedule_unverified",
+      "series_number": "제72회",
+      "time": "20:00",
+      "venue": "광주시민회관",
+      "program": [
+        "L.v. Beethoven, Symphony No.8 in F major op.93",
+        "G. Rossini, Overture to The Barber of Seville",
+        "M. Bruch, Violin Concerto No.1 in G minor op.26"
+      ],
+      "gso50": {
+        "category": "정기",
+        "sequence": "72",
+        "title": "72회 정기연주회",
+        "date_raw": "1986. 6. 19.",
+        "time_raw": "20:00",
+        "venue": "광주시민회관",
+        "conductor_raw": "박종혁",
+        "performers_raw": "Vn. 김농학",
+        "program_raw": "· L.v. Beethoven, Symphony\nNo.8 in F major op.93\n· G. Rossini, Overture to The\nBarber of Seville\n· M. Bruch, Violin Concerto\nNo.1 in G minor op.26",
+        "page": 45,
+        "row": 8,
+        "date": "1986-06-19",
+        "source_id": "gso50-정기-72"
+      },
+      "citation_id": "cite-001"
+    }
+  ]
+}

@@ -14,15 +14,32 @@
           "value": "일정 시작 기준, 회차 수 미상. Muse 조사 전사. 원문 독립 재열람 전. 출연 표기는 공개 명단 범위이며 동일인·실제 출연을 확정하지 않는다.\n그랑께 2023년 4월호 통권 212호 [muse-b5-conflict-observation-f8777f5298289c5a / open] [2026-12-13 / [src-000704]] 오티움 Ⅱ Bach vs Handel: 조사 분류: lead; 제목: 오티움 Ⅱ Bach vs Handel; 일정 단서: 2023-04-28; 명부 범위: 공개 명단 부분(하프시코드 표기 쟁점); 상충: 보존: 아렌트 흐로스펠트/호로스펠트 표기 충돌 미해소. 독립 원문 검색에서 해당 연주자 표기 미발견(공연 일정·장소 ACC 극장2만 스니펫 확인).; 미확인: 웹진 원문 재열람 또는 연주자 공식 표기.; 제공 조사 출처별 확인 수준: snippet https://gjart.gwangju.go.kr/srv/download?p_oper=files&M_SYSCODE=gjart&M_PACODE=gjartwebzine&M_PANUM=6598&M_FILENUM=19811 (자료 범위: Muse 합본 5 conflict~conflict6의 상충 검토 보고. 독립 재열람하지 않음. 스니펫·열람 실패·이미지·원문 등 제공 확인 수준을 각 단서에 보존.; 검토: 원문·스니펫 등의 출처별 확인 수준과 상충·미확인 항목을 보존. 보고상의 해소는 정본 변경 또는 동일인 확정을 의미하지 않는다. 30개 초과 출처는 단서 본문 참조.)\n[2026-12-21 / [src-000704]] 오티움 Ⅱ Bach vs Handel: 인용 이관. 상충·미확인 표기 유지. (자료 범위: 정본 인용 대조; 검토: 독립 재열람 아님)"
         }
       }
+    },
+    {
+      "id": "cite-002",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000704"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "일정 시작 기준, 회차 수 미상. Muse 조사 전사. 원문 독립 재열람 전. 출연 표기는 공개 명단 범위이며 동일인·실제 출연을 확정하지 않는다.\n그랑께 2023년 4월호 통권 212호 [muse-b5-conflict-observation-f8777f5298289c5a / open] [2026-12-13 / [src-000704]] 오티움 Ⅱ Bach vs Handel: 조사 분류: lead; 제목: 오티움 Ⅱ Bach vs Handel; 일정 단서: 2023-04-28; 명부 범위: 공개 명단 부분(하프시코드 표기 쟁점); 상충: 보존: 아렌트 흐로스펠트/호로스펠트 표기 충돌 미해소. 독립 원문 검색에서 해당 연주자 표기 미발견(공연 일정·장소 ACC 극장2만 스니펫 확인).; 미확인: 웹진 원문 재열람 또는 연주자 공식 표기.; 제공 조사 출처별 확인 수준: snippet https://gjart.gwangju.go.kr/srv/download?p_oper=files&M_SYSCODE=gjart&M_PACODE=gjartwebzine&M_PANUM=6598&M_FILENUM=19811 (자료 범위: Muse 합본 5 conflict~conflict6의 상충 검토 보고. 독립 재열람하지 않음. 스니펫·열람 실패·이미지·원문 등 제공 확인 수준을 각 단서에 보존.; 검토: 원문·스니펫 등의 출처별 확인 수준과 상충·미확인 항목을 보존. 보고상의 해소는 정본 변경 또는 동일인 확정을 의미하지 않는다. 30개 초과 출처는 단서 본문 참조.)\n[2026-12-21 / [src-000704]] 오티움 Ⅱ Bach vs Handel: 인용 이관. 상충·미확인 표기 유지. (자료 범위: 정본 인용 대조; 검토: 독립 재열람 아님)\n『전남광주통합특별시립교향악단 50년사』(2026) PDF 115쪽, 기획 180번 (표 6행) 「GSO 오티움 콘서트 Ⅱ ‘Bach vs Handel’」 2023-04-28 11:00 국립아시아 문화전당 예술극장 극장2\n지휘 홍석원 / 참여·협연 표기 Hps. Arend Grosfeld / 곡목 · G.F. Handel, “Water Music” Suite: Alle- gro, Alla Hornpipe · J.S. Bach, Harpsichord Concerto No.4 in A major BWV 1055 · G.F. Handel, Concerto Grosso in F major op.6, No.2, HWV 320 · J.S. Bach, Orchestral Suite No.3 in D major BWV 1068: Air, Overture\n인쇄 목록 전사. 실제 출연·동일인 미확정."
+        }
+      }
     }
   ],
   "concerts": [
     {
       "title": "오티움 Ⅱ Bach vs Handel",
       "genre": "music",
-      "venue": null,
-      "venue_ids": [],
-      "ensemble_ids": [],
+      "venue": "국립아시아문화전당 예술극장 극장2",
+      "venue_ids": [
+        "acc-theater-2"
+      ],
+      "ensemble_ids": [
+        "gso"
+      ],
       "work_ids": [],
       "performance_status": "historical_schedule_unverified",
       "date": "2023-04-28",
@@ -30,7 +47,30 @@
       "id": "2023-04-28-muse-7f5298289c5a-1",
       "production_id": "2023-04-28-muse-7f5298289c5a",
       "session_number": 1,
-      "citation_id": "cite-001"
+      "citation_id": "cite-002",
+      "time": "11:00",
+      "conductor": "홍석원",
+      "program": [
+        "G.F. Handel, “Water Music” Suite: Allegro, Alla Hornpipe",
+        "J.S. Bach, Harpsichord Concerto No.4 in A major BWV 1055",
+        "G.F. Handel, Concerto Grosso in F major op.6, No.2, HWV 320",
+        "J.S. Bach, Orchestral Suite No.3 in D major BWV 1068: Air, Overture"
+      ],
+      "gso50": {
+        "category": "기획",
+        "sequence": "180",
+        "title": "GSO 오티움 콘서트 Ⅱ\n‘Bach vs Handel’",
+        "date_raw": "2023. 4. 28.",
+        "time_raw": "11:00",
+        "venue": "국립아시아\n문화전당\n예술극장\n극장2",
+        "conductor_raw": "홍석원",
+        "performers_raw": "Hps. Arend\nGrosfeld",
+        "program_raw": "· G.F. Handel, “Water Music” Suite: Alle-\ngro, Alla Hornpipe\n· J.S. Bach, Harpsichord Concerto No.4\nin A major BWV 1055\n· G.F. Handel, Concerto Grosso in F\nmajor op.6, No.2, HWV 320\n· J.S. Bach, Orchestral Suite No.3 in D\nmajor BWV 1068: Air, Overture",
+        "page": 115,
+        "row": 6,
+        "date": "2023-04-28",
+        "source_id": "gso50-기획-180"
+      }
     }
   ]
 }

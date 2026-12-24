@@ -52,12 +52,29 @@
           "value": "공공데이터 CSV 헤더 제외 0기준 행 4743. 주최 또는 제목으로 광주시향 관련 공연 식별. 제목의 단체명·공백 일부 정리; 곡목 전체, 시각, 출연진, 실제 개최 미확인. 1일 일정 앵커.\n\nMuse 보충 F02-055 · 해당 회차 지휘자 · 구자범 · 본문: \"제248회 정기공연에서 구자범은 말러의 교향곡 1번 '거인'을 무대에 올렸다\" (보도상 공연일 4월 30일) [src-002004]\n재검토 · 4월 3일과 30일 불일치"
         }
       }
+    },
+    {
+      "id": "cite-004",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000210"
+        },
+        "venue_source": {
+          "kind": "url",
+          "source_id": "src-000210"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "공공데이터 CSV 헤더 제외 0기준 행 4743. 주최 또는 제목으로 광주시향 관련 공연 식별. 제목의 단체명·공백 일부 정리; 곡목 전체, 시각, 출연진, 실제 개최 미확인. 1일 일정 앵커.\n\nMuse 보충 F02-055 · 해당 회차 지휘자 · 구자범 · 본문: \"제248회 정기공연에서 구자범은 말러의 교향곡 1번 '거인'을 무대에 올렸다\" (보도상 공연일 4월 30일) [src-002004]\n재검토 · 4월 3일과 30일 불일치\n『전남광주통합특별시립교향악단 50년사』(2026) PDF 67쪽, 정기 249번 (표 4행) 「248회 정기연주회」 2009-04-30 19:30 광주문화예술회관 대극장\n기존 CSV 2009-04-03 「광주시향 제248회 정기연주회 말러교향곡 제1번 거인」. 단체·연도와 회차/곡목·제목 및 장소 대조 후 50년사 날짜 채택.\n지휘 구자범 / 참여·협연 표기 Vc. 조영창 / 곡목 · A. Dvořák, Cello Concerto in B minor op.104, B.191 · G. Mahler, Symphony No.1 in D major “Titan”\n인쇄 목록 전사. 실제 출연·동일인 미확정."
+        }
+      }
     }
   ],
   "concerts": [
     {
       "id": "gso-csv-4743",
-      "date": "2009-04-03",
+      "date": "2009-04-30",
       "title": "광주시향 제248회 정기연주회 말러교향곡 제1번 거인",
       "genre": "music",
       "ensemble_ids": [
@@ -68,12 +85,38 @@
       "venue_ids": [
         "gwangju-arts-center-grand"
       ],
-      "conductor": null,
-      "soloists": null,
+      "conductor": "구자범",
+      "soloists": [
+        {
+          "name": "조영창",
+          "role": "Vc.",
+          "status": "unverified"
+        }
+      ],
       "performance_status": "historical_schedule_unverified",
-      "citation_id": "cite-003",
+      "citation_id": "cite-004",
       "series": "정기연주회",
-      "series_number": "제248회"
+      "series_number": "제248회",
+      "time": "19:30",
+      "program": [
+        "A. Dvořák, Cello Concerto in B minor op.104, B.191",
+        "G. Mahler, Symphony No.1 in D major “Titan”"
+      ],
+      "gso50": {
+        "category": "정기",
+        "sequence": "249",
+        "title": "248회 정기연주회",
+        "date_raw": "2009. 4. 30.",
+        "time_raw": "19:30",
+        "venue": "광주문화예술회관\n대극장",
+        "conductor_raw": "구자범",
+        "performers_raw": "Vc. 조영창",
+        "program_raw": "· A. Dvořák, Cello Concerto in\nB minor op.104, B.191\n· G. Mahler, Symphony No.1 in\nD major “Titan”",
+        "page": 67,
+        "row": 4,
+        "date": "2009-04-30",
+        "source_id": "gso50-정기-249"
+      }
     }
   ]
 }

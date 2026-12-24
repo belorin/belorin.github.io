@@ -14,6 +14,19 @@
           "value": "Muse 제공 ZIP의 GAC 웹진 추출 기록. 독립 원문 재열람 아님. 날짜별 예정일 앵커, 전체 회차수·개별 개최 및 실제 출연 미확인. "
         }
       }
+    },
+    {
+      "id": "cite-002",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000727"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "Muse 제공 ZIP의 GAC 웹진 추출 기록. 독립 원문 재열람 아님. 날짜별 예정일 앵커, 전체 회차수·개별 개최 및 실제 출연 미확인. \n『전남광주통합특별시립교향악단 50년사』(2026) PDF 119쪽, 기획 212번 (표 5행) 「GSO 체임버 시리즈 Ⅵ ‘Fanfare’」 2025-09-26 19:30 광주 예술의전당 소극장\n지휘 - / 참여·협연 표기 Tp. 기경일, 추선호, 하민중, 김광현 Hn. 이정현, 박남미 Tb. 서용일, 이상헌, 김용환 Tba. 심재영 Perc. 이현동 / 곡목 · 고창수, 금관 팔중주 V. Ewald, Brass Quintet No.3 in D♭ major op.7 · G.P. Telemann, Concerto à 4 · V. Nelhýbel, Trio for Brass · G.F. Handel, Music for the Royal Fire- works HWV 351\n인쇄 목록 전사. 실제 출연·동일인 미확정."
+        }
+      }
     }
   ],
   "concerts": [
@@ -34,7 +47,29 @@
       "id": "2025-09-gac1861a1-1",
       "production_id": "2025-09-gac1861a1",
       "session_number": 1,
-      "citation_id": "cite-001"
+      "citation_id": "cite-002",
+      "time": "19:30",
+      "program": [
+        "고창수, 금관 팔중주 V. Ewald, Brass Quintet No.3 in D♭ major op.7",
+        "G.P. Telemann, Concerto à 4",
+        "V. Nelhýbel, Trio for Brass",
+        "G.F. Handel, Music for the Royal Fireworks HWV 351"
+      ],
+      "gso50": {
+        "category": "기획",
+        "sequence": "212",
+        "title": "GSO 체임버 시리즈 Ⅵ\n‘Fanfare’",
+        "date_raw": "2025. 9. 26.",
+        "time_raw": "19:30",
+        "venue": "광주\n예술의전당\n소극장",
+        "conductor_raw": "-",
+        "performers_raw": "Tp. 기경일, 추선호,\n하민중, 김광현\nHn. 이정현, 박남미\nTb. 서용일, 이상헌,\n김용환\nTba. 심재영\nPerc. 이현동",
+        "program_raw": "· 고창수, 금관 팔중주\nV. Ewald, Brass Quintet No.3 in D♭ major\nop.7\n· G.P. Telemann, Concerto à 4\n· V. Nelhýbel, Trio for Brass\n· G.F. Handel, Music for the Royal Fire-\nworks HWV 351",
+        "page": 119,
+        "row": 5,
+        "date": "2025-09-26",
+        "source_id": "gso50-기획-212"
+      }
     }
   ]
 }

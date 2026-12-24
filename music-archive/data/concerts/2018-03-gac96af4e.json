@@ -14,6 +14,28 @@
           "value": "Muse 제공 ZIP의 GAC 웹진 추출 기록. 독립 원문 재열람 아님. 날짜별 예정일 앵커, 전체 회차수·개별 개최 및 실제 출연 미확인. "
         }
       }
+    },
+    {
+      "id": "cite-002",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-001246"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "Muse 제공 ZIP의 GAC 웹진 추출 기록. 독립 원문 재열람 아님. 날짜별 예정일 앵커, 전체 회차수·개별 개최 및 실제 출연 미확인. \n『전남광주통합특별시립교향악단 50년사』(2026) PDF 136쪽, 수시 76번 (표 4행) 「살롱음악회 ‘쎄 시 봉’」 2018-03-24 15:00 광주문화 예술회관 소극장\n지휘 라현수 / 참여·협연 표기 노래. 박형규, 윤미소 합창. 광주시립합창단 / 곡목 · T. Jones, Delilah · G. Donizetti, “Una furtiva lagrima” from Opera “L’elisir d’amore” · V. Vavilov, “Ave Maria” · 트윈폴리오, 웨딩케이크, 백일몽 · 윤미소, 이젠 잊기로 해요 · 김광석, 너에게, 서른즈음에, 흐린 가을 · 하늘에 편지를 써 · 김세환, 사랑하는 마음보다\n인쇄 목록 전사. 실제 출연·동일인 미확정."
+        }
+      }
+    },
+    {
+      "id": "cite-003",
+      "evidence": {
+        "documentation_note": {
+          "kind": "literal",
+          "value": "『전남광주통합특별시립교향악단 50년사』(2026) PDF 136쪽, 수시 77번 (표 5행) 「살롱음악회 ‘쎄 시 봉’」 2018-03-24 19:30 광주문화 예술회관 소극장\n지휘 라현수 / 참여·협연 표기 노래. 박형규, 윤미소 합창. 광주시립합창단 / 곡목 T. Jones, Delilah · G. Donizetti, “Una furtiva lagrima” from Opera “L’elisir d’amore” · V. Vavilov, “Ave Maria” · 트윈폴리오, 웨딩케이크, 백일몽 · 윤미소, 이젠 잊기로 해요 · 김광석, 너에게, 서른즈음에, 흐린 가을 · 하늘에 편지를 써 · 김세환, 사랑하는 마음보다\n인쇄 목록 전사. 실제 출연·동일인 미확정."
+        }
+      }
     }
   ],
   "concerts": [
@@ -30,11 +52,83 @@
       ],
       "performance_status": "historical_schedule_unverified",
       "date": "2018-03-24",
-      "session_count_unknown": true,
       "id": "2018-03-gac96af4e-1",
       "production_id": "2018-03-gac96af4e",
       "session_number": 1,
-      "citation_id": "cite-001"
+      "citation_id": "cite-002",
+      "time": "15:00",
+      "conductor": "라현수",
+      "program": [
+        "T. Jones, Delilah",
+        "G. Donizetti, “Una furtiva lagrima” from Opera “L’elisir d’amore”",
+        "V. Vavilov, “Ave Maria”",
+        "트윈폴리오, 웨딩케이크, 백일몽",
+        "윤미소, 이젠 잊기로 해요",
+        "김광석, 너에게, 서른즈음에, 흐린 가을",
+        "하늘에 편지를 써",
+        "김세환, 사랑하는 마음보다"
+      ],
+      "gso50": {
+        "category": "수시",
+        "sequence": "76",
+        "title": "살롱음악회 ‘쎄 시 봉’",
+        "date_raw": "2018. 3. 24.",
+        "time_raw": "15:00",
+        "venue": "광주문화\n예술회관\n소극장",
+        "conductor_raw": "라현수",
+        "performers_raw": "노래. 박형규, 윤미소\n합창.\n광주시립합창단",
+        "program_raw": "· T. Jones, Delilah\n· G. Donizetti, “Una furtiva lagrima”\nfrom Opera “L’elisir d’amore”\n· V. Vavilov, “Ave Maria”\n· 트윈폴리오, 웨딩케이크, 백일몽\n· 윤미소, 이젠 잊기로 해요\n· 김광석, 너에게, 서른즈음에, 흐린 가을\n· 하늘에 편지를 써\n· 김세환, 사랑하는 마음보다",
+        "page": 136,
+        "row": 4,
+        "date": "2018-03-24",
+        "source_id": "gso50-수시-76"
+      }
+    },
+    {
+      "id": "2018-03-gac96af4e-s2",
+      "date": "2018-03-24",
+      "title": "살롱음악회 ‘쎄 시 봉’",
+      "genre": "music",
+      "production_id": "2018-03-gac96af4e",
+      "session_number": 2,
+      "ensemble_ids": [
+        "gso"
+      ],
+      "work_ids": [],
+      "venue_ids": [
+        "gwangju-arts-center-small"
+      ],
+      "conductor": "라현수",
+      "soloists": null,
+      "performance_status": "historical_schedule_unverified",
+      "time": "19:30",
+      "venue": "광주문화예술회관 소극장",
+      "program": [
+        "T. Jones, Delilah",
+        "G. Donizetti, “Una furtiva lagrima” from Opera “L’elisir d’amore”",
+        "V. Vavilov, “Ave Maria”",
+        "트윈폴리오, 웨딩케이크, 백일몽",
+        "윤미소, 이젠 잊기로 해요",
+        "김광석, 너에게, 서른즈음에, 흐린 가을",
+        "하늘에 편지를 써",
+        "김세환, 사랑하는 마음보다"
+      ],
+      "gso50": {
+        "category": "수시",
+        "sequence": "77",
+        "title": "살롱음악회 ‘쎄 시 봉’",
+        "date_raw": "2018. 3. 24.",
+        "time_raw": "19:30",
+        "venue": "광주문화\n예술회관\n소극장",
+        "conductor_raw": "라현수",
+        "performers_raw": "노래. 박형규, 윤미소\n합창.\n광주시립합창단",
+        "program_raw": "T. Jones, Delilah\n· G. Donizetti, “Una furtiva lagrima”\nfrom Opera “L’elisir d’amore”\n· V. Vavilov, “Ave Maria”\n· 트윈폴리오, 웨딩케이크, 백일몽\n· 윤미소, 이젠 잊기로 해요\n· 김광석, 너에게, 서른즈음에, 흐린 가을\n· 하늘에 편지를 써\n· 김세환, 사랑하는 마음보다",
+        "page": 136,
+        "row": 5,
+        "date": "2018-03-24",
+        "source_id": "gso50-수시-77"
+      },
+      "citation_id": "cite-003"
     }
   ]
 }

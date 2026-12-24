@@ -18,6 +18,23 @@
           "value": "문예연감 CSV 연번 4478. 편성·인명은 연감 기재 기준, 실제 출연·공연 시각 미확인. "
         }
       }
+    },
+    {
+      "id": "cite-002",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000219"
+        },
+        "venue_source": {
+          "kind": "url",
+          "source_id": "src-000219"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "문예연감 CSV 연번 4478. 편성·인명은 연감 기재 기준, 실제 출연·공연 시각 미확인. \n『전남광주통합특별시립교향악단 50년사』(2026) PDF 58쪽, 정기 172번 (표 2행) 「171회 정기연주회」 1999-07-10 19:00 광주문화예술회관 대극장\n지휘 김연주 / 참여·협연 표기 Perc. 손만식 Fl. 최지혜 Pf. 윤안나 / 곡목 · D. Milhaud, Concerto pour batterie et petit orchestre · J. Demersseman, 6ème Solo de Concert op.82 · L.v. Beethoven, Piano Con- certo No.4 in G major op.58 · D. Shostakovich, Symphony No.5 in D minor op.47\n인쇄 목록 전사. 실제 출연·동일인 미확정."
+        }
+      }
     }
   ],
   "concerts": [
@@ -48,9 +65,31 @@
         }
       ],
       "performance_status": "historical_schedule_unverified",
-      "citation_id": "cite-001",
+      "citation_id": "cite-002",
       "series": "정기연주회",
-      "series_number": "제171회"
+      "series_number": "제171회",
+      "time": "19:00",
+      "program": [
+        "D. Milhaud, Concerto pour batterie et petit orchestre",
+        "J. Demersseman, 6ème Solo de Concert op.82",
+        "L.v. Beethoven, Piano Concerto No.4 in G major op.58",
+        "D. Shostakovich, Symphony No.5 in D minor op.47"
+      ],
+      "gso50": {
+        "category": "정기",
+        "sequence": "172",
+        "title": "171회 정기연주회",
+        "date_raw": "1999. 7. 10.",
+        "time_raw": "19:00",
+        "venue": "광주문화예술회관\n대극장",
+        "conductor_raw": "김연주",
+        "performers_raw": "Perc. 손만식\nFl. 최지혜\nPf. 윤안나",
+        "program_raw": "· D. Milhaud, Concerto pour\nbatterie et petit orchestre\n· J. Demersseman, 6ème Solo\nde Concert op.82\n· L.v. Beethoven, Piano Con-\ncerto No.4 in G major op.58\n· D. Shostakovich, Symphony\nNo.5 in D minor op.47",
+        "page": 58,
+        "row": 2,
+        "date": "1999-07-10",
+        "source_id": "gso50-정기-172"
+      }
     }
   ]
 }

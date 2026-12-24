@@ -18,6 +18,23 @@
           "value": "공공데이터 CSV 헤더 제외 0기준 행 7472. 제목의 단체명·공백·인용부호 일부 정리. 전체 프로그램·시각·출연진·실제 개최 미확인. 1일 일정 앵커."
         }
       }
+    },
+    {
+      "id": "cite-002",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000210"
+        },
+        "venue_source": {
+          "kind": "url",
+          "source_id": "src-000210"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "공공데이터 CSV 헤더 제외 0기준 행 7472. 제목의 단체명·공백·인용부호 일부 정리. 전체 프로그램·시각·출연진·실제 개최 미확인. 1일 일정 앵커.\n『전남광주통합특별시립교향악단 50년사』(2026) PDF 80쪽, 정기 347번 (표 3행) 「347회 정기연주회 김홍재의 ‘브람스’」 2019-10-24 19:30 광주문화예술회관 대극장\n지휘 김홍재 / 참여·협연 표기 Vn. 윤소영 / 곡목 · J. Brahms, Violin Concerto in D major op.77 · J. Brahms, Symphony No.2 in D major op.73\n인쇄 목록 전사. 실제 출연·동일인 미확정."
+        }
+      }
     }
   ],
   "concerts": [
@@ -34,11 +51,38 @@
       "venue_ids": [
         "gwangju-arts-center-grand"
       ],
-      "conductor": null,
-      "soloists": null,
+      "conductor": "김홍재",
+      "soloists": [
+        {
+          "name": "윤소영",
+          "role": "Vn.",
+          "status": "unverified"
+        }
+      ],
       "performance_status": "historical_schedule_unverified",
-      "citation_id": "cite-001",
-      "series": "정기연주회"
+      "citation_id": "cite-002",
+      "series": "정기연주회",
+      "series_number": "제347회",
+      "time": "19:30",
+      "program": [
+        "J. Brahms, Violin Concerto in D major op.77",
+        "J. Brahms, Symphony No.2 in D major op.73"
+      ],
+      "gso50": {
+        "category": "정기",
+        "sequence": "347",
+        "title": "347회 정기연주회\n김홍재의 ‘브람스’",
+        "date_raw": "2019. 10. 24.",
+        "time_raw": "19:30",
+        "venue": "광주문화예술회관\n대극장",
+        "conductor_raw": "김홍재",
+        "performers_raw": "Vn. 윤소영",
+        "program_raw": "· J. Brahms, Violin Concerto in\nD major op.77\n· J. Brahms, Symphony No.2 in\nD major op.73",
+        "page": 80,
+        "row": 3,
+        "date": "2019-10-24",
+        "source_id": "gso50-정기-347"
+      }
     }
   ]
 }

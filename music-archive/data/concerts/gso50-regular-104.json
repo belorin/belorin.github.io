@@ -1,0 +1,60 @@
+{
+  "id": "gso50-regular-104",
+  "kind": "production",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "documentation_note": {
+          "kind": "literal",
+          "value": "『전남광주통합특별시립교향악단 50년사』(2026) PDF 49쪽, 정기 104번 (표 6행) 「104회 정기연주회」 1990-04-24 19:30 광주시민회관\n지휘 미상 / 참여·협연 표기 Vn. 현해은 / 곡목 미상\n인쇄 목록 전사. 실제 출연·동일인 미확정."
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "id": "gso50-regular-104-s1",
+      "date": "1990-04-24",
+      "title": "104회 정기연주회",
+      "genre": "music",
+      "production_id": "gso50-regular-104",
+      "session_number": 1,
+      "ensemble_ids": [
+        "gso"
+      ],
+      "work_ids": [],
+      "venue_ids": [
+        "gwangju-civic-hall"
+      ],
+      "conductor": null,
+      "soloists": [
+        {
+          "name": "현해은",
+          "role": "Vn.",
+          "status": "unverified"
+        }
+      ],
+      "performance_status": "historical_schedule_unverified",
+      "series_number": "제104회",
+      "time": "19:30",
+      "venue": "광주시민회관",
+      "gso50": {
+        "category": "정기",
+        "sequence": "104",
+        "title": "104회 정기연주회",
+        "date_raw": "1990. 4. 24.",
+        "time_raw": "19:30",
+        "venue": "광주시민회관",
+        "conductor_raw": "미상",
+        "performers_raw": "Vn. 현해은",
+        "program_raw": "미상",
+        "page": 49,
+        "row": 6,
+        "date": "1990-04-24",
+        "source_id": "gso50-정기-104"
+      },
+      "citation_id": "cite-001"
+    }
+  ]
+}

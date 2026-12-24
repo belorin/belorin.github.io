@@ -18,6 +18,23 @@
           "value": "공공데이터 CSV 헤더 제외 0기준 행 356. 주최 또는 제목으로 광주시향 관련 공연 식별. 제목의 단체명·공백 일부 정리; 곡목 전체, 시각, 출연진, 실제 개최 미확인. 1일 일정 앵커."
         }
       }
+    },
+    {
+      "id": "cite-002",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000210"
+        },
+        "venue_source": {
+          "kind": "url",
+          "source_id": "src-000210"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "공공데이터 CSV 헤더 제외 0기준 행 356. 주최 또는 제목으로 광주시향 관련 공연 식별. 제목의 단체명·공백 일부 정리; 곡목 전체, 시각, 출연진, 실제 개최 미확인. 1일 일정 앵커.\n『전남광주통합특별시립교향악단 50년사』(2026) PDF 91쪽, 기획 35번 (표 10행) 「10회 실내악 연주회」 1994-05-12 14:00 광주문화 예술회관\n장소 표기 차이. 정본 광주문화예술회관 소극장, 책 광주문화예술회관.\n지휘 - / 참여·협연 표기 미상 / 곡목 · L.v. Beethoven, Wind Octet in E♭ major op.103\n인쇄 목록 전사. 실제 출연·동일인 미확정."
+        }
+      }
     }
   ],
   "concerts": [
@@ -37,8 +54,27 @@
       "conductor": null,
       "soloists": null,
       "performance_status": "historical_schedule_unverified",
-      "citation_id": "cite-001",
-      "series": "실내악"
+      "citation_id": "cite-002",
+      "series": "실내악",
+      "time": "14:00",
+      "program": [
+        "L.v. Beethoven, Wind Octet in E♭ major op.103"
+      ],
+      "gso50": {
+        "category": "기획",
+        "sequence": "35",
+        "title": "10회 실내악 연주회",
+        "date_raw": "1994. 5. 12.",
+        "time_raw": "14:00",
+        "venue": "광주문화\n예술회관",
+        "conductor_raw": "-",
+        "performers_raw": "미상",
+        "program_raw": "· L.v. Beethoven, Wind Octet in E♭ major\nop.103",
+        "page": 91,
+        "row": 10,
+        "date": "1994-05-12",
+        "source_id": "gso50-기획-35"
+      }
     }
   ]
 }

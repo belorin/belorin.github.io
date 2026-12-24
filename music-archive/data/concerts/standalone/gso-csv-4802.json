@@ -35,6 +35,23 @@
           "value": "공공데이터 CSV 헤더 제외 0기준 행 4802. 주최 또는 제목으로 광주시향 관련 공연 식별. 제목의 단체명·공백 일부 정리; 곡목 전체, 시각, 출연진, 실제 개최 미확인. 1일 일정 앵커.\n\nMuse 보충 F02-054 · 해당 회차 지휘자 · 구자범 · 본문: \"제249회 정기연주회 '리하르트 슈트라우스의 밤'…구자범 상임 지휘자의 두번째 무대\" [src-002003]"
         }
       }
+    },
+    {
+      "id": "cite-003",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000210"
+        },
+        "venue_source": {
+          "kind": "url",
+          "source_id": "src-000210"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "공공데이터 CSV 헤더 제외 0기준 행 4802. 주최 또는 제목으로 광주시향 관련 공연 식별. 제목의 단체명·공백 일부 정리; 곡목 전체, 시각, 출연진, 실제 개최 미확인. 1일 일정 앵커.\n\nMuse 보충 F02-054 · 해당 회차 지휘자 · 구자범 · 본문: \"제249회 정기연주회 '리하르트 슈트라우스의 밤'…구자범 상임 지휘자의 두번째 무대\" [src-002003]\n『전남광주통합특별시립교향악단 50년사』(2026) PDF 67쪽, 정기 250번 (표 5행) 「249회 정기연주회 ‘리하르트 슈트라우스 밤’」 2009-06-24 19:30 광주문화예술회관 대극장\n지휘 구자범 / 참여·협연 표기 Sop. Eleonore Marguerre / 곡목 · R. Strauss, “Tanz der sieben Schleier” (Dance of the Seven Veils) from Opera “Salome” · R. Strauss, “Tod und Ver- klärung, op.24” · R. Strauss, Vier letzte Lieder · R. Strauss, Suite from Opera “Der Rosenkavalier, op.59”\n인쇄 목록 전사. 실제 출연·동일인 미확정."
+        }
+      }
     }
   ],
   "concerts": [
@@ -54,9 +71,31 @@
       "conductor": "구자범",
       "soloists": null,
       "performance_status": "historical_schedule_unverified",
-      "citation_id": "cite-002",
+      "citation_id": "cite-003",
       "series": "정기연주회",
-      "series_number": "제249회"
+      "series_number": "제249회",
+      "time": "19:30",
+      "program": [
+        "R. Strauss, “Tanz der sieben Schleier” (Dance of the Seven Veils) from Opera “Salome”",
+        "R. Strauss, “Tod und Verklärung, op.24”",
+        "R. Strauss, Vier letzte Lieder",
+        "R. Strauss, Suite from Opera “Der Rosenkavalier, op.59”"
+      ],
+      "gso50": {
+        "category": "정기",
+        "sequence": "250",
+        "title": "249회 정기연주회\n‘리하르트\n슈트라우스 밤’",
+        "date_raw": "2009. 6. 24.",
+        "time_raw": "19:30",
+        "venue": "광주문화예술회관\n대극장",
+        "conductor_raw": "구자범",
+        "performers_raw": "Sop. Eleonore\nMarguerre",
+        "program_raw": "· R. Strauss, “Tanz der sieben\nSchleier” (Dance of the Seven\nVeils) from Opera “Salome”\n· R. Strauss, “Tod und Ver-\nklärung, op.24”\n· R. Strauss, Vier letzte Lieder\n· R. Strauss, Suite from Opera\n“Der Rosenkavalier, op.59”",
+        "page": 67,
+        "row": 5,
+        "date": "2009-06-24",
+        "source_id": "gso50-정기-250"
+      }
     }
   ]
 }

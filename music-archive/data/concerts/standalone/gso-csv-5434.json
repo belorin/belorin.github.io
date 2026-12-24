@@ -18,6 +18,23 @@
           "value": "공공데이터 CSV 헤더 제외 0기준 행 5434. 주최 또는 제목으로 광주시향 관련 공연 식별. 제목의 단체명·공백 일부 정리; 곡목 전체, 시각, 출연진, 실제 개최 미확인. 1일 일정 앵커."
         }
       }
+    },
+    {
+      "id": "cite-002",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000210"
+        },
+        "venue_source": {
+          "kind": "url",
+          "source_id": "src-000210"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "공공데이터 CSV 헤더 제외 0기준 행 5434. 주최 또는 제목으로 광주시향 관련 공연 식별. 제목의 단체명·공백 일부 정리; 곡목 전체, 시각, 출연진, 실제 개최 미확인. 1일 일정 앵커.\n『전남광주통합특별시립교향악단 50년사』(2026) PDF 133쪽, 수시 57번 (표 3행) 「프라하의 추억」 2011-09-08 20:00 광주문화 예술회관 소극장\n장소 표기 차이. 정본 광주문화예술회관 대극장, 책 광주문화예술회관 소극장.\n지휘 지중배 / 참여·협연 표기 Cl. 임상우 / 곡목 · A. Dvořák, Overture “Carnival,” op.92 · W.A. Mozart, Clarinet Concerto in A major K.622 · A. Dvořák, Symphony No.8 in G major op.88\n인쇄 목록 전사. 실제 출연·동일인 미확정."
+        }
+      }
     }
   ],
   "concerts": [
@@ -34,10 +51,31 @@
       "venue_ids": [
         "gwangju-arts-center-grand"
       ],
-      "conductor": null,
+      "conductor": "지중배",
       "soloists": null,
       "performance_status": "historical_schedule_unverified",
-      "citation_id": "cite-001"
+      "citation_id": "cite-002",
+      "time": "20:00",
+      "program": [
+        "A. Dvořák, Overture “Carnival,” op.92",
+        "W.A. Mozart, Clarinet Concerto in A major K.622",
+        "A. Dvořák, Symphony No.8 in G major op.88"
+      ],
+      "gso50": {
+        "category": "수시",
+        "sequence": "57",
+        "title": "프라하의 추억",
+        "date_raw": "2011. 9. 8.",
+        "time_raw": "20:00",
+        "venue": "광주문화\n예술회관\n소극장",
+        "conductor_raw": "지중배",
+        "performers_raw": "Cl. 임상우",
+        "program_raw": "· A. Dvořák, Overture “Carnival,”\nop.92\n· W.A. Mozart, Clarinet Concerto in\nA major K.622\n· A. Dvořák, Symphony No.8 in G\nmajor op.88",
+        "page": 133,
+        "row": 3,
+        "date": "2011-09-08",
+        "source_id": "gso50-수시-57"
+      }
     }
   ]
 }

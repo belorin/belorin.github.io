@@ -18,6 +18,23 @@
           "value": "공공데이터 CSV 헤더 제외 0기준 행 2627. 주최 또는 제목으로 광주시향 관련 공연 식별. 제목의 단체명·공백 일부 정리; 곡목 전체, 시각, 출연진, 실제 개최 미확인. 1일 일정 앵커."
         }
       }
+    },
+    {
+      "id": "cite-002",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000210"
+        },
+        "venue_source": {
+          "kind": "url",
+          "source_id": "src-000210"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "공공데이터 CSV 헤더 제외 0기준 행 2627. 주최 또는 제목으로 광주시향 관련 공연 식별. 제목의 단체명·공백 일부 정리; 곡목 전체, 시각, 출연진, 실제 개최 미확인. 1일 일정 앵커.\n『전남광주통합특별시립교향악단 50년사』(2026) PDF 96쪽, 기획 61번 (표 4행) 「2002 청소년 협주곡 연주회(중등부)」 2002-09-27 19:30 광주문화 예술회관 대극장\n지휘 임흥규 / 참여·협연 표기 Pf. 최찬미, 고은비 Vc. 박승유 Ob. 서윤정 Vn. 박진경 / 곡목 · F. Mendelssohn, Piano Concerto No.1 in G minor op.25 · R. Schumann, Piano Concerto in A minor op.54 · A. Dvořák, Cello Concerto in B minor op.104 · V. Bellini, Oboe Concerto in E♭ major · P.I. Tchaikovsky, Violin Concerto in D major op.35\n인쇄 목록 전사. 실제 출연·동일인 미확정."
+        }
+      }
     }
   ],
   "concerts": [
@@ -34,11 +51,34 @@
       "venue_ids": [
         "gwangju-arts-center-grand"
       ],
-      "conductor": null,
+      "conductor": "임흥규",
       "soloists": null,
       "performance_status": "historical_schedule_unverified",
-      "citation_id": "cite-001",
-      "series": "정기연주회"
+      "citation_id": "cite-002",
+      "series": "정기연주회",
+      "time": "19:30",
+      "program": [
+        "F. Mendelssohn, Piano Concerto No.1 in G minor op.25",
+        "R. Schumann, Piano Concerto in A minor op.54",
+        "A. Dvořák, Cello Concerto in B minor op.104",
+        "V. Bellini, Oboe Concerto in E♭ major",
+        "P.I. Tchaikovsky, Violin Concerto in D major op.35"
+      ],
+      "gso50": {
+        "category": "기획",
+        "sequence": "61",
+        "title": "2002 청소년 협주곡\n연주회(중등부)",
+        "date_raw": "2002. 9. 27.",
+        "time_raw": "19:30",
+        "venue": "광주문화\n예술회관\n대극장",
+        "conductor_raw": "임흥규",
+        "performers_raw": "Pf. 최찬미, 고은비\nVc. 박승유\nOb. 서윤정\nVn. 박진경",
+        "program_raw": "· F. Mendelssohn, Piano Concerto No.1 in\nG minor op.25\n· R. Schumann, Piano Concerto in A\nminor op.54\n· A. Dvořák, Cello Concerto in B minor\nop.104\n· V. Bellini, Oboe Concerto in E♭ major\n· P.I. Tchaikovsky, Violin Concerto in D\nmajor op.35",
+        "page": 96,
+        "row": 4,
+        "date": "2002-09-27",
+        "source_id": "gso50-기획-61"
+      }
     }
   ]
 }

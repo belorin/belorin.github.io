@@ -18,12 +18,29 @@
           "value": "공공데이터 CSV 헤더 제외 0기준 행 6454. 제목의 단체명·공백·인용부호 일부 정리. 전체 프로그램·시각·출연진·실제 개최 미확인. 원문 기간 06-23~06-24의 시작일 앵커, 회차 수 및 공연일 별도 확인."
         }
       }
+    },
+    {
+      "id": "cite-002",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000210"
+        },
+        "venue_source": {
+          "kind": "url",
+          "source_id": "src-000210"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "공공데이터 CSV 헤더 제외 0기준 행 6454. 제목의 단체명·공백·인용부호 일부 정리. 전체 프로그램·시각·출연진·실제 개최 미확인. 원문 기간 06-23~06-24의 시작일 앵커, 회차 수 및 공연일 별도 확인.\n『전남광주통합특별시립교향악단 50년사』(2026) PDF 135쪽, 수시 67번 (표 2행) 「청소년 음악회」 2015-06-26 19:30 광주문화 예술회관 소극장\n기존 CSV 2015-06-23 「광주시향 청소년음악회」. 단체·연도와 회차/곡목·제목 및 장소 대조 후 50년사 날짜 채택.\n지휘 김영언 / 참여·협연 표기 Pf. 장유정, 조민정 / 곡목 · L.v. Beethoven, Piano Concerto No.2 in B♭ major op.19, I. Allegro con brio · F. Chopin, Piano Concerto No.1 in E minor op.11 · F. Mendelssohn, Symphony No.4 in A major “Italian,” op.90\n인쇄 목록 전사. 실제 출연·동일인 미확정."
+        }
+      }
     }
   ],
   "concerts": [
     {
       "id": "gso-csv-6454",
-      "date": "2015-06-23",
+      "date": "2015-06-26",
       "title": "광주시향 청소년음악회",
       "genre": "music",
       "ensemble_ids": [
@@ -34,11 +51,32 @@
       "venue_ids": [
         "gwangju-arts-center-small"
       ],
-      "conductor": null,
+      "conductor": "김영언",
       "soloists": null,
       "performance_status": "historical_schedule_unverified",
-      "citation_id": "cite-001",
-      "series": "청소년·협주곡"
+      "citation_id": "cite-002",
+      "series": "청소년·협주곡",
+      "time": "19:30",
+      "program": [
+        "L.v. Beethoven, Piano Concerto No.2 in B♭ major op.19, I. Allegro con brio",
+        "F. Chopin, Piano Concerto No.1 in E minor op.11",
+        "F. Mendelssohn, Symphony No.4 in A major “Italian,” op.90"
+      ],
+      "gso50": {
+        "category": "수시",
+        "sequence": "67",
+        "title": "청소년 음악회",
+        "date_raw": "2015. 6. 26.",
+        "time_raw": "19:30",
+        "venue": "광주문화\n예술회관\n소극장",
+        "conductor_raw": "김영언",
+        "performers_raw": "Pf. 장유정, 조민정",
+        "program_raw": "· L.v. Beethoven, Piano Concerto\nNo.2 in B♭ major op.19, I. Allegro\ncon brio\n· F. Chopin, Piano Concerto No.1 in\nE minor op.11\n· F. Mendelssohn, Symphony No.4\nin A major “Italian,” op.90",
+        "page": 135,
+        "row": 2,
+        "date": "2015-06-26",
+        "source_id": "gso50-수시-67"
+      }
     }
   ]
 }

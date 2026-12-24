@@ -1,0 +1,70 @@
+{
+  "id": "gso50-regular-75",
+  "kind": "production",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "documentation_note": {
+          "kind": "literal",
+          "value": "『전남광주통합특별시립교향악단 50년사』(2026) PDF 46쪽, 정기 75번 (표 3행) 「75회 정기연주회」 1986-09-25 20:00 광주시민회관\n지휘 이용일 / 참여·협연 표기 Vc. 심윤숙 Pf. 김연교 / 곡목 · L.v. Beethoven, Piano Con- certo No.5 in E♭ major op.73 “Emperor” · F. Liszt, Symphonic Poem “Les Préludes” · A. Dvořák, Cello Concerto in B minor op.104\n인쇄 목록 전사. 실제 출연·동일인 미확정."
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "id": "gso50-regular-75-s1",
+      "date": "1986-09-25",
+      "title": "75회 정기연주회",
+      "genre": "music",
+      "production_id": "gso50-regular-75",
+      "session_number": 1,
+      "ensemble_ids": [
+        "gso"
+      ],
+      "work_ids": [],
+      "venue_ids": [
+        "gwangju-civic-hall"
+      ],
+      "conductor": "이용일",
+      "soloists": [
+        {
+          "name": "심윤숙",
+          "role": "Vc.",
+          "status": "unverified"
+        },
+        {
+          "name": "김연교",
+          "role": "Pf.",
+          "status": "unverified"
+        }
+      ],
+      "performance_status": "historical_schedule_unverified",
+      "series_number": "제75회",
+      "time": "20:00",
+      "venue": "광주시민회관",
+      "program": [
+        "L.v. Beethoven, Piano Concerto No.5 in E♭ major op.73 “Emperor”",
+        "F. Liszt, Symphonic Poem “Les Préludes”",
+        "A. Dvořák, Cello Concerto in B minor op.104"
+      ],
+      "gso50": {
+        "category": "정기",
+        "sequence": "75",
+        "title": "75회 정기연주회",
+        "date_raw": "1986. 9. 25.",
+        "time_raw": "20:00",
+        "venue": "광주시민회관",
+        "conductor_raw": "이용일",
+        "performers_raw": "Vc. 심윤숙\nPf. 김연교",
+        "program_raw": "· L.v. Beethoven, Piano Con-\ncerto No.5 in E♭ major op.73\n“Emperor”\n· F. Liszt, Symphonic Poem\n“Les Préludes”\n· A. Dvořák, Cello Concerto in\nB minor op.104",
+        "page": 46,
+        "row": 3,
+        "date": "1986-09-25",
+        "source_id": "gso50-정기-75"
+      },
+      "citation_id": "cite-001"
+    }
+  ]
+}

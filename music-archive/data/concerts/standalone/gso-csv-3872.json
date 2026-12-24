@@ -18,6 +18,23 @@
           "value": "공공데이터 CSV 헤더 제외 0기준 행 3872. 주최 또는 제목으로 광주시향 관련 공연 식별. 제목의 단체명·공백 일부 정리; 곡목 전체, 시각, 출연진, 실제 개최 미확인. 1일 일정 앵커."
         }
       }
+    },
+    {
+      "id": "cite-002",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000210"
+        },
+        "venue_source": {
+          "kind": "url",
+          "source_id": "src-000210"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "공공데이터 CSV 헤더 제외 0기준 행 3872. 주최 또는 제목으로 광주시향 관련 공연 식별. 제목의 단체명·공백 일부 정리; 곡목 전체, 시각, 출연진, 실제 개최 미확인. 1일 일정 앵커.\n『전남광주통합특별시립교향악단 50년사』(2026) PDF 64쪽, 정기 226번 (표 3행) 「225회 정기연주회 ‘베토벤 교향곡 제5번 운명’」 2006-04-28 19:30 광주문화예술회관 대극장\n지휘 이동호 / 참여·협연 표기 Fl. 최은정 / 곡목 · L.v. Beethoven, Overture to “Egmont, op.84” · J. Ibert, Concerto for Flute and Orchestra · L.v. Beethoven, Sympho- ny No.5 in C minor op.67 “Schicksal” (“Fate”)\n인쇄 목록 전사. 실제 출연·동일인 미확정."
+        }
+      }
     }
   ],
   "concerts": [
@@ -34,11 +51,39 @@
       "venue_ids": [
         "gwangju-arts-center-grand"
       ],
-      "conductor": null,
-      "soloists": null,
+      "conductor": "이동호",
+      "soloists": [
+        {
+          "name": "최은정",
+          "role": "Fl.",
+          "status": "unverified"
+        }
+      ],
       "performance_status": "historical_schedule_unverified",
-      "citation_id": "cite-001",
-      "series": "정기연주회"
+      "citation_id": "cite-002",
+      "series": "정기연주회",
+      "series_number": "제225회",
+      "time": "19:30",
+      "program": [
+        "L.v. Beethoven, Overture to “Egmont, op.84”",
+        "J. Ibert, Concerto for Flute and Orchestra",
+        "L.v. Beethoven, Symphony No.5 in C minor op.67 “Schicksal” (“Fate”)"
+      ],
+      "gso50": {
+        "category": "정기",
+        "sequence": "226",
+        "title": "225회 정기연주회\n‘베토벤 교향곡\n제5번 운명’",
+        "date_raw": "2006. 4. 28.",
+        "time_raw": "19:30",
+        "venue": "광주문화예술회관\n대극장",
+        "conductor_raw": "이동호",
+        "performers_raw": "Fl. 최은정",
+        "program_raw": "· L.v. Beethoven, Overture to\n“Egmont, op.84”\n· J. Ibert, Concerto for Flute\nand Orchestra\n· L.v. Beethoven, Sympho-\nny No.5 in C minor op.67\n“Schicksal” (“Fate”)",
+        "page": 64,
+        "row": 3,
+        "date": "2006-04-28",
+        "source_id": "gso50-정기-226"
+      }
     }
   ]
 }

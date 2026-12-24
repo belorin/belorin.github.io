@@ -35,13 +35,30 @@
           "value": "공공데이터 CSV 헤더 제외 0기준 행 6445. 제목의 단체명·공백·인용부호 일부 정리. 전체 프로그램·시각·출연진·실제 개최 미확인. 1일 일정 앵커. 원문 3024회 오기 후보, 정규 번호 미부여.\n\nMuse 보충 F02-037 · 해당 회차 지휘자 · 상충: 이현세(기준일 불일치) · 기사 본문 '12일…상임지휘자 이현세의 지휘로…러시아 음악기행'; 공식 아카이브 기간은 2015-06-12로 기준일 2015-05-05와 다르고 '제3024회'는 회차 오기 가능성이 있음 [src-001992]"
         }
       }
+    },
+    {
+      "id": "cite-003",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000210"
+        },
+        "venue_source": {
+          "kind": "url",
+          "source_id": "src-000210"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "공공데이터 CSV 헤더 제외 0기준 행 6445. 제목의 단체명·공백·인용부호 일부 정리. 전체 프로그램·시각·출연진·실제 개최 미확인. 1일 일정 앵커. 원문 3024회 오기 후보, 정규 번호 미부여.\n\nMuse 보충 F02-037 · 해당 회차 지휘자 · 상충: 이현세(기준일 불일치) · 기사 본문 '12일…상임지휘자 이현세의 지휘로…러시아 음악기행'; 공식 아카이브 기간은 2015-06-12로 기준일 2015-05-05와 다르고 '제3024회'는 회차 오기 가능성이 있음 [src-001992]\n『전남광주통합특별시립교향악단 50년사』(2026) PDF 74쪽, 정기 304번 (표 7행) 「304회 정기연주회 ‘러시아 음악기행’」 2015-06-12 19:30 광주문화예술회관 대극장\n기존 CSV 2015-05-05 「광주시향 제3024회 정기연주회 러시아 음악기행」. 단체·연도와 회차/곡목·제목 및 장소 대조 후 50년사 날짜 채택.\n기존 표기 「광주시향 제3024회 정기연주회 러시아 음악기행」 . 해당 일정의 50년사 회차 우선.\n지휘 이현세 / 참여·협연 표기 Vn. 신지아 / 곡목 · M. Mussorgsky, Night on Bald Mountain · P.I. Tchaikovsky, Violin Con- certo in D major op.35 · D. Shostakovich, Symphony No.6 in B minor op.54\n인쇄 목록 전사. 실제 출연·동일인 미확정."
+        }
+      }
     }
   ],
   "concerts": [
     {
       "id": "gso-csv-6445",
-      "date": "2015-05-05",
-      "title": "광주시향 제3024회 정기연주회 러시아 음악기행",
+      "date": "2015-06-12",
+      "title": "광주시향 304회 정기연주회 ‘러시아 음악기행’",
       "genre": "music",
       "ensemble_ids": [
         "gso"
@@ -51,11 +68,39 @@
       "venue_ids": [
         "gwangju-arts-center-grand"
       ],
-      "conductor": null,
-      "soloists": null,
+      "conductor": "이현세",
+      "soloists": [
+        {
+          "name": "신지아",
+          "role": "Vn.",
+          "status": "unverified"
+        }
+      ],
       "performance_status": "historical_schedule_unverified",
-      "citation_id": "cite-002",
-      "series": "정기연주회"
+      "citation_id": "cite-003",
+      "series": "정기연주회",
+      "series_number": "제304회",
+      "time": "19:30",
+      "program": [
+        "M. Mussorgsky, Night on Bald Mountain",
+        "P.I. Tchaikovsky, Violin Concerto in D major op.35",
+        "D. Shostakovich, Symphony No.6 in B minor op.54"
+      ],
+      "gso50": {
+        "category": "정기",
+        "sequence": "304",
+        "title": "304회 정기연주회\n‘러시아 음악기행’",
+        "date_raw": "2015. 6. 12.",
+        "time_raw": "19:30",
+        "venue": "광주문화예술회관\n대극장",
+        "conductor_raw": "이현세",
+        "performers_raw": "Vn. 신지아",
+        "program_raw": "· M. Mussorgsky, Night on\nBald Mountain\n· P.I. Tchaikovsky, Violin Con-\ncerto in D major op.35\n· D. Shostakovich, Symphony\nNo.6 in B minor op.54",
+        "page": 74,
+        "row": 7,
+        "date": "2015-06-12",
+        "source_id": "gso50-정기-304"
+      }
     }
   ]
 }

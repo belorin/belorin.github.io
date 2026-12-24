@@ -1,0 +1,65 @@
+{
+  "id": "gso50-regular-78",
+  "kind": "production",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "documentation_note": {
+          "kind": "literal",
+          "value": "『전남광주통합특별시립교향악단 50년사』(2026) PDF 46쪽, 정기 78번 (표 6행) 「78회 정기연주회」 1986-11-27 19:00 광주시민회관\n지휘 금노상 / 참여·협연 표기 Pf. 전미영 / 곡목 · A. Dvořák, Symphony No.8 in G major op.88 · C.M. Weber, Overture to “Oberon” · W.A. Mozart, Piano Concerto No.20 in D minor K.466\n인쇄 목록 전사. 실제 출연·동일인 미확정."
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "id": "gso50-regular-78-s1",
+      "date": "1986-11-27",
+      "title": "78회 정기연주회",
+      "genre": "music",
+      "production_id": "gso50-regular-78",
+      "session_number": 1,
+      "ensemble_ids": [
+        "gso"
+      ],
+      "work_ids": [],
+      "venue_ids": [
+        "gwangju-civic-hall"
+      ],
+      "conductor": "금노상",
+      "soloists": [
+        {
+          "name": "전미영",
+          "role": "Pf.",
+          "status": "unverified"
+        }
+      ],
+      "performance_status": "historical_schedule_unverified",
+      "series_number": "제78회",
+      "time": "19:00",
+      "venue": "광주시민회관",
+      "program": [
+        "A. Dvořák, Symphony No.8 in G major op.88",
+        "C.M. Weber, Overture to “Oberon”",
+        "W.A. Mozart, Piano Concerto No.20 in D minor K.466"
+      ],
+      "gso50": {
+        "category": "정기",
+        "sequence": "78",
+        "title": "78회 정기연주회",
+        "date_raw": "1986. 11. 27.",
+        "time_raw": "19:00",
+        "venue": "광주시민회관",
+        "conductor_raw": "금노상",
+        "performers_raw": "Pf. 전미영",
+        "program_raw": "· A. Dvořák, Symphony No.8 in\nG major op.88\n· C.M. Weber, Overture to\n“Oberon”\n· W.A. Mozart, Piano Concerto\nNo.20 in D minor K.466",
+        "page": 46,
+        "row": 6,
+        "date": "1986-11-27",
+        "source_id": "gso50-정기-78"
+      },
+      "citation_id": "cite-001"
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "id": "gso50-regular-112",
+  "kind": "production",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "documentation_note": {
+          "kind": "literal",
+          "value": "『전남광주통합특별시립교향악단 50년사』(2026) PDF 50쪽, 정기 112번 (표 3행) 「112회 정기연주회」 1991-03-29 14:00 광주시민회관\n지휘 이용일 / 참여·협연 표기 Pf. 이태은 / 곡목 미상\n인쇄 목록 전사. 실제 출연·동일인 미확정."
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "id": "gso50-regular-112-s1",
+      "date": "1991-03-29",
+      "title": "112회 정기연주회",
+      "genre": "music",
+      "production_id": "gso50-regular-112",
+      "session_number": 1,
+      "ensemble_ids": [
+        "gso"
+      ],
+      "work_ids": [],
+      "venue_ids": [
+        "gwangju-civic-hall"
+      ],
+      "conductor": "이용일",
+      "soloists": [
+        {
+          "name": "이태은",
+          "role": "Pf.",
+          "status": "unverified"
+        }
+      ],
+      "performance_status": "historical_schedule_unverified",
+      "series_number": "제112회",
+      "time": "14:00",
+      "venue": "광주시민회관",
+      "gso50": {
+        "category": "정기",
+        "sequence": "112",
+        "title": "112회 정기연주회",
+        "date_raw": "1991. 3. 29.",
+        "time_raw": "14:00",
+        "venue": "광주시민회관",
+        "conductor_raw": "이용일",
+        "performers_raw": "Pf. 이태은",
+        "program_raw": "미상",
+        "page": 50,
+        "row": 3,
+        "date": "1991-03-29",
+        "source_id": "gso50-정기-112"
+      },
+      "citation_id": "cite-001"
+    }
+  ]
+}

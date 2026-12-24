@@ -18,6 +18,23 @@
           "value": "공공데이터 CSV 헤더 제외 0기준 행 5657. 주최 또는 제목으로 광주시향 관련 공연 식별. 제목의 단체명·공백 일부 정리; 곡목 전체, 시각, 출연진, 실제 개최 미확인. 1일 일정 앵커."
         }
       }
+    },
+    {
+      "id": "cite-002",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000210"
+        },
+        "venue_source": {
+          "kind": "url",
+          "source_id": "src-000210"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "공공데이터 CSV 헤더 제외 0기준 행 5657. 주최 또는 제목으로 광주시향 관련 공연 식별. 제목의 단체명·공백 일부 정리; 곡목 전체, 시각, 출연진, 실제 개최 미확인. 1일 일정 앵커.\n『전남광주통합특별시립교향악단 50년사』(2026) PDF 104쪽, 기획 102번 (표 6행) 「Classical Series Ⅱ ‘디스커버리 모차르트’」 2012-05-25 19:30 광주문화 예술회관 소극장\n지휘 임흥규 / 참여·협연 표기 Ob. 이미성 / 곡목 · W.A. Mozart, Overture to Opera “Die Entführung aus dem Serail,” K.384 · W.A. Mozart, Oboe Concerto in C major K.314 (K.285d) · W.A. Mozart, Symphony No.41 in C major K.551 “Jupiter”\n인쇄 목록 전사. 실제 출연·동일인 미확정."
+        }
+      }
     }
   ],
   "concerts": [
@@ -34,10 +51,31 @@
       "venue_ids": [
         "gwangju-arts-center-small"
       ],
-      "conductor": null,
+      "conductor": "임흥규",
       "soloists": null,
       "performance_status": "historical_schedule_unverified",
-      "citation_id": "cite-001"
+      "citation_id": "cite-002",
+      "time": "19:30",
+      "program": [
+        "W.A. Mozart, Overture to Opera “Die Entführung aus dem Serail,” K.384",
+        "W.A. Mozart, Oboe Concerto in C major K.314 (K.285d)",
+        "W.A. Mozart, Symphony No.41 in C major K.551 “Jupiter”"
+      ],
+      "gso50": {
+        "category": "기획",
+        "sequence": "102",
+        "title": "Classical Series Ⅱ\n‘디스커버리 모차르트’",
+        "date_raw": "2012. 5. 25.",
+        "time_raw": "19:30",
+        "venue": "광주문화\n예술회관\n소극장",
+        "conductor_raw": "임흥규",
+        "performers_raw": "Ob. 이미성",
+        "program_raw": "· W.A. Mozart, Overture to Opera “Die\nEntführung aus dem Serail,” K.384\n· W.A. Mozart, Oboe Concerto in C major\nK.314 (K.285d)\n· W.A. Mozart, Symphony No.41 in C\nmajor K.551 “Jupiter”",
+        "page": 104,
+        "row": 6,
+        "date": "2012-05-25",
+        "source_id": "gso50-기획-102"
+      }
     }
   ]
 }

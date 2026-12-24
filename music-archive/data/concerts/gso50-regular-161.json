@@ -1,0 +1,106 @@
+{
+  "id": "gso50-regular-161",
+  "kind": "production",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "documentation_note": {
+          "kind": "literal",
+          "value": "『전남광주통합특별시립교향악단 50년사』(2026) PDF 56쪽, 정기 161번 (표 4행) 「161회 정기연주회」 1997-12-13 17:00 광주문화예술회관 대극장\n지휘 임평룡 / 참여·협연 표기 연주. 광주시립교향악단 무용. 광주시립무용단 / 곡목 · P.I. Tchaikovsky, The Nut- cracker Suite op.71a\n인쇄 목록 전사. 실제 출연·동일인 미확정."
+        }
+      }
+    },
+    {
+      "id": "cite-002",
+      "evidence": {
+        "documentation_note": {
+          "kind": "literal",
+          "value": "『전남광주통합특별시립교향악단 50년사』(2026) PDF 56쪽, 정기 162번 (표 5행) 「161회 정기연주회」 1997-12-14 17:00 광주문화예술회관 대극장\n지휘 - / 참여·협연 표기 연주. 광주시립교향악단 무용. 광주시립무용단 / 곡목 · P.I. Tchaikovsky, The Nut- cracker Suite op.71a\n인쇄 목록 전사. 실제 출연·동일인 미확정."
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "id": "gso50-regular-161-s1",
+      "date": "1997-12-13",
+      "title": "161회 정기연주회",
+      "genre": "music",
+      "production_id": "gso50-regular-161",
+      "session_number": 1,
+      "ensemble_ids": [
+        "gso"
+      ],
+      "work_ids": [],
+      "venue_ids": [
+        "gwangju-arts-center-grand"
+      ],
+      "conductor": "임평룡",
+      "soloists": null,
+      "performance_status": "historical_schedule_unverified",
+      "series_number": "제161회",
+      "time": "17:00",
+      "venue": "광주문화예술회관 대극장",
+      "program": [
+        "P.I. Tchaikovsky, The Nutcracker Suite op.71a"
+      ],
+      "gso50": {
+        "category": "정기",
+        "sequence": "161",
+        "title": "161회 정기연주회",
+        "date_raw": "1997. 12. 13.",
+        "time_raw": "17:00",
+        "venue": "광주문화예술회관\n대극장",
+        "conductor_raw": "임평룡",
+        "performers_raw": "연주.\n광주시립교향악단\n무용.\n광주시립무용단",
+        "program_raw": "· P.I. Tchaikovsky, The Nut-\ncracker Suite op.71a",
+        "page": 56,
+        "row": 4,
+        "date": "1997-12-13",
+        "source_id": "gso50-정기-161"
+      },
+      "citation_id": "cite-001"
+    },
+    {
+      "id": "gso50-regular-161-s2",
+      "date": "1997-12-14",
+      "title": "161회 정기연주회",
+      "genre": "music",
+      "production_id": "gso50-regular-161",
+      "session_number": 2,
+      "ensemble_ids": [
+        "gso"
+      ],
+      "work_ids": [],
+      "venue_ids": [
+        "gwangju-arts-center-grand"
+      ],
+      "conductor": null,
+      "soloists": null,
+      "performance_status": "historical_schedule_unverified",
+      "series_number": "제161회",
+      "time": "17:00",
+      "venue": "광주문화예술회관 대극장",
+      "program": [
+        "P.I. Tchaikovsky, The Nutcracker Suite op.71a"
+      ],
+      "gso50": {
+        "category": "정기",
+        "sequence": "162",
+        "title": "161회 정기연주회",
+        "date_raw": "1997. 12. 14.",
+        "time_raw": "17:00",
+        "venue": "광주문화예술회관\n대극장",
+        "conductor_raw": "-",
+        "performers_raw": "연주.\n광주시립교향악단\n무용.\n광주시립무용단",
+        "program_raw": "· P.I. Tchaikovsky, The Nut-\ncracker Suite op.71a",
+        "page": 56,
+        "row": 5,
+        "date": "1997-12-14",
+        "source_id": "gso50-정기-162"
+      },
+      "citation_id": "cite-002"
+    }
+  ]
+}

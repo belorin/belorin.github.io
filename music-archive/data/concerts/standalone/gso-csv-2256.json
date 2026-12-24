@@ -22,6 +22,27 @@
           "source_id": "src-000219"
         }
       }
+    },
+    {
+      "id": "cite-002",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000210"
+        },
+        "venue_source": {
+          "kind": "url",
+          "source_id": "src-000210"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "공공데이터 CSV 헤더 제외 0기준 행 2256. 주최 또는 제목으로 광주시향 관련 공연 식별. 제목의 단체명·공백 일부 정리; 곡목 전체, 시각, 출연진, 실제 개최 미확인. 1일 일정 앵커. 문예연감 CSV 연번 22582과 날짜·공연명·단체 대조. 지휘·협연은 연감 기재, 실제 출연 미확인. \n『전남광주통합특별시립교향악단 50년사』(2026) PDF 60쪽, 정기 188번 (표 1행) 「187회 정기연주회 차이코프스키 교향곡 제6번」 2001-06-29 19:30 광주문화예술회관 대극장\n지휘 금노상 / 참여·협연 표기 Pf. 강지연 / 곡목 · L.v. Beethoven, Overture to “Egmont”, op.84 · L.v. Beethoven, Piano Con- certo No.5 in E♭ major op.73, “Emperor” · P.I. Tchaikovsky, Symphony No.6 in B minor op.74, “Pathé- tique”\n인쇄 목록 전사. 실제 출연·동일인 미확정."
+        },
+        "ensemble_source": {
+          "kind": "url",
+          "source_id": "src-000219"
+        }
+      }
     }
   ],
   "concerts": [
@@ -38,12 +59,39 @@
       "venue_ids": [
         "gwangju-arts-center-grand"
       ],
-      "conductor": null,
-      "soloists": null,
+      "conductor": "금노상",
+      "soloists": [
+        {
+          "name": "강지연",
+          "role": "Pf.",
+          "status": "unverified"
+        }
+      ],
       "performance_status": "historical_schedule_unverified",
-      "citation_id": "cite-001",
+      "citation_id": "cite-002",
       "series": "정기연주회",
-      "series_number": "제187회"
+      "series_number": "제187회",
+      "time": "19:30",
+      "program": [
+        "L.v. Beethoven, Overture to “Egmont”, op.84",
+        "L.v. Beethoven, Piano Concerto No.5 in E♭ major op.73, “Emperor”",
+        "P.I. Tchaikovsky, Symphony No.6 in B minor op.74, “Pathétique”"
+      ],
+      "gso50": {
+        "category": "정기",
+        "sequence": "188",
+        "title": "187회 정기연주회\n차이코프스키 교향곡\n제6번",
+        "date_raw": "2001. 6. 29.",
+        "time_raw": "19:30",
+        "venue": "광주문화예술회관\n대극장",
+        "conductor_raw": "금노상",
+        "performers_raw": "Pf. 강지연",
+        "program_raw": "· L.v. Beethoven, Overture to\n“Egmont”, op.84\n· L.v. Beethoven, Piano Con-\ncerto No.5 in E♭ major op.73,\n“Emperor”\n· P.I. Tchaikovsky, Symphony\nNo.6 in B minor op.74, “Pathé-\ntique”",
+        "page": 60,
+        "row": 1,
+        "date": "2001-06-29",
+        "source_id": "gso50-정기-188"
+      }
     }
   ]
 }

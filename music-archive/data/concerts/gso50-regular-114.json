@@ -1,0 +1,65 @@
+{
+  "id": "gso50-regular-114",
+  "kind": "production",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "documentation_note": {
+          "kind": "literal",
+          "value": "『전남광주통합특별시립교향악단 50년사』(2026) PDF 50쪽, 정기 114번 (표 5행) 「114회 정기연주회 ‘UN 가입경축’」 1991-09-17 14:00 광주시민회관\n지휘 금노상 / 참여·협연 표기 Fl. 김연주 Hp. 김진옥 / 곡목 미상\n인쇄 목록 전사. 실제 출연·동일인 미확정."
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "id": "gso50-regular-114-s1",
+      "date": "1991-09-17",
+      "title": "114회 정기연주회 ‘UN 가입경축’",
+      "genre": "music",
+      "production_id": "gso50-regular-114",
+      "session_number": 1,
+      "ensemble_ids": [
+        "gso"
+      ],
+      "work_ids": [],
+      "venue_ids": [
+        "gwangju-civic-hall"
+      ],
+      "conductor": "금노상",
+      "soloists": [
+        {
+          "name": "김연주",
+          "role": "Fl.",
+          "status": "unverified"
+        },
+        {
+          "name": "김진옥",
+          "role": "Hp.",
+          "status": "unverified"
+        }
+      ],
+      "performance_status": "historical_schedule_unverified",
+      "series_number": "제114회",
+      "time": "14:00",
+      "venue": "광주시민회관",
+      "gso50": {
+        "category": "정기",
+        "sequence": "114",
+        "title": "114회 정기연주회\n‘UN 가입경축’",
+        "date_raw": "1991. 9. 17.",
+        "time_raw": "14:00",
+        "venue": "광주시민회관",
+        "conductor_raw": "금노상",
+        "performers_raw": "Fl. 김연주\nHp. 김진옥",
+        "program_raw": "미상",
+        "page": 50,
+        "row": 5,
+        "date": "1991-09-17",
+        "source_id": "gso50-정기-114"
+      },
+      "citation_id": "cite-001"
+    }
+  ]
+}

@@ -18,6 +18,23 @@
           "value": "공공데이터 CSV 헤더 제외 0기준 행 780. 주최 또는 제목으로 광주시향 관련 공연 식별. 제목의 단체명·공백 일부 정리; 곡목 전체, 시각, 출연진, 실제 개최 미확인. 1일 일정 앵커."
         }
       }
+    },
+    {
+      "id": "cite-002",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000210"
+        },
+        "venue_source": {
+          "kind": "url",
+          "source_id": "src-000210"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "공공데이터 CSV 헤더 제외 0기준 행 780. 주최 또는 제목으로 광주시향 관련 공연 식별. 제목의 단체명·공백 일부 정리; 곡목 전체, 시각, 출연진, 실제 개최 미확인. 1일 일정 앵커.\n『전남광주통합특별시립교향악단 50년사』(2026) PDF 53쪽, 정기 146번 (표 6행) 「146회 정기연주회 ‘95 송년음악회’」 1995-12-15 19:00 광주문화예술회관 대극장\n지휘 Nikolay Dyadyura / 참여·협연 표기 - / 곡목 · P. McCartney, “Ob-La-Di, Ob-La-Da” · J. Ibert, Trois Pièces Brèves (Three Short Pieces) · P. Hindemith, Kleine Kam- mermusik für fünf Bläser op.24 No.2 · J.S. Bach, “Jesu, Joy of Man’s Desiring” · A. Lloyd Webber, “Memory” from the musical “Cats” · Traditional, “Christmas Carol Song Medley” (Arr. H.Q. Lim)\n인쇄 목록 전사. 실제 출연·동일인 미확정."
+        }
+      }
     }
   ],
   "concerts": [
@@ -34,12 +51,36 @@
       "venue_ids": [
         "gwangju-arts-center-grand"
       ],
-      "conductor": null,
+      "conductor": "Nikolay Dyadyura",
       "soloists": null,
       "performance_status": "historical_schedule_unverified",
-      "citation_id": "cite-001",
+      "citation_id": "cite-002",
       "series": "정기연주회",
-      "series_number": "제146회"
+      "series_number": "제146회",
+      "time": "19:00",
+      "program": [
+        "P. McCartney, “Ob-La-Di, Ob-La-Da”",
+        "J. Ibert, Trois Pièces Brèves (Three Short Pieces)",
+        "P. Hindemith, Kleine Kammermusik für fünf Bläser op.24 No.2",
+        "J.S. Bach, “Jesu, Joy of Man’s Desiring”",
+        "A. Lloyd Webber, “Memory” from the musical “Cats”",
+        "Traditional, “Christmas Carol Song Medley” (Arr. H.Q. Lim)"
+      ],
+      "gso50": {
+        "category": "정기",
+        "sequence": "146",
+        "title": "146회 정기연주회\n‘95 송년음악회’",
+        "date_raw": "1995. 12. 15.",
+        "time_raw": "19:00",
+        "venue": "광주문화예술회관\n대극장",
+        "conductor_raw": "Nikolay\nDyadyura",
+        "performers_raw": "-",
+        "program_raw": "· P. McCartney, “Ob-La-Di,\nOb-La-Da”\n· J. Ibert, Trois Pièces Brèves\n(Three Short Pieces)\n· P. Hindemith, Kleine Kam-\nmermusik für fünf Bläser op.24\nNo.2\n· J.S. Bach, “Jesu, Joy of Man’s\nDesiring”\n· A. Lloyd Webber, “Memory”\nfrom the musical “Cats”\n· Traditional, “Christmas Carol\nSong Medley” (Arr. H.Q. Lim)",
+        "page": 53,
+        "row": 6,
+        "date": "1995-12-15",
+        "source_id": "gso50-정기-146"
+      }
     }
   ]
 }

@@ -22,6 +22,27 @@
           "source_id": "src-000219"
         }
       }
+    },
+    {
+      "id": "cite-002",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000210"
+        },
+        "venue_source": {
+          "kind": "url",
+          "source_id": "src-000210"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "공공데이터 CSV 헤더 제외 0기준 행 3674. 주최 또는 제목으로 광주시향 관련 공연 식별. 제목의 단체명·공백 일부 정리; 곡목 전체, 시각, 출연진, 실제 개최 미확인. 1일 일정 앵커. 문예연감 CSV 연번 59447 대조. 지휘·협연 및 부분 곡목은 연감 기재, 실제 출연 미확인. 뮤지컬·드라마곡 모음, 내 안의 그대, 너에게로 또다시 등.\n『전남광주통합특별시립교향악단 50년사』(2026) PDF 99쪽, 기획 75번 (표 2행) 「10회 팝스콘서트 ‘서영은이 노래하는 가을 발라드’」 2005-10-01 19:00 광주문화 예술회관 대극장\n지휘 임흥규 / 참여·협연 표기 Vn. 이창훈 가수. 서영은 / 곡목 · C.M. Schönberg, Miss Saigon Selection (Arr. C. Custer) · 가요 메들리 허공, 사랑하기 때문에, 슬픈 인 연, 제주도 푸른밤, J에게 (Arr. 서광태) · Cinema Fantasia (Compilation of themes from “Out of Africa”, “Schindler’s List”, “Scent of a Woman”, and “Cinema Paradiso”) (Arr. 서광태) · 명작드라마 모음곡, 처음부터 끝까지, 오나라, When I Dream, I Owe You (Arr. 서광태)\n인쇄 목록 전사. 실제 출연·동일인 미확정."
+        },
+        "ensemble_source": {
+          "kind": "url",
+          "source_id": "src-000219"
+        }
+      }
     }
   ],
   "concerts": [
@@ -38,7 +59,7 @@
       "venue_ids": [
         "gwangju-arts-center-grand"
       ],
-      "conductor": null,
+      "conductor": "임흥규",
       "soloists": [
         {
           "name": "서영은",
@@ -47,8 +68,30 @@
         }
       ],
       "performance_status": "historical_schedule_unverified",
-      "citation_id": "cite-001",
-      "series": "팝스콘서트"
+      "citation_id": "cite-002",
+      "series": "팝스콘서트",
+      "time": "19:00",
+      "program": [
+        "C.M. Schönberg, Miss Saigon Selection (Arr. C. Custer)",
+        "가요 메들리 허공, 사랑하기 때문에, 슬픈 인 연, 제주도 푸른밤, J에게 (Arr. 서광태)",
+        "Cinema Fantasia (Compilation of themes from “Out of Africa”, “Schindler’s List”, “Scent of a Woman”, and “Cinema Paradiso”) (Arr. 서광태)",
+        "명작드라마 모음곡, 처음부터 끝까지, 오나라, When I Dream, I Owe You (Arr. 서광태)"
+      ],
+      "gso50": {
+        "category": "기획",
+        "sequence": "75",
+        "title": "10회 팝스콘서트\n‘서영은이 노래하는\n가을 발라드’",
+        "date_raw": "2005. 10. 1.",
+        "time_raw": "19:00",
+        "venue": "광주문화\n예술회관\n대극장",
+        "conductor_raw": "임흥규",
+        "performers_raw": "Vn. 이창훈\n가수. 서영은",
+        "program_raw": "· C.M. Schönberg, Miss Saigon Selection\n(Arr. C. Custer)\n· 가요 메들리 허공, 사랑하기 때문에, 슬픈 인\n연, 제주도 푸른밤, J에게 (Arr. 서광태)\n· Cinema Fantasia (Compilation of\nthemes from “Out of Africa”, “Schindler’s\nList”, “Scent of a Woman”, and “Cinema\nParadiso”) (Arr. 서광태)\n· 명작드라마 모음곡, 처음부터 끝까지, 오나라,\nWhen I Dream, I Owe You (Arr. 서광태)",
+        "page": 99,
+        "row": 2,
+        "date": "2005-10-01",
+        "source_id": "gso50-기획-75"
+      }
     }
   ]
 }

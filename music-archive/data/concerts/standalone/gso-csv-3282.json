@@ -18,6 +18,23 @@
           "value": "공공데이터 CSV 헤더 제외 0기준 행 3282. 주최 또는 제목으로 광주시향 관련 공연 식별. 제목의 단체명·공백 일부 정리; 곡목 전체, 시각, 출연진, 실제 개최 미확인. 1일 일정 앵커."
         }
       }
+    },
+    {
+      "id": "cite-002",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000210"
+        },
+        "venue_source": {
+          "kind": "url",
+          "source_id": "src-000210"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "공공데이터 CSV 헤더 제외 0기준 행 3282. 주최 또는 제목으로 광주시향 관련 공연 식별. 제목의 단체명·공백 일부 정리; 곡목 전체, 시각, 출연진, 실제 개최 미확인. 1일 일정 앵커.\n『전남광주통합특별시립교향악단 50년사』(2026) PDF 127쪽, 수시 39번 (표 3행) 「오페라 갈라콘서트」 2004-09-04 19:30 광주문화 예술회관 대극장\n지휘 임흥규 / 참여·협연 표기 Sop. 박하영 M.Sop. 임선아 Ten. 김지운 Bar. 이준 / 곡목 · W.A. Mozart, Overture to “Così fan tutte, K.588” · W.A. Mozart, “Se vuol ballare” from “Le nozze di Figaro, K.492” · G. Bizet, “Seguidilla” from “Car- men” · J. Massenet, “Pourquoi me réveil- ler?” from “Werther” G. Rossini, Overture to “Guillaume Tell” (“William Tell”) · W.A. Mozart, “Come scoglio” from “Così fan tutte, K.588” · G. Verdi, “Libiamo ne’ lieti calici” from “La traviata” · 김동진, 가고파\n인쇄 목록 전사. 실제 출연·동일인 미확정."
+        }
+      }
     }
   ],
   "concerts": [
@@ -34,10 +51,35 @@
       "venue_ids": [
         "gwangju-arts-center-grand"
       ],
-      "conductor": null,
+      "conductor": "임흥규",
       "soloists": null,
       "performance_status": "historical_schedule_unverified",
-      "citation_id": "cite-001"
+      "citation_id": "cite-002",
+      "time": "19:30",
+      "program": [
+        "W.A. Mozart, Overture to “Così fan tutte, K.588”",
+        "W.A. Mozart, “Se vuol ballare” from “Le nozze di Figaro, K.492”",
+        "G. Bizet, “Seguidilla” from “Carmen”",
+        "J. Massenet, “Pourquoi me réveiller?” from “Werther” G. Rossini, Overture to “Guillaume Tell” (“William Tell”)",
+        "W.A. Mozart, “Come scoglio” from “Così fan tutte, K.588”",
+        "G. Verdi, “Libiamo ne’ lieti calici” from “La traviata”",
+        "김동진, 가고파"
+      ],
+      "gso50": {
+        "category": "수시",
+        "sequence": "39",
+        "title": "오페라 갈라콘서트",
+        "date_raw": "2004. 9. 4.",
+        "time_raw": "19:30",
+        "venue": "광주문화\n예술회관\n대극장",
+        "conductor_raw": "임흥규",
+        "performers_raw": "Sop. 박하영\nM.Sop. 임선아\nTen. 김지운\nBar. 이준",
+        "program_raw": "· W.A. Mozart, Overture to “Così\nfan tutte, K.588”\n· W.A. Mozart, “Se vuol ballare”\nfrom “Le nozze di Figaro, K.492”\n· G. Bizet, “Seguidilla” from “Car-\nmen”\n· J. Massenet, “Pourquoi me réveil-\nler?” from “Werther”\nG. Rossini, Overture to “Guillaume\nTell” (“William Tell”)\n· W.A. Mozart, “Come scoglio” from\n“Così fan tutte, K.588”\n· G. Verdi, “Libiamo ne’ lieti calici”\nfrom “La traviata”\n· 김동진, 가고파",
+        "page": 127,
+        "row": 3,
+        "date": "2004-09-04",
+        "source_id": "gso50-수시-39"
+      }
     }
   ]
 }

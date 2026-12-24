@@ -35,6 +35,40 @@
           "value": "공공데이터 CSV 헤더 제외 0기준 행 7961. 제목의 단체명·공백·인용부호 일부 정리. 전체 프로그램·시각·출연진·실제 개최 미확인. 1일 일정 앵커. 동일 제목·공연장·연속 일자 편성은 동일 제작 후보로 묶되 일자별 실제 횟수 미확인."
         }
       }
+    },
+    {
+      "id": "cite-003",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000210"
+        },
+        "venue_source": {
+          "kind": "url",
+          "source_id": "src-000210"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "공공데이터 CSV 헤더 제외 0기준 행 7960. 제목의 단체명·공백·인용부호 일부 정리. 전체 프로그램·시각·출연진·실제 개최 미확인. 1일 일정 앵커. 동일 제목·공연장·연속 일자 편성은 동일 제작 후보로 묶되 일자별 실제 횟수 미확인.\n『전남광주통합특별시립교향악단 50년사』(2026) PDF 81쪽, 정기 361번 (표 8행) 「361회 정기연주회 ‘타임머신’」 2022-02-18 19:30 광주문화예술회관 소극장\n지휘 홍석원 / 참여·협연 표기 Rec. 권민석 / 곡목 · W.A. Mozart, Symphony No.40 in G minor K.550 · A. Vivaldi, Concerto for Sopranino Recorder in C major RV 443 · I. Stravinsky, “Pulcinella” Suite\n인쇄 목록 전사. 실제 출연·동일인 미확정."
+        }
+      }
+    },
+    {
+      "id": "cite-004",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000210"
+        },
+        "venue_source": {
+          "kind": "url",
+          "source_id": "src-000210"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "공공데이터 CSV 헤더 제외 0기준 행 7961. 제목의 단체명·공백·인용부호 일부 정리. 전체 프로그램·시각·출연진·실제 개최 미확인. 1일 일정 앵커. 동일 제목·공연장·연속 일자 편성은 동일 제작 후보로 묶되 일자별 실제 횟수 미확인.\n『전남광주통합특별시립교향악단 50년사』(2026) PDF 81쪽, 정기 362번 (표 9행) 「361회 정기연주회 ‘타임머신’」 2022-02-19 16:00 광주문화예술회관 소극장\n지휘 홍석원 / 참여·협연 표기 Rec. 권민석 / 곡목 · W.A. Mozart, Symphony No.40 in G minor K.550 · A. Vivaldi, Concerto for Sopranino Recorder in C major RV 443 · I. Stravinsky, “Pulcinella” Suite\n인쇄 목록 전사. 실제 출연·동일인 미확정."
+        }
+      }
     }
   ],
   "concerts": [
@@ -51,14 +85,35 @@
       "venue_ids": [
         "gwangju-arts-center-small"
       ],
-      "conductor": null,
+      "conductor": "홍석원",
       "soloists": null,
       "performance_status": "historical_schedule_unverified",
-      "citation_id": "cite-001",
+      "citation_id": "cite-003",
       "production_id": "gso-csv-7960",
       "session_number": 1,
       "series": "정기연주회",
-      "series_number": "제361회"
+      "series_number": "제361회",
+      "time": "19:30",
+      "program": [
+        "W.A. Mozart, Symphony No.40 in G minor K.550",
+        "A. Vivaldi, Concerto for Sopranino Recorder in C major RV 443",
+        "I. Stravinsky, “Pulcinella” Suite"
+      ],
+      "gso50": {
+        "category": "정기",
+        "sequence": "361",
+        "title": "361회 정기연주회\n‘타임머신’",
+        "date_raw": "2022. 2. 18.",
+        "time_raw": "19:30",
+        "venue": "광주문화예술회관\n소극장",
+        "conductor_raw": "홍석원",
+        "performers_raw": "Rec. 권민석",
+        "program_raw": "· W.A. Mozart, Symphony No.40\nin G minor K.550\n· A. Vivaldi, Concerto for\nSopranino Recorder in C major\nRV 443\n· I. Stravinsky, “Pulcinella” Suite",
+        "page": 81,
+        "row": 8,
+        "date": "2022-02-18",
+        "source_id": "gso50-정기-361"
+      }
     },
     {
       "id": "gso-csv-7961-session",
@@ -73,14 +128,35 @@
       "venue_ids": [
         "gwangju-arts-center-small"
       ],
-      "conductor": null,
+      "conductor": "홍석원",
       "soloists": null,
       "performance_status": "historical_schedule_unverified",
-      "citation_id": "cite-002",
+      "citation_id": "cite-004",
       "production_id": "gso-csv-7960",
       "session_number": 2,
       "series": "정기연주회",
-      "series_number": "제361회"
+      "series_number": "제361회",
+      "time": "16:00",
+      "program": [
+        "W.A. Mozart, Symphony No.40 in G minor K.550",
+        "A. Vivaldi, Concerto for Sopranino Recorder in C major RV 443",
+        "I. Stravinsky, “Pulcinella” Suite"
+      ],
+      "gso50": {
+        "category": "정기",
+        "sequence": "362",
+        "title": "361회 정기연주회\n‘타임머신’",
+        "date_raw": "2022. 2. 19.",
+        "time_raw": "16:00",
+        "venue": "광주문화예술회관\n소극장",
+        "conductor_raw": "홍석원",
+        "performers_raw": "Rec. 권민석",
+        "program_raw": "· W.A. Mozart, Symphony No.40\nin G minor K.550\n· A. Vivaldi, Concerto for\nSopranino Recorder in C major\nRV 443\n· I. Stravinsky, “Pulcinella” Suite",
+        "page": 81,
+        "row": 9,
+        "date": "2022-02-19",
+        "source_id": "gso50-정기-362"
+      }
     }
   ]
 }

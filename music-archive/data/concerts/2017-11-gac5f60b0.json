@@ -14,6 +14,19 @@
           "value": "Muse 제공 ZIP의 GAC 웹진 추출 기록. 독립 원문 재열람 아님. 날짜별 예정일 앵커, 전체 회차수·개별 개최 및 실제 출연 미확인. "
         }
       }
+    },
+    {
+      "id": "cite-002",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000750"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "Muse 제공 ZIP의 GAC 웹진 추출 기록. 독립 원문 재열람 아님. 날짜별 예정일 앵커, 전체 회차수·개별 개최 및 실제 출연 미확인. \n『전남광주통합특별시립교향악단 50년사』(2026) PDF 77쪽, 정기 329번 (표 7행) 「329회 정기연주회 ‘운명의 경계’」 2017-11-24 19:30 전남대학교 민주 마루\n지휘 김홍재 / 참여·협연 표기 Vn. 이성주 / 곡목 · G. Verdi, Overture to Opera “La forza del destino” · J. Sibelius, Violin Concerto in D minor op.47 · J. Brahms, Symphony No.1 in C minor op.68\n인쇄 목록 전사. 실제 출연·동일인 미확정."
+        }
+      }
     }
   ],
   "concerts": [
@@ -34,7 +47,37 @@
       "id": "2017-11-gac5f60b0-1",
       "production_id": "2017-11-gac5f60b0",
       "session_number": 1,
-      "citation_id": "cite-001"
+      "citation_id": "cite-002",
+      "series_number": "제329회",
+      "time": "19:30",
+      "conductor": "김홍재",
+      "soloists": [
+        {
+          "name": "이성주",
+          "role": "Vn.",
+          "status": "unverified"
+        }
+      ],
+      "program": [
+        "G. Verdi, Overture to Opera “La forza del destino”",
+        "J. Sibelius, Violin Concerto in D minor op.47",
+        "J. Brahms, Symphony No.1 in C minor op.68"
+      ],
+      "gso50": {
+        "category": "정기",
+        "sequence": "329",
+        "title": "329회 정기연주회\n‘운명의 경계’",
+        "date_raw": "2017. 11. 24.",
+        "time_raw": "19:30",
+        "venue": "전남대학교 민주\n마루",
+        "conductor_raw": "김홍재",
+        "performers_raw": "Vn. 이성주",
+        "program_raw": "· G. Verdi, Overture to Opera\n“La forza del destino”\n· J. Sibelius, Violin Concerto in\nD minor op.47\n· J. Brahms, Symphony No.1 in\nC minor op.68",
+        "page": 77,
+        "row": 7,
+        "date": "2017-11-24",
+        "source_id": "gso50-정기-329"
+      }
     }
   ]
 }

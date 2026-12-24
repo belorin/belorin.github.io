@@ -1,0 +1,102 @@
+{
+  "id": "gso50-joint-81",
+  "kind": "production",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "documentation_note": {
+          "kind": "literal",
+          "value": "『전남광주통합특별시립교향악단 50년사』(2026) PDF 165쪽, 초청·협업 81번 (표 2행) 「한·일 친선 연주회」 2007-12-23 14:00 이시카와현 음악당\n지휘 Matsuo Ohura / 참여·협연 표기 Sop. 國光ともこ M.Sop. 向野由美子 Ten. 倉石 真 Bar. 清水宏樹 합창. 이시카와현 합창협회 / 곡목 · L.v. Beethoven, Missa Solemnis in D major op.123\n인쇄 목록 전사. 실제 출연·동일인 미확정."
+        }
+      }
+    },
+    {
+      "id": "cite-002",
+      "evidence": {
+        "documentation_note": {
+          "kind": "literal",
+          "value": "『전남광주통합특별시립교향악단 50년사』(2026) PDF 165쪽, 초청·협업 82번 (표 3행) 「한·일 친선 연주회」 2007-12-24 14:00 이시카와현 음악당\n지휘 금노상 / 참여·협연 표기 Pf. 정자영 / 곡목 · J. Sibelius, “Finlandia” op.26 · F. Liszt, Piano Concerto No.2 in A major S.125 · P.I. Tchaikovsky, Symphony No.5 in E minor op.64\n인쇄 목록 전사. 실제 출연·동일인 미확정."
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "id": "gso50-joint-81-s1",
+      "date": "2007-12-23",
+      "title": "한·일 친선 연주회",
+      "genre": "music",
+      "production_id": "gso50-joint-81",
+      "session_number": 1,
+      "ensemble_ids": [
+        "gso"
+      ],
+      "work_ids": [],
+      "venue_ids": [],
+      "conductor": "Matsuo Ohura",
+      "soloists": null,
+      "performance_status": "historical_schedule_unverified",
+      "time": "14:00",
+      "venue": "이시카와현 음악당",
+      "program": [
+        "L.v. Beethoven, Missa Solemnis in D major op.123"
+      ],
+      "gso50": {
+        "category": "초청·협업",
+        "sequence": "81",
+        "title": "한·일 친선 연주회",
+        "date_raw": "2007. 12. 23.",
+        "time_raw": "14:00",
+        "venue": "이시카와현\n음악당",
+        "conductor_raw": "Matsuo\nOhura",
+        "performers_raw": "Sop. 國光ともこ\nM.Sop.\n向野由美子\nTen. 倉石 真\nBar. 清水宏樹\n합창. 이시카와현\n합창협회",
+        "program_raw": "· L.v. Beethoven, Missa Solemnis in D\nmajor op.123",
+        "page": 165,
+        "row": 2,
+        "date": "2007-12-23",
+        "source_id": "gso50-초청·협업-81"
+      },
+      "citation_id": "cite-001"
+    },
+    {
+      "id": "gso50-joint-81-s2",
+      "date": "2007-12-24",
+      "title": "한·일 친선 연주회",
+      "genre": "music",
+      "production_id": "gso50-joint-81",
+      "session_number": 2,
+      "ensemble_ids": [
+        "gso"
+      ],
+      "work_ids": [],
+      "venue_ids": [],
+      "conductor": "금노상",
+      "soloists": null,
+      "performance_status": "historical_schedule_unverified",
+      "time": "14:00",
+      "venue": "이시카와현 음악당",
+      "program": [
+        "J. Sibelius, “Finlandia” op.26",
+        "F. Liszt, Piano Concerto No.2 in A major S.125",
+        "P.I. Tchaikovsky, Symphony No.5 in E minor op.64"
+      ],
+      "gso50": {
+        "category": "초청·협업",
+        "sequence": "82",
+        "title": "한·일 친선 연주회",
+        "date_raw": "2007. 12. 24.",
+        "time_raw": "14:00",
+        "venue": "이시카와현\n음악당",
+        "conductor_raw": "금노상",
+        "performers_raw": "Pf. 정자영",
+        "program_raw": "· J. Sibelius, “Finlandia” op.26\n· F. Liszt, Piano Concerto No.2 in A\nmajor S.125\n· P.I. Tchaikovsky, Symphony No.5 in\nE minor op.64",
+        "page": 165,
+        "row": 3,
+        "date": "2007-12-24",
+        "source_id": "gso50-초청·협업-82"
+      },
+      "citation_id": "cite-002"
+    }
+  ]
+}

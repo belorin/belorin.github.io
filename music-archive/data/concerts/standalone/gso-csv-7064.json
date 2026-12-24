@@ -18,6 +18,23 @@
           "value": "공공데이터 CSV 헤더 제외 0기준 행 7064. 제목의 단체명·공백·인용부호 일부 정리. 전체 프로그램·시각·출연진·실제 개최 미확인. 1일 일정 앵커."
         }
       }
+    },
+    {
+      "id": "cite-002",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000210"
+        },
+        "venue_source": {
+          "kind": "url",
+          "source_id": "src-000210"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "공공데이터 CSV 헤더 제외 0기준 행 7064. 제목의 단체명·공백·인용부호 일부 정리. 전체 프로그램·시각·출연진·실제 개최 미확인. 1일 일정 앵커.\n『전남광주통합특별시립교향악단 50년사』(2026) PDF 78쪽, 정기 330번 (표 1행) 「330회 정기연주회 ‘2017 송년음악회’」 2017-12-19 19:30 광주문화예술회관 대극장\n지휘 김홍재 / 참여·협연 표기 성악. 하석배, 강혜정 / 곡목 · E. Chabrier, España, rapsodie pour orchestre · G. Bizet, Suites from Opéra “Carmen” · 최영섭, 그리운 금강산 · F. Lehár, “Meine Lippen, sie küssen so heiß” from Musical Comedy “Giuditta” · 김효근, 눈 · F. Lehár, “Dein ist mein gan- zes Herz” from Operetta “Das Land des Lächelns” · M. de Falla, “The Three-Cor- nered Hat,” Suite No.2\n인쇄 목록 전사. 실제 출연·동일인 미확정."
+        }
+      }
     }
   ],
   "concerts": [
@@ -34,10 +51,36 @@
       "venue_ids": [
         "gwangju-arts-center-grand"
       ],
-      "conductor": null,
+      "conductor": "김홍재",
       "soloists": null,
       "performance_status": "historical_schedule_unverified",
-      "citation_id": "cite-001"
+      "citation_id": "cite-002",
+      "series_number": "제330회",
+      "time": "19:30",
+      "program": [
+        "E. Chabrier, España, rapsodie pour orchestre",
+        "G. Bizet, Suites from Opéra “Carmen”",
+        "최영섭, 그리운 금강산",
+        "F. Lehár, “Meine Lippen, sie küssen so heiß” from Musical Comedy “Giuditta”",
+        "김효근, 눈",
+        "F. Lehár, “Dein ist mein ganzes Herz” from Operetta “Das Land des Lächelns”",
+        "M. de Falla, “The Three-Cornered Hat,” Suite No.2"
+      ],
+      "gso50": {
+        "category": "정기",
+        "sequence": "330",
+        "title": "330회 정기연주회\n‘2017 송년음악회’",
+        "date_raw": "2017. 12. 19.",
+        "time_raw": "19:30",
+        "venue": "광주문화예술회관\n대극장",
+        "conductor_raw": "김홍재",
+        "performers_raw": "성악. 하석배, 강혜정",
+        "program_raw": "· E. Chabrier, España, rapsodie\npour orchestre\n· G. Bizet, Suites from Opéra\n“Carmen”\n· 최영섭, 그리운 금강산\n· F. Lehár, “Meine Lippen, sie\nküssen so heiß” from Musical\nComedy “Giuditta”\n· 김효근, 눈\n· F. Lehár, “Dein ist mein gan-\nzes Herz” from Operetta “Das\nLand des Lächelns”\n· M. de Falla, “The Three-Cor-\nnered Hat,” Suite No.2",
+        "page": 78,
+        "row": 1,
+        "date": "2017-12-19",
+        "source_id": "gso50-정기-330"
+      }
     }
   ]
 }

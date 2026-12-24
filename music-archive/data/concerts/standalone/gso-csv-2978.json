@@ -18,12 +18,29 @@
           "value": "공공데이터 CSV 헤더 제외 0기준 행 2978. 주최 또는 제목으로 광주시향 관련 공연 식별. 제목의 단체명·공백 일부 정리; 곡목 전체, 시각, 출연진, 실제 개최 미확인. 1일 일정 앵커."
         }
       }
+    },
+    {
+      "id": "cite-002",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000210"
+        },
+        "venue_source": {
+          "kind": "url",
+          "source_id": "src-000210"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "공공데이터 CSV 헤더 제외 0기준 행 2978. 주최 또는 제목으로 광주시향 관련 공연 식별. 제목의 단체명·공백 일부 정리; 곡목 전체, 시각, 출연진, 실제 개최 미확인. 1일 일정 앵커.\n『전남광주통합특별시립교향악단 50년사』(2026) PDF 97쪽, 기획 66번 (표 4행) 「청소년 협주곡 연주회 (중등부)」 2003-10-10 19:30 광주문화 예술회관 대극장\n기존 CSV 2003-10-01 「광주시향 청소년협주곡」. 단체·연도와 회차/곡목·제목 및 장소 대조 후 50년사 날짜 채택.\n지휘 임흥규 / 참여·협연 표기 Vc. 김누리 Vn. 홍의정 Cl. 양수연 Pf. 이진현 Tp. 최문규 / 곡목 · J. Haydn, Cello Concerto No.1 in C major Hob. VIIb:1 · C. Stamitz, Concerto for Clarinet No.3 in E♭ major · J.N. Hummel, Concerto for Trumpet in E♭ major WoO 1 · M. Bruch, Violin Concerto No.1 in G minor op.26 · E. Grieg, Piano Concerto in A minor op.16\n인쇄 목록 전사. 실제 출연·동일인 미확정."
+        }
+      }
     }
   ],
   "concerts": [
     {
       "id": "gso-csv-2978",
-      "date": "2003-10-01",
+      "date": "2003-10-10",
       "title": "광주시향 청소년협주곡",
       "genre": "music",
       "ensemble_ids": [
@@ -34,11 +51,34 @@
       "venue_ids": [
         "gwangju-arts-center-grand"
       ],
-      "conductor": null,
+      "conductor": "임흥규",
       "soloists": null,
       "performance_status": "historical_schedule_unverified",
-      "citation_id": "cite-001",
-      "series": "청소년·협주곡"
+      "citation_id": "cite-002",
+      "series": "청소년·협주곡",
+      "time": "19:30",
+      "program": [
+        "J. Haydn, Cello Concerto No.1 in C major Hob. VIIb:1",
+        "C. Stamitz, Concerto for Clarinet No.3 in E♭ major",
+        "J.N. Hummel, Concerto for Trumpet in E♭ major WoO 1",
+        "M. Bruch, Violin Concerto No.1 in G minor op.26",
+        "E. Grieg, Piano Concerto in A minor op.16"
+      ],
+      "gso50": {
+        "category": "기획",
+        "sequence": "66",
+        "title": "청소년 협주곡 연주회\n(중등부)",
+        "date_raw": "2003. 10. 10.",
+        "time_raw": "19:30",
+        "venue": "광주문화\n예술회관\n대극장",
+        "conductor_raw": "임흥규",
+        "performers_raw": "Vc. 김누리\nVn. 홍의정\nCl. 양수연\nPf. 이진현\nTp. 최문규",
+        "program_raw": "· J. Haydn, Cello Concerto No.1 in C\nmajor Hob. VIIb:1\n· C. Stamitz, Concerto for Clarinet No.3\nin E♭ major\n· J.N. Hummel, Concerto for Trumpet in\nE♭ major WoO 1\n· M. Bruch, Violin Concerto No.1 in G\nminor op.26\n· E. Grieg, Piano Concerto in A minor\nop.16",
+        "page": 97,
+        "row": 4,
+        "date": "2003-10-10",
+        "source_id": "gso50-기획-66"
+      }
     }
   ]
 }

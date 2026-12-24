@@ -1,0 +1,65 @@
+{
+  "id": "gso50-regular-1",
+  "kind": "production",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "documentation_note": {
+          "kind": "literal",
+          "value": "『전남광주통합특별시립교향악단 50년사』(2026) PDF 37쪽, 정기 1번 (표 1행) 「1회 정기연주회」 1977-04-13 19:30 광주시민회관\n지휘 Hanni Hen- ning / 참여·협연 표기 Vn. 김명주 / 곡목 · L.v. Beethoven, Symphony No.5 in C minor op.67 “Fate” · L.v. Beethoven, Overture “Leonore” No.3, op.72a · W.A. Mozart, Violin Con- certo No.5 in A major K.219 “Turkish”\n인쇄 목록 전사. 실제 출연·동일인 미확정."
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "id": "gso50-regular-1-s1",
+      "date": "1977-04-13",
+      "title": "1회 정기연주회",
+      "genre": "music",
+      "production_id": "gso50-regular-1",
+      "session_number": 1,
+      "ensemble_ids": [
+        "gso"
+      ],
+      "work_ids": [],
+      "venue_ids": [
+        "gwangju-civic-hall"
+      ],
+      "conductor": "Hanni Henning",
+      "soloists": [
+        {
+          "name": "김명주",
+          "role": "Vn.",
+          "status": "unverified"
+        }
+      ],
+      "performance_status": "historical_schedule_unverified",
+      "series_number": "제1회",
+      "time": "19:30",
+      "venue": "광주시민회관",
+      "program": [
+        "L.v. Beethoven, Symphony No.5 in C minor op.67 “Fate”",
+        "L.v. Beethoven, Overture “Leonore” No.3, op.72a",
+        "W.A. Mozart, Violin Concerto No.5 in A major K.219 “Turkish”"
+      ],
+      "gso50": {
+        "category": "정기",
+        "sequence": "1",
+        "title": "1회 정기연주회",
+        "date_raw": "1977. 4. 13.",
+        "time_raw": "19:30",
+        "venue": "광주시민회관",
+        "conductor_raw": "Hanni Hen-\nning",
+        "performers_raw": "Vn. 김명주",
+        "program_raw": "· L.v. Beethoven, Symphony\nNo.5 in C minor op.67 “Fate”\n· L.v. Beethoven, Overture\n“Leonore” No.3, op.72a\n· W.A. Mozart, Violin Con-\ncerto No.5 in A major K.219\n“Turkish”",
+        "page": 37,
+        "row": 1,
+        "date": "1977-04-13",
+        "source_id": "gso50-정기-1"
+      },
+      "citation_id": "cite-001"
+    }
+  ]
+}

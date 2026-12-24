@@ -1,0 +1,104 @@
+{
+  "id": "gso50-joint-76",
+  "kind": "production",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "documentation_note": {
+          "kind": "literal",
+          "value": "『전남광주통합특별시립교향악단 50년사』(2026) PDF 164쪽, 초청·협업 76번 (표 6행) 「광주시립무용단 공연 ‘서동요’」 2006-11-10 19:00 광주문화 예술회관 대극장\n지휘 금노상 / 참여·협연 표기 무용. 광주시립무용단 연주. 광주시립교향악단 / 곡목 · 서동요\n인쇄 목록 전사. 실제 출연·동일인 미확정."
+        }
+      }
+    },
+    {
+      "id": "cite-002",
+      "evidence": {
+        "documentation_note": {
+          "kind": "literal",
+          "value": "『전남광주통합특별시립교향악단 50년사』(2026) PDF 164쪽, 초청·협업 77번 (표 7행) 「광주시립무용단 공연 ‘서동요’」 2006-11-11 17:30 광주문화 예술회관 대극장\n지휘 금노상 / 참여·협연 표기 무용. 광주시립무용단 연주. 광주시립교향악단 / 곡목 · 서동요\n인쇄 목록 전사. 실제 출연·동일인 미확정."
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "id": "gso50-joint-76-s1",
+      "date": "2006-11-10",
+      "title": "광주시립무용단 공연 ‘서동요’",
+      "genre": "ballet",
+      "production_id": "gso50-joint-76",
+      "session_number": 1,
+      "ensemble_ids": [
+        "gso"
+      ],
+      "work_ids": [],
+      "venue_ids": [
+        "gwangju-arts-center-grand"
+      ],
+      "conductor": "금노상",
+      "soloists": null,
+      "performance_status": "historical_schedule_unverified",
+      "time": "19:00",
+      "venue": "광주문화예술회관 대극장",
+      "program": [
+        "서동요"
+      ],
+      "gso50": {
+        "category": "초청·협업",
+        "sequence": "76",
+        "title": "광주시립무용단 공연\n‘서동요’",
+        "date_raw": "2006. 11. 10.",
+        "time_raw": "19:00",
+        "venue": "광주문화\n예술회관 대극장",
+        "conductor_raw": "금노상",
+        "performers_raw": "무용.\n광주시립무용단\n연주.\n광주시립교향악단",
+        "program_raw": "· 서동요",
+        "page": 164,
+        "row": 6,
+        "date": "2006-11-10",
+        "source_id": "gso50-초청·협업-76"
+      },
+      "citation_id": "cite-001"
+    },
+    {
+      "id": "gso50-joint-76-s2",
+      "date": "2006-11-11",
+      "title": "광주시립무용단 공연 ‘서동요’",
+      "genre": "ballet",
+      "production_id": "gso50-joint-76",
+      "session_number": 2,
+      "ensemble_ids": [
+        "gso"
+      ],
+      "work_ids": [],
+      "venue_ids": [
+        "gwangju-arts-center-grand"
+      ],
+      "conductor": "금노상",
+      "soloists": null,
+      "performance_status": "historical_schedule_unverified",
+      "time": "17:30",
+      "venue": "광주문화예술회관 대극장",
+      "program": [
+        "서동요"
+      ],
+      "gso50": {
+        "category": "초청·협업",
+        "sequence": "77",
+        "title": "광주시립무용단 공연\n‘서동요’",
+        "date_raw": "2006. 11. 11.",
+        "time_raw": "17:30",
+        "venue": "광주문화\n예술회관 대극장",
+        "conductor_raw": "금노상",
+        "performers_raw": "무용.\n광주시립무용단\n연주.\n광주시립교향악단",
+        "program_raw": "· 서동요",
+        "page": 164,
+        "row": 7,
+        "date": "2006-11-11",
+        "source_id": "gso50-초청·협업-77"
+      },
+      "citation_id": "cite-002"
+    }
+  ]
+}

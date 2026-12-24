@@ -18,6 +18,23 @@
           "value": "공공데이터 CSV 헤더 제외 0기준 행 8445. 제목의 단체명·공백·인용부호 일부 정리. 전체 프로그램·시각·출연진·실제 개최 미확인. 1일 일정 앵커."
         }
       }
+    },
+    {
+      "id": "cite-002",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000210"
+        },
+        "venue_source": {
+          "kind": "url",
+          "source_id": "src-000210"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "공공데이터 CSV 헤더 제외 0기준 행 8445. 제목의 단체명·공백·인용부호 일부 정리. 전체 프로그램·시각·출연진·실제 개최 미확인. 1일 일정 앵커.\n『전남광주통합특별시립교향악단 50년사』(2026) PDF 118쪽, 기획 199번 (표 1행) 「GSO 체임버 시리즈 Ⅶ」 2024-12-05 19:30 광주 예술의전당 소극장\n지휘 - / 참여·협연 표기 Vn. 강다영, 김소연 Va. 조수영 Vc. 나유빈 Cl. 곽지헌 Pf. 김동준 / 곡목 · J. Brahms, Clarinet Quintet in B minor op.115 · A. Dvořák, Piano Quintet No.2 in A major op.81\n인쇄 목록 전사. 실제 출연·동일인 미확정."
+        }
+      }
     }
   ],
   "concerts": [
@@ -37,8 +54,28 @@
       "conductor": null,
       "soloists": null,
       "performance_status": "historical_schedule_unverified",
-      "citation_id": "cite-001",
-      "series": "실내악"
+      "citation_id": "cite-002",
+      "series": "실내악",
+      "time": "19:30",
+      "program": [
+        "J. Brahms, Clarinet Quintet in B minor op.115",
+        "A. Dvořák, Piano Quintet No.2 in A major op.81"
+      ],
+      "gso50": {
+        "category": "기획",
+        "sequence": "199",
+        "title": "GSO 체임버 시리즈 Ⅶ",
+        "date_raw": "2024. 12. 5.",
+        "time_raw": "19:30",
+        "venue": "광주\n예술의전당\n소극장",
+        "conductor_raw": "-",
+        "performers_raw": "Vn. 강다영, 김소연\nVa. 조수영\nVc. 나유빈\nCl. 곽지헌\nPf. 김동준",
+        "program_raw": "· J. Brahms, Clarinet Quintet in B minor\nop.115\n· A. Dvořák, Piano Quintet No.2 in A major\nop.81",
+        "page": 118,
+        "row": 1,
+        "date": "2024-12-05",
+        "source_id": "gso50-기획-199"
+      }
     }
   ]
 }

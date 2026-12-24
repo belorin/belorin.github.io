@@ -18,6 +18,23 @@
           "value": "공공데이터 CSV 헤더 제외 0기준 행 8345. 제목의 단체명·공백·인용부호 일부 정리. 전체 프로그램·시각·출연진·실제 개최 미확인. 1일 일정 앵커."
         }
       }
+    },
+    {
+      "id": "cite-002",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000210"
+        },
+        "venue_source": {
+          "kind": "url",
+          "source_id": "src-000210"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "공공데이터 CSV 헤더 제외 0기준 행 8345. 제목의 단체명·공백·인용부호 일부 정리. 전체 프로그램·시각·출연진·실제 개최 미확인. 1일 일정 앵커.\n『전남광주통합특별시립교향악단 50년사』(2026) PDF 117쪽, 기획 194번 (표 3행) 「GSO 오티움 콘서트 II ‘Early Romantic’」 2024-06-14 11:00 광주 예술의전당 소극장\n지휘 김영언 / 참여·협연 표기 Pf. 김희재 / 곡목 · C.M. Weber, “Der Freischütz” (“The Freeshooter”) Overture, op.77, J.277 · F. Liszt, Piano Concerto No.2 in A major S.125 · F. Mendelssohn, “Auf Flügeln des Gesanges” (“On Wings of Song”), op.34, No.2 · H. Berlioz, “Le Carnaval Romain” (“Ro- man Carnival”) Overture, op.9\n인쇄 목록 전사. 실제 출연·동일인 미확정."
+        }
+      }
     }
   ],
   "concerts": [
@@ -34,11 +51,33 @@
       "venue_ids": [
         "gwangju-arts-center-small"
       ],
-      "conductor": null,
+      "conductor": "김영언",
       "soloists": null,
       "performance_status": "historical_schedule_unverified",
-      "citation_id": "cite-001",
-      "series": "오티움 콘서트"
+      "citation_id": "cite-002",
+      "series": "오티움 콘서트",
+      "time": "11:00",
+      "program": [
+        "C.M. Weber, “Der Freischütz” (“The Freeshooter”) Overture, op.77, J.277",
+        "F. Liszt, Piano Concerto No.2 in A major S.125",
+        "F. Mendelssohn, “Auf Flügeln des Gesanges” (“On Wings of Song”), op.34, No.2",
+        "H. Berlioz, “Le Carnaval Romain” (“Roman Carnival”) Overture, op.9"
+      ],
+      "gso50": {
+        "category": "기획",
+        "sequence": "194",
+        "title": "GSO 오티움 콘서트 II\n‘Early Romantic’",
+        "date_raw": "2024. 6. 14.",
+        "time_raw": "11:00",
+        "venue": "광주\n예술의전당\n소극장",
+        "conductor_raw": "김영언",
+        "performers_raw": "Pf. 김희재",
+        "program_raw": "· C.M. Weber, “Der Freischütz” (“The\nFreeshooter”) Overture, op.77, J.277\n· F. Liszt, Piano Concerto No.2 in A major\nS.125\n· F. Mendelssohn, “Auf Flügeln des\nGesanges” (“On Wings of Song”), op.34,\nNo.2\n· H. Berlioz, “Le Carnaval Romain” (“Ro-\nman Carnival”) Overture, op.9",
+        "page": 117,
+        "row": 3,
+        "date": "2024-06-14",
+        "source_id": "gso50-기획-194"
+      }
     }
   ]
 }

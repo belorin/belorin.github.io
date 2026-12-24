@@ -18,6 +18,23 @@
           "value": "공공데이터 CSV 헤더 제외 0기준 행 6882. 제목의 단체명·공백·인용부호 일부 정리. 전체 프로그램·시각·출연진·실제 개최 미확인. 1일 일정 앵커."
         }
       }
+    },
+    {
+      "id": "cite-002",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000210"
+        },
+        "venue_source": {
+          "kind": "url",
+          "source_id": "src-000210"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "공공데이터 CSV 헤더 제외 0기준 행 6882. 제목의 단체명·공백·인용부호 일부 정리. 전체 프로그램·시각·출연진·실제 개최 미확인. 1일 일정 앵커.\n『전남광주통합특별시립교향악단 50년사』(2026) PDF 77쪽, 정기 324번 (표 2행) 「324회 정기연주회 ‘명작시리즈 IV 광주시민을 위한 특별음악회 봄 노래’」 2017-04-28 19:30 광주문화예술회관 대극장\n지휘 박인욱 / 참여·협연 표기 Ten. 강무림 Bar. 박형하 Sop. 남현주, 박계 M.Sop. 강양은 / 곡목 · J. Strauss II, Overture to Operetta “Die Fledermaus” · G. Donizetti, “Al dolce guid- ami castel natio” from Opera “Anna Bolena” · 진규영, 밀양아리랑 · C. Saint-Saëns, “Mon cœur s’ouvre à ta voix” from Opera “Samson et Dalila” · 조두남, 새타령 · 김현옥, 장다리 꽃의 나비 · L. Arditi, Il bacio · W.A. Mozart, “Non più and- rai” from Opera “Le nozze di · Figaro,” K.492 · C. Gounod, “Ah! Je veux vivre” from Opéra “Roméo et Juliette” · 조두남, 뱃노래 · R. Falvo, Dicitencello vuje · F. Lehár, “Dein ist mein gan- zes Herz” from Operetta “Das Land des Lächelns” · A. Borodin, Polovtsian Danc- es from Opera “Prince Igor”\n인쇄 목록 전사. 실제 출연·동일인 미확정."
+        }
+      }
     }
   ],
   "concerts": [
@@ -34,10 +51,54 @@
       "venue_ids": [
         "gwangju-arts-center-grand"
       ],
-      "conductor": null,
-      "soloists": null,
+      "conductor": "박인욱",
+      "soloists": [
+        {
+          "name": "강무림",
+          "role": "Ten.",
+          "status": "unverified"
+        },
+        {
+          "name": "박형하",
+          "role": "Bar.",
+          "status": "unverified"
+        }
+      ],
       "performance_status": "historical_schedule_unverified",
-      "citation_id": "cite-001"
+      "citation_id": "cite-002",
+      "series_number": "제324회",
+      "time": "19:30",
+      "program": [
+        "J. Strauss II, Overture to Operetta “Die Fledermaus”",
+        "G. Donizetti, “Al dolce guidami castel natio” from Opera “Anna Bolena”",
+        "진규영, 밀양아리랑",
+        "C. Saint-Saëns, “Mon cœur s’ouvre à ta voix” from Opera “Samson et Dalila”",
+        "조두남, 새타령",
+        "김현옥, 장다리 꽃의 나비",
+        "L. Arditi, Il bacio",
+        "W.A. Mozart, “Non più andrai” from Opera “Le nozze di",
+        "Figaro,” K.492",
+        "C. Gounod, “Ah! Je veux vivre” from Opéra “Roméo et Juliette”",
+        "조두남, 뱃노래",
+        "R. Falvo, Dicitencello vuje",
+        "F. Lehár, “Dein ist mein ganzes Herz” from Operetta “Das Land des Lächelns”",
+        "A. Borodin, Polovtsian Dances from Opera “Prince Igor”"
+      ],
+      "gso50": {
+        "category": "정기",
+        "sequence": "324",
+        "title": "324회 정기연주회\n‘명작시리즈 IV\n광주시민을 위한\n특별음악회 봄 노래’",
+        "date_raw": "2017. 4. 28.",
+        "time_raw": "19:30",
+        "venue": "광주문화예술회관\n대극장",
+        "conductor_raw": "박인욱",
+        "performers_raw": "Ten. 강무림\nBar. 박형하\nSop. 남현주, 박계\nM.Sop. 강양은",
+        "program_raw": "· J. Strauss II, Overture to\nOperetta “Die Fledermaus”\n· G. Donizetti, “Al dolce guid-\nami castel natio” from Opera\n“Anna Bolena”\n· 진규영, 밀양아리랑\n· C. Saint-Saëns, “Mon cœur\ns’ouvre à ta voix” from Opera\n“Samson et Dalila”\n· 조두남, 새타령\n· 김현옥, 장다리 꽃의 나비\n· L. Arditi, Il bacio\n· W.A. Mozart, “Non più and-\nrai” from Opera “Le nozze di\n· Figaro,” K.492\n· C. Gounod, “Ah! Je veux\nvivre” from Opéra “Roméo et\nJuliette”\n· 조두남, 뱃노래\n· R. Falvo, Dicitencello vuje\n· F. Lehár, “Dein ist mein gan-\nzes Herz” from Operetta “Das\nLand des Lächelns”\n· A. Borodin, Polovtsian Danc-\nes from Opera “Prince Igor”",
+        "page": 77,
+        "row": 2,
+        "date": "2017-04-28",
+        "source_id": "gso50-정기-324"
+      }
     }
   ]
 }

@@ -22,6 +22,27 @@
           "source_id": "src-000219"
         }
       }
+    },
+    {
+      "id": "cite-002",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000210"
+        },
+        "venue_source": {
+          "kind": "url",
+          "source_id": "src-000210"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "공공데이터 CSV 헤더 제외 0기준 행 2833. 주최 또는 제목으로 광주시향 관련 공연 식별. 제목의 단체명·공백 일부 정리; 곡목 전체, 시각, 출연진, 실제 개최 미확인. 1일 일정 앵커. 문예연감 CSV 연번 43758 대조. 지휘·협연 및 부분 곡목은 연감 기재, 실제 출연 미확인. 편영화·박석윤·김은영·신세영 등 출연, 악기 미기재. 모차르트 클라리넷 5중주 K.581, 틸만 수자토 르네상스 무용곡, 바이센보른 바순 트리오, 안톤 브라니츠키 5개 비올라 카시치오 등.\n『전남광주통합특별시립교향악단 50년사』(2026) PDF 96쪽, 기획 62번 (표 5행) 「실내악 연주회」 2003-04-24 19:30 광주문화 예술회관 소극장\n지휘 - / 참여·협연 표기 Va. 신정문, 편영화, 박석윤, 김은영, 신세영, 석지영 Bn. 이우광, 이숙희, 이현주 Tp. 김용배, 기경일 Hn. 이종경 Tb. 이상헌 Tba. 노윤배 Cl. 이정석 Vn. 박다연, 이현진 Vc. 김현정 / 곡목 · A. Wranitzky, Cassatio in F for 5 Violas · J. Weissenborn, Bassoon Trio · T. Susato, Danserye (Renaissance Dance Collection) · W.A. Mozart, Clarinet Quintet in A major K.581\n인쇄 목록 전사. 실제 출연·동일인 미확정."
+        },
+        "ensemble_source": {
+          "kind": "url",
+          "source_id": "src-000219"
+        }
+      }
     }
   ],
   "concerts": [
@@ -41,8 +62,30 @@
       "conductor": null,
       "soloists": null,
       "performance_status": "historical_schedule_unverified",
-      "citation_id": "cite-001",
-      "series": "실내악"
+      "citation_id": "cite-002",
+      "series": "실내악",
+      "time": "19:30",
+      "program": [
+        "A. Wranitzky, Cassatio in F for 5 Violas",
+        "J. Weissenborn, Bassoon Trio",
+        "T. Susato, Danserye (Renaissance Dance Collection)",
+        "W.A. Mozart, Clarinet Quintet in A major K.581"
+      ],
+      "gso50": {
+        "category": "기획",
+        "sequence": "62",
+        "title": "실내악 연주회",
+        "date_raw": "2003. 4. 24.",
+        "time_raw": "19:30",
+        "venue": "광주문화\n예술회관\n소극장",
+        "conductor_raw": "-",
+        "performers_raw": "Va. 신정문, 편영화,\n박석윤, 김은영,\n신세영, 석지영\nBn. 이우광, 이숙희,\n이현주\nTp. 김용배, 기경일\nHn. 이종경\nTb. 이상헌\nTba. 노윤배\nCl. 이정석\nVn. 박다연, 이현진\nVc. 김현정",
+        "program_raw": "· A. Wranitzky, Cassatio in F for 5 Violas\n· J. Weissenborn, Bassoon Trio\n· T. Susato, Danserye (Renaissance\nDance Collection)\n· W.A. Mozart, Clarinet Quintet in A major\nK.581",
+        "page": 96,
+        "row": 5,
+        "date": "2003-04-24",
+        "source_id": "gso50-기획-62"
+      }
     }
   ]
 }

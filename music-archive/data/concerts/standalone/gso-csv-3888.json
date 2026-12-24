@@ -18,6 +18,23 @@
           "value": "공공데이터 CSV 헤더 제외 0기준 행 3888. 주최 또는 제목으로 광주시향 관련 공연 식별. 제목의 단체명·공백 일부 정리; 곡목 전체, 시각, 출연진, 실제 개최 미확인. 1일 일정 앵커."
         }
       }
+    },
+    {
+      "id": "cite-002",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000210"
+        },
+        "venue_source": {
+          "kind": "url",
+          "source_id": "src-000210"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "공공데이터 CSV 헤더 제외 0기준 행 3888. 주최 또는 제목으로 광주시향 관련 공연 식별. 제목의 단체명·공백 일부 정리; 곡목 전체, 시각, 출연진, 실제 개최 미확인. 1일 일정 앵커.\n『전남광주통합특별시립교향악단 50년사』(2026) PDF 99쪽, 기획 77번 (표 4행) 「청소년 협주곡 연주회 (초등부)」 2006-05-11 19:30 광주문화 예술회관 소극장\n지휘 임흥규 / 참여·협연 표기 Pf. 박상아 Vc. 나유빈, 이진영 Ob. 최경민 Vn. 정민선, 신승연 Fl. 주슬희 / 곡목 · W.A. Mozart, Piano Concerto No.23 in A major K.488 · D. Cimarosa, Oboe Concerto in C minor · W.A. Mozart, Violin Concerto No.4 in D major K.218 · L. Boccherini, Cello Concerto in B♭ major · J. Haydn, Cello Concerto No.1 in C major (Hob. VIIb/1) · W.A. Mozart, Violin Concerto No.5 in A major K.219 · C. Chaminade, Concertino for Flute in D major op.107\n인쇄 목록 전사. 실제 출연·동일인 미확정."
+        }
+      }
     }
   ],
   "concerts": [
@@ -34,11 +51,36 @@
       "venue_ids": [
         "gwangju-arts-center-small"
       ],
-      "conductor": null,
+      "conductor": "임흥규",
       "soloists": null,
       "performance_status": "historical_schedule_unverified",
-      "citation_id": "cite-001",
-      "series": "청소년·협주곡"
+      "citation_id": "cite-002",
+      "series": "청소년·협주곡",
+      "time": "19:30",
+      "program": [
+        "W.A. Mozart, Piano Concerto No.23 in A major K.488",
+        "D. Cimarosa, Oboe Concerto in C minor",
+        "W.A. Mozart, Violin Concerto No.4 in D major K.218",
+        "L. Boccherini, Cello Concerto in B♭ major",
+        "J. Haydn, Cello Concerto No.1 in C major (Hob. VIIb/1)",
+        "W.A. Mozart, Violin Concerto No.5 in A major K.219",
+        "C. Chaminade, Concertino for Flute in D major op.107"
+      ],
+      "gso50": {
+        "category": "기획",
+        "sequence": "77",
+        "title": "청소년 협주곡 연주회\n(초등부)",
+        "date_raw": "2006. 5. 11.",
+        "time_raw": "19:30",
+        "venue": "광주문화\n예술회관\n소극장",
+        "conductor_raw": "임흥규",
+        "performers_raw": "Pf. 박상아\nVc. 나유빈, 이진영\nOb. 최경민\nVn. 정민선, 신승연\nFl. 주슬희",
+        "program_raw": "· W.A. Mozart, Piano Concerto No.23 in\nA major K.488\n· D. Cimarosa, Oboe Concerto in C minor\n· W.A. Mozart, Violin Concerto No.4 in D\nmajor K.218\n· L. Boccherini, Cello Concerto in B♭\nmajor\n· J. Haydn, Cello Concerto No.1 in C\nmajor (Hob. VIIb/1)\n· W.A. Mozart, Violin Concerto No.5 in A\nmajor K.219\n· C. Chaminade, Concertino for Flute in D\nmajor op.107",
+        "page": 99,
+        "row": 4,
+        "date": "2006-05-11",
+        "source_id": "gso50-기획-77"
+      }
     }
   ]
 }
