@@ -74,7 +74,41 @@
         "page": 107,
         "row": 6,
         "date": "2016-11-04",
-        "source_id": "gso50-기획-120"
+        "source_id": "gso50-기획-120",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "F. Mendelssohn, The Hebrides (Fingal’s Cave) Overture, op.26",
+            "composer_candidate": "F. Mendelssohn",
+            "work_candidate": "The Hebrides (Fingal’s Cave) Overture, op.26"
+          },
+          {
+            "position": 2,
+            "text": "F. Mendelssohn, Violin Concerto in E minor op.64",
+            "composer_candidate": "F. Mendelssohn",
+            "work_candidate": "Violin Concerto in E minor op.64"
+          },
+          {
+            "position": 3,
+            "text": "L.v. Beethoven, Symphony No.1 in C major op.21",
+            "composer_candidate": "L.v. Beethoven",
+            "work_candidate": "Symphony No.1 in C major op.21"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "김봉",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Vn.",
+            "label": "김현미",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       }
     }
   ]

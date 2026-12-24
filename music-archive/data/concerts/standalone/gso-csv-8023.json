@@ -104,7 +104,47 @@
         "page": 83,
         "row": 6,
         "date": "2023-09-23",
-        "source_id": "gso50-정기-379"
+        "source_id": "gso50-정기-379",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "G. Fauré, “Pavane,” op.50",
+            "composer_candidate": "G. Fauré",
+            "work_candidate": "“Pavane,” op.50"
+          },
+          {
+            "position": 2,
+            "text": "F. Poulenc, Concerto for Two Pianos in D minor FP 61",
+            "composer_candidate": "F. Poulenc",
+            "work_candidate": "Concerto for Two Pianos in D minor FP 61"
+          },
+          {
+            "position": 3,
+            "text": "H. Berlioz, “Symphonie fantastique,” Épisode de la vie d’un artiste, op.14",
+            "composer_candidate": "H. Berlioz",
+            "work_candidate": "“Symphonie fantastique,” Épisode de la vie d’un artiste, op.14"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "홍석원",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Pf.",
+            "label": "강충모",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Pf.",
+            "label": "이혜전",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       }
     }
   ]

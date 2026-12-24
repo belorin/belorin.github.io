@@ -73,7 +73,29 @@
         "page": 51,
         "row": 5,
         "date": "1993-06-18",
-        "source_id": "gso50-정기-125"
+        "source_id": "gso50-정기-125",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "L.v. Beethoven, Symphony No.3 in E♭ major op.55 “Eroica”",
+            "composer_candidate": "L.v. Beethoven",
+            "work_candidate": "Symphony No.3 in E♭ major op.55 “Eroica”"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "김용윤",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Pf.",
+            "label": "Naum Grubert",
+            "parse_status": "group_or_unresolved",
+            "attendance": "unverified"
+          }
+        ]
       }
     }
   ]

@@ -98,7 +98,35 @@
         "page": 67,
         "row": 7,
         "date": "2009-11-27",
-        "source_id": "gso50-정기-252"
+        "source_id": "gso50-정기-252",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "C. Saint-Saëns, Piano Concerto No.2 in G minor op.22",
+            "composer_candidate": "C. Saint-Saëns",
+            "work_candidate": "Piano Concerto No.2 in G minor op.22"
+          },
+          {
+            "position": 2,
+            "text": "H. Berlioz, Symphonie Fantastique, op.14",
+            "composer_candidate": "H. Berlioz",
+            "work_candidate": "Symphonie Fantastique, op.14"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "Klaus Arp",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Pf.",
+            "label": "김영호",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       }
     }
   ]

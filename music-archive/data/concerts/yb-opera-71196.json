@@ -24,7 +24,7 @@
         },
         "documentation_note": {
           "kind": "literal",
-          "value": "2006 문예연감 공연예술 2, 양악 오페라전막공연 시트 48행. 편람 CSV 연번 71196 대조; 원본 공연 기간 2006-08-25~2006-08-28. 개별 회차·실제 출연 미확인. 출연자 권은 이름이 불완전하여 제외. 외국 성악가의 한글 원문 표기 보존, 개별 배역 미확인. 민간 광주오페라단을 2017년 창단 시립오페라단과 분리.\n『전남광주통합특별시립교향악단 50년사』(2026) PDF 164쪽, 초청·협업 71번 (표 1행) 「베르디 아이다」 2006-08-25 19:30 광주문화 예술회관 대극장\n지휘 금노상 / 참여·협연 표기 오페라. 광주오페라단 연주. 광주시립교향악단 합창. 광주시립합창단 무용. 광주시립무용단 / 곡목 · G. Verdi, Aida\n인쇄 목록 전사. 실제 출연·동일인 미확정."
+          "value": "2006 문예연감 공연예술 2, 양악 오페라전막공연 시트 48행. 편람 CSV 연번 71196 대조; 원본 공연 기간 2006-08-25~2006-08-28. 개별 회차·실제 출연 미확인. 출연자 권은 이름이 불완전하여 제외. 외국 성악가의 한글 원문 표기 보존, 개별 배역 미확인. 민간 광주오페라단을 2017년 창단 시립오페라단과 분리.\n『전남광주통합특별시립교향악단 50년사』(2026) PDF 164쪽, 초청·협업 71번 (표 1행) 「베르디 아이다」 2006-08-25 19:30 광주문화 예술회관 대극장\n지휘 금노상 / 참여·협연 표기 오페라. 광주오페라단 연주. 광주시립교향악단 합창. 광주시립합창단 무용. 광주시립무용단 / 곡목 · G. Verdi, Aida\n인쇄 목록 전사. 실제 출연·동일인 미확정.\n『전남광주통합특별시립교향악단 50년사』(2026) PDF 178쪽 (오마이뉴스) 2006. 8. 25. 광주오페라단 <베르디 아이다> 협업 공연 지휘 금노상 (광주문화예술회관 대극장)"
         }
       }
     },
@@ -99,7 +99,56 @@
         "page": 164,
         "row": 1,
         "date": "2006-08-25",
-        "source_id": "gso50-초청·협업-71"
+        "source_id": "gso50-초청·협업-71",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "G. Verdi, Aida",
+            "composer_candidate": "G. Verdi",
+            "work_candidate": "Aida"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "금노상",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "오페라.",
+            "label": "광주오페라단",
+            "parse_status": "group_or_unresolved",
+            "attendance": "unverified"
+          },
+          {
+            "role": "연주.",
+            "label": "광주시립교향악단",
+            "parse_status": "group_or_unresolved",
+            "attendance": "unverified"
+          },
+          {
+            "role": "합창.",
+            "label": "광주시립합창단",
+            "parse_status": "group_or_unresolved",
+            "attendance": "unverified"
+          },
+          {
+            "role": "무용.",
+            "label": "광주시립무용단",
+            "parse_status": "group_or_unresolved",
+            "attendance": "unverified"
+          }
+        ],
+        "captions": [
+          {
+            "page": 178,
+            "date_raw": "2006. 8. 25.",
+            "title": "광주오페라단 <베르디 아이다> 협업 공연",
+            "printed_source": "오마이뉴스",
+            "caption": "광주오페라단 <베르디 아이다> 협업 공연 지휘 금노상 (광주문화예술회관 대극장)"
+          }
+        ]
       }
     },
     {
@@ -137,7 +186,47 @@
         "page": 164,
         "row": 2,
         "date": "2006-08-26",
-        "source_id": "gso50-초청·협업-72"
+        "source_id": "gso50-초청·협업-72",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "G. Verdi, Aida",
+            "composer_candidate": "G. Verdi",
+            "work_candidate": "Aida"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "금노상",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "오페라.",
+            "label": "광주오페라단",
+            "parse_status": "group_or_unresolved",
+            "attendance": "unverified"
+          },
+          {
+            "role": "연주.",
+            "label": "광주시립교향악단",
+            "parse_status": "group_or_unresolved",
+            "attendance": "unverified"
+          },
+          {
+            "role": "합창.",
+            "label": "광주시립합창단",
+            "parse_status": "group_or_unresolved",
+            "attendance": "unverified"
+          },
+          {
+            "role": "무용.",
+            "label": "광주시립무용단",
+            "parse_status": "group_or_unresolved",
+            "attendance": "unverified"
+          }
+        ]
       },
       "citation_id": "cite-003"
     },
@@ -176,7 +265,47 @@
         "page": 164,
         "row": 3,
         "date": "2006-08-27",
-        "source_id": "gso50-초청·협업-73"
+        "source_id": "gso50-초청·협업-73",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "G. Verdi, Aida",
+            "composer_candidate": "G. Verdi",
+            "work_candidate": "Aida"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "금노상",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "오페라.",
+            "label": "광주오페라단",
+            "parse_status": "group_or_unresolved",
+            "attendance": "unverified"
+          },
+          {
+            "role": "연주.",
+            "label": "광주시립교향악단",
+            "parse_status": "group_or_unresolved",
+            "attendance": "unverified"
+          },
+          {
+            "role": "합창.",
+            "label": "광주시립합창단",
+            "parse_status": "group_or_unresolved",
+            "attendance": "unverified"
+          },
+          {
+            "role": "무용.",
+            "label": "광주시립무용단",
+            "parse_status": "group_or_unresolved",
+            "attendance": "unverified"
+          }
+        ]
       },
       "citation_id": "cite-004"
     },
@@ -215,7 +344,47 @@
         "page": 164,
         "row": 4,
         "date": "2006-08-28",
-        "source_id": "gso50-초청·협업-74"
+        "source_id": "gso50-초청·협업-74",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "G. Verdi, Aida",
+            "composer_candidate": "G. Verdi",
+            "work_candidate": "Aida"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "금노상",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "오페라.",
+            "label": "광주오페라단",
+            "parse_status": "group_or_unresolved",
+            "attendance": "unverified"
+          },
+          {
+            "role": "연주.",
+            "label": "광주시립교향악단",
+            "parse_status": "group_or_unresolved",
+            "attendance": "unverified"
+          },
+          {
+            "role": "합창.",
+            "label": "광주시립합창단",
+            "parse_status": "group_or_unresolved",
+            "attendance": "unverified"
+          },
+          {
+            "role": "무용.",
+            "label": "광주시립무용단",
+            "parse_status": "group_or_unresolved",
+            "attendance": "unverified"
+          }
+        ]
       },
       "citation_id": "cite-005"
     }

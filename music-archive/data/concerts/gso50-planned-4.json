@@ -51,7 +51,83 @@
         "page": 87,
         "row": 4,
         "date": "1985-04-11",
-        "source_id": "gso50-기획-4"
+        "source_id": "gso50-기획-4",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "J.S. Bach, Brandenburg Concerto No.5 in D major BWV 1050",
+            "composer_candidate": "J.S. Bach",
+            "work_candidate": "Brandenburg Concerto No.5 in D major BWV 1050"
+          },
+          {
+            "position": 2,
+            "text": "G.F. Handel, Concerto Grosso in B major for Oboe, 2 Violins, and String Orchestra, No.72",
+            "composer_candidate": "G.F. Handel",
+            "work_candidate": "Concerto Grosso in B major for Oboe, 2 Violins, and String Orchestra, No.72"
+          },
+          {
+            "position": 3,
+            "text": "C. Ricciotti, Concertino II in G major",
+            "composer_candidate": "C. Ricciotti",
+            "work_candidate": "Concertino II in G major"
+          },
+          {
+            "position": 4,
+            "text": "G.B. Pergolesi, Stabat Mater",
+            "composer_candidate": "G.B. Pergolesi",
+            "work_candidate": "Stabat Mater"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "Hanni Henning",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Sop.",
+            "label": "정애련",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Vn.",
+            "label": "유영재",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Vn.",
+            "label": "유건우",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Fl.",
+            "label": "김연주",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Ob.",
+            "label": "송진흥",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Cem.",
+            "label": "이태은",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "M.Sop.",
+            "label": "명지선",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       },
       "citation_id": "cite-001"
     }

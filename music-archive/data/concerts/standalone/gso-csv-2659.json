@@ -82,7 +82,41 @@
         "page": 61,
         "row": 3,
         "date": "2002-10-25",
-        "source_id": "gso50-정기-198"
+        "source_id": "gso50-정기-198",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "W.A. Mozart, Overture to “Don Giovanni”, K.527",
+            "composer_candidate": "W.A. Mozart",
+            "work_candidate": "Overture to “Don Giovanni”, K.527"
+          },
+          {
+            "position": 2,
+            "text": "C. Saint-Saëns, Violin Concerto No.3 in B minor op.61",
+            "composer_candidate": "C. Saint-Saëns",
+            "work_candidate": "Violin Concerto No.3 in B minor op.61"
+          },
+          {
+            "position": 3,
+            "text": "H. Berlioz, Symphonie fantastique (Fantastic Symphony), op.14",
+            "composer_candidate": "H. Berlioz",
+            "work_candidate": "Symphonie fantastique (Fantastic Symphony), op.14"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "김용윤",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Vn.",
+            "label": "이택주",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       }
     }
   ]

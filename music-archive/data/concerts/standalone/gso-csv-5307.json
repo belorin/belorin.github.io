@@ -98,7 +98,35 @@
         "page": 69,
         "row": 7,
         "date": "2011-04-01",
-        "source_id": "gso50-정기-265"
+        "source_id": "gso50-정기-265",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "L.v. Beethoven, Piano Concerto No.5 in E♭ major op.73 (“Emperor”)",
+            "composer_candidate": "L.v. Beethoven",
+            "work_candidate": "Piano Concerto No.5 in E♭ major op.73 (“Emperor”)"
+          },
+          {
+            "position": 2,
+            "text": "H. Berlioz, Symphonie fantastique: Épisode de la vie d’un artiste, en cinq parties, op.14",
+            "composer_candidate": "H. Berlioz",
+            "work_candidate": "Symphonie fantastique: Épisode de la vie d’un artiste, en cinq parties, op.14"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "Christian Ludwing",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Pf.",
+            "label": "이진상",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       }
     }
   ]

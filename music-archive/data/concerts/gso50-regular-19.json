@@ -53,7 +53,53 @@
         "page": 39,
         "row": 3,
         "date": "1980-09-30",
-        "source_id": "gso50-정기-19"
+        "source_id": "gso50-정기-19",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "W.A. Mozart, Serenade No.11 in E♭ major for Winds, K.375",
+            "composer_candidate": "W.A. Mozart",
+            "work_candidate": "Serenade No.11 in E♭ major for Winds, K.375"
+          },
+          {
+            "position": 2,
+            "text": "J. Haydn, Minuet",
+            "composer_candidate": "J. Haydn",
+            "work_candidate": "Minuet"
+          },
+          {
+            "position": 3,
+            "text": "장일남, 비목",
+            "composer_candidate": "장일남",
+            "work_candidate": "비목"
+          },
+          {
+            "position": 4,
+            "text": "김동진, 목련화",
+            "composer_candidate": "김동진",
+            "work_candidate": "목련화"
+          },
+          {
+            "position": 5,
+            "text": "J. Haydn, Quintet",
+            "composer_candidate": "J. Haydn",
+            "work_candidate": "Quintet"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "이용일",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": null,
+            "label": "이석인 외 다수",
+            "parse_status": "group_or_unresolved",
+            "attendance": "unverified"
+          }
+        ]
       },
       "citation_id": "cite-001"
     }

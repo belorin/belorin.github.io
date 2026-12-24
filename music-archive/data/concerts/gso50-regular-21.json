@@ -57,7 +57,47 @@
         "page": 39,
         "row": 5,
         "date": "1981-03-02",
-        "source_id": "gso50-정기-21"
+        "source_id": "gso50-정기-21",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "M. Mussorgsky, Symphonic Poem “Night on Bald Mountain”",
+            "composer_candidate": "M. Mussorgsky",
+            "work_candidate": "Symphonic Poem “Night on Bald Mountain”"
+          },
+          {
+            "position": 2,
+            "text": "W.A. Mozart, Violin Concerto No.3 in G major K.216",
+            "composer_candidate": "W.A. Mozart",
+            "work_candidate": "Violin Concerto No.3 in G major K.216"
+          },
+          {
+            "position": 3,
+            "text": "L.v. Beethoven, Symphony No.6 in F major op.68 “Pastoral”",
+            "composer_candidate": "L.v. Beethoven",
+            "work_candidate": "Symphony No.6 in F major op.68 “Pastoral”"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "이재욱",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Vn.",
+            "label": "송민정",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Cem.",
+            "label": "윤순자",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       },
       "citation_id": "cite-001"
     }

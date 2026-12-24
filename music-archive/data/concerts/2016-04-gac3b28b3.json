@@ -69,7 +69,41 @@
         "page": 76,
         "row": 3,
         "date": "2016-04-22",
-        "source_id": "gso50-정기-313"
+        "source_id": "gso50-정기-313",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "O. Respighi, Passacaglia",
+            "composer_candidate": "O. Respighi",
+            "work_candidate": "Passacaglia"
+          },
+          {
+            "position": 2,
+            "text": "C. Reinecke, Flute Concerto in D major op.283",
+            "composer_candidate": "C. Reinecke",
+            "work_candidate": "Flute Concerto in D major op.283"
+          },
+          {
+            "position": 3,
+            "text": "G. Mahler, Symphony No.1 in D major “Titan”",
+            "composer_candidate": "G. Mahler",
+            "work_candidate": "Symphony No.1 in D major “Titan”"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "Michael Köhler",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Fl.",
+            "label": "타카하시 마치코",
+            "parse_status": "group_or_unresolved",
+            "attendance": "unverified"
+          }
+        ]
       }
     }
   ]

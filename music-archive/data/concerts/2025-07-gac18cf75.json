@@ -75,7 +75,35 @@
         "page": 85,
         "row": 8,
         "date": "2025-07-25",
-        "source_id": "gso50-정기-402"
+        "source_id": "gso50-정기-402",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "G. Bizet, Carmen Overture E. Lalo, Symphonie espagnole op.21",
+            "composer_candidate": "G. Bizet",
+            "work_candidate": "Carmen Overture E. Lalo, Symphonie espagnole op.21"
+          },
+          {
+            "position": 2,
+            "text": "M. Mussorgsky, Pictures at an Exhibition (Arr. Ravel)",
+            "composer_candidate": "M. Mussorgsky",
+            "work_candidate": "Pictures at an Exhibition (Arr. Ravel)"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "이병욱",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Vn.",
+            "label": "이수빈",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       }
     }
   ]

@@ -87,7 +87,47 @@
         "page": 52,
         "row": 3,
         "date": "1994-06-17",
-        "source_id": "gso50-정기-133"
+        "source_id": "gso50-정기-133",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "M. Ravel, Pavane pour une infante défunte",
+            "composer_candidate": "M. Ravel",
+            "work_candidate": "Pavane pour une infante défunte"
+          },
+          {
+            "position": 2,
+            "text": "W.A. Mozart, Concerto for Two Pianos and Orchestra in E♭ major K.365 (316a)",
+            "composer_candidate": "W.A. Mozart",
+            "work_candidate": "Concerto for Two Pianos and Orchestra in E♭ major K.365 (316a)"
+          },
+          {
+            "position": 3,
+            "text": "D. Shostakovich, Symphony No.5 in D minor op.47",
+            "composer_candidate": "D. Shostakovich",
+            "work_candidate": "Symphony No.5 in D minor op.47"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "유영재",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Pf.",
+            "label": "조삼진",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Pf.",
+            "label": "김명진",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       }
     }
   ]

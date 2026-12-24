@@ -49,7 +49,47 @@
         "page": 174,
         "row": 5,
         "date": "2016-01-19",
-        "source_id": "gso50-외지-12"
+        "source_id": "gso50-외지-12",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "G. Rossini, Overture to Opera “La gazza ladra”",
+            "composer_candidate": "G. Rossini",
+            "work_candidate": "Overture to Opera “La gazza ladra”"
+          },
+          {
+            "position": 2,
+            "text": "P. de Sarasate, Zigeunerweisen, op.20",
+            "composer_candidate": "P. de Sarasate",
+            "work_candidate": "Zigeunerweisen, op.20"
+          },
+          {
+            "position": 3,
+            "text": "F. Borne, Fantaisie brillante sur des airs de “Carmen”",
+            "composer_candidate": "F. Borne",
+            "work_candidate": "Fantaisie brillante sur des airs de “Carmen”"
+          },
+          {
+            "position": 4,
+            "text": "J. Brahms, Symphony No.1 in C minor op.68",
+            "composer_candidate": "J. Brahms",
+            "work_candidate": "Symphony No.1 in C minor op.68"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "김영언",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Fl.",
+            "label": "최나경",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       },
       "citation_id": "cite-001"
     }

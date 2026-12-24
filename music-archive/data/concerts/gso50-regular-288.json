@@ -51,7 +51,41 @@
         "page": 72,
         "row": 4,
         "date": "2013-08-22",
-        "source_id": "gso50-정기-288"
+        "source_id": "gso50-정기-288",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "W.A. Mozart, Overture to Opera “Le nozze di Figaro,” K.492",
+            "composer_candidate": "W.A. Mozart",
+            "work_candidate": "Overture to Opera “Le nozze di Figaro,” K.492"
+          },
+          {
+            "position": 2,
+            "text": "W.A. Mozart, Piano Concerto No.23 in A major K.488",
+            "composer_candidate": "W.A. Mozart",
+            "work_candidate": "Piano Concerto No.23 in A major K.488"
+          },
+          {
+            "position": 3,
+            "text": "J. Sibelius, Symphony No.2 in D major op.43",
+            "composer_candidate": "J. Sibelius",
+            "work_candidate": "Symphony No.2 in D major op.43"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "정치용",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Pf.",
+            "label": "Lydia Artymiw",
+            "parse_status": "group_or_unresolved",
+            "attendance": "unverified"
+          }
+        ]
       },
       "citation_id": "cite-001"
     }

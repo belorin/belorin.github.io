@@ -82,7 +82,47 @@
         "page": 79,
         "row": 7,
         "date": "2019-06-20",
-        "source_id": "gso50-정기-344"
+        "source_id": "gso50-정기-344",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "C. Saint-Saëns, Marche Héroïque (Heroic March) in E♭ major op.34",
+            "composer_candidate": "C. Saint-Saëns",
+            "work_candidate": "Marche Héroïque (Heroic March) in E♭ major op.34"
+          },
+          {
+            "position": 2,
+            "text": "C. Saint-Saëns, Cello Concerto No.1 in A minor op.33",
+            "composer_candidate": "C. Saint-Saëns",
+            "work_candidate": "Cello Concerto No.1 in A minor op.33"
+          },
+          {
+            "position": 3,
+            "text": "C. Saint-Saëns, Symphony No.3 in C minor, op.78, “Organ”",
+            "composer_candidate": "C. Saint-Saëns",
+            "work_candidate": "Symphony No.3 in C minor, op.78, “Organ”"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "김홍재",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Vc.",
+            "label": "임희영",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Org.",
+            "label": "최호영",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       }
     }
   ]

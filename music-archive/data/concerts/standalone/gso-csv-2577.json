@@ -82,7 +82,83 @@
         "page": 61,
         "row": 1,
         "date": "2002-07-05",
-        "source_id": "gso50-정기-196"
+        "source_id": "gso50-정기-196",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "서광태, 서곡",
+            "composer_candidate": "서광태",
+            "work_candidate": "서곡"
+          },
+          {
+            "position": 2,
+            "text": "서광태, 내사랑 내곁에",
+            "composer_candidate": "서광태",
+            "work_candidate": "내사랑 내곁에"
+          },
+          {
+            "position": 3,
+            "text": "신동민, 새타령",
+            "composer_candidate": "신동민",
+            "work_candidate": "새타령"
+          },
+          {
+            "position": 4,
+            "text": "서광태, 향수(Vn. 이창훈, 김금아)",
+            "composer_candidate": "서광태",
+            "work_candidate": "향수(Vn. 이창훈, 김금아)"
+          },
+          {
+            "position": 5,
+            "text": "서광태, Mission(Ob. 송진흥)",
+            "composer_candidate": "서광태",
+            "work_candidate": "Mission(Ob. 송진흥)"
+          },
+          {
+            "position": 6,
+            "text": "서광태, 사랑으로(Vn. 이창훈/Vc. 박문경)",
+            "composer_candidate": "서광태",
+            "work_candidate": "사랑으로(Vn. 이창훈/Vc. 박문경)"
+          },
+          {
+            "position": 7,
+            "text": "임흥규, 이 세상에 상처없는 새 어 디 있으랴",
+            "composer_candidate": "임흥규",
+            "work_candidate": "이 세상에 상처없는 새 어 디 있으랴"
+          },
+          {
+            "position": 8,
+            "text": "신동민, 직녀에게 우리의 사랑이 필요한거죠",
+            "composer_candidate": "신동민",
+            "work_candidate": "직녀에게 우리의 사랑이 필요한거죠"
+          },
+          {
+            "position": 9,
+            "text": "신동민, 우리의 사랑이 필요한거죠",
+            "composer_candidate": "신동민",
+            "work_candidate": "우리의 사랑이 필요한거죠"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "임흥규",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Sop.",
+            "label": "김미옥",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "가수.",
+            "label": "김원중",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       }
     }
   ]

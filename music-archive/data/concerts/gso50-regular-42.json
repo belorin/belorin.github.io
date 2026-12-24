@@ -55,7 +55,41 @@
         "page": 42,
         "row": 1,
         "date": "1983-09-12",
-        "source_id": "gso50-정기-42"
+        "source_id": "gso50-정기-42",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "W.A. Mozart, Symphony No.41 in C major K.551 “Jupiter”",
+            "composer_candidate": "W.A. Mozart",
+            "work_candidate": "Symphony No.41 in C major K.551 “Jupiter”"
+          },
+          {
+            "position": 2,
+            "text": "L.v. Beethoven, Overture “Egmont,” op.84",
+            "composer_candidate": "L.v. Beethoven",
+            "work_candidate": "Overture “Egmont,” op.84"
+          },
+          {
+            "position": 3,
+            "text": "F. Chopin, Piano Concerto No.1 in E minor op.11",
+            "composer_candidate": "F. Chopin",
+            "work_candidate": "Piano Concerto No.1 in E minor op.11"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "Walter Gillessen",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Pf.",
+            "label": "이봉기",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       },
       "citation_id": "cite-001"
     }

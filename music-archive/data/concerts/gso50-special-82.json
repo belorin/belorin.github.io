@@ -53,7 +53,65 @@
         "page": 137,
         "row": 4,
         "date": "2019-09-08",
-        "source_id": "gso50-수시-82"
+        "source_id": "gso50-수시-82",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "박상화, 미디어 아트",
+            "composer_candidate": "박상화",
+            "work_candidate": "미디어 아트"
+          },
+          {
+            "position": 2,
+            "text": "F. Suppé, “Leichte Kavallerie” (Light Cavalry) Overture",
+            "composer_candidate": "F. Suppé",
+            "work_candidate": "“Leichte Kavallerie” (Light Cavalry) Overture"
+          },
+          {
+            "position": 3,
+            "text": "W.A. Mozart, Flute Concerto No.2 in D major K.314/285d, II. Andante ma non troppo, III. Allegro",
+            "composer_candidate": "W.A. Mozart",
+            "work_candidate": "Flute Concerto No.2 in D major K.314/285d, II. Andante ma non troppo, III. Allegro"
+          },
+          {
+            "position": 4,
+            "text": "J. Strauss I, Radetzky March, op.228",
+            "composer_candidate": "J. Strauss I",
+            "work_candidate": "Radetzky March, op.228"
+          },
+          {
+            "position": 5,
+            "text": "L. Anderson, “The Waltzing Cat” / “The Syncopated Clock” / “Bugler’s Holiday”",
+            "composer_candidate": "L. Anderson",
+            "work_candidate": "“The Waltzing Cat” / “The Syncopated Clock” / “Bugler’s Holiday”"
+          },
+          {
+            "position": 6,
+            "text": "S. Prokofiev, “Peter and the Wolf,” op.67",
+            "composer_candidate": "S. Prokofiev",
+            "work_candidate": "“Peter and the Wolf,” op.67"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "김홍재",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "미디어 파사드 작가.",
+            "label": "박상화",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "해설.",
+            "label": "최은규",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       },
       "citation_id": "cite-001"
     }

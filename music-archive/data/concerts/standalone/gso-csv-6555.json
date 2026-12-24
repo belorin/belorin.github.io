@@ -82,7 +82,41 @@
         "page": 75,
         "row": 4,
         "date": "2015-11-27",
-        "source_id": "gso50-정기-308"
+        "source_id": "gso50-정기-308",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "B. Bartók, Hungarian Sketches, Sz.97, BB 103",
+            "composer_candidate": "B. Bartók",
+            "work_candidate": "Hungarian Sketches, Sz.97, BB 103"
+          },
+          {
+            "position": 2,
+            "text": "F. Mendelssohn, Piano Concerto No.1 in G minor op.25",
+            "composer_candidate": "F. Mendelssohn",
+            "work_candidate": "Piano Concerto No.1 in G minor op.25"
+          },
+          {
+            "position": 3,
+            "text": "J. Brahms, Symphony No.4 in E minor op.98",
+            "composer_candidate": "J. Brahms",
+            "work_candidate": "Symphony No.4 in E minor op.98"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "이현세",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Pf.",
+            "label": "조재혁",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       }
     }
   ]

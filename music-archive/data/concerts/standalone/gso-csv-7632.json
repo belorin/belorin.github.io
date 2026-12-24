@@ -72,7 +72,41 @@
         "page": 138,
         "row": 2,
         "date": "2019-11-08",
-        "source_id": "gso50-수시-85"
+        "source_id": "gso50-수시-85",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "F. Mendelssohn, Symphony No.4 in A major op.90, “Italian”",
+            "composer_candidate": "F. Mendelssohn",
+            "work_candidate": "Symphony No.4 in A major op.90, “Italian”"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "김영언",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "호스트.",
+            "label": "정하나",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "노래지도.",
+            "label": "백정빈",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "노래.",
+            "label": "광주카톨릭평 화방송 합창단",
+            "parse_status": "group_or_unresolved",
+            "attendance": "unverified"
+          }
+        ]
       }
     }
   ]

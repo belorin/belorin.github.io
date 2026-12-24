@@ -84,7 +84,53 @@
         "page": 126,
         "row": 3,
         "date": "2002-06-07",
-        "source_id": "gso50-수시-35"
+        "source_id": "gso50-수시-35",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "L. Clark, Hooked on Classics",
+            "composer_candidate": "L. Clark",
+            "work_candidate": "Hooked on Classics"
+          },
+          {
+            "position": 2,
+            "text": "L. Anderson, Bugler’s Holiday",
+            "composer_candidate": "L. Anderson",
+            "work_candidate": "Bugler’s Holiday"
+          },
+          {
+            "position": 3,
+            "text": "변훈, 떠나가는 배",
+            "composer_candidate": "변훈",
+            "work_candidate": "떠나가는 배"
+          },
+          {
+            "position": 4,
+            "text": "J. Horner, My Heart Will Go On (Love Theme from “Titanic”)",
+            "composer_candidate": "J. Horner",
+            "work_candidate": "My Heart Will Go On (Love Theme from “Titanic”)"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "임흥규",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Sop.",
+            "label": "유형민",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Bar.",
+            "label": "윤원중",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       }
     }
   ]

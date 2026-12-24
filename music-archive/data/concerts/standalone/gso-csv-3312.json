@@ -77,7 +77,77 @@
         "page": 98,
         "row": 3,
         "date": "2004-10-07",
-        "source_id": "gso50-기획-71"
+        "source_id": "gso50-기획-71",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "J. Haydn, Cello Concerto No.2 in D major Hob. VIIb/2, op.101",
+            "composer_candidate": "J. Haydn",
+            "work_candidate": "Cello Concerto No.2 in D major Hob. VIIb/2, op.101"
+          },
+          {
+            "position": 2,
+            "text": "É. Lalo, Symphonie espagnole, op.21",
+            "composer_candidate": "É. Lalo",
+            "work_candidate": "Symphonie espagnole, op.21"
+          },
+          {
+            "position": 3,
+            "text": "L.v. Beethoven, Piano Concerto No.4 in G major op.58",
+            "composer_candidate": "L.v. Beethoven",
+            "work_candidate": "Piano Concerto No.4 in G major op.58"
+          },
+          {
+            "position": 4,
+            "text": "C. Saint-Saëns, Piano Concerto No.2 in G minor op.22",
+            "composer_candidate": "C. Saint-Saëns",
+            "work_candidate": "Piano Concerto No.2 in G minor op.22"
+          },
+          {
+            "position": 5,
+            "text": "F. Mendelssohn, Violin Concerto in E minor op.64",
+            "composer_candidate": "F. Mendelssohn",
+            "work_candidate": "Violin Concerto in E minor op.64"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "임흥규",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Vn.",
+            "label": "황지은",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Vn.",
+            "label": "김용상",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Pf.",
+            "label": "최성주",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Pf.",
+            "label": "김희연",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Vc.",
+            "label": "박수미",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       }
     }
   ]

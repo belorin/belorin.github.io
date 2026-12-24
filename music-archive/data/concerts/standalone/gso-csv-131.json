@@ -80,7 +80,35 @@
         "page": 51,
         "row": 1,
         "date": "1992-12-05",
-        "source_id": "gso50-정기-121"
+        "source_id": "gso50-정기-121",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "A. Dvořák, Cello Concerto in B minor op.104",
+            "composer_candidate": "A. Dvořák",
+            "work_candidate": "Cello Concerto in B minor op.104"
+          },
+          {
+            "position": 2,
+            "text": "A. Dvořák, Symphony No.9 in E minor op.95 “From the New World”",
+            "composer_candidate": "A. Dvořák",
+            "work_candidate": "Symphony No.9 in E minor op.95 “From the New World”"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "금노상",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Vc.",
+            "label": "홍성은",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       }
     }
   ]

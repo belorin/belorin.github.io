@@ -75,7 +75,53 @@
         "page": 136,
         "row": 1,
         "date": "2017-07-20",
-        "source_id": "gso50-수시-73"
+        "source_id": "gso50-수시-73",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "G. Fauré, Pavane, op.50",
+            "composer_candidate": "G. Fauré",
+            "work_candidate": "Pavane, op.50"
+          },
+          {
+            "position": 2,
+            "text": "J. Haydn, Symphony No.94 in G major “Surprise,” III. Menuet: Allegro molto",
+            "composer_candidate": "J. Haydn",
+            "work_candidate": "Symphony No.94 in G major “Surprise,” III. Menuet: Allegro molto"
+          },
+          {
+            "position": 3,
+            "text": "P.I. Tchaikovsky, “Waltz of the Flowers” from “The Nutcracker” Suite, op.71a",
+            "composer_candidate": "P.I. Tchaikovsky",
+            "work_candidate": "“Waltz of the Flowers” from “The Nutcracker” Suite, op.71a"
+          },
+          {
+            "position": 4,
+            "text": "M. Ravel, La Valse",
+            "composer_candidate": "M. Ravel",
+            "work_candidate": "La Valse"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "김영언",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "해설.",
+            "label": "최은규",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "발레.",
+            "label": "광주시립발레단",
+            "parse_status": "group_or_unresolved",
+            "attendance": "unverified"
+          }
+        ]
       }
     }
   ]

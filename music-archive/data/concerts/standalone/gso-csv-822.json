@@ -87,7 +87,47 @@
         "page": 54,
         "row": 2,
         "date": "1996-03-29",
-        "source_id": "gso50-정기-148"
+        "source_id": "gso50-정기-148",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "D. Shostakovich, Symphony No.10 in E minor op.93",
+            "composer_candidate": "D. Shostakovich",
+            "work_candidate": "Symphony No.10 in E minor op.93"
+          },
+          {
+            "position": 2,
+            "text": "J.S. Bach, Air (on the G String) from Orchestral Suite No.3 in D major BWV 1068",
+            "composer_candidate": "J.S. Bach",
+            "work_candidate": "Air (on the G String) from Orchestral Suite No.3 in D major BWV 1068"
+          },
+          {
+            "position": 3,
+            "text": "J. Brahms, Double Concerto in A minor for Violin and Cello, op.102",
+            "composer_candidate": "J. Brahms",
+            "work_candidate": "Double Concerto in A minor for Violin and Cello, op.102"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "Nikolay Dyadyura",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Vn.",
+            "label": "김복수",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Vc.",
+            "label": "이동우",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       }
     }
   ]

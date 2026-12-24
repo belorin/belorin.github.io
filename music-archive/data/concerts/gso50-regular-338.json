@@ -62,7 +62,47 @@
         "page": 79,
         "row": 1,
         "date": "2018-11-15",
-        "source_id": "gso50-정기-338"
+        "source_id": "gso50-정기-338",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "M. Glinka, Overture to Opera “Ruslan and Lyudmila”",
+            "composer_candidate": "M. Glinka",
+            "work_candidate": "Overture to Opera “Ruslan and Lyudmila”"
+          },
+          {
+            "position": 2,
+            "text": "P.I. Tchaikovsky, Variations on a Rococo Theme, op.33",
+            "composer_candidate": "P.I. Tchaikovsky",
+            "work_candidate": "Variations on a Rococo Theme, op.33"
+          },
+          {
+            "position": 3,
+            "text": "N. Rimsky-Korsakov, Symphonic Suite “Scheherazade,” op.35",
+            "composer_candidate": "N. Rimsky-Korsakov",
+            "work_candidate": "Symphonic Suite “Scheherazade,” op.35"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "김홍재",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Vc.",
+            "label": "심준호",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Hp.",
+            "label": "이명언",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       },
       "citation_id": "cite-001"
     }

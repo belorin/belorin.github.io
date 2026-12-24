@@ -50,7 +50,41 @@
         "page": 109,
         "row": 3,
         "date": "2018-10-24",
-        "source_id": "gso50-기획-130"
+        "source_id": "gso50-기획-130",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "C. Debussy, Prélude à l’après-midi d’un faune, L.87",
+            "composer_candidate": "C. Debussy",
+            "work_candidate": "Prélude à l’après-midi d’un faune, L.87"
+          },
+          {
+            "position": 2,
+            "text": "M. Bruch, Romance for Viola and Orchestra in F major op.85",
+            "composer_candidate": "M. Bruch",
+            "work_candidate": "Romance for Viola and Orchestra in F major op.85"
+          },
+          {
+            "position": 3,
+            "text": "L.v. Beethoven, Symphony No.8 in F major op.93",
+            "composer_candidate": "L.v. Beethoven",
+            "work_candidate": "Symphony No.8 in F major op.93"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "김영언",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Va.",
+            "label": "변정인",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       },
       "citation_id": "cite-001"
     }

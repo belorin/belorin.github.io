@@ -56,7 +56,35 @@
         "page": 81,
         "row": 5,
         "date": "2021-10-30",
-        "source_id": "gso50-정기-358"
+        "source_id": "gso50-정기-358",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "J. Haydn, Cello Concerto No.2 in D major Hob. VIIb:2",
+            "composer_candidate": "J. Haydn",
+            "work_candidate": "Cello Concerto No.2 in D major Hob. VIIb:2"
+          },
+          {
+            "position": 2,
+            "text": "A. Bruckner, Symphony No.6 in A major WAB 106",
+            "composer_candidate": "A. Bruckner",
+            "work_candidate": "Symphony No.6 in A major WAB 106"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "홍석원",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Vc.",
+            "label": "김두민",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       },
       "citation_id": "cite-001"
     }

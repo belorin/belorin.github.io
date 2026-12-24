@@ -76,7 +76,65 @@
         "page": 93,
         "row": 1,
         "date": "1996-04-19",
-        "source_id": "gso50-기획-42"
+        "source_id": "gso50-기획-42",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "F. Mendelssohn, Overture The Hebrides, op.26",
+            "composer_candidate": "F. Mendelssohn",
+            "work_candidate": "Overture The Hebrides, op.26"
+          },
+          {
+            "position": 2,
+            "text": "C. Saint-Saëns, Violin Concerto No.3 in B minor op.61",
+            "composer_candidate": "C. Saint-Saëns",
+            "work_candidate": "Violin Concerto No.3 in B minor op.61"
+          },
+          {
+            "position": 3,
+            "text": "W.A. Mozart, Flute Concerto No.2 in D major K.314",
+            "composer_candidate": "W.A. Mozart",
+            "work_candidate": "Flute Concerto No.2 in D major K.314"
+          },
+          {
+            "position": 4,
+            "text": "F. Mendelssohn, Violin Concerto in E minor op.64 P.I. Tchaikovsky, Piano Concerto No.1 in B♭ minor op.23",
+            "composer_candidate": "F. Mendelssohn",
+            "work_candidate": "Violin Concerto in E minor op.64 P.I. Tchaikovsky, Piano Concerto No.1 in B♭ minor op.23"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "김봉",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Vn.",
+            "label": "문지경",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Vn.",
+            "label": "신자영",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Fl.",
+            "label": "박주희",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Pf.",
+            "label": "배소현",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       }
     }
   ]

@@ -81,7 +81,35 @@
         "page": 70,
         "row": 10,
         "date": "2012-05-17",
-        "source_id": "gso50-정기-276"
+        "source_id": "gso50-정기-276",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "J. Sibelius, Violin Concerto in D minor op.47",
+            "composer_candidate": "J. Sibelius",
+            "work_candidate": "Violin Concerto in D minor op.47"
+          },
+          {
+            "position": 2,
+            "text": "D. Shostakovich, Symphony No.5 in D minor op.47",
+            "composer_candidate": "D. Shostakovich",
+            "work_candidate": "Symphony No.5 in D minor op.47"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "Christian Ludwig",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Vn.",
+            "label": "김수연",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       }
     }
   ]

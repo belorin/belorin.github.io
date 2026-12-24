@@ -87,7 +87,53 @@
         "page": 79,
         "row": 5,
         "date": "2019-04-11",
-        "source_id": "gso50-정기-342"
+        "source_id": "gso50-정기-342",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "M. Mussorgsky, “Night on Bald Mountain”",
+            "composer_candidate": "M. Mussorgsky",
+            "work_candidate": "“Night on Bald Mountain”"
+          },
+          {
+            "position": 2,
+            "text": "F. Chopin, Piano Concerto No.1 in E minor op.11",
+            "composer_candidate": "F. Chopin",
+            "work_candidate": "Piano Concerto No.1 in E minor op.11"
+          },
+          {
+            "position": 3,
+            "text": "M. Mussorgsky, “Pictures at an Exhibition”",
+            "composer_candidate": "M. Mussorgsky",
+            "work_candidate": "“Pictures at an Exhibition”"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "김홍재",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Pf.",
+            "label": "유영욱",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Sax.",
+            "label": "이범훈",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Tp.",
+            "label": "안희찬",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       }
     }
   ]

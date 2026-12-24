@@ -69,7 +69,59 @@
         "page": 110,
         "row": 9,
         "date": "2020-06-11",
-        "source_id": "gso50-기획-143"
+        "source_id": "gso50-기획-143",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "W.A. Mozart, Symphony No.39 in E♭ major K.543, I. Adagio – Allegro",
+            "composer_candidate": "W.A. Mozart",
+            "work_candidate": "Symphony No.39 in E♭ major K.543, I. Adagio – Allegro"
+          },
+          {
+            "position": 2,
+            "text": "W.A. Mozart, Sinfonia Concertante for Violin, Viola, and Orchestra in E♭ major K.364 (K.320d)",
+            "composer_candidate": "W.A. Mozart",
+            "work_candidate": "Sinfonia Concertante for Violin, Viola, and Orchestra in E♭ major K.364 (K.320d)"
+          },
+          {
+            "position": 3,
+            "text": "W.A. Mozart, Symphony No.40 in G minor K.550, I. Molto allegro",
+            "composer_candidate": "W.A. Mozart",
+            "work_candidate": "Symphony No.40 in G minor K.550, I. Molto allegro"
+          },
+          {
+            "position": 4,
+            "text": "W.A. Mozart, Symphony No.41 in C major K.551, “Jupiter,” I. Allegro vivace",
+            "composer_candidate": "W.A. Mozart",
+            "work_candidate": "Symphony No.41 in C major K.551, “Jupiter,” I. Allegro vivace"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "김영언",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "해설.",
+            "label": "이지영",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Vn.",
+            "label": "양지인",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Va.",
+            "label": "김규현",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       }
     }
   ]

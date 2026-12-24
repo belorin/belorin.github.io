@@ -59,7 +59,59 @@
         "page": 44,
         "row": 2,
         "date": "1985-03-30",
-        "source_id": "gso50-정기-59"
+        "source_id": "gso50-정기-59",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "P.I. Tchaikovsky, Piano Concerto No.1 in B♭ minor op.23",
+            "composer_candidate": "P.I. Tchaikovsky",
+            "work_candidate": "Piano Concerto No.1 in B♭ minor op.23"
+          },
+          {
+            "position": 2,
+            "text": "G. Rossini, Overture to the Opera La Gazza Ladra (The Thievish Magpie)",
+            "composer_candidate": "G. Rossini",
+            "work_candidate": "Overture to the Opera La Gazza Ladra (The Thievish Magpie)"
+          },
+          {
+            "position": 3,
+            "text": "M. Ravel, Piano Concerto in G major",
+            "composer_candidate": "M. Ravel",
+            "work_candidate": "Piano Concerto in G major"
+          },
+          {
+            "position": 4,
+            "text": "김동진, 가고파",
+            "composer_candidate": "김동진",
+            "work_candidate": "가고파"
+          },
+          {
+            "position": 5,
+            "text": "G. Verdi, Opera La Traviata, Aria “Lungi da lei per me non v’ha di letto”",
+            "composer_candidate": "G. Verdi",
+            "work_candidate": "Opera La Traviata, Aria “Lungi da lei per me non v’ha di letto”"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "Hanni Henning",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Pf.",
+            "label": "Krassimira jordan",
+            "parse_status": "group_or_unresolved",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Ten.",
+            "label": "김용진",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       },
       "citation_id": "cite-001"
     }

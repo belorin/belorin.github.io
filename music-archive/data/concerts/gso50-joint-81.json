@@ -7,7 +7,7 @@
       "evidence": {
         "documentation_note": {
           "kind": "literal",
-          "value": "『전남광주통합특별시립교향악단 50년사』(2026) PDF 165쪽, 초청·협업 81번 (표 2행) 「한·일 친선 연주회」 2007-12-23 14:00 이시카와현 음악당\n지휘 Matsuo Ohura / 참여·협연 표기 Sop. 國光ともこ M.Sop. 向野由美子 Ten. 倉石 真 Bar. 清水宏樹 합창. 이시카와현 합창협회 / 곡목 · L.v. Beethoven, Missa Solemnis in D major op.123\n인쇄 목록 전사. 실제 출연·동일인 미확정."
+          "value": "『전남광주통합특별시립교향악단 50년사』(2026) PDF 165쪽, 초청·협업 81번 (표 2행) 「한·일 친선 연주회」 2007-12-23 14:00 이시카와현 음악당\n지휘 Matsuo Ohura / 참여·협연 표기 Sop. 國光ともこ M.Sop. 向野由美子 Ten. 倉石 真 Bar. 清水宏樹 합창. 이시카와현 합창협회 / 곡목 · L.v. Beethoven, Missa Solemnis in D major op.123\n인쇄 목록 전사. 실제 출연·동일인 미확정.\n『전남광주통합특별시립교향악단 50년사』(2026) PDF 9쪽 (이시카와현음악당 프로그램 북) 2007. 12. 23. ~ 24. 한일친선연주회 음악문화국제교류"
         }
       }
     },
@@ -16,7 +16,7 @@
       "evidence": {
         "documentation_note": {
           "kind": "literal",
-          "value": "『전남광주통합특별시립교향악단 50년사』(2026) PDF 165쪽, 초청·협업 82번 (표 3행) 「한·일 친선 연주회」 2007-12-24 14:00 이시카와현 음악당\n지휘 금노상 / 참여·협연 표기 Pf. 정자영 / 곡목 · J. Sibelius, “Finlandia” op.26 · F. Liszt, Piano Concerto No.2 in A major S.125 · P.I. Tchaikovsky, Symphony No.5 in E minor op.64\n인쇄 목록 전사. 실제 출연·동일인 미확정."
+          "value": "『전남광주통합특별시립교향악단 50년사』(2026) PDF 165쪽, 초청·협업 82번 (표 3행) 「한·일 친선 연주회」 2007-12-24 14:00 이시카와현 음악당\n지휘 금노상 / 참여·협연 표기 Pf. 정자영 / 곡목 · J. Sibelius, “Finlandia” op.26 · F. Liszt, Piano Concerto No.2 in A major S.125 · P.I. Tchaikovsky, Symphony No.5 in E minor op.64\n인쇄 목록 전사. 실제 출연·동일인 미확정.\n『전남광주통합특별시립교향악단 50년사』(2026) PDF 9쪽 (이시카와현음악당 프로그램 북) 2007. 12. 23. ~ 24. 한일친선연주회 음악문화국제교류"
         }
       }
     }
@@ -55,7 +55,61 @@
         "page": 165,
         "row": 2,
         "date": "2007-12-23",
-        "source_id": "gso50-초청·협업-81"
+        "source_id": "gso50-초청·협업-81",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "L.v. Beethoven, Missa Solemnis in D major op.123",
+            "composer_candidate": "L.v. Beethoven",
+            "work_candidate": "Missa Solemnis in D major op.123"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "Matsuo Ohura",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Sop.",
+            "label": "國光ともこ",
+            "parse_status": "group_or_unresolved",
+            "attendance": "unverified"
+          },
+          {
+            "role": "M.Sop.",
+            "label": "向野由美子",
+            "parse_status": "group_or_unresolved",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Ten.",
+            "label": "倉石 真",
+            "parse_status": "group_or_unresolved",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Bar.",
+            "label": "清水宏樹",
+            "parse_status": "group_or_unresolved",
+            "attendance": "unverified"
+          },
+          {
+            "role": "합창.",
+            "label": "이시카와현 합창협회",
+            "parse_status": "group_or_unresolved",
+            "attendance": "unverified"
+          }
+        ],
+        "captions": [
+          {
+            "page": 9,
+            "date_raw": "2007. 12. 23. ~ 24.",
+            "title": "한일친선연주회 음악문화국제교류",
+            "printed_source": "이시카와현음악당 프로그램 북"
+          }
+        ]
       },
       "citation_id": "cite-001"
     },
@@ -94,7 +148,49 @@
         "page": 165,
         "row": 3,
         "date": "2007-12-24",
-        "source_id": "gso50-초청·협업-82"
+        "source_id": "gso50-초청·협업-82",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "J. Sibelius, “Finlandia” op.26",
+            "composer_candidate": "J. Sibelius",
+            "work_candidate": "“Finlandia” op.26"
+          },
+          {
+            "position": 2,
+            "text": "F. Liszt, Piano Concerto No.2 in A major S.125",
+            "composer_candidate": "F. Liszt",
+            "work_candidate": "Piano Concerto No.2 in A major S.125"
+          },
+          {
+            "position": 3,
+            "text": "P.I. Tchaikovsky, Symphony No.5 in E minor op.64",
+            "composer_candidate": "P.I. Tchaikovsky",
+            "work_candidate": "Symphony No.5 in E minor op.64"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "금노상",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Pf.",
+            "label": "정자영",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ],
+        "captions": [
+          {
+            "page": 9,
+            "date_raw": "2007. 12. 23. ~ 24.",
+            "title": "한일친선연주회 음악문화국제교류",
+            "printed_source": "이시카와현음악당 프로그램 북"
+          }
+        ]
       },
       "citation_id": "cite-002"
     }

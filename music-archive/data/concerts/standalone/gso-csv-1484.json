@@ -89,7 +89,59 @@
         "page": 57,
         "row": 3,
         "date": "1998-09-18",
-        "source_id": "gso50-정기-166"
+        "source_id": "gso50-정기-166",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "L.v. Beethoven, Overture to “The Creatures of Prometheus” op.43",
+            "composer_candidate": "L.v. Beethoven",
+            "work_candidate": "Overture to “The Creatures of Prometheus” op.43"
+          },
+          {
+            "position": 2,
+            "text": "F.A. Hoffmeister, Concerto for Viola in D major",
+            "composer_candidate": "F.A. Hoffmeister",
+            "work_candidate": "Concerto for Viola in D major"
+          },
+          {
+            "position": 3,
+            "text": "조두남, 뱃노래",
+            "composer_candidate": "조두남",
+            "work_candidate": "뱃노래"
+          },
+          {
+            "position": 4,
+            "text": "F. Cilea, “Lamento di Federico” (from Opera “L’Arlesiana”)",
+            "composer_candidate": "F. Cilea",
+            "work_candidate": "“Lamento di Federico” (from Opera “L’Arlesiana”)"
+          },
+          {
+            "position": 5,
+            "text": "F. Mendelssohn, Symphony No.3 in A minor op.56, “Scottish”",
+            "composer_candidate": "F. Mendelssohn",
+            "work_candidate": "Symphony No.3 in A minor op.56, “Scottish”"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "최용호",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Va.",
+            "label": "석지영",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Ten.",
+            "label": "김지운",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       }
     }
   ]

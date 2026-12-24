@@ -47,7 +47,29 @@
         "page": 139,
         "row": 8,
         "date": "2003-05-17",
-        "source_id": "gso50-찾예-8"
+        "source_id": "gso50-찾예-8",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "동요메들리, 러브스토리",
+            "composer_candidate": "동요메들리",
+            "work_candidate": "러브스토리"
+          },
+          {
+            "position": 2,
+            "text": "B. Chase, Blue Grass Ball",
+            "composer_candidate": "B. Chase",
+            "work_candidate": "Blue Grass Ball"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "임흥규",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          }
+        ]
       },
       "citation_id": "cite-001"
     }

@@ -7,7 +7,7 @@
       "evidence": {
         "documentation_note": {
           "kind": "literal",
-          "value": "『전남광주통합특별시립교향악단 50년사』(2026) PDF 49쪽, 정기 102번 (표 4행) 「102회 정기연주회 ‘89무등축전 시립예술 단체공연’」 1989-10-27 19:30 광주시민회관\n지휘 금노상 / 참여·협연 표기 Pf. 구복희 / 곡목 · J. Strauss II, Overture to Die Fledermaus · E. Grieg, Piano Concerto in A minor op.16 · 길옥윤, 시민의 노래 · 길옥윤, 아! 무등 · J. Strauss II, Emperor Waltz, op.437 · J. Strauss II, Tritsch-Tratsch Polka, op.214 · J. Strauss II & Josef Strauss: Pizzicato Polka · J. Strauss II, The Blue Dan- ube, Waltz op.314\n인쇄 목록 전사. 실제 출연·동일인 미확정."
+          "value": "『전남광주통합특별시립교향악단 50년사』(2026) PDF 49쪽, 정기 102번 (표 4행) 「102회 정기연주회 ‘89무등축전 시립예술 단체공연’」 1989-10-27 19:30 광주시민회관\n지휘 금노상 / 참여·협연 표기 Pf. 구복희 / 곡목 · J. Strauss II, Overture to Die Fledermaus · E. Grieg, Piano Concerto in A minor op.16 · 길옥윤, 시민의 노래 · 길옥윤, 아! 무등 · J. Strauss II, Emperor Waltz, op.437 · J. Strauss II, Tritsch-Tratsch Polka, op.214 · J. Strauss II & Josef Strauss: Pizzicato Polka · J. Strauss II, The Blue Dan- ube, Waltz op.314\n인쇄 목록 전사. 실제 출연·동일인 미확정.\n『전남광주통합특별시립교향악단 50년사』(2026) PDF 8쪽 (광주시시청각자료실) 1989. 10. 27. 102회 정기연주회 ’89 무등축전 시립 예술단체 공연 지휘 금노상 피아노 구복희 (광주시민회관)"
         }
       }
     }
@@ -62,7 +62,78 @@
         "page": 49,
         "row": 4,
         "date": "1989-10-27",
-        "source_id": "gso50-정기-102"
+        "source_id": "gso50-정기-102",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "J. Strauss II, Overture to Die Fledermaus",
+            "composer_candidate": "J. Strauss II",
+            "work_candidate": "Overture to Die Fledermaus"
+          },
+          {
+            "position": 2,
+            "text": "E. Grieg, Piano Concerto in A minor op.16",
+            "composer_candidate": "E. Grieg",
+            "work_candidate": "Piano Concerto in A minor op.16"
+          },
+          {
+            "position": 3,
+            "text": "길옥윤, 시민의 노래",
+            "composer_candidate": "길옥윤",
+            "work_candidate": "시민의 노래"
+          },
+          {
+            "position": 4,
+            "text": "길옥윤, 아! 무등",
+            "composer_candidate": "길옥윤",
+            "work_candidate": "아! 무등"
+          },
+          {
+            "position": 5,
+            "text": "J. Strauss II, Emperor Waltz, op.437",
+            "composer_candidate": "J. Strauss II",
+            "work_candidate": "Emperor Waltz, op.437"
+          },
+          {
+            "position": 6,
+            "text": "J. Strauss II, Tritsch-Tratsch Polka, op.214",
+            "composer_candidate": "J. Strauss II",
+            "work_candidate": "Tritsch-Tratsch Polka, op.214"
+          },
+          {
+            "position": 7,
+            "text": "J. Strauss II & Josef Strauss: Pizzicato Polka"
+          },
+          {
+            "position": 8,
+            "text": "J. Strauss II, The Blue Danube, Waltz op.314",
+            "composer_candidate": "J. Strauss II",
+            "work_candidate": "The Blue Danube, Waltz op.314"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "금노상",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Pf.",
+            "label": "구복희",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ],
+        "captions": [
+          {
+            "page": 8,
+            "date_raw": "1989. 10. 27.",
+            "title": "102회 정기연주회",
+            "printed_source": "광주시시청각자료실",
+            "caption": "102회 정기연주회 ’89 무등축전 시립 예술단체 공연 지휘 금노상 피아노 구복희 (광주시민회관)"
+          }
+        ]
       },
       "citation_id": "cite-001"
     }

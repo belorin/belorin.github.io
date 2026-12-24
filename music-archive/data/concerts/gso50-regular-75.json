@@ -62,7 +62,47 @@
         "page": 46,
         "row": 3,
         "date": "1986-09-25",
-        "source_id": "gso50-정기-75"
+        "source_id": "gso50-정기-75",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "L.v. Beethoven, Piano Concerto No.5 in E♭ major op.73 “Emperor”",
+            "composer_candidate": "L.v. Beethoven",
+            "work_candidate": "Piano Concerto No.5 in E♭ major op.73 “Emperor”"
+          },
+          {
+            "position": 2,
+            "text": "F. Liszt, Symphonic Poem “Les Préludes”",
+            "composer_candidate": "F. Liszt",
+            "work_candidate": "Symphonic Poem “Les Préludes”"
+          },
+          {
+            "position": 3,
+            "text": "A. Dvořák, Cello Concerto in B minor op.104",
+            "composer_candidate": "A. Dvořák",
+            "work_candidate": "Cello Concerto in B minor op.104"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "이용일",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Vc.",
+            "label": "심윤숙",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Pf.",
+            "label": "김연교",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       },
       "citation_id": "cite-001"
     }

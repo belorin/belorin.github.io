@@ -74,7 +74,41 @@
         "page": 108,
         "row": 3,
         "date": "2017-05-31",
-        "source_id": "gso50-기획-123"
+        "source_id": "gso50-기획-123",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "P.I. Tchaikovsky, Polonaise from Opera “Eugene Onegin,” op.24",
+            "composer_candidate": "P.I. Tchaikovsky",
+            "work_candidate": "Polonaise from Opera “Eugene Onegin,” op.24"
+          },
+          {
+            "position": 2,
+            "text": "W.A. Mozart, Violin Concerto No.5 in A major K.219, “Turkish”",
+            "composer_candidate": "W.A. Mozart",
+            "work_candidate": "Violin Concerto No.5 in A major K.219, “Turkish”"
+          },
+          {
+            "position": 3,
+            "text": "A. Glazunov, Symphony No.4 in E♭ major op.48",
+            "composer_candidate": "A. Glazunov",
+            "work_candidate": "Symphony No.4 in E♭ major op.48"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "김영언",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Vn.",
+            "label": "권명",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       }
     }
   ]

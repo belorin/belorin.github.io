@@ -90,7 +90,41 @@
         "page": 63,
         "row": 4,
         "date": "2005-04-21",
-        "source_id": "gso50-정기-218"
+        "source_id": "gso50-정기-218",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "F. Mendelssohn, Overture “The Hebrides, op.26” (“Fingal’s Cave”)",
+            "composer_candidate": "F. Mendelssohn",
+            "work_candidate": "Overture “The Hebrides, op.26” (“Fingal’s Cave”)"
+          },
+          {
+            "position": 2,
+            "text": "C.M. Weber, Concerto for Bassoon in F major op.75",
+            "composer_candidate": "C.M. Weber",
+            "work_candidate": "Concerto for Bassoon in F major op.75"
+          },
+          {
+            "position": 3,
+            "text": "H. Berlioz, Symphonie fantastique, op.14 (H 48, in C major/minor)",
+            "composer_candidate": "H. Berlioz",
+            "work_candidate": "Symphonie fantastique, op.14 (H 48, in C major/minor)"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "Ivaylo Krinchev",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Bn.",
+            "label": "이우광",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       }
     }
   ]

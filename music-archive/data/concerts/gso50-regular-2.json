@@ -69,7 +69,65 @@
         "page": 37,
         "row": 2,
         "date": "1977-09-22",
-        "source_id": "gso50-정기-2"
+        "source_id": "gso50-정기-2",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "L.v. Beethoven, Overture “Egmont”, op.84",
+            "composer_candidate": "L.v. Beethoven",
+            "work_candidate": "Overture “Egmont”, op.84"
+          },
+          {
+            "position": 2,
+            "text": "변훈, 떠나가는 배",
+            "composer_candidate": "변훈",
+            "work_candidate": "떠나가는 배"
+          },
+          {
+            "position": 3,
+            "text": "W.A. Mozart, Piano Concerto No.23 in A major K.488",
+            "composer_candidate": "W.A. Mozart",
+            "work_candidate": "Piano Concerto No.23 in A major K.488"
+          },
+          {
+            "position": 4,
+            "text": "이호섭, 옛날은 가고 없어도",
+            "composer_candidate": "이호섭",
+            "work_candidate": "옛날은 가고 없어도"
+          },
+          {
+            "position": 5,
+            "text": "F. Schubert, Symphony No.8 in B minor D.759 “Unfinished”",
+            "composer_candidate": "F. Schubert",
+            "work_candidate": "Symphony No.8 in B minor D.759 “Unfinished”"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "장신덕",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Ten.",
+            "label": "유웅장",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Sop.",
+            "label": "조일순",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Pf.",
+            "label": "조영복",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       },
       "citation_id": "cite-001"
     }

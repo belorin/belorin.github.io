@@ -7,7 +7,7 @@
       "evidence": {
         "documentation_note": {
           "kind": "literal",
-          "value": "『전남광주통합특별시립교향악단 50년사』(2026) PDF 175쪽, 외지 15번 (표 3행) 「2017 유럽투어 콘서트」 2017-10-22 19:30 프라하 스메타나 홀\n지휘 김홍재 / 참여·협연 표기 Pf. Gottlieb Wallisch / 곡목 · 최성환, 아리랑 환상곡 · L.v. Beethoven, Piano Concerto No.4 in G major op.58 · P.I. Tchaikovsky, Symphony No.4 in F minor op.36\n인쇄 목록 전사. 실제 출연·동일인 미확정."
+          "value": "『전남광주통합특별시립교향악단 50년사』(2026) PDF 175쪽, 외지 15번 (표 3행) 「2017 유럽투어 콘서트」 2017-10-22 19:30 프라하 스메타나 홀\n지휘 김홍재 / 참여·협연 표기 Pf. Gottlieb Wallisch / 곡목 · 최성환, 아리랑 환상곡 · L.v. Beethoven, Piano Concerto No.4 in G major op.58 · P.I. Tchaikovsky, Symphony No.4 in F minor op.36\n인쇄 목록 전사. 실제 출연·동일인 미확정.\n『전남광주통합특별시립교향악단 50년사』(2026) PDF 10쪽 (operaplus.cz) 2017. 10. 22. 유럽 순회공연 지휘 김홍재 피아노 Gottlieb Wallisch (프라하 스메타나홀)\n『전남광주통합특별시립교향악단 50년사』(2026) PDF 179쪽 (광주in) 2017. 10. 22. 2017 유럽투어 콘서트 지휘 김홍재 피아노 Gottlieb Wallisch (프라하 스메타나 홀)"
         }
       }
     }
@@ -48,7 +48,57 @@
         "page": 175,
         "row": 3,
         "date": "2017-10-22",
-        "source_id": "gso50-외지-15"
+        "source_id": "gso50-외지-15",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "최성환, 아리랑 환상곡",
+            "composer_candidate": "최성환",
+            "work_candidate": "아리랑 환상곡"
+          },
+          {
+            "position": 2,
+            "text": "L.v. Beethoven, Piano Concerto No.4 in G major op.58",
+            "composer_candidate": "L.v. Beethoven",
+            "work_candidate": "Piano Concerto No.4 in G major op.58"
+          },
+          {
+            "position": 3,
+            "text": "P.I. Tchaikovsky, Symphony No.4 in F minor op.36",
+            "composer_candidate": "P.I. Tchaikovsky",
+            "work_candidate": "Symphony No.4 in F minor op.36"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "김홍재",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Pf.",
+            "label": "Gottlieb Wallisch",
+            "parse_status": "group_or_unresolved",
+            "attendance": "unverified"
+          }
+        ],
+        "captions": [
+          {
+            "page": 10,
+            "date_raw": "2017. 10. 22.",
+            "title": "유럽 순회공연",
+            "printed_source": "operaplus.cz",
+            "caption": "유럽 순회공연 지휘 김홍재 피아노 Gottlieb Wallisch (프라하 스메타나홀)"
+          },
+          {
+            "page": 179,
+            "date_raw": "2017. 10. 22.",
+            "title": "2017 유럽투어 콘서트",
+            "printed_source": "광주in",
+            "caption": "2017 유럽투어 콘서트 지휘 김홍재 피아노 Gottlieb Wallisch (프라하 스메타나 홀)"
+          }
+        ]
       },
       "citation_id": "cite-001"
     }

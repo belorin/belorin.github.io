@@ -48,7 +48,41 @@
         "page": 123,
         "row": 4,
         "date": "1991-11-09",
-        "source_id": "gso50-수시-22"
+        "source_id": "gso50-수시-22",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "J. Haydn, Die Schöpfung, Hob. XXI:2 (The Creation)",
+            "composer_candidate": "J. Haydn",
+            "work_candidate": "Die Schöpfung, Hob. XXI:2 (The Creation)"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "김연술",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "합창.",
+            "label": "광주시립합창단, 대전시립합창단",
+            "parse_status": "group_or_unresolved",
+            "attendance": "unverified"
+          },
+          {
+            "role": "연주.",
+            "label": "광주시립교향악단",
+            "parse_status": "group_or_unresolved",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Cem.",
+            "label": "김현미",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       },
       "citation_id": "cite-001"
     }

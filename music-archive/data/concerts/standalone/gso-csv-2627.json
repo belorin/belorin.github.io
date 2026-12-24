@@ -77,7 +77,77 @@
         "page": 96,
         "row": 4,
         "date": "2002-09-27",
-        "source_id": "gso50-기획-61"
+        "source_id": "gso50-기획-61",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "F. Mendelssohn, Piano Concerto No.1 in G minor op.25",
+            "composer_candidate": "F. Mendelssohn",
+            "work_candidate": "Piano Concerto No.1 in G minor op.25"
+          },
+          {
+            "position": 2,
+            "text": "R. Schumann, Piano Concerto in A minor op.54",
+            "composer_candidate": "R. Schumann",
+            "work_candidate": "Piano Concerto in A minor op.54"
+          },
+          {
+            "position": 3,
+            "text": "A. Dvořák, Cello Concerto in B minor op.104",
+            "composer_candidate": "A. Dvořák",
+            "work_candidate": "Cello Concerto in B minor op.104"
+          },
+          {
+            "position": 4,
+            "text": "V. Bellini, Oboe Concerto in E♭ major",
+            "composer_candidate": "V. Bellini",
+            "work_candidate": "Oboe Concerto in E♭ major"
+          },
+          {
+            "position": 5,
+            "text": "P.I. Tchaikovsky, Violin Concerto in D major op.35",
+            "composer_candidate": "P.I. Tchaikovsky",
+            "work_candidate": "Violin Concerto in D major op.35"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "임흥규",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Pf.",
+            "label": "최찬미",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Pf.",
+            "label": "고은비",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Vc.",
+            "label": "박승유",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Ob.",
+            "label": "서윤정",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Vn.",
+            "label": "박진경",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       }
     }
   ]

@@ -52,7 +52,77 @@
         "page": 142,
         "row": 8,
         "date": "2007-12-11",
-        "source_id": "gso50-찾예-49"
+        "source_id": "gso50-찾예-49",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "W.A. Mozart, Divertimento in F major K.138 (Salzburg Symphony No.3)",
+            "composer_candidate": "W.A. Mozart",
+            "work_candidate": "Divertimento in F major K.138 (Salzburg Symphony No.3)"
+          },
+          {
+            "position": 2,
+            "text": "F. Lai, “Theme from Love Story” (Arr. J. Arnold)",
+            "composer_candidate": "F. Lai",
+            "work_candidate": "“Theme from Love Story” (Arr. J. Arnold)"
+          },
+          {
+            "position": 3,
+            "text": "조두남, 뱃노래",
+            "composer_candidate": "조두남",
+            "work_candidate": "뱃노래"
+          },
+          {
+            "position": 4,
+            "text": "Arr. 임흥규, 사랑의 찬가",
+            "composer_candidate": "Arr. 임흥규",
+            "work_candidate": "사랑의 찬가"
+          },
+          {
+            "position": 5,
+            "text": "S. Joplin, The Strenuous Life (Ragtime Two- Step)",
+            "composer_candidate": "S. Joplin",
+            "work_candidate": "The Strenuous Life (Ragtime Two- Step)"
+          },
+          {
+            "position": 6,
+            "text": "S. Foster, “Old Folks at Home” (Arr. C. Busch)",
+            "composer_candidate": "S. Foster",
+            "work_candidate": "“Old Folks at Home” (Arr. C. Busch)"
+          },
+          {
+            "position": 7,
+            "text": "B. Chase, Blue Grass Ball",
+            "composer_candidate": "B. Chase",
+            "work_candidate": "Blue Grass Ball"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "임흥규",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": null,
+            "label": "임흥규 외 23명",
+            "parse_status": "group_or_unresolved",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Sop.",
+            "label": "이환희",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Ten.",
+            "label": "윤양찬",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       },
       "citation_id": "cite-001"
     }

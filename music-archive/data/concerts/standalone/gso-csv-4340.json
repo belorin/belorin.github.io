@@ -78,7 +78,89 @@
         "page": 102,
         "row": 3,
         "date": "2008-02-21",
-        "source_id": "gso50-기획-90"
+        "source_id": "gso50-기획-90",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "W.A. Mozart, Overture to “Le nozze di Figaro, K.492”",
+            "composer_candidate": "W.A. Mozart",
+            "work_candidate": "Overture to “Le nozze di Figaro, K.492”"
+          },
+          {
+            "position": 2,
+            "text": "S. Rachmaninoff, Piano Concerto No.3 in D minor op.30",
+            "composer_candidate": "S. Rachmaninoff",
+            "work_candidate": "Piano Concerto No.3 in D minor op.30"
+          },
+          {
+            "position": 3,
+            "text": "이흥렬, 꽃구름 속에",
+            "composer_candidate": "이흥렬",
+            "work_candidate": "꽃구름 속에"
+          },
+          {
+            "position": 4,
+            "text": "G. Donizetti, Aria “Quel guardo, il cavaliere” from Opera “Don Pasquale”",
+            "composer_candidate": "G. Donizetti",
+            "work_candidate": "Aria “Quel guardo, il cavaliere” from Opera “Don Pasquale”"
+          },
+          {
+            "position": 5,
+            "text": "G.F. Handel, Organ Concerto in B♭ major op.4, No.6, HWV 294",
+            "composer_candidate": "G.F. Handel",
+            "work_candidate": "Organ Concerto in B♭ major op.4, No.6, HWV 294"
+          },
+          {
+            "position": 6,
+            "text": "M. Ravel, Tzigane, M.76 (Rapsodie de Concert pour Violon et Orchestre)",
+            "composer_candidate": "M. Ravel",
+            "work_candidate": "Tzigane, M.76 (Rapsodie de Concert pour Violon et Orchestre)"
+          },
+          {
+            "position": 7,
+            "text": "F. Borne, Fantasie Brillante sur Carmen (Based on Themes by G. Bizet, Orch. G. Chiaramello)",
+            "composer_candidate": "F. Borne",
+            "work_candidate": "Fantasie Brillante sur Carmen (Based on Themes by G. Bizet, Orch. G. Chiaramello)"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "임흥규",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Pf.",
+            "label": "김은지",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Sop.",
+            "label": "김소은",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Org.",
+            "label": "김아실",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Vn.",
+            "label": "이주연",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Fl.",
+            "label": "김수아",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       }
     }
   ]

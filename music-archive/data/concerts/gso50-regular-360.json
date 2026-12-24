@@ -58,7 +58,47 @@
         "page": 81,
         "row": 7,
         "date": "2022-01-14",
-        "source_id": "gso50-정기-360"
+        "source_id": "gso50-정기-360",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "J. Strauss II, “An der schönen blauen Donau” (On the beautiful blue Danube), op.314",
+            "composer_candidate": "J. Strauss II",
+            "work_candidate": "“An der schönen blauen Donau” (On the beautiful blue Danube), op.314"
+          },
+          {
+            "position": 2,
+            "text": "G. Gershwin, “Rhapsody in Blue”",
+            "composer_candidate": "G. Gershwin",
+            "work_candidate": "“Rhapsody in Blue”"
+          },
+          {
+            "position": 3,
+            "text": "F. Liszt, Hungarian Rhapsody No.2 in C♯ minor S.244/2",
+            "composer_candidate": "F. Liszt",
+            "work_candidate": "Hungarian Rhapsody No.2 in C♯ minor S.244/2"
+          },
+          {
+            "position": 4,
+            "text": "M. Ravel, “La Valse,” poème chorégraphique pour orchestre (Choreographic Poem for Orchestra)",
+            "composer_candidate": "M. Ravel",
+            "work_candidate": "“La Valse,” poème chorégraphique pour orchestre (Choreographic Poem for Orchestra)"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "홍석원",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Pf.",
+            "label": "박종해",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       },
       "citation_id": "cite-001"
     }

@@ -123,7 +123,101 @@
         "page": 99,
         "row": 3,
         "date": "2005-11-03",
-        "source_id": "gso50-기획-76"
+        "source_id": "gso50-기획-76",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "E. Eichner, Oboe Concerto in C major",
+            "composer_candidate": "E. Eichner",
+            "work_candidate": "Oboe Concerto in C major"
+          },
+          {
+            "position": 2,
+            "text": "F. Krommer, Clarinet Concerto No.2 in E♭ major op.36",
+            "composer_candidate": "F. Krommer",
+            "work_candidate": "Clarinet Concerto No.2 in E♭ major op.36"
+          },
+          {
+            "position": 3,
+            "text": "E. Sachse, Concertino for Trombone in B♭ major",
+            "composer_candidate": "E. Sachse",
+            "work_candidate": "Concertino for Trombone in B♭ major"
+          },
+          {
+            "position": 4,
+            "text": "L.v. Beethoven, Piano Concerto No.1 in C major op.15 and 3 other works",
+            "composer_candidate": "L.v. Beethoven",
+            "work_candidate": "Piano Concerto No.1 in C major op.15 and 3 other works"
+          },
+          {
+            "position": 5,
+            "text": "C. Saint-Saëns, Piano Concerto No.2 in G minor op.22",
+            "composer_candidate": "C. Saint-Saëns",
+            "work_candidate": "Piano Concerto No.2 in G minor op.22"
+          },
+          {
+            "position": 6,
+            "text": "H. Wieniawski, Violin Concerto No.2 in D minor op.22",
+            "composer_candidate": "H. Wieniawski",
+            "work_candidate": "Violin Concerto No.2 in D minor op.22"
+          },
+          {
+            "position": 7,
+            "text": "C. Saint-Saëns, Cello Concerto No.1 in A minor op.33",
+            "composer_candidate": "C. Saint-Saëns",
+            "work_candidate": "Cello Concerto No.1 in A minor op.33"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "임흥규",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Ob.",
+            "label": "박해강",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Cl.",
+            "label": "장호영",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Tb.",
+            "label": "장영원",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Pf.",
+            "label": "이민선",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Pf.",
+            "label": "김가혜",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Vn.",
+            "label": "박강현",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Vc.",
+            "label": "박찬미",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       }
     }
   ]

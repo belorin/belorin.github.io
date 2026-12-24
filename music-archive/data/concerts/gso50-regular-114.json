@@ -57,7 +57,27 @@
         "page": 50,
         "row": 5,
         "date": "1991-09-17",
-        "source_id": "gso50-정기-114"
+        "source_id": "gso50-정기-114",
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "금노상",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Fl.",
+            "label": "김연주",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Hp.",
+            "label": "김진옥",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       },
       "citation_id": "cite-001"
     }

@@ -64,7 +64,59 @@
         "page": 43,
         "row": 6,
         "date": "1984-11-22",
-        "source_id": "gso50-정기-55"
+        "source_id": "gso50-정기-55",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "W.A. Mozart, Symphony No. 41 in C major K.551 “Jupiter”",
+            "composer_candidate": "W.A. Mozart",
+            "work_candidate": "Symphony No. 41 in C major K.551 “Jupiter”"
+          },
+          {
+            "position": 2,
+            "text": "A. Dvořák, Overture Carnival, op.92",
+            "composer_candidate": "A. Dvořák",
+            "work_candidate": "Overture Carnival, op.92"
+          },
+          {
+            "position": 3,
+            "text": "J. Haydn, Cello Concerto No. 2 in D major op.101",
+            "composer_candidate": "J. Haydn",
+            "work_candidate": "Cello Concerto No. 2 in D major op.101"
+          },
+          {
+            "position": 4,
+            "text": "김원호, 언덕에서",
+            "composer_candidate": "김원호",
+            "work_candidate": "언덕에서"
+          },
+          {
+            "position": 5,
+            "text": "이수인, 고향의 노래",
+            "composer_candidate": "이수인",
+            "work_candidate": "고향의 노래"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "이용일",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Vc.",
+            "label": "나덕성",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Ten.",
+            "label": "채규열",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       },
       "citation_id": "cite-001"
     }

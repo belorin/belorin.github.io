@@ -73,7 +73,29 @@
         "page": 76,
         "row": 1,
         "date": "2016-02-23",
-        "source_id": "gso50-정기-311"
+        "source_id": "gso50-정기-311",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "P.I. Tchaikovsky, Ballet “The Sleeping Beauty,” op.66",
+            "composer_candidate": "P.I. Tchaikovsky",
+            "work_candidate": "Ballet “The Sleeping Beauty,” op.66"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "김현수",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": null,
+            "label": "극단 영",
+            "parse_status": "group_or_unresolved",
+            "attendance": "unverified"
+          }
+        ]
       }
     }
   ]

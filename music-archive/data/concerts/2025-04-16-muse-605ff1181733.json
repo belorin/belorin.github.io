@@ -82,7 +82,47 @@
         "page": 118,
         "row": 5,
         "date": "2025-04-16",
-        "source_id": "gso50-기획-203"
+        "source_id": "gso50-기획-203",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "G. Bizet, Carmen Suite No.1",
+            "composer_candidate": "G. Bizet",
+            "work_candidate": "Carmen Suite No.1"
+          },
+          {
+            "position": 2,
+            "text": "A. Koppel, Marimba Conceerto No.1",
+            "composer_candidate": "A. Koppel",
+            "work_candidate": "Marimba Conceerto No.1"
+          },
+          {
+            "position": 3,
+            "text": "J. Sibelius, Valse triste op.44",
+            "composer_candidate": "J. Sibelius",
+            "work_candidate": "Valse triste op.44"
+          },
+          {
+            "position": 4,
+            "text": "M. Mussorgsky, Night on Bald Mountain (Arr. N. Rimsky-Korsakov)",
+            "composer_candidate": "M. Mussorgsky",
+            "work_candidate": "Night on Bald Mountain (Arr. N. Rimsky-Korsakov)"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "김영언",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Mrmb.",
+            "label": "한문경",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       }
     },
     {

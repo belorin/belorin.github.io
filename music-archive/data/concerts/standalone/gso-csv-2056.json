@@ -90,7 +90,41 @@
         "page": 59,
         "row": 4,
         "date": "2000-11-17",
-        "source_id": "gso50-정기-183"
+        "source_id": "gso50-정기-183",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "G. Enescu, Romanian Rhapsody No.1 in A major op.11",
+            "composer_candidate": "G. Enescu",
+            "work_candidate": "Romanian Rhapsody No.1 in A major op.11"
+          },
+          {
+            "position": 2,
+            "text": "S. Rachmaninoff, Piano Concerto No.2 op.18",
+            "composer_candidate": "S. Rachmaninoff",
+            "work_candidate": "Piano Concerto No.2 op.18"
+          },
+          {
+            "position": 3,
+            "text": "A. Dvořák, Symphony No.8 in G major",
+            "composer_candidate": "A. Dvořák",
+            "work_candidate": "Symphony No.8 in G major"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "이남수",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Pf.",
+            "label": "김정규",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       }
     }
   ]

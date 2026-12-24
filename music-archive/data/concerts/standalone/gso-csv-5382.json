@@ -74,7 +74,41 @@
         "page": 133,
         "row": 2,
         "date": "2011-06-10",
-        "source_id": "gso50-수시-56"
+        "source_id": "gso50-수시-56",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "W.A. Mozart, Overture to Opera “Don Giovanni,” K.527",
+            "composer_candidate": "W.A. Mozart",
+            "work_candidate": "Overture to Opera “Don Giovanni,” K.527"
+          },
+          {
+            "position": 2,
+            "text": "W.A. Mozart, Bassoon Concerto in B♭ major K.191",
+            "composer_candidate": "W.A. Mozart",
+            "work_candidate": "Bassoon Concerto in B♭ major K.191"
+          },
+          {
+            "position": 3,
+            "text": "W.A. Mozart, Symphonie No.41 in C major K.551 (Jupiter)",
+            "composer_candidate": "W.A. Mozart",
+            "work_candidate": "Symphonie No.41 in C major K.551 (Jupiter)"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "임흥규",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Bn.",
+            "label": "김충배",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       }
     }
   ]

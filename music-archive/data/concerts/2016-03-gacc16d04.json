@@ -75,7 +75,35 @@
         "page": 76,
         "row": 2,
         "date": "2016-03-24",
-        "source_id": "gso50-정기-312"
+        "source_id": "gso50-정기-312",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "L.v. Beethoven, Violin Concerto in D major op.61",
+            "composer_candidate": "L.v. Beethoven",
+            "work_candidate": "Violin Concerto in D major op.61"
+          },
+          {
+            "position": 2,
+            "text": "L.v. Beethoven, Symphony No.6 in F major “Pastoral,” op.68",
+            "composer_candidate": "L.v. Beethoven",
+            "work_candidate": "Symphony No.6 in F major “Pastoral,” op.68"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "김영언",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Vn.",
+            "label": "김다미",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       }
     }
   ]

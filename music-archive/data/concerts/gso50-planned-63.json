@@ -52,7 +52,77 @@
         "page": 97,
         "row": 1,
         "date": "2003-05-30",
-        "source_id": "gso50-기획-63"
+        "source_id": "gso50-기획-63",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "W.A. Mozart, Flute Concerto No.2 in D major K.314",
+            "composer_candidate": "W.A. Mozart",
+            "work_candidate": "Flute Concerto No.2 in D major K.314"
+          },
+          {
+            "position": 2,
+            "text": "W.A. Mozart, Violin Concerto No.4 in D major K.218",
+            "composer_candidate": "W.A. Mozart",
+            "work_candidate": "Violin Concerto No.4 in D major K.218"
+          },
+          {
+            "position": 3,
+            "text": "W.A. Mozart, Piano Concerto No.21 in C major K.467",
+            "composer_candidate": "W.A. Mozart",
+            "work_candidate": "Piano Concerto No.21 in C major K.467"
+          },
+          {
+            "position": 4,
+            "text": "S. Mercadante, Flute Concerto in E minor",
+            "composer_candidate": "S. Mercadante",
+            "work_candidate": "Flute Concerto in E minor"
+          },
+          {
+            "position": 5,
+            "text": "W.A. Mozart, Violin Concerto No.5 in A major K.219",
+            "composer_candidate": "W.A. Mozart",
+            "work_candidate": "Violin Concerto No.5 in A major K.219"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "임흥규",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Fl.",
+            "label": "조수희",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Fl.",
+            "label": "정유진",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Vn.",
+            "label": "윤지연",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Vn.",
+            "label": "조민지",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Pf.",
+            "label": "이유영",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       },
       "citation_id": "cite-001"
     }

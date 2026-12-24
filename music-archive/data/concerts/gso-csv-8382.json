@@ -117,7 +117,35 @@
         "page": 84,
         "row": 8,
         "date": "2024-08-29",
-        "source_id": "gso50-정기-390"
+        "source_id": "gso50-정기-390",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "W.A. Mozart, Violin Concerto No.5 in A major K.219, “Turkish”",
+            "composer_candidate": "W.A. Mozart",
+            "work_candidate": "Violin Concerto No.5 in A major K.219, “Turkish”"
+          },
+          {
+            "position": 2,
+            "text": "P.I. Tchaikovsky, “Serenade for Strings in C major” op.48",
+            "composer_candidate": "P.I. Tchaikovsky",
+            "work_candidate": "“Serenade for Strings in C major” op.48"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "최수열",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Vn.",
+            "label": "이지혜",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       }
     },
     {
@@ -165,7 +193,35 @@
         "page": 84,
         "row": 9,
         "date": "2024-08-30",
-        "source_id": "gso50-정기-391"
+        "source_id": "gso50-정기-391",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "W.A. Mozart, Violin Concerto No.5 in A major K.219, “Turkish”",
+            "composer_candidate": "W.A. Mozart",
+            "work_candidate": "Violin Concerto No.5 in A major K.219, “Turkish”"
+          },
+          {
+            "position": 2,
+            "text": "P.I. Tchaikovsky, “Serenade for Strings in C major” op.48",
+            "composer_candidate": "P.I. Tchaikovsky",
+            "work_candidate": "“Serenade for Strings in C major” op.48"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "최수열",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Vn.",
+            "label": "이지혜",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       }
     }
   ]

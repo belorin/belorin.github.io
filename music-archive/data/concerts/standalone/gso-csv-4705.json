@@ -82,7 +82,41 @@
         "page": 67,
         "row": 3,
         "date": "2009-03-27",
-        "source_id": "gso50-정기-248"
+        "source_id": "gso50-정기-248",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "R. Schumann, Overture “Manfred, op.115”",
+            "composer_candidate": "R. Schumann",
+            "work_candidate": "Overture “Manfred, op.115”"
+          },
+          {
+            "position": 2,
+            "text": "R. Schumann, Concerto for Piano and Orchestra in A minor op.54",
+            "composer_candidate": "R. Schumann",
+            "work_candidate": "Concerto for Piano and Orchestra in A minor op.54"
+          },
+          {
+            "position": 3,
+            "text": "R. Schumann, Symphony No.1 in B♭ major op.38, “Spring”",
+            "composer_candidate": "R. Schumann",
+            "work_candidate": "Symphony No.1 in B♭ major op.38, “Spring”"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "박은성",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Pf.",
+            "label": "손은수",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       }
     }
   ]

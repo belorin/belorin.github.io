@@ -67,7 +67,53 @@
         "page": 38,
         "row": 8,
         "date": "1979-12-18",
-        "source_id": "gso50-정기-15"
+        "source_id": "gso50-정기-15",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "L.v. Beethoven, Piano Concerto No.1 in C major op.15",
+            "composer_candidate": "L.v. Beethoven",
+            "work_candidate": "Piano Concerto No.1 in C major op.15"
+          },
+          {
+            "position": 2,
+            "text": "L.v. Beethoven, Piano Concerto No.3 in C minor op.37",
+            "composer_candidate": "L.v. Beethoven",
+            "work_candidate": "Piano Concerto No.3 in C minor op.37"
+          },
+          {
+            "position": 3,
+            "text": "L.v. Beethoven, Piano Concerto No.4 in G major op.58",
+            "composer_candidate": "L.v. Beethoven",
+            "work_candidate": "Piano Concerto No.4 in G major op.58"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "이용일",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Pf.",
+            "label": "손정혜",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Pf.",
+            "label": "이우진",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Pf.",
+            "label": "윤미",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       },
       "citation_id": "cite-001"
     }

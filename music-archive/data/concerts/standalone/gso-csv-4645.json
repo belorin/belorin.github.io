@@ -85,7 +85,53 @@
         "page": 67,
         "row": 2,
         "date": "2008-12-30",
-        "source_id": "gso50-정기-247"
+        "source_id": "gso50-정기-247",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "L.v. Beethoven, Symphony No.9 in D minor op.125 “Choral”",
+            "composer_candidate": "L.v. Beethoven",
+            "work_candidate": "Symphony No.9 in D minor op.125 “Choral”"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "김덕기",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Sop.",
+            "label": "유형민",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Alt.",
+            "label": "전진",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Ten.",
+            "label": "한윤보",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Bar.",
+            "label": "김기보",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "합창.",
+            "label": "광주시립합창단, 부산시립합창단, 청주시립합창단",
+            "parse_status": "group_or_unresolved",
+            "attendance": "unverified"
+          }
+        ]
       }
     }
   ]

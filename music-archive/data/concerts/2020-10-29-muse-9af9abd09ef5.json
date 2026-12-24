@@ -67,7 +67,41 @@
         "page": 171,
         "row": 5,
         "date": "2020-10-29",
-        "source_id": "gso50-초청·협업-132"
+        "source_id": "gso50-초청·협업-132",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "K. Jenkins, “The Armed Man: A Mass for Peace”",
+            "composer_candidate": "K. Jenkins",
+            "work_candidate": "“The Armed Man: A Mass for Peace”"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "김인재",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Boy Sop.",
+            "label": "김하율",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Alt.",
+            "label": "오지영",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "합창.",
+            "label": "광주시립합창단, 순천시립합창단",
+            "parse_status": "group_or_unresolved",
+            "attendance": "unverified"
+          }
+        ]
       }
     }
   ]

@@ -46,7 +46,31 @@
         "page": 151,
         "row": 15,
         "date": "2013-04-25",
-        "source_id": "gso50-찾예-114"
+        "source_id": "gso50-찾예-114",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "W.A. Mozart, Serenade No.13 in G major K.525 “Eine kleine Nachtmusik” 외 4곡",
+            "composer_candidate": "W.A. Mozart",
+            "work_candidate": "Serenade No.13 in G major K.525 “Eine kleine Nachtmusik” 외 4곡",
+            "additional_works_unspecified": true,
+            "unbulleted": true
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "김영언",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": null,
+            "label": "박신영 외 24명·",
+            "parse_status": "group_or_unresolved",
+            "attendance": "unverified"
+          }
+        ]
       },
       "citation_id": "cite-001"
     }

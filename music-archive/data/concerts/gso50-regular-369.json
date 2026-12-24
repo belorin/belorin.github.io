@@ -56,7 +56,35 @@
         "page": 82,
         "row": 6,
         "date": "2022-11-18",
-        "source_id": "gso50-정기-369"
+        "source_id": "gso50-정기-369",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "W.A. Mozart, Flute Concerto No.1 in G major K.313",
+            "composer_candidate": "W.A. Mozart",
+            "work_candidate": "Flute Concerto No.1 in G major K.313"
+          },
+          {
+            "position": 2,
+            "text": "A. Bruckner, Symphony No.4 in E♭ major “Romantic”",
+            "composer_candidate": "A. Bruckner",
+            "work_candidate": "Symphony No.4 in E♭ major “Romantic”"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "홍석원",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Fl.",
+            "label": "윤혜리",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       },
       "citation_id": "cite-001"
     }

@@ -81,7 +81,41 @@
         "page": 78,
         "row": 3,
         "date": "2018-03-15",
-        "source_id": "gso50-정기-332"
+        "source_id": "gso50-정기-332",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "A. Copland, Appalachian Spring",
+            "composer_candidate": "A. Copland",
+            "work_candidate": "Appalachian Spring"
+          },
+          {
+            "position": 2,
+            "text": "G. Gershwin, Rhapsody in Blue",
+            "composer_candidate": "G. Gershwin",
+            "work_candidate": "Rhapsody in Blue"
+          },
+          {
+            "position": 3,
+            "text": "L. Bernstein, Symphonic Dances from Musical “West Side Story”",
+            "composer_candidate": "L. Bernstein",
+            "work_candidate": "Symphonic Dances from Musical “West Side Story”"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "김홍재",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Pf.",
+            "label": "조재혁",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       }
     }
   ]

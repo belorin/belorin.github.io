@@ -76,7 +76,41 @@
         "page": 78,
         "row": 2,
         "date": "2018-01-25",
-        "source_id": "gso50-정기-331"
+        "source_id": "gso50-정기-331",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "J. Strauss II, An der schönen, blauen Donau, op.314",
+            "composer_candidate": "J. Strauss II",
+            "work_candidate": "An der schönen, blauen Donau, op.314"
+          },
+          {
+            "position": 2,
+            "text": "P.I. Tchaikovsky, Piano Concerto No.1 in B♭ minor op.23",
+            "composer_candidate": "P.I. Tchaikovsky",
+            "work_candidate": "Piano Concerto No.1 in B♭ minor op.23"
+          },
+          {
+            "position": 3,
+            "text": "A. Dvořák, Symphony No.9 in E minor op.95, “From the New World”",
+            "composer_candidate": "A. Dvořák",
+            "work_candidate": "Symphony No.9 in E minor op.95, “From the New World”"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "김홍재",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Pf.",
+            "label": "Sergei Tarasov",
+            "parse_status": "group_or_unresolved",
+            "attendance": "unverified"
+          }
+        ]
       }
     }
   ]

@@ -93,7 +93,41 @@
         "page": 80,
         "row": 4,
         "date": "2019-11-21",
-        "source_id": "gso50-정기-348"
+        "source_id": "gso50-정기-348",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "W.A. Mozart, Overture to Opera “Die Entführung aus dem Serail” (The Abduction from the Seraglio), K.384",
+            "composer_candidate": "W.A. Mozart",
+            "work_candidate": "Overture to Opera “Die Entführung aus dem Serail” (The Abduction from the Seraglio), K.384"
+          },
+          {
+            "position": 2,
+            "text": "W.A. Mozart, Horn Concerto No.3 in E♭ major K.447",
+            "composer_candidate": "W.A. Mozart",
+            "work_candidate": "Horn Concerto No.3 in E♭ major K.447"
+          },
+          {
+            "position": 3,
+            "text": "G. Mahler, Symphony No.1 in D major “Titan”",
+            "composer_candidate": "G. Mahler",
+            "work_candidate": "Symphony No.1 in D major “Titan”"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "김홍재",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Hn.",
+            "label": "Kirsten Carey Duffin",
+            "parse_status": "group_or_unresolved",
+            "attendance": "unverified"
+          }
+        ]
       }
     }
   ]

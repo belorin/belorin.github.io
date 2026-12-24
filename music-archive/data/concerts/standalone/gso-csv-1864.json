@@ -95,7 +95,77 @@
         "page": 58,
         "row": 8,
         "date": "2000-04-28",
-        "source_id": "gso50-정기-178"
+        "source_id": "gso50-정기-178",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "B. Britten, The Young Person’s Guide to the Orchestra, op.34",
+            "composer_candidate": "B. Britten",
+            "work_candidate": "The Young Person’s Guide to the Orchestra, op.34"
+          },
+          {
+            "position": 2,
+            "text": "C. Saint-Saëns, Le Carnaval des Animaux",
+            "composer_candidate": "C. Saint-Saëns",
+            "work_candidate": "Le Carnaval des Animaux"
+          },
+          {
+            "position": 3,
+            "text": "G. Donizetti, “Preludio ed Aria” from “Don Pasquale”",
+            "composer_candidate": "G. Donizetti",
+            "work_candidate": "“Preludio ed Aria” from “Don Pasquale”"
+          },
+          {
+            "position": 4,
+            "text": "김동진, 목련화",
+            "composer_candidate": "김동진",
+            "work_candidate": "목련화"
+          },
+          {
+            "position": 5,
+            "text": "V. Herbert, “Italian Street Song” from “Naughty Marietta”",
+            "composer_candidate": "V. Herbert",
+            "work_candidate": "“Italian Street Song” from “Naughty Marietta”"
+          },
+          {
+            "position": 6,
+            "text": "임긍수, 강 건너 봄이 오듯",
+            "composer_candidate": "임긍수",
+            "work_candidate": "강 건너 봄이 오듯"
+          },
+          {
+            "position": 7,
+            "text": "G. Verdi, “Libiamo ne’ lieti calici” from “La traviata”",
+            "composer_candidate": "G. Verdi",
+            "work_candidate": "“Libiamo ne’ lieti calici” from “La traviata”"
+          },
+          {
+            "position": 8,
+            "text": "G. Verdi, Overture to “La forza del destino”",
+            "composer_candidate": "G. Verdi",
+            "work_candidate": "Overture to “La forza del destino”"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "김종덕",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Ten.",
+            "label": "지양길",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Sop.",
+            "label": "박미애",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       }
     }
   ]

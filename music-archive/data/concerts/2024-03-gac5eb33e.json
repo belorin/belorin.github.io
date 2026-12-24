@@ -88,7 +88,35 @@
         "page": 84,
         "row": 4,
         "date": "2024-03-29",
-        "source_id": "gso50-정기-386"
+        "source_id": "gso50-정기-386",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "S. Prokofiev, Violin Concerto No.2 in G minor op.63",
+            "composer_candidate": "S. Prokofiev",
+            "work_candidate": "Violin Concerto No.2 in G minor op.63"
+          },
+          {
+            "position": 2,
+            "text": "P.I. Tchaikovsky, Symphony No.5 in E minor op.64",
+            "composer_candidate": "P.I. Tchaikovsky",
+            "work_candidate": "Symphony No.5 in E minor op.64"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "홍석원",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Vn.",
+            "label": "백주영",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       }
     }
   ]

@@ -62,7 +62,65 @@
         "page": 43,
         "row": 7,
         "date": "1984-12-18",
-        "source_id": "gso50-정기-56"
+        "source_id": "gso50-정기-56",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "G.F. Handel, Oratorio Messiah, HWV 56",
+            "composer_candidate": "G.F. Handel",
+            "work_candidate": "Oratorio Messiah, HWV 56"
+          },
+          {
+            "position": 2,
+            "text": "J. Offenbach, Overture to Orphée aux enfers (Orpheus in the Underworld)",
+            "composer_candidate": "J. Offenbach",
+            "work_candidate": "Overture to Orphée aux enfers (Orpheus in the Underworld)"
+          },
+          {
+            "position": 3,
+            "text": "J.S. Bach, Concerto for Two Violins in D minor BWV 1043",
+            "composer_candidate": "J.S. Bach",
+            "work_candidate": "Concerto for Two Violins in D minor BWV 1043"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "이용일 석봉동",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "합창.",
+            "label": "광주시립합창단",
+            "parse_status": "group_or_unresolved",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Vn.",
+            "label": "이형석",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Vn.",
+            "label": "유영재",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Ten.",
+            "label": "정영기",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "M.Sop.",
+            "label": "명지선",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       },
       "citation_id": "cite-001"
     }

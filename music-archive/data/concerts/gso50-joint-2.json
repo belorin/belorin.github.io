@@ -48,7 +48,47 @@
         "page": 157,
         "row": 2,
         "date": "1988-06-16",
-        "source_id": "gso50-초청·협업-2"
+        "source_id": "gso50-초청·협업-2",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "L.v. Beethoven, Mass in C major op.86",
+            "composer_candidate": "L.v. Beethoven",
+            "work_candidate": "Mass in C major op.86"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "김연술",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Sop.",
+            "label": "박계",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Alt.",
+            "label": "명지선",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Ten.",
+            "label": "김용진",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Bar.",
+            "label": "국선환",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       },
       "citation_id": "cite-001"
     }

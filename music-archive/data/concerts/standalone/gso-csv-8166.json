@@ -98,7 +98,35 @@
         "page": 84,
         "row": 3,
         "date": "2024-02-24",
-        "source_id": "gso50-정기-385"
+        "source_id": "gso50-정기-385",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "S. Rachmaninoff, Piano Concerto No.2 in C minor op.18",
+            "composer_candidate": "S. Rachmaninoff",
+            "work_candidate": "Piano Concerto No.2 in C minor op.18"
+          },
+          {
+            "position": 2,
+            "text": "J. Sibelius, Symphony No.2 in D major op.43",
+            "composer_candidate": "J. Sibelius",
+            "work_candidate": "Symphony No.2 in D major op.43"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "이병욱",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Pf.",
+            "label": "이진상",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       }
     }
   ]

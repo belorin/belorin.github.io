@@ -76,7 +76,41 @@
         "page": 76,
         "row": 9,
         "date": "2016-10-11",
-        "source_id": "gso50-정기-319"
+        "source_id": "gso50-정기-319",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "C.M. Weber, Invitation to the Dance, op.65",
+            "composer_candidate": "C.M. Weber",
+            "work_candidate": "Invitation to the Dance, op.65"
+          },
+          {
+            "position": 2,
+            "text": "P.I. Tchaikovsky, Variations on a Rococo Theme, op.33",
+            "composer_candidate": "P.I. Tchaikovsky",
+            "work_candidate": "Variations on a Rococo Theme, op.33"
+          },
+          {
+            "position": 3,
+            "text": "M. Mussorgsky, “Pictures at an Exhibition”",
+            "composer_candidate": "M. Mussorgsky",
+            "work_candidate": "“Pictures at an Exhibition”"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "조규진",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Va.",
+            "label": "김상진",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       }
     }
   ]

@@ -68,7 +68,41 @@
         "page": 136,
         "row": 3,
         "date": "2018-02-21",
-        "source_id": "gso50-수시-75"
+        "source_id": "gso50-수시-75",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "F. Suppé, Overture to Operetta “Dichter und Bauer” (Poet and Peasant)",
+            "composer_candidate": "F. Suppé",
+            "work_candidate": "Overture to Operetta “Dichter und Bauer” (Poet and Peasant)"
+          },
+          {
+            "position": 2,
+            "text": "F. Doppler, Concerto in D minor for Two Flutes and Orchestra, op.25",
+            "composer_candidate": "F. Doppler",
+            "work_candidate": "Concerto in D minor for Two Flutes and Orchestra, op.25"
+          },
+          {
+            "position": 3,
+            "text": "J. Brahms, Symphony No.3 in F major op.90",
+            "composer_candidate": "J. Brahms",
+            "work_candidate": "Symphony No.3 in F major op.90"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "김영언",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Fl.",
+            "label": "오신정",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       }
     }
   ]

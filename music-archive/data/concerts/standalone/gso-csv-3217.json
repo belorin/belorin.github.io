@@ -97,7 +97,83 @@
         "page": 98,
         "row": 1,
         "date": "2004-05-28",
-        "source_id": "gso50-기획-69"
+        "source_id": "gso50-기획-69",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "W.A. Mozart, Overture to “Le nozze di Figaro”, K.492",
+            "composer_candidate": "W.A. Mozart",
+            "work_candidate": "Overture to “Le nozze di Figaro”, K.492"
+          },
+          {
+            "position": 2,
+            "text": "G. Fauré, Fantasie for Flute and Piano, op.79",
+            "composer_candidate": "G. Fauré",
+            "work_candidate": "Fantasie for Flute and Piano, op.79"
+          },
+          {
+            "position": 3,
+            "text": "W.A. Mozart, Violin Concerto No.4 in D major K.218",
+            "composer_candidate": "W.A. Mozart",
+            "work_candidate": "Violin Concerto No.4 in D major K.218"
+          },
+          {
+            "position": 4,
+            "text": "W.A. Mozart, Piano Concerto No.23 in A major K.488",
+            "composer_candidate": "W.A. Mozart",
+            "work_candidate": "Piano Concerto No.23 in A major K.488"
+          },
+          {
+            "position": 5,
+            "text": "L. Boccherini, Cello Concerto in B♭ major G.482",
+            "composer_candidate": "L. Boccherini",
+            "work_candidate": "Cello Concerto in B♭ major G.482"
+          },
+          {
+            "position": 6,
+            "text": "C.M. Weber, Clarinet Concerto No.1 in E♭ major op.26",
+            "composer_candidate": "C.M. Weber",
+            "work_candidate": "Clarinet Concerto No.1 in E♭ major op.26"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "임흥규",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Fl.",
+            "label": "김윤아",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Vn.",
+            "label": "권혜진",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Pf.",
+            "label": "이유영",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Vc.",
+            "label": "임성윤",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Cl.",
+            "label": "이은연",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       }
     }
   ]

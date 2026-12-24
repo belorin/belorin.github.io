@@ -54,7 +54,101 @@
         "page": 87,
         "row": 5,
         "date": "1985-05-07",
-        "source_id": "gso50-기획-5"
+        "source_id": "gso50-기획-5",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "S. Rachmaninoff, Piano Concerto No.2 in C minor op.18",
+            "composer_candidate": "S. Rachmaninoff",
+            "work_candidate": "Piano Concerto No.2 in C minor op.18"
+          },
+          {
+            "position": 2,
+            "text": "W.A. Mozart, Violin Concerto No.5 in A major K.219",
+            "composer_candidate": "W.A. Mozart",
+            "work_candidate": "Violin Concerto No.5 in A major K.219"
+          },
+          {
+            "position": 3,
+            "text": "J. Haydn, Cello Concerto in C major",
+            "composer_candidate": "J. Haydn",
+            "work_candidate": "Cello Concerto in C major"
+          },
+          {
+            "position": 4,
+            "text": "W.A. Mozart, Flute Concerto No.1 in G major K.313",
+            "composer_candidate": "W.A. Mozart",
+            "work_candidate": "Flute Concerto No.1 in G major K.313"
+          },
+          {
+            "position": 5,
+            "text": "P. Rode, Violin Concerto No.7",
+            "composer_candidate": "P. Rode",
+            "work_candidate": "Violin Concerto No.7"
+          },
+          {
+            "position": 6,
+            "text": "M. Bruch, Violin Concerto No.1 in G minor op.26",
+            "composer_candidate": "M. Bruch",
+            "work_candidate": "Violin Concerto No.1 in G minor op.26"
+          },
+          {
+            "position": 7,
+            "text": "W.A. Mozart, Violin Concerto No.3 in G major K.216",
+            "composer_candidate": "W.A. Mozart",
+            "work_candidate": "Violin Concerto No.3 in G major K.216"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "이용일",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Vn.",
+            "label": "김도연",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Vn.",
+            "label": "박기리",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Vn.",
+            "label": "오시정",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Vn.",
+            "label": "이현정",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Vc.",
+            "label": "노혜경",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Pf.",
+            "label": "김수미",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Fl.",
+            "label": "이철호",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       },
       "citation_id": "cite-001"
     }

@@ -64,7 +64,59 @@
         "page": 82,
         "row": 9,
         "date": "2023-03-14",
-        "source_id": "gso50-정기-372"
+        "source_id": "gso50-정기-372",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "G. Puccini, “La bohème”: Act 1 Finale",
+            "composer_candidate": "G. Puccini",
+            "work_candidate": "“La bohème”: Act 1 Finale"
+          },
+          {
+            "position": 2,
+            "text": "G. Puccini, “Suor Angelica”: Intermezzo",
+            "composer_candidate": "G. Puccini",
+            "work_candidate": "“Suor Angelica”: Intermezzo"
+          },
+          {
+            "position": 3,
+            "text": "G. Puccini, “Madama Butterfly”: Act 1 Duet",
+            "composer_candidate": "G. Puccini",
+            "work_candidate": "“Madama Butterfly”: Act 1 Duet"
+          },
+          {
+            "position": 4,
+            "text": "R. Strauss, “Don Juan,” op.20",
+            "composer_candidate": "R. Strauss",
+            "work_candidate": "“Don Juan,” op.20"
+          },
+          {
+            "position": 5,
+            "text": "P.I. Tchaikovsky, “The Sleeping Beauty” Suite, op.66a",
+            "composer_candidate": "P.I. Tchaikovsky",
+            "work_candidate": "“The Sleeping Beauty” Suite, op.66a"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "홍석원",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Sop.",
+            "label": "손지혜",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Ten.",
+            "label": "국윤종",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       },
       "citation_id": "cite-001"
     }

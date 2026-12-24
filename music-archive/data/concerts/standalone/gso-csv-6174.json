@@ -74,7 +74,35 @@
         "page": 73,
         "row": 4,
         "date": "2014-05-30",
-        "source_id": "gso50-정기-293"
+        "source_id": "gso50-정기-293",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "L.v. Beethoven, Symphony No.2 in D major op.36",
+            "composer_candidate": "L.v. Beethoven",
+            "work_candidate": "Symphony No.2 in D major op.36"
+          },
+          {
+            "position": 2,
+            "text": "I. Stravinsky, “L’Oiseau de feu” (The Firebird) Suite",
+            "composer_candidate": "I. Stravinsky",
+            "work_candidate": "“L’Oiseau de feu” (The Firebird) Suite"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "김영언",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": null,
+            "label": "극단 영",
+            "parse_status": "group_or_unresolved",
+            "attendance": "unverified"
+          }
+        ]
       }
     }
   ]

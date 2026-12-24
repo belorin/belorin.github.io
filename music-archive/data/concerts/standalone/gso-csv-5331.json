@@ -98,7 +98,35 @@
         "page": 69,
         "row": 8,
         "date": "2011-04-29",
-        "source_id": "gso50-정기-266"
+        "source_id": "gso50-정기-266",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "P.I. Tchaikovsky, Violin Concerto in D major op.35",
+            "composer_candidate": "P.I. Tchaikovsky",
+            "work_candidate": "Violin Concerto in D major op.35"
+          },
+          {
+            "position": 2,
+            "text": "P.I. Tchaikovsky, Symphony No.5 in E minor op.64",
+            "composer_candidate": "P.I. Tchaikovsky",
+            "work_candidate": "Symphony No.5 in E minor op.64"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "여자경",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Vn.",
+            "label": "김현지",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       }
     }
   ]

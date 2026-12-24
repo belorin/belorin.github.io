@@ -57,7 +57,41 @@
         "page": 85,
         "row": 4,
         "date": "2025-04-01",
-        "source_id": "gso50-정기-398"
+        "source_id": "gso50-정기-398",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "C. Debussy, Clair de Lune (Arr. André Caplet)",
+            "composer_candidate": "C. Debussy",
+            "work_candidate": "Clair de Lune (Arr. André Caplet)"
+          },
+          {
+            "position": 2,
+            "text": "A. Dvořák, Cello Concerto in B minor op.104",
+            "composer_candidate": "A. Dvořák",
+            "work_candidate": "Cello Concerto in B minor op.104"
+          },
+          {
+            "position": 3,
+            "text": "C. Franck, Symphony in D minor",
+            "composer_candidate": "C. Franck",
+            "work_candidate": "Symphony in D minor"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "이병욱",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Vc.",
+            "label": "이상은",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       },
       "citation_id": "cite-001"
     }

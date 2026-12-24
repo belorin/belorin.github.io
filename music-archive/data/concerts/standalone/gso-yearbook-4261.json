@@ -80,7 +80,30 @@
         "page": 57,
         "row": 7,
         "date": "1999-03-16",
-        "source_id": "gso50-정기-170"
+        "source_id": "gso50-정기-170",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "W.A. Mozart, Overture to “Die Entführung aus dem Serail” (K.384) J. Haydn, Concerto for Cello No.2 in D major Hob. VIIb:2 P.I. Tchaikovsky, Symphony No.5 in E minor op.64",
+            "composer_candidate": "W.A. Mozart",
+            "work_candidate": "Overture to “Die Entführung aus dem Serail” (K.384) J. Haydn, Concerto for Cello No.2 in D major Hob. VIIb:2 P.I. Tchaikovsky, Symphony No.5 in E minor op.64",
+            "unbulleted": true
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "김용윤",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Vc.",
+            "label": "박문경",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       }
     }
   ]

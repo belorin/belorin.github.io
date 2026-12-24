@@ -48,7 +48,53 @@
         "page": 89,
         "row": 3,
         "date": "1988-04-28",
-        "source_id": "gso50-기획-16"
+        "source_id": "gso50-기획-16",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "M. Bruch, Violin Concerto No.1 in G minor op.26",
+            "composer_candidate": "M. Bruch",
+            "work_candidate": "Violin Concerto No.1 in G minor op.26"
+          },
+          {
+            "position": 2,
+            "text": "W.A. Mozart, Violin Concerto No.3 in G major K.216",
+            "composer_candidate": "W.A. Mozart",
+            "work_candidate": "Violin Concerto No.3 in G major K.216"
+          },
+          {
+            "position": 3,
+            "text": "W.A. Mozart, Violin Concerto No.5 in A major K.219",
+            "composer_candidate": "W.A. Mozart",
+            "work_candidate": "Violin Concerto No.5 in A major K.219"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "이용일",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Vn.",
+            "label": "이현아",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Vn.",
+            "label": "김아름",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Vn.",
+            "label": "홍화수",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       },
       "citation_id": "cite-001"
     }

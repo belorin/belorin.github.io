@@ -76,7 +76,41 @@
         "page": 56,
         "row": 1,
         "date": "1997-09-23",
-        "source_id": "gso50-정기-158"
+        "source_id": "gso50-정기-158",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "J. Brahms, Overture “Academic Festival” op.80",
+            "composer_candidate": "J. Brahms",
+            "work_candidate": "Overture “Academic Festival” op.80"
+          },
+          {
+            "position": 2,
+            "text": "J. Brahms, Piano Concerto No.1 in D minor op.15",
+            "composer_candidate": "J. Brahms",
+            "work_candidate": "Piano Concerto No.1 in D minor op.15"
+          },
+          {
+            "position": 3,
+            "text": "G. Bizet, L’Arlésienne Suites No.1 & No.2",
+            "composer_candidate": "G. Bizet",
+            "work_candidate": "L’Arlésienne Suites No.1 & No.2"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "임평룡",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Pf.",
+            "label": "Florian.F. Uhlig",
+            "parse_status": "group_or_unresolved",
+            "attendance": "unverified"
+          }
+        ]
       }
     }
   ]

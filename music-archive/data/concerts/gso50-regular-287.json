@@ -57,7 +57,41 @@
         "page": 72,
         "row": 3,
         "date": "2013-06-19",
-        "source_id": "gso50-정기-287"
+        "source_id": "gso50-정기-287",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "D. Shostakovich, “Festive Overture,” op.96",
+            "composer_candidate": "D. Shostakovich",
+            "work_candidate": "“Festive Overture,” op.96"
+          },
+          {
+            "position": 2,
+            "text": "D. Shostakovich, Cello Concerto No.1 in E♭ major op.107",
+            "composer_candidate": "D. Shostakovich",
+            "work_candidate": "Cello Concerto No.1 in E♭ major op.107"
+          },
+          {
+            "position": 3,
+            "text": "D. Shostakovich, Symphony No.10 in E minor op.93",
+            "composer_candidate": "D. Shostakovich",
+            "work_candidate": "Symphony No.10 in E minor op.93"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "Paul Polivnick",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Vc.",
+            "label": "양성원",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       },
       "citation_id": "cite-001"
     }

@@ -52,7 +52,65 @@
         "page": 123,
         "row": 2,
         "date": "1990-10-27",
-        "source_id": "gso50-수시-20"
+        "source_id": "gso50-수시-20",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "J. Brahms, Academic Festival Overture, op.80",
+            "composer_candidate": "J. Brahms",
+            "work_candidate": "Academic Festival Overture, op.80"
+          },
+          {
+            "position": 2,
+            "text": "G. Gershwin, Rhapsody in Blue",
+            "composer_candidate": "G. Gershwin",
+            "work_candidate": "Rhapsody in Blue"
+          },
+          {
+            "position": 3,
+            "text": "J. Haydn, Trumpet Concerto in E♭ major Hob. VIIe:1",
+            "composer_candidate": "J. Haydn",
+            "work_candidate": "Trumpet Concerto in E♭ major Hob. VIIe:1"
+          },
+          {
+            "position": 4,
+            "text": "P. Sarasate: Zigeunerweisen, op.20",
+            "composer_candidate": "P. Sarasate: Zigeunerweisen",
+            "work_candidate": "op.20"
+          },
+          {
+            "position": 5,
+            "text": "G. Rossini, Guillaume Tell Overture",
+            "composer_candidate": "G. Rossini",
+            "work_candidate": "Guillaume Tell Overture"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "금노상",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Vn.",
+            "label": "김영준",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Tp.",
+            "label": "유승남",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Pf.",
+            "label": "김용배",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       },
       "citation_id": "cite-001"
     }

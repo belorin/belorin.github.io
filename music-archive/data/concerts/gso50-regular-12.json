@@ -61,7 +61,53 @@
         "page": 38,
         "row": 5,
         "date": "1979-10-13",
-        "source_id": "gso50-정기-12"
+        "source_id": "gso50-정기-12",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "A. Vivaldi, Concerto Grosso in A minor op.3, No.8, RV 522",
+            "composer_candidate": "A. Vivaldi",
+            "work_candidate": "Concerto Grosso in A minor op.3, No.8, RV 522"
+          },
+          {
+            "position": 2,
+            "text": "A. Vivaldi, Concerto in C minor RV 401",
+            "composer_candidate": "A. Vivaldi",
+            "work_candidate": "Concerto in C minor RV 401"
+          },
+          {
+            "position": 3,
+            "text": "C. Ricciotti, Concerto No.2",
+            "composer_candidate": "C. Ricciotti",
+            "work_candidate": "Concerto No.2"
+          },
+          {
+            "position": 4,
+            "text": "J.S. Bach, Cantata No.202, BWV 202 “Weichet nur, betrübte Schatten” (“Wedding Cantata”)",
+            "composer_candidate": "J.S. Bach",
+            "work_candidate": "Cantata No.202, BWV 202 “Weichet nur, betrübte Schatten” (“Wedding Cantata”)"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "Hanni Henning",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Sop.",
+            "label": "이경숙",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Vc.",
+            "label": "박문경",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       },
       "citation_id": "cite-001"
     }

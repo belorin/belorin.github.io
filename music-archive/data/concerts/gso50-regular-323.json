@@ -57,7 +57,41 @@
         "page": 77,
         "row": 1,
         "date": "2017-03-31",
-        "source_id": "gso50-정기-323"
+        "source_id": "gso50-정기-323",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "C. Saint-Saëns, “Bacchanale” from Opera “Samson et Dalila,” op.47, Act III",
+            "composer_candidate": "C. Saint-Saëns",
+            "work_candidate": "“Bacchanale” from Opera “Samson et Dalila,” op.47, Act III"
+          },
+          {
+            "position": 2,
+            "text": "C. Saint-Saëns, Cello Concerto No.1 in A minor op.33",
+            "composer_candidate": "C. Saint-Saëns",
+            "work_candidate": "Cello Concerto No.1 in A minor op.33"
+          },
+          {
+            "position": 3,
+            "text": "H. Berlioz, Symphonie fantastique, op.14",
+            "composer_candidate": "H. Berlioz",
+            "work_candidate": "Symphonie fantastique, op.14"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "김홍재",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Vc.",
+            "label": "주연선",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       },
       "citation_id": "cite-001"
     }

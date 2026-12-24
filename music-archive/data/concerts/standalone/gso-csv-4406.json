@@ -82,7 +82,41 @@
         "page": 66,
         "row": 4,
         "date": "2008-04-25",
-        "source_id": "gso50-정기-241"
+        "source_id": "gso50-정기-241",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "G. Donizetti, Overture to Opera “Don Pasquale”",
+            "composer_candidate": "G. Donizetti",
+            "work_candidate": "Overture to Opera “Don Pasquale”"
+          },
+          {
+            "position": 2,
+            "text": "P.I. Tchaikovsky, Violin Concerto in D major op.35",
+            "composer_candidate": "P.I. Tchaikovsky",
+            "work_candidate": "Violin Concerto in D major op.35"
+          },
+          {
+            "position": 3,
+            "text": "A. Borodin, Symphony No.2 in B minor",
+            "composer_candidate": "A. Borodin",
+            "work_candidate": "Symphony No.2 in B minor"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "Stephen Kramer",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Vn.",
+            "label": "최한원",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       }
     }
   ]

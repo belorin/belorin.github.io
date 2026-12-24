@@ -49,7 +49,47 @@
         "page": 170,
         "row": 3,
         "date": "2018-04-14",
-        "source_id": "gso50-초청·협업-125"
+        "source_id": "gso50-초청·협업-125",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "P.I. Tchaikovsky, Fantasy Overture “Romeo and Juliet”",
+            "composer_candidate": "P.I. Tchaikovsky",
+            "work_candidate": "Fantasy Overture “Romeo and Juliet”"
+          },
+          {
+            "position": 2,
+            "text": "G. Puccini, “Sì, mi chiamano Mimì” from Opera “La Bohème”",
+            "composer_candidate": "G. Puccini",
+            "work_candidate": "“Sì, mi chiamano Mimì” from Opera “La Bohème”"
+          },
+          {
+            "position": 3,
+            "text": "P.I. Tchaikovsky, “Puskai pogibnu ya, no prezhde” from Opera “Eugene Onegin”",
+            "composer_candidate": "P.I. Tchaikovsky",
+            "work_candidate": "“Puskai pogibnu ya, no prezhde” from Opera “Eugene Onegin”"
+          },
+          {
+            "position": 4,
+            "text": "S. Prokofiev, Suites from Ballet “Romeo and Juliet” op.64",
+            "composer_candidate": "S. Prokofiev",
+            "work_candidate": "Suites from Ballet “Romeo and Juliet” op.64"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "김홍재",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Sop.",
+            "label": "홍주영",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       },
       "citation_id": "cite-001"
     }

@@ -90,7 +90,41 @@
         "page": 61,
         "row": 9,
         "date": "2003-05-23",
-        "source_id": "gso50-정기-204"
+        "source_id": "gso50-정기-204",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "R. Strauss, Till Eulenspiegels lustige Streiche, op.28",
+            "composer_candidate": "R. Strauss",
+            "work_candidate": "Till Eulenspiegels lustige Streiche, op.28"
+          },
+          {
+            "position": 2,
+            "text": "L.v. Beethoven, Piano Concerto No.4 in G major op.58",
+            "composer_candidate": "L.v. Beethoven",
+            "work_candidate": "Piano Concerto No.4 in G major op.58"
+          },
+          {
+            "position": 3,
+            "text": "A. Bruckner, Symphony No.3 in D minor WAB 103",
+            "composer_candidate": "A. Bruckner",
+            "work_candidate": "Symphony No.3 in D minor WAB 103"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "김용윤",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Pf.",
+            "label": "한동일",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       }
     }
   ]

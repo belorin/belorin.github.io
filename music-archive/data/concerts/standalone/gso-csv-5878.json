@@ -75,7 +75,41 @@
         "page": 105,
         "row": 2,
         "date": "2013-04-12",
-        "source_id": "gso50-기획-104"
+        "source_id": "gso50-기획-104",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "F. Liszt, Symphonic Poem “Les Préludes,” S.97",
+            "composer_candidate": "F. Liszt",
+            "work_candidate": "Symphonic Poem “Les Préludes,” S.97"
+          },
+          {
+            "position": 2,
+            "text": "B. Bartók, Viola Concerto, Sz.120, BB 128",
+            "composer_candidate": "B. Bartók",
+            "work_candidate": "Viola Concerto, Sz.120, BB 128"
+          },
+          {
+            "position": 3,
+            "text": "A. Dvořák, Symphony No.7 in D minor Op.70, B.141",
+            "composer_candidate": "A. Dvořák",
+            "work_candidate": "Symphony No.7 in D minor Op.70, B.141"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "김동혁",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Va.",
+            "label": "김영도",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       }
     }
   ]

@@ -100,7 +100,77 @@
         "page": 159,
         "row": 4,
         "date": "2000-09-19",
-        "source_id": "gso50-초청·협업-27"
+        "source_id": "gso50-초청·협업-27",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "C.M. Weber, Overture to “Der Freischütz”, op.77",
+            "composer_candidate": "C.M. Weber",
+            "work_candidate": "Overture to “Der Freischütz”, op.77"
+          },
+          {
+            "position": 2,
+            "text": "W.A. Mozart, Sinfonia Concertante in E♭ major for Violin, Viola, and Orchestra, K.364",
+            "composer_candidate": "W.A. Mozart",
+            "work_candidate": "Sinfonia Concertante in E♭ major for Violin, Viola, and Orchestra, K.364"
+          },
+          {
+            "position": 3,
+            "text": "L. Arditi, “Il bacio” (Valzer)",
+            "composer_candidate": "L. Arditi",
+            "work_candidate": "“Il bacio” (Valzer)"
+          },
+          {
+            "position": 4,
+            "text": "C. Gounod, “Ah! Je ris de me voir si belle” (“The Jewel Song”) from “Faust”",
+            "composer_candidate": "C. Gounod",
+            "work_candidate": "“Ah! Je ris de me voir si belle” (“The Jewel Song”) from “Faust”"
+          },
+          {
+            "position": 5,
+            "text": "I. Stravinsky, L’Oiseau de feu (The Firebird)",
+            "composer_candidate": "I. Stravinsky",
+            "work_candidate": "L’Oiseau de feu (The Firebird)"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "김용윤",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Sop.",
+            "label": "박미애",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Fl.",
+            "label": "최은정",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Ob.",
+            "label": "박은선",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Bn.",
+            "label": "이영헌",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Hn.",
+            "label": "안성환",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       }
     }
   ]

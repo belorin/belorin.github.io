@@ -77,7 +77,47 @@
         "page": 73,
         "row": 5,
         "date": "2014-06-27",
-        "source_id": "gso50-정기-294"
+        "source_id": "gso50-정기-294",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "H. Alfvén, “Midsommarvaka” (Swedish Rhapsody No.1), op.19",
+            "composer_candidate": "H. Alfvén",
+            "work_candidate": "“Midsommarvaka” (Swedish Rhapsody No.1), op.19"
+          },
+          {
+            "position": 2,
+            "text": "F. Liszt, Piano Concerto No.1 in E♭ major S.124",
+            "composer_candidate": "F. Liszt",
+            "work_candidate": "Piano Concerto No.1 in E♭ major S.124"
+          },
+          {
+            "position": 3,
+            "text": "E. Chabrier, “Danse slave” from Opera “Le roi malgré lui”",
+            "composer_candidate": "E. Chabrier",
+            "work_candidate": "“Danse slave” from Opera “Le roi malgré lui”"
+          },
+          {
+            "position": 4,
+            "text": "C. Debussy, La Mer, L.109",
+            "composer_candidate": "C. Debussy",
+            "work_candidate": "La Mer, L.109"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "이현세",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Pf.",
+            "label": "Peter Ovcharov",
+            "parse_status": "group_or_unresolved",
+            "attendance": "unverified"
+          }
+        ]
       }
     }
   ]

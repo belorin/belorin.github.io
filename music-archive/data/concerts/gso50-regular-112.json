@@ -52,7 +52,21 @@
         "page": 50,
         "row": 3,
         "date": "1991-03-29",
-        "source_id": "gso50-정기-112"
+        "source_id": "gso50-정기-112",
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "이용일",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Pf.",
+            "label": "이태은",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       },
       "citation_id": "cite-001"
     }

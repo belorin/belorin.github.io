@@ -52,7 +52,101 @@
         "page": 88,
         "row": 4,
         "date": "1987-05-06",
-        "source_id": "gso50-기획-11"
+        "source_id": "gso50-기획-11",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "E. Grieg, Piano Concerto in A minor op.16",
+            "composer_candidate": "E. Grieg",
+            "work_candidate": "Piano Concerto in A minor op.16"
+          },
+          {
+            "position": 2,
+            "text": "S. Mercadante, Flute Concerto in E minor",
+            "composer_candidate": "S. Mercadante",
+            "work_candidate": "Flute Concerto in E minor"
+          },
+          {
+            "position": 3,
+            "text": "J. Haydn, Cello Concerto No.1 in C major Hob. VIIb:1",
+            "composer_candidate": "J. Haydn",
+            "work_candidate": "Cello Concerto No.1 in C major Hob. VIIb:1"
+          },
+          {
+            "position": 4,
+            "text": "C.M. Weber, Clarinet Concerto No.1 in F minor op.73",
+            "composer_candidate": "C.M. Weber",
+            "work_candidate": "Clarinet Concerto No.1 in F minor op.73"
+          },
+          {
+            "position": 5,
+            "text": "L.v. Beethoven, Piano Concerto No.1 in C major op.15",
+            "composer_candidate": "L.v. Beethoven",
+            "work_candidate": "Piano Concerto No.1 in C major op.15"
+          },
+          {
+            "position": 6,
+            "text": "L. Boccherini, Cello Concerto in B♭ major",
+            "composer_candidate": "L. Boccherini",
+            "work_candidate": "Cello Concerto in B♭ major"
+          },
+          {
+            "position": 7,
+            "text": "F. Mendelssohn, Violin Concerto in E minor op.64",
+            "composer_candidate": "F. Mendelssohn",
+            "work_candidate": "Violin Concerto in E minor op.64"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "이용일",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Fl.",
+            "label": "변성호",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Vc.",
+            "label": "석민정",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Vc.",
+            "label": "김연희",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Cl.",
+            "label": "최기남",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Vn.",
+            "label": "김동민",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Pf.",
+            "label": "오소현",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Pf.",
+            "label": "박병현",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       },
       "citation_id": "cite-001"
     }

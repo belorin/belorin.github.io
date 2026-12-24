@@ -90,7 +90,41 @@
         "page": 63,
         "row": 6,
         "date": "2005-06-17",
-        "source_id": "gso50-정기-220"
+        "source_id": "gso50-정기-220",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "R. Wagner, Overture “Der fliegende Holländer”",
+            "composer_candidate": "R. Wagner",
+            "work_candidate": "Overture “Der fliegende Holländer”"
+          },
+          {
+            "position": 2,
+            "text": "L.v. Beethoven, Piano Concerto No.5 in E♭ major op.73 “Emperor”",
+            "composer_candidate": "L.v. Beethoven",
+            "work_candidate": "Piano Concerto No.5 in E♭ major op.73 “Emperor”"
+          },
+          {
+            "position": 3,
+            "text": "J. Brahms, Symphony No.4 in E minor op.98",
+            "composer_candidate": "J. Brahms",
+            "work_candidate": "Symphony No.4 in E minor op.98"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "Michael Kohler",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Pf.",
+            "label": "Jane Solose",
+            "parse_status": "group_or_unresolved",
+            "attendance": "unverified"
+          }
+        ]
       }
     }
   ]

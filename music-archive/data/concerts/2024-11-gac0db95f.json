@@ -75,7 +75,35 @@
         "page": 84,
         "row": 12,
         "date": "2024-11-29",
-        "source_id": "gso50-정기-394"
+        "source_id": "gso50-정기-394",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "E. Elgar, Cello Concerto in E minor op.85",
+            "composer_candidate": "E. Elgar",
+            "work_candidate": "Cello Concerto in E minor op.85"
+          },
+          {
+            "position": 2,
+            "text": "A. Dvořák, Symphony No.7 in D minor op.70, B.141",
+            "composer_candidate": "A. Dvořák",
+            "work_candidate": "Symphony No.7 in D minor op.70, B.141"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "정나라",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Vc.",
+            "label": "문태국",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       }
     }
   ]

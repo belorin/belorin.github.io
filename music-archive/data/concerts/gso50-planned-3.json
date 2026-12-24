@@ -50,7 +50,47 @@
         "page": 87,
         "row": 3,
         "date": "1984-06-01",
-        "source_id": "gso50-기획-3"
+        "source_id": "gso50-기획-3",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "W.A. Mozart, Piano Concerto No.26 in D major K.537 “Coronation”",
+            "composer_candidate": "W.A. Mozart",
+            "work_candidate": "Piano Concerto No.26 in D major K.537 “Coronation”"
+          },
+          {
+            "position": 2,
+            "text": "S. Rachmaninoff, Vocalise, op.34, No.14",
+            "composer_candidate": "S. Rachmaninoff",
+            "work_candidate": "Vocalise, op.34, No.14"
+          },
+          {
+            "position": 3,
+            "text": "W.A. Mozart, Flute Concerto No.2 in D major K.314",
+            "composer_candidate": "W.A. Mozart",
+            "work_candidate": "Flute Concerto No.2 in D major K.314"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "이용일",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Fl.",
+            "label": "박지혜",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Pf.",
+            "label": "박영민",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       },
       "citation_id": "cite-001"
     }

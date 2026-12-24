@@ -46,7 +46,42 @@
         "page": 120,
         "row": 6,
         "date": "1985-08-15",
-        "source_id": "gso50-수시-6"
+        "source_id": "gso50-수시-6",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "J. Sibelius, “Finlandia,” op.26 Semi Classic Medley Yesterday 외 1곡",
+            "composer_candidate": "J. Sibelius",
+            "work_candidate": "“Finlandia,” op.26 Semi Classic Medley Yesterday 외 1곡",
+            "additional_works_unspecified": true
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "이용일",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "연주.",
+            "label": "광주시립교향악단",
+            "parse_status": "group_or_unresolved",
+            "attendance": "unverified"
+          },
+          {
+            "role": "무용.",
+            "label": "광주시립무용단",
+            "parse_status": "group_or_unresolved",
+            "attendance": "unverified"
+          },
+          {
+            "role": "합창.",
+            "label": "광주시립소년 소녀합창단 광주시립국극단 광주시립국악원",
+            "parse_status": "group_or_unresolved",
+            "attendance": "unverified"
+          }
+        ]
       },
       "citation_id": "cite-001"
     }

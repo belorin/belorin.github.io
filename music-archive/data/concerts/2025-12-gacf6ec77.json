@@ -68,7 +68,35 @@
         "page": 86,
         "row": 3,
         "date": "2025-12-12",
-        "source_id": "gso50-정기-406"
+        "source_id": "gso50-정기-406",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "S. Rachmaninoff, Piano Concerto No.2 in C minor op.18",
+            "composer_candidate": "S. Rachmaninoff",
+            "work_candidate": "Piano Concerto No.2 in C minor op.18"
+          },
+          {
+            "position": 2,
+            "text": "A. Scriabin, Symphony No.2 in C minor op.29",
+            "composer_candidate": "A. Scriabin",
+            "work_candidate": "Symphony No.2 in C minor op.29"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "정한결",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Pf.",
+            "label": "Ilya Rashkovskiy",
+            "parse_status": "group_or_unresolved",
+            "attendance": "unverified"
+          }
+        ]
       }
     }
   ]

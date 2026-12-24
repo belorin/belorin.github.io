@@ -57,7 +57,41 @@
         "page": 66,
         "row": 1,
         "date": "2007-10-26",
-        "source_id": "gso50-정기-238"
+        "source_id": "gso50-정기-238",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "W.A. Mozart, Overture to “Die Entführung aus dem Serail, K.384”",
+            "composer_candidate": "W.A. Mozart",
+            "work_candidate": "Overture to “Die Entführung aus dem Serail, K.384”"
+          },
+          {
+            "position": 2,
+            "text": "B. Bartók, Concerto for Viola and Orchestra, Sz.120, BB 128 (op.Posth)",
+            "composer_candidate": "B. Bartók",
+            "work_candidate": "Concerto for Viola and Orchestra, Sz.120, BB 128 (op.Posth)"
+          },
+          {
+            "position": 3,
+            "text": "J. Brahms, Symphony No.1 in C minor op.68",
+            "composer_candidate": "J. Brahms",
+            "work_candidate": "Symphony No.1 in C minor op.68"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "김경희",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Va.",
+            "label": "최승용",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       },
       "citation_id": "cite-001"
     }

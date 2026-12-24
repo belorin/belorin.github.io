@@ -55,7 +55,41 @@
         "page": 39,
         "row": 8,
         "date": "1981-06-09",
-        "source_id": "gso50-정기-24"
+        "source_id": "gso50-정기-24",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "F. Suppé, Overture “Light Cavalry”",
+            "composer_candidate": "F. Suppé",
+            "work_candidate": "Overture “Light Cavalry”"
+          },
+          {
+            "position": 2,
+            "text": "P.I. Tchaikovsky, Piano Concerto No.1 in B♭ minor op.23",
+            "composer_candidate": "P.I. Tchaikovsky",
+            "work_candidate": "Piano Concerto No.1 in B♭ minor op.23"
+          },
+          {
+            "position": 3,
+            "text": "L.v. Beethoven, Symphony No.2 in D major op.36",
+            "composer_candidate": "L.v. Beethoven",
+            "work_candidate": "Symphony No.2 in D major op.36"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "이용일",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Pf.",
+            "label": "김정규",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       },
       "citation_id": "cite-001"
     }

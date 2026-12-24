@@ -73,7 +73,59 @@
         "page": 100,
         "row": 3,
         "date": "2006-11-07",
-        "source_id": "gso50-기획-80"
+        "source_id": "gso50-기획-80",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "J. Strauss II, Egyptischer Marsch, op.335",
+            "composer_candidate": "J. Strauss II",
+            "work_candidate": "Egyptischer Marsch, op.335"
+          },
+          {
+            "position": 2,
+            "text": "J. Strauss II, Leichtes Blut, op.319 (Polka Schnell)",
+            "composer_candidate": "J. Strauss II",
+            "work_candidate": "Leichtes Blut, op.319 (Polka Schnell)"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "임흥규",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Fl.",
+            "label": "정석구",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Ob.",
+            "label": "송진흥",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Cl.",
+            "label": "선창배",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Bn.",
+            "label": "이현주",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Hn.",
+            "label": "이종경",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       }
     }
   ]

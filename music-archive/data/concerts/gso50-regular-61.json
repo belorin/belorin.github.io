@@ -63,7 +63,53 @@
         "page": 44,
         "row": 4,
         "date": "1985-06-05",
-        "source_id": "gso50-정기-61"
+        "source_id": "gso50-정기-61",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "권용진, “환상” 관현악을 위한 음악",
+            "composer_candidate": "권용진",
+            "work_candidate": "“환상” 관현악을 위한 음악"
+          },
+          {
+            "position": 2,
+            "text": "L.v. Beethoven, Overture No.3 to the Opera “Leonore” (Fidelio), op.72",
+            "composer_candidate": "L.v. Beethoven",
+            "work_candidate": "Overture No.3 to the Opera “Leonore” (Fidelio), op.72"
+          },
+          {
+            "position": 3,
+            "text": "E. Grieg, Piano Concerto in A minor op.16",
+            "composer_candidate": "E. Grieg",
+            "work_candidate": "Piano Concerto in A minor op.16"
+          },
+          {
+            "position": 4,
+            "text": "P.I. Tchaikovsky, Variations on a Rococo Theme for Cello and Orchestra, op.33",
+            "composer_candidate": "P.I. Tchaikovsky",
+            "work_candidate": "Variations on a Rococo Theme for Cello and Orchestra, op.33"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "권용진",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Pf.",
+            "label": "김신숙",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Vc.",
+            "label": "현민자",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       },
       "citation_id": "cite-001"
     }

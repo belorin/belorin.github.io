@@ -79,7 +79,101 @@
         "page": 99,
         "row": 4,
         "date": "2006-05-11",
-        "source_id": "gso50-기획-77"
+        "source_id": "gso50-기획-77",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "W.A. Mozart, Piano Concerto No.23 in A major K.488",
+            "composer_candidate": "W.A. Mozart",
+            "work_candidate": "Piano Concerto No.23 in A major K.488"
+          },
+          {
+            "position": 2,
+            "text": "D. Cimarosa, Oboe Concerto in C minor",
+            "composer_candidate": "D. Cimarosa",
+            "work_candidate": "Oboe Concerto in C minor"
+          },
+          {
+            "position": 3,
+            "text": "W.A. Mozart, Violin Concerto No.4 in D major K.218",
+            "composer_candidate": "W.A. Mozart",
+            "work_candidate": "Violin Concerto No.4 in D major K.218"
+          },
+          {
+            "position": 4,
+            "text": "L. Boccherini, Cello Concerto in B♭ major",
+            "composer_candidate": "L. Boccherini",
+            "work_candidate": "Cello Concerto in B♭ major"
+          },
+          {
+            "position": 5,
+            "text": "J. Haydn, Cello Concerto No.1 in C major (Hob. VIIb/1)",
+            "composer_candidate": "J. Haydn",
+            "work_candidate": "Cello Concerto No.1 in C major (Hob. VIIb/1)"
+          },
+          {
+            "position": 6,
+            "text": "W.A. Mozart, Violin Concerto No.5 in A major K.219",
+            "composer_candidate": "W.A. Mozart",
+            "work_candidate": "Violin Concerto No.5 in A major K.219"
+          },
+          {
+            "position": 7,
+            "text": "C. Chaminade, Concertino for Flute in D major op.107",
+            "composer_candidate": "C. Chaminade",
+            "work_candidate": "Concertino for Flute in D major op.107"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "임흥규",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Pf.",
+            "label": "박상아",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Vc.",
+            "label": "나유빈",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Vc.",
+            "label": "이진영",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Ob.",
+            "label": "최경민",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Vn.",
+            "label": "정민선",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Vn.",
+            "label": "신승연",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Fl.",
+            "label": "주슬희",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       }
     }
   ]

@@ -59,7 +59,53 @@
         "page": 75,
         "row": 2,
         "date": "2015-09-04",
-        "source_id": "gso50-정기-306"
+        "source_id": "gso50-정기-306",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "A. Thomas, Overture to Opera “Raymond”",
+            "composer_candidate": "A. Thomas",
+            "work_candidate": "Overture to Opera “Raymond”"
+          },
+          {
+            "position": 2,
+            "text": "C. Saint-Saëns, Introduction and Rondo Capriccioso, op.28",
+            "composer_candidate": "C. Saint-Saëns",
+            "work_candidate": "Introduction and Rondo Capriccioso, op.28"
+          },
+          {
+            "position": 3,
+            "text": "M. Ravel, Tzigane, rapsodie de concert",
+            "composer_candidate": "M. Ravel",
+            "work_candidate": "Tzigane, rapsodie de concert"
+          },
+          {
+            "position": 4,
+            "text": "M. Ravel, Ma mère l’Oye (Mother Goose) Suite",
+            "composer_candidate": "M. Ravel",
+            "work_candidate": "Ma mère l’Oye (Mother Goose) Suite"
+          },
+          {
+            "position": 5,
+            "text": "M. Ravel, Daphnis et Chloé Suite No.2",
+            "composer_candidate": "M. Ravel",
+            "work_candidate": "Daphnis et Chloé Suite No.2"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "이현세",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Vn.",
+            "label": "이경선",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       },
       "citation_id": "cite-001"
     }

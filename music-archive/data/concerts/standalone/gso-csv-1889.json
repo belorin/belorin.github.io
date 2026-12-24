@@ -108,7 +108,101 @@
         "page": 95,
         "row": 1,
         "date": "2000-05-17",
-        "source_id": "gso50-기획-53"
+        "source_id": "gso50-기획-53",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "W.A. Mozart, Piano Concerto No.21 in C major K.467",
+            "composer_candidate": "W.A. Mozart",
+            "work_candidate": "Piano Concerto No.21 in C major K.467"
+          },
+          {
+            "position": 2,
+            "text": "W.A. Mozart, Piano Concerto No.23 in A major K.488",
+            "composer_candidate": "W.A. Mozart",
+            "work_candidate": "Piano Concerto No.23 in A major K.488"
+          },
+          {
+            "position": 3,
+            "text": "W.A. Mozart, Piano Concerto No.26 in D major K.537, “Coronation”",
+            "composer_candidate": "W.A. Mozart",
+            "work_candidate": "Piano Concerto No.26 in D major K.537, “Coronation”"
+          },
+          {
+            "position": 4,
+            "text": "S. Mercadante, Flute Concerto in E minor op.57",
+            "composer_candidate": "S. Mercadante",
+            "work_candidate": "Flute Concerto in E minor op.57"
+          },
+          {
+            "position": 5,
+            "text": "G. Fauré, Fantaisie for Flute and Piano, op.79",
+            "composer_candidate": "G. Fauré",
+            "work_candidate": "Fantaisie for Flute and Piano, op.79"
+          },
+          {
+            "position": 6,
+            "text": "W.A. Mozart, Violin Concerto No.2 in D major K.211",
+            "composer_candidate": "W.A. Mozart",
+            "work_candidate": "Violin Concerto No.2 in D major K.211"
+          },
+          {
+            "position": 7,
+            "text": "W.A. Mozart, Violin Concerto No.5 in A major K.219, “Turkish”",
+            "composer_candidate": "W.A. Mozart",
+            "work_candidate": "Violin Concerto No.5 in A major K.219, “Turkish”"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "임흥규",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Pf.",
+            "label": "반인진",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Pf.",
+            "label": "최형우",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Pf.",
+            "label": "조지연",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Fl.",
+            "label": "추한솔",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Fl.",
+            "label": "하종수",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Vn.",
+            "label": "주상은",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Vn.",
+            "label": "조인경",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       }
     }
   ]

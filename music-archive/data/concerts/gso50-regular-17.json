@@ -57,7 +57,41 @@
         "page": 39,
         "row": 1,
         "date": "1980-08-15",
-        "source_id": "gso50-정기-17"
+        "source_id": "gso50-정기-17",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "F. Mendelssohn, Symphony No.5 in D major op.107 “Reformation”",
+            "composer_candidate": "F. Mendelssohn",
+            "work_candidate": "Symphony No.5 in D major op.107 “Reformation”"
+          },
+          {
+            "position": 2,
+            "text": "최영섭, 그리운 금강산",
+            "composer_candidate": "최영섭",
+            "work_candidate": "그리운 금강산"
+          },
+          {
+            "position": 3,
+            "text": "J. Offenbach, Overture to “Orphée aux enfers” (Orpheus in the Underworld)",
+            "composer_candidate": "J. Offenbach",
+            "work_candidate": "Overture to “Orphée aux enfers” (Orpheus in the Underworld)"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "이용일",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Sop.",
+            "label": "박계",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       },
       "citation_id": "cite-001"
     }

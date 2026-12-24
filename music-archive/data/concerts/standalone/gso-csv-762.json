@@ -76,7 +76,41 @@
         "page": 53,
         "row": 5,
         "date": "1995-11-30",
-        "source_id": "gso50-정기-145"
+        "source_id": "gso50-정기-145",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "G. Mahler, Totenfeier (Funeral Rites)",
+            "composer_candidate": "G. Mahler",
+            "work_candidate": "Totenfeier (Funeral Rites)"
+          },
+          {
+            "position": 2,
+            "text": "F. Mendelssohn, Overture The Hebrides, op.26",
+            "composer_candidate": "F. Mendelssohn",
+            "work_candidate": "Overture The Hebrides, op.26"
+          },
+          {
+            "position": 3,
+            "text": "R. Strauss, Horn Concerto No.2 in E♭ major TrV 283",
+            "composer_candidate": "R. Strauss",
+            "work_candidate": "Horn Concerto No.2 in E♭ major TrV 283"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "Nikolay Dyadyura",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Hn.",
+            "label": "Teo Schoonbrood",
+            "parse_status": "group_or_unresolved",
+            "attendance": "unverified"
+          }
+        ]
       }
     }
   ]

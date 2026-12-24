@@ -57,7 +57,41 @@
         "page": 47,
         "row": 4,
         "date": "1987-10-15",
-        "source_id": "gso50-정기-86"
+        "source_id": "gso50-정기-86",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "A. Dvořák, Symphony No.8 in G major op.88",
+            "composer_candidate": "A. Dvořák",
+            "work_candidate": "Symphony No.8 in G major op.88"
+          },
+          {
+            "position": 2,
+            "text": "G. Rossini, Overture to the Opera “The Barber of Seville”",
+            "composer_candidate": "G. Rossini",
+            "work_candidate": "Overture to the Opera “The Barber of Seville”"
+          },
+          {
+            "position": 3,
+            "text": "F. Liszt, Fantasia on Hungarian Folk Melodies",
+            "composer_candidate": "F. Liszt",
+            "work_candidate": "Fantasia on Hungarian Folk Melodies"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "이용일",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Pf.",
+            "label": "박은희",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       },
       "citation_id": "cite-001"
     }

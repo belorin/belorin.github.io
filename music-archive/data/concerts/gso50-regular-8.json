@@ -7,7 +7,7 @@
       "evidence": {
         "documentation_note": {
           "kind": "literal",
-          "value": "『전남광주통합특별시립교향악단 50년사』(2026) PDF 38쪽, 정기 8번 (표 1행) 「8회 협주곡의 밤」 1979-05-02 19:30 광주시민회관\n지휘 이용일 / 참여·협연 표기 Vn. 유건우 Pf. 정정숙, 정채희, 김경숙 / 곡목 · C. Saint-Saëns, Piano Con- certo No.2 in G minor op.22 · W.A. Mozart, Violin Concerto No.4 in D major K.218 · R. Schumann, Piano Concer- to in A minor op.54 · L.v. Beethoven, Piano Con- certo No.5 in E♭ major op.73 “Emperor”\n인쇄 목록 전사. 실제 출연·동일인 미확정."
+          "value": "『전남광주통합특별시립교향악단 50년사』(2026) PDF 38쪽, 정기 8번 (표 1행) 「8회 협주곡의 밤」 1979-05-02 19:30 광주시민회관\n지휘 이용일 / 참여·협연 표기 Vn. 유건우 Pf. 정정숙, 정채희, 김경숙 / 곡목 · C. Saint-Saëns, Piano Con- certo No.2 in G minor op.22 · W.A. Mozart, Violin Concerto No.4 in D major K.218 · R. Schumann, Piano Concer- to in A minor op.54 · L.v. Beethoven, Piano Con- certo No.5 in E♭ major op.73 “Emperor”\n인쇄 목록 전사. 실제 출연·동일인 미확정.\n『전남광주통합특별시립교향악단 50년사』(2026) PDF 8쪽 (전남광주사진영상기록원) 1979. 5. 2. 부처님오신날 전야제, 협주곡의 밤 지휘 이용일 바이올린 유건우 피아노 정정숙·정채희·김경숙 (광주시민회관)\n『전남광주통합특별시립교향악단 50년사』(2026) PDF 176쪽 (전남광주사진영상기록원) 1979. 5. 2. 8회 협주곡의 밤(부처님오신날 전야제) 지휘 이용일 바이올린 유건우 피아노 정정숙·정채희·김경숙 (광주시민회관)\n『전남광주통합특별시립교향악단 50년사』(2026) PDF 177쪽 (전남광주사진영상기록원) 1979. 5. 2. 8회 협주곡의 밤(부처님오신날 전야제) 지휘 이용일 바이올린 유건우 피아노 정정숙·정채희·김경숙 (광주시민회관)"
         }
       }
     }
@@ -73,7 +73,88 @@
         "page": 38,
         "row": 1,
         "date": "1979-05-02",
-        "source_id": "gso50-정기-8"
+        "source_id": "gso50-정기-8",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "C. Saint-Saëns, Piano Concerto No.2 in G minor op.22",
+            "composer_candidate": "C. Saint-Saëns",
+            "work_candidate": "Piano Concerto No.2 in G minor op.22"
+          },
+          {
+            "position": 2,
+            "text": "W.A. Mozart, Violin Concerto No.4 in D major K.218",
+            "composer_candidate": "W.A. Mozart",
+            "work_candidate": "Violin Concerto No.4 in D major K.218"
+          },
+          {
+            "position": 3,
+            "text": "R. Schumann, Piano Concerto in A minor op.54",
+            "composer_candidate": "R. Schumann",
+            "work_candidate": "Piano Concerto in A minor op.54"
+          },
+          {
+            "position": 4,
+            "text": "L.v. Beethoven, Piano Concerto No.5 in E♭ major op.73 “Emperor”",
+            "composer_candidate": "L.v. Beethoven",
+            "work_candidate": "Piano Concerto No.5 in E♭ major op.73 “Emperor”"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "이용일",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Vn.",
+            "label": "유건우",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Pf.",
+            "label": "정정숙",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Pf.",
+            "label": "정채희",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Pf.",
+            "label": "김경숙",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ],
+        "captions": [
+          {
+            "page": 8,
+            "date_raw": "1979. 5. 2.",
+            "title": "부처님오신날 전야제, 협주곡의 밤",
+            "printed_source": "전남광주사진영상기록원",
+            "caption": "부처님오신날 전야제, 협주곡의 밤 지휘 이용일 바이올린 유건우 피아노 정정숙·정채희·김경숙 (광주시민회관)"
+          },
+          {
+            "page": 176,
+            "date_raw": "1979. 5. 2.",
+            "title": "8회 협주곡의 밤(부처님오신날 전야제)",
+            "printed_source": "전남광주사진영상기록원",
+            "caption": "8회 협주곡의 밤(부처님오신날 전야제) 지휘 이용일 바이올린 유건우 피아노 정정숙·정채희·김경숙 (광주시민회관)"
+          },
+          {
+            "page": 177,
+            "date_raw": "1979. 5. 2.",
+            "title": "8회 협주곡의 밤(부처님오신날 전야제)",
+            "printed_source": "전남광주사진영상기록원",
+            "caption": "8회 협주곡의 밤(부처님오신날 전야제) 지휘 이용일 바이올린 유건우 피아노 정정숙·정채희·김경숙 (광주시민회관)"
+          }
+        ]
       },
       "citation_id": "cite-001"
     }

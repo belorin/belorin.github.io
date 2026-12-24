@@ -57,7 +57,41 @@
         "page": 81,
         "row": 6,
         "date": "2021-11-18",
-        "source_id": "gso50-정기-359"
+        "source_id": "gso50-정기-359",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "W.A. Mozart, Piano Concerto No.27 in B♭ major K.595",
+            "composer_candidate": "W.A. Mozart",
+            "work_candidate": "Piano Concerto No.27 in B♭ major K.595"
+          },
+          {
+            "position": 2,
+            "text": "P.I. Tchaikovsky, Symphony No.6 in B minor op.74, “Pathétique”",
+            "composer_candidate": "P.I. Tchaikovsky",
+            "work_candidate": "Symphony No.6 in B minor op.74, “Pathétique”"
+          },
+          {
+            "position": 3,
+            "text": "E. Elgar, “Nimrod” from “Enigma Variations,” op.36",
+            "composer_candidate": "E. Elgar",
+            "work_candidate": "“Nimrod” from “Enigma Variations,” op.36"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "홍석원",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Pf.",
+            "label": "손민수",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       },
       "citation_id": "cite-001"
     }

@@ -74,7 +74,41 @@
         "page": 107,
         "row": 3,
         "date": "2015-11-13",
-        "source_id": "gso50-기획-117"
+        "source_id": "gso50-기획-117",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "E. Grieg, “Peer Gynt” Suite No.1, op.46",
+            "composer_candidate": "E. Grieg",
+            "work_candidate": "“Peer Gynt” Suite No.1, op.46"
+          },
+          {
+            "position": 2,
+            "text": "C.M. Weber, Clarinet Concerto No.1 in F minor op.73",
+            "composer_candidate": "C.M. Weber",
+            "work_candidate": "Clarinet Concerto No.1 in F minor op.73"
+          },
+          {
+            "position": 3,
+            "text": "R. Schumann, Symphony No.4 in D minor op.120",
+            "composer_candidate": "R. Schumann",
+            "work_candidate": "Symphony No.4 in D minor op.120"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "김영언",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Cl.",
+            "label": "김상윤",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       }
     }
   ]

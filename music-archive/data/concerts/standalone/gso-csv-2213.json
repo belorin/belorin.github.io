@@ -90,7 +90,47 @@
         "page": 59,
         "row": 8,
         "date": "2001-05-18",
-        "source_id": "gso50-정기-187"
+        "source_id": "gso50-정기-187",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "임흥규, 5·18",
+            "composer_candidate": "임흥규",
+            "work_candidate": "5·18"
+          },
+          {
+            "position": 2,
+            "text": "P.I. Tchaikovsky, Violin Concerto in D major op.35",
+            "composer_candidate": "P.I. Tchaikovsky",
+            "work_candidate": "Violin Concerto in D major op.35"
+          },
+          {
+            "position": 3,
+            "text": "E. Grieg, Peer Gynt Suite No.1, op.46",
+            "composer_candidate": "E. Grieg",
+            "work_candidate": "Peer Gynt Suite No.1, op.46"
+          },
+          {
+            "position": 4,
+            "text": "윤이상, “Exemplum” in Memoriam Gwangju",
+            "composer_candidate": "윤이상",
+            "work_candidate": "“Exemplum” in Memoriam Gwangju"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "김용윤",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Vn.",
+            "label": "김현미",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       }
     }
   ]

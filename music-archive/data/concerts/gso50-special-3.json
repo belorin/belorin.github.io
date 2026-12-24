@@ -52,7 +52,65 @@
         "page": 120,
         "row": 3,
         "date": "1984-07-05",
-        "source_id": "gso50-수시-3"
+        "source_id": "gso50-수시-3",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "J. Boismortier, Sonata in A minor op.2",
+            "composer_candidate": "J. Boismortier",
+            "work_candidate": "Sonata in A minor op.2"
+          },
+          {
+            "position": 2,
+            "text": "G. Rossini, Introduction, Theme and Variations",
+            "composer_candidate": "G. Rossini",
+            "work_candidate": "Introduction, Theme and Variations"
+          },
+          {
+            "position": 3,
+            "text": "J.w. Kalliwoda, Morceau de Salon",
+            "composer_candidate": "J.w. Kalliwoda",
+            "work_candidate": "Morceau de Salon"
+          },
+          {
+            "position": 4,
+            "text": "L.v. Beethoven, Trio for Piano, Clarinet, and Bassoon in B♭ major op.11",
+            "composer_candidate": "L.v. Beethoven",
+            "work_candidate": "Trio for Piano, Clarinet, and Bassoon in B♭ major op.11"
+          },
+          {
+            "position": 5,
+            "text": "F. Poulenc, Trio for Piano, Oboe, and Bassoon",
+            "composer_candidate": "F. Poulenc",
+            "work_candidate": "Trio for Piano, Oboe, and Bassoon"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "Pf.",
+            "label": "김정규",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Ob.",
+            "label": "이한성",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Cl.",
+            "label": "김동진",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Bn.",
+            "label": "中西祥之 (나까니시요시유끼)",
+            "parse_status": "group_or_unresolved",
+            "attendance": "unverified"
+          }
+        ]
       },
       "citation_id": "cite-001"
     }

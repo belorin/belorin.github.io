@@ -75,7 +75,47 @@
         "page": 108,
         "row": 1,
         "date": "2016-12-09",
-        "source_id": "gso50-기획-121"
+        "source_id": "gso50-기획-121",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "C.M. Weber, Overture to Opera “Oberon,” J.306",
+            "composer_candidate": "C.M. Weber",
+            "work_candidate": "Overture to Opera “Oberon,” J.306"
+          },
+          {
+            "position": 2,
+            "text": "W.A. Mozart, Flute Concerto No.2 in D major K.314 (285d)",
+            "composer_candidate": "W.A. Mozart",
+            "work_candidate": "Flute Concerto No.2 in D major K.314 (285d)"
+          },
+          {
+            "position": 3,
+            "text": "M. Ravel, Ma Mère l’Oye (Mother Goose) Suite",
+            "composer_candidate": "M. Ravel",
+            "work_candidate": "Ma Mère l’Oye (Mother Goose) Suite"
+          },
+          {
+            "position": 4,
+            "text": "H. Berlioz, Le carnaval romain (Roman Carnival) Overture, op.9",
+            "composer_candidate": "H. Berlioz",
+            "work_candidate": "Le carnaval romain (Roman Carnival) Overture, op.9"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "박준성",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Fl.",
+            "label": "조성현",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       }
     }
   ]

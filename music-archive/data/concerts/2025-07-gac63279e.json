@@ -79,7 +79,47 @@
         "page": 119,
         "row": 2,
         "date": "2025-07-03",
-        "source_id": "gso50-기획-209"
+        "source_id": "gso50-기획-209",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "L.v. Beethoven, Serenade for String Trio in D major op.8",
+            "composer_candidate": "L.v. Beethoven",
+            "work_candidate": "Serenade for String Trio in D major op.8"
+          },
+          {
+            "position": 2,
+            "text": "D. Shostakovich, Piano Trio No.2 op.67",
+            "composer_candidate": "D. Shostakovich",
+            "work_candidate": "Piano Trio No.2 op.67"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "Vn.",
+            "label": "이준",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Va.",
+            "label": "조수영",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Vc.",
+            "label": "나유빈",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Pf.",
+            "label": "김고운",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       }
     }
   ]

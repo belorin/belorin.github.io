@@ -50,7 +50,95 @@
         "page": 170,
         "row": 2,
         "date": "2017-12-31",
-        "source_id": "gso50-초청·협업-124"
+        "source_id": "gso50-초청·협업-124",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "W.A. Mozart, Overture to Opera “Die Zauberflöte”",
+            "composer_candidate": "W.A. Mozart",
+            "work_candidate": "Overture to Opera “Die Zauberflöte”"
+          },
+          {
+            "position": 2,
+            "text": "W.A. Mozart, “Queen of the Night Aria” from Opera “Die Zauberflöte”",
+            "composer_candidate": "W.A. Mozart",
+            "work_candidate": "“Queen of the Night Aria” from Opera “Die Zauberflöte”"
+          },
+          {
+            "position": 3,
+            "text": "박인혜 작창·서예지 관현악 편곡, 관현악 모음곡 ‘맥베스411 - 판소리 오셀로’",
+            "composer_candidate": "박인혜 작창·서예지 관현악 편곡",
+            "work_candidate": "관현악 모음곡 ‘맥베스411 - 판소리 오셀로’"
+          },
+          {
+            "position": 4,
+            "text": "G. Pelecis, “Magical Spring”",
+            "composer_candidate": "G. Pelecis",
+            "work_candidate": "“Magical Spring”"
+          },
+          {
+            "position": 5,
+            "text": "G.F. Handel, Oratorio “Messiah” HWV 56 중 하이라이트",
+            "composer_candidate": "G.F. Handel",
+            "work_candidate": "Oratorio “Messiah” HWV 56 중 하이라이트"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "박지용",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Sop.",
+            "label": "유성녀",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "M.Sop.",
+            "label": "양계화",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Ten.",
+            "label": "최상호",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Bass.",
+            "label": "윤성우",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Ct.",
+            "label": "조요한",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "소리.",
+            "label": "박인혜",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "나레이션.",
+            "label": "박성민",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "합창.",
+            "label": "광주시립합창단, 순천시립합창단",
+            "parse_status": "group_or_unresolved",
+            "attendance": "unverified"
+          }
+        ]
       },
       "citation_id": "cite-001"
     }

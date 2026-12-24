@@ -92,7 +92,59 @@
         "page": 59,
         "row": 5,
         "date": "2000-12-09",
-        "source_id": "gso50-정기-184"
+        "source_id": "gso50-정기-184",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "W.A. Mozart, Symphony No.40 in G minor K.550",
+            "composer_candidate": "W.A. Mozart",
+            "work_candidate": "Symphony No.40 in G minor K.550"
+          },
+          {
+            "position": 2,
+            "text": "이흥렬, 꽃구름 속에",
+            "composer_candidate": "이흥렬",
+            "work_candidate": "꽃구름 속에"
+          },
+          {
+            "position": 3,
+            "text": "A. Catalani, “Ebben? Ne andrò lontana” from Opera “La Wally”",
+            "composer_candidate": "A. Catalani",
+            "work_candidate": "“Ebben? Ne andrò lontana” from Opera “La Wally”"
+          },
+          {
+            "position": 4,
+            "text": "G. Gershwin, Rhapsody in Blue",
+            "composer_candidate": "G. Gershwin",
+            "work_candidate": "Rhapsody in Blue"
+          },
+          {
+            "position": 5,
+            "text": "P.I. Tchaikovsky, “Romeo and Juliet”, Fantasy-Overture, TH 42 / ČW 39",
+            "composer_candidate": "P.I. Tchaikovsky",
+            "work_candidate": "“Romeo and Juliet”, Fantasy-Overture, TH 42 / ČW 39"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "김용윤",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Pf.",
+            "label": "김태현",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Sop.",
+            "label": "임영인",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       }
     }
   ]

@@ -48,7 +48,59 @@
         "page": 157,
         "row": 8,
         "date": "1991-03-07",
-        "source_id": "gso50-초청·협업-8"
+        "source_id": "gso50-초청·협업-8",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "C.M. Weber, Adagio und Rondo, J.115",
+            "composer_candidate": "C.M. Weber",
+            "work_candidate": "Adagio und Rondo, J.115"
+          },
+          {
+            "position": 2,
+            "text": "J. Haydn, Sinfonia Concertante in B♭ major Hob. I:105",
+            "composer_candidate": "J. Haydn",
+            "work_candidate": "Sinfonia Concertante in B♭ major Hob. I:105"
+          },
+          {
+            "position": 3,
+            "text": "P.I. Tchaikovsky, Symphony No.4 in F minor op.36",
+            "composer_candidate": "P.I. Tchaikovsky",
+            "work_candidate": "Symphony No.4 in F minor op.36"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "금노상",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Vn.",
+            "label": "김남윤",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Vc.",
+            "label": "이동우",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Ob.",
+            "label": "이희선",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Bn.",
+            "label": "최중원",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       },
       "citation_id": "cite-001"
     }

@@ -48,7 +48,47 @@
         "page": 122,
         "row": 1,
         "date": "1988-03-02",
-        "source_id": "gso50-수시-13"
+        "source_id": "gso50-수시-13",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "L.v. Beethoven, Overture “Egmont”, op.84",
+            "composer_candidate": "L.v. Beethoven",
+            "work_candidate": "Overture “Egmont”, op.84"
+          },
+          {
+            "position": 2,
+            "text": "W.A. Mozart, Concerto for Flute and Harp in C major K.299",
+            "composer_candidate": "W.A. Mozart",
+            "work_candidate": "Concerto for Flute and Harp in C major K.299"
+          },
+          {
+            "position": 3,
+            "text": "L.v. Beethoven, Symphony No.3 in E♭ major op.55 “Eroica”",
+            "composer_candidate": "L.v. Beethoven",
+            "work_candidate": "Symphony No.3 in E♭ major op.55 “Eroica”"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "Hanni Henning",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Fl.",
+            "label": "송경화",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Hp.",
+            "label": "권명자",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       },
       "citation_id": "cite-001"
     }

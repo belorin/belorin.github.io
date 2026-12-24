@@ -99,7 +99,41 @@
         "page": 70,
         "row": 1,
         "date": "2011-05-13",
-        "source_id": "gso50-정기-267"
+        "source_id": "gso50-정기-267",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "L.v. Beethoven, Overture No.3 to Opera “Leonore,” op.72b",
+            "composer_candidate": "L.v. Beethoven",
+            "work_candidate": "Overture No.3 to Opera “Leonore,” op.72b"
+          },
+          {
+            "position": 2,
+            "text": "L.v. Beethoven, Piano Concerto No.4 in G major op.58",
+            "composer_candidate": "L.v. Beethoven",
+            "work_candidate": "Piano Concerto No.4 in G major op.58"
+          },
+          {
+            "position": 3,
+            "text": "L.v. Beethoven, Symphonie No. 5 in C minor op.67 (“Schicksal”)",
+            "composer_candidate": "L.v. Beethoven",
+            "work_candidate": "Symphonie No. 5 in C minor op.67 (“Schicksal”)"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "Christian Ludwig",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Pf.",
+            "label": "황샹",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       }
     }
   ]

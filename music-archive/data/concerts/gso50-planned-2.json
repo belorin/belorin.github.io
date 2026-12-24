@@ -52,7 +52,101 @@
         "page": 87,
         "row": 2,
         "date": "1983-04-06",
-        "source_id": "gso50-기획-2"
+        "source_id": "gso50-기획-2",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "J.S. Bach, Brandenburg Concerto No.4 in G major BWV 1049",
+            "composer_candidate": "J.S. Bach",
+            "work_candidate": "Brandenburg Concerto No.4 in G major BWV 1049"
+          },
+          {
+            "position": 2,
+            "text": "J.S. Bach, Orchestral Suite No.2 in B minor BWV 1067",
+            "composer_candidate": "J.S. Bach",
+            "work_candidate": "Orchestral Suite No.2 in B minor BWV 1067"
+          },
+          {
+            "position": 3,
+            "text": "J.S. Bach, Concerto for Violin, Oboe and Strings in C minor BWV 1060R",
+            "composer_candidate": "J.S. Bach",
+            "work_candidate": "Concerto for Violin, Oboe and Strings in C minor BWV 1060R"
+          },
+          {
+            "position": 4,
+            "text": "J.S. Bach, Cantata BWV 199 “Mein Herze schwimmt im Blut”",
+            "composer_candidate": "J.S. Bach",
+            "work_candidate": "Cantata BWV 199 “Mein Herze schwimmt im Blut”"
+          },
+          {
+            "position": 5,
+            "text": "E. Grieg, “From Holberg’s Time” (Holberg Suite), op.40",
+            "composer_candidate": "E. Grieg",
+            "work_candidate": "“From Holberg’s Time” (Holberg Suite), op.40"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "Hanni Henning",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Sop.",
+            "label": "이경숙",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Vn.",
+            "label": "송민정",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Vn.",
+            "label": "이형석",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Va.",
+            "label": "원진희",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Vc.",
+            "label": "이승희",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Ob.",
+            "label": "목완수",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Cem.",
+            "label": "양란",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Fl.",
+            "label": "김연주",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Fl.",
+            "label": "황성기",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       },
       "citation_id": "cite-001"
     }

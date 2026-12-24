@@ -95,7 +95,71 @@
         "page": 65,
         "row": 1,
         "date": "2006-11-24",
-        "source_id": "gso50-정기-231"
+        "source_id": "gso50-정기-231",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "F. Chopin, Piano Concerto No.1 in E minor op.11",
+            "composer_candidate": "F. Chopin",
+            "work_candidate": "Piano Concerto No.1 in E minor op.11"
+          },
+          {
+            "position": 2,
+            "text": "L.v. Beethoven, Symphony No.9 in D minor op.125 “Choral”",
+            "composer_candidate": "L.v. Beethoven",
+            "work_candidate": "Symphony No.9 in D minor op.125 “Choral”"
+          },
+          {
+            "position": 3,
+            "text": "홍난파, 고향의 봄",
+            "composer_candidate": "홍난파",
+            "work_candidate": "고향의 봄"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "금노상 미즈노",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Sop.",
+            "label": "아베 요우꼬",
+            "parse_status": "group_or_unresolved",
+            "attendance": "unverified"
+          },
+          {
+            "role": "M.Sop.",
+            "label": "정영자",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Ten.",
+            "label": "박성원",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Bar.",
+            "label": "임해철",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Pf.",
+            "label": "고모리 미사",
+            "parse_status": "group_or_unresolved",
+            "attendance": "unverified"
+          },
+          {
+            "role": "합창.",
+            "label": "광주시립합창단, 일본 아세아 음악교 육문화교류회 합창단",
+            "parse_status": "group_or_unresolved",
+            "attendance": "unverified"
+          }
+        ]
       }
     }
   ]

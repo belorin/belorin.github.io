@@ -82,7 +82,41 @@
         "page": 58,
         "row": 3,
         "date": "1999-09-18",
-        "source_id": "gso50-정기-173"
+        "source_id": "gso50-정기-173",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "D. Shostakovich, Festive Overture op.96",
+            "composer_candidate": "D. Shostakovich",
+            "work_candidate": "Festive Overture op.96"
+          },
+          {
+            "position": 2,
+            "text": "L.v. Beethoven, Piano Concerto No.4 in G major op.58",
+            "composer_candidate": "L.v. Beethoven",
+            "work_candidate": "Piano Concerto No.4 in G major op.58"
+          },
+          {
+            "position": 3,
+            "text": "J. Brahms, Symphony No.2 in D major op.73",
+            "composer_candidate": "J. Brahms",
+            "work_candidate": "Symphony No.2 in D major op.73"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "김용윤",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Pf.",
+            "label": "신수정",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       }
     }
   ]

@@ -51,7 +51,53 @@
         "page": 44,
         "row": 6,
         "date": "1985-08-29",
-        "source_id": "gso50-정기-63"
+        "source_id": "gso50-정기-63",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "J. Haydn, Symphony No.94 in G major “Surprise”",
+            "composer_candidate": "J. Haydn",
+            "work_candidate": "Symphony No.94 in G major “Surprise”"
+          },
+          {
+            "position": 2,
+            "text": "F. Schubert, Symphony No.8 in B minor “Unfinished”, D.759",
+            "composer_candidate": "F. Schubert",
+            "work_candidate": "Symphony No.8 in B minor “Unfinished”, D.759"
+          },
+          {
+            "position": 3,
+            "text": "T. Albinoni, Concerto for Two Oboes in C major op.9",
+            "composer_candidate": "T. Albinoni",
+            "work_candidate": "Concerto for Two Oboes in C major op.9"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "김용윤",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Ob.",
+            "label": "이한성",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Ob.",
+            "label": "이화영",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "객원악장.",
+            "label": "이형석",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       },
       "citation_id": "cite-001"
     }

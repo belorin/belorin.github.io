@@ -72,7 +72,35 @@
         "page": 163,
         "row": 7,
         "date": "2006-04-07",
-        "source_id": "gso50-초청·협업-67"
+        "source_id": "gso50-초청·협업-67",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "S. Rachmaninoff, Rhapsody on a Theme of Paganini, op.43",
+            "composer_candidate": "S. Rachmaninoff",
+            "work_candidate": "Rhapsody on a Theme of Paganini, op.43"
+          },
+          {
+            "position": 2,
+            "text": "A. Bruckner, Symphony No.5 in B♭ major (WAB 105)",
+            "composer_candidate": "A. Bruckner",
+            "work_candidate": "Symphony No.5 in B♭ major (WAB 105)"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "금노상",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Pf.",
+            "label": "신정양",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       }
     }
   ]

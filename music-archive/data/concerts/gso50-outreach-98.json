@@ -46,7 +46,31 @@
         "page": 150,
         "row": 6,
         "date": "2012-06-28",
-        "source_id": "gso50-찾예-98"
+        "source_id": "gso50-찾예-98",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "E. Elgar, “Salut d’Amour,” op.12 외 2곡",
+            "composer_candidate": "E. Elgar",
+            "work_candidate": "“Salut d’Amour,” op.12 외 2곡",
+            "additional_works_unspecified": true,
+            "unbulleted": true
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "Christian Ludwig",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": null,
+            "label": "이종만 외 19명·",
+            "parse_status": "group_or_unresolved",
+            "attendance": "unverified"
+          }
+        ]
       },
       "citation_id": "cite-001"
     }

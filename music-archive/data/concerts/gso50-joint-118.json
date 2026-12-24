@@ -48,7 +48,53 @@
         "page": 169,
         "row": 3,
         "date": "2016-12-01",
-        "source_id": "gso50-초청·협업-118"
+        "source_id": "gso50-초청·협업-118",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "G.F. Handel, Oratorio “Messiah,” HWV 56",
+            "composer_candidate": "G.F. Handel",
+            "work_candidate": "Oratorio “Messiah,” HWV 56"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "윤영문",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Sop.",
+            "label": "이인영",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Alt.",
+            "label": "최미란",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Ten.",
+            "label": "박승희",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Bass.",
+            "label": "방광식",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "합창.",
+            "label": "광주시립소년 소녀합창단, 광주시립합창단",
+            "parse_status": "group_or_unresolved",
+            "attendance": "unverified"
+          }
+        ]
       },
       "citation_id": "cite-001"
     }

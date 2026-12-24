@@ -79,7 +79,47 @@
         "page": 172,
         "row": 10,
         "date": "2024-10-04",
-        "source_id": "gso50-초청·협업-146"
+        "source_id": "gso50-초청·협업-146",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "G. Rossini, “Guillaume Tell” (“William Tell”) Overture",
+            "composer_candidate": "G. Rossini",
+            "work_candidate": "“Guillaume Tell” (“William Tell”) Overture"
+          },
+          {
+            "position": 2,
+            "text": "P.I. Tchaikovsky, “Eugene Onegin”: Polonaise, op.24",
+            "composer_candidate": "P.I. Tchaikovsky",
+            "work_candidate": "“Eugene Onegin”: Polonaise, op.24"
+          },
+          {
+            "position": 3,
+            "text": "J. Williams, “Main Title” from “Star Wars: A New Hope”",
+            "composer_candidate": "J. Williams",
+            "work_candidate": "“Main Title” from “Star Wars: A New Hope”"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "김영언",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Vn.",
+            "label": "신지아",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Vn.",
+            "label": "듀에토",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       }
     }
   ]

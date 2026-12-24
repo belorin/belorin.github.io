@@ -74,7 +74,41 @@
         "page": 134,
         "row": 1,
         "date": "2011-11-04",
-        "source_id": "gso50-수시-60"
+        "source_id": "gso50-수시-60",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "E. Grieg, Piano Concerto in A minor op.16",
+            "composer_candidate": "E. Grieg",
+            "work_candidate": "Piano Concerto in A minor op.16"
+          },
+          {
+            "position": 2,
+            "text": "E. Grieg, Peer Gynt Suite No.1, op.46",
+            "composer_candidate": "E. Grieg",
+            "work_candidate": "Peer Gynt Suite No.1, op.46"
+          },
+          {
+            "position": 3,
+            "text": "E. Grieg, Peer Gynt Suite No.2, op.55",
+            "composer_candidate": "E. Grieg",
+            "work_candidate": "Peer Gynt Suite No.2, op.55"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "임흥규",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Pf.",
+            "label": "손정범",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       }
     }
   ]

@@ -86,7 +86,47 @@
         "page": 51,
         "row": 9,
         "date": "1993-12-11",
-        "source_id": "gso50-정기-129"
+        "source_id": "gso50-정기-129",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "W.A. Mozart, Overture to Don Giovanni, K.527",
+            "composer_candidate": "W.A. Mozart",
+            "work_candidate": "Overture to Don Giovanni, K.527"
+          },
+          {
+            "position": 2,
+            "text": "W.A. Mozart, Sinfonia Concertante for Violin, Viola and Orchestra in E♭ major K.364",
+            "composer_candidate": "W.A. Mozart",
+            "work_candidate": "Sinfonia Concertante for Violin, Viola and Orchestra in E♭ major K.364"
+          },
+          {
+            "position": 3,
+            "text": "P.I. Tchaikovsky, Symphony No.6 in B minor op.74 “Pathétique”",
+            "composer_candidate": "P.I. Tchaikovsky",
+            "work_candidate": "Symphony No.6 in B minor op.74 “Pathétique”"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "금노상",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Vn.",
+            "label": "전성혜",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Va.",
+            "label": "이미경",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       }
     }
   ]

@@ -48,7 +48,41 @@
         "page": 164,
         "row": 8,
         "date": "2007-04-11",
-        "source_id": "gso50-초청·협업-78"
+        "source_id": "gso50-초청·협업-78",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "정윤주, 까치의 죽음",
+            "composer_candidate": "정윤주",
+            "work_candidate": "까치의 죽음"
+          },
+          {
+            "position": 2,
+            "text": "J. Brahms, Piano Concerto No.1 in D minor op.15",
+            "composer_candidate": "J. Brahms",
+            "work_candidate": "Piano Concerto No.1 in D minor op.15"
+          },
+          {
+            "position": 3,
+            "text": "J. Brahms, Symphony No.4 in E minor op.98",
+            "composer_candidate": "J. Brahms",
+            "work_candidate": "Symphony No.4 in E minor op.98"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "금노상",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Pf.",
+            "label": "계명선",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       },
       "citation_id": "cite-001"
     }

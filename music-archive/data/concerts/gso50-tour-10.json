@@ -48,7 +48,41 @@
         "page": 174,
         "row": 3,
         "date": "2014-01-21",
-        "source_id": "gso50-외지-10"
+        "source_id": "gso50-외지-10",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "R. Wagner, Overture to Opera “Die Meistersinger von Nürnberg”",
+            "composer_candidate": "R. Wagner",
+            "work_candidate": "Overture to Opera “Die Meistersinger von Nürnberg”"
+          },
+          {
+            "position": 2,
+            "text": "E. Grieg, Piano Concerto in A minor op.16",
+            "composer_candidate": "E. Grieg",
+            "work_candidate": "Piano Concerto in A minor op.16"
+          },
+          {
+            "position": 3,
+            "text": "J. Brahms, Symphony No.2 in D major op.73",
+            "composer_candidate": "J. Brahms",
+            "work_candidate": "Symphony No.2 in D major op.73"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "김영언",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Pf.",
+            "label": "벤킴",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       },
       "citation_id": "cite-001"
     }

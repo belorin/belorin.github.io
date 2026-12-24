@@ -90,7 +90,53 @@
         "page": 99,
         "row": 2,
         "date": "2005-10-01",
-        "source_id": "gso50-기획-75"
+        "source_id": "gso50-기획-75",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "C.M. Schönberg, Miss Saigon Selection (Arr. C. Custer)",
+            "composer_candidate": "C.M. Schönberg",
+            "work_candidate": "Miss Saigon Selection (Arr. C. Custer)"
+          },
+          {
+            "position": 2,
+            "text": "가요 메들리 허공, 사랑하기 때문에, 슬픈 인 연, 제주도 푸른밤, J에게 (Arr. 서광태)",
+            "composer_candidate": "가요 메들리 허공",
+            "work_candidate": "사랑하기 때문에, 슬픈 인 연, 제주도 푸른밤, J에게 (Arr. 서광태)"
+          },
+          {
+            "position": 3,
+            "text": "Cinema Fantasia (Compilation of themes from “Out of Africa”, “Schindler’s List”, “Scent of a Woman”, and “Cinema Paradiso”) (Arr. 서광태)",
+            "composer_candidate": "Cinema Fantasia (Compilation of themes from “Out of Africa”",
+            "work_candidate": "“Schindler’s List”, “Scent of a Woman”, and “Cinema Paradiso”) (Arr. 서광태)"
+          },
+          {
+            "position": 4,
+            "text": "명작드라마 모음곡, 처음부터 끝까지, 오나라, When I Dream, I Owe You (Arr. 서광태)",
+            "composer_candidate": "명작드라마 모음곡",
+            "work_candidate": "처음부터 끝까지, 오나라, When I Dream, I Owe You (Arr. 서광태)"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "임흥규",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Vn.",
+            "label": "이창훈",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "가수.",
+            "label": "서영은",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       }
     }
   ]

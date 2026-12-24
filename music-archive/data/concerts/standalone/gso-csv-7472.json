@@ -81,7 +81,35 @@
         "page": 80,
         "row": 3,
         "date": "2019-10-24",
-        "source_id": "gso50-정기-347"
+        "source_id": "gso50-정기-347",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "J. Brahms, Violin Concerto in D major op.77",
+            "composer_candidate": "J. Brahms",
+            "work_candidate": "Violin Concerto in D major op.77"
+          },
+          {
+            "position": 2,
+            "text": "J. Brahms, Symphony No.2 in D major op.73",
+            "composer_candidate": "J. Brahms",
+            "work_candidate": "Symphony No.2 in D major op.73"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "김홍재",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Vn.",
+            "label": "윤소영",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       }
     }
   ]

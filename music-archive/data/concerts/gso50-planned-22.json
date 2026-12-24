@@ -52,7 +52,69 @@
         "page": 90,
         "row": 4,
         "date": "1989-11-16",
-        "source_id": "gso50-기획-22"
+        "source_id": "gso50-기획-22",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "P.I. Tchaikovsky, Piano Concerto No.1 in B♭ minor op.23",
+            "composer_candidate": "P.I. Tchaikovsky",
+            "work_candidate": "Piano Concerto No.1 in B♭ minor op.23"
+          },
+          {
+            "position": 2,
+            "text": "C.M. Weber, Overture to the Opera Der Freischütz, op.77",
+            "composer_candidate": "C.M. Weber",
+            "work_candidate": "Overture to the Opera Der Freischütz, op.77"
+          },
+          {
+            "position": 3,
+            "text": "L.v. Beethoven, Piano Concerto No.3 in C minor op.37",
+            "composer_candidate": "L.v. Beethoven",
+            "work_candidate": "Piano Concerto No.3 in C minor op.37"
+          },
+          {
+            "position": 4,
+            "text": "L.v. Beethoven: Piano Concerto No.4 in G major op.58"
+          },
+          {
+            "position": 5,
+            "text": "E. Grieg, Piano Concerto in A minor op.16",
+            "composer_candidate": "E. Grieg",
+            "work_candidate": "Piano Concerto in A minor op.16"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "금노상",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Pf.",
+            "label": "김선영",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Pf.",
+            "label": "김미라",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Pf.",
+            "label": "임희우",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Pf.",
+            "label": "오지영",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       },
       "citation_id": "cite-001"
     }

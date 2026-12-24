@@ -75,7 +75,35 @@
         "page": 83,
         "row": 1,
         "date": "2023-05-30",
-        "source_id": "gso50-정기-374"
+        "source_id": "gso50-정기-374",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "G. Mahler, Symphony No.1 in D major “Titan”",
+            "composer_candidate": "G. Mahler",
+            "work_candidate": "Symphony No.1 in D major “Titan”"
+          },
+          {
+            "position": 2,
+            "text": "L.v. Beethoven, Piano Concerto No.1 in C major op.15",
+            "composer_candidate": "L.v. Beethoven",
+            "work_candidate": "Piano Concerto No.1 in C major op.15"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "홍석원",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Pf.",
+            "label": "손민수",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       }
     }
   ]

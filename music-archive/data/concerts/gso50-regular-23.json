@@ -60,7 +60,47 @@
         "page": 39,
         "row": 7,
         "date": "1981-04-18",
-        "source_id": "gso50-정기-23"
+        "source_id": "gso50-정기-23",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "C. Gluck, Opera “Orfeo ed Euridice”",
+            "composer_candidate": "C. Gluck",
+            "work_candidate": "Opera “Orfeo ed Euridice”"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "Hanni Henning",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Sop.",
+            "label": "이경숙",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Sop.",
+            "label": "김영숙",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Bar.",
+            "label": "이무웅",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "합창.",
+            "label": "광주시립합창단",
+            "parse_status": "group_or_unresolved",
+            "attendance": "unverified"
+          }
+        ]
       },
       "citation_id": "cite-001"
     }

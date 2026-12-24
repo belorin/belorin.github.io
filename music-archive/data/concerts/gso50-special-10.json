@@ -56,7 +56,95 @@
         "page": 121,
         "row": 3,
         "date": "1986-11-02",
-        "source_id": "gso50-수시-10"
+        "source_id": "gso50-수시-10",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "J. Sibelius, Symphonic Poem “Finlandia”, op.26",
+            "composer_candidate": "J. Sibelius",
+            "work_candidate": "Symphonic Poem “Finlandia”, op.26"
+          },
+          {
+            "position": 2,
+            "text": "김동진, 목련화",
+            "composer_candidate": "김동진",
+            "work_candidate": "목련화"
+          },
+          {
+            "position": 3,
+            "text": "이흥렬, 코스모스를 노래함",
+            "composer_candidate": "이흥렬",
+            "work_candidate": "코스모스를 노래함"
+          },
+          {
+            "position": 4,
+            "text": "장일남, 기다리는 마음",
+            "composer_candidate": "장일남",
+            "work_candidate": "기다리는 마음"
+          },
+          {
+            "position": 5,
+            "text": "조두남, 뱃노래",
+            "composer_candidate": "조두남",
+            "work_candidate": "뱃노래"
+          },
+          {
+            "position": 6,
+            "text": "W.A. Mozart, Flute Concerto No.2 in D major K.314: I. Allegro aperto",
+            "composer_candidate": "W.A. Mozart",
+            "work_candidate": "Flute Concerto No.2 in D major K.314: I. Allegro aperto"
+          },
+          {
+            "position": 7,
+            "text": "이수인, 고향의 노래",
+            "composer_candidate": "이수인",
+            "work_candidate": "고향의 노래"
+          },
+          {
+            "position": 8,
+            "text": "최영섭, 그리운 금강산",
+            "composer_candidate": "최영섭",
+            "work_candidate": "그리운 금강산"
+          },
+          {
+            "position": 9,
+            "text": "R. Rodgers, The Sound of Music",
+            "composer_candidate": "R. Rodgers",
+            "work_candidate": "The Sound of Music"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "이용일",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Fl.",
+            "label": "김연주",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Sop.",
+            "label": "임성영",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "M.Sop.",
+            "label": "명지선",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Bar.",
+            "label": "장근배",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       },
       "citation_id": "cite-001"
     }

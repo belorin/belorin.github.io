@@ -64,7 +64,59 @@
         "page": 41,
         "row": 4,
         "date": "1983-03-16",
-        "source_id": "gso50-정기-38"
+        "source_id": "gso50-정기-38",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "A. Dvořák, Slavonic Dance, op.72",
+            "composer_candidate": "A. Dvořák",
+            "work_candidate": "Slavonic Dance, op.72"
+          },
+          {
+            "position": 2,
+            "text": "L.v. Beethoven, Piano Concerto No.4 in G major op.58",
+            "composer_candidate": "L.v. Beethoven",
+            "work_candidate": "Piano Concerto No.4 in G major op.58"
+          },
+          {
+            "position": 3,
+            "text": "G. Bizet, “Agnus Dei”",
+            "composer_candidate": "G. Bizet",
+            "work_candidate": "“Agnus Dei”"
+          },
+          {
+            "position": 4,
+            "text": "김순애, 그대 있음에",
+            "composer_candidate": "김순애",
+            "work_candidate": "그대 있음에"
+          },
+          {
+            "position": 5,
+            "text": "L.v. Beethoven, Symphony No.7 in A major op.92",
+            "composer_candidate": "L.v. Beethoven",
+            "work_candidate": "Symphony No.7 in A major op.92"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "이용일",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Pf.",
+            "label": "유순희",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Sop.",
+            "label": "강숙자",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       },
       "citation_id": "cite-001"
     }

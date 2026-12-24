@@ -77,7 +77,47 @@
         "page": 65,
         "row": 5,
         "date": "2007-05-17",
-        "source_id": "gso50-정기-235"
+        "source_id": "gso50-정기-235",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "최성환, 아리랑 환상곡",
+            "composer_candidate": "최성환",
+            "work_candidate": "아리랑 환상곡"
+          },
+          {
+            "position": 2,
+            "text": "김은혜, Overture “Celebration”",
+            "composer_candidate": "김은혜",
+            "work_candidate": "Overture “Celebration”"
+          },
+          {
+            "position": 3,
+            "text": "F. David, Concertino for Trombone and Orchestra in E♭ major op.4",
+            "composer_candidate": "F. David",
+            "work_candidate": "Concertino for Trombone and Orchestra in E♭ major op.4"
+          },
+          {
+            "position": 4,
+            "text": "윤이상, Exemplum in Memoriam Gwangju",
+            "composer_candidate": "윤이상",
+            "work_candidate": "Exemplum in Memoriam Gwangju"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "임흥규",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Tb.",
+            "label": "서용일",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       }
     }
   ]

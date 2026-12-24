@@ -76,7 +76,51 @@
         "page": 138,
         "row": 4,
         "date": "2019-12-11",
-        "source_id": "gso50-수시-87"
+        "source_id": "gso50-수시-87",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "P. Haas, Study for String Orchestra",
+            "composer_candidate": "P. Haas",
+            "work_candidate": "Study for String Orchestra"
+          },
+          {
+            "position": 2,
+            "text": "H. Krása, Ouverture for Small Chamber Orchestra",
+            "composer_candidate": "H. Krása",
+            "work_candidate": "Ouverture for Small Chamber Orchestra"
+          },
+          {
+            "position": 3,
+            "text": "G. Klein, Partita for String Orchestra",
+            "composer_candidate": "G. Klein",
+            "work_candidate": "Partita for String Orchestra"
+          },
+          {
+            "position": 4,
+            "text": "G. Klein, Lullaby Moorsoldaten",
+            "composer_candidate": "G. Klein",
+            "work_candidate": "Lullaby Moorsoldaten"
+          },
+          {
+            "position": 5,
+            "text": "Shindlers list O.S.T"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "김영언",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Sop.",
+            "label": "김혜선",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       }
     }
   ]

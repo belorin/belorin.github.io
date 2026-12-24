@@ -50,7 +50,59 @@
         "page": 157,
         "row": 3,
         "date": "1988-06-30",
-        "source_id": "gso50-초청·협업-3"
+        "source_id": "gso50-초청·협업-3",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "G. Rossini, Opera “La gazza ladra” Overture",
+            "composer_candidate": "G. Rossini",
+            "work_candidate": "Opera “La gazza ladra” Overture"
+          },
+          {
+            "position": 2,
+            "text": "C.M. Weber, Invitation to the Dance op.65",
+            "composer_candidate": "C.M. Weber",
+            "work_candidate": "Invitation to the Dance op.65"
+          },
+          {
+            "position": 3,
+            "text": "W.A. Mozart, Clarinet Concerto in A major K.622",
+            "composer_candidate": "W.A. Mozart",
+            "work_candidate": "Clarinet Concerto in A major K.622"
+          },
+          {
+            "position": 4,
+            "text": "장일남, 기다리는 마음",
+            "composer_candidate": "장일남",
+            "work_candidate": "기다리는 마음"
+          },
+          {
+            "position": 5,
+            "text": "J. Sibelius, Finlandia, op.26",
+            "composer_candidate": "J. Sibelius",
+            "work_candidate": "Finlandia, op.26"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "Hanni Henning",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Bar.",
+            "label": "노명철",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Cl.",
+            "label": "신상철",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       },
       "citation_id": "cite-001"
     }

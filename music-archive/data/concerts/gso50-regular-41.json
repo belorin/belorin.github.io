@@ -62,7 +62,59 @@
         "page": 41,
         "row": 7,
         "date": "1983-07-14",
-        "source_id": "gso50-정기-41"
+        "source_id": "gso50-정기-41",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "L.v. Beethoven, Symphony No.2 in D major op.36",
+            "composer_candidate": "L.v. Beethoven",
+            "work_candidate": "Symphony No.2 in D major op.36"
+          },
+          {
+            "position": 2,
+            "text": "G. Rossini, Overture to “Semiramide”",
+            "composer_candidate": "G. Rossini",
+            "work_candidate": "Overture to “Semiramide”"
+          },
+          {
+            "position": 3,
+            "text": "W.A. Mozart, Clarinet Concerto in A major K.622",
+            "composer_candidate": "W.A. Mozart",
+            "work_candidate": "Clarinet Concerto in A major K.622"
+          },
+          {
+            "position": 4,
+            "text": "이수인, 고향의 노래",
+            "composer_candidate": "이수인",
+            "work_candidate": "고향의 노래"
+          },
+          {
+            "position": 5,
+            "text": "P. Mascagni, “Voi lo sapete, o mamma” from the Opera Cavalleria Rusticana",
+            "composer_candidate": "P. Mascagni",
+            "work_candidate": "“Voi lo sapete, o mamma” from the Opera Cavalleria Rusticana"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "김경양",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Cl.",
+            "label": "박인수",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Sop.",
+            "label": "길애령",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       },
       "citation_id": "cite-001"
     }

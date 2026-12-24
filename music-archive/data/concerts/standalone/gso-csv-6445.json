@@ -99,7 +99,41 @@
         "page": 74,
         "row": 7,
         "date": "2015-06-12",
-        "source_id": "gso50-정기-304"
+        "source_id": "gso50-정기-304",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "M. Mussorgsky, Night on Bald Mountain",
+            "composer_candidate": "M. Mussorgsky",
+            "work_candidate": "Night on Bald Mountain"
+          },
+          {
+            "position": 2,
+            "text": "P.I. Tchaikovsky, Violin Concerto in D major op.35",
+            "composer_candidate": "P.I. Tchaikovsky",
+            "work_candidate": "Violin Concerto in D major op.35"
+          },
+          {
+            "position": 3,
+            "text": "D. Shostakovich, Symphony No.6 in B minor op.54",
+            "composer_candidate": "D. Shostakovich",
+            "work_candidate": "Symphony No.6 in B minor op.54"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "이현세",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Vn.",
+            "label": "신지아",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       }
     }
   ]

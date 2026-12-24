@@ -83,7 +83,71 @@
         "page": 135,
         "row": 3,
         "date": "2016-06-10",
-        "source_id": "gso50-수시-68"
+        "source_id": "gso50-수시-68",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "C. Reinecke, Flute Concerto in D major op.283, III. Finale: Moderato - Animato",
+            "composer_candidate": "C. Reinecke",
+            "work_candidate": "Flute Concerto in D major op.283, III. Finale: Moderato - Animato"
+          },
+          {
+            "position": 2,
+            "text": "P.I. Tchaikovsky, Violin Concerto in D major op.35, I. Allegro moderato",
+            "composer_candidate": "P.I. Tchaikovsky",
+            "work_candidate": "Violin Concerto in D major op.35, I. Allegro moderato"
+          },
+          {
+            "position": 3,
+            "text": "P. Hindemith, “Mathis der Maler” (Mathis the Painter) Symphony, I. Engelkonzert (Angel Concert)",
+            "composer_candidate": "P. Hindemith",
+            "work_candidate": "“Mathis der Maler” (Mathis the Painter) Symphony, I. Engelkonzert (Angel Concert)"
+          },
+          {
+            "position": 4,
+            "text": "P.I. Tchaikovsky, Variations on a Rococo Theme, op.33",
+            "composer_candidate": "P.I. Tchaikovsky",
+            "work_candidate": "Variations on a Rococo Theme, op.33"
+          },
+          {
+            "position": 5,
+            "text": "F. Schubert, Symphony No.8 in B minor “Unfinished,” D 759",
+            "composer_candidate": "F. Schubert",
+            "work_candidate": "Symphony No.8 in B minor “Unfinished,” D 759"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "김영언",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Fl.",
+            "label": "선효정",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Vn.",
+            "label": "김소연",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Vc.",
+            "label": "나유빈",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Va.",
+            "label": "조수영",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       }
     }
   ]

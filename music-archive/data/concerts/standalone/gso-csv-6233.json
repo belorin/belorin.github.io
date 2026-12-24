@@ -82,7 +82,41 @@
         "page": 73,
         "row": 7,
         "date": "2014-08-29",
-        "source_id": "gso50-정기-296"
+        "source_id": "gso50-정기-296",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "P.I. Tchaikovsky, Polonaise from Opera “Eugene Onegin,” op.24",
+            "composer_candidate": "P.I. Tchaikovsky",
+            "work_candidate": "Polonaise from Opera “Eugene Onegin,” op.24"
+          },
+          {
+            "position": 2,
+            "text": "M. Bruch, Violin Concerto No.1 in G minor op.26",
+            "composer_candidate": "M. Bruch",
+            "work_candidate": "Violin Concerto No.1 in G minor op.26"
+          },
+          {
+            "position": 3,
+            "text": "S. Rachmaninoff, Symphony No.2 in E minor op.27",
+            "composer_candidate": "S. Rachmaninoff",
+            "work_candidate": "Symphony No.2 in E minor op.27"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "이현세",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Vn.",
+            "label": "오주영",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       }
     }
   ]

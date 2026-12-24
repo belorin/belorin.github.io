@@ -57,7 +57,41 @@
         "page": 40,
         "row": 1,
         "date": "1981-07-18",
-        "source_id": "gso50-정기-25"
+        "source_id": "gso50-정기-25",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "B. Smetana, Symphonic Cycle “Má vlast” (My Fatherland)",
+            "composer_candidate": "B. Smetana",
+            "work_candidate": "Symphonic Cycle “Má vlast” (My Fatherland)"
+          },
+          {
+            "position": 2,
+            "text": "E. Grieg, Piano Concerto in A minor op.16",
+            "composer_candidate": "E. Grieg",
+            "work_candidate": "Piano Concerto in A minor op.16"
+          },
+          {
+            "position": 3,
+            "text": "L.v. Beethoven, Symphony No.5 in C minor op.67",
+            "composer_candidate": "L.v. Beethoven",
+            "work_candidate": "Symphony No.5 in C minor op.67"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "이용일",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Pf.",
+            "label": "정선욱",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       },
       "citation_id": "cite-001"
     }

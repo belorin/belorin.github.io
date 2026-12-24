@@ -7,7 +7,7 @@
       "evidence": {
         "documentation_note": {
           "kind": "literal",
-          "value": "『전남광주통합특별시립교향악단 50년사』(2026) PDF 171쪽, 초청·협업 136번 (표 9행) 「2021 교향악축제」 2021-04-20 19:30 예술의전당\n지휘 홍석원 / 참여·협연 표기 Pf. 손정범 / 곡목 · P.I. Tchaikovsky, Piano Concerto No.1 in B♭ minor op.23 · D. Shostakovich, Symphony No.5 in D minor op.47\n인쇄 목록 전사. 실제 출연·동일인 미확정."
+          "value": "『전남광주통합특별시립교향악단 50년사』(2026) PDF 171쪽, 초청·협업 136번 (표 9행) 「2021 교향악축제」 2021-04-20 19:30 예술의전당\n지휘 홍석원 / 참여·협연 표기 Pf. 손정범 / 곡목 · P.I. Tchaikovsky, Piano Concerto No.1 in B♭ minor op.23 · D. Shostakovich, Symphony No.5 in D minor op.47\n인쇄 목록 전사. 실제 출연·동일인 미확정.\n『전남광주통합특별시립교향악단 50년사』(2026) PDF 185쪽 (네이버 블로그) 2021. 4. 20. 2021 교향악축제 지휘 홍석원 피아노 손정범 (예술의전당 콘서트홀)"
         }
       }
     }
@@ -47,7 +47,44 @@
         "page": 171,
         "row": 9,
         "date": "2021-04-20",
-        "source_id": "gso50-초청·협업-136"
+        "source_id": "gso50-초청·협업-136",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "P.I. Tchaikovsky, Piano Concerto No.1 in B♭ minor op.23",
+            "composer_candidate": "P.I. Tchaikovsky",
+            "work_candidate": "Piano Concerto No.1 in B♭ minor op.23"
+          },
+          {
+            "position": 2,
+            "text": "D. Shostakovich, Symphony No.5 in D minor op.47",
+            "composer_candidate": "D. Shostakovich",
+            "work_candidate": "Symphony No.5 in D minor op.47"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "홍석원",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Pf.",
+            "label": "손정범",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ],
+        "captions": [
+          {
+            "page": 185,
+            "date_raw": "2021. 4. 20.",
+            "title": "2021 교향악축제",
+            "printed_source": "네이버 블로그",
+            "caption": "2021 교향악축제 지휘 홍석원 피아노 손정범 (예술의전당 콘서트홀)"
+          }
+        ]
       },
       "citation_id": "cite-001"
     }

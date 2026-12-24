@@ -82,7 +82,41 @@
         "page": 56,
         "row": 3,
         "date": "1997-11-19",
-        "source_id": "gso50-정기-160"
+        "source_id": "gso50-정기-160",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "F. Liszt, Les Préludes, S.97 (Symphonic Poem No.3 in C major)",
+            "composer_candidate": "F. Liszt",
+            "work_candidate": "Les Préludes, S.97 (Symphonic Poem No.3 in C major)"
+          },
+          {
+            "position": 2,
+            "text": "C. Chaminade, Flute Concertino in D major op.107",
+            "composer_candidate": "C. Chaminade",
+            "work_candidate": "Flute Concertino in D major op.107"
+          },
+          {
+            "position": 3,
+            "text": "F. Schubert, Symphony No.9 in C major D.944, “The Great”",
+            "composer_candidate": "F. Schubert",
+            "work_candidate": "Symphony No.9 in C major D.944, “The Great”"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "Miklós Takács",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Fl.",
+            "label": "신지현",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       }
     }
   ]

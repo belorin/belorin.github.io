@@ -94,7 +94,47 @@
         "page": 83,
         "row": 9,
         "date": "2023-12-08",
-        "source_id": "gso50-정기-382"
+        "source_id": "gso50-정기-382",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "G. Gershwin, “Girl Crazy”: Overture",
+            "composer_candidate": "G. Gershwin",
+            "work_candidate": "“Girl Crazy”: Overture"
+          },
+          {
+            "position": 2,
+            "text": "R. Molinelli, “Four Pictures from New York”",
+            "composer_candidate": "R. Molinelli",
+            "work_candidate": "“Four Pictures from New York”"
+          },
+          {
+            "position": 3,
+            "text": "L. Bernstein, “Three Dance Episodes from On the Town”",
+            "composer_candidate": "L. Bernstein",
+            "work_candidate": "“Three Dance Episodes from On the Town”"
+          },
+          {
+            "position": 4,
+            "text": "L. Bernstein, “West Side Story” Symphonic Dances",
+            "composer_candidate": "L. Bernstein",
+            "work_candidate": "“West Side Story” Symphonic Dances"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "김광현",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Sax.",
+            "label": "브랜든 최",
+            "parse_status": "group_or_unresolved",
+            "attendance": "unverified"
+          }
+        ]
       }
     }
   ]

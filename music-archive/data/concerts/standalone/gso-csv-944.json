@@ -88,7 +88,65 @@
         "page": 54,
         "row": 5,
         "date": "1996-09-12",
-        "source_id": "gso50-정기-151"
+        "source_id": "gso50-정기-151",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "이진우, 오케스트라를 위한 두 개 의 에세이",
+            "composer_candidate": "이진우",
+            "work_candidate": "오케스트라를 위한 두 개 의 에세이"
+          },
+          {
+            "position": 2,
+            "text": "W.A. Mozart, Flute Concerto No.1 in G major K.313",
+            "composer_candidate": "W.A. Mozart",
+            "work_candidate": "Flute Concerto No.1 in G major K.313"
+          },
+          {
+            "position": 3,
+            "text": "김선철, 종소리 곡 중 솔로",
+            "composer_candidate": "김선철",
+            "work_candidate": "종소리 곡 중 솔로"
+          },
+          {
+            "position": 4,
+            "text": "W.A. Mozart, Symphony No.36 in C major K.425, “Linz”",
+            "composer_candidate": "W.A. Mozart",
+            "work_candidate": "Symphony No.36 in C major K.425, “Linz”"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "Nikolay Dyadyura",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "작곡.",
+            "label": "이진우",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "작곡.",
+            "label": "김선철",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Fl.",
+            "label": "김대원",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Bar.",
+            "label": "임해철",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       }
     }
   ]

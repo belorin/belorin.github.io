@@ -83,7 +83,107 @@
         "page": 132,
         "row": 2,
         "date": "2009-07-11",
-        "source_id": "gso50-수시-53"
+        "source_id": "gso50-수시-53",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "J.S. Bach, Orchestral Suite No.3 in D major BWV 1068",
+            "composer_candidate": "J.S. Bach",
+            "work_candidate": "Orchestral Suite No.3 in D major BWV 1068"
+          },
+          {
+            "position": 2,
+            "text": "W.A. Mozart, Clarinet Concerto in A major K.622, II. Adagio (Featured in “Out of Africa”)",
+            "composer_candidate": "W.A. Mozart",
+            "work_candidate": "Clarinet Concerto in A major K.622, II. Adagio (Featured in “Out of Africa”)"
+          },
+          {
+            "position": 3,
+            "text": "W.A. Mozart, Aria “Der Hölle Rache kocht in meinem Herzen” from Opera “Die Zauberflöte, K.620” (Queen of the Night’s Aria)",
+            "composer_candidate": "W.A. Mozart",
+            "work_candidate": "Aria “Der Hölle Rache kocht in meinem Herzen” from Opera “Die Zauberflöte, K.620” (Queen of the Night’s Aria)"
+          },
+          {
+            "position": 4,
+            "text": "G.F. Handel, Aria “Lascia ch’io pianga” from Opera “Rinaldo, HWV 7” (Featured in “Farinelli”)",
+            "composer_candidate": "G.F. Handel",
+            "work_candidate": "Aria “Lascia ch’io pianga” from Opera “Rinaldo, HWV 7” (Featured in “Farinelli”)"
+          },
+          {
+            "position": 5,
+            "text": "W.A. Mozart, Duet “Che soave zeffiretto” from Opera “Le nozze di Figaro, K.492” (Featured in “The Shawshank Redemption”)",
+            "composer_candidate": "W.A. Mozart",
+            "work_candidate": "Duet “Che soave zeffiretto” from Opera “Le nozze di Figaro, K.492” (Featured in “The Shawshank Redemption”)"
+          },
+          {
+            "position": 6,
+            "text": "S. Barber, Adagio for Strings, op.11 (Featured in “Platoon”)",
+            "composer_candidate": "S. Barber",
+            "work_candidate": "Adagio for Strings, op.11 (Featured in “Platoon”)"
+          },
+          {
+            "position": 7,
+            "text": "R. Strauss, “Einleitung” (Introduction) from Also sprach Zarathustra, op.30 (Featured in “2001: A Space Odyssey”)",
+            "composer_candidate": "R. Strauss",
+            "work_candidate": "“Einleitung” (Introduction) from Also sprach Zarathustra, op.30 (Featured in “2001: A Space Odyssey”)"
+          },
+          {
+            "position": 8,
+            "text": "R. Wagner, “Der Ritt der Walküren” (Ride of the Valkyries) from Opera “Die Walküre” (Featured in “Apocalypse Now”)",
+            "composer_candidate": "R. Wagner",
+            "work_candidate": "“Der Ritt der Walküren” (Ride of the Valkyries) from Opera “Die Walküre” (Featured in “Apocalypse Now”)"
+          },
+          {
+            "position": 9,
+            "text": "G. Bizet, Aria “L’amour est un oiseau rebelle” (Habanera) from Opera “Carmen” (Featured in “Callas Forever”)",
+            "composer_candidate": "G. Bizet",
+            "work_candidate": "Aria “L’amour est un oiseau rebelle” (Habanera) from Opera “Carmen” (Featured in “Callas Forever”)"
+          },
+          {
+            "position": 10,
+            "text": "A. Catalani, Aria “Ebben? Ne andrò lontana” from Opera “La Wally” (Featured in “Diva”)",
+            "composer_candidate": "A. Catalani",
+            "work_candidate": "Aria “Ebben? Ne andrò lontana” from Opera “La Wally” (Featured in “Diva”)"
+          },
+          {
+            "position": 11,
+            "text": "J. Offenbach, Barcarolle “O belle nuit, ô nuit d’amour” from Opera “Les Contes d’Hoffmann” (Featured in “La vita è bella”)",
+            "composer_candidate": "J. Offenbach",
+            "work_candidate": "Barcarolle “O belle nuit, ô nuit d’amour” from Opera “Les Contes d’Hoffmann” (Featured in “La vita è bella”)"
+          },
+          {
+            "position": 12,
+            "text": "G. Holst, “Jupiter, the Bringer of Jollity” from The Planets, op.32 (Featured in “The Right Stuff”, “Knowing”)",
+            "composer_candidate": "G. Holst",
+            "work_candidate": "“Jupiter, the Bringer of Jollity” from The Planets, op.32 (Featured in “The Right Stuff”, “Knowing”)"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "구자범",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Sop.",
+            "label": "오미선",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "M.Sop.",
+            "label": "추희명",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Cl.",
+            "label": "김한",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       }
     }
   ]

@@ -74,7 +74,35 @@
         "page": 91,
         "row": 8,
         "date": "1992-06-13",
-        "source_id": "gso50-기획-33"
+        "source_id": "gso50-기획-33",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "하성호, 내 마음 갈 곳 잃어",
+            "composer_candidate": "하성호",
+            "work_candidate": "내 마음 갈 곳 잃어"
+          },
+          {
+            "position": 2,
+            "text": "V. McCoy, “African Symphony”",
+            "composer_candidate": "V. McCoy",
+            "work_candidate": "“African Symphony”"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "하성호",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Ten.",
+            "label": "박인수",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       }
     }
   ]

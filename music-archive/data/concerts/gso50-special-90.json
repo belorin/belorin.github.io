@@ -50,7 +50,77 @@
         "page": 138,
         "row": 7,
         "date": "2020-11-16",
-        "source_id": "gso50-수시-90"
+        "source_id": "gso50-수시-90",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "W.A. Mozart, Flute Concerto No.2 in D major K.314 (K.285d), I. Allegro aperto",
+            "composer_candidate": "W.A. Mozart",
+            "work_candidate": "Flute Concerto No.2 in D major K.314 (K.285d), I. Allegro aperto"
+          },
+          {
+            "position": 2,
+            "text": "J. Brahms, Violin Concerto in D major op.77, III. Allegro giocoso, ma non troppo vivace – Poco più presto",
+            "composer_candidate": "J. Brahms",
+            "work_candidate": "Violin Concerto in D major op.77, III. Allegro giocoso, ma non troppo vivace – Poco più presto"
+          },
+          {
+            "position": 3,
+            "text": "임긍수, 강 건너 봄이 오듯",
+            "composer_candidate": "임긍수",
+            "work_candidate": "강 건너 봄이 오듯"
+          },
+          {
+            "position": 4,
+            "text": "G. Puccini, “Quando m’en vo’” from Opera “La bohème”",
+            "composer_candidate": "G. Puccini",
+            "work_candidate": "“Quando m’en vo’” from Opera “La bohème”"
+          },
+          {
+            "position": 5,
+            "text": "E. Grieg, Piano Concerto in A minor op.16, I. Allegro molto moderato",
+            "composer_candidate": "E. Grieg",
+            "work_candidate": "Piano Concerto in A minor op.16, I. Allegro molto moderato"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "김영언",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Fl.",
+            "label": "김민경",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Vn.",
+            "label": "정산하",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Sop.",
+            "label": "이소정",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Sop.",
+            "label": "최윤나",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Pf.",
+            "label": "진호영",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       },
       "citation_id": "cite-001"
     }

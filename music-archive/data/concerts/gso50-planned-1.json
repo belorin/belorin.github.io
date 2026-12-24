@@ -49,7 +49,63 @@
         "page": 87,
         "row": 1,
         "date": "1982-07-23",
-        "source_id": "gso50-기획-1"
+        "source_id": "gso50-기획-1",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "J.S. Bach, Cantata No.72, BWV 72 “Alles nur nach Gottes Willen”",
+            "composer_candidate": "J.S. Bach",
+            "work_candidate": "Cantata No.72, BWV 72 “Alles nur nach Gottes Willen”"
+          },
+          {
+            "position": 2,
+            "text": "W.A. Mozart – Serenade No.7 in D major K.250 “Haffner”"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "Hanni Henning",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Sop.",
+            "label": "이경숙",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "M.Sop.",
+            "label": "황화자",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Bar.",
+            "label": "박상록",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Vn.",
+            "label": "유건우",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Vc.",
+            "label": "이승희",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "합창.",
+            "label": "광주시립소년소녀합창단, 광주시립합창단",
+            "parse_status": "group_or_unresolved",
+            "attendance": "unverified"
+          }
+        ]
       },
       "citation_id": "cite-001"
     }

@@ -76,7 +76,47 @@
         "page": 117,
         "row": 6,
         "date": "2024-09-12",
-        "source_id": "gso50-기획-197"
+        "source_id": "gso50-기획-197",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "C. Debussy, “Prélude à l’après-midi d’un faune,” L.86",
+            "composer_candidate": "C. Debussy",
+            "work_candidate": "“Prélude à l’après-midi d’un faune,” L.86"
+          },
+          {
+            "position": 2,
+            "text": "J. Ibert, Flute Concerto",
+            "composer_candidate": "J. Ibert",
+            "work_candidate": "Flute Concerto"
+          },
+          {
+            "position": 3,
+            "text": "G. Fauré, “Pelléas et Mélisande” Suite, op.80, III. “Sicilienne”",
+            "composer_candidate": "G. Fauré",
+            "work_candidate": "“Pelléas et Mélisande” Suite, op.80, III. “Sicilienne”"
+          },
+          {
+            "position": 4,
+            "text": "M. Ravel, “Alborada del gracioso,” M.43",
+            "composer_candidate": "M. Ravel",
+            "work_candidate": "“Alborada del gracioso,” M.43"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "김영언",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Fl.",
+            "label": "박예람",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       }
     }
   ]

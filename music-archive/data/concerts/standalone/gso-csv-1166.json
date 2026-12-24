@@ -82,7 +82,41 @@
         "page": 55,
         "row": 5,
         "date": "1997-06-19",
-        "source_id": "gso50-정기-156"
+        "source_id": "gso50-정기-156",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "F. Mendelssohn, Overture “Fingal’s Cave” op.26",
+            "composer_candidate": "F. Mendelssohn",
+            "work_candidate": "Overture “Fingal’s Cave” op.26"
+          },
+          {
+            "position": 2,
+            "text": "W.A. Mozart, Piano Concerto No.21 in C major K.467",
+            "composer_candidate": "W.A. Mozart",
+            "work_candidate": "Piano Concerto No.21 in C major K.467"
+          },
+          {
+            "position": 3,
+            "text": "F. Mendelssohn, Symphony No.4 in A major op.90, “Italian”",
+            "composer_candidate": "F. Mendelssohn",
+            "work_candidate": "Symphony No.4 in A major op.90, “Italian”"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "임평룡",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Pf.",
+            "label": "박영민",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       }
     }
   ]

@@ -51,7 +51,41 @@
         "page": 47,
         "row": 3,
         "date": "1987-09-24",
-        "source_id": "gso50-정기-85"
+        "source_id": "gso50-정기-85",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "P.I. Tchaikovsky, Symphony No.5 in E minor op.64",
+            "composer_candidate": "P.I. Tchaikovsky",
+            "work_candidate": "Symphony No.5 in E minor op.64"
+          },
+          {
+            "position": 2,
+            "text": "L.v. Beethoven, Piano Concerto No.5 in E♭ major op.73",
+            "composer_candidate": "L.v. Beethoven",
+            "work_candidate": "Piano Concerto No.5 in E♭ major op.73"
+          },
+          {
+            "position": 3,
+            "text": "R. Wagner, Prelude to the Opera “Die Meistersinger von Nürnberg”",
+            "composer_candidate": "R. Wagner",
+            "work_candidate": "Prelude to the Opera “Die Meistersinger von Nürnberg”"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "Vernon Raines",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Pf.",
+            "label": "Choi Lusya",
+            "parse_status": "group_or_unresolved",
+            "attendance": "unverified"
+          }
+        ]
       },
       "citation_id": "cite-001"
     }

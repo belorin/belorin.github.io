@@ -68,7 +68,41 @@
         "page": 107,
         "row": 5,
         "date": "2016-09-30",
-        "source_id": "gso50-기획-119"
+        "source_id": "gso50-기획-119",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "L.v. Beethoven, Coriolan Overture, op.62",
+            "composer_candidate": "L.v. Beethoven",
+            "work_candidate": "Coriolan Overture, op.62"
+          },
+          {
+            "position": 2,
+            "text": "L.v. Beethoven, Piano Concerto No.4 in G major op.58",
+            "composer_candidate": "L.v. Beethoven",
+            "work_candidate": "Piano Concerto No.4 in G major op.58"
+          },
+          {
+            "position": 3,
+            "text": "L.v. Beethoven, Symphony No.4 in B♭ major op.60",
+            "composer_candidate": "L.v. Beethoven",
+            "work_candidate": "Symphony No.4 in B♭ major op.60"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "김영언",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Pf.",
+            "label": "박종해",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       }
     }
   ]

@@ -117,7 +117,89 @@
         "page": 95,
         "row": 2,
         "date": "2000-09-01",
-        "source_id": "gso50-기획-54"
+        "source_id": "gso50-기획-54",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "F. Chopin, Piano Concerto No.1 in E minor op.11",
+            "composer_candidate": "F. Chopin",
+            "work_candidate": "Piano Concerto No.1 in E minor op.11"
+          },
+          {
+            "position": 2,
+            "text": "F. Mendelssohn, Piano Concerto No.1 in G minor op.25",
+            "composer_candidate": "F. Mendelssohn",
+            "work_candidate": "Piano Concerto No.1 in G minor op.25"
+          },
+          {
+            "position": 3,
+            "text": "E. Grieg, Piano Concerto in A minor op.16",
+            "composer_candidate": "E. Grieg",
+            "work_candidate": "Piano Concerto in A minor op.16"
+          },
+          {
+            "position": 4,
+            "text": "C. Saint-Saëns, Violin Concerto No.3 in B minor op.61",
+            "composer_candidate": "C. Saint-Saëns",
+            "work_candidate": "Violin Concerto No.3 in B minor op.61"
+          },
+          {
+            "position": 5,
+            "text": "H. Vieuxtemps, Violin Concerto No.5 in A minor op.37, “Grétry”",
+            "composer_candidate": "H. Vieuxtemps",
+            "work_candidate": "Violin Concerto No.5 in A minor op.37, “Grétry”"
+          },
+          {
+            "position": 6,
+            "text": "É. Lalo, Cello Concerto in D minor",
+            "composer_candidate": "É. Lalo",
+            "work_candidate": "Cello Concerto in D minor"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "임흥규",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Pf.",
+            "label": "천주아",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Pf.",
+            "label": "박지인",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Pf.",
+            "label": "이인현",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Vn.",
+            "label": "류승민",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Vn.",
+            "label": "한혜원",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Vc.",
+            "label": "김민수",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       }
     }
   ]

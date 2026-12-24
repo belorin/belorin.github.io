@@ -96,7 +96,53 @@
         "page": 60,
         "row": 5,
         "date": "2001-12-07",
-        "source_id": "gso50-정기-192"
+        "source_id": "gso50-정기-192",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "F. Suppé, Overture to “Poet and Peasant” (Dichter und Bauer)",
+            "composer_candidate": "F. Suppé",
+            "work_candidate": "Overture to “Poet and Peasant” (Dichter und Bauer)"
+          },
+          {
+            "position": 2,
+            "text": "D. Cimarosa, Concerto for Two Flutes and Orchestra in G major",
+            "composer_candidate": "D. Cimarosa",
+            "work_candidate": "Concerto for Two Flutes and Orchestra in G major"
+          },
+          {
+            "position": 3,
+            "text": "박준상, Arirang Variations for Orchestra",
+            "composer_candidate": "박준상",
+            "work_candidate": "Arirang Variations for Orchestra"
+          },
+          {
+            "position": 4,
+            "text": "P.I. Tchaikovsky, “1812” Overture Solennelle, op.49",
+            "composer_candidate": "P.I. Tchaikovsky",
+            "work_candidate": "“1812” Overture Solennelle, op.49"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "김용윤",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Fl.",
+            "label": "황성기",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Fl.",
+            "label": "변성호",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       }
     }
   ]

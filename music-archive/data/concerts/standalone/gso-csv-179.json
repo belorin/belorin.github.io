@@ -90,7 +90,71 @@
         "page": 51,
         "row": 6,
         "date": "1993-07-01",
-        "source_id": "gso50-정기-126"
+        "source_id": "gso50-정기-126",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "F. Suppé, Overture to Dichter und Bauer (Poet and Peasant)",
+            "composer_candidate": "F. Suppé",
+            "work_candidate": "Overture to Dichter und Bauer (Poet and Peasant)"
+          },
+          {
+            "position": 2,
+            "text": "J. Offenbach, Orphée aux enfers (Orpheus in the Underworld)",
+            "composer_candidate": "J. Offenbach",
+            "work_candidate": "Orphée aux enfers (Orpheus in the Underworld)"
+          },
+          {
+            "position": 3,
+            "text": "J. Offenbach, Les larmes de Jacqueline (Jacqueline’s Tears), op.76, No.2",
+            "composer_candidate": "J. Offenbach",
+            "work_candidate": "Les larmes de Jacqueline (Jacqueline’s Tears), op.76, No.2"
+          },
+          {
+            "position": 4,
+            "text": "J. Strauss II, Kaiser-Walzer, op.437 (Emperor Waltz)",
+            "composer_candidate": "J. Strauss II",
+            "work_candidate": "Kaiser-Walzer, op.437 (Emperor Waltz)"
+          },
+          {
+            "position": 5,
+            "text": "P. Mascagni, Cavalleria Rusticana, Intermezzo",
+            "composer_candidate": "P. Mascagni",
+            "work_candidate": "Cavalleria Rusticana, Intermezzo"
+          },
+          {
+            "position": 6,
+            "text": "조두남, 뱃노래",
+            "composer_candidate": "조두남",
+            "work_candidate": "뱃노래"
+          },
+          {
+            "position": 7,
+            "text": "G. Meyerbeer, “Ô paradis” from the Opera L’Africaine (The African Woman)",
+            "composer_candidate": "G. Meyerbeer",
+            "work_candidate": "“Ô paradis” from the Opera L’Africaine (The African Woman)"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "금노상",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Vc.",
+            "label": "한성환",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Ten.",
+            "label": "류충기",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       }
     }
   ]

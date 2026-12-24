@@ -64,7 +64,59 @@
         "page": 45,
         "row": 7,
         "date": "1986-05-29",
-        "source_id": "gso50-정기-71"
+        "source_id": "gso50-정기-71",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "L.v. Beethoven, Symphony No.5 in C minor op.67",
+            "composer_candidate": "L.v. Beethoven",
+            "work_candidate": "Symphony No.5 in C minor op.67"
+          },
+          {
+            "position": 2,
+            "text": "J. Sibelius, Symphonic Poem “Finlandia,” op.26, No.7",
+            "composer_candidate": "J. Sibelius",
+            "work_candidate": "Symphonic Poem “Finlandia,” op.26, No.7"
+          },
+          {
+            "position": 3,
+            "text": "W.A. Mozart, Violin Concerto No.5 in A major K.219",
+            "composer_candidate": "W.A. Mozart",
+            "work_candidate": "Violin Concerto No.5 in A major K.219"
+          },
+          {
+            "position": 4,
+            "text": "현제명, 그 집 앞",
+            "composer_candidate": "현제명",
+            "work_candidate": "그 집 앞"
+          },
+          {
+            "position": 5,
+            "text": "박태준, 해변의 삼장노래",
+            "composer_candidate": "박태준",
+            "work_candidate": "해변의 삼장노래"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "우종억",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Vn.",
+            "label": "이종숙",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Bar.",
+            "label": "이점희",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       },
       "citation_id": "cite-001"
     }

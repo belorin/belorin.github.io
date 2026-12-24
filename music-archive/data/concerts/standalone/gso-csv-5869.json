@@ -82,7 +82,41 @@
         "page": 71,
         "row": 6,
         "date": "2013-03-29",
-        "source_id": "gso50-정기-284"
+        "source_id": "gso50-정기-284",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "R. Wagner, Overture to Opera “Die Meistersinger von Nürnberg”",
+            "composer_candidate": "R. Wagner",
+            "work_candidate": "Overture to Opera “Die Meistersinger von Nürnberg”"
+          },
+          {
+            "position": 2,
+            "text": "R. Strauss, Six Lieder after Poems by Clemens Brentano, op.68",
+            "composer_candidate": "R. Strauss",
+            "work_candidate": "Six Lieder after Poems by Clemens Brentano, op.68"
+          },
+          {
+            "position": 3,
+            "text": "J. Brahms, Symphony No.1 in C minor op.68",
+            "composer_candidate": "J. Brahms",
+            "work_candidate": "Symphony No.1 in C minor op.68"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "최희준",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Sop.",
+            "label": "유은이",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       }
     }
   ]

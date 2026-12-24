@@ -102,7 +102,89 @@
         "page": 99,
         "row": 1,
         "date": "2005-07-12",
-        "source_id": "gso50-기획-74"
+        "source_id": "gso50-기획-74",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "S. Mercadante, Flute Concerto in E minor",
+            "composer_candidate": "S. Mercadante",
+            "work_candidate": "Flute Concerto in E minor"
+          },
+          {
+            "position": 2,
+            "text": "F. Mendelssohn, Piano Concerto No.1 in G minor op.25",
+            "composer_candidate": "F. Mendelssohn",
+            "work_candidate": "Piano Concerto No.1 in G minor op.25"
+          },
+          {
+            "position": 3,
+            "text": "C.M. Weber, Andante e Rondo Ungarese, op.35 (J.158)",
+            "composer_candidate": "C.M. Weber",
+            "work_candidate": "Andante e Rondo Ungarese, op.35 (J.158)"
+          },
+          {
+            "position": 4,
+            "text": "L.v. Beethoven, Piano Concerto No.1 in C major op.15",
+            "composer_candidate": "L.v. Beethoven",
+            "work_candidate": "Piano Concerto No.1 in C major op.15"
+          },
+          {
+            "position": 5,
+            "text": "É. Lalo, Cello Concerto in D minor",
+            "composer_candidate": "É. Lalo",
+            "work_candidate": "Cello Concerto in D minor"
+          },
+          {
+            "position": 6,
+            "text": "F. Borne, “Carmen Fantasy” (Based on Themes from G. Bizet’s Opera “Carmen”)",
+            "composer_candidate": "F. Borne",
+            "work_candidate": "“Carmen Fantasy” (Based on Themes from G. Bizet’s Opera “Carmen”)"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "임흥규",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Fl.",
+            "label": "이주혜",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Fl.",
+            "label": "이소연",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Pf.",
+            "label": "노효주",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Pf.",
+            "label": "김성근",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Va.",
+            "label": "김유나",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Vc.",
+            "label": "장한별",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       }
     }
   ]

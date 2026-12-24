@@ -64,7 +64,59 @@
         "page": 42,
         "row": 5,
         "date": "1983-12-08",
-        "source_id": "gso50-정기-46"
+        "source_id": "gso50-정기-46",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "P.I. Tchaikovsky, Symphony No.6 in B minor op.74 “Pathétique”",
+            "composer_candidate": "P.I. Tchaikovsky",
+            "work_candidate": "Symphony No.6 in B minor op.74 “Pathétique”"
+          },
+          {
+            "position": 2,
+            "text": "M. Glinka, Overture to the Opera “Ruslan and Lyudmila”",
+            "composer_candidate": "M. Glinka",
+            "work_candidate": "Overture to the Opera “Ruslan and Lyudmila”"
+          },
+          {
+            "position": 3,
+            "text": "W.A. Mozart, Piano Concerto No.21 in C major K.467",
+            "composer_candidate": "W.A. Mozart",
+            "work_candidate": "Piano Concerto No.21 in C major K.467"
+          },
+          {
+            "position": 4,
+            "text": "최영섭, 그리운 금강산",
+            "composer_candidate": "최영섭",
+            "work_candidate": "그리운 금강산"
+          },
+          {
+            "position": 5,
+            "text": "G. Verdi, “Pace, pace, mio Dio” from the Opera La forza del destino",
+            "composer_candidate": "G. Verdi",
+            "work_candidate": "“Pace, pace, mio Dio” from the Opera La forza del destino"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "유영수",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Pf.",
+            "label": "김진숙",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Sop.",
+            "label": "임명순",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       },
       "citation_id": "cite-001"
     }

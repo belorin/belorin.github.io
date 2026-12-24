@@ -99,7 +99,41 @@
         "page": 70,
         "row": 2,
         "date": "2011-06-03",
-        "source_id": "gso50-정기-268"
+        "source_id": "gso50-정기-268",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "C.M. Weber, Overture to Opera “Der Freischütz”",
+            "composer_candidate": "C.M. Weber",
+            "work_candidate": "Overture to Opera “Der Freischütz”"
+          },
+          {
+            "position": 2,
+            "text": "W.A. Mozart, Flute Concerto No.2 in D major K.314",
+            "composer_candidate": "W.A. Mozart",
+            "work_candidate": "Flute Concerto No.2 in D major K.314"
+          },
+          {
+            "position": 3,
+            "text": "J. Brahms, Symphonie No.4 in E minor op.98",
+            "composer_candidate": "J. Brahms",
+            "work_candidate": "Symphonie No.4 in E minor op.98"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "Michael Hamelrath",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Fl.",
+            "label": "이소영",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       }
     }
   ]

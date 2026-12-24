@@ -75,7 +75,35 @@
         "page": 81,
         "row": 10,
         "date": "2022-04-08",
-        "source_id": "gso50-정기-363"
+        "source_id": "gso50-정기-363",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "F. Mendelssohn, Piano Concerto No. 1 in G minor, Op. 25",
+            "composer_candidate": "F. Mendelssohn",
+            "work_candidate": "Piano Concerto No. 1 in G minor, Op. 25"
+          },
+          {
+            "position": 2,
+            "text": "D. Shostakovich, Symphony No.11 in G minor op.103 “The Year 1905”",
+            "composer_candidate": "D. Shostakovich",
+            "work_candidate": "Symphony No.11 in G minor op.103 “The Year 1905”"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "홍석원",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Pf.",
+            "label": "이혁",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       }
     }
   ]

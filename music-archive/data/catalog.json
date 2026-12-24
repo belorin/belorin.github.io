@@ -11,14 +11,31 @@
       "lifecycle": [
         {
           "event": "founded",
-          "date": "1976",
+          "date": "1976-07",
           "status": "reported",
           "evidence": [
             {
               "label": "2026 시립오페라단 제23회 정기공연 〈라 보엠〉 프로그램북",
               "page": 14
+            },
+            {
+              "label": "『전남광주통합특별시립교향악단 50년사』(2026)",
+              "page": 8
             }
           ]
+        },
+        {
+          "event": "renamed",
+          "date": "2026",
+          "name": "전남광주통합특별시립교향악단",
+          "status": "reported",
+          "evidence": [
+            {
+              "label": "『전남광주통합특별시립교향악단 50년사』(2026)",
+              "page": 11
+            }
+          ],
+          "note": "50년사 표기. 시행일 미확정."
         }
       ],
       "leadership": [
@@ -33,6 +50,11 @@
             {
               "label": "2026 시립오페라단 제23회 정기공연 〈라 보엠〉 프로그램북",
               "page": 14
+            },
+            {
+              "label": "『전남광주통합특별시립교향악단 50년사』(2026)",
+              "page": 25,
+              "note": "지휘자 2025~"
             }
           ]
         },
@@ -47,8 +69,496 @@
               "page": 14
             }
           ]
+        },
+        {
+          "name": "장신덕",
+          "role": "지휘자",
+          "ordinal": 1,
+          "from": "1976",
+          "to": "1977",
+          "status": "reported",
+          "evidence": [
+            {
+              "label": "『전남광주통합특별시립교향악단 50년사』(2026)",
+              "page": 12
+            }
+          ],
+          "note": "재임 표기 1976~1977"
+        },
+        {
+          "name": "이용일",
+          "role": "지휘자",
+          "ordinal": 2,
+          "from": "1978",
+          "to": "1987",
+          "status": "reported",
+          "evidence": [
+            {
+              "label": "『전남광주통합특별시립교향악단 50년사』(2026)",
+              "page": 13
+            }
+          ],
+          "note": "재임 표기 1978~1987"
+        },
+        {
+          "name": "하니 헨닝",
+          "role": "지휘자",
+          "ordinal": 3,
+          "as_of": "1988",
+          "status": "reported",
+          "evidence": [
+            {
+              "label": "『전남광주통합특별시립교향악단 50년사』(2026)",
+              "page": 14
+            }
+          ],
+          "note": "재임 표기 1988"
+        },
+        {
+          "name": "금노상",
+          "role": "지휘자",
+          "ordinal": 4,
+          "from": "1989",
+          "to": "1994",
+          "status": "reported",
+          "evidence": [
+            {
+              "label": "『전남광주통합특별시립교향악단 50년사』(2026)",
+              "page": 15
+            }
+          ],
+          "note": "재임 표기 1989~1994"
+        },
+        {
+          "name": "니콜라이 디아디오우라",
+          "role": "지휘자",
+          "ordinal": 5,
+          "from": "1994",
+          "to": "1996",
+          "status": "reported",
+          "evidence": [
+            {
+              "label": "『전남광주통합특별시립교향악단 50년사』(2026)",
+              "page": 16
+            }
+          ],
+          "note": "재임 표기 1994~1996"
+        },
+        {
+          "name": "임평룡",
+          "role": "지휘자",
+          "ordinal": 6,
+          "from": "1997",
+          "to": "1998",
+          "status": "reported",
+          "evidence": [
+            {
+              "label": "『전남광주통합특별시립교향악단 50년사』(2026)",
+              "page": 17
+            }
+          ],
+          "note": "재임 표기 1997~1998"
+        },
+        {
+          "name": "김용윤",
+          "role": "지휘자",
+          "ordinal": 7,
+          "from": "1999",
+          "to": "2004",
+          "status": "reported",
+          "evidence": [
+            {
+              "label": "『전남광주통합특별시립교향악단 50년사』(2026)",
+              "page": 18
+            }
+          ],
+          "note": "재임 표기 1999~2004"
+        },
+        {
+          "name": "금노상",
+          "role": "지휘자",
+          "ordinal": 8,
+          "from": "2006",
+          "to": "2007",
+          "status": "reported",
+          "evidence": [
+            {
+              "label": "『전남광주통합특별시립교향악단 50년사』(2026)",
+              "page": 19
+            }
+          ],
+          "note": "재임 표기 2006~2007"
+        },
+        {
+          "name": "구자범",
+          "role": "지휘자",
+          "ordinal": 9,
+          "from": "2009",
+          "to": "2011",
+          "status": "reported",
+          "evidence": [
+            {
+              "label": "『전남광주통합특별시립교향악단 50년사』(2026)",
+              "page": 20
+            }
+          ],
+          "note": "재임 표기 2009~2011"
+        },
+        {
+          "name": "크리스티안 루드비히",
+          "role": "지휘자",
+          "ordinal": 10,
+          "from": "2011",
+          "to": "2013",
+          "status": "reported",
+          "evidence": [
+            {
+              "label": "『전남광주통합특별시립교향악단 50년사』(2026)",
+              "page": 21
+            }
+          ],
+          "note": "재임 표기 2011~2013"
+        },
+        {
+          "name": "이현세",
+          "role": "지휘자",
+          "ordinal": 11,
+          "from": "2014",
+          "to": "2015",
+          "status": "reported",
+          "evidence": [
+            {
+              "label": "『전남광주통합특별시립교향악단 50년사』(2026)",
+              "page": 22
+            }
+          ],
+          "note": "재임 표기 2014~2015"
+        },
+        {
+          "name": "김홍재",
+          "role": "지휘자",
+          "ordinal": 12,
+          "from": "2016",
+          "to": "2019",
+          "status": "reported",
+          "evidence": [
+            {
+              "label": "『전남광주통합특별시립교향악단 50년사』(2026)",
+              "page": 23
+            }
+          ],
+          "note": "재임 표기 2016~2019"
+        },
+        {
+          "name": "홍석원",
+          "role": "지휘자",
+          "ordinal": 13,
+          "from": "2021",
+          "to": "2024",
+          "status": "reported",
+          "evidence": [
+            {
+              "label": "『전남광주통합특별시립교향악단 50년사』(2026)",
+              "page": 24
+            }
+          ],
+          "note": "재임 표기 2021~2024"
+        },
+        {
+          "name": "이창훈",
+          "role": "악장",
+          "ordinal": 1,
+          "from": "1987-09-01",
+          "to": "2010-10-04",
+          "status": "reported",
+          "evidence": [
+            {
+              "label": "『전남광주통합특별시립교향악단 50년사』(2026)",
+              "page": 26
+            }
+          ],
+          "note": "재임 표기 1987.9.1.~2010.10.4."
+        },
+        {
+          "name": "이종만",
+          "role": "악장",
+          "ordinal": 2,
+          "from": "2011-08-22",
+          "status": "reported",
+          "evidence": [
+            {
+              "label": "『전남광주통합특별시립교향악단 50년사』(2026)",
+              "page": 27
+            }
+          ],
+          "note": "재임 표기 2011.8.22~"
         }
-      ]
+      ],
+      "gso50": {
+        "label": "『전남광주통합특별시립교향악단 50년사』(2026)",
+        "history": [
+          {
+            "date_raw": "1969",
+            "title": "광주시민교향악단 결성",
+            "kind": "predecessor_founded",
+            "page": 8,
+            "status": "reported"
+          },
+          {
+            "date_raw": "1976-07-22",
+            "title": "창단연주회",
+            "kind": "performance",
+            "page": 8,
+            "status": "reported"
+          },
+          {
+            "date_raw": "1997",
+            "title": "찾아가는 예술단 운영 시작",
+            "kind": "program_started",
+            "page": 9,
+            "status": "reported"
+          },
+          {
+            "date_raw": "2010",
+            "title": "5·18민주화운동 30주년 기념음악회",
+            "kind": "performance",
+            "page": 9,
+            "status": "reported"
+          },
+          {
+            "date_raw": "2016-06-30",
+            "title": "창단 40주년 동경 해외 공연",
+            "kind": "performance",
+            "page": 10,
+            "status": "reported"
+          },
+          {
+            "date_raw": "2017",
+            "title": "창단 첫 유럽 순회공연",
+            "kind": "tour",
+            "page": 10,
+            "status": "reported"
+          },
+          {
+            "date_raw": "2018",
+            "title": "님을 위한 행진곡 세계화 일본 특별음악회",
+            "kind": "performance",
+            "page": 10,
+            "status": "reported"
+          },
+          {
+            "date_raw": "2019-07-20",
+            "title": "광주 FINA 세계수영선수권대회 개최 기념 야외음악회",
+            "kind": "performance",
+            "page": 10,
+            "status": "reported"
+          },
+          {
+            "date_raw": "2019-09-25",
+            "title": "바이에른방송교향악단 한·독 합동공연",
+            "kind": "performance",
+            "page": 10,
+            "status": "reported"
+          },
+          {
+            "date_raw": "2022-11-28",
+            "title": "첫 공식 음반 《베토벤, 윤이상, 바버》 발매",
+            "kind": "recording_release",
+            "page": 10,
+            "status": "reported"
+          },
+          {
+            "date_raw": "2023",
+            "title": "창단 최초 미국 초청공연",
+            "kind": "tour",
+            "page": 11,
+            "status": "reported"
+          },
+          {
+            "date_raw": "1988",
+            "title": "광주신포니에타 창단 및 리더 활동: 이창훈",
+            "kind": "related_ensemble_founded",
+            "page": 26,
+            "status": "reported"
+          },
+          {
+            "date_raw": "1982~1986",
+            "title": "이창훈 KBS교향악단 재직",
+            "kind": "related_career",
+            "page": 26,
+            "status": "reported"
+          },
+          {
+            "date_raw": "1986~1987",
+            "title": "이창훈 부산시립교향악단 수석주자",
+            "kind": "related_career",
+            "page": 26,
+            "status": "reported"
+          },
+          {
+            "date_raw": "2010~2011",
+            "title": "이종만 독일 하겐 시립극장 악장",
+            "kind": "related_career",
+            "page": 27,
+            "status": "reported"
+          }
+        ],
+        "published_statistics": {
+          "source_pages": [
+            200,
+            201,
+            202,
+            203
+          ],
+          "as_of_year": 2025,
+          "concerts_total": 1114,
+          "program_performances_as_printed": 3608,
+          "composers": 391,
+          "composer_known_repertoire_as_printed": 3410,
+          "era_percent": {
+            "Romantic": 55.2,
+            "Modern and Contemporary": 21.5,
+            "Classical": 20,
+            "Baroque": 3.3
+          },
+          "era_counts_as_printed": {
+            "Romantic": 1882,
+            "Baroque": 114
+          },
+          "top_composers": {
+            "모차르트": 348,
+            "베토벤": 238,
+            "차이콥스키": 170,
+            "브람스": 107,
+            "요한 슈트라우스 2세": 97
+          },
+          "top_works": {
+            "최영섭 그리운 금강산": 33,
+            "그리그 피아노 협주곡 A단조": 26,
+            "드보르작 교향곡 9번": 25,
+            "모차르트 세레나데 13번": 24,
+            "멘델스존 바이올린 협주곡 E단조": 22
+          },
+          "by_decade": {
+            "1976–1979": 16,
+            "1980–1989": 135,
+            "1990–1999": 140,
+            "2000–2009": 277,
+            "2010–2019": 366,
+            "2020–2025": 180
+          },
+          "by_category": {
+            "정기": 406,
+            "기획": 215,
+            "수시": 92,
+            "찾예": 235,
+            "초청·협업": 147,
+            "외지": 19
+          },
+          "overseas_concerts": 10,
+          "note": "책의 인쇄 통계. 추출된 곡목 항목 수와 일치한다고 가정하지 않음. 3,410은 작곡가 확인 기준."
+        },
+        "press_index": [
+          {
+            "page": 192,
+            "date_raw": "1976. 6. 29.",
+            "title": "7월에 창단을 앞둔 광주시립교향악단",
+            "printed_source": "경향신문"
+          },
+          {
+            "page": 192,
+            "date_raw": "1988. 6. 14.",
+            "title": "지난 2월 1일 상임지휘자로 취임한 하니 헨닝",
+            "printed_source": "조선일보"
+          },
+          {
+            "page": 193,
+            "date_raw": "1986. 7. 3.",
+            "title": "광주시립교향악단 창립 10돌 공연",
+            "printed_source": "경향신문"
+          },
+          {
+            "page": 193,
+            "date_raw": "1991. 3. 11.",
+            "title": "음악 지방시대 4악단(1991 교향악축제 관련)",
+            "printed_source": "동아일보"
+          },
+          {
+            "page": 193,
+            "date_raw": "1999. 8. 30.",
+            "title": "울산 호남 교류 왕성(1999. 5. 26. 교류음악회 관련)",
+            "printed_source": "경남신문"
+          },
+          {
+            "page": 193,
+            "date_raw": "1994. 2. 27.",
+            "title": "1994 교향악축제 광주시립교향악단 호평",
+            "printed_source": "조선일보"
+          },
+          {
+            "page": 194,
+            "date_raw": "1994. 3. 2.",
+            "title": "1994 교향악축제 평론, 금노상의 광주시향은 안정적",
+            "printed_source": "동아일보"
+          },
+          {
+            "page": 194,
+            "date_raw": "2023. 2. 9.",
+            "title": "미국 샌안토니오시, 자매도시 초청공연",
+            "printed_source": "광주매일신문"
+          },
+          {
+            "page": 195,
+            "date_raw": "2022. 9. 27.",
+            "title": "임윤찬 협연 제367회 정기연주회",
+            "printed_source": "무등일보"
+          },
+          {
+            "page": 195,
+            "date_raw": "2023. 2. 1.",
+            "title": "샌안토니오시, 휴스턴시 자매도시 공연 예정",
+            "printed_source": "남도일보"
+          },
+          {
+            "page": 195,
+            "date_raw": "2024. 3. 15.",
+            "title": "광주시향 통영국제음악제 초청·교향악축제",
+            "printed_source": "무등일보"
+          }
+        ],
+        "other_captions": [
+          {
+            "page": 8,
+            "date_raw": "1988. 6. 14.",
+            "title": "광주시향 하니 헨닝 상임지휘자 환영",
+            "printed_source": "조선일보"
+          },
+          {
+            "page": 8,
+            "date_raw": "1976. 6. 29.",
+            "title": "창단연주회 연습",
+            "printed_source": "경향신문",
+            "caption": "창단연주회 연습 (광주공원 시민회관 내 연습실)"
+          },
+          {
+            "page": 10,
+            "date_raw": "2022. 11. 28.",
+            "title": "광주시립교향악단 첫 공식 음반 ",
+            "printed_source": "공식블로그",
+            "caption": "광주시립교향악단 첫 공식 음반 《베토벤, 윤이상, 바버》 발매 지휘 홍석원 피아노 임윤찬"
+          }
+        ],
+        "unnamed_positions": [
+          {
+            "page": 36,
+            "name": null,
+            "role": "운영실장",
+            "department": "운영실",
+            "status": "name_not_printed",
+            "attendance": "not_applicable"
+          }
+        ]
+      }
     },
     {
       "id": "camerata-jeonnam",
@@ -20827,7 +21337,8 @@
     "2024-sanan-salju-seoul-cast",
     "2026-to-my-lennon-cast",
     "gso50-current",
-    "gso50-former"
+    "gso50-former",
+    "gso50-administration"
   ],
   "persons": [],
   "production_credit_ids": [

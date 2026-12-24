@@ -95,7 +95,65 @@
         "page": 160,
         "row": 6,
         "date": "2001-04-09",
-        "source_id": "gso50-초청·협업-38"
+        "source_id": "gso50-초청·협업-38",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "R. Wagner, Prelude to “Lohengrin”",
+            "composer_candidate": "R. Wagner",
+            "work_candidate": "Prelude to “Lohengrin”"
+          },
+          {
+            "position": 2,
+            "text": "L.v. Beethoven, Concerto for Piano, Violin, Cello, and Orchestra in C major op.56, “Triple Concerto”",
+            "composer_candidate": "L.v. Beethoven",
+            "work_candidate": "Concerto for Piano, Violin, Cello, and Orchestra in C major op.56, “Triple Concerto”"
+          },
+          {
+            "position": 3,
+            "text": "G. Rossini, Introduzione, Tema e Variazioni (Introduction, Theme and Variations) for Clarinet and Orchestra",
+            "composer_candidate": "G. Rossini",
+            "work_candidate": "Introduzione, Tema e Variazioni (Introduction, Theme and Variations) for Clarinet and Orchestra"
+          },
+          {
+            "position": 4,
+            "text": "N. Rimsky-Korsakov, Scheherazade, Symphonic Suite, op.35",
+            "composer_candidate": "N. Rimsky-Korsakov",
+            "work_candidate": "Scheherazade, Symphonic Suite, op.35"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "김용윤",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Cl.",
+            "label": "정운대",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Pf.",
+            "label": "권마리",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Vn.",
+            "label": "김정현",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Vc.",
+            "label": "왕혜진",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       }
     }
   ]

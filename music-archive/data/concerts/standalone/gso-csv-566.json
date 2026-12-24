@@ -81,7 +81,35 @@
         "page": 52,
         "row": 9,
         "date": "1995-03-10",
-        "source_id": "gso50-정기-139"
+        "source_id": "gso50-정기-139",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "S. Rachmaninoff, Symphony No.2 in E minor op.27 Paik Byung-dong, Sansudo for Orchestra",
+            "composer_candidate": "S. Rachmaninoff",
+            "work_candidate": "Symphony No.2 in E minor op.27 Paik Byung-dong, Sansudo for Orchestra"
+          },
+          {
+            "position": 2,
+            "text": "S. Prokofiev, Piano Concerto No.1 in D♭ major op.10",
+            "composer_candidate": "S. Prokofiev",
+            "work_candidate": "Piano Concerto No.1 in D♭ major op.10"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "Nikolay Dyadyura",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Pf.",
+            "label": "이태은",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       }
     }
   ]

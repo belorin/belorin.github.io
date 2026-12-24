@@ -75,7 +75,35 @@
         "page": 76,
         "row": 4,
         "date": "2016-05-03",
-        "source_id": "gso50-정기-314"
+        "source_id": "gso50-정기-314",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "이지수, 이지수 영화음악",
+            "composer_candidate": "이지수",
+            "work_candidate": "이지수 영화음악"
+          },
+          {
+            "position": 2,
+            "text": "모리꼬네, 모리꼬네 영화음악",
+            "composer_candidate": "모리꼬네",
+            "work_candidate": "모리꼬네 영화음악"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "김영언",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Pf.",
+            "label": "이지수",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       }
     }
   ]

@@ -75,7 +75,65 @@
         "page": 93,
         "row": 5,
         "date": "1998-05-12",
-        "source_id": "gso50-기획-46"
+        "source_id": "gso50-기획-46",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "G. Sammartini, Sonata in G major for Oboe and Piano",
+            "composer_candidate": "G. Sammartini",
+            "work_candidate": "Sonata in G major for Oboe and Piano"
+          },
+          {
+            "position": 2,
+            "text": "V. Bellini, Oboe Concerto in E♭ major",
+            "composer_candidate": "V. Bellini",
+            "work_candidate": "Oboe Concerto in E♭ major"
+          },
+          {
+            "position": 3,
+            "text": "G. Rossini, Introduction, Theme, and Variations for Oboe and Orchestra",
+            "composer_candidate": "G. Rossini",
+            "work_candidate": "Introduction, Theme, and Variations for Oboe and Orchestra"
+          },
+          {
+            "position": 4,
+            "text": "F. Poulenc, Sonata for Oboe and Piano, FP 185",
+            "composer_candidate": "F. Poulenc",
+            "work_candidate": "Sonata for Oboe and Piano, FP 185"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "Vn.",
+            "label": "이창훈",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Va.",
+            "label": "신정문",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Vc.",
+            "label": "박문경",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Pf.",
+            "label": "Milko Milkov",
+            "parse_status": "group_or_unresolved",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Ob.",
+            "label": "Nikolay Kolarov",
+            "parse_status": "group_or_unresolved",
+            "attendance": "unverified"
+          }
+        ]
       }
     }
   ]

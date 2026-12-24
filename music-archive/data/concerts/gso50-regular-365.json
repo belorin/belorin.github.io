@@ -57,7 +57,41 @@
         "page": 82,
         "row": 2,
         "date": "2022-06-17",
-        "source_id": "gso50-정기-365"
+        "source_id": "gso50-정기-365",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "G. Rossini, Overture to “Guillaume Tell” (William Tell)",
+            "composer_candidate": "G. Rossini",
+            "work_candidate": "Overture to “Guillaume Tell” (William Tell)"
+          },
+          {
+            "position": 2,
+            "text": "A. Arutiunian, Trumpet Concerto in A♭ major",
+            "composer_candidate": "A. Arutiunian",
+            "work_candidate": "Trumpet Concerto in A♭ major"
+          },
+          {
+            "position": 3,
+            "text": "L.v. Beethoven, Symphony No.7 in A major op.92",
+            "composer_candidate": "L.v. Beethoven",
+            "work_candidate": "Symphony No.7 in A major op.92"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "김영언",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Tp.",
+            "label": "성재창",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       },
       "citation_id": "cite-001"
     }

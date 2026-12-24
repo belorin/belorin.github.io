@@ -82,7 +82,41 @@
         "page": 81,
         "row": 4,
         "date": "2021-08-26",
-        "source_id": "gso50-정기-357"
+        "source_id": "gso50-정기-357",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "F. Schubert, “Rosamunde” Overture, D.644",
+            "composer_candidate": "F. Schubert",
+            "work_candidate": "“Rosamunde” Overture, D.644"
+          },
+          {
+            "position": 2,
+            "text": "R. V. Williams, Oboe Concerto in A minor",
+            "composer_candidate": "R. V. Williams",
+            "work_candidate": "Oboe Concerto in A minor"
+          },
+          {
+            "position": 3,
+            "text": "L.v. Beethoven, Symphony No.6 in F major op.68, “Pastoral”",
+            "composer_candidate": "L.v. Beethoven",
+            "work_candidate": "Symphony No.6 in F major op.68, “Pastoral”"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "홍석원",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Ob.",
+            "label": "한이제",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       }
     }
   ]

@@ -78,7 +78,83 @@
         "page": 93,
         "row": 3,
         "date": "1996-10-25",
-        "source_id": "gso50-기획-44"
+        "source_id": "gso50-기획-44",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "W.A. Mozart, Overture to the opera Le nozze di Figaro (The Marriage of Figaro), K.492",
+            "composer_candidate": "W.A. Mozart",
+            "work_candidate": "Overture to the opera Le nozze di Figaro (The Marriage of Figaro), K.492"
+          },
+          {
+            "position": 2,
+            "text": "W.A. Mozart, Flute Concerto No.1 in G major K.313",
+            "composer_candidate": "W.A. Mozart",
+            "work_candidate": "Flute Concerto No.1 in G major K.313"
+          },
+          {
+            "position": 3,
+            "text": "F. Mendelssohn, Violin Concerto in E minor op.64",
+            "composer_candidate": "F. Mendelssohn",
+            "work_candidate": "Violin Concerto in E minor op.64"
+          },
+          {
+            "position": 4,
+            "text": "W.A. Mozart, Piano Concerto No.23 in A major K.488",
+            "composer_candidate": "W.A. Mozart",
+            "work_candidate": "Piano Concerto No.23 in A major K.488"
+          },
+          {
+            "position": 5,
+            "text": "E. Grieg, Piano Concerto in A minor op.16",
+            "composer_candidate": "E. Grieg",
+            "work_candidate": "Piano Concerto in A minor op.16"
+          },
+          {
+            "position": 6,
+            "text": "H. Wieniawski, Violin Concerto No.2 in D minor op.22",
+            "composer_candidate": "H. Wieniawski",
+            "work_candidate": "Violin Concerto No.2 in D minor op.22"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "주호",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Fl.",
+            "label": "유화정",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Vn.",
+            "label": "도레미",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Vn.",
+            "label": "이무열",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Pf.",
+            "label": "장신영",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Pf.",
+            "label": "김어진이",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       }
     }
   ]

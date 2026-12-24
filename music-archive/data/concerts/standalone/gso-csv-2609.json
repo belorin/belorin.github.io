@@ -82,7 +82,41 @@
         "page": 61,
         "row": 2,
         "date": "2002-09-13",
-        "source_id": "gso50-정기-197"
+        "source_id": "gso50-정기-197",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "R. Wagner, Overture to “Rienzi” (Rienzi, der Letzte der Tribunen)",
+            "composer_candidate": "R. Wagner",
+            "work_candidate": "Overture to “Rienzi” (Rienzi, der Letzte der Tribunen)"
+          },
+          {
+            "position": 2,
+            "text": "W.A. Mozart, Clarinet Concerto in A major K.622",
+            "composer_candidate": "W.A. Mozart",
+            "work_candidate": "Clarinet Concerto in A major K.622"
+          },
+          {
+            "position": 3,
+            "text": "L.v. Beethoven, Symphony No.1 in C major op.21",
+            "composer_candidate": "L.v. Beethoven",
+            "work_candidate": "Symphony No.1 in C major op.21"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "최승한",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Cl.",
+            "label": "서다혜",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       }
     }
   ]

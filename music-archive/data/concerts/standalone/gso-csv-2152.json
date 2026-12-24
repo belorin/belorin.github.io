@@ -90,7 +90,41 @@
         "page": 59,
         "row": 6,
         "date": "2001-03-23",
-        "source_id": "gso50-정기-185"
+        "source_id": "gso50-정기-185",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "R. Wagner, Prelude to “Die Meistersinger von Nürnberg” (The Mastersingers of Nuremberg), WWV 96",
+            "composer_candidate": "R. Wagner",
+            "work_candidate": "Prelude to “Die Meistersinger von Nürnberg” (The Mastersingers of Nuremberg), WWV 96"
+          },
+          {
+            "position": 2,
+            "text": "E. Elgar, Cello Concerto in E minor op.85",
+            "composer_candidate": "E. Elgar",
+            "work_candidate": "Cello Concerto in E minor op.85"
+          },
+          {
+            "position": 3,
+            "text": "N. Rimsky-Korsakov, Scheherazade, Symphonic Suite, op.35",
+            "composer_candidate": "N. Rimsky-Korsakov",
+            "work_candidate": "Scheherazade, Symphonic Suite, op.35"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "김용윤",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Vc.",
+            "label": "조영창",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       }
     }
   ]

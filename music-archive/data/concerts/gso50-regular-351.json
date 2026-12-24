@@ -56,7 +56,47 @@
         "page": 80,
         "row": 7,
         "date": "2020-05-18",
-        "source_id": "gso50-정기-351"
+        "source_id": "gso50-정기-351",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "윤이상, 광주여 영원히",
+            "composer_candidate": "윤이상",
+            "work_candidate": "광주여 영원히"
+          },
+          {
+            "position": 2,
+            "text": "R. Strauss, “Tod und Verklärung” (Death and Transfiguration), op.24, TrV 158",
+            "composer_candidate": "R. Strauss",
+            "work_candidate": "“Tod und Verklärung” (Death and Transfiguration), op.24, TrV 158"
+          },
+          {
+            "position": 3,
+            "text": "C.P.E. Bach, Flute Concerto in D minor H.425, Wq.22",
+            "composer_candidate": "C.P.E. Bach",
+            "work_candidate": "Flute Concerto in D minor H.425, Wq.22"
+          },
+          {
+            "position": 4,
+            "text": "J. Sibelius, Symphony No.7 in C major op.105",
+            "composer_candidate": "J. Sibelius",
+            "work_candidate": "Symphony No.7 in C major op.105"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "Wilson Ng",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Fl.",
+            "label": "김유빈",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       },
       "citation_id": "cite-001"
     }

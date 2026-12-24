@@ -49,7 +49,29 @@
         "page": 124,
         "row": 1,
         "date": "1992-11-11",
-        "source_id": "gso50-수시-25"
+        "source_id": "gso50-수시-25",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "R. Rodgers, The Sound of Music",
+            "composer_candidate": "R. Rodgers",
+            "work_candidate": "The Sound of Music"
+          },
+          {
+            "position": 2,
+            "text": "임흥규, 동심의 나라",
+            "composer_candidate": "임흥규",
+            "work_candidate": "동심의 나라"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "금노상",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          }
+        ]
       },
       "citation_id": "cite-001"
     }

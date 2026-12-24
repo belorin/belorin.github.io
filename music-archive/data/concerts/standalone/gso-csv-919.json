@@ -92,7 +92,59 @@
         "page": 54,
         "row": 4,
         "date": "1996-07-05",
-        "source_id": "gso50-정기-150"
+        "source_id": "gso50-정기-150",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "J. Brahms, Variations on a Theme by Joseph Haydn, op.56a",
+            "composer_candidate": "J. Brahms",
+            "work_candidate": "Variations on a Theme by Joseph Haydn, op.56a"
+          },
+          {
+            "position": 2,
+            "text": "J. Haydn, Sinfonia Concertante in B♭ major Hob. I:105, op.84",
+            "composer_candidate": "J. Haydn",
+            "work_candidate": "Sinfonia Concertante in B♭ major Hob. I:105, op.84"
+          },
+          {
+            "position": 3,
+            "text": "P.I. Tchaikovsky, Symphony No.5 in E minor op.64",
+            "composer_candidate": "P.I. Tchaikovsky",
+            "work_candidate": "Symphony No.5 in E minor op.64"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "금노상",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Vn.",
+            "label": "김필주",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Ob.",
+            "label": "박은선",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Vc.",
+            "label": "김태균",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Bn.",
+            "label": "이영현",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       }
     }
   ]

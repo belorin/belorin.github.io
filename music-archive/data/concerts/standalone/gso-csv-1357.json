@@ -76,7 +76,41 @@
         "page": 56,
         "row": 6,
         "date": "1998-03-24",
-        "source_id": "gso50-정기-163"
+        "source_id": "gso50-정기-163",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "A. Dvořák, Symphony No.8 in G major op.88",
+            "composer_candidate": "A. Dvořák",
+            "work_candidate": "Symphony No.8 in G major op.88"
+          },
+          {
+            "position": 2,
+            "text": "김영재, 해금협주곡 “방아타령”",
+            "composer_candidate": "김영재",
+            "work_candidate": "해금협주곡 “방아타령”"
+          },
+          {
+            "position": 3,
+            "text": "A. Dvořák, Overture “Carnival” op.92",
+            "composer_candidate": "A. Dvořák",
+            "work_candidate": "Overture “Carnival” op.92"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "김경양",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "해금.",
+            "label": "김영재",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       }
     }
   ]

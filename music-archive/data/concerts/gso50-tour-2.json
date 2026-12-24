@@ -49,7 +49,53 @@
         "page": 173,
         "row": 2,
         "date": "1988-09-02",
-        "source_id": "gso50-외지-2"
+        "source_id": "gso50-외지-2",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "W.A. Mozart, Die Zauberflöte, K.620: Overture",
+            "composer_candidate": "W.A. Mozart",
+            "work_candidate": "Die Zauberflöte, K.620: Overture"
+          },
+          {
+            "position": 2,
+            "text": "E. Grieg, Piano Concerto in A minor op.16",
+            "composer_candidate": "E. Grieg",
+            "work_candidate": "Piano Concerto in A minor op.16"
+          },
+          {
+            "position": 3,
+            "text": "W.A. Mozart, Flute Concerto No.1 in G major K.313",
+            "composer_candidate": "W.A. Mozart",
+            "work_candidate": "Flute Concerto No.1 in G major K.313"
+          },
+          {
+            "position": 4,
+            "text": "A. Dvořák, Symphony No.9 in E minor op.95 “From the New World”",
+            "composer_candidate": "A. Dvořák",
+            "work_candidate": "Symphony No.9 in E minor op.95 “From the New World”"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "Hanni Henning",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Pf.",
+            "label": "오정선",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Fl.",
+            "label": "강효경",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       },
       "citation_id": "cite-001"
     }

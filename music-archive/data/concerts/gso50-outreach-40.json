@@ -47,7 +47,48 @@
         "page": 141,
         "row": 11,
         "date": "2006-04-20",
-        "source_id": "gso50-찾예-40"
+        "source_id": "gso50-찾예-40",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "조두남, 산촌",
+            "composer_candidate": "조두남",
+            "work_candidate": "산촌"
+          },
+          {
+            "position": 2,
+            "text": "E. di Capua, “O Sole Mio” 외",
+            "composer_candidate": "E. di Capua",
+            "work_candidate": "“O Sole Mio” 외",
+            "additional_works_unspecified": true
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "임흥규",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": null,
+            "label": "임흥규 외 24명",
+            "parse_status": "group_or_unresolved",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Ten.",
+            "label": "홍명식",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Sop.",
+            "label": "윤은주",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       },
       "citation_id": "cite-001"
     }

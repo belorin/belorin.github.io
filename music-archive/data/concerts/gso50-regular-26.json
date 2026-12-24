@@ -50,7 +50,29 @@
         "page": 40,
         "row": 2,
         "date": "1981-09-09",
-        "source_id": "gso50-정기-26"
+        "source_id": "gso50-정기-26",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "L. Anderson, Fiddle-Faddle",
+            "composer_candidate": "L. Anderson",
+            "work_candidate": "Fiddle-Faddle"
+          },
+          {
+            "position": 2,
+            "text": "J. Brahms, Hungarian Dance No.6 in D♭ major",
+            "composer_candidate": "J. Brahms",
+            "work_candidate": "Hungarian Dance No.6 in D♭ major"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "원진희",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          }
+        ]
       },
       "citation_id": "cite-001"
     }

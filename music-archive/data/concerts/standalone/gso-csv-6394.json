@@ -82,7 +82,41 @@
         "page": 74,
         "row": 4,
         "date": "2015-04-03",
-        "source_id": "gso50-정기-301"
+        "source_id": "gso50-정기-301",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "G. Verdi, Overture to Opera “Les vêpres siciliennes”",
+            "composer_candidate": "G. Verdi",
+            "work_candidate": "Overture to Opera “Les vêpres siciliennes”"
+          },
+          {
+            "position": 2,
+            "text": "G. Pierné, Concertstück for Harp and Orchestra, op.39",
+            "composer_candidate": "G. Pierné",
+            "work_candidate": "Concertstück for Harp and Orchestra, op.39"
+          },
+          {
+            "position": 3,
+            "text": "J. Sibelius, Symphony No.1 in E minor op.39",
+            "composer_candidate": "J. Sibelius",
+            "work_candidate": "Symphony No.1 in E minor op.39"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "이현세",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Hp.",
+            "label": "곽정",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       }
     }
   ]

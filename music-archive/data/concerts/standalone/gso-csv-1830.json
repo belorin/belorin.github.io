@@ -91,7 +91,47 @@
         "page": 58,
         "row": 7,
         "date": "2000-03-24",
-        "source_id": "gso50-정기-177"
+        "source_id": "gso50-정기-177",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "백병동, 관현악곡 “9월에”",
+            "composer_candidate": "백병동",
+            "work_candidate": "관현악곡 “9월에”"
+          },
+          {
+            "position": 2,
+            "text": "B. Britten, Simple Symphony op.4",
+            "composer_candidate": "B. Britten",
+            "work_candidate": "Simple Symphony op.4"
+          },
+          {
+            "position": 3,
+            "text": "O. Respighi, Pini di Roma",
+            "composer_candidate": "O. Respighi",
+            "work_candidate": "Pini di Roma"
+          },
+          {
+            "position": 4,
+            "text": "L.v. Beethoven, Violin Concerto in D major op.61",
+            "composer_candidate": "L.v. Beethoven",
+            "work_candidate": "Violin Concerto in D major op.61"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "김용윤",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Vn.",
+            "label": "강동석",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       }
     }
   ]

@@ -74,7 +74,59 @@
         "page": 134,
         "row": 6,
         "date": "2015-02-27",
-        "source_id": "gso50-수시-65"
+        "source_id": "gso50-수시-65",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "A. Webern, Symphony, op.21",
+            "composer_candidate": "A. Webern",
+            "work_candidate": "Symphony, op.21"
+          },
+          {
+            "position": 2,
+            "text": "W.A. Mozart, Sinfonia Concertante for Four Winds in E♭ major K.297b",
+            "composer_candidate": "W.A. Mozart",
+            "work_candidate": "Sinfonia Concertante for Four Winds in E♭ major K.297b"
+          },
+          {
+            "position": 3,
+            "text": "J. Haydn, Symphony No.94 in G major “Surprise”",
+            "composer_candidate": "J. Haydn",
+            "work_candidate": "Symphony No.94 in G major “Surprise”"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "김영언",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Ob.",
+            "label": "김영주",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Cl.",
+            "label": "주민혁",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Bn.",
+            "label": "이우광",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Hn.",
+            "label": "이윤범",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       }
     }
   ]

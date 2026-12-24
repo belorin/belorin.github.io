@@ -80,7 +80,101 @@
         "page": 137,
         "row": 5,
         "date": "2019-10-11",
-        "source_id": "gso50-수시-83"
+        "source_id": "gso50-수시-83",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "Queen, Queen Medley",
+            "composer_candidate": "Queen",
+            "work_candidate": "Queen Medley"
+          },
+          {
+            "position": 2,
+            "text": "해바라기, 행복을 주는 사람",
+            "composer_candidate": "해바라기",
+            "work_candidate": "행복을 주는 사람"
+          },
+          {
+            "position": 3,
+            "text": "양수경, 사랑은 창 밖에 빗물같아요",
+            "composer_candidate": "양수경",
+            "work_candidate": "사랑은 창 밖에 빗물같아요"
+          },
+          {
+            "position": 4,
+            "text": "남궁옥분, 사랑 사랑 누가말했나",
+            "composer_candidate": "남궁옥분",
+            "work_candidate": "사랑 사랑 누가말했나"
+          },
+          {
+            "position": 5,
+            "text": "이문세, 광화문 연가, 가로수 그늘 아래",
+            "composer_candidate": "이문세",
+            "work_candidate": "광화문 연가, 가로수 그늘 아래"
+          },
+          {
+            "position": 6,
+            "text": "서면, 옛사랑, 붉은노을",
+            "composer_candidate": "서면",
+            "work_candidate": "옛사랑, 붉은노을"
+          },
+          {
+            "position": 7,
+            "text": "인순이, 서른 즈음에",
+            "composer_candidate": "인순이",
+            "work_candidate": "서른 즈음에"
+          },
+          {
+            "position": 8,
+            "text": "민해경, 어느 소녀의 사랑이야기",
+            "composer_candidate": "민해경",
+            "work_candidate": "어느 소녀의 사랑이야기"
+          },
+          {
+            "position": 9,
+            "text": "양희은, 사랑 그 쓸쓸함에 대하여",
+            "composer_candidate": "양희은",
+            "work_candidate": "사랑 그 쓸쓸함에 대하여"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "김영언",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "가수.",
+            "label": "김은영",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "가수.",
+            "label": "전한영",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Sop.",
+            "label": "박성경",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Sop.",
+            "label": "박선영",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "M.Sop.",
+            "label": "신재희",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       }
     }
   ]

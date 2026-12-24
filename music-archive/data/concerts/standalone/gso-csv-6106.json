@@ -81,7 +81,41 @@
         "page": 73,
         "row": 1,
         "date": "2014-02-14",
-        "source_id": "gso50-정기-290"
+        "source_id": "gso50-정기-290",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "C.M. Weber, Overture to Opera “Oberon,” J.306",
+            "composer_candidate": "C.M. Weber",
+            "work_candidate": "Overture to Opera “Oberon,” J.306"
+          },
+          {
+            "position": 2,
+            "text": "J. Sibelius, Violin Concerto in D minor op.47",
+            "composer_candidate": "J. Sibelius",
+            "work_candidate": "Violin Concerto in D minor op.47"
+          },
+          {
+            "position": 3,
+            "text": "E. Elgar, “Enigma” Variations, op.36",
+            "composer_candidate": "E. Elgar",
+            "work_candidate": "“Enigma” Variations, op.36"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "이현세",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Vn.",
+            "label": "권혁주",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       }
     }
   ]

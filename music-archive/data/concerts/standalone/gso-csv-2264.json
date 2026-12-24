@@ -79,7 +79,61 @@
         "page": 95,
         "row": 4,
         "date": "2001-07-13",
-        "source_id": "gso50-기획-56"
+        "source_id": "gso50-기획-56",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "S. Schwartz, The Prince of Egypt (Arr. C. Sayre)",
+            "composer_candidate": "S. Schwartz",
+            "work_candidate": "The Prince of Egypt (Arr. C. Sayre)"
+          },
+          {
+            "position": 2,
+            "text": "J. Barry, Dances with Wolves (Arr. S. L. Rosenhaus)",
+            "composer_candidate": "J. Barry",
+            "work_candidate": "Dances with Wolves (Arr. S. L. Rosenhaus)"
+          },
+          {
+            "position": 3,
+            "text": "신동민, 가요 메들리",
+            "composer_candidate": "신동민",
+            "work_candidate": "가요 메들리"
+          },
+          {
+            "position": 4,
+            "text": "박효신, 먼곳에서, 해줄 수 없는 일",
+            "composer_candidate": "박효신",
+            "work_candidate": "먼곳에서, 해줄 수 없는 일"
+          },
+          {
+            "position": 5,
+            "text": "Various Composers Broadway Tonight! (Arr. B. Chase)"
+          },
+          {
+            "position": 6,
+            "text": "한국가곡모음 (Arr. 박영란)"
+          },
+          {
+            "position": 7,
+            "text": "J. Horner, Titanic (Arr. J. Moss)",
+            "composer_candidate": "J. Horner",
+            "work_candidate": "Titanic (Arr. J. Moss)"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "임흥규",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "가수.",
+            "label": "박효신",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       }
     }
   ]

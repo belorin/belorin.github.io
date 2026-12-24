@@ -108,7 +108,29 @@
         "page": 68,
         "row": 5,
         "date": "2010-05-17",
-        "source_id": "gso50-정기-257"
+        "source_id": "gso50-정기-257",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "G. Mahler, Symphonie No.2 in C minor (“Auferstehung” or “Resurrection”)",
+            "composer_candidate": "G. Mahler",
+            "work_candidate": "Symphonie No.2 in C minor (“Auferstehung” or “Resurrection”)"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "구자범",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "합창.",
+            "label": "시민합창단",
+            "parse_status": "group_or_unresolved",
+            "attendance": "unverified"
+          }
+        ]
       }
     }
   ]

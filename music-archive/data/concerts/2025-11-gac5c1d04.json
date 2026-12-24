@@ -68,7 +68,53 @@
         "page": 119,
         "row": 7,
         "date": "2025-11-06",
-        "source_id": "gso50-기획-214"
+        "source_id": "gso50-기획-214",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "W.A. Mozart, Trio for Oboe, Viola, and Piano in E♭ major K.498 ‘Kegelstatt’",
+            "composer_candidate": "W.A. Mozart",
+            "work_candidate": "Trio for Oboe, Viola, and Piano in E♭ major K.498 ‘Kegelstatt’"
+          },
+          {
+            "position": 2,
+            "text": "C.M. Loeffler, Two Rhapsodies for Viola, Oboe and Piano",
+            "composer_candidate": "C.M. Loeffler",
+            "work_candidate": "Two Rhapsodies for Viola, Oboe and Piano"
+          },
+          {
+            "position": 3,
+            "text": "A. Ruthardt, Trio for Piano, Oboe and Viola",
+            "composer_candidate": "A. Ruthardt",
+            "work_candidate": "Trio for Piano, Oboe and Viola"
+          },
+          {
+            "position": 4,
+            "text": "R. Kahn, Serenade in F minor for Oboe, Viola and Piano op.73",
+            "composer_candidate": "R. Kahn",
+            "work_candidate": "Serenade in F minor for Oboe, Viola and Piano op.73"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "Va.",
+            "label": "엄광용",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Ob.",
+            "label": "송애리",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Pf.",
+            "label": "김연",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       }
     }
   ]

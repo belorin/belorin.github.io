@@ -7,7 +7,7 @@
       "evidence": {
         "documentation_note": {
           "kind": "literal",
-          "value": "『전남광주통합특별시립교향악단 50년사』(2026) PDF 175쪽, 외지 18번 (표 6행) 「교향악단 해외공연 ‘님을 위한 심포니’」 2018-10-12 20:00 일본 도쿄 파르테논 타마홀\n지휘 김홍재 / 참여·협연 표기 Pf. Yoshihiro Kondo / 곡목 · 황호준, 빛이 있는 마을 · S. Rachmaninoff, Piano Concerto No.2 in C minor op.18 · A. Dvořák, Symphony No.8 in G major op.88\n인쇄 목록 전사. 실제 출연·동일인 미확정."
+          "value": "『전남광주통합특별시립교향악단 50년사』(2026) PDF 175쪽, 외지 18번 (표 6행) 「교향악단 해외공연 ‘님을 위한 심포니’」 2018-10-12 20:00 일본 도쿄 파르테논 타마홀\n지휘 김홍재 / 참여·협연 표기 Pf. Yoshihiro Kondo / 곡목 · 황호준, 빛이 있는 마을 · S. Rachmaninoff, Piano Concerto No.2 in C minor op.18 · A. Dvořák, Symphony No.8 in G major op.88\n인쇄 목록 전사. 실제 출연·동일인 미확정.\n『전남광주통합특별시립교향악단 50년사』(2026) PDF 179쪽 (millionconcert.co.jp) 2018. 10. 12. 교향악단 해외공연 ‘님을 위한 심포니’ 지휘 김홍재 피아노 Yoshihiro Kondo (일본 도쿄 파르테논 타마홀)"
         }
       }
     }
@@ -48,7 +48,50 @@
         "page": 175,
         "row": 6,
         "date": "2018-10-12",
-        "source_id": "gso50-외지-18"
+        "source_id": "gso50-외지-18",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "황호준, 빛이 있는 마을",
+            "composer_candidate": "황호준",
+            "work_candidate": "빛이 있는 마을"
+          },
+          {
+            "position": 2,
+            "text": "S. Rachmaninoff, Piano Concerto No.2 in C minor op.18",
+            "composer_candidate": "S. Rachmaninoff",
+            "work_candidate": "Piano Concerto No.2 in C minor op.18"
+          },
+          {
+            "position": 3,
+            "text": "A. Dvořák, Symphony No.8 in G major op.88",
+            "composer_candidate": "A. Dvořák",
+            "work_candidate": "Symphony No.8 in G major op.88"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "김홍재",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Pf.",
+            "label": "Yoshihiro Kondo",
+            "parse_status": "group_or_unresolved",
+            "attendance": "unverified"
+          }
+        ],
+        "captions": [
+          {
+            "page": 179,
+            "date_raw": "2018. 10. 12.",
+            "title": "교향악단 해외공연 ‘님을 위한 심포니’",
+            "printed_source": "millionconcert.co.jp",
+            "caption": "교향악단 해외공연 ‘님을 위한 심포니’ 지휘 김홍재 피아노 Yoshihiro Kondo (일본 도쿄 파르테논 타마홀)"
+          }
+        ]
       },
       "citation_id": "cite-001"
     }

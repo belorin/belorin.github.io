@@ -88,7 +88,35 @@
         "page": 76,
         "row": 8,
         "date": "2016-09-02",
-        "source_id": "gso50-정기-318"
+        "source_id": "gso50-정기-318",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "W.A. Mozart, Piano Concerto No.20 in D minor K.466",
+            "composer_candidate": "W.A. Mozart",
+            "work_candidate": "Piano Concerto No.20 in D minor K.466"
+          },
+          {
+            "position": 2,
+            "text": "D. Shostakovich, Symphony No.10 in E minor op.93",
+            "composer_candidate": "D. Shostakovich",
+            "work_candidate": "Symphony No.10 in E minor op.93"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "최희준",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Pf.",
+            "label": "김태형",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       }
     }
   ]

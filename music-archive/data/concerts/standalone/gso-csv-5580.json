@@ -79,7 +79,71 @@
         "page": 104,
         "row": 4,
         "date": "2012-02-25",
-        "source_id": "gso50-기획-100"
+        "source_id": "gso50-기획-100",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "E. Humperdinck, Overture from Opera “Hänsel und Gretel”",
+            "composer_candidate": "E. Humperdinck",
+            "work_candidate": "Overture from Opera “Hänsel und Gretel”"
+          },
+          {
+            "position": 2,
+            "text": "G. Puccini, Aria “Che gelida manina” from Opera “La bohème”",
+            "composer_candidate": "G. Puccini",
+            "work_candidate": "Aria “Che gelida manina” from Opera “La bohème”"
+          },
+          {
+            "position": 3,
+            "text": "이수인, 고향의 노래",
+            "composer_candidate": "이수인",
+            "work_candidate": "고향의 노래"
+          },
+          {
+            "position": 4,
+            "text": "F. Mendelssohn, Overture “Die Hebriden,” op.26 (Fingal’s Cave)",
+            "composer_candidate": "F. Mendelssohn",
+            "work_candidate": "Overture “Die Hebriden,” op.26 (Fingal’s Cave)"
+          },
+          {
+            "position": 5,
+            "text": "P.I. Tchaikovsky, “Waltz of the Flowers” from Ballet “The Nutcracker,” op.71",
+            "composer_candidate": "P.I. Tchaikovsky",
+            "work_candidate": "“Waltz of the Flowers” from Ballet “The Nutcracker,” op.71"
+          },
+          {
+            "position": 6,
+            "text": "G. Bizet, Aria “La fleur que vous m’avez jetée” (Flower Song) from Opera “Carmen”",
+            "composer_candidate": "G. Bizet",
+            "work_candidate": "Aria “La fleur que vous m’avez jetée” (Flower Song) from Opera “Carmen”"
+          },
+          {
+            "position": 7,
+            "text": "김규환, 남촌",
+            "composer_candidate": "김규환",
+            "work_candidate": "남촌"
+          },
+          {
+            "position": 8,
+            "text": "R. Schumann, Symphony No.1 in B♭ major op.38 “Spring” (First Movement)",
+            "composer_candidate": "R. Schumann",
+            "work_candidate": "Symphony No.1 in B♭ major op.38 “Spring” (First Movement)"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "류명우",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Ten.",
+            "label": "전병호",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       }
     }
   ]

@@ -57,7 +57,41 @@
         "page": 66,
         "row": 2,
         "date": "2007-11-23",
-        "source_id": "gso50-정기-239"
+        "source_id": "gso50-정기-239",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "A. Dvořák, Slavonic Dances, Opp.46 and 72",
+            "composer_candidate": "A. Dvořák",
+            "work_candidate": "Slavonic Dances, Opp.46 and 72"
+          },
+          {
+            "position": 2,
+            "text": "F. Liszt, Piano Concerto No.2 in A major S.125",
+            "composer_candidate": "F. Liszt",
+            "work_candidate": "Piano Concerto No.2 in A major S.125"
+          },
+          {
+            "position": 3,
+            "text": "A. Dvořák, Symphony No.9 in E minor op.95 (“From the New World”)",
+            "composer_candidate": "A. Dvořák",
+            "work_candidate": "Symphony No.9 in E minor op.95 (“From the New World”)"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "금노상",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Pf.",
+            "label": "정자영",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       },
       "citation_id": "cite-001"
     }

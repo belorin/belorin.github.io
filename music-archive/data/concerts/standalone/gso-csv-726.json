@@ -82,7 +82,41 @@
         "page": 53,
         "row": 4,
         "date": "1995-10-27",
-        "source_id": "gso50-정기-144"
+        "source_id": "gso50-정기-144",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "W.A. Mozart, Symphony No.36 in C major K.425, “Linz”",
+            "composer_candidate": "W.A. Mozart",
+            "work_candidate": "Symphony No.36 in C major K.425, “Linz”"
+          },
+          {
+            "position": 2,
+            "text": "G.F. Handel, Overture to Theodora, HWV 68",
+            "composer_candidate": "G.F. Handel",
+            "work_candidate": "Overture to Theodora, HWV 68"
+          },
+          {
+            "position": 3,
+            "text": "W.A. Mozart, Piano Concerto No.20 in D minor K.466",
+            "composer_candidate": "W.A. Mozart",
+            "work_candidate": "Piano Concerto No.20 in D minor K.466"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "Nikolay Dyadyura",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Pf.",
+            "label": "곽원섭",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       }
     }
   ]

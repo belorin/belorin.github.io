@@ -103,7 +103,41 @@
         "page": 83,
         "row": 7,
         "date": "2023-10-26",
-        "source_id": "gso50-정기-380"
+        "source_id": "gso50-정기-380",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "S. Rachmaninoff, “Rhapsody on a Theme of Paganini,” op.43",
+            "composer_candidate": "S. Rachmaninoff",
+            "work_candidate": "“Rhapsody on a Theme of Paganini,” op.43"
+          },
+          {
+            "position": 2,
+            "text": "D. Shostakovich, Symphony No.13 in B♭ minor op.113, “Babi Yar”",
+            "composer_candidate": "D. Shostakovich",
+            "work_candidate": "Symphony No.13 in B♭ minor op.113, “Babi Yar”"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "홍석원",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Pf.",
+            "label": "박재홍",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Bass.",
+            "label": "김대영",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       }
     }
   ]

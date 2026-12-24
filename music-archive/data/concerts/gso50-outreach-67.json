@@ -7,7 +7,7 @@
       "evidence": {
         "documentation_note": {
           "kind": "literal",
-          "value": "『전남광주통합특별시립교향악단 50년사』(2026) PDF 145쪽, 찾예 67번 (표 3행) 「찾아가는 연주회」 2009-05-28 14:00 광주교도소\n지휘 구자범 / 참여·협연 표기 Vc. 박문경 / 곡목 · G. Bizet, Carmen Suite No.1 (Movements I. Prélude – Aragonaise, II. Intermezzo, V. Les Toréadors) · P.I. Tchaikovsky, Fantasy-Overture “Romeo and Juliet” · M. Bruch, Kol Nidrei, op.47 · A. Borodin, “Polovtsian Dances” from Opera “Prince Igor”\n인쇄 목록 전사. 실제 출연·동일인 미확정."
+          "value": "『전남광주통합특별시립교향악단 50년사』(2026) PDF 145쪽, 찾예 67번 (표 3행) 「찾아가는 연주회」 2009-05-28 14:00 광주교도소\n지휘 구자범 / 참여·협연 표기 Vc. 박문경 / 곡목 · G. Bizet, Carmen Suite No.1 (Movements I. Prélude – Aragonaise, II. Intermezzo, V. Les Toréadors) · P.I. Tchaikovsky, Fantasy-Overture “Romeo and Juliet” · M. Bruch, Kol Nidrei, op.47 · A. Borodin, “Polovtsian Dances” from Opera “Prince Igor”\n인쇄 목록 전사. 실제 출연·동일인 미확정.\n『전남광주통합특별시립교향악단 50년사』(2026) PDF 178쪽 (연합뉴스) 2009. 5. 28. 찾아가는 연주회 지휘 구자범 첼로 박문경 (광주교도소)"
         }
       }
     }
@@ -49,7 +49,56 @@
         "page": 145,
         "row": 3,
         "date": "2009-05-28",
-        "source_id": "gso50-찾예-67"
+        "source_id": "gso50-찾예-67",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "G. Bizet, Carmen Suite No.1 (Movements I. Prélude – Aragonaise, II. Intermezzo, V. Les Toréadors)",
+            "composer_candidate": "G. Bizet",
+            "work_candidate": "Carmen Suite No.1 (Movements I. Prélude – Aragonaise, II. Intermezzo, V. Les Toréadors)"
+          },
+          {
+            "position": 2,
+            "text": "P.I. Tchaikovsky, Fantasy-Overture “Romeo and Juliet”",
+            "composer_candidate": "P.I. Tchaikovsky",
+            "work_candidate": "Fantasy-Overture “Romeo and Juliet”"
+          },
+          {
+            "position": 3,
+            "text": "M. Bruch, Kol Nidrei, op.47",
+            "composer_candidate": "M. Bruch",
+            "work_candidate": "Kol Nidrei, op.47"
+          },
+          {
+            "position": 4,
+            "text": "A. Borodin, “Polovtsian Dances” from Opera “Prince Igor”",
+            "composer_candidate": "A. Borodin",
+            "work_candidate": "“Polovtsian Dances” from Opera “Prince Igor”"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "구자범",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Vc.",
+            "label": "박문경",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ],
+        "captions": [
+          {
+            "page": 178,
+            "date_raw": "2009. 5. 28.",
+            "title": "찾아가는 연주회",
+            "printed_source": "연합뉴스",
+            "caption": "찾아가는 연주회 지휘 구자범 첼로 박문경 (광주교도소)"
+          }
+        ]
       },
       "citation_id": "cite-001"
     }

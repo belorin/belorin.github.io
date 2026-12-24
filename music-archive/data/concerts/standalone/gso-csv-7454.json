@@ -83,7 +83,53 @@
         "page": 80,
         "row": 1,
         "date": "2019-07-18",
-        "source_id": "gso50-정기-345"
+        "source_id": "gso50-정기-345",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "E. Elgar, Pomp and Circumstance March No.1 in D major op.39",
+            "composer_candidate": "E. Elgar",
+            "work_candidate": "Pomp and Circumstance March No.1 in D major op.39"
+          },
+          {
+            "position": 2,
+            "text": "W.A. Mozart, Piano Concerto No.17 in G major K.453",
+            "composer_candidate": "W.A. Mozart",
+            "work_candidate": "Piano Concerto No.17 in G major K.453"
+          },
+          {
+            "position": 3,
+            "text": "O. Respighi, Fontane di Roma (Fountains of Rome)",
+            "composer_candidate": "O. Respighi",
+            "work_candidate": "Fontane di Roma (Fountains of Rome)"
+          },
+          {
+            "position": 4,
+            "text": "O. Respighi, Feste Romane (Roman Festivals)",
+            "composer_candidate": "O. Respighi",
+            "work_candidate": "Feste Romane (Roman Festivals)"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "김홍재",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Pf.",
+            "label": "김태형",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Mand.",
+            "label": "송시예",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       }
     }
   ]

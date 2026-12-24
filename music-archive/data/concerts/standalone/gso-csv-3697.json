@@ -90,7 +90,41 @@
         "page": 63,
         "row": 8,
         "date": "2005-10-21",
-        "source_id": "gso50-정기-222"
+        "source_id": "gso50-정기-222",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "W.A. Mozart, Overture to “Der Schauspieldirektor, K.486” (“The Impresario”)",
+            "composer_candidate": "W.A. Mozart",
+            "work_candidate": "Overture to “Der Schauspieldirektor, K.486” (“The Impresario”)"
+          },
+          {
+            "position": 2,
+            "text": "E. Grieg, Piano Concerto in A minor op.16",
+            "composer_candidate": "E. Grieg",
+            "work_candidate": "Piano Concerto in A minor op.16"
+          },
+          {
+            "position": 3,
+            "text": "J. Brahms, Symphony No.3 in F major op.90",
+            "composer_candidate": "J. Brahms",
+            "work_candidate": "Symphony No.3 in F major op.90"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "정치용",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Pf.",
+            "label": "김용배",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       }
     }
   ]

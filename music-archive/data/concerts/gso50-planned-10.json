@@ -51,7 +51,59 @@
         "page": 88,
         "row": 3,
         "date": "1986-12-10",
-        "source_id": "gso50-기획-10"
+        "source_id": "gso50-기획-10",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "W.A. Mozart, Flute Concerto No.1 in G major K.313 (K.285c)",
+            "composer_candidate": "W.A. Mozart",
+            "work_candidate": "Flute Concerto No.1 in G major K.313 (K.285c)"
+          },
+          {
+            "position": 2,
+            "text": "P. Mascagni, Intermezzo from the Opera Cavalleria Rusticana",
+            "composer_candidate": "P. Mascagni",
+            "work_candidate": "Intermezzo from the Opera Cavalleria Rusticana"
+          },
+          {
+            "position": 3,
+            "text": "W.A. Mozart, Piano Concerto No.23 in A major K.488: I. Allegro",
+            "composer_candidate": "W.A. Mozart",
+            "work_candidate": "Piano Concerto No.23 in A major K.488: I. Allegro"
+          },
+          {
+            "position": 4,
+            "text": "W.A. Mozart, Violin Concerto No.3 in G major K.216: I. Allegro",
+            "composer_candidate": "W.A. Mozart",
+            "work_candidate": "Violin Concerto No.3 in G major K.216: I. Allegro"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "이용일",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Pf.",
+            "label": "김연욱",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Vn.",
+            "label": "염은하",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Fl.",
+            "label": "최아라",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       },
       "citation_id": "cite-001"
     }

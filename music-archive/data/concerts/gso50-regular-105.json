@@ -52,7 +52,21 @@
         "page": 49,
         "row": 7,
         "date": "1990-05-10",
-        "source_id": "gso50-정기-105"
+        "source_id": "gso50-정기-105",
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "금노상",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Vc.",
+            "label": "고송이",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       },
       "citation_id": "cite-001"
     }

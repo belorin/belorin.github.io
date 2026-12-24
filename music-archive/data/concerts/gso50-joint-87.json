@@ -50,7 +50,41 @@
         "page": 165,
         "row": 8,
         "date": "2009-10-16",
-        "source_id": "gso50-초청·협업-87"
+        "source_id": "gso50-초청·협업-87",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "정율성, 망부운",
+            "composer_candidate": "정율성",
+            "work_candidate": "망부운"
+          },
+          {
+            "position": 2,
+            "text": "F. Mendelssohn, Violin Concerto in E minor op.64",
+            "composer_candidate": "F. Mendelssohn",
+            "work_candidate": "Violin Concerto in E minor op.64"
+          },
+          {
+            "position": 3,
+            "text": "A. Dvořák, Symphony No.9 in E minor op.95 “From the New World”",
+            "composer_candidate": "A. Dvořák",
+            "work_candidate": "Symphony No.9 in E minor op.95 “From the New World”"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "Timor Oliver Chadik",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Vn.",
+            "label": "Sergey Kravchenko",
+            "parse_status": "group_or_unresolved",
+            "attendance": "unverified"
+          }
+        ]
       },
       "citation_id": "cite-001"
     }

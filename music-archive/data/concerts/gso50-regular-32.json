@@ -46,7 +46,21 @@
         "page": 40,
         "row": 8,
         "date": "1982-04-29",
-        "source_id": "gso50-정기-32"
+        "source_id": "gso50-정기-32",
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "이용일",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": null,
+            "label": "양화정 외 2명",
+            "parse_status": "group_or_unresolved",
+            "attendance": "unverified"
+          }
+        ]
       },
       "citation_id": "cite-001"
     }

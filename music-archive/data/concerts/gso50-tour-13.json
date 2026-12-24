@@ -7,7 +7,7 @@
       "evidence": {
         "documentation_note": {
           "kind": "literal",
-          "value": "『전남광주통합특별시립교향악단 50년사』(2026) PDF 175쪽, 외지 13번 (표 1행) 「동경 해외 공연」 2016-06-30 19:00 도쿄예술극장\n지휘 김홍재 / 참여·협연 표기 Pf. 문지영 / 곡목 · 최성환, 아리랑 환상곡 · S. Rachmaninoff, Piano Concerto No.2 in C minor op.18 · P.I. Tchaikovsky, Symphony No.4 in F minor op.36\n인쇄 목록 전사. 실제 출연·동일인 미확정."
+          "value": "『전남광주통합특별시립교향악단 50년사』(2026) PDF 175쪽, 외지 13번 (표 1행) 「동경 해외 공연」 2016-06-30 19:00 도쿄예술극장\n지휘 김홍재 / 참여·협연 표기 Pf. 문지영 / 곡목 · 최성환, 아리랑 환상곡 · S. Rachmaninoff, Piano Concerto No.2 in C minor op.18 · P.I. Tchaikovsky, Symphony No.4 in F minor op.36\n인쇄 목록 전사. 실제 출연·동일인 미확정.\n『전남광주통합특별시립교향악단 50년사』(2026) PDF 10쪽 (시민일보) 2016. 6. 30. 창단 40주년 동경 해외 공연 지휘 김홍재 피아노 문지영 (도쿄예술극장)\n『전남광주통합특별시립교향악단 50년사』(2026) PDF 178쪽 (시민일보) 2016. 6. 30. 동경 해외 공연 지휘 김홍재 피아노 문지영 (도쿄예술극장)"
         }
       }
     }
@@ -48,7 +48,57 @@
         "page": 175,
         "row": 1,
         "date": "2016-06-30",
-        "source_id": "gso50-외지-13"
+        "source_id": "gso50-외지-13",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "최성환, 아리랑 환상곡",
+            "composer_candidate": "최성환",
+            "work_candidate": "아리랑 환상곡"
+          },
+          {
+            "position": 2,
+            "text": "S. Rachmaninoff, Piano Concerto No.2 in C minor op.18",
+            "composer_candidate": "S. Rachmaninoff",
+            "work_candidate": "Piano Concerto No.2 in C minor op.18"
+          },
+          {
+            "position": 3,
+            "text": "P.I. Tchaikovsky, Symphony No.4 in F minor op.36",
+            "composer_candidate": "P.I. Tchaikovsky",
+            "work_candidate": "Symphony No.4 in F minor op.36"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "김홍재",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Pf.",
+            "label": "문지영",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ],
+        "captions": [
+          {
+            "page": 10,
+            "date_raw": "2016. 6. 30.",
+            "title": "창단 40주년 동경 해외 공연",
+            "printed_source": "시민일보",
+            "caption": "창단 40주년 동경 해외 공연 지휘 김홍재 피아노 문지영 (도쿄예술극장)"
+          },
+          {
+            "page": 178,
+            "date_raw": "2016. 6. 30.",
+            "title": "동경 해외 공연",
+            "printed_source": "시민일보",
+            "caption": "동경 해외 공연 지휘 김홍재 피아노 문지영 (도쿄예술극장)"
+          }
+        ]
       },
       "citation_id": "cite-001"
     }

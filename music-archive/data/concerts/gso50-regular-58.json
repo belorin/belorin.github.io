@@ -64,7 +64,59 @@
         "page": 44,
         "row": 1,
         "date": "1985-03-14",
-        "source_id": "gso50-정기-58"
+        "source_id": "gso50-정기-58",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "A. Dvořák, Symphony No.9 in E minor op.95 “From the New World”",
+            "composer_candidate": "A. Dvořák",
+            "work_candidate": "Symphony No.9 in E minor op.95 “From the New World”"
+          },
+          {
+            "position": 2,
+            "text": "B. Smetana, Symphonic Poem My Country (Má vlast), No.2 “The Moldau”",
+            "composer_candidate": "B. Smetana",
+            "work_candidate": "Symphonic Poem My Country (Má vlast), No.2 “The Moldau”"
+          },
+          {
+            "position": 3,
+            "text": "L.v. Beethoven, Piano Concerto No.4 in G major op.58",
+            "composer_candidate": "L.v. Beethoven",
+            "work_candidate": "Piano Concerto No.4 in G major op.58"
+          },
+          {
+            "position": 4,
+            "text": "변훈, 떠나가는 배",
+            "composer_candidate": "변훈",
+            "work_candidate": "떠나가는 배"
+          },
+          {
+            "position": 5,
+            "text": "G. Puccini, Opera La fanciulla del West, “Ch’ella mi creda libero e lontano”",
+            "composer_candidate": "G. Puccini",
+            "work_candidate": "Opera La fanciulla del West, “Ch’ella mi creda libero e lontano”"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "이용일",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Pf.",
+            "label": "김정규",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Ten.",
+            "label": "김학인",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       },
       "citation_id": "cite-001"
     }

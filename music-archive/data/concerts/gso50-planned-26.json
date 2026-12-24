@@ -45,7 +45,21 @@
         "page": 91,
         "row": 1,
         "date": "1990-10-08",
-        "source_id": "gso50-기획-26"
+        "source_id": "gso50-기획-26",
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "금노상",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": null,
+            "label": "송지흥 외 11명",
+            "parse_status": "group_or_unresolved",
+            "attendance": "unverified"
+          }
+        ]
       },
       "citation_id": "cite-001"
     }

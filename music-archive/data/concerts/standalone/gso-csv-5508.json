@@ -83,7 +83,47 @@
         "page": 70,
         "row": 5,
         "date": "2011-11-18",
-        "source_id": "gso50-정기-271"
+        "source_id": "gso50-정기-271",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "R. Wagner, Overture to Opera “Tannhäuser,” WWV 70",
+            "composer_candidate": "R. Wagner",
+            "work_candidate": "Overture to Opera “Tannhäuser,” WWV 70"
+          },
+          {
+            "position": 2,
+            "text": "F. Liszt, Piano Concerto No.1 in E♭ major S.124",
+            "composer_candidate": "F. Liszt",
+            "work_candidate": "Piano Concerto No.1 in E♭ major S.124"
+          },
+          {
+            "position": 3,
+            "text": "F. Liszt, Totentanz, S.126",
+            "composer_candidate": "F. Liszt",
+            "work_candidate": "Totentanz, S.126"
+          },
+          {
+            "position": 4,
+            "text": "F. Liszt, Symphonic Poem “Les Préludes,” S.97",
+            "composer_candidate": "F. Liszt",
+            "work_candidate": "Symphonic Poem “Les Préludes,” S.97"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "Christian Ludwig",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Pf.",
+            "label": "조재혁",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       }
     }
   ]

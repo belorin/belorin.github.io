@@ -63,7 +63,53 @@
         "page": 47,
         "row": 2,
         "date": "1987-06-25",
-        "source_id": "gso50-정기-84"
+        "source_id": "gso50-정기-84",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "R. Wagner, Opera “Lohengrin” Prelude to Act III",
+            "composer_candidate": "R. Wagner",
+            "work_candidate": "Opera “Lohengrin” Prelude to Act III"
+          },
+          {
+            "position": 2,
+            "text": "L.v. Beethoven, Piano Concerto No.3 in C minor op.37",
+            "composer_candidate": "L.v. Beethoven",
+            "work_candidate": "Piano Concerto No.3 in C minor op.37"
+          },
+          {
+            "position": 3,
+            "text": "J. Sibelius, Violin Concerto in D minor op.47",
+            "composer_candidate": "J. Sibelius",
+            "work_candidate": "Violin Concerto in D minor op.47"
+          },
+          {
+            "position": 4,
+            "text": "J. Sibelius, Finlandia, op.26",
+            "composer_candidate": "J. Sibelius",
+            "work_candidate": "Finlandia, op.26"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "이용일",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Pf.",
+            "label": "박신정",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Vn.",
+            "label": "김현주",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       },
       "citation_id": "cite-001"
     }

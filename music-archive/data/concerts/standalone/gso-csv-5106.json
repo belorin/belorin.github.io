@@ -75,7 +75,29 @@
         "page": 68,
         "row": 6,
         "date": "2010-06-26",
-        "source_id": "gso50-정기-258"
+        "source_id": "gso50-정기-258",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "W.A. Mozart, Symphonie No.29 in A major K.201",
+            "composer_candidate": "W.A. Mozart",
+            "work_candidate": "Symphonie No.29 in A major K.201"
+          },
+          {
+            "position": 2,
+            "text": "A. Bruckner, Symphonie No.5 in B-Dur, WAB 105 (Symphony No.5 in B♭ major)",
+            "composer_candidate": "A. Bruckner",
+            "work_candidate": "Symphonie No.5 in B-Dur, WAB 105 (Symphony No.5 in B♭ major)"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "Raoul Gruneis",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          }
+        ]
       }
     }
   ]

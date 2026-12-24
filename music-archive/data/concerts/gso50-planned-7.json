@@ -45,7 +45,21 @@
         "page": 87,
         "row": 7,
         "date": "1986-05-15",
-        "source_id": "gso50-기획-7"
+        "source_id": "gso50-기획-7",
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "이용일",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": null,
+            "label": "동수정 외 3명",
+            "parse_status": "group_or_unresolved",
+            "attendance": "unverified"
+          }
+        ]
       },
       "citation_id": "cite-001"
     }

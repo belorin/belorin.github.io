@@ -66,7 +66,71 @@
         "page": 75,
         "row": 6,
         "date": "2016-01-15",
-        "source_id": "gso50-정기-310"
+        "source_id": "gso50-정기-310",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "J. Brahms, Symphony No.1 in C minor op.68",
+            "composer_candidate": "J. Brahms",
+            "work_candidate": "Symphony No.1 in C minor op.68"
+          },
+          {
+            "position": 2,
+            "text": "G. Rossini, Overture to Opera “La gazza ladra”",
+            "composer_candidate": "G. Rossini",
+            "work_candidate": "Overture to Opera “La gazza ladra”"
+          },
+          {
+            "position": 3,
+            "text": "조두남, 뱃노래",
+            "composer_candidate": "조두남",
+            "work_candidate": "뱃노래"
+          },
+          {
+            "position": 4,
+            "text": "G. Puccini, “Nessun dorma” from Opera “Turandot”",
+            "composer_candidate": "G. Puccini",
+            "work_candidate": "“Nessun dorma” from Opera “Turandot”"
+          },
+          {
+            "position": 5,
+            "text": "김효근, 눈",
+            "composer_candidate": "김효근",
+            "work_candidate": "눈"
+          },
+          {
+            "position": 6,
+            "text": "A. Dvořák, “Měsíčku na nebi hlubokém” (Song to the Moon) from Opera “Rusalka”",
+            "composer_candidate": "A. Dvořák",
+            "work_candidate": "“Měsíčku na nebi hlubokém” (Song to the Moon) from Opera “Rusalka”"
+          },
+          {
+            "position": 7,
+            "text": "L. Bernstein, “Tonight” from Musical “West Side Story”",
+            "composer_candidate": "L. Bernstein",
+            "work_candidate": "“Tonight” from Musical “West Side Story”"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "김영언",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Ten.",
+            "label": "윤병일",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Sop.",
+            "label": "이승희",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       },
       "citation_id": "cite-001"
     }

@@ -78,7 +78,83 @@
         "page": 127,
         "row": 3,
         "date": "2004-09-04",
-        "source_id": "gso50-수시-39"
+        "source_id": "gso50-수시-39",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "W.A. Mozart, Overture to “Così fan tutte, K.588”",
+            "composer_candidate": "W.A. Mozart",
+            "work_candidate": "Overture to “Così fan tutte, K.588”"
+          },
+          {
+            "position": 2,
+            "text": "W.A. Mozart, “Se vuol ballare” from “Le nozze di Figaro, K.492”",
+            "composer_candidate": "W.A. Mozart",
+            "work_candidate": "“Se vuol ballare” from “Le nozze di Figaro, K.492”"
+          },
+          {
+            "position": 3,
+            "text": "G. Bizet, “Seguidilla” from “Carmen”",
+            "composer_candidate": "G. Bizet",
+            "work_candidate": "“Seguidilla” from “Carmen”"
+          },
+          {
+            "position": 4,
+            "text": "J. Massenet, “Pourquoi me réveiller?” from “Werther” G. Rossini, Overture to “Guillaume Tell” (“William Tell”)",
+            "composer_candidate": "J. Massenet",
+            "work_candidate": "“Pourquoi me réveiller?” from “Werther” G. Rossini, Overture to “Guillaume Tell” (“William Tell”)"
+          },
+          {
+            "position": 5,
+            "text": "W.A. Mozart, “Come scoglio” from “Così fan tutte, K.588”",
+            "composer_candidate": "W.A. Mozart",
+            "work_candidate": "“Come scoglio” from “Così fan tutte, K.588”"
+          },
+          {
+            "position": 6,
+            "text": "G. Verdi, “Libiamo ne’ lieti calici” from “La traviata”",
+            "composer_candidate": "G. Verdi",
+            "work_candidate": "“Libiamo ne’ lieti calici” from “La traviata”"
+          },
+          {
+            "position": 7,
+            "text": "김동진, 가고파",
+            "composer_candidate": "김동진",
+            "work_candidate": "가고파"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "임흥규",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Sop.",
+            "label": "박하영",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "M.Sop.",
+            "label": "임선아",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Ten.",
+            "label": "김지운",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Bar.",
+            "label": "이준",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       }
     }
   ]

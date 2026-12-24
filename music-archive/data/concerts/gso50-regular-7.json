@@ -56,7 +56,35 @@
         "page": 37,
         "row": 7,
         "date": "1979-04-23",
-        "source_id": "gso50-정기-7"
+        "source_id": "gso50-정기-7",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "G.F. Handel, Overture to “Arminio” HWV 36",
+            "composer_candidate": "G.F. Handel",
+            "work_candidate": "Overture to “Arminio” HWV 36"
+          },
+          {
+            "position": 2,
+            "text": "J. Haydn, String Quartet in F major op.74, No.2 Hob. III:73 G.P. Telemann, Trumpet Concerto in D major",
+            "composer_candidate": "J. Haydn",
+            "work_candidate": "String Quartet in F major op.74, No.2 Hob. III:73 G.P. Telemann, Trumpet Concerto in D major"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "원진희",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Tp.",
+            "label": "이강일",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       },
       "citation_id": "cite-001"
     }

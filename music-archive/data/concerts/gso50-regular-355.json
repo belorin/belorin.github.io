@@ -50,7 +50,35 @@
         "page": 81,
         "row": 2,
         "date": "2021-06-30",
-        "source_id": "gso50-정기-355"
+        "source_id": "gso50-정기-355",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "L.v. Beethoven, Piano Concerto No.5 in E♭ major op.73, “Emperor”",
+            "composer_candidate": "L.v. Beethoven",
+            "work_candidate": "Piano Concerto No.5 in E♭ major op.73, “Emperor”"
+          },
+          {
+            "position": 2,
+            "text": "J. Sibelius, Symphony No.5 in E♭ major op.82",
+            "composer_candidate": "J. Sibelius",
+            "work_candidate": "Symphony No.5 in E♭ major op.82"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "홍석원",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Pf.",
+            "label": "Stephen Hough",
+            "parse_status": "group_or_unresolved",
+            "attendance": "unverified"
+          }
+        ]
       },
       "citation_id": "cite-001"
     }

@@ -80,7 +80,35 @@
         "page": 70,
         "row": 11,
         "date": "2012-06-08",
-        "source_id": "gso50-정기-277"
+        "source_id": "gso50-정기-277",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "J. Brahms, Piano Concerto No.1 in D minor op.15",
+            "composer_candidate": "J. Brahms",
+            "work_candidate": "Piano Concerto No.1 in D minor op.15"
+          },
+          {
+            "position": 2,
+            "text": "J. Brahms, Symphony No.1 in C minor op.68",
+            "composer_candidate": "J. Brahms",
+            "work_candidate": "Symphony No.1 in C minor op.68"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "Christian Ludwig",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Pf.",
+            "label": "김태형",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       }
     }
   ]

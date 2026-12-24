@@ -89,7 +89,41 @@
         "page": 76,
         "row": 7,
         "date": "2016-07-15",
-        "source_id": "gso50-정기-317"
+        "source_id": "gso50-정기-317",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "M. Mussorgsky, “Night on Bald Mountain”",
+            "composer_candidate": "M. Mussorgsky",
+            "work_candidate": "“Night on Bald Mountain”"
+          },
+          {
+            "position": 2,
+            "text": "S. Rachmaninoff, Rhapsody on a Theme of Paganini, op.43",
+            "composer_candidate": "S. Rachmaninoff",
+            "work_candidate": "Rhapsody on a Theme of Paganini, op.43"
+          },
+          {
+            "position": 3,
+            "text": "S. Rachmaninoff, Symphony No.2 in E minor op.27",
+            "composer_candidate": "S. Rachmaninoff",
+            "work_candidate": "Symphony No.2 in E minor op.27"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "금노상",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Pf.",
+            "label": "강충모",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       }
     }
   ]

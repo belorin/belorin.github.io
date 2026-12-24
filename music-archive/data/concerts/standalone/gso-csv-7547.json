@@ -77,7 +77,59 @@
         "page": 109,
         "row": 5,
         "date": "2019-05-23",
-        "source_id": "gso50-기획-132"
+        "source_id": "gso50-기획-132",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "C. Debussy, Prélude à l’après-midi d’un faune",
+            "composer_candidate": "C. Debussy",
+            "work_candidate": "Prélude à l’après-midi d’un faune"
+          },
+          {
+            "position": 2,
+            "text": "A. Webern, Langsamer Satz",
+            "composer_candidate": "A. Webern",
+            "work_candidate": "Langsamer Satz"
+          },
+          {
+            "position": 3,
+            "text": "윤이상, Pièce concertante für Kammerensemble",
+            "composer_candidate": "윤이상",
+            "work_candidate": "Pièce concertante für Kammerensemble"
+          },
+          {
+            "position": 4,
+            "text": "C. Ives, “The Unanswered Question”",
+            "composer_candidate": "C. Ives",
+            "work_candidate": "“The Unanswered Question”"
+          },
+          {
+            "position": 5,
+            "text": "J. Cage, 4’33”",
+            "composer_candidate": "J. Cage",
+            "work_candidate": "4’33”"
+          },
+          {
+            "position": 6,
+            "text": "S. Prokofiev, Symphony No.1 in D major op.25 ‘Classical’",
+            "composer_candidate": "S. Prokofiev",
+            "work_candidate": "Symphony No.1 in D major op.25 ‘Classical’"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "백윤학",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": null,
+            "label": "배우 이영환",
+            "parse_status": "group_or_unresolved",
+            "attendance": "unverified"
+          }
+        ]
       }
     }
   ]

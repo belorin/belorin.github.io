@@ -82,7 +82,41 @@
         "page": 64,
         "row": 6,
         "date": "2006-09-15",
-        "source_id": "gso50-정기-229"
+        "source_id": "gso50-정기-229",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "G. Mahler, Symphony No.2 in C minor “Resurrection”",
+            "composer_candidate": "G. Mahler",
+            "work_candidate": "Symphony No.2 in C minor “Resurrection”"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "금노상",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Sop.",
+            "label": "후미 꼬안도",
+            "parse_status": "group_or_unresolved",
+            "attendance": "unverified"
+          },
+          {
+            "role": "M.Sop.",
+            "label": "다무라 유끼에",
+            "parse_status": "group_or_unresolved",
+            "attendance": "unverified"
+          },
+          {
+            "role": "합창.",
+            "label": "광주시립합창단, 호남신학대학교 심포니콰이어",
+            "parse_status": "group_or_unresolved",
+            "attendance": "unverified"
+          }
+        ]
       }
     }
   ]

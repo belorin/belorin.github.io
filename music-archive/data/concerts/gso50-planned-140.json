@@ -47,7 +47,41 @@
         "page": 110,
         "row": 6,
         "date": "2020-05-27",
-        "source_id": "gso50-기획-140"
+        "source_id": "gso50-기획-140",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "W.A. Mozart, Trio for Clarinet, Viola and Piano in E♭ major K.498, “Kegelstatt”",
+            "composer_candidate": "W.A. Mozart",
+            "work_candidate": "Trio for Clarinet, Viola and Piano in E♭ major K.498, “Kegelstatt”"
+          },
+          {
+            "position": 2,
+            "text": "J. Brahms, “Zwei Gesänge” (Two Songs) for Alto, Viola, and Piano, op.91",
+            "composer_candidate": "J. Brahms",
+            "work_candidate": "“Zwei Gesänge” (Two Songs) for Alto, Viola, and Piano, op.91"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "Cl.",
+            "label": "주민혁",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Va.",
+            "label": "엄광용",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Pf.",
+            "label": "서현일",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       },
       "citation_id": "cite-001"
     }

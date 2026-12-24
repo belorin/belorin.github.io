@@ -51,7 +51,77 @@
         "page": 88,
         "row": 6,
         "date": "1987-09-03",
-        "source_id": "gso50-기획-13"
+        "source_id": "gso50-기획-13",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "J. Pachelbel, Canon and Gigue in D major",
+            "composer_candidate": "J. Pachelbel",
+            "work_candidate": "Canon and Gigue in D major"
+          },
+          {
+            "position": 2,
+            "text": "B. Galuppi, Cantata “Jubilate”, Aria for Tenor",
+            "composer_candidate": "B. Galuppi",
+            "work_candidate": "Cantata “Jubilate”, Aria for Tenor"
+          },
+          {
+            "position": 3,
+            "text": "W.A. Mozart, Sinfonia Concertante for Oboe, Clarinet, Bassoon and Horn in E♭ major K.297b",
+            "composer_candidate": "W.A. Mozart",
+            "work_candidate": "Sinfonia Concertante for Oboe, Clarinet, Bassoon and Horn in E♭ major K.297b"
+          },
+          {
+            "position": 4,
+            "text": "A. Marcello, Oboe Concerto in D minor J.S. Bach, Sinfonia in E♭ major",
+            "composer_candidate": "A. Marcello",
+            "work_candidate": "Oboe Concerto in D minor J.S. Bach, Sinfonia in E♭ major"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "김용윤",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Ten.",
+            "label": "이단열",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Ob.",
+            "label": "송진흥",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Cl.",
+            "label": "박인수",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Bn.",
+            "label": "임석인",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Hn.",
+            "label": "송동석",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Cem.",
+            "label": "유정아",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       },
       "citation_id": "cite-001"
     }

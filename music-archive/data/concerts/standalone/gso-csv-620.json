@@ -88,7 +88,53 @@
         "page": 52,
         "row": 10,
         "date": "1995-05-19",
-        "source_id": "gso50-정기-140"
+        "source_id": "gso50-정기-140",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "P.I. Tchaikovsky, The Sleeping Beauty Suite, op.66a",
+            "composer_candidate": "P.I. Tchaikovsky",
+            "work_candidate": "The Sleeping Beauty Suite, op.66a"
+          },
+          {
+            "position": 2,
+            "text": "N. Rimsky-Korsakov, The Tale of Tsar Saltan Suite, op.57",
+            "composer_candidate": "N. Rimsky-Korsakov",
+            "work_candidate": "The Tale of Tsar Saltan Suite, op.57"
+          },
+          {
+            "position": 3,
+            "text": "E. Grieg, Piano Concerto in A minor op.16",
+            "composer_candidate": "E. Grieg",
+            "work_candidate": "Piano Concerto in A minor op.16"
+          },
+          {
+            "position": 4,
+            "text": "L.v. Beethoven, Piano Concerto No.3 in C minor op.37",
+            "composer_candidate": "L.v. Beethoven",
+            "work_candidate": "Piano Concerto No.3 in C minor op.37"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "Nikolay Dyadyura",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Pf.",
+            "label": "위은정",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Pf.",
+            "label": "조명준",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       }
     }
   ]

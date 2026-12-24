@@ -67,7 +67,53 @@
         "page": 74,
         "row": 6,
         "date": "2015-05-18",
-        "source_id": "gso50-정기-303"
+        "source_id": "gso50-정기-303",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "J. Brahms, Tragic Overture, op.81",
+            "composer_candidate": "J. Brahms",
+            "work_candidate": "Tragic Overture, op.81"
+          },
+          {
+            "position": 2,
+            "text": "L.v. Beethoven, Triple Concerto in C major op.56",
+            "composer_candidate": "L.v. Beethoven",
+            "work_candidate": "Triple Concerto in C major op.56"
+          },
+          {
+            "position": 3,
+            "text": "L.v. Beethoven, Symphony No.5 in C minor “Fate,” op.67",
+            "composer_candidate": "L.v. Beethoven",
+            "work_candidate": "Symphony No.5 in C minor “Fate,” op.67"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "이현세",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Pf.",
+            "label": "이효주",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Vn.",
+            "label": "김다미",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Vc.",
+            "label": "이정란",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       },
       "citation_id": "cite-001"
     }

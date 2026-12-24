@@ -67,7 +67,35 @@
         "page": 108,
         "row": 4,
         "date": "2017-07-07",
-        "source_id": "gso50-기획-124"
+        "source_id": "gso50-기획-124",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "W.A. Mozart, Flute Quartet No.1 in D major K.285",
+            "composer_candidate": "W.A. Mozart",
+            "work_candidate": "Flute Quartet No.1 in D major K.285"
+          },
+          {
+            "position": 2,
+            "text": "F. Poulenc, Trio for Oboe, Bassoon, and Piano, FP 43",
+            "composer_candidate": "F. Poulenc",
+            "work_candidate": "Trio for Oboe, Bassoon, and Piano, FP 43"
+          },
+          {
+            "position": 3,
+            "text": "A. Dvořák, Piano Quintet No.2 in A major for Violin, Viola, Cello, and Piano, op.81",
+            "composer_candidate": "A. Dvořák",
+            "work_candidate": "Piano Quintet No.2 in A major for Violin, Viola, Cello, and Piano, op.81"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": null,
+            "label": "박신영 외 9명",
+            "parse_status": "group_or_unresolved",
+            "attendance": "unverified"
+          }
+        ]
       }
     }
   ]

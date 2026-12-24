@@ -57,7 +57,41 @@
         "page": 76,
         "row": 12,
         "date": "2017-02-17",
-        "source_id": "gso50-정기-322"
+        "source_id": "gso50-정기-322",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "S. Prokofiev, Piano Concerto No.3 in C major op.26",
+            "composer_candidate": "S. Prokofiev",
+            "work_candidate": "Piano Concerto No.3 in C major op.26"
+          },
+          {
+            "position": 2,
+            "text": "E. Elgar, Serenade for String Orchestra in E minor op.20",
+            "composer_candidate": "E. Elgar",
+            "work_candidate": "Serenade for String Orchestra in E minor op.20"
+          },
+          {
+            "position": 3,
+            "text": "윤이상, 광주여 영원히",
+            "composer_candidate": "윤이상",
+            "work_candidate": "광주여 영원히"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "최수열",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Pf.",
+            "label": "이철민",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       },
       "citation_id": "cite-001"
     }

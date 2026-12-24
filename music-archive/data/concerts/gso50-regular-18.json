@@ -68,7 +68,59 @@
         "page": 39,
         "row": 2,
         "date": "1980-09-10",
-        "source_id": "gso50-정기-18"
+        "source_id": "gso50-정기-18",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "F. Schubert, Symphony No.8 in B minor D.759 “Unfinished”",
+            "composer_candidate": "F. Schubert",
+            "work_candidate": "Symphony No.8 in B minor D.759 “Unfinished”"
+          },
+          {
+            "position": 2,
+            "text": "W.A. Mozart, Overture to “Le Nozze di Figaro,” K.492",
+            "composer_candidate": "W.A. Mozart",
+            "work_candidate": "Overture to “Le Nozze di Figaro,” K.492"
+          },
+          {
+            "position": 3,
+            "text": "김연준, 청산에 살리라",
+            "composer_candidate": "김연준",
+            "work_candidate": "청산에 살리라"
+          },
+          {
+            "position": 4,
+            "text": "W.A. Mozart, Piano Concerto No.21 in C major K.467",
+            "composer_candidate": "W.A. Mozart",
+            "work_candidate": "Piano Concerto No.21 in C major K.467"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "이용일",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Ten.",
+            "label": "김승구",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Pf.",
+            "label": "서윤아",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Pf.",
+            "label": "김소아",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       },
       "citation_id": "cite-001"
     }

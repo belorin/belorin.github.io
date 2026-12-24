@@ -59,7 +59,59 @@
         "page": 44,
         "row": 3,
         "date": "1985-05-23",
-        "source_id": "gso50-정기-60"
+        "source_id": "gso50-정기-60",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "J. Brahms, Symphony No.1 in C minor op.68",
+            "composer_candidate": "J. Brahms",
+            "work_candidate": "Symphony No.1 in C minor op.68"
+          },
+          {
+            "position": 2,
+            "text": "M. Bruch, Romance, op.85, Andante con moto",
+            "composer_candidate": "M. Bruch",
+            "work_candidate": "Romance, op.85, Andante con moto"
+          },
+          {
+            "position": 3,
+            "text": "C.M. Weber, Andante e Rondo Ungherese, op.35",
+            "composer_candidate": "C.M. Weber",
+            "work_candidate": "Andante e Rondo Ungherese, op.35"
+          },
+          {
+            "position": 4,
+            "text": "M. Ravel, Five Greek Popular Melodies (Cinq Mélodies Populaires Grecques)",
+            "composer_candidate": "M. Ravel",
+            "work_candidate": "Five Greek Popular Melodies (Cinq Mélodies Populaires Grecques)"
+          },
+          {
+            "position": 5,
+            "text": "G.P. Telemann, Viola Concerto in G major",
+            "composer_candidate": "G.P. Telemann",
+            "work_candidate": "Viola Concerto in G major"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "이용일",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Va.",
+            "label": "Rainer Moeckel",
+            "parse_status": "group_or_unresolved",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Bar.",
+            "label": "남의천",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       },
       "citation_id": "cite-001"
     }

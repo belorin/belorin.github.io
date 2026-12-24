@@ -99,7 +99,41 @@
         "page": 65,
         "row": 4,
         "date": "2007-04-27",
-        "source_id": "gso50-정기-234"
+        "source_id": "gso50-정기-234",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "M. Glinka, Overture to “Ruslan and Ludmila”",
+            "composer_candidate": "M. Glinka",
+            "work_candidate": "Overture to “Ruslan and Ludmila”"
+          },
+          {
+            "position": 2,
+            "text": "S. Rachmaninoff, Rhapsody on a Theme of Paganini, op.43",
+            "composer_candidate": "S. Rachmaninoff",
+            "work_candidate": "Rhapsody on a Theme of Paganini, op.43"
+          },
+          {
+            "position": 3,
+            "text": "N. Rimsky-Korsakov, Scheherazade, Symphonic Suite, op.35",
+            "composer_candidate": "N. Rimsky-Korsakov",
+            "work_candidate": "Scheherazade, Symphonic Suite, op.35"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "금노상",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Pf.",
+            "label": "강충모",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       }
     }
   ]

@@ -81,7 +81,41 @@
         "page": 50,
         "row": 11,
         "date": "1992-09-17",
-        "source_id": "gso50-정기-120"
+        "source_id": "gso50-정기-120",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "J. Sibelius, Symphonic Poem Finlandia, op.26",
+            "composer_candidate": "J. Sibelius",
+            "work_candidate": "Symphonic Poem Finlandia, op.26"
+          },
+          {
+            "position": 2,
+            "text": "S. Rachmaninoff, Piano Concerto No.2 in C minor op.18",
+            "composer_candidate": "S. Rachmaninoff",
+            "work_candidate": "Piano Concerto No.2 in C minor op.18"
+          },
+          {
+            "position": 3,
+            "text": "J. Sibelius, Symphony No.2 in D major op.43",
+            "composer_candidate": "J. Sibelius",
+            "work_candidate": "Symphony No.2 in D major op.43"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "금노상",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Pf.",
+            "label": "김정규",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       }
     }
   ]
