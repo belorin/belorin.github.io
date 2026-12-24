@@ -35,6 +35,40 @@
           "value": "공공데이터 CSV 헤더 제외 0기준 행 8383. 제목의 단체명·공백·인용부호 일부 정리. 전체 프로그램·시각·출연진·실제 개최 미확인. 1일 일정 앵커. 동일 제목·공연장·연속 일자 편성은 동일 제작 후보로 묶되 일자별 실제 횟수 미확인."
         }
       }
+    },
+    {
+      "id": "cite-003",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000210"
+        },
+        "venue_source": {
+          "kind": "url",
+          "source_id": "src-000210"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "공공데이터 CSV 헤더 제외 0기준 행 8382. 제목의 단체명·공백·인용부호 일부 정리. 전체 프로그램·시각·출연진·실제 개최 미확인. 1일 일정 앵커. 동일 제목·공연장·연속 일자 편성은 동일 제작 후보로 묶되 일자별 실제 횟수 미확인.\n『전남광주통합특별시립교향악단 50년사』(2026) PDF 84쪽, 정기 390번 (표 8행) 「386회 정기연주회 ‘Leggiero’」 2024-08-29 19:30 광주예술의전당 소극장\n지휘 최수열 / 참여·협연 표기 Vn. 이지혜 / 곡목 · W.A. Mozart, Violin Con- certo No.5 in A major K.219, “Turkish” · P.I. Tchaikovsky, “Serenade for Strings in C major” op.48\n인쇄 목록 전사. 실제 출연·동일인 미확정."
+        }
+      }
+    },
+    {
+      "id": "cite-004",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000210"
+        },
+        "venue_source": {
+          "kind": "url",
+          "source_id": "src-000210"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "공공데이터 CSV 헤더 제외 0기준 행 8383. 제목의 단체명·공백·인용부호 일부 정리. 전체 프로그램·시각·출연진·실제 개최 미확인. 1일 일정 앵커. 동일 제목·공연장·연속 일자 편성은 동일 제작 후보로 묶되 일자별 실제 횟수 미확인.\n『전남광주통합특별시립교향악단 50년사』(2026) PDF 84쪽, 정기 391번 (표 9행) 「386회 정기연주회 ‘Leggiero’」 2024-08-30 19:30 광주예술의전당 소극장\n지휘 최수열 / 참여·협연 표기 Vn. 이지혜 / 곡목 · W.A. Mozart, Violin Con- certo No.5 in A major K.219, “Turkish” · P.I. Tchaikovsky, “Serenade for Strings in C major” op.48\n인쇄 목록 전사. 실제 출연·동일인 미확정."
+        }
+      }
     }
   ],
   "concerts": [
@@ -51,13 +85,40 @@
       "venue_ids": [
         "gwangju-arts-center-small"
       ],
-      "conductor": null,
-      "soloists": null,
+      "conductor": "최수열",
+      "soloists": [
+        {
+          "name": "이지혜",
+          "role": "Vn.",
+          "status": "unverified"
+        }
+      ],
       "performance_status": "historical_schedule_unverified",
-      "citation_id": "cite-001",
+      "citation_id": "cite-003",
       "production_id": "gso-csv-8382",
       "session_number": 1,
-      "series": "정기연주회"
+      "series": "정기연주회",
+      "series_number": "제386회",
+      "time": "19:30",
+      "program": [
+        "W.A. Mozart, Violin Concerto No.5 in A major K.219, “Turkish”",
+        "P.I. Tchaikovsky, “Serenade for Strings in C major” op.48"
+      ],
+      "gso50": {
+        "category": "정기",
+        "sequence": "390",
+        "title": "386회 정기연주회\n‘Leggiero’",
+        "date_raw": "2024. 8. 29.",
+        "time_raw": "19:30",
+        "venue": "광주예술의전당\n소극장",
+        "conductor_raw": "최수열",
+        "performers_raw": "Vn. 이지혜",
+        "program_raw": "· W.A. Mozart, Violin Con-\ncerto No.5 in A major K.219,\n“Turkish”\n· P.I. Tchaikovsky, “Serenade\nfor Strings in C major” op.48",
+        "page": 84,
+        "row": 8,
+        "date": "2024-08-29",
+        "source_id": "gso50-정기-390"
+      }
     },
     {
       "id": "gso-csv-8383-session",
@@ -72,13 +133,40 @@
       "venue_ids": [
         "gwangju-arts-center-small"
       ],
-      "conductor": null,
-      "soloists": null,
+      "conductor": "최수열",
+      "soloists": [
+        {
+          "name": "이지혜",
+          "role": "Vn.",
+          "status": "unverified"
+        }
+      ],
       "performance_status": "historical_schedule_unverified",
-      "citation_id": "cite-002",
+      "citation_id": "cite-004",
       "production_id": "gso-csv-8382",
       "session_number": 2,
-      "series": "정기연주회"
+      "series": "정기연주회",
+      "series_number": "제386회",
+      "time": "19:30",
+      "program": [
+        "W.A. Mozart, Violin Concerto No.5 in A major K.219, “Turkish”",
+        "P.I. Tchaikovsky, “Serenade for Strings in C major” op.48"
+      ],
+      "gso50": {
+        "category": "정기",
+        "sequence": "391",
+        "title": "386회 정기연주회\n‘Leggiero’",
+        "date_raw": "2024. 8. 30.",
+        "time_raw": "19:30",
+        "venue": "광주예술의전당\n소극장",
+        "conductor_raw": "최수열",
+        "performers_raw": "Vn. 이지혜",
+        "program_raw": "· W.A. Mozart, Violin Con-\ncerto No.5 in A major K.219,\n“Turkish”\n· P.I. Tchaikovsky, “Serenade\nfor Strings in C major” op.48",
+        "page": 84,
+        "row": 9,
+        "date": "2024-08-30",
+        "source_id": "gso50-정기-391"
+      }
     }
   ]
 }

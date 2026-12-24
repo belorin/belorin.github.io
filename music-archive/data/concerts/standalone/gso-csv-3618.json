@@ -22,6 +22,27 @@
           "source_id": "src-000219"
         }
       }
+    },
+    {
+      "id": "cite-002",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000210"
+        },
+        "venue_source": {
+          "kind": "url",
+          "source_id": "src-000210"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "공공데이터 CSV 헤더 제외 0기준 행 3618. 주최 또는 제목으로 광주시향 관련 공연 식별. 제목의 단체명·공백 일부 정리; 곡목 전체, 시각, 출연진, 실제 개최 미확인. 1일 일정 앵커. 문예연감 CSV 연번 58825 대조. 지휘·협연 및 부분 곡목은 연감 기재, 실제 출연 미확인. 메르카단테 플루트 협주곡 e단조, 베토벤 피아노 협주곡 1번 op.15 등.\n『전남광주통합특별시립교향악단 50년사』(2026) PDF 99쪽, 기획 74번 (표 1행) 「청소년 협주곡 연주회 (고등부)」 2005-07-12 14:00 광주문화 예술회관 대극장\n지휘 임흥규 / 참여·협연 표기 Fl. 이주혜, 이소연 Pf. 노효주, 김성근 Va. 김유나 Vc. 장한별 / 곡목 · S. Mercadante, Flute Concerto in E minor · F. Mendelssohn, Piano Concerto No.1 in G minor op.25 · C.M. Weber, Andante e Rondo Ungare- se, op.35 (J.158) · L.v. Beethoven, Piano Concerto No.1 in C major op.15 · É. Lalo, Cello Concerto in D minor · F. Borne, “Carmen Fantasy” (Based on Themes from G. Bizet’s Opera “Carmen”)\n인쇄 목록 전사. 실제 출연·동일인 미확정."
+        },
+        "ensemble_source": {
+          "kind": "url",
+          "source_id": "src-000219"
+        }
+      }
     }
   ],
   "concerts": [
@@ -38,7 +59,7 @@
       "venue_ids": [
         "gwangju-arts-center-grand"
       ],
-      "conductor": null,
+      "conductor": "임흥규",
       "soloists": [
         {
           "name": "이소연",
@@ -57,8 +78,32 @@
         }
       ],
       "performance_status": "historical_schedule_unverified",
-      "citation_id": "cite-001",
-      "series": "청소년·협주곡"
+      "citation_id": "cite-002",
+      "series": "청소년·협주곡",
+      "time": "14:00",
+      "program": [
+        "S. Mercadante, Flute Concerto in E minor",
+        "F. Mendelssohn, Piano Concerto No.1 in G minor op.25",
+        "C.M. Weber, Andante e Rondo Ungarese, op.35 (J.158)",
+        "L.v. Beethoven, Piano Concerto No.1 in C major op.15",
+        "É. Lalo, Cello Concerto in D minor",
+        "F. Borne, “Carmen Fantasy” (Based on Themes from G. Bizet’s Opera “Carmen”)"
+      ],
+      "gso50": {
+        "category": "기획",
+        "sequence": "74",
+        "title": "청소년 협주곡 연주회\n(고등부)",
+        "date_raw": "2005. 7. 12.",
+        "time_raw": "14:00",
+        "venue": "광주문화\n예술회관\n대극장",
+        "conductor_raw": "임흥규",
+        "performers_raw": "Fl. 이주혜, 이소연\nPf. 노효주, 김성근\nVa. 김유나\nVc. 장한별",
+        "program_raw": "· S. Mercadante, Flute Concerto in E\nminor\n· F. Mendelssohn, Piano Concerto No.1 in\nG minor op.25\n· C.M. Weber, Andante e Rondo Ungare-\nse, op.35 (J.158)\n· L.v. Beethoven, Piano Concerto No.1 in\nC major op.15\n· É. Lalo, Cello Concerto in D minor\n· F. Borne, “Carmen Fantasy” (Based on\nThemes from G. Bizet’s Opera “Carmen”)",
+        "page": 99,
+        "row": 1,
+        "date": "2005-07-12",
+        "source_id": "gso50-기획-74"
+      }
     }
   ]
 }

@@ -18,12 +18,29 @@
           "value": "공공데이터 CSV 헤더 제외 0기준 행 3111. 주최 또는 제목으로 광주시향 관련 공연 식별. 제목의 단체명·공백 일부 정리; 곡목 전체, 시각, 출연진, 실제 개최 미확인. 1일 일정 앵커."
         }
       }
+    },
+    {
+      "id": "cite-002",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000210"
+        },
+        "venue_source": {
+          "kind": "url",
+          "source_id": "src-000210"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "공공데이터 CSV 헤더 제외 0기준 행 3111. 주최 또는 제목으로 광주시향 관련 공연 식별. 제목의 단체명·공백 일부 정리; 곡목 전체, 시각, 출연진, 실제 개최 미확인. 1일 일정 앵커.\n『전남광주통합특별시립교향악단 50년사』(2026) PDF 127쪽, 수시 38번 (표 2행) 「신춘음악회」 2004-02-20 19:00 광주문화 예술회관 대극장\n기존 CSV 2004-02-02 「광주시향 신춘음악회」. 단체·연도와 회차/곡목·제목 및 장소 대조 후 50년사 날짜 채택.\n지휘 김용윤 / 참여·협연 표기 Sop. 정애련, 유형민 Ten. 정기주 Bar. 마명준 Vn. 이희연 무용. 광주시립무용단 합창. 광주시립합창단, 전주시립합창단 / 곡목 · F. Suppé, Overture to “Light Cavalry” · 김연준, 청산에 살리라 · G. Verdi, “Credo in un Dio crudel” from “Otello” · J. Strauss II, Kaiser-Walzer, op.437 · 최영섭, 그리운 금강산 · G. Bizet, “Habanera” from “Car- men” · P. Sarasate, Zigeunerweisen, op.20 · J. Strauss II, Overture to “Die Fledermaus” · 변훈, 떠나가는 배 · F. Lehár, “Dein ist mein gan- zes Herz” from “Das Land des Lächelns” · J. Strauss II, Overture to “Der Zigeunerbaron” · 안정준, 아리아리랑 · V. Bellini, “Oh! quante volte, oh! quante” from “I Capuleti e i Montecchi” · C. Orff, “Carmina Burana”\n인쇄 목록 전사. 실제 출연·동일인 미확정."
+        }
+      }
     }
   ],
   "concerts": [
     {
       "id": "gso-csv-3111",
-      "date": "2004-02-02",
+      "date": "2004-02-20",
       "title": "광주시향 신춘음악회",
       "genre": "music",
       "ensemble_ids": [
@@ -34,10 +51,42 @@
       "venue_ids": [
         "gwangju-arts-center-grand"
       ],
-      "conductor": null,
+      "conductor": "김용윤",
       "soloists": null,
       "performance_status": "historical_schedule_unverified",
-      "citation_id": "cite-001"
+      "citation_id": "cite-002",
+      "time": "19:00",
+      "program": [
+        "F. Suppé, Overture to “Light Cavalry”",
+        "김연준, 청산에 살리라",
+        "G. Verdi, “Credo in un Dio crudel” from “Otello”",
+        "J. Strauss II, Kaiser-Walzer, op.437",
+        "최영섭, 그리운 금강산",
+        "G. Bizet, “Habanera” from “Carmen”",
+        "P. Sarasate, Zigeunerweisen, op.20",
+        "J. Strauss II, Overture to “Die Fledermaus”",
+        "변훈, 떠나가는 배",
+        "F. Lehár, “Dein ist mein ganzes Herz” from “Das Land des Lächelns”",
+        "J. Strauss II, Overture to “Der Zigeunerbaron”",
+        "안정준, 아리아리랑",
+        "V. Bellini, “Oh! quante volte, oh! quante” from “I Capuleti e i Montecchi”",
+        "C. Orff, “Carmina Burana”"
+      ],
+      "gso50": {
+        "category": "수시",
+        "sequence": "38",
+        "title": "신춘음악회",
+        "date_raw": "2004. 2. 20.",
+        "time_raw": "19:00",
+        "venue": "광주문화\n예술회관\n대극장",
+        "conductor_raw": "김용윤",
+        "performers_raw": "Sop. 정애련, 유형민\nTen. 정기주\nBar. 마명준\nVn. 이희연\n무용.\n광주시립무용단\n합창.\n광주시립합창단,\n전주시립합창단",
+        "program_raw": "· F. Suppé, Overture to “Light\nCavalry”\n· 김연준, 청산에 살리라\n· G. Verdi, “Credo in un Dio crudel”\nfrom “Otello”\n· J. Strauss II, Kaiser-Walzer,\nop.437\n· 최영섭, 그리운 금강산\n· G. Bizet, “Habanera” from “Car-\nmen”\n· P. Sarasate, Zigeunerweisen,\nop.20\n· J. Strauss II, Overture to “Die\nFledermaus”\n· 변훈, 떠나가는 배\n· F. Lehár, “Dein ist mein gan-\nzes Herz” from “Das Land des\nLächelns”\n· J. Strauss II, Overture to “Der\nZigeunerbaron”\n· 안정준, 아리아리랑\n· V. Bellini, “Oh! quante volte,\noh! quante” from “I Capuleti e i\nMontecchi”\n· C. Orff, “Carmina Burana”",
+        "page": 127,
+        "row": 2,
+        "date": "2004-02-20",
+        "source_id": "gso50-수시-38"
+      }
     }
   ]
 }

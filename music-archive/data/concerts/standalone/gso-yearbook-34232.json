@@ -18,6 +18,23 @@
           "value": "문예연감 CSV 연번 34232. 편성·인명은 연감 기재 기준, 실제 출연·공연 시각 미확인. 클라크 고전음악 모음, 미스 사이공 주제가 등."
         }
       }
+    },
+    {
+      "id": "cite-002",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000219"
+        },
+        "venue_source": {
+          "kind": "url",
+          "source_id": "src-000219"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "문예연감 CSV 연번 34232. 편성·인명은 연감 기재 기준, 실제 출연·공연 시각 미확인. 클라크 고전음악 모음, 미스 사이공 주제가 등.\n『전남광주통합특별시립교향악단 50년사』(2026) PDF 126쪽, 수시 35번 (표 3행) 「2002 월드컵 문화행사」 2002-06-07 19:30 상무시민공원\n장소 표기 차이. 정본 광주 상무지구 2002 광주프라자, 책 상무시민공원.\n지휘 임흥규 / 참여·협연 표기 Sop. 유형민 Bar. 윤원중 / 곡목 · L. Clark, Hooked on Classics · L. Anderson, Bugler’s Holiday · 변훈, 떠나가는 배 · J. Horner, My Heart Will Go On (Love Theme from “Titanic”)\n인쇄 목록 전사. 실제 출연·동일인 미확정."
+        }
+      }
     }
   ],
   "concerts": [
@@ -46,7 +63,29 @@
         }
       ],
       "performance_status": "historical_schedule_unverified",
-      "citation_id": "cite-001"
+      "citation_id": "cite-002",
+      "time": "19:30",
+      "program": [
+        "L. Clark, Hooked on Classics",
+        "L. Anderson, Bugler’s Holiday",
+        "변훈, 떠나가는 배",
+        "J. Horner, My Heart Will Go On (Love Theme from “Titanic”)"
+      ],
+      "gso50": {
+        "category": "수시",
+        "sequence": "35",
+        "title": "2002 월드컵 문화행사",
+        "date_raw": "2002. 6. 7.",
+        "time_raw": "19:30",
+        "venue": "상무시민공원",
+        "conductor_raw": "임흥규",
+        "performers_raw": "Sop. 유형민\nBar. 윤원중",
+        "program_raw": "· L. Clark, Hooked on Classics\n· L. Anderson, Bugler’s Holiday\n· 변훈, 떠나가는 배\n· J. Horner, My Heart Will Go On\n(Love Theme from “Titanic”)",
+        "page": 126,
+        "row": 3,
+        "date": "2002-06-07",
+        "source_id": "gso50-수시-35"
+      }
     }
   ]
 }

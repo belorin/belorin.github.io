@@ -22,6 +22,27 @@
           "source_id": "src-000219"
         }
       }
+    },
+    {
+      "id": "cite-002",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000210"
+        },
+        "venue_source": {
+          "kind": "url",
+          "source_id": "src-000210"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "공공데이터 CSV 헤더 제외 0기준 행 1830. 주최 또는 제목으로 광주시향 관련 공연 식별. 제목의 단체명·공백 일부 정리; 곡목 전체, 시각, 출연진, 실제 개최 미확인. 1일 일정 앵커. 문예연감 CSV 연번 13105과 날짜·공연명·단체 대조. 지휘·협연은 연감 기재, 실제 출연 미확인. \n『전남광주통합특별시립교향악단 50년사』(2026) PDF 58쪽, 정기 177번 (표 7행) 「176회 정기연주회 바이올리니스트 강동석 초청 특별연주회」 2000-03-24 19:30 광주문화예술회관 대극장\n지휘 김용윤 / 참여·협연 표기 Vn. 강동석 / 곡목 · 백병동, 관현악곡 “9월에” · B. Britten, Simple Symphony op.4 · O. Respighi, Pini di Roma · L.v. Beethoven, Violin Con- certo in D major op.61\n인쇄 목록 전사. 실제 출연·동일인 미확정."
+        },
+        "ensemble_source": {
+          "kind": "url",
+          "source_id": "src-000219"
+        }
+      }
     }
   ],
   "concerts": [
@@ -47,9 +68,31 @@
         }
       ],
       "performance_status": "historical_schedule_unverified",
-      "citation_id": "cite-001",
+      "citation_id": "cite-002",
       "series": "정기연주회",
-      "series_number": "제176회"
+      "series_number": "제176회",
+      "time": "19:30",
+      "program": [
+        "백병동, 관현악곡 “9월에”",
+        "B. Britten, Simple Symphony op.4",
+        "O. Respighi, Pini di Roma",
+        "L.v. Beethoven, Violin Concerto in D major op.61"
+      ],
+      "gso50": {
+        "category": "정기",
+        "sequence": "177",
+        "title": "176회 정기연주회\n바이올리니스트 강동석\n초청 특별연주회",
+        "date_raw": "2000. 3. 24.",
+        "time_raw": "19:30",
+        "venue": "광주문화예술회관\n대극장",
+        "conductor_raw": "김용윤",
+        "performers_raw": "Vn. 강동석",
+        "program_raw": "· 백병동, 관현악곡 “9월에”\n· B. Britten, Simple Symphony\nop.4\n· O. Respighi, Pini di Roma\n· L.v. Beethoven, Violin Con-\ncerto in D major op.61",
+        "page": 58,
+        "row": 7,
+        "date": "2000-03-24",
+        "source_id": "gso50-정기-177"
+      }
     }
   ]
 }

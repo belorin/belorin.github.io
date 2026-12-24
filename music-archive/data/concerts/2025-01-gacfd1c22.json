@@ -14,6 +14,19 @@
           "value": "Muse 제공 ZIP의 GAC 웹진 추출 기록. 독립 원문 재열람 아님. 날짜별 예정일 앵커, 전체 회차수·개별 개최 및 실제 출연 미확인. "
         }
       }
+    },
+    {
+      "id": "cite-002",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-001254"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "Muse 제공 ZIP의 GAC 웹진 추출 기록. 독립 원문 재열람 아님. 날짜별 예정일 앵커, 전체 회차수·개별 개최 및 실제 출연 미확인. \n『전남광주통합특별시립교향악단 50년사』(2026) PDF 85쪽, 정기 396번 (표 2행) 「391회 정기연주회 ‘2025 신년음악회 New Wave’」 2025-01-15 19:30 전남대학교 민주마루\n지휘 김영언 / 참여·협연 표기 Sop. 박소영 Bar. 김기훈 / 곡목 · E. Elgar, Pomp and Circum- stance military marches op.39 No.1 in D major · G.F. Handel, Water Music: Suite No.2 in D major, HWV 349, Alla Hornpipe · L. Arditi, ll Bacio · 임긍수, 강건너 봄이 오듯 · E. Whitacre, October · J. Strauss ll, Fledermaus Overture · G. Rossini, ‘Largo al factotum della citta’ from Opera <ll Barbiere di Siviglia> · R. Leoncavallo, ‘Si puo’ from Opera <Pagliacci> · F. Lehár,, ‘Lippen schweigen’ from Operetta ‘Die Lustige Witwe’ · G. Rossini, La Gazza Ladra Overture · J. Strauss ll, Tritsch-Tratsch- Polka op.214 · J. Strauss ll, Kaiser Waltz op.437\n인쇄 목록 전사. 실제 출연·동일인 미확정."
+        }
+      }
     }
   ],
   "concerts": [
@@ -34,7 +47,51 @@
       "id": "2025-01-gacfd1c22-1",
       "production_id": "2025-01-gacfd1c22",
       "session_number": 1,
-      "citation_id": "cite-001"
+      "citation_id": "cite-002",
+      "series_number": "제391회",
+      "time": "19:30",
+      "conductor": "김영언",
+      "soloists": [
+        {
+          "name": "박소영",
+          "role": "Sop.",
+          "status": "unverified"
+        },
+        {
+          "name": "김기훈",
+          "role": "Bar.",
+          "status": "unverified"
+        }
+      ],
+      "program": [
+        "E. Elgar, Pomp and Circumstance military marches op.39 No.1 in D major",
+        "G.F. Handel, Water Music: Suite No.2 in D major, HWV 349, Alla Hornpipe",
+        "L. Arditi, ll Bacio",
+        "임긍수, 강건너 봄이 오듯",
+        "E. Whitacre, October",
+        "J. Strauss ll, Fledermaus Overture",
+        "G. Rossini, ‘Largo al factotum della citta’ from Opera <ll Barbiere di Siviglia>",
+        "R. Leoncavallo, ‘Si puo’ from Opera <Pagliacci>",
+        "F. Lehár,, ‘Lippen schweigen’ from Operetta ‘Die Lustige Witwe’",
+        "G. Rossini, La Gazza Ladra Overture",
+        "J. Strauss ll, Tritsch-Tratsch- Polka op.214",
+        "J. Strauss ll, Kaiser Waltz op.437"
+      ],
+      "gso50": {
+        "category": "정기",
+        "sequence": "396",
+        "title": "391회 정기연주회\n‘2025 신년음악회\nNew Wave’",
+        "date_raw": "2025. 1. 15.",
+        "time_raw": "19:30",
+        "venue": "전남대학교\n민주마루",
+        "conductor_raw": "김영언",
+        "performers_raw": "Sop. 박소영\nBar. 김기훈",
+        "program_raw": "· E. Elgar, Pomp and Circum-\nstance military marches op.39\nNo.1 in D major\n· G.F. Handel, Water Music:\nSuite No.2 in D major, HWV\n349, Alla Hornpipe\n· L. Arditi, ll Bacio\n· 임긍수, 강건너 봄이 오듯\n· E. Whitacre, October\n· J. Strauss ll, Fledermaus\nOverture\n· G. Rossini, ‘Largo al factotum\ndella citta’ from Opera <ll\nBarbiere di Siviglia>\n· R. Leoncavallo, ‘Si puo’ from\nOpera <Pagliacci>\n· F. Lehár,, ‘Lippen schweigen’\nfrom Operetta ‘Die Lustige\nWitwe’\n· G. Rossini, La Gazza Ladra\nOverture\n· J. Strauss ll, Tritsch-Tratsch-\nPolka op.214\n· J. Strauss ll, Kaiser Waltz\nop.437",
+        "page": 85,
+        "row": 2,
+        "date": "2025-01-15",
+        "source_id": "gso50-정기-396"
+      }
     }
   ]
 }

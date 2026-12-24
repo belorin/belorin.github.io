@@ -27,6 +27,19 @@
           "value": "Muse 제공 ZIP의 GAC 웹진 추출 기록. 독립 원문 재열람 아님. 날짜별 예정일 앵커, 전체 회차수·개별 개최 및 실제 출연 미확인. \n\nMuse 보충 F01-194 · 당일 첫 공연 시작 시각 · 19:00 · 공연정보 “기간 2024-10-04(금), 시간 19:00” [src-001968]"
         }
       }
+    },
+    {
+      "id": "cite-003",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000798"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "Muse 제공 ZIP의 GAC 웹진 추출 기록. 독립 원문 재열람 아님. 날짜별 예정일 앵커, 전체 회차수·개별 개최 및 실제 출연 미확인. \n\nMuse 보충 F01-194 · 당일 첫 공연 시작 시각 · 19:00 · 공연정보 “기간 2024-10-04(금), 시간 19:00” [src-001968]\n『전남광주통합특별시립교향악단 50년사』(2026) PDF 172쪽, 초청·협업 146번 (표 10행) 「야외음악회 with 그라제」 2024-10-04 19:00 광주예술의전당 잔디마당 야외무대\n장소 표기 차이. 정본 광주예술의전당 잔디광장 야외무대, 책 광주예술의전당 잔디마당 야외무대.\n지휘 김영언 / 참여·협연 표기 Vn. 신지아, 듀에토 / 곡목 · G. Rossini, “Guillaume Tell” (“William Tell”) Overture · P.I. Tchaikovsky, “Eugene Onegin”: Polonaise, op.24 · J. Williams, “Main Title” from “Star Wars: A New Hope”\n인쇄 목록 전사. 실제 출연·동일인 미확정."
+        }
+      }
     }
   ],
   "concerts": [
@@ -45,8 +58,29 @@
       "id": "2024-10-gaceb9501-1",
       "production_id": "2024-10-gaceb9501",
       "session_number": 1,
-      "citation_id": "cite-002",
-      "time": "19:00"
+      "citation_id": "cite-003",
+      "time": "19:00",
+      "conductor": "김영언",
+      "program": [
+        "G. Rossini, “Guillaume Tell” (“William Tell”) Overture",
+        "P.I. Tchaikovsky, “Eugene Onegin”: Polonaise, op.24",
+        "J. Williams, “Main Title” from “Star Wars: A New Hope”"
+      ],
+      "gso50": {
+        "category": "초청·협업",
+        "sequence": "146",
+        "title": "야외음악회 with 그라제",
+        "date_raw": "2024. 10. 4.",
+        "time_raw": "19:00",
+        "venue": "광주예술의전당\n잔디마당 야외무대",
+        "conductor_raw": "김영언",
+        "performers_raw": "Vn. 신지아, 듀에토",
+        "program_raw": "· G. Rossini, “Guillaume Tell” (“William\nTell”) Overture\n· P.I. Tchaikovsky, “Eugene Onegin”:\nPolonaise, op.24\n· J. Williams, “Main Title” from “Star\nWars: A New Hope”",
+        "page": 172,
+        "row": 10,
+        "date": "2024-10-04",
+        "source_id": "gso50-초청·협업-146"
+      }
     }
   ]
 }

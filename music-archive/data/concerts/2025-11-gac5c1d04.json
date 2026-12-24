@@ -14,6 +14,19 @@
           "value": "Muse 제공 ZIP의 GAC 웹진 추출 기록. 독립 원문 재열람 아님. 날짜별 예정일 앵커, 전체 회차수·개별 개최 및 실제 출연 미확인. "
         }
       }
+    },
+    {
+      "id": "cite-002",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000703"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "Muse 제공 ZIP의 GAC 웹진 추출 기록. 독립 원문 재열람 아님. 날짜별 예정일 앵커, 전체 회차수·개별 개최 및 실제 출연 미확인. \n『전남광주통합특별시립교향악단 50년사』(2026) PDF 119쪽, 기획 214번 (표 7행) 「GSO 체임버 시리즈 Ⅶ ‘Pastorale’」 2025-11-06 19:30 광주 예술의전당 소극장\n지휘 - / 참여·협연 표기 Va. 엄광용 Ob. 송애리 Pf. 김연 / 곡목 · W.A. Mozart, Trio for Oboe, Viola, and Piano in E♭ major K.498 ‘Kegelstatt’ · C.M. Loeffler, Two Rhapsodies for Viola, Oboe and Piano · A. Ruthardt, Trio for Piano, Oboe and Viola · R. Kahn, Serenade in F minor for Oboe, Viola and Piano op.73\n인쇄 목록 전사. 실제 출연·동일인 미확정."
+        }
+      }
     }
   ],
   "concerts": [
@@ -34,7 +47,29 @@
       "id": "2025-11-gac5c1d04-1",
       "production_id": "2025-11-gac5c1d04",
       "session_number": 1,
-      "citation_id": "cite-001"
+      "citation_id": "cite-002",
+      "time": "19:30",
+      "program": [
+        "W.A. Mozart, Trio for Oboe, Viola, and Piano in E♭ major K.498 ‘Kegelstatt’",
+        "C.M. Loeffler, Two Rhapsodies for Viola, Oboe and Piano",
+        "A. Ruthardt, Trio for Piano, Oboe and Viola",
+        "R. Kahn, Serenade in F minor for Oboe, Viola and Piano op.73"
+      ],
+      "gso50": {
+        "category": "기획",
+        "sequence": "214",
+        "title": "GSO 체임버 시리즈 Ⅶ\n‘Pastorale’",
+        "date_raw": "2025. 11. 6.",
+        "time_raw": "19:30",
+        "venue": "광주\n예술의전당\n소극장",
+        "conductor_raw": "-",
+        "performers_raw": "Va. 엄광용\nOb. 송애리\nPf. 김연",
+        "program_raw": "· W.A. Mozart, Trio for Oboe, Viola, and\nPiano in E♭ major K.498 ‘Kegelstatt’\n· C.M. Loeffler, Two Rhapsodies for Viola,\nOboe and Piano\n· A. Ruthardt, Trio for Piano, Oboe and\nViola\n· R. Kahn, Serenade in F minor for Oboe,\nViola and Piano op.73",
+        "page": 119,
+        "row": 7,
+        "date": "2025-11-06",
+        "source_id": "gso50-기획-214"
+      }
     }
   ]
 }

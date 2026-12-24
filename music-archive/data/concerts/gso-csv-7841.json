@@ -1,0 +1,135 @@
+{
+  "id": "gso-csv-7841",
+  "kind": "production",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000210"
+        },
+        "venue_source": {
+          "kind": "url",
+          "source_id": "src-000210"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "공공데이터 CSV 헤더 제외 0기준 행 7841. 제목의 단체명·공백·인용부호 일부 정리. 전체 프로그램·시각·출연진·실제 개최 미확인. 1일 일정 앵커."
+        }
+      }
+    },
+    {
+      "id": "cite-002",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000210"
+        },
+        "venue_source": {
+          "kind": "url",
+          "source_id": "src-000210"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "공공데이터 CSV 헤더 제외 0기준 행 7841. 제목의 단체명·공백·인용부호 일부 정리. 전체 프로그램·시각·출연진·실제 개최 미확인. 1일 일정 앵커.\n『전남광주통합특별시립교향악단 50년사』(2026) PDF 113쪽, 기획 160번 (표 2행) 「GSO 오티움 콘서트 Ⅳ ‘알함브라 궁전의 추억’」 2021-07-08 11:00 광주문화 예술회관 소극장\n지휘 최정우 / 참여·협연 표기 Gtr. 박규희 / 곡목 · G. Rossini, “The Barber of Seville” Overture · J. Rodrigo, “Concierto de Aranjuez” (for Guitar and Orchestra) · G. Bizet, “Aragonaise” and “Intermezzo” from “Carmen” Suite No.1 · N. Rimsky-Korsakov, “Capriccio es- pagnol,” op.34\n인쇄 목록 전사. 실제 출연·동일인 미확정."
+        }
+      }
+    },
+    {
+      "id": "cite-003",
+      "evidence": {
+        "documentation_note": {
+          "kind": "literal",
+          "value": "『전남광주통합특별시립교향악단 50년사』(2026) PDF 113쪽, 기획 161번 (표 3행) 「GSO 오티움 콘서트 Ⅳ ‘알함브라 궁전의 추억’」 2021-07-08 19:30 광주문화 예술회관 소극장\n지휘 최정우 / 참여·협연 표기 Gtr. 박규희 / 곡목 · G. Rossini, “The Barber of Seville” Overture · J. Rodrigo, “Concierto de Aranjuez” (for Guitar and Orchestra) · G. Bizet, “Aragonaise” and “Intermezzo” from “Carmen” Suite No.1 · N. Rimsky-Korsakov, “Capriccio es- pagnol,” op.34\n인쇄 목록 전사. 실제 출연·동일인 미확정."
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "id": "gso-csv-7841",
+      "date": "2021-07-08",
+      "title": "광주시향 알함브라 궁전의 추억",
+      "genre": "music",
+      "ensemble_ids": [
+        "gso"
+      ],
+      "work_ids": [],
+      "venue": "광주문화예술회관 소극장",
+      "venue_ids": [
+        "gwangju-arts-center-small"
+      ],
+      "conductor": "최정우",
+      "soloists": null,
+      "performance_status": "historical_schedule_unverified",
+      "citation_id": "cite-002",
+      "production_id": "gso-csv-7841",
+      "session_number": 1,
+      "time": "11:00",
+      "program": [
+        "G. Rossini, “The Barber of Seville” Overture",
+        "J. Rodrigo, “Concierto de Aranjuez” (for Guitar and Orchestra)",
+        "G. Bizet, “Aragonaise” and “Intermezzo” from “Carmen” Suite No.1",
+        "N. Rimsky-Korsakov, “Capriccio espagnol,” op.34"
+      ],
+      "gso50": {
+        "category": "기획",
+        "sequence": "160",
+        "title": "GSO 오티움 콘서트 Ⅳ\n‘알함브라 궁전의 추억’",
+        "date_raw": "2021. 7. 8.",
+        "time_raw": "11:00",
+        "venue": "광주문화\n예술회관\n소극장",
+        "conductor_raw": "최정우",
+        "performers_raw": "Gtr. 박규희",
+        "program_raw": "· G. Rossini, “The Barber of Seville”\nOverture\n· J. Rodrigo, “Concierto de Aranjuez” (for\nGuitar and Orchestra)\n· G. Bizet, “Aragonaise” and “Intermezzo”\nfrom “Carmen” Suite No.1\n· N. Rimsky-Korsakov, “Capriccio es-\npagnol,” op.34",
+        "page": 113,
+        "row": 2,
+        "date": "2021-07-08",
+        "source_id": "gso50-기획-160"
+      }
+    },
+    {
+      "id": "gso-csv-7841-s2",
+      "date": "2021-07-08",
+      "title": "GSO 오티움 콘서트 Ⅳ ‘알함브라 궁전의 추억’",
+      "genre": "music",
+      "production_id": "gso-csv-7841",
+      "session_number": 2,
+      "ensemble_ids": [
+        "gso"
+      ],
+      "work_ids": [],
+      "venue_ids": [
+        "gwangju-arts-center-small"
+      ],
+      "conductor": "최정우",
+      "soloists": null,
+      "performance_status": "historical_schedule_unverified",
+      "time": "19:30",
+      "venue": "광주문화예술회관 소극장",
+      "program": [
+        "G. Rossini, “The Barber of Seville” Overture",
+        "J. Rodrigo, “Concierto de Aranjuez” (for Guitar and Orchestra)",
+        "G. Bizet, “Aragonaise” and “Intermezzo” from “Carmen” Suite No.1",
+        "N. Rimsky-Korsakov, “Capriccio espagnol,” op.34"
+      ],
+      "gso50": {
+        "category": "기획",
+        "sequence": "161",
+        "title": "GSO 오티움 콘서트 Ⅳ\n‘알함브라 궁전의 추억’",
+        "date_raw": "2021. 7. 8.",
+        "time_raw": "19:30",
+        "venue": "광주문화\n예술회관\n소극장",
+        "conductor_raw": "최정우",
+        "performers_raw": "Gtr. 박규희",
+        "program_raw": "· G. Rossini, “The Barber of Seville”\nOverture\n· J. Rodrigo, “Concierto de Aranjuez” (for\nGuitar and Orchestra)\n· G. Bizet, “Aragonaise” and “Intermezzo”\nfrom “Carmen” Suite No.1\n· N. Rimsky-Korsakov, “Capriccio es-\npagnol,” op.34",
+        "page": 113,
+        "row": 3,
+        "date": "2021-07-08",
+        "source_id": "gso50-기획-161"
+      },
+      "citation_id": "cite-003"
+    }
+  ]
+}

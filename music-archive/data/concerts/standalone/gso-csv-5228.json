@@ -35,6 +35,23 @@
           "value": "공공데이터 CSV 헤더 제외 0기준 행 5228. 주최 또는 제목으로 광주시향 관련 공연 식별. 제목의 단체명·공백 일부 정리; 곡목 전체, 시각, 출연진, 실제 개최 미확인. 1일 일정 앵커.\n\nMuse 보충 F02-048 · 해당 회차 지휘자 · 아드리안 뮐러 · 공연 안내: \"제259회 정기연주회 '베토벤 교향곡의 밤'…2010년 11월 26…지휘: Adrian Muller\" [src-002000]"
         }
       }
+    },
+    {
+      "id": "cite-003",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000210"
+        },
+        "venue_source": {
+          "kind": "url",
+          "source_id": "src-000210"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "공공데이터 CSV 헤더 제외 0기준 행 5228. 주최 또는 제목으로 광주시향 관련 공연 식별. 제목의 단체명·공백 일부 정리; 곡목 전체, 시각, 출연진, 실제 개최 미확인. 1일 일정 앵커.\n\nMuse 보충 F02-048 · 해당 회차 지휘자 · 아드리안 뮐러 · 공연 안내: \"제259회 정기연주회 '베토벤 교향곡의 밤'…2010년 11월 26…지휘: Adrian Muller\" [src-002000]\n『전남광주통합특별시립교향악단 50년사』(2026) PDF 69쪽, 정기 260번 (표 2행) 「259회 정기연주회」 2010-11-26 19:30 광주문화예술회관 대극장\n지휘 Adrian Muller / 참여·협연 표기 - / 곡목 · L.v. Beethoven, Sympho- ny No.3 in E♭ major op.55 (“Eroica”) · L.v. Beethoven, Symphony No.4 in B♭ major op.60\n인쇄 목록 전사. 실제 출연·동일인 미확정."
+        }
+      }
     }
   ],
   "concerts": [
@@ -54,9 +71,29 @@
       "conductor": "아드리안 뮐러",
       "soloists": null,
       "performance_status": "historical_schedule_unverified",
-      "citation_id": "cite-002",
+      "citation_id": "cite-003",
       "series": "정기연주회",
-      "series_number": "제259회"
+      "series_number": "제259회",
+      "time": "19:30",
+      "program": [
+        "L.v. Beethoven, Symphony No.3 in E♭ major op.55 (“Eroica”)",
+        "L.v. Beethoven, Symphony No.4 in B♭ major op.60"
+      ],
+      "gso50": {
+        "category": "정기",
+        "sequence": "260",
+        "title": "259회 정기연주회",
+        "date_raw": "2010. 11. 26.",
+        "time_raw": "19:30",
+        "venue": "광주문화예술회관\n대극장",
+        "conductor_raw": "Adrian\nMuller",
+        "performers_raw": "-",
+        "program_raw": "· L.v. Beethoven, Sympho-\nny No.3 in E♭ major op.55\n(“Eroica”)\n· L.v. Beethoven, Symphony\nNo.4 in B♭ major op.60",
+        "page": 69,
+        "row": 2,
+        "date": "2010-11-26",
+        "source_id": "gso50-정기-260"
+      }
     }
   ]
 }

@@ -22,6 +22,27 @@
           "source_id": "src-000219"
         }
       }
+    },
+    {
+      "id": "cite-002",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000210"
+        },
+        "venue_source": {
+          "kind": "url",
+          "source_id": "src-000210"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "공공데이터 CSV 헤더 제외 0기준 행 3780. 주최 또는 제목으로 광주시향 관련 공연 식별. 제목의 단체명·공백 일부 정리; 곡목 전체, 시각, 출연진, 실제 개최 미확인. 1일 일정 앵커. 문예연감 CSV 연번 60130 대조. 지휘·협연 및 부분 곡목은 연감 기재, 실제 출연 미확인. 크리스마스 페스티벌, 화이트 크리스마스, 거룩한 성 등.\n『전남광주통합특별시립교향악단 50년사』(2026) PDF 64쪽, 정기 224번 (표 1행) 「223회 정기연주회」 2005-12-22 19:00 광주문화예술회관 대극장\n지휘 임흥규 / 참여·협연 표기 Sop. 김선희 Nar. 이어진 무용. 광주시립무용단 / 곡목 · L. Anderson, A Christmas Festival (Medley of Christmas Carols) · Traditional English Carol “Cov- entry Carol” (Arr. W. Ryden) · Traditional Welsh Carol “Deck the Halls” (Arr. W. Ryden) · White Christmas (Arr. 임흥규) The Holy City (Arr. 김현옥) · O Holy Night (Arr. 김현옥) · Traditional Christmas Songs “A Merry Christmas” (Arr. W. Ryden) · La Pam Pam Pa (Arr. 임흥규) · Traditional English Carol “The First Noël” (Arr. T. Kennedy) · Traditional Carol “Good King Wenceslas” (Arr. T. Kennedy) · P.I. Tchaikovsky, “The Nut- cracker” Ballet, op.71 · C. McAlister, A Christmas Pastoral · A Christmas Party (Arr. 임흥규)\n인쇄 목록 전사. 실제 출연·동일인 미확정."
+        },
+        "ensemble_source": {
+          "kind": "url",
+          "source_id": "src-000219"
+        }
+      }
     }
   ],
   "concerts": [
@@ -47,9 +68,39 @@
         }
       ],
       "performance_status": "historical_schedule_unverified",
-      "citation_id": "cite-001",
+      "citation_id": "cite-002",
       "series": "정기연주회",
-      "series_number": "제223회"
+      "series_number": "제223회",
+      "time": "19:00",
+      "program": [
+        "L. Anderson, A Christmas Festival (Medley of Christmas Carols)",
+        "Traditional English Carol “Coventry Carol” (Arr. W. Ryden)",
+        "Traditional Welsh Carol “Deck the Halls” (Arr. W. Ryden)",
+        "White Christmas (Arr. 임흥규) The Holy City (Arr. 김현옥)",
+        "O Holy Night (Arr. 김현옥)",
+        "Traditional Christmas Songs “A Merry Christmas” (Arr. W. Ryden)",
+        "La Pam Pam Pa (Arr. 임흥규)",
+        "Traditional English Carol “The First Noël” (Arr. T. Kennedy)",
+        "Traditional Carol “Good King Wenceslas” (Arr. T. Kennedy)",
+        "P.I. Tchaikovsky, “The Nutcracker” Ballet, op.71",
+        "C. McAlister, A Christmas Pastoral",
+        "A Christmas Party (Arr. 임흥규)"
+      ],
+      "gso50": {
+        "category": "정기",
+        "sequence": "224",
+        "title": "223회 정기연주회",
+        "date_raw": "2005. 12. 22.",
+        "time_raw": "19:00",
+        "venue": "광주문화예술회관\n대극장",
+        "conductor_raw": "임흥규",
+        "performers_raw": "Sop. 김선희\nNar. 이어진\n무용.\n광주시립무용단",
+        "program_raw": "· L. Anderson, A Christmas\nFestival (Medley of Christmas\nCarols)\n· Traditional English Carol “Cov-\nentry Carol” (Arr. W. Ryden)\n· Traditional Welsh Carol “Deck\nthe Halls” (Arr. W. Ryden)\n· White Christmas (Arr. 임흥규)\nThe Holy City (Arr. 김현옥)\n· O Holy Night (Arr. 김현옥)\n· Traditional Christmas Songs\n“A Merry Christmas” (Arr. W.\nRyden)\n· La Pam Pam Pa (Arr. 임흥규)\n· Traditional English Carol “The\nFirst Noël” (Arr. T. Kennedy)\n· Traditional Carol “Good King\nWenceslas” (Arr. T. Kennedy)\n· P.I. Tchaikovsky, “The Nut-\ncracker” Ballet, op.71\n· C. McAlister, A Christmas\nPastoral\n· A Christmas Party (Arr. 임흥규)",
+        "page": 64,
+        "row": 1,
+        "date": "2005-12-22",
+        "source_id": "gso50-정기-224"
+      }
     }
   ]
 }

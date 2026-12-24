@@ -14,6 +14,19 @@
           "value": "Muse 제공 ZIP의 GAC 웹진 추출 기록. 독립 원문 재열람 아님. 날짜별 예정일 앵커, 전체 회차수·개별 개최 및 실제 출연 미확인. "
         }
       }
+    },
+    {
+      "id": "cite-002",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000728"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "Muse 제공 ZIP의 GAC 웹진 추출 기록. 독립 원문 재열람 아님. 날짜별 예정일 앵커, 전체 회차수·개별 개최 및 실제 출연 미확인. \n『전남광주통합특별시립교향악단 50년사』(2026) PDF 86쪽, 정기 406번 (표 3행) 「401회 정기연주회 ‘2025 송년음악회; Winter Rhapsody’」 2025-12-12 19:30 전남대학교 민주마루\n지휘 정한결 / 참여·협연 표기 Pf. Ilya Rashkovskiy / 곡목 · S. Rachmaninoff, Piano Con- certo No.2 in C minor op.18 · A. Scriabin, Symphony No.2 in C minor op.29\n인쇄 목록 전사. 실제 출연·동일인 미확정."
+        }
+      }
     }
   ],
   "concerts": [
@@ -34,7 +47,29 @@
       "id": "2025-12-gacf6ec77-1",
       "production_id": "2025-12-gacf6ec77",
       "session_number": 1,
-      "citation_id": "cite-001"
+      "citation_id": "cite-002",
+      "series_number": "제401회",
+      "time": "19:30",
+      "conductor": "정한결",
+      "program": [
+        "S. Rachmaninoff, Piano Concerto No.2 in C minor op.18",
+        "A. Scriabin, Symphony No.2 in C minor op.29"
+      ],
+      "gso50": {
+        "category": "정기",
+        "sequence": "406",
+        "title": "401회 정기연주회\n‘2025 송년음악회;\nWinter Rhapsody’",
+        "date_raw": "2025. 12. 12.",
+        "time_raw": "19:30",
+        "venue": "전남대학교\n민주마루",
+        "conductor_raw": "정한결",
+        "performers_raw": "Pf. Ilya\nRashkovskiy",
+        "program_raw": "· S. Rachmaninoff, Piano Con-\ncerto No.2 in C minor op.18\n· A. Scriabin, Symphony No.2\nin C minor op.29",
+        "page": 86,
+        "row": 3,
+        "date": "2025-12-12",
+        "source_id": "gso50-정기-406"
+      }
     }
   ]
 }

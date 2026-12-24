@@ -22,6 +22,27 @@
           "source_id": "src-000219"
         }
       }
+    },
+    {
+      "id": "cite-002",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000210"
+        },
+        "venue_source": {
+          "kind": "url",
+          "source_id": "src-000210"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "공공데이터 CSV 헤더 제외 0기준 행 3658. 주최 또는 제목으로 광주시향 관련 공연 식별. 제목의 단체명·공백 일부 정리; 곡목 전체, 시각, 출연진, 실제 개최 미확인. 1일 일정 앵커. 문예연감 CSV 연번 59375 대조. 지휘·협연 및 부분 곡목은 연감 기재, 실제 출연 미확인. 드보르자크 교향곡 9번 신세계로부터.\n『전남광주통합특별시립교향악단 50년사』(2026) PDF 63쪽, 정기 221번 (표 7행) 「220회 정기연주회」 2005-09-23 19:30 광주문화예술회관 대극장\n지휘 이종헌 / 참여·협연 표기 Hn. 엄재두 / 곡목 · R. Wagner, Overture “Tann- häuser” (WWV 70) · R. Strauss, Horn Concerto No.1 in E♭ major op.11 · A. Dvořák, Symphony No.9 in E minor op.95 “From the New World”\n인쇄 목록 전사. 실제 출연·동일인 미확정."
+        },
+        "ensemble_source": {
+          "kind": "url",
+          "source_id": "src-000219"
+        }
+      }
     }
   ],
   "concerts": [
@@ -38,11 +59,39 @@
       "venue_ids": [
         "gwangju-arts-center-grand"
       ],
-      "conductor": null,
-      "soloists": null,
+      "conductor": "이종헌",
+      "soloists": [
+        {
+          "name": "엄재두",
+          "role": "Hn.",
+          "status": "unverified"
+        }
+      ],
       "performance_status": "historical_schedule_unverified",
-      "citation_id": "cite-001",
-      "series": "정기연주회"
+      "citation_id": "cite-002",
+      "series": "정기연주회",
+      "series_number": "제220회",
+      "time": "19:30",
+      "program": [
+        "R. Wagner, Overture “Tannhäuser” (WWV 70)",
+        "R. Strauss, Horn Concerto No.1 in E♭ major op.11",
+        "A. Dvořák, Symphony No.9 in E minor op.95 “From the New World”"
+      ],
+      "gso50": {
+        "category": "정기",
+        "sequence": "221",
+        "title": "220회 정기연주회",
+        "date_raw": "2005. 9. 23.",
+        "time_raw": "19:30",
+        "venue": "광주문화예술회관\n대극장",
+        "conductor_raw": "이종헌",
+        "performers_raw": "Hn. 엄재두",
+        "program_raw": "· R. Wagner, Overture “Tann-\nhäuser” (WWV 70)\n· R. Strauss, Horn Concerto\nNo.1 in E♭ major op.11\n· A. Dvořák, Symphony No.9 in\nE minor op.95 “From the New\nWorld”",
+        "page": 63,
+        "row": 7,
+        "date": "2005-09-23",
+        "source_id": "gso50-정기-221"
+      }
     }
   ]
 }

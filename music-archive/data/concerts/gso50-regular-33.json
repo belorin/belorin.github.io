@@ -1,0 +1,65 @@
+{
+  "id": "gso50-regular-33",
+  "kind": "production",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "documentation_note": {
+          "kind": "literal",
+          "value": "『전남광주통합특별시립교향악단 50년사』(2026) PDF 40쪽, 정기 33번 (표 9행) 「33회 정기연주회」 1982-06-08 19:30 광주시민회관\n지휘 이남수 / 참여·협연 표기 Vn. 김민 / 곡목 · P.I. Tchaikovsky, Symphony No.5 in E minor op.64 · S. Rachmaninoff, Vocalise, op.34, No.14 · W.A. Mozart, Violin Con- certo No.5 in A major K.219 “Turkish”\n인쇄 목록 전사. 실제 출연·동일인 미확정."
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "id": "gso50-regular-33-s1",
+      "date": "1982-06-08",
+      "title": "33회 정기연주회",
+      "genre": "music",
+      "production_id": "gso50-regular-33",
+      "session_number": 1,
+      "ensemble_ids": [
+        "gso"
+      ],
+      "work_ids": [],
+      "venue_ids": [
+        "gwangju-civic-hall"
+      ],
+      "conductor": "이남수",
+      "soloists": [
+        {
+          "name": "김민",
+          "role": "Vn.",
+          "status": "unverified"
+        }
+      ],
+      "performance_status": "historical_schedule_unverified",
+      "series_number": "제33회",
+      "time": "19:30",
+      "venue": "광주시민회관",
+      "program": [
+        "P.I. Tchaikovsky, Symphony No.5 in E minor op.64",
+        "S. Rachmaninoff, Vocalise, op.34, No.14",
+        "W.A. Mozart, Violin Concerto No.5 in A major K.219 “Turkish”"
+      ],
+      "gso50": {
+        "category": "정기",
+        "sequence": "33",
+        "title": "33회 정기연주회",
+        "date_raw": "1982. 6. 8.",
+        "time_raw": "19:30",
+        "venue": "광주시민회관",
+        "conductor_raw": "이남수",
+        "performers_raw": "Vn. 김민",
+        "program_raw": "· P.I. Tchaikovsky, Symphony\nNo.5 in E minor op.64\n· S. Rachmaninoff, Vocalise,\nop.34, No.14\n· W.A. Mozart, Violin Con-\ncerto No.5 in A major K.219\n“Turkish”",
+        "page": 40,
+        "row": 9,
+        "date": "1982-06-08",
+        "source_id": "gso50-정기-33"
+      },
+      "citation_id": "cite-001"
+    }
+  ]
+}

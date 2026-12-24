@@ -18,6 +18,23 @@
           "value": "공공데이터 CSV 헤더 제외 0기준 행 4552. 주최 또는 제목으로 광주시향 관련 공연 식별. 제목의 단체명·공백 일부 정리; 곡목 전체, 시각, 출연진, 실제 개최 미확인. 1일 일정 앵커."
         }
       }
+    },
+    {
+      "id": "cite-002",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000210"
+        },
+        "venue_source": {
+          "kind": "url",
+          "source_id": "src-000210"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "공공데이터 CSV 헤더 제외 0기준 행 4552. 주최 또는 제목으로 광주시향 관련 공연 식별. 제목의 단체명·공백 일부 정리; 곡목 전체, 시각, 출연진, 실제 개최 미확인. 1일 일정 앵커.\n『전남광주통합특별시립교향악단 50년사』(2026) PDF 66쪽, 정기 245번 (표 8행) 「244회 정기연주회」 2008-10-17 19:30 광주문화예술회관 대극장\n지휘 최승한 / 참여·협연 표기 Vn. 김의명 / 곡목 · C.M. Weber, Overture to Opera “Oberon, J.306” · M. Bruch, Scottish Fantasy, op.46 · C. Franck, Symphony in D minor FWV 48\n인쇄 목록 전사. 실제 출연·동일인 미확정."
+        }
+      }
     }
   ],
   "concerts": [
@@ -34,12 +51,39 @@
       "venue_ids": [
         "gwangju-arts-center-grand"
       ],
-      "conductor": null,
-      "soloists": null,
+      "conductor": "최승한",
+      "soloists": [
+        {
+          "name": "김의명",
+          "role": "Vn.",
+          "status": "unverified"
+        }
+      ],
       "performance_status": "historical_schedule_unverified",
-      "citation_id": "cite-001",
+      "citation_id": "cite-002",
       "series": "정기연주회",
-      "series_number": "제244회"
+      "series_number": "제244회",
+      "time": "19:30",
+      "program": [
+        "C.M. Weber, Overture to Opera “Oberon, J.306”",
+        "M. Bruch, Scottish Fantasy, op.46",
+        "C. Franck, Symphony in D minor FWV 48"
+      ],
+      "gso50": {
+        "category": "정기",
+        "sequence": "245",
+        "title": "244회 정기연주회",
+        "date_raw": "2008. 10. 17.",
+        "time_raw": "19:30",
+        "venue": "광주문화예술회관\n대극장",
+        "conductor_raw": "최승한",
+        "performers_raw": "Vn. 김의명",
+        "program_raw": "· C.M. Weber, Overture to\nOpera “Oberon, J.306”\n· M. Bruch, Scottish Fantasy,\nop.46\n· C. Franck, Symphony in D\nminor FWV 48",
+        "page": 66,
+        "row": 8,
+        "date": "2008-10-17",
+        "source_id": "gso50-정기-245"
+      }
     }
   ]
 }

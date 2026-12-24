@@ -1,0 +1,65 @@
+{
+  "id": "gso50-regular-300",
+  "kind": "production",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "documentation_note": {
+          "kind": "literal",
+          "value": "『전남광주통합특별시립교향악단 50년사』(2026) PDF 74쪽, 정기 300번 (표 3행) 「300회 정기연주회 ‘헌정’」 2015-03-20 19:30 광주문화예술회관 대극장\n지휘 Donald Schleicher / 참여·협연 표기 Pf. 김다솔 / 곡목 · G. Verdi, Overture to Opera “Nabucco” · F. Chopin, Piano Concerto No.1 in E minor op.11 · P.I. Tchaikovsky, Symphony No.4 in F minor op.36\n인쇄 목록 전사. 실제 출연·동일인 미확정."
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "id": "gso50-regular-300-s1",
+      "date": "2015-03-20",
+      "title": "300회 정기연주회 ‘헌정’",
+      "genre": "music",
+      "production_id": "gso50-regular-300",
+      "session_number": 1,
+      "ensemble_ids": [
+        "gso"
+      ],
+      "work_ids": [],
+      "venue_ids": [
+        "gwangju-arts-center-grand"
+      ],
+      "conductor": "Donald Schleicher",
+      "soloists": [
+        {
+          "name": "김다솔",
+          "role": "Pf.",
+          "status": "unverified"
+        }
+      ],
+      "performance_status": "historical_schedule_unverified",
+      "series_number": "제300회",
+      "time": "19:30",
+      "venue": "광주문화예술회관 대극장",
+      "program": [
+        "G. Verdi, Overture to Opera “Nabucco”",
+        "F. Chopin, Piano Concerto No.1 in E minor op.11",
+        "P.I. Tchaikovsky, Symphony No.4 in F minor op.36"
+      ],
+      "gso50": {
+        "category": "정기",
+        "sequence": "300",
+        "title": "300회 정기연주회 ‘헌정’",
+        "date_raw": "2015. 3. 20.",
+        "time_raw": "19:30",
+        "venue": "광주문화예술회관\n대극장",
+        "conductor_raw": "Donald\nSchleicher",
+        "performers_raw": "Pf. 김다솔",
+        "program_raw": "· G. Verdi, Overture to Opera\n“Nabucco”\n· F. Chopin, Piano Concerto\nNo.1 in E minor op.11\n· P.I. Tchaikovsky, Symphony\nNo.4 in F minor op.36",
+        "page": 74,
+        "row": 3,
+        "date": "2015-03-20",
+        "source_id": "gso50-정기-300"
+      },
+      "citation_id": "cite-001"
+    }
+  ]
+}

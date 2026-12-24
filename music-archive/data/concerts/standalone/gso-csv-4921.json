@@ -35,6 +35,23 @@
           "value": "공공데이터 CSV 헤더 제외 0기준 행 4921. 주최 또는 제목으로 광주시향 관련 공연 식별. 제목의 단체명·공백 일부 정리; 곡목 전체, 시각, 출연진, 실제 개최 미확인. 1일 일정 앵커.\n\nMuse 보충 F02-052 · 해당 회차 지휘자 · 클라우스 아르프 · 본문: \"광주시향의 251회 정기연주회…클라우스 아르프가 지휘자로 나선다…베를리오즈의 '환상교향곡'\" [src-002002]"
         }
       }
+    },
+    {
+      "id": "cite-003",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000210"
+        },
+        "venue_source": {
+          "kind": "url",
+          "source_id": "src-000210"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "공공데이터 CSV 헤더 제외 0기준 행 4921. 주최 또는 제목으로 광주시향 관련 공연 식별. 제목의 단체명·공백 일부 정리; 곡목 전체, 시각, 출연진, 실제 개최 미확인. 1일 일정 앵커.\n\nMuse 보충 F02-052 · 해당 회차 지휘자 · 클라우스 아르프 · 본문: \"광주시향의 251회 정기연주회…클라우스 아르프가 지휘자로 나선다…베를리오즈의 '환상교향곡'\" [src-002002]\n『전남광주통합특별시립교향악단 50년사』(2026) PDF 67쪽, 정기 252번 (표 7행) 「251회 정기연주회」 2009-11-27 19:30 광주문화예술회관 대극장\n지휘 Klaus Arp / 참여·협연 표기 Pf. 김영호 / 곡목 · C. Saint-Saëns, Piano Con- certo No.2 in G minor op.22 · H. Berlioz, Symphonie Fan- tastique, op.14\n인쇄 목록 전사. 실제 출연·동일인 미확정."
+        }
+      }
     }
   ],
   "concerts": [
@@ -52,11 +69,37 @@
         "gwangju-arts-center-grand"
       ],
       "conductor": "클라우스 아르프",
-      "soloists": null,
+      "soloists": [
+        {
+          "name": "김영호",
+          "role": "Pf.",
+          "status": "unverified"
+        }
+      ],
       "performance_status": "historical_schedule_unverified",
-      "citation_id": "cite-002",
+      "citation_id": "cite-003",
       "series": "정기연주회",
-      "series_number": "제251회"
+      "series_number": "제251회",
+      "time": "19:30",
+      "program": [
+        "C. Saint-Saëns, Piano Concerto No.2 in G minor op.22",
+        "H. Berlioz, Symphonie Fantastique, op.14"
+      ],
+      "gso50": {
+        "category": "정기",
+        "sequence": "252",
+        "title": "251회 정기연주회",
+        "date_raw": "2009. 11. 27.",
+        "time_raw": "19:30",
+        "venue": "광주문화예술회관\n대극장",
+        "conductor_raw": "Klaus Arp",
+        "performers_raw": "Pf. 김영호",
+        "program_raw": "· C. Saint-Saëns, Piano Con-\ncerto No.2 in G minor op.22\n· H. Berlioz, Symphonie Fan-\ntastique, op.14",
+        "page": 67,
+        "row": 7,
+        "date": "2009-11-27",
+        "source_id": "gso50-정기-252"
+      }
     }
   ]
 }

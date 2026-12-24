@@ -18,6 +18,23 @@
           "value": "공공데이터 CSV 헤더 제외 0기준 행 2264. 주최 또는 제목으로 광주시향 관련 공연 식별. 제목의 단체명·공백 일부 정리; 곡목 전체, 시각, 출연진, 실제 개최 미확인. 1일 일정 앵커."
         }
       }
+    },
+    {
+      "id": "cite-002",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000210"
+        },
+        "venue_source": {
+          "kind": "url",
+          "source_id": "src-000210"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "공공데이터 CSV 헤더 제외 0기준 행 2264. 주최 또는 제목으로 광주시향 관련 공연 식별. 제목의 단체명·공백 일부 정리; 곡목 전체, 시각, 출연진, 실제 개최 미확인. 1일 일정 앵커.\n『전남광주통합특별시립교향악단 50년사』(2026) PDF 95쪽, 기획 56번 (표 4행) 「6회 팝스콘서트」 2001-07-13 19:30 광주문화 예술회관 대극장\n지휘 임흥규 / 참여·협연 표기 가수. 박효신 / 곡목 · S. Schwartz, The Prince of Egypt (Arr. C. Sayre) · J. Barry, Dances with Wolves (Arr. S. L. Rosenhaus) · 신동민, 가요 메들리 · 박효신, 먼곳에서, 해줄 수 없는 일 · Various Composers Broadway Tonight! (Arr. B. Chase) · 한국가곡모음 (Arr. 박영란) · J. Horner, Titanic (Arr. J. Moss)\n인쇄 목록 전사. 실제 출연·동일인 미확정."
+        }
+      }
     }
   ],
   "concerts": [
@@ -34,11 +51,36 @@
       "venue_ids": [
         "gwangju-arts-center-grand"
       ],
-      "conductor": null,
+      "conductor": "임흥규",
       "soloists": null,
       "performance_status": "historical_schedule_unverified",
-      "citation_id": "cite-001",
-      "series": "팝스콘서트"
+      "citation_id": "cite-002",
+      "series": "팝스콘서트",
+      "time": "19:30",
+      "program": [
+        "S. Schwartz, The Prince of Egypt (Arr. C. Sayre)",
+        "J. Barry, Dances with Wolves (Arr. S. L. Rosenhaus)",
+        "신동민, 가요 메들리",
+        "박효신, 먼곳에서, 해줄 수 없는 일",
+        "Various Composers Broadway Tonight! (Arr. B. Chase)",
+        "한국가곡모음 (Arr. 박영란)",
+        "J. Horner, Titanic (Arr. J. Moss)"
+      ],
+      "gso50": {
+        "category": "기획",
+        "sequence": "56",
+        "title": "6회 팝스콘서트",
+        "date_raw": "2001. 7. 13.",
+        "time_raw": "19:30",
+        "venue": "광주문화\n예술회관\n대극장",
+        "conductor_raw": "임흥규",
+        "performers_raw": "가수. 박효신",
+        "program_raw": "· S. Schwartz, The Prince of Egypt\n(Arr. C. Sayre)\n· J. Barry, Dances with Wolves\n(Arr. S. L. Rosenhaus)\n· 신동민, 가요 메들리\n· 박효신, 먼곳에서, 해줄 수 없는 일\n· Various Composers Broadway Tonight!\n(Arr. B. Chase)\n· 한국가곡모음 (Arr. 박영란)\n· J. Horner, Titanic (Arr. J. Moss)",
+        "page": 95,
+        "row": 4,
+        "date": "2001-07-13",
+        "source_id": "gso50-기획-56"
+      }
     }
   ]
 }

@@ -22,6 +22,27 @@
           "source_id": "src-000219"
         }
       }
+    },
+    {
+      "id": "cite-002",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000210"
+        },
+        "venue_source": {
+          "kind": "url",
+          "source_id": "src-000210"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "공공데이터 CSV 헤더 제외 0기준 행 3715. 주최 또는 제목으로 광주시향 관련 공연 식별. 제목의 단체명·공백 일부 정리; 곡목 전체, 시각, 출연진, 실제 개최 미확인. 1일 일정 앵커. 문예연감 CSV 연번 59710,59711 대조. 지휘·협연 및 부분 곡목은 연감 기재, 실제 출연 미확인. 동일 공연 연감 두 행 통합.\n『전남광주통합특별시립교향악단 50년사』(2026) PDF 99쪽, 기획 76번 (표 3행) 「청소년 협주곡 연주회 (중등부)」 2005-11-03 19:30 광주문화 예술회관 대극장\n지휘 임흥규 / 참여·협연 표기 Ob. 박해강 Cl. 장호영 Tb. 장영원 Pf. 이민선, 김가혜 Vn. 박강현 Vc. 박찬미 / 곡목 · E. Eichner, Oboe Concerto in C major · F. Krommer, Clarinet Concerto No.2 in E♭ major op.36 · E. Sachse, Concertino for Trombone in B♭ major · L.v. Beethoven, Piano Concerto No.1 in C major op.15 and 3 other works · C. Saint-Saëns, Piano Concerto No.2 in G minor op.22 · H. Wieniawski, Violin Concerto No.2 in D minor op.22 · C. Saint-Saëns, Cello Concerto No.1 in A minor op.33\n인쇄 목록 전사. 실제 출연·동일인 미확정."
+        },
+        "ensemble_source": {
+          "kind": "url",
+          "source_id": "src-000219"
+        }
+      }
     }
   ],
   "concerts": [
@@ -77,8 +98,33 @@
         }
       ],
       "performance_status": "historical_schedule_unverified",
-      "citation_id": "cite-001",
-      "series": "청소년·협주곡"
+      "citation_id": "cite-002",
+      "series": "청소년·협주곡",
+      "time": "19:30",
+      "program": [
+        "E. Eichner, Oboe Concerto in C major",
+        "F. Krommer, Clarinet Concerto No.2 in E♭ major op.36",
+        "E. Sachse, Concertino for Trombone in B♭ major",
+        "L.v. Beethoven, Piano Concerto No.1 in C major op.15 and 3 other works",
+        "C. Saint-Saëns, Piano Concerto No.2 in G minor op.22",
+        "H. Wieniawski, Violin Concerto No.2 in D minor op.22",
+        "C. Saint-Saëns, Cello Concerto No.1 in A minor op.33"
+      ],
+      "gso50": {
+        "category": "기획",
+        "sequence": "76",
+        "title": "청소년 협주곡 연주회\n(중등부)",
+        "date_raw": "2005. 11. 3.",
+        "time_raw": "19:30",
+        "venue": "광주문화\n예술회관\n대극장",
+        "conductor_raw": "임흥규",
+        "performers_raw": "Ob. 박해강\nCl. 장호영\nTb. 장영원\nPf. 이민선, 김가혜\nVn. 박강현\nVc. 박찬미",
+        "program_raw": "· E. Eichner, Oboe Concerto in C major\n· F. Krommer, Clarinet Concerto No.2 in\nE♭ major op.36\n· E. Sachse, Concertino for Trombone in\nB♭ major\n· L.v. Beethoven, Piano Concerto No.1 in\nC major op.15 and 3 other works\n· C. Saint-Saëns, Piano Concerto No.2 in\nG minor op.22\n· H. Wieniawski, Violin Concerto No.2 in\nD minor op.22\n· C. Saint-Saëns, Cello Concerto No.1 in\nA minor op.33",
+        "page": 99,
+        "row": 3,
+        "date": "2005-11-03",
+        "source_id": "gso50-기획-76"
+      }
     }
   ]
 }

@@ -18,6 +18,23 @@
           "value": "공공데이터 CSV 헤더 제외 0기준 행 4315. 주최 또는 제목으로 광주시향 관련 공연 식별. 제목의 단체명·공백 일부 정리; 곡목 전체, 시각, 출연진, 실제 개최 미확인. 1일 일정 앵커."
         }
       }
+    },
+    {
+      "id": "cite-002",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000210"
+        },
+        "venue_source": {
+          "kind": "url",
+          "source_id": "src-000210"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "공공데이터 CSV 헤더 제외 0기준 행 4315. 주최 또는 제목으로 광주시향 관련 공연 식별. 제목의 단체명·공백 일부 정리; 곡목 전체, 시각, 출연진, 실제 개최 미확인. 1일 일정 앵커.\n『전남광주통합특별시립교향악단 50년사』(2026) PDF 65쪽, 정기 236번 (표 6행) 「235회 정기연주회 ‘드보르작 교향곡 제8번’」 2007-06-21 19:30 광주문화예술회관 대극장\n지휘 금노상 / 참여·협연 표기 Vc. 양성원 / 곡목 · A. Dvořák, Cello Concerto in B minor op.104 · A. Dvořák, Symphony No.8 in G major op.88\n인쇄 목록 전사. 실제 출연·동일인 미확정."
+        }
+      }
     }
   ],
   "concerts": [
@@ -34,12 +51,38 @@
       "venue_ids": [
         "gwangju-arts-center-grand"
       ],
-      "conductor": null,
-      "soloists": null,
+      "conductor": "금노상",
+      "soloists": [
+        {
+          "name": "양성원",
+          "role": "Vc.",
+          "status": "unverified"
+        }
+      ],
       "performance_status": "historical_schedule_unverified",
-      "citation_id": "cite-001",
+      "citation_id": "cite-002",
       "series": "정기연주회",
-      "series_number": "제235회"
+      "series_number": "제235회",
+      "time": "19:30",
+      "program": [
+        "A. Dvořák, Cello Concerto in B minor op.104",
+        "A. Dvořák, Symphony No.8 in G major op.88"
+      ],
+      "gso50": {
+        "category": "정기",
+        "sequence": "236",
+        "title": "235회 정기연주회\n‘드보르작 교향곡 제8번’",
+        "date_raw": "2007. 6. 21.",
+        "time_raw": "19:30",
+        "venue": "광주문화예술회관\n대극장",
+        "conductor_raw": "금노상",
+        "performers_raw": "Vc. 양성원",
+        "program_raw": "· A. Dvořák, Cello Concerto in\nB minor op.104\n· A. Dvořák, Symphony No.8 in\nG major op.88",
+        "page": 65,
+        "row": 6,
+        "date": "2007-06-21",
+        "source_id": "gso50-정기-236"
+      }
     }
   ]
 }

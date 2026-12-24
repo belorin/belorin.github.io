@@ -18,6 +18,23 @@
           "value": "공공데이터 CSV 헤더 제외 0기준 행 7132. 제목의 단체명·공백·인용부호 일부 정리. 전체 프로그램·시각·출연진·실제 개최 미확인. 1일 일정 앵커."
         }
       }
+    },
+    {
+      "id": "cite-002",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000210"
+        },
+        "venue_source": {
+          "kind": "url",
+          "source_id": "src-000210"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "공공데이터 CSV 헤더 제외 0기준 행 7132. 제목의 단체명·공백·인용부호 일부 정리. 전체 프로그램·시각·출연진·실제 개최 미확인. 1일 일정 앵커.\n『전남광주통합특별시립교향악단 50년사』(2026) PDF 78쪽, 정기 334번 (표 5행) 「334회 정기연주회 5·18 기념음악회 ‘님을 위한 행진곡’」 2018-05-18 19:30 광주문화예술회관 대극장\n지휘 김홍재 / 참여·협연 표기 Ob. Clemens Horeck / 곡목 · B. Smetana, “Vltava” (The Moldau) from Symphonic Poem Cycle “Má vlast” (My Fatherland) · W.A. Mozart, Oboe Concerto in C major K.314 (285d) · 황호준, 님을 위한 서곡 · 최성환, 아리랑 환상곡 · 김대성, 교성곡 민주\n인쇄 목록 전사. 실제 출연·동일인 미확정."
+        }
+      }
     }
   ],
   "concerts": [
@@ -34,11 +51,35 @@
       "venue_ids": [
         "gwangju-arts-center-grand"
       ],
-      "conductor": null,
+      "conductor": "김홍재",
       "soloists": null,
       "performance_status": "historical_schedule_unverified",
-      "citation_id": "cite-001",
-      "series": "정기연주회"
+      "citation_id": "cite-002",
+      "series": "정기연주회",
+      "series_number": "제334회",
+      "time": "19:30",
+      "program": [
+        "B. Smetana, “Vltava” (The Moldau) from Symphonic Poem Cycle “Má vlast” (My Fatherland)",
+        "W.A. Mozart, Oboe Concerto in C major K.314 (285d)",
+        "황호준, 님을 위한 서곡",
+        "최성환, 아리랑 환상곡",
+        "김대성, 교성곡 민주"
+      ],
+      "gso50": {
+        "category": "정기",
+        "sequence": "334",
+        "title": "334회 정기연주회\n5·18 기념음악회\n‘님을 위한 행진곡’",
+        "date_raw": "2018. 5. 18.",
+        "time_raw": "19:30",
+        "venue": "광주문화예술회관\n대극장",
+        "conductor_raw": "김홍재",
+        "performers_raw": "Ob. Clemens\nHoreck",
+        "program_raw": "· B. Smetana, “Vltava” (The\nMoldau) from Symphonic\nPoem Cycle “Má vlast” (My\nFatherland)\n· W.A. Mozart, Oboe Concerto\nin C major K.314 (285d)\n· 황호준, 님을 위한 서곡\n· 최성환, 아리랑 환상곡\n· 김대성, 교성곡 민주",
+        "page": 78,
+        "row": 5,
+        "date": "2018-05-18",
+        "source_id": "gso50-정기-334"
+      }
     }
   ]
 }

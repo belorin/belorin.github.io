@@ -35,6 +35,23 @@
           "value": "공공데이터 CSV 헤더 제외 0기준 행 4522. 주최 또는 제목으로 광주시향 관련 공연 식별. 제목의 단체명·공백 일부 정리; 곡목 전체, 시각, 출연진, 실제 개최 미확인. 1일 일정 앵커.\n\nMuse 보충 F02-060 · 해당 회차 지휘자 · 장윤정 · 본문: \"제243회 정기연주회 '브람스 교향곡 4번'…지휘에 장윤정씨가 나서며\" [src-002006]"
         }
       }
+    },
+    {
+      "id": "cite-003",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000210"
+        },
+        "venue_source": {
+          "kind": "url",
+          "source_id": "src-000210"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "공공데이터 CSV 헤더 제외 0기준 행 4522. 주최 또는 제목으로 광주시향 관련 공연 식별. 제목의 단체명·공백 일부 정리; 곡목 전체, 시각, 출연진, 실제 개최 미확인. 1일 일정 앵커.\n\nMuse 보충 F02-060 · 해당 회차 지휘자 · 장윤정 · 본문: \"제243회 정기연주회 '브람스 교향곡 4번'…지휘에 장윤정씨가 나서며\" [src-002006]\n『전남광주통합특별시립교향악단 50년사』(2026) PDF 66쪽, 정기 244번 (표 7행) 「243회 정기연주회」 2008-09-11 19:30 광주문화예술회관 대극장\n지휘자 표기 상충. 기존 장윤정 유지, 50년사 장윤성 별도 보존. 동일인 미판정.\n지휘 장윤성 / 참여·협연 표기 Pf. 김정원 / 곡목 · C.M. Weber, Overture to Op- era “Der Freischütz, op.77” · E. Grieg, Piano Concerto in A minor op.16 · J. Brahms, Symphony No.4 in E minor op.98\n인쇄 목록 전사. 실제 출연·동일인 미확정."
+        }
+      }
     }
   ],
   "concerts": [
@@ -52,11 +69,38 @@
         "gwangju-arts-center-grand"
       ],
       "conductor": "장윤정",
-      "soloists": null,
+      "soloists": [
+        {
+          "name": "김정원",
+          "role": "Pf.",
+          "status": "unverified"
+        }
+      ],
       "performance_status": "historical_schedule_unverified",
-      "citation_id": "cite-002",
+      "citation_id": "cite-003",
       "series": "정기연주회",
-      "series_number": "제243회"
+      "series_number": "제243회",
+      "time": "19:30",
+      "program": [
+        "C.M. Weber, Overture to Opera “Der Freischütz, op.77”",
+        "E. Grieg, Piano Concerto in A minor op.16",
+        "J. Brahms, Symphony No.4 in E minor op.98"
+      ],
+      "gso50": {
+        "category": "정기",
+        "sequence": "244",
+        "title": "243회 정기연주회",
+        "date_raw": "2008. 9. 11.",
+        "time_raw": "19:30",
+        "venue": "광주문화예술회관\n대극장",
+        "conductor_raw": "장윤성",
+        "performers_raw": "Pf. 김정원",
+        "program_raw": "· C.M. Weber, Overture to Op-\nera “Der Freischütz, op.77”\n· E. Grieg, Piano Concerto in A\nminor op.16\n· J. Brahms, Symphony No.4 in\nE minor op.98",
+        "page": 66,
+        "row": 7,
+        "date": "2008-09-11",
+        "source_id": "gso50-정기-244"
+      }
     }
   ]
 }

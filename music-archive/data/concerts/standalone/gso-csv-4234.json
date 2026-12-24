@@ -35,6 +35,23 @@
           "value": "공공데이터 CSV 헤더 제외 0기준 행 4234. 주최 또는 제목으로 광주시향 관련 공연 식별. 제목의 단체명·공백 일부 정리; 곡목 전체, 시각, 출연진, 실제 개최 미확인. 1일 일정 앵커.\n\nMuse 보충 F02-067 · 해당 회차 지휘자 · 금노상 · 무등일보 본문 '오는 27일 오후 7시30분 광주문예회관 대극장에서 열리는 제233회 정기연주회… 지휘에 금노상씨, 피아노 협연에는 장충모씨가 함께 한다' [src-002007]"
         }
       }
+    },
+    {
+      "id": "cite-003",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000210"
+        },
+        "venue_source": {
+          "kind": "url",
+          "source_id": "src-000210"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "공공데이터 CSV 헤더 제외 0기준 행 4234. 주최 또는 제목으로 광주시향 관련 공연 식별. 제목의 단체명·공백 일부 정리; 곡목 전체, 시각, 출연진, 실제 개최 미확인. 1일 일정 앵커.\n\nMuse 보충 F02-067 · 해당 회차 지휘자 · 금노상 · 무등일보 본문 '오는 27일 오후 7시30분 광주문예회관 대극장에서 열리는 제233회 정기연주회… 지휘에 금노상씨, 피아노 협연에는 장충모씨가 함께 한다' [src-002007]\n『전남광주통합특별시립교향악단 50년사』(2026) PDF 65쪽, 정기 234번 (표 4행) 「233회 정기연주회 ‘러시아 음악의 밤’」 2007-04-27 19:30 광주문화예술회관 대극장\n지휘 금노상 / 참여·협연 표기 Pf. 강충모 / 곡목 · M. Glinka, Overture to “Ruslan and Ludmila” · S. Rachmaninoff, Rhapso- dy on a Theme of Paganini, op.43 · N. Rimsky-Korsakov, Sche- herazade, Symphonic Suite, op.35\n인쇄 목록 전사. 실제 출연·동일인 미확정."
+        }
+      }
     }
   ],
   "concerts": [
@@ -52,11 +69,38 @@
         "gwangju-arts-center-grand"
       ],
       "conductor": "금노상",
-      "soloists": null,
+      "soloists": [
+        {
+          "name": "강충모",
+          "role": "Pf.",
+          "status": "unverified"
+        }
+      ],
       "performance_status": "historical_schedule_unverified",
-      "citation_id": "cite-002",
+      "citation_id": "cite-003",
       "series": "정기연주회",
-      "series_number": "제233회"
+      "series_number": "제233회",
+      "time": "19:30",
+      "program": [
+        "M. Glinka, Overture to “Ruslan and Ludmila”",
+        "S. Rachmaninoff, Rhapsody on a Theme of Paganini, op.43",
+        "N. Rimsky-Korsakov, Scheherazade, Symphonic Suite, op.35"
+      ],
+      "gso50": {
+        "category": "정기",
+        "sequence": "234",
+        "title": "233회 정기연주회\n‘러시아 음악의 밤’",
+        "date_raw": "2007. 4. 27.",
+        "time_raw": "19:30",
+        "venue": "광주문화예술회관\n대극장",
+        "conductor_raw": "금노상",
+        "performers_raw": "Pf. 강충모",
+        "program_raw": "· M. Glinka, Overture to\n“Ruslan and Ludmila”\n· S. Rachmaninoff, Rhapso-\ndy on a Theme of Paganini,\nop.43\n· N. Rimsky-Korsakov, Sche-\nherazade, Symphonic Suite,\nop.35",
+        "page": 65,
+        "row": 4,
+        "date": "2007-04-27",
+        "source_id": "gso50-정기-234"
+      }
     }
   ]
 }

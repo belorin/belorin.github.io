@@ -1,0 +1,82 @@
+{
+  "id": "gso50-regular-3",
+  "kind": "production",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "documentation_note": {
+          "kind": "literal",
+          "value": "『전남광주통합특별시립교향악단 50년사』(2026) PDF 37쪽, 정기 3번 (표 3행) 「3회 협연의 밤」 1978-07-16 19:30 광주시민회관\n지휘 이용일 / 참여·협연 표기 Vn. 조순미 Sop. 박인숙 Pf. 정환숙, 이승희 / 곡목 · L.v. Beethoven, Piano Con- certo No.3 in C minor op.37: I. Allegro con brio · W.A. Mozart, Violin Concerto No.4 in D major K.218 · 이흥렬, 꽃구름 속에 · W.A. Mozart, from the Opera “Le Nozze di Figaro”, K.492 · E. Grieg, Piano Concerto in A minor op.16\n인쇄 목록 전사. 실제 출연·동일인 미확정."
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "id": "gso50-regular-3-s1",
+      "date": "1978-07-16",
+      "title": "3회 협연의 밤",
+      "genre": "music",
+      "production_id": "gso50-regular-3",
+      "session_number": 1,
+      "ensemble_ids": [
+        "gso"
+      ],
+      "work_ids": [],
+      "venue_ids": [
+        "gwangju-civic-hall"
+      ],
+      "conductor": "이용일",
+      "soloists": [
+        {
+          "name": "조순미",
+          "role": "Vn.",
+          "status": "unverified"
+        },
+        {
+          "name": "박인숙",
+          "role": "Sop.",
+          "status": "unverified"
+        },
+        {
+          "name": "정환숙",
+          "role": "Pf.",
+          "status": "unverified"
+        },
+        {
+          "name": "이승희",
+          "role": "Pf.",
+          "status": "unverified"
+        }
+      ],
+      "performance_status": "historical_schedule_unverified",
+      "series_number": "제3회",
+      "time": "19:30",
+      "venue": "광주시민회관",
+      "program": [
+        "L.v. Beethoven, Piano Concerto No.3 in C minor op.37: I. Allegro con brio",
+        "W.A. Mozart, Violin Concerto No.4 in D major K.218",
+        "이흥렬, 꽃구름 속에",
+        "W.A. Mozart, from the Opera “Le Nozze di Figaro”, K.492",
+        "E. Grieg, Piano Concerto in A minor op.16"
+      ],
+      "gso50": {
+        "category": "정기",
+        "sequence": "3",
+        "title": "3회 협연의 밤",
+        "date_raw": "1978. 7. 16.",
+        "time_raw": "19:30",
+        "venue": "광주시민회관",
+        "conductor_raw": "이용일",
+        "performers_raw": "Vn. 조순미\nSop. 박인숙\nPf. 정환숙, 이승희",
+        "program_raw": "· L.v. Beethoven, Piano Con-\ncerto No.3 in C minor op.37: I.\nAllegro con brio\n· W.A. Mozart, Violin Concerto\nNo.4 in D major K.218\n· 이흥렬, 꽃구름 속에\n· W.A. Mozart, from the Opera\n“Le Nozze di Figaro”, K.492\n· E. Grieg, Piano Concerto in A\nminor op.16",
+        "page": 37,
+        "row": 3,
+        "date": "1978-07-16",
+        "source_id": "gso50-정기-3"
+      },
+      "citation_id": "cite-001"
+    }
+  ]
+}

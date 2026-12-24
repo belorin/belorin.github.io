@@ -1,0 +1,60 @@
+{
+  "id": "gso50-joint-1",
+  "kind": "production",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "documentation_note": {
+          "kind": "literal",
+          "value": "『전남광주통합특별시립교향악단 50년사』(2026) PDF 157쪽, 초청·협업 1번 (표 1행) 「여수 초청연주회」 1981-07-20 20:00 여수시민회관\n지휘 이용일 / 참여·협연 표기 M.Sop. 명지선 Sop. 곽현수 Ten. 김원식 / 곡목 · 김연준, 청산에 살리라 · L.v. Beethoven, Symphony No.5 in C minor op.67 · 이흥렬, 꽃구름 속에 · 김성태, 이별의 노래 · F. Suppé, Overture “Light Cavalry”\n인쇄 목록 전사. 실제 출연·동일인 미확정."
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "id": "gso50-joint-1-s1",
+      "date": "1981-07-20",
+      "title": "여수 초청연주회",
+      "genre": "music",
+      "production_id": "gso50-joint-1",
+      "session_number": 1,
+      "ensemble_ids": [
+        "gso"
+      ],
+      "work_ids": [],
+      "venue_ids": [
+        "yeosu-citizen-hall-historic"
+      ],
+      "conductor": "이용일",
+      "soloists": null,
+      "performance_status": "historical_schedule_unverified",
+      "time": "20:00",
+      "venue": "여수시민회관",
+      "program": [
+        "김연준, 청산에 살리라",
+        "L.v. Beethoven, Symphony No.5 in C minor op.67",
+        "이흥렬, 꽃구름 속에",
+        "김성태, 이별의 노래",
+        "F. Suppé, Overture “Light Cavalry”"
+      ],
+      "gso50": {
+        "category": "초청·협업",
+        "sequence": "1",
+        "title": "여수 초청연주회",
+        "date_raw": "1981. 7. 20.",
+        "time_raw": "20:00",
+        "venue": "여수시민회관",
+        "conductor_raw": "이용일",
+        "performers_raw": "M.Sop. 명지선\nSop. 곽현수\nTen. 김원식",
+        "program_raw": "· 김연준, 청산에 살리라\n· L.v. Beethoven, Symphony No.5 in C\nminor op.67\n· 이흥렬, 꽃구름 속에\n· 김성태, 이별의 노래\n· F. Suppé, Overture “Light Cavalry”",
+        "page": 157,
+        "row": 1,
+        "date": "1981-07-20",
+        "source_id": "gso50-초청·협업-1"
+      },
+      "citation_id": "cite-001"
+    }
+  ]
+}

@@ -14,6 +14,19 @@
           "value": "Muse 제공 ZIP의 GAC 웹진 추출 기록. 독립 원문 재열람 아님. 날짜별 예정일 앵커, 전체 회차수·개별 개최 및 실제 출연 미확인. "
         }
       }
+    },
+    {
+      "id": "cite-002",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-001248"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "Muse 제공 ZIP의 GAC 웹진 추출 기록. 독립 원문 재열람 아님. 날짜별 예정일 앵커, 전체 회차수·개별 개최 및 실제 출연 미확인. \n『전남광주통합특별시립교향악단 50년사』(2026) PDF 107쪽, 기획 119번 (표 5행) 「11시 음악회 ‘로프코비츠 공의 저택에서’」 2016-09-30 19:30 광주문화 예술회관 소극장\n지휘 김영언 / 참여·협연 표기 Pf. 박종해 / 곡목 · L.v. Beethoven, Coriolan Overture, op.62 · L.v. Beethoven, Piano Concerto No.4 in G major op.58 · L.v. Beethoven, Symphony No.4 in B♭ major op.60\n인쇄 목록 전사. 실제 출연·동일인 미확정."
+        }
+      }
     }
   ],
   "concerts": [
@@ -34,7 +47,29 @@
       "id": "2016-09-gac50ff83-1",
       "production_id": "2016-09-gac50ff83",
       "session_number": 1,
-      "citation_id": "cite-001"
+      "citation_id": "cite-002",
+      "time": "19:30",
+      "conductor": "김영언",
+      "program": [
+        "L.v. Beethoven, Coriolan Overture, op.62",
+        "L.v. Beethoven, Piano Concerto No.4 in G major op.58",
+        "L.v. Beethoven, Symphony No.4 in B♭ major op.60"
+      ],
+      "gso50": {
+        "category": "기획",
+        "sequence": "119",
+        "title": "11시 음악회\n‘로프코비츠 공의\n저택에서’",
+        "date_raw": "2016. 9. 30.",
+        "time_raw": "19:30",
+        "venue": "광주문화\n예술회관\n소극장",
+        "conductor_raw": "김영언",
+        "performers_raw": "Pf. 박종해",
+        "program_raw": "· L.v. Beethoven, Coriolan Overture,\nop.62\n· L.v. Beethoven, Piano Concerto No.4 in\nG major op.58\n· L.v. Beethoven, Symphony No.4 in B♭\nmajor op.60",
+        "page": 107,
+        "row": 5,
+        "date": "2016-09-30",
+        "source_id": "gso50-기획-119"
+      }
     }
   ]
 }

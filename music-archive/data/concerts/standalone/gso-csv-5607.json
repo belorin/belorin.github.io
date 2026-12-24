@@ -52,12 +52,29 @@
           "value": "공공데이터 CSV 헤더 제외 0기준 행 5607. 주최 또는 제목으로 광주시향 관련 공연 식별. 제목의 단체명·공백 일부 정리; 곡목 전체, 시각, 출연진, 실제 개최 미확인. 1일 일정 앵커.\n\nMuse 보충 F02-039 · 해당 회차 지휘자 · 크리스티안 루드비히 · 기사 본문 '30일…상임지휘자 크리스티안 루드비히의 지휘와 피아니스트 조성진의 연주…러시아의 열기'; 기준일 2012-03-03과 날짜 표기가 다름 [src-001994]\n재검토 · 3월 3일과 30일 불일치"
         }
       }
+    },
+    {
+      "id": "cite-004",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000210"
+        },
+        "venue_source": {
+          "kind": "url",
+          "source_id": "src-000210"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "공공데이터 CSV 헤더 제외 0기준 행 5607. 주최 또는 제목으로 광주시향 관련 공연 식별. 제목의 단체명·공백 일부 정리; 곡목 전체, 시각, 출연진, 실제 개최 미확인. 1일 일정 앵커.\n\nMuse 보충 F02-039 · 해당 회차 지휘자 · 크리스티안 루드비히 · 기사 본문 '30일…상임지휘자 크리스티안 루드비히의 지휘와 피아니스트 조성진의 연주…러시아의 열기'; 기준일 2012-03-03과 날짜 표기가 다름 [src-001994]\n재검토 · 3월 3일과 30일 불일치\n『전남광주통합특별시립교향악단 50년사』(2026) PDF 70쪽, 정기 274번 (표 8행) 「273회 정기연주회 ‘Masterwork Series Ⅱ 러시아의 열기”」 2012-03-30 19:30 광주문화예술회관 대극장\n기존 CSV 2012-03-03 「광주시향 제273회 정기연주회 러시아의 열기」. 단체·연도와 회차/곡목·제목 및 장소 대조 후 50년사 날짜 채택.\n지휘 Christian Ludwig / 참여·협연 표기 Pf. 조성진 / 곡목 · P.I. Tchaikovsky, Piano Con- certo No.1 in B♭ minor op.23 · S. Rachmaninoff, Symphony No.2 in E minor Op.27\n인쇄 목록 전사. 실제 출연·동일인 미확정."
+        }
+      }
     }
   ],
   "concerts": [
     {
       "id": "gso-csv-5607",
-      "date": "2012-03-03",
+      "date": "2012-03-30",
       "title": "광주시향 제273회 정기연주회 러시아의 열기",
       "genre": "music",
       "ensemble_ids": [
@@ -68,12 +85,38 @@
       "venue_ids": [
         "gwangju-arts-center-grand"
       ],
-      "conductor": null,
-      "soloists": null,
+      "conductor": "Christian Ludwig",
+      "soloists": [
+        {
+          "name": "조성진",
+          "role": "Pf.",
+          "status": "unverified"
+        }
+      ],
       "performance_status": "historical_schedule_unverified",
-      "citation_id": "cite-003",
+      "citation_id": "cite-004",
       "series": "정기연주회",
-      "series_number": "제273회"
+      "series_number": "제273회",
+      "time": "19:30",
+      "program": [
+        "P.I. Tchaikovsky, Piano Concerto No.1 in B♭ minor op.23",
+        "S. Rachmaninoff, Symphony No.2 in E minor Op.27"
+      ],
+      "gso50": {
+        "category": "정기",
+        "sequence": "274",
+        "title": "273회 정기연주회\n‘Masterwork Series Ⅱ\n러시아의 열기”",
+        "date_raw": "2012. 3. 30.",
+        "time_raw": "19:30",
+        "venue": "광주문화예술회관\n대극장",
+        "conductor_raw": "Christian\nLudwig",
+        "performers_raw": "Pf. 조성진",
+        "program_raw": "· P.I. Tchaikovsky, Piano Con-\ncerto No.1 in B♭ minor op.23\n· S. Rachmaninoff, Symphony\nNo.2 in E minor Op.27",
+        "page": 70,
+        "row": 8,
+        "date": "2012-03-30",
+        "source_id": "gso50-정기-274"
+      }
     }
   ]
 }

@@ -18,6 +18,23 @@
           "value": "공공데이터 CSV 헤더 제외 0기준 행 6946. 제목의 단체명·공백·인용부호 일부 정리. 전체 프로그램·시각·출연진·실제 개최 미확인. 1일 일정 앵커."
         }
       }
+    },
+    {
+      "id": "cite-002",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000210"
+        },
+        "venue_source": {
+          "kind": "url",
+          "source_id": "src-000210"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "공공데이터 CSV 헤더 제외 0기준 행 6946. 제목의 단체명·공백·인용부호 일부 정리. 전체 프로그램·시각·출연진·실제 개최 미확인. 1일 일정 앵커.\n『전남광주통합특별시립교향악단 50년사』(2026) PDF 135쪽, 수시 72번 (표 7행) 「젊은 음악가를 위하여」 2017-06-29 19:30 광주문화 예술회관 소극장\n지휘 김윤지 / 참여·협연 표기 Bar. 정주도 / 곡목 · G. Rossini, Overture to Opera “Il barbiere di Siviglia” · R. Wagner, Siegfried Idyll · 김연준, 청산에 살리라 · G. Rossini, “Largo al factotum della città” from Opera “Il barbiere di Siviglia” · D. Shostakovich, Symphony No.9 in E♭ major op.70\n인쇄 목록 전사. 실제 출연·동일인 미확정."
+        }
+      }
     }
   ],
   "concerts": [
@@ -34,10 +51,33 @@
       "venue_ids": [
         "gwangju-arts-center-small"
       ],
-      "conductor": null,
+      "conductor": "김윤지",
       "soloists": null,
       "performance_status": "historical_schedule_unverified",
-      "citation_id": "cite-001"
+      "citation_id": "cite-002",
+      "time": "19:30",
+      "program": [
+        "G. Rossini, Overture to Opera “Il barbiere di Siviglia”",
+        "R. Wagner, Siegfried Idyll",
+        "김연준, 청산에 살리라",
+        "G. Rossini, “Largo al factotum della città” from Opera “Il barbiere di Siviglia”",
+        "D. Shostakovich, Symphony No.9 in E♭ major op.70"
+      ],
+      "gso50": {
+        "category": "수시",
+        "sequence": "72",
+        "title": "젊은 음악가를 위하여",
+        "date_raw": "2017. 6. 29.",
+        "time_raw": "19:30",
+        "venue": "광주문화\n예술회관\n소극장",
+        "conductor_raw": "김윤지",
+        "performers_raw": "Bar. 정주도",
+        "program_raw": "· G. Rossini, Overture to Opera “Il\nbarbiere di Siviglia”\n· R. Wagner, Siegfried Idyll\n· 김연준, 청산에 살리라\n· G. Rossini, “Largo al factotum\ndella città” from Opera “Il barbiere\ndi Siviglia”\n· D. Shostakovich, Symphony No.9\nin E♭ major op.70",
+        "page": 135,
+        "row": 7,
+        "date": "2017-06-29",
+        "source_id": "gso50-수시-72"
+      }
     }
   ]
 }

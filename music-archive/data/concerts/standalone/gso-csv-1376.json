@@ -18,6 +18,23 @@
           "value": "공공데이터 CSV 헤더 제외 0기준 행 1376. 주최 또는 제목으로 광주시향 관련 공연 식별. 제목의 단체명·공백 일부 정리; 곡목 전체, 시각, 출연진, 실제 개최 미확인. 1일 일정 앵커."
         }
       }
+    },
+    {
+      "id": "cite-002",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000210"
+        },
+        "venue_source": {
+          "kind": "url",
+          "source_id": "src-000210"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "공공데이터 CSV 헤더 제외 0기준 행 1376. 주최 또는 제목으로 광주시향 관련 공연 식별. 제목의 단체명·공백 일부 정리; 곡목 전체, 시각, 출연진, 실제 개최 미확인. 1일 일정 앵커.\n『전남광주통합특별시립교향악단 50년사』(2026) PDF 93쪽, 기획 45번 (표 4행) 「26회 청소년 협주곡 연주회」 1998-04-17 19:30 광주문화 예술회관 소극장\n지휘 임흥규 / 참여·협연 표기 Fl. 차민경 Vn. 박율하 Pf. 박지인 Bn. 문지환 Vn. 장예지 / 곡목 · W.A. Mozart, Flute Concerto No.2 in D major K.314 · H. Wieniawski, Violin Concerto No.2 in D minor op.22 · F. Chopin, Piano Concerto No.1 in E minor op.11 · C.M. Weber, Andante e Rondo Ungarese in C minor op.35 · F. Mendelssohn, Violin Concerto in E minor op.64 · G. Rossini, Overture to “Il barbiere di Siviglia”\n인쇄 목록 전사. 실제 출연·동일인 미확정."
+        }
+      }
     }
   ],
   "concerts": [
@@ -34,11 +51,35 @@
       "venue_ids": [
         "gwangju-arts-center-small"
       ],
-      "conductor": null,
+      "conductor": "임흥규",
       "soloists": null,
       "performance_status": "historical_schedule_unverified",
-      "citation_id": "cite-001",
-      "series": "청소년·협주곡"
+      "citation_id": "cite-002",
+      "series": "청소년·협주곡",
+      "time": "19:30",
+      "program": [
+        "W.A. Mozart, Flute Concerto No.2 in D major K.314",
+        "H. Wieniawski, Violin Concerto No.2 in D minor op.22",
+        "F. Chopin, Piano Concerto No.1 in E minor op.11",
+        "C.M. Weber, Andante e Rondo Ungarese in C minor op.35",
+        "F. Mendelssohn, Violin Concerto in E minor op.64",
+        "G. Rossini, Overture to “Il barbiere di Siviglia”"
+      ],
+      "gso50": {
+        "category": "기획",
+        "sequence": "45",
+        "title": "26회 청소년 협주곡\n연주회",
+        "date_raw": "1998. 4. 17.",
+        "time_raw": "19:30",
+        "venue": "광주문화\n예술회관\n소극장",
+        "conductor_raw": "임흥규",
+        "performers_raw": "Fl. 차민경\nVn. 박율하\nPf. 박지인\nBn. 문지환\nVn. 장예지",
+        "program_raw": "· W.A. Mozart, Flute Concerto No.2 in D\nmajor K.314\n· H. Wieniawski, Violin Concerto No.2 in D\nminor op.22\n· F. Chopin, Piano Concerto No.1 in E minor\nop.11\n· C.M. Weber, Andante e Rondo Ungarese\nin C minor op.35\n· F. Mendelssohn, Violin Concerto in E\nminor op.64\n· G. Rossini, Overture to “Il barbiere di\nSiviglia”",
+        "page": 93,
+        "row": 4,
+        "date": "1998-04-17",
+        "source_id": "gso50-기획-45"
+      }
     }
   ]
 }

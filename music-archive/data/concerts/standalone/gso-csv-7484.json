@@ -35,6 +35,23 @@
           "value": "공공데이터 CSV 헤더 제외 0기준 행 7484. 제목의 단체명·공백·인용부호 일부 정리. 전체 프로그램·시각·출연진·실제 개최 미확인. 1일 일정 앵커.\n\nMuse 보충 F02-035 · 해당 회차 지휘자 · 김홍재 · 공식 공연정보 '제348회 정기연주회 말러 교향곡 1번: 거인…기간 2019-11-21…지휘 김홍재' [src-001991]"
         }
       }
+    },
+    {
+      "id": "cite-003",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000210"
+        },
+        "venue_source": {
+          "kind": "url",
+          "source_id": "src-000210"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "공공데이터 CSV 헤더 제외 0기준 행 7484. 제목의 단체명·공백·인용부호 일부 정리. 전체 프로그램·시각·출연진·실제 개최 미확인. 1일 일정 앵커.\n\nMuse 보충 F02-035 · 해당 회차 지휘자 · 김홍재 · 공식 공연정보 '제348회 정기연주회 말러 교향곡 1번: 거인…기간 2019-11-21…지휘 김홍재' [src-001991]\n『전남광주통합특별시립교향악단 50년사』(2026) PDF 80쪽, 정기 348번 (표 4행) 「348회 정기연주회 말러 교향곡 제1번 ‘거인’」 2019-11-21 19:30 광주문화예술회관 대극장\n지휘 김홍재 / 참여·협연 표기 Hn. Kirsten Carey Duffin / 곡목 · W.A. Mozart, Overture to Opera “Die Entführung aus dem Serail” (The Abduction from the Seraglio), K.384 · W.A. Mozart, Horn Concerto No.3 in E♭ major K.447 · G. Mahler, Symphony No.1 in D major “Titan”\n인쇄 목록 전사. 실제 출연·동일인 미확정."
+        }
+      }
     }
   ],
   "concerts": [
@@ -54,9 +71,30 @@
       "conductor": "김홍재",
       "soloists": null,
       "performance_status": "historical_schedule_unverified",
-      "citation_id": "cite-002",
+      "citation_id": "cite-003",
       "series": "정기연주회",
-      "series_number": "제348회"
+      "series_number": "제348회",
+      "time": "19:30",
+      "program": [
+        "W.A. Mozart, Overture to Opera “Die Entführung aus dem Serail” (The Abduction from the Seraglio), K.384",
+        "W.A. Mozart, Horn Concerto No.3 in E♭ major K.447",
+        "G. Mahler, Symphony No.1 in D major “Titan”"
+      ],
+      "gso50": {
+        "category": "정기",
+        "sequence": "348",
+        "title": "348회 정기연주회\n말러 교향곡 제1번\n‘거인’",
+        "date_raw": "2019. 11. 21.",
+        "time_raw": "19:30",
+        "venue": "광주문화예술회관\n대극장",
+        "conductor_raw": "김홍재",
+        "performers_raw": "Hn. Kirsten Carey\nDuffin",
+        "program_raw": "· W.A. Mozart, Overture to\nOpera “Die Entführung aus\ndem Serail” (The Abduction\nfrom the Seraglio), K.384\n· W.A. Mozart, Horn Concerto\nNo.3 in E♭ major K.447\n· G. Mahler, Symphony No.1 in\nD major “Titan”",
+        "page": 80,
+        "row": 4,
+        "date": "2019-11-21",
+        "source_id": "gso50-정기-348"
+      }
     }
   ]
 }

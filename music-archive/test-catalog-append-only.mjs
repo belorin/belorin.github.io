@@ -24,7 +24,7 @@ test("changed-only citation checks match the full baseline and reject deletions/
   write("concerts/b.json",group("b",["cite-001"]));
   write("concerts/standalone/s.json",group("s",["cite-001"]));
   git("init","-q");git("config","user.name","test");git("config","user.email","test@example.invalid");git("add",".");git("commit","-qm","baseline");
-  const sha=git("rev-parse","HEAD");
+  let sha=git("rev-parse","HEAD");
   const run=(...flags)=>spawnSync(process.execPath,[join(archive,"check-catalog-append-only.mjs"),sha,...flags],{cwd:repo,encoding:"utf8"});
   const ok=(expected,...flags)=>{const r=run(...flags);assert.equal(r.status,0,r.stderr);assert.match(r.stdout,expected)};
   const bad=()=>{for(const flags of [[],["--full"]]){const r=run(...flags);assert.notEqual(r.status,0,r.stdout)}};
@@ -36,4 +36,16 @@ test("changed-only citation checks match the full baseline and reject deletions/
   rmSync(join(data,"concerts/standalone/s.json"));bad();
   write("concerts/standalone/s.json",group("s",["cite-001"]));
   write("concerts/index.json",{...manifest,production_ids:["b","a"]});bad();
+  write("concerts/index.json",manifest);
+  write("concerts/standalone/s.json",{...group("s",["cite-001"]),kind:"standalone",concerts:[{id:"s"}]});
+  git("add",".");git("commit","-qm","standalone");sha=git("rev-parse","HEAD");
+  rmSync(join(data,"concerts/standalone/s.json"));
+  const promoted={...group("s",["cite-001"]),kind:"production",concerts:[{id:"s",production_id:"s",session_number:1}]};
+  write("concerts/s.json",promoted);
+  write("concerts/index.json",{...manifest,production_ids:["a","b","s"],standalone_ids:[]});
+  ok(/verified/);ok(/verified/,"--full");
+  write("concerts/index.json",{...manifest,concert_ids:["a-1","b-1"],standalone_ids:[],merged_productions:[{from:"s",to:"a",concerts:[{from:"s",to:"a-1"}]}]});
+  ok(/verified/);
+  write("concerts/s.json",{...promoted,citations:[]});bad();
+  write("concerts/s.json",{...promoted,concerts:[]});bad();
 });

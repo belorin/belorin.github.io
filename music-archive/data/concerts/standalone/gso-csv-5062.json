@@ -52,6 +52,23 @@
           "value": "공공데이터 CSV 헤더 제외 0기준 행 5062. 주최 또는 제목으로 광주시향 관련 공연 식별. 제목의 단체명·공백 일부 정리; 곡목 전체, 시각, 출연진, 실제 개최 미확인. 1일 일정 앵커.\n\nMuse 보충 F02-050 · 해당 회차 지휘자 · 구자범 · 본문: \"구자범 상임지휘자가 이끌고 있는 광주시향…5월17일 광주문예회관 대극장…말러의 '교향곡 2번-부활'\" [src-002001]\n재검토 · 단체 상임지휘자 직함만으로 해당 회차 지휘 미확정"
         }
       }
+    },
+    {
+      "id": "cite-004",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000210"
+        },
+        "venue_source": {
+          "kind": "url",
+          "source_id": "src-000210"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "공공데이터 CSV 헤더 제외 0기준 행 5062. 주최 또는 제목으로 광주시향 관련 공연 식별. 제목의 단체명·공백 일부 정리; 곡목 전체, 시각, 출연진, 실제 개최 미확인. 1일 일정 앵커.\n\nMuse 보충 F02-050 · 해당 회차 지휘자 · 구자범 · 본문: \"구자범 상임지휘자가 이끌고 있는 광주시향…5월17일 광주문예회관 대극장…말러의 '교향곡 2번-부활'\" [src-002001]\n재검토 · 단체 상임지휘자 직함만으로 해당 회차 지휘 미확정\n『전남광주통합특별시립교향악단 50년사』(2026) PDF 68쪽, 정기 257번 (표 5행) 「256회 정기연주회 5·18 광주민주화운동 30주년기념 말러 교향곡 제2번 ‘부활’」 2010-05-17 20:00 광주문화예술회관 대극장\n지휘 구자범 / 참여·협연 표기 합창. 시민합창단 / 곡목 · G. Mahler, Symphonie No.2 in C minor (“Auferstehung” or “Resurrection”)\n인쇄 목록 전사. 실제 출연·동일인 미확정."
+        }
+      }
     }
   ],
   "concerts": [
@@ -68,12 +85,31 @@
       "venue_ids": [
         "gwangju-arts-center-grand"
       ],
-      "conductor": null,
+      "conductor": "구자범",
       "soloists": null,
       "performance_status": "historical_schedule_unverified",
-      "citation_id": "cite-003",
+      "citation_id": "cite-004",
       "series": "정기연주회",
-      "series_number": "제256회"
+      "series_number": "제256회",
+      "time": "20:00",
+      "program": [
+        "G. Mahler, Symphonie No.2 in C minor (“Auferstehung” or “Resurrection”)"
+      ],
+      "gso50": {
+        "category": "정기",
+        "sequence": "257",
+        "title": "256회 정기연주회\n5·18 광주민주화운동\n30주년기념 말러\n교향곡 제2번 ‘부활’",
+        "date_raw": "2010. 5. 17.",
+        "time_raw": "20:00",
+        "venue": "광주문화예술회관\n대극장",
+        "conductor_raw": "구자범",
+        "performers_raw": "합창. 시민합창단",
+        "program_raw": "· G. Mahler, Symphonie No.2\nin C minor (“Auferstehung” or\n“Resurrection”)",
+        "page": 68,
+        "row": 5,
+        "date": "2010-05-17",
+        "source_id": "gso50-정기-257"
+      }
     }
   ]
 }

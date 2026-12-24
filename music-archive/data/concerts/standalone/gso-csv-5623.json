@@ -18,6 +18,23 @@
           "value": "공공데이터 CSV 헤더 제외 0기준 행 5623. 주최 또는 제목으로 광주시향 관련 공연 식별. 제목의 단체명·공백 일부 정리; 곡목 전체, 시각, 출연진, 실제 개최 미확인. 1일 일정 앵커."
         }
       }
+    },
+    {
+      "id": "cite-002",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000210"
+        },
+        "venue_source": {
+          "kind": "url",
+          "source_id": "src-000210"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "공공데이터 CSV 헤더 제외 0기준 행 5623. 주최 또는 제목으로 광주시향 관련 공연 식별. 제목의 단체명·공백 일부 정리; 곡목 전체, 시각, 출연진, 실제 개최 미확인. 1일 일정 앵커.\n『전남광주통합특별시립교향악단 50년사』(2026) PDF 70쪽, 정기 275번 (표 9행) 「274회 정기연주회 ‘Masterwork Series Ⅲ 프랑스의 매력”」 2012-04-19 19:30 광주문화예술회관 대극장\n지휘 이종진 / 참여·협연 표기 Vc. 이유정 / 곡목 · H. Berlioz, Overture “Le Carnaval Romain,” op.9 · C. Saint-Saëns, Cello Con- certo No.1 in A minor op.33 · C. Franck, Symphony in D minor FWV 48\n인쇄 목록 전사. 실제 출연·동일인 미확정."
+        }
+      }
     }
   ],
   "concerts": [
@@ -34,10 +51,38 @@
       "venue_ids": [
         "gwangju-arts-center-grand"
       ],
-      "conductor": null,
-      "soloists": null,
+      "conductor": "이종진",
+      "soloists": [
+        {
+          "name": "이유정",
+          "role": "Vc.",
+          "status": "unverified"
+        }
+      ],
       "performance_status": "historical_schedule_unverified",
-      "citation_id": "cite-001"
+      "citation_id": "cite-002",
+      "series_number": "제274회",
+      "time": "19:30",
+      "program": [
+        "H. Berlioz, Overture “Le Carnaval Romain,” op.9",
+        "C. Saint-Saëns, Cello Concerto No.1 in A minor op.33",
+        "C. Franck, Symphony in D minor FWV 48"
+      ],
+      "gso50": {
+        "category": "정기",
+        "sequence": "275",
+        "title": "274회 정기연주회\n‘Masterwork Series Ⅲ\n프랑스의 매력”",
+        "date_raw": "2012. 4. 19.",
+        "time_raw": "19:30",
+        "venue": "광주문화예술회관\n대극장",
+        "conductor_raw": "이종진",
+        "performers_raw": "Vc. 이유정",
+        "program_raw": "· H. Berlioz, Overture “Le\nCarnaval Romain,” op.9\n· C. Saint-Saëns, Cello Con-\ncerto No.1 in A minor op.33\n· C. Franck, Symphony in D\nminor FWV 48",
+        "page": 70,
+        "row": 9,
+        "date": "2012-04-19",
+        "source_id": "gso50-정기-275"
+      }
     }
   ]
 }

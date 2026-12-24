@@ -18,13 +18,30 @@
           "value": "문예연감 CSV 연번 4689. 편성·인명은 연감 기재 기준, 실제 출연·공연 시각 미확인. 원문 제147회, 번호 오기 의심. 정규 번호 미부여."
         }
       }
+    },
+    {
+      "id": "cite-002",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000219"
+        },
+        "venue_source": {
+          "kind": "url",
+          "source_id": "src-000219"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "문예연감 CSV 연번 4689. 편성·인명은 연감 기재 기준, 실제 출연·공연 시각 미확인. 원문 제147회, 번호 오기 의심. 정규 번호 미부여.\n『전남광주통합특별시립교향악단 50년사』(2026) PDF 58쪽, 정기 175번 (표 5행) 「174회 정기연주회」 1999-11-20 19:00 광주문화예술회관 대극장\n기존 표기 「광주시향 제147회 정기연주회」 . 해당 일정의 50년사 회차 우선.\n지휘 임원식 / 참여·협연 표기 Vn. 이경선 / 곡목 · H. Berlioz, “Le Carnaval Romain” Overture, op.9 · H. Vieuxtemps, Violin Concerto No.5 in A minor op.37, “Le Griseldis” · L.v. Beethoven, Symphony No.5 in C minor op.67\n인쇄 목록 전사. 실제 출연·동일인 미확정."
+        }
+      }
     }
   ],
   "concerts": [
     {
       "id": "gso-yearbook-4689",
       "date": "1999-11-20",
-      "title": "광주시향 제147회 정기연주회",
+      "title": "광주시향 174회 정기연주회",
       "genre": "music",
       "ensemble_ids": [
         "gso"
@@ -35,10 +52,38 @@
         "gwangju-arts-center-grand"
       ],
       "conductor": "임원식",
-      "soloists": null,
+      "soloists": [
+        {
+          "name": "이경선",
+          "role": "Vn.",
+          "status": "unverified"
+        }
+      ],
       "performance_status": "historical_schedule_unverified",
-      "citation_id": "cite-001",
-      "series": "정기연주회"
+      "citation_id": "cite-002",
+      "series": "정기연주회",
+      "series_number": "제174회",
+      "time": "19:00",
+      "program": [
+        "H. Berlioz, “Le Carnaval Romain” Overture, op.9",
+        "H. Vieuxtemps, Violin Concerto No.5 in A minor op.37, “Le Griseldis”",
+        "L.v. Beethoven, Symphony No.5 in C minor op.67"
+      ],
+      "gso50": {
+        "category": "정기",
+        "sequence": "175",
+        "title": "174회 정기연주회",
+        "date_raw": "1999. 11. 20.",
+        "time_raw": "19:00",
+        "venue": "광주문화예술회관\n대극장",
+        "conductor_raw": "임원식",
+        "performers_raw": "Vn. 이경선",
+        "program_raw": "· H. Berlioz, “Le Carnaval Romain”\nOverture, op.9\n· H. Vieuxtemps, Violin Concerto\nNo.5 in A minor op.37, “Le\nGriseldis”\n· L.v. Beethoven, Symphony No.5\nin C minor op.67",
+        "page": 58,
+        "row": 5,
+        "date": "1999-11-20",
+        "source_id": "gso50-정기-175"
+      }
     }
   ]
 }

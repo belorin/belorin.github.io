@@ -18,12 +18,29 @@
           "value": "공공데이터 CSV 헤더 제외 0기준 행 5453. 주최 또는 제목으로 광주시향 관련 공연 식별. 제목의 단체명·공백 일부 정리; 곡목 전체, 시각, 출연진, 실제 개최 미확인. 1일 일정 앵커."
         }
       }
+    },
+    {
+      "id": "cite-002",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000210"
+        },
+        "venue_source": {
+          "kind": "url",
+          "source_id": "src-000210"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "공공데이터 CSV 헤더 제외 0기준 행 5453. 주최 또는 제목으로 광주시향 관련 공연 식별. 제목의 단체명·공백 일부 정리; 곡목 전체, 시각, 출연진, 실제 개최 미확인. 1일 일정 앵커.\n『전남광주통합특별시립교향악단 50년사』(2026) PDF 133쪽, 수시 59번 (표 5행) 「아름다운 이탈리아」 2011-09-30 20:00 광주문화 예술회관 대극장\n기존 CSV 2011-09-03 「광주시향 정기연주회 벨라 이탈리아」. 단체·연도와 회차/곡목·제목 및 장소 대조 후 50년사 날짜 채택.\n지휘 황원구 / 참여·협연 표기 Sop. 류진교 Ten. 최덕술 / 곡목 · G. Rossini, Overture to Opera “La gazza ladra” · E. de Curtis, “Non ti scordar di me” · E. de Curtis, “Tu ca nun chiagne” · S. Gastaldon, “Musica Proibita” · E. di Capua, “’O sole mio” · G. Verdi, Preludio to Act III of Opera “La traviata” · G. Puccini, Aria “Vissi d’arte, vissi d’amore” from Opera “Tosca” · G. Puccini, Aria “Nessun dorma” from Opera “Turandot” · G. Verdi, “Libiamo ne’ lieti calici” (Brindisi) from Opera “La traviata” · F. Mendelssohn, Symphony No.4 in A major op.90 (Italian)\n인쇄 목록 전사. 실제 출연·동일인 미확정."
+        }
+      }
     }
   ],
   "concerts": [
     {
       "id": "gso-csv-5453",
-      "date": "2011-09-03",
+      "date": "2011-09-30",
       "title": "광주시향 정기연주회 벨라 이탈리아",
       "genre": "music",
       "ensemble_ids": [
@@ -34,11 +51,39 @@
       "venue_ids": [
         "gwangju-arts-center-grand"
       ],
-      "conductor": null,
+      "conductor": "황원구",
       "soloists": null,
       "performance_status": "historical_schedule_unverified",
-      "citation_id": "cite-001",
-      "series": "정기연주회"
+      "citation_id": "cite-002",
+      "series": "정기연주회",
+      "time": "20:00",
+      "program": [
+        "G. Rossini, Overture to Opera “La gazza ladra”",
+        "E. de Curtis, “Non ti scordar di me”",
+        "E. de Curtis, “Tu ca nun chiagne”",
+        "S. Gastaldon, “Musica Proibita”",
+        "E. di Capua, “’O sole mio”",
+        "G. Verdi, Preludio to Act III of Opera “La traviata”",
+        "G. Puccini, Aria “Vissi d’arte, vissi d’amore” from Opera “Tosca”",
+        "G. Puccini, Aria “Nessun dorma” from Opera “Turandot”",
+        "G. Verdi, “Libiamo ne’ lieti calici” (Brindisi) from Opera “La traviata”",
+        "F. Mendelssohn, Symphony No.4 in A major op.90 (Italian)"
+      ],
+      "gso50": {
+        "category": "수시",
+        "sequence": "59",
+        "title": "아름다운 이탈리아",
+        "date_raw": "2011. 9. 30.",
+        "time_raw": "20:00",
+        "venue": "광주문화\n예술회관\n대극장",
+        "conductor_raw": "황원구",
+        "performers_raw": "Sop. 류진교\nTen. 최덕술",
+        "program_raw": "· G. Rossini, Overture to Opera “La\ngazza ladra”\n· E. de Curtis, “Non ti scordar di me”\n· E. de Curtis, “Tu ca nun chiagne”\n· S. Gastaldon, “Musica Proibita”\n· E. di Capua, “’O sole mio”\n· G. Verdi, Preludio to Act III of Opera\n“La traviata”\n· G. Puccini, Aria “Vissi d’arte, vissi\nd’amore” from Opera “Tosca”\n· G. Puccini, Aria “Nessun dorma”\nfrom Opera “Turandot”\n· G. Verdi, “Libiamo ne’ lieti calici”\n(Brindisi) from Opera “La traviata”\n· F. Mendelssohn, Symphony No.4 in\nA major op.90 (Italian)",
+        "page": 133,
+        "row": 5,
+        "date": "2011-09-30",
+        "source_id": "gso50-수시-59"
+      }
     }
   ]
 }

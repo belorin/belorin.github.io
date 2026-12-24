@@ -18,6 +18,23 @@
           "value": "공공데이터 CSV 헤더 제외 0기준 행 51. 주최 또는 제목으로 광주시향 관련 공연 식별. 제목의 단체명·공백 일부 정리; 곡목 전체, 시각, 출연진, 실제 개최 미확인. 1일 일정 앵커."
         }
       }
+    },
+    {
+      "id": "cite-002",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000210"
+        },
+        "venue_source": {
+          "kind": "url",
+          "source_id": "src-000210"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "공공데이터 CSV 헤더 제외 0기준 행 51. 주최 또는 제목으로 광주시향 관련 공연 식별. 제목의 단체명·공백 일부 정리; 곡목 전체, 시각, 출연진, 실제 개최 미확인. 1일 일정 앵커.\n『전남광주통합특별시립교향악단 50년사』(2026) PDF 50쪽, 정기 117번 (표 8행) 「117회 정기연주회」 1992-04-24 19:30 광주문화예술회관\n장소 표기 차이. 정본 광주문화예술회관 대극장, 책 광주문화예술회관.\n지휘 Vanco Cav- darski / 참여·협연 표기 Pf. 여가영 / 곡목 · L.v. Beethoven, Overture to Egmont, op.84 · R. Schumann, Piano Concer- to in A minor op.54 · L.v. Beethoven, Sympho- ny No.3 in E♭ major op.55, “Eroica”\n인쇄 목록 전사. 실제 출연·동일인 미확정."
+        }
+      }
     }
   ],
   "concerts": [
@@ -34,10 +51,38 @@
       "venue_ids": [
         "gwangju-arts-center-grand"
       ],
-      "conductor": null,
-      "soloists": null,
+      "conductor": "Vanco Cavdarski",
+      "soloists": [
+        {
+          "name": "여가영",
+          "role": "Pf.",
+          "status": "unverified"
+        }
+      ],
       "performance_status": "historical_schedule_unverified",
-      "citation_id": "cite-001"
+      "citation_id": "cite-002",
+      "series_number": "제117회",
+      "time": "19:30",
+      "program": [
+        "L.v. Beethoven, Overture to Egmont, op.84",
+        "R. Schumann, Piano Concerto in A minor op.54",
+        "L.v. Beethoven, Symphony No.3 in E♭ major op.55, “Eroica”"
+      ],
+      "gso50": {
+        "category": "정기",
+        "sequence": "117",
+        "title": "117회 정기연주회",
+        "date_raw": "1992. 4. 24.",
+        "time_raw": "19:30",
+        "venue": "광주문화예술회관",
+        "conductor_raw": "Vanco Cav-\ndarski",
+        "performers_raw": "Pf. 여가영",
+        "program_raw": "· L.v. Beethoven, Overture to\nEgmont, op.84\n· R. Schumann, Piano Concer-\nto in A minor op.54\n· L.v. Beethoven, Sympho-\nny No.3 in E♭ major op.55,\n“Eroica”",
+        "page": 50,
+        "row": 8,
+        "date": "1992-04-24",
+        "source_id": "gso50-정기-117"
+      }
     }
   ]
 }

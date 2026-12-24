@@ -18,12 +18,29 @@
           "value": "공공데이터 CSV 헤더 제외 0기준 행 762. 주최 또는 제목으로 광주시향 관련 공연 식별. 제목의 단체명·공백 일부 정리; 곡목 전체, 시각, 출연진, 실제 개최 미확인. 1일 일정 앵커."
         }
       }
+    },
+    {
+      "id": "cite-002",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000210"
+        },
+        "venue_source": {
+          "kind": "url",
+          "source_id": "src-000210"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "공공데이터 CSV 헤더 제외 0기준 행 762. 주최 또는 제목으로 광주시향 관련 공연 식별. 제목의 단체명·공백 일부 정리; 곡목 전체, 시각, 출연진, 실제 개최 미확인. 1일 일정 앵커.\n『전남광주통합특별시립교향악단 50년사』(2026) PDF 53쪽, 정기 145번 (표 5행) 「145회 정기연주회」 1995-11-30 19:00 광주문화예술회관 대극장\n기존 CSV 1995-11-03 「광주시향 제145회 정기연주회」. 단체·연도와 회차/곡목·제목 및 장소 대조 후 50년사 날짜 채택.\n지휘 Nikolay Dyadyura / 참여·협연 표기 Hn. Teo Schoonbrood / 곡목 · G. Mahler, Totenfeier (Funer- al Rites) · F. Mendelssohn, Overture The Hebrides, op.26 · R. Strauss, Horn Concerto No.2 in E♭ major TrV 283\n인쇄 목록 전사. 실제 출연·동일인 미확정."
+        }
+      }
     }
   ],
   "concerts": [
     {
       "id": "gso-csv-762",
-      "date": "1995-11-03",
+      "date": "1995-11-30",
       "title": "광주시향 제145회 정기연주회",
       "genre": "music",
       "ensemble_ids": [
@@ -34,12 +51,33 @@
       "venue_ids": [
         "gwangju-arts-center-grand"
       ],
-      "conductor": null,
+      "conductor": "Nikolay Dyadyura",
       "soloists": null,
       "performance_status": "historical_schedule_unverified",
-      "citation_id": "cite-001",
+      "citation_id": "cite-002",
       "series": "정기연주회",
-      "series_number": "제145회"
+      "series_number": "제145회",
+      "time": "19:00",
+      "program": [
+        "G. Mahler, Totenfeier (Funeral Rites)",
+        "F. Mendelssohn, Overture The Hebrides, op.26",
+        "R. Strauss, Horn Concerto No.2 in E♭ major TrV 283"
+      ],
+      "gso50": {
+        "category": "정기",
+        "sequence": "145",
+        "title": "145회 정기연주회",
+        "date_raw": "1995. 11. 30.",
+        "time_raw": "19:00",
+        "venue": "광주문화예술회관\n대극장",
+        "conductor_raw": "Nikolay\nDyadyura",
+        "performers_raw": "Hn. Teo\nSchoonbrood",
+        "program_raw": "· G. Mahler, Totenfeier (Funer-\nal Rites)\n· F. Mendelssohn, Overture\nThe Hebrides, op.26\n· R. Strauss, Horn Concerto\nNo.2 in E♭ major TrV 283",
+        "page": 53,
+        "row": 5,
+        "date": "1995-11-30",
+        "source_id": "gso50-정기-145"
+      }
     }
   ]
 }

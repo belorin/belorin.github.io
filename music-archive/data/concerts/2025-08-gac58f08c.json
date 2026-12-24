@@ -14,6 +14,28 @@
           "value": "Muse 제공 ZIP의 GAC 웹진 추출 기록. 독립 원문 재열람 아님. 날짜별 예정일 앵커, 전체 회차수·개별 개최 및 실제 출연 미확인. "
         }
       }
+    },
+    {
+      "id": "cite-002",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000561"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "Muse 제공 ZIP의 GAC 웹진 추출 기록. 독립 원문 재열람 아님. 날짜별 예정일 앵커, 전체 회차수·개별 개최 및 실제 출연 미확인. \n『전남광주통합특별시립교향악단 50년사』(2026) PDF 119쪽, 기획 210번 (표 3행) 「GSO 오티움 콘서트 Ⅲ ‘Flute’」 2025-08-22 11:00 광주 예술의전당 소극장\n지휘 김영언 / 참여·협연 표기 Fl. 이예린 / 곡목 · C. Debussy, Prélude à l’après-midi d’un faune · W.A. Mozart, Flute Concerto No.2 in D major K.314 · C. Saint-Saëns, Le Carnaval des Ani- maux: No.10 ‘Volière’ · S. Prokofiev, Symphony No.1 op.25 ‘Classical’\n인쇄 목록 전사. 실제 출연·동일인 미확정."
+        }
+      }
+    },
+    {
+      "id": "cite-003",
+      "evidence": {
+        "documentation_note": {
+          "kind": "literal",
+          "value": "『전남광주통합특별시립교향악단 50년사』(2026) PDF 119쪽, 기획 210번 (표 3행) 「GSO 오티움 콘서트 Ⅲ ‘Flute’」 2025-08-22 19:30 광주 예술의전당 소극장\n지휘 김영언 / 참여·협연 표기 Fl. 이예린 / 곡목 · C. Debussy, Prélude à l’après-midi d’un faune · W.A. Mozart, Flute Concerto No.2 in D major K.314 · C. Saint-Saëns, Le Carnaval des Ani- maux: No.10 ‘Volière’ · S. Prokofiev, Symphony No.1 op.25 ‘Classical’\n인쇄 목록 전사. 실제 출연·동일인 미확정."
+        }
+      }
     }
   ],
   "concerts": [
@@ -30,11 +52,75 @@
       ],
       "performance_status": "historical_schedule_unverified",
       "date": "2025-08-22",
-      "session_count_unknown": true,
       "id": "2025-08-gac58f08c-1",
       "production_id": "2025-08-gac58f08c",
       "session_number": 1,
-      "citation_id": "cite-001"
+      "citation_id": "cite-002",
+      "time": "11:00",
+      "conductor": "김영언",
+      "program": [
+        "C. Debussy, Prélude à l’après-midi d’un faune",
+        "W.A. Mozart, Flute Concerto No.2 in D major K.314",
+        "C. Saint-Saëns, Le Carnaval des Animaux: No.10 ‘Volière’",
+        "S. Prokofiev, Symphony No.1 op.25 ‘Classical’"
+      ],
+      "gso50": {
+        "category": "기획",
+        "sequence": "210",
+        "title": "GSO 오티움 콘서트 Ⅲ\n‘Flute’",
+        "date_raw": "2025. 8. 22.",
+        "time_raw": "11:00\n19:30",
+        "venue": "광주\n예술의전당\n소극장",
+        "conductor_raw": "김영언",
+        "performers_raw": "Fl. 이예린",
+        "program_raw": "· C. Debussy, Prélude à l’après-midi d’un\nfaune\n· W.A. Mozart, Flute Concerto No.2 in D\nmajor K.314\n· C. Saint-Saëns, Le Carnaval des Ani-\nmaux: No.10 ‘Volière’\n· S. Prokofiev, Symphony No.1 op.25\n‘Classical’",
+        "page": 119,
+        "row": 3,
+        "date": "2025-08-22",
+        "source_id": "gso50-기획-210"
+      }
+    },
+    {
+      "id": "2025-08-gac58f08c-s2",
+      "date": "2025-08-22",
+      "title": "GSO 오티움 콘서트 Ⅲ ‘Flute’",
+      "genre": "music",
+      "production_id": "2025-08-gac58f08c",
+      "session_number": 2,
+      "ensemble_ids": [
+        "gso"
+      ],
+      "work_ids": [],
+      "venue_ids": [
+        "gwangju-arts-center-small"
+      ],
+      "conductor": "김영언",
+      "soloists": null,
+      "performance_status": "historical_schedule_unverified",
+      "time": "19:30",
+      "venue": "광주예술의전당 소극장",
+      "program": [
+        "C. Debussy, Prélude à l’après-midi d’un faune",
+        "W.A. Mozart, Flute Concerto No.2 in D major K.314",
+        "C. Saint-Saëns, Le Carnaval des Animaux: No.10 ‘Volière’",
+        "S. Prokofiev, Symphony No.1 op.25 ‘Classical’"
+      ],
+      "gso50": {
+        "category": "기획",
+        "sequence": "210",
+        "title": "GSO 오티움 콘서트 Ⅲ\n‘Flute’",
+        "date_raw": "2025. 8. 22.",
+        "time_raw": "11:00\n19:30",
+        "venue": "광주\n예술의전당\n소극장",
+        "conductor_raw": "김영언",
+        "performers_raw": "Fl. 이예린",
+        "program_raw": "· C. Debussy, Prélude à l’après-midi d’un\nfaune\n· W.A. Mozart, Flute Concerto No.2 in D\nmajor K.314\n· C. Saint-Saëns, Le Carnaval des Ani-\nmaux: No.10 ‘Volière’\n· S. Prokofiev, Symphony No.1 op.25\n‘Classical’",
+        "page": 119,
+        "row": 3,
+        "date": "2025-08-22",
+        "source_id": "gso50-기획-210"
+      },
+      "citation_id": "cite-003"
     }
   ]
 }

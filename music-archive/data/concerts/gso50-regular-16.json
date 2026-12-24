@@ -1,0 +1,65 @@
+{
+  "id": "gso50-regular-16",
+  "kind": "production",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "documentation_note": {
+          "kind": "literal",
+          "value": "『전남광주통합특별시립교향악단 50년사』(2026) PDF 38쪽, 정기 16번 (표 9행) 「16회 정기연주회」 1980-04-15 19:30 광주시민회관\n지휘 이용일 / 참여·협연 표기 Vn. 서순정 / 곡목 · G. Rossini, Overture to “La gazza ladra” (The Thieving Magpie) · J. Haydn, Symphony No.102 in B♭ major Hob. I:102 · L.v. Beethoven, Violin Con- certo in D major op.61\n인쇄 목록 전사. 실제 출연·동일인 미확정."
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "id": "gso50-regular-16-s1",
+      "date": "1980-04-15",
+      "title": "16회 정기연주회",
+      "genre": "music",
+      "production_id": "gso50-regular-16",
+      "session_number": 1,
+      "ensemble_ids": [
+        "gso"
+      ],
+      "work_ids": [],
+      "venue_ids": [
+        "gwangju-civic-hall"
+      ],
+      "conductor": "이용일",
+      "soloists": [
+        {
+          "name": "서순정",
+          "role": "Vn.",
+          "status": "unverified"
+        }
+      ],
+      "performance_status": "historical_schedule_unverified",
+      "series_number": "제16회",
+      "time": "19:30",
+      "venue": "광주시민회관",
+      "program": [
+        "G. Rossini, Overture to “La gazza ladra” (The Thieving Magpie)",
+        "J. Haydn, Symphony No.102 in B♭ major Hob. I:102",
+        "L.v. Beethoven, Violin Concerto in D major op.61"
+      ],
+      "gso50": {
+        "category": "정기",
+        "sequence": "16",
+        "title": "16회 정기연주회",
+        "date_raw": "1980. 4. 15.",
+        "time_raw": "19:30",
+        "venue": "광주시민회관",
+        "conductor_raw": "이용일",
+        "performers_raw": "Vn. 서순정",
+        "program_raw": "· G. Rossini, Overture to “La\ngazza ladra” (The Thieving\nMagpie)\n· J. Haydn, Symphony No.102\nin B♭ major Hob. I:102\n· L.v. Beethoven, Violin Con-\ncerto in D major op.61",
+        "page": 38,
+        "row": 9,
+        "date": "1980-04-15",
+        "source_id": "gso50-정기-16"
+      },
+      "citation_id": "cite-001"
+    }
+  ]
+}

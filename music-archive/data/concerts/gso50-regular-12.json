@@ -1,0 +1,69 @@
+{
+  "id": "gso50-regular-12",
+  "kind": "production",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "documentation_note": {
+          "kind": "literal",
+          "value": "『전남광주통합특별시립교향악단 50년사』(2026) PDF 38쪽, 정기 12번 (표 5행) 「12회 바로크연주회」 1979-10-13 18:30 광주YWCA 강당\n지휘 Hanni Henning / 참여·협연 표기 Sop. 이경숙 Vc. 박문경 / 곡목 · A. Vivaldi, Concerto Grosso in A minor op.3, No.8, RV 522 · A. Vivaldi, Concerto in C minor RV 401 · C. Ricciotti, Concerto No.2 · J.S. Bach, Cantata No.202, BWV 202 “Weichet nur, betrübte Schatten” (“Wedding Cantata”)\n인쇄 목록 전사. 실제 출연·동일인 미확정."
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "id": "gso50-regular-12-s1",
+      "date": "1979-10-13",
+      "title": "12회 바로크연주회",
+      "genre": "music",
+      "production_id": "gso50-regular-12",
+      "session_number": 1,
+      "ensemble_ids": [
+        "gso"
+      ],
+      "work_ids": [],
+      "venue_ids": [],
+      "conductor": "Hanni Henning",
+      "soloists": [
+        {
+          "name": "이경숙",
+          "role": "Sop.",
+          "status": "unverified"
+        },
+        {
+          "name": "박문경",
+          "role": "Vc.",
+          "status": "unverified"
+        }
+      ],
+      "performance_status": "historical_schedule_unverified",
+      "series_number": "제12회",
+      "time": "18:30",
+      "venue": "광주YWCA 강당",
+      "program": [
+        "A. Vivaldi, Concerto Grosso in A minor op.3, No.8, RV 522",
+        "A. Vivaldi, Concerto in C minor RV 401",
+        "C. Ricciotti, Concerto No.2",
+        "J.S. Bach, Cantata No.202, BWV 202 “Weichet nur, betrübte Schatten” (“Wedding Cantata”)"
+      ],
+      "gso50": {
+        "category": "정기",
+        "sequence": "12",
+        "title": "12회 바로크연주회",
+        "date_raw": "1979. 10. 13.",
+        "time_raw": "18:30",
+        "venue": "광주YWCA\n강당",
+        "conductor_raw": "Hanni\nHenning",
+        "performers_raw": "Sop. 이경숙\nVc. 박문경",
+        "program_raw": "· A. Vivaldi, Concerto Grosso\nin A minor op.3, No.8, RV 522\n· A. Vivaldi, Concerto in C\nminor RV 401\n· C. Ricciotti, Concerto No.2\n· J.S. Bach, Cantata No.202,\nBWV 202 “Weichet nur,\nbetrübte Schatten” (“Wedding\nCantata”)",
+        "page": 38,
+        "row": 5,
+        "date": "1979-10-13",
+        "source_id": "gso50-정기-12"
+      },
+      "citation_id": "cite-001"
+    }
+  ]
+}

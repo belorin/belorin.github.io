@@ -18,12 +18,29 @@
           "value": "공공데이터 CSV 헤더 제외 0기준 행 6011. 제목의 단체명·공백·인용부호 일부 정리. 전체 프로그램·시각·출연진·실제 개최 미확인. 원문 기간 01-22~01-24의 시작일 앵커, 회차 수 및 공연일 별도 확인."
         }
       }
+    },
+    {
+      "id": "cite-002",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000210"
+        },
+        "venue_source": {
+          "kind": "url",
+          "source_id": "src-000210"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "공공데이터 CSV 헤더 제외 0기준 행 6011. 제목의 단체명·공백·인용부호 일부 정리. 전체 프로그램·시각·출연진·실제 개최 미확인. 원문 기간 01-22~01-24의 시작일 앵커, 회차 수 및 공연일 별도 확인.\n『전남광주통합특별시립교향악단 50년사』(2026) PDF 72쪽, 정기 289번 (표 5행) 「289회 정기연주회 ‘라흐마니노프& 차이콥스키’」 2013-10-17 19:30 광주문화예술회관 대극장\n기존 CSV 2013-01-22 「광주시향 라흐마니노프&차이코프스키」. 단체·연도와 회차/곡목·제목 및 장소 대조 후 50년사 날짜 채택.\n지휘 Vaylo Krinchev / 참여·협연 표기 Pf. 선우예권 / 곡목 · S. Rachmaninoff, Piano Con- certo No.3 in D minor op.30 · P.I. Tchaikovsky, Symphony No.4 in F minor op.36\n인쇄 목록 전사. 실제 출연·동일인 미확정."
+        }
+      }
     }
   ],
   "concerts": [
     {
       "id": "gso-csv-6011",
-      "date": "2013-01-22",
+      "date": "2013-10-17",
       "title": "광주시향 라흐마니노프&차이코프스키",
       "genre": "music",
       "ensemble_ids": [
@@ -34,10 +51,37 @@
       "venue_ids": [
         "gwangju-arts-center-grand"
       ],
-      "conductor": null,
-      "soloists": null,
+      "conductor": "Vaylo Krinchev",
+      "soloists": [
+        {
+          "name": "선우예권",
+          "role": "Pf.",
+          "status": "unverified"
+        }
+      ],
       "performance_status": "historical_schedule_unverified",
-      "citation_id": "cite-001"
+      "citation_id": "cite-002",
+      "series_number": "제289회",
+      "time": "19:30",
+      "program": [
+        "S. Rachmaninoff, Piano Concerto No.3 in D minor op.30",
+        "P.I. Tchaikovsky, Symphony No.4 in F minor op.36"
+      ],
+      "gso50": {
+        "category": "정기",
+        "sequence": "289",
+        "title": "289회 정기연주회\n‘라흐마니노프&\n차이콥스키’",
+        "date_raw": "2013. 10. 17.",
+        "time_raw": "19:30",
+        "venue": "광주문화예술회관\n대극장",
+        "conductor_raw": "Vaylo\nKrinchev",
+        "performers_raw": "Pf. 선우예권",
+        "program_raw": "· S. Rachmaninoff, Piano Con-\ncerto No.3 in D minor op.30\n· P.I. Tchaikovsky, Symphony\nNo.4 in F minor op.36",
+        "page": 72,
+        "row": 5,
+        "date": "2013-10-17",
+        "source_id": "gso50-정기-289"
+      }
     }
   ]
 }

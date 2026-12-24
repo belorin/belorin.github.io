@@ -18,6 +18,23 @@
           "value": "공공데이터 CSV 헤더 제외 0기준 행 4106. 주최 또는 제목으로 광주시향 관련 공연 식별. 제목의 단체명·공백 일부 정리; 곡목 전체, 시각, 출연진, 실제 개최 미확인. 1일 일정 앵커."
         }
       }
+    },
+    {
+      "id": "cite-002",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000210"
+        },
+        "venue_source": {
+          "kind": "url",
+          "source_id": "src-000210"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "공공데이터 CSV 헤더 제외 0기준 행 4106. 주최 또는 제목으로 광주시향 관련 공연 식별. 제목의 단체명·공백 일부 정리; 곡목 전체, 시각, 출연진, 실제 개최 미확인. 1일 일정 앵커.\n『전남광주통합특별시립교향악단 50년사』(2026) PDF 100쪽, 기획 81번 (표 4행) 「2회 해설이 있는 화요음악회」 2006-12-05 10:30 광주문화 예술회관 소극장\n지휘 임흥규 / 참여·협연 표기 연주. 광주시립교향악단 Cl. 박인수 Sop. 윤은주 / 곡목 · W.A. Mozart, Eine kleine Nachtmusik, K.525 (First Movement: Allegro) · L. Boccherini, Minuet in A major (from String Quintet in E major G.275) · J. Strauss II Jr, An der schönen, blauen Donau, op.314 (The Blue Danube) · S. Joplin, The Entertainer · 김연준, 무곡 · 최영섭, 그리운 금강산 외 4곡\n인쇄 목록 전사. 실제 출연·동일인 미확정."
+        }
+      }
     }
   ],
   "concerts": [
@@ -34,10 +51,34 @@
       "venue_ids": [
         "gwangju-arts-center-small"
       ],
-      "conductor": null,
+      "conductor": "임흥규",
       "soloists": null,
       "performance_status": "historical_schedule_unverified",
-      "citation_id": "cite-001"
+      "citation_id": "cite-002",
+      "time": "10:30",
+      "program": [
+        "W.A. Mozart, Eine kleine Nachtmusik, K.525 (First Movement: Allegro)",
+        "L. Boccherini, Minuet in A major (from String Quintet in E major G.275)",
+        "J. Strauss II Jr, An der schönen, blauen Donau, op.314 (The Blue Danube)",
+        "S. Joplin, The Entertainer",
+        "김연준, 무곡",
+        "최영섭, 그리운 금강산 외 4곡"
+      ],
+      "gso50": {
+        "category": "기획",
+        "sequence": "81",
+        "title": "2회 해설이 있는\n화요음악회",
+        "date_raw": "2006. 12. 5.",
+        "time_raw": "10:30",
+        "venue": "광주문화\n예술회관\n소극장",
+        "conductor_raw": "임흥규",
+        "performers_raw": "연주.\n광주시립교향악단\nCl. 박인수\nSop. 윤은주",
+        "program_raw": "· W.A. Mozart, Eine kleine Nachtmusik,\nK.525 (First Movement: Allegro)\n· L. Boccherini, Minuet in A major (from\nString Quintet in E major G.275)\n· J. Strauss II Jr, An der schönen, blauen\nDonau, op.314 (The Blue Danube)\n· S. Joplin, The Entertainer\n· 김연준, 무곡\n· 최영섭, 그리운 금강산 외 4곡",
+        "page": 100,
+        "row": 4,
+        "date": "2006-12-05",
+        "source_id": "gso50-기획-81"
+      }
     }
   ]
 }

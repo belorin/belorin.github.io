@@ -1,0 +1,53 @@
+{
+  "id": "gso50-joint-58",
+  "kind": "production",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "documentation_note": {
+          "kind": "literal",
+          "value": "『전남광주통합특별시립교향악단 50년사』(2026) PDF 162쪽, 초청·협업 58번 (표 8행) 「광주시립예술단 합동공연」 2004-04-27 14:00 광주문화 예술회관 대극장\n지휘 임흥규 / 참여·협연 표기 연주. 광주시립교향악단 / 곡목 미상\n인쇄 목록 전사. 실제 출연·동일인 미확정."
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "id": "gso50-joint-58-s1",
+      "date": "2004-04-27",
+      "title": "광주시립예술단 합동공연",
+      "genre": "music",
+      "production_id": "gso50-joint-58",
+      "session_number": 1,
+      "ensemble_ids": [
+        "gso"
+      ],
+      "work_ids": [],
+      "venue_ids": [
+        "gwangju-arts-center-grand"
+      ],
+      "conductor": "임흥규",
+      "soloists": null,
+      "performance_status": "historical_schedule_unverified",
+      "time": "14:00",
+      "venue": "광주문화예술회관 대극장",
+      "gso50": {
+        "category": "초청·협업",
+        "sequence": "58",
+        "title": "광주시립예술단 합동공연",
+        "date_raw": "2004. 4. 27.",
+        "time_raw": "14:00",
+        "venue": "광주문화\n예술회관 대극장",
+        "conductor_raw": "임흥규",
+        "performers_raw": "연주.\n광주시립교향악단",
+        "program_raw": "미상",
+        "page": 162,
+        "row": 8,
+        "date": "2004-04-27",
+        "source_id": "gso50-초청·협업-58"
+      },
+      "citation_id": "cite-001"
+    }
+  ]
+}

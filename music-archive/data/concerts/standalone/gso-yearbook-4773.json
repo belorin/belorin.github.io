@@ -18,6 +18,23 @@
           "value": "문예연감 CSV 연번 4773. 편성·인명은 연감 기재 기준, 실제 출연·공연 시각 미확인. 합창지휘 김동현."
         }
       }
+    },
+    {
+      "id": "cite-002",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000219"
+        },
+        "venue_source": {
+          "kind": "url",
+          "source_id": "src-000219"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "문예연감 CSV 연번 4773. 편성·인명은 연감 기재 기준, 실제 출연·공연 시각 미확인. 합창지휘 김동현.\n『전남광주통합특별시립교향악단 50년사』(2026) PDF 125쪽, 수시 30번 (표 2행) 「새천년맞이 기념음악회 베토벤 교향곡 제9번 ‘합창’」 1999-12-31 19:00 광주문화 예술회관 대극장\n지휘 김용윤, 김 동현 / 참여·협연 표기 Sop. 박계 Alt. 걍양은 Ten. 김백호 Bar. 최덕식 합창. 광주시립합창단, 전남대학교, 조선대학교, 광주대학교, 호남신학대학교, 광신대학교 / 곡목 · L.v. Beethoven, Symphony No.9 in D minor op.125, “Choral”\n인쇄 목록 전사. 실제 출연·동일인 미확정."
+        }
+      }
     }
   ],
   "concerts": [
@@ -58,7 +75,26 @@
         }
       ],
       "performance_status": "historical_schedule_unverified",
-      "citation_id": "cite-001"
+      "citation_id": "cite-002",
+      "time": "19:00",
+      "program": [
+        "L.v. Beethoven, Symphony No.9 in D minor op.125, “Choral”"
+      ],
+      "gso50": {
+        "category": "수시",
+        "sequence": "30",
+        "title": "새천년맞이\n기념음악회 베토벤\n교향곡 제9번 ‘합창’",
+        "date_raw": "1999. 12. 31.",
+        "time_raw": "19:00",
+        "venue": "광주문화\n예술회관\n대극장",
+        "conductor_raw": "김용윤, 김\n동현",
+        "performers_raw": "Sop. 박계\nAlt. 걍양은\nTen. 김백호\nBar. 최덕식\n합창.\n광주시립합창단,\n전남대학교,\n조선대학교,\n광주대학교,\n호남신학대학교,\n광신대학교",
+        "program_raw": "· L.v. Beethoven, Symphony No.9\nin D minor op.125, “Choral”",
+        "page": 125,
+        "row": 2,
+        "date": "1999-12-31",
+        "source_id": "gso50-수시-30"
+      }
     }
   ]
 }

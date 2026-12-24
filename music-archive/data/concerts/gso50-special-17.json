@@ -1,0 +1,51 @@
+{
+  "id": "gso50-special-17",
+  "kind": "production",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "documentation_note": {
+          "kind": "literal",
+          "value": "『전남광주통합특별시립교향악단 50년사』(2026) PDF 122쪽, 수시 17번 (표 5행) 「KBS 녹화연주」 1989-11-20 19:30 KBS홀\n지휘 금노상 / 참여·협연 표기 임해철 외 4명 / 곡목 미상\n인쇄 목록 전사. 실제 출연·동일인 미확정."
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "id": "gso50-special-17-s1",
+      "date": "1989-11-20",
+      "title": "KBS 녹화연주",
+      "genre": "music",
+      "production_id": "gso50-special-17",
+      "session_number": 1,
+      "ensemble_ids": [
+        "gso"
+      ],
+      "work_ids": [],
+      "venue_ids": [],
+      "conductor": "금노상",
+      "soloists": null,
+      "performance_status": "historical_schedule_unverified",
+      "time": "19:30",
+      "venue": "KBS홀",
+      "gso50": {
+        "category": "수시",
+        "sequence": "17",
+        "title": "KBS 녹화연주",
+        "date_raw": "1989. 11. 20.",
+        "time_raw": "19:30",
+        "venue": "KBS홀",
+        "conductor_raw": "금노상",
+        "performers_raw": "임해철 외 4명",
+        "program_raw": "미상",
+        "page": 122,
+        "row": 5,
+        "date": "1989-11-20",
+        "source_id": "gso50-수시-17"
+      },
+      "citation_id": "cite-001"
+    }
+  ]
+}

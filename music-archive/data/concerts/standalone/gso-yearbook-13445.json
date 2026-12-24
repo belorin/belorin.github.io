@@ -18,6 +18,23 @@
           "value": "문예연감 CSV 연번 13445. 편성·인명은 연감 기재 기준, 실제 출연·공연 시각 미확인. 인천상륙작전 50주년 기념."
         }
       }
+    },
+    {
+      "id": "cite-002",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000219"
+        },
+        "venue_source": {
+          "kind": "url",
+          "source_id": "src-000219"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "문예연감 CSV 연번 13445. 편성·인명은 연감 기재 기준, 실제 출연·공연 시각 미확인. 인천상륙작전 50주년 기념.\n『전남광주통합특별시립교향악단 50년사』(2026) PDF 159쪽, 초청·협업 27번 (표 4행) 「9.15 인천상륙작전 50주년 기념 ‘광주시립교향악단 초청 연주회’」 2000-09-19 19:30 인천종합문화 예술회관 대공연장\n장소 표기 차이. 정본 인천종합문예회관 대공연장, 책 인천종합문화 예술회관 대공연장.\n지휘 김용윤 / 참여·협연 표기 Sop. 박미애 Fl. 최은정 Ob. 박은선 Bn. 이영헌 Hn. 안성환 / 곡목 · C.M. Weber, Overture to “Der Freis- chütz”, op.77 · W.A. Mozart, Sinfonia Concertante in E♭ major for Violin, Viola, and Orchestra, K.364 · L. Arditi, “Il bacio” (Valzer) · C. Gounod, “Ah! Je ris de me voir si belle” (“The Jewel Song”) from “Faust” · I. Stravinsky, L’Oiseau de feu (The Firebird)\n인쇄 목록 전사. 실제 출연·동일인 미확정."
+        }
+      }
     }
   ],
   "concerts": [
@@ -61,7 +78,30 @@
         }
       ],
       "performance_status": "historical_schedule_unverified",
-      "citation_id": "cite-001"
+      "citation_id": "cite-002",
+      "time": "19:30",
+      "program": [
+        "C.M. Weber, Overture to “Der Freischütz”, op.77",
+        "W.A. Mozart, Sinfonia Concertante in E♭ major for Violin, Viola, and Orchestra, K.364",
+        "L. Arditi, “Il bacio” (Valzer)",
+        "C. Gounod, “Ah! Je ris de me voir si belle” (“The Jewel Song”) from “Faust”",
+        "I. Stravinsky, L’Oiseau de feu (The Firebird)"
+      ],
+      "gso50": {
+        "category": "초청·협업",
+        "sequence": "27",
+        "title": "9.15 인천상륙작전\n50주년 기념\n‘광주시립교향악단\n초청 연주회’",
+        "date_raw": "2000. 9. 19.",
+        "time_raw": "19:30",
+        "venue": "인천종합문화\n예술회관\n대공연장",
+        "conductor_raw": "김용윤",
+        "performers_raw": "Sop. 박미애\nFl. 최은정\nOb. 박은선\nBn. 이영헌\nHn. 안성환",
+        "program_raw": "· C.M. Weber, Overture to “Der Freis-\nchütz”, op.77\n· W.A. Mozart, Sinfonia Concertante\nin E♭ major for Violin, Viola, and\nOrchestra, K.364\n· L. Arditi, “Il bacio” (Valzer)\n· C. Gounod, “Ah! Je ris de me voir\nsi belle” (“The Jewel Song”) from\n“Faust”\n· I. Stravinsky, L’Oiseau de feu (The\nFirebird)",
+        "page": 159,
+        "row": 4,
+        "date": "2000-09-19",
+        "source_id": "gso50-초청·협업-27"
+      }
     }
   ]
 }

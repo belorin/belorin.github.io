@@ -1,0 +1,73 @@
+{
+  "id": "gso50-regular-13",
+  "kind": "production",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "documentation_note": {
+          "kind": "literal",
+          "value": "『전남광주통합특별시립교향악단 50년사』(2026) PDF 38쪽, 정기 13번 (표 6행) 「13회 바로크연주회」 1979-10-14 18:30 광주YWCA 강당\n지휘 Hanni Henning / 참여·협연 표기 Pf. 김선자 Tp. 이강일, 이형근 / 곡목 · W.A. Mozart, Overture to the Opera “Le Nozze di Figaro”, K.492 · W.A. Mozart, Piano Concerto No.20 in D minor K.466 · A. Vivaldi, Concerto for Two Trumpets in C major RV 537\n인쇄 목록 전사. 실제 출연·동일인 미확정."
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "id": "gso50-regular-13-s1",
+      "date": "1979-10-14",
+      "title": "13회 바로크연주회",
+      "genre": "music",
+      "production_id": "gso50-regular-13",
+      "session_number": 1,
+      "ensemble_ids": [
+        "gso"
+      ],
+      "work_ids": [],
+      "venue_ids": [],
+      "conductor": "Hanni Henning",
+      "soloists": [
+        {
+          "name": "김선자",
+          "role": "Pf.",
+          "status": "unverified"
+        },
+        {
+          "name": "이강일",
+          "role": "Tp.",
+          "status": "unverified"
+        },
+        {
+          "name": "이형근",
+          "role": "Tp.",
+          "status": "unverified"
+        }
+      ],
+      "performance_status": "historical_schedule_unverified",
+      "series_number": "제13회",
+      "time": "18:30",
+      "venue": "광주YWCA 강당",
+      "program": [
+        "W.A. Mozart, Overture to the Opera “Le Nozze di Figaro”, K.492",
+        "W.A. Mozart, Piano Concerto No.20 in D minor K.466",
+        "A. Vivaldi, Concerto for Two Trumpets in C major RV 537"
+      ],
+      "gso50": {
+        "category": "정기",
+        "sequence": "13",
+        "title": "13회 바로크연주회",
+        "date_raw": "1979. 10. 14.",
+        "time_raw": "18:30",
+        "venue": "광주YWCA\n강당",
+        "conductor_raw": "Hanni\nHenning",
+        "performers_raw": "Pf. 김선자\nTp. 이강일, 이형근",
+        "program_raw": "· W.A. Mozart, Overture to the\nOpera “Le Nozze di Figaro”,\nK.492\n· W.A. Mozart, Piano Concerto\nNo.20 in D minor K.466\n· A. Vivaldi, Concerto for Two\nTrumpets in C major RV 537",
+        "page": 38,
+        "row": 6,
+        "date": "1979-10-14",
+        "source_id": "gso50-정기-13"
+      },
+      "citation_id": "cite-001"
+    }
+  ]
+}

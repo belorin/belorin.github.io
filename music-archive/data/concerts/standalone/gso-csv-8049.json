@@ -35,6 +35,23 @@
           "value": "공공데이터 CSV 헤더 제외 0기준 행 8049. 제목의 단체명·공백·인용부호 일부 정리. 전체 프로그램·시각·출연진·실제 개최 미확인. 1일 일정 앵커.\n\nMuse 보충 F02-029 · 해당 회차 지휘자 · 홍석원 · 공식 공연정보 '378회 정기연주회 [Wagner : Brahms] 지휘 홍석원…기간 2023-11-11' [src-001985]"
         }
       }
+    },
+    {
+      "id": "cite-003",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000210"
+        },
+        "venue_source": {
+          "kind": "url",
+          "source_id": "src-000210"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "공공데이터 CSV 헤더 제외 0기준 행 8049. 제목의 단체명·공백·인용부호 일부 정리. 전체 프로그램·시각·출연진·실제 개최 미확인. 1일 일정 앵커.\n\nMuse 보충 F02-029 · 해당 회차 지휘자 · 홍석원 · 공식 공연정보 '378회 정기연주회 [Wagner : Brahms] 지휘 홍석원…기간 2023-11-11' [src-001985]\n『전남광주통합특별시립교향악단 50년사』(2026) PDF 83쪽, 정기 381번 (표 8행) 「378회 정기연주회 ‘Wagner : Brahms’」 2023-11-11 17:00 광주예술의전당 대극장\n지휘 홍석원 / 참여·협연 표기 Sop. 서선영 / 곡목 · R. Wagner, “Lohengrin,” Act 3 Vorspiel · R. Wagner, “Lohengrin”: Elsa’s Traum · R. Wagner, “Tristan und Isol- de”: Vorspiel und Liebestod, WWV 90 · J. Brahms, Symphony No.4 in E minor op.98\n인쇄 목록 전사. 실제 출연·동일인 미확정."
+        }
+      }
     }
   ],
   "concerts": [
@@ -52,11 +69,39 @@
         "gwangju-arts-center-grand"
       ],
       "conductor": "홍석원",
-      "soloists": null,
+      "soloists": [
+        {
+          "name": "서선영",
+          "role": "Sop.",
+          "status": "unverified"
+        }
+      ],
       "performance_status": "historical_schedule_unverified",
-      "citation_id": "cite-002",
+      "citation_id": "cite-003",
       "series": "정기연주회",
-      "series_number": "제378회"
+      "series_number": "제378회",
+      "time": "17:00",
+      "program": [
+        "R. Wagner, “Lohengrin,” Act 3 Vorspiel",
+        "R. Wagner, “Lohengrin”: Elsa’s Traum",
+        "R. Wagner, “Tristan und Isolde”: Vorspiel und Liebestod, WWV 90",
+        "J. Brahms, Symphony No.4 in E minor op.98"
+      ],
+      "gso50": {
+        "category": "정기",
+        "sequence": "381",
+        "title": "378회 정기연주회\n‘Wagner : Brahms’",
+        "date_raw": "2023. 11. 11.",
+        "time_raw": "17:00",
+        "venue": "광주예술의전당\n대극장",
+        "conductor_raw": "홍석원",
+        "performers_raw": "Sop. 서선영",
+        "program_raw": "· R. Wagner, “Lohengrin,” Act\n3 Vorspiel\n· R. Wagner, “Lohengrin”:\nElsa’s Traum\n· R. Wagner, “Tristan und Isol-\nde”: Vorspiel und Liebestod,\nWWV 90\n· J. Brahms, Symphony No.4 in\nE minor op.98",
+        "page": 83,
+        "row": 8,
+        "date": "2023-11-11",
+        "source_id": "gso50-정기-381"
+      }
     }
   ]
 }

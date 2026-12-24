@@ -18,6 +18,23 @@
           "value": "공공데이터 CSV 헤더 제외 0기준 행 959. 주최 또는 제목으로 광주시향 관련 공연 식별. 제목의 단체명·공백 일부 정리; 곡목 전체, 시각, 출연진, 실제 개최 미확인. 1일 일정 앵커."
         }
       }
+    },
+    {
+      "id": "cite-002",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000210"
+        },
+        "venue_source": {
+          "kind": "url",
+          "source_id": "src-000210"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "공공데이터 CSV 헤더 제외 0기준 행 959. 주최 또는 제목으로 광주시향 관련 공연 식별. 제목의 단체명·공백 일부 정리; 곡목 전체, 시각, 출연진, 실제 개최 미확인. 1일 일정 앵커.\n『전남광주통합특별시립교향악단 50년사』(2026) PDF 55쪽, 정기 152번 (표 1행) 「152회 정기연주회 ‘광주시민을 위한 가을맞이 가곡과 아리아의 밤’」 1996-10-01 19:30 광주문화예술회관 대극장\n지휘 Nikolay Dyadyura / 참여·협연 표기 Bar. 국선환, 김철웅 Ten. 임형선, 최재훈 Sop. 김선희, 강숙자 / 곡목 · G. Verdi, Overture to the opera I vespri siciliani (The Sicilian Vespers) · 백경환, 거문도 뱃노래 · F. Cilea, “Lamento di Feder- ico” from the opera L’arlesiana · 김성태, 동심초 · G. Donizetti, “O luce di quest’anima” from the opera Linda di Chamounix · 김연준, 청산에 살리라 · V. Bellini, “Ah! per sempre io ti perdi” from the opera I puritani (The Puritans) · 채동선, 그리워 · G. Verdi, “Quando le sere al placido” from the opera Luisa Miller · 이흥렬, 코스모스를 노래함 · G. Puccini, “Quando me’n vo’” (Musetta’s Waltz) from the opera La bohème · 장일남, 신고산 타령 · G. Verdi, “Eri tu che mac- chiavi quell’anima” from the opera Un ballo in maschera (A Masked Ball)\n인쇄 목록 전사. 실제 출연·동일인 미확정."
+        }
+      }
     }
   ],
   "concerts": [
@@ -34,12 +51,74 @@
       "venue_ids": [
         "gwangju-arts-center-grand"
       ],
-      "conductor": null,
-      "soloists": null,
+      "conductor": "Nikolay Dyadyura",
+      "soloists": [
+        {
+          "name": "국선환",
+          "role": "Bar.",
+          "status": "unverified"
+        },
+        {
+          "name": "김철웅",
+          "role": "Bar.",
+          "status": "unverified"
+        },
+        {
+          "name": "임형선",
+          "role": "Ten.",
+          "status": "unverified"
+        },
+        {
+          "name": "최재훈",
+          "role": "Ten.",
+          "status": "unverified"
+        },
+        {
+          "name": "김선희",
+          "role": "Sop.",
+          "status": "unverified"
+        },
+        {
+          "name": "강숙자",
+          "role": "Sop.",
+          "status": "unverified"
+        }
+      ],
       "performance_status": "historical_schedule_unverified",
-      "citation_id": "cite-001",
+      "citation_id": "cite-002",
       "series": "정기연주회",
-      "series_number": "제152회"
+      "series_number": "제152회",
+      "time": "19:30",
+      "program": [
+        "G. Verdi, Overture to the opera I vespri siciliani (The Sicilian Vespers)",
+        "백경환, 거문도 뱃노래",
+        "F. Cilea, “Lamento di Federico” from the opera L’arlesiana",
+        "김성태, 동심초",
+        "G. Donizetti, “O luce di quest’anima” from the opera Linda di Chamounix",
+        "김연준, 청산에 살리라",
+        "V. Bellini, “Ah! per sempre io ti perdi” from the opera I puritani (The Puritans)",
+        "채동선, 그리워",
+        "G. Verdi, “Quando le sere al placido” from the opera Luisa Miller",
+        "이흥렬, 코스모스를 노래함",
+        "G. Puccini, “Quando me’n vo’” (Musetta’s Waltz) from the opera La bohème",
+        "장일남, 신고산 타령",
+        "G. Verdi, “Eri tu che macchiavi quell’anima” from the opera Un ballo in maschera (A Masked Ball)"
+      ],
+      "gso50": {
+        "category": "정기",
+        "sequence": "152",
+        "title": "152회 정기연주회\n‘광주시민을 위한\n가을맞이 가곡과\n아리아의 밤’",
+        "date_raw": "1996. 10. 1.",
+        "time_raw": "19:30",
+        "venue": "광주문화예술회관\n대극장",
+        "conductor_raw": "Nikolay\nDyadyura",
+        "performers_raw": "Bar. 국선환, 김철웅\nTen. 임형선,\n최재훈\nSop. 김선희,\n강숙자",
+        "program_raw": "· G. Verdi, Overture to the\nopera I vespri siciliani (The\nSicilian Vespers)\n· 백경환, 거문도 뱃노래\n· F. Cilea, “Lamento di Feder-\nico” from the opera L’arlesiana\n· 김성태, 동심초\n· G. Donizetti, “O luce di\nquest’anima” from the opera\nLinda di Chamounix\n· 김연준, 청산에 살리라\n· V. Bellini, “Ah! per sempre\nio ti perdi” from the opera I\npuritani (The Puritans)\n· 채동선, 그리워\n· G. Verdi, “Quando le sere al\nplacido” from the opera Luisa\nMiller\n· 이흥렬, 코스모스를 노래함\n· G. Puccini, “Quando me’n\nvo’” (Musetta’s Waltz) from\nthe opera La bohème\n· 장일남, 신고산 타령\n· G. Verdi, “Eri tu che mac-\nchiavi quell’anima” from the\nopera Un ballo in maschera (A\nMasked Ball)",
+        "page": 55,
+        "row": 1,
+        "date": "1996-10-01",
+        "source_id": "gso50-정기-152"
+      }
     }
   ]
 }

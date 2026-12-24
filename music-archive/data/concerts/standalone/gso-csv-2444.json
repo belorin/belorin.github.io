@@ -22,6 +22,27 @@
           "source_id": "src-000219"
         }
       }
+    },
+    {
+      "id": "cite-002",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000210"
+        },
+        "venue_source": {
+          "kind": "url",
+          "source_id": "src-000210"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "공공데이터 CSV 헤더 제외 0기준 행 2444. 주최 또는 제목으로 광주시향 관련 공연 식별. 제목의 단체명·공백 일부 정리; 곡목 전체, 시각, 출연진, 실제 개최 미확인. 1일 일정 앵커. 문예연감 CSV 연번 33322 대조. 지휘·협연 및 부분 곡목은 연감 기재, 실제 출연 미확인. 요한 슈트라우스 푸른 도나우 왈츠.\n『전남광주통합특별시립교향악단 50년사』(2026) PDF 126쪽, 수시 33번 (표 1행) 「시민을 위한 2002 신춘음악회」 2002-02-22 19:00 광주문화 예술회관 대극장\n지휘 임흥규 / 참여·협연 표기 Sop. 박미애 Alt. 강양은 Ten. 강백호 Bar. 국선환 / 곡목 · J. Strauss II, On the Beautiful Blue Danube (An der schönen, blauen Donau), op.314 · 이수인, 내 맘의 강물 · G. Verdi, “La Donna è mobile” (from the Opera “Rigoletto”) · J. Brahms, Hungarian Dance No.1 in G minor WoO 1 · 장일남, 비목 · G. Donizetti, “O Mio Fernando” (from the Opera “La Favorite”) · J. Strauss II, Tales from the Vien- na Woods (Geschichten aus dem Wienerwald), op.325 · 장일남, 신고산 타령 · W.A. Mozart, “Madamina, il cat- alogo è questo” (from the Opera “Don Giovanni”), K.527 · 이흥렬, 꽃 구름 속에 · G. Donizetti, “Quel guardo il cavaliere” (from the Opera “Don Pasquale”) · J. Strauss II, Tritsch-Tratsch Polka, op.214\n인쇄 목록 전사. 실제 출연·동일인 미확정."
+        },
+        "ensemble_source": {
+          "kind": "url",
+          "source_id": "src-000219"
+        }
+      }
     }
   ],
   "concerts": [
@@ -38,10 +59,40 @@
       "venue_ids": [
         "gwangju-arts-center-grand"
       ],
-      "conductor": null,
+      "conductor": "임흥규",
       "soloists": null,
       "performance_status": "historical_schedule_unverified",
-      "citation_id": "cite-001"
+      "citation_id": "cite-002",
+      "time": "19:00",
+      "program": [
+        "J. Strauss II, On the Beautiful Blue Danube (An der schönen, blauen Donau), op.314",
+        "이수인, 내 맘의 강물",
+        "G. Verdi, “La Donna è mobile” (from the Opera “Rigoletto”)",
+        "J. Brahms, Hungarian Dance No.1 in G minor WoO 1",
+        "장일남, 비목",
+        "G. Donizetti, “O Mio Fernando” (from the Opera “La Favorite”)",
+        "J. Strauss II, Tales from the Vienna Woods (Geschichten aus dem Wienerwald), op.325",
+        "장일남, 신고산 타령",
+        "W.A. Mozart, “Madamina, il catalogo è questo” (from the Opera “Don Giovanni”), K.527",
+        "이흥렬, 꽃 구름 속에",
+        "G. Donizetti, “Quel guardo il cavaliere” (from the Opera “Don Pasquale”)",
+        "J. Strauss II, Tritsch-Tratsch Polka, op.214"
+      ],
+      "gso50": {
+        "category": "수시",
+        "sequence": "33",
+        "title": "시민을 위한\n2002 신춘음악회",
+        "date_raw": "2002. 2. 22.",
+        "time_raw": "19:00",
+        "venue": "광주문화\n예술회관\n대극장",
+        "conductor_raw": "임흥규",
+        "performers_raw": "Sop. 박미애\nAlt. 강양은\nTen. 강백호\nBar. 국선환",
+        "program_raw": "· J. Strauss II, On the Beautiful Blue\nDanube (An der schönen, blauen\nDonau), op.314\n· 이수인, 내 맘의 강물\n· G. Verdi, “La Donna è mobile”\n(from the Opera “Rigoletto”)\n· J. Brahms, Hungarian Dance No.1\nin G minor WoO 1\n· 장일남, 비목\n· G. Donizetti, “O Mio Fernando”\n(from the Opera “La Favorite”)\n· J. Strauss II, Tales from the Vien-\nna Woods (Geschichten aus dem\nWienerwald), op.325\n· 장일남, 신고산 타령\n· W.A. Mozart, “Madamina, il cat-\nalogo è questo” (from the Opera\n“Don Giovanni”), K.527\n· 이흥렬, 꽃 구름 속에\n· G. Donizetti, “Quel guardo il\ncavaliere” (from the Opera “Don\nPasquale”)\n· J. Strauss II, Tritsch-Tratsch\nPolka, op.214",
+        "page": 126,
+        "row": 1,
+        "date": "2002-02-22",
+        "source_id": "gso50-수시-33"
+      }
     }
   ]
 }

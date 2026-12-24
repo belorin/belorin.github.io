@@ -18,12 +18,29 @@
           "value": "공공데이터 CSV 헤더 제외 0기준 행 6555. 제목의 단체명·공백·인용부호 일부 정리. 전체 프로그램·시각·출연진·실제 개최 미확인. 원문 기간 07-16~07-17의 시작일 앵커, 회차 수 및 공연일 별도 확인."
         }
       }
+    },
+    {
+      "id": "cite-002",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000210"
+        },
+        "venue_source": {
+          "kind": "url",
+          "source_id": "src-000210"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "공공데이터 CSV 헤더 제외 0기준 행 6555. 제목의 단체명·공백·인용부호 일부 정리. 전체 프로그램·시각·출연진·실제 개최 미확인. 원문 기간 07-16~07-17의 시작일 앵커, 회차 수 및 공연일 별도 확인.\n『전남광주통합특별시립교향악단 50년사』(2026) PDF 75쪽, 정기 308번 (표 4행) 「308회 정기연주회 ‘독일기행’」 2015-11-27 19:30 광주문화예술회관 대극장\n기존 CSV 2015-07-16 「광주시향 정기연주회 독일기행」. 단체·연도와 회차/곡목·제목 및 장소 대조 후 50년사 날짜 채택.\n지휘 이현세 / 참여·협연 표기 Pf. 조재혁 / 곡목 · B. Bartók, Hungarian Sketch- es, Sz.97, BB 103 · F. Mendelssohn, Piano Con- certo No.1 in G minor op.25 · J. Brahms, Symphony No.4 in E minor op.98\n인쇄 목록 전사. 실제 출연·동일인 미확정."
+        }
+      }
     }
   ],
   "concerts": [
     {
       "id": "gso-csv-6555",
-      "date": "2015-07-16",
+      "date": "2015-11-27",
       "title": "광주시향 정기연주회 독일기행",
       "genre": "music",
       "ensemble_ids": [
@@ -34,11 +51,39 @@
       "venue_ids": [
         "gwangju-arts-center-grand"
       ],
-      "conductor": null,
-      "soloists": null,
+      "conductor": "이현세",
+      "soloists": [
+        {
+          "name": "조재혁",
+          "role": "Pf.",
+          "status": "unverified"
+        }
+      ],
       "performance_status": "historical_schedule_unverified",
-      "citation_id": "cite-001",
-      "series": "정기연주회"
+      "citation_id": "cite-002",
+      "series": "정기연주회",
+      "series_number": "제308회",
+      "time": "19:30",
+      "program": [
+        "B. Bartók, Hungarian Sketches, Sz.97, BB 103",
+        "F. Mendelssohn, Piano Concerto No.1 in G minor op.25",
+        "J. Brahms, Symphony No.4 in E minor op.98"
+      ],
+      "gso50": {
+        "category": "정기",
+        "sequence": "308",
+        "title": "308회 정기연주회\n‘독일기행’",
+        "date_raw": "2015. 11. 27.",
+        "time_raw": "19:30",
+        "venue": "광주문화예술회관\n대극장",
+        "conductor_raw": "이현세",
+        "performers_raw": "Pf. 조재혁",
+        "program_raw": "· B. Bartók, Hungarian Sketch-\nes, Sz.97, BB 103\n· F. Mendelssohn, Piano Con-\ncerto No.1 in G minor op.25\n· J. Brahms, Symphony No.4 in\nE minor op.98",
+        "page": 75,
+        "row": 4,
+        "date": "2015-11-27",
+        "source_id": "gso50-정기-308"
+      }
     }
   ]
 }

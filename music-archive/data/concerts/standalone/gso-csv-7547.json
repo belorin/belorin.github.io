@@ -18,6 +18,23 @@
           "value": "공공데이터 CSV 헤더 제외 0기준 행 7547. 제목의 단체명·공백·인용부호 일부 정리. 전체 프로그램·시각·출연진·실제 개최 미확인. 1일 일정 앵커."
         }
       }
+    },
+    {
+      "id": "cite-002",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000210"
+        },
+        "venue_source": {
+          "kind": "url",
+          "source_id": "src-000210"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "공공데이터 CSV 헤더 제외 0기준 행 7547. 제목의 단체명·공백·인용부호 일부 정리. 전체 프로그램·시각·출연진·실제 개최 미확인. 1일 일정 앵커.\n『전남광주통합특별시립교향악단 50년사』(2026) PDF 109쪽, 기획 132번 (표 5행) 「클래식이 정말 좋아요! ‘현대음악 편’」 2019-05-23 19:30 광주문화예술 회관 소극장\n지휘 백윤학 / 참여·협연 표기 배우 이영환 / 곡목 · C. Debussy, Prélude à l’après-midi d’un faune · A. Webern, Langsamer Satz · 윤이상, Pièce concertante für Kammerensemble · C. Ives, “The Unanswered Question” · J. Cage, 4’33” · S. Prokofiev, Symphony No.1 in D major op.25 ‘Classical’\n인쇄 목록 전사. 실제 출연·동일인 미확정."
+        }
+      }
     }
   ],
   "concerts": [
@@ -34,10 +51,34 @@
       "venue_ids": [
         "gwangju-arts-center-small"
       ],
-      "conductor": null,
+      "conductor": "백윤학",
       "soloists": null,
       "performance_status": "historical_schedule_unverified",
-      "citation_id": "cite-001"
+      "citation_id": "cite-002",
+      "time": "19:30",
+      "program": [
+        "C. Debussy, Prélude à l’après-midi d’un faune",
+        "A. Webern, Langsamer Satz",
+        "윤이상, Pièce concertante für Kammerensemble",
+        "C. Ives, “The Unanswered Question”",
+        "J. Cage, 4’33”",
+        "S. Prokofiev, Symphony No.1 in D major op.25 ‘Classical’"
+      ],
+      "gso50": {
+        "category": "기획",
+        "sequence": "132",
+        "title": "클래식이 정말 좋아요!\n‘현대음악 편’",
+        "date_raw": "2019. 5. 23.",
+        "time_raw": "19:30",
+        "venue": "광주문화예술\n회관 소극장",
+        "conductor_raw": "백윤학",
+        "performers_raw": "배우 이영환",
+        "program_raw": "· C. Debussy, Prélude à l’après-midi d’un\nfaune\n· A. Webern, Langsamer Satz\n· 윤이상, Pièce concertante für\nKammerensemble\n· C. Ives, “The Unanswered Question”\n· J. Cage, 4’33”\n· S. Prokofiev, Symphony No.1 in D major\nop.25 ‘Classical’",
+        "page": 109,
+        "row": 5,
+        "date": "2019-05-23",
+        "source_id": "gso50-기획-132"
+      }
     }
   ]
 }

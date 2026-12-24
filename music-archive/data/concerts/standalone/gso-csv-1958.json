@@ -22,6 +22,27 @@
           "source_id": "src-000219"
         }
       }
+    },
+    {
+      "id": "cite-002",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000210"
+        },
+        "venue_source": {
+          "kind": "url",
+          "source_id": "src-000210"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "공공데이터 CSV 헤더 제외 0기준 행 1958. 주최 또는 제목으로 광주시향 관련 공연 식별. 제목의 단체명·공백 일부 정리; 곡목 전체, 시각, 출연진, 실제 개최 미확인. 1일 일정 앵커. 문예연감 CSV 연번 13418과 날짜·공연명·단체 대조. 지휘·협연은 연감 기재, 실제 출연 미확인. \n『전남광주통합특별시립교향악단 50년사』(2026) PDF 95쪽, 기획 54번 (표 2행) 「청소년 협주곡 연주회」 2000-09-01 19:30 광주문화 예술회관 대극장\n지휘 임흥규 / 참여·협연 표기 Pf. 천주아, 박지인, 이인현 Vn. 류승민, 한혜원 Vc. 김민수 / 곡목 · F. Chopin, Piano Concerto No.1 in E minor op.11 · F. Mendelssohn, Piano Concerto No.1 in G minor op.25 · E. Grieg, Piano Concerto in A minor op.16 · C. Saint-Saëns, Violin Concerto No.3 in B minor op.61 · H. Vieuxtemps, Violin Concerto No.5 in A minor op.37, “Grétry” · É. Lalo, Cello Concerto in D minor\n인쇄 목록 전사. 실제 출연·동일인 미확정."
+        },
+        "ensemble_source": {
+          "kind": "url",
+          "source_id": "src-000219"
+        }
+      }
     }
   ],
   "concerts": [
@@ -72,8 +93,32 @@
         }
       ],
       "performance_status": "historical_schedule_unverified",
-      "citation_id": "cite-001",
-      "series": "청소년·협주곡"
+      "citation_id": "cite-002",
+      "series": "청소년·협주곡",
+      "time": "19:30",
+      "program": [
+        "F. Chopin, Piano Concerto No.1 in E minor op.11",
+        "F. Mendelssohn, Piano Concerto No.1 in G minor op.25",
+        "E. Grieg, Piano Concerto in A minor op.16",
+        "C. Saint-Saëns, Violin Concerto No.3 in B minor op.61",
+        "H. Vieuxtemps, Violin Concerto No.5 in A minor op.37, “Grétry”",
+        "É. Lalo, Cello Concerto in D minor"
+      ],
+      "gso50": {
+        "category": "기획",
+        "sequence": "54",
+        "title": "청소년 협주곡 연주회",
+        "date_raw": "2000. 9. 1.",
+        "time_raw": "19:30",
+        "venue": "광주문화\n예술회관\n대극장",
+        "conductor_raw": "임흥규",
+        "performers_raw": "Pf. 천주아, 박지인,\n이인현\nVn. 류승민, 한혜원\nVc. 김민수",
+        "program_raw": "· F. Chopin, Piano Concerto No.1 in E minor\nop.11\n· F. Mendelssohn, Piano Concerto No.1 in\nG minor op.25\n· E. Grieg, Piano Concerto in A minor op.16\n· C. Saint-Saëns, Violin Concerto No.3 in B\nminor op.61\n· H. Vieuxtemps, Violin Concerto No.5 in A\nminor op.37, “Grétry”\n· É. Lalo, Cello Concerto in D minor",
+        "page": 95,
+        "row": 2,
+        "date": "2000-09-01",
+        "source_id": "gso50-기획-54"
+      }
     }
   ]
 }

@@ -18,6 +18,23 @@
           "value": "공공데이터 CSV 헤더 제외 0기준 행 6786. 제목의 단체명·공백·인용부호 일부 정리. 전체 프로그램·시각·출연진·실제 개최 미확인. 1일 일정 앵커."
         }
       }
+    },
+    {
+      "id": "cite-002",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000210"
+        },
+        "venue_source": {
+          "kind": "url",
+          "source_id": "src-000210"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "공공데이터 CSV 헤더 제외 0기준 행 6786. 제목의 단체명·공백·인용부호 일부 정리. 전체 프로그램·시각·출연진·실제 개최 미확인. 1일 일정 앵커.\n『전남광주통합특별시립교향악단 50년사』(2026) PDF 107쪽, 기획 120번 (표 6행) 「고전&낭만」 2016-11-04 19:30 광주문화 예술회관 소극장\n지휘 김봉 / 참여·협연 표기 Vn. 김현미 / 곡목 · F. Mendelssohn, The Hebrides (Fingal’s Cave) Overture, op.26 · F. Mendelssohn, Violin Concerto in E minor op.64 · L.v. Beethoven, Symphony No.1 in C major op.21\n인쇄 목록 전사. 실제 출연·동일인 미확정."
+        }
+      }
     }
   ],
   "concerts": [
@@ -34,10 +51,31 @@
       "venue_ids": [
         "gwangju-arts-center-small"
       ],
-      "conductor": null,
+      "conductor": "김봉",
       "soloists": null,
       "performance_status": "historical_schedule_unverified",
-      "citation_id": "cite-001"
+      "citation_id": "cite-002",
+      "time": "19:30",
+      "program": [
+        "F. Mendelssohn, The Hebrides (Fingal’s Cave) Overture, op.26",
+        "F. Mendelssohn, Violin Concerto in E minor op.64",
+        "L.v. Beethoven, Symphony No.1 in C major op.21"
+      ],
+      "gso50": {
+        "category": "기획",
+        "sequence": "120",
+        "title": "고전&낭만",
+        "date_raw": "2016. 11. 4.",
+        "time_raw": "19:30",
+        "venue": "광주문화\n예술회관\n소극장",
+        "conductor_raw": "김봉",
+        "performers_raw": "Vn. 김현미",
+        "program_raw": "· F. Mendelssohn, The Hebrides (Fingal’s\nCave) Overture, op.26\n· F. Mendelssohn, Violin Concerto in E\nminor op.64\n· L.v. Beethoven, Symphony No.1 in C\nmajor op.21",
+        "page": 107,
+        "row": 6,
+        "date": "2016-11-04",
+        "source_id": "gso50-기획-120"
+      }
     }
   ]
 }

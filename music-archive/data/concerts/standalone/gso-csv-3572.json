@@ -22,6 +22,27 @@
           "source_id": "src-000219"
         }
       }
+    },
+    {
+      "id": "cite-002",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000210"
+        },
+        "venue_source": {
+          "kind": "url",
+          "source_id": "src-000210"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "공공데이터 CSV 헤더 제외 0기준 행 3572. 주최 또는 제목으로 광주시향 관련 공연 식별. 제목의 단체명·공백 일부 정리; 곡목 전체, 시각, 출연진, 실제 개최 미확인. 1일 일정 앵커. 문예연감 CSV 연번 58485 대조. 지휘·협연 및 부분 곡목은 연감 기재, 실제 출연 미확인. \n『전남광주통합특별시립교향악단 50년사』(2026) PDF 98쪽, 기획 73번 (표 5행) 「실내악 연주회」 2005-06-03 19:30 광주문화 예술회관 소극장\n지휘 - / 참여·협연 표기 Cl. 박인수, 이정석 Ob. 송진흥 Vn. 이현진, 박석윤 Vc. 오승석 Tp. 김용배, 기경일 Hn. 이윤범 Tb. 서용일 Tba. 노윤배 Perc. 채희호, 김근돈 Pf. 임리라 / 곡목 · F. Mendelssohn, Trio for Two Clarinets and Piano · W.A. Mozart, Quartett in B-Dur für Oboe, Violine, Viola und Violoncello, K.370 · J.P. Sousa, A Sousa Collection (Arr. E. Howarth) · W.A. Mozart, Serenade No.13 in G major K.525 “Eine kleine Nachtmusik” · J. Cheetham, Scherzo · G. Whaley, Dialogue for Snare Drum and Timpani\n인쇄 목록 전사. 실제 출연·동일인 미확정."
+        },
+        "ensemble_source": {
+          "kind": "url",
+          "source_id": "src-000219"
+        }
+      }
     }
   ],
   "concerts": [
@@ -41,8 +62,32 @@
       "conductor": null,
       "soloists": null,
       "performance_status": "historical_schedule_unverified",
-      "citation_id": "cite-001",
-      "series": "실내악"
+      "citation_id": "cite-002",
+      "series": "실내악",
+      "time": "19:30",
+      "program": [
+        "F. Mendelssohn, Trio for Two Clarinets and Piano",
+        "W.A. Mozart, Quartett in B-Dur für Oboe, Violine, Viola und Violoncello, K.370",
+        "J.P. Sousa, A Sousa Collection (Arr. E. Howarth)",
+        "W.A. Mozart, Serenade No.13 in G major K.525 “Eine kleine Nachtmusik”",
+        "J. Cheetham, Scherzo",
+        "G. Whaley, Dialogue for Snare Drum and Timpani"
+      ],
+      "gso50": {
+        "category": "기획",
+        "sequence": "73",
+        "title": "실내악 연주회",
+        "date_raw": "2005. 6. 3.",
+        "time_raw": "19:30",
+        "venue": "광주문화\n예술회관\n소극장",
+        "conductor_raw": "-",
+        "performers_raw": "Cl. 박인수, 이정석\nOb. 송진흥\nVn. 이현진, 박석윤\nVc. 오승석\nTp. 김용배, 기경일\nHn. 이윤범\nTb. 서용일\nTba. 노윤배\nPerc. 채희호, 김근돈\nPf. 임리라",
+        "program_raw": "· F. Mendelssohn, Trio for Two Clarinets\nand Piano\n· W.A. Mozart, Quartett in B-Dur für\nOboe, Violine, Viola und Violoncello,\nK.370\n· J.P. Sousa, A Sousa Collection (Arr. E.\nHowarth)\n· W.A. Mozart, Serenade No.13 in G major\nK.525 “Eine kleine Nachtmusik”\n· J. Cheetham, Scherzo\n· G. Whaley, Dialogue for Snare Drum\nand Timpani",
+        "page": 98,
+        "row": 5,
+        "date": "2005-06-03",
+        "source_id": "gso50-기획-73"
+      }
     }
   ]
 }

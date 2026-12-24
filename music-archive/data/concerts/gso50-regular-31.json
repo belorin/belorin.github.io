@@ -1,0 +1,65 @@
+{
+  "id": "gso50-regular-31",
+  "kind": "production",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "documentation_note": {
+          "kind": "literal",
+          "value": "『전남광주통합특별시립교향악단 50년사』(2026) PDF 40쪽, 정기 31번 (표 7행) 「31회 정기연주회 ‘광주방송국 개국 40주년 경축’」 1982-03-16 19:00 광주시민회관\n지휘 이용일 / 참여·협연 표기 Pf. 김형규 / 곡목 · A. Dvořák, Symphony No.9 in E minor op.95 “From the New World” · F. Liszt, Symphonic Poem · W.A. Mozart, Piano Concerto No.21 in C major K.467\n인쇄 목록 전사. 실제 출연·동일인 미확정."
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "id": "gso50-regular-31-s1",
+      "date": "1982-03-16",
+      "title": "31회 정기연주회 ‘광주방송국 개국 40주년 경축’",
+      "genre": "music",
+      "production_id": "gso50-regular-31",
+      "session_number": 1,
+      "ensemble_ids": [
+        "gso"
+      ],
+      "work_ids": [],
+      "venue_ids": [
+        "gwangju-civic-hall"
+      ],
+      "conductor": "이용일",
+      "soloists": [
+        {
+          "name": "김형규",
+          "role": "Pf.",
+          "status": "unverified"
+        }
+      ],
+      "performance_status": "historical_schedule_unverified",
+      "series_number": "제31회",
+      "time": "19:00",
+      "venue": "광주시민회관",
+      "program": [
+        "A. Dvořák, Symphony No.9 in E minor op.95 “From the New World”",
+        "F. Liszt, Symphonic Poem",
+        "W.A. Mozart, Piano Concerto No.21 in C major K.467"
+      ],
+      "gso50": {
+        "category": "정기",
+        "sequence": "31",
+        "title": "31회 정기연주회\n‘광주방송국\n개국 40주년 경축’",
+        "date_raw": "1982. 3. 16.",
+        "time_raw": "19:00",
+        "venue": "광주시민회관",
+        "conductor_raw": "이용일",
+        "performers_raw": "Pf. 김형규",
+        "program_raw": "· A. Dvořák, Symphony No.9 in\nE minor op.95 “From the New\nWorld”\n· F. Liszt, Symphonic Poem\n· W.A. Mozart, Piano Concerto\nNo.21 in C major K.467",
+        "page": 40,
+        "row": 7,
+        "date": "1982-03-16",
+        "source_id": "gso50-정기-31"
+      },
+      "citation_id": "cite-001"
+    }
+  ]
+}

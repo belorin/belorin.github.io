@@ -18,6 +18,23 @@
           "value": "공공데이터 CSV 헤더 제외 0기준 행 8112. 제목의 단체명·공백·인용부호 일부 정리. 전체 프로그램·시각·출연진·실제 개최 미확인. 1일 일정 앵커."
         }
       }
+    },
+    {
+      "id": "cite-002",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000210"
+        },
+        "venue_source": {
+          "kind": "url",
+          "source_id": "src-000210"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "공공데이터 CSV 헤더 제외 0기준 행 8112. 제목의 단체명·공백·인용부호 일부 정리. 전체 프로그램·시각·출연진·실제 개최 미확인. 1일 일정 앵커.\n『전남광주통합특별시립교향악단 50년사』(2026) PDF 116쪽, 기획 184번 (표 2행) 「GSO 오티움 콘서트 Ⅳ ‘Comediavs Tragedia’」 2023-10-06 11:00 광주 예술의전당 소극장\n지휘 정한결 / 참여·협연 표기 Vn. 김영욱 / 곡목 · W.A. Mozart, “Le nozze di Figaro” (“The Marriage of Figaro”) Overture, K.492 · M. Ravel, “Tzigane,” Rapsodie de concert\n인쇄 목록 전사. 실제 출연·동일인 미확정."
+        }
+      }
     }
   ],
   "concerts": [
@@ -34,11 +51,31 @@
       "venue_ids": [
         "gwangju-arts-center-small"
       ],
-      "conductor": null,
+      "conductor": "정한결",
       "soloists": null,
       "performance_status": "historical_schedule_unverified",
-      "citation_id": "cite-001",
-      "series": "오티움 콘서트"
+      "citation_id": "cite-002",
+      "series": "오티움 콘서트",
+      "time": "11:00",
+      "program": [
+        "W.A. Mozart, “Le nozze di Figaro” (“The Marriage of Figaro”) Overture, K.492",
+        "M. Ravel, “Tzigane,” Rapsodie de concert"
+      ],
+      "gso50": {
+        "category": "기획",
+        "sequence": "184",
+        "title": "GSO 오티움 콘서트 Ⅳ\n‘Comediavs\nTragedia’",
+        "date_raw": "2023. 10. 6.",
+        "time_raw": "11:00",
+        "venue": "광주\n예술의전당\n소극장",
+        "conductor_raw": "정한결",
+        "performers_raw": "Vn. 김영욱",
+        "program_raw": "· W.A. Mozart, “Le nozze di Figaro” (“The\nMarriage of Figaro”) Overture, K.492\n· M. Ravel, “Tzigane,” Rapsodie de\nconcert",
+        "page": 116,
+        "row": 2,
+        "date": "2023-10-06",
+        "source_id": "gso50-기획-184"
+      }
     }
   ]
 }

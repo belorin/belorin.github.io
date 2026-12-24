@@ -18,6 +18,23 @@
           "value": "공공데이터 CSV 헤더 제외 0기준 행 7175. 제목의 단체명·공백·인용부호 일부 정리. 전체 프로그램·시각·출연진·실제 개최 미확인. 1일 일정 앵커."
         }
       }
+    },
+    {
+      "id": "cite-002",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000210"
+        },
+        "venue_source": {
+          "kind": "url",
+          "source_id": "src-000210"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "공공데이터 CSV 헤더 제외 0기준 행 7175. 제목의 단체명·공백·인용부호 일부 정리. 전체 프로그램·시각·출연진·실제 개최 미확인. 1일 일정 앵커.\n『전남광주통합특별시립교향악단 50년사』(2026) PDF 137쪽, 수시 79번 (표 1행) 「GSO PROMS」 2018-09-16 19:30 광주문화 예술회관 대극장\n지휘 Heiko Mathias Förster / 참여·협연 표기 Sop. 홍주영 Hp.박라나, 이명언 / 곡목 · A. Dvořák, Slavonic Dance in C major op.46, No.1 · L.v. Beethoven, Overture to “Eg- mont,” op.84 · V. Bellini, “Casta Diva” from Opera “Norma,” Act I · J. Dougherty, “A Song for the World” · F. Suppé, Overture to Operetta “Dichter und Bauer” (Poet and Peasant) · G. Verdi, “Sempre libera” from Opera “La traviata,” Act I · B. Smetana, “Vltava” (The Mol- dau) from Symphonic Poem Cycle “Má vlast” (My Fatherland) · J. Rodrigo, Concierto de Aranjuez, II. Adagio · G. Bizet, “Carmen” Suite No.1 · C. Gounod, “Je veux vivre” from Opera “Roméo et Juliette,” Act I · E. Elgar, Pomp and Circumstance March No.1 in D major op.39\n인쇄 목록 전사. 실제 출연·동일인 미확정."
+        }
+      }
     }
   ],
   "concerts": [
@@ -34,11 +51,40 @@
       "venue_ids": [
         "gwangju-arts-center-grand"
       ],
-      "conductor": null,
+      "conductor": "Heiko Mathias Förster",
       "soloists": null,
       "performance_status": "historical_schedule_unverified",
-      "citation_id": "cite-001",
-      "series": "정기연주회"
+      "citation_id": "cite-002",
+      "series": "정기연주회",
+      "time": "19:30",
+      "program": [
+        "A. Dvořák, Slavonic Dance in C major op.46, No.1",
+        "L.v. Beethoven, Overture to “Egmont,” op.84",
+        "V. Bellini, “Casta Diva” from Opera “Norma,” Act I",
+        "J. Dougherty, “A Song for the World”",
+        "F. Suppé, Overture to Operetta “Dichter und Bauer” (Poet and Peasant)",
+        "G. Verdi, “Sempre libera” from Opera “La traviata,” Act I",
+        "B. Smetana, “Vltava” (The Moldau) from Symphonic Poem Cycle “Má vlast” (My Fatherland)",
+        "J. Rodrigo, Concierto de Aranjuez, II. Adagio",
+        "G. Bizet, “Carmen” Suite No.1",
+        "C. Gounod, “Je veux vivre” from Opera “Roméo et Juliette,” Act I",
+        "E. Elgar, Pomp and Circumstance March No.1 in D major op.39"
+      ],
+      "gso50": {
+        "category": "수시",
+        "sequence": "79",
+        "title": "GSO PROMS",
+        "date_raw": "2018. 9. 16.",
+        "time_raw": "19:30",
+        "venue": "광주문화\n예술회관\n대극장",
+        "conductor_raw": "Heiko\nMathias\nFörster",
+        "performers_raw": "Sop. 홍주영\nHp.박라나, 이명언",
+        "program_raw": "· A. Dvořák, Slavonic Dance in C\nmajor op.46, No.1\n· L.v. Beethoven, Overture to “Eg-\nmont,” op.84\n· V. Bellini, “Casta Diva” from Opera\n“Norma,” Act I\n· J. Dougherty, “A Song for the\nWorld”\n· F. Suppé, Overture to Operetta\n“Dichter und Bauer” (Poet and\nPeasant)\n· G. Verdi, “Sempre libera” from\nOpera “La traviata,” Act I\n· B. Smetana, “Vltava” (The Mol-\ndau) from Symphonic Poem Cycle\n“Má vlast” (My Fatherland)\n· J. Rodrigo, Concierto de Aranjuez,\nII. Adagio\n· G. Bizet, “Carmen” Suite No.1\n· C. Gounod, “Je veux vivre” from\nOpera “Roméo et Juliette,” Act I\n· E. Elgar, Pomp and Circumstance\nMarch No.1 in D major op.39",
+        "page": 137,
+        "row": 1,
+        "date": "2018-09-16",
+        "source_id": "gso50-수시-79"
+      }
     }
   ]
 }

@@ -18,6 +18,23 @@
           "value": "문예연감 CSV 연번 49599. 편성·인명은 연감 기재 기준, 실제 출연·공연 시각 미확인. 차이코프스키 피아노 협주곡 1번, 브람스 교향곡 1번 등."
         }
       }
+    },
+    {
+      "id": "cite-002",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000219"
+        },
+        "venue_source": {
+          "kind": "url",
+          "source_id": "src-000219"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "문예연감 CSV 연번 49599. 편성·인명은 연감 기재 기준, 실제 출연·공연 시각 미확인. 차이코프스키 피아노 협주곡 1번, 브람스 교향곡 1번 등.\n『전남광주통합특별시립교향악단 50년사』(2026) PDF 162쪽, 초청·협업 56번 (표 6행) 「2004 교향악축제」 2004-04-09 19:30 서울예술의전당 콘서트홀\n지휘자 표기 상충. 기존 김윤영 유지, 50년사 김용윤 별도 보존. 동일인 미판정.\n지휘 김용윤 / 참여·협연 표기 Pf. 김정은 / 곡목 · J. Brahms, Academic Festival Over- ture, op.80 · P.I. Tchaikovsky, Piano Concerto No.1 in B♭ minor op.23 · J. Brahms, Symphony No.1 in C minor op.68\n인쇄 목록 전사. 실제 출연·동일인 미확정."
+        }
+      }
     }
   ],
   "concerts": [
@@ -41,7 +58,28 @@
         }
       ],
       "performance_status": "historical_schedule_unverified",
-      "citation_id": "cite-001"
+      "citation_id": "cite-002",
+      "time": "19:30",
+      "program": [
+        "J. Brahms, Academic Festival Overture, op.80",
+        "P.I. Tchaikovsky, Piano Concerto No.1 in B♭ minor op.23",
+        "J. Brahms, Symphony No.1 in C minor op.68"
+      ],
+      "gso50": {
+        "category": "초청·협업",
+        "sequence": "56",
+        "title": "2004 교향악축제",
+        "date_raw": "2004. 4. 9.",
+        "time_raw": "19:30",
+        "venue": "서울예술의전당\n콘서트홀",
+        "conductor_raw": "김용윤",
+        "performers_raw": "Pf. 김정은",
+        "program_raw": "· J. Brahms, Academic Festival Over-\nture, op.80\n· P.I. Tchaikovsky, Piano Concerto\nNo.1 in B♭ minor op.23\n· J. Brahms, Symphony No.1 in C minor\nop.68",
+        "page": 162,
+        "row": 6,
+        "date": "2004-04-09",
+        "source_id": "gso50-초청·협업-56"
+      }
     }
   ]
 }

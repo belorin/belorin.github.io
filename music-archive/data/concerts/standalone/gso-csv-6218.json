@@ -18,12 +18,29 @@
           "value": "공공데이터 CSV 헤더 제외 0기준 행 6218. 제목의 단체명·공백·인용부호 일부 정리. 전체 프로그램·시각·출연진·실제 개최 미확인. 원문 기간 10-20~10-22의 시작일 앵커, 회차 수 및 공연일 별도 확인."
         }
       }
+    },
+    {
+      "id": "cite-002",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000210"
+        },
+        "venue_source": {
+          "kind": "url",
+          "source_id": "src-000210"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "공공데이터 CSV 헤더 제외 0기준 행 6218. 제목의 단체명·공백·인용부호 일부 정리. 전체 프로그램·시각·출연진·실제 개최 미확인. 원문 기간 10-20~10-22의 시작일 앵커, 회차 수 및 공연일 별도 확인.\n『전남광주통합특별시립교향악단 50년사』(2026) PDF 73쪽, 정기 295번 (표 6행) 「295회 정기연주회 장일범과 함께하는 오페라 갈라콘서트 ‘마술피리’」 2014-07-17 19:30 광주문화예술회관 대극장\n기존 CSV 2014-10-20 「광주시향 장일범과 함께하는 오페라 갈라콘서트」. 단체·연도와 회차/곡목·제목 및 장소 대조 후 50년사 날짜 채택.\n지휘 김영언 / 참여·협연 표기 해설. 장일범 밤의여왕. 오미선 파미나. 정주희 파파게나. 윤정인 타미노. 김동원 모노스타노스. 김동섭 빠빠게노. 김지욱 사라스트로. 함석헌 / 곡목 · W.A. Mozart, Opera “Die Zauberflöte,” K.620\n인쇄 목록 전사. 실제 출연·동일인 미확정."
+        }
+      }
     }
   ],
   "concerts": [
     {
       "id": "gso-csv-6218",
-      "date": "2014-10-20",
+      "date": "2014-07-17",
       "title": "광주시향 장일범과 함께하는 오페라 갈라콘서트",
       "genre": "music",
       "ensemble_ids": [
@@ -34,10 +51,30 @@
       "venue_ids": [
         "gwangju-arts-center-grand"
       ],
-      "conductor": null,
+      "conductor": "김영언",
       "soloists": null,
       "performance_status": "historical_schedule_unverified",
-      "citation_id": "cite-001"
+      "citation_id": "cite-002",
+      "series_number": "제295회",
+      "time": "19:30",
+      "program": [
+        "W.A. Mozart, Opera “Die Zauberflöte,” K.620"
+      ],
+      "gso50": {
+        "category": "정기",
+        "sequence": "295",
+        "title": "295회 정기연주회\n장일범과 함께하는\n오페라 갈라콘서트\n‘마술피리’",
+        "date_raw": "2014. 7. 17.",
+        "time_raw": "19:30",
+        "venue": "광주문화예술회관\n대극장",
+        "conductor_raw": "김영언",
+        "performers_raw": "해설. 장일범\n밤의여왕. 오미선\n파미나. 정주희\n파파게나. 윤정인\n타미노. 김동원\n모노스타노스. 김동섭\n빠빠게노. 김지욱\n사라스트로. 함석헌",
+        "program_raw": "· W.A. Mozart, Opera “Die\nZauberflöte,” K.620",
+        "page": 73,
+        "row": 6,
+        "date": "2014-07-17",
+        "source_id": "gso50-정기-295"
+      }
     }
   ]
 }

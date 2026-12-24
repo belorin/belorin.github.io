@@ -18,12 +18,29 @@
           "value": "공공데이터 CSV 헤더 제외 0기준 행 5382. 주최 또는 제목으로 광주시향 관련 공연 식별. 제목의 단체명·공백 일부 정리; 곡목 전체, 시각, 출연진, 실제 개최 미확인. 1일 일정 앵커."
         }
       }
+    },
+    {
+      "id": "cite-002",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000210"
+        },
+        "venue_source": {
+          "kind": "url",
+          "source_id": "src-000210"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "공공데이터 CSV 헤더 제외 0기준 행 5382. 주최 또는 제목으로 광주시향 관련 공연 식별. 제목의 단체명·공백 일부 정리; 곡목 전체, 시각, 출연진, 실제 개최 미확인. 1일 일정 앵커.\n『전남광주통합특별시립교향악단 50년사』(2026) PDF 133쪽, 수시 56번 (표 2행) 「아마데우스’ 모차르트의 밤」 2011-06-10 20:00 광주문화 예술회관 소극장\n기존 CSV 2011-06-01 「광주시향 수시공연 아마데우스 모차르트의 밤」. 단체·연도와 회차/곡목·제목 및 장소 대조 후 50년사 날짜 채택.\n지휘 임흥규 / 참여·협연 표기 Bn. 김충배 / 곡목 · W.A. Mozart, Overture to Opera “Don Giovanni,” K.527 · W.A. Mozart, Bassoon Concerto in B♭ major K.191 · W.A. Mozart, Symphonie No.41 in C major K.551 (Jupiter)\n인쇄 목록 전사. 실제 출연·동일인 미확정."
+        }
+      }
     }
   ],
   "concerts": [
     {
       "id": "gso-csv-5382",
-      "date": "2011-06-01",
+      "date": "2011-06-10",
       "title": "광주시향 수시공연 아마데우스 모차르트의 밤",
       "genre": "music",
       "ensemble_ids": [
@@ -34,10 +51,31 @@
       "venue_ids": [
         "gwangju-arts-center-small"
       ],
-      "conductor": null,
+      "conductor": "임흥규",
       "soloists": null,
       "performance_status": "historical_schedule_unverified",
-      "citation_id": "cite-001"
+      "citation_id": "cite-002",
+      "time": "20:00",
+      "program": [
+        "W.A. Mozart, Overture to Opera “Don Giovanni,” K.527",
+        "W.A. Mozart, Bassoon Concerto in B♭ major K.191",
+        "W.A. Mozart, Symphonie No.41 in C major K.551 (Jupiter)"
+      ],
+      "gso50": {
+        "category": "수시",
+        "sequence": "56",
+        "title": "아마데우스’\n모차르트의 밤",
+        "date_raw": "2011. 6. 10.",
+        "time_raw": "20:00",
+        "venue": "광주문화\n예술회관\n소극장",
+        "conductor_raw": "임흥규",
+        "performers_raw": "Bn. 김충배",
+        "program_raw": "· W.A. Mozart, Overture to Opera\n“Don Giovanni,” K.527\n· W.A. Mozart, Bassoon Concerto\nin B♭ major K.191\n· W.A. Mozart, Symphonie No.41 in\nC major K.551 (Jupiter)",
+        "page": 133,
+        "row": 2,
+        "date": "2011-06-10",
+        "source_id": "gso50-수시-56"
+      }
     }
   ]
 }

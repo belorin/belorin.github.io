@@ -1,0 +1,65 @@
+{
+  "id": "gso50-regular-45",
+  "kind": "production",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "documentation_note": {
+          "kind": "literal",
+          "value": "『전남광주통합특별시립교향악단 50년사』(2026) PDF 42쪽, 정기 45번 (표 4행) 「45회 정기연주회」 1983-11-15 19:00 광주시민회관\n지휘 금난새 / 참여·협연 표기 Pf. 이태은 / 곡목 · A. Dvořák, Symphony No.8 in G major op.88 · G. Rossini, Overture to “The Barber of Seville” · F. Liszt, Piano Concerto No.1 in E♭ major S.124\n인쇄 목록 전사. 실제 출연·동일인 미확정."
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "id": "gso50-regular-45-s1",
+      "date": "1983-11-15",
+      "title": "45회 정기연주회",
+      "genre": "music",
+      "production_id": "gso50-regular-45",
+      "session_number": 1,
+      "ensemble_ids": [
+        "gso"
+      ],
+      "work_ids": [],
+      "venue_ids": [
+        "gwangju-civic-hall"
+      ],
+      "conductor": "금난새",
+      "soloists": [
+        {
+          "name": "이태은",
+          "role": "Pf.",
+          "status": "unverified"
+        }
+      ],
+      "performance_status": "historical_schedule_unverified",
+      "series_number": "제45회",
+      "time": "19:00",
+      "venue": "광주시민회관",
+      "program": [
+        "A. Dvořák, Symphony No.8 in G major op.88",
+        "G. Rossini, Overture to “The Barber of Seville”",
+        "F. Liszt, Piano Concerto No.1 in E♭ major S.124"
+      ],
+      "gso50": {
+        "category": "정기",
+        "sequence": "45",
+        "title": "45회 정기연주회",
+        "date_raw": "1983. 11. 15.",
+        "time_raw": "19:00",
+        "venue": "광주시민회관",
+        "conductor_raw": "금난새",
+        "performers_raw": "Pf. 이태은",
+        "program_raw": "· A. Dvořák, Symphony No.8 in\nG major op.88\n· G. Rossini, Overture to “The\nBarber of Seville”\n· F. Liszt, Piano Concerto No.1\nin E♭ major S.124",
+        "page": 42,
+        "row": 4,
+        "date": "1983-11-15",
+        "source_id": "gso50-정기-45"
+      },
+      "citation_id": "cite-001"
+    }
+  ]
+}

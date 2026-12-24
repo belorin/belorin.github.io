@@ -18,6 +18,23 @@
           "value": "공공데이터 CSV 헤더 제외 0기준 행 7747. 제목의 단체명·공백·인용부호 일부 정리. 전체 프로그램·시각·출연진·실제 개최 미확인. 1일 일정 앵커."
         }
       }
+    },
+    {
+      "id": "cite-002",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000210"
+        },
+        "venue_source": {
+          "kind": "url",
+          "source_id": "src-000210"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "공공데이터 CSV 헤더 제외 0기준 행 7747. 제목의 단체명·공백·인용부호 일부 정리. 전체 프로그램·시각·출연진·실제 개최 미확인. 1일 일정 앵커.\n『전남광주통합특별시립교향악단 50년사』(2026) PDF 111쪽, 기획 148번 (표 5행) 「교향악단 GSO 11시 클래식 ‘La Valse’」 2020-10-22 11:00 광주문화 예술회관 소극장\n지휘 김영언 / 참여·협연 표기 해설. 이지영 Vn. 김덕우 / 곡목 · P.I. Tchaikovsky, “Valse des fleurs” (Waltz of the Flowers) from Ballet “The Nutcracker,” op.71 · J. Sibelius, “Valse triste,” op.44, No.1 · T. A. Vitali, Chaconne in G minor · P. de Sarasate, Zigeunerweisen (Gypsy Airs), op.20 · M. Ravel, “La valse,” poème choré- graphique\n인쇄 목록 전사. 실제 출연·동일인 미확정."
+        }
+      }
     }
   ],
   "concerts": [
@@ -34,10 +51,33 @@
       "venue_ids": [
         "gwangju-arts-center-small"
       ],
-      "conductor": null,
+      "conductor": "김영언",
       "soloists": null,
       "performance_status": "historical_schedule_unverified",
-      "citation_id": "cite-001"
+      "citation_id": "cite-002",
+      "time": "11:00",
+      "program": [
+        "P.I. Tchaikovsky, “Valse des fleurs” (Waltz of the Flowers) from Ballet “The Nutcracker,” op.71",
+        "J. Sibelius, “Valse triste,” op.44, No.1",
+        "T. A. Vitali, Chaconne in G minor",
+        "P. de Sarasate, Zigeunerweisen (Gypsy Airs), op.20",
+        "M. Ravel, “La valse,” poème chorégraphique"
+      ],
+      "gso50": {
+        "category": "기획",
+        "sequence": "148",
+        "title": "교향악단 GSO 11시\n클래식 ‘La Valse’",
+        "date_raw": "2020. 10. 22.",
+        "time_raw": "11:00",
+        "venue": "광주문화\n예술회관\n소극장",
+        "conductor_raw": "김영언",
+        "performers_raw": "해설. 이지영\nVn. 김덕우",
+        "program_raw": "· P.I. Tchaikovsky, “Valse des fleurs”\n(Waltz of the Flowers) from Ballet “The\nNutcracker,” op.71\n· J. Sibelius, “Valse triste,” op.44, No.1\n· T. A. Vitali, Chaconne in G minor\n· P. de Sarasate, Zigeunerweisen (Gypsy\nAirs), op.20\n· M. Ravel, “La valse,” poème choré-\ngraphique",
+        "page": 111,
+        "row": 5,
+        "date": "2020-10-22",
+        "source_id": "gso50-기획-148"
+      }
     }
   ]
 }

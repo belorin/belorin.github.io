@@ -18,6 +18,23 @@
           "value": "공공데이터 CSV 헤더 제외 0기준 행 7648. 제목의 단체명·공백·인용부호 일부 정리. 전체 프로그램·시각·출연진·실제 개최 미확인. 1일 일정 앵커."
         }
       }
+    },
+    {
+      "id": "cite-002",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000210"
+        },
+        "venue_source": {
+          "kind": "url",
+          "source_id": "src-000210"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "공공데이터 CSV 헤더 제외 0기준 행 7648. 제목의 단체명·공백·인용부호 일부 정리. 전체 프로그램·시각·출연진·실제 개최 미확인. 1일 일정 앵커.\n『전남광주통합특별시립교향악단 50년사』(2026) PDF 138쪽, 수시 87번 (표 4행) 「GSO TALK 홀로코스트와 음악 ‘나치희생자의 음악’」 2019-12-11 19:30 광주문화 예술회관 소극장\n지휘 김영언 / 참여·협연 표기 Sop. 김혜선 / 곡목 · P. Haas, Study for String Orchestra · H. Krása, Ouverture for Small Chamber Orchestra · G. Klein, Partita for String Orchestra · G. Klein, Lullaby Moorsoldaten · Shindlers list O.S.T\n인쇄 목록 전사. 실제 출연·동일인 미확정."
+        }
+      }
     }
   ],
   "concerts": [
@@ -34,10 +51,33 @@
       "venue_ids": [
         "gwangju-arts-center-small"
       ],
-      "conductor": null,
+      "conductor": "김영언",
       "soloists": null,
       "performance_status": "historical_schedule_unverified",
-      "citation_id": "cite-001"
+      "citation_id": "cite-002",
+      "time": "19:30",
+      "program": [
+        "P. Haas, Study for String Orchestra",
+        "H. Krása, Ouverture for Small Chamber Orchestra",
+        "G. Klein, Partita for String Orchestra",
+        "G. Klein, Lullaby Moorsoldaten",
+        "Shindlers list O.S.T"
+      ],
+      "gso50": {
+        "category": "수시",
+        "sequence": "87",
+        "title": "GSO TALK\n홀로코스트와 음악\n‘나치희생자의 음악’",
+        "date_raw": "2019. 12. 11.",
+        "time_raw": "19:30",
+        "venue": "광주문화\n예술회관\n소극장",
+        "conductor_raw": "김영언",
+        "performers_raw": "Sop. 김혜선",
+        "program_raw": "· P. Haas, Study for String Orchestra\n· H. Krása, Ouverture for Small\nChamber Orchestra\n· G. Klein, Partita for String Orchestra\n· G. Klein, Lullaby\nMoorsoldaten\n· Shindlers list O.S.T",
+        "page": 138,
+        "row": 4,
+        "date": "2019-12-11",
+        "source_id": "gso50-수시-87"
+      }
     }
   ]
 }

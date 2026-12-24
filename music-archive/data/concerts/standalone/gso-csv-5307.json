@@ -35,6 +35,23 @@
           "value": "공공데이터 CSV 헤더 제외 0기준 행 5307. 주최 또는 제목으로 광주시향 관련 공연 식별. 제목의 단체명·공백 일부 정리; 곡목 전체, 시각, 출연진, 실제 개최 미확인. 1일 일정 앵커.\n\nMuse 보충 F02-046 · 해당 회차 지휘자 · 크리스티안 루드비히 · 본문: \"크리스티안 루드비히 상임지휘자의 취임연주회가 오는 4월 1일…베를리오즈의 '환상교향곡'\" [src-001999]"
         }
       }
+    },
+    {
+      "id": "cite-003",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000210"
+        },
+        "venue_source": {
+          "kind": "url",
+          "source_id": "src-000210"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "공공데이터 CSV 헤더 제외 0기준 행 5307. 주최 또는 제목으로 광주시향 관련 공연 식별. 제목의 단체명·공백 일부 정리; 곡목 전체, 시각, 출연진, 실제 개최 미확인. 1일 일정 앵커.\n\nMuse 보충 F02-046 · 해당 회차 지휘자 · 크리스티안 루드비히 · 본문: \"크리스티안 루드비히 상임지휘자의 취임연주회가 오는 4월 1일…베를리오즈의 '환상교향곡'\" [src-001999]\n『전남광주통합특별시립교향악단 50년사』(2026) PDF 69쪽, 정기 265번 (표 7행) 「264회 정기연주회」 2011-04-01 20:00 광주문화예술회관 대극장\n지휘 Christian Ludwing / 참여·협연 표기 Pf. 이진상 / 곡목 · L.v. Beethoven, Piano Con- certo No.5 in E♭ major op.73 (“Emperor”) · H. Berlioz, Symphonie fantas- tique: Épisode de la vie d’un artiste, en cinq parties, op.14\n인쇄 목록 전사. 실제 출연·동일인 미확정."
+        }
+      }
     }
   ],
   "concerts": [
@@ -52,11 +69,37 @@
         "gwangju-arts-center-grand"
       ],
       "conductor": "크리스티안 루드비히",
-      "soloists": null,
+      "soloists": [
+        {
+          "name": "이진상",
+          "role": "Pf.",
+          "status": "unverified"
+        }
+      ],
       "performance_status": "historical_schedule_unverified",
-      "citation_id": "cite-002",
+      "citation_id": "cite-003",
       "series": "정기연주회",
-      "series_number": "제264회"
+      "series_number": "제264회",
+      "time": "20:00",
+      "program": [
+        "L.v. Beethoven, Piano Concerto No.5 in E♭ major op.73 (“Emperor”)",
+        "H. Berlioz, Symphonie fantastique: Épisode de la vie d’un artiste, en cinq parties, op.14"
+      ],
+      "gso50": {
+        "category": "정기",
+        "sequence": "265",
+        "title": "264회 정기연주회",
+        "date_raw": "2011. 4. 1.",
+        "time_raw": "20:00",
+        "venue": "광주문화예술회관\n대극장",
+        "conductor_raw": "Christian\nLudwing",
+        "performers_raw": "Pf. 이진상",
+        "program_raw": "· L.v. Beethoven, Piano Con-\ncerto No.5 in E♭ major op.73\n(“Emperor”)\n· H. Berlioz, Symphonie fantas-\ntique: Épisode de la vie d’un\nartiste, en cinq parties, op.14",
+        "page": 69,
+        "row": 7,
+        "date": "2011-04-01",
+        "source_id": "gso50-정기-265"
+      }
     }
   ]
 }

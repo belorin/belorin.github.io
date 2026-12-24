@@ -22,6 +22,27 @@
           "source_id": "src-000219"
         }
       }
+    },
+    {
+      "id": "cite-002",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000210"
+        },
+        "venue_source": {
+          "kind": "url",
+          "source_id": "src-000210"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "공공데이터 CSV 헤더 제외 0기준 행 3217. 주최 또는 제목으로 광주시향 관련 공연 식별. 제목의 단체명·공백 일부 정리; 곡목 전체, 시각, 출연진, 실제 개최 미확인. 1일 일정 앵커. 문예연감 CSV 연번 49696 대조. 지휘·협연 및 부분 곡목은 연감 기재, 실제 출연 미확인. 모차르트 피아노 협주곡 23번, 첼로 협주곡 E단조(작곡가 미기재) 등.\n『전남광주통합특별시립교향악단 50년사』(2026) PDF 98쪽, 기획 69번 (표 1행) 「청소년 협주곡 연주회 (초등부)」 2004-05-28 19:30 광주문화 예술회관 소극장\n지휘 임흥규 / 참여·협연 표기 Fl. 김윤아 Vn. 권혜진 Pf. 이유영 Vc. 임성윤 Cl. 이은연 / 곡목 · W.A. Mozart, Overture to “Le nozze di Figaro”, K.492 · G. Fauré, Fantasie for Flute and Piano, op.79 · W.A. Mozart, Violin Concerto No.4 in D major K.218 · W.A. Mozart, Piano Concerto No.23 in A major K.488 · L. Boccherini, Cello Concerto in B♭ major G.482 · C.M. Weber, Clarinet Concerto No.1 in E♭ major op.26\n인쇄 목록 전사. 실제 출연·동일인 미확정."
+        },
+        "ensemble_source": {
+          "kind": "url",
+          "source_id": "src-000219"
+        }
+      }
     }
   ],
   "concerts": [
@@ -38,7 +59,7 @@
       "venue_ids": [
         "gwangju-arts-center-small"
       ],
-      "conductor": null,
+      "conductor": "임흥규",
       "soloists": [
         {
           "name": "권혜진",
@@ -52,8 +73,32 @@
         }
       ],
       "performance_status": "historical_schedule_unverified",
-      "citation_id": "cite-001",
-      "series": "청소년·협주곡"
+      "citation_id": "cite-002",
+      "series": "청소년·협주곡",
+      "time": "19:30",
+      "program": [
+        "W.A. Mozart, Overture to “Le nozze di Figaro”, K.492",
+        "G. Fauré, Fantasie for Flute and Piano, op.79",
+        "W.A. Mozart, Violin Concerto No.4 in D major K.218",
+        "W.A. Mozart, Piano Concerto No.23 in A major K.488",
+        "L. Boccherini, Cello Concerto in B♭ major G.482",
+        "C.M. Weber, Clarinet Concerto No.1 in E♭ major op.26"
+      ],
+      "gso50": {
+        "category": "기획",
+        "sequence": "69",
+        "title": "청소년 협주곡 연주회\n(초등부)",
+        "date_raw": "2004. 5. 28.",
+        "time_raw": "19:30",
+        "venue": "광주문화\n예술회관\n소극장",
+        "conductor_raw": "임흥규",
+        "performers_raw": "Fl. 김윤아\nVn. 권혜진\nPf. 이유영\nVc. 임성윤\nCl. 이은연",
+        "program_raw": "· W.A. Mozart, Overture to “Le nozze di\nFigaro”, K.492\n· G. Fauré, Fantasie for Flute and Piano,\nop.79\n· W.A. Mozart, Violin Concerto No.4 in D\nmajor K.218\n· W.A. Mozart, Piano Concerto No.23 in\nA major K.488\n· L. Boccherini, Cello Concerto in B♭\nmajor G.482\n· C.M. Weber, Clarinet Concerto No.1 in\nE♭ major op.26",
+        "page": 98,
+        "row": 1,
+        "date": "2004-05-28",
+        "source_id": "gso50-기획-69"
+      }
     }
   ]
 }

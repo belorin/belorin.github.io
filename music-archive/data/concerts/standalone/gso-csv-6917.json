@@ -18,6 +18,23 @@
           "value": "공공데이터 CSV 헤더 제외 0기준 행 6917. 제목의 단체명·공백·인용부호 일부 정리. 전체 프로그램·시각·출연진·실제 개최 미확인. 1일 일정 앵커."
         }
       }
+    },
+    {
+      "id": "cite-002",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000210"
+        },
+        "venue_source": {
+          "kind": "url",
+          "source_id": "src-000210"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "공공데이터 CSV 헤더 제외 0기준 행 6917. 제목의 단체명·공백·인용부호 일부 정리. 전체 프로그램·시각·출연진·실제 개최 미확인. 1일 일정 앵커.\n『전남광주통합특별시립교향악단 50년사』(2026) PDF 108쪽, 기획 123번 (표 3행) 「2017 가족음악회 ‘글라주노프의 추억’」 2017-05-31 19:30 광주문화 예술회관 소극장\n지휘 김영언 / 참여·협연 표기 Vn. 권명 / 곡목 · P.I. Tchaikovsky, Polonaise from Opera “Eugene Onegin,” op.24 · W.A. Mozart, Violin Concerto No.5 in A major K.219, “Turkish” · A. Glazunov, Symphony No.4 in E♭ major op.48\n인쇄 목록 전사. 실제 출연·동일인 미확정."
+        }
+      }
     }
   ],
   "concerts": [
@@ -34,10 +51,31 @@
       "venue_ids": [
         "gwangju-arts-center-small"
       ],
-      "conductor": null,
+      "conductor": "김영언",
       "soloists": null,
       "performance_status": "historical_schedule_unverified",
-      "citation_id": "cite-001"
+      "citation_id": "cite-002",
+      "time": "19:30",
+      "program": [
+        "P.I. Tchaikovsky, Polonaise from Opera “Eugene Onegin,” op.24",
+        "W.A. Mozart, Violin Concerto No.5 in A major K.219, “Turkish”",
+        "A. Glazunov, Symphony No.4 in E♭ major op.48"
+      ],
+      "gso50": {
+        "category": "기획",
+        "sequence": "123",
+        "title": "2017 가족음악회\n‘글라주노프의 추억’",
+        "date_raw": "2017. 5. 31.",
+        "time_raw": "19:30",
+        "venue": "광주문화\n예술회관\n소극장",
+        "conductor_raw": "김영언",
+        "performers_raw": "Vn. 권명",
+        "program_raw": "· P.I. Tchaikovsky, Polonaise from Opera\n“Eugene Onegin,” op.24\n· W.A. Mozart, Violin Concerto No.5 in A\nmajor K.219, “Turkish”\n· A. Glazunov, Symphony No.4 in E♭\nmajor op.48",
+        "page": 108,
+        "row": 3,
+        "date": "2017-05-31",
+        "source_id": "gso50-기획-123"
+      }
     }
   ]
 }

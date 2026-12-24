@@ -18,12 +18,29 @@
           "value": "공공데이터 CSV 헤더 제외 0기준 행 6369. 제목의 단체명·공백·인용부호 일부 정리. 전체 프로그램·시각·출연진·실제 개최 미확인. 1일 일정 앵커."
         }
       }
+    },
+    {
+      "id": "cite-002",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000210"
+        },
+        "venue_source": {
+          "kind": "url",
+          "source_id": "src-000210"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "공공데이터 CSV 헤더 제외 0기준 행 6369. 제목의 단체명·공백·인용부호 일부 정리. 전체 프로그램·시각·출연진·실제 개최 미확인. 1일 일정 앵커.\n『전남광주통합특별시립교향악단 50년사』(2026) PDF 134쪽, 수시 65번 (표 6행) 「빈의 저녁」 2015-02-27 19:30 광주문화 예술회관 소극장\n기존 CSV 2015-06-24 「광주시향 빈의 저녁」. 단체·연도와 회차/곡목·제목 및 장소 대조 후 50년사 날짜 채택.\n지휘 김영언 / 참여·협연 표기 Ob. 김영주 Cl. 주민혁 Bn. 이우광 Hn. 이윤범 / 곡목 · A. Webern, Symphony, op.21 · W.A. Mozart, Sinfonia Concer- tante for Four Winds in E♭ major K.297b · J. Haydn, Symphony No.94 in G major “Surprise”\n인쇄 목록 전사. 실제 출연·동일인 미확정."
+        }
+      }
     }
   ],
   "concerts": [
     {
       "id": "gso-csv-6369",
-      "date": "2015-06-24",
+      "date": "2015-02-27",
       "title": "광주시향 빈의 저녁",
       "genre": "music",
       "ensemble_ids": [
@@ -34,10 +51,31 @@
       "venue_ids": [
         "gwangju-arts-center-small"
       ],
-      "conductor": null,
+      "conductor": "김영언",
       "soloists": null,
       "performance_status": "historical_schedule_unverified",
-      "citation_id": "cite-001"
+      "citation_id": "cite-002",
+      "time": "19:30",
+      "program": [
+        "A. Webern, Symphony, op.21",
+        "W.A. Mozart, Sinfonia Concertante for Four Winds in E♭ major K.297b",
+        "J. Haydn, Symphony No.94 in G major “Surprise”"
+      ],
+      "gso50": {
+        "category": "수시",
+        "sequence": "65",
+        "title": "빈의 저녁",
+        "date_raw": "2015. 2. 27.",
+        "time_raw": "19:30",
+        "venue": "광주문화\n예술회관\n소극장",
+        "conductor_raw": "김영언",
+        "performers_raw": "Ob. 김영주\nCl. 주민혁\nBn. 이우광\nHn. 이윤범",
+        "program_raw": "· A. Webern, Symphony, op.21\n· W.A. Mozart, Sinfonia Concer-\ntante for Four Winds in E♭ major\nK.297b\n· J. Haydn, Symphony No.94 in G\nmajor “Surprise”",
+        "page": 134,
+        "row": 6,
+        "date": "2015-02-27",
+        "source_id": "gso50-수시-65"
+      }
     }
   ]
 }

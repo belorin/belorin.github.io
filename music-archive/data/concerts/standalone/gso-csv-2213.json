@@ -22,6 +22,27 @@
           "source_id": "src-000219"
         }
       }
+    },
+    {
+      "id": "cite-002",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000210"
+        },
+        "venue_source": {
+          "kind": "url",
+          "source_id": "src-000210"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "공공데이터 CSV 헤더 제외 0기준 행 2213. 주최 또는 제목으로 광주시향 관련 공연 식별. 제목의 단체명·공백 일부 정리; 곡목 전체, 시각, 출연진, 실제 개최 미확인. 1일 일정 앵커. 문예연감 CSV 연번 22481과 날짜·공연명·단체 대조. 지휘·협연은 연감 기재, 실제 출연 미확인. 윤이상 광주여 영원하라 등.\n『전남광주통합특별시립교향악단 50년사』(2026) PDF 59쪽, 정기 187번 (표 8행) 「186회 정기연주회 윤이상 ‘광주여 영원하라’」 2001-05-18 19:30 광주문화예술회관 대극장\n지휘 김용윤 / 참여·협연 표기 Vn. 김현미 / 곡목 · 임흥규, 5·18 · P.I. Tchaikovsky, Violin Con- certo in D major op.35 · E. Grieg, Peer Gynt Suite No.1, op.46 · 윤이상, “Exemplum” in Me- moriam Gwangju\n인쇄 목록 전사. 실제 출연·동일인 미확정."
+        },
+        "ensemble_source": {
+          "kind": "url",
+          "source_id": "src-000219"
+        }
+      }
     }
   ],
   "concerts": [
@@ -38,10 +59,39 @@
       "venue_ids": [
         "gwangju-arts-center-grand"
       ],
-      "conductor": null,
-      "soloists": null,
+      "conductor": "김용윤",
+      "soloists": [
+        {
+          "name": "김현미",
+          "role": "Vn.",
+          "status": "unverified"
+        }
+      ],
       "performance_status": "historical_schedule_unverified",
-      "citation_id": "cite-001"
+      "citation_id": "cite-002",
+      "series_number": "제186회",
+      "time": "19:30",
+      "program": [
+        "임흥규, 5·18",
+        "P.I. Tchaikovsky, Violin Concerto in D major op.35",
+        "E. Grieg, Peer Gynt Suite No.1, op.46",
+        "윤이상, “Exemplum” in Memoriam Gwangju"
+      ],
+      "gso50": {
+        "category": "정기",
+        "sequence": "187",
+        "title": "186회 정기연주회\n윤이상 ‘광주여\n영원하라’",
+        "date_raw": "2001. 5. 18.",
+        "time_raw": "19:30",
+        "venue": "광주문화예술회관\n대극장",
+        "conductor_raw": "김용윤",
+        "performers_raw": "Vn. 김현미",
+        "program_raw": "· 임흥규, 5·18\n· P.I. Tchaikovsky, Violin Con-\ncerto in D major op.35\n· E. Grieg, Peer Gynt Suite\nNo.1, op.46\n· 윤이상, “Exemplum” in Me-\nmoriam Gwangju",
+        "page": 59,
+        "row": 8,
+        "date": "2001-05-18",
+        "source_id": "gso50-정기-187"
+      }
     }
   ]
 }

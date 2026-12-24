@@ -22,13 +22,34 @@
           "source_id": "src-000219"
         }
       }
+    },
+    {
+      "id": "cite-002",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000210"
+        },
+        "venue_source": {
+          "kind": "url",
+          "source_id": "src-000210"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "공공데이터 CSV 헤더 제외 0기준 행 3142. 주최 또는 제목으로 광주시향 관련 공연 식별. 제목의 단체명·공백 일부 정리; 곡목 전체, 시각, 출연진, 실제 개최 미확인. 1일 일정 앵커. 문예연감 CSV 연번 49568 대조. 지휘·협연 및 부분 곡목은 연감 기재, 실제 출연 미확인. 공연장 CSV 제209회, 연감 제208회 상충. 브람스 대학축전서곡 op.80, 피아노 협주곡 3번 c단조 op.37(작곡가 미기재) 등.\n『전남광주통합특별시립교향악단 50년사』(2026) PDF 62쪽, 정기 209번 (표 5행) 「208회 정기연주회」 2004-03-25 19:30 광주문화예술회관 대극장\n기존 표기 「광주시향 제209회 정기연주회 브람스 교향곡 제1번」 . 해당 일정의 50년사 회차 우선.\n지휘 김용윤 / 참여·협연 표기 Pf. 이경숙 / 곡목 · J. Brahms, Academic Festival Overture, op.80 · L.v. Beethoven, Piano Con- certo No.3 in C minor op.37 · J. Brahms, Symphony No.1 in C minor op.68\n인쇄 목록 전사. 실제 출연·동일인 미확정."
+        },
+        "ensemble_source": {
+          "kind": "url",
+          "source_id": "src-000219"
+        }
+      }
     }
   ],
   "concerts": [
     {
       "id": "gso-csv-3142",
       "date": "2004-03-25",
-      "title": "광주시향 제209회 정기연주회 브람스 교향곡 제1번",
+      "title": "광주시향 208회 정기연주회",
       "genre": "music",
       "ensemble_ids": [
         "gso"
@@ -38,7 +59,7 @@
       "venue_ids": [
         "gwangju-arts-center-grand"
       ],
-      "conductor": null,
+      "conductor": "김용윤",
       "soloists": [
         {
           "name": "이경숙",
@@ -47,8 +68,30 @@
         }
       ],
       "performance_status": "historical_schedule_unverified",
-      "citation_id": "cite-001",
-      "series": "정기연주회"
+      "citation_id": "cite-002",
+      "series": "정기연주회",
+      "series_number": "제208회",
+      "time": "19:30",
+      "program": [
+        "J. Brahms, Academic Festival Overture, op.80",
+        "L.v. Beethoven, Piano Concerto No.3 in C minor op.37",
+        "J. Brahms, Symphony No.1 in C minor op.68"
+      ],
+      "gso50": {
+        "category": "정기",
+        "sequence": "209",
+        "title": "208회 정기연주회",
+        "date_raw": "2004. 3. 25.",
+        "time_raw": "19:30",
+        "venue": "광주문화예술회관\n대극장",
+        "conductor_raw": "김용윤",
+        "performers_raw": "Pf. 이경숙",
+        "program_raw": "· J. Brahms, Academic Festival\nOverture, op.80\n· L.v. Beethoven, Piano Con-\ncerto No.3 in C minor op.37\n· J. Brahms, Symphony No.1 in\nC minor op.68",
+        "page": 62,
+        "row": 5,
+        "date": "2004-03-25",
+        "source_id": "gso50-정기-209"
+      }
     }
   ]
 }

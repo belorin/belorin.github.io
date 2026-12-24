@@ -18,6 +18,23 @@
           "value": "문예연감 CSV 연번 33410. 편성·인명은 연감 기재 기준, 실제 출연·공연 시각 미확인. 슈만 교향곡 1번, 피아노 협주곡 24번(작곡가 원문 르트, 불명확). 관객 740명(연감)."
         }
       }
+    },
+    {
+      "id": "cite-002",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000219"
+        },
+        "venue_source": {
+          "kind": "url",
+          "source_id": "src-000219"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "문예연감 CSV 연번 33410. 편성·인명은 연감 기재 기준, 실제 출연·공연 시각 미확인. 슈만 교향곡 1번, 피아노 협주곡 24번(작곡가 원문 르트, 불명확). 관객 740명(연감).\n『전남광주통합특별시립교향악단 50년사』(2026) PDF 161쪽, 초청·협업 43번 (표 1행) 「2002 교향악축제 초청 연주회」 2002-04-10 19:30 서울예술의전당 콘서트홀\n지휘 김용윤 / 참여·협연 표기 Pf. 허승연 / 곡목 · L.v. Beethoven, Overture to “Eg- mont”, op.84 · W.A. Mozart, Piano Concerto No.24 in C minor K.491 · R. Schumann, Symphony No.1 in B♭ major op.38, “Spring”\n인쇄 목록 전사. 실제 출연·동일인 미확정."
+        }
+      }
     }
   ],
   "concerts": [
@@ -41,8 +58,29 @@
         }
       ],
       "performance_status": "historical_schedule_unverified",
-      "citation_id": "cite-001",
-      "series": "교향악축제"
+      "citation_id": "cite-002",
+      "series": "교향악축제",
+      "time": "19:30",
+      "program": [
+        "L.v. Beethoven, Overture to “Egmont”, op.84",
+        "W.A. Mozart, Piano Concerto No.24 in C minor K.491",
+        "R. Schumann, Symphony No.1 in B♭ major op.38, “Spring”"
+      ],
+      "gso50": {
+        "category": "초청·협업",
+        "sequence": "43",
+        "title": "2002 교향악축제\n초청 연주회",
+        "date_raw": "2002. 4. 10.",
+        "time_raw": "19:30",
+        "venue": "서울예술의전당\n콘서트홀",
+        "conductor_raw": "김용윤",
+        "performers_raw": "Pf. 허승연",
+        "program_raw": "· L.v. Beethoven, Overture to “Eg-\nmont”, op.84\n· W.A. Mozart, Piano Concerto No.24\nin C minor K.491\n· R. Schumann, Symphony No.1 in B♭\nmajor op.38, “Spring”",
+        "page": 161,
+        "row": 1,
+        "date": "2002-04-10",
+        "source_id": "gso50-초청·협업-43"
+      }
     }
   ]
 }

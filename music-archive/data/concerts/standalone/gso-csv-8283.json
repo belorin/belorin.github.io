@@ -18,6 +18,23 @@
           "value": "공공데이터 CSV 헤더 제외 0기준 행 8283. 제목의 단체명·공백·인용부호 일부 정리. 전체 프로그램·시각·출연진·실제 개최 미확인. 1일 일정 앵커."
         }
       }
+    },
+    {
+      "id": "cite-002",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000210"
+        },
+        "venue_source": {
+          "kind": "url",
+          "source_id": "src-000210"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "공공데이터 CSV 헤더 제외 0기준 행 8283. 제목의 단체명·공백·인용부호 일부 정리. 전체 프로그램·시각·출연진·실제 개최 미확인. 1일 일정 앵커.\n『전남광주통합특별시립교향악단 50년사』(2026) PDF 85쪽, 정기 395번 (표 1행) 「390회 정기연주회 ‘2024 송년음악회’」 2024-12-24 19:30 광주예술의전당 대극장\n지휘 김영언 / 참여·협연 표기 Vn. 박지윤 Vc. 이정란 Pf. 유영욱 / 곡목 · C.M. Weber, “Oberon” Over- ture, J.306 · L.v. Beethoven, Triple Con- certo in C major op.56 · J. Brahms, Symphony No.1 in C minor op.68\n인쇄 목록 전사. 실제 출연·동일인 미확정."
+        }
+      }
     }
   ],
   "concerts": [
@@ -34,11 +51,49 @@
       "venue_ids": [
         "gwangju-arts-center-grand"
       ],
-      "conductor": null,
-      "soloists": null,
+      "conductor": "김영언",
+      "soloists": [
+        {
+          "name": "박지윤",
+          "role": "Vn.",
+          "status": "unverified"
+        },
+        {
+          "name": "이정란",
+          "role": "Vc.",
+          "status": "unverified"
+        },
+        {
+          "name": "유영욱",
+          "role": "Pf.",
+          "status": "unverified"
+        }
+      ],
       "performance_status": "historical_schedule_unverified",
-      "citation_id": "cite-001",
-      "series": "정기연주회"
+      "citation_id": "cite-002",
+      "series": "정기연주회",
+      "series_number": "제390회",
+      "time": "19:30",
+      "program": [
+        "C.M. Weber, “Oberon” Overture, J.306",
+        "L.v. Beethoven, Triple Concerto in C major op.56",
+        "J. Brahms, Symphony No.1 in C minor op.68"
+      ],
+      "gso50": {
+        "category": "정기",
+        "sequence": "395",
+        "title": "390회 정기연주회\n‘2024 송년음악회’",
+        "date_raw": "2024. 12. 24.",
+        "time_raw": "19:30",
+        "venue": "광주예술의전당\n대극장",
+        "conductor_raw": "김영언",
+        "performers_raw": "Vn. 박지윤\nVc. 이정란\nPf. 유영욱",
+        "program_raw": "· C.M. Weber, “Oberon” Over-\nture, J.306\n· L.v. Beethoven, Triple Con-\ncerto in C major op.56\n· J. Brahms, Symphony No.1 in\nC minor op.68",
+        "page": 85,
+        "row": 1,
+        "date": "2024-12-24",
+        "source_id": "gso50-정기-395"
+      }
     }
   ]
 }

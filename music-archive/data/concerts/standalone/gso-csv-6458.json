@@ -18,12 +18,29 @@
           "value": "공공데이터 CSV 헤더 제외 0기준 행 6458. 제목의 단체명·공백·인용부호 일부 정리. 전체 프로그램·시각·출연진·실제 개최 미확인. 원문 기간 07-23~07-24의 시작일 앵커, 회차 수 및 공연일 별도 확인."
         }
       }
+    },
+    {
+      "id": "cite-002",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000210"
+        },
+        "venue_source": {
+          "kind": "url",
+          "source_id": "src-000210"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "공공데이터 CSV 헤더 제외 0기준 행 6458. 제목의 단체명·공백·인용부호 일부 정리. 전체 프로그램·시각·출연진·실제 개최 미확인. 원문 기간 07-23~07-24의 시작일 앵커, 회차 수 및 공연일 별도 확인.\n『전남광주통합특별시립교향악단 50년사』(2026) PDF 75쪽, 정기 305번 (표 1행) 「305회 정기연주회 ‘2015 광주하계유니버 시아드 기념음악회’」 2015-07-04 17:00 광주문화예술회관 대극장\n기존 CSV 2015-07-23 「광주시향 특별기획 U-대회기념음악회」. 단체·연도와 회차/곡목·제목 및 장소 대조 후 50년사 날짜 채택.\n지휘 이현세 / 참여·협연 표기 Sop. 캐슬린 김 Vn. 임지영 Ten. 정상혁 / 곡목 · D. Shostakovich, Festive Overture, op.96 · H. Wieniawski, Polonaise de concert in D major op.4 · P. de Sarasate, Zigeunerwei- sen, op.20 · A. Dvořák, Symphony No.9 in E minor “From the New World,” op.95, IV. Allegro con fuoco · C. Gounod, “Je veux vivre” from Opera “Roméo et Juli- ette” · E. de Curtis, “Non ti scordar di me” · G. Puccini, “Nessun dorma” from Opera “Turandot” · G. Bizet, Intermezzo from “Carmen” Suite No.1 · L. Arditi, “Il Bacio” (The Kiss) · F. Lehár, “Dein ist mein gan- zes Herz” (You Are My Heart’s Delight) from Operetta “Das Land des Lächelns”\n인쇄 목록 전사. 실제 출연·동일인 미확정."
+        }
+      }
     }
   ],
   "concerts": [
     {
       "id": "gso-csv-6458",
-      "date": "2015-07-23",
+      "date": "2015-07-04",
       "title": "광주시향 특별기획 U-대회기념음악회",
       "genre": "music",
       "ensemble_ids": [
@@ -34,10 +51,50 @@
       "venue_ids": [
         "gwangju-arts-center-grand"
       ],
-      "conductor": null,
-      "soloists": null,
+      "conductor": "이현세",
+      "soloists": [
+        {
+          "name": "임지영",
+          "role": "Vn.",
+          "status": "unverified"
+        },
+        {
+          "name": "정상혁",
+          "role": "Ten.",
+          "status": "unverified"
+        }
+      ],
       "performance_status": "historical_schedule_unverified",
-      "citation_id": "cite-001"
+      "citation_id": "cite-002",
+      "series_number": "제305회",
+      "time": "17:00",
+      "program": [
+        "D. Shostakovich, Festive Overture, op.96",
+        "H. Wieniawski, Polonaise de concert in D major op.4",
+        "P. de Sarasate, Zigeunerweisen, op.20",
+        "A. Dvořák, Symphony No.9 in E minor “From the New World,” op.95, IV. Allegro con fuoco",
+        "C. Gounod, “Je veux vivre” from Opera “Roméo et Juliette”",
+        "E. de Curtis, “Non ti scordar di me”",
+        "G. Puccini, “Nessun dorma” from Opera “Turandot”",
+        "G. Bizet, Intermezzo from “Carmen” Suite No.1",
+        "L. Arditi, “Il Bacio” (The Kiss)",
+        "F. Lehár, “Dein ist mein ganzes Herz” (You Are My Heart’s Delight) from Operetta “Das Land des Lächelns”"
+      ],
+      "gso50": {
+        "category": "정기",
+        "sequence": "305",
+        "title": "305회 정기연주회\n‘2015 광주하계유니버\n시아드 기념음악회’",
+        "date_raw": "2015. 7. 4.",
+        "time_raw": "17:00",
+        "venue": "광주문화예술회관\n대극장",
+        "conductor_raw": "이현세",
+        "performers_raw": "Sop. 캐슬린 김\nVn. 임지영\nTen. 정상혁",
+        "program_raw": "· D. Shostakovich, Festive\nOverture, op.96\n· H. Wieniawski, Polonaise de\nconcert in D major op.4\n· P. de Sarasate, Zigeunerwei-\nsen, op.20\n· A. Dvořák, Symphony No.9\nin E minor “From the New\nWorld,” op.95, IV. Allegro con\nfuoco\n· C. Gounod, “Je veux vivre”\nfrom Opera “Roméo et Juli-\nette”\n· E. de Curtis, “Non ti scordar\ndi me”\n· G. Puccini, “Nessun dorma”\nfrom Opera “Turandot”\n· G. Bizet, Intermezzo from\n“Carmen” Suite No.1\n· L. Arditi, “Il Bacio” (The Kiss)\n· F. Lehár, “Dein ist mein gan-\nzes Herz” (You Are My Heart’s\nDelight) from Operetta “Das\nLand des Lächelns”",
+        "page": 75,
+        "row": 1,
+        "date": "2015-07-04",
+        "source_id": "gso50-정기-305"
+      }
     }
   ]
 }

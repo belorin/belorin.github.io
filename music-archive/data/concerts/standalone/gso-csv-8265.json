@@ -18,6 +18,23 @@
           "value": "공공데이터 CSV 헤더 제외 0기준 행 8265. 제목의 단체명·공백·인용부호 일부 정리. 전체 프로그램·시각·출연진·실제 개최 미확인. 1일 일정 앵커."
         }
       }
+    },
+    {
+      "id": "cite-002",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000210"
+        },
+        "venue_source": {
+          "kind": "url",
+          "source_id": "src-000210"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "공공데이터 CSV 헤더 제외 0기준 행 8265. 제목의 단체명·공백·인용부호 일부 정리. 전체 프로그램·시각·출연진·실제 개최 미확인. 1일 일정 앵커.\n『전남광주통합특별시립교향악단 50년사』(2026) PDF 84쪽, 정기 393번 (표 11행) 「388회 정기연주회 ‘행진’」 2024-11-09 19:30 광주예술의전당 대극장\n지휘 서진 / 참여·협연 표기 Pf. 정규빈 / 곡목 · L.v. Beethoven, Piano Con- certo No.3 in C minor op.37 · B. Smetana, “Má Vlast” (“My Homeland”), II. “Vltava” (“The Moldau”) · O. Respighi, “Pini di Roma,” (“Pines of Rome”) P.141\n인쇄 목록 전사. 실제 출연·동일인 미확정."
+        }
+      }
     }
   ],
   "concerts": [
@@ -34,11 +51,39 @@
       "venue_ids": [
         "gwangju-arts-center-grand"
       ],
-      "conductor": null,
-      "soloists": null,
+      "conductor": "서진",
+      "soloists": [
+        {
+          "name": "정규빈",
+          "role": "Pf.",
+          "status": "unverified"
+        }
+      ],
       "performance_status": "historical_schedule_unverified",
-      "citation_id": "cite-001",
-      "series": "정기연주회"
+      "citation_id": "cite-002",
+      "series": "정기연주회",
+      "series_number": "제388회",
+      "time": "19:30",
+      "program": [
+        "L.v. Beethoven, Piano Concerto No.3 in C minor op.37",
+        "B. Smetana, “Má Vlast” (“My Homeland”), II. “Vltava” (“The Moldau”)",
+        "O. Respighi, “Pini di Roma,” (“Pines of Rome”) P.141"
+      ],
+      "gso50": {
+        "category": "정기",
+        "sequence": "393",
+        "title": "388회 정기연주회\n‘행진’",
+        "date_raw": "2024. 11. 9.",
+        "time_raw": "19:30",
+        "venue": "광주예술의전당\n대극장",
+        "conductor_raw": "서진",
+        "performers_raw": "Pf. 정규빈",
+        "program_raw": "· L.v. Beethoven, Piano Con-\ncerto No.3 in C minor op.37\n· B. Smetana, “Má Vlast” (“My\nHomeland”), II. “Vltava” (“The\nMoldau”)\n· O. Respighi, “Pini di Roma,”\n(“Pines of Rome”) P.141",
+        "page": 84,
+        "row": 11,
+        "date": "2024-11-09",
+        "source_id": "gso50-정기-393"
+      }
     }
   ]
 }

@@ -18,6 +18,23 @@
           "value": "공공데이터 CSV 헤더 제외 0기준 행 4819. 주최 또는 제목으로 광주시향 관련 공연 식별. 제목의 단체명·공백 일부 정리; 곡목 전체, 시각, 출연진, 실제 개최 미확인. 1일 일정 앵커."
         }
       }
+    },
+    {
+      "id": "cite-002",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000210"
+        },
+        "venue_source": {
+          "kind": "url",
+          "source_id": "src-000210"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "공공데이터 CSV 헤더 제외 0기준 행 4819. 주최 또는 제목으로 광주시향 관련 공연 식별. 제목의 단체명·공백 일부 정리; 곡목 전체, 시각, 출연진, 실제 개최 미확인. 1일 일정 앵커.\n『전남광주통합특별시립교향악단 50년사』(2026) PDF 132쪽, 수시 53번 (표 2행) 「영화 속의 클래식 ‘시각장애인을 위한 특별음악회’」 2009-07-11 17:00 광주문화 예술회관 대극장\n지휘 구자범 / 참여·협연 표기 Sop. 오미선 M.Sop. 추희명 Cl. 김한 / 곡목 · J.S. Bach, Orchestral Suite No.3 in D major BWV 1068 · W.A. Mozart, Clarinet Concerto in A major K.622, II. Adagio (Featured in “Out of Africa”) · W.A. Mozart, Aria “Der Hölle Ra- che kocht in meinem Herzen” from Opera “Die Zauberflöte, K.620” (Queen of the Night’s Aria) · G.F. Handel, Aria “Lascia ch’io pianga” from Opera “Rinaldo, HWV 7” (Featured in “Farinelli”) · W.A. Mozart, Duet “Che soave zeffiretto” from Opera “Le nozze di Figaro, K.492” (Featured in “The Shawshank Redemption”) · S. Barber, Adagio for Strings, op.11 (Featured in “Platoon”) · R. Strauss, “Einleitung” (Introduc- tion) from Also sprach Zarathustra, op.30 (Featured in “2001: A Space Odyssey”) · R. Wagner, “Der Ritt der Walküren” (Ride of the Valkyries) from Opera “Die Walküre” (Fea- tured in “Apocalypse Now”) · G. Bizet, Aria “L’amour est un oiseau rebelle” (Habanera) from Opera “Carmen” (Featured in “Callas Forever”) · A. Catalani, Aria “Ebben? Ne an- drò lontana” from Opera “La Wally” (Featured in “Diva”) · J. Offenbach, Barcarolle “O belle nuit, ô nuit d’amour” from Opera “Les Contes d’Hoffmann” (Fea- tured in “La vita è bella”) · G. Holst, “Jupiter, the Bringer of Jollity” from The Planets, op.32 (Featured in “The Right Stuff”, “Knowing”)\n인쇄 목록 전사. 실제 출연·동일인 미확정."
+        }
+      }
     }
   ],
   "concerts": [
@@ -34,10 +51,40 @@
       "venue_ids": [
         "gwangju-arts-center-grand"
       ],
-      "conductor": null,
+      "conductor": "구자범",
       "soloists": null,
       "performance_status": "historical_schedule_unverified",
-      "citation_id": "cite-001"
+      "citation_id": "cite-002",
+      "time": "17:00",
+      "program": [
+        "J.S. Bach, Orchestral Suite No.3 in D major BWV 1068",
+        "W.A. Mozart, Clarinet Concerto in A major K.622, II. Adagio (Featured in “Out of Africa”)",
+        "W.A. Mozart, Aria “Der Hölle Rache kocht in meinem Herzen” from Opera “Die Zauberflöte, K.620” (Queen of the Night’s Aria)",
+        "G.F. Handel, Aria “Lascia ch’io pianga” from Opera “Rinaldo, HWV 7” (Featured in “Farinelli”)",
+        "W.A. Mozart, Duet “Che soave zeffiretto” from Opera “Le nozze di Figaro, K.492” (Featured in “The Shawshank Redemption”)",
+        "S. Barber, Adagio for Strings, op.11 (Featured in “Platoon”)",
+        "R. Strauss, “Einleitung” (Introduction) from Also sprach Zarathustra, op.30 (Featured in “2001: A Space Odyssey”)",
+        "R. Wagner, “Der Ritt der Walküren” (Ride of the Valkyries) from Opera “Die Walküre” (Featured in “Apocalypse Now”)",
+        "G. Bizet, Aria “L’amour est un oiseau rebelle” (Habanera) from Opera “Carmen” (Featured in “Callas Forever”)",
+        "A. Catalani, Aria “Ebben? Ne andrò lontana” from Opera “La Wally” (Featured in “Diva”)",
+        "J. Offenbach, Barcarolle “O belle nuit, ô nuit d’amour” from Opera “Les Contes d’Hoffmann” (Featured in “La vita è bella”)",
+        "G. Holst, “Jupiter, the Bringer of Jollity” from The Planets, op.32 (Featured in “The Right Stuff”, “Knowing”)"
+      ],
+      "gso50": {
+        "category": "수시",
+        "sequence": "53",
+        "title": "영화 속의 클래식\n‘시각장애인을 위한\n특별음악회’",
+        "date_raw": "2009. 7. 11.",
+        "time_raw": "17:00",
+        "venue": "광주문화\n예술회관\n대극장",
+        "conductor_raw": "구자범",
+        "performers_raw": "Sop. 오미선\nM.Sop. 추희명\nCl. 김한",
+        "program_raw": "· J.S. Bach, Orchestral Suite No.3\nin D major BWV 1068\n· W.A. Mozart, Clarinet Concerto in\nA major K.622, II. Adagio (Featured\nin “Out of Africa”)\n· W.A. Mozart, Aria “Der Hölle Ra-\nche kocht in meinem Herzen” from\nOpera “Die Zauberflöte, K.620”\n(Queen of the Night’s Aria)\n· G.F. Handel, Aria “Lascia ch’io\npianga” from Opera “Rinaldo, HWV\n7” (Featured in “Farinelli”)\n· W.A. Mozart, Duet “Che soave\nzeffiretto” from Opera “Le nozze\ndi Figaro, K.492” (Featured in “The\nShawshank Redemption”)\n· S. Barber, Adagio for Strings,\nop.11 (Featured in “Platoon”)\n· R. Strauss, “Einleitung” (Introduc-\ntion) from Also sprach Zarathustra,\nop.30 (Featured in “2001: A Space\nOdyssey”)\n· R. Wagner, “Der Ritt der\nWalküren” (Ride of the Valkyries)\nfrom Opera “Die Walküre” (Fea-\ntured in “Apocalypse Now”)\n· G. Bizet, Aria “L’amour est un\noiseau rebelle” (Habanera) from\nOpera “Carmen” (Featured in\n“Callas Forever”)\n· A. Catalani, Aria “Ebben? Ne an-\ndrò lontana” from Opera “La Wally”\n(Featured in “Diva”)\n· J. Offenbach, Barcarolle “O belle\nnuit, ô nuit d’amour” from Opera\n“Les Contes d’Hoffmann” (Fea-\ntured in “La vita è bella”)\n· G. Holst, “Jupiter, the Bringer of\nJollity” from The Planets, op.32\n(Featured in “The Right Stuff”,\n“Knowing”)",
+        "page": 132,
+        "row": 2,
+        "date": "2009-07-11",
+        "source_id": "gso50-수시-53"
+      }
     }
   ]
 }

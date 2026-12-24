@@ -18,6 +18,23 @@
           "value": "공공데이터 CSV 헤더 제외 0기준 행 2947. 주최 또는 제목으로 광주시향 관련 공연 식별. 제목의 단체명·공백 일부 정리; 곡목 전체, 시각, 출연진, 실제 개최 미확인. 1일 일정 앵커."
         }
       }
+    },
+    {
+      "id": "cite-002",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000210"
+        },
+        "venue_source": {
+          "kind": "url",
+          "source_id": "src-000210"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "공공데이터 CSV 헤더 제외 0기준 행 2947. 주최 또는 제목으로 광주시향 관련 공연 식별. 제목의 단체명·공백 일부 정리; 곡목 전체, 시각, 출연진, 실제 개최 미확인. 1일 일정 앵커.\n『전남광주통합특별시립교향악단 50년사』(2026) PDF 127쪽, 수시 37번 (표 1행) 「Opera Gala Concert’」 2003-09-04 19:30 광주문화 예술회관 대극장\n지휘 김용윤 / 참여·협연 표기 Sop. 박계 M.Sop. 전진 Ten. 김상곤 Bass. 임해철 / 곡목 · W.A. Mozart, Overture to “The Magic Flute”, K.620 · G. Verdi, “Quando le sere al placi- do” from “Luisa Miller” · W.A. Mozart, “Là ci darem la mano” from “Don Giovanni”, K.527 · G. Bizet, “Habanera” from “Car- men” · G. Rossini, “Ai capricci della sorte” from “L’italiana in Algeri” · G. Verdi, “Un dì, se ben rammen- tomi” from “Rigoletto” · E.W. Korngold, “Glück, das mir verblieb” from “Die tote Stadt”, op.12 · G. Verdi, “Ella giammai m’amò” from “Don Carlo”\n인쇄 목록 전사. 실제 출연·동일인 미확정."
+        }
+      }
     }
   ],
   "concerts": [
@@ -34,10 +51,36 @@
       "venue_ids": [
         "gwangju-arts-center-grand"
       ],
-      "conductor": null,
+      "conductor": "김용윤",
       "soloists": null,
       "performance_status": "historical_schedule_unverified",
-      "citation_id": "cite-001"
+      "citation_id": "cite-002",
+      "time": "19:30",
+      "program": [
+        "W.A. Mozart, Overture to “The Magic Flute”, K.620",
+        "G. Verdi, “Quando le sere al placido” from “Luisa Miller”",
+        "W.A. Mozart, “Là ci darem la mano” from “Don Giovanni”, K.527",
+        "G. Bizet, “Habanera” from “Carmen”",
+        "G. Rossini, “Ai capricci della sorte” from “L’italiana in Algeri”",
+        "G. Verdi, “Un dì, se ben rammentomi” from “Rigoletto”",
+        "E.W. Korngold, “Glück, das mir verblieb” from “Die tote Stadt”, op.12",
+        "G. Verdi, “Ella giammai m’amò” from “Don Carlo”"
+      ],
+      "gso50": {
+        "category": "수시",
+        "sequence": "37",
+        "title": "Opera Gala Concert’",
+        "date_raw": "2003. 9. 4.",
+        "time_raw": "19:30",
+        "venue": "광주문화\n예술회관\n대극장",
+        "conductor_raw": "김용윤",
+        "performers_raw": "Sop. 박계\nM.Sop. 전진\nTen. 김상곤\nBass. 임해철",
+        "program_raw": "· W.A. Mozart, Overture to “The\nMagic Flute”, K.620\n· G. Verdi, “Quando le sere al placi-\ndo” from “Luisa Miller”\n· W.A. Mozart, “Là ci darem la\nmano” from “Don Giovanni”, K.527\n· G. Bizet, “Habanera” from “Car-\nmen”\n· G. Rossini, “Ai capricci della sorte”\nfrom “L’italiana in Algeri”\n· G. Verdi, “Un dì, se ben rammen-\ntomi” from “Rigoletto”\n· E.W. Korngold, “Glück, das mir\nverblieb” from “Die tote Stadt”,\nop.12\n· G. Verdi, “Ella giammai m’amò”\nfrom “Don Carlo”",
+        "page": 127,
+        "row": 1,
+        "date": "2003-09-04",
+        "source_id": "gso50-수시-37"
+      }
     }
   ]
 }

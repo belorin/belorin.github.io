@@ -1,0 +1,51 @@
+{
+  "id": "gso50-joint-12",
+  "kind": "production",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "documentation_note": {
+          "kind": "literal",
+          "value": "『전남광주통합특별시립교향악단 50년사』(2026) PDF 157쪽, 초청·협업 12번 (표 12행) 「예술의전당 초청연주회」 1992-03-11 14:00 서울예술의전당\n지휘 금노상 / 참여·협연 표기 Pf. 노미경 / 곡목 미상\n인쇄 목록 전사. 실제 출연·동일인 미확정."
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "id": "gso50-joint-12-s1",
+      "date": "1992-03-11",
+      "title": "예술의전당 초청연주회",
+      "genre": "music",
+      "production_id": "gso50-joint-12",
+      "session_number": 1,
+      "ensemble_ids": [
+        "gso"
+      ],
+      "work_ids": [],
+      "venue_ids": [],
+      "conductor": "금노상",
+      "soloists": null,
+      "performance_status": "historical_schedule_unverified",
+      "time": "14:00",
+      "venue": "서울예술의전당",
+      "gso50": {
+        "category": "초청·협업",
+        "sequence": "12",
+        "title": "예술의전당 초청연주회",
+        "date_raw": "1992. 3. 11.",
+        "time_raw": "14:00",
+        "venue": "서울예술의전당",
+        "conductor_raw": "금노상",
+        "performers_raw": "Pf. 노미경",
+        "program_raw": "미상",
+        "page": 157,
+        "row": 12,
+        "date": "1992-03-11",
+        "source_id": "gso50-초청·협업-12"
+      },
+      "citation_id": "cite-001"
+    }
+  ]
+}

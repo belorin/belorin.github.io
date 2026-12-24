@@ -1,0 +1,57 @@
+{
+  "id": "gso50-regular-64",
+  "kind": "production",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "documentation_note": {
+          "kind": "literal",
+          "value": "『전남광주통합특별시립교향악단 50년사』(2026) PDF 44쪽, 정기 64번 (표 7행) 「64회 정기연주회」 1985-09-19 19:30 광주시민회관\n지휘 Redentor Romero / 참여·협연 표기 Pf. 박정주 객원악장. 이형석 / 곡목 P.I. Tchaikovsky, Symphony No.5 in E minor op.64 G. Rossini, Overture to “Sem- iramide” W.A. Mozart, Piano Concerto No.20 in D minor K.466\n인쇄 목록 전사. 실제 출연·동일인 미확정."
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "id": "gso50-regular-64-s1",
+      "date": "1985-09-19",
+      "title": "64회 정기연주회",
+      "genre": "music",
+      "production_id": "gso50-regular-64",
+      "session_number": 1,
+      "ensemble_ids": [
+        "gso"
+      ],
+      "work_ids": [],
+      "venue_ids": [
+        "gwangju-civic-hall"
+      ],
+      "conductor": "Redentor Romero",
+      "soloists": null,
+      "performance_status": "historical_schedule_unverified",
+      "series_number": "제64회",
+      "time": "19:30",
+      "venue": "광주시민회관",
+      "program": [
+        "P.I. Tchaikovsky, Symphony No.5 in E minor op.64 G. Rossini, Overture to “Semiramide” W.A. Mozart, Piano Concerto No.20 in D minor K.466"
+      ],
+      "gso50": {
+        "category": "정기",
+        "sequence": "64",
+        "title": "64회 정기연주회",
+        "date_raw": "1985. 9. 19.",
+        "time_raw": "19:30",
+        "venue": "광주시민회관",
+        "conductor_raw": "Redentor\nRomero",
+        "performers_raw": "Pf. 박정주\n객원악장. 이형석",
+        "program_raw": "P.I. Tchaikovsky, Symphony\nNo.5 in E minor op.64\nG. Rossini, Overture to “Sem-\niramide”\nW.A. Mozart, Piano Concerto\nNo.20 in D minor K.466",
+        "page": 44,
+        "row": 7,
+        "date": "1985-09-19",
+        "source_id": "gso50-정기-64"
+      },
+      "citation_id": "cite-001"
+    }
+  ]
+}

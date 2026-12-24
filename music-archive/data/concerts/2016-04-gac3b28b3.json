@@ -14,6 +14,19 @@
           "value": "Muse 제공 ZIP의 GAC 웹진 추출 기록. 독립 원문 재열람 아님. 날짜별 예정일 앵커, 전체 회차수·개별 개최 및 실제 출연 미확인. 객원지휘자 이름 판독 불가."
         }
       }
+    },
+    {
+      "id": "cite-002",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-001036"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "Muse 제공 ZIP의 GAC 웹진 추출 기록. 독립 원문 재열람 아님. 날짜별 예정일 앵커, 전체 회차수·개별 개최 및 실제 출연 미확인. 객원지휘자 이름 판독 불가.\n『전남광주통합특별시립교향악단 50년사』(2026) PDF 76쪽, 정기 313번 (표 3행) 「313회 정기연주회 ‘거인’」 2016-04-22 19:30 광주문화예술회관 대극장\n지휘 Michael Köhler / 참여·협연 표기 Fl. 타카하시 마치코 / 곡목 · O. Respighi, Passacaglia · C. Reinecke, Flute Concerto in D major op.283 · G. Mahler, Symphony No.1 in D major “Titan”\n인쇄 목록 전사. 실제 출연·동일인 미확정."
+        }
+      }
     }
   ],
   "concerts": [
@@ -34,7 +47,30 @@
       "id": "2016-04-gac3b28b3-1",
       "production_id": "2016-04-gac3b28b3",
       "session_number": 1,
-      "citation_id": "cite-001"
+      "citation_id": "cite-002",
+      "series_number": "제313회",
+      "time": "19:30",
+      "conductor": "Michael Köhler",
+      "program": [
+        "O. Respighi, Passacaglia",
+        "C. Reinecke, Flute Concerto in D major op.283",
+        "G. Mahler, Symphony No.1 in D major “Titan”"
+      ],
+      "gso50": {
+        "category": "정기",
+        "sequence": "313",
+        "title": "313회 정기연주회 ‘거인’",
+        "date_raw": "2016. 4. 22.",
+        "time_raw": "19:30",
+        "venue": "광주문화예술회관\n대극장",
+        "conductor_raw": "Michael\nKöhler",
+        "performers_raw": "Fl. 타카하시 마치코",
+        "program_raw": "· O. Respighi, Passacaglia\n· C. Reinecke, Flute Concerto\nin D major op.283\n· G. Mahler, Symphony No.1 in\nD major “Titan”",
+        "page": 76,
+        "row": 3,
+        "date": "2016-04-22",
+        "source_id": "gso50-정기-313"
+      }
     }
   ]
 }

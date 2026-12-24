@@ -1,0 +1,58 @@
+{
+  "id": "gso50-special-7",
+  "kind": "production",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "documentation_note": {
+          "kind": "literal",
+          "value": "『전남광주통합특별시립교향악단 50년사』(2026) PDF 120쪽, 수시 7번 (표 7행) 「20회 시민의 날 연주회」 1985-10-14 19:00 광주시민회관\n지휘 이용일 / 참여·협연 표기 미상 / 곡목 · J. Strauss I, Radetzky March, op.228 · 김동진, 목련화 외 5곡 · 윤용하, 도라지꽃 외 5곡\n인쇄 목록 전사. 실제 출연·동일인 미확정."
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "id": "gso50-special-7-s1",
+      "date": "1985-10-14",
+      "title": "20회 시민의 날 연주회",
+      "genre": "music",
+      "production_id": "gso50-special-7",
+      "session_number": 1,
+      "ensemble_ids": [
+        "gso"
+      ],
+      "work_ids": [],
+      "venue_ids": [
+        "gwangju-civic-hall"
+      ],
+      "conductor": "이용일",
+      "soloists": null,
+      "performance_status": "historical_schedule_unverified",
+      "time": "19:00",
+      "venue": "광주시민회관",
+      "program": [
+        "J. Strauss I, Radetzky March, op.228",
+        "김동진, 목련화 외 5곡",
+        "윤용하, 도라지꽃 외 5곡"
+      ],
+      "gso50": {
+        "category": "수시",
+        "sequence": "7",
+        "title": "20회 시민의 날 연주회",
+        "date_raw": "1985. 10. 14.",
+        "time_raw": "19:00",
+        "venue": "광주시민회관",
+        "conductor_raw": "이용일",
+        "performers_raw": "미상",
+        "program_raw": "· J. Strauss I, Radetzky March,\nop.228\n· 김동진, 목련화 외 5곡\n· 윤용하, 도라지꽃 외 5곡",
+        "page": 120,
+        "row": 7,
+        "date": "1985-10-14",
+        "source_id": "gso50-수시-7"
+      },
+      "citation_id": "cite-001"
+    }
+  ]
+}

@@ -18,6 +18,23 @@
           "value": "공공데이터 CSV 헤더 제외 0기준 행 1429. 주최 또는 제목으로 광주시향 관련 공연 식별. 제목의 단체명·공백 일부 정리; 곡목 전체, 시각, 출연진, 실제 개최 미확인. 1일 일정 앵커."
         }
       }
+    },
+    {
+      "id": "cite-002",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000210"
+        },
+        "venue_source": {
+          "kind": "url",
+          "source_id": "src-000210"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "공공데이터 CSV 헤더 제외 0기준 행 1429. 주최 또는 제목으로 광주시향 관련 공연 식별. 제목의 단체명·공백 일부 정리; 곡목 전체, 시각, 출연진, 실제 개최 미확인. 1일 일정 앵커.\n『전남광주통합특별시립교향악단 50년사』(2026) PDF 94쪽, 기획 47번 (표 1행) 「5회 팝스콘서트」 1998-06-12 19:30 광주문화 예술회관 대극장\n지휘 임흥규 / 참여·협연 표기 가수. 김종환 Sax. 김대우 Ten. 김치곤 Sop. 김선희 / 곡목 · G. Bizet, Prelude to “Carmen” (Arr. C.B. Kriechbaum) · Consuelo Velázquez, “Bésame Mucho” (Arr. 하성호) · N. Rota, Theme from “The Godfather” (Arr. 하성호) · L. Anderson, Bugler’s Holiday · 신귀복, 얼굴 · R. Rodgers, The Sound of Music · F. Suppé, Overture to “Leichte Kavallerie” · 이흥렬, 꽃구름 속에 · 타이타닉 · My Way · 존재의 이유 · 사랑을 위하여 · E. Gold, “The Exodus Song” (Arr. 하성호)\n인쇄 목록 전사. 실제 출연·동일인 미확정."
+        }
+      }
     }
   ],
   "concerts": [
@@ -34,11 +51,42 @@
       "venue_ids": [
         "gwangju-arts-center-grand"
       ],
-      "conductor": null,
+      "conductor": "임흥규",
       "soloists": null,
       "performance_status": "historical_schedule_unverified",
-      "citation_id": "cite-001",
-      "series": "팝스콘서트"
+      "citation_id": "cite-002",
+      "series": "팝스콘서트",
+      "time": "19:30",
+      "program": [
+        "G. Bizet, Prelude to “Carmen” (Arr. C.B. Kriechbaum)",
+        "Consuelo Velázquez, “Bésame Mucho” (Arr. 하성호)",
+        "N. Rota, Theme from “The Godfather” (Arr. 하성호)",
+        "L. Anderson, Bugler’s Holiday",
+        "신귀복, 얼굴",
+        "R. Rodgers, The Sound of Music",
+        "F. Suppé, Overture to “Leichte Kavallerie”",
+        "이흥렬, 꽃구름 속에",
+        "타이타닉",
+        "My Way",
+        "존재의 이유",
+        "사랑을 위하여",
+        "E. Gold, “The Exodus Song” (Arr. 하성호)"
+      ],
+      "gso50": {
+        "category": "기획",
+        "sequence": "47",
+        "title": "5회 팝스콘서트",
+        "date_raw": "1998. 6. 12.",
+        "time_raw": "19:30",
+        "venue": "광주문화\n예술회관\n대극장",
+        "conductor_raw": "임흥규",
+        "performers_raw": "가수. 김종환\nSax. 김대우\nTen. 김치곤\nSop. 김선희",
+        "program_raw": "· G. Bizet, Prelude to “Carmen” (Arr. C.B.\nKriechbaum)\n· Consuelo Velázquez, “Bésame Mucho”\n(Arr. 하성호)\n· N. Rota, Theme from “The Godfather”\n(Arr. 하성호)\n· L. Anderson, Bugler’s Holiday\n· 신귀복, 얼굴\n· R. Rodgers, The Sound of Music\n· F. Suppé, Overture to “Leichte Kavallerie”\n· 이흥렬, 꽃구름 속에\n· 타이타닉\n· My Way\n· 존재의 이유\n· 사랑을 위하여\n· E. Gold, “The Exodus Song” (Arr. 하성호)",
+        "page": 94,
+        "row": 1,
+        "date": "1998-06-12",
+        "source_id": "gso50-기획-47"
+      }
     }
   ]
 }

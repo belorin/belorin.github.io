@@ -18,6 +18,23 @@
           "value": "2013 광주문화재단 백서 PDF 130~131쪽. 개별 제작 전체 1회, 관람객 합계 1069명(회차별 분배 미상), 출연 명부 미확인. 원문 단체명 광주시립교향악단."
         }
       }
+    },
+    {
+      "id": "cite-002",
+      "evidence": {
+        "venue_source": {
+          "kind": "url",
+          "source_id": "src-000103"
+        },
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000103"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "2013 광주문화재단 백서 PDF 130~131쪽. 개별 제작 전체 1회, 관람객 합계 1069명(회차별 분배 미상), 출연 명부 미확인. 원문 단체명 광주시립교향악단.\n『전남광주통합특별시립교향악단 50년사』(2026) PDF 72쪽, 정기 286번 (표 2행) 「286회 정기연주회 ‘베르디 & 바그너 탄생 200주년’」 2013-05-31 19:30 광주문화예술회관 대극장\n지휘 김홍재 / 참여·협연 표기 Pf. 박종해 / 곡목 · G. Verdi, Overture to Opera “Nabucco” · F. Liszt, Piano Concerto No.2 in A major S.125 · R. Wagner, “Prelude and Liebestod” from Opera “Tristan und Isolde” · R. Wagner, Overture to Opera “Der fliegende Holländer,” WWV 63 · R. Wagner, “Einzug der Gäste” (Entry of the Guests) from Opera “Tannhäuser”\n인쇄 목록 전사. 실제 출연·동일인 미확정."
+        }
+      }
     }
   ],
   "concerts": [
@@ -38,12 +55,40 @@
       "venue_ids": [
         "gwangju-arts-center-grand"
       ],
-      "conductor": null,
-      "soloists": null,
+      "conductor": "김홍재",
+      "soloists": [
+        {
+          "name": "박종해",
+          "role": "Pf.",
+          "status": "unverified"
+        }
+      ],
       "series_number": "2013 페스티벌 오! 광주 브랜드공연축제",
       "performance_status": "held_reported",
       "time": "19:30",
-      "citation_id": "cite-001"
+      "citation_id": "cite-002",
+      "program": [
+        "G. Verdi, Overture to Opera “Nabucco”",
+        "F. Liszt, Piano Concerto No.2 in A major S.125",
+        "R. Wagner, “Prelude and Liebestod” from Opera “Tristan und Isolde”",
+        "R. Wagner, Overture to Opera “Der fliegende Holländer,” WWV 63",
+        "R. Wagner, “Einzug der Gäste” (Entry of the Guests) from Opera “Tannhäuser”"
+      ],
+      "gso50": {
+        "category": "정기",
+        "sequence": "286",
+        "title": "286회 정기연주회\n‘베르디 & 바그너 탄생\n200주년’",
+        "date_raw": "2013. 5. 31.",
+        "time_raw": "19:30",
+        "venue": "광주문화예술회관\n대극장",
+        "conductor_raw": "김홍재",
+        "performers_raw": "Pf. 박종해",
+        "program_raw": "· G. Verdi, Overture to Opera\n“Nabucco”\n· F. Liszt, Piano Concerto No.2\nin A major S.125\n· R. Wagner, “Prelude and\nLiebestod” from Opera\n“Tristan und Isolde”\n· R. Wagner, Overture to Opera\n“Der fliegende Holländer,”\nWWV 63\n· R. Wagner, “Einzug der\nGäste” (Entry of the Guests)\nfrom Opera “Tannhäuser”",
+        "page": 72,
+        "row": 2,
+        "date": "2013-05-31",
+        "source_id": "gso50-정기-286"
+      }
     }
   ]
 }

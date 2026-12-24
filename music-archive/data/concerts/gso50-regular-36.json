@@ -1,0 +1,71 @@
+{
+  "id": "gso50-regular-36",
+  "kind": "production",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "documentation_note": {
+          "kind": "literal",
+          "value": "『전남광주통합특별시립교향악단 50년사』(2026) PDF 41쪽, 정기 36번 (표 2행) 「36회 정기연주회」 1982-11-30 19:00 광주시민회관\n지휘 김용윤 / 참여·협연 표기 Ten. 박채옥 Fl. 엄현주 / 곡목 · L.v. Beethoven, Symphony No.1 in C major op.21 · G. Verdi, “Celeste Aida” from the Opera Aida · W.A. Mozart, Flute Concerto No.1 in G major K.313 (285c) · W.A. Mozart, Overture to the Opera “Le Nozze di Figaro”, K.492\n인쇄 목록 전사. 실제 출연·동일인 미확정."
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "id": "gso50-regular-36-s1",
+      "date": "1982-11-30",
+      "title": "36회 정기연주회",
+      "genre": "music",
+      "production_id": "gso50-regular-36",
+      "session_number": 1,
+      "ensemble_ids": [
+        "gso"
+      ],
+      "work_ids": [],
+      "venue_ids": [
+        "gwangju-civic-hall"
+      ],
+      "conductor": "김용윤",
+      "soloists": [
+        {
+          "name": "박채옥",
+          "role": "Ten.",
+          "status": "unverified"
+        },
+        {
+          "name": "엄현주",
+          "role": "Fl.",
+          "status": "unverified"
+        }
+      ],
+      "performance_status": "historical_schedule_unverified",
+      "series_number": "제36회",
+      "time": "19:00",
+      "venue": "광주시민회관",
+      "program": [
+        "L.v. Beethoven, Symphony No.1 in C major op.21",
+        "G. Verdi, “Celeste Aida” from the Opera Aida",
+        "W.A. Mozart, Flute Concerto No.1 in G major K.313 (285c)",
+        "W.A. Mozart, Overture to the Opera “Le Nozze di Figaro”, K.492"
+      ],
+      "gso50": {
+        "category": "정기",
+        "sequence": "36",
+        "title": "36회 정기연주회",
+        "date_raw": "1982. 11. 30.",
+        "time_raw": "19:00",
+        "venue": "광주시민회관",
+        "conductor_raw": "김용윤",
+        "performers_raw": "Ten. 박채옥\nFl. 엄현주",
+        "program_raw": "· L.v. Beethoven, Symphony\nNo.1 in C major op.21\n· G. Verdi, “Celeste Aida” from\nthe Opera Aida\n· W.A. Mozart, Flute Concerto\nNo.1 in G major K.313 (285c)\n· W.A. Mozart, Overture to the\nOpera “Le Nozze di Figaro”,\nK.492",
+        "page": 41,
+        "row": 2,
+        "date": "1982-11-30",
+        "source_id": "gso50-정기-36"
+      },
+      "citation_id": "cite-001"
+    }
+  ]
+}

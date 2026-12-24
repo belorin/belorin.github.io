@@ -18,6 +18,23 @@
           "value": "문예연감 CSV 연번 33351. 편성·인명은 연감 기재 기준, 실제 출연·공연 시각 미확인. "
         }
       }
+    },
+    {
+      "id": "cite-002",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000219"
+        },
+        "venue_source": {
+          "kind": "url",
+          "source_id": "src-000219"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "문예연감 CSV 연번 33351. 편성·인명은 연감 기재 기준, 실제 출연·공연 시각 미확인. \n『전남광주통합특별시립교향악단 50년사』(2026) PDF 160쪽, 초청·협업 42번 (표 10행) 「2002 통영 국제 음악회」 2002-03-13 19:30 통영시민 문화회관\n장소 표기 차이. 정본 통영시민문화회관 대극장, 책 통영시민 문화회관.\n지휘 김용윤 / 참여·협연 표기 Pf. 손열음 / 곡목 · 윤이상, “Exemplum” in Memoriam Gwangju · E. Grieg, Piano Concerto in A minor op.16 · R. Schumann, Symphony No.1 in B♭ major op.38, “Spring”\n인쇄 목록 전사. 실제 출연·동일인 미확정."
+        }
+      }
     }
   ],
   "concerts": [
@@ -32,10 +49,31 @@
       "work_ids": [],
       "venue": "통영시민문화회관 대극장",
       "venue_ids": [],
-      "conductor": null,
+      "conductor": "김용윤",
       "soloists": null,
       "performance_status": "historical_schedule_unverified",
-      "citation_id": "cite-001"
+      "citation_id": "cite-002",
+      "time": "19:30",
+      "program": [
+        "윤이상, “Exemplum” in Memoriam Gwangju",
+        "E. Grieg, Piano Concerto in A minor op.16",
+        "R. Schumann, Symphony No.1 in B♭ major op.38, “Spring”"
+      ],
+      "gso50": {
+        "category": "초청·협업",
+        "sequence": "42",
+        "title": "2002 통영 국제 음악회",
+        "date_raw": "2002. 3. 13.",
+        "time_raw": "19:30",
+        "venue": "통영시민\n문화회관",
+        "conductor_raw": "김용윤",
+        "performers_raw": "Pf. 손열음",
+        "program_raw": "· 윤이상, “Exemplum” in Memoriam\nGwangju\n· E. Grieg, Piano Concerto in A minor\nop.16\n· R. Schumann, Symphony No.1 in B♭\nmajor op.38, “Spring”",
+        "page": 160,
+        "row": 10,
+        "date": "2002-03-13",
+        "source_id": "gso50-초청·협업-42"
+      }
     }
   ]
 }

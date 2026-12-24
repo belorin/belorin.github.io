@@ -1,0 +1,60 @@
+{
+  "id": "gso50-regular-105",
+  "kind": "production",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "documentation_note": {
+          "kind": "literal",
+          "value": "『전남광주통합특별시립교향악단 50년사』(2026) PDF 49쪽, 정기 105번 (표 7행) 「105회 정기연주회」 1990-05-10 19:30 광주시민회관\n지휘 금노상 / 참여·협연 표기 Vc. 고송이 / 곡목 미상\n인쇄 목록 전사. 실제 출연·동일인 미확정."
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "id": "gso50-regular-105-s1",
+      "date": "1990-05-10",
+      "title": "105회 정기연주회",
+      "genre": "music",
+      "production_id": "gso50-regular-105",
+      "session_number": 1,
+      "ensemble_ids": [
+        "gso"
+      ],
+      "work_ids": [],
+      "venue_ids": [
+        "gwangju-civic-hall"
+      ],
+      "conductor": "금노상",
+      "soloists": [
+        {
+          "name": "고송이",
+          "role": "Vc.",
+          "status": "unverified"
+        }
+      ],
+      "performance_status": "historical_schedule_unverified",
+      "series_number": "제105회",
+      "time": "19:30",
+      "venue": "광주시민회관",
+      "gso50": {
+        "category": "정기",
+        "sequence": "105",
+        "title": "105회 정기연주회",
+        "date_raw": "1990. 5. 10.",
+        "time_raw": "19:30",
+        "venue": "광주시민회관",
+        "conductor_raw": "금노상",
+        "performers_raw": "Vc. 고송이",
+        "program_raw": "미상",
+        "page": 49,
+        "row": 7,
+        "date": "1990-05-10",
+        "source_id": "gso50-정기-105"
+      },
+      "citation_id": "cite-001"
+    }
+  ]
+}

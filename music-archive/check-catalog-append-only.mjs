@@ -23,12 +23,21 @@ const retired=new Set(merges.map(m=>m.from)),retiredConcerts=new Set(merges.flat
 assert.equal(retired.size,merges.length,"duplicate retired production");
 assert(retired.size===0||[...retired].every(id=>!afterConcerts.production_ids.includes(id)&&!afterConcerts.standalone_ids.includes(id)),"retired production ID reused");
 assert([...retiredConcerts].every(id=>!afterConcerts.concert_ids.includes(id)),"retired concert ID reused");
-for(const m of merges.slice(oldMerges.length)){assert(beforeConcerts.production_ids.includes(m.from)&&afterConcerts.production_ids.includes(m.to),"merge must retire existing production into active production");const g=old("concerts/"+m.from+".json");assert.deepEqual(m.concerts.map(c=>c.from).sort(),g.concerts.map(c=>c.id).sort(),"all retired sessions mapped");}
+// A newly documented series may promote a standalone anchor, or identify it as a duplicate.
+const moved=new Set(beforeConcerts.standalone_ids.filter(id=>!afterConcerts.standalone_ids.includes(id)));
+for(const id of moved){
+  assert(afterConcerts.production_ids.includes(id)||retired.has(id),"missing standalone without successor");
+  const before=old("concerts/standalone/"+id+".json"),after=readData("concerts/"+id+".json");
+  assert(before.kind==="standalone"&&before.concerts.length===1&&before.concerts[0].id===id);
+  assert(after.kind==="production"&&after.id===id&&after.concerts.some(c=>c.id===id&&c.production_id===id),"lost standalone ID");
+  prefix(before.citations,after.citations,id+" moved citations");
+}
+for(const m of merges.slice(oldMerges.length)){assert((beforeConcerts.production_ids.includes(m.from)||moved.has(m.from))&&afterConcerts.production_ids.includes(m.to),"merge must retire existing production into active production");const g=old("concerts/"+(moved.has(m.from)?"standalone/":"")+m.from+".json");assert.deepEqual(m.concerts.map(c=>c.from).sort(),g.concerts.map(c=>c.id).sort(),"all retired sessions mapped");}
 prefix(beforeConcerts.production_ids.filter(id=>!retired.has(id)),afterConcerts.production_ids,"production_ids");
 prefix(beforeConcerts.concert_ids.filter(id=>!retiredConcerts.has(id)),afterConcerts.concert_ids,"concert_ids");
-prefix(beforeConcerts.standalone_ids,afterConcerts.standalone_ids,"standalone_ids");
+prefix(beforeConcerts.standalone_ids.filter(id=>!moved.has(id)),afterConcerts.standalone_ids,"standalone_ids");
 let checked=0,total=0;
-for(const [ids,dir] of [[[...beforeConcerts.production_ids,...oldMerges.map(m=>m.from)],"concerts/"],[beforeConcerts.standalone_ids,"concerts/standalone/"]]){
+for(const [ids,dir] of [[[...beforeConcerts.production_ids,...oldMerges.map(m=>m.from)],"concerts/"],[beforeConcerts.standalone_ids.filter(id=>!moved.has(id)),"concerts/standalone/"]]){
   for(const id of ids){const p=dir+id+".json";total++;if(!full&&!changed.has("music-archive/data/"+p))continue;prefix(old(p).citations.map(c=>c.id),readData(p).citations.map(c=>c.id),p+" citations");checked++}
 }
 console.log(`Stable manifest and existing citation ID prefixes verified: ${checked}/${total} existing files checked (${full?"full":"changed only"})`);

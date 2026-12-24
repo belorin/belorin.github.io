@@ -18,13 +18,30 @@
           "value": "공공데이터 CSV 헤더 제외 0기준 행 5268. 주최 또는 제목으로 광주시향 관련 공연 식별. 제목의 단체명·공백 일부 정리; 곡목 전체, 시각, 출연진, 실제 개최 미확인. 1일 일정 앵커. 정기연주회 번호 상충/오기 후보, 원문 제목 유지 및 정규 번호 미부여."
         }
       }
+    },
+    {
+      "id": "cite-002",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000210"
+        },
+        "venue_source": {
+          "kind": "url",
+          "source_id": "src-000210"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "공공데이터 CSV 헤더 제외 0기준 행 5268. 주최 또는 제목으로 광주시향 관련 공연 식별. 제목의 단체명·공백 일부 정리; 곡목 전체, 시각, 출연진, 실제 개최 미확인. 1일 일정 앵커. 정기연주회 번호 상충/오기 후보, 원문 제목 유지 및 정규 번호 미부여.\n『전남광주통합특별시립교향악단 50년사』(2026) PDF 69쪽, 정기 262번 (표 4행) 「261회 정기연주회」 2010-12-31 21:30 광주문화예술회관 대극장\n기존 표기 「광주시향 제262회 정기연주회 멜랑콜리」 . 해당 일정의 50년사 회차 우선.\n지휘 구자범 / 참여·협연 표기 Sop. 전지영 Vn. 정하나 / 곡목 · T. Albinoni and R. Giazotto, Adagio in G minor for strings and organ · T. Vitali, Chaconne in G minor (Ciaccona) · S. Rachmaninoff, Vocalise, op.34, No.14 · G. Mahler, Adagietto (4. Satz) from Symphonie No.5 in C♯ minor · V. Vavilov, “Ave Maria” · R. Strauss, “Morgen!,” op.27, No.4 · M. Ravel, Pavane pour une infante défunte · H. Villa-Lobos, Bachianas Bra- sileiras No.5: I. Aria (Cantilena) · P.I. Tchaikovsky, Over- ture-Fantasy “Romeo and Juliet” · J. Brahms, Poco Allegretto (3. Satz) from Symphonie No.3 in F major op.90\n인쇄 목록 전사. 실제 출연·동일인 미확정."
+        }
+      }
     }
   ],
   "concerts": [
     {
       "id": "gso-csv-5268",
       "date": "2010-12-31",
-      "title": "광주시향 제262회 정기연주회 멜랑콜리",
+      "title": "광주시향 261회 정기연주회",
       "genre": "music",
       "ensemble_ids": [
         "gso"
@@ -34,11 +51,51 @@
       "venue_ids": [
         "gwangju-arts-center-grand"
       ],
-      "conductor": null,
-      "soloists": null,
+      "conductor": "구자범",
+      "soloists": [
+        {
+          "name": "전지영",
+          "role": "Sop.",
+          "status": "unverified"
+        },
+        {
+          "name": "정하나",
+          "role": "Vn.",
+          "status": "unverified"
+        }
+      ],
       "performance_status": "historical_schedule_unverified",
-      "citation_id": "cite-001",
-      "series": "정기연주회"
+      "citation_id": "cite-002",
+      "series": "정기연주회",
+      "series_number": "제261회",
+      "time": "21:30",
+      "program": [
+        "T. Albinoni and R. Giazotto, Adagio in G minor for strings and organ",
+        "T. Vitali, Chaconne in G minor (Ciaccona)",
+        "S. Rachmaninoff, Vocalise, op.34, No.14",
+        "G. Mahler, Adagietto (4. Satz) from Symphonie No.5 in C♯ minor",
+        "V. Vavilov, “Ave Maria”",
+        "R. Strauss, “Morgen!,” op.27, No.4",
+        "M. Ravel, Pavane pour une infante défunte",
+        "H. Villa-Lobos, Bachianas Brasileiras No.5: I. Aria (Cantilena)",
+        "P.I. Tchaikovsky, Overture-Fantasy “Romeo and Juliet”",
+        "J. Brahms, Poco Allegretto (3. Satz) from Symphonie No.3 in F major op.90"
+      ],
+      "gso50": {
+        "category": "정기",
+        "sequence": "262",
+        "title": "261회 정기연주회",
+        "date_raw": "2010. 12. 31.",
+        "time_raw": "21:30",
+        "venue": "광주문화예술회관\n대극장",
+        "conductor_raw": "구자범",
+        "performers_raw": "Sop. 전지영\nVn. 정하나",
+        "program_raw": "· T. Albinoni and R. Giazotto,\nAdagio in G minor for strings\nand organ\n· T. Vitali, Chaconne in G minor\n(Ciaccona)\n· S. Rachmaninoff, Vocalise,\nop.34, No.14\n· G. Mahler, Adagietto (4. Satz)\nfrom Symphonie No.5 in C♯\nminor\n· V. Vavilov, “Ave Maria”\n· R. Strauss, “Morgen!,” op.27,\nNo.4\n· M. Ravel, Pavane pour une\ninfante défunte\n· H. Villa-Lobos, Bachianas Bra-\nsileiras No.5: I. Aria (Cantilena)\n· P.I. Tchaikovsky, Over-\nture-Fantasy “Romeo and\nJuliet”\n· J. Brahms, Poco Allegretto (3.\nSatz) from Symphonie No.3 in F\nmajor op.90",
+        "page": 69,
+        "row": 4,
+        "date": "2010-12-31",
+        "source_id": "gso50-정기-262"
+      }
     }
   ]
 }

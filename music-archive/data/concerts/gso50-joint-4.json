@@ -1,0 +1,51 @@
+{
+  "id": "gso50-joint-4",
+  "kind": "production",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "documentation_note": {
+          "kind": "literal",
+          "value": "『전남광주통합특별시립교향악단 50년사』(2026) PDF 157쪽, 초청·협업 4번 (표 4행) 「예술의전당 초청연주회」 1990-03-06 10:40 서울예술의전당\n지휘 금노상 / 참여·협연 표기 Pf. 김영호 / 곡목 미상\n인쇄 목록 전사. 실제 출연·동일인 미확정."
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "id": "gso50-joint-4-s1",
+      "date": "1990-03-06",
+      "title": "예술의전당 초청연주회",
+      "genre": "music",
+      "production_id": "gso50-joint-4",
+      "session_number": 1,
+      "ensemble_ids": [
+        "gso"
+      ],
+      "work_ids": [],
+      "venue_ids": [],
+      "conductor": "금노상",
+      "soloists": null,
+      "performance_status": "historical_schedule_unverified",
+      "time": "10:40",
+      "venue": "서울예술의전당",
+      "gso50": {
+        "category": "초청·협업",
+        "sequence": "4",
+        "title": "예술의전당 초청연주회",
+        "date_raw": "1990. 3. 6.",
+        "time_raw": "10:40",
+        "venue": "서울예술의전당",
+        "conductor_raw": "금노상",
+        "performers_raw": "Pf. 김영호",
+        "program_raw": "미상",
+        "page": 157,
+        "row": 4,
+        "date": "1990-03-06",
+        "source_id": "gso50-초청·협업-4"
+      },
+      "citation_id": "cite-001"
+    }
+  ]
+}

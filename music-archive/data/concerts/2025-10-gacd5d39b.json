@@ -27,6 +27,19 @@
           "value": "Muse 제공 ZIP의 GAC 웹진 추출 기록. 독립 원문 재열람 아님. 날짜별 예정일 앵커, 전체 회차수·개별 개최 및 실제 출연 미확인. \n\nMuse 보충 F01-207 · 당일 첫 공연 시작 시각 · 19:30 · 웹진 PREVIEW “10.17.(금) 19:30” [src-001255]"
         }
       }
+    },
+    {
+      "id": "cite-003",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-001255"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "Muse 제공 ZIP의 GAC 웹진 추출 기록. 독립 원문 재열람 아님. 날짜별 예정일 앵커, 전체 회차수·개별 개최 및 실제 출연 미확인. \n\nMuse 보충 F01-207 · 당일 첫 공연 시작 시각 · 19:30 · 웹진 PREVIEW “10.17.(금) 19:30” [src-001255]\n『전남광주통합특별시립교향악단 50년사』(2026) PDF 86쪽, 정기 404번 (표 1행) 「399회 정기연주회 ‘Fall in love with Opera’」 2025-10-17 19:30 광주예술의전당 대극장\n지휘 최승한 / 참여·협연 표기 Sop. 강혜정, 이윤정 Ten. 국윤종 Bar. 양준모 / 곡목 · G. Verdi, La forza del destino Overture · G. Donizetti, ‘Ah tardai trop- po... O luce di quest’anima’ from Opera Linda di Chamou- nix · G. Verdi, ‘Vanne ... Credo in un Dio crudel’ from Opera Otello · W.A. Mozart, ‘Sull’aria’ from Opera Le Nozze di Figaro · P. Mascagni, ‘Mamma, quel vino è generoso’ from Opera Cavalleria Rusticana · C. Gounod, ‘Ah, je veux vivre dans le rêve’ from Opera Roméo et Juliette · G. Verdi, ‘Si, pel ciel mar- moreo giuro’ from Opera Otello · G. Bizet, Carmen Suite No.2 : Danse bohème · G. Bizet, ‘Votre toast, je peux vous le rendre’ from Opera Carmen · G. Rossini, ‘Una voce poco fa’ from Opera Il Barbiere di Siviglia · G. Donizetti, ‘Pronta io son’ from Opera Don Pasquale · G. Puccini, ‘Nessun Dorma’ from Opera Turandot · C. Gounod, ‘Air des bijoux’ from Opera Faust · G. Verdi, ‘Brindisi’ from Opera La Traviata\n인쇄 목록 전사. 실제 출연·동일인 미확정."
+        }
+      }
     }
   ],
   "concerts": [
@@ -47,8 +60,63 @@
       "id": "2025-10-gacd5d39b-1",
       "production_id": "2025-10-gacd5d39b",
       "session_number": 1,
-      "citation_id": "cite-002",
-      "time": "19:30"
+      "citation_id": "cite-003",
+      "time": "19:30",
+      "series_number": "제399회",
+      "conductor": "최승한",
+      "soloists": [
+        {
+          "name": "강혜정",
+          "role": "Sop.",
+          "status": "unverified"
+        },
+        {
+          "name": "이윤정",
+          "role": "Sop.",
+          "status": "unverified"
+        },
+        {
+          "name": "국윤종",
+          "role": "Ten.",
+          "status": "unverified"
+        },
+        {
+          "name": "양준모",
+          "role": "Bar.",
+          "status": "unverified"
+        }
+      ],
+      "program": [
+        "G. Verdi, La forza del destino Overture",
+        "G. Donizetti, ‘Ah tardai troppo... O luce di quest’anima’ from Opera Linda di Chamounix",
+        "G. Verdi, ‘Vanne ... Credo in un Dio crudel’ from Opera Otello",
+        "W.A. Mozart, ‘Sull’aria’ from Opera Le Nozze di Figaro",
+        "P. Mascagni, ‘Mamma, quel vino è generoso’ from Opera Cavalleria Rusticana",
+        "C. Gounod, ‘Ah, je veux vivre dans le rêve’ from Opera Roméo et Juliette",
+        "G. Verdi, ‘Si, pel ciel marmoreo giuro’ from Opera Otello",
+        "G. Bizet, Carmen Suite No.2 : Danse bohème",
+        "G. Bizet, ‘Votre toast, je peux vous le rendre’ from Opera Carmen",
+        "G. Rossini, ‘Una voce poco fa’ from Opera Il Barbiere di Siviglia",
+        "G. Donizetti, ‘Pronta io son’ from Opera Don Pasquale",
+        "G. Puccini, ‘Nessun Dorma’ from Opera Turandot",
+        "C. Gounod, ‘Air des bijoux’ from Opera Faust",
+        "G. Verdi, ‘Brindisi’ from Opera La Traviata"
+      ],
+      "gso50": {
+        "category": "정기",
+        "sequence": "404",
+        "title": "399회 정기연주회\n‘Fall in love with\nOpera’",
+        "date_raw": "2025. 10. 17.",
+        "time_raw": "19:30",
+        "venue": "광주예술의전당\n대극장",
+        "conductor_raw": "최승한",
+        "performers_raw": "Sop. 강혜정,\n이윤정\nTen. 국윤종\nBar. 양준모",
+        "program_raw": "· G. Verdi, La forza del destino\nOverture\n· G. Donizetti, ‘Ah tardai trop-\npo... O luce di quest’anima’\nfrom Opera Linda di Chamou-\nnix\n· G. Verdi, ‘Vanne ... Credo\nin un Dio crudel’ from Opera\nOtello\n· W.A. Mozart, ‘Sull’aria’ from\nOpera Le Nozze di Figaro\n· P. Mascagni, ‘Mamma, quel\nvino è generoso’ from Opera\nCavalleria Rusticana\n· C. Gounod, ‘Ah, je veux vivre\ndans le rêve’ from Opera\nRoméo et Juliette\n· G. Verdi, ‘Si, pel ciel mar-\nmoreo giuro’ from Opera\nOtello\n· G. Bizet, Carmen Suite No.2 :\nDanse bohème\n· G. Bizet, ‘Votre toast, je peux\nvous le rendre’ from Opera\nCarmen\n· G. Rossini, ‘Una voce poco\nfa’ from Opera Il Barbiere di\nSiviglia\n· G. Donizetti, ‘Pronta io son’\nfrom Opera Don Pasquale\n· G. Puccini, ‘Nessun Dorma’\nfrom Opera Turandot\n· C. Gounod, ‘Air des bijoux’\nfrom Opera Faust\n· G. Verdi, ‘Brindisi’ from Opera\nLa Traviata",
+        "page": 86,
+        "row": 1,
+        "date": "2025-10-17",
+        "source_id": "gso50-정기-404"
+      }
     }
   ]
 }

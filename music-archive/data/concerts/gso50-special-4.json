@@ -1,0 +1,58 @@
+{
+  "id": "gso50-special-4",
+  "kind": "production",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "documentation_note": {
+          "kind": "literal",
+          "value": "『전남광주통합특별시립교향악단 50년사』(2026) PDF 120쪽, 수시 4번 (표 4행) 「쾰른음대교수 초청연주」 1984-09-30 19:30 광주시민회관\n지휘 - / 참여·협연 표기 Bar. Franz Muller Heuser Pf. Gunter Ludwig Sop. 최미순 / 곡목 · R. Schumann, Piano Suite Carna- val, op.9 · A. Dvořák, Biblical Songs, op.99 · J. Brahms, Lieder (Songs), op.52\n인쇄 목록 전사. 실제 출연·동일인 미확정."
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "id": "gso50-special-4-s1",
+      "date": "1984-09-30",
+      "title": "쾰른음대교수 초청연주",
+      "genre": "music",
+      "production_id": "gso50-special-4",
+      "session_number": 1,
+      "ensemble_ids": [
+        "gso"
+      ],
+      "work_ids": [],
+      "venue_ids": [
+        "gwangju-civic-hall"
+      ],
+      "conductor": null,
+      "soloists": null,
+      "performance_status": "historical_schedule_unverified",
+      "time": "19:30",
+      "venue": "광주시민회관",
+      "program": [
+        "R. Schumann, Piano Suite Carnaval, op.9",
+        "A. Dvořák, Biblical Songs, op.99",
+        "J. Brahms, Lieder (Songs), op.52"
+      ],
+      "gso50": {
+        "category": "수시",
+        "sequence": "4",
+        "title": "쾰른음대교수 초청연주",
+        "date_raw": "1984. 9. 30.",
+        "time_raw": "19:30",
+        "venue": "광주시민회관",
+        "conductor_raw": "-",
+        "performers_raw": "Bar. Franz Muller\nHeuser\nPf. Gunter Ludwig\nSop. 최미순",
+        "program_raw": "· R. Schumann, Piano Suite Carna-\nval, op.9\n· A. Dvořák, Biblical Songs, op.99\n· J. Brahms, Lieder (Songs), op.52",
+        "page": 120,
+        "row": 4,
+        "date": "1984-09-30",
+        "source_id": "gso50-수시-4"
+      },
+      "citation_id": "cite-001"
+    }
+  ]
+}

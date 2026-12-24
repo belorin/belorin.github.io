@@ -1,0 +1,60 @@
+{
+  "id": "gso50-regular-113",
+  "kind": "production",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "documentation_note": {
+          "kind": "literal",
+          "value": "『전남광주통합특별시립교향악단 50년사』(2026) PDF 50쪽, 정기 113번 (표 4행) 「113회 정기연주회」 1991-05-10 14:00 광주시민회관\n지휘 금노상 / 참여·협연 표기 Pf. 민유선 / 곡목 미상\n인쇄 목록 전사. 실제 출연·동일인 미확정."
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "id": "gso50-regular-113-s1",
+      "date": "1991-05-10",
+      "title": "113회 정기연주회",
+      "genre": "music",
+      "production_id": "gso50-regular-113",
+      "session_number": 1,
+      "ensemble_ids": [
+        "gso"
+      ],
+      "work_ids": [],
+      "venue_ids": [
+        "gwangju-civic-hall"
+      ],
+      "conductor": "금노상",
+      "soloists": [
+        {
+          "name": "민유선",
+          "role": "Pf.",
+          "status": "unverified"
+        }
+      ],
+      "performance_status": "historical_schedule_unverified",
+      "series_number": "제113회",
+      "time": "14:00",
+      "venue": "광주시민회관",
+      "gso50": {
+        "category": "정기",
+        "sequence": "113",
+        "title": "113회 정기연주회",
+        "date_raw": "1991. 5. 10.",
+        "time_raw": "14:00",
+        "venue": "광주시민회관",
+        "conductor_raw": "금노상",
+        "performers_raw": "Pf. 민유선",
+        "program_raw": "미상",
+        "page": 50,
+        "row": 4,
+        "date": "1991-05-10",
+        "source_id": "gso50-정기-113"
+      },
+      "citation_id": "cite-001"
+    }
+  ]
+}

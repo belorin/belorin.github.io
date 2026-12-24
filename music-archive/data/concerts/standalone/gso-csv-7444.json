@@ -18,12 +18,29 @@
           "value": "공공데이터 CSV 헤더 제외 0기준 행 7444. 제목의 단체명·공백·인용부호 일부 정리. 전체 프로그램·시각·출연진·실제 개최 미확인. 1일 일정 앵커."
         }
       }
+    },
+    {
+      "id": "cite-002",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000210"
+        },
+        "venue_source": {
+          "kind": "url",
+          "source_id": "src-000210"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "공공데이터 CSV 헤더 제외 0기준 행 7444. 제목의 단체명·공백·인용부호 일부 정리. 전체 프로그램·시각·출연진·실제 개최 미확인. 1일 일정 앵커.\n『전남광주통합특별시립교향악단 50년사』(2026) PDF 79쪽, 정기 344번 (표 7행) 「344회 정기연주회 생상스 교향곡 3번 ‘organ’」 2019-06-20 19:30 광주문화예술회관 대극장\n기존 CSV 2019-06-02 「광주시향 정기연주회」. 단체·연도와 회차/곡목·제목 및 장소 대조 후 50년사 날짜 채택.\n지휘 김홍재 / 참여·협연 표기 Vc. 임희영 Org. 최호영 / 곡목 · C. Saint-Saëns, Marche Héroïque (Heroic March) in E♭ major op.34 · C. Saint-Saëns, Cello Con- certo No.1 in A minor op.33 · C. Saint-Saëns, Sympho- ny No.3 in C minor, op.78, “Organ”\n인쇄 목록 전사. 실제 출연·동일인 미확정."
+        }
+      }
     }
   ],
   "concerts": [
     {
       "id": "gso-csv-7444",
-      "date": "2019-06-02",
+      "date": "2019-06-20",
       "title": "광주시향 정기연주회",
       "genre": "music",
       "ensemble_ids": [
@@ -34,11 +51,39 @@
       "venue_ids": [
         "gwangju-arts-center-grand"
       ],
-      "conductor": null,
-      "soloists": null,
+      "conductor": "김홍재",
+      "soloists": [
+        {
+          "name": "임희영",
+          "role": "Vc.",
+          "status": "unverified"
+        }
+      ],
       "performance_status": "historical_schedule_unverified",
-      "citation_id": "cite-001",
-      "series": "정기연주회"
+      "citation_id": "cite-002",
+      "series": "정기연주회",
+      "series_number": "제344회",
+      "time": "19:30",
+      "program": [
+        "C. Saint-Saëns, Marche Héroïque (Heroic March) in E♭ major op.34",
+        "C. Saint-Saëns, Cello Concerto No.1 in A minor op.33",
+        "C. Saint-Saëns, Symphony No.3 in C minor, op.78, “Organ”"
+      ],
+      "gso50": {
+        "category": "정기",
+        "sequence": "344",
+        "title": "344회 정기연주회\n생상스 교향곡 3번\n‘organ’",
+        "date_raw": "2019. 6. 20.",
+        "time_raw": "19:30",
+        "venue": "광주문화예술회관\n대극장",
+        "conductor_raw": "김홍재",
+        "performers_raw": "Vc. 임희영\nOrg. 최호영",
+        "program_raw": "· C. Saint-Saëns, Marche\nHéroïque (Heroic March) in E♭\nmajor op.34\n· C. Saint-Saëns, Cello Con-\ncerto No.1 in A minor op.33\n· C. Saint-Saëns, Sympho-\nny No.3 in C minor, op.78,\n“Organ”",
+        "page": 79,
+        "row": 7,
+        "date": "2019-06-20",
+        "source_id": "gso50-정기-344"
+      }
     }
   ]
 }

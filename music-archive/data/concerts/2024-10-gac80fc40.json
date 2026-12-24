@@ -14,6 +14,19 @@
           "value": "Muse 제공 ZIP의 GAC 웹진 추출 기록. 독립 원문 재열람 아님. 날짜별 예정일 앵커, 전체 회차수·개별 개최 및 실제 출연 미확인. 프로그램 박성아 빛으로, 모차르트 오보에 협주곡 K.314, 브루크너 교향곡 7번 WAB 107."
         }
       }
+    },
+    {
+      "id": "cite-002",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000798"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "Muse 제공 ZIP의 GAC 웹진 추출 기록. 독립 원문 재열람 아님. 날짜별 예정일 앵커, 전체 회차수·개별 개최 및 실제 출연 미확인. 프로그램 박성아 빛으로, 모차르트 오보에 협주곡 K.314, 브루크너 교향곡 7번 WAB 107.\n『전남광주통합특별시립교향악단 50년사』(2026) PDF 175쪽, 외지 19번 (표 7행) 「대구콘서트하우스 ‘월드 오케스트라 시리즈’」 2024-10-24 19:30 대구콘서트 하우스 그랜드홀\n지휘 홍석원 / 참여·협연 표기 Ob. 조정현 / 곡목 · 박성아, 현악 오케스트라와 타악기를 위한 “빛으로” · W.A. Mozart, Oboe Concerto in C major K.314 · A. Bruckner, Symphony No.7 in E major WAB 107\n인쇄 목록 전사. 실제 출연·동일인 미확정."
+        }
+      }
     }
   ],
   "concerts": [
@@ -32,7 +45,29 @@
       "id": "2024-10-gac80fc40-1",
       "production_id": "2024-10-gac80fc40",
       "session_number": 1,
-      "citation_id": "cite-001"
+      "citation_id": "cite-002",
+      "time": "19:30",
+      "conductor": "홍석원",
+      "program": [
+        "박성아, 현악 오케스트라와 타악기를 위한 “빛으로”",
+        "W.A. Mozart, Oboe Concerto in C major K.314",
+        "A. Bruckner, Symphony No.7 in E major WAB 107"
+      ],
+      "gso50": {
+        "category": "외지",
+        "sequence": "19",
+        "title": "대구콘서트하우스\n‘월드 오케스트라\n시리즈’",
+        "date_raw": "2024. 10. 24.",
+        "time_raw": "19:30",
+        "venue": "대구콘서트\n하우스\n그랜드홀",
+        "conductor_raw": "홍석원",
+        "performers_raw": "Ob. 조정현",
+        "program_raw": "· 박성아, 현악 오케스트라와 타악기를\n위한 “빛으로”\n· W.A. Mozart, Oboe Concerto in C\nmajor K.314\n· A. Bruckner, Symphony No.7 in E\nmajor WAB 107",
+        "page": 175,
+        "row": 7,
+        "date": "2024-10-24",
+        "source_id": "gso50-외지-19"
+      }
     }
   ]
 }

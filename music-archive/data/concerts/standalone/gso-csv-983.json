@@ -18,6 +18,23 @@
           "value": "공공데이터 CSV 헤더 제외 0기준 행 983. 주최 또는 제목으로 광주시향 관련 공연 식별. 제목의 단체명·공백 일부 정리; 곡목 전체, 시각, 출연진, 실제 개최 미확인. 1일 일정 앵커."
         }
       }
+    },
+    {
+      "id": "cite-002",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000210"
+        },
+        "venue_source": {
+          "kind": "url",
+          "source_id": "src-000210"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "공공데이터 CSV 헤더 제외 0기준 행 983. 주최 또는 제목으로 광주시향 관련 공연 식별. 제목의 단체명·공백 일부 정리; 곡목 전체, 시각, 출연진, 실제 개최 미확인. 1일 일정 앵커.\n『전남광주통합특별시립교향악단 50년사』(2026) PDF 93쪽, 기획 44번 (표 3행) 「25회 청소년 협주곡 연주회」 1996-10-25 19:00 광주문화 예술회관 대극장\n지휘 주호 / 참여·협연 표기 Fl. 유화정 Vn. 도레미, 이무열 Pf. 장신영, 김어진이 / 곡목 · W.A. Mozart, Overture to the opera Le nozze di Figaro (The Marriage of Figaro), K.492 · W.A. Mozart, Flute Concerto No.1 in G major K.313 · F. Mendelssohn, Violin Concerto in E minor op.64 · W.A. Mozart, Piano Concerto No.23 in A major K.488 · E. Grieg, Piano Concerto in A minor op.16 · H. Wieniawski, Violin Concerto No.2 in D minor op.22\n인쇄 목록 전사. 실제 출연·동일인 미확정."
+        }
+      }
     }
   ],
   "concerts": [
@@ -34,11 +51,35 @@
       "venue_ids": [
         "gwangju-arts-center-grand"
       ],
-      "conductor": null,
+      "conductor": "주호",
       "soloists": null,
       "performance_status": "historical_schedule_unverified",
-      "citation_id": "cite-001",
-      "series": "청소년·협주곡"
+      "citation_id": "cite-002",
+      "series": "청소년·협주곡",
+      "time": "19:00",
+      "program": [
+        "W.A. Mozart, Overture to the opera Le nozze di Figaro (The Marriage of Figaro), K.492",
+        "W.A. Mozart, Flute Concerto No.1 in G major K.313",
+        "F. Mendelssohn, Violin Concerto in E minor op.64",
+        "W.A. Mozart, Piano Concerto No.23 in A major K.488",
+        "E. Grieg, Piano Concerto in A minor op.16",
+        "H. Wieniawski, Violin Concerto No.2 in D minor op.22"
+      ],
+      "gso50": {
+        "category": "기획",
+        "sequence": "44",
+        "title": "25회 청소년 협주곡\n연주회",
+        "date_raw": "1996. 10. 25.",
+        "time_raw": "19:00",
+        "venue": "광주문화\n예술회관\n대극장",
+        "conductor_raw": "주호",
+        "performers_raw": "Fl. 유화정\nVn. 도레미, 이무열\nPf. 장신영, 김어진이",
+        "program_raw": "· W.A. Mozart, Overture to the opera Le\nnozze di Figaro (The Marriage of Figaro),\nK.492\n· W.A. Mozart, Flute Concerto No.1 in G\nmajor K.313\n· F. Mendelssohn, Violin Concerto in E\nminor op.64\n· W.A. Mozart, Piano Concerto No.23 in A\nmajor K.488\n· E. Grieg, Piano Concerto in A minor op.16\n· H. Wieniawski, Violin Concerto No.2 in D\nminor op.22",
+        "page": 93,
+        "row": 3,
+        "date": "1996-10-25",
+        "source_id": "gso50-기획-44"
+      }
     }
   ]
 }

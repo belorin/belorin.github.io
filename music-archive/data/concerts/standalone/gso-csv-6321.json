@@ -18,12 +18,29 @@
           "value": "공공데이터 CSV 헤더 제외 0기준 행 6321. 제목의 단체명·공백·인용부호 일부 정리. 전체 프로그램·시각·출연진·실제 개최 미확인. 원문 기간 01-27~01-29의 시작일 앵커, 회차 수 및 공연일 별도 확인."
         }
       }
+    },
+    {
+      "id": "cite-002",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000210"
+        },
+        "venue_source": {
+          "kind": "url",
+          "source_id": "src-000210"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "공공데이터 CSV 헤더 제외 0기준 행 6321. 제목의 단체명·공백·인용부호 일부 정리. 전체 프로그램·시각·출연진·실제 개최 미확인. 원문 기간 01-27~01-29의 시작일 앵커, 회차 수 및 공연일 별도 확인.\n『전남광주통합특별시립교향악단 50년사』(2026) PDF 106쪽, 기획 112번 (표 3행) 「Family Concert Series III ‘비발디와 리코더’」 2014-11-28 19:30 광주문화 예술회관 소극장\n기존 CSV 2014-01-27 「광주시향 패밀리콘서트 비발디와 리코더」. 단체·연도와 회차/곡목·제목 및 장소 대조 후 50년사 날짜 채택.\n지휘 백진현 / 참여·협연 표기 Rec. 권민석 / 곡목 · C. Gounod, Ballet Music from Opera “Faust” · A. Vivaldi, Recorder Concerto in C minor RV 441 · A. Vivaldi, Flute Concerto in D major “Il Gardellino,” RV 428 · M. Mussorgsky, “Pictures at an Exhibi- tion” (Arr. Mikhail Tushmalov)\n인쇄 목록 전사. 실제 출연·동일인 미확정."
+        }
+      }
     }
   ],
   "concerts": [
     {
       "id": "gso-csv-6321",
-      "date": "2014-01-27",
+      "date": "2014-11-28",
       "title": "광주시향 패밀리콘서트 비발디와 리코더",
       "genre": "music",
       "ensemble_ids": [
@@ -34,10 +51,32 @@
       "venue_ids": [
         "gwangju-arts-center-small"
       ],
-      "conductor": null,
+      "conductor": "백진현",
       "soloists": null,
       "performance_status": "historical_schedule_unverified",
-      "citation_id": "cite-001"
+      "citation_id": "cite-002",
+      "time": "19:30",
+      "program": [
+        "C. Gounod, Ballet Music from Opera “Faust”",
+        "A. Vivaldi, Recorder Concerto in C minor RV 441",
+        "A. Vivaldi, Flute Concerto in D major “Il Gardellino,” RV 428",
+        "M. Mussorgsky, “Pictures at an Exhibition” (Arr. Mikhail Tushmalov)"
+      ],
+      "gso50": {
+        "category": "기획",
+        "sequence": "112",
+        "title": "Family Concert\nSeries III\n‘비발디와 리코더’",
+        "date_raw": "2014. 11. 28.",
+        "time_raw": "19:30",
+        "venue": "광주문화\n예술회관\n소극장",
+        "conductor_raw": "백진현",
+        "performers_raw": "Rec. 권민석",
+        "program_raw": "· C. Gounod, Ballet Music from Opera\n“Faust”\n· A. Vivaldi, Recorder Concerto in C\nminor RV 441\n· A. Vivaldi, Flute Concerto in D major “Il\nGardellino,” RV 428\n· M. Mussorgsky, “Pictures at an Exhibi-\ntion” (Arr. Mikhail Tushmalov)",
+        "page": 106,
+        "row": 3,
+        "date": "2014-11-28",
+        "source_id": "gso50-기획-112"
+      }
     }
   ]
 }

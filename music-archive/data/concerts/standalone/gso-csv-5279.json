@@ -18,13 +18,30 @@
           "value": "공공데이터 CSV 헤더 제외 0기준 행 5279. 주최 또는 제목으로 광주시향 관련 공연 식별. 제목의 단체명·공백 일부 정리; 곡목 전체, 시각, 출연진, 실제 개최 미확인. 1일 일정 앵커. 정기연주회 번호 상충/오기 후보, 원문 제목 유지 및 정규 번호 미부여."
         }
       }
+    },
+    {
+      "id": "cite-002",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000210"
+        },
+        "venue_source": {
+          "kind": "url",
+          "source_id": "src-000210"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "공공데이터 CSV 헤더 제외 0기준 행 5279. 주최 또는 제목으로 광주시향 관련 공연 식별. 제목의 단체명·공백 일부 정리; 곡목 전체, 시각, 출연진, 실제 개최 미확인. 1일 일정 앵커. 정기연주회 번호 상충/오기 후보, 원문 제목 유지 및 정규 번호 미부여.\n『전남광주통합특별시립교향악단 50년사』(2026) PDF 69쪽, 정기 264번 (표 6행) 「263회 정기연주회」 2011-02-18 19:30 광주문화예술회관 대극장\n기존 표기 「광주시향 제262회 정기연주회 드보르작교향곡 제9번」 . 해당 일정의 50년사 회차 우선.\n지휘 구자범 / 참여·협연 표기 Vc. 송영훈 / 곡목 · J. Strauss II, Overture to Operetta “Die Fledermaus” · E. Elgar, Cello Concerto in E minor op.85 · A. Dvořák, Symphony No.9 in E minor op.95 (“From the New World”)\n인쇄 목록 전사. 실제 출연·동일인 미확정."
+        }
+      }
     }
   ],
   "concerts": [
     {
       "id": "gso-csv-5279",
       "date": "2011-02-18",
-      "title": "광주시향 제262회 정기연주회 드보르작교향곡 제9번",
+      "title": "광주시향 263회 정기연주회",
       "genre": "music",
       "ensemble_ids": [
         "gso"
@@ -34,11 +51,39 @@
       "venue_ids": [
         "gwangju-arts-center-grand"
       ],
-      "conductor": null,
-      "soloists": null,
+      "conductor": "구자범",
+      "soloists": [
+        {
+          "name": "송영훈",
+          "role": "Vc.",
+          "status": "unverified"
+        }
+      ],
       "performance_status": "historical_schedule_unverified",
-      "citation_id": "cite-001",
-      "series": "정기연주회"
+      "citation_id": "cite-002",
+      "series": "정기연주회",
+      "series_number": "제263회",
+      "time": "19:30",
+      "program": [
+        "J. Strauss II, Overture to Operetta “Die Fledermaus”",
+        "E. Elgar, Cello Concerto in E minor op.85",
+        "A. Dvořák, Symphony No.9 in E minor op.95 (“From the New World”)"
+      ],
+      "gso50": {
+        "category": "정기",
+        "sequence": "264",
+        "title": "263회 정기연주회",
+        "date_raw": "2011. 2. 18.",
+        "time_raw": "19:30",
+        "venue": "광주문화예술회관\n대극장",
+        "conductor_raw": "구자범",
+        "performers_raw": "Vc. 송영훈",
+        "program_raw": "· J. Strauss II, Overture to\nOperetta “Die Fledermaus”\n· E. Elgar, Cello Concerto in E\nminor op.85\n· A. Dvořák, Symphony No.9 in\nE minor op.95 (“From the New\nWorld”)",
+        "page": 69,
+        "row": 6,
+        "date": "2011-02-18",
+        "source_id": "gso50-정기-264"
+      }
     }
   ]
 }

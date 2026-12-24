@@ -14,6 +14,19 @@
           "value": "Muse 제공 ZIP의 GAC 웹진 추출 기록. 독립 원문 재열람 아님. 날짜별 예정일 앵커, 전체 회차수·개별 개최 및 실제 출연 미확인. "
         }
       }
+    },
+    {
+      "id": "cite-002",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000560"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "Muse 제공 ZIP의 GAC 웹진 추출 기록. 독립 원문 재열람 아님. 날짜별 예정일 앵커, 전체 회차수·개별 개최 및 실제 출연 미확인. \n『전남광주통합특별시립교향악단 50년사』(2026) PDF 84쪽, 정기 394번 (표 12행) 「389회 정기연주회 ‘Star’」 2024-11-29 19:30 전남대학교 민주마루\n지휘 정나라 / 참여·협연 표기 Vc. 문태국 / 곡목 · E. Elgar, Cello Concerto in E minor op.85 · A. Dvořák, Symphony No.7 in D minor op.70, B.141\n인쇄 목록 전사. 실제 출연·동일인 미확정."
+        }
+      }
     }
   ],
   "concerts": [
@@ -34,7 +47,36 @@
       "id": "2024-11-gac0db95f-1",
       "production_id": "2024-11-gac0db95f",
       "session_number": 1,
-      "citation_id": "cite-001"
+      "citation_id": "cite-002",
+      "series_number": "제389회",
+      "time": "19:30",
+      "conductor": "정나라",
+      "soloists": [
+        {
+          "name": "문태국",
+          "role": "Vc.",
+          "status": "unverified"
+        }
+      ],
+      "program": [
+        "E. Elgar, Cello Concerto in E minor op.85",
+        "A. Dvořák, Symphony No.7 in D minor op.70, B.141"
+      ],
+      "gso50": {
+        "category": "정기",
+        "sequence": "394",
+        "title": "389회 정기연주회\n‘Star’",
+        "date_raw": "2024. 11. 29.",
+        "time_raw": "19:30",
+        "venue": "전남대학교\n민주마루",
+        "conductor_raw": "정나라",
+        "performers_raw": "Vc. 문태국",
+        "program_raw": "· E. Elgar, Cello Concerto in E\nminor op.85\n· A. Dvořák, Symphony No.7 in\nD minor op.70, B.141",
+        "page": 84,
+        "row": 12,
+        "date": "2024-11-29",
+        "source_id": "gso50-정기-394"
+      }
     }
   ]
 }

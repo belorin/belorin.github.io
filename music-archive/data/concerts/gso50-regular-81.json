@@ -1,0 +1,65 @@
+{
+  "id": "gso50-regular-81",
+  "kind": "production",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "documentation_note": {
+          "kind": "literal",
+          "value": "『전남광주통합특별시립교향악단 50년사』(2026) PDF 46쪽, 정기 81번 (표 9행) 「81회 정기연주회」 1987-04-16 19:30 광주시민회관\n지휘 박은성 / 참여·협연 표기 Pf. 유순희 / 곡목 · L.v. Beethoven, Symphony No.6 in F major op.68 “Pas- toral” · L.v. Beethoven, Overture “Egmont,” op.84 · L.v. Beethoven, Piano Con- certo No.1 in C major op.15\n인쇄 목록 전사. 실제 출연·동일인 미확정."
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "id": "gso50-regular-81-s1",
+      "date": "1987-04-16",
+      "title": "81회 정기연주회",
+      "genre": "music",
+      "production_id": "gso50-regular-81",
+      "session_number": 1,
+      "ensemble_ids": [
+        "gso"
+      ],
+      "work_ids": [],
+      "venue_ids": [
+        "gwangju-civic-hall"
+      ],
+      "conductor": "박은성",
+      "soloists": [
+        {
+          "name": "유순희",
+          "role": "Pf.",
+          "status": "unverified"
+        }
+      ],
+      "performance_status": "historical_schedule_unverified",
+      "series_number": "제81회",
+      "time": "19:30",
+      "venue": "광주시민회관",
+      "program": [
+        "L.v. Beethoven, Symphony No.6 in F major op.68 “Pastoral”",
+        "L.v. Beethoven, Overture “Egmont,” op.84",
+        "L.v. Beethoven, Piano Concerto No.1 in C major op.15"
+      ],
+      "gso50": {
+        "category": "정기",
+        "sequence": "81",
+        "title": "81회 정기연주회",
+        "date_raw": "1987. 4. 16.",
+        "time_raw": "19:30",
+        "venue": "광주시민회관",
+        "conductor_raw": "박은성",
+        "performers_raw": "Pf. 유순희",
+        "program_raw": "· L.v. Beethoven, Symphony\nNo.6 in F major op.68 “Pas-\ntoral”\n· L.v. Beethoven, Overture\n“Egmont,” op.84\n· L.v. Beethoven, Piano Con-\ncerto No.1 in C major op.15",
+        "page": 46,
+        "row": 9,
+        "date": "1987-04-16",
+        "source_id": "gso50-정기-81"
+      },
+      "citation_id": "cite-001"
+    }
+  ]
+}

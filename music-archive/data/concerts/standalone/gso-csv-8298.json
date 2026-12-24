@@ -18,6 +18,23 @@
           "value": "공공데이터 CSV 헤더 제외 0기준 행 8298. 제목의 단체명·공백·인용부호 일부 정리. 전체 프로그램·시각·출연진·실제 개최 미확인. 1일 일정 앵커."
         }
       }
+    },
+    {
+      "id": "cite-002",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000210"
+        },
+        "venue_source": {
+          "kind": "url",
+          "source_id": "src-000210"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "공공데이터 CSV 헤더 제외 0기준 행 8298. 제목의 단체명·공백·인용부호 일부 정리. 전체 프로그램·시각·출연진·실제 개최 미확인. 1일 일정 앵커.\n『전남광주통합특별시립교향악단 50년사』(2026) PDF 116쪽, 기획 187번 (표 5행) 「GSO 체임버 시리즈 I」 2024-02-29 19:30 광주 예술의전당 소극장\n지휘 - / 참여·협연 표기 Vn. 강다영 Va. 조수영 Vc. 나유빈 Fl. 박소현 Bn. 김남훈 / 곡목 · F. Devienne, Quartet for bassoon, vio- lin, viola and cello in G minor op.73 No.3 · L.v. Beethoven, Serenade for flute, violin and viola in D major op.25 · A. Dvořák, Quartet for flute, violin, viola and cello, op.96 “American”\n인쇄 목록 전사. 실제 출연·동일인 미확정."
+        }
+      }
     }
   ],
   "concerts": [
@@ -37,8 +54,29 @@
       "conductor": null,
       "soloists": null,
       "performance_status": "historical_schedule_unverified",
-      "citation_id": "cite-001",
-      "series": "실내악"
+      "citation_id": "cite-002",
+      "series": "실내악",
+      "time": "19:30",
+      "program": [
+        "F. Devienne, Quartet for bassoon, violin, viola and cello in G minor op.73 No.3",
+        "L.v. Beethoven, Serenade for flute, violin and viola in D major op.25",
+        "A. Dvořák, Quartet for flute, violin, viola and cello, op.96 “American”"
+      ],
+      "gso50": {
+        "category": "기획",
+        "sequence": "187",
+        "title": "GSO 체임버 시리즈 I",
+        "date_raw": "2024. 2. 29.",
+        "time_raw": "19:30",
+        "venue": "광주\n예술의전당\n소극장",
+        "conductor_raw": "-",
+        "performers_raw": "Vn. 강다영\nVa. 조수영\nVc. 나유빈\nFl. 박소현\nBn. 김남훈",
+        "program_raw": "· F. Devienne, Quartet for bassoon, vio-\nlin, viola and cello in G minor op.73 No.3\n· L.v. Beethoven, Serenade for flute,\nviolin and viola in D major op.25\n· A. Dvořák, Quartet for flute, violin, viola\nand cello, op.96 “American”",
+        "page": 116,
+        "row": 5,
+        "date": "2024-02-29",
+        "source_id": "gso50-기획-187"
+      }
     }
   ]
 }

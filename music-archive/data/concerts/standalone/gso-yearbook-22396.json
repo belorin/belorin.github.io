@@ -18,6 +18,23 @@
           "value": "문예연감 CSV 연번 22396. 편성·인명은 연감 기재 기준, 실제 출연·공연 시각 미확인. "
         }
       }
+    },
+    {
+      "id": "cite-002",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000219"
+        },
+        "venue_source": {
+          "kind": "url",
+          "source_id": "src-000219"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "문예연감 CSV 연번 22396. 편성·인명은 연감 기재 기준, 실제 출연·공연 시각 미확인. \n『전남광주통합특별시립교향악단 50년사』(2026) PDF 160쪽, 초청·협업 38번 (표 6행) 「2001 교향악축제」 2001-04-09 19:30 예술의전당 콘서트홀\n장소 표기 차이. 정본 서울 예술의전당 콘서트홀, 책 예술의전당 콘서트홀.\n지휘 김용윤 / 참여·협연 표기 Cl. 정운대 Pf. 권마리 Vn. 김정현 Vc. 왕혜진 / 곡목 · R. Wagner, Prelude to “Lohengrin” · L.v. Beethoven, Concerto for Piano, Violin, Cello, and Orchestra in C major op.56, “Triple Concerto” · G. Rossini, Introduzione, Tema e Variazioni (Introduction, Theme and Variations) for Clarinet and Orchestra · N. Rimsky-Korsakov, Scheherazade, Symphonic Suite, op.35\n인쇄 목록 전사. 실제 출연·동일인 미확정."
+        }
+      }
     }
   ],
   "concerts": [
@@ -56,8 +73,30 @@
         }
       ],
       "performance_status": "historical_schedule_unverified",
-      "citation_id": "cite-001",
-      "series": "교향악축제"
+      "citation_id": "cite-002",
+      "series": "교향악축제",
+      "time": "19:30",
+      "program": [
+        "R. Wagner, Prelude to “Lohengrin”",
+        "L.v. Beethoven, Concerto for Piano, Violin, Cello, and Orchestra in C major op.56, “Triple Concerto”",
+        "G. Rossini, Introduzione, Tema e Variazioni (Introduction, Theme and Variations) for Clarinet and Orchestra",
+        "N. Rimsky-Korsakov, Scheherazade, Symphonic Suite, op.35"
+      ],
+      "gso50": {
+        "category": "초청·협업",
+        "sequence": "38",
+        "title": "2001 교향악축제",
+        "date_raw": "2001. 4. 9.",
+        "time_raw": "19:30",
+        "venue": "예술의전당\n콘서트홀",
+        "conductor_raw": "김용윤",
+        "performers_raw": "Cl. 정운대\nPf. 권마리\nVn. 김정현\nVc. 왕혜진",
+        "program_raw": "· R. Wagner, Prelude to “Lohengrin”\n· L.v. Beethoven, Concerto for Piano,\nViolin, Cello, and Orchestra in C major\nop.56, “Triple Concerto”\n· G. Rossini, Introduzione, Tema e\nVariazioni (Introduction, Theme and\nVariations) for Clarinet and Orchestra\n· N. Rimsky-Korsakov, Scheherazade,\nSymphonic Suite, op.35",
+        "page": 160,
+        "row": 6,
+        "date": "2001-04-09",
+        "source_id": "gso50-초청·협업-38"
+      }
     }
   ]
 }

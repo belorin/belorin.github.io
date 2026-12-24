@@ -18,6 +18,23 @@
           "value": "공공데이터 CSV 헤더 제외 0기준 행 7078. 제목의 단체명·공백·인용부호 일부 정리. 전체 프로그램·시각·출연진·실제 개최 미확인. 1일 일정 앵커."
         }
       }
+    },
+    {
+      "id": "cite-002",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000210"
+        },
+        "venue_source": {
+          "kind": "url",
+          "source_id": "src-000210"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "공공데이터 CSV 헤더 제외 0기준 행 7078. 제목의 단체명·공백·인용부호 일부 정리. 전체 프로그램·시각·출연진·실제 개최 미확인. 1일 일정 앵커.\n『전남광주통합특별시립교향악단 50년사』(2026) PDF 136쪽, 수시 74번 (표 2행) 「클래식, 재즈를 만나다」 2017-12-07 19:30 광주문화 예술회관 소극장\n지휘 김영언 / 참여·협연 표기 재즈연주. 박완신 퀸텟 / 곡목 · J. Brahms, Symphony No.3 in F major op.90, III. Poco Allegretto · L.v. Beethoven, Symphony No.7 in A major op.92, II. Allegretto · P.I. Tchaikovsky, Scène from Ballet “Swan Lake,” op.20 · E. Grieg, “Morning Mood” from “Peer Gynt” Suite No.1, op.46 · D. Shostakovich, Suite for Jazz Orchestra No.2\n인쇄 목록 전사. 실제 출연·동일인 미확정."
+        }
+      }
     }
   ],
   "concerts": [
@@ -34,10 +51,33 @@
       "venue_ids": [
         "gwangju-arts-center-small"
       ],
-      "conductor": null,
+      "conductor": "김영언",
       "soloists": null,
       "performance_status": "historical_schedule_unverified",
-      "citation_id": "cite-001"
+      "citation_id": "cite-002",
+      "time": "19:30",
+      "program": [
+        "J. Brahms, Symphony No.3 in F major op.90, III. Poco Allegretto",
+        "L.v. Beethoven, Symphony No.7 in A major op.92, II. Allegretto",
+        "P.I. Tchaikovsky, Scène from Ballet “Swan Lake,” op.20",
+        "E. Grieg, “Morning Mood” from “Peer Gynt” Suite No.1, op.46",
+        "D. Shostakovich, Suite for Jazz Orchestra No.2"
+      ],
+      "gso50": {
+        "category": "수시",
+        "sequence": "74",
+        "title": "클래식, 재즈를 만나다",
+        "date_raw": "2017. 12. 7.",
+        "time_raw": "19:30",
+        "venue": "광주문화\n예술회관\n소극장",
+        "conductor_raw": "김영언",
+        "performers_raw": "재즈연주.\n박완신 퀸텟",
+        "program_raw": "· J. Brahms, Symphony No.3 in F\nmajor op.90, III. Poco Allegretto\n· L.v. Beethoven, Symphony No.7\nin A major op.92, II. Allegretto\n· P.I. Tchaikovsky, Scène from\nBallet “Swan Lake,” op.20\n· E. Grieg, “Morning Mood” from\n“Peer Gynt” Suite No.1, op.46\n· D. Shostakovich, Suite for Jazz\nOrchestra No.2",
+        "page": 136,
+        "row": 2,
+        "date": "2017-12-07",
+        "source_id": "gso50-수시-74"
+      }
     }
   ]
 }

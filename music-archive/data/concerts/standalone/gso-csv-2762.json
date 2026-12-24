@@ -22,6 +22,27 @@
           "source_id": "src-000219"
         }
       }
+    },
+    {
+      "id": "cite-002",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000210"
+        },
+        "venue_source": {
+          "kind": "url",
+          "source_id": "src-000210"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "공공데이터 CSV 헤더 제외 0기준 행 2762. 주최 또는 제목으로 광주시향 관련 공연 식별. 제목의 단체명·공백 일부 정리; 곡목 전체, 시각, 출연진, 실제 개최 미확인. 1일 일정 앵커. 문예연감 CSV 연번 40568 대조. 지휘·협연 및 부분 곡목은 연감 기재, 실제 출연 미확인. 요한 슈트라우스 봄의 소리, 안넨 폴카, 트리치 트라치 폴카, 비엔나 왈츠와 폴카, 행운 열차, 오 솔레미오, 로시니 라 단자, 베르디 축배의 노래, 비제 하바네라, 사라사테 치고이너바이젠. 일부 역할 원문 묶음 표기.\n『전남광주통합특별시립교향악단 50년사』(2026) PDF 126쪽, 수시 36번 (표 4행) 「2003 신춘클래식의 향연」 2003-02-14 19:00 광주문화 예술회관 대극장\n지휘 김용윤 / 참여·협연 표기 Sop. 박미애, 안수경 M.Sop. 김학남 Ten. 김남두 Bar. 김동규 Vn. 김영기 / 곡목 · J. Strauss II, Frühlingsstimmen Walzer (Voices of Spring Waltz), op.410 · G. Rossini, La Danza (Tarantella Napoletana) · 이수인, 내 맘의 강물 · J. Strauss II, Annen-Polka (Anna Polka), op.117 · P. Sarasate, Zigeunerweisen, op.20 · J. Strauss II, Tritsch-Tratsch Polka, op.214 · G. Bizet, “Habanera” from “Car- men” · J. Strauss I, Radetzky March, op.228 · G. Verdi, “Libiamo ne’ lieti calici” (Brindisi), from “La traviata” · R. Wagner, “O du, mein holder Abendstern” from “Tannhäuser”, WWV 70\n인쇄 목록 전사. 실제 출연·동일인 미확정."
+        },
+        "ensemble_source": {
+          "kind": "url",
+          "source_id": "src-000219"
+        }
+      }
     }
   ],
   "concerts": [
@@ -82,7 +103,35 @@
         }
       ],
       "performance_status": "historical_schedule_unverified",
-      "citation_id": "cite-001"
+      "citation_id": "cite-002",
+      "time": "19:00",
+      "program": [
+        "J. Strauss II, Frühlingsstimmen Walzer (Voices of Spring Waltz), op.410",
+        "G. Rossini, La Danza (Tarantella Napoletana)",
+        "이수인, 내 맘의 강물",
+        "J. Strauss II, Annen-Polka (Anna Polka), op.117",
+        "P. Sarasate, Zigeunerweisen, op.20",
+        "J. Strauss II, Tritsch-Tratsch Polka, op.214",
+        "G. Bizet, “Habanera” from “Carmen”",
+        "J. Strauss I, Radetzky March, op.228",
+        "G. Verdi, “Libiamo ne’ lieti calici” (Brindisi), from “La traviata”",
+        "R. Wagner, “O du, mein holder Abendstern” from “Tannhäuser”, WWV 70"
+      ],
+      "gso50": {
+        "category": "수시",
+        "sequence": "36",
+        "title": "2003\n신춘클래식의 향연",
+        "date_raw": "2003. 2. 14.",
+        "time_raw": "19:00",
+        "venue": "광주문화\n예술회관\n대극장",
+        "conductor_raw": "김용윤",
+        "performers_raw": "Sop. 박미애, 안수경\nM.Sop. 김학남\nTen. 김남두\nBar. 김동규\nVn. 김영기",
+        "program_raw": "· J. Strauss II, Frühlingsstimmen\nWalzer (Voices of Spring Waltz),\nop.410\n· G. Rossini, La Danza (Tarantella\nNapoletana)\n· 이수인, 내 맘의 강물\n· J. Strauss II, Annen-Polka (Anna\nPolka), op.117\n· P. Sarasate, Zigeunerweisen,\nop.20\n· J. Strauss II, Tritsch-Tratsch\nPolka, op.214\n· G. Bizet, “Habanera” from “Car-\nmen”\n· J. Strauss I, Radetzky March,\nop.228\n· G. Verdi, “Libiamo ne’ lieti calici”\n(Brindisi), from “La traviata”\n· R. Wagner, “O du, mein holder\nAbendstern” from “Tannhäuser”,\nWWV 70",
+        "page": 126,
+        "row": 4,
+        "date": "2003-02-14",
+        "source_id": "gso50-수시-36"
+      }
     }
   ]
 }

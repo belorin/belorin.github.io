@@ -1,0 +1,57 @@
+{
+  "id": "gso50-special-25",
+  "kind": "production",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "documentation_note": {
+          "kind": "literal",
+          "value": "『전남광주통합특별시립교향악단 50년사』(2026) PDF 124쪽, 수시 25번 (표 1행) 「한마당축제」 1992-11-11 19:00 광주문화 예술회관\n지휘 금노상 / 참여·협연 표기 - / 곡목 · R. Rodgers, The Sound of Music · 임흥규, 동심의 나라\n인쇄 목록 전사. 실제 출연·동일인 미확정."
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "id": "gso50-special-25-s1",
+      "date": "1992-11-11",
+      "title": "한마당축제",
+      "genre": "music",
+      "production_id": "gso50-special-25",
+      "session_number": 1,
+      "ensemble_ids": [
+        "gso"
+      ],
+      "work_ids": [],
+      "venue_ids": [
+        "gwangju-arts-center"
+      ],
+      "conductor": "금노상",
+      "soloists": null,
+      "performance_status": "historical_schedule_unverified",
+      "time": "19:00",
+      "venue": "광주문화예술회관",
+      "program": [
+        "R. Rodgers, The Sound of Music",
+        "임흥규, 동심의 나라"
+      ],
+      "gso50": {
+        "category": "수시",
+        "sequence": "25",
+        "title": "한마당축제",
+        "date_raw": "1992. 11. 11.",
+        "time_raw": "19:00",
+        "venue": "광주문화\n예술회관",
+        "conductor_raw": "금노상",
+        "performers_raw": "-",
+        "program_raw": "· R. Rodgers, The Sound of Music\n· 임흥규, 동심의 나라",
+        "page": 124,
+        "row": 1,
+        "date": "1992-11-11",
+        "source_id": "gso50-수시-25"
+      },
+      "citation_id": "cite-001"
+    }
+  ]
+}

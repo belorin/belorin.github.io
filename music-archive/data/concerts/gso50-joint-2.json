@@ -1,0 +1,56 @@
+{
+  "id": "gso50-joint-2",
+  "kind": "production",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "documentation_note": {
+          "kind": "literal",
+          "value": "『전남광주통합특별시립교향악단 50년사』(2026) PDF 157쪽, 초청·협업 2번 (표 2행) 「32회 광주시립합창단 정기연주(찬조)」 1988-06-16 20:00 광주시민회관\n지휘 김연술 / 참여·협연 표기 Sop. 박계 Alt. 명지선 Ten. 김용진 Bar. 국선환 / 곡목 · L.v. Beethoven, Mass in C major op.86\n인쇄 목록 전사. 실제 출연·동일인 미확정."
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "id": "gso50-joint-2-s1",
+      "date": "1988-06-16",
+      "title": "32회 광주시립합창단 정기연주(찬조)",
+      "genre": "music",
+      "production_id": "gso50-joint-2",
+      "session_number": 1,
+      "ensemble_ids": [
+        "gso"
+      ],
+      "work_ids": [],
+      "venue_ids": [
+        "gwangju-civic-hall"
+      ],
+      "conductor": "김연술",
+      "soloists": null,
+      "performance_status": "historical_schedule_unverified",
+      "time": "20:00",
+      "venue": "광주시민회관",
+      "program": [
+        "L.v. Beethoven, Mass in C major op.86"
+      ],
+      "gso50": {
+        "category": "초청·협업",
+        "sequence": "2",
+        "title": "32회 광주시립합창단\n정기연주(찬조)",
+        "date_raw": "1988. 6. 16.",
+        "time_raw": "20:00",
+        "venue": "광주시민회관",
+        "conductor_raw": "김연술",
+        "performers_raw": "Sop. 박계\nAlt. 명지선\nTen. 김용진\nBar. 국선환",
+        "program_raw": "· L.v. Beethoven, Mass in C major\nop.86",
+        "page": 157,
+        "row": 2,
+        "date": "1988-06-16",
+        "source_id": "gso50-초청·협업-2"
+      },
+      "citation_id": "cite-001"
+    }
+  ]
+}

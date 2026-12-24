@@ -18,6 +18,23 @@
           "value": "공공데이터 CSV 헤더 제외 0기준 행 7116. 제목의 단체명·공백·인용부호 일부 정리. 전체 프로그램·시각·출연진·실제 개최 미확인. 1일 일정 앵커."
         }
       }
+    },
+    {
+      "id": "cite-002",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000210"
+        },
+        "venue_source": {
+          "kind": "url",
+          "source_id": "src-000210"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "공공데이터 CSV 헤더 제외 0기준 행 7116. 제목의 단체명·공백·인용부호 일부 정리. 전체 프로그램·시각·출연진·실제 개최 미확인. 1일 일정 앵커.\n『전남광주통합특별시립교향악단 50년사』(2026) PDF 78쪽, 정기 333번 (표 4행) 「333회 정기연주회 2018 교향악축제 프리뷰 ‘소네트’」 2018-04-12 19:30 광주문화예술회관 대극장\n지휘 김홍재 / 참여·협연 표기 Sop. 홍주영 / 곡목 · P.I. Tchaikovsky, “Romeo and Juliet,” Fantasy Overture · G. Puccini, “Mi chiama- no Mimì” from Opera “La Bohème” · P.I. Tchaikovsky, “Kogda bi zhizn domashnim krugom” (If I were united to you by mar- riage) from Opera “Eugene Onegin” · S. Prokofiev, Suites from Bal- let “Romeo and Juliet,” op.64\n인쇄 목록 전사. 실제 출연·동일인 미확정."
+        }
+      }
     }
   ],
   "concerts": [
@@ -34,10 +51,39 @@
       "venue_ids": [
         "gwangju-arts-center-grand"
       ],
-      "conductor": null,
-      "soloists": null,
+      "conductor": "김홍재",
+      "soloists": [
+        {
+          "name": "홍주영",
+          "role": "Sop.",
+          "status": "unverified"
+        }
+      ],
       "performance_status": "historical_schedule_unverified",
-      "citation_id": "cite-001"
+      "citation_id": "cite-002",
+      "series_number": "제333회",
+      "time": "19:30",
+      "program": [
+        "P.I. Tchaikovsky, “Romeo and Juliet,” Fantasy Overture",
+        "G. Puccini, “Mi chiamano Mimì” from Opera “La Bohème”",
+        "P.I. Tchaikovsky, “Kogda bi zhizn domashnim krugom” (If I were united to you by marriage) from Opera “Eugene Onegin”",
+        "S. Prokofiev, Suites from Ballet “Romeo and Juliet,” op.64"
+      ],
+      "gso50": {
+        "category": "정기",
+        "sequence": "333",
+        "title": "333회 정기연주회\n2018 교향악축제 프리뷰\n‘소네트’",
+        "date_raw": "2018. 4. 12.",
+        "time_raw": "19:30",
+        "venue": "광주문화예술회관\n대극장",
+        "conductor_raw": "김홍재",
+        "performers_raw": "Sop. 홍주영",
+        "program_raw": "· P.I. Tchaikovsky, “Romeo and\nJuliet,” Fantasy Overture\n· G. Puccini, “Mi chiama-\nno Mimì” from Opera “La\nBohème”\n· P.I. Tchaikovsky, “Kogda bi\nzhizn domashnim krugom” (If\nI were united to you by mar-\nriage) from Opera “Eugene\nOnegin”\n· S. Prokofiev, Suites from Bal-\nlet “Romeo and Juliet,” op.64",
+        "page": 78,
+        "row": 4,
+        "date": "2018-04-12",
+        "source_id": "gso50-정기-333"
+      }
     }
   ]
 }

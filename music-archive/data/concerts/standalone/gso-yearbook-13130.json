@@ -18,6 +18,23 @@
           "value": "문예연감 CSV 연번 13130. 편성·인명은 연감 기재 기준, 실제 출연·공연 시각 미확인. "
         }
       }
+    },
+    {
+      "id": "cite-002",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000219"
+        },
+        "venue_source": {
+          "kind": "url",
+          "source_id": "src-000219"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "문예연감 CSV 연번 13130. 편성·인명은 연감 기재 기준, 실제 출연·공연 시각 미확인. \n『전남광주통합특별시립교향악단 50년사』(2026) PDF 159쪽, 초청·협업 26번 (표 3행) 「2000 교향악축제」 2000-04-06 19:30 서울예술의전당\n장소 표기 차이. 정본 서울 예술의전당 콘서트홀, 책 서울예술의전당.\n지휘 김용윤 / 참여·협연 표기 Vn. 김남윤 Sop. 박미애 / 곡목 · 백병동, 관현악곡 “9월에” · M. Bruch, Violin Concerto No.1 in G minor op.26 · B. Britten, Simple Symphony op.4 · O. Respighi, Pini di Roma\n인쇄 목록 전사. 실제 출연·동일인 미확정."
+        }
+      }
     }
   ],
   "concerts": [
@@ -41,8 +58,30 @@
         }
       ],
       "performance_status": "historical_schedule_unverified",
-      "citation_id": "cite-001",
-      "series": "교향악축제"
+      "citation_id": "cite-002",
+      "series": "교향악축제",
+      "time": "19:30",
+      "program": [
+        "백병동, 관현악곡 “9월에”",
+        "M. Bruch, Violin Concerto No.1 in G minor op.26",
+        "B. Britten, Simple Symphony op.4",
+        "O. Respighi, Pini di Roma"
+      ],
+      "gso50": {
+        "category": "초청·협업",
+        "sequence": "26",
+        "title": "2000 교향악축제",
+        "date_raw": "2000. 4. 6.",
+        "time_raw": "19:30",
+        "venue": "서울예술의전당",
+        "conductor_raw": "김용윤",
+        "performers_raw": "Vn. 김남윤\nSop. 박미애",
+        "program_raw": "· 백병동, 관현악곡 “9월에”\n· M. Bruch, Violin Concerto No.1 in G\nminor op.26\n· B. Britten, Simple Symphony op.4\n· O. Respighi, Pini di Roma",
+        "page": 159,
+        "row": 3,
+        "date": "2000-04-06",
+        "source_id": "gso50-초청·협업-26"
+      }
     }
   ]
 }

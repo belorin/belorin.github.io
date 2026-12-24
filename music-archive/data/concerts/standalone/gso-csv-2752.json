@@ -35,6 +35,23 @@
           "value": "공공데이터 CSV 헤더 제외 0기준 행 2752. 주최 또는 제목으로 광주시향 관련 공연 식별. 제목의 단체명·공백 일부 정리; 곡목 전체, 시각, 출연진, 실제 개최 미확인. 1일 일정 앵커.\n\nMuse 보충 F02-074 · 해당 회차 지휘자 · 김용윤 · 무등일보 본문(2002.12.23) '광주시립교향악단의 200회 정기연주회가 27일 저녁 7시 광주문예회관 대극장에서 열린다… 베토벤 교향곡 제9번 합창… 지휘는 김용윤씨가 맡았다' [src-002010]"
         }
       }
+    },
+    {
+      "id": "cite-003",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000210"
+        },
+        "venue_source": {
+          "kind": "url",
+          "source_id": "src-000210"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "공공데이터 CSV 헤더 제외 0기준 행 2752. 주최 또는 제목으로 광주시향 관련 공연 식별. 제목의 단체명·공백 일부 정리; 곡목 전체, 시각, 출연진, 실제 개최 미확인. 1일 일정 앵커.\n\nMuse 보충 F02-074 · 해당 회차 지휘자 · 김용윤 · 무등일보 본문(2002.12.23) '광주시립교향악단의 200회 정기연주회가 27일 저녁 7시 광주문예회관 대극장에서 열린다… 베토벤 교향곡 제9번 합창… 지휘는 김용윤씨가 맡았다' [src-002010]\n『전남광주통합특별시립교향악단 50년사』(2026) PDF 61쪽, 정기 201번 (표 6행) 「200회 정기연주회 (송년음악회) ‘베토벤 교향곡 제9번’」 2002-12-27 19:00 광주문화예술회관 대극장\n지휘 김용윤 / 참여·협연 표기 Sop. 길애령 Alt. 신은정 Ten. 김백호 Bass. 임해철 합창. 광주시립합창단, 대구시립합창단, 부산 시립합창단, 전주시립 합창단 / 곡목 · L.v. Beethoven, Sympho- ny No.9 in D minor op.125, “Choral”\n인쇄 목록 전사. 실제 출연·동일인 미확정."
+        }
+      }
     }
   ],
   "concerts": [
@@ -52,11 +69,41 @@
         "gwangju-arts-center-grand"
       ],
       "conductor": "김용윤",
-      "soloists": null,
+      "soloists": [
+        {
+          "name": "길애령",
+          "role": "Sop.",
+          "status": "unverified"
+        },
+        {
+          "name": "김백호",
+          "role": "Ten.",
+          "status": "unverified"
+        }
+      ],
       "performance_status": "historical_schedule_unverified",
-      "citation_id": "cite-002",
+      "citation_id": "cite-003",
       "series": "정기연주회",
-      "series_number": "제200회"
+      "series_number": "제200회",
+      "time": "19:00",
+      "program": [
+        "L.v. Beethoven, Symphony No.9 in D minor op.125, “Choral”"
+      ],
+      "gso50": {
+        "category": "정기",
+        "sequence": "201",
+        "title": "200회 정기연주회\n(송년음악회)\n‘베토벤 교향곡 제9번’",
+        "date_raw": "2002. 12. 27.",
+        "time_raw": "19:00",
+        "venue": "광주문화예술회관\n대극장",
+        "conductor_raw": "김용윤",
+        "performers_raw": "Sop. 길애령\nAlt. 신은정\nTen. 김백호\nBass. 임해철\n합창. 광주시립합창단,\n대구시립합창단, 부산\n시립합창단, 전주시립\n합창단",
+        "program_raw": "· L.v. Beethoven, Sympho-\nny No.9 in D minor op.125,\n“Choral”",
+        "page": 61,
+        "row": 6,
+        "date": "2002-12-27",
+        "source_id": "gso50-정기-201"
+      }
     }
   ]
 }

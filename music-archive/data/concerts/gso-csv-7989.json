@@ -1,0 +1,136 @@
+{
+  "id": "gso-csv-7989",
+  "kind": "production",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000210"
+        },
+        "venue_source": {
+          "kind": "url",
+          "source_id": "src-000210"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "공공데이터 CSV 헤더 제외 0기준 행 7989. 제목의 단체명·공백·인용부호 일부 정리. 전체 프로그램·시각·출연진·실제 개최 미확인. 1일 일정 앵커."
+        }
+      }
+    },
+    {
+      "id": "cite-002",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000210"
+        },
+        "venue_source": {
+          "kind": "url",
+          "source_id": "src-000210"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "공공데이터 CSV 헤더 제외 0기준 행 7989. 제목의 단체명·공백·인용부호 일부 정리. 전체 프로그램·시각·출연진·실제 개최 미확인. 1일 일정 앵커.\n『전남광주통합특별시립교향악단 50년사』(2026) PDF 114쪽, 기획 170번 (표 4행) 「GSO 오티움 콘서트 Ⅱ ‘Magic’」 2022-04-28 11:00 광주문화 예술회관 소극장\n지휘 김영언 / 참여·협연 표기 Pf. Ilya Rashkovskiy / 곡목 · W.A. Mozart, Overture to “Die Zauber- flöte” (The Magic Flute), K.620 · F. Liszt, “Totentanz,” Paraphrase on “Dies Irae,” S.126 · F. Mendelssohn, “A Midsummer Night’s Dream,” op.61: Nocturne · A. Dvořák, “The Midday Witch,” op.108\n인쇄 목록 전사. 실제 출연·동일인 미확정."
+        }
+      }
+    },
+    {
+      "id": "cite-003",
+      "evidence": {
+        "documentation_note": {
+          "kind": "literal",
+          "value": "『전남광주통합특별시립교향악단 50년사』(2026) PDF 114쪽, 기획 170번 (표 4행) 「GSO 오티움 콘서트 Ⅱ ‘Magic’」 2022-04-28 19:30 광주문화 예술회관 소극장\n지휘 김영언 / 참여·협연 표기 Pf. Ilya Rashkovskiy / 곡목 · W.A. Mozart, Overture to “Die Zauber- flöte” (The Magic Flute), K.620 · F. Liszt, “Totentanz,” Paraphrase on “Dies Irae,” S.126 · F. Mendelssohn, “A Midsummer Night’s Dream,” op.61: Nocturne · A. Dvořák, “The Midday Witch,” op.108\n인쇄 목록 전사. 실제 출연·동일인 미확정."
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "id": "gso-csv-7989",
+      "date": "2022-04-28",
+      "title": "광주시향 GSO 오티움콘서트Ⅱ Magic",
+      "genre": "music",
+      "ensemble_ids": [
+        "gso"
+      ],
+      "work_ids": [],
+      "venue": "광주문화예술회관 소극장",
+      "venue_ids": [
+        "gwangju-arts-center-small"
+      ],
+      "conductor": "김영언",
+      "soloists": null,
+      "performance_status": "historical_schedule_unverified",
+      "citation_id": "cite-002",
+      "series": "오티움 콘서트",
+      "production_id": "gso-csv-7989",
+      "session_number": 1,
+      "time": "11:00",
+      "program": [
+        "W.A. Mozart, Overture to “Die Zauberflöte” (The Magic Flute), K.620",
+        "F. Liszt, “Totentanz,” Paraphrase on “Dies Irae,” S.126",
+        "F. Mendelssohn, “A Midsummer Night’s Dream,” op.61: Nocturne",
+        "A. Dvořák, “The Midday Witch,” op.108"
+      ],
+      "gso50": {
+        "category": "기획",
+        "sequence": "170",
+        "title": "GSO 오티움 콘서트 Ⅱ\n‘Magic’",
+        "date_raw": "2022. 4. 28.",
+        "time_raw": "11:00\n19:30",
+        "venue": "광주문화\n예술회관\n소극장",
+        "conductor_raw": "김영언",
+        "performers_raw": "Pf. Ilya\nRashkovskiy",
+        "program_raw": "· W.A. Mozart, Overture to “Die Zauber-\nflöte” (The Magic Flute), K.620\n· F. Liszt, “Totentanz,” Paraphrase on\n“Dies Irae,” S.126\n· F. Mendelssohn, “A Midsummer Night’s\nDream,” op.61: Nocturne\n· A. Dvořák, “The Midday Witch,” op.108",
+        "page": 114,
+        "row": 4,
+        "date": "2022-04-28",
+        "source_id": "gso50-기획-170"
+      }
+    },
+    {
+      "id": "gso-csv-7989-s2",
+      "date": "2022-04-28",
+      "title": "GSO 오티움 콘서트 Ⅱ ‘Magic’",
+      "genre": "music",
+      "production_id": "gso-csv-7989",
+      "session_number": 2,
+      "ensemble_ids": [
+        "gso"
+      ],
+      "work_ids": [],
+      "venue_ids": [
+        "gwangju-arts-center-small"
+      ],
+      "conductor": "김영언",
+      "soloists": null,
+      "performance_status": "historical_schedule_unverified",
+      "time": "19:30",
+      "venue": "광주문화예술회관 소극장",
+      "program": [
+        "W.A. Mozart, Overture to “Die Zauberflöte” (The Magic Flute), K.620",
+        "F. Liszt, “Totentanz,” Paraphrase on “Dies Irae,” S.126",
+        "F. Mendelssohn, “A Midsummer Night’s Dream,” op.61: Nocturne",
+        "A. Dvořák, “The Midday Witch,” op.108"
+      ],
+      "gso50": {
+        "category": "기획",
+        "sequence": "170",
+        "title": "GSO 오티움 콘서트 Ⅱ\n‘Magic’",
+        "date_raw": "2022. 4. 28.",
+        "time_raw": "11:00\n19:30",
+        "venue": "광주문화\n예술회관\n소극장",
+        "conductor_raw": "김영언",
+        "performers_raw": "Pf. Ilya\nRashkovskiy",
+        "program_raw": "· W.A. Mozart, Overture to “Die Zauber-\nflöte” (The Magic Flute), K.620\n· F. Liszt, “Totentanz,” Paraphrase on\n“Dies Irae,” S.126\n· F. Mendelssohn, “A Midsummer Night’s\nDream,” op.61: Nocturne\n· A. Dvořák, “The Midday Witch,” op.108",
+        "page": 114,
+        "row": 4,
+        "date": "2022-04-28",
+        "source_id": "gso50-기획-170"
+      },
+      "citation_id": "cite-003"
+    }
+  ]
+}

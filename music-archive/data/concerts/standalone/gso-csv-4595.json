@@ -35,6 +35,23 @@
           "value": "공공데이터 CSV 헤더 제외 0기준 행 4595. 주최 또는 제목으로 광주시향 관련 공연 식별. 제목의 단체명·공백 일부 정리; 곡목 전체, 시각, 출연진, 실제 개최 미확인. 1일 일정 앵커.\n\nMuse 보충 F02-058 · 해당 회차 지휘자 · 폴 폴리브닉 · 본문: \"광주시향 제245회 정기연주회…폴 폴리브닉의 지휘로…차이코프스키 '교향곡 제5번'\" [src-002005]"
         }
       }
+    },
+    {
+      "id": "cite-003",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000210"
+        },
+        "venue_source": {
+          "kind": "url",
+          "source_id": "src-000210"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "공공데이터 CSV 헤더 제외 0기준 행 4595. 주최 또는 제목으로 광주시향 관련 공연 식별. 제목의 단체명·공백 일부 정리; 곡목 전체, 시각, 출연진, 실제 개최 미확인. 1일 일정 앵커.\n\nMuse 보충 F02-058 · 해당 회차 지휘자 · 폴 폴리브닉 · 본문: \"광주시향 제245회 정기연주회…폴 폴리브닉의 지휘로…차이코프스키 '교향곡 제5번'\" [src-002005]\n『전남광주통합특별시립교향악단 50년사』(2026) PDF 67쪽, 정기 246번 (표 1행) 「245회 정기연주회」 2008-11-21 19:30 광주문화예술회관 대극장\n지휘 Paul Polivnick / 참여·협연 표기 Cl. 채재일 / 곡목 · L.v. Beethoven, Overture “Egmont, op.84” · W.A. Mozart, Clarinet Con- certo in A major K.622 · P.I. Tchaikovsky, Symphony No.5 in E minor op.64\n인쇄 목록 전사. 실제 출연·동일인 미확정."
+        }
+      }
     }
   ],
   "concerts": [
@@ -52,11 +69,38 @@
         "gwangju-arts-center-grand"
       ],
       "conductor": "폴 폴리브닉",
-      "soloists": null,
+      "soloists": [
+        {
+          "name": "채재일",
+          "role": "Cl.",
+          "status": "unverified"
+        }
+      ],
       "performance_status": "historical_schedule_unverified",
-      "citation_id": "cite-002",
+      "citation_id": "cite-003",
       "series": "정기연주회",
-      "series_number": "제245회"
+      "series_number": "제245회",
+      "time": "19:30",
+      "program": [
+        "L.v. Beethoven, Overture “Egmont, op.84”",
+        "W.A. Mozart, Clarinet Concerto in A major K.622",
+        "P.I. Tchaikovsky, Symphony No.5 in E minor op.64"
+      ],
+      "gso50": {
+        "category": "정기",
+        "sequence": "246",
+        "title": "245회 정기연주회",
+        "date_raw": "2008. 11. 21.",
+        "time_raw": "19:30",
+        "venue": "광주문화예술회관\n대극장",
+        "conductor_raw": "Paul\nPolivnick",
+        "performers_raw": "Cl. 채재일",
+        "program_raw": "· L.v. Beethoven, Overture\n“Egmont, op.84”\n· W.A. Mozart, Clarinet Con-\ncerto in A major K.622\n· P.I. Tchaikovsky, Symphony\nNo.5 in E minor op.64",
+        "page": 67,
+        "row": 1,
+        "date": "2008-11-21",
+        "source_id": "gso50-정기-246"
+      }
     }
   ]
 }

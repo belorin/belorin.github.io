@@ -18,6 +18,23 @@
           "value": "공공데이터 CSV 헤더 제외 0기준 행 5580. 주최 또는 제목으로 광주시향 관련 공연 식별. 제목의 단체명·공백 일부 정리; 곡목 전체, 시각, 출연진, 실제 개최 미확인. 1일 일정 앵커."
         }
       }
+    },
+    {
+      "id": "cite-002",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000210"
+        },
+        "venue_source": {
+          "kind": "url",
+          "source_id": "src-000210"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "공공데이터 CSV 헤더 제외 0기준 행 5580. 주최 또는 제목으로 광주시향 관련 공연 식별. 제목의 단체명·공백 일부 정리; 곡목 전체, 시각, 출연진, 실제 개최 미확인. 1일 일정 앵커.\n『전남광주통합특별시립교향악단 50년사』(2026) PDF 104쪽, 기획 100번 (표 4행) 「패밀리콘서트 가족을 위한 해설이 있는 음악회 ‘겨울과 봄 사이’」 2012-02-25 19:30 광주문화 예술회관 소극장\n지휘 류명우 / 참여·협연 표기 Ten. 전병호 / 곡목 · E. Humperdinck, Overture from Opera “Hänsel und Gretel” · G. Puccini, Aria “Che gelida manina” from Opera “La bohème” · 이수인, 고향의 노래 · F. Mendelssohn, Overture “Die Hebrid- en,” op.26 (Fingal’s Cave) · P.I. Tchaikovsky, “Waltz of the Flowers” from Ballet “The Nutcracker,” op.71 · G. Bizet, Aria “La fleur que vous m’avez jetée” (Flower Song) from Opera “Car- men” · 김규환, 남촌 · R. Schumann, Symphony No.1 in B♭ major op.38 “Spring” (First Movement)\n인쇄 목록 전사. 실제 출연·동일인 미확정."
+        }
+      }
     }
   ],
   "concerts": [
@@ -34,10 +51,36 @@
       "venue_ids": [
         "gwangju-arts-center-small"
       ],
-      "conductor": null,
+      "conductor": "류명우",
       "soloists": null,
       "performance_status": "historical_schedule_unverified",
-      "citation_id": "cite-001"
+      "citation_id": "cite-002",
+      "time": "19:30",
+      "program": [
+        "E. Humperdinck, Overture from Opera “Hänsel und Gretel”",
+        "G. Puccini, Aria “Che gelida manina” from Opera “La bohème”",
+        "이수인, 고향의 노래",
+        "F. Mendelssohn, Overture “Die Hebriden,” op.26 (Fingal’s Cave)",
+        "P.I. Tchaikovsky, “Waltz of the Flowers” from Ballet “The Nutcracker,” op.71",
+        "G. Bizet, Aria “La fleur que vous m’avez jetée” (Flower Song) from Opera “Carmen”",
+        "김규환, 남촌",
+        "R. Schumann, Symphony No.1 in B♭ major op.38 “Spring” (First Movement)"
+      ],
+      "gso50": {
+        "category": "기획",
+        "sequence": "100",
+        "title": "패밀리콘서트 가족을\n위한 해설이 있는\n음악회 ‘겨울과 봄 사이’",
+        "date_raw": "2012. 2. 25.",
+        "time_raw": "19:30",
+        "venue": "광주문화\n예술회관\n소극장",
+        "conductor_raw": "류명우",
+        "performers_raw": "Ten. 전병호",
+        "program_raw": "· E. Humperdinck, Overture from Opera\n“Hänsel und Gretel”\n· G. Puccini, Aria “Che gelida manina”\nfrom Opera “La bohème”\n· 이수인, 고향의 노래\n· F. Mendelssohn, Overture “Die Hebrid-\nen,” op.26 (Fingal’s Cave)\n· P.I. Tchaikovsky, “Waltz of the Flowers”\nfrom Ballet “The Nutcracker,” op.71\n· G. Bizet, Aria “La fleur que vous m’avez\njetée” (Flower Song) from Opera “Car-\nmen”\n· 김규환, 남촌\n· R. Schumann, Symphony No.1 in B♭\nmajor op.38 “Spring” (First Movement)",
+        "page": 104,
+        "row": 4,
+        "date": "2012-02-25",
+        "source_id": "gso50-기획-100"
+      }
     }
   ]
 }

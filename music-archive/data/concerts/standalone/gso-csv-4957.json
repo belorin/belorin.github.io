@@ -18,6 +18,23 @@
           "value": "공공데이터 CSV 헤더 제외 0기준 행 4957. 주최 또는 제목으로 광주시향 관련 공연 식별. 제목의 단체명·공백 일부 정리; 곡목 전체, 시각, 출연진, 실제 개최 미확인. 1일 일정 앵커."
         }
       }
+    },
+    {
+      "id": "cite-002",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000210"
+        },
+        "venue_source": {
+          "kind": "url",
+          "source_id": "src-000210"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "공공데이터 CSV 헤더 제외 0기준 행 4957. 주최 또는 제목으로 광주시향 관련 공연 식별. 제목의 단체명·공백 일부 정리; 곡목 전체, 시각, 출연진, 실제 개최 미확인. 1일 일정 앵커.\n『전남광주통합특별시립교향악단 50년사』(2026) PDF 68쪽, 정기 253번 (표 1행) 「252회 정기연주 ‘새해맞이 노는 음악회’」 2009-12-31 21:30 광주문화예술회관 대극장\n지휘 구자범 / 참여·협연 표기 Sop. 박수연, 석 현수 Ten. 이장원 Bar. 김재섭 / 곡목 · F. Suppé, Overture to Oper- etta “Leichte Kavallerie” (Light Cavalry) · R.V. Williams, Fantasia on Greensleeves · G. Bizet, “Les Toréadors” from Opera “Carmen” · G. Verdi, Aria “Ah, fors’ è lui” from Opera “La traviata” · F. Lehár, “Gold und Silber” Walzer, op.79 (Gold and Silver Waltz) · G. Bizet, Aria “La fleur que tu m’avais jetée” (Flower Song) from Opera “Carmen” · L. Bernstein, Aria “Glitter and Be Gay” from Operetta “Candide” · G. Rossini, Finale from Over- ture to Opera “Guillaume Tell” (William Tell) · A. Borodin, “Polovtsian Danc- es” from Opera “Prince Igor” · L. Bernstein, “Tonight” from Musical “West Side Story” · G. Verdi, “Libiamo ne’ lieti calici” (Brindisi) from Opera “La traviata” · J. Strauss II, Aria “Im Feuerstrom der Reben” from Operetta “Die Fledermaus” · E. Grieg, “I Dovregubbens hall” (In the Hall of the Moun- tain King) from Peer Gynt Suite No.1, op.46 · J. Offenbach, Cancan from Overture to Operetta “Orphée aux enfers” (Orpheus in the Underworld) · A. Khachaturian, “Sabre Dance” from Ballet “Gayane” · L. Bernstein, “Mambo” from Musical “West Side Story”\n인쇄 목록 전사. 실제 출연·동일인 미확정."
+        }
+      }
     }
   ],
   "concerts": [
@@ -34,11 +51,57 @@
       "venue_ids": [
         "gwangju-arts-center-grand"
       ],
-      "conductor": null,
-      "soloists": null,
+      "conductor": "구자범",
+      "soloists": [
+        {
+          "name": "이장원",
+          "role": "Ten.",
+          "status": "unverified"
+        },
+        {
+          "name": "김재섭",
+          "role": "Bar.",
+          "status": "unverified"
+        }
+      ],
       "performance_status": "historical_schedule_unverified",
-      "citation_id": "cite-001",
-      "series": "정기연주회"
+      "citation_id": "cite-002",
+      "series": "정기연주회",
+      "series_number": "제252회",
+      "time": "21:30",
+      "program": [
+        "F. Suppé, Overture to Operetta “Leichte Kavallerie” (Light Cavalry)",
+        "R.V. Williams, Fantasia on Greensleeves",
+        "G. Bizet, “Les Toréadors” from Opera “Carmen”",
+        "G. Verdi, Aria “Ah, fors’ è lui” from Opera “La traviata”",
+        "F. Lehár, “Gold und Silber” Walzer, op.79 (Gold and Silver Waltz)",
+        "G. Bizet, Aria “La fleur que tu m’avais jetée” (Flower Song) from Opera “Carmen”",
+        "L. Bernstein, Aria “Glitter and Be Gay” from Operetta “Candide”",
+        "G. Rossini, Finale from Overture to Opera “Guillaume Tell” (William Tell)",
+        "A. Borodin, “Polovtsian Dances” from Opera “Prince Igor”",
+        "L. Bernstein, “Tonight” from Musical “West Side Story”",
+        "G. Verdi, “Libiamo ne’ lieti calici” (Brindisi) from Opera “La traviata”",
+        "J. Strauss II, Aria “Im Feuerstrom der Reben” from Operetta “Die Fledermaus”",
+        "E. Grieg, “I Dovregubbens hall” (In the Hall of the Mountain King) from Peer Gynt Suite No.1, op.46",
+        "J. Offenbach, Cancan from Overture to Operetta “Orphée aux enfers” (Orpheus in the Underworld)",
+        "A. Khachaturian, “Sabre Dance” from Ballet “Gayane”",
+        "L. Bernstein, “Mambo” from Musical “West Side Story”"
+      ],
+      "gso50": {
+        "category": "정기",
+        "sequence": "253",
+        "title": "252회 정기연주\n‘새해맞이 노는 음악회’",
+        "date_raw": "2009. 12. 31.",
+        "time_raw": "21:30",
+        "venue": "광주문화예술회관\n대극장",
+        "conductor_raw": "구자범",
+        "performers_raw": "Sop. 박수연, 석\n현수\nTen. 이장원\nBar. 김재섭",
+        "program_raw": "· F. Suppé, Overture to Oper-\netta “Leichte Kavallerie” (Light\nCavalry)\n· R.V. Williams, Fantasia on\nGreensleeves\n· G. Bizet, “Les Toréadors”\nfrom Opera “Carmen”\n· G. Verdi, Aria “Ah, fors’ è lui”\nfrom Opera “La traviata”\n· F. Lehár, “Gold und Silber”\nWalzer, op.79 (Gold and Silver\nWaltz)\n· G. Bizet, Aria “La fleur que tu\nm’avais jetée” (Flower Song)\nfrom Opera “Carmen”\n· L. Bernstein, Aria “Glitter\nand Be Gay” from Operetta\n“Candide”\n· G. Rossini, Finale from Over-\nture to Opera “Guillaume Tell”\n(William Tell)\n· A. Borodin, “Polovtsian Danc-\nes” from Opera “Prince Igor”\n· L. Bernstein, “Tonight” from\nMusical “West Side Story”\n· G. Verdi, “Libiamo ne’ lieti\ncalici” (Brindisi) from Opera\n“La traviata”\n· J. Strauss II, Aria “Im\nFeuerstrom der Reben” from\nOperetta “Die Fledermaus”\n· E. Grieg, “I Dovregubbens\nhall” (In the Hall of the Moun-\ntain King) from Peer Gynt\nSuite No.1, op.46\n· J. Offenbach, Cancan from\nOverture to Operetta “Orphée\naux enfers” (Orpheus in the\nUnderworld)\n· A. Khachaturian, “Sabre\nDance” from Ballet “Gayane”\n· L. Bernstein, “Mambo” from\nMusical “West Side Story”",
+        "page": 68,
+        "row": 1,
+        "date": "2009-12-31",
+        "source_id": "gso50-정기-253"
+      }
     }
   ]
 }

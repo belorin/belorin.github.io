@@ -18,6 +18,23 @@
           "value": "문예연감 CSV 연번 4512. 편성·인명은 연감 기재 기준, 실제 출연·공연 시각 미확인. 일부 명단(등)."
         }
       }
+    },
+    {
+      "id": "cite-002",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000219"
+        },
+        "venue_source": {
+          "kind": "url",
+          "source_id": "src-000219"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "문예연감 CSV 연번 4512. 편성·인명은 연감 기재 기준, 실제 출연·공연 시각 미확인. 일부 명단(등).\n『전남광주통합특별시립교향악단 50년사』(2026) PDF 94쪽, 기획 51번 (표 5행) 「청소년 협주곡 연주회」 1999-07-22 19:30 광주문화 예술회관 대극장\n지휘 임흥규 / 참여·협연 표기 Pf. 이소희, 박지명 Vn. 정미연, 박지현, 양서희 Ten. 서용성 / 곡목 · W.A. Mozart, Piano Concerto No.26 in D major K.537, “Coronation” · F. Mendelssohn, Violin Concerto in E minor op.64 · 조두남, 산촌 · L. Luzzi, Ave Maria · É. Lalo, Symphonie espagnole op.21 · L.v. Beethoven, Piano Concerto No.3 in C minor op.37 · J. Sibelius, Violin Concerto in D minor op.47\n인쇄 목록 전사. 실제 출연·동일인 미확정."
+        }
+      }
     }
   ],
   "concerts": [
@@ -58,7 +75,32 @@
         }
       ],
       "performance_status": "historical_schedule_unverified",
-      "citation_id": "cite-001"
+      "citation_id": "cite-002",
+      "time": "19:30",
+      "program": [
+        "W.A. Mozart, Piano Concerto No.26 in D major K.537, “Coronation”",
+        "F. Mendelssohn, Violin Concerto in E minor op.64",
+        "조두남, 산촌",
+        "L. Luzzi, Ave Maria",
+        "É. Lalo, Symphonie espagnole op.21",
+        "L.v. Beethoven, Piano Concerto No.3 in C minor op.37",
+        "J. Sibelius, Violin Concerto in D minor op.47"
+      ],
+      "gso50": {
+        "category": "기획",
+        "sequence": "51",
+        "title": "청소년 협주곡 연주회",
+        "date_raw": "1999. 7. 22.",
+        "time_raw": "19:30",
+        "venue": "광주문화\n예술회관\n대극장",
+        "conductor_raw": "임흥규",
+        "performers_raw": "Pf. 이소희, 박지명\nVn. 정미연, 박지현,\n양서희\nTen. 서용성",
+        "program_raw": "· W.A. Mozart, Piano Concerto No.26 in\nD major K.537, “Coronation”\n· F. Mendelssohn, Violin Concerto in E\nminor op.64\n· 조두남, 산촌\n· L. Luzzi, Ave Maria\n· É. Lalo, Symphonie espagnole op.21\n· L.v. Beethoven, Piano Concerto No.3 in\nC minor op.37\n· J. Sibelius, Violin Concerto in D minor\nop.47",
+        "page": 94,
+        "row": 5,
+        "date": "1999-07-22",
+        "source_id": "gso50-기획-51"
+      }
     }
   ]
 }

@@ -1,0 +1,64 @@
+{
+  "id": "gso50-regular-397",
+  "kind": "production",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "documentation_note": {
+          "kind": "literal",
+          "value": "『전남광주통합특별시립교향악단 50년사』(2026) PDF 85쪽, 정기 397번 (표 3행) 「392회 정기연주회 ‘Unison’」 2025-02-14 19:30 전남대학교 민주마루\n지휘 이병욱 / 참여·협연 표기 Vn. 김다미 / 곡목 · Spartacus Suite No.2 Violin Concerto in D major op.35 TH 59 · The Firebird Suite (1919 version)\n인쇄 목록 전사. 실제 출연·동일인 미확정."
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "id": "gso50-regular-397-s1",
+      "date": "2025-02-14",
+      "title": "392회 정기연주회 ‘Unison’",
+      "genre": "music",
+      "production_id": "gso50-regular-397",
+      "session_number": 1,
+      "ensemble_ids": [
+        "gso"
+      ],
+      "work_ids": [],
+      "venue_ids": [
+        "cnu-minjumaru"
+      ],
+      "conductor": "이병욱",
+      "soloists": [
+        {
+          "name": "김다미",
+          "role": "Vn.",
+          "status": "unverified"
+        }
+      ],
+      "performance_status": "historical_schedule_unverified",
+      "series_number": "제392회",
+      "time": "19:30",
+      "venue": "전남대학교 민주마루",
+      "program": [
+        "Spartacus Suite No.2 Violin Concerto in D major op.35 TH 59",
+        "The Firebird Suite (1919 version)"
+      ],
+      "gso50": {
+        "category": "정기",
+        "sequence": "397",
+        "title": "392회 정기연주회\n‘Unison’",
+        "date_raw": "2025. 2. 14.",
+        "time_raw": "19:30",
+        "venue": "전남대학교\n민주마루",
+        "conductor_raw": "이병욱",
+        "performers_raw": "Vn. 김다미",
+        "program_raw": "· Spartacus Suite No.2\nViolin Concerto in D major\nop.35 TH 59\n· The Firebird Suite (1919\nversion)",
+        "page": 85,
+        "row": 3,
+        "date": "2025-02-14",
+        "source_id": "gso50-정기-397"
+      },
+      "citation_id": "cite-001"
+    }
+  ]
+}

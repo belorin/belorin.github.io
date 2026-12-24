@@ -14,6 +14,19 @@
           "value": "Muse 제공 ZIP의 GAC 웹진 추출 기록. 독립 원문 재열람 아님. 날짜별 예정일 앵커, 전체 회차수·개별 개최 및 실제 출연 미확인. 송예리·문지현·지혜나는 악기 판독 불확실로 별도 재검수."
         }
       }
+    },
+    {
+      "id": "cite-002",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-001047"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "Muse 제공 ZIP의 GAC 웹진 추출 기록. 독립 원문 재열람 아님. 날짜별 예정일 앵커, 전체 회차수·개별 개최 및 실제 출연 미확인. 송예리·문지현·지혜나는 악기 판독 불확실로 별도 재검수.\n『전남광주통합특별시립교향악단 50년사』(2026) PDF 108쪽, 기획 124번 (표 4행) 「실내악 시리즈 ‘체임버 나잇 악기의 번안’」 2017-07-07 19:30 광주문화 예술회관 소극장\n지휘 - / 참여·협연 표기 박신영 외 9명 / 곡목 · W.A. Mozart, Flute Quartet No.1 in D major K.285 · F. Poulenc, Trio for Oboe, Bassoon, and Piano, FP 43 · A. Dvořák, Piano Quintet No.2 in A major for Violin, Viola, Cello, and Piano, op.81\n인쇄 목록 전사. 실제 출연·동일인 미확정."
+        }
+      }
     }
   ],
   "concerts": [
@@ -34,7 +47,28 @@
       "id": "2017-07-gac9b3b51-1",
       "production_id": "2017-07-gac9b3b51",
       "session_number": 1,
-      "citation_id": "cite-001"
+      "citation_id": "cite-002",
+      "time": "19:30",
+      "program": [
+        "W.A. Mozart, Flute Quartet No.1 in D major K.285",
+        "F. Poulenc, Trio for Oboe, Bassoon, and Piano, FP 43",
+        "A. Dvořák, Piano Quintet No.2 in A major for Violin, Viola, Cello, and Piano, op.81"
+      ],
+      "gso50": {
+        "category": "기획",
+        "sequence": "124",
+        "title": "실내악 시리즈\n‘체임버 나잇\n악기의 번안’",
+        "date_raw": "2017. 7. 7.",
+        "time_raw": "19:30",
+        "venue": "광주문화\n예술회관\n소극장",
+        "conductor_raw": "-",
+        "performers_raw": "박신영 외 9명",
+        "program_raw": "· W.A. Mozart, Flute Quartet No.1 in D\nmajor K.285\n· F. Poulenc, Trio for Oboe, Bassoon, and\nPiano, FP 43\n· A. Dvořák, Piano Quintet No.2 in A major\nfor Violin, Viola, Cello, and Piano, op.81",
+        "page": 108,
+        "row": 4,
+        "date": "2017-07-07",
+        "source_id": "gso50-기획-124"
+      }
     }
   ]
 }

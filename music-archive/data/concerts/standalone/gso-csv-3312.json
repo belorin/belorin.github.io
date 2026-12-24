@@ -18,6 +18,23 @@
           "value": "공공데이터 CSV 헤더 제외 0기준 행 3312. 주최 또는 제목으로 광주시향 관련 공연 식별. 제목의 단체명·공백 일부 정리; 곡목 전체, 시각, 출연진, 실제 개최 미확인. 1일 일정 앵커."
         }
       }
+    },
+    {
+      "id": "cite-002",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000210"
+        },
+        "venue_source": {
+          "kind": "url",
+          "source_id": "src-000210"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "공공데이터 CSV 헤더 제외 0기준 행 3312. 주최 또는 제목으로 광주시향 관련 공연 식별. 제목의 단체명·공백 일부 정리; 곡목 전체, 시각, 출연진, 실제 개최 미확인. 1일 일정 앵커.\n『전남광주통합특별시립교향악단 50년사』(2026) PDF 98쪽, 기획 71번 (표 3행) 「청소년 협주곡 연주회 (중등부)」 2004-10-07 19:30 광주문화 예술회관 소극장\n지휘 임흥규 / 참여·협연 표기 Vn. 황지은, 김용상 Pf. 최성주, 김희연 Vc. 박수미 / 곡목 · J. Haydn, Cello Concerto No.2 in D major Hob. VIIb/2, op.101 · É. Lalo, Symphonie espagnole, op.21 · L.v. Beethoven, Piano Concerto No.4 in G major op.58 · C. Saint-Saëns, Piano Concerto No.2 in G minor op.22 · F. Mendelssohn, Violin Concerto in E minor op.64\n인쇄 목록 전사. 실제 출연·동일인 미확정."
+        }
+      }
     }
   ],
   "concerts": [
@@ -34,11 +51,34 @@
       "venue_ids": [
         "gwangju-arts-center-small"
       ],
-      "conductor": null,
+      "conductor": "임흥규",
       "soloists": null,
       "performance_status": "historical_schedule_unverified",
-      "citation_id": "cite-001",
-      "series": "청소년·협주곡"
+      "citation_id": "cite-002",
+      "series": "청소년·협주곡",
+      "time": "19:30",
+      "program": [
+        "J. Haydn, Cello Concerto No.2 in D major Hob. VIIb/2, op.101",
+        "É. Lalo, Symphonie espagnole, op.21",
+        "L.v. Beethoven, Piano Concerto No.4 in G major op.58",
+        "C. Saint-Saëns, Piano Concerto No.2 in G minor op.22",
+        "F. Mendelssohn, Violin Concerto in E minor op.64"
+      ],
+      "gso50": {
+        "category": "기획",
+        "sequence": "71",
+        "title": "청소년 협주곡 연주회\n(중등부)",
+        "date_raw": "2004. 10. 7.",
+        "time_raw": "19:30",
+        "venue": "광주문화\n예술회관\n소극장",
+        "conductor_raw": "임흥규",
+        "performers_raw": "Vn. 황지은, 김용상\nPf. 최성주, 김희연\nVc. 박수미",
+        "program_raw": "· J. Haydn, Cello Concerto No.2 in D\nmajor Hob. VIIb/2, op.101\n· É. Lalo, Symphonie espagnole, op.21\n· L.v. Beethoven, Piano Concerto No.4 in\nG major op.58\n· C. Saint-Saëns, Piano Concerto No.2 in\nG minor op.22\n· F. Mendelssohn, Violin Concerto in E\nminor op.64",
+        "page": 98,
+        "row": 3,
+        "date": "2004-10-07",
+        "source_id": "gso50-기획-71"
+      }
     }
   ]
 }

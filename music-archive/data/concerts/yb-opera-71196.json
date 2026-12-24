@@ -14,6 +14,46 @@
           "value": "2006 문예연감 공연예술 2, 양악 오페라전막공연 시트 48행. 편람 CSV 연번 71196 대조; 원본 공연 기간 2006-08-25~2006-08-28. 개별 회차·실제 출연 미확인. 출연자 권은 이름이 불완전하여 제외. 외국 성악가의 한글 원문 표기 보존, 개별 배역 미확인. 민간 광주오페라단을 2017년 창단 시립오페라단과 분리."
         }
       }
+    },
+    {
+      "id": "cite-002",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000511"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "2006 문예연감 공연예술 2, 양악 오페라전막공연 시트 48행. 편람 CSV 연번 71196 대조; 원본 공연 기간 2006-08-25~2006-08-28. 개별 회차·실제 출연 미확인. 출연자 권은 이름이 불완전하여 제외. 외국 성악가의 한글 원문 표기 보존, 개별 배역 미확인. 민간 광주오페라단을 2017년 창단 시립오페라단과 분리.\n『전남광주통합특별시립교향악단 50년사』(2026) PDF 164쪽, 초청·협업 71번 (표 1행) 「베르디 아이다」 2006-08-25 19:30 광주문화 예술회관 대극장\n지휘 금노상 / 참여·협연 표기 오페라. 광주오페라단 연주. 광주시립교향악단 합창. 광주시립합창단 무용. 광주시립무용단 / 곡목 · G. Verdi, Aida\n인쇄 목록 전사. 실제 출연·동일인 미확정."
+        }
+      }
+    },
+    {
+      "id": "cite-003",
+      "evidence": {
+        "documentation_note": {
+          "kind": "literal",
+          "value": "『전남광주통합특별시립교향악단 50년사』(2026) PDF 164쪽, 초청·협업 72번 (표 2행) 「베르디 아이다」 2006-08-26 19:30 광주문화 예술회관 대극장\n지휘 금노상 / 참여·협연 표기 오페라. 광주오페라단 연주. 광주시립교향악단 합창. 광주시립합창단 무용. 광주시립무용단 / 곡목 · G. Verdi, Aida\n인쇄 목록 전사. 실제 출연·동일인 미확정."
+        }
+      }
+    },
+    {
+      "id": "cite-004",
+      "evidence": {
+        "documentation_note": {
+          "kind": "literal",
+          "value": "『전남광주통합특별시립교향악단 50년사』(2026) PDF 164쪽, 초청·협업 73번 (표 3행) 「베르디 아이다」 2006-08-27 19:30 광주문화 예술회관 대극장\n지휘 금노상 / 참여·협연 표기 오페라. 광주오페라단 연주. 광주시립교향악단 합창. 광주시립합창단 무용. 광주시립무용단 / 곡목 · G. Verdi, Aida\n인쇄 목록 전사. 실제 출연·동일인 미확정."
+        }
+      }
+    },
+    {
+      "id": "cite-005",
+      "evidence": {
+        "documentation_note": {
+          "kind": "literal",
+          "value": "『전남광주통합특별시립교향악단 50년사』(2026) PDF 164쪽, 초청·협업 74번 (표 4행) 「베르디 아이다」 2006-08-28 19:30 광주문화 예술회관 대극장\n지휘 금노상 / 참여·협연 표기 오페라. 광주오페라단 연주. 광주시립교향악단 합창. 광주시립합창단 무용. 광주시립무용단 / 곡목 · G. Verdi, Aida\n인쇄 목록 전사. 실제 출연·동일인 미확정."
+        }
+      }
     }
   ],
   "concerts": [
@@ -24,7 +64,8 @@
         "gwangju-opera-historic",
         "gwangju-choir",
         "gwangju-ballet",
-        "gwangju-fathers-choir"
+        "gwangju-fathers-choir",
+        "gso"
       ],
       "work_ids": [
         "verdi-aida"
@@ -34,13 +75,149 @@
         "gwangju-arts-center-grand"
       ],
       "performance_status": "historical_schedule_unverified",
-      "session_count_unknown": true,
       "series_number": "제30회 정기공연",
       "date": "2006-08-25",
       "id": "yb-opera-71196-1",
       "production_id": "yb-opera-71196",
       "session_number": 1,
-      "citation_id": "cite-001"
+      "citation_id": "cite-002",
+      "time": "19:30",
+      "conductor": "금노상",
+      "program": [
+        "G. Verdi, Aida"
+      ],
+      "gso50": {
+        "category": "초청·협업",
+        "sequence": "71",
+        "title": "베르디 아이다",
+        "date_raw": "2006. 8. 25.",
+        "time_raw": "19:30",
+        "venue": "광주문화\n예술회관 대극장",
+        "conductor_raw": "금노상",
+        "performers_raw": "오페라.\n광주오페라단\n연주.\n광주시립교향악단\n합창.\n광주시립합창단\n무용.\n광주시립무용단",
+        "program_raw": "· G. Verdi, Aida",
+        "page": 164,
+        "row": 1,
+        "date": "2006-08-25",
+        "source_id": "gso50-초청·협업-71"
+      }
+    },
+    {
+      "id": "yb-opera-71196-s2",
+      "date": "2006-08-26",
+      "title": "베르디 아이다",
+      "genre": "music",
+      "production_id": "yb-opera-71196",
+      "session_number": 2,
+      "ensemble_ids": [
+        "gso"
+      ],
+      "work_ids": [],
+      "venue_ids": [
+        "gwangju-arts-center-grand"
+      ],
+      "conductor": "금노상",
+      "soloists": null,
+      "performance_status": "historical_schedule_unverified",
+      "time": "19:30",
+      "venue": "광주문화예술회관 대극장",
+      "program": [
+        "G. Verdi, Aida"
+      ],
+      "gso50": {
+        "category": "초청·협업",
+        "sequence": "72",
+        "title": "베르디 아이다",
+        "date_raw": "2006. 8. 26.",
+        "time_raw": "19:30",
+        "venue": "광주문화\n예술회관 대극장",
+        "conductor_raw": "금노상",
+        "performers_raw": "오페라.\n광주오페라단\n연주.\n광주시립교향악단\n합창.\n광주시립합창단\n무용.\n광주시립무용단",
+        "program_raw": "· G. Verdi, Aida",
+        "page": 164,
+        "row": 2,
+        "date": "2006-08-26",
+        "source_id": "gso50-초청·협업-72"
+      },
+      "citation_id": "cite-003"
+    },
+    {
+      "id": "yb-opera-71196-s3",
+      "date": "2006-08-27",
+      "title": "베르디 아이다",
+      "genre": "music",
+      "production_id": "yb-opera-71196",
+      "session_number": 3,
+      "ensemble_ids": [
+        "gso"
+      ],
+      "work_ids": [],
+      "venue_ids": [
+        "gwangju-arts-center-grand"
+      ],
+      "conductor": "금노상",
+      "soloists": null,
+      "performance_status": "historical_schedule_unverified",
+      "time": "19:30",
+      "venue": "광주문화예술회관 대극장",
+      "program": [
+        "G. Verdi, Aida"
+      ],
+      "gso50": {
+        "category": "초청·협업",
+        "sequence": "73",
+        "title": "베르디 아이다",
+        "date_raw": "2006. 8. 27.",
+        "time_raw": "19:30",
+        "venue": "광주문화\n예술회관 대극장",
+        "conductor_raw": "금노상",
+        "performers_raw": "오페라.\n광주오페라단\n연주.\n광주시립교향악단\n합창.\n광주시립합창단\n무용.\n광주시립무용단",
+        "program_raw": "· G. Verdi, Aida",
+        "page": 164,
+        "row": 3,
+        "date": "2006-08-27",
+        "source_id": "gso50-초청·협업-73"
+      },
+      "citation_id": "cite-004"
+    },
+    {
+      "id": "yb-opera-71196-s4",
+      "date": "2006-08-28",
+      "title": "베르디 아이다",
+      "genre": "music",
+      "production_id": "yb-opera-71196",
+      "session_number": 4,
+      "ensemble_ids": [
+        "gso"
+      ],
+      "work_ids": [],
+      "venue_ids": [
+        "gwangju-arts-center-grand"
+      ],
+      "conductor": "금노상",
+      "soloists": null,
+      "performance_status": "historical_schedule_unverified",
+      "time": "19:30",
+      "venue": "광주문화예술회관 대극장",
+      "program": [
+        "G. Verdi, Aida"
+      ],
+      "gso50": {
+        "category": "초청·협업",
+        "sequence": "74",
+        "title": "베르디 아이다",
+        "date_raw": "2006. 8. 28.",
+        "time_raw": "19:30",
+        "venue": "광주문화\n예술회관 대극장",
+        "conductor_raw": "금노상",
+        "performers_raw": "오페라.\n광주오페라단\n연주.\n광주시립교향악단\n합창.\n광주시립합창단\n무용.\n광주시립무용단",
+        "program_raw": "· G. Verdi, Aida",
+        "page": 164,
+        "row": 4,
+        "date": "2006-08-28",
+        "source_id": "gso50-초청·협업-74"
+      },
+      "citation_id": "cite-005"
     }
   ]
 }

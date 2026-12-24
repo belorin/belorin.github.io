@@ -14,6 +14,19 @@
           "value": "Muse 제공 ZIP의 GAC 웹진 추출 기록. 독립 원문 재열람 아님. 날짜별 예정일 앵커, 전체 회차수·개별 개최 및 실제 출연 미확인. "
         }
       }
+    },
+    {
+      "id": "cite-002",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000695"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "Muse 제공 ZIP의 GAC 웹진 추출 기록. 독립 원문 재열람 아님. 날짜별 예정일 앵커, 전체 회차수·개별 개최 및 실제 출연 미확인. \n『전남광주통합특별시립교향악단 50년사』(2026) PDF 76쪽, 정기 312번 (표 2행) 「312회 정기연주회 ‘전원’」 2016-03-24 19:30 광주문화예술회관 대극장\n지휘 김영언 / 참여·협연 표기 Vn. 김다미 / 곡목 · L.v. Beethoven, Violin Con- certo in D major op.61 · L.v. Beethoven, Symphony No.6 in F major “Pastoral,” op.68\n인쇄 목록 전사. 실제 출연·동일인 미확정."
+        }
+      }
     }
   ],
   "concerts": [
@@ -34,7 +47,36 @@
       "id": "2016-03-gacc16d04-1",
       "production_id": "2016-03-gacc16d04",
       "session_number": 1,
-      "citation_id": "cite-001"
+      "citation_id": "cite-002",
+      "series_number": "제312회",
+      "time": "19:30",
+      "conductor": "김영언",
+      "soloists": [
+        {
+          "name": "김다미",
+          "role": "Vn.",
+          "status": "unverified"
+        }
+      ],
+      "program": [
+        "L.v. Beethoven, Violin Concerto in D major op.61",
+        "L.v. Beethoven, Symphony No.6 in F major “Pastoral,” op.68"
+      ],
+      "gso50": {
+        "category": "정기",
+        "sequence": "312",
+        "title": "312회 정기연주회 ‘전원’",
+        "date_raw": "2016. 3. 24.",
+        "time_raw": "19:30",
+        "venue": "광주문화예술회관\n대극장",
+        "conductor_raw": "김영언",
+        "performers_raw": "Vn. 김다미",
+        "program_raw": "· L.v. Beethoven, Violin Con-\ncerto in D major op.61\n· L.v. Beethoven, Symphony\nNo.6 in F major “Pastoral,”\nop.68",
+        "page": 76,
+        "row": 2,
+        "date": "2016-03-24",
+        "source_id": "gso50-정기-312"
+      }
     }
   ]
 }

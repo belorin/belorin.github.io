@@ -22,6 +22,27 @@
           "source_id": "src-000219"
         }
       }
+    },
+    {
+      "id": "cite-002",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000210"
+        },
+        "venue_source": {
+          "kind": "url",
+          "source_id": "src-000210"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "공공데이터 CSV 헤더 제외 0기준 행 2168. 주최 또는 제목으로 광주시향 관련 공연 식별. 제목의 단체명·공백 일부 정리; 곡목 전체, 시각, 출연진, 실제 개최 미확인. 1일 일정 앵커. 문예연감 CSV 연번 25468과 날짜·공연명·단체 대조. 지휘·협연은 연감 기재, 실제 출연 미확인. \n『전남광주통합특별시립교향악단 50년사』(2026) PDF 95쪽, 기획 55번 (표 3행) 「실내악 연주회」 2001-04-11 19:30 광주문화 예술회관 소극장\n지휘 - / 참여·협연 표기 Ob. 송진흥, 송용주, 김현아 Vn. 이현수 Va. 박석윤, 석지영 Vc. 노혜경 Fl. 이현경 Cl. 박인수, 선창배 Bn. 이숙희, 이현주 Hn. 이윤범, 박남미 C.B. 유창국 Pf. 구재향 / 곡목 · W.A. Mozart, String Quartet No.15 in D minor K.421 (K.417b) · F. Thieriot, Quintet in A major op.80, for Clarinet, 2 Violins, Viola, and Cello · F. Krommer, Harmonie in B♭ major op.78 (Partita for Wind Nonet)\n인쇄 목록 전사. 실제 출연·동일인 미확정."
+        },
+        "ensemble_source": {
+          "kind": "url",
+          "source_id": "src-000219"
+        }
+      }
     }
   ],
   "concerts": [
@@ -41,8 +62,29 @@
       "conductor": null,
       "soloists": null,
       "performance_status": "historical_schedule_unverified",
-      "citation_id": "cite-001",
-      "series": "실내악"
+      "citation_id": "cite-002",
+      "series": "실내악",
+      "time": "19:30",
+      "program": [
+        "W.A. Mozart, String Quartet No.15 in D minor K.421 (K.417b)",
+        "F. Thieriot, Quintet in A major op.80, for Clarinet, 2 Violins, Viola, and Cello",
+        "F. Krommer, Harmonie in B♭ major op.78 (Partita for Wind Nonet)"
+      ],
+      "gso50": {
+        "category": "기획",
+        "sequence": "55",
+        "title": "실내악 연주회",
+        "date_raw": "2001. 4. 11.",
+        "time_raw": "19:30",
+        "venue": "광주문화\n예술회관\n소극장",
+        "conductor_raw": "-",
+        "performers_raw": "Ob. 송진흥, 송용주,\n김현아\nVn. 이현수\nVa. 박석윤, 석지영\nVc. 노혜경\nFl. 이현경\nCl. 박인수, 선창배\nBn. 이숙희, 이현주\nHn. 이윤범, 박남미\nC.B. 유창국\nPf. 구재향",
+        "program_raw": "· W.A. Mozart, String Quartet No.15 in D\nminor K.421 (K.417b)\n· F. Thieriot, Quintet in A major op.80, for\nClarinet, 2 Violins, Viola, and Cello\n· F. Krommer, Harmonie in B♭ major\nop.78 (Partita for Wind Nonet)",
+        "page": 95,
+        "row": 3,
+        "date": "2001-04-11",
+        "source_id": "gso50-기획-55"
+      }
     }
   ]
 }

@@ -22,6 +22,27 @@
           "source_id": "src-000219"
         }
       }
+    },
+    {
+      "id": "cite-002",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000210"
+        },
+        "venue_source": {
+          "kind": "url",
+          "source_id": "src-000210"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "공공데이터 CSV 헤더 제외 0기준 행 2537. 주최 또는 제목으로 광주시향 관련 공연 식별. 제목의 단체명·공백 일부 정리; 곡목 전체, 시각, 출연진, 실제 개최 미확인. 1일 일정 앵커. 문예연감 CSV 연번 33490 대조. 지휘·협연 및 부분 곡목은 연감 기재, 실제 출연 미확인. 말러 교향곡 1번, 라벨 바이올린과 관현악을 위한 광시곡 치간(원문 집시) 등.\n『전남광주통합특별시립교향악단 50년사』(2026) PDF 60쪽, 정기 195번 (표 8행) 「194회 정기연주회」 2002-05-24 19:30 광주문화예술회관 대극장\n지휘 김용윤 / 참여·협연 표기 Vn. 김남윤 / 곡목 · L.v. Beethoven, Overture “Leonore No.3”, op.72b · W.A. Mozart, Adagio for Vi- olin and Orchestra in E major K.261 · M. Ravel, Tzigane, Rapsodie de Concert for Violin and Orchestra · G. Mahler, Symphony No.1 in D major “Titan”\n인쇄 목록 전사. 실제 출연·동일인 미확정."
+        },
+        "ensemble_source": {
+          "kind": "url",
+          "source_id": "src-000219"
+        }
+      }
     }
   ],
   "concerts": [
@@ -47,8 +68,31 @@
         }
       ],
       "performance_status": "historical_schedule_unverified",
-      "citation_id": "cite-001",
-      "series": "정기연주회"
+      "citation_id": "cite-002",
+      "series": "정기연주회",
+      "series_number": "제194회",
+      "time": "19:30",
+      "program": [
+        "L.v. Beethoven, Overture “Leonore No.3”, op.72b",
+        "W.A. Mozart, Adagio for Violin and Orchestra in E major K.261",
+        "M. Ravel, Tzigane, Rapsodie de Concert for Violin and Orchestra",
+        "G. Mahler, Symphony No.1 in D major “Titan”"
+      ],
+      "gso50": {
+        "category": "정기",
+        "sequence": "195",
+        "title": "194회 정기연주회",
+        "date_raw": "2002. 5. 24.",
+        "time_raw": "19:30",
+        "venue": "광주문화예술회관\n대극장",
+        "conductor_raw": "김용윤",
+        "performers_raw": "Vn. 김남윤",
+        "program_raw": "· L.v. Beethoven, Overture\n“Leonore No.3”, op.72b\n· W.A. Mozart, Adagio for Vi-\nolin and Orchestra in E major\nK.261\n· M. Ravel, Tzigane, Rapsodie\nde Concert for Violin and\nOrchestra\n· G. Mahler, Symphony No.1 in\nD major “Titan”",
+        "page": 60,
+        "row": 8,
+        "date": "2002-05-24",
+        "source_id": "gso50-정기-195"
+      }
     }
   ]
 }

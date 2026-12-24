@@ -1,0 +1,65 @@
+{
+  "id": "gso50-regular-93",
+  "kind": "production",
+  "citations": [
+    {
+      "id": "cite-001",
+      "evidence": {
+        "documentation_note": {
+          "kind": "literal",
+          "value": "『전남광주통합특별시립교향악단 50년사』(2026) PDF 48쪽, 정기 93번 (표 2행) 「93회 정기연주회」 1988-10-20 19:00 광주시민회관\n지휘 금노상 / 참여·협연 표기 Vc. 이승희 / 곡목 · P.I. Tchaikovsky, Marche slave (Slavonic March), op.31, TH 45 · P.I. Tchaikovsky, Variations on a Rococo Theme for Cello and Orchestra, op.33, TH 57 · P.I. Tchaikovsky, Symphony No.5 in E minor op.64, TH 29\n인쇄 목록 전사. 실제 출연·동일인 미확정."
+        }
+      }
+    }
+  ],
+  "concerts": [
+    {
+      "id": "gso50-regular-93-s1",
+      "date": "1988-10-20",
+      "title": "93회 정기연주회",
+      "genre": "music",
+      "production_id": "gso50-regular-93",
+      "session_number": 1,
+      "ensemble_ids": [
+        "gso"
+      ],
+      "work_ids": [],
+      "venue_ids": [
+        "gwangju-civic-hall"
+      ],
+      "conductor": "금노상",
+      "soloists": [
+        {
+          "name": "이승희",
+          "role": "Vc.",
+          "status": "unverified"
+        }
+      ],
+      "performance_status": "historical_schedule_unverified",
+      "series_number": "제93회",
+      "time": "19:00",
+      "venue": "광주시민회관",
+      "program": [
+        "P.I. Tchaikovsky, Marche slave (Slavonic March), op.31, TH 45",
+        "P.I. Tchaikovsky, Variations on a Rococo Theme for Cello and Orchestra, op.33, TH 57",
+        "P.I. Tchaikovsky, Symphony No.5 in E minor op.64, TH 29"
+      ],
+      "gso50": {
+        "category": "정기",
+        "sequence": "93",
+        "title": "93회 정기연주회",
+        "date_raw": "1988. 10. 20.",
+        "time_raw": "19:00",
+        "venue": "광주시민회관",
+        "conductor_raw": "금노상",
+        "performers_raw": "Vc. 이승희",
+        "program_raw": "· P.I. Tchaikovsky, Marche\nslave (Slavonic March), op.31,\nTH 45\n· P.I. Tchaikovsky, Variations\non a Rococo Theme for Cello\nand Orchestra, op.33, TH 57\n· P.I. Tchaikovsky, Symphony\nNo.5 in E minor op.64, TH 29",
+        "page": 48,
+        "row": 2,
+        "date": "1988-10-20",
+        "source_id": "gso50-정기-93"
+      },
+      "citation_id": "cite-001"
+    }
+  ]
+}

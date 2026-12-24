@@ -18,6 +18,23 @@
           "value": "공공데이터 CSV 헤더 제외 0기준 행 5878. 제목의 단체명·공백·인용부호 일부 정리. 전체 프로그램·시각·출연진·실제 개최 미확인. 1일 일정 앵커."
         }
       }
+    },
+    {
+      "id": "cite-002",
+      "evidence": {
+        "source_url": {
+          "kind": "url",
+          "source_id": "src-000210"
+        },
+        "venue_source": {
+          "kind": "url",
+          "source_id": "src-000210"
+        },
+        "documentation_note": {
+          "kind": "literal",
+          "value": "공공데이터 CSV 헤더 제외 0기준 행 5878. 제목의 단체명·공백·인용부호 일부 정리. 전체 프로그램·시각·출연진·실제 개최 미확인. 1일 일정 앵커.\n『전남광주통합특별시립교향악단 50년사』(2026) PDF 105쪽, 기획 104번 (표 2행) 「Family Concert ‘보헤미안’」 2013-04-12 19:30 광주문화 예술회관 소극장\n지휘 김동혁 / 참여·협연 표기 Va. 김영도 / 곡목 · F. Liszt, Symphonic Poem “Les Préludes,” S.97 · B. Bartók, Viola Concerto, Sz.120, BB 128 · A. Dvořák, Symphony No.7 in D minor Op.70, B.141\n인쇄 목록 전사. 실제 출연·동일인 미확정."
+        }
+      }
     }
   ],
   "concerts": [
@@ -34,11 +51,32 @@
       "venue_ids": [
         "gwangju-arts-center-small"
       ],
-      "conductor": null,
+      "conductor": "김동혁",
       "soloists": null,
       "performance_status": "historical_schedule_unverified",
-      "citation_id": "cite-001",
-      "series": "정기연주회"
+      "citation_id": "cite-002",
+      "series": "정기연주회",
+      "time": "19:30",
+      "program": [
+        "F. Liszt, Symphonic Poem “Les Préludes,” S.97",
+        "B. Bartók, Viola Concerto, Sz.120, BB 128",
+        "A. Dvořák, Symphony No.7 in D minor Op.70, B.141"
+      ],
+      "gso50": {
+        "category": "기획",
+        "sequence": "104",
+        "title": "Family Concert\n‘보헤미안’",
+        "date_raw": "2013. 4. 12.",
+        "time_raw": "19:30",
+        "venue": "광주문화\n예술회관\n소극장",
+        "conductor_raw": "김동혁",
+        "performers_raw": "Va. 김영도",
+        "program_raw": "· F. Liszt, Symphonic Poem “Les\nPréludes,” S.97\n· B. Bartók, Viola Concerto, Sz.120, BB\n128\n· A. Dvořák, Symphony No.7 in D minor\nOp.70, B.141",
+        "page": 105,
+        "row": 2,
+        "date": "2013-04-12",
+        "source_id": "gso50-기획-104"
+      }
     }
   ]
 }
