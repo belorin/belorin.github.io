@@ -78,7 +78,75 @@
         "page": 137,
         "row": 3,
         "date": "2018-12-24",
-        "source_id": "gso50-수시-81"
+        "source_id": "gso50-수시-81",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "크리스마스 메들리 (Arr. 강보란)"
+          },
+          {
+            "position": 2,
+            "text": "A. Vivaldi, Concerto for Piccolo in C major RV 443",
+            "composer_candidate": "A. Vivaldi",
+            "work_candidate": "Concerto for Piccolo in C major RV 443"
+          },
+          {
+            "position": 3,
+            "text": "J. Brahms, Concerto for Violin and Cello in A minor op.102, I. Allegro",
+            "composer_candidate": "J. Brahms",
+            "work_candidate": "Concerto for Violin and Cello in A minor op.102, I. Allegro"
+          },
+          {
+            "position": 4,
+            "text": "C. Saint-Saëns, Introduction and Rondo Capriccioso, op.28",
+            "composer_candidate": "C. Saint-Saëns",
+            "work_candidate": "Introduction and Rondo Capriccioso, op.28"
+          },
+          {
+            "position": 5,
+            "text": "C. Saint-Saëns, “Bacchanale” from Opera “Samson et Dalila”",
+            "composer_candidate": "C. Saint-Saëns",
+            "work_candidate": "“Bacchanale” from Opera “Samson et Dalila”"
+          },
+          {
+            "position": 6,
+            "text": "W.A. Mozart, Horn Concerto No.3 in E♭ major K.447",
+            "composer_candidate": "W.A. Mozart",
+            "work_candidate": "Horn Concerto No.3 in E♭ major K.447"
+          },
+          {
+            "position": 7,
+            "text": "L. Anderson, “A Christmas Festival”",
+            "composer_candidate": "L. Anderson",
+            "work_candidate": "“A Christmas Festival”"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "리앙 장",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Vn.",
+            "label": "하마노",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Picc.",
+            "label": "우메즈",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Hp.",
+            "label": "이명언",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       }
     }
   ]

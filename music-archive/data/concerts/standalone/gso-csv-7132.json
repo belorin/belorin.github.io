@@ -78,7 +78,53 @@
         "page": 78,
         "row": 5,
         "date": "2018-05-18",
-        "source_id": "gso50-정기-334"
+        "source_id": "gso50-정기-334",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "B. Smetana, “Vltava” (The Moldau) from Symphonic Poem Cycle “Má vlast” (My Fatherland)",
+            "composer_candidate": "B. Smetana",
+            "work_candidate": "“Vltava” (The Moldau) from Symphonic Poem Cycle “Má vlast” (My Fatherland)"
+          },
+          {
+            "position": 2,
+            "text": "W.A. Mozart, Oboe Concerto in C major K.314 (285d)",
+            "composer_candidate": "W.A. Mozart",
+            "work_candidate": "Oboe Concerto in C major K.314 (285d)"
+          },
+          {
+            "position": 3,
+            "text": "황호준, 님을 위한 서곡",
+            "composer_candidate": "황호준",
+            "work_candidate": "님을 위한 서곡"
+          },
+          {
+            "position": 4,
+            "text": "최성환, 아리랑 환상곡",
+            "composer_candidate": "최성환",
+            "work_candidate": "아리랑 환상곡"
+          },
+          {
+            "position": 5,
+            "text": "김대성, 교성곡 민주",
+            "composer_candidate": "김대성",
+            "work_candidate": "교성곡 민주"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "김홍재",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Ob.",
+            "label": "Clemens Horeck",
+            "parse_status": "group_or_unresolved",
+            "attendance": "unverified"
+          }
+        ]
       }
     }
   ]

@@ -57,7 +57,41 @@
         "page": 45,
         "row": 3,
         "date": "1985-12-19",
-        "source_id": "gso50-정기-67"
+        "source_id": "gso50-정기-67",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "J. Offenbach, Overture to Orphée aux Enfers (Orpheus in the Underworld)",
+            "composer_candidate": "J. Offenbach",
+            "work_candidate": "Overture to Orphée aux Enfers (Orpheus in the Underworld)"
+          },
+          {
+            "position": 2,
+            "text": "F. Mendelssohn, Piano Concerto No.1 in G minor op.25",
+            "composer_candidate": "F. Mendelssohn",
+            "work_candidate": "Piano Concerto No.1 in G minor op.25"
+          },
+          {
+            "position": 3,
+            "text": "L.v. Beethoven, Symphony No.3 in E♭ major op.55 “Eroica”",
+            "composer_candidate": "L.v. Beethoven",
+            "work_candidate": "Symphony No.3 in E♭ major op.55 “Eroica”"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "이용일",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Pf.",
+            "label": "범영숙",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       },
       "citation_id": "cite-001"
     }

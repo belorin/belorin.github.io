@@ -55,7 +55,41 @@
         "page": 48,
         "row": 7,
         "date": "1989-04-28",
-        "source_id": "gso50-정기-98"
+        "source_id": "gso50-정기-98",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "L.v. Beethoven, Leonore Overture No.3 in C major op.72b",
+            "composer_candidate": "L.v. Beethoven",
+            "work_candidate": "Leonore Overture No.3 in C major op.72b"
+          },
+          {
+            "position": 2,
+            "text": "L. Boccherini, Cello Concerto No.9 in B♭ major G.482",
+            "composer_candidate": "L. Boccherini",
+            "work_candidate": "Cello Concerto No.9 in B♭ major G.482"
+          },
+          {
+            "position": 3,
+            "text": "L.v. Beethoven, Symphony No.5 in C minor op.67",
+            "composer_candidate": "L.v. Beethoven",
+            "work_candidate": "Symphony No.5 in C minor op.67"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "임원식",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Vc.",
+            "label": "나덕성",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       },
       "citation_id": "cite-001"
     }

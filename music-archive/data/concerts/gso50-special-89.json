@@ -46,7 +46,29 @@
         "page": 138,
         "row": 6,
         "date": "2020-05-01",
-        "source_id": "gso50-수시-89"
+        "source_id": "gso50-수시-89",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "S. Prokofiev, “Peter and the Wolf,” op.67",
+            "composer_candidate": "S. Prokofiev",
+            "work_candidate": "“Peter and the Wolf,” op.67"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "김영언",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": null,
+            "label": "극단 영",
+            "parse_status": "group_or_unresolved",
+            "attendance": "unverified"
+          }
+        ]
       },
       "citation_id": "cite-001"
     }

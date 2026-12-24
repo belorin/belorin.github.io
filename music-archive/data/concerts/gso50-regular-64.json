@@ -49,7 +49,36 @@
         "page": 44,
         "row": 7,
         "date": "1985-09-19",
-        "source_id": "gso50-정기-64"
+        "source_id": "gso50-정기-64",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "P.I. Tchaikovsky, Symphony No.5 in E minor op.64 G. Rossini, Overture to “Semiramide” W.A. Mozart, Piano Concerto No.20 in D minor K.466",
+            "composer_candidate": "P.I. Tchaikovsky",
+            "work_candidate": "Symphony No.5 in E minor op.64 G. Rossini, Overture to “Semiramide” W.A. Mozart, Piano Concerto No.20 in D minor K.466",
+            "unbulleted": true
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "Redentor Romero",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Pf.",
+            "label": "박정주",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "객원악장.",
+            "label": "이형석",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       },
       "citation_id": "cite-001"
     }

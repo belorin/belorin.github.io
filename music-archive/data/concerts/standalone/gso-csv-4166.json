@@ -82,7 +82,41 @@
         "page": 65,
         "row": 3,
         "date": "2007-03-30",
-        "source_id": "gso50-정기-233"
+        "source_id": "gso50-정기-233",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "김승일, 평화의 기도",
+            "composer_candidate": "김승일",
+            "work_candidate": "평화의 기도"
+          },
+          {
+            "position": 2,
+            "text": "J. Brahms, Piano Concerto No.1 in D minor op.15",
+            "composer_candidate": "J. Brahms",
+            "work_candidate": "Piano Concerto No.1 in D minor op.15"
+          },
+          {
+            "position": 3,
+            "text": "J. Brahms, Symphony No.4 in E minor op.98",
+            "composer_candidate": "J. Brahms",
+            "work_candidate": "Symphony No.4 in E minor op.98"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "금노상",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Pf.",
+            "label": "계명선",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       }
     }
   ]

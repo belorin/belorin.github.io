@@ -64,7 +64,59 @@
         "page": 45,
         "row": 1,
         "date": "1985-10-16",
-        "source_id": "gso50-정기-65"
+        "source_id": "gso50-정기-65",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "J. Sibelius, Symphony No.2 in D major op.43",
+            "composer_candidate": "J. Sibelius",
+            "work_candidate": "Symphony No.2 in D major op.43"
+          },
+          {
+            "position": 2,
+            "text": "J. Brahms, Academic Festival Overture, op.80",
+            "composer_candidate": "J. Brahms",
+            "work_candidate": "Academic Festival Overture, op.80"
+          },
+          {
+            "position": 3,
+            "text": "G.F. Handel, Harp Concerto No.6 in B♭ major op.4",
+            "composer_candidate": "G.F. Handel",
+            "work_candidate": "Harp Concerto No.6 in B♭ major op.4"
+          },
+          {
+            "position": 4,
+            "text": "김원호, 언덕에서",
+            "composer_candidate": "김원호",
+            "work_candidate": "언덕에서"
+          },
+          {
+            "position": 5,
+            "text": "김동진, 가고파",
+            "composer_candidate": "김동진",
+            "work_candidate": "가고파"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "이용일",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Ten.",
+            "label": "김재민",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Hp.",
+            "label": "임명진",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       },
       "citation_id": "cite-001"
     }

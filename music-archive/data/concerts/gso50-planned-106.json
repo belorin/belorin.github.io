@@ -51,7 +51,53 @@
         "page": 105,
         "row": 4,
         "date": "2013-09-27",
-        "source_id": "gso50-기획-106"
+        "source_id": "gso50-기획-106",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "L.v. Beethoven, “Leonore” Overture No.1, op.138",
+            "composer_candidate": "L.v. Beethoven",
+            "work_candidate": "“Leonore” Overture No.1, op.138"
+          },
+          {
+            "position": 2,
+            "text": "F. Mendelssohn, Violin Concerto in E minor op.64",
+            "composer_candidate": "F. Mendelssohn",
+            "work_candidate": "Violin Concerto in E minor op.64"
+          },
+          {
+            "position": 3,
+            "text": "Younghi Pagh-Paan, “GO-UN NIM”",
+            "composer_candidate": "Younghi Pagh-Paan",
+            "work_candidate": "“GO-UN NIM”"
+          },
+          {
+            "position": 4,
+            "text": "I. Stravinsky, Concerto for Piano and Wind Instruments",
+            "composer_candidate": "I. Stravinsky",
+            "work_candidate": "Concerto for Piano and Wind Instruments"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "민정기",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Vn.",
+            "label": "하마오 후지와라",
+            "parse_status": "group_or_unresolved",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Pf.",
+            "label": "Oscar Micaelsson",
+            "parse_status": "group_or_unresolved",
+            "attendance": "unverified"
+          }
+        ]
       },
       "citation_id": "cite-001"
     }

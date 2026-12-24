@@ -99,7 +99,95 @@
         "page": 94,
         "row": 5,
         "date": "1999-07-22",
-        "source_id": "gso50-기획-51"
+        "source_id": "gso50-기획-51",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "W.A. Mozart, Piano Concerto No.26 in D major K.537, “Coronation”",
+            "composer_candidate": "W.A. Mozart",
+            "work_candidate": "Piano Concerto No.26 in D major K.537, “Coronation”"
+          },
+          {
+            "position": 2,
+            "text": "F. Mendelssohn, Violin Concerto in E minor op.64",
+            "composer_candidate": "F. Mendelssohn",
+            "work_candidate": "Violin Concerto in E minor op.64"
+          },
+          {
+            "position": 3,
+            "text": "조두남, 산촌",
+            "composer_candidate": "조두남",
+            "work_candidate": "산촌"
+          },
+          {
+            "position": 4,
+            "text": "L. Luzzi, Ave Maria",
+            "composer_candidate": "L. Luzzi",
+            "work_candidate": "Ave Maria"
+          },
+          {
+            "position": 5,
+            "text": "É. Lalo, Symphonie espagnole op.21",
+            "composer_candidate": "É. Lalo",
+            "work_candidate": "Symphonie espagnole op.21"
+          },
+          {
+            "position": 6,
+            "text": "L.v. Beethoven, Piano Concerto No.3 in C minor op.37",
+            "composer_candidate": "L.v. Beethoven",
+            "work_candidate": "Piano Concerto No.3 in C minor op.37"
+          },
+          {
+            "position": 7,
+            "text": "J. Sibelius, Violin Concerto in D minor op.47",
+            "composer_candidate": "J. Sibelius",
+            "work_candidate": "Violin Concerto in D minor op.47"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "임흥규",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Pf.",
+            "label": "이소희",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Pf.",
+            "label": "박지명",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Vn.",
+            "label": "정미연",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Vn.",
+            "label": "박지현",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Vn.",
+            "label": "양서희",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Ten.",
+            "label": "서용성",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       }
     }
   ]

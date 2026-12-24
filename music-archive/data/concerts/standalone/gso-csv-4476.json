@@ -82,7 +82,41 @@
         "page": 66,
         "row": 6,
         "date": "2008-06-19",
-        "source_id": "gso50-정기-243"
+        "source_id": "gso50-정기-243",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "M. Glinka, Overture to Opera “Ruslan and Lyudmila”",
+            "composer_candidate": "M. Glinka",
+            "work_candidate": "Overture to Opera “Ruslan and Lyudmila”"
+          },
+          {
+            "position": 2,
+            "text": "E. Elgar, Cello Concerto in E minor op.85",
+            "composer_candidate": "E. Elgar",
+            "work_candidate": "Cello Concerto in E minor op.85"
+          },
+          {
+            "position": 3,
+            "text": "P.I. Tchaikovsky, Symphony No.4 in F minor op.36",
+            "composer_candidate": "P.I. Tchaikovsky",
+            "work_candidate": "Symphony No.4 in F minor op.36"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "신현길",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Vc.",
+            "label": "지진경",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       }
     }
   ]

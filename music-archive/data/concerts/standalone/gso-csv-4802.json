@@ -94,7 +94,47 @@
         "page": 67,
         "row": 5,
         "date": "2009-06-24",
-        "source_id": "gso50-정기-250"
+        "source_id": "gso50-정기-250",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "R. Strauss, “Tanz der sieben Schleier” (Dance of the Seven Veils) from Opera “Salome”",
+            "composer_candidate": "R. Strauss",
+            "work_candidate": "“Tanz der sieben Schleier” (Dance of the Seven Veils) from Opera “Salome”"
+          },
+          {
+            "position": 2,
+            "text": "R. Strauss, “Tod und Verklärung, op.24”",
+            "composer_candidate": "R. Strauss",
+            "work_candidate": "“Tod und Verklärung, op.24”"
+          },
+          {
+            "position": 3,
+            "text": "R. Strauss, Vier letzte Lieder",
+            "composer_candidate": "R. Strauss",
+            "work_candidate": "Vier letzte Lieder"
+          },
+          {
+            "position": 4,
+            "text": "R. Strauss, Suite from Opera “Der Rosenkavalier, op.59”",
+            "composer_candidate": "R. Strauss",
+            "work_candidate": "Suite from Opera “Der Rosenkavalier, op.59”"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "구자범",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Sop.",
+            "label": "Eleonore Marguerre",
+            "parse_status": "group_or_unresolved",
+            "attendance": "unverified"
+          }
+        ]
       }
     }
   ]

@@ -51,7 +51,83 @@
         "page": 163,
         "row": 2,
         "date": "2005-03-08",
-        "source_id": "gso50-초청·협업-62"
+        "source_id": "gso50-초청·협업-62",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "W.A. Mozart, Ave verum corpus, K.618",
+            "composer_candidate": "W.A. Mozart",
+            "work_candidate": "Ave verum corpus, K.618"
+          },
+          {
+            "position": 2,
+            "text": "W.A. Mozart, Aria “Mentre ti lascio, o figlia”, K.513",
+            "composer_candidate": "W.A. Mozart",
+            "work_candidate": "Aria “Mentre ti lascio, o figlia”, K.513"
+          },
+          {
+            "position": 3,
+            "text": "W.A. Mozart, Concert Aria “Davidde penitente” (K.469)",
+            "composer_candidate": "W.A. Mozart",
+            "work_candidate": "Concert Aria “Davidde penitente” (K.469)"
+          },
+          {
+            "position": 4,
+            "text": "W.A. Mozart, Great Mass in C minor K.427 (K.417a)",
+            "composer_candidate": "W.A. Mozart",
+            "work_candidate": "Great Mass in C minor K.427 (K.417a)"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "유병무",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Sop.",
+            "label": "신지화",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Sop.",
+            "label": "민숙연",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Ten.",
+            "label": "김성환",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Bar.",
+            "label": "박흥우",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Org.",
+            "label": "황양숙",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "합창.",
+            "label": "광주시립합창단, 대구시립합창단, 전주시립합창단",
+            "parse_status": "group_or_unresolved",
+            "attendance": "unverified"
+          },
+          {
+            "role": "연주.",
+            "label": "광주시립교향악단",
+            "parse_status": "group_or_unresolved",
+            "attendance": "unverified"
+          }
+        ]
       },
       "citation_id": "cite-001"
     }

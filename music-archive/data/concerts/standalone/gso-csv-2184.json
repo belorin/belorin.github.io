@@ -90,7 +90,41 @@
         "page": 59,
         "row": 7,
         "date": "2001-04-27",
-        "source_id": "gso50-정기-186"
+        "source_id": "gso50-정기-186",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "W.A. Mozart, Overture to “The Marriage of Figaro” (Le nozze di Figaro), K.492",
+            "composer_candidate": "W.A. Mozart",
+            "work_candidate": "Overture to “The Marriage of Figaro” (Le nozze di Figaro), K.492"
+          },
+          {
+            "position": 2,
+            "text": "R. Schumann, Piano Concerto in A minor op.54",
+            "composer_candidate": "R. Schumann",
+            "work_candidate": "Piano Concerto in A minor op.54"
+          },
+          {
+            "position": 3,
+            "text": "J. Brahms, Symphony No.2 in D major op.73",
+            "composer_candidate": "J. Brahms",
+            "work_candidate": "Symphony No.2 in D major op.73"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "임원식",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Pf.",
+            "label": "김연교",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       }
     }
   ]

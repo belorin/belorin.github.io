@@ -89,7 +89,41 @@
         "page": 76,
         "row": 6,
         "date": "2016-06-27",
-        "source_id": "gso50-정기-316"
+        "source_id": "gso50-정기-316",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "최성환, 아리랑 환상곡",
+            "composer_candidate": "최성환",
+            "work_candidate": "아리랑 환상곡"
+          },
+          {
+            "position": 2,
+            "text": "S. Rachmaninoff, Piano Concerto No.2 in C minor op.18",
+            "composer_candidate": "S. Rachmaninoff",
+            "work_candidate": "Piano Concerto No.2 in C minor op.18"
+          },
+          {
+            "position": 3,
+            "text": "P.I. Tchaikovsky, Symphony No.4 in F minor op.36",
+            "composer_candidate": "P.I. Tchaikovsky",
+            "work_candidate": "Symphony No.4 in F minor op.36"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "김홍재",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Pf.",
+            "label": "문지영",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       }
     }
   ]

@@ -7,7 +7,7 @@
       "evidence": {
         "documentation_note": {
           "kind": "literal",
-          "value": "『전남광주통합특별시립교향악단 50년사』(2026) PDF 174쪽, 외지 11번 (표 4행) 「나주혁신도시를 위한 빛가람 신년음악회」 2015-01-21 19:30 한국전력 한빛홀\n지휘 김영언 / 참여·협연 표기 Vn. 클라라 주미 강 / 곡목 · J. Strauss II, Overture to Operetta “Die Fledermaus” · F. Mendelssohn, Violin Concerto in E minor op.64 · A. Dvořák, Symphony No.9 in E minor “From the New World,” op.95\n인쇄 목록 전사. 실제 출연·동일인 미확정."
+          "value": "『전남광주통합특별시립교향악단 50년사』(2026) PDF 174쪽, 외지 11번 (표 4행) 「나주혁신도시를 위한 빛가람 신년음악회」 2015-01-21 19:30 한국전력 한빛홀\n지휘 김영언 / 참여·협연 표기 Vn. 클라라 주미 강 / 곡목 · J. Strauss II, Overture to Operetta “Die Fledermaus” · F. Mendelssohn, Violin Concerto in E minor op.64 · A. Dvořák, Symphony No.9 in E minor “From the New World,” op.95\n인쇄 목록 전사. 실제 출연·동일인 미확정.\n『전남광주통합특별시립교향악단 50년사』(2026) PDF 178쪽 (문화일보) 2015. 1. 21. 나주혁신도시를 위한 빛가람 신년음악회 지휘 김영언 바이올린 클라라 주미 강 (한국전력 한빛홀)"
         }
       }
     }
@@ -48,7 +48,50 @@
         "page": 174,
         "row": 4,
         "date": "2015-01-21",
-        "source_id": "gso50-외지-11"
+        "source_id": "gso50-외지-11",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "J. Strauss II, Overture to Operetta “Die Fledermaus”",
+            "composer_candidate": "J. Strauss II",
+            "work_candidate": "Overture to Operetta “Die Fledermaus”"
+          },
+          {
+            "position": 2,
+            "text": "F. Mendelssohn, Violin Concerto in E minor op.64",
+            "composer_candidate": "F. Mendelssohn",
+            "work_candidate": "Violin Concerto in E minor op.64"
+          },
+          {
+            "position": 3,
+            "text": "A. Dvořák, Symphony No.9 in E minor “From the New World,” op.95",
+            "composer_candidate": "A. Dvořák",
+            "work_candidate": "Symphony No.9 in E minor “From the New World,” op.95"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "김영언",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Vn.",
+            "label": "클라라 주미 강",
+            "parse_status": "group_or_unresolved",
+            "attendance": "unverified"
+          }
+        ],
+        "captions": [
+          {
+            "page": 178,
+            "date_raw": "2015. 1. 21.",
+            "title": "나주혁신도시를 위한 빛가람 신년음악회",
+            "printed_source": "문화일보",
+            "caption": "나주혁신도시를 위한 빛가람 신년음악회 지휘 김영언 바이올린 클라라 주미 강 (한국전력 한빛홀)"
+          }
+        ]
       },
       "citation_id": "cite-001"
     }

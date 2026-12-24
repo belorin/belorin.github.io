@@ -81,7 +81,41 @@
         "page": 51,
         "row": 2,
         "date": "1993-03-04",
-        "source_id": "gso50-정기-122"
+        "source_id": "gso50-정기-122",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "D. Shostakovich, Festive Overture, op.96",
+            "composer_candidate": "D. Shostakovich",
+            "work_candidate": "Festive Overture, op.96"
+          },
+          {
+            "position": 2,
+            "text": "S. Rachmaninoff, Piano Concerto No.2 in C minor op.18",
+            "composer_candidate": "S. Rachmaninoff",
+            "work_candidate": "Piano Concerto No.2 in C minor op.18"
+          },
+          {
+            "position": 3,
+            "text": "D. Shostakovich, Symphony No.5 in D minor op.47",
+            "composer_candidate": "D. Shostakovich",
+            "work_candidate": "Symphony No.5 in D minor op.47"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "금노상",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Pf.",
+            "label": "한동일",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       }
     }
   ]

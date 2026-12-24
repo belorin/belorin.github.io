@@ -74,7 +74,41 @@
         "page": 133,
         "row": 3,
         "date": "2011-09-08",
-        "source_id": "gso50-수시-57"
+        "source_id": "gso50-수시-57",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "A. Dvořák, Overture “Carnival,” op.92",
+            "composer_candidate": "A. Dvořák",
+            "work_candidate": "Overture “Carnival,” op.92"
+          },
+          {
+            "position": 2,
+            "text": "W.A. Mozart, Clarinet Concerto in A major K.622",
+            "composer_candidate": "W.A. Mozart",
+            "work_candidate": "Clarinet Concerto in A major K.622"
+          },
+          {
+            "position": 3,
+            "text": "A. Dvořák, Symphony No.8 in G major op.88",
+            "composer_candidate": "A. Dvořák",
+            "work_candidate": "Symphony No.8 in G major op.88"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "지중배",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Cl.",
+            "label": "임상우",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       }
     }
   ]

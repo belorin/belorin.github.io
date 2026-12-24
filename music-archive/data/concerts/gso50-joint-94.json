@@ -50,7 +50,47 @@
         "page": 166,
         "row": 5,
         "date": "2011-10-13",
-        "source_id": "gso50-초청·협업-94"
+        "source_id": "gso50-초청·협업-94",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "나실인, 정율성 망부운 서곡을 주제로 한 환상적 교향곡",
+            "composer_candidate": "나실인",
+            "work_candidate": "정율성 망부운 서곡을 주제로 한 환상적 교향곡"
+          },
+          {
+            "position": 2,
+            "text": "J. Brahms, Doppelkonzert für Violine und Violoncello a-Moll, op.102",
+            "composer_candidate": "J. Brahms",
+            "work_candidate": "Doppelkonzert für Violine und Violoncello a-Moll, op.102"
+          },
+          {
+            "position": 3,
+            "text": "P.I. Tchaikovsky, Symphony No.4 in F minor op.36",
+            "composer_candidate": "P.I. Tchaikovsky",
+            "work_candidate": "Symphony No.4 in F minor op.36"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "Grzegorz Nowak",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Vn.",
+            "label": "양성식",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Vc.",
+            "label": "양성원",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       },
       "citation_id": "cite-001"
     }

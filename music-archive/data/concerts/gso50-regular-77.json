@@ -52,7 +52,21 @@
         "page": 46,
         "row": 5,
         "date": "1986-11-15",
-        "source_id": "gso50-정기-77"
+        "source_id": "gso50-정기-77",
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "이용일",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Pf.",
+            "label": "김정규",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       },
       "citation_id": "cite-001"
     }

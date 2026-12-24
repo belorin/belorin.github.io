@@ -74,7 +74,83 @@
         "page": 39,
         "row": 6,
         "date": "1981-04-17",
-        "source_id": "gso50-정기-22"
+        "source_id": "gso50-정기-22",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "G.P. Telemann, Overture (Suite) in C major TWV 55:C6",
+            "composer_candidate": "G.P. Telemann",
+            "work_candidate": "Overture (Suite) in C major TWV 55:C6"
+          },
+          {
+            "position": 2,
+            "text": "A. Vivaldi, Concerto in A major",
+            "composer_candidate": "A. Vivaldi",
+            "work_candidate": "Concerto in A major"
+          },
+          {
+            "position": 3,
+            "text": "J.S. Bach, Violin Concerto in A minor BWV 1041",
+            "composer_candidate": "J.S. Bach",
+            "work_candidate": "Violin Concerto in A minor BWV 1041"
+          },
+          {
+            "position": 4,
+            "text": "C. Gluck, Sinfonia in G major",
+            "composer_candidate": "C. Gluck",
+            "work_candidate": "Sinfonia in G major"
+          },
+          {
+            "position": 5,
+            "text": "J.S. Bach, Brandenburg Concerto No.3 in G major BWV 1048",
+            "composer_candidate": "J.S. Bach",
+            "work_candidate": "Brandenburg Concerto No.3 in G major BWV 1048"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "Hanni Henning",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Sop.",
+            "label": "이경숙",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Sop.",
+            "label": "김영숙",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Bar.",
+            "label": "이무웅",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Vn.",
+            "label": "송경숙",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Cem.",
+            "label": "류순자",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Cem.",
+            "label": "정숙희",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       },
       "citation_id": "cite-001"
     }

@@ -68,7 +68,29 @@
         "page": 85,
         "row": 6,
         "date": "2025-05-30",
-        "source_id": "gso50-정기-400"
+        "source_id": "gso50-정기-400",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "A. Pärt, Fratres",
+            "composer_candidate": "A. Pärt",
+            "work_candidate": "Fratres"
+          },
+          {
+            "position": 2,
+            "text": "A. Bruckner, Symphony No.9 in D minor WAB 109",
+            "composer_candidate": "A. Bruckner",
+            "work_candidate": "Symphony No.9 in D minor WAB 109"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "이병욱",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          }
+        ]
       }
     }
   ]

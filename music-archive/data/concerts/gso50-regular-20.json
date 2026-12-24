@@ -51,7 +51,41 @@
         "page": 39,
         "row": 4,
         "date": "1980-11-29",
-        "source_id": "gso50-정기-20"
+        "source_id": "gso50-정기-20",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "L.v. Beethoven, Overture “Egmont”, op.84",
+            "composer_candidate": "L.v. Beethoven",
+            "work_candidate": "Overture “Egmont”, op.84"
+          },
+          {
+            "position": 2,
+            "text": "C.M. Weber, Bassoon Concerto in F major op.75, J.127",
+            "composer_candidate": "C.M. Weber",
+            "work_candidate": "Bassoon Concerto in F major op.75, J.127"
+          },
+          {
+            "position": 3,
+            "text": "W.A. Mozart, Symphony No.41 in C major K.551 “Jupiter”",
+            "composer_candidate": "W.A. Mozart",
+            "work_candidate": "Symphony No.41 in C major K.551 “Jupiter”"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "이용일",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Bn.",
+            "label": "임석인",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       },
       "citation_id": "cite-001"
     }

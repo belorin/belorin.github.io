@@ -76,7 +76,59 @@
         "page": 111,
         "row": 5,
         "date": "2020-10-22",
-        "source_id": "gso50-기획-148"
+        "source_id": "gso50-기획-148",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "P.I. Tchaikovsky, “Valse des fleurs” (Waltz of the Flowers) from Ballet “The Nutcracker,” op.71",
+            "composer_candidate": "P.I. Tchaikovsky",
+            "work_candidate": "“Valse des fleurs” (Waltz of the Flowers) from Ballet “The Nutcracker,” op.71"
+          },
+          {
+            "position": 2,
+            "text": "J. Sibelius, “Valse triste,” op.44, No.1",
+            "composer_candidate": "J. Sibelius",
+            "work_candidate": "“Valse triste,” op.44, No.1"
+          },
+          {
+            "position": 3,
+            "text": "T. A. Vitali, Chaconne in G minor",
+            "composer_candidate": "T. A. Vitali",
+            "work_candidate": "Chaconne in G minor"
+          },
+          {
+            "position": 4,
+            "text": "P. de Sarasate, Zigeunerweisen (Gypsy Airs), op.20",
+            "composer_candidate": "P. de Sarasate",
+            "work_candidate": "Zigeunerweisen (Gypsy Airs), op.20"
+          },
+          {
+            "position": 5,
+            "text": "M. Ravel, “La valse,” poème chorégraphique",
+            "composer_candidate": "M. Ravel",
+            "work_candidate": "“La valse,” poème chorégraphique"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "김영언",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "해설.",
+            "label": "이지영",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Vn.",
+            "label": "김덕우",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       }
     }
   ]

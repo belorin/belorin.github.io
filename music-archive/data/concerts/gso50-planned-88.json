@@ -51,7 +51,59 @@
         "page": 102,
         "row": 1,
         "date": "2007-09-04",
-        "source_id": "gso50-기획-88"
+        "source_id": "gso50-기획-88",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "W.A. Mozart, Divertimento in D major K.136",
+            "composer_candidate": "W.A. Mozart",
+            "work_candidate": "Divertimento in D major K.136"
+          },
+          {
+            "position": 2,
+            "text": "G.B. Pergolesi, “Se tu m’ami, se sospiri”",
+            "composer_candidate": "G.B. Pergolesi",
+            "work_candidate": "“Se tu m’ami, se sospiri”"
+          },
+          {
+            "position": 3,
+            "text": "P.A. Genin, Fantaisie sur le Carnaval de Venise, op.14",
+            "composer_candidate": "P.A. Genin",
+            "work_candidate": "Fantaisie sur le Carnaval de Venise, op.14"
+          },
+          {
+            "position": 4,
+            "text": "L. Denza, Funiculì, Funiculà (Neapolitan Song)",
+            "composer_candidate": "L. Denza",
+            "work_candidate": "Funiculì, Funiculà (Neapolitan Song)"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "임흥규",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Sop.",
+            "label": "김진희",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "M.Sop.",
+            "label": "전진",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Fl.",
+            "label": "이현경",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       },
       "citation_id": "cite-001"
     }

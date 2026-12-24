@@ -75,7 +75,47 @@
         "page": 106,
         "row": 3,
         "date": "2014-11-28",
-        "source_id": "gso50-기획-112"
+        "source_id": "gso50-기획-112",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "C. Gounod, Ballet Music from Opera “Faust”",
+            "composer_candidate": "C. Gounod",
+            "work_candidate": "Ballet Music from Opera “Faust”"
+          },
+          {
+            "position": 2,
+            "text": "A. Vivaldi, Recorder Concerto in C minor RV 441",
+            "composer_candidate": "A. Vivaldi",
+            "work_candidate": "Recorder Concerto in C minor RV 441"
+          },
+          {
+            "position": 3,
+            "text": "A. Vivaldi, Flute Concerto in D major “Il Gardellino,” RV 428",
+            "composer_candidate": "A. Vivaldi",
+            "work_candidate": "Flute Concerto in D major “Il Gardellino,” RV 428"
+          },
+          {
+            "position": 4,
+            "text": "M. Mussorgsky, “Pictures at an Exhibition” (Arr. Mikhail Tushmalov)",
+            "composer_candidate": "M. Mussorgsky",
+            "work_candidate": "“Pictures at an Exhibition” (Arr. Mikhail Tushmalov)"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "백진현",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Rec.",
+            "label": "권민석",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       }
     }
   ]

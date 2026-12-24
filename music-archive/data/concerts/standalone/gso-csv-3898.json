@@ -76,7 +76,53 @@
         "page": 129,
         "row": 3,
         "date": "2006-05-17",
-        "source_id": "gso50-수시-45"
+        "source_id": "gso50-수시-45",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "J. Strauss I, Radetzky March, op.228",
+            "composer_candidate": "J. Strauss I",
+            "work_candidate": "Radetzky March, op.228"
+          },
+          {
+            "position": 2,
+            "text": "조두남, 산촌",
+            "composer_candidate": "조두남",
+            "work_candidate": "산촌"
+          },
+          {
+            "position": 3,
+            "text": "Y. Frenkel, Zhuravli (Cranes)",
+            "composer_candidate": "Y. Frenkel",
+            "work_candidate": "Zhuravli (Cranes)"
+          },
+          {
+            "position": 4,
+            "text": "J. Brahms, Hungarian Dance No.5",
+            "composer_candidate": "J. Brahms",
+            "work_candidate": "Hungarian Dance No.5"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "임흥규",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Sop.",
+            "label": "박순영",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Bar.",
+            "label": "염종호",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       }
     }
   ]

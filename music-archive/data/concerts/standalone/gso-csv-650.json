@@ -92,7 +92,53 @@
         "page": 53,
         "row": 1,
         "date": "1995-06-23",
-        "source_id": "gso50-정기-141"
+        "source_id": "gso50-정기-141",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "L.v. Beethoven, Triple Concerto in C major op.56",
+            "composer_candidate": "L.v. Beethoven",
+            "work_candidate": "Triple Concerto in C major op.56"
+          },
+          {
+            "position": 2,
+            "text": "L.v. Beethoven, Overture Coriolan, op.62",
+            "composer_candidate": "L.v. Beethoven",
+            "work_candidate": "Overture Coriolan, op.62"
+          },
+          {
+            "position": 3,
+            "text": "F. Schubert, Symphony No.8 in B minor D.759, “Unfinished”",
+            "composer_candidate": "F. Schubert",
+            "work_candidate": "Symphony No.8 in B minor D.759, “Unfinished”"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "Nikolay Dyadyura",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Vn.",
+            "label": "이창훈",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Vc.",
+            "label": "박문경",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Pf.",
+            "label": "김태현",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       }
     }
   ]

@@ -90,7 +90,47 @@
         "page": 61,
         "row": 8,
         "date": "2003-04-11",
-        "source_id": "gso50-정기-203"
+        "source_id": "gso50-정기-203",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "임평룡, 얼",
+            "composer_candidate": "임평룡",
+            "work_candidate": "얼"
+          },
+          {
+            "position": 2,
+            "text": "A. Salieri, Concerto for Flute and Oboe in C major",
+            "composer_candidate": "A. Salieri",
+            "work_candidate": "Concerto for Flute and Oboe in C major"
+          },
+          {
+            "position": 3,
+            "text": "A. Dvořák, Symphony No.8 in G major op.88",
+            "composer_candidate": "A. Dvořák",
+            "work_candidate": "Symphony No.8 in G major op.88"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "임흥규",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Fl.",
+            "label": "이현경",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Ob.",
+            "label": "송지흥",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       }
     }
   ]

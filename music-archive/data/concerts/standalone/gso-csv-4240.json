@@ -77,7 +77,77 @@
         "page": 101,
         "row": 3,
         "date": "2007-05-01",
-        "source_id": "gso50-기획-85"
+        "source_id": "gso50-기획-85",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "윤이상, 광주여! 영원하라",
+            "composer_candidate": "윤이상",
+            "work_candidate": "광주여! 영원하라"
+          },
+          {
+            "position": 2,
+            "text": "김종률, 님을 위한 행진곡",
+            "composer_candidate": "김종률",
+            "work_candidate": "님을 위한 행진곡"
+          },
+          {
+            "position": 3,
+            "text": "김민기, 아침이슬",
+            "composer_candidate": "김민기",
+            "work_candidate": "아침이슬"
+          },
+          {
+            "position": 4,
+            "text": "안치환, 솔아 솔아 푸른솔아",
+            "composer_candidate": "안치환",
+            "work_candidate": "솔아 솔아 푸른솔아"
+          },
+          {
+            "position": 5,
+            "text": "박문옥, 직녀에게",
+            "composer_candidate": "박문옥",
+            "work_candidate": "직녀에게"
+          },
+          {
+            "position": 6,
+            "text": "문대현, 광야에게",
+            "composer_candidate": "문대현",
+            "work_candidate": "광야에게"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "임흥규",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "연주.",
+            "label": "광주시립교향악단",
+            "parse_status": "group_or_unresolved",
+            "attendance": "unverified"
+          },
+          {
+            "role": "가수.",
+            "label": "김원중",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Ob.",
+            "label": "김영주",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Ob.",
+            "label": "송용주",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       }
     }
   ]

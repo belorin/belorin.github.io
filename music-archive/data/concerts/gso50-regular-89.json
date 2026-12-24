@@ -57,7 +57,41 @@
         "page": 47,
         "row": 7,
         "date": "1988-03-24",
-        "source_id": "gso50-정기-89"
+        "source_id": "gso50-정기-89",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "J. Brahms, Variations on a Theme by Joseph Haydn in B♭ major op.56a",
+            "composer_candidate": "J. Brahms",
+            "work_candidate": "Variations on a Theme by Joseph Haydn in B♭ major op.56a"
+          },
+          {
+            "position": 2,
+            "text": "W.A. Mozart, Piano Concerto No. 24 in C minor K.491",
+            "composer_candidate": "W.A. Mozart",
+            "work_candidate": "Piano Concerto No. 24 in C minor K.491"
+          },
+          {
+            "position": 3,
+            "text": "F. Schubert, Symphony No.8 in B minor D.759 “Unfinished”",
+            "composer_candidate": "F. Schubert",
+            "work_candidate": "Symphony No.8 in B minor D.759 “Unfinished”"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "Hanni Henning",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Pf.",
+            "label": "이혜경",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       },
       "citation_id": "cite-001"
     }

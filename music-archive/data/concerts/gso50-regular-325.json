@@ -56,7 +56,35 @@
         "page": 77,
         "row": 3,
         "date": "2017-05-18",
-        "source_id": "gso50-정기-325"
+        "source_id": "gso50-정기-325",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "J. Sibelius, Finlandia, op.26 W.A. Mozart, Clarinet Concerto in A major K.622",
+            "composer_candidate": "J. Sibelius",
+            "work_candidate": "Finlandia, op.26 W.A. Mozart, Clarinet Concerto in A major K.622"
+          },
+          {
+            "position": 2,
+            "text": "D. Shostakovich, Symphony No.5 in D minor op.47",
+            "composer_candidate": "D. Shostakovich",
+            "work_candidate": "Symphony No.5 in D minor op.47"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "김홍재",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Cl.",
+            "label": "조성호",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       },
       "citation_id": "cite-001"
     }

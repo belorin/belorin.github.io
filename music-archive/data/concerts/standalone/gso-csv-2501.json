@@ -95,7 +95,47 @@
         "page": 60,
         "row": 7,
         "date": "2002-04-19",
-        "source_id": "gso50-정기-194"
+        "source_id": "gso50-정기-194",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "J. Brahms, Tragic Overture (Tragische Ouvertüre), op.81",
+            "composer_candidate": "J. Brahms",
+            "work_candidate": "Tragic Overture (Tragische Ouvertüre), op.81"
+          },
+          {
+            "position": 2,
+            "text": "M. Bruch, Concerto for Clarinet, Viola, and Orchestra in E minor op.88",
+            "composer_candidate": "M. Bruch",
+            "work_candidate": "Concerto for Clarinet, Viola, and Orchestra in E minor op.88"
+          },
+          {
+            "position": 3,
+            "text": "L.v. Beethoven, Symphony No.2 in D major op.36",
+            "composer_candidate": "L.v. Beethoven",
+            "work_candidate": "Symphony No.2 in D major op.36"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "장윤성",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Cl.",
+            "label": "박인수",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Va.",
+            "label": "신정문",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       }
     }
   ]

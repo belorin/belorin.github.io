@@ -86,7 +86,47 @@
         "page": 51,
         "row": 8,
         "date": "1993-11-18",
-        "source_id": "gso50-정기-128"
+        "source_id": "gso50-정기-128",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "G. Mahler, Symphony No.4 in G major",
+            "composer_candidate": "G. Mahler",
+            "work_candidate": "Symphony No.4 in G major"
+          },
+          {
+            "position": 2,
+            "text": "G. Rossini, Overture to L’Italiana in Algeri (The Italian Girl in Algiers)",
+            "composer_candidate": "G. Rossini",
+            "work_candidate": "Overture to L’Italiana in Algeri (The Italian Girl in Algiers)"
+          },
+          {
+            "position": 3,
+            "text": "M. Bruch, Violin Concerto No.1 in G minor op.26",
+            "composer_candidate": "M. Bruch",
+            "work_candidate": "Violin Concerto No.1 in G minor op.26"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "임평룡",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Vn.",
+            "label": "윤수영",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Sop.",
+            "label": "박선영",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       }
     }
   ]

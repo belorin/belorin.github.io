@@ -76,7 +76,41 @@
         "page": 52,
         "row": 4,
         "date": "1994-07-08",
-        "source_id": "gso50-정기-134"
+        "source_id": "gso50-정기-134",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "N. Rimsky-Korsakov, Symphonic Suite “Scheherazade”, op.35",
+            "composer_candidate": "N. Rimsky-Korsakov",
+            "work_candidate": "Symphonic Suite “Scheherazade”, op.35"
+          },
+          {
+            "position": 2,
+            "text": "G. Rossini, Overture to L’Italiana in Algeri (The Italian Girl in Algiers)",
+            "composer_candidate": "G. Rossini",
+            "work_candidate": "Overture to L’Italiana in Algeri (The Italian Girl in Algiers)"
+          },
+          {
+            "position": 3,
+            "text": "Kalliwoda, Oboe Concertino in F major op.110",
+            "composer_candidate": "Kalliwoda",
+            "work_candidate": "Oboe Concertino in F major op.110"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "김종덕",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Ob.",
+            "label": "Pierre Feit",
+            "parse_status": "group_or_unresolved",
+            "attendance": "unverified"
+          }
+        ]
       }
     }
   ]

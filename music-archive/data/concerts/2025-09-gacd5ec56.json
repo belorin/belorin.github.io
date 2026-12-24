@@ -75,7 +75,35 @@
         "page": 85,
         "row": 9,
         "date": "2025-09-12",
-        "source_id": "gso50-정기-403"
+        "source_id": "gso50-정기-403",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "M. Bruch, Scottish Fantasy op.46",
+            "composer_candidate": "M. Bruch",
+            "work_candidate": "Scottish Fantasy op.46"
+          },
+          {
+            "position": 2,
+            "text": "J. Sibelius, Symphony No.1 in E minor op.39",
+            "composer_candidate": "J. Sibelius",
+            "work_candidate": "Symphony No.1 in E minor op.39"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "이병욱",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Vn.",
+            "label": "윤소영",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       }
     }
   ]

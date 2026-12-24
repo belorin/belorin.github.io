@@ -64,7 +64,59 @@
         "page": 42,
         "row": 6,
         "date": "1984-03-13",
-        "source_id": "gso50-정기-47"
+        "source_id": "gso50-정기-47",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "F. Mendelssohn, Overture “Fingal’s Cave” (The Hebrides), op.26",
+            "composer_candidate": "F. Mendelssohn",
+            "work_candidate": "Overture “Fingal’s Cave” (The Hebrides), op.26"
+          },
+          {
+            "position": 2,
+            "text": "W.A. Mozart, Flute Concerto No.1 in G major K.313",
+            "composer_candidate": "W.A. Mozart",
+            "work_candidate": "Flute Concerto No.1 in G major K.313"
+          },
+          {
+            "position": 3,
+            "text": "C.M. Weber, Ännchen’s Aria from the Opera Der Freischütz",
+            "composer_candidate": "C.M. Weber",
+            "work_candidate": "Ännchen’s Aria from the Opera Der Freischütz"
+          },
+          {
+            "position": 4,
+            "text": "김동진, 가고파",
+            "composer_candidate": "김동진",
+            "work_candidate": "가고파"
+          },
+          {
+            "position": 5,
+            "text": "J. Brahms, Symphony No.4 in E minor op.98",
+            "composer_candidate": "J. Brahms",
+            "work_candidate": "Symphony No.4 in E minor op.98"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "이용일",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Fl.",
+            "label": "강영희",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Sop.",
+            "label": "최민옥",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       },
       "citation_id": "cite-001"
     }

@@ -47,7 +47,29 @@
         "page": 42,
         "row": 2,
         "date": "1983-10-10",
-        "source_id": "gso50-정기-43"
+        "source_id": "gso50-정기-43",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "L.v. Beethoven, Triple Concerto in C major op.56",
+            "composer_candidate": "L.v. Beethoven",
+            "work_candidate": "Triple Concerto in C major op.56"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "이용일",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": null,
+            "label": "박민종 전봉초 정진우",
+            "parse_status": "group_or_unresolved",
+            "attendance": "unverified"
+          }
+        ]
       },
       "citation_id": "cite-001"
     }

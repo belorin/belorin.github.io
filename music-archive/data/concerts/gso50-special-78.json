@@ -53,7 +53,59 @@
         "page": 136,
         "row": 6,
         "date": "2018-06-08",
-        "source_id": "gso50-수시-78"
+        "source_id": "gso50-수시-78",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "E. Satie, Gymnopédies No.1 and No.3 (Arr. C. Debussy)",
+            "composer_candidate": "E. Satie",
+            "work_candidate": "Gymnopédies No.1 and No.3 (Arr. C. Debussy)"
+          },
+          {
+            "position": 2,
+            "text": "R. Schumann, “Träumerei” (Dreaming) from “Kinderszenen” (Scenes from Childhood), op.15, No.7",
+            "composer_candidate": "R. Schumann",
+            "work_candidate": "“Träumerei” (Dreaming) from “Kinderszenen” (Scenes from Childhood), op.15, No.7"
+          },
+          {
+            "position": 3,
+            "text": "E. Grieg, “Åses død” (Aase’s Death) from “Peer Gynt” Suite No.1, op.46, No.2",
+            "composer_candidate": "E. Grieg",
+            "work_candidate": "“Åses død” (Aase’s Death) from “Peer Gynt” Suite No.1, op.46, No.2"
+          },
+          {
+            "position": 4,
+            "text": "S. Barber, Adagio for Strings, op.11",
+            "composer_candidate": "S. Barber",
+            "work_candidate": "Adagio for Strings, op.11"
+          },
+          {
+            "position": 5,
+            "text": "P. Mascagni, Intermezzo from Opera “Cavalleria rusticana”",
+            "composer_candidate": "P. Mascagni",
+            "work_candidate": "Intermezzo from Opera “Cavalleria rusticana”"
+          },
+          {
+            "position": 6,
+            "text": "S. Rachmaninoff, Symphony No.2 in E minor op.27, III. Adagio",
+            "composer_candidate": "S. Rachmaninoff",
+            "work_candidate": "Symphony No.2 in E minor op.27, III. Adagio"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "김영언",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "성우.",
+            "label": "권인지",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       },
       "citation_id": "cite-001"
     }

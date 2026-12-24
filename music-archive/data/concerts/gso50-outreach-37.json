@@ -48,7 +48,46 @@
         "page": 141,
         "row": 8,
         "date": "2005-12-08",
-        "source_id": "gso50-찾예-37"
+        "source_id": "gso50-찾예-37",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "W.A. Mozart Serenade No. 13 in G major K. 525 “Eine kleine Nachtmusik”"
+          },
+          {
+            "position": 2,
+            "text": "F. Beyer The Entertainer (Arrangement, based on the work by S. Joplin)",
+            "composer_candidate": "F. Beyer The Entertainer (Arrangement",
+            "work_candidate": "based on the work by S. Joplin)"
+          },
+          {
+            "position": 3,
+            "text": "최영섭, 그리운 금강산 외 12곡",
+            "composer_candidate": "최영섭",
+            "work_candidate": "그리운 금강산 외 12곡",
+            "additional_works_unspecified": true
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "임흥규",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Ten.",
+            "label": "임낙진",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Sop.",
+            "label": "국경희",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       },
       "citation_id": "cite-001"
     }

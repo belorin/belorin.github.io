@@ -82,7 +82,41 @@
         "page": 58,
         "row": 6,
         "date": "1999-12-10",
-        "source_id": "gso50-정기-176"
+        "source_id": "gso50-정기-176",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "A. Dvořák, Concert Overture “Carnival” op.92",
+            "composer_candidate": "A. Dvořák",
+            "work_candidate": "Concert Overture “Carnival” op.92"
+          },
+          {
+            "position": 2,
+            "text": "C. Saint-Saëns, Cello Concerto No.1 in A minor op.33",
+            "composer_candidate": "C. Saint-Saëns",
+            "work_candidate": "Cello Concerto No.1 in A minor op.33"
+          },
+          {
+            "position": 3,
+            "text": "W.A. Mozart, Symphony No.41 in C major K.551, “Jupiter”",
+            "composer_candidate": "W.A. Mozart",
+            "work_candidate": "Symphony No.41 in C major K.551, “Jupiter”"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "김용윤",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Vc.",
+            "label": "임경원",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       }
     }
   ]

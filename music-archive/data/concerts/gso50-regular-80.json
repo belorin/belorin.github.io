@@ -57,7 +57,41 @@
         "page": 46,
         "row": 8,
         "date": "1987-03-26",
-        "source_id": "gso50-정기-80"
+        "source_id": "gso50-정기-80",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "J. Brahms, Symphony No.3 in F major op.90",
+            "composer_candidate": "J. Brahms",
+            "work_candidate": "Symphony No.3 in F major op.90"
+          },
+          {
+            "position": 2,
+            "text": "W.A. Mozart, Overture to the Opera “Le Nozze di Figaro”, K.492",
+            "composer_candidate": "W.A. Mozart",
+            "work_candidate": "Overture to the Opera “Le Nozze di Figaro”, K.492"
+          },
+          {
+            "position": 3,
+            "text": "E.A. MacDowell, Piano Concerto No.2 in D minor op.23",
+            "composer_candidate": "E.A. MacDowell",
+            "work_candidate": "Piano Concerto No.2 in D minor op.23"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "이용일",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Pf.",
+            "label": "김형배",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       },
       "citation_id": "cite-001"
     }

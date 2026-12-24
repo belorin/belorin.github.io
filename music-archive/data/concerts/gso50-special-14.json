@@ -51,7 +51,47 @@
         "page": 122,
         "row": 2,
         "date": "1988-09-01",
-        "source_id": "gso50-수시-14"
+        "source_id": "gso50-수시-14",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "A. Dvořák, Symphony No.9 in e minor op.95 “From the New World”",
+            "composer_candidate": "A. Dvořák",
+            "work_candidate": "Symphony No.9 in e minor op.95 “From the New World”"
+          },
+          {
+            "position": 2,
+            "text": "G.F. Handel, Water Music, HWV 348–350",
+            "composer_candidate": "G.F. Handel",
+            "work_candidate": "Water Music, HWV 348–350"
+          },
+          {
+            "position": 3,
+            "text": "E. Elgar, Pomp and Circumstance Marches, op.39",
+            "composer_candidate": "E. Elgar",
+            "work_candidate": "Pomp and Circumstance Marches, op.39"
+          },
+          {
+            "position": 4,
+            "text": "길옥윤, 아! 무등",
+            "composer_candidate": "길옥윤",
+            "work_candidate": "아! 무등"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "Hanni Henning",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "합창.",
+            "label": "광주시립합창단",
+            "parse_status": "group_or_unresolved",
+            "attendance": "unverified"
+          }
+        ]
       },
       "citation_id": "cite-001"
     }

@@ -50,7 +50,41 @@
         "page": 134,
         "row": 5,
         "date": "2015-01-16",
-        "source_id": "gso50-수시-64"
+        "source_id": "gso50-수시-64",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "J. Strauss II, Overture to Operetta “Die Fledermaus”",
+            "composer_candidate": "J. Strauss II",
+            "work_candidate": "Overture to Operetta “Die Fledermaus”"
+          },
+          {
+            "position": 2,
+            "text": "E. Elgar, Cello Concerto in E minor op.85",
+            "composer_candidate": "E. Elgar",
+            "work_candidate": "Cello Concerto in E minor op.85"
+          },
+          {
+            "position": 3,
+            "text": "A. Dvořák, Symphony No.9 in E minor “From the New World,” op.95",
+            "composer_candidate": "A. Dvořák",
+            "work_candidate": "Symphony No.9 in E minor “From the New World,” op.95"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "김영언",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Vc.",
+            "label": "장우리",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       },
       "citation_id": "cite-001"
     }

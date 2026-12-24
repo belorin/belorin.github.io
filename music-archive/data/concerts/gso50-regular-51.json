@@ -64,7 +64,59 @@
         "page": 43,
         "row": 2,
         "date": "1984-07-12",
-        "source_id": "gso50-정기-51"
+        "source_id": "gso50-정기-51",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "L.v. Beethoven, Symphony No.1 in C major op.21",
+            "composer_candidate": "L.v. Beethoven",
+            "work_candidate": "Symphony No.1 in C major op.21"
+          },
+          {
+            "position": 2,
+            "text": "E. Grieg, Suite “From Holberg’s Time,” op.40",
+            "composer_candidate": "E. Grieg",
+            "work_candidate": "Suite “From Holberg’s Time,” op.40"
+          },
+          {
+            "position": 3,
+            "text": "C.M. Weber, Piano Concerto in F minor op.79",
+            "composer_candidate": "C.M. Weber",
+            "work_candidate": "Piano Concerto in F minor op.79"
+          },
+          {
+            "position": 4,
+            "text": "W.A. Mozart, “Deh vieni, non tardar” from the Opera Le Nozze di Figaro, K.492",
+            "composer_candidate": "W.A. Mozart",
+            "work_candidate": "“Deh vieni, non tardar” from the Opera Le Nozze di Figaro, K.492"
+          },
+          {
+            "position": 5,
+            "text": "O. Nicolai, “Die Lustigen Weiber” from the Opera Die lustigen Weiber von Windsor",
+            "composer_candidate": "O. Nicolai",
+            "work_candidate": "“Die Lustigen Weiber” from the Opera Die lustigen Weiber von Windsor"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "금난새",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Pf.",
+            "label": "임정인",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Sop.",
+            "label": "서영정",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       },
       "citation_id": "cite-001"
     }

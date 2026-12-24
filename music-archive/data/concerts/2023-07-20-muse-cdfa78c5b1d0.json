@@ -81,7 +81,47 @@
         "page": 83,
         "row": 3,
         "date": "2023-07-20",
-        "source_id": "gso50-정기-376"
+        "source_id": "gso50-정기-376",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "R. V. Williams, “The Lark Ascending”",
+            "composer_candidate": "R. V. Williams",
+            "work_candidate": "“The Lark Ascending”"
+          },
+          {
+            "position": 2,
+            "text": "M. Ravel, “Ma Mère l’Oye” (“Mother Goose”)",
+            "composer_candidate": "M. Ravel",
+            "work_candidate": "“Ma Mère l’Oye” (“Mother Goose”)"
+          },
+          {
+            "position": 3,
+            "text": "R. Strauss, “Don Quixote,” Fantastic Variations on a Theme of Knightly Character, op.35",
+            "composer_candidate": "R. Strauss",
+            "work_candidate": "“Don Quixote,” Fantastic Variations on a Theme of Knightly Character, op.35"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "최수열",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Vn.",
+            "label": "이혜정",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Vc.",
+            "label": "심준호",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       }
     }
   ]

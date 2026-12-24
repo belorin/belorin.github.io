@@ -51,7 +51,65 @@
         "page": 89,
         "row": 5,
         "date": "1988-10-06",
-        "source_id": "gso50-기획-18"
+        "source_id": "gso50-기획-18",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "J.S. Bach, Orchestral Suite No.3 in D major BWV 1068",
+            "composer_candidate": "J.S. Bach",
+            "work_candidate": "Orchestral Suite No.3 in D major BWV 1068"
+          },
+          {
+            "position": 2,
+            "text": "A. Vivaldi, Violin Concerto in E major op.8, No.1, RV 269, “Spring” (movements I. Allegro and II. Largo)",
+            "composer_candidate": "A. Vivaldi",
+            "work_candidate": "Violin Concerto in E major op.8, No.1, RV 269, “Spring” (movements I. Allegro and II. Largo)"
+          },
+          {
+            "position": 3,
+            "text": "J.S. Bach, Secular Cantata Non sa che sia dolore (He knows not what sorrow is), BWV 209",
+            "composer_candidate": "J.S. Bach",
+            "work_candidate": "Secular Cantata Non sa che sia dolore (He knows not what sorrow is), BWV 209"
+          },
+          {
+            "position": 4,
+            "text": "G.F. Handel, Music for the Royal Fireworks, HWV 351",
+            "composer_candidate": "G.F. Handel",
+            "work_candidate": "Music for the Royal Fireworks, HWV 351"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "Hanni Henning",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Vn.",
+            "label": "이창훈",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Sop.",
+            "label": "정애련",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Fl.",
+            "label": "김연주",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Cem.",
+            "label": "유병금",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       },
       "citation_id": "cite-001"
     }

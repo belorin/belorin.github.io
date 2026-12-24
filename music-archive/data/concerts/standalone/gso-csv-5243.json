@@ -82,7 +82,41 @@
         "page": 69,
         "row": 3,
         "date": "2010-12-10",
-        "source_id": "gso50-정기-261"
+        "source_id": "gso50-정기-261",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "M. Glinka, Overture to Opera “Ruslan i Lyudmila” (“Ruslan and Ludmila”)",
+            "composer_candidate": "M. Glinka",
+            "work_candidate": "Overture to Opera “Ruslan i Lyudmila” (“Ruslan and Ludmila”)"
+          },
+          {
+            "position": 2,
+            "text": "W.A. Mozart, Flute Concerto No.1 in G major K.313",
+            "composer_candidate": "W.A. Mozart",
+            "work_candidate": "Flute Concerto No.1 in G major K.313"
+          },
+          {
+            "position": 3,
+            "text": "A. Dvořák, Symphony No.8 in G major op.88",
+            "composer_candidate": "A. Dvořák",
+            "work_candidate": "Symphony No.8 in G major op.88"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "서현석",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Fl.",
+            "label": "윤혜리",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       }
     }
   ]

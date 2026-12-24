@@ -47,7 +47,31 @@
         "page": 150,
         "row": 5,
         "date": "2012-05-21",
-        "source_id": "gso50-찾예-97"
+        "source_id": "gso50-찾예-97",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "시민의날 노래"
+          },
+          {
+            "position": 2,
+            "text": "의식곡"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "임흥규",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": null,
+            "label": "임흥규 외 21명·",
+            "parse_status": "group_or_unresolved",
+            "attendance": "unverified"
+          }
+        ]
       },
       "citation_id": "cite-001"
     }

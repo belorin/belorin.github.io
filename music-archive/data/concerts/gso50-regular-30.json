@@ -63,7 +63,53 @@
         "page": 40,
         "row": 6,
         "date": "1981-12-19",
-        "source_id": "gso50-정기-30"
+        "source_id": "gso50-정기-30",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "G. Rossini, Overture to “The Barber of Seville”",
+            "composer_candidate": "G. Rossini",
+            "work_candidate": "Overture to “The Barber of Seville”"
+          },
+          {
+            "position": 2,
+            "text": "L.v. Beethoven, Piano Concerto No.5 in E♭ major op.73 “Emperor”",
+            "composer_candidate": "L.v. Beethoven",
+            "work_candidate": "Piano Concerto No.5 in E♭ major op.73 “Emperor”"
+          },
+          {
+            "position": 3,
+            "text": "장일남, 기다리는 마음",
+            "composer_candidate": "장일남",
+            "work_candidate": "기다리는 마음"
+          },
+          {
+            "position": 4,
+            "text": "F. Schubert, Symphony No.8 in B minor D.759 “Unfinished”",
+            "composer_candidate": "F. Schubert",
+            "work_candidate": "Symphony No.8 in B minor D.759 “Unfinished”"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "이용일",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Pf.",
+            "label": "서영화",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Bar.",
+            "label": "김백준",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       },
       "citation_id": "cite-001"
     }

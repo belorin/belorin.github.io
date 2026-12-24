@@ -78,7 +78,83 @@
         "page": 93,
         "row": 4,
         "date": "1998-04-17",
-        "source_id": "gso50-기획-45"
+        "source_id": "gso50-기획-45",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "W.A. Mozart, Flute Concerto No.2 in D major K.314",
+            "composer_candidate": "W.A. Mozart",
+            "work_candidate": "Flute Concerto No.2 in D major K.314"
+          },
+          {
+            "position": 2,
+            "text": "H. Wieniawski, Violin Concerto No.2 in D minor op.22",
+            "composer_candidate": "H. Wieniawski",
+            "work_candidate": "Violin Concerto No.2 in D minor op.22"
+          },
+          {
+            "position": 3,
+            "text": "F. Chopin, Piano Concerto No.1 in E minor op.11",
+            "composer_candidate": "F. Chopin",
+            "work_candidate": "Piano Concerto No.1 in E minor op.11"
+          },
+          {
+            "position": 4,
+            "text": "C.M. Weber, Andante e Rondo Ungarese in C minor op.35",
+            "composer_candidate": "C.M. Weber",
+            "work_candidate": "Andante e Rondo Ungarese in C minor op.35"
+          },
+          {
+            "position": 5,
+            "text": "F. Mendelssohn, Violin Concerto in E minor op.64",
+            "composer_candidate": "F. Mendelssohn",
+            "work_candidate": "Violin Concerto in E minor op.64"
+          },
+          {
+            "position": 6,
+            "text": "G. Rossini, Overture to “Il barbiere di Siviglia”",
+            "composer_candidate": "G. Rossini",
+            "work_candidate": "Overture to “Il barbiere di Siviglia”"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "임흥규",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Fl.",
+            "label": "차민경",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Vn.",
+            "label": "박율하",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Pf.",
+            "label": "박지인",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Bn.",
+            "label": "문지환",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Vn.",
+            "label": "장예지",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       }
     }
   ]

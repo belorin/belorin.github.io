@@ -50,7 +50,47 @@
         "page": 120,
         "row": 4,
         "date": "1984-09-30",
-        "source_id": "gso50-수시-4"
+        "source_id": "gso50-수시-4",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "R. Schumann, Piano Suite Carnaval, op.9",
+            "composer_candidate": "R. Schumann",
+            "work_candidate": "Piano Suite Carnaval, op.9"
+          },
+          {
+            "position": 2,
+            "text": "A. Dvořák, Biblical Songs, op.99",
+            "composer_candidate": "A. Dvořák",
+            "work_candidate": "Biblical Songs, op.99"
+          },
+          {
+            "position": 3,
+            "text": "J. Brahms, Lieder (Songs), op.52",
+            "composer_candidate": "J. Brahms",
+            "work_candidate": "Lieder (Songs), op.52"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "Bar.",
+            "label": "Franz Muller Heuser",
+            "parse_status": "group_or_unresolved",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Pf.",
+            "label": "Gunter Ludwig",
+            "parse_status": "group_or_unresolved",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Sop.",
+            "label": "최미순",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       },
       "citation_id": "cite-001"
     }

@@ -63,7 +63,53 @@
         "page": 41,
         "row": 2,
         "date": "1982-11-30",
-        "source_id": "gso50-정기-36"
+        "source_id": "gso50-정기-36",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "L.v. Beethoven, Symphony No.1 in C major op.21",
+            "composer_candidate": "L.v. Beethoven",
+            "work_candidate": "Symphony No.1 in C major op.21"
+          },
+          {
+            "position": 2,
+            "text": "G. Verdi, “Celeste Aida” from the Opera Aida",
+            "composer_candidate": "G. Verdi",
+            "work_candidate": "“Celeste Aida” from the Opera Aida"
+          },
+          {
+            "position": 3,
+            "text": "W.A. Mozart, Flute Concerto No.1 in G major K.313 (285c)",
+            "composer_candidate": "W.A. Mozart",
+            "work_candidate": "Flute Concerto No.1 in G major K.313 (285c)"
+          },
+          {
+            "position": 4,
+            "text": "W.A. Mozart, Overture to the Opera “Le Nozze di Figaro”, K.492",
+            "composer_candidate": "W.A. Mozart",
+            "work_candidate": "Overture to the Opera “Le Nozze di Figaro”, K.492"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "김용윤",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Ten.",
+            "label": "박채옥",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Fl.",
+            "label": "엄현주",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       },
       "citation_id": "cite-001"
     }

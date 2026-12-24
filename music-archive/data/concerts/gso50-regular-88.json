@@ -65,7 +65,65 @@
         "page": 47,
         "row": 6,
         "date": "1988-02-24",
-        "source_id": "gso50-정기-88"
+        "source_id": "gso50-정기-88",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "L.v. Beethoven, Symphony No.3 in E♭ major op.55 “Eroica”",
+            "composer_candidate": "L.v. Beethoven",
+            "work_candidate": "Symphony No.3 in E♭ major op.55 “Eroica”"
+          },
+          {
+            "position": 2,
+            "text": "L.v. Beethoven, Overture “Egmont”, op.84",
+            "composer_candidate": "L.v. Beethoven",
+            "work_candidate": "Overture “Egmont”, op.84"
+          },
+          {
+            "position": 3,
+            "text": "한만섭, 잊을래도",
+            "composer_candidate": "한만섭",
+            "work_candidate": "잊을래도"
+          },
+          {
+            "position": 4,
+            "text": "S. Cardillo, Cuore ingrato",
+            "composer_candidate": "S. Cardillo",
+            "work_candidate": "Cuore ingrato"
+          },
+          {
+            "position": 5,
+            "text": "W.A. Mozart, Opera Idomeneo, Recitative and Aria “Ch’io mi scordi di te?”, K.505",
+            "composer_candidate": "W.A. Mozart",
+            "work_candidate": "Opera Idomeneo, Recitative and Aria “Ch’io mi scordi di te?”, K.505"
+          },
+          {
+            "position": 6,
+            "text": "최영섭, 그리운 금강산",
+            "composer_candidate": "최영섭",
+            "work_candidate": "그리운 금강산"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "Hanni Henning",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Ten.",
+            "label": "김학인",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Sop.",
+            "label": "주금자",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       },
       "citation_id": "cite-001"
     }

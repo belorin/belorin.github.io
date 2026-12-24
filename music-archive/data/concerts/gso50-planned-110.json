@@ -53,7 +53,59 @@
         "page": 106,
         "row": 1,
         "date": "2014-06-13",
-        "source_id": "gso50-기획-110"
+        "source_id": "gso50-기획-110",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "L.v. Beethoven, Overture to Ballet “Die Geschöpfe des Prometheus,” op.43",
+            "composer_candidate": "L.v. Beethoven",
+            "work_candidate": "Overture to Ballet “Die Geschöpfe des Prometheus,” op.43"
+          },
+          {
+            "position": 2,
+            "text": "C. Saint-Saëns, Introduction et Rondo Capriccioso, op.28",
+            "composer_candidate": "C. Saint-Saëns",
+            "work_candidate": "Introduction et Rondo Capriccioso, op.28"
+          },
+          {
+            "position": 3,
+            "text": "A. Lyadov, 8 Russian Folk Songs for Orchestra, op.58",
+            "composer_candidate": "A. Lyadov",
+            "work_candidate": "8 Russian Folk Songs for Orchestra, op.58"
+          },
+          {
+            "position": 4,
+            "text": "J. Brahms, Hungarian Dances, Nos.1&10",
+            "composer_candidate": "J. Brahms",
+            "work_candidate": "Hungarian Dances, Nos.1&10"
+          },
+          {
+            "position": 5,
+            "text": "P. de Sarasate, Zigeunerweisen, op.20",
+            "composer_candidate": "P. de Sarasate",
+            "work_candidate": "Zigeunerweisen, op.20"
+          },
+          {
+            "position": 6,
+            "text": "S. Prokofiev, Symphony No.1 in D major (“Classical”) op.25",
+            "composer_candidate": "S. Prokofiev",
+            "work_candidate": "Symphony No.1 in D major (“Classical”) op.25"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "이동신",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Vn.",
+            "label": "김봄소리",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       },
       "citation_id": "cite-001"
     }

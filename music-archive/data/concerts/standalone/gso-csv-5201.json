@@ -74,7 +74,65 @@
         "page": 69,
         "row": 1,
         "date": "2010-11-06",
-        "source_id": "gso50-정기-259"
+        "source_id": "gso50-정기-259",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "G. Puccini, Opera “La bohème”",
+            "composer_candidate": "G. Puccini",
+            "work_candidate": "Opera “La bohème”"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "구자범",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Ten.",
+            "label": "김동원",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Sop.",
+            "label": "조경화",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Sop.",
+            "label": "전지영",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Bar.",
+            "label": "김태현",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Bar.",
+            "label": "김재섭",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Bass.",
+            "label": "권영명",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Bass.",
+            "label": "함석헌",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       }
     }
   ]

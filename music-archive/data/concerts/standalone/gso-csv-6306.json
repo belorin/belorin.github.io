@@ -116,7 +116,41 @@
         "page": 73,
         "row": 8,
         "date": "2014-11-12",
-        "source_id": "gso50-정기-297"
+        "source_id": "gso50-정기-297",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "H. Berlioz, “Marche Hongroise” (Rákóczi March) from Dramatic Legend “La damnation de Faust,” op.24",
+            "composer_candidate": "H. Berlioz",
+            "work_candidate": "“Marche Hongroise” (Rákóczi March) from Dramatic Legend “La damnation de Faust,” op.24"
+          },
+          {
+            "position": 2,
+            "text": "P.I. Tchaikovsky, Variations on a Rococo Theme for Cello and Orchestra, op.33",
+            "composer_candidate": "P.I. Tchaikovsky",
+            "work_candidate": "Variations on a Rococo Theme for Cello and Orchestra, op.33"
+          },
+          {
+            "position": 3,
+            "text": "H. Berlioz, Symphonie fantastique, op.14",
+            "composer_candidate": "H. Berlioz",
+            "work_candidate": "Symphonie fantastique, op.14"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "이현세",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Vc.",
+            "label": "송영훈",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       }
     }
   ]

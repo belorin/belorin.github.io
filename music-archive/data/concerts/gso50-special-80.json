@@ -50,7 +50,47 @@
         "page": 137,
         "row": 2,
         "date": "2018-09-21",
-        "source_id": "gso50-수시-80"
+        "source_id": "gso50-수시-80",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "A. Webern, Passacaglia op.1",
+            "composer_candidate": "A. Webern",
+            "work_candidate": "Passacaglia op.1"
+          },
+          {
+            "position": 2,
+            "text": "박영란, 님을 위한 행진곡 주제에 의한 피아노 협주곡 “5월, 광주”",
+            "composer_candidate": "박영란",
+            "work_candidate": "님을 위한 행진곡 주제에 의한 피아노 협주곡 “5월, 광주”"
+          },
+          {
+            "position": 3,
+            "text": "A. Schoenberg, Verklärte Nacht (Transfigured Night), op.4",
+            "composer_candidate": "A. Schoenberg",
+            "work_candidate": "Verklärte Nacht (Transfigured Night), op.4"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "김영언",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Pf.",
+            "label": "양성원",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Hp.",
+            "label": "이은하",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       },
       "citation_id": "cite-001"
     }

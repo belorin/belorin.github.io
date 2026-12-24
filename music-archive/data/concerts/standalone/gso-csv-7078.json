@@ -76,7 +76,53 @@
         "page": 136,
         "row": 2,
         "date": "2017-12-07",
-        "source_id": "gso50-수시-74"
+        "source_id": "gso50-수시-74",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "J. Brahms, Symphony No.3 in F major op.90, III. Poco Allegretto",
+            "composer_candidate": "J. Brahms",
+            "work_candidate": "Symphony No.3 in F major op.90, III. Poco Allegretto"
+          },
+          {
+            "position": 2,
+            "text": "L.v. Beethoven, Symphony No.7 in A major op.92, II. Allegretto",
+            "composer_candidate": "L.v. Beethoven",
+            "work_candidate": "Symphony No.7 in A major op.92, II. Allegretto"
+          },
+          {
+            "position": 3,
+            "text": "P.I. Tchaikovsky, Scène from Ballet “Swan Lake,” op.20",
+            "composer_candidate": "P.I. Tchaikovsky",
+            "work_candidate": "Scène from Ballet “Swan Lake,” op.20"
+          },
+          {
+            "position": 4,
+            "text": "E. Grieg, “Morning Mood” from “Peer Gynt” Suite No.1, op.46",
+            "composer_candidate": "E. Grieg",
+            "work_candidate": "“Morning Mood” from “Peer Gynt” Suite No.1, op.46"
+          },
+          {
+            "position": 5,
+            "text": "D. Shostakovich, Suite for Jazz Orchestra No.2",
+            "composer_candidate": "D. Shostakovich",
+            "work_candidate": "Suite for Jazz Orchestra No.2"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "김영언",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "재즈연주.",
+            "label": "박완신 퀸텟",
+            "parse_status": "group_or_unresolved",
+            "attendance": "unverified"
+          }
+        ]
       }
     }
   ]

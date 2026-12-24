@@ -93,7 +93,53 @@
         "page": 125,
         "row": 2,
         "date": "1999-12-31",
-        "source_id": "gso50-수시-30"
+        "source_id": "gso50-수시-30",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "L.v. Beethoven, Symphony No.9 in D minor op.125, “Choral”",
+            "composer_candidate": "L.v. Beethoven",
+            "work_candidate": "Symphony No.9 in D minor op.125, “Choral”"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "김용윤, 김 동현",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Sop.",
+            "label": "박계",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Alt.",
+            "label": "걍양은",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Ten.",
+            "label": "김백호",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Bar.",
+            "label": "최덕식",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "합창.",
+            "label": "광주시립합창단, 전남대학교, 조선대학교, 광주대학교, 호남신학대학교, 광신대학교",
+            "parse_status": "group_or_unresolved",
+            "attendance": "unverified"
+          }
+        ]
       }
     }
   ]

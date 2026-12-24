@@ -78,7 +78,95 @@
         "page": 125,
         "row": 3,
         "date": "2001-02-09",
-        "source_id": "gso50-수시-31"
+        "source_id": "gso50-수시-31",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "F. Suppé, Overture to “Light Cavalry” (Leichte Kavallerie)",
+            "composer_candidate": "F. Suppé",
+            "work_candidate": "Overture to “Light Cavalry” (Leichte Kavallerie)"
+          },
+          {
+            "position": 2,
+            "text": "이수인, 내 맘의 강물",
+            "composer_candidate": "이수인",
+            "work_candidate": "내 맘의 강물"
+          },
+          {
+            "position": 3,
+            "text": "임긍수, 강 건너 봄이 오듯",
+            "composer_candidate": "임긍수",
+            "work_candidate": "강 건너 봄이 오듯"
+          },
+          {
+            "position": 4,
+            "text": "J. Strauss II, Kaiser-Walzer (Emperor Waltz), op.437",
+            "composer_candidate": "J. Strauss II",
+            "work_candidate": "Kaiser-Walzer (Emperor Waltz), op.437"
+          },
+          {
+            "position": 5,
+            "text": "P. Sarasate, Zigeunerweisen (Gypsy Airs), op.20",
+            "composer_candidate": "P. Sarasate",
+            "work_candidate": "Zigeunerweisen (Gypsy Airs), op.20"
+          },
+          {
+            "position": 6,
+            "text": "J. Strauss II, Overture to “Die Fledermaus” (The Bat), op.362",
+            "composer_candidate": "J. Strauss II",
+            "work_candidate": "Overture to “Die Fledermaus” (The Bat), op.362"
+          },
+          {
+            "position": 7,
+            "text": "나운영, 여호와는 나의 목자시니",
+            "composer_candidate": "나운영",
+            "work_candidate": "여호와는 나의 목자시니"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "김용윤",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Vn.",
+            "label": "김남윤",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Sop.",
+            "label": "김선희",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Ten.",
+            "label": "최재훈",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Bass.",
+            "label": "임해철",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "합창.",
+            "label": "광주시립합창단",
+            "parse_status": "group_or_unresolved",
+            "attendance": "unverified"
+          },
+          {
+            "role": "무용.",
+            "label": "광주시립무용단",
+            "parse_status": "group_or_unresolved",
+            "attendance": "unverified"
+          }
+        ]
       }
     }
   ]

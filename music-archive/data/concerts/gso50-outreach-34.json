@@ -48,7 +48,36 @@
         "page": 141,
         "row": 5,
         "date": "2005-06-23",
-        "source_id": "gso50-찾예-34"
+        "source_id": "gso50-찾예-34",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "W.A. Mozart, Serenade No.13 in G major K.525 “Eine kleine Nachtmusik”",
+            "composer_candidate": "W.A. Mozart",
+            "work_candidate": "Serenade No.13 in G major K.525 “Eine kleine Nachtmusik”"
+          },
+          {
+            "position": 2,
+            "text": "L. Boccherini, Minuet (From String Quintet in E major G.275)",
+            "composer_candidate": "L. Boccherini",
+            "work_candidate": "Minuet (From String Quintet in E major G.275)"
+          },
+          {
+            "position": 3,
+            "text": "F. Beyer, The Entertainer (Arrangement, based on the work by S. Joplin) 외",
+            "composer_candidate": "F. Beyer",
+            "work_candidate": "The Entertainer (Arrangement, based on the work by S. Joplin) 외",
+            "additional_works_unspecified": true
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": null,
+            "label": "현악 1조",
+            "parse_status": "group_or_unresolved",
+            "attendance": "unverified"
+          }
+        ]
       },
       "citation_id": "cite-001"
     }

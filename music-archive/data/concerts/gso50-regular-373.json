@@ -50,7 +50,35 @@
         "page": 82,
         "row": 10,
         "date": "2023-04-07",
-        "source_id": "gso50-정기-373"
+        "source_id": "gso50-정기-373",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "F. Chopin, Piano Concerto No.2 in F minor op.21",
+            "composer_candidate": "F. Chopin",
+            "work_candidate": "Piano Concerto No.2 in F minor op.21"
+          },
+          {
+            "position": 2,
+            "text": "P.I. Tchaikovsky, Symphony No.4 in F minor op.36, TH 27",
+            "composer_candidate": "P.I. Tchaikovsky",
+            "work_candidate": "Symphony No.4 in F minor op.36, TH 27"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "김영언",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Pf.",
+            "label": "Kevin Kenner",
+            "parse_status": "group_or_unresolved",
+            "attendance": "unverified"
+          }
+        ]
       },
       "citation_id": "cite-001"
     }

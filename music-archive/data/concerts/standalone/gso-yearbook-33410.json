@@ -79,7 +79,41 @@
         "page": 161,
         "row": 1,
         "date": "2002-04-10",
-        "source_id": "gso50-초청·협업-43"
+        "source_id": "gso50-초청·협업-43",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "L.v. Beethoven, Overture to “Egmont”, op.84",
+            "composer_candidate": "L.v. Beethoven",
+            "work_candidate": "Overture to “Egmont”, op.84"
+          },
+          {
+            "position": 2,
+            "text": "W.A. Mozart, Piano Concerto No.24 in C minor K.491",
+            "composer_candidate": "W.A. Mozart",
+            "work_candidate": "Piano Concerto No.24 in C minor K.491"
+          },
+          {
+            "position": 3,
+            "text": "R. Schumann, Symphony No.1 in B♭ major op.38, “Spring”",
+            "composer_candidate": "R. Schumann",
+            "work_candidate": "Symphony No.1 in B♭ major op.38, “Spring”"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "김용윤",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Pf.",
+            "label": "허승연",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       }
     }
   ]

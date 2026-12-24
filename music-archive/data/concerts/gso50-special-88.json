@@ -51,7 +51,47 @@
         "page": 138,
         "row": 5,
         "date": "2019-12-18",
-        "source_id": "gso50-수시-88"
+        "source_id": "gso50-수시-88",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "P.I. Tchaikovsky, Polonaise from Opera “Eugene Onegin,” op.24",
+            "composer_candidate": "P.I. Tchaikovsky",
+            "work_candidate": "Polonaise from Opera “Eugene Onegin,” op.24"
+          },
+          {
+            "position": 2,
+            "text": "L. Anderson, A Christmas Festival",
+            "composer_candidate": "L. Anderson",
+            "work_candidate": "A Christmas Festival"
+          },
+          {
+            "position": 3,
+            "text": "F. Liszt, Piano Concerto No.1 in E♭ major S.124",
+            "composer_candidate": "F. Liszt",
+            "work_candidate": "Piano Concerto No.1 in E♭ major S.124"
+          },
+          {
+            "position": 4,
+            "text": "P.I. Tchaikovsky, “Nutcracker Suite,” op.71a",
+            "composer_candidate": "P.I. Tchaikovsky",
+            "work_candidate": "“Nutcracker Suite,” op.71a"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "김영언",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Pf.",
+            "label": "이택기",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       },
       "citation_id": "cite-001"
     }

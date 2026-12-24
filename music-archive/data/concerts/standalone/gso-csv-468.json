@@ -80,7 +80,29 @@
         "page": 52,
         "row": 6,
         "date": "1994-10-14",
-        "source_id": "gso50-정기-136"
+        "source_id": "gso50-정기-136",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "L.v. Beethoven, Piano Concerto No.3 in C minor op.37",
+            "composer_candidate": "L.v. Beethoven",
+            "work_candidate": "Piano Concerto No.3 in C minor op.37"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "Nikolay Dyadyura",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Vc.",
+            "label": "김철호",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       }
     }
   ]

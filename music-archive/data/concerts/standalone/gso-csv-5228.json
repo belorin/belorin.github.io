@@ -92,7 +92,29 @@
         "page": 69,
         "row": 2,
         "date": "2010-11-26",
-        "source_id": "gso50-정기-260"
+        "source_id": "gso50-정기-260",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "L.v. Beethoven, Symphony No.3 in E♭ major op.55 (“Eroica”)",
+            "composer_candidate": "L.v. Beethoven",
+            "work_candidate": "Symphony No.3 in E♭ major op.55 (“Eroica”)"
+          },
+          {
+            "position": 2,
+            "text": "L.v. Beethoven, Symphony No.4 in B♭ major op.60",
+            "composer_candidate": "L.v. Beethoven",
+            "work_candidate": "Symphony No.4 in B♭ major op.60"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "Adrian Muller",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          }
+        ]
       }
     }
   ]

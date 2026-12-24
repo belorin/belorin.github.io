@@ -77,7 +77,69 @@
         "page": 130,
         "row": 1,
         "date": "2007-01-25",
-        "source_id": "gso50-수시-47"
+        "source_id": "gso50-수시-47",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "F. Suppé, Overture to “Leichte Kavallerie” (Light Cavalry)",
+            "composer_candidate": "F. Suppé",
+            "work_candidate": "Overture to “Leichte Kavallerie” (Light Cavalry)"
+          },
+          {
+            "position": 2,
+            "text": "안정준, 아리아리랑",
+            "composer_candidate": "안정준",
+            "work_candidate": "아리아리랑"
+          },
+          {
+            "position": 3,
+            "text": "G. Verdi, Aria “Ah, forse lui” from Opera “La traviata” (Scene and Aria: “È strano! ... Ah, forse lui”)",
+            "composer_candidate": "G. Verdi",
+            "work_candidate": "Aria “Ah, forse lui” from Opera “La traviata” (Scene and Aria: “È strano! ... Ah, forse lui”)"
+          },
+          {
+            "position": 4,
+            "text": "A. Shaw, Concerto for Clarinet",
+            "composer_candidate": "A. Shaw",
+            "work_candidate": "Concerto for Clarinet"
+          },
+          {
+            "position": 5,
+            "text": "민요 모음곡 (Arr. 김희조)"
+          },
+          {
+            "position": 6,
+            "text": "I. Stravinsky, L’Oiseau de feu - Suite (The Firebird Suite)",
+            "composer_candidate": "I. Stravinsky",
+            "work_candidate": "L’Oiseau de feu - Suite (The Firebird Suite)"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "금노상",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Sop.",
+            "label": "김선희",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Cl.",
+            "label": "전태성",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "합창.",
+            "label": "광주시립합창단",
+            "parse_status": "group_or_unresolved",
+            "attendance": "unverified"
+          }
+        ]
       }
     }
   ]

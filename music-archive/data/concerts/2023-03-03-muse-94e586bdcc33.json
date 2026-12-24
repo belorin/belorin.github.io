@@ -66,7 +66,41 @@
         "page": 115,
         "row": 5,
         "date": "2023-03-03",
-        "source_id": "gso50-기획-179"
+        "source_id": "gso50-기획-179",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "M. Mussorgsky, “Night on Bald Mountain” (Arr. N. Rimsky-Korsakov)",
+            "composer_candidate": "M. Mussorgsky",
+            "work_candidate": "“Night on Bald Mountain” (Arr. N. Rimsky-Korsakov)"
+          },
+          {
+            "position": 2,
+            "text": "P.I. Tchaikovsky, Variations on a Rococo Theme, op.33, TH 57",
+            "composer_candidate": "P.I. Tchaikovsky",
+            "work_candidate": "Variations on a Rococo Theme, op.33, TH 57"
+          },
+          {
+            "position": 3,
+            "text": "A. Borodin, “Polovtsian Dances” from the Opera “Prince Igor”",
+            "composer_candidate": "A. Borodin",
+            "work_candidate": "“Polovtsian Dances” from the Opera “Prince Igor”"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "김영언",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Vc.",
+            "label": "김덕용",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       }
     }
   ]

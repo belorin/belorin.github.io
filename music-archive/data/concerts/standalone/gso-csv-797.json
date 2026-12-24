@@ -83,7 +83,47 @@
         "page": 54,
         "row": 1,
         "date": "1996-01-26",
-        "source_id": "gso50-정기-147"
+        "source_id": "gso50-정기-147",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "S. Prokofiev, Piano Concerto No.3 in C major op.26",
+            "composer_candidate": "S. Prokofiev",
+            "work_candidate": "Piano Concerto No.3 in C major op.26"
+          },
+          {
+            "position": 2,
+            "text": "J. Strauss II, Overture to the operetta Die Fledermaus, op.posth.56",
+            "composer_candidate": "J. Strauss II",
+            "work_candidate": "Overture to the operetta Die Fledermaus, op.posth.56"
+          },
+          {
+            "position": 3,
+            "text": "J. Strauss II, Kaiser-Walzer (Emperor Waltz), op.437",
+            "composer_candidate": "J. Strauss II",
+            "work_candidate": "Kaiser-Walzer (Emperor Waltz), op.437"
+          },
+          {
+            "position": 4,
+            "text": "C. Gounod, Concerto for Pedal Piano and Orchestra in E♭ major",
+            "composer_candidate": "C. Gounod",
+            "work_candidate": "Concerto for Pedal Piano and Orchestra in E♭ major"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "Nikolay Dyadyura",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Pf.",
+            "label": "박영민",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       }
     }
   ]

@@ -76,7 +76,53 @@
         "page": 135,
         "row": 7,
         "date": "2017-06-29",
-        "source_id": "gso50-수시-72"
+        "source_id": "gso50-수시-72",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "G. Rossini, Overture to Opera “Il barbiere di Siviglia”",
+            "composer_candidate": "G. Rossini",
+            "work_candidate": "Overture to Opera “Il barbiere di Siviglia”"
+          },
+          {
+            "position": 2,
+            "text": "R. Wagner, Siegfried Idyll",
+            "composer_candidate": "R. Wagner",
+            "work_candidate": "Siegfried Idyll"
+          },
+          {
+            "position": 3,
+            "text": "김연준, 청산에 살리라",
+            "composer_candidate": "김연준",
+            "work_candidate": "청산에 살리라"
+          },
+          {
+            "position": 4,
+            "text": "G. Rossini, “Largo al factotum della città” from Opera “Il barbiere di Siviglia”",
+            "composer_candidate": "G. Rossini",
+            "work_candidate": "“Largo al factotum della città” from Opera “Il barbiere di Siviglia”"
+          },
+          {
+            "position": 5,
+            "text": "D. Shostakovich, Symphony No.9 in E♭ major op.70",
+            "composer_candidate": "D. Shostakovich",
+            "work_candidate": "Symphony No.9 in E♭ major op.70"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "김윤지",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Bar.",
+            "label": "정주도",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       }
     }
   ]

@@ -57,7 +57,41 @@
         "page": 45,
         "row": 8,
         "date": "1986-06-19",
-        "source_id": "gso50-정기-72"
+        "source_id": "gso50-정기-72",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "L.v. Beethoven, Symphony No.8 in F major op.93",
+            "composer_candidate": "L.v. Beethoven",
+            "work_candidate": "Symphony No.8 in F major op.93"
+          },
+          {
+            "position": 2,
+            "text": "G. Rossini, Overture to The Barber of Seville",
+            "composer_candidate": "G. Rossini",
+            "work_candidate": "Overture to The Barber of Seville"
+          },
+          {
+            "position": 3,
+            "text": "M. Bruch, Violin Concerto No.1 in G minor op.26",
+            "composer_candidate": "M. Bruch",
+            "work_candidate": "Violin Concerto No.1 in G minor op.26"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "박종혁",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Vn.",
+            "label": "김농학",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       },
       "citation_id": "cite-001"
     }

@@ -59,7 +59,53 @@
         "page": 49,
         "row": 11,
         "date": "1990-10-18",
-        "source_id": "gso50-정기-109"
+        "source_id": "gso50-정기-109",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "김현옥, 관현악을 위한 “승화”",
+            "composer_candidate": "김현옥",
+            "work_candidate": "관현악을 위한 “승화”"
+          },
+          {
+            "position": 2,
+            "text": "백병동, 포구",
+            "composer_candidate": "백병동",
+            "work_candidate": "포구"
+          },
+          {
+            "position": 3,
+            "text": "임흥규, 적",
+            "composer_candidate": "임흥규",
+            "work_candidate": "적"
+          },
+          {
+            "position": 4,
+            "text": "김정수, 플룻 협주곡 “아라리오”",
+            "composer_candidate": "김정수",
+            "work_candidate": "플룻 협주곡 “아라리오”"
+          },
+          {
+            "position": 5,
+            "text": "정윤주, 교향곡 제2번 “속죄”",
+            "composer_candidate": "정윤주",
+            "work_candidate": "교향곡 제2번 “속죄”"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "금노상",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Fl.",
+            "label": "김연주",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       },
       "citation_id": "cite-001"
     }

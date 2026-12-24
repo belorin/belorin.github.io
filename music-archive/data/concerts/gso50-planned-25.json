@@ -45,7 +45,21 @@
         "page": 90,
         "row": 7,
         "date": "1990-05-24",
-        "source_id": "gso50-기획-25"
+        "source_id": "gso50-기획-25",
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "금노상",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Cl.",
+            "label": "양수현 외 2명",
+            "parse_status": "group_or_unresolved",
+            "attendance": "unverified"
+          }
+        ]
       },
       "citation_id": "cite-001"
     }

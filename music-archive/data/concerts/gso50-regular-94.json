@@ -57,7 +57,41 @@
         "page": 48,
         "row": 3,
         "date": "1988-11-01",
-        "source_id": "gso50-정기-94"
+        "source_id": "gso50-정기-94",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "L.v. Beethoven, Leonore Overture No.3 in C major op.72b, WoO 59",
+            "composer_candidate": "L.v. Beethoven",
+            "work_candidate": "Leonore Overture No.3 in C major op.72b, WoO 59"
+          },
+          {
+            "position": 2,
+            "text": "L.v. Beethoven, Fantasia for Piano, Chorus, and Orchestra in C minor (Choral Fantasy), op.80",
+            "composer_candidate": "L.v. Beethoven",
+            "work_candidate": "Fantasia for Piano, Chorus, and Orchestra in C minor (Choral Fantasy), op.80"
+          },
+          {
+            "position": 3,
+            "text": "A. Dvořák, Symphony No.9 in E minor “From the New World”, op.95, B.178",
+            "composer_candidate": "A. Dvořák",
+            "work_candidate": "Symphony No.9 in E minor “From the New World”, op.95, B.178"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "Hanni Henning",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Pf.",
+            "label": "김혜경",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       },
       "citation_id": "cite-001"
     }

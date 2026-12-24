@@ -81,7 +81,41 @@
         "page": 50,
         "row": 8,
         "date": "1992-04-24",
-        "source_id": "gso50-정기-117"
+        "source_id": "gso50-정기-117",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "L.v. Beethoven, Overture to Egmont, op.84",
+            "composer_candidate": "L.v. Beethoven",
+            "work_candidate": "Overture to Egmont, op.84"
+          },
+          {
+            "position": 2,
+            "text": "R. Schumann, Piano Concerto in A minor op.54",
+            "composer_candidate": "R. Schumann",
+            "work_candidate": "Piano Concerto in A minor op.54"
+          },
+          {
+            "position": 3,
+            "text": "L.v. Beethoven, Symphony No.3 in E♭ major op.55, “Eroica”",
+            "composer_candidate": "L.v. Beethoven",
+            "work_candidate": "Symphony No.3 in E♭ major op.55, “Eroica”"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "Vanco Cavdarski",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Pf.",
+            "label": "여가영",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       }
     }
   ]

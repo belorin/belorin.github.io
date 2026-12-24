@@ -7,7 +7,7 @@
       "evidence": {
         "documentation_note": {
           "kind": "literal",
-          "value": "『전남광주통합특별시립교향악단 50년사』(2026) PDF 170쪽, 초청·협업 126번 (표 4행) 「한화와 함께하는 ‘2019 교향악축제’」 2019-04-13 17:00 예술의전당 콘서트홀\n지휘 김홍재 / 참여·협연 표기 Pf. 유영욱 Sax. 이범훈 Tp. 안희찬 / 곡목 · M. Mussorgsky, “Night on Bald Mountain” · F. Chopin, Piano Concerto No.1 in E minor op.11 · M. Mussorgsky, “Pictures at an Exhibition”\n인쇄 목록 전사. 실제 출연·동일인 미확정."
+          "value": "『전남광주통합특별시립교향악단 50년사』(2026) PDF 170쪽, 초청·협업 126번 (표 4행) 「한화와 함께하는 ‘2019 교향악축제’」 2019-04-13 17:00 예술의전당 콘서트홀\n지휘 김홍재 / 참여·협연 표기 Pf. 유영욱 Sax. 이범훈 Tp. 안희찬 / 곡목 · M. Mussorgsky, “Night on Bald Mountain” · F. Chopin, Piano Concerto No.1 in E minor op.11 · M. Mussorgsky, “Pictures at an Exhibition”\n인쇄 목록 전사. 실제 출연·동일인 미확정.\n『전남광주통합특별시립교향악단 50년사』(2026) PDF 183쪽 (네이버 블로그) 2019. 4. 13. 한화와 함께하는 '2019 교향악축제' 지휘 김홍재 피아노 유영욱 색소폰 이범훈 트럼펫 안희찬 (예술의전당 콘서트홀)"
         }
       }
     }
@@ -48,7 +48,62 @@
         "page": 170,
         "row": 4,
         "date": "2019-04-13",
-        "source_id": "gso50-초청·협업-126"
+        "source_id": "gso50-초청·협업-126",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "M. Mussorgsky, “Night on Bald Mountain”",
+            "composer_candidate": "M. Mussorgsky",
+            "work_candidate": "“Night on Bald Mountain”"
+          },
+          {
+            "position": 2,
+            "text": "F. Chopin, Piano Concerto No.1 in E minor op.11",
+            "composer_candidate": "F. Chopin",
+            "work_candidate": "Piano Concerto No.1 in E minor op.11"
+          },
+          {
+            "position": 3,
+            "text": "M. Mussorgsky, “Pictures at an Exhibition”",
+            "composer_candidate": "M. Mussorgsky",
+            "work_candidate": "“Pictures at an Exhibition”"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "김홍재",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Pf.",
+            "label": "유영욱",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Sax.",
+            "label": "이범훈",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Tp.",
+            "label": "안희찬",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ],
+        "captions": [
+          {
+            "page": 183,
+            "date_raw": "2019. 4. 13.",
+            "title": "한화와 함께하는 '2019 교향악축제'",
+            "printed_source": "네이버 블로그",
+            "caption": "한화와 함께하는 '2019 교향악축제' 지휘 김홍재 피아노 유영욱 색소폰 이범훈 트럼펫 안희찬 (예술의전당 콘서트홀)"
+          }
+        ]
       },
       "citation_id": "cite-001"
     }

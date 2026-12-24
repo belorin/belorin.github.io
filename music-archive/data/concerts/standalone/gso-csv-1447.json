@@ -82,7 +82,41 @@
         "page": 57,
         "row": 2,
         "date": "1998-07-10",
-        "source_id": "gso50-정기-165"
+        "source_id": "gso50-정기-165",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "F. Mendelssohn, Overture to “A Midsummer Night’s Dream” op.21",
+            "composer_candidate": "F. Mendelssohn",
+            "work_candidate": "Overture to “A Midsummer Night’s Dream” op.21"
+          },
+          {
+            "position": 2,
+            "text": "W.A. Mozart, Piano Concerto No.24 in C minor K.491",
+            "composer_candidate": "W.A. Mozart",
+            "work_candidate": "Piano Concerto No.24 in C minor K.491"
+          },
+          {
+            "position": 3,
+            "text": "J. Brahms, Symphony No.3 in F major op.90",
+            "composer_candidate": "J. Brahms",
+            "work_candidate": "Symphony No.3 in F major op.90"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "김용윤",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Pf.",
+            "label": "구재향",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       }
     }
   ]

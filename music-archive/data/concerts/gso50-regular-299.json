@@ -47,7 +47,30 @@
         "page": 74,
         "row": 2,
         "date": "2015-02-10",
-        "source_id": "gso50-정기-299"
+        "source_id": "gso50-정기-299",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "O. Respighi, Ancient Airs and Dances, Suite No.1",
+            "composer_candidate": "O. Respighi",
+            "work_candidate": "Ancient Airs and Dances, Suite No.1",
+            "unbulleted": true
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "이현세",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": null,
+            "label": "D.B. 성민제",
+            "parse_status": "group_or_unresolved",
+            "attendance": "unverified"
+          }
+        ]
       },
       "citation_id": "cite-001"
     }

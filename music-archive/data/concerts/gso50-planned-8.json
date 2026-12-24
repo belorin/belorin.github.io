@@ -52,7 +52,77 @@
         "page": 88,
         "row": 1,
         "date": "1986-06-14",
-        "source_id": "gso50-기획-8"
+        "source_id": "gso50-기획-8",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "W.A. Mozart, Flute Concerto No.2 in D major K.314",
+            "composer_candidate": "W.A. Mozart",
+            "work_candidate": "Flute Concerto No.2 in D major K.314"
+          },
+          {
+            "position": 2,
+            "text": "J. Haydn, Cello Concerto No.1 in C major Hob. VIIb/1",
+            "composer_candidate": "J. Haydn",
+            "work_candidate": "Cello Concerto No.1 in C major Hob. VIIb/1"
+          },
+          {
+            "position": 3,
+            "text": "C.M. Weber, Andante e Hungarian Rondo, op.35",
+            "composer_candidate": "C.M. Weber",
+            "work_candidate": "Andante e Hungarian Rondo, op.35"
+          },
+          {
+            "position": 4,
+            "text": "W.A. Mozart, Violin Concerto No.5 in A major K.219",
+            "composer_candidate": "W.A. Mozart",
+            "work_candidate": "Violin Concerto No.5 in A major K.219"
+          },
+          {
+            "position": 5,
+            "text": "S. Rachmaninoff, Piano Concerto No.2 in C minor op.18",
+            "composer_candidate": "S. Rachmaninoff",
+            "work_candidate": "Piano Concerto No.2 in C minor op.18"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "이용일",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Vn.",
+            "label": "임복희",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Vc.",
+            "label": "김나영",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Fl.",
+            "label": "최영화",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Bn.",
+            "label": "강희선",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Pf.",
+            "label": "송은화",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       },
       "citation_id": "cite-001"
     }

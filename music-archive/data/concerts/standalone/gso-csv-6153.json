@@ -74,7 +74,47 @@
         "page": 105,
         "row": 7,
         "date": "2014-04-25",
-        "source_id": "gso50-기획-109"
+        "source_id": "gso50-기획-109",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "T. Takemitsu, “Night Signal (Signals from Heaven II)”",
+            "composer_candidate": "T. Takemitsu",
+            "work_candidate": "“Night Signal (Signals from Heaven II)”"
+          },
+          {
+            "position": 2,
+            "text": "D. Shostakovich, Piano Concerto No.1 in C minor op.35",
+            "composer_candidate": "D. Shostakovich",
+            "work_candidate": "Piano Concerto No.1 in C minor op.35"
+          },
+          {
+            "position": 3,
+            "text": "L.v. Beethoven, Symphony No.1 in C major op.21",
+            "composer_candidate": "L.v. Beethoven",
+            "work_candidate": "Symphony No.1 in C major op.21"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "김영언",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Pf.",
+            "label": "문지영",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Tp.",
+            "label": "Alex Volkov",
+            "parse_status": "group_or_unresolved",
+            "attendance": "unverified"
+          }
+        ]
       }
     }
   ]

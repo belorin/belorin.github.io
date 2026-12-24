@@ -75,7 +75,41 @@
         "page": 116,
         "row": 1,
         "date": "2023-06-30",
-        "source_id": "gso50-기획-183"
+        "source_id": "gso50-기획-183",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "E. Grieg, “Peer Gynt” Suite No.1, op.46 N. Paganini, Guitar Quartet No.15 in A minor MS 33 (Arranged for Viola and Orchestra)",
+            "composer_candidate": "E. Grieg",
+            "work_candidate": "“Peer Gynt” Suite No.1, op.46 N. Paganini, Guitar Quartet No.15 in A minor MS 33 (Arranged for Viola and Orchestra)"
+          },
+          {
+            "position": 2,
+            "text": "G. Verdi, “Nabucco” Overture",
+            "composer_candidate": "G. Verdi",
+            "work_candidate": "“Nabucco” Overture"
+          },
+          {
+            "position": 3,
+            "text": "J. Sibelius, “Finlandia,” Tone Poem, op.26",
+            "composer_candidate": "J. Sibelius",
+            "work_candidate": "“Finlandia,” Tone Poem, op.26"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "김영언",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Va.",
+            "label": "김상진",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       }
     }
   ]

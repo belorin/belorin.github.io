@@ -57,7 +57,41 @@
         "page": 75,
         "row": 5,
         "date": "2015-12-22",
-        "source_id": "gso50-정기-309"
+        "source_id": "gso50-정기-309",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "G. Rossini, Opera “L’italiana in Algeri”",
+            "composer_candidate": "G. Rossini",
+            "work_candidate": "Opera “L’italiana in Algeri”"
+          },
+          {
+            "position": 2,
+            "text": "R. Schumann, Piano Concerto in A minor op.54",
+            "composer_candidate": "R. Schumann",
+            "work_candidate": "Piano Concerto in A minor op.54"
+          },
+          {
+            "position": 3,
+            "text": "P.I. Tchaikovsky, Symphony No.5 in E minor op.64",
+            "composer_candidate": "P.I. Tchaikovsky",
+            "work_candidate": "Symphony No.5 in E minor op.64"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "이현세",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Pf.",
+            "label": "손열음",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       },
       "citation_id": "cite-001"
     }

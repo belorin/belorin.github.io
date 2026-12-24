@@ -90,7 +90,41 @@
         "page": 58,
         "row": 9,
         "date": "2000-06-23",
-        "source_id": "gso50-정기-179"
+        "source_id": "gso50-정기-179",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "W.A. Mozart, Overture to “Così fan tutte”, K.588",
+            "composer_candidate": "W.A. Mozart",
+            "work_candidate": "Overture to “Così fan tutte”, K.588"
+          },
+          {
+            "position": 2,
+            "text": "P.I. Tchaikovsky, Violin Concerto in D major op.35",
+            "composer_candidate": "P.I. Tchaikovsky",
+            "work_candidate": "Violin Concerto in D major op.35"
+          },
+          {
+            "position": 3,
+            "text": "L.v. Beethoven, Symphony No.6 in F major op.68, “Pastoral”",
+            "composer_candidate": "L.v. Beethoven",
+            "work_candidate": "Symphony No.6 in F major op.68, “Pastoral”"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "김용윤",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Vn.",
+            "label": "이성주",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       }
     }
   ]

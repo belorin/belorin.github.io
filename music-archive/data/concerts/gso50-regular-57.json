@@ -54,7 +54,35 @@
         "page": 43,
         "row": 8,
         "date": "1985-01-29",
-        "source_id": "gso50-정기-57"
+        "source_id": "gso50-정기-57",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "F. Mendelssohn, Violin Concerto in E minor op.64",
+            "composer_candidate": "F. Mendelssohn",
+            "work_candidate": "Violin Concerto in E minor op.64"
+          },
+          {
+            "position": 2,
+            "text": "W.A. Mozart, Violin Concerto No. 5 in A major K.219",
+            "composer_candidate": "W.A. Mozart",
+            "work_candidate": "Violin Concerto No. 5 in A major K.219"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "이용일",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Vn.",
+            "label": "김진",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       },
       "citation_id": "cite-001"
     }

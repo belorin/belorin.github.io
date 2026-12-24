@@ -57,7 +57,41 @@
         "page": 38,
         "row": 4,
         "date": "1979-09-25",
-        "source_id": "gso50-정기-11"
+        "source_id": "gso50-정기-11",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "F. Mendelssohn, Symphony No.4 in A major op.90 “Italian”",
+            "composer_candidate": "F. Mendelssohn",
+            "work_candidate": "Symphony No.4 in A major op.90 “Italian”"
+          },
+          {
+            "position": 2,
+            "text": "M. Glinka, Overture to “Ruslan and Lyudmila”",
+            "composer_candidate": "M. Glinka",
+            "work_candidate": "Overture to “Ruslan and Lyudmila”"
+          },
+          {
+            "position": 3,
+            "text": "J. Haydn, Cello Concerto No.1 in C major Hob. VIIb:1",
+            "composer_candidate": "J. Haydn",
+            "work_candidate": "Cello Concerto No.1 in C major Hob. VIIb:1"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "이용일",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Vc.",
+            "label": "현민자",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       },
       "citation_id": "cite-001"
     }

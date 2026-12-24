@@ -52,7 +52,71 @@
         "page": 147,
         "row": 2,
         "date": "2010-10-19",
-        "source_id": "gso50-찾예-77"
+        "source_id": "gso50-찾예-77",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "G. Rossini, Overture to Opera “Guillaume Tell”",
+            "composer_candidate": "G. Rossini",
+            "work_candidate": "Overture to Opera “Guillaume Tell”"
+          },
+          {
+            "position": 2,
+            "text": "G. Verdi, “La donna è mobile” from Opera “Rigoletto”",
+            "composer_candidate": "G. Verdi",
+            "work_candidate": "“La donna è mobile” from Opera “Rigoletto”"
+          },
+          {
+            "position": 3,
+            "text": "J. Strauss I, Radetzky-Marsch, op.228",
+            "composer_candidate": "J. Strauss I",
+            "work_candidate": "Radetzky-Marsch, op.228"
+          },
+          {
+            "position": 4,
+            "text": "J. Strauss II, Tritsch-Tratsch-Polka, op.214",
+            "composer_candidate": "J. Strauss II",
+            "work_candidate": "Tritsch-Tratsch-Polka, op.214"
+          },
+          {
+            "position": 5,
+            "text": "G. Gershwin, “Summertime” from Opera “Porgy and Bess”",
+            "composer_candidate": "G. Gershwin",
+            "work_candidate": "“Summertime” from Opera “Porgy and Bess”"
+          },
+          {
+            "position": 6,
+            "text": "G. Bizet, Carmen Suite No.1",
+            "composer_candidate": "G. Bizet",
+            "work_candidate": "Carmen Suite No.1"
+          },
+          {
+            "position": 7,
+            "text": "V. McCoy, “African Symphony”",
+            "composer_candidate": "V. McCoy",
+            "work_candidate": "“African Symphony”"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "임흥규",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Sop.",
+            "label": "정애련",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Ten.",
+            "label": "김백호 김원중, 김덕수, 김영지",
+            "parse_status": "group_or_unresolved",
+            "attendance": "unverified"
+          }
+        ]
       },
       "citation_id": "cite-001"
     }

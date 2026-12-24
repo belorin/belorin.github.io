@@ -50,7 +50,59 @@
         "page": 173,
         "row": 3,
         "date": "1988-09-03",
-        "source_id": "gso50-외지-3"
+        "source_id": "gso50-외지-3",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "W.A. Mozart, The Magic Flute, K.620",
+            "composer_candidate": "W.A. Mozart",
+            "work_candidate": "The Magic Flute, K.620"
+          },
+          {
+            "position": 2,
+            "text": "H. Vieuxtemps, Violin Concerto No.5 in A minor op.37",
+            "composer_candidate": "H. Vieuxtemps",
+            "work_candidate": "Violin Concerto No.5 in A minor op.37"
+          },
+          {
+            "position": 3,
+            "text": "조두남, 그리움",
+            "composer_candidate": "조두남",
+            "work_candidate": "그리움"
+          },
+          {
+            "position": 4,
+            "text": "장일남, 기다리는 마음",
+            "composer_candidate": "장일남",
+            "work_candidate": "기다리는 마음"
+          },
+          {
+            "position": 5,
+            "text": "A. Dvořák, Symphony No.9 in E minor op.95, “From the New World”",
+            "composer_candidate": "A. Dvořák",
+            "work_candidate": "Symphony No.9 in E minor op.95, “From the New World”"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "Hanni Henning",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Vn.",
+            "label": "이윤희",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Ten.",
+            "label": "양기철",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       },
       "citation_id": "cite-001"
     }

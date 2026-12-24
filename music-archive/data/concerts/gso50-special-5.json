@@ -47,7 +47,47 @@
         "page": 120,
         "row": 5,
         "date": "1984-11-30",
-        "source_id": "gso50-수시-5"
+        "source_id": "gso50-수시-5",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "현제명, 농부가",
+            "composer_candidate": "현제명",
+            "work_candidate": "농부가"
+          },
+          {
+            "position": 2,
+            "text": "S. Rachmaninoff, Vocalise, op.34",
+            "composer_candidate": "S. Rachmaninoff",
+            "work_candidate": "Vocalise, op.34"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "이용일",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "연주.",
+            "label": "광주시립교향악단",
+            "parse_status": "group_or_unresolved",
+            "attendance": "unverified"
+          },
+          {
+            "role": "무용.",
+            "label": "광주시립무용단",
+            "parse_status": "group_or_unresolved",
+            "attendance": "unverified"
+          },
+          {
+            "role": "합창.",
+            "label": "광주시립합창단, 광주시립소년소녀 합창단 광주시립국극단 광주시립국악원",
+            "parse_status": "group_or_unresolved",
+            "attendance": "unverified"
+          }
+        ]
       },
       "citation_id": "cite-001"
     }

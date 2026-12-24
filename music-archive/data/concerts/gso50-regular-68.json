@@ -56,7 +56,53 @@
         "page": 45,
         "row": 4,
         "date": "1986-01-17",
-        "source_id": "gso50-정기-68"
+        "source_id": "gso50-정기-68",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "L.v. Beethoven, Symphony No.2 in D major op.36",
+            "composer_candidate": "L.v. Beethoven",
+            "work_candidate": "Symphony No.2 in D major op.36"
+          },
+          {
+            "position": 2,
+            "text": "W.A. Mozart, Overture “Idomeneo”, K.366",
+            "composer_candidate": "W.A. Mozart",
+            "work_candidate": "Overture “Idomeneo”, K.366"
+          },
+          {
+            "position": 3,
+            "text": "W.A. Mozart, Concerto Aria “Ch’io mi scordi di te” K.505 V. Bellini, Opera “I Puritani” – “Qui la voce”",
+            "composer_candidate": "W.A. Mozart",
+            "work_candidate": "Concerto Aria “Ch’io mi scordi di te” K.505 V. Bellini, Opera “I Puritani” – “Qui la voce”"
+          },
+          {
+            "position": 4,
+            "text": "C. Saint-Saëns, Introduction and Rondo Capriccioso, op.28",
+            "composer_candidate": "C. Saint-Saëns",
+            "work_candidate": "Introduction and Rondo Capriccioso, op.28"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "Joachim Buhler",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Sop.",
+            "label": "Situ Singh Buhler",
+            "parse_status": "group_or_unresolved",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Vn.",
+            "label": "이희연",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       },
       "citation_id": "cite-001"
     }

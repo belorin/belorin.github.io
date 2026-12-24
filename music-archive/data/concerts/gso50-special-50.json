@@ -50,7 +50,59 @@
         "page": 131,
         "row": 1,
         "date": "2009-01-09",
-        "source_id": "gso50-수시-50"
+        "source_id": "gso50-수시-50",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "최성환, 아리랑",
+            "composer_candidate": "최성환",
+            "work_candidate": "아리랑"
+          },
+          {
+            "position": 2,
+            "text": "B. Marcello, Concerto for Oboe in D minor",
+            "composer_candidate": "B. Marcello",
+            "work_candidate": "Concerto for Oboe in D minor"
+          },
+          {
+            "position": 3,
+            "text": "L.v. Beethoven, Concerto for Piano, Violin, and Cello in C major op.56 “Triple Concerto”",
+            "composer_candidate": "L.v. Beethoven",
+            "work_candidate": "Concerto for Piano, Violin, and Cello in C major op.56 “Triple Concerto”"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "임흥규",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Ob.",
+            "label": "朴章千 (박장천 중국)",
+            "parse_status": "group_or_unresolved",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Vc.",
+            "label": "Yoo Sa Kim (뉴질랜드)",
+            "parse_status": "group_or_unresolved",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Pf.",
+            "label": "Roberto Giordano (이탈리아)",
+            "parse_status": "group_or_unresolved",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Vn.",
+            "label": "Roman Patočka (체코)",
+            "parse_status": "group_or_unresolved",
+            "attendance": "unverified"
+          }
+        ]
       },
       "citation_id": "cite-001"
     }

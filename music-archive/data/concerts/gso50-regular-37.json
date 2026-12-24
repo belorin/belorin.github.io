@@ -57,7 +57,65 @@
         "page": 41,
         "row": 3,
         "date": "1982-12-04",
-        "source_id": "gso50-정기-37"
+        "source_id": "gso50-정기-37",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "G.F. Handel, “Hallelujah Chorus” from Messiah, HWV 56",
+            "composer_candidate": "G.F. Handel",
+            "work_candidate": "“Hallelujah Chorus” from Messiah, HWV 56"
+          },
+          {
+            "position": 2,
+            "text": "F. Schubert, Symphony No.8 in B minor D.759 “Unfinished”",
+            "composer_candidate": "F. Schubert",
+            "work_candidate": "Symphony No.8 in B minor D.759 “Unfinished”"
+          },
+          {
+            "position": 3,
+            "text": "J. Sibelius, Symphonic Poem “Finlandia,”, op.26",
+            "composer_candidate": "J. Sibelius",
+            "work_candidate": "Symphonic Poem “Finlandia,”, op.26"
+          },
+          {
+            "position": 4,
+            "text": "김연준, 청산에 살리라",
+            "composer_candidate": "김연준",
+            "work_candidate": "청산에 살리라"
+          },
+          {
+            "position": 5,
+            "text": "W.A. Mozart, Violin Concerto No.3 in G major K.216",
+            "composer_candidate": "W.A. Mozart",
+            "work_candidate": "Violin Concerto No.3 in G major K.216"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "이용일",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Ten.",
+            "label": "김원식",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Vn.",
+            "label": "이희연",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "합창.",
+            "label": "목포연합성가대",
+            "parse_status": "group_or_unresolved",
+            "attendance": "unverified"
+          }
+        ]
       },
       "citation_id": "cite-001"
     }

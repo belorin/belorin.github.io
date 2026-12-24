@@ -98,7 +98,47 @@
         "page": 63,
         "row": 2,
         "date": "2004-12-28",
-        "source_id": "gso50-정기-216"
+        "source_id": "gso50-정기-216",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "L.v. Beethoven, Symphony No.9 in D minor op.125 “Choral”",
+            "composer_candidate": "L.v. Beethoven",
+            "work_candidate": "Symphony No.9 in D minor op.125 “Choral”"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "김용윤",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Sop.",
+            "label": "박미애",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Alt.",
+            "label": "전진",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Ten.",
+            "label": "김백호",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Bar.",
+            "label": "임해철",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       }
     }
   ]

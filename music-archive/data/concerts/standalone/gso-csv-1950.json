@@ -90,7 +90,41 @@
         "page": 59,
         "row": 1,
         "date": "2000-07-14",
-        "source_id": "gso50-정기-180"
+        "source_id": "gso50-정기-180",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "L.v. Beethoven, Overture to “Die Geschöpfe des Prometheus”, op.43",
+            "composer_candidate": "L.v. Beethoven",
+            "work_candidate": "Overture to “Die Geschöpfe des Prometheus”, op.43"
+          },
+          {
+            "position": 2,
+            "text": "L.v. Beethoven, Piano Concerto No.5 in E♭ major op.73, “Emperor”",
+            "composer_candidate": "L.v. Beethoven",
+            "work_candidate": "Piano Concerto No.5 in E♭ major op.73, “Emperor”"
+          },
+          {
+            "position": 3,
+            "text": "J. Brahms, Symphony No.1 in C minor op.68",
+            "composer_candidate": "J. Brahms",
+            "work_candidate": "Symphony No.1 in C minor op.68"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "이대욱",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Pf.",
+            "label": "문용희",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       }
     }
   ]

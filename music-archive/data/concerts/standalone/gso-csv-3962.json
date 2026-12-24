@@ -90,7 +90,41 @@
         "page": 64,
         "row": 5,
         "date": "2006-07-06",
-        "source_id": "gso50-정기-228"
+        "source_id": "gso50-정기-228",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "L.v. Beethoven, Overture to “Fidelio”",
+            "composer_candidate": "L.v. Beethoven",
+            "work_candidate": "Overture to “Fidelio”"
+          },
+          {
+            "position": 2,
+            "text": "L.v. Beethoven, Piano Concerto No.3 in C minor op.37",
+            "composer_candidate": "L.v. Beethoven",
+            "work_candidate": "Piano Concerto No.3 in C minor op.37"
+          },
+          {
+            "position": 3,
+            "text": "B. Bartók, Concerto for Orchestra (Sz.116, BB 123)",
+            "composer_candidate": "B. Bartók",
+            "work_candidate": "Concerto for Orchestra (Sz.116, BB 123)"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "금노상",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Pf.",
+            "label": "문현옥",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       }
     }
   ]

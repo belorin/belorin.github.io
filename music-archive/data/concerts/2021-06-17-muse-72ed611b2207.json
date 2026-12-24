@@ -83,7 +83,59 @@
         "page": 172,
         "row": 1,
         "date": "2021-06-17",
-        "source_id": "gso50-초청·협업-137"
+        "source_id": "gso50-초청·협업-137",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "S. Barber, “Adagio for Strings,” op.11",
+            "composer_candidate": "S. Barber",
+            "work_candidate": "“Adagio for Strings,” op.11"
+          },
+          {
+            "position": 2,
+            "text": "J. Brahms, “Nänie,” op.82",
+            "composer_candidate": "J. Brahms",
+            "work_candidate": "“Nänie,” op.82"
+          },
+          {
+            "position": 3,
+            "text": "G. Fauré, Requiem in D minor op.48",
+            "composer_candidate": "G. Fauré",
+            "work_candidate": "Requiem in D minor op.48"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "김인재",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Sop.",
+            "label": "김선희",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Bar.",
+            "label": "방대진",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Org.",
+            "label": "황양숙",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "합창.",
+            "label": "광주시립합창단",
+            "parse_status": "group_or_unresolved",
+            "attendance": "unverified"
+          }
+        ]
       }
     }
   ]

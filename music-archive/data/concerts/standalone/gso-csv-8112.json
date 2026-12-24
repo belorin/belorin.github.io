@@ -74,7 +74,35 @@
         "page": 116,
         "row": 2,
         "date": "2023-10-06",
-        "source_id": "gso50-기획-184"
+        "source_id": "gso50-기획-184",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "W.A. Mozart, “Le nozze di Figaro” (“The Marriage of Figaro”) Overture, K.492",
+            "composer_candidate": "W.A. Mozart",
+            "work_candidate": "“Le nozze di Figaro” (“The Marriage of Figaro”) Overture, K.492"
+          },
+          {
+            "position": 2,
+            "text": "M. Ravel, “Tzigane,” Rapsodie de concert",
+            "composer_candidate": "M. Ravel",
+            "work_candidate": "“Tzigane,” Rapsodie de concert"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "정한결",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Vn.",
+            "label": "김영욱",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       }
     }
   ]

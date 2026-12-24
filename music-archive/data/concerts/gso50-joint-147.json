@@ -7,7 +7,7 @@
       "evidence": {
         "documentation_note": {
           "kind": "literal",
-          "value": "『전남광주통합특별시립교향악단 50년사』(2026) PDF 172쪽, 초청·협업 147번 (표 11행) 「광주시립교향악단 2025 예술의전당 교향악축제」 2025-04-03 19:30 예술의전당 콘서트홀\n지휘 이병욱 / 참여·협연 표기 Vc. 이상은 / 곡목 · C. Debussy, Clair de Lune (Arr. André Caplet) · A. Dvořák, Cello Concerto in B minor op.104 · C. Franck, Symphony in D minor\n인쇄 목록 전사. 실제 출연·동일인 미확정."
+          "value": "『전남광주통합특별시립교향악단 50년사』(2026) PDF 172쪽, 초청·협업 147번 (표 11행) 「광주시립교향악단 2025 예술의전당 교향악축제」 2025-04-03 19:30 예술의전당 콘서트홀\n지휘 이병욱 / 참여·협연 표기 Vc. 이상은 / 곡목 · C. Debussy, Clair de Lune (Arr. André Caplet) · A. Dvořák, Cello Concerto in B minor op.104 · C. Franck, Symphony in D minor\n인쇄 목록 전사. 실제 출연·동일인 미확정.\n『전남광주통합특별시립교향악단 50년사』(2026) PDF 189쪽 (네이버 블로그) 2025. 4. 3. 광주시립교향악단 2025 교향악축제 지휘 이병욱 첼로 이상은 (예술의전당 콘서트홀)"
         }
       }
     }
@@ -48,7 +48,50 @@
         "page": 172,
         "row": 11,
         "date": "2025-04-03",
-        "source_id": "gso50-초청·협업-147"
+        "source_id": "gso50-초청·협업-147",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "C. Debussy, Clair de Lune (Arr. André Caplet)",
+            "composer_candidate": "C. Debussy",
+            "work_candidate": "Clair de Lune (Arr. André Caplet)"
+          },
+          {
+            "position": 2,
+            "text": "A. Dvořák, Cello Concerto in B minor op.104",
+            "composer_candidate": "A. Dvořák",
+            "work_candidate": "Cello Concerto in B minor op.104"
+          },
+          {
+            "position": 3,
+            "text": "C. Franck, Symphony in D minor",
+            "composer_candidate": "C. Franck",
+            "work_candidate": "Symphony in D minor"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "이병욱",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Vc.",
+            "label": "이상은",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ],
+        "captions": [
+          {
+            "page": 189,
+            "date_raw": "2025. 4. 3.",
+            "title": "광주시립교향악단 2025 교향악축제",
+            "printed_source": "네이버 블로그",
+            "caption": "광주시립교향악단 2025 교향악축제 지휘 이병욱 첼로 이상은 (예술의전당 콘서트홀)"
+          }
+        ]
       },
       "citation_id": "cite-001"
     }

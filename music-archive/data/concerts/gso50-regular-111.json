@@ -52,7 +52,21 @@
         "page": 50,
         "row": 2,
         "date": "1991-02-28",
-        "source_id": "gso50-정기-111"
+        "source_id": "gso50-정기-111",
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "금노상",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Pf.",
+            "label": "유병금",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       },
       "citation_id": "cite-001"
     }

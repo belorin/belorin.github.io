@@ -47,7 +47,35 @@
         "page": 172,
         "row": 4,
         "date": "2021-12-24",
-        "source_id": "gso50-초청·협업-140"
+        "source_id": "gso50-초청·협업-140",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "S. Rachmaninoff, Piano Concerto No.3 in D minor op.30",
+            "composer_candidate": "S. Rachmaninoff",
+            "work_candidate": "Piano Concerto No.3 in D minor op.30"
+          },
+          {
+            "position": 2,
+            "text": "M. Mussorgsky, “Pictures at an Exhibition”",
+            "composer_candidate": "M. Mussorgsky",
+            "work_candidate": "“Pictures at an Exhibition”"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "홍석원",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Pf.",
+            "label": "임윤찬",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       },
       "citation_id": "cite-001"
     }

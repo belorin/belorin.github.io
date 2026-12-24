@@ -49,7 +49,54 @@
         "page": 126,
         "row": 2,
         "date": "2002-03-28",
-        "source_id": "gso50-수시-34"
+        "source_id": "gso50-수시-34",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "김광복&광주시립교향악단, 피리와 관 현악을 위한 민요 스케치",
+            "composer_candidate": "김광복&광주시립교향악단",
+            "work_candidate": "피리와 관 현악을 위한 민요 스케치"
+          },
+          {
+            "position": 2,
+            "text": "김연자&광주시립교향악단, 아도로 외 2곡",
+            "composer_candidate": "김연자&광주시립교향악단",
+            "work_candidate": "아도로 외 2곡",
+            "additional_works_unspecified": true
+          },
+          {
+            "position": 3,
+            "text": "광주시립교향악단, Hooked on Classics",
+            "composer_candidate": "광주시립교향악단",
+            "work_candidate": "Hooked on Classics"
+          },
+          {
+            "position": 4,
+            "text": "김미옥, 그리운 금강산, 꽃 구름 속에",
+            "composer_candidate": "김미옥",
+            "work_candidate": "그리운 금강산, 꽃 구름 속에"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "임흥규",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "가수.",
+            "label": "김연자",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Sop.",
+            "label": "김미옥",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       },
       "citation_id": "cite-001"
     }

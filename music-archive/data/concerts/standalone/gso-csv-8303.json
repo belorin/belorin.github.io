@@ -75,7 +75,47 @@
         "page": 116,
         "row": 6,
         "date": "2024-03-13",
-        "source_id": "gso50-기획-188"
+        "source_id": "gso50-기획-188",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "L.v. Beethoven, Cello Sonata No.4 in C major op.102-1",
+            "composer_candidate": "L.v. Beethoven",
+            "work_candidate": "Cello Sonata No.4 in C major op.102-1"
+          },
+          {
+            "position": 2,
+            "text": "L.v. Beethoven, Violin Sonata No.9 in A major op.47 “Kreutzer”",
+            "composer_candidate": "L.v. Beethoven",
+            "work_candidate": "Violin Sonata No.9 in A major op.47 “Kreutzer”"
+          },
+          {
+            "position": 3,
+            "text": "S. Rachmaninoff, Trio élégiaque No.2 in D minor op.9",
+            "composer_candidate": "S. Rachmaninoff",
+            "work_candidate": "Trio élégiaque No.2 in D minor op.9"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "Vn.",
+            "label": "이종만",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Vc.",
+            "label": "이후성",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Pf.",
+            "label": "박은식",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       }
     }
   ]

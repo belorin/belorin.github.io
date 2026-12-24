@@ -7,7 +7,7 @@
       "evidence": {
         "documentation_note": {
           "kind": "literal",
-          "value": "『전남광주통합특별시립교향악단 50년사』(2026) PDF 86쪽, 정기 405번 (표 2행) 「400회 정기연주회 ‘혁명가들’」 2025-11-14 19:30 광주예술의전당 대극장\n지휘 이병욱 / 참여·협연 표기 Pf. 김규연 / 곡목 · S. Prokofiev, Piano Concerto No.2 in G minor op.16 · D. Shostakovich, Symphony No.5 in D minor op.47\n인쇄 목록 전사. 실제 출연·동일인 미확정."
+          "value": "『전남광주통합특별시립교향악단 50년사』(2026) PDF 86쪽, 정기 405번 (표 2행) 「400회 정기연주회 ‘혁명가들’」 2025-11-14 19:30 광주예술의전당 대극장\n지휘 이병욱 / 참여·협연 표기 Pf. 김규연 / 곡목 · S. Prokofiev, Piano Concerto No.2 in G minor op.16 · D. Shostakovich, Symphony No.5 in D minor op.47\n인쇄 목록 전사. 실제 출연·동일인 미확정.\n『전남광주통합특별시립교향악단 50년사』(2026) PDF 6쪽 (공연포스터) 2025. 11. 14. 제400회 기념연주회 지휘 이병욱 피아노 김규연 (광주예술의전당 대극장)"
         }
       }
     }
@@ -56,7 +56,44 @@
         "page": 86,
         "row": 2,
         "date": "2025-11-14",
-        "source_id": "gso50-정기-405"
+        "source_id": "gso50-정기-405",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "S. Prokofiev, Piano Concerto No.2 in G minor op.16",
+            "composer_candidate": "S. Prokofiev",
+            "work_candidate": "Piano Concerto No.2 in G minor op.16"
+          },
+          {
+            "position": 2,
+            "text": "D. Shostakovich, Symphony No.5 in D minor op.47",
+            "composer_candidate": "D. Shostakovich",
+            "work_candidate": "Symphony No.5 in D minor op.47"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "이병욱",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Pf.",
+            "label": "김규연",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ],
+        "captions": [
+          {
+            "page": 6,
+            "date_raw": "2025. 11. 14.",
+            "title": "제400회 기념연주회",
+            "printed_source": "공연포스터",
+            "caption": "제400회 기념연주회 지휘 이병욱 피아노 김규연 (광주예술의전당 대극장)"
+          }
+        ]
       },
       "citation_id": "cite-001"
     }

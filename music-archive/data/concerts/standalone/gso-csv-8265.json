@@ -82,7 +82,41 @@
         "page": 84,
         "row": 11,
         "date": "2024-11-09",
-        "source_id": "gso50-정기-393"
+        "source_id": "gso50-정기-393",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "L.v. Beethoven, Piano Concerto No.3 in C minor op.37",
+            "composer_candidate": "L.v. Beethoven",
+            "work_candidate": "Piano Concerto No.3 in C minor op.37"
+          },
+          {
+            "position": 2,
+            "text": "B. Smetana, “Má Vlast” (“My Homeland”), II. “Vltava” (“The Moldau”)",
+            "composer_candidate": "B. Smetana",
+            "work_candidate": "“Má Vlast” (“My Homeland”), II. “Vltava” (“The Moldau”)"
+          },
+          {
+            "position": 3,
+            "text": "O. Respighi, “Pini di Roma,” (“Pines of Rome”) P.141",
+            "composer_candidate": "O. Respighi",
+            "work_candidate": "“Pini di Roma,” (“Pines of Rome”) P.141"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "서진",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Pf.",
+            "label": "정규빈",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       }
     }
   ]

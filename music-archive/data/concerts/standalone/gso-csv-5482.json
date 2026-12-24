@@ -75,7 +75,35 @@
         "page": 70,
         "row": 4,
         "date": "2011-10-27",
-        "source_id": "gso50-정기-270"
+        "source_id": "gso50-정기-270",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "A. Dvořák, Cello Concerto in B minor op.104",
+            "composer_candidate": "A. Dvořák",
+            "work_candidate": "Cello Concerto in B minor op.104"
+          },
+          {
+            "position": 2,
+            "text": "N. Rimsky-Korsakov, Scheherazade, op.35",
+            "composer_candidate": "N. Rimsky-Korsakov",
+            "work_candidate": "Scheherazade, op.35"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "Christian Ludwig",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Vc.",
+            "label": "Johann Ludwig",
+            "parse_status": "group_or_unresolved",
+            "attendance": "unverified"
+          }
+        ]
       }
     }
   ]

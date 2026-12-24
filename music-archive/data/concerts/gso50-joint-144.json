@@ -7,7 +7,7 @@
       "evidence": {
         "documentation_note": {
           "kind": "literal",
-          "value": "『전남광주통합특별시립교향악단 50년사』(2026) PDF 172쪽, 초청·협업 144번 (표 8행) 「2023 교향악축제」 2023-06-01 19:30 예술의전당 콘서트홀\n지휘 홍석원 / 참여·협연 표기 Pf. 손민수 / 곡목 · G. Mahler, Symphony No.1 in D major “Titan” · L.v. Beethoven, Piano Concerto No.1 in C major op.15\n인쇄 목록 전사. 실제 출연·동일인 미확정."
+          "value": "『전남광주통합특별시립교향악단 50년사』(2026) PDF 172쪽, 초청·협업 144번 (표 8행) 「2023 교향악축제」 2023-06-01 19:30 예술의전당 콘서트홀\n지휘 홍석원 / 참여·협연 표기 Pf. 손민수 / 곡목 · G. Mahler, Symphony No.1 in D major “Titan” · L.v. Beethoven, Piano Concerto No.1 in C major op.15\n인쇄 목록 전사. 실제 출연·동일인 미확정.\n『전남광주통합특별시립교향악단 50년사』(2026) PDF 187쪽 (네이버 블로그) 2023. 6. 1. 2023 교향악축제 지휘 홍석원 피아노 손민수 (예술의전당 콘서트홀)"
         }
       }
     }
@@ -47,7 +47,44 @@
         "page": 172,
         "row": 8,
         "date": "2023-06-01",
-        "source_id": "gso50-초청·협업-144"
+        "source_id": "gso50-초청·협업-144",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "G. Mahler, Symphony No.1 in D major “Titan”",
+            "composer_candidate": "G. Mahler",
+            "work_candidate": "Symphony No.1 in D major “Titan”"
+          },
+          {
+            "position": 2,
+            "text": "L.v. Beethoven, Piano Concerto No.1 in C major op.15",
+            "composer_candidate": "L.v. Beethoven",
+            "work_candidate": "Piano Concerto No.1 in C major op.15"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "홍석원",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Pf.",
+            "label": "손민수",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ],
+        "captions": [
+          {
+            "page": 187,
+            "date_raw": "2023. 6. 1.",
+            "title": "2023 교향악축제",
+            "printed_source": "네이버 블로그",
+            "caption": "2023 교향악축제 지휘 홍석원 피아노 손민수 (예술의전당 콘서트홀)"
+          }
+        ]
       },
       "citation_id": "cite-001"
     }

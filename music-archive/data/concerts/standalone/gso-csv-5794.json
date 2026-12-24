@@ -75,7 +75,41 @@
         "page": 71,
         "row": 3,
         "date": "2012-11-10",
-        "source_id": "gso50-정기-281"
+        "source_id": "gso50-정기-281",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "M. Glinka, Overture to Opera “Ruslan and Lyudmila”",
+            "composer_candidate": "M. Glinka",
+            "work_candidate": "Overture to Opera “Ruslan and Lyudmila”"
+          },
+          {
+            "position": 2,
+            "text": "S. Rachmaninoff, Piano Concerto No.3 in D minor op.30",
+            "composer_candidate": "S. Rachmaninoff",
+            "work_candidate": "Piano Concerto No.3 in D minor op.30"
+          },
+          {
+            "position": 3,
+            "text": "S. Rachmaninoff, Symphonic Dances, op.45",
+            "composer_candidate": "S. Rachmaninoff",
+            "work_candidate": "Symphonic Dances, op.45"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "Christian Ludwig",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Pf.",
+            "label": "Alexei Volodin",
+            "parse_status": "group_or_unresolved",
+            "attendance": "unverified"
+          }
+        ]
       }
     }
   ]

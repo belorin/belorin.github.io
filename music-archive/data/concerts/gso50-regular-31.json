@@ -57,7 +57,41 @@
         "page": 40,
         "row": 7,
         "date": "1982-03-16",
-        "source_id": "gso50-정기-31"
+        "source_id": "gso50-정기-31",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "A. Dvořák, Symphony No.9 in E minor op.95 “From the New World”",
+            "composer_candidate": "A. Dvořák",
+            "work_candidate": "Symphony No.9 in E minor op.95 “From the New World”"
+          },
+          {
+            "position": 2,
+            "text": "F. Liszt, Symphonic Poem",
+            "composer_candidate": "F. Liszt",
+            "work_candidate": "Symphonic Poem"
+          },
+          {
+            "position": 3,
+            "text": "W.A. Mozart, Piano Concerto No.21 in C major K.467",
+            "composer_candidate": "W.A. Mozart",
+            "work_candidate": "Piano Concerto No.21 in C major K.467"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "이용일",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Pf.",
+            "label": "김형규",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       },
       "citation_id": "cite-001"
     }

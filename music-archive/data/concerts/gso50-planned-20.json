@@ -51,7 +51,65 @@
         "page": 90,
         "row": 2,
         "date": "1989-06-16",
-        "source_id": "gso50-기획-20"
+        "source_id": "gso50-기획-20",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "L.v. Beethoven, Piano Concerto No.4 in G major op.58",
+            "composer_candidate": "L.v. Beethoven",
+            "work_candidate": "Piano Concerto No.4 in G major op.58"
+          },
+          {
+            "position": 2,
+            "text": "R. Schumann, Piano Concerto in A minor op.54",
+            "composer_candidate": "R. Schumann",
+            "work_candidate": "Piano Concerto in A minor op.54"
+          },
+          {
+            "position": 3,
+            "text": "F. Mendelssohn, Violin Concerto in E minor op.64",
+            "composer_candidate": "F. Mendelssohn",
+            "work_candidate": "Violin Concerto in E minor op.64"
+          },
+          {
+            "position": 4,
+            "text": "W.A. Mozart, Flute Concerto No.2 in D major K.314",
+            "composer_candidate": "W.A. Mozart",
+            "work_candidate": "Flute Concerto No.2 in D major K.314"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "금노상",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Pf.",
+            "label": "박진희",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Pf.",
+            "label": "이용규",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Fl.",
+            "label": "권한경",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Vn.",
+            "label": "양새미",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       },
       "citation_id": "cite-001"
     }

@@ -78,7 +78,77 @@
         "page": 104,
         "row": 3,
         "date": "2010-04-16",
-        "source_id": "gso50-기획-99"
+        "source_id": "gso50-기획-99",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "J. Brahms, Hungarian Dances No.1–5 (WoO 1)",
+            "composer_candidate": "J. Brahms",
+            "work_candidate": "Hungarian Dances No.1–5 (WoO 1)"
+          },
+          {
+            "position": 2,
+            "text": "A.F. Doppler, Fantaisie Pastorale Hongroise, op.26 (Hungarian Pastoral Fantasy)",
+            "composer_candidate": "A.F. Doppler",
+            "work_candidate": "Fantaisie Pastorale Hongroise, op.26 (Hungarian Pastoral Fantasy)"
+          },
+          {
+            "position": 3,
+            "text": "H. Berlioz, Marche Hongroise (Hungarian March or Rákóczy March) from La damnation de Faust, op.24",
+            "composer_candidate": "H. Berlioz",
+            "work_candidate": "Marche Hongroise (Hungarian March or Rákóczy March) from La damnation de Faust, op.24"
+          },
+          {
+            "position": 4,
+            "text": "C.M. Weber, Andante e Rondo Ungarese in C minor op.35",
+            "composer_candidate": "C.M. Weber",
+            "work_candidate": "Andante e Rondo Ungarese in C minor op.35"
+          },
+          {
+            "position": 5,
+            "text": "P.I. Tchaikovsky, Danse hongroise (Hungarian Dance) from Ballet “Swan Lake,” op.20",
+            "composer_candidate": "P.I. Tchaikovsky",
+            "work_candidate": "Danse hongroise (Hungarian Dance) from Ballet “Swan Lake,” op.20"
+          },
+          {
+            "position": 6,
+            "text": "D. Popper, Ungarische Rhapsodie, op.68 (Hungarian Rhapsody)",
+            "composer_candidate": "D. Popper",
+            "work_candidate": "Ungarische Rhapsodie, op.68 (Hungarian Rhapsody)"
+          },
+          {
+            "position": 7,
+            "text": "F. Liszt, Hungarian Rhapsody No.2, S.244/2",
+            "composer_candidate": "F. Liszt",
+            "work_candidate": "Hungarian Rhapsody No.2, S.244/2"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "구자범",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Fl.",
+            "label": "최지혜",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Bn.",
+            "label": "김현진",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Vc.",
+            "label": "장소희",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       }
     }
   ]

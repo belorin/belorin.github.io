@@ -82,7 +82,41 @@
         "page": 52,
         "row": 1,
         "date": "1994-04-29",
-        "source_id": "gso50-정기-131"
+        "source_id": "gso50-정기-131",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "C. Saint-Saëns, Piano Concerto No.2 in G minor op.22",
+            "composer_candidate": "C. Saint-Saëns",
+            "work_candidate": "Piano Concerto No.2 in G minor op.22"
+          },
+          {
+            "position": 2,
+            "text": "P.I. Tchaikovsky, 1812 Overture, op.49",
+            "composer_candidate": "P.I. Tchaikovsky",
+            "work_candidate": "1812 Overture, op.49"
+          },
+          {
+            "position": 3,
+            "text": "E. Elgar, Variations on an Original Theme, op.36 “Enigma”",
+            "composer_candidate": "E. Elgar",
+            "work_candidate": "Variations on an Original Theme, op.36 “Enigma”"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "양린종",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Pf.",
+            "label": "이혜경",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       }
     }
   ]

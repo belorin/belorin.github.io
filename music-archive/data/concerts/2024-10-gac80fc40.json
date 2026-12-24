@@ -66,7 +66,41 @@
         "page": 175,
         "row": 7,
         "date": "2024-10-24",
-        "source_id": "gso50-외지-19"
+        "source_id": "gso50-외지-19",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "박성아, 현악 오케스트라와 타악기를 위한 “빛으로”",
+            "composer_candidate": "박성아",
+            "work_candidate": "현악 오케스트라와 타악기를 위한 “빛으로”"
+          },
+          {
+            "position": 2,
+            "text": "W.A. Mozart, Oboe Concerto in C major K.314",
+            "composer_candidate": "W.A. Mozart",
+            "work_candidate": "Oboe Concerto in C major K.314"
+          },
+          {
+            "position": 3,
+            "text": "A. Bruckner, Symphony No.7 in E major WAB 107",
+            "composer_candidate": "A. Bruckner",
+            "work_candidate": "Symphony No.7 in E major WAB 107"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "홍석원",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Ob.",
+            "label": "조정현",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       }
     }
   ]

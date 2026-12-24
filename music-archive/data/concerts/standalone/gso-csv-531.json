@@ -77,7 +77,47 @@
         "page": 52,
         "row": 8,
         "date": "1994-12-10",
-        "source_id": "gso50-정기-138"
+        "source_id": "gso50-정기-138",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "B. Britten, The Young Person’s Guide to the Orchestra, op.34",
+            "composer_candidate": "B. Britten",
+            "work_candidate": "The Young Person’s Guide to the Orchestra, op.34"
+          },
+          {
+            "position": 2,
+            "text": "G. Bizet, L’Arlésienne Suite No.2",
+            "composer_candidate": "G. Bizet",
+            "work_candidate": "L’Arlésienne Suite No.2"
+          },
+          {
+            "position": 3,
+            "text": "F. Poulenc, Piano Concerto in C♯minor FP 146",
+            "composer_candidate": "F. Poulenc",
+            "work_candidate": "Piano Concerto in C♯minor FP 146"
+          },
+          {
+            "position": 4,
+            "text": "R. Wagner, Tristan und Isolde",
+            "composer_candidate": "R. Wagner",
+            "work_candidate": "Tristan und Isolde"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "Nikolay Dyadyura",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Pf.",
+            "label": "Viktor Polonsky",
+            "parse_status": "group_or_unresolved",
+            "attendance": "unverified"
+          }
+        ]
       }
     }
   ]

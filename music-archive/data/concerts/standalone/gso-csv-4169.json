@@ -78,7 +78,88 @@
         "page": 101,
         "row": 1,
         "date": "2007-03-08",
-        "source_id": "gso50-기획-83"
+        "source_id": "gso50-기획-83",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "W.A. Mozart, Divertimento in B♭ major K.137 (Salzburg Symphony No.2)",
+            "composer_candidate": "W.A. Mozart",
+            "work_candidate": "Divertimento in B♭ major K.137 (Salzburg Symphony No.2)"
+          },
+          {
+            "position": 2,
+            "text": "조두남, 뱃노래",
+            "composer_candidate": "조두남",
+            "work_candidate": "뱃노래"
+          },
+          {
+            "position": 3,
+            "text": "E. di Capua “’O sole mio”"
+          },
+          {
+            "position": 4,
+            "text": "김순애, 그대 있음에",
+            "composer_candidate": "김순애",
+            "work_candidate": "그대 있음에"
+          },
+          {
+            "position": 5,
+            "text": "V. di Chiara, La Spagnola",
+            "composer_candidate": "V. di Chiara",
+            "work_candidate": "La Spagnola"
+          },
+          {
+            "position": 6,
+            "text": "A. Vivaldi, “La Primavera” (The Spring) from Le quattro stagioni, op.8 (The Four Seasons)",
+            "composer_candidate": "A. Vivaldi",
+            "work_candidate": "“La Primavera” (The Spring) from Le quattro stagioni, op.8 (The Four Seasons)"
+          },
+          {
+            "position": 7,
+            "text": "임세연, 하망연 외 4곡",
+            "composer_candidate": "임세연",
+            "work_candidate": "하망연 외 4곡",
+            "additional_works_unspecified": true
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "임흥규",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "연주.",
+            "label": "광주시립교향악단",
+            "parse_status": "group_or_unresolved",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Sop.",
+            "label": "유형민",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "M.Sop.",
+            "label": "신은정",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Ten.",
+            "label": "김백호",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Bar.",
+            "label": "김제선",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       }
     }
   ]

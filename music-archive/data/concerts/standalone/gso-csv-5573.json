@@ -115,7 +115,35 @@
         "page": 70,
         "row": 7,
         "date": "2012-02-14",
-        "source_id": "gso50-정기-273"
+        "source_id": "gso50-정기-273",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "W.A. Mozart, Overture to Opera “Don Giovanni,” K.527",
+            "composer_candidate": "W.A. Mozart",
+            "work_candidate": "Overture to Opera “Don Giovanni,” K.527"
+          },
+          {
+            "position": 2,
+            "text": "W.A. Mozart, Overture to Opera “Don Giovanni,” K.527 (Arrangement by F. Mendelssohn)",
+            "composer_candidate": "W.A. Mozart",
+            "work_candidate": "Overture to Opera “Don Giovanni,” K.527 (Arrangement by F. Mendelssohn)"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "Christian Ludwig",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Vn.",
+            "label": "신현수",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       }
     }
   ]

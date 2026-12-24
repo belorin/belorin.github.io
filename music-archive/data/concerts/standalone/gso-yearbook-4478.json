@@ -88,7 +88,59 @@
         "page": 58,
         "row": 2,
         "date": "1999-07-10",
-        "source_id": "gso50-정기-172"
+        "source_id": "gso50-정기-172",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "D. Milhaud, Concerto pour batterie et petit orchestre",
+            "composer_candidate": "D. Milhaud",
+            "work_candidate": "Concerto pour batterie et petit orchestre"
+          },
+          {
+            "position": 2,
+            "text": "J. Demersseman, 6ème Solo de Concert op.82",
+            "composer_candidate": "J. Demersseman",
+            "work_candidate": "6ème Solo de Concert op.82"
+          },
+          {
+            "position": 3,
+            "text": "L.v. Beethoven, Piano Concerto No.4 in G major op.58",
+            "composer_candidate": "L.v. Beethoven",
+            "work_candidate": "Piano Concerto No.4 in G major op.58"
+          },
+          {
+            "position": 4,
+            "text": "D. Shostakovich, Symphony No.5 in D minor op.47",
+            "composer_candidate": "D. Shostakovich",
+            "work_candidate": "Symphony No.5 in D minor op.47"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "김연주",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Perc.",
+            "label": "손만식",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Fl.",
+            "label": "최지혜",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Pf.",
+            "label": "윤안나",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       }
     }
   ]

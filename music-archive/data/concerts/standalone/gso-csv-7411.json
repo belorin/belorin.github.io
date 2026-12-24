@@ -82,7 +82,53 @@
         "page": 79,
         "row": 3,
         "date": "2019-01-24",
-        "source_id": "gso50-정기-340"
+        "source_id": "gso50-정기-340",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "O. Nicolai, Overture to Opera “Die lustigen Weiber von Windsor” (The Merry Wives of Windsor)",
+            "composer_candidate": "O. Nicolai",
+            "work_candidate": "Overture to Opera “Die lustigen Weiber von Windsor” (The Merry Wives of Windsor)"
+          },
+          {
+            "position": 2,
+            "text": "F. Chopin, Piano Concerto No.1 in E minor op.11",
+            "composer_candidate": "F. Chopin",
+            "work_candidate": "Piano Concerto No.1 in E minor op.11"
+          },
+          {
+            "position": 3,
+            "text": "J. Strauss II, “Rosen aus dem Süden” (Roses from the South) Waltz, op.388",
+            "composer_candidate": "J. Strauss II",
+            "work_candidate": "“Rosen aus dem Süden” (Roses from the South) Waltz, op.388"
+          },
+          {
+            "position": 4,
+            "text": "R. Strauss, Suite from Opera “Der Rosenkavalier” (The Knight of the Rose), op.59",
+            "composer_candidate": "R. Strauss",
+            "work_candidate": "Suite from Opera “Der Rosenkavalier” (The Knight of the Rose), op.59"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "김홍재",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Pf.",
+            "label": "Jan Jiracek von Arnim",
+            "parse_status": "group_or_unresolved",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Hp.",
+            "label": "이명언",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       }
     }
   ]

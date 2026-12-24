@@ -90,7 +90,41 @@
         "page": 62,
         "row": 7,
         "date": "2004-05-21",
-        "source_id": "gso50-정기-211"
+        "source_id": "gso50-정기-211",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "J. Brahms, Tragic Overture in D minor op.81",
+            "composer_candidate": "J. Brahms",
+            "work_candidate": "Tragic Overture in D minor op.81"
+          },
+          {
+            "position": 2,
+            "text": "C. Saint-Saëns, Cello Concerto No.1 in A minor op.33",
+            "composer_candidate": "C. Saint-Saëns",
+            "work_candidate": "Cello Concerto No.1 in A minor op.33"
+          },
+          {
+            "position": 3,
+            "text": "S. Rachmaninoff, Symphony No.2 in E minor op.27",
+            "composer_candidate": "S. Rachmaninoff",
+            "work_candidate": "Symphony No.2 in E minor op.27"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "김용윤",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Vc.",
+            "label": "송영훈",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       }
     }
   ]

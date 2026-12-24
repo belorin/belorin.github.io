@@ -69,7 +69,47 @@
         "page": 115,
         "row": 6,
         "date": "2023-04-28",
-        "source_id": "gso50-기획-180"
+        "source_id": "gso50-기획-180",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "G.F. Handel, “Water Music” Suite: Allegro, Alla Hornpipe",
+            "composer_candidate": "G.F. Handel",
+            "work_candidate": "“Water Music” Suite: Allegro, Alla Hornpipe"
+          },
+          {
+            "position": 2,
+            "text": "J.S. Bach, Harpsichord Concerto No.4 in A major BWV 1055",
+            "composer_candidate": "J.S. Bach",
+            "work_candidate": "Harpsichord Concerto No.4 in A major BWV 1055"
+          },
+          {
+            "position": 3,
+            "text": "G.F. Handel, Concerto Grosso in F major op.6, No.2, HWV 320",
+            "composer_candidate": "G.F. Handel",
+            "work_candidate": "Concerto Grosso in F major op.6, No.2, HWV 320"
+          },
+          {
+            "position": 4,
+            "text": "J.S. Bach, Orchestral Suite No.3 in D major BWV 1068: Air, Overture",
+            "composer_candidate": "J.S. Bach",
+            "work_candidate": "Orchestral Suite No.3 in D major BWV 1068: Air, Overture"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "홍석원",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Hps.",
+            "label": "Arend Grosfeld",
+            "parse_status": "group_or_unresolved",
+            "attendance": "unverified"
+          }
+        ]
       }
     }
   ]

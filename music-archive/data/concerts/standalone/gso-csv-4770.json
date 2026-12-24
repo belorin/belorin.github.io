@@ -77,7 +77,51 @@
         "page": 132,
         "row": 1,
         "date": "2009-05-22",
-        "source_id": "gso50-수시-52"
+        "source_id": "gso50-수시-52",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "W.A. Mozart, Overture “Le nozze di Figaro, K.492”",
+            "composer_candidate": "W.A. Mozart",
+            "work_candidate": "Overture “Le nozze di Figaro, K.492”"
+          },
+          {
+            "position": 2,
+            "text": "B. Britten, The Young Person’s Guide to the Orchestra, op.34",
+            "composer_candidate": "B. Britten",
+            "work_candidate": "The Young Person’s Guide to the Orchestra, op.34"
+          },
+          {
+            "position": 3,
+            "text": "C. Saint-Saëns, Le Carnaval des Animaux (Movements 1 to 14)",
+            "composer_candidate": "C. Saint-Saëns",
+            "work_candidate": "Le Carnaval des Animaux (Movements 1 to 14)"
+          },
+          {
+            "position": 4,
+            "text": "L.v. Beethoven, Symphony No.5 in C minor op.67 “Schicksal”",
+            "composer_candidate": "L.v. Beethoven",
+            "work_candidate": "Symphony No.5 in C minor op.67 “Schicksal”"
+          },
+          {
+            "position": 5,
+            "text": "Hooked on Classics (Arr. J.H. Burden)"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "임흥규",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "해설.",
+            "label": "이어진",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       }
     }
   ]

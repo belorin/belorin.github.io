@@ -7,7 +7,7 @@
       "evidence": {
         "documentation_note": {
           "kind": "literal",
-          "value": "『전남광주통합특별시립교향악단 50년사』(2026) PDF 74쪽, 정기 300번 (표 3행) 「300회 정기연주회 ‘헌정’」 2015-03-20 19:30 광주문화예술회관 대극장\n지휘 Donald Schleicher / 참여·협연 표기 Pf. 김다솔 / 곡목 · G. Verdi, Overture to Opera “Nabucco” · F. Chopin, Piano Concerto No.1 in E minor op.11 · P.I. Tchaikovsky, Symphony No.4 in F minor op.36\n인쇄 목록 전사. 실제 출연·동일인 미확정."
+          "value": "『전남광주통합특별시립교향악단 50년사』(2026) PDF 74쪽, 정기 300번 (표 3행) 「300회 정기연주회 ‘헌정’」 2015-03-20 19:30 광주문화예술회관 대극장\n지휘 Donald Schleicher / 참여·협연 표기 Pf. 김다솔 / 곡목 · G. Verdi, Overture to Opera “Nabucco” · F. Chopin, Piano Concerto No.1 in E minor op.11 · P.I. Tchaikovsky, Symphony No.4 in F minor op.36\n인쇄 목록 전사. 실제 출연·동일인 미확정.\n『전남광주통합특별시립교향악단 50년사』(2026) PDF 5쪽 (공연포스터) 2015. 3. 20. 제300회 기념연주회 '헌정' 지휘 Donald Schleicher 피아노 김다솔 (광주문화예술회관 대극장)"
         }
       }
     }
@@ -57,7 +57,50 @@
         "page": 74,
         "row": 3,
         "date": "2015-03-20",
-        "source_id": "gso50-정기-300"
+        "source_id": "gso50-정기-300",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "G. Verdi, Overture to Opera “Nabucco”",
+            "composer_candidate": "G. Verdi",
+            "work_candidate": "Overture to Opera “Nabucco”"
+          },
+          {
+            "position": 2,
+            "text": "F. Chopin, Piano Concerto No.1 in E minor op.11",
+            "composer_candidate": "F. Chopin",
+            "work_candidate": "Piano Concerto No.1 in E minor op.11"
+          },
+          {
+            "position": 3,
+            "text": "P.I. Tchaikovsky, Symphony No.4 in F minor op.36",
+            "composer_candidate": "P.I. Tchaikovsky",
+            "work_candidate": "Symphony No.4 in F minor op.36"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "Donald Schleicher",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Pf.",
+            "label": "김다솔",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ],
+        "captions": [
+          {
+            "page": 5,
+            "date_raw": "2015. 3. 20.",
+            "title": "제300회 기념연주회 '헌정'",
+            "printed_source": "공연포스터",
+            "caption": "제300회 기념연주회 '헌정' 지휘 Donald Schleicher 피아노 김다솔 (광주문화예술회관 대극장)"
+          }
+        ]
       },
       "citation_id": "cite-001"
     }

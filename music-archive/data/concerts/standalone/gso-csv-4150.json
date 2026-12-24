@@ -75,7 +75,47 @@
         "page": 100,
         "row": 5,
         "date": "2007-02-06",
-        "source_id": "gso50-기획-82"
+        "source_id": "gso50-기획-82",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "J. Brahms, Symphony No.4 in E minor op.98",
+            "composer_candidate": "J. Brahms",
+            "work_candidate": "Symphony No.4 in E minor op.98"
+          },
+          {
+            "position": 2,
+            "text": "W.A. Mozart, Così fan tutte, K.588 (Full Title: Così fan tutte, ossia La scuola degli amanti)",
+            "composer_candidate": "W.A. Mozart",
+            "work_candidate": "Così fan tutte, K.588 (Full Title: Così fan tutte, ossia La scuola degli amanti)"
+          },
+          {
+            "position": 3,
+            "text": "W.A. Mozart, Eine kleine Nachtmusik, K.525 (Movements: Second Movement: Romanze (Andante), Third Movement: Menuetto (Allegretto), Fourth Movement: Rondo (Allegro))",
+            "composer_candidate": "W.A. Mozart",
+            "work_candidate": "Eine kleine Nachtmusik, K.525 (Movements: Second Movement: Romanze (Andante), Third Movement: Menuetto (Allegretto), Fourth Movement: Rondo (Allegro))"
+          },
+          {
+            "position": 4,
+            "text": "W.A. Mozart, Divertimento in D major K.136 (Salzburg Symphony No.1)",
+            "composer_candidate": "W.A. Mozart",
+            "work_candidate": "Divertimento in D major K.136 (Salzburg Symphony No.1)"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "임흥규",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "연주.",
+            "label": "광주시립교향악단",
+            "parse_status": "group_or_unresolved",
+            "attendance": "unverified"
+          }
+        ]
       }
     }
   ]

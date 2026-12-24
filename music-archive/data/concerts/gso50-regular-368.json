@@ -57,7 +57,41 @@
         "page": 82,
         "row": 5,
         "date": "2022-10-06",
-        "source_id": "gso50-정기-368"
+        "source_id": "gso50-정기-368",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "L.v. Beethoven, Piano Concerto No.5 in E♭ major op.73, “Emperor”",
+            "composer_candidate": "L.v. Beethoven",
+            "work_candidate": "Piano Concerto No.5 in E♭ major op.73, “Emperor”"
+          },
+          {
+            "position": 2,
+            "text": "S. Barber, “Adagio for Strings,” op.11",
+            "composer_candidate": "S. Barber",
+            "work_candidate": "“Adagio for Strings,” op.11"
+          },
+          {
+            "position": 3,
+            "text": "윤이상, “Exemplum, in Memoriam Gwangju”",
+            "composer_candidate": "윤이상",
+            "work_candidate": "“Exemplum, in Memoriam Gwangju”"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "홍석원",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Pf.",
+            "label": "임윤찬",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       },
       "citation_id": "cite-001"
     }

@@ -76,7 +76,59 @@
         "page": 91,
         "row": 6,
         "date": "1992-04-02",
-        "source_id": "gso50-기획-31"
+        "source_id": "gso50-기획-31",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "W.A. Mozart, Le nozze di Figaro (The Marriage of Figaro), Overture, K.492",
+            "composer_candidate": "W.A. Mozart",
+            "work_candidate": "Le nozze di Figaro (The Marriage of Figaro), Overture, K.492"
+          },
+          {
+            "position": 2,
+            "text": "A. Vivaldi, The Four Seasons(Spring & Summer), Il cimento dell’armonia e dell’inventione, op.8: Violin Concerto No.1, RV 269, “La primavera” & No.2, RV 315, “L’estate”",
+            "composer_candidate": "A. Vivaldi",
+            "work_candidate": "The Four Seasons(Spring & Summer), Il cimento dell’armonia e dell’inventione, op.8: Violin Concerto No.1, RV 269, “La primavera” & No.2, RV 315, “L’estate”"
+          },
+          {
+            "position": 3,
+            "text": "C.M. Weber, Concertino for Clarinet and Orchestra in E♭ major op.26, J.109",
+            "composer_candidate": "C.M. Weber",
+            "work_candidate": "Concertino for Clarinet and Orchestra in E♭ major op.26, J.109"
+          },
+          {
+            "position": 4,
+            "text": "F. Mendelssohn, Concerto for Violin and Orchestra in E minor op.64, MWV O 14",
+            "composer_candidate": "F. Mendelssohn",
+            "work_candidate": "Concerto for Violin and Orchestra in E minor op.64, MWV O 14"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "금노상",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Vn.",
+            "label": "김은영",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Vn.",
+            "label": "김민영",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Cl.",
+            "label": "조창민",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       }
     }
   ]

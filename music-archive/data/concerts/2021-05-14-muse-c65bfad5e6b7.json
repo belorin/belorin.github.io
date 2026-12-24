@@ -63,7 +63,47 @@
         "page": 138,
         "row": 8,
         "date": "2021-05-14",
-        "source_id": "gso50-수시-91"
+        "source_id": "gso50-수시-91",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "L.v. Beethoven, Symphony No.9 in D minor op.125",
+            "composer_candidate": "L.v. Beethoven",
+            "work_candidate": "Symphony No.9 in D minor op.125"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "홍석원",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Sop.",
+            "label": "윤상아",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "M.Sop.",
+            "label": "김정미",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Ten.",
+            "label": "김재형",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Bass.",
+            "label": "함석헌",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       }
     }
   ]

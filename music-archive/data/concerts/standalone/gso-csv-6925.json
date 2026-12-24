@@ -81,7 +81,41 @@
         "page": 77,
         "row": 4,
         "date": "2017-06-15",
-        "source_id": "gso50-정기-326"
+        "source_id": "gso50-정기-326",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "B. Smetana, “Vltava” from Symphonic Poem Cycle “Má Vlast”",
+            "composer_candidate": "B. Smetana",
+            "work_candidate": "“Vltava” from Symphonic Poem Cycle “Má Vlast”"
+          },
+          {
+            "position": 2,
+            "text": "S. Rachmaninoff, Rhapsody on a Theme of Paganini, op.43",
+            "composer_candidate": "S. Rachmaninoff",
+            "work_candidate": "Rhapsody on a Theme of Paganini, op.43"
+          },
+          {
+            "position": 3,
+            "text": "A. Dvořák, Symphony No.8 in G major op.88",
+            "composer_candidate": "A. Dvořák",
+            "work_candidate": "Symphony No.8 in G major op.88"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "김홍재",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Pf.",
+            "label": "손민수",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       }
     }
   ]

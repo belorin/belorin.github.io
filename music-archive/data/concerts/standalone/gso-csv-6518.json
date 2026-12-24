@@ -76,7 +76,53 @@
         "page": 107,
         "row": 2,
         "date": "2015-10-22",
-        "source_id": "gso50-기획-116"
+        "source_id": "gso50-기획-116",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "A. Dvořák, Symphony No.7 in D minor op.70, III. Scherzo: Vivace",
+            "composer_candidate": "A. Dvořák",
+            "work_candidate": "Symphony No.7 in D minor op.70, III. Scherzo: Vivace"
+          },
+          {
+            "position": 2,
+            "text": "D. Popper, Hungarian Rhapsody, op.68",
+            "composer_candidate": "D. Popper",
+            "work_candidate": "Hungarian Rhapsody, op.68"
+          },
+          {
+            "position": 3,
+            "text": "J. Offenbach, “Les Larmes de Jacqueline” (Jacqueline’s Tears)",
+            "composer_candidate": "J. Offenbach",
+            "work_candidate": "“Les Larmes de Jacqueline” (Jacqueline’s Tears)"
+          },
+          {
+            "position": 4,
+            "text": "J. Brahms, Symphony No.3 in F major op.90, III. Poco Allegretto",
+            "composer_candidate": "J. Brahms",
+            "work_candidate": "Symphony No.3 in F major op.90, III. Poco Allegretto"
+          },
+          {
+            "position": 5,
+            "text": "F. Liszt, Hungarian Rhapsody No.2, S.244/2",
+            "composer_candidate": "F. Liszt",
+            "work_candidate": "Hungarian Rhapsody No.2, S.244/2"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "이현세",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Vc.",
+            "label": "박경옥",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       }
     }
   ]

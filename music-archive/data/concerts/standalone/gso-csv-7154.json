@@ -82,7 +82,41 @@
         "page": 78,
         "row": 6,
         "date": "2018-06-29",
-        "source_id": "gso50-정기-335"
+        "source_id": "gso50-정기-335",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "C. Debussy, Petite Suite, L.65",
+            "composer_candidate": "C. Debussy",
+            "work_candidate": "Petite Suite, L.65"
+          },
+          {
+            "position": 2,
+            "text": "C. Saint-Saëns, Violin Concerto No.3 in B minor op.61",
+            "composer_candidate": "C. Saint-Saëns",
+            "work_candidate": "Violin Concerto No.3 in B minor op.61"
+          },
+          {
+            "position": 3,
+            "text": "C. Franck, Symphony in D minor FWV 48",
+            "composer_candidate": "C. Franck",
+            "work_candidate": "Symphony in D minor FWV 48"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "김홍재",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Vn.",
+            "label": "김윤희",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       }
     }
   ]

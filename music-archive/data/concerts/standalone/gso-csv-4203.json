@@ -72,7 +72,23 @@
         "page": 101,
         "row": 2,
         "date": "2007-04-03",
-        "source_id": "gso50-기획-84"
+        "source_id": "gso50-기획-84",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "예술가곡, 감상에 대하여",
+            "composer_candidate": "예술가곡",
+            "work_candidate": "감상에 대하여"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "김승일",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          }
+        ]
       }
     }
   ]

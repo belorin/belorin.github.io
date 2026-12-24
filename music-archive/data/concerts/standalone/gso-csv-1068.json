@@ -87,7 +87,53 @@
         "page": 55,
         "row": 4,
         "date": "1997-03-14",
-        "source_id": "gso50-정기-155"
+        "source_id": "gso50-정기-155",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "B. Smetana, Overture “The Bartered Bride”",
+            "composer_candidate": "B. Smetana",
+            "work_candidate": "Overture “The Bartered Bride”"
+          },
+          {
+            "position": 2,
+            "text": "A. Salieri , Concerto for Flute, Oboe, and Orchestra in C major",
+            "composer_candidate": "A. Salieri",
+            "work_candidate": "Concerto for Flute, Oboe, and Orchestra in C major"
+          },
+          {
+            "position": 3,
+            "text": "L. Janáček, Taras Bulba, Rhapsody for Orchestra",
+            "composer_candidate": "L. Janáček",
+            "work_candidate": "Taras Bulba, Rhapsody for Orchestra"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "임평룡",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Fl.",
+            "label": "이홍규",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Ob.",
+            "label": "전현수",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Org.",
+            "label": "황양숙",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       }
     }
   ]

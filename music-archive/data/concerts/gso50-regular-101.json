@@ -54,7 +54,65 @@
         "page": 49,
         "row": 3,
         "date": "1989-09-07",
-        "source_id": "gso50-정기-101"
+        "source_id": "gso50-정기-101",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "장호, 교향시 “무등”",
+            "composer_candidate": "장호",
+            "work_candidate": "교향시 “무등”"
+          },
+          {
+            "position": 2,
+            "text": "김현옥, 관현악을 위한 세개의 작 은 모음곡 “속성”",
+            "composer_candidate": "김현옥",
+            "work_candidate": "관현악을 위한 세개의 작 은 모음곡 “속성”"
+          },
+          {
+            "position": 3,
+            "text": "김옥중, 가곡 “고니”",
+            "composer_candidate": "김옥중",
+            "work_candidate": "가곡 “고니”"
+          },
+          {
+            "position": 4,
+            "text": "이민수, 교향시 “영산강”",
+            "composer_candidate": "이민수",
+            "work_candidate": "교향시 “영산강”"
+          },
+          {
+            "position": 5,
+            "text": "정회갑, 가야금과 관현악을 위 한 변주곡",
+            "composer_candidate": "정회갑",
+            "work_candidate": "가야금과 관현악을 위 한 변주곡"
+          },
+          {
+            "position": 6,
+            "text": "김정수, 교향시 “무등의 빛”",
+            "composer_candidate": "김정수",
+            "work_candidate": "교향시 “무등의 빛”"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "금노상",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Sop.",
+            "label": "고은주",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "가야금.",
+            "label": "성애순",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       },
       "citation_id": "cite-001"
     }

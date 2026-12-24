@@ -57,7 +57,41 @@
         "page": 40,
         "row": 9,
         "date": "1982-06-08",
-        "source_id": "gso50-정기-33"
+        "source_id": "gso50-정기-33",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "P.I. Tchaikovsky, Symphony No.5 in E minor op.64",
+            "composer_candidate": "P.I. Tchaikovsky",
+            "work_candidate": "Symphony No.5 in E minor op.64"
+          },
+          {
+            "position": 2,
+            "text": "S. Rachmaninoff, Vocalise, op.34, No.14",
+            "composer_candidate": "S. Rachmaninoff",
+            "work_candidate": "Vocalise, op.34, No.14"
+          },
+          {
+            "position": 3,
+            "text": "W.A. Mozart, Violin Concerto No.5 in A major K.219 “Turkish”",
+            "composer_candidate": "W.A. Mozart",
+            "work_candidate": "Violin Concerto No.5 in A major K.219 “Turkish”"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "이남수",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Vn.",
+            "label": "김민",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       },
       "citation_id": "cite-001"
     }

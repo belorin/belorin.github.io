@@ -51,7 +51,47 @@
         "page": 45,
         "row": 2,
         "date": "1985-11-14",
-        "source_id": "gso50-정기-66"
+        "source_id": "gso50-정기-66",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "C.M. Weber, Overture to the Opera “Der Freischütz”",
+            "composer_candidate": "C.M. Weber",
+            "work_candidate": "Overture to the Opera “Der Freischütz”"
+          },
+          {
+            "position": 2,
+            "text": "F. Chopin, Piano Concerto No.2 in F minor op.21",
+            "composer_candidate": "F. Chopin",
+            "work_candidate": "Piano Concerto No.2 in F minor op.21"
+          },
+          {
+            "position": 3,
+            "text": "L.v. Beethoven, Symphony No.7 in A major op.92",
+            "composer_candidate": "L.v. Beethoven",
+            "work_candidate": "Symphony No.7 in A major op.92"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "이용일",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Pf.",
+            "label": "김형규",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "객원악장.",
+            "label": "이형석",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       },
       "citation_id": "cite-001"
     }

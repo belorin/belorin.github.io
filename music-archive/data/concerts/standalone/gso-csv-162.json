@@ -82,7 +82,41 @@
         "page": 51,
         "row": 4,
         "date": "1993-05-14",
-        "source_id": "gso50-정기-124"
+        "source_id": "gso50-정기-124",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "A. Dvořák, Symphony No.7 in D minor op.70",
+            "composer_candidate": "A. Dvořák",
+            "work_candidate": "Symphony No.7 in D minor op.70"
+          },
+          {
+            "position": 2,
+            "text": "W.A. Mozart, Overture to Idomeneo, K.366",
+            "composer_candidate": "W.A. Mozart",
+            "work_candidate": "Overture to Idomeneo, K.366"
+          },
+          {
+            "position": 3,
+            "text": "C. Saint-Saëns, Cello Concerto No.1 in A minor op.33",
+            "composer_candidate": "C. Saint-Saëns",
+            "work_candidate": "Cello Concerto No.1 in A minor op.33"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "정재동",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Vc.",
+            "label": "석민정",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       }
     }
   ]

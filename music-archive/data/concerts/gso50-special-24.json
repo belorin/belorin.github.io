@@ -55,7 +55,77 @@
         "page": 123,
         "row": 6,
         "date": "1992-10-20",
-        "source_id": "gso50-수시-24"
+        "source_id": "gso50-수시-24",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "J. Brahms, Academic Festival Overture, op.80",
+            "composer_candidate": "J. Brahms",
+            "work_candidate": "Academic Festival Overture, op.80"
+          },
+          {
+            "position": 2,
+            "text": "최영섭, 그리운 금강산",
+            "composer_candidate": "최영섭",
+            "work_candidate": "그리운 금강산"
+          },
+          {
+            "position": 3,
+            "text": "W.A. Mozart, “Come scoglio” from the Opera Così fan tutte, K.588",
+            "composer_candidate": "W.A. Mozart",
+            "work_candidate": "“Come scoglio” from the Opera Così fan tutte, K.588"
+          },
+          {
+            "position": 4,
+            "text": "B. Conti, “Gonna Fly Now” (Theme from “Rocky”) (Arr. R.W. Lowden)",
+            "composer_candidate": "B. Conti",
+            "work_candidate": "“Gonna Fly Now” (Theme from “Rocky”) (Arr. R.W. Lowden)"
+          },
+          {
+            "position": 5,
+            "text": "임흥규, 동심의 나라",
+            "composer_candidate": "임흥규",
+            "work_candidate": "동심의 나라"
+          },
+          {
+            "position": 6,
+            "text": "장일남, 기다리는 마음",
+            "composer_candidate": "장일남",
+            "work_candidate": "기다리는 마음"
+          },
+          {
+            "position": 7,
+            "text": "F. Lehár, “Dein ist mein ganzes Herz” from the Operetta Das Land des Lächelns",
+            "composer_candidate": "F. Lehár",
+            "work_candidate": "“Dein ist mein ganzes Herz” from the Operetta Das Land des Lächelns"
+          },
+          {
+            "position": 8,
+            "text": "A. Dvořák, Symphony No.9 in E minor op.95 “From the New World”, Fourth Movement (Allegro con fuoco)",
+            "composer_candidate": "A. Dvořák",
+            "work_candidate": "Symphony No.9 in E minor op.95 “From the New World”, Fourth Movement (Allegro con fuoco)"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "금노상",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Ten.",
+            "label": "신영조",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Sop.",
+            "label": "길애령",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       },
       "citation_id": "cite-001"
     }

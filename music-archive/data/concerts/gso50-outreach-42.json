@@ -48,7 +48,54 @@
         "page": 142,
         "row": 1,
         "date": "2006-06-02",
-        "source_id": "gso50-찾예-42"
+        "source_id": "gso50-찾예-42",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "G. Bizet, Farandole (from L’Arlésienne Suite No.2)",
+            "composer_candidate": "G. Bizet",
+            "work_candidate": "Farandole (from L’Arlésienne Suite No.2)"
+          },
+          {
+            "position": 2,
+            "text": "S. Joplin, The Strenuous Life (Ragtime Two Step)",
+            "composer_candidate": "S. Joplin",
+            "work_candidate": "The Strenuous Life (Ragtime Two Step)"
+          },
+          {
+            "position": 3,
+            "text": "R. Schumann, “Träumerei” (Dreaming) from Kinderszenen, op.15 외",
+            "composer_candidate": "R. Schumann",
+            "work_candidate": "“Träumerei” (Dreaming) from Kinderszenen, op.15 외",
+            "additional_works_unspecified": true
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "임흥규",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Ten.",
+            "label": "정기주",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "M.Sop.",
+            "label": "박순영",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "합창.",
+            "label": "광주시립 합창단",
+            "parse_status": "group_or_unresolved",
+            "attendance": "unverified"
+          }
+        ]
       },
       "citation_id": "cite-001"
     }

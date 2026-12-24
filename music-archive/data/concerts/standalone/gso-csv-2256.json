@@ -90,7 +90,41 @@
         "page": 60,
         "row": 1,
         "date": "2001-06-29",
-        "source_id": "gso50-정기-188"
+        "source_id": "gso50-정기-188",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "L.v. Beethoven, Overture to “Egmont”, op.84",
+            "composer_candidate": "L.v. Beethoven",
+            "work_candidate": "Overture to “Egmont”, op.84"
+          },
+          {
+            "position": 2,
+            "text": "L.v. Beethoven, Piano Concerto No.5 in E♭ major op.73, “Emperor”",
+            "composer_candidate": "L.v. Beethoven",
+            "work_candidate": "Piano Concerto No.5 in E♭ major op.73, “Emperor”"
+          },
+          {
+            "position": 3,
+            "text": "P.I. Tchaikovsky, Symphony No.6 in B minor op.74, “Pathétique”",
+            "composer_candidate": "P.I. Tchaikovsky",
+            "work_candidate": "Symphony No.6 in B minor op.74, “Pathétique”"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "금노상",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Pf.",
+            "label": "강지연",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       }
     }
   ]

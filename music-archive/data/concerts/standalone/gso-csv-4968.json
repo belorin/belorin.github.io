@@ -76,7 +76,35 @@
         "page": 68,
         "row": 2,
         "date": "2010-02-20",
-        "source_id": "gso50-정기-254"
+        "source_id": "gso50-정기-254",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "C. Debussy, La mer, trois esquisses symphoniques",
+            "composer_candidate": "C. Debussy",
+            "work_candidate": "La mer, trois esquisses symphoniques"
+          },
+          {
+            "position": 2,
+            "text": "O. Respighi, Antiche danze ed arie per liuto, Suite III",
+            "composer_candidate": "O. Respighi",
+            "work_candidate": "Antiche danze ed arie per liuto, Suite III"
+          },
+          {
+            "position": 3,
+            "text": "O. Respighi, Poema sinfonico “Pini di Roma” (Pines of Rome)",
+            "composer_candidate": "O. Respighi",
+            "work_candidate": "Poema sinfonico “Pini di Roma” (Pines of Rome)"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "구자범",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          }
+        ]
       }
     }
   ]

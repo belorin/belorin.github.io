@@ -86,7 +86,89 @@
         "page": 54,
         "row": 3,
         "date": "1996-05-09",
-        "source_id": "gso50-정기-149"
+        "source_id": "gso50-정기-149",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "B. Britten, The Young Person’s Guide to the Orchestra, op.34",
+            "composer_candidate": "B. Britten",
+            "work_candidate": "The Young Person’s Guide to the Orchestra, op.34"
+          },
+          {
+            "position": 2,
+            "text": "임흥규, 동심의 나라",
+            "composer_candidate": "임흥규",
+            "work_candidate": "동심의 나라"
+          },
+          {
+            "position": 3,
+            "text": "G. Donizetti, “O mio Fernando” from the opera La favorita",
+            "composer_candidate": "G. Donizetti",
+            "work_candidate": "“O mio Fernando” from the opera La favorita"
+          },
+          {
+            "position": 4,
+            "text": "김원호, 임과 벗",
+            "composer_candidate": "김원호",
+            "work_candidate": "임과 벗"
+          },
+          {
+            "position": 5,
+            "text": "W.A. Mozart, “Non più andrai” from the opera Le nozze di Figaro",
+            "composer_candidate": "W.A. Mozart",
+            "work_candidate": "“Non più andrai” from the opera Le nozze di Figaro"
+          },
+          {
+            "position": 6,
+            "text": "H. Wieniawski, Violin Concerto No.2 in D minor op.22",
+            "composer_candidate": "H. Wieniawski",
+            "work_candidate": "Violin Concerto No.2 in D minor op.22"
+          },
+          {
+            "position": 7,
+            "text": "G. Puccini, “E lucevan le stelle” from the opera Tosca",
+            "composer_candidate": "G. Puccini",
+            "work_candidate": "“E lucevan le stelle” from the opera Tosca"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "Nikolay Dyadyura",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "M.Sop.",
+            "label": "전진",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Ten.",
+            "label": "김은용",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Bn.",
+            "label": "문주환",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Vn.",
+            "label": "석수연",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "해설.",
+            "label": "안소영",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       }
     }
   ]

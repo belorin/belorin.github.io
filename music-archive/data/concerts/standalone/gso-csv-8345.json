@@ -76,7 +76,47 @@
         "page": 117,
         "row": 3,
         "date": "2024-06-14",
-        "source_id": "gso50-기획-194"
+        "source_id": "gso50-기획-194",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "C.M. Weber, “Der Freischütz” (“The Freeshooter”) Overture, op.77, J.277",
+            "composer_candidate": "C.M. Weber",
+            "work_candidate": "“Der Freischütz” (“The Freeshooter”) Overture, op.77, J.277"
+          },
+          {
+            "position": 2,
+            "text": "F. Liszt, Piano Concerto No.2 in A major S.125",
+            "composer_candidate": "F. Liszt",
+            "work_candidate": "Piano Concerto No.2 in A major S.125"
+          },
+          {
+            "position": 3,
+            "text": "F. Mendelssohn, “Auf Flügeln des Gesanges” (“On Wings of Song”), op.34, No.2",
+            "composer_candidate": "F. Mendelssohn",
+            "work_candidate": "“Auf Flügeln des Gesanges” (“On Wings of Song”), op.34, No.2"
+          },
+          {
+            "position": 4,
+            "text": "H. Berlioz, “Le Carnaval Romain” (“Roman Carnival”) Overture, op.9",
+            "composer_candidate": "H. Berlioz",
+            "work_candidate": "“Le Carnaval Romain” (“Roman Carnival”) Overture, op.9"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "김영언",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Pf.",
+            "label": "김희재",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       }
     }
   ]

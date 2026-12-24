@@ -49,7 +49,41 @@
         "page": 103,
         "row": 2,
         "date": "2008-05-06",
-        "source_id": "gso50-기획-93"
+        "source_id": "gso50-기획-93",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "L.v. Beethoven, Violin Sonata No.5 in F major op.24 “Spring” (Movement 1)",
+            "composer_candidate": "L.v. Beethoven",
+            "work_candidate": "Violin Sonata No.5 in F major op.24 “Spring” (Movement 1)"
+          },
+          {
+            "position": 2,
+            "text": "W.A. Mozart, Symphony No.40 in G minor K.550",
+            "composer_candidate": "W.A. Mozart",
+            "work_candidate": "Symphony No.40 in G minor K.550"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "김승일",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Vn.",
+            "label": "석수연",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Pf.",
+            "label": "김선아",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       },
       "citation_id": "cite-001"
     }

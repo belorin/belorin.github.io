@@ -90,7 +90,41 @@
         "page": 63,
         "row": 9,
         "date": "2005-11-22",
-        "source_id": "gso50-정기-223"
+        "source_id": "gso50-정기-223",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "W.A. Mozart, Overture to “Le nozze di Figaro, K.492” (“Die Hochzeit des Figaro”)",
+            "composer_candidate": "W.A. Mozart",
+            "work_candidate": "Overture to “Le nozze di Figaro, K.492” (“Die Hochzeit des Figaro”)"
+          },
+          {
+            "position": 2,
+            "text": "L.v. Beethoven, Concerto for Violin in D major op.61",
+            "composer_candidate": "L.v. Beethoven",
+            "work_candidate": "Concerto for Violin in D major op.61"
+          },
+          {
+            "position": 3,
+            "text": "C. Franck, Symphony in D minor (FWV 48)",
+            "composer_candidate": "C. Franck",
+            "work_candidate": "Symphony in D minor (FWV 48)"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "Boris Perrenoud",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Vn.",
+            "label": "김의명",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       }
     }
   ]

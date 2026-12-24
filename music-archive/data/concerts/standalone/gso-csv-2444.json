@@ -91,7 +91,113 @@
         "page": 126,
         "row": 1,
         "date": "2002-02-22",
-        "source_id": "gso50-수시-33"
+        "source_id": "gso50-수시-33",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "J. Strauss II, On the Beautiful Blue Danube (An der schönen, blauen Donau), op.314",
+            "composer_candidate": "J. Strauss II",
+            "work_candidate": "On the Beautiful Blue Danube (An der schönen, blauen Donau), op.314"
+          },
+          {
+            "position": 2,
+            "text": "이수인, 내 맘의 강물",
+            "composer_candidate": "이수인",
+            "work_candidate": "내 맘의 강물"
+          },
+          {
+            "position": 3,
+            "text": "G. Verdi, “La Donna è mobile” (from the Opera “Rigoletto”)",
+            "composer_candidate": "G. Verdi",
+            "work_candidate": "“La Donna è mobile” (from the Opera “Rigoletto”)"
+          },
+          {
+            "position": 4,
+            "text": "J. Brahms, Hungarian Dance No.1 in G minor WoO 1",
+            "composer_candidate": "J. Brahms",
+            "work_candidate": "Hungarian Dance No.1 in G minor WoO 1"
+          },
+          {
+            "position": 5,
+            "text": "장일남, 비목",
+            "composer_candidate": "장일남",
+            "work_candidate": "비목"
+          },
+          {
+            "position": 6,
+            "text": "G. Donizetti, “O Mio Fernando” (from the Opera “La Favorite”)",
+            "composer_candidate": "G. Donizetti",
+            "work_candidate": "“O Mio Fernando” (from the Opera “La Favorite”)"
+          },
+          {
+            "position": 7,
+            "text": "J. Strauss II, Tales from the Vienna Woods (Geschichten aus dem Wienerwald), op.325",
+            "composer_candidate": "J. Strauss II",
+            "work_candidate": "Tales from the Vienna Woods (Geschichten aus dem Wienerwald), op.325"
+          },
+          {
+            "position": 8,
+            "text": "장일남, 신고산 타령",
+            "composer_candidate": "장일남",
+            "work_candidate": "신고산 타령"
+          },
+          {
+            "position": 9,
+            "text": "W.A. Mozart, “Madamina, il catalogo è questo” (from the Opera “Don Giovanni”), K.527",
+            "composer_candidate": "W.A. Mozart",
+            "work_candidate": "“Madamina, il catalogo è questo” (from the Opera “Don Giovanni”), K.527"
+          },
+          {
+            "position": 10,
+            "text": "이흥렬, 꽃 구름 속에",
+            "composer_candidate": "이흥렬",
+            "work_candidate": "꽃 구름 속에"
+          },
+          {
+            "position": 11,
+            "text": "G. Donizetti, “Quel guardo il cavaliere” (from the Opera “Don Pasquale”)",
+            "composer_candidate": "G. Donizetti",
+            "work_candidate": "“Quel guardo il cavaliere” (from the Opera “Don Pasquale”)"
+          },
+          {
+            "position": 12,
+            "text": "J. Strauss II, Tritsch-Tratsch Polka, op.214",
+            "composer_candidate": "J. Strauss II",
+            "work_candidate": "Tritsch-Tratsch Polka, op.214"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "임흥규",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Sop.",
+            "label": "박미애",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Alt.",
+            "label": "강양은",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Ten.",
+            "label": "강백호",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Bar.",
+            "label": "국선환",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       }
     }
   ]

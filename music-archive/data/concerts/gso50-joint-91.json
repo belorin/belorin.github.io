@@ -48,7 +48,41 @@
         "page": 166,
         "row": 2,
         "date": "2010-10-04",
-        "source_id": "gso50-초청·협업-91"
+        "source_id": "gso50-초청·협업-91",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "윤이상, Exemplum in Memoriam Gwangju",
+            "composer_candidate": "윤이상",
+            "work_candidate": "Exemplum in Memoriam Gwangju"
+          },
+          {
+            "position": 2,
+            "text": "F. Mendelssohn, Violin Concerto in E minor op.64",
+            "composer_candidate": "F. Mendelssohn",
+            "work_candidate": "Violin Concerto in E minor op.64"
+          },
+          {
+            "position": 3,
+            "text": "G. Mahler, Symphonie No.1 in D major (“Titan”)",
+            "composer_candidate": "G. Mahler",
+            "work_candidate": "Symphonie No.1 in D major (“Titan”)"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "구자범",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Vn.",
+            "label": "강주미",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       },
       "citation_id": "cite-001"
     }

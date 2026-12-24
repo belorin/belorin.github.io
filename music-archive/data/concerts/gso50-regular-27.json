@@ -57,7 +57,41 @@
         "page": 40,
         "row": 3,
         "date": "1981-09-16",
-        "source_id": "gso50-정기-27"
+        "source_id": "gso50-정기-27",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "P.I. Tchaikovsky, Capriccio Italien, op.45",
+            "composer_candidate": "P.I. Tchaikovsky",
+            "work_candidate": "Capriccio Italien, op.45"
+          },
+          {
+            "position": 2,
+            "text": "F. Chopin, Piano Concerto No.2 in F minor op.21",
+            "composer_candidate": "F. Chopin",
+            "work_candidate": "Piano Concerto No.2 in F minor op.21"
+          },
+          {
+            "position": 3,
+            "text": "W.A. Mozart, Symphony No.40 in G minor K.550",
+            "composer_candidate": "W.A. Mozart",
+            "work_candidate": "Symphony No.40 in G minor K.550"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "이용일",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Pf.",
+            "label": "김연교",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       },
       "citation_id": "cite-001"
     }

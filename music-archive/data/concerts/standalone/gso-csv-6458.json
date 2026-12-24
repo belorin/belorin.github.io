@@ -93,7 +93,95 @@
         "page": 75,
         "row": 1,
         "date": "2015-07-04",
-        "source_id": "gso50-정기-305"
+        "source_id": "gso50-정기-305",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "D. Shostakovich, Festive Overture, op.96",
+            "composer_candidate": "D. Shostakovich",
+            "work_candidate": "Festive Overture, op.96"
+          },
+          {
+            "position": 2,
+            "text": "H. Wieniawski, Polonaise de concert in D major op.4",
+            "composer_candidate": "H. Wieniawski",
+            "work_candidate": "Polonaise de concert in D major op.4"
+          },
+          {
+            "position": 3,
+            "text": "P. de Sarasate, Zigeunerweisen, op.20",
+            "composer_candidate": "P. de Sarasate",
+            "work_candidate": "Zigeunerweisen, op.20"
+          },
+          {
+            "position": 4,
+            "text": "A. Dvořák, Symphony No.9 in E minor “From the New World,” op.95, IV. Allegro con fuoco",
+            "composer_candidate": "A. Dvořák",
+            "work_candidate": "Symphony No.9 in E minor “From the New World,” op.95, IV. Allegro con fuoco"
+          },
+          {
+            "position": 5,
+            "text": "C. Gounod, “Je veux vivre” from Opera “Roméo et Juliette”",
+            "composer_candidate": "C. Gounod",
+            "work_candidate": "“Je veux vivre” from Opera “Roméo et Juliette”"
+          },
+          {
+            "position": 6,
+            "text": "E. de Curtis, “Non ti scordar di me”",
+            "composer_candidate": "E. de Curtis",
+            "work_candidate": "“Non ti scordar di me”"
+          },
+          {
+            "position": 7,
+            "text": "G. Puccini, “Nessun dorma” from Opera “Turandot”",
+            "composer_candidate": "G. Puccini",
+            "work_candidate": "“Nessun dorma” from Opera “Turandot”"
+          },
+          {
+            "position": 8,
+            "text": "G. Bizet, Intermezzo from “Carmen” Suite No.1",
+            "composer_candidate": "G. Bizet",
+            "work_candidate": "Intermezzo from “Carmen” Suite No.1"
+          },
+          {
+            "position": 9,
+            "text": "L. Arditi, “Il Bacio” (The Kiss)",
+            "composer_candidate": "L. Arditi",
+            "work_candidate": "“Il Bacio” (The Kiss)"
+          },
+          {
+            "position": 10,
+            "text": "F. Lehár, “Dein ist mein ganzes Herz” (You Are My Heart’s Delight) from Operetta “Das Land des Lächelns”",
+            "composer_candidate": "F. Lehár",
+            "work_candidate": "“Dein ist mein ganzes Herz” (You Are My Heart’s Delight) from Operetta “Das Land des Lächelns”"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "이현세",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Sop.",
+            "label": "캐슬린 김",
+            "parse_status": "group_or_unresolved",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Vn.",
+            "label": "임지영",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Ten.",
+            "label": "정상혁",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       }
     }
   ]

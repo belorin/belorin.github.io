@@ -76,7 +76,35 @@
         "page": 69,
         "row": 5,
         "date": "2011-01-28",
-        "source_id": "gso50-정기-263"
+        "source_id": "gso50-정기-263",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "C.M. Weber, Overture to Opera “Der Freischütz”",
+            "composer_candidate": "C.M. Weber",
+            "work_candidate": "Overture to Opera “Der Freischütz”"
+          },
+          {
+            "position": 2,
+            "text": "G. Bizet, L’Arlésienne Suite No.2",
+            "composer_candidate": "G. Bizet",
+            "work_candidate": "L’Arlésienne Suite No.2"
+          },
+          {
+            "position": 3,
+            "text": "R. Schumann, Symphonie No.4 in D minor op.120",
+            "composer_candidate": "R. Schumann",
+            "work_candidate": "Symphonie No.4 in D minor op.120"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "구자범",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          }
+        ]
       }
     }
   ]

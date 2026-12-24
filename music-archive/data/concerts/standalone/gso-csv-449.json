@@ -82,7 +82,41 @@
         "page": 52,
         "row": 5,
         "date": "1994-09-16",
-        "source_id": "gso50-정기-135"
+        "source_id": "gso50-정기-135",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "W.A. Mozart, Overture to Die Zauberflöte (The Magic Flute), K.620",
+            "composer_candidate": "W.A. Mozart",
+            "work_candidate": "Overture to Die Zauberflöte (The Magic Flute), K.620"
+          },
+          {
+            "position": 2,
+            "text": "H. Wieniawski, Violin Concerto No.2 in D minor op.22",
+            "composer_candidate": "H. Wieniawski",
+            "work_candidate": "Violin Concerto No.2 in D minor op.22"
+          },
+          {
+            "position": 3,
+            "text": "P.I. Tchaikovsky, Symphony No.5 in E minor op.64",
+            "composer_candidate": "P.I. Tchaikovsky",
+            "work_candidate": "Symphony No.5 in E minor op.64"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "Nikolay Dyadyura",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Vn.",
+            "label": "김영준",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       }
     }
   ]

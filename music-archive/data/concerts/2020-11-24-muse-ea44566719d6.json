@@ -69,7 +69,59 @@
         "page": 111,
         "row": 6,
         "date": "2020-11-24",
-        "source_id": "gso50-기획-149"
+        "source_id": "gso50-기획-149",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "F. Chopin, Piano Concerto No.1 in E minor op.11",
+            "composer_candidate": "F. Chopin",
+            "work_candidate": "Piano Concerto No.1 in E minor op.11"
+          },
+          {
+            "position": 2,
+            "text": "G. Rossini, “O quante lagrime per te versai” from Opera “La donna del Lago”",
+            "composer_candidate": "G. Rossini",
+            "work_candidate": "“O quante lagrime per te versai” from Opera “La donna del Lago”"
+          },
+          {
+            "position": 3,
+            "text": "G. Rossini, “Una voce poco fa” from Opera “Il barbiere di Siviglia” (The Barber of Seville)",
+            "composer_candidate": "G. Rossini",
+            "work_candidate": "“Una voce poco fa” from Opera “Il barbiere di Siviglia” (The Barber of Seville)"
+          },
+          {
+            "position": 4,
+            "text": "F. Chopin, Fantasy on Polish Airs in A major op.13",
+            "composer_candidate": "F. Chopin",
+            "work_candidate": "Fantasy on Polish Airs in A major op.13"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "김영언",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "해설.",
+            "label": "이지영",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Pf.",
+            "label": "박진형",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Sop.",
+            "label": "정수희",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       }
     }
   ]

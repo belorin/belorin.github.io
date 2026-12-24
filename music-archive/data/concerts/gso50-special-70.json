@@ -48,7 +48,59 @@
         "page": 135,
         "row": 5,
         "date": "2016-12-31",
-        "source_id": "gso50-수시-70"
+        "source_id": "gso50-수시-70",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "L.v. Beethoven, Symphony No.9 in D minor “Choral,” op.125, IV. Movement “Presto - Allegro assai”",
+            "composer_candidate": "L.v. Beethoven",
+            "work_candidate": "Symphony No.9 in D minor “Choral,” op.125, IV. Movement “Presto - Allegro assai”"
+          },
+          {
+            "position": 2,
+            "text": "박영란, 아리랑 환상곡",
+            "composer_candidate": "박영란",
+            "work_candidate": "아리랑 환상곡"
+          },
+          {
+            "position": 3,
+            "text": "J. Strauss II, Overture to Operetta “Die Fledermaus”",
+            "composer_candidate": "J. Strauss II",
+            "work_candidate": "Overture to Operetta “Die Fledermaus”"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "조장훈",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Sop.",
+            "label": "강혜정",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "M.Sop.",
+            "label": "김정미",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Ten.",
+            "label": "류정필",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Bass.",
+            "label": "임철민",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       },
       "citation_id": "cite-001"
     }

@@ -76,7 +76,77 @@
         "page": 97,
         "row": 5,
         "date": "2003-11-04",
-        "source_id": "gso50-기획-67"
+        "source_id": "gso50-기획-67",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "G. Rossini, Introduction, Theme and Variations for Clarinet and Orchestra",
+            "composer_candidate": "G. Rossini",
+            "work_candidate": "Introduction, Theme and Variations for Clarinet and Orchestra"
+          },
+          {
+            "position": 2,
+            "text": "E. Grieg, Piano Concerto in A minor op.16",
+            "composer_candidate": "E. Grieg",
+            "work_candidate": "Piano Concerto in A minor op.16"
+          },
+          {
+            "position": 3,
+            "text": "D. Cimarosa, Concerto for Two Flutes and Orchestra in G major",
+            "composer_candidate": "D. Cimarosa",
+            "work_candidate": "Concerto for Two Flutes and Orchestra in G major"
+          },
+          {
+            "position": 4,
+            "text": "F. Poulenc, Concerto for Two Pianos and Orchestra in D minor FP 61",
+            "composer_candidate": "F. Poulenc",
+            "work_candidate": "Concerto for Two Pianos and Orchestra in D minor FP 61"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "임흥규",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Cl.",
+            "label": "김정현",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Pf.",
+            "label": "최혜윤",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Pf.",
+            "label": "김은애",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Pf.",
+            "label": "황자영",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Fl.",
+            "label": "김희윤",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Fl.",
+            "label": "오영화",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       }
     }
   ]

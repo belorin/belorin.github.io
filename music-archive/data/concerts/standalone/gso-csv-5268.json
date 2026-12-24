@@ -94,7 +94,89 @@
         "page": 69,
         "row": 4,
         "date": "2010-12-31",
-        "source_id": "gso50-정기-262"
+        "source_id": "gso50-정기-262",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "T. Albinoni and R. Giazotto, Adagio in G minor for strings and organ",
+            "composer_candidate": "T. Albinoni and R. Giazotto",
+            "work_candidate": "Adagio in G minor for strings and organ"
+          },
+          {
+            "position": 2,
+            "text": "T. Vitali, Chaconne in G minor (Ciaccona)",
+            "composer_candidate": "T. Vitali",
+            "work_candidate": "Chaconne in G minor (Ciaccona)"
+          },
+          {
+            "position": 3,
+            "text": "S. Rachmaninoff, Vocalise, op.34, No.14",
+            "composer_candidate": "S. Rachmaninoff",
+            "work_candidate": "Vocalise, op.34, No.14"
+          },
+          {
+            "position": 4,
+            "text": "G. Mahler, Adagietto (4. Satz) from Symphonie No.5 in C♯ minor",
+            "composer_candidate": "G. Mahler",
+            "work_candidate": "Adagietto (4. Satz) from Symphonie No.5 in C♯ minor"
+          },
+          {
+            "position": 5,
+            "text": "V. Vavilov, “Ave Maria”",
+            "composer_candidate": "V. Vavilov",
+            "work_candidate": "“Ave Maria”"
+          },
+          {
+            "position": 6,
+            "text": "R. Strauss, “Morgen!,” op.27, No.4",
+            "composer_candidate": "R. Strauss",
+            "work_candidate": "“Morgen!,” op.27, No.4"
+          },
+          {
+            "position": 7,
+            "text": "M. Ravel, Pavane pour une infante défunte",
+            "composer_candidate": "M. Ravel",
+            "work_candidate": "Pavane pour une infante défunte"
+          },
+          {
+            "position": 8,
+            "text": "H. Villa-Lobos, Bachianas Brasileiras No.5: I. Aria (Cantilena)",
+            "composer_candidate": "H. Villa-Lobos",
+            "work_candidate": "Bachianas Brasileiras No.5: I. Aria (Cantilena)"
+          },
+          {
+            "position": 9,
+            "text": "P.I. Tchaikovsky, Overture-Fantasy “Romeo and Juliet”",
+            "composer_candidate": "P.I. Tchaikovsky",
+            "work_candidate": "Overture-Fantasy “Romeo and Juliet”"
+          },
+          {
+            "position": 10,
+            "text": "J. Brahms, Poco Allegretto (3. Satz) from Symphonie No.3 in F major op.90",
+            "composer_candidate": "J. Brahms",
+            "work_candidate": "Poco Allegretto (3. Satz) from Symphonie No.3 in F major op.90"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "구자범",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Sop.",
+            "label": "전지영",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Vn.",
+            "label": "정하나",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       }
     }
   ]

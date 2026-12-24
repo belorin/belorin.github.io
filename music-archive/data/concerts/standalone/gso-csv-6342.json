@@ -74,7 +74,47 @@
         "page": 106,
         "row": 4,
         "date": "2014-12-12",
-        "source_id": "gso50-기획-113"
+        "source_id": "gso50-기획-113",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "W.A. Mozart, Overture to Opera “Così fan tutte,” K.588",
+            "composer_candidate": "W.A. Mozart",
+            "work_candidate": "Overture to Opera “Così fan tutte,” K.588"
+          },
+          {
+            "position": 2,
+            "text": "W.A. Mozart, Concerto for Flute and Harp in C major K.299",
+            "composer_candidate": "W.A. Mozart",
+            "work_candidate": "Concerto for Flute and Harp in C major K.299"
+          },
+          {
+            "position": 3,
+            "text": "F. Schubert, Symphony No.5 in B♭ major D.485",
+            "composer_candidate": "F. Schubert",
+            "work_candidate": "Symphony No.5 in B♭ major D.485"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "김영언",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Fl.",
+            "label": "윤혜리",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Hp.",
+            "label": "김아림",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       }
     }
   ]

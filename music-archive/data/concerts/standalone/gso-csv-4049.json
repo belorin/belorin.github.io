@@ -99,7 +99,41 @@
         "page": 64,
         "row": 7,
         "date": "2006-10-27",
-        "source_id": "gso50-정기-230"
+        "source_id": "gso50-정기-230",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "O. Nicolai, Overture to “Die lustigen Weiber von Windsor” (The Merry Wives of Windsor)",
+            "composer_candidate": "O. Nicolai",
+            "work_candidate": "Overture to “Die lustigen Weiber von Windsor” (The Merry Wives of Windsor)"
+          },
+          {
+            "position": 2,
+            "text": "P.I. Tchaikovsky, Violin Concerto in D major op.35",
+            "composer_candidate": "P.I. Tchaikovsky",
+            "work_candidate": "Violin Concerto in D major op.35"
+          },
+          {
+            "position": 3,
+            "text": "H. Berlioz, Symphonie fantastique, op.14",
+            "composer_candidate": "H. Berlioz",
+            "work_candidate": "Symphonie fantastique, op.14"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "박은성",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Vn.",
+            "label": "이경민",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       }
     }
   ]

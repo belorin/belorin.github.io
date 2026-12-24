@@ -115,7 +115,35 @@
         "page": 70,
         "row": 8,
         "date": "2012-03-30",
-        "source_id": "gso50-정기-274"
+        "source_id": "gso50-정기-274",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "P.I. Tchaikovsky, Piano Concerto No.1 in B♭ minor op.23",
+            "composer_candidate": "P.I. Tchaikovsky",
+            "work_candidate": "Piano Concerto No.1 in B♭ minor op.23"
+          },
+          {
+            "position": 2,
+            "text": "S. Rachmaninoff, Symphony No.2 in E minor Op.27",
+            "composer_candidate": "S. Rachmaninoff",
+            "work_candidate": "Symphony No.2 in E minor Op.27"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "Christian Ludwig",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Pf.",
+            "label": "조성진",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       }
     }
   ]

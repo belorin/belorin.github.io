@@ -58,7 +58,47 @@
         "page": 76,
         "row": 11,
         "date": "2017-01-13",
-        "source_id": "gso50-정기-321"
+        "source_id": "gso50-정기-321",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "J. Offenbach, Overture to Opéra bouffe “Orphée aux enfers” (Orpheus in the Underworld)",
+            "composer_candidate": "J. Offenbach",
+            "work_candidate": "Overture to Opéra bouffe “Orphée aux enfers” (Orpheus in the Underworld)"
+          },
+          {
+            "position": 2,
+            "text": "R. Schumann, Piano Concerto in A minor op.54",
+            "composer_candidate": "R. Schumann",
+            "work_candidate": "Piano Concerto in A minor op.54"
+          },
+          {
+            "position": 3,
+            "text": "P.I. Tchaikovsky, “Swan Lake” Ballet Suite - Excerpts, op.20a",
+            "composer_candidate": "P.I. Tchaikovsky",
+            "work_candidate": "“Swan Lake” Ballet Suite - Excerpts, op.20a"
+          },
+          {
+            "position": 4,
+            "text": "M. Ravel, Boléro",
+            "composer_candidate": "M. Ravel",
+            "work_candidate": "Boléro"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "김홍재",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Pf.",
+            "label": "박종화",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       },
       "citation_id": "cite-001"
     }

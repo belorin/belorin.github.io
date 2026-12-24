@@ -78,7 +78,53 @@
         "page": 98,
         "row": 2,
         "date": "2004-07-10",
-        "source_id": "gso50-기획-70"
+        "source_id": "gso50-기획-70",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "Various Composers Hooked on Classics (Arr. L. Clark)"
+          },
+          {
+            "position": 2,
+            "text": "G. Gershwin, Gershwin in Concert (Arr. C. Sayre)",
+            "composer_candidate": "G. Gershwin",
+            "work_candidate": "Gershwin in Concert (Arr. C. Sayre)"
+          },
+          {
+            "position": 3,
+            "text": "J. Lennon / P. McCartney, “Yesterday” (Arr. Various)",
+            "composer_candidate": "J. Lennon / P. McCartney",
+            "work_candidate": "“Yesterday” (Arr. Various)"
+          },
+          {
+            "position": 4,
+            "text": "Traditional Mexican Song “La Bamba” (Arr. J. Moss)"
+          },
+          {
+            "position": 5,
+            "text": "우울한 편지, 하얀나비, 미련한 사랑 등 (Arr. 신동민)",
+            "composer_candidate": "우울한 편지",
+            "work_candidate": "하얀나비, 미련한 사랑 등 (Arr. 신동민)"
+          },
+          {
+            "position": 6,
+            "text": "내사랑 바로크 (Arr. 신동민)"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "임흥규",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "가수.",
+            "label": "JK김동욱",
+            "parse_status": "group_or_unresolved",
+            "attendance": "unverified"
+          }
+        ]
       }
     }
   ]

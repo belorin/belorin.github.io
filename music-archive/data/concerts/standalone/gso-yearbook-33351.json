@@ -72,7 +72,41 @@
         "page": 160,
         "row": 10,
         "date": "2002-03-13",
-        "source_id": "gso50-초청·협업-42"
+        "source_id": "gso50-초청·협업-42",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "윤이상, “Exemplum” in Memoriam Gwangju",
+            "composer_candidate": "윤이상",
+            "work_candidate": "“Exemplum” in Memoriam Gwangju"
+          },
+          {
+            "position": 2,
+            "text": "E. Grieg, Piano Concerto in A minor op.16",
+            "composer_candidate": "E. Grieg",
+            "work_candidate": "Piano Concerto in A minor op.16"
+          },
+          {
+            "position": 3,
+            "text": "R. Schumann, Symphony No.1 in B♭ major op.38, “Spring”",
+            "composer_candidate": "R. Schumann",
+            "work_candidate": "Symphony No.1 in B♭ major op.38, “Spring”"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "김용윤",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Pf.",
+            "label": "손열음",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       }
     }
   ]

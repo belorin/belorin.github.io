@@ -52,7 +52,65 @@
         "page": 157,
         "row": 1,
         "date": "1981-07-20",
-        "source_id": "gso50-초청·협업-1"
+        "source_id": "gso50-초청·협업-1",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "김연준, 청산에 살리라",
+            "composer_candidate": "김연준",
+            "work_candidate": "청산에 살리라"
+          },
+          {
+            "position": 2,
+            "text": "L.v. Beethoven, Symphony No.5 in C minor op.67",
+            "composer_candidate": "L.v. Beethoven",
+            "work_candidate": "Symphony No.5 in C minor op.67"
+          },
+          {
+            "position": 3,
+            "text": "이흥렬, 꽃구름 속에",
+            "composer_candidate": "이흥렬",
+            "work_candidate": "꽃구름 속에"
+          },
+          {
+            "position": 4,
+            "text": "김성태, 이별의 노래",
+            "composer_candidate": "김성태",
+            "work_candidate": "이별의 노래"
+          },
+          {
+            "position": 5,
+            "text": "F. Suppé, Overture “Light Cavalry”",
+            "composer_candidate": "F. Suppé",
+            "work_candidate": "Overture “Light Cavalry”"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "이용일",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "M.Sop.",
+            "label": "명지선",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Sop.",
+            "label": "곽현수",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Ten.",
+            "label": "김원식",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       },
       "citation_id": "cite-001"
     }

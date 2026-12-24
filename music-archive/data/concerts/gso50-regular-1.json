@@ -57,7 +57,41 @@
         "page": 37,
         "row": 1,
         "date": "1977-04-13",
-        "source_id": "gso50-정기-1"
+        "source_id": "gso50-정기-1",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "L.v. Beethoven, Symphony No.5 in C minor op.67 “Fate”",
+            "composer_candidate": "L.v. Beethoven",
+            "work_candidate": "Symphony No.5 in C minor op.67 “Fate”"
+          },
+          {
+            "position": 2,
+            "text": "L.v. Beethoven, Overture “Leonore” No.3, op.72a",
+            "composer_candidate": "L.v. Beethoven",
+            "work_candidate": "Overture “Leonore” No.3, op.72a"
+          },
+          {
+            "position": 3,
+            "text": "W.A. Mozart, Violin Concerto No.5 in A major K.219 “Turkish”",
+            "composer_candidate": "W.A. Mozart",
+            "work_candidate": "Violin Concerto No.5 in A major K.219 “Turkish”"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "Hanni Henning",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Vn.",
+            "label": "김명주",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       },
       "citation_id": "cite-001"
     }

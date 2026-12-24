@@ -64,7 +64,59 @@
         "page": 48,
         "row": 1,
         "date": "1988-07-07",
-        "source_id": "gso50-정기-92"
+        "source_id": "gso50-정기-92",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "F. Mendelssohn, Symphony No.5 in D major op.107 “Reformation”",
+            "composer_candidate": "F. Mendelssohn",
+            "work_candidate": "Symphony No.5 in D major op.107 “Reformation”"
+          },
+          {
+            "position": 2,
+            "text": "F. Mendelssohn, Overture “Fingal’s Cave” op.26",
+            "composer_candidate": "F. Mendelssohn",
+            "work_candidate": "Overture “Fingal’s Cave” op.26"
+          },
+          {
+            "position": 3,
+            "text": "C. Saint-Saëns, Piano Concerto No.4 in C minor op.44",
+            "composer_candidate": "C. Saint-Saëns",
+            "work_candidate": "Piano Concerto No.4 in C minor op.44"
+          },
+          {
+            "position": 4,
+            "text": "P. Mascagni, “Voi lo sapete, o mamma” from the Opera “Cavalleria rusticana”",
+            "composer_candidate": "P. Mascagni",
+            "work_candidate": "“Voi lo sapete, o mamma” from the Opera “Cavalleria rusticana”"
+          },
+          {
+            "position": 5,
+            "text": "최영섭, 그리운 금강산",
+            "composer_candidate": "최영섭",
+            "work_candidate": "그리운 금강산"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "이용일",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Pf.",
+            "label": "서행철",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Sop.",
+            "label": "심영숙",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       },
       "citation_id": "cite-001"
     }

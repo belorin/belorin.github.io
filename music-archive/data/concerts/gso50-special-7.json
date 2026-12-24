@@ -50,7 +50,37 @@
         "page": 120,
         "row": 7,
         "date": "1985-10-14",
-        "source_id": "gso50-수시-7"
+        "source_id": "gso50-수시-7",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "J. Strauss I, Radetzky March, op.228",
+            "composer_candidate": "J. Strauss I",
+            "work_candidate": "Radetzky March, op.228"
+          },
+          {
+            "position": 2,
+            "text": "김동진, 목련화 외 5곡",
+            "composer_candidate": "김동진",
+            "work_candidate": "목련화 외 5곡",
+            "additional_works_unspecified": true
+          },
+          {
+            "position": 3,
+            "text": "윤용하, 도라지꽃 외 5곡",
+            "composer_candidate": "윤용하",
+            "work_candidate": "도라지꽃 외 5곡",
+            "additional_works_unspecified": true
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "이용일",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          }
+        ]
       },
       "citation_id": "cite-001"
     }

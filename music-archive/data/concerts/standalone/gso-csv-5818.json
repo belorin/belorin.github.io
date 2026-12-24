@@ -81,7 +81,41 @@
         "page": 71,
         "row": 4,
         "date": "2012-11-30",
-        "source_id": "gso50-정기-282"
+        "source_id": "gso50-정기-282",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "L.v. Beethoven, “Leonore” Overture No.3, op.72b",
+            "composer_candidate": "L.v. Beethoven",
+            "work_candidate": "“Leonore” Overture No.3, op.72b"
+          },
+          {
+            "position": 2,
+            "text": "L.v. Beethoven, Piano Concerto No.3 in C minor op.37",
+            "composer_candidate": "L.v. Beethoven",
+            "work_candidate": "Piano Concerto No.3 in C minor op.37"
+          },
+          {
+            "position": 3,
+            "text": "J. Brahms, Symphony No.2 in D major op.73",
+            "composer_candidate": "J. Brahms",
+            "work_candidate": "Symphony No.2 in D major op.73"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "Ulrich Windfuhr",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Pf.",
+            "label": "유영욱",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       }
     }
   ]

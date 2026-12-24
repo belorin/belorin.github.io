@@ -85,7 +85,71 @@
         "page": 53,
         "row": 2,
         "date": "1995-07-14",
-        "source_id": "gso50-정기-142"
+        "source_id": "gso50-정기-142",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "J. Offenbach, Overture to Orpheus in the Underworld",
+            "composer_candidate": "J. Offenbach",
+            "work_candidate": "Overture to Orpheus in the Underworld"
+          },
+          {
+            "position": 2,
+            "text": "P. Sarasate, Zigeunerweisen (Gypsy Airs), op.20",
+            "composer_candidate": "P. Sarasate",
+            "work_candidate": "Zigeunerweisen (Gypsy Airs), op.20"
+          },
+          {
+            "position": 3,
+            "text": "R. Wagner, Prelude to the opera Die Meistersinger von Nürnberg",
+            "composer_candidate": "R. Wagner",
+            "work_candidate": "Prelude to the opera Die Meistersinger von Nürnberg"
+          },
+          {
+            "position": 4,
+            "text": "H. Berlioz, Overture Le Carnaval romain (Roman Carnival), op.9",
+            "composer_candidate": "H. Berlioz",
+            "work_candidate": "Overture Le Carnaval romain (Roman Carnival), op.9"
+          },
+          {
+            "position": 5,
+            "text": "F. Doppler, Fantaisie Pastorale Hongroise (Hungarian Pastoral Fantasy), op.26",
+            "composer_candidate": "F. Doppler",
+            "work_candidate": "Fantaisie Pastorale Hongroise (Hungarian Pastoral Fantasy), op.26"
+          },
+          {
+            "position": 6,
+            "text": "P.I. Tchaikovsky, 1812 Overture, op.49",
+            "composer_candidate": "P.I. Tchaikovsky",
+            "work_candidate": "1812 Overture, op.49"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "Nikolay Dyadyura 금노상 신영식",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Vn.",
+            "label": "김형준",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Fl.",
+            "label": "김연주",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "찬조출연.",
+            "label": "전남경찰악대",
+            "parse_status": "group_or_unresolved",
+            "attendance": "unverified"
+          }
+        ]
       }
     }
   ]

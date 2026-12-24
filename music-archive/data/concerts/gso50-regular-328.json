@@ -51,7 +51,41 @@
         "page": 77,
         "row": 6,
         "date": "2017-10-18",
-        "source_id": "gso50-정기-328"
+        "source_id": "gso50-정기-328",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "최성환, 아리랑 환상곡",
+            "composer_candidate": "최성환",
+            "work_candidate": "아리랑 환상곡"
+          },
+          {
+            "position": 2,
+            "text": "L.v. Beethoven, Piano Concerto No.4 in G major op.58",
+            "composer_candidate": "L.v. Beethoven",
+            "work_candidate": "Piano Concerto No.4 in G major op.58"
+          },
+          {
+            "position": 3,
+            "text": "P.I. Tchaikovsky, Symphony No.4 in F minor op.36",
+            "composer_candidate": "P.I. Tchaikovsky",
+            "work_candidate": "Symphony No.4 in F minor op.36"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "김홍재",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Pf.",
+            "label": "Gottlieb Wallisch",
+            "parse_status": "group_or_unresolved",
+            "attendance": "unverified"
+          }
+        ]
       },
       "citation_id": "cite-001"
     }

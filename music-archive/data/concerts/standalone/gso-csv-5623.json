@@ -81,7 +81,41 @@
         "page": 70,
         "row": 9,
         "date": "2012-04-19",
-        "source_id": "gso50-정기-275"
+        "source_id": "gso50-정기-275",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "H. Berlioz, Overture “Le Carnaval Romain,” op.9",
+            "composer_candidate": "H. Berlioz",
+            "work_candidate": "Overture “Le Carnaval Romain,” op.9"
+          },
+          {
+            "position": 2,
+            "text": "C. Saint-Saëns, Cello Concerto No.1 in A minor op.33",
+            "composer_candidate": "C. Saint-Saëns",
+            "work_candidate": "Cello Concerto No.1 in A minor op.33"
+          },
+          {
+            "position": 3,
+            "text": "C. Franck, Symphony in D minor FWV 48",
+            "composer_candidate": "C. Franck",
+            "work_candidate": "Symphony in D minor FWV 48"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "이종진",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Vc.",
+            "label": "이유정",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       }
     }
   ]

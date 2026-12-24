@@ -56,7 +56,35 @@
         "page": 82,
         "row": 1,
         "date": "2022-05-17",
-        "source_id": "gso50-정기-364"
+        "source_id": "gso50-정기-364",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "R. Schumann, Cello Concerto in A minor op.129",
+            "composer_candidate": "R. Schumann",
+            "work_candidate": "Cello Concerto in A minor op.129"
+          },
+          {
+            "position": 2,
+            "text": "L.v. Beethoven, Symphony No.3 in E♭ major op.55, “Eroica”",
+            "composer_candidate": "L.v. Beethoven",
+            "work_candidate": "Symphony No.3 in E♭ major op.55, “Eroica”"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "홍석원",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Vc.",
+            "label": "이상은",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       },
       "citation_id": "cite-001"
     }

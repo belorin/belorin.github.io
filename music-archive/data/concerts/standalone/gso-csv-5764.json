@@ -82,7 +82,53 @@
         "page": 71,
         "row": 2,
         "date": "2012-10-18",
-        "source_id": "gso50-정기-280"
+        "source_id": "gso50-정기-280",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "G. Bizet, “Carmen” Suite No.1",
+            "composer_candidate": "G. Bizet",
+            "work_candidate": "“Carmen” Suite No.1"
+          },
+          {
+            "position": 2,
+            "text": "N. Rosauro, Marimba Concerto No.1 in A minor",
+            "composer_candidate": "N. Rosauro",
+            "work_candidate": "Marimba Concerto No.1 in A minor"
+          },
+          {
+            "position": 3,
+            "text": "J. Rodrigo, “Concierto de Aranjuez”",
+            "composer_candidate": "J. Rodrigo",
+            "work_candidate": "“Concierto de Aranjuez”"
+          },
+          {
+            "position": 4,
+            "text": "M. de Falla, The Three-Cornered Hat Suites No.1 and No.2",
+            "composer_candidate": "M. de Falla",
+            "work_candidate": "The Three-Cornered Hat Suites No.1 and No.2"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "Christian Ludwig",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Mrmb.",
+            "label": "김은혜",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Gtr.",
+            "label": "김우탁",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       }
     }
   ]

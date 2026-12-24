@@ -80,7 +80,53 @@
         "page": 159,
         "row": 3,
         "date": "2000-04-06",
-        "source_id": "gso50-초청·협업-26"
+        "source_id": "gso50-초청·협업-26",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "백병동, 관현악곡 “9월에”",
+            "composer_candidate": "백병동",
+            "work_candidate": "관현악곡 “9월에”"
+          },
+          {
+            "position": 2,
+            "text": "M. Bruch, Violin Concerto No.1 in G minor op.26",
+            "composer_candidate": "M. Bruch",
+            "work_candidate": "Violin Concerto No.1 in G minor op.26"
+          },
+          {
+            "position": 3,
+            "text": "B. Britten, Simple Symphony op.4",
+            "composer_candidate": "B. Britten",
+            "work_candidate": "Simple Symphony op.4"
+          },
+          {
+            "position": 4,
+            "text": "O. Respighi, Pini di Roma",
+            "composer_candidate": "O. Respighi",
+            "work_candidate": "Pini di Roma"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "김용윤",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Vn.",
+            "label": "김남윤",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Sop.",
+            "label": "박미애",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       }
     }
   ]

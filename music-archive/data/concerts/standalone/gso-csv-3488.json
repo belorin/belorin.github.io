@@ -88,7 +88,89 @@
         "page": 129,
         "row": 1,
         "date": "2005-04-04",
-        "source_id": "gso50-수시-43"
+        "source_id": "gso50-수시-43",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "P.I. Tchaikovsky, Overture “The Year 1812, op.49”",
+            "composer_candidate": "P.I. Tchaikovsky",
+            "work_candidate": "Overture “The Year 1812, op.49”"
+          },
+          {
+            "position": 2,
+            "text": "E. di Capua, “O Sole Mio”",
+            "composer_candidate": "E. di Capua",
+            "work_candidate": "“O Sole Mio”"
+          },
+          {
+            "position": 3,
+            "text": "J. Strauss II, “Mein Herr Marquis” (“Laughing Song” from “Die Fledermaus”)",
+            "composer_candidate": "J. Strauss II",
+            "work_candidate": "“Mein Herr Marquis” (“Laughing Song” from “Die Fledermaus”)"
+          },
+          {
+            "position": 4,
+            "text": "A. Dvořák, Symphony No.9 in E minor op.95 “From the New World”",
+            "composer_candidate": "A. Dvořák",
+            "work_candidate": "Symphony No.9 in E minor op.95 “From the New World”"
+          },
+          {
+            "position": 5,
+            "text": "R. Rodgers / O. Hammerstein II, “The Sound of Music” Selection (Arr. R. R. Bennett)",
+            "composer_candidate": "R. Rodgers / O. Hammerstein II",
+            "work_candidate": "“The Sound of Music” Selection (Arr. R. R. Bennett)"
+          },
+          {
+            "position": 6,
+            "text": "이수인, 내 마음의 강물",
+            "composer_candidate": "이수인",
+            "work_candidate": "내 마음의 강물"
+          },
+          {
+            "position": 7,
+            "text": "최영섭, 그리운 금강산",
+            "composer_candidate": "최영섭",
+            "work_candidate": "그리운 금강산"
+          },
+          {
+            "position": 8,
+            "text": "현제명, 사랑의 2중창(Opera. 춘향 전 중)",
+            "composer_candidate": "현제명",
+            "work_candidate": "사랑의 2중창(Opera. 춘향 전 중)"
+          },
+          {
+            "position": 9,
+            "text": "바위섬, 여행을 떠나요 (Arr. 임흥규)",
+            "composer_candidate": "바위섬",
+            "work_candidate": "여행을 떠나요 (Arr. 임흥규)"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "임흥규",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Sop.",
+            "label": "김선희",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Ten.",
+            "label": "김홍태",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "진행.",
+            "label": "홍진선",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       }
     }
   ]

@@ -46,7 +46,41 @@
         "page": 154,
         "row": 7,
         "date": "2015-12-09",
-        "source_id": "gso50-찾예-160"
+        "source_id": "gso50-찾예-160",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "W.A. Mozart, Serenade L.v. Beethoven, “Ich liebe dich,” WoO 123",
+            "composer_candidate": "W.A. Mozart",
+            "work_candidate": "Serenade L.v. Beethoven, “Ich liebe dich,” WoO 123"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "Vn.",
+            "label": "박신영",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Vn.",
+            "label": "김수연",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Va.",
+            "label": "정수지",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Vc.",
+            "label": "이후성",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       },
       "citation_id": "cite-001"
     }

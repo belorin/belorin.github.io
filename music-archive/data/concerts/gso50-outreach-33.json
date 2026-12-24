@@ -50,7 +50,53 @@
         "page": 141,
         "row": 4,
         "date": "2005-06-10",
-        "source_id": "gso50-찾예-33"
+        "source_id": "gso50-찾예-33",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "W.A. Mozart, Serenade No.13 in G major K.525 “Eine kleine Nachtmusik”",
+            "composer_candidate": "W.A. Mozart",
+            "work_candidate": "Serenade No.13 in G major K.525 “Eine kleine Nachtmusik”"
+          },
+          {
+            "position": 2,
+            "text": "L. Boccherini, Minuet (From String Quintet in E major G.275)",
+            "composer_candidate": "L. Boccherini",
+            "work_candidate": "Minuet (From String Quintet in E major G.275)"
+          },
+          {
+            "position": 3,
+            "text": "R. Schumann, “Träumerei” (From “Kinderszenen, op.15”)",
+            "composer_candidate": "R. Schumann",
+            "work_candidate": "“Träumerei” (From “Kinderszenen, op.15”)"
+          },
+          {
+            "position": 4,
+            "text": "조두남, 산촌",
+            "composer_candidate": "조두남",
+            "work_candidate": "산촌"
+          },
+          {
+            "position": 5,
+            "text": "E. di Capua, “O Sole Mio” and 8 other works",
+            "composer_candidate": "E. di Capua",
+            "work_candidate": "“O Sole Mio” and 8 other works"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "Sop.",
+            "label": "서영선",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Ten.",
+            "label": "윤승중 현악 2조 현악 3조",
+            "parse_status": "group_or_unresolved",
+            "attendance": "unverified"
+          }
+        ]
       },
       "citation_id": "cite-001"
     }

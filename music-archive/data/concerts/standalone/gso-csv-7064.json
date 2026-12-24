@@ -79,7 +79,71 @@
         "page": 78,
         "row": 1,
         "date": "2017-12-19",
-        "source_id": "gso50-정기-330"
+        "source_id": "gso50-정기-330",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "E. Chabrier, España, rapsodie pour orchestre",
+            "composer_candidate": "E. Chabrier",
+            "work_candidate": "España, rapsodie pour orchestre"
+          },
+          {
+            "position": 2,
+            "text": "G. Bizet, Suites from Opéra “Carmen”",
+            "composer_candidate": "G. Bizet",
+            "work_candidate": "Suites from Opéra “Carmen”"
+          },
+          {
+            "position": 3,
+            "text": "최영섭, 그리운 금강산",
+            "composer_candidate": "최영섭",
+            "work_candidate": "그리운 금강산"
+          },
+          {
+            "position": 4,
+            "text": "F. Lehár, “Meine Lippen, sie küssen so heiß” from Musical Comedy “Giuditta”",
+            "composer_candidate": "F. Lehár",
+            "work_candidate": "“Meine Lippen, sie küssen so heiß” from Musical Comedy “Giuditta”"
+          },
+          {
+            "position": 5,
+            "text": "김효근, 눈",
+            "composer_candidate": "김효근",
+            "work_candidate": "눈"
+          },
+          {
+            "position": 6,
+            "text": "F. Lehár, “Dein ist mein ganzes Herz” from Operetta “Das Land des Lächelns”",
+            "composer_candidate": "F. Lehár",
+            "work_candidate": "“Dein ist mein ganzes Herz” from Operetta “Das Land des Lächelns”"
+          },
+          {
+            "position": 7,
+            "text": "M. de Falla, “The Three-Cornered Hat,” Suite No.2",
+            "composer_candidate": "M. de Falla",
+            "work_candidate": "“The Three-Cornered Hat,” Suite No.2"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "김홍재",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "성악.",
+            "label": "하석배",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "성악.",
+            "label": "강혜정",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       }
     }
   ]

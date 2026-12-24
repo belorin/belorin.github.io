@@ -99,7 +99,41 @@
         "page": 81,
         "row": 3,
         "date": "2021-07-29",
-        "source_id": "gso50-정기-356"
+        "source_id": "gso50-정기-356",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "H. Berlioz, “Roman Carnival Overture,” op.9",
+            "composer_candidate": "H. Berlioz",
+            "work_candidate": "“Roman Carnival Overture,” op.9"
+          },
+          {
+            "position": 2,
+            "text": "M. Bruch, “Scottish Fantasy,” op.46",
+            "composer_candidate": "M. Bruch",
+            "work_candidate": "“Scottish Fantasy,” op.46"
+          },
+          {
+            "position": 3,
+            "text": "R. Schumann, Symphony No.3 in E♭ major op.97, “Rhenish”",
+            "composer_candidate": "R. Schumann",
+            "work_candidate": "Symphony No.3 in E♭ major op.97, “Rhenish”"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "홍석원",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Vn.",
+            "label": "김동현",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       }
     }
   ]

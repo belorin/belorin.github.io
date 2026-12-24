@@ -84,7 +84,53 @@
         "page": 66,
         "row": 3,
         "date": "2008-03-28",
-        "source_id": "gso50-정기-240"
+        "source_id": "gso50-정기-240",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "B. Smetana, “Vltava” (“The Moldau”) from Má Vlast (My Fatherland)",
+            "composer_candidate": "B. Smetana",
+            "work_candidate": "“Vltava” (“The Moldau”) from Má Vlast (My Fatherland)"
+          },
+          {
+            "position": 2,
+            "text": "A. Génin, Fantasie sur Rigoletto (Based on Themes by G. Verdi)",
+            "composer_candidate": "A. Génin",
+            "work_candidate": "Fantasie sur Rigoletto (Based on Themes by G. Verdi)"
+          },
+          {
+            "position": 3,
+            "text": "J. Rutter, Suite Antique (No.1 Prelude, No.2 Waltz)",
+            "composer_candidate": "J. Rutter",
+            "work_candidate": "Suite Antique (No.1 Prelude, No.2 Waltz)"
+          },
+          {
+            "position": 4,
+            "text": "M. Ravel, “Alborada del gracioso” from Miroirs, M.43, No.4",
+            "composer_candidate": "M. Ravel",
+            "work_candidate": "“Alborada del gracioso” from Miroirs, M.43, No.4"
+          },
+          {
+            "position": 5,
+            "text": "I. Stravinsky, L’Oiseau de feu (The Firebird Suite, 1919 Version)",
+            "composer_candidate": "I. Stravinsky",
+            "work_candidate": "L’Oiseau de feu (The Firebird Suite, 1919 Version)"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "성기선",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Fl.",
+            "label": "오신정",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       }
     }
   ]

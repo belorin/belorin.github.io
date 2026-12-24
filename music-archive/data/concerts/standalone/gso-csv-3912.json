@@ -82,7 +82,41 @@
         "page": 64,
         "row": 4,
         "date": "2006-05-25",
-        "source_id": "gso50-정기-227"
+        "source_id": "gso50-정기-227",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "임흥규, 5·18",
+            "composer_candidate": "임흥규",
+            "work_candidate": "5·18"
+          },
+          {
+            "position": 2,
+            "text": "R. Strauss, Horn Concerto No.2 in E♭ major (TrV 283)",
+            "composer_candidate": "R. Strauss",
+            "work_candidate": "Horn Concerto No.2 in E♭ major (TrV 283)"
+          },
+          {
+            "position": 3,
+            "text": "J. Sibelius, Symphony No.2 in D major op.43",
+            "composer_candidate": "J. Sibelius",
+            "work_candidate": "Symphony No.2 in D major op.43"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "임흥규",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Hn.",
+            "label": "이윤범",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       }
     }
   ]

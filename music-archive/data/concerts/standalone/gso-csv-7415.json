@@ -87,7 +87,47 @@
         "page": 79,
         "row": 4,
         "date": "2019-03-08",
-        "source_id": "gso50-정기-341"
+        "source_id": "gso50-정기-341",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "F. Suppé, Overture to Operetta “Dichter und Bauer” (Poet and Peasant)",
+            "composer_candidate": "F. Suppé",
+            "work_candidate": "Overture to Operetta “Dichter und Bauer” (Poet and Peasant)"
+          },
+          {
+            "position": 2,
+            "text": "B. Bartók, Viola Concerto, Sz.120, BB 128",
+            "composer_candidate": "B. Bartók",
+            "work_candidate": "Viola Concerto, Sz.120, BB 128"
+          },
+          {
+            "position": 3,
+            "text": "R. Schumann, Symphony No.1 in B♭ major op.38, “Spring”",
+            "composer_candidate": "R. Schumann",
+            "work_candidate": "Symphony No.1 in B♭ major op.38, “Spring”"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "김홍재",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Va.",
+            "label": "이승원",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Hp.",
+            "label": "이명언",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       }
     }
   ]

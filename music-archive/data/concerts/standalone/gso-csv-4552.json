@@ -82,7 +82,41 @@
         "page": 66,
         "row": 8,
         "date": "2008-10-17",
-        "source_id": "gso50-정기-245"
+        "source_id": "gso50-정기-245",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "C.M. Weber, Overture to Opera “Oberon, J.306”",
+            "composer_candidate": "C.M. Weber",
+            "work_candidate": "Overture to Opera “Oberon, J.306”"
+          },
+          {
+            "position": 2,
+            "text": "M. Bruch, Scottish Fantasy, op.46",
+            "composer_candidate": "M. Bruch",
+            "work_candidate": "Scottish Fantasy, op.46"
+          },
+          {
+            "position": 3,
+            "text": "C. Franck, Symphony in D minor FWV 48",
+            "composer_candidate": "C. Franck",
+            "work_candidate": "Symphony in D minor FWV 48"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "최승한",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Vn.",
+            "label": "김의명",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       }
     }
   ]

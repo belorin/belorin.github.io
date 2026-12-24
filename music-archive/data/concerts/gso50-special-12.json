@@ -47,7 +47,29 @@
         "page": 121,
         "row": 5,
         "date": "1987-08-14",
-        "source_id": "gso50-수시-12"
+        "source_id": "gso50-수시-12",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "E. Grieg, Menuetto from “From Holberg’s Time,” op.40",
+            "composer_candidate": "E. Grieg",
+            "work_candidate": "Menuetto from “From Holberg’s Time,” op.40"
+          },
+          {
+            "position": 2,
+            "text": "W.A. Mozart, Divertimento for 2 Clarinets and Bassoon No.1, K.439b",
+            "composer_candidate": "W.A. Mozart",
+            "work_candidate": "Divertimento for 2 Clarinets and Bassoon No.1, K.439b"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": null,
+            "label": "박인수 외 다수",
+            "parse_status": "group_or_unresolved",
+            "attendance": "unverified"
+          }
+        ]
       },
       "citation_id": "cite-001"
     }

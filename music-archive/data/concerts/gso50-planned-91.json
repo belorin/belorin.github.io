@@ -57,7 +57,95 @@
         "page": 102,
         "row": 4,
         "date": "2008-03-04",
-        "source_id": "gso50-기획-91"
+        "source_id": "gso50-기획-91",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "W.A. Mozart, Divertimento in F major K.138 (Salzburg Symphony No.3)",
+            "composer_candidate": "W.A. Mozart",
+            "work_candidate": "Divertimento in F major K.138 (Salzburg Symphony No.3)"
+          },
+          {
+            "position": 2,
+            "text": "P.I. Tchaikovsky, “Waltz of the Flowers” from Ballet “The Nutcracker, op.71”",
+            "composer_candidate": "P.I. Tchaikovsky",
+            "work_candidate": "“Waltz of the Flowers” from Ballet “The Nutcracker, op.71”"
+          },
+          {
+            "position": 3,
+            "text": "P.I. Tchaikovsky, “Trepak” (Russian Dance) from Ballet “The Nutcracker, op.71”",
+            "composer_candidate": "P.I. Tchaikovsky",
+            "work_candidate": "“Trepak” (Russian Dance) from Ballet “The Nutcracker, op.71”"
+          },
+          {
+            "position": 4,
+            "text": "김규환, 남촌",
+            "composer_candidate": "김규환",
+            "work_candidate": "남촌"
+          },
+          {
+            "position": 5,
+            "text": "W.A. Mozart, Aria “Un’aura amorosa” from Opera “Così fan tutte, K.588”",
+            "composer_candidate": "W.A. Mozart",
+            "work_candidate": "Aria “Un’aura amorosa” from Opera “Così fan tutte, K.588”"
+          },
+          {
+            "position": 6,
+            "text": "F. Schubert, “Ave Maria” (Ellens Gesang III, D.839, op.52, No.6)",
+            "composer_candidate": "F. Schubert",
+            "work_candidate": "“Ave Maria” (Ellens Gesang III, D.839, op.52, No.6)"
+          },
+          {
+            "position": 7,
+            "text": "김동환, 그리운 마음",
+            "composer_candidate": "김동환",
+            "work_candidate": "그리운 마음"
+          },
+          {
+            "position": 8,
+            "text": "G. Bizet, Aria “Séguedille” (“Près des remparts de Séville”) from Opera “Carmen”",
+            "composer_candidate": "G. Bizet",
+            "work_candidate": "Aria “Séguedille” (“Près des remparts de Séville”) from Opera “Carmen”"
+          },
+          {
+            "position": 9,
+            "text": "W.A. Mozart, Rondo alla Turca from Piano Sonata No.11 in A major K.331",
+            "composer_candidate": "W.A. Mozart",
+            "work_candidate": "Rondo alla Turca from Piano Sonata No.11 in A major K.331"
+          },
+          {
+            "position": 10,
+            "text": "W.A. Mozart, Presto",
+            "composer_candidate": "W.A. Mozart",
+            "work_candidate": "Presto"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "임흥규",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "M.Sop.",
+            "label": "박순영",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Ten.",
+            "label": "한현국",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "연주.",
+            "label": "광주시립교향악단",
+            "parse_status": "group_or_unresolved",
+            "attendance": "unverified"
+          }
+        ]
       },
       "citation_id": "cite-001"
     }

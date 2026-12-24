@@ -62,7 +62,59 @@
         "page": 45,
         "row": 6,
         "date": "1986-05-01",
-        "source_id": "gso50-정기-70"
+        "source_id": "gso50-정기-70",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "M. Mussorgsky, Symphonic Poem “A Night on the Bare Mountain”",
+            "composer_candidate": "M. Mussorgsky",
+            "work_candidate": "Symphonic Poem “A Night on the Bare Mountain”"
+          },
+          {
+            "position": 2,
+            "text": "L.v. Beethoven, Piano Concerto No.3 in C minor op.37",
+            "composer_candidate": "L.v. Beethoven",
+            "work_candidate": "Piano Concerto No.3 in C minor op.37"
+          },
+          {
+            "position": 3,
+            "text": "나운영, 달밤",
+            "composer_candidate": "나운영",
+            "work_candidate": "달밤"
+          },
+          {
+            "position": 4,
+            "text": "J. Massenet, Opera Thaïs, “Il est doux, il est bon”",
+            "composer_candidate": "J. Massenet",
+            "work_candidate": "Opera Thaïs, “Il est doux, il est bon”"
+          },
+          {
+            "position": 5,
+            "text": "W.A. Mozart, Symphony No.40 in G minor K.550",
+            "composer_candidate": "W.A. Mozart",
+            "work_candidate": "Symphony No.40 in G minor K.550"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "이용일",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Pf.",
+            "label": "이연화",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Sop.",
+            "label": "양미형",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       },
       "citation_id": "cite-001"
     }

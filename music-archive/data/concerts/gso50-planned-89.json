@@ -51,7 +51,59 @@
         "page": 102,
         "row": 2,
         "date": "2007-10-02",
-        "source_id": "gso50-기획-89"
+        "source_id": "gso50-기획-89",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "W.A. Mozart, Divertimento in D major K.136 (Salzburg Symphony No.1)",
+            "composer_candidate": "W.A. Mozart",
+            "work_candidate": "Divertimento in D major K.136 (Salzburg Symphony No.1)"
+          },
+          {
+            "position": 2,
+            "text": "G. Puccini, Aria “O mio babbino caro” from Opera “Gianni Schicchi”",
+            "composer_candidate": "G. Puccini",
+            "work_candidate": "Aria “O mio babbino caro” from Opera “Gianni Schicchi”"
+          },
+          {
+            "position": 3,
+            "text": "E. Elgar, Salut d’Amour, op.12",
+            "composer_candidate": "E. Elgar",
+            "work_candidate": "Salut d’Amour, op.12"
+          },
+          {
+            "position": 4,
+            "text": "S. Cardillo, Core ‘ngrato",
+            "composer_candidate": "S. Cardillo",
+            "work_candidate": "Core ‘ngrato"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "임흥규",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Sop.",
+            "label": "노연선",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Ten.",
+            "label": "안갑렬",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Vn.",
+            "label": "이수연",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       },
       "citation_id": "cite-001"
     }

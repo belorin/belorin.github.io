@@ -96,7 +96,59 @@
         "page": 65,
         "row": 2,
         "date": "2006-12-22",
-        "source_id": "gso50-정기-232"
+        "source_id": "gso50-정기-232",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "L. Anderson, A Christmas Festival (Overture)",
+            "composer_candidate": "L. Anderson",
+            "work_candidate": "A Christmas Festival (Overture)"
+          },
+          {
+            "position": 2,
+            "text": "P.I. Tchaikovsky, Nutcracker Suite, op.71a (Movements: Ouverture miniature, March, Dance of the Sugar Plum Fairy, Trepak (Russian Dance), Arabian Dance, Chinese Dance, Dance of the Mirlitons (Reed Flutes), Waltz of the Flowers)",
+            "composer_candidate": "P.I. Tchaikovsky",
+            "work_candidate": "Nutcracker Suite, op.71a (Movements: Ouverture miniature, March, Dance of the Sugar Plum Fairy, Trepak (Russian Dance), Arabian Dance, Chinese Dance, Dance of the Mirlitons (Reed Flutes), Waltz of the Flowers)"
+          },
+          {
+            "position": 3,
+            "text": "A Christmas Choral G. Puccini, Arias and Duet from Act I of Opera “La Bohème” (Che gelida manina (Rodolfo’s Aria), Mi chiamano Mimì (Mimì’s Aria), O soave fanciulla (Love Duet))",
+            "composer_candidate": "A Christmas Choral G. Puccini",
+            "work_candidate": "Arias and Duet from Act I of Opera “La Bohème” (Che gelida manina (Rodolfo’s Aria), Mi chiamano Mimì (Mimì’s Aria), O soave fanciulla (Love Duet))"
+          },
+          {
+            "position": 4,
+            "text": "B. Smetana, “Vltava” (The Moldau) from Má vlast (My Fatherland)",
+            "composer_candidate": "B. Smetana",
+            "work_candidate": "“Vltava” (The Moldau) from Má vlast (My Fatherland)"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "금노상",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Sop.",
+            "label": "이환희",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Ten.",
+            "label": "신동호",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "합창.",
+            "label": "광주시립소년 소녀합창단",
+            "parse_status": "group_or_unresolved",
+            "attendance": "unverified"
+          }
+        ]
       }
     }
   ]

@@ -86,7 +86,89 @@
         "page": 100,
         "row": 2,
         "date": "2006-09-26",
-        "source_id": "gso50-기획-79"
+        "source_id": "gso50-기획-79",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "N. Rosauro, Concerto No.1 for Marimba and Orchestra",
+            "composer_candidate": "N. Rosauro",
+            "work_candidate": "Concerto No.1 for Marimba and Orchestra"
+          },
+          {
+            "position": 2,
+            "text": "P.I. Tchaikovsky, Variations on a Rococo Theme for Cello and Orchestra, op.33",
+            "composer_candidate": "P.I. Tchaikovsky",
+            "work_candidate": "Variations on a Rococo Theme for Cello and Orchestra, op.33"
+          },
+          {
+            "position": 3,
+            "text": "J. Sibelius, Violin Concerto in D minor op.47",
+            "composer_candidate": "J. Sibelius",
+            "work_candidate": "Violin Concerto in D minor op.47"
+          },
+          {
+            "position": 4,
+            "text": "E. Grieg, Piano Concerto in A minor op.16",
+            "composer_candidate": "E. Grieg",
+            "work_candidate": "Piano Concerto in A minor op.16"
+          },
+          {
+            "position": 5,
+            "text": "J.N. Hummel, Bassoon Concerto in F major (S 63)",
+            "composer_candidate": "J.N. Hummel",
+            "work_candidate": "Bassoon Concerto in F major (S 63)"
+          },
+          {
+            "position": 6,
+            "text": "É. Lalo, Symphonie espagnole in D minor op.21",
+            "composer_candidate": "É. Lalo",
+            "work_candidate": "Symphonie espagnole in D minor op.21"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "임흥규",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Perc.",
+            "label": "오미정",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Vc.",
+            "label": "민유현",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Vn.",
+            "label": "홍의정",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Vn.",
+            "label": "박철용",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Pf.",
+            "label": "장규재",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Bn.",
+            "label": "임유나",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       }
     }
   ]

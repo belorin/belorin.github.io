@@ -76,7 +76,47 @@
         "page": 94,
         "row": 2,
         "date": "1998-08-29",
-        "source_id": "gso50-기획-48"
+        "source_id": "gso50-기획-48",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "J.S. Bach, “Ich steh mit einem Fuß im Grabe,” BWV 156: II. Arioso (from Cantata No.156)",
+            "composer_candidate": "J.S. Bach",
+            "work_candidate": "“Ich steh mit einem Fuß im Grabe,” BWV 156: II. Arioso (from Cantata No.156)"
+          },
+          {
+            "position": 2,
+            "text": "M. Reger, Suite No.2 in D minor for Cello Solo, op.131c",
+            "composer_candidate": "M. Reger",
+            "work_candidate": "Suite No.2 in D minor for Cello Solo, op.131c"
+          },
+          {
+            "position": 3,
+            "text": "E. Elgar, Salut d’Amour in E major op.12",
+            "composer_candidate": "E. Elgar",
+            "work_candidate": "Salut d’Amour in E major op.12"
+          },
+          {
+            "position": 4,
+            "text": "F. Mendelssohn, Lied ohne Worte op.109",
+            "composer_candidate": "F. Mendelssohn",
+            "work_candidate": "Lied ohne Worte op.109"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "Vc.",
+            "label": "박문경",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Pf.",
+            "label": "유병금",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       }
     }
   ]

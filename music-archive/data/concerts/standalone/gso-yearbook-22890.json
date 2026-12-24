@@ -90,7 +90,41 @@
         "page": 60,
         "row": 4,
         "date": "2001-11-23",
-        "source_id": "gso50-정기-191"
+        "source_id": "gso50-정기-191",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "C.M. Weber, Overture to “Euryanthe”, op.81, J.291",
+            "composer_candidate": "C.M. Weber",
+            "work_candidate": "Overture to “Euryanthe”, op.81, J.291"
+          },
+          {
+            "position": 2,
+            "text": "J. Brahms, Violin Concerto in D major op.77",
+            "composer_candidate": "J. Brahms",
+            "work_candidate": "Violin Concerto in D major op.77"
+          },
+          {
+            "position": 3,
+            "text": "L.v. Beethoven, Symphony No.4 in B♭ major op.60",
+            "composer_candidate": "L.v. Beethoven",
+            "work_candidate": "Symphony No.4 in B♭ major op.60"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "박은성",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Vn.",
+            "label": "Grigory Kalinovsky",
+            "parse_status": "group_or_unresolved",
+            "attendance": "unverified"
+          }
+        ]
       }
     }
   ]

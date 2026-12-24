@@ -92,7 +92,53 @@
         "page": 62,
         "row": 3,
         "date": "2003-10-24",
-        "source_id": "gso50-정기-207"
+        "source_id": "gso50-정기-207",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "L.v. Beethoven, Overture “Coriolan”, op.62",
+            "composer_candidate": "L.v. Beethoven",
+            "work_candidate": "Overture “Coriolan”, op.62"
+          },
+          {
+            "position": 2,
+            "text": "A. Glazunov, Chant du Ménestrel, op.71",
+            "composer_candidate": "A. Glazunov",
+            "work_candidate": "Chant du Ménestrel, op.71"
+          },
+          {
+            "position": 3,
+            "text": "R. Strauss, Romanze, AV 75",
+            "composer_candidate": "R. Strauss",
+            "work_candidate": "Romanze, AV 75"
+          },
+          {
+            "position": 4,
+            "text": "D. Popper, Tarantella, op.33",
+            "composer_candidate": "D. Popper",
+            "work_candidate": "Tarantella, op.33"
+          },
+          {
+            "position": 5,
+            "text": "R. Strauss, Symphonic Poem “Also sprach Zarathustra, op.30”",
+            "composer_candidate": "R. Strauss",
+            "work_candidate": "Symphonic Poem “Also sprach Zarathustra, op.30”"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "김용윤",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Vc.",
+            "label": "이동우",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       }
     }
   ]

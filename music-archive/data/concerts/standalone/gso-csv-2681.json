@@ -87,7 +87,47 @@
         "page": 61,
         "row": 4,
         "date": "2002-11-08",
-        "source_id": "gso50-정기-199"
+        "source_id": "gso50-정기-199",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "J. Brahms, Academic Festival Overture (Akademische Festouvertüre), op.80",
+            "composer_candidate": "J. Brahms",
+            "work_candidate": "Academic Festival Overture (Akademische Festouvertüre), op.80"
+          },
+          {
+            "position": 2,
+            "text": "J. Brahms, Concerto for Violin and Cello in A minor op.102",
+            "composer_candidate": "J. Brahms",
+            "work_candidate": "Concerto for Violin and Cello in A minor op.102"
+          },
+          {
+            "position": 3,
+            "text": "J. Brahms, Symphony No.4 in E minor op.98",
+            "composer_candidate": "J. Brahms",
+            "work_candidate": "Symphony No.4 in E minor op.98"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "W. Czeipek",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Vn.",
+            "label": "이창훈",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Vc.",
+            "label": "박문경",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       }
     }
   ]

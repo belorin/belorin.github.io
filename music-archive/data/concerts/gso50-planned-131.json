@@ -52,7 +52,65 @@
         "page": 109,
         "row": 4,
         "date": "2018-11-29",
-        "source_id": "gso50-기획-131"
+        "source_id": "gso50-기획-131",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "L.v. Beethoven, Symphony No.7 in A major op.92, II. Allegretto",
+            "composer_candidate": "L.v. Beethoven",
+            "work_candidate": "Symphony No.7 in A major op.92, II. Allegretto"
+          },
+          {
+            "position": 2,
+            "text": "P.I. Tchaikovsky, Symphony No.5 in E minor op.64, IV. Andante maestoso – Allegro vivace",
+            "composer_candidate": "P.I. Tchaikovsky",
+            "work_candidate": "Symphony No.5 in E minor op.64, IV. Andante maestoso – Allegro vivace"
+          },
+          {
+            "position": 3,
+            "text": "F. Mendelssohn, Violin Concerto in E minor op.64, I. Allegro molto appassionato",
+            "composer_candidate": "F. Mendelssohn",
+            "work_candidate": "Violin Concerto in E minor op.64, I. Allegro molto appassionato"
+          },
+          {
+            "position": 4,
+            "text": "M. Mussorgsky, “Pictures at an Exhibition”",
+            "composer_candidate": "M. Mussorgsky",
+            "work_candidate": "“Pictures at an Exhibition”"
+          },
+          {
+            "position": 5,
+            "text": "J. Sibelius, Symphonic Poem “Finlandia,” op.26",
+            "composer_candidate": "J. Sibelius",
+            "work_candidate": "Symphonic Poem “Finlandia,” op.26"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "조정현",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Pf.",
+            "label": "남카라",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "배우.",
+            "label": "이명덕",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "영상.",
+            "label": "이명언",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       },
       "citation_id": "cite-001"
     }

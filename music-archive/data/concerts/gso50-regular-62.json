@@ -57,7 +57,53 @@
         "page": 44,
         "row": 5,
         "date": "1985-07-04",
-        "source_id": "gso50-정기-62"
+        "source_id": "gso50-정기-62",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "L.v. Beethoven, Symphony No.4 in B♭ major op.60",
+            "composer_candidate": "L.v. Beethoven",
+            "work_candidate": "Symphony No.4 in B♭ major op.60"
+          },
+          {
+            "position": 2,
+            "text": "W.A. Mozart, Violin Concerto No.4 in D major K.218",
+            "composer_candidate": "W.A. Mozart",
+            "work_candidate": "Violin Concerto No.4 in D major K.218"
+          },
+          {
+            "position": 3,
+            "text": "C.M. Weber, Opera “Der Freischütz” Scene and Aria",
+            "composer_candidate": "C.M. Weber",
+            "work_candidate": "Opera “Der Freischütz” Scene and Aria"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "Walter Gillessen",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Vn.",
+            "label": "박평섭",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Sop.",
+            "label": "박계",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "객원악장.",
+            "label": "송민정",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       },
       "citation_id": "cite-001"
     }

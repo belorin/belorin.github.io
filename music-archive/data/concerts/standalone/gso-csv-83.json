@@ -81,7 +81,41 @@
         "page": 50,
         "row": 10,
         "date": "1992-07-10",
-        "source_id": "gso50-정기-119"
+        "source_id": "gso50-정기-119",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "G. Rossini, Overture to L’Italiana in Algeri",
+            "composer_candidate": "G. Rossini",
+            "work_candidate": "Overture to L’Italiana in Algeri"
+          },
+          {
+            "position": 2,
+            "text": "M. Bruch, Violin Concerto No.1 in G minor op.26",
+            "composer_candidate": "M. Bruch",
+            "work_candidate": "Violin Concerto No.1 in G minor op.26"
+          },
+          {
+            "position": 3,
+            "text": "J. Brahms, Symphony No.2 in D major op.73",
+            "composer_candidate": "J. Brahms",
+            "work_candidate": "Symphony No.2 in D major op.73"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "박은성",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Vn.",
+            "label": "김영준",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       }
     }
   ]

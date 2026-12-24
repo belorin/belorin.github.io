@@ -7,7 +7,7 @@
       "evidence": {
         "documentation_note": {
           "kind": "literal",
-          "value": "『전남광주통합특별시립교향악단 50년사』(2026) PDF 49쪽, 정기 100번 (표 2행) 「100회 기념연주회」 1989-07-06 19:00 광주시민회관\n지휘 장신덕 이용일 Hanni Henning 금노상 / 참여·협연 표기 Vn. 김남윤 / 곡목 · J. Sibelius, Finlandia, op.26 / 장신덕 · C.M.v. Weber, Der Freis- chütz, op.77 / 이용일 · O. Respighi, Ancient Airs and Dances (Antiche arie e danze per liuto) / Hanni Henning · R. Wagner, Overture to the Opera Tannhäuser / 금노상 · C. Saint-Saëns, Introduction and Rondo Capriccioso in A minor op.28 · 길옥윤, 아! 무등\n인쇄 목록 전사. 실제 출연·동일인 미확정."
+          "value": "『전남광주통합특별시립교향악단 50년사』(2026) PDF 49쪽, 정기 100번 (표 2행) 「100회 기념연주회」 1989-07-06 19:00 광주시민회관\n지휘 장신덕 이용일 Hanni Henning 금노상 / 참여·협연 표기 Vn. 김남윤 / 곡목 · J. Sibelius, Finlandia, op.26 / 장신덕 · C.M.v. Weber, Der Freis- chütz, op.77 / 이용일 · O. Respighi, Ancient Airs and Dances (Antiche arie e danze per liuto) / Hanni Henning · R. Wagner, Overture to the Opera Tannhäuser / 금노상 · C. Saint-Saëns, Introduction and Rondo Capriccioso in A minor op.28 · 길옥윤, 아! 무등\n인쇄 목록 전사. 실제 출연·동일인 미확정.\n『전남광주통합특별시립교향악단 50년사』(2026) PDF 3쪽 (프로그램 북 표지) 1989. 7.  6. 제100회 기념연주회 지휘 장신덕·이용일·하니 헨닝·금노상 바이올린 김남윤 (광주시민회관)"
         }
       }
     }
@@ -60,7 +60,68 @@
         "page": 49,
         "row": 2,
         "date": "1989-07-06",
-        "source_id": "gso50-정기-100"
+        "source_id": "gso50-정기-100",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "J. Sibelius, Finlandia, op.26 / 장신덕",
+            "composer_candidate": "J. Sibelius",
+            "work_candidate": "Finlandia, op.26 / 장신덕"
+          },
+          {
+            "position": 2,
+            "text": "C.M.v. Weber, Der Freischütz, op.77 / 이용일",
+            "composer_candidate": "C.M.v. Weber",
+            "work_candidate": "Der Freischütz, op.77 / 이용일"
+          },
+          {
+            "position": 3,
+            "text": "O. Respighi, Ancient Airs and Dances (Antiche arie e danze per liuto) / Hanni Henning",
+            "composer_candidate": "O. Respighi",
+            "work_candidate": "Ancient Airs and Dances (Antiche arie e danze per liuto) / Hanni Henning"
+          },
+          {
+            "position": 4,
+            "text": "R. Wagner, Overture to the Opera Tannhäuser / 금노상",
+            "composer_candidate": "R. Wagner",
+            "work_candidate": "Overture to the Opera Tannhäuser / 금노상"
+          },
+          {
+            "position": 5,
+            "text": "C. Saint-Saëns, Introduction and Rondo Capriccioso in A minor op.28",
+            "composer_candidate": "C. Saint-Saëns",
+            "work_candidate": "Introduction and Rondo Capriccioso in A minor op.28"
+          },
+          {
+            "position": 6,
+            "text": "길옥윤, 아! 무등",
+            "composer_candidate": "길옥윤",
+            "work_candidate": "아! 무등"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "장신덕 이용일 Hanni Henning 금노상",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Vn.",
+            "label": "김남윤",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ],
+        "captions": [
+          {
+            "page": 3,
+            "date_raw": "1989. 7.  6.",
+            "title": "제100회 기념연주회",
+            "printed_source": "프로그램 북 표지",
+            "caption": "제100회 기념연주회 지휘 장신덕·이용일·하니 헨닝·금노상 바이올린 김남윤 (광주시민회관)"
+          }
+        ]
       },
       "citation_id": "cite-001"
     }

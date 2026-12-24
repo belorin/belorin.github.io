@@ -57,7 +57,41 @@
         "page": 46,
         "row": 2,
         "date": "1986-08-28",
-        "source_id": "gso50-정기-74"
+        "source_id": "gso50-정기-74",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "F. Mendelssohn, Symphony No.5 in D major op.107 “Reformation”",
+            "composer_candidate": "F. Mendelssohn",
+            "work_candidate": "Symphony No.5 in D major op.107 “Reformation”"
+          },
+          {
+            "position": 2,
+            "text": "B. Smetana, Overture to “The Bartered Bride”",
+            "composer_candidate": "B. Smetana",
+            "work_candidate": "Overture to “The Bartered Bride”"
+          },
+          {
+            "position": 3,
+            "text": "L.v. Beethoven, Piano Concerto No.5 in E♭ major op.73 “Emperor”",
+            "composer_candidate": "L.v. Beethoven",
+            "work_candidate": "Piano Concerto No.5 in E♭ major op.73 “Emperor”"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "이용일",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Pf.",
+            "label": "황선",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       },
       "citation_id": "cite-001"
     }

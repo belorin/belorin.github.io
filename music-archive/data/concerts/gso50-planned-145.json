@@ -46,7 +46,35 @@
         "page": 111,
         "row": 2,
         "date": "2020-06-24",
-        "source_id": "gso50-기획-145"
+        "source_id": "gso50-기획-145",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "W.A. Mozart, Concerto for Flute and Harp in C major K.299 (297c)",
+            "composer_candidate": "W.A. Mozart",
+            "work_candidate": "Concerto for Flute and Harp in C major K.299 (297c)"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "Fl.",
+            "label": "정은지",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Hp.",
+            "label": "박수원",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Pf.",
+            "label": "이승원",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       },
       "citation_id": "cite-001"
     }

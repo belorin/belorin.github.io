@@ -82,7 +82,41 @@
         "page": 52,
         "row": 7,
         "date": "1994-11-18",
-        "source_id": "gso50-정기-137"
+        "source_id": "gso50-정기-137",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "G. Rossini, Overture to Semiramide",
+            "composer_candidate": "G. Rossini",
+            "work_candidate": "Overture to Semiramide"
+          },
+          {
+            "position": 2,
+            "text": "A. Rubinstein, Piano Concerto No.4 in D minor op.70",
+            "composer_candidate": "A. Rubinstein",
+            "work_candidate": "Piano Concerto No.4 in D minor op.70"
+          },
+          {
+            "position": 3,
+            "text": "L.v. Beethoven, Symphony No.7 in A major op.92",
+            "composer_candidate": "L.v. Beethoven",
+            "work_candidate": "Symphony No.7 in A major op.92"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "Kim Allen Kluge",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Pf.",
+            "label": "김태현",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       }
     }
   ]

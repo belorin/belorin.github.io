@@ -82,7 +82,41 @@
         "page": 70,
         "row": 6,
         "date": "2011-12-01",
-        "source_id": "gso50-정기-272"
+        "source_id": "gso50-정기-272",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "J. Brahms, Violin Concerto in D major op.77",
+            "composer_candidate": "J. Brahms",
+            "work_candidate": "Violin Concerto in D major op.77"
+          },
+          {
+            "position": 2,
+            "text": "E. Elgar, Sospiri, op.70",
+            "composer_candidate": "E. Elgar",
+            "work_candidate": "Sospiri, op.70"
+          },
+          {
+            "position": 3,
+            "text": "E. Elgar, Variations on an Original Theme “Enigma,” op.36",
+            "composer_candidate": "E. Elgar",
+            "work_candidate": "Variations on an Original Theme “Enigma,” op.36"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "Colin Raynor Metters",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Vn.",
+            "label": "권혁주",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       }
     }
   ]

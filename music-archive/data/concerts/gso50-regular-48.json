@@ -60,7 +60,47 @@
         "page": 42,
         "row": 7,
         "date": "1984-04-27",
-        "source_id": "gso50-정기-48"
+        "source_id": "gso50-정기-48",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "C. Franck, Symphony in D minor",
+            "composer_candidate": "C. Franck",
+            "work_candidate": "Symphony in D minor"
+          },
+          {
+            "position": 2,
+            "text": "F. Suppé, Overture “Poet and Peasant”",
+            "composer_candidate": "F. Suppé",
+            "work_candidate": "Overture “Poet and Peasant”"
+          },
+          {
+            "position": 3,
+            "text": "W.A. Mozart, Concerto for Two Pianos in E♭ major K.365",
+            "composer_candidate": "W.A. Mozart",
+            "work_candidate": "Concerto for Two Pianos in E♭ major K.365"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "이용일",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Pf.",
+            "label": "조삼진",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Pf.",
+            "label": "이봉기",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       },
       "citation_id": "cite-001"
     }

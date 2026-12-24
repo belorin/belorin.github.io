@@ -78,7 +78,87 @@
         "page": 92,
         "row": 4,
         "date": "1995-10-05",
-        "source_id": "gso50-기획-40"
+        "source_id": "gso50-기획-40",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "J. Stamitz, Clarinet Concerto in B♭ major",
+            "composer_candidate": "J. Stamitz",
+            "work_candidate": "Clarinet Concerto in B♭ major"
+          },
+          {
+            "position": 2,
+            "text": "S. Mercadante, Flute Concerto No.2 in E minor op.57",
+            "composer_candidate": "S. Mercadante",
+            "work_candidate": "Flute Concerto No.2 in E minor op.57"
+          },
+          {
+            "position": 3,
+            "text": "L. Boccherini, Cello Concerto in D major G.479",
+            "composer_candidate": "L. Boccherini",
+            "work_candidate": "Cello Concerto in D major G.479"
+          },
+          {
+            "position": 4,
+            "text": "W.A. Mozart, Piano Concerto No.21 in C major K.467",
+            "composer_candidate": "W.A. Mozart",
+            "work_candidate": "Piano Concerto No.21 in C major K.467"
+          },
+          {
+            "position": 5,
+            "text": "H. Wieniawski: Violin Concerto No.2 in D minor op.22"
+          },
+          {
+            "position": 6,
+            "text": "C.M. Weber, Andante e Rondo Ungarese (Andante and Hungarian Rondo), op.35",
+            "composer_candidate": "C.M. Weber",
+            "work_candidate": "Andante e Rondo Ungarese (Andante and Hungarian Rondo), op.35"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "Nikolay Dyadyura",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Vn.",
+            "label": "정겨운",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Va.",
+            "label": "석지영",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Vc.",
+            "label": "최소윤",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Fl.",
+            "label": "최지혜",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Cl.",
+            "label": "이원강",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Pf.",
+            "label": "이인현",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       }
     }
   ]

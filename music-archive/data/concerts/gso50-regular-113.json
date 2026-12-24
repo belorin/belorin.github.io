@@ -52,7 +52,21 @@
         "page": 50,
         "row": 4,
         "date": "1991-05-10",
-        "source_id": "gso50-정기-113"
+        "source_id": "gso50-정기-113",
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "금노상",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Pf.",
+            "label": "민유선",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       },
       "citation_id": "cite-001"
     }

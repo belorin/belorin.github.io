@@ -74,7 +74,41 @@
         "page": 106,
         "row": 2,
         "date": "2014-09-26",
-        "source_id": "gso50-기획-111"
+        "source_id": "gso50-기획-111",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "L.v. Beethoven, Piano Concerto No.2 in B♭ major op.19",
+            "composer_candidate": "L.v. Beethoven",
+            "work_candidate": "Piano Concerto No.2 in B♭ major op.19"
+          },
+          {
+            "position": 2,
+            "text": "J. Brahms, Variations on a Theme by Joseph Haydn, op.56a",
+            "composer_candidate": "J. Brahms",
+            "work_candidate": "Variations on a Theme by Joseph Haydn, op.56a"
+          },
+          {
+            "position": 3,
+            "text": "J. Brahms, Symphony No.4 in E minor op.98, IV. Allegro energico e passionato",
+            "composer_candidate": "J. Brahms",
+            "work_candidate": "Symphony No.4 in E minor op.98, IV. Allegro energico e passionato"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "김영언",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Pf.",
+            "label": "동수정",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       }
     }
   ]

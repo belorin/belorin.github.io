@@ -79,7 +79,95 @@
         "page": 100,
         "row": 1,
         "date": "2006-06-21",
-        "source_id": "gso50-기획-78"
+        "source_id": "gso50-기획-78",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "W.A. Mozart, Overture to “Le nozze di Figaro, K.492”",
+            "composer_candidate": "W.A. Mozart",
+            "work_candidate": "Overture to “Le nozze di Figaro, K.492”"
+          },
+          {
+            "position": 2,
+            "text": "W.A. Mozart, Flute Concerto No.2 in D major K.314",
+            "composer_candidate": "W.A. Mozart",
+            "work_candidate": "Flute Concerto No.2 in D major K.314"
+          },
+          {
+            "position": 3,
+            "text": "C. Saint-Saëns, Cello Concerto No.1 in A minor op.33",
+            "composer_candidate": "C. Saint-Saëns",
+            "work_candidate": "Cello Concerto No.1 in A minor op.33"
+          },
+          {
+            "position": 4,
+            "text": "L.v. Beethoven, Piano Concerto No.4 in G major op.58",
+            "composer_candidate": "L.v. Beethoven",
+            "work_candidate": "Piano Concerto No.4 in G major op.58"
+          },
+          {
+            "position": 5,
+            "text": "D. Milhaud, Concerto for Percussion and Small Orchestra, op.109",
+            "composer_candidate": "D. Milhaud",
+            "work_candidate": "Concerto for Percussion and Small Orchestra, op.109"
+          },
+          {
+            "position": 6,
+            "text": "H. Vieuxtemps, Violin Concerto No.5 in A minor op.37",
+            "composer_candidate": "H. Vieuxtemps",
+            "work_candidate": "Violin Concerto No.5 in A minor op.37"
+          },
+          {
+            "position": 7,
+            "text": "F. Chopin, Piano Concerto No.1 in E minor op.11",
+            "composer_candidate": "F. Chopin",
+            "work_candidate": "Piano Concerto No.1 in E minor op.11"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "금노상",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Fl.",
+            "label": "나리",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Vc.",
+            "label": "최하은",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Pf.",
+            "label": "최현호",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Pf.",
+            "label": "김영화",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Perc.",
+            "label": "조유진",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Vn.",
+            "label": "강하선",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       }
     }
   ]

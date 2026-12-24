@@ -64,7 +64,59 @@
         "page": 43,
         "row": 1,
         "date": "1984-06-19",
-        "source_id": "gso50-정기-50"
+        "source_id": "gso50-정기-50",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "W.A. Mozart, Symphony No.40 in G minor K.550",
+            "composer_candidate": "W.A. Mozart",
+            "work_candidate": "Symphony No.40 in G minor K.550"
+          },
+          {
+            "position": 2,
+            "text": "F. Schubert, Overture “Rosamunde,”, op.26 (D.644)",
+            "composer_candidate": "F. Schubert",
+            "work_candidate": "Overture “Rosamunde,”, op.26 (D.644)"
+          },
+          {
+            "position": 3,
+            "text": "E. Grieg, Piano Concerto in A minor op.16",
+            "composer_candidate": "E. Grieg",
+            "work_candidate": "Piano Concerto in A minor op.16"
+          },
+          {
+            "position": 4,
+            "text": "하대응, 못잊어",
+            "composer_candidate": "하대응",
+            "work_candidate": "못잊어"
+          },
+          {
+            "position": 5,
+            "text": "W.A. Mozart, Alleluia",
+            "composer_candidate": "W.A. Mozart",
+            "work_candidate": "Alleluia"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "이용일",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Pf.",
+            "label": "문현옥",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Sop.",
+            "label": "박미애",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       },
       "citation_id": "cite-001"
     }

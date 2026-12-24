@@ -65,7 +65,53 @@
         "page": 38,
         "row": 6,
         "date": "1979-10-14",
-        "source_id": "gso50-정기-13"
+        "source_id": "gso50-정기-13",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "W.A. Mozart, Overture to the Opera “Le Nozze di Figaro”, K.492",
+            "composer_candidate": "W.A. Mozart",
+            "work_candidate": "Overture to the Opera “Le Nozze di Figaro”, K.492"
+          },
+          {
+            "position": 2,
+            "text": "W.A. Mozart, Piano Concerto No.20 in D minor K.466",
+            "composer_candidate": "W.A. Mozart",
+            "work_candidate": "Piano Concerto No.20 in D minor K.466"
+          },
+          {
+            "position": 3,
+            "text": "A. Vivaldi, Concerto for Two Trumpets in C major RV 537",
+            "composer_candidate": "A. Vivaldi",
+            "work_candidate": "Concerto for Two Trumpets in C major RV 537"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "Hanni Henning",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Pf.",
+            "label": "김선자",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Tp.",
+            "label": "이강일",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Tp.",
+            "label": "이형근",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       },
       "citation_id": "cite-001"
     }

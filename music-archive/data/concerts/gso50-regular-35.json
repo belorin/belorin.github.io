@@ -66,7 +66,59 @@
         "page": 41,
         "row": 1,
         "date": "1982-10-27",
-        "source_id": "gso50-정기-35"
+        "source_id": "gso50-정기-35",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "J. Sibelius, Finlandia, op.26",
+            "composer_candidate": "J. Sibelius",
+            "work_candidate": "Finlandia, op.26"
+          },
+          {
+            "position": 2,
+            "text": "한만섭, 잊을래도",
+            "composer_candidate": "한만섭",
+            "work_candidate": "잊을래도"
+          },
+          {
+            "position": 3,
+            "text": "이용일, 남도타령",
+            "composer_candidate": "이용일",
+            "work_candidate": "남도타령"
+          },
+          {
+            "position": 4,
+            "text": "김희조, 밀양아리랑, 밀양아리랑, 꼭두각시에 의한 한국민속무곡",
+            "composer_candidate": "김희조",
+            "work_candidate": "밀양아리랑, 밀양아리랑, 꼭두각시에 의한 한국민속무곡"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "이용일",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Sop.",
+            "label": "박계",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Ten.",
+            "label": "채규열",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Bar.",
+            "label": "국선환",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       },
       "citation_id": "cite-001"
     }

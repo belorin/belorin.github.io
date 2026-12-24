@@ -48,7 +48,23 @@
         "page": 120,
         "row": 1,
         "date": "1976-07-22",
-        "source_id": "gso50-수시-1"
+        "source_id": "gso50-수시-1",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "F. Schubert, Symphony No.8 in B minor D.759 “Unfinished”",
+            "composer_candidate": "F. Schubert",
+            "work_candidate": "Symphony No.8 in B minor D.759 “Unfinished”"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "장신덕",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          }
+        ]
       },
       "citation_id": "cite-001"
     }

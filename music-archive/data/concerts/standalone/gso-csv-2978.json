@@ -77,7 +77,77 @@
         "page": 97,
         "row": 4,
         "date": "2003-10-10",
-        "source_id": "gso50-기획-66"
+        "source_id": "gso50-기획-66",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "J. Haydn, Cello Concerto No.1 in C major Hob. VIIb:1",
+            "composer_candidate": "J. Haydn",
+            "work_candidate": "Cello Concerto No.1 in C major Hob. VIIb:1"
+          },
+          {
+            "position": 2,
+            "text": "C. Stamitz, Concerto for Clarinet No.3 in E♭ major",
+            "composer_candidate": "C. Stamitz",
+            "work_candidate": "Concerto for Clarinet No.3 in E♭ major"
+          },
+          {
+            "position": 3,
+            "text": "J.N. Hummel, Concerto for Trumpet in E♭ major WoO 1",
+            "composer_candidate": "J.N. Hummel",
+            "work_candidate": "Concerto for Trumpet in E♭ major WoO 1"
+          },
+          {
+            "position": 4,
+            "text": "M. Bruch, Violin Concerto No.1 in G minor op.26",
+            "composer_candidate": "M. Bruch",
+            "work_candidate": "Violin Concerto No.1 in G minor op.26"
+          },
+          {
+            "position": 5,
+            "text": "E. Grieg, Piano Concerto in A minor op.16",
+            "composer_candidate": "E. Grieg",
+            "work_candidate": "Piano Concerto in A minor op.16"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "임흥규",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Vc.",
+            "label": "김누리",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Vn.",
+            "label": "홍의정",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Cl.",
+            "label": "양수연",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Pf.",
+            "label": "이진현",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Tp.",
+            "label": "최문규",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       }
     }
   ]

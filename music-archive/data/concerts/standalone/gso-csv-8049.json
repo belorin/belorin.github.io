@@ -100,7 +100,47 @@
         "page": 83,
         "row": 8,
         "date": "2023-11-11",
-        "source_id": "gso50-정기-381"
+        "source_id": "gso50-정기-381",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "R. Wagner, “Lohengrin,” Act 3 Vorspiel",
+            "composer_candidate": "R. Wagner",
+            "work_candidate": "“Lohengrin,” Act 3 Vorspiel"
+          },
+          {
+            "position": 2,
+            "text": "R. Wagner, “Lohengrin”: Elsa’s Traum",
+            "composer_candidate": "R. Wagner",
+            "work_candidate": "“Lohengrin”: Elsa’s Traum"
+          },
+          {
+            "position": 3,
+            "text": "R. Wagner, “Tristan und Isolde”: Vorspiel und Liebestod, WWV 90",
+            "composer_candidate": "R. Wagner",
+            "work_candidate": "“Tristan und Isolde”: Vorspiel und Liebestod, WWV 90"
+          },
+          {
+            "position": 4,
+            "text": "J. Brahms, Symphony No.4 in E minor op.98",
+            "composer_candidate": "J. Brahms",
+            "work_candidate": "Symphony No.4 in E minor op.98"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "홍석원",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Sop.",
+            "label": "서선영",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       }
     }
   ]

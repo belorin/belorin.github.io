@@ -50,7 +50,41 @@
         "page": 74,
         "row": 5,
         "date": "2015-05-08",
-        "source_id": "gso50-정기-302"
+        "source_id": "gso50-정기-302",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "S. Prokofiev, Peter and the Wolf, op.67",
+            "composer_candidate": "S. Prokofiev",
+            "work_candidate": "Peter and the Wolf, op.67"
+          },
+          {
+            "position": 2,
+            "text": "P.I. Tchaikovsky, “Swan Lake” Suite, op.20a",
+            "composer_candidate": "P.I. Tchaikovsky",
+            "work_candidate": "“Swan Lake” Suite, op.20a"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "김영언",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": null,
+            "label": "극단 영",
+            "parse_status": "group_or_unresolved",
+            "attendance": "unverified"
+          },
+          {
+            "role": "무용.",
+            "label": "광주시립무 용단",
+            "parse_status": "group_or_unresolved",
+            "attendance": "unverified"
+          }
+        ]
       },
       "citation_id": "cite-001"
     }

@@ -90,7 +90,41 @@
         "page": 63,
         "row": 7,
         "date": "2005-09-23",
-        "source_id": "gso50-정기-221"
+        "source_id": "gso50-정기-221",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "R. Wagner, Overture “Tannhäuser” (WWV 70)",
+            "composer_candidate": "R. Wagner",
+            "work_candidate": "Overture “Tannhäuser” (WWV 70)"
+          },
+          {
+            "position": 2,
+            "text": "R. Strauss, Horn Concerto No.1 in E♭ major op.11",
+            "composer_candidate": "R. Strauss",
+            "work_candidate": "Horn Concerto No.1 in E♭ major op.11"
+          },
+          {
+            "position": 3,
+            "text": "A. Dvořák, Symphony No.9 in E minor op.95 “From the New World”",
+            "composer_candidate": "A. Dvořák",
+            "work_candidate": "Symphony No.9 in E minor op.95 “From the New World”"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "이종헌",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Hn.",
+            "label": "엄재두",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       }
     }
   ]

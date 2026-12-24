@@ -57,7 +57,41 @@
         "page": 48,
         "row": 2,
         "date": "1988-10-20",
-        "source_id": "gso50-정기-93"
+        "source_id": "gso50-정기-93",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "P.I. Tchaikovsky, Marche slave (Slavonic March), op.31, TH 45",
+            "composer_candidate": "P.I. Tchaikovsky",
+            "work_candidate": "Marche slave (Slavonic March), op.31, TH 45"
+          },
+          {
+            "position": 2,
+            "text": "P.I. Tchaikovsky, Variations on a Rococo Theme for Cello and Orchestra, op.33, TH 57",
+            "composer_candidate": "P.I. Tchaikovsky",
+            "work_candidate": "Variations on a Rococo Theme for Cello and Orchestra, op.33, TH 57"
+          },
+          {
+            "position": 3,
+            "text": "P.I. Tchaikovsky, Symphony No.5 in E minor op.64, TH 29",
+            "composer_candidate": "P.I. Tchaikovsky",
+            "work_candidate": "Symphony No.5 in E minor op.64, TH 29"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "금노상",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Vc.",
+            "label": "이승희",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       },
       "citation_id": "cite-001"
     }

@@ -84,7 +84,47 @@
         "page": 50,
         "row": 6,
         "date": "1991-12-11",
-        "source_id": "gso50-정기-115"
+        "source_id": "gso50-정기-115",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "C. Orff, Carmina Burana, Cantiones profanae cantoribus et choris cantandae comitantibus instrumentis atque imaginibus magicis",
+            "composer_candidate": "C. Orff",
+            "work_candidate": "Carmina Burana, Cantiones profanae cantoribus et choris cantandae comitantibus instrumentis atque imaginibus magicis"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "금노상",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Sop.",
+            "label": "양은희",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Ten.",
+            "label": "송재진",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Bar.",
+            "label": "남의천",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "합창.",
+            "label": "광주시립합창단, 광주시립소년소녀 합창단, 목포시립 합창단",
+            "parse_status": "group_or_unresolved",
+            "attendance": "unverified"
+          }
+        ]
       }
     }
   ]

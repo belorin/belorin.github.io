@@ -69,7 +69,41 @@
         "page": 82,
         "row": 4,
         "date": "2022-09-17",
-        "source_id": "gso50-정기-367"
+        "source_id": "gso50-정기-367",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "J. Brahms, Piano Concerto No.1 in D minor op.15",
+            "composer_candidate": "J. Brahms",
+            "work_candidate": "Piano Concerto No.1 in D minor op.15"
+          },
+          {
+            "position": 2,
+            "text": "C. Debussy, “Prélude à l’après-midi d’un faune” (Prelude to the Afternoon of a Faun)",
+            "composer_candidate": "C. Debussy",
+            "work_candidate": "“Prélude à l’après-midi d’un faune” (Prelude to the Afternoon of a Faun)"
+          },
+          {
+            "position": 3,
+            "text": "F. Liszt, “Les Préludes,” Symphonic Poem No.3, S.97",
+            "composer_candidate": "F. Liszt",
+            "work_candidate": "“Les Préludes,” Symphonic Poem No.3, S.97"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "홍석원",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Pf.",
+            "label": "Paul Lewis",
+            "parse_status": "group_or_unresolved",
+            "attendance": "unverified"
+          }
+        ]
       }
     }
   ]

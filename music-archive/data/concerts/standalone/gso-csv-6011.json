@@ -80,7 +80,35 @@
         "page": 72,
         "row": 5,
         "date": "2013-10-17",
-        "source_id": "gso50-정기-289"
+        "source_id": "gso50-정기-289",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "S. Rachmaninoff, Piano Concerto No.3 in D minor op.30",
+            "composer_candidate": "S. Rachmaninoff",
+            "work_candidate": "Piano Concerto No.3 in D minor op.30"
+          },
+          {
+            "position": 2,
+            "text": "P.I. Tchaikovsky, Symphony No.4 in F minor op.36",
+            "composer_candidate": "P.I. Tchaikovsky",
+            "work_candidate": "Symphony No.4 in F minor op.36"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "Vaylo Krinchev",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Pf.",
+            "label": "선우예권",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       }
     }
   ]

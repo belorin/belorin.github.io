@@ -57,7 +57,41 @@
         "page": 38,
         "row": 7,
         "date": "1979-12-12",
-        "source_id": "gso50-정기-14"
+        "source_id": "gso50-정기-14",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "L.v. Beethoven, Overture “Coriolan”, op.62",
+            "composer_candidate": "L.v. Beethoven",
+            "work_candidate": "Overture “Coriolan”, op.62"
+          },
+          {
+            "position": 2,
+            "text": "W.A. Mozart, Piano Concerto No.12 in A major K.414",
+            "composer_candidate": "W.A. Mozart",
+            "work_candidate": "Piano Concerto No.12 in A major K.414"
+          },
+          {
+            "position": 3,
+            "text": "L.v. Beethoven, Symphony No.3 in E♭ major op.55 “Eroica”",
+            "composer_candidate": "L.v. Beethoven",
+            "work_candidate": "Symphony No.3 in E♭ major op.55 “Eroica”"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "이용일",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Pf.",
+            "label": "백미영",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       },
       "citation_id": "cite-001"
     }

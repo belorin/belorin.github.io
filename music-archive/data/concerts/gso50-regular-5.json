@@ -63,7 +63,53 @@
         "page": 37,
         "row": 5,
         "date": "1978-10-30",
-        "source_id": "gso50-정기-5"
+        "source_id": "gso50-정기-5",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "J. Offenbach, Overture to “Orphée aux enfers” (Orpheus in the Underworld)",
+            "composer_candidate": "J. Offenbach",
+            "work_candidate": "Overture to “Orphée aux enfers” (Orpheus in the Underworld)"
+          },
+          {
+            "position": 2,
+            "text": "F. Schubert, Symphony No.8 in B minor D.759 “Unfinished”",
+            "composer_candidate": "F. Schubert",
+            "work_candidate": "Symphony No.8 in B minor D.759 “Unfinished”"
+          },
+          {
+            "position": 3,
+            "text": "김대헌, 들국화",
+            "composer_candidate": "김대헌",
+            "work_candidate": "들국화"
+          },
+          {
+            "position": 4,
+            "text": "E. Grieg, Piano Concerto in A minor op.16",
+            "composer_candidate": "E. Grieg",
+            "work_candidate": "Piano Concerto in A minor op.16"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "이용일",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Bar.",
+            "label": "최웅",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Pf.",
+            "label": "김정규",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       },
       "citation_id": "cite-001"
     }

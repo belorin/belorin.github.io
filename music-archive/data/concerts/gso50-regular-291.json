@@ -52,7 +52,47 @@
         "page": 73,
         "row": 2,
         "date": "2014-03-14",
-        "source_id": "gso50-정기-291"
+        "source_id": "gso50-정기-291",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "O. Nicolai, Overture to Opera “Die lustigen Weiber von Windsor”",
+            "composer_candidate": "O. Nicolai",
+            "work_candidate": "Overture to Opera “Die lustigen Weiber von Windsor”"
+          },
+          {
+            "position": 2,
+            "text": "S. Rachmaninoff, Piano Concerto No.2 in C minor op.18",
+            "composer_candidate": "S. Rachmaninoff",
+            "work_candidate": "Piano Concerto No.2 in C minor op.18"
+          },
+          {
+            "position": 3,
+            "text": "G. Mahler, Adagietto from Symphony No.5 in C♯ minor",
+            "composer_candidate": "G. Mahler",
+            "work_candidate": "Adagietto from Symphony No.5 in C♯ minor"
+          },
+          {
+            "position": 4,
+            "text": "P.I. Tchaikovsky, “Romeo and Juliet” Overture-Fantasy",
+            "composer_candidate": "P.I. Tchaikovsky",
+            "work_candidate": "“Romeo and Juliet” Overture-Fantasy"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "이현세",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Pf.",
+            "label": "Aviram Reichert",
+            "parse_status": "group_or_unresolved",
+            "attendance": "unverified"
+          }
+        ]
       },
       "citation_id": "cite-001"
     }

@@ -90,7 +90,41 @@
         "page": 63,
         "row": 3,
         "date": "2005-03-23",
-        "source_id": "gso50-정기-217"
+        "source_id": "gso50-정기-217",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "L.v. Beethoven, Overture “Fidelio, op.72”",
+            "composer_candidate": "L.v. Beethoven",
+            "work_candidate": "Overture “Fidelio, op.72”"
+          },
+          {
+            "position": 2,
+            "text": "M. Bruch, Violin Concerto No.1 in G minor op.26",
+            "composer_candidate": "M. Bruch",
+            "work_candidate": "Violin Concerto No.1 in G minor op.26"
+          },
+          {
+            "position": 3,
+            "text": "A. Bruckner, Symphony No.4 in E♭ major “Romantic” (WAB 104)",
+            "composer_candidate": "A. Bruckner",
+            "work_candidate": "Symphony No.4 in E♭ major “Romantic” (WAB 104)"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "금노상",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Vn.",
+            "label": "최민재",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       }
     }
   ]

@@ -74,7 +74,41 @@
         "page": 104,
         "row": 6,
         "date": "2012-05-25",
-        "source_id": "gso50-기획-102"
+        "source_id": "gso50-기획-102",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "W.A. Mozart, Overture to Opera “Die Entführung aus dem Serail,” K.384",
+            "composer_candidate": "W.A. Mozart",
+            "work_candidate": "Overture to Opera “Die Entführung aus dem Serail,” K.384"
+          },
+          {
+            "position": 2,
+            "text": "W.A. Mozart, Oboe Concerto in C major K.314 (K.285d)",
+            "composer_candidate": "W.A. Mozart",
+            "work_candidate": "Oboe Concerto in C major K.314 (K.285d)"
+          },
+          {
+            "position": 3,
+            "text": "W.A. Mozart, Symphony No.41 in C major K.551 “Jupiter”",
+            "composer_candidate": "W.A. Mozart",
+            "work_candidate": "Symphony No.41 in C major K.551 “Jupiter”"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "임흥규",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Ob.",
+            "label": "이미성",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       }
     }
   ]

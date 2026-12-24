@@ -48,7 +48,29 @@
         "page": 163,
         "row": 8,
         "date": "2006-04-12",
-        "source_id": "gso50-초청·협업-68"
+        "source_id": "gso50-초청·협업-68",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "J.S. Bach, St Matthew Passion (BWV 244)",
+            "composer_candidate": "J.S. Bach",
+            "work_candidate": "St Matthew Passion (BWV 244)"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "유병무",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "연주.",
+            "label": "광주시립교향악단",
+            "parse_status": "group_or_unresolved",
+            "attendance": "unverified"
+          }
+        ]
       },
       "citation_id": "cite-001"
     }

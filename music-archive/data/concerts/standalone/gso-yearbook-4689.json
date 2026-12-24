@@ -82,7 +82,41 @@
         "page": 58,
         "row": 5,
         "date": "1999-11-20",
-        "source_id": "gso50-정기-175"
+        "source_id": "gso50-정기-175",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "H. Berlioz, “Le Carnaval Romain” Overture, op.9",
+            "composer_candidate": "H. Berlioz",
+            "work_candidate": "“Le Carnaval Romain” Overture, op.9"
+          },
+          {
+            "position": 2,
+            "text": "H. Vieuxtemps, Violin Concerto No.5 in A minor op.37, “Le Griseldis”",
+            "composer_candidate": "H. Vieuxtemps",
+            "work_candidate": "Violin Concerto No.5 in A minor op.37, “Le Griseldis”"
+          },
+          {
+            "position": 3,
+            "text": "L.v. Beethoven, Symphony No.5 in C minor op.67",
+            "composer_candidate": "L.v. Beethoven",
+            "work_candidate": "Symphony No.5 in C minor op.67"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "임원식",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Vn.",
+            "label": "이경선",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       }
     }
   ]

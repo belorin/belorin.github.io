@@ -43,7 +43,21 @@
         "page": 140,
         "row": 5,
         "date": "2004-06-30",
-        "source_id": "gso50-찾예-21"
+        "source_id": "gso50-찾예-21",
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "임흥규",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": null,
+            "label": "임흥규 외 14명",
+            "parse_status": "group_or_unresolved",
+            "attendance": "unverified"
+          }
+        ]
       },
       "citation_id": "cite-001"
     }

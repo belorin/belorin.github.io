@@ -75,7 +75,41 @@
         "page": 105,
         "row": 1,
         "date": "2013-03-15",
-        "source_id": "gso50-기획-103"
+        "source_id": "gso50-기획-103",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "W.A. Mozart, Overture to Opera “Don Giovanni,” K.527",
+            "composer_candidate": "W.A. Mozart",
+            "work_candidate": "Overture to Opera “Don Giovanni,” K.527"
+          },
+          {
+            "position": 2,
+            "text": "A. Copland, Clarinet Concerto",
+            "composer_candidate": "A. Copland",
+            "work_candidate": "Clarinet Concerto"
+          },
+          {
+            "position": 3,
+            "text": "W.A. Mozart, Symphony No.35 in D major K.385 “Haffner”",
+            "composer_candidate": "W.A. Mozart",
+            "work_candidate": "Symphony No.35 in D major K.385 “Haffner”"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "김영언",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Cl.",
+            "label": "채재일",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       }
     }
   ]

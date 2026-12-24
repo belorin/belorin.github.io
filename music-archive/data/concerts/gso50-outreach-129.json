@@ -46,7 +46,30 @@
         "page": 152,
         "row": 8,
         "date": "2014-03-21",
-        "source_id": "gso50-찾예-129"
+        "source_id": "gso50-찾예-129",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "W.A. Mozart, Overture to Opera “Die Zauberflöte,” K.620 외 2곡",
+            "composer_candidate": "W.A. Mozart",
+            "work_candidate": "Overture to Opera “Die Zauberflöte,” K.620 외 2곡",
+            "additional_works_unspecified": true
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "김영언",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Pf.",
+            "label": "문현옥",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       },
       "citation_id": "cite-001"
     }

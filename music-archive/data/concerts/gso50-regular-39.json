@@ -63,7 +63,53 @@
         "page": 41,
         "row": 5,
         "date": "1983-05-26",
-        "source_id": "gso50-정기-39"
+        "source_id": "gso50-정기-39",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "L.v. Beethoven, Symphony No.5 in C minor op.67",
+            "composer_candidate": "L.v. Beethoven",
+            "work_candidate": "Symphony No.5 in C minor op.67"
+          },
+          {
+            "position": 2,
+            "text": "L.v. Beethoven, Overture “Egmont,” op.84",
+            "composer_candidate": "L.v. Beethoven",
+            "work_candidate": "Overture “Egmont,” op.84"
+          },
+          {
+            "position": 3,
+            "text": "G. Verdi, “Celeste Aida” from the Opera Aida",
+            "composer_candidate": "G. Verdi",
+            "work_candidate": "“Celeste Aida” from the Opera Aida"
+          },
+          {
+            "position": 4,
+            "text": "L.v. Beethoven, Piano Concerto No.3 in C minor op.37",
+            "composer_candidate": "L.v. Beethoven",
+            "work_candidate": "Piano Concerto No.3 in C minor op.37"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "김만복",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Pf.",
+            "label": "김미경",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          },
+          {
+            "role": "Ten.",
+            "label": "김승구",
+            "parse_status": "simple_name_candidate",
+            "attendance": "unverified"
+          }
+        ]
       },
       "citation_id": "cite-001"
     }

@@ -47,7 +47,29 @@
         "page": 111,
         "row": 3,
         "date": "2020-07-01",
-        "source_id": "gso50-기획-146"
+        "source_id": "gso50-기획-146",
+        "program_items": [
+          {
+            "position": 1,
+            "text": "A. Borodin, String Quartet No.2 in D major",
+            "composer_candidate": "A. Borodin",
+            "work_candidate": "String Quartet No.2 in D major"
+          },
+          {
+            "position": 2,
+            "text": "E. Elgar, Serenade for Strings in E minor op.20",
+            "composer_candidate": "E. Elgar",
+            "work_candidate": "Serenade for Strings in E minor op.20"
+          }
+        ],
+        "printed_credits": [
+          {
+            "role": "지휘",
+            "label": "김영언",
+            "parse_status": "as_printed_field",
+            "attendance": "unverified"
+          }
+        ]
       },
       "citation_id": "cite-001"
     }
