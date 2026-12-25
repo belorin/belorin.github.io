@@ -197,7 +197,7 @@ Anglada-Tort와 Lee의 [Computing Aesthetic Taste](https://doi.org/10.1016/j.cop
 
 앞의 절차는 연구자가 자기 구상을 검증하는 순환이었다. 같은 감산을 남의 글에 거는 쓰임새도 있다. 인터넷에서 인문학을 한다고 내놓는 글이 정말 무언가를 얻어 냈는지, 그리고 대화로 개념을 구성하며 써 온 자기 글이 무엇을 남겼는지 확인하는 일이다. 이 쓰임새에서 판정의 핵은 **잔여**다. 이미 알려진 생각과 흔한 연결을 모두 걷어 내고도 바닥에 남는 문장이나 직관, 그 개념체인 이전에는 없던 깨달음이 글의 성취다. 국을 다 끓이고 났더니 바닥에 이것이라도 남았으니 어느 정도 성취는 있었다고 말할 수 있는 상태를 찾는다. 이 쓰임새에 맞춘 실행 규약은 저장소의 [RUN_CLAUDE.md](https://github.com/belorin/belorin.github.io/blob/main/humanities-lean/RUN_CLAUDE.md)에 따로 있으며, 기존 [RUN.md](https://github.com/belorin/belorin.github.io/blob/main/humanities-lean/RUN.md)를 대체하지 않는 병행판이다.
 
-"이 글을 비판적으로 읽어 달라"고 AI에게 맡기면 장점 셋과 한계 셋을 고르게 나열하는 평이 나오기 쉽다. 그런 평은 어떤 글에 붙여도 그럴듯해서 정작 그 글에 대해 말해 주는 것이 적다. 끓이기는 바닥에 무엇이 남았는지를 한 문장으로 내놓게 하므로 피해 갈 자리가 없다. 사람이 먼저 글을 읽고 그다음에 이 절차를 돌리는 쓰임새가 가장 잘 맞는다.
+"이 글을 비판적으로 읽어 달라"고 AI에게 맡기면 장점 셋과 한계 셋을 고르게 나열하는 평이 나오기 쉽다. 그런 평은 어떤 글에 붙여도 그럴듯해서 정작 그 글에 대해 말해 주는 것이 적다. 끓이기는 바닥에 무엇이 남았는지를 한 문장으로 내놓게 하므로 피해 갈 자리가 없다. 사람이 먼저 글을 읽고 그다음에 이 절차를 돌리는 쓰임새가 가장 잘 맞는다. 끓이는 과정이 실제로 어떻게 오갔는지는 대화를 그대로 옮긴 [인문학 린 끓이기](https://github.com/belorin/belorin.github.io/blob/main/humanities-lean/examples/lean-session-2026-12-21.md)와 [호들갑 증류기](https://github.com/belorin/belorin.github.io/blob/main/humanities-lean/examples/distill-session-2026-12-22.md) 실연 기록에서 볼 수 있다.
 
 ### 분해능을 커널로 세우지 않는 이유
 

@@ -2,6 +2,7 @@
 
 상태: 실험적 실행 규약. [RUN.md](./RUN.md)를 대체하지 않는 병행판이며, 2026-12-21~22 Claude와의 실제 시험 실행에서 나온 순서와 형식을 정리한 것이다.
 배경 문서: https://belorin.github.io/notes/humanities-lean/
+실연 기록: [인문학 린 끓이기 대화](./examples/lean-session-2026-12-21.md)
 
 ## 원리
 
