@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>같은 사건, 다른 제목 · 세계 일면</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="claude:search" content="세계 24개 신문이 함께 실은 사건을 지면별 초점으로 나란히 놓은 페이지입니다. 트럼프의 쿠바 공격 검토와 교황의 성탄 메시지를 세 곳씩 실었고, 대중국 칩 통제법은 한국과 파키스탄 신문만 실었습니다.">
+<style>
+:root{color-scheme:light dark;
+ --bg:light-dark(#e9edf0,#16191c);--panel:light-dark(#d5dbe0,#1f2428);--ink:light-dark(#16191c,#eef1f3);
+ --ink2:light-dark(#4b545c,#a6b0b8);--line:light-dark(#9aa3ab,#4a535b);--soft:light-dark(#c4ccd3,#2c3237);
+ --ev:light-dark(#1b64be,#5aa2f0);--evf:light-dark(#257de0,#338ced);--red:light-dark(#c81e12,#ff5a4c);--pt-ring:light-dark(#e9edf0,#16191c)}
+:root[data-theme="light"]{color-scheme:light} :root[data-theme="dark"]{color-scheme:dark}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:13px/1.45 "Pretendard","Inter","Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic",system-ui,sans-serif}
+.wrap{max-width:1500px;margin:0 auto;padding:14px 20px 12px;display:grid;gap:12px;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);grid-template-areas:"hd hd" "map side" "ft ft"}
+header{grid-area:hd;display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 22px;border-bottom:2px solid var(--ink);padding-bottom:8px}
+h1{font:600 24px/1.1 "Inter Tight","Pretendard","Apple SD Gothic Neo","Noto Sans KR",sans-serif;margin:0;letter-spacing:-.01em}
+.meta{color:var(--ink2)}
+.key{margin-left:auto;display:flex;gap:16px;flex-wrap:wrap}
+.key span{display:inline-flex;align-items:center;gap:6px}
+.k-calc{width:14px;height:14px;background:var(--ink)} .k-ai{width:14px;height:14px;border:2px dashed var(--red)}
+section{background:var(--panel);border-radius:6px;padding:12px 14px}
+h2{font:600 15px/1.25 "Inter Tight","Pretendard","Apple SD Gothic Neo","Noto Sans KR",sans-serif;margin:0 0 2px}
+.sub{color:var(--ink2);margin:0 0 8px;font-size:12px}
+.tag{display:inline-block;font-size:11px;font-weight:600;padding:1px 6px;border-radius:3px;margin-right:6px;vertical-align:1px}
+.tag.c{background:var(--ink);color:var(--bg)} .tag.a{border:1.5px dashed var(--red);color:var(--red)}
+#map{grid-area:map;position:relative}
+.readout{position:absolute;right:16px;top:12px;text-align:right}
+.readout b{display:block;font:600 40px/1 "Inter Tight","Inter",sans-serif;letter-spacing:-.02em}
+.readout span{color:var(--ink2);font-size:12px}
+.mapbox{overflow-x:auto}
+svg.map{width:100%;height:auto;display:block;min-width:640px}
+.axis{stroke:var(--line);stroke-width:1} .axl{font-size:11px;fill:var(--ink2)}
+.crowd{fill:var(--soft);fill-opacity:.6;stroke:var(--line);stroke-dasharray:3 3}
+.crowdt{font-size:12px;fill:var(--ink);font-weight:600} .crowds{font-size:11px;fill:var(--ink2)}
+.lead{stroke:var(--line);stroke-width:1}
+.zone{fill:none;stroke:var(--ink2);stroke-dasharray:4 3} .inset{fill:var(--soft);fill-opacity:.35;stroke:var(--line)} .dot{fill:var(--ink2)}
+.o{fill:var(--ink);stroke:var(--pt-ring);stroke-width:2} .o.weak{fill:var(--pt-ring);stroke:var(--ink);stroke-width:1.5}
+.e{fill:var(--evf);stroke:var(--pt-ring);stroke-width:2} .e.weak{fill:var(--pt-ring);stroke:var(--evf);stroke-width:1.5}
+.lo{font-size:12px;font-weight:600;fill:var(--ink)} .le{font-size:12px;fill:var(--ev)}
+svg circle:hover,svg rect.e:hover{stroke-width:3}
+.legend{display:flex;flex-wrap:wrap;gap:4px 16px;color:var(--ink2);font-size:12px;margin:2px 0 10px}
+.legend i{display:inline-block;width:10px;height:10px;margin-right:5px;vertical-align:-1px}
+.li-o{border-radius:50%;background:var(--ink)} .li-e{background:var(--evf);border-radius:2px} .li-w{border-radius:50%;border:1.5px solid var(--ink)}
+.solo{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:4px 14px;border-top:1px solid var(--line);padding-top:8px}
+.solo h4{margin:0 0 3px;font-size:11px;color:var(--ink2);font-weight:600}
+.solo ul,.att{list-style:none;margin:0;padding:0}
+.solo li{display:grid;grid-template-columns:minmax(0,1fr) 34px 20px;align-items:center;gap:4px;font-size:11.5px;line-height:1.55}
+.nm{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.sb{height:6px;background:var(--soft);border-radius:3px;overflow:hidden} .sb b{display:block;height:100%;background:var(--ink2);border-radius:0 3px 3px 0}
+.solo li.bl{opacity:.45} .solo li.bl .sb{background:none;border:1px dashed var(--line)}
+.pc{text-align:right;color:var(--ink2);font-variant-numeric:tabular-nums}
+#side{grid-area:side;display:flex;flex-direction:column;gap:12px}
+.att li{display:grid;grid-template-columns:minmax(0,9.5em) minmax(0,1fr) 30px 64px;align-items:center;gap:8px;padding:2.5px 0}
+.ev{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bar{height:8px;background:var(--soft);border-radius:4px} .bar b{display:block;height:100%;background:var(--evf);border-radius:0 4px 4px 0;min-width:4px}
+.n{text-align:right;font-variant-numeric:tabular-nums;color:var(--ink2)}
+.rg{display:flex;gap:2px} .rg i{width:8px;height:8px;border:1px solid var(--line);border-radius:1px} .rg i.on{background:var(--ink);border-color:var(--ink)}
+.ai{background:transparent;border:2px dashed var(--red);flex:1}
+.ai ol{margin:0;padding:0;list-style:none;display:grid;gap:9px}
+.ai li h3{margin:0 0 2px;font-size:13.5px;font-weight:600}
+.ai p{margin:0;font-size:12.3px}
+.ai .f::before{content:"확인";} .ai .g::before{content:"추론";}
+.ai .f::before,.ai .g::before{display:inline-block;font-size:10.5px;font-weight:600;padding:0 5px;border-radius:3px;margin-right:5px}
+.ai .f::before{background:var(--ink);color:var(--bg)} .ai .g::before{border:1px dashed var(--red);color:var(--red)}
+.ver{font:600 11px/1 system-ui,sans-serif;color:var(--ink2);border:1px solid var(--line);border-radius:3px;padding:2px 5px;vertical-align:3px}
+footer a{color:var(--ev)}
+nav.pg{flex-basis:100%;display:flex;gap:4px;flex-wrap:wrap;order:-1;margin-bottom:2px}
+nav.pg a{font-size:12px;color:var(--ink2);text-decoration:none;padding:3px 9px;border:1px solid var(--line);border-radius:3px}
+nav.pg a[aria-current]{background:var(--ink);color:var(--bg);border-color:var(--ink)} nav.pg a:hover{border-color:var(--ink)}
+footer{grid-area:ft;display:grid;grid-template-columns:2.2fr 1fr 1fr;gap:16px;font-size:11.5px;color:var(--ink2);border-top:2px solid var(--ink);padding-top:8px}
+footer h4{margin:0 0 2px;color:var(--ink);font-size:12px} footer p{margin:0} footer b{color:var(--ink);font-weight:600}
+@media (max-width:1100px){.wrap{grid-template-columns:1fr;grid-template-areas:"hd" "map" "side" "ft"} footer{grid-template-columns:1fr} .readout{position:static;text-align:left;margin:4px 0}}
+@media (max-width:640px){.solo{grid-template-columns:repeat(2,minmax(0,1fr))} .att li{grid-template-columns:minmax(0,8em) minmax(0,1fr) 28px} .rg{display:none} .key{margin-left:0}}
+
+.wrap.sub2{grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);grid-template-areas:"hd hd" "a b" "ft ft"}
+#a{grid-area:a;display:flex;flex-direction:column;gap:12px} #b{grid-area:b;display:flex;flex-direction:column;gap:12px}
+.fm{display:grid;grid-template-columns:7.5em repeat(6,minmax(0,1fr)) 3em;gap:0;font-size:12px;border-top:1px solid var(--line)}
+.fm>div{padding:4px 2px;border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:center}
+.fm .h{font-size:11px;color:var(--ink2);font-weight:600;text-align:center} .fm .r{justify-content:flex-start;font-weight:600}
+.fm .t{justify-content:flex-end;color:var(--ink2);font-variant-numeric:tabular-nums}
+.fm i{display:block;border-radius:50%;background:var(--evf)}
+.hl{list-style:none;margin:0;padding:0;columns:2;column-gap:18px;font-size:12px}
+.hl li{break-inside:avoid;padding:3px 0;border-bottom:1px solid var(--soft)}
+.hl b{font-weight:600} .hl .c{color:var(--ink2)} .ft{display:inline-block;font-size:10.5px;color:var(--ev);margin-left:4px}
+.w{display:inline-block;min-width:1.6em;font-size:10.5px;color:var(--ink2);font-variant-numeric:tabular-nums}
+.ev3{display:grid;gap:5px} .ev3 h3{margin:0;font-size:13.5px} .row{display:grid;grid-template-columns:10em minmax(0,1fr);gap:8px;font-size:12px;padding:3px 0;border-top:1px solid var(--soft)}
+.row .o{fill:none} .row span:first-child{font-weight:600}
+table.pair{width:100%;border-collapse:collapse;font-size:12px} table.pair td,table.pair th{text-align:left;vertical-align:top;padding:4px 6px;border-top:1px solid var(--line)}
+table.pair th{font-size:11px;color:var(--ink2);font-weight:600}
+.ai .f a,.ai .src a{color:var(--ev)} .ai .src{font-size:11px;color:var(--ink2);margin-top:3px}
+.db{display:grid;grid-template-columns:minmax(0,10em) 4.5em minmax(0,1fr) 3.2em;gap:6px;align-items:center;font-size:12px;padding:3px 0;border-top:1px solid var(--soft)}
+.db .tr{position:relative;height:12px;background:var(--soft);border-radius:6px}
+.db .tr b{position:absolute;top:0;height:12px;border-radius:6px;background:var(--evf)} .db .tr s{position:absolute;top:0;height:12px;border-radius:6px;background:var(--ink2)}
+.db .rgn{color:var(--ink2);font-size:11px} .db .gp{text-align:right;font-variant-numeric:tabular-nums;font-weight:600}
+.db.cl span:first-child::after{content:" 묶음";font-size:10px;color:var(--red);border:1px dashed var(--red);border-radius:3px;padding:0 3px;margin-left:4px}
+.ai.big ol{gap:14px} .ai.big li{border-top:1px solid var(--line);padding-top:8px} .ai.big li:first-child{border-top:0;padding-top:0}
+.ai .k{font-size:11.5px;color:var(--ink2);margin:0 0 3px}
+@media (max-width:1100px){.wrap.sub2{grid-template-columns:1fr;grid-template-areas:"hd" "a" "b" "ft"} .hl{columns:1}}
+</style>
+</head>
+<body>
+<div class="wrap sub2">
+<header>
+<nav class="pg"><a href="./">한 장 지도</a><a href="cross.html" aria-current="page">같은 사건, 다른 제목</a><a href="hotspot.html">한 지역만 뜨거운 곳</a><!--days--><span class="dnav" style="margin-left:auto;display:flex;gap:4px"><a href="../2026-12-25/cross.html" title="전날 판">← 12월 25일</a><a href="../days.html" title="날짜별 판 달력" aria-label="날짜별 판 달력">📅</a></span><!--/days--></nav>
+ <h1>같은 사건, 다른 제목 <span class="ver">매일 갱신</span></h1>
+ <span class="meta">2026년 12월 26일 · 두 곳 이상이 실은 사건 7건의 지면별 초점</span>
+ <span class="key"><span><i class="k-calc"></i>계산: 기사를 세고 겹침을 잰 것</span><span><i class="k-ai"></i>AI 판단: 빠진 것과 뒤집힌 것, 근거와 함께</span></span>
+</header>
+<div id="a">
+<section>
+ <h2><span class="tag c">계산</span>함께 실린 사건 7건, 어느 지역에서 얼마나</h2>
+ <p class="sub">원은 각 지역 일면에서 그 사건이 차지한 무게입니다(머리 3·주요 2·단신 1을 지역 안 신문 수로 나눔). 오늘은 기사 104건 가운데 두 곳 이상이 함께 실은 사건이 7건뿐입니다.</p>
+ <div class="fm"><div class="h"></div><div class="h">미주</div><div class="h">유럽</div><div class="h">중동</div><div class="h">아프리카</div><div class="h">남·동남아</div><div class="h">동아시아</div><div class="h">곳</div><div class="r">성탄 풍경(사진)</div><div title="미주 27"><i style="width:19px;height:19px"></i></div><div title="유럽 17"><i style="width:16px;height:16px"></i></div><div title="중동 0"><span style="color:var(--line)">·</span></div><div title="아프리카 17"><i style="width:16px;height:16px"></i></div><div title="남·동남아 13"><i style="width:15px;height:15px"></i></div><div title="동아시아 0"><span style="color:var(--line)">·</span></div><div class="t">5</div><div class="r">트럼프의 쿠바 공격 검토</div><div title="미주 0"><span style="color:var(--line)">·</span></div><div title="유럽 42"><i style="width:22px;height:22px"></i></div><div title="중동 0"><span style="color:var(--line)">·</span></div><div title="아프리카 0"><span style="color:var(--line)">·</span></div><div title="남·동남아 7"><i style="width:12px;height:12px"></i></div><div title="동아시아 0"><span style="color:var(--line)">·</span></div><div class="t">3</div><div class="r">교황 레오 14세의 성탄 메시지</div><div title="미주 0"><span style="color:var(--line)">·</span></div><div title="유럽 0"><span style="color:var(--line)">·</span></div><div title="중동 25"><i style="width:18px;height:18px"></i></div><div title="아프리카 0"><span style="color:var(--line)">·</span></div><div title="남·동남아 13"><i style="width:15px;height:15px"></i></div><div title="동아시아 0"><span style="color:var(--line)">·</span></div><div class="t">3</div><div class="r">미국의 대중국 AI 칩 통제법</div><div title="미주 0"><span style="color:var(--line)">·</span></div><div title="유럽 0"><span style="color:var(--line)">·</span></div><div title="중동 0"><span style="color:var(--line)">·</span></div><div title="아프리카 0"><span style="color:var(--line)">·</span></div><div title="남·동남아 13"><i style="width:15px;height:15px"></i></div><div title="동아시아 25"><i style="width:18px;height:18px"></i></div><div class="t">2</div><div class="r">클린트 이스트우드 별세</div><div title="미주 7"><i style="width:12px;height:12px"></i></div><div title="유럽 17"><i style="width:16px;height:16px"></i></div><div title="중동 0"><span style="color:var(--line)">·</span></div><div title="아프리카 0"><span style="color:var(--line)">·</span></div><div title="남·동남아 0"><span style="color:var(--line)">·</span></div><div title="동아시아 0"><span style="color:var(--line)">·</span></div><div class="t">2</div><div class="r">아이젠코트·트럼프 회담 뒤</div><div title="미주 0"><span style="color:var(--line)">·</span></div><div title="유럽 0"><span style="color:var(--line)">·</span></div><div title="중동 17"><i style="width:16px;height:16px"></i></div><div title="아프리카 0"><span style="color:var(--line)">·</span></div><div title="남·동남아 7"><i style="width:12px;height:12px"></i></div><div title="동아시아 0"><span style="color:var(--line)">·</span></div><div class="t">2</div><div class="r">해리 포터 드라마 공개</div><div title="미주 7"><i style="width:12px;height:12px"></i></div><div title="유럽 0"><span style="color:var(--line)">·</span></div><div title="중동 0"><span style="color:var(--line)">·</span></div><div title="아프리카 0"><span style="color:var(--line)">·</span></div><div title="남·동남아 0"><span style="color:var(--line)">·</span></div><div title="동아시아 8"><i style="width:13px;height:13px"></i></div><div class="t">2</div></div>
+</section>
+<section class="ev3">
+ <h2><span class="tag c">계산</span>세 곳 이상이 실은 사건 셋</h2>
+ <h3>성탄 풍경(사진) (5곳)</h3><div class="row"><span>NYT <span class="w">주요 · 12/25 판</span></span><span>코네티컷에서 찍은 성탄 영화 풍경 (사진 넷, 25일자)</span></div><div class="row"><span>El País <span class="w">주요</span></span><span>성탄 별을 든 아이들 (큰 사진)</span></div><div class="row"><span>Estadão <span class="w">주요 · 12/25 판</span></span><span>쇼핑몰의 성탄 장식 (큰 사진, 25일자)</span></div><div class="row"><span>Straits Times <span class="w">주요 · 12/25 판</span></span><span>카티브의 성탄 분위기 (사진, 25일 판)</span></div><div class="row"><span>Punch <span class="w">단신 · 12/25 판</span></span><span>라고스 에코 호텔 앞 성탄 조명 (사진, 25일자)</span></div>
+ <h3>트럼프의 쿠바 공격 검토 (3곳)</h3><div class="row"><span>Le Monde <span class="w">머리 · 12/25 판</span></span><span>미국이 쿠바 압박을 높임 (머리기사, 25·26일 합본호)</span></div><div class="row"><span>El País <span class="w">주요</span></span><span>트럼프, 쿠바 공격 여부를 앞으로 몇 주 안에 결정 (주요)</span></div><div class="row"><span>The Hindu <span class="w">단신</span></span><span>트럼프, 쿠바에 군사 행동 검토 (띠)</span></div>
+ <h3>교황 레오 14세의 성탄 메시지 (3곳)</h3><div class="row"><span>Inquirer <span class="w">주요</span></span><span>교황, &#x27;성탄의 평화&#x27;가 필요한 세계를 위해 기도 (큰 사진)</span></div><div class="row"><span>Arab News <span class="w">주요</span></span><span>교황, 가자의 &#x27;어둠&#x27;이 끝나길 기도 (주요, 사진)</span></div><div class="row"><span>Al-Quds <span class="w">단신</span></span><span>바티칸, 세계에 가자 아이들을 구하라고 호소 (단신)</span></div>
+</section>
+</div>
+<div id="b">
+<section class="ai">
+ <h2><span class="tag a">AI 판단</span>같은 사건을 다르게 고른 자리</h2>
+ <p class="sub">위 표와 아래 짝을 함께 읽은 해석입니다. 지면에 적힌 것(확인)과 제 해석(추론)을 나눴습니다.</p>
+ <ol>
+  <li><h3>쿠바, '압박'과 '결정'</h3>
+   <p class="f">Le Monde는 '압박을 높인다'로, El País는 '몇 주 안에 공격 여부를 결정한다'로, The Hindu는 '군사 행동 검토'로 실었습니다.</p>
+   <p class="g">El País의 제목이 가장 구체적입니다. 같은 사안을 프랑스 신문은 흐름으로, 스페인 신문은 날짜로 실었습니다(추론).</p></li>
+  <li><h3>교황의 같은 말, 신문마다 다른 대목</h3>
+   <p class="f">Arab News와 Al-Quds는 가자를 말한 대목을, Inquirer는 '성탄의 평화'를 제목에 올렸습니다.</p>
+   <p class="g">아랍 신문은 전쟁을, 가톨릭 국가 신문은 축복을 골랐습니다.</p></li>
+  <li><h3>성탄 풍경은 어디서 찍었나</h3>
+   <p class="f">NYT는 코네티컷의 성탄 영화 촬영지, El País는 성탄 별을 든 아이들, Estadão는 쇼핑몰, Punch는 라고스의 조명을 실었습니다.</p>
+   <p class="g">다섯 곳 모두 자기 나라 성탄을 실었고, 같은 장면을 실은 곳은 없습니다. '공유'는 사진의 주제만 같다는 뜻입니다.</p></li>
+ </ol>
+</section>
+<section>
+ <h2><span class="tag c">계산</span>두 곳이 함께 실은 사건</h2>
+ <table class="pair"><tr><th>사건</th><th>한쪽</th><th>다른 쪽</th></tr><tr><td><b>미국의 대중국 AI 칩 통제법</b></td><td>동아일보: 반도체 죄는 미국, 희토류 쥔 중국, 무역 휴전 살얼음 (머리기사)</td><td>Dawn: 트럼프, 중국의 AI 칩 접근을 막는 법안에 서명할 듯 (주요)</td></tr><tr><td><b>클린트 이스트우드 별세</b></td><td>NYT: 그가 클린트였던 열광 없는 낙원, 카멀 이야기 (25일자)</td><td>FT: 할리우드 스타·오스카 감독 별세 (큰 사진, 24일 판)</td></tr><tr><td><b>해리 포터 드라마 공개</b></td><td>SMH: 다시 호그와트로 가는 여행 (띠)</td><td>Estadão: 마법의 귀환, &#x27;해리 포터와 마법사의 돌&#x27; 드라마 오늘 공개 (띠, 25일자)</td></tr><tr><td><b>아이젠코트·트럼프 회담 뒤</b></td><td>Haaretz: 아이젠코트, 트럼프를 만난 뒤 이란에 대한 어조를 바꿈 (주요, 25일 판)</td><td>Jakarta Post: 트럼프, 새 이스라엘 총리를 만난 뒤 이란 공격 계획 없다 (안내, 24일 판)</td></tr></table>
+</section>
+</div>
+<footer><div><h4>읽는 법</h4><p>여기 적은 문구는 원문 제목의 번역이 아니라 일면의 초점을 줄인 요약입니다. 요약은 AI가 지면을 읽고 붙였으므로 판단이 섞여 있습니다. 원의 크기만 계산입니다.</p></div>
+<div><h4>자료</h4><p>첫 화면과 같은 24개 신문의 최신판을 썼습니다(날짜가 붙은 곳은 그 판). 아예 못 본 4곳은 빈칸이고, 이름은 첫 화면 하단에 있습니다.</p></div>
+<div><h4>다음</h4><p>한 지역만 크게 다룬 사건은 <a href="hotspot.html">한 지역만 뜨거운 곳</a>에서 따로 조사했습니다.</p></div></footer>
+</div>
+</body>
+</html>
