@@ -6,7 +6,7 @@
     "wiki/manifest.json",
     "wiki/relations.json"
   ],
-  "document_count": 307,
+  "document_count": 308,
   "documents": [
     {
       "id": "living-notes",
@@ -7630,7 +7630,7 @@
       "published": true,
       "review_state": "needs_review",
       "review_label": "수학적 사고실험과 내부 전이 모형 초안 v0.1 · 외부 실증 미검증",
-      "last_updated_on": "2026-12-21",
+      "last_updated_on": "2026-12-26",
       "last_enriched_on": "2026-12-17",
       "last_enriched_note": "explicitly_recorded",
       "related_ids": [
@@ -7638,6 +7638,7 @@
         "taste-calculator-adapter",
         "taste-calculator-style-algebra",
         "taste-paths",
+        "taste-walls",
         "where-to-next-ko",
         "humanities-lean",
         "humanities-thought-compression"
@@ -10577,11 +10578,12 @@
       "published": true,
       "review_state": "needs_review",
       "review_label": "정적 도해·사고실험",
-      "last_updated_on": "2026-12-21",
+      "last_updated_on": "2026-12-26",
       "last_enriched_on": "2026-12-21",
       "last_enriched_note": "explicitly_recorded",
       "related_ids": [
         "mathematical-theory-of-taste",
+        "taste-walls",
         "where-to-next-ko"
       ],
       "markdown_url": "https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/taste-paths.md",
@@ -10942,6 +10944,36 @@
       "github_url": "https://github.com/belorin/belorin.github.io/blob/main/wiki/gwangju-urban-flow-observation.md",
       "page_url": "https://belorin.github.io/notes/gwangju-urban-flow-observation/",
       "app_url": "https://belorin.github.io/#gwangju-urban-flow-observation"
+    },
+    {
+      "id": "taste-walls",
+      "title": "취향의 벽: 아직 못 찾은 길과 처음부터 없는 길",
+      "aliases": [
+        "취향의 벽"
+      ],
+      "category": "철학",
+      "tags": [
+        "취향수리학",
+        "도달 가능성",
+        "취향 제어 가능성",
+        "발견과 생성",
+        "차원"
+      ],
+      "summary": "길이 없다는 것을 확인하는 법, 함께 볼수록 멀어지는 두 사람, 추천이 데려갈 수 없는 곳, 첫 곡이 지워 버리는 과거, 발견과 생성의 구별, 하나로 정해지지 않는 구별의 수를 여섯 장의 그림으로 따라간다.",
+      "published": true,
+      "review_state": "needs_review",
+      "review_label": "정적 도해·사고실험 · 미채택 제안 기반",
+      "last_updated_on": "2026-12-26",
+      "last_enriched_on": "2026-12-26",
+      "last_enriched_note": "explicitly_recorded",
+      "related_ids": [
+        "mathematical-theory-of-taste",
+        "taste-paths"
+      ],
+      "markdown_url": "https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/taste-walls.md",
+      "github_url": "https://github.com/belorin/belorin.github.io/blob/main/wiki/taste-walls.md",
+      "page_url": "https://belorin.github.io/notes/taste-walls/",
+      "app_url": "https://belorin.github.io/#taste-walls"
     }
   ]
 }

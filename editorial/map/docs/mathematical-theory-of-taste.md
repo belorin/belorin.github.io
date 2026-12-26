@@ -2,12 +2,12 @@
 
 > 자동 생성 문서 카드. 직접 수정하지 않는다. 판단은 반드시 아래 원고의 해당 절 본문을 읽고 한다.
 
-- id: `mathematical-theory-of-taste` · 분류: 철학 · 공개 · 원고: [wiki/mathematical-theory-of-taste.md](../../../wiki/mathematical-theory-of-taste.md) · 34,725자 · 절 32개
+- id: `mathematical-theory-of-taste` · 분류: 철학 · 공개 · 원고: [wiki/mathematical-theory-of-taste.md](../../../wiki/mathematical-theory-of-taste.md) · 34,774자 · 절 32개
 - 별칭: 수리취향학, 취향역학, 취향기하학, 기록적 취향체, Mathematical Theory of Taste, 취향수리학, 취향대수학, 취향 지평, 취향 가소성
 - 요약: 객체·스타일·취향 상태·반응 공간을 구별하고 취향체를 기록을 포함한 한 점으로 정식화한 뒤, 역사 동치류·비가환 전이·유도 계량·곡률·방향별 도달 비용 및 차원 식별을 다룬다. 차원·지평·가소성·안정성, 대수적 독립과 망각, AI 개체군, 지식공간·미적 선호 연구 및 형식 증명의 연구 방법을 증보했다. 도달·완전 계산·완전 제어의 세 근본 미해결 문제, 제어 대상의 비서열적 분류 및 가능성의 비트 조합을 추가했다.
 - 태그: 수리취향학, 취향역학, 취향기하학, 취향체, 기록적 존재, 의사거리, 계량 텐서, 이력현상, 비가환성, 도달 가능성, 동역학, 취향 계산기, 완전 계산 가능성, 취향 제어 가능성, 근본 미해결 문제
-- 수정일: 2026-12-21 · 실제 증보일: 2026-12-17 · 검토: needs_review
-- 관련 문서: `taste-calculator-foundations`, `taste-calculator-adapter`, `taste-calculator-style-algebra`, `taste-paths`, `where-to-next-ko`, `humanities-lean`, `humanities-thought-compression`
+- 수정일: 2026-12-26 · 실제 증보일: 2026-12-17 · 검토: needs_review
+- 관련 문서: `taste-calculator-foundations`, `taste-calculator-adapter`, `taste-calculator-style-algebra`, `taste-paths`, `taste-walls`, `where-to-next-ko`, `humanities-lean`, `humanities-thought-compression`
 
 ## 절 목차
 
@@ -21,7 +21,7 @@
 - 4. 역사적 존재: A와 B밖에 없는 작은 세계 · L72–99 · 1,322자 · `2d7acd2f` — 세계에 A와 B 두 작품만 있고, 인간의 상태는 s=(q,m)이라고 하자.
 - 5. 과거를 모두 저장하지 않고 역사에 충실할 수 있는가 · L101–111 · 584자 · `57945805` — 전체 경험 순서를 H=(e₁,e₂,…,eₜ)라고 하면 현재 상태를 s=Φ(H)로 나타낼 수 있다.
   - 미래를 더 물어보면 차원이 드러난다 · L113–125 · 700자 · `68165f09` — 앞의 s=(q,m) 모형을 그대로 사용하자.
-- 6. 기하학적 거리, 이동 비용, 도달 가능성 · L127–149 · 1,515자 · `08363a6b` — 현재 반응 차이로 정의한 대칭적 의사거리 d(p,q)와 어떤 경험을 거쳐 p에서 q로 이동하는 데 필요한 비용 D(p,q)는 서로 다른 대상이다.
+- 6. 기하학적 거리, 이동 비용, 도달 가능성 · L127–149 · 1,564자 · `e7cd3447` — 현재 반응 차이로 정의한 대칭적 의사거리 d(p,q)와 어떤 경험을 거쳐 p에서 q로 이동하는 데 필요한 비용 D(p,q)는 서로 다른 대상이다.
 - 7. 순서쌍의 두 의미: 경험의 순서와 취향체의 방향 관계 · L151–155 · 354자 · `59f145ed` — 이 모형에서 순서는 두 자리에서 등장한다.
 - 8. 관측 가능한 차원과 새로 생성된 차원은 다르다 · L157–167 · 743자 · `cb67fbc2` — 반응이 R(u,v)=(u,v,uv)라면 관측량이 세 개여도 독립 차원은 2개다.
 - 9. C의 등장: 다음 연구의 출발점 · L169–181 · 741자 · `4b27fdaf` — A와 B뿐이던 세계에 세 번째 작품 C가 출현했다고 하자.

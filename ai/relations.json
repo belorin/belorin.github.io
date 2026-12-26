@@ -15,7 +15,7 @@
     "wiki/manifest.json",
     "wiki/relations.json"
   ],
-  "edge_count": 1262,
+  "edge_count": 1266,
   "edges": [
     {
       "from": "living-notes",
@@ -5239,6 +5239,12 @@
     },
     {
       "from": "mathematical-theory-of-taste",
+      "to": "taste-walls",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "mathematical-theory-of-taste",
       "to": "where-to-next-ko",
       "type": "related_to",
       "basis": "manifest.related"
@@ -6985,6 +6991,12 @@
     },
     {
       "from": "taste-paths",
+      "to": "taste-walls",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "taste-paths",
       "to": "where-to-next-ko",
       "type": "related_to",
       "basis": "manifest.related"
@@ -7292,6 +7304,18 @@
     {
       "from": "gwangju-urban-flow-observation",
       "to": "human-retronym-ai-vegan",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "taste-walls",
+      "to": "mathematical-theory-of-taste",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "taste-walls",
+      "to": "taste-paths",
       "type": "related_to",
       "basis": "manifest.related"
     },

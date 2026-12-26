@@ -349,7 +349,7 @@
 - **[취향 계산기 0.2: 생성형 취향 공간의 LLM 어댑터](wiki/taste-calculator-adapter.md)** · 별칭: 취향 계산기 어댑터, Taste Calculator Adapter, 취향월드 실험 설계, Taste Calculator 0.2 · 수정: 2026-11-16 · 검토: 브라우저 실험판 0.2 공개 · 생성형 이미지 API 미연결
   - 완성품 전시와 자유 반응, 사전 예측의 봉인·사후 대조를 다루는 어댑터 설계와 직접 실행 가능한 SVG 취향 실험실. 생성형 이미지 LLM 연동은 후속 단계다.
   - [문서 페이지](https://belorin.github.io/notes/taste-calculator-adapter/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/taste-calculator-adapter.md)
-- **[수리취향학 0.1: 기록적 취향체의 기하학과 동역학](wiki/mathematical-theory-of-taste.md)** · 별칭: 수리취향학, 취향역학, 취향기하학, 기록적 취향체, Mathematical Theory of Taste, 취향수리학, 취향대수학, 취향 지평, 취향 가소성 · 수정: 2026-12-21 · 검토: 수학적 사고실험과 내부 전이 모형 초안 v0.1 · 외부 실증 미검증
+- **[수리취향학 0.1: 기록적 취향체의 기하학과 동역학](wiki/mathematical-theory-of-taste.md)** · 별칭: 수리취향학, 취향역학, 취향기하학, 기록적 취향체, Mathematical Theory of Taste, 취향수리학, 취향대수학, 취향 지평, 취향 가소성 · 수정: 2026-12-26 · 검토: 수학적 사고실험과 내부 전이 모형 초안 v0.1 · 외부 실증 미검증
   - 객체·스타일·취향 상태·반응 공간을 구별하고 취향체를 기록을 포함한 한 점으로 정식화한 뒤, 역사 동치류·비가환 전이·유도 계량·곡률·방향별 도달 비용 및 차원 식별을 다룬다. 차원·지평·가소성·안정성, 대수적 독립과 망각, AI 개체군, 지식공간·미적 선호 연구 및 형식 증명의 연구 방법을 증보했다. 도달·완전 계산·완전 제어의 세 근본 미해결 문제, 제어 대상의 비서열적 분류 및 가능성의 비트 조합을 추가했다.
   - [문서 페이지](https://belorin.github.io/notes/mathematical-theory-of-taste/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/mathematical-theory-of-taste.md)
 - **[취향 계산기의 스타일 대수: 생성 가능한 양식과 가상 취향체](wiki/taste-calculator-style-algebra.md)** · 별칭: 스타일 대수, 취향체 중층구조, Style Algebra, Taste Calculator Style Algebra, 생성 가능한 스타일 공간 · 수정: 2026-11-16 · 검토: 독립 설계 기초 논문 0.1 · 수학적 내부 예제 제시 · 실증 미검증
@@ -373,7 +373,7 @@
 - **[세계-돌봄 선언: 놀수록 부유해지는 세계를 위하여](wiki/world-care-manifesto.md)** · 별칭: 세계 돌봄 선언, 세계-돌봄 매니페스토, 놀수록 부유해지는 세계, 일하지 않는 자, 세계를 지킨다 · 수정: 2026-12-21 · 검토: 대화 기반 집필 · 제안된 제도는 실재하지 않음 · 인용 원문 미대조
   - 지능 독점에 맞서는 다수의 연대를 위해 노동과 생존을 분리하고, 덜 부술수록 부유해지는 체제를 요구하는 세 겹의 선언. 찌르는 말, 참여 선언과 구호, 아홉 테제의 대담론으로 신탁·가능성·지각의 결합·지능의 인클로저·놀이의 권리를 다룬다.
   - [문서 페이지](https://belorin.github.io/notes/world-care-manifesto/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/world-care-manifesto.md)
-- **[취향의 길: 같은 작품을 보고도 다른 곳에 도착하는 이유](wiki/taste-paths.md)** · 별칭: 취향의 길 · 수정: 2026-12-21 · 검토: 정적 도해·사고실험
+- **[취향의 길: 같은 작품을 보고도 다른 곳에 도착하는 이유](wiki/taste-paths.md)** · 별칭: 취향의 길 · 수정: 2026-12-26 · 검토: 정적 도해·사고실험
   - 같은 작품을 다른 순서로 경험할 때의 변화, 가까움과 도달 가능성의 차이, 제3의 상태에서의 만남과 사람마다 다른 최소 경로를 네 개의 정적 그래프로 설명한다.
   - [문서 페이지](https://belorin.github.io/notes/taste-paths/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/taste-paths.md)
 - **[다음엔 어디로? 사용자 선호의 동적 모형](wiki/where-to-next-ko.md)** · 별칭: Where To Next?, 선호 전이 모형 · 수정: 2026-12-21 · 검토: 학술 논문 한국어 완역 · 비공식
@@ -385,6 +385,9 @@
 - **[문서가 아니라 사유를 축적한다: 인문학적 압축과 재사용의 연구](wiki/humanities-thought-compression.md)** · 별칭: 인문학적 압축 연구소, 사유 보존 검사, 사유의 재사용 · 수정: 2026-12-21 · 검토: 연구 구상 · 예비 조사 · 검증 전
   - 인문학적 압축의 손실 검사, 실제 선행 기술과 생산물, AIF·SKOS·Archelogos·Mathlib의 부품 구조, 자율 AI 공동체에서 드러난 역사성의 문제 및 후속 공동 연구 실험을 다룬다.
   - [문서 페이지](https://belorin.github.io/notes/humanities-thought-compression/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/humanities-thought-compression.md)
+- **[취향의 벽: 아직 못 찾은 길과 처음부터 없는 길](wiki/taste-walls.md)** · 별칭: 취향의 벽 · 수정: 2026-12-26 · 검토: 정적 도해·사고실험 · 미채택 제안 기반
+  - 길이 없다는 것을 확인하는 법, 함께 볼수록 멀어지는 두 사람, 추천이 데려갈 수 없는 곳, 첫 곡이 지워 버리는 과거, 발견과 생성의 구별, 하나로 정해지지 않는 구별의 수를 여섯 장의 그림으로 따라간다.
+  - [문서 페이지](https://belorin.github.io/notes/taste-walls/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/taste-walls.md)
 
 ## 독서 문화
 

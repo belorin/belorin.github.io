@@ -4,7 +4,7 @@
 > 사용 순서: ① 채팅에서 추출한 지식 항목마다 제목·별칭으로 후보를 찾는다 → ② 후보의 문서 카드 `editorial/map/docs/<id>.md`에서 절 목차와 장부 기록을 본다 → ③ 해당 절 본문을 읽고 대조한다. 전문으로 넓히는 조건은 WIKI_PROTOCOL §4를 따른다.
 > 지도와 카드는 후보를 찾는 도구일 뿐이다. 중복·반영 여부는 원고 본문을 읽고 판정한다.
 
-원고 303개 (미게시 1, 소설 3편 포함) · 종합 3편 · AI의 글 3편 · 절 3,305개 · 장부 지식 항목 2221개
+원고 304개 (미게시 1, 소설 3편 포함) · 종합 3편 · AI의 글 3편 · 절 3,312개 · 장부 지식 항목 2227개
 
 특정 논점이 이미 처리되었는지는 [지식 표제 역색인](knowledge.md)에서 낱말로 **검색**한다(통째로 읽지 않는다). 장부가 없는 원고는 문서 카드의 절 목차로 찾는다.
 
@@ -26,9 +26,9 @@
 
 `burning-man-community` · `global-festival-streaming` · `burning-man-institutions` · `burning-man-regional-network` · `sumer-bible-primeval-history` · `war-escalation-local-to-world` · `hate-escalation-brakes-history` · `gwangju-building-art-network` · `ancient-philosophy-beyond-greece` · `dreyfus-affair-intellectuals` · `world-crisis-historical-analogies` · `venice-biennale-history` · `venice-biennale-sites-pavilions` · `venice-biennale-2026-critical-reception` · `jewish-messianic-claimants-kabbalah` · `luddite-movement-history` · `luddite-executions-memory` · `late-qing-yongying-daily-life` · `qing-tributaries-dissolution` · `ryukyu-disposition-qing-japan` · `roman-industry-gold-standard-history` · `great-depression-lived-experience-literature` · `satanic-panic-english-speaking-history` · `babylon-hymn-digital-reconstruction-2026` · `venice-biennale-autumn-criticism-2026` · `gwangju-city-theatre-institutional-history` · `gwangju-small-theatre-ecology` · `war-unrealized-futures` · `war-unrealized-futures-film` · `louise-neuburger-bergson` · `caigentan-joseon-reading` · `fanny-deleuze-lawrence-credit` · `oe-yukari-family-illustration` · `dushu-1979-reading-without-forbidden-zones`
 
-## 철학 (27) → [분류 지도](categories/%EC%B2%A0%ED%95%99.md)
+## 철학 (28) → [분류 지도](categories/%EC%B2%A0%ED%95%99.md)
 
-`deleuze-becoming-new` · `deleuze-cartography-future` · `post-deleuze-novelty-thinkers` · `deleuze-negation-history` · `deleuze-control-marx-future` · `contemporary-governing-philosophies` · `chiikawa-philosophy` · `deleuze-number-intensity-spatium` · `hegel-fichte-schelling-difference` · `deleuze-unthinkable-fold-thought` · `freud-before-anti-oedipus` · `deleuze-thermodynamics-implication-equilibrium` · `human-authorship-creator-preference` · `taste-calculator-foundations` · `taste-calculator-adapter` · `mathematical-theory-of-taste` · `taste-calculator-style-algebra` · `theatrum-mundi-philosophy` · `philosophy-reading-ai-map` · `arendt-modern-world-space` · `artaud-deleuze-cruelty` · `world-care` · `world-care-manifesto` · `taste-paths` · `where-to-next-ko` · `humanities-lean` · `humanities-thought-compression`
+`deleuze-becoming-new` · `deleuze-cartography-future` · `post-deleuze-novelty-thinkers` · `deleuze-negation-history` · `deleuze-control-marx-future` · `contemporary-governing-philosophies` · `chiikawa-philosophy` · `deleuze-number-intensity-spatium` · `hegel-fichte-schelling-difference` · `deleuze-unthinkable-fold-thought` · `freud-before-anti-oedipus` · `deleuze-thermodynamics-implication-equilibrium` · `human-authorship-creator-preference` · `taste-calculator-foundations` · `taste-calculator-adapter` · `mathematical-theory-of-taste` · `taste-calculator-style-algebra` · `theatrum-mundi-philosophy` · `philosophy-reading-ai-map` · `arendt-modern-world-space` · `artaud-deleuze-cruelty` · `world-care` · `world-care-manifesto` · `taste-paths` · `where-to-next-ko` · `humanities-lean` · `humanities-thought-compression` · `taste-walls`
 
 ## 정치경제 (21) → [분류 지도](categories/%EC%A0%95%EC%B9%98%EA%B2%BD%EC%A0%9C.md)
 

@@ -3,7 +3,7 @@
 > 자동 생성(`scripts/build-wiki-map.mjs`). 직접 수정하지 않는다. 편집 장부(`editorial/ingestions/`)의 기록을 뒤집은 것이며 새 요약을 담지 않는다.
 > **통째로 읽지 말고 낱말로 검색한다.** 검색에 걸리지 않았다고 미반영이라고 단정하지 않는다. 장부 도입 이전 원고는 여기 없으므로 문서 카드의 절 목차로도 찾는다. 반영 여부의 최종 판정은 해당 절 본문을 읽고 한다.
 
-장부 지식 항목 2221개 · 형식: 표제 → `문서` § 절 · `처리 배치`
+장부 지식 항목 2227개 · 형식: 표제 → `문서` § 절 · `처리 배치`
 
 ## 보류 항목 (60)
 
@@ -707,7 +707,7 @@
 - 창간호 첫 글의 제목 수정 → `dushu-1979-reading-without-forbidden-zones` § 원고의 제목과 잡지의 첫머리 · `ing-20261217-dushu-rinser-fosse`
 - 금서 목록에서 독자의 자유로 → `dushu-1979-reading-without-forbidden-zones` § 책을 다시 파는 일과 읽을 권리 · `ing-20261217-dushu-rinser-fosse`
 
-## 철학 (237)
+## 철학 (243)
 
 분류는 첫 반영 문서 기준이다. 여러 분야에 걸친 항목은 한 분류에만 실리므로 분류로 범위를 좁히지 말고 검색한다.
 
@@ -948,6 +948,12 @@
 - 위키 개념 문서 끓이기의 증발과 잔여 → `humanities-lean` § 위키를 끓이다 · `ing-20261222-humanities-lean-boiling-runs`
 - 보험이 위기 종료를 판정한다는 잔여의 철회 → `humanities-lean` § 위키를 끓이다 · `ing-20261222-humanities-lean-boiling-runs`
 - 결론은 증발하고 기준 재배치가 남는 패턴 → `humanities-lean` § 시험에서 보인 패턴 · `ing-20261222-humanities-lean-boiling-runs`
+- 없는 길을 보여 주는 법 → `taste-walls` § 없는 길을 보여 주는 법 · `ing-20261226-taste-walls`
+- 함께 볼수록 멀어지는 두 사람 → `taste-walls` § 함께 볼수록 멀어지는 두 사람 · `ing-20261226-taste-walls`
+- 곡 백만 개와 친구의 노래 한 곡 → `taste-walls` § 곡 백만 개와 친구의 노래 한 곡 · `ing-20261226-taste-walls`
+- 첫 곡이 지워 버린 것 → `taste-walls` § 첫 곡이 지워 버린 것 · `ing-20261226-taste-walls`
+- 알아낸 걸까, 만들어 낸 걸까 → `taste-walls` § 알아낸 걸까, 만들어 낸 걸까 · `ing-20261226-taste-walls`
+- 둘일까, 셋일까 → `taste-walls` § 둘일까, 셋일까 · `ing-20261226-taste-walls`
 
 ## 사회와 제도 (189)
 
