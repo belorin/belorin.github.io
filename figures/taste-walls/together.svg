@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 478" role="img" aria-labelledby="title desc">
+<title id="title">함께 보면 벌어지고, 따로 보면 만난다</title>
+<desc id="desc">파란 사람은 (0, 1), 황토색 사람은 (0, −1)에서 출발한다. A를 함께 한 번, 두 번, 세 번 보면 파란 사람은 (1, 2), (3, 3), (6, 4)가 되고 황토색 사람은 (−1, 0), (−1, 1), (0, 2)가 되어 반응의 틈이 2, 4, 6으로 벌어진다. 파란 사람이 혼자 B를 두 번 보면 (0, 0)을 거쳐 (0, −1)에 이르러 황토색 사람의 출발점과 같아진다. 각 쌍은 지금의 반응과 이전 경험의 흔적이며, 규칙을 정해 계산한 예다.</desc>
+<defs><marker id="b" markerWidth="12" markerHeight="12" viewBox="0 0 12 12" refX="11" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1 L11 6 L0 11 Z" fill="#28638a"/></marker><marker id="o" markerWidth="12" markerHeight="12" viewBox="0 0 12 12" refX="11" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1 L11 6 L0 11 Z" fill="#946021"/></marker><marker id="g" markerWidth="12" markerHeight="12" viewBox="0 0 12 12" refX="11" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1 L11 6 L0 11 Z" fill="#2f6759"/></marker></defs>
+<rect x="1" y="1" width="638" height="476" rx="18" fill="#faf8f1" stroke="#e3ded0"/>
+<g font-family="system-ui, 'Noto Sans KR', sans-serif">
+<text x="30" y="39" fill="#252d31" font-size="26" font-weight="720" text-anchor="start">함께 보면 벌어지고, 따로 보면 만난다</text>
+<text x="30" y="78" fill="#252d31" font-size="20" font-weight="650" text-anchor="start">함께 A를 볼 때마다</text>
+<path d="M50 236H606" stroke="#e2e1d8" stroke-width="2" fill="none"/>
+<path d="M246 227 V245" fill="none" stroke="#a9b1af" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="3 7"/>
+<text x="257" y="243" fill="#555f62" font-size="19" font-weight="500" stroke="#faf8f1" stroke-width="8" paint-order="stroke">틈 2</text>
+<path d="M400 183 V245" fill="none" stroke="#a9b1af" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="3 7"/>
+<text x="411" y="221" fill="#555f62" font-size="19" font-weight="500" stroke="#faf8f1" stroke-width="8" paint-order="stroke">틈 4</text>
+<path d="M554 117 V223" fill="none" stroke="#a9b1af" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="3 7"/>
+<text x="565" y="177" fill="#555f62" font-size="19" font-weight="500" stroke="#faf8f1" stroke-width="8" paint-order="stroke">틈 6</text>
+<path d="M108.8 233.6 L233.1 215.8" fill="none" stroke="#28638a" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#b)"/>
+<path d="M108.8 238.4 L233.1 256.2" fill="none" stroke="#946021" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#o)"/>
+<path d="M258.5 210.4 L387.5 173.6" fill="none" stroke="#28638a" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#b)"/>
+<path d="M259 258 L387 258" fill="none" stroke="#946021" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#o)"/>
+<path d="M411.9 164.9 L542.1 109.1" fill="none" stroke="#28638a" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#b)"/>
+<path d="M412.9 256.2 L541.1 237.8" fill="none" stroke="#946021" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#o)"/>
+<circle cx="92" cy="236" r="8" fill="#28638a"/>
+<circle cx="92" cy="236" r="14" fill="none" stroke="#946021" stroke-width="3"/>
+<circle cx="246" cy="214" r="8" fill="#28638a"/>
+<circle cx="246" cy="258" r="8" fill="#946021"/>
+<circle cx="400" cy="170" r="8" fill="#28638a"/>
+<circle cx="400" cy="258" r="8" fill="#946021"/>
+<circle cx="554" cy="104" r="8" fill="#28638a"/>
+<circle cx="554" cy="236" r="8" fill="#946021"/>
+<text x="92" y="212" fill="#28638a" font-size="21" font-weight="650" text-anchor="middle">(0, 1)</text>
+<text x="92" y="273" fill="#946021" font-size="21" font-weight="650" text-anchor="middle">(0, −1)</text>
+<text x="246" y="197" fill="#28638a" font-size="21" font-weight="650" text-anchor="middle">(1, 2)</text>
+<text x="246" y="289" fill="#946021" font-size="21" font-weight="650" text-anchor="middle">(−1, 0)</text>
+<text x="400" y="153" fill="#28638a" font-size="21" font-weight="650" text-anchor="middle">(3, 3)</text>
+<text x="400" y="289" fill="#946021" font-size="21" font-weight="650" text-anchor="middle">(−1, 1)</text>
+<text x="554" y="87" fill="#28638a" font-size="21" font-weight="650" text-anchor="middle">(6, 4)</text>
+<text x="554" y="267" fill="#946021" font-size="21" font-weight="650" text-anchor="middle">(0, 2)</text>
+<text x="30" y="325" fill="#555f62" font-size="18" font-weight="500" text-anchor="start">(지금의 반응, 이전 경험의 흔적) · 높이는 지금의 반응</text>
+<path d="M30 344H610" stroke="#e2e1d8" fill="none"/>
+<text x="30" y="376" fill="#252d31" font-size="20" font-weight="650" text-anchor="start">파란 사람 혼자 B를 두 번 보면</text>
+<path d="M105 422 L273 422" fill="none" stroke="#28638a" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#b)"/>
+<text x="189" y="411" fill="#28638a" font-size="21" font-weight="500" text-anchor="middle">B</text>
+<path d="M299 422 L462 422" fill="none" stroke="#28638a" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#b)"/>
+<text x="383" y="411" fill="#28638a" font-size="21" font-weight="500" text-anchor="middle">B</text>
+<circle cx="92" cy="422" r="8" fill="#28638a"/>
+<circle cx="286" cy="422" r="8" fill="#28638a"/>
+<circle cx="480" cy="422" r="8" fill="#28638a"/>
+<circle cx="480" cy="422" r="14" fill="none" stroke="#946021" stroke-width="3"/>
+<text x="92" y="456" fill="#28638a" font-size="21" font-weight="650" text-anchor="middle">(0, 1)</text>
+<text x="286" y="456" fill="#28638a" font-size="21" font-weight="650" text-anchor="middle">(0, 0)</text>
+<text x="480" y="456" fill="#946021" font-size="21" font-weight="650" text-anchor="middle">(0, −1) · 황토색의 출발점</text>
+</g>
+</svg>

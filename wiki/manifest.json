@@ -7238,7 +7238,7 @@
       "title": "수리취향학 0.1: 기록적 취향체의 기하학과 동역학",
       "category": "철학",
       "status": "수학적 사고실험과 내부 전이 모형 초안 v0.1 · 외부 실증 미검증",
-      "updated": "2026-12-21",
+      "updated": "2026-12-26",
       "summary": "객체·스타일·취향 상태·반응 공간을 구별하고 취향체를 기록을 포함한 한 점으로 정식화한 뒤, 역사 동치류·비가환 전이·유도 계량·곡률·방향별 도달 비용 및 차원 식별을 다룬다. 차원·지평·가소성·안정성, 대수적 독립과 망각, AI 개체군, 지식공간·미적 선호 연구 및 형식 증명의 연구 방법을 증보했다. 도달·완전 계산·완전 제어의 세 근본 미해결 문제, 제어 대상의 비서열적 분류 및 가능성의 비트 조합을 추가했다.",
       "tags": [
         "수리취향학",
@@ -7263,6 +7263,7 @@
         "taste-calculator-adapter",
         "taste-calculator-style-algebra",
         "taste-paths",
+        "taste-walls",
         "where-to-next-ko",
         "humanities-lean",
         "humanities-thought-compression"
@@ -10034,7 +10035,7 @@
       "title": "취향의 길: 같은 작품을 보고도 다른 곳에 도착하는 이유",
       "category": "철학",
       "status": "정적 도해·사고실험",
-      "updated": "2026-12-21",
+      "updated": "2026-12-26",
       "summary": "같은 작품을 다른 순서로 경험할 때의 변화, 가까움과 도달 가능성의 차이, 제3의 상태에서의 만남과 사람마다 다른 최소 경로를 네 개의 정적 그래프로 설명한다.",
       "tags": [
         "취향수리학",
@@ -10045,6 +10046,7 @@
       "source": "내부 총합·수학적 사고실험",
       "related": [
         "mathematical-theory-of-taste",
+        "taste-walls",
         "where-to-next-ko"
       ],
       "aliases": [
@@ -10386,6 +10388,34 @@
       "source": "내부 총합 · 2026-12-22 확인 공공데이터포털 등 공개 페이지 · 실제 호출 미검증",
       "review_state": "needs_review",
       "last_enriched_on": "2026-12-22"
+    },
+    {
+      "id": "taste-walls",
+      "path": "wiki/taste-walls.md",
+      "publish": true,
+      "order": 309,
+      "title": "취향의 벽: 아직 못 찾은 길과 처음부터 없는 길",
+      "category": "철학",
+      "status": "정적 도해·사고실험 · 미채택 제안 기반",
+      "updated": "2026-12-26",
+      "summary": "길이 없다는 것을 확인하는 법, 함께 볼수록 멀어지는 두 사람, 추천이 데려갈 수 없는 곳, 첫 곡이 지워 버리는 과거, 발견과 생성의 구별, 하나로 정해지지 않는 구별의 수를 여섯 장의 그림으로 따라간다.",
+      "tags": [
+        "취향수리학",
+        "도달 가능성",
+        "취향 제어 가능성",
+        "발견과 생성",
+        "차원"
+      ],
+      "source": "내부 총합·수학적 사고실험",
+      "related": [
+        "mathematical-theory-of-taste",
+        "taste-paths"
+      ],
+      "aliases": [
+        "취향의 벽"
+      ],
+      "review_state": "needs_review",
+      "last_enriched_on": "2026-12-26"
     }
   ]
 }
