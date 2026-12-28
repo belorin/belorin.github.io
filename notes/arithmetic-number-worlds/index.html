@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>소수가 분해되는 세계: 정수에서 수체까지 · belorin · 열린 노트</title>
+  <meta name="description" content="가우스 정수와 대수적 정수, 소수의 분해와 아이디얼, 유리수와 유한체를 통해 산술적 세계를 넓히는 이유를 설명한다.">
+  <link rel="canonical" href="https://belorin.github.io/notes/arithmetic-number-worlds/">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="belorin · 열린 노트">
+  <meta property="og:title" content="소수가 분해되는 세계: 정수에서 수체까지 · belorin · 열린 노트">
+  <meta property="og:description" content="가우스 정수와 대수적 정수, 소수의 분해와 아이디얼, 유리수와 유한체를 통해 산술적 세계를 넓히는 이유를 설명한다.">
+  <meta property="og:url" content="https://belorin.github.io/notes/arithmetic-number-worlds/">
+  <meta property="og:locale" content="ko_KR">
+  <meta name="twitter:card" content="summary">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='85'%3E✳%3C/text%3E%3C/svg%3E">
+  <meta name="color-scheme" content="light dark">
+  <link rel="alternate" type="application/atom+xml" href="/feed.xml" title="belorin · 열린 노트 · 최근 갱신">
+  <link rel="stylesheet" href="/style.css?v=20261215-figures1">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"소수가 분해되는 세계: 정수에서 수체까지","description":"가우스 정수와 대수적 정수, 소수의 분해와 아이디얼, 유리수와 유한체를 통해 산술적 세계를 넓히는 이유를 설명한다.","dateModified":"2026-12-28","inLanguage":"ko","url":"https://belorin.github.io/notes/arithmetic-number-worlds/","author":{"@type":"Person","name":"belorin"},"isPartOf":{"@type":"WebSite","name":"belorin · 열린 노트","url":"https://belorin.github.io/"},"keywords":"수학, 방법론"}</script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="/" aria-label="열린 노트 첫 화면">belorin <span>열린 노트</span></a>
+      <nav class="top-nav" aria-label="주 메뉴">
+        <a href="/notes/">전체 문서</a>
+        <a href="/#about">소개</a>
+        <a href="https://github.com/belorin/belorin.github.io" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a>
+      </nav>
+    </div>
+  </header>
+  <main class="layout static-layout">
+    <section class="main-view">
+<article class="reader"><a class="back" href="/notes/">← 문서 목록</a><header class="reader-header"><div class="meta">철학 · 2026-12-28 · 개념 해설·검토 필요 · 약 3분</div><h1>소수가 분해되는 세계: 정수에서 수체까지</h1><p class="reader-lead">가우스 정수와 대수적 정수, 소수의 분해와 아이디얼, 유리수와 유한체를 통해 산술적 세계를 넓히는 이유를 설명한다.</p><div class="reader-tools"><a href="https://github.com/belorin/belorin.github.io/blob/main/wiki/arithmetic-number-worlds.md" target="_blank" rel="noopener noreferrer">Markdown 원고 ↗</a><a href="https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/arithmetic-number-worlds.md">원문 Markdown</a><a href="/#arithmetic-number-worlds">탐색 화면에서 보기</a><a href="https://github.com/belorin/belorin.github.io/commits/main/wiki/arithmetic-number-worlds.md" target="_blank" rel="noopener noreferrer">공개판 이력 ↗</a><a href="https://github.com/belorin/belorin.github.io/blob/main/wiki/arithmetic-number-worlds.md" target="_blank" rel="noopener noreferrer">공개 원문 ↗</a></div></header><details class="toc" open><summary>이 글의 목차 · 4개 절</summary><ol><li><a href="#arithmetic-number-worlds-section-1">최소한의 세계는 왜 복잡한가</a></li><li><a href="#arithmetic-number-worlds-section-2">소수는 세계에 따라 달라진다</a></li><li><a href="#arithmetic-number-worlds-section-3">분해가 유일하지 않을 때</a></li><li><a href="#arithmetic-number-worlds-section-4">유한한 관측과 무한한 원본</a></li></ol></details><div class="prose"><h2 id="arithmetic-number-worlds-section-1">최소한의 세계는 왜 복잡한가</h2><p>유리수는 정수의 비 a/b로 정확히 표현되는 수다. 실수 전체에서 직각삼각형의 넓이를 1로 만드는 일은 쉽지만, 세 변이 모두 유리수여야 한다면 문제가 달라진다. 유리수는 공통분모를 통해 정수 관계로 돌아갈 수 있는 세계다. 실제로 넓이 6은 (3,4,5)로 실현되지만 넓이 1은 유리수 변을 갖는 직각삼각형으로 실현할 수 없다. 이를 합동수 문제라 한다. 유리수가 무리수보다 열등하거나 더 근본적이라는 주장이 아니라, 제한된 생성 규칙 안에서 무엇이 가능한지를 묻는 것이다.</p><h2 id="arithmetic-number-worlds-section-2">소수는 세계에 따라 달라진다</h2><p>복소수 전체가 정수인 것은 아니다. 가우스 정수 Z[i]는 a+bi에서 a,b가 정수인 복소수들의 환이다. 이 세계에서는 5=(2+i)(2−i)로 분해되지만 3은 소수로 남는다. 홀수인 유리 소수 p는 p≡1 (mod 4)이면 가우스 정수에서 분해되고 p≡3 (mod 4)이면 소수로 남는다. 2는 별도의 분기 사례다.</p><p>다른 세계를 만들면 3도 분해된다. Z[√−2]에서는 3=(1+√−2)(1−√−2)이고 Z[∛3]에서는 3=(∛3)³이다. 대수적 정수는 정수 계수의 최고차항 계수가 1인 다항식의 근이다. 수체는 Q의 유한 차수 확대체이며, 그 안의 대수적 정수들이 정수환을 이룬다. 모든 대수적 정수의 환에서는 영이 아닌 비가역원 a에 대해 √a도 대수적 정수이며 비가역원이므로 a를 다시 분해할 수 있다. 이는 소수 원소와 소 아이디얼의 존재를 혼동해서는 안 되는 예다.</p><h2 id="arithmetic-number-worlds-section-3">분해가 유일하지 않을 때</h2><p>Z[√−5]에서는 6=2·3=(1+√−5)(1−√−5)라는 서로 다른 기약원 분해가 나타난다. 원소 분해의 유일성이 무너져도 수체의 정수환에서는 영이 아닌 아이디얼이 소 아이디얼의 곱으로 유일하게 분해된다. 개별 숫자의 곱셈만 보던 문제를 아이디얼이라는 대상으로 옮겨 구조를 복원하는 것이다.</p><p>소수가 확대체에서 분해되는지, 그대로 남는지, 중복되어 분기하는지는 확대체의 구조를 탐색하는 단서가 된다. 이 질문은 갈루아 이론, 체보타료프 밀도정리, 유체론, Artin L-함수와 이어진다. 서로 다른 수의 세계에 공통적인 규칙이 어떻게 나타나는지는 <a href="/notes/langlands-structure-transfer/">랭글랜즈 프로그램</a>에서 다룬다.</p><h2 id="arithmetic-number-worlds-section-4">유한한 관측과 무한한 원본</h2><p>정수 전체를 한 번에 관측하기 어려우면 소수 p로 나눈 나머지의 세계 Fₚ에서 계산할 수 있다. 한 소수에 대한 관측은 많은 정수를 같은 값으로 압축한다. 모든 소수에서의 나머지를 알면 서로 다른 정수를 구별할 수 있지만, 방정식의 해 개수 같은 집계는 원본 전체를 복원하는 정보와 같지 않다. 무한히 많은 소수와 무한히 많은 유리수가 모두 가산이라는 사실도 이 압축 방식의 차이를 없애지 않는다. 유한체 하나에서는 계산할 대상이 유한하다는 것이 중요하다. 이 관측을 함수로 종합하는 것이 <a href="/notes/arithmetic-l-functions/">L-함수</a>의 출발점이다.</p></div><section class="reader-bottom"><h2>연결된 글</h2><div class="related-grid"><a href="/notes/elliptic-curves-abelian-varieties/">타원곡선과 아벨 다양체: 계산할 수 있는 공간 →</a><a href="/notes/arithmetic-l-functions/">L-함수: 산술적 세계를 읽는 검측기 →</a><a href="/notes/langlands-structure-transfer/">랭글랜즈 프로그램: 서로 다른 세계 사이로 지식을 옮기는 일 →</a><a href="/notes/deleuze-number-intensity-spatium/">수에서 비동등한 것은 무엇을 하는가: 기수·서수, 강도와 들뢰즈의 spatium →</a></div></section><p class="reader-source">자료·검토 표기: 내부 총합·일부 첨부 논문 원문 대조·외부 재검증 없음</p></article>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <span>belorin / 열린 노트</span>
+    <a href="https://github.com/belorin/belorin.github.io">공개 자료 ↗</a>
+  </footer>
+</body>
+</html>

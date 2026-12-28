@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>관계의 관계: 범주론에서 요네다 보조정리까지 · belorin · 열린 노트</title>
+  <meta name="description" content="대상, 사상, 함자, 자연 변환과 고차 범주를 통해 추상화의 층위를 설명한다.">
+  <link rel="canonical" href="https://belorin.github.io/notes/category-theory-relations/">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="belorin · 열린 노트">
+  <meta property="og:title" content="관계의 관계: 범주론에서 요네다 보조정리까지 · belorin · 열린 노트">
+  <meta property="og:description" content="대상, 사상, 함자, 자연 변환과 고차 범주를 통해 추상화의 층위를 설명한다.">
+  <meta property="og:url" content="https://belorin.github.io/notes/category-theory-relations/">
+  <meta property="og:locale" content="ko_KR">
+  <meta name="twitter:card" content="summary">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='85'%3E✳%3C/text%3E%3C/svg%3E">
+  <meta name="color-scheme" content="light dark">
+  <link rel="alternate" type="application/atom+xml" href="/feed.xml" title="belorin · 열린 노트 · 최근 갱신">
+  <link rel="stylesheet" href="/style.css?v=20261215-figures1">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"관계의 관계: 범주론에서 요네다 보조정리까지","description":"대상, 사상, 함자, 자연 변환과 고차 범주를 통해 추상화의 층위를 설명한다.","dateModified":"2026-12-28","inLanguage":"ko","url":"https://belorin.github.io/notes/category-theory-relations/","author":{"@type":"Person","name":"belorin"},"isPartOf":{"@type":"WebSite","name":"belorin · 열린 노트","url":"https://belorin.github.io/"},"keywords":"수학, 방법론"}</script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="/" aria-label="열린 노트 첫 화면">belorin <span>열린 노트</span></a>
+      <nav class="top-nav" aria-label="주 메뉴">
+        <a href="/notes/">전체 문서</a>
+        <a href="/#about">소개</a>
+        <a href="https://github.com/belorin/belorin.github.io" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a>
+      </nav>
+    </div>
+  </header>
+  <main class="layout static-layout">
+    <section class="main-view">
+<article class="reader"><a class="back" href="/notes/">← 문서 목록</a><header class="reader-header"><div class="meta">철학 · 2026-12-28 · 개념 해설·검토 필요 · 약 1분</div><h1>관계의 관계: 범주론에서 요네다 보조정리까지</h1><p class="reader-lead">대상, 사상, 함자, 자연 변환과 고차 범주를 통해 추상화의 층위를 설명한다.</p><div class="reader-tools"><a href="https://github.com/belorin/belorin.github.io/blob/main/wiki/category-theory-relations.md" target="_blank" rel="noopener noreferrer">Markdown 원고 ↗</a><a href="https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/category-theory-relations.md">원문 Markdown</a><a href="/#category-theory-relations">탐색 화면에서 보기</a><a href="https://github.com/belorin/belorin.github.io/commits/main/wiki/category-theory-relations.md" target="_blank" rel="noopener noreferrer">공개판 이력 ↗</a><a href="https://github.com/belorin/belorin.github.io/blob/main/wiki/category-theory-relations.md" target="_blank" rel="noopener noreferrer">공개 원문 ↗</a></div></header><details class="toc" open><summary>이 글의 목차 · 2개 절</summary><ol><li><a href="#category-theory-relations-section-1">번역 방법도 하나의 대상이다</a></li><li><a href="#category-theory-relations-section-2">요네다: 관계를 통해 대상의 구조를 읽는다</a></li></ol></details><div class="prose"><h2 id="category-theory-relations-section-1">번역 방법도 하나의 대상이다</h2><p>범주는 대상과 그 사이의 사상, 항등 사상, 결합적인 합성으로 구성된다. 함자는 대상과 사상을 다른 범주에 보내면서 항등과 합성을 보존한다. 두 범주 사이의 함자가 여러 개라면 번역 방식 사이의 관계도 연구할 수 있다. 자연 변환은 각 대상에 붙인 사상들이 원래 사상들과 호환되는 변환이다. 함자와 자연 변환을 모아 함자 범주를 만들 수도 있다.</p><p>고차 범주론은 사상 사이의 사상, 더 높은 사상까지 다룬다. 무한 범주는 높은 층위를 임의의 유한 단계로 제한하지 않는 여러 정식화의 계열이다. 이는 추상화가 자동으로 성과를 낸다는 뜻이 아니라 무엇을 대상으로 삼아 어떤 합성 법칙을 요구할지 선택하는 수학적 방법이다.</p><h2 id="category-theory-relations-section-2">요네다: 관계를 통해 대상의 구조를 읽는다</h2><p>어떤 범주의 대상 X에 대하여 다른 대상 T로부터 X로 가는 사상들의 집합 Hom(T,X)을 모든 T에서 함께 생각하자. 요네다 보조정리의 한 귀결은 이 함자가 자연동형까지 알려져 있으면 X도 동형까지 결정된다는 것이다. 관측값 몇 개나 관계의 개수만 알면 내부가 자동으로 복원된다는 뜻이 아니다. 모든 시험 대상에 대한 사상 집합과 합성에 따른 자연성의 구조를 함께 알아야 한다.</p><p>내부를 알 수 없는 대상이 어떤 외부 관계를 갖는지 통해 파악하려는 직관은 낯설지 않다. 정리의 의의는 그 직관에 엄밀한 조건을 부여한 데 있다. 인간의 제한된 관측이나 취향체에 곧바로 적용할 수 있다고 가정하지 않는다.</p></div><section class="reader-bottom"><h2>연결된 글</h2><div class="related-grid"><a href="/notes/langlands-structure-transfer/">랭글랜즈 프로그램: 서로 다른 세계 사이로 지식을 옮기는 일 →</a><a href="/notes/assumption-elimination/">무엇을 정의하지 않아도 되는가: 최소 세계와 가정의 감산 →</a><a href="/notes/humanities-lean/">인문학의 Lean: 개념의 차이를 검증하고 생성하는 방법은 가능한가 →</a><a href="/notes/synthetic-arithmetic-cohomology/">존재하지 않는 공간에서 계산하기: 합성 산술 코호몰로지 I 읽기 →</a></div></section><p class="reader-source">자료·검토 표기: 내부 총합·일부 첨부 논문 원문 대조·외부 재검증 없음</p></article>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <span>belorin / 열린 노트</span>
+    <a href="https://github.com/belorin/belorin.github.io">공개 자료 ↗</a>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>무엇을 정의하지 않아도 되는가: 최소 세계와 가정의 감산 · belorin · 열린 노트</title>
+  <meta name="description" content="존재를 가정한 추론과 전제 제거, 동시 실현, 반응하면서 변하는 체계의 일반화, AI 시대 연구자의 능력을 구별한다.">
+  <link rel="canonical" href="https://belorin.github.io/notes/assumption-elimination/">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="belorin · 열린 노트">
+  <meta property="og:title" content="무엇을 정의하지 않아도 되는가: 최소 세계와 가정의 감산 · belorin · 열린 노트">
+  <meta property="og:description" content="존재를 가정한 추론과 전제 제거, 동시 실현, 반응하면서 변하는 체계의 일반화, AI 시대 연구자의 능력을 구별한다.">
+  <meta property="og:url" content="https://belorin.github.io/notes/assumption-elimination/">
+  <meta property="og:locale" content="ko_KR">
+  <meta name="twitter:card" content="summary">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='85'%3E✳%3C/text%3E%3C/svg%3E">
+  <meta name="color-scheme" content="light dark">
+  <link rel="alternate" type="application/atom+xml" href="/feed.xml" title="belorin · 열린 노트 · 최근 갱신">
+  <link rel="stylesheet" href="/style.css?v=20261215-figures1">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"무엇을 정의하지 않아도 되는가: 최소 세계와 가정의 감산","description":"존재를 가정한 추론과 전제 제거, 동시 실현, 반응하면서 변하는 체계의 일반화, AI 시대 연구자의 능력을 구별한다.","dateModified":"2026-12-28","inLanguage":"ko","url":"https://belorin.github.io/notes/assumption-elimination/","author":{"@type":"Person","name":"belorin"},"isPartOf":{"@type":"WebSite","name":"belorin · 열린 노트","url":"https://belorin.github.io/"},"keywords":"수학, 방법론"}</script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="/" aria-label="열린 노트 첫 화면">belorin <span>열린 노트</span></a>
+      <nav class="top-nav" aria-label="주 메뉴">
+        <a href="/notes/">전체 문서</a>
+        <a href="/#about">소개</a>
+        <a href="https://github.com/belorin/belorin.github.io" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a>
+      </nav>
+    </div>
+  </header>
+  <main class="layout static-layout">
+    <section class="main-view">
+<article class="reader"><a class="back" href="/notes/">← 문서 목록</a><header class="reader-header"><div class="meta">철학 · 2026-12-28 · 개념 해설·검토 필요 · 약 4분</div><h1>무엇을 정의하지 않아도 되는가: 최소 세계와 가정의 감산</h1><p class="reader-lead">존재를 가정한 추론과 전제 제거, 동시 실현, 반응하면서 변하는 체계의 일반화, AI 시대 연구자의 능력을 구별한다.</p><div class="reader-tools"><a href="https://github.com/belorin/belorin.github.io/blob/main/wiki/assumption-elimination.md" target="_blank" rel="noopener noreferrer">Markdown 원고 ↗</a><a href="https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/assumption-elimination.md">원문 Markdown</a><a href="/#assumption-elimination">탐색 화면에서 보기</a><a href="https://github.com/belorin/belorin.github.io/commits/main/wiki/assumption-elimination.md" target="_blank" rel="noopener noreferrer">공개판 이력 ↗</a><a href="https://github.com/belorin/belorin.github.io/blob/main/wiki/assumption-elimination.md" target="_blank" rel="noopener noreferrer">공개 원문 ↗</a></div></header><details class="toc" open><summary>이 글의 목차 · 4개 절</summary><ol><li><a href="#assumption-elimination-section-1">존재를 가정하는 것과 존재가 필요 없는 것은 다르다</a></li><li><a href="#assumption-elimination-section-2">몇 가지를 더 제거하면 어떤 정리가 살아남는가</a></li><li><a href="#assumption-elimination-section-3">반응하면서 변하는 주체</a></li><li><a href="#assumption-elimination-section-4">계산하는 사람과 문제를 설계하는 사람</a></li></ol></details><div class="prose"><h2 id="assumption-elimination-section-1">존재를 가정하는 것과 존재가 필요 없는 것은 다르다</h2><p>어떤 공간이 있다면 그 공간에서 수행할 연산을 연구할 수 있다. 그런데 결론에 필요한 것이 실제 공간의 존재가 아니라 교차·길이·합성의 법칙뿐이라면, 공간의 구체적 구성을 건너뛸 수도 있다. <a href="/notes/synthetic-arithmetic-cohomology/">합성 산술 코호몰로지</a>에서 얻는 방법론적 자극이다. 논문이 그러한 연산을 구축했다는 주장과 그 증명이 타당한지를 별도로 판단한다.</p><p>조건부 추론은 존재 증명이 아니다. 개별 법칙을 따로 만족하는 모형들이 있다는 사실도 모두를 만족하는 하나의 모형이 있음을 뜻하지 않는다. 이 구별을 놓치면 전제를 제거한 것이 아니라 전제를 숨긴 것에 지나지 않는다.</p><h2 id="assumption-elimination-section-2">몇 가지를 더 제거하면 어떤 정리가 살아남는가</h2><p>공간, 구체적 대상, 관계와 연산, 측정값, 측정값 사이의 법칙을 층위로 나누어 보자. 이 순서는 모든 수학에 보편적인 계층이라고 주장하는 것이 아니라 감산을 위한 사고실험이다. 처음부터 좌표나 거리가 필요한가, 관계를 구체화해야 하는가, 측정값의 내부 의미까지 정의해야 하는가를 결론에서 거꾸로 묻는다.</p><p>네 가정 A,B,C,D에서 결론을 증명했다면 C를 지우고, D도 지우고, 함께 지웠을 때 반례가 나오는지 확인할 수 있다. 약한 가정에서도 정리가 살아남으면 새롭게 적용 가능한 세계가 늘어난다. 반례가 나오면 그 가정이 수행하던 일을 알게 된다. 이는 공리적 수학에서 익숙한 연구 방법이며 새 이름만으로 독창성이 생기지 않는다.</p><h2 id="assumption-elimination-section-3">반응하면서 변하는 주체</h2><p>취향 이전에 최소한으로 남는 직관은 주체 A가 경험에 반응하며 경험 이후 A 자체도 달라질 수 있다는 것이다. 상태 s, 경험 e, 반응 F(s,e), 후속 상태 s·e로 적으면 좌표나 거리 없이도 순서와 도달 문제를 연구할 수 있다. 모든 경험이 상태를 반드시 바꾼다는 강한 조건은 별도 가정이다. 변화 법칙 자체가 변한다는 모형도 그 법칙을 상태에 포함하여 고정된 전이로 나타낼 수 있으므로 형식적 신규성을 단정하지 않는다.</p><p>같은 최소 구조는 신념 변화, 면역 반응, 학습하는 모델, 공동체 규범, 언어 변화에서 유비의 후보가 된다. 이들이 같은 수학적 이론이라는 뜻은 아니다. 상태기계(Mealy 기계), 동역학계, 적응 시스템과 학습이론에서 이미 증명한 것을 가져올 수 있다면 그것이 이점이다. 그리고 어떤 정리가 취향에서 다른 체계로 되돌아갈 수 있는지도 검토한다. 자세한 최소 공리는 <a href="https://github.com/belorin/mathematical-theory-of-taste/blob/main/notes/000-minimal-axioms.md" target="_blank" rel="noopener noreferrer">취향수리학 정본</a>에 있다.</p><h2 id="assumption-elimination-section-4">계산하는 사람과 문제를 설계하는 사람</h2><p>AI가 계산과 형식화를 보조하면 수학적 참여의 진입 장벽은 바뀔 수 있다. 계산 능력, 증명을 판단하는 능력, 구조적 유비를 발견하는 능력, 새로운 대상을 설계하는 능력, 문제의 중요도를 판단하는 능력은 같은 것이 아니다. 푸리에 분석을 산술 영점의 관측에 연결하거나 타원곡선을 계산 장치로 읽는 직관은 수학을 이해하는 능력의 한 형태이지만 그 자체로 새로운 정리나 증명은 아니다.</p><p>수학을 전혀 배우지 않아도 수학자가 된다는 보장은 없다. 다만 AI가 증명의 구현을 보조할 때 필요한 교육의 순서는 바뀔 수 있다. 사람이 핵심 가정과 반례, 검증의 조건을 판단하지 못하면 AI의 그럴듯한 설명을 승인하는 일에 머물 수 있다. <a href="/notes/ai-mediated-human-change/">AI 환경이 인간의 판단을 바꾸는 방식</a>과 이어지는 질문이다.</p><p>좋은 체계의 판단 기준은 얼마나 많은 것을 정의했느냐뿐 아니라, 무엇을 정의하지 않아도 어떤 결론을 사용할 수 있느냐에 있다.</p></div><section class="reader-bottom"><h2>연결된 글</h2><div class="related-grid"><a href="/notes/synthetic-arithmetic-cohomology/">존재하지 않는 공간에서 계산하기: 합성 산술 코호몰로지 I 읽기 →</a><a href="/notes/category-theory-relations/">관계의 관계: 범주론에서 요네다 보조정리까지 →</a><a href="/notes/mathematical-theory-of-taste/">수리취향학 0.1: 기록적 취향체의 기하학과 동역학 →</a><a href="/notes/humanities-thought-compression/">문서가 아니라 사유를 축적한다: 인문학적 압축과 재사용의 연구 →</a><a href="/notes/ai-mediated-human-change/">AI 환경은 인간의 정신 습관을 어떻게 바꿀 수 있는가 →</a></div></section><p class="reader-source">자료·검토 표기: 내부 총합·일부 첨부 논문 원문 대조·외부 재검증 없음</p></article>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <span>belorin / 열린 노트</span>
+    <a href="https://github.com/belorin/belorin.github.io">공개 자료 ↗</a>
+  </footer>
+</body>
+</html>

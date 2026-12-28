@@ -349,7 +349,7 @@
 - **[취향 계산기 0.2: 생성형 취향 공간의 LLM 어댑터](wiki/taste-calculator-adapter.md)** · 별칭: 취향 계산기 어댑터, Taste Calculator Adapter, 취향월드 실험 설계, Taste Calculator 0.2 · 수정: 2026-11-16 · 검토: 브라우저 실험판 0.2 공개 · 생성형 이미지 API 미연결
   - 완성품 전시와 자유 반응, 사전 예측의 봉인·사후 대조를 다루는 어댑터 설계와 직접 실행 가능한 SVG 취향 실험실. 생성형 이미지 LLM 연동은 후속 단계다.
   - [문서 페이지](https://belorin.github.io/notes/taste-calculator-adapter/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/taste-calculator-adapter.md)
-- **[수리취향학 0.1: 기록적 취향체의 기하학과 동역학](wiki/mathematical-theory-of-taste.md)** · 별칭: 수리취향학, 취향역학, 취향기하학, 기록적 취향체, Mathematical Theory of Taste, 취향수리학, 취향대수학, 취향 지평, 취향 가소성 · 수정: 2026-12-26 · 검토: 수학적 사고실험과 내부 전이 모형 초안 v0.1 · 외부 실증 미검증
+- **[수리취향학 0.1: 기록적 취향체의 기하학과 동역학](wiki/mathematical-theory-of-taste.md)** · 별칭: 수리취향학, 취향역학, 취향기하학, 기록적 취향체, Mathematical Theory of Taste, 취향수리학, 취향대수학, 취향 지평, 취향 가소성 · 수정: 2026-12-28 · 검토: 수학적 사고실험과 내부 전이 모형 초안 v0.1 · 외부 실증 미검증
   - 객체·스타일·취향 상태·반응 공간을 구별하고 취향체를 기록을 포함한 한 점으로 정식화한 뒤, 역사 동치류·비가환 전이·유도 계량·곡률·방향별 도달 비용 및 차원 식별을 다룬다. 차원·지평·가소성·안정성, 대수적 독립과 망각, AI 개체군, 지식공간·미적 선호 연구 및 형식 증명의 연구 방법을 증보했다. 도달·완전 계산·완전 제어의 세 근본 미해결 문제, 제어 대상의 비서열적 분류 및 가능성의 비트 조합을 추가했다.
   - [문서 페이지](https://belorin.github.io/notes/mathematical-theory-of-taste/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/mathematical-theory-of-taste.md)
 - **[취향 계산기의 스타일 대수: 생성 가능한 양식과 가상 취향체](wiki/taste-calculator-style-algebra.md)** · 별칭: 스타일 대수, 취향체 중층구조, Style Algebra, Taste Calculator Style Algebra, 생성 가능한 스타일 공간 · 수정: 2026-11-16 · 검토: 독립 설계 기초 논문 0.1 · 수학적 내부 예제 제시 · 실증 미검증
@@ -379,15 +379,36 @@
 - **[다음엔 어디로? 사용자 선호의 동적 모형](wiki/where-to-next-ko.md)** · 별칭: Where To Next?, 선호 전이 모형 · 수정: 2026-12-21 · 검토: 학술 논문 한국어 완역 · 비공식
   - Spotify 청취 이력에서 장르 사이 전이를 추정한 Sanna Passino 외의 2021년 논문을 초록부터 결론까지 옮겼다. 원문 그림 8장, 표 4개, 수식 14개와 참고문헌을 싣는다.
   - [문서 페이지](https://belorin.github.io/notes/where-to-next-ko/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/where-to-next-ko.md)
-- **[인문학의 Lean: 개념의 차이를 검증하고 생성하는 방법은 가능한가](wiki/humanities-lean.md)** · 별칭: 인문학 린, 인문학의 Lean, 개념체인, 사유의 순증분, 개념 치환 시험, 비평적 감산, 끓이기, 잔여 판정 · 수정: 2026-12-22 · 검토: 연구 구상 · 선행 연구 예비 대조 · 독창성 미확인
+- **[인문학의 Lean: 개념의 차이를 검증하고 생성하는 방법은 가능한가](wiki/humanities-lean.md)** · 별칭: 인문학 린, 인문학의 Lean, 개념체인, 사유의 순증분, 개념 치환 시험, 비평적 감산, 끓이기, 잔여 판정 · 수정: 2026-12-28 · 검토: 연구 구상 · 선행 연구 예비 대조 · 독창성 미확인
   - 인문학적 성취의 순증분, 개념체인, 구조 중첩과 교차 이식, 비평적 감산을 선행 연구와 대조하고 계산 형이상학·계산 해석학·개념 지도학의 구현 및 한계와 후속 실험을 정리한다. AI와 함께하는 무모한 도전에서 선행 연구 감산, 문제 중심 교육, 독립적 검증, 외부 전문가 검토 및 재조합을 반복하고 연구자 자신의 성장도 평가하는 절차를 제안한다. 인터넷 글과 위키 자체를 대상으로 이미 알려진 것을 걷어 내고 남는 잔여를 판정하는 '끓이기'의 순서, 두 축과 두 기준선, 판정 칸, 시험 사례와 교차 끓이기를 기록한다.
   - [문서 페이지](https://belorin.github.io/notes/humanities-lean/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/humanities-lean.md)
-- **[문서가 아니라 사유를 축적한다: 인문학적 압축과 재사용의 연구](wiki/humanities-thought-compression.md)** · 별칭: 인문학적 압축 연구소, 사유 보존 검사, 사유의 재사용 · 수정: 2026-12-21 · 검토: 연구 구상 · 예비 조사 · 검증 전
+- **[문서가 아니라 사유를 축적한다: 인문학적 압축과 재사용의 연구](wiki/humanities-thought-compression.md)** · 별칭: 인문학적 압축 연구소, 사유 보존 검사, 사유의 재사용 · 수정: 2026-12-28 · 검토: 연구 구상 · 예비 조사 · 검증 전
   - 인문학적 압축의 손실 검사, 실제 선행 기술과 생산물, AIF·SKOS·Archelogos·Mathlib의 부품 구조, 자율 AI 공동체에서 드러난 역사성의 문제 및 후속 공동 연구 실험을 다룬다.
   - [문서 페이지](https://belorin.github.io/notes/humanities-thought-compression/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/humanities-thought-compression.md)
 - **[취향의 벽: 아직 못 찾은 길과 처음부터 없는 길](wiki/taste-walls.md)** · 별칭: 취향의 벽 · 수정: 2026-12-26 · 검토: 정적 도해·사고실험 · 미채택 제안 기반
   - 길이 없다는 것을 확인하는 법, 함께 볼수록 멀어지는 두 사람, 추천이 데려갈 수 없는 곳, 첫 곡이 지워 버리는 과거, 발견과 생성의 구별, 하나로 정해지지 않는 구별의 수를 여섯 장의 그림으로 따라간다.
   - [문서 페이지](https://belorin.github.io/notes/taste-walls/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/taste-walls.md)
+- **[소수가 분해되는 세계: 정수에서 수체까지](wiki/arithmetic-number-worlds.md)** · 별칭:  · 수정: 2026-12-28 · 검토: 개념 해설·검토 필요
+  - 가우스 정수와 대수적 정수, 소수의 분해와 아이디얼, 유리수와 유한체를 통해 산술적 세계를 넓히는 이유를 설명한다.
+  - [문서 페이지](https://belorin.github.io/notes/arithmetic-number-worlds/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/arithmetic-number-worlds.md)
+- **[타원곡선과 아벨 다양체: 계산할 수 있는 공간](wiki/elliptic-curves-abelian-varieties.md)** · 별칭:  · 수정: 2026-12-28 · 검토: 개념 해설·검토 필요
+  - 타원곡선의 점 덧셈, 합동수, 타원곡선 암호와 고차원 아벨 다양체를 기하학적 계산이라는 관점에서 설명한다.
+  - [문서 페이지](https://belorin.github.io/notes/elliptic-curves-abelian-varieties/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/elliptic-curves-abelian-varieties.md)
+- **[L-함수: 산술적 세계를 읽는 검측기](wiki/arithmetic-l-functions.md)** · 별칭:  · 수정: 2026-12-28 · 검토: 개념 해설·검토 필요
+  - 소수별 점 개수, 오일러 곱과 BSD의 랭크·선도계수, 영점의 주파수 해석을 구분한다.
+  - [문서 페이지](https://belorin.github.io/notes/arithmetic-l-functions/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/arithmetic-l-functions.md)
+- **[랭글랜즈 프로그램: 서로 다른 세계 사이로 지식을 옮기는 일](wiki/langlands-structure-transfer.md)** · 별칭:  · 수정: 2026-12-28 · 검토: 개념 해설·검토 필요
+  - 갈루아 대칭과 소수의 분해, 모듈러 형식과 타원곡선의 대응, 추론 이전의 의미를 설명한다.
+  - [문서 페이지](https://belorin.github.io/notes/langlands-structure-transfer/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/langlands-structure-transfer.md)
+- **[관계의 관계: 범주론에서 요네다 보조정리까지](wiki/category-theory-relations.md)** · 별칭:  · 수정: 2026-12-28 · 검토: 개념 해설·검토 필요
+  - 대상, 사상, 함자, 자연 변환과 고차 범주를 통해 추상화의 층위를 설명한다.
+  - [문서 페이지](https://belorin.github.io/notes/category-theory-relations/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/category-theory-relations.md)
+- **[존재하지 않는 공간에서 계산하기: 합성 산술 코호몰로지 I 읽기](wiki/synthetic-arithmetic-cohomology.md)** · 별칭:  · 수정: 2026-12-28 · 검토: 개념 해설·검토 필요
+  - 첨부된 제1권의 서론·동시 실현 부분을 중심으로 가상 곱공간, 길이, 코호몰로지, 영점, 엔트로피의 증명 전략을 해설한다.
+  - [문서 페이지](https://belorin.github.io/notes/synthetic-arithmetic-cohomology/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/synthetic-arithmetic-cohomology.md)
+- **[무엇을 정의하지 않아도 되는가: 최소 세계와 가정의 감산](wiki/assumption-elimination.md)** · 별칭:  · 수정: 2026-12-28 · 검토: 개념 해설·검토 필요
+  - 존재를 가정한 추론과 전제 제거, 동시 실현, 반응하면서 변하는 체계의 일반화, AI 시대 연구자의 능력을 구별한다.
+  - [문서 페이지](https://belorin.github.io/notes/assumption-elimination/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/assumption-elimination.md)
 
 ## 독서 문화
 

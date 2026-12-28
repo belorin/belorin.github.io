@@ -15,7 +15,7 @@
     "wiki/manifest.json",
     "wiki/relations.json"
   ],
-  "edge_count": 1266,
+  "edge_count": 1304,
   "edges": [
     {
       "from": "living-notes",
@@ -2658,6 +2658,12 @@
       "basis": "manifest.related"
     },
     {
+      "from": "deleuze-number-intensity-spatium",
+      "to": "arithmetic-number-worlds",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
       "from": "ancient-philosophy-beyond-greece",
       "to": "sumer-bible-primeval-history",
       "type": "related_to",
@@ -4830,6 +4836,12 @@
       "basis": "manifest.related"
     },
     {
+      "from": "ai-mediated-human-change",
+      "to": "assumption-elimination",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
       "from": "ai-agent-knowledge-ecology",
       "to": "ai-mediated-human-change",
       "type": "related_to",
@@ -5258,6 +5270,18 @@
     {
       "from": "mathematical-theory-of-taste",
       "to": "humanities-thought-compression",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "mathematical-theory-of-taste",
+      "to": "assumption-elimination",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "mathematical-theory-of-taste",
+      "to": "synthetic-arithmetic-cohomology",
       "type": "related_to",
       "basis": "manifest.related"
     },
@@ -7134,6 +7158,18 @@
       "basis": "manifest.related"
     },
     {
+      "from": "humanities-lean",
+      "to": "langlands-structure-transfer",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "humanities-lean",
+      "to": "category-theory-relations",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
       "from": "humanities-thought-compression",
       "to": "humanities-lean",
       "type": "related_to",
@@ -7154,6 +7190,18 @@
     {
       "from": "humanities-thought-compression",
       "to": "mathematical-theory-of-taste",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "humanities-thought-compression",
+      "to": "langlands-structure-transfer",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "humanities-thought-compression",
+      "to": "assumption-elimination",
       "type": "related_to",
       "basis": "manifest.related"
     },
@@ -7316,6 +7364,186 @@
     {
       "from": "taste-walls",
       "to": "taste-paths",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "arithmetic-number-worlds",
+      "to": "elliptic-curves-abelian-varieties",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "arithmetic-number-worlds",
+      "to": "arithmetic-l-functions",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "arithmetic-number-worlds",
+      "to": "langlands-structure-transfer",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "arithmetic-number-worlds",
+      "to": "deleuze-number-intensity-spatium",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "elliptic-curves-abelian-varieties",
+      "to": "arithmetic-number-worlds",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "elliptic-curves-abelian-varieties",
+      "to": "arithmetic-l-functions",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "elliptic-curves-abelian-varieties",
+      "to": "synthetic-arithmetic-cohomology",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "elliptic-curves-abelian-varieties",
+      "to": "langlands-structure-transfer",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "arithmetic-l-functions",
+      "to": "arithmetic-number-worlds",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "arithmetic-l-functions",
+      "to": "elliptic-curves-abelian-varieties",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "arithmetic-l-functions",
+      "to": "synthetic-arithmetic-cohomology",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "arithmetic-l-functions",
+      "to": "langlands-structure-transfer",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "langlands-structure-transfer",
+      "to": "arithmetic-number-worlds",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "langlands-structure-transfer",
+      "to": "arithmetic-l-functions",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "langlands-structure-transfer",
+      "to": "elliptic-curves-abelian-varieties",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "langlands-structure-transfer",
+      "to": "category-theory-relations",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "langlands-structure-transfer",
+      "to": "humanities-lean",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "category-theory-relations",
+      "to": "langlands-structure-transfer",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "category-theory-relations",
+      "to": "assumption-elimination",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "category-theory-relations",
+      "to": "humanities-lean",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "category-theory-relations",
+      "to": "synthetic-arithmetic-cohomology",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "synthetic-arithmetic-cohomology",
+      "to": "arithmetic-l-functions",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "synthetic-arithmetic-cohomology",
+      "to": "elliptic-curves-abelian-varieties",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "synthetic-arithmetic-cohomology",
+      "to": "assumption-elimination",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "synthetic-arithmetic-cohomology",
+      "to": "category-theory-relations",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "assumption-elimination",
+      "to": "synthetic-arithmetic-cohomology",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "assumption-elimination",
+      "to": "category-theory-relations",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "assumption-elimination",
+      "to": "mathematical-theory-of-taste",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "assumption-elimination",
+      "to": "humanities-thought-compression",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "assumption-elimination",
+      "to": "ai-mediated-human-change",
       "type": "related_to",
       "basis": "manifest.related"
     },

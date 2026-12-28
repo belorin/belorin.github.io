@@ -457,6 +457,10 @@ AI와 대화하면서 모형이 계속 그럴듯하게 보이는 것 자체는 �
 
 [근본 미해결 문제 F001~F003의 정본](https://github.com/belorin/mathematical-theory-of-taste/blob/main/FUNDAMENTAL_PROBLEMS.md)에서 잠정 수식, 조건 및 기존 공리·연구 과제와의 연결을 관리한다. 현재 세 문제 모두 미해결이고 현실에 대한 판정도 유보한다.
 
+### 20.4. 반응과 함께 변하는 주체, 그리고 전제 감산
+
+취향이라는 이름을 잠시 제거하더라도 상태 s, 경험 e, 반응 F(s,e), 후속 상태 s·e라는 최소 구조는 남는다. 모든 경험이 반드시 상태를 변화시킨다는 명제는 별도 가정이다. 좌표, 거리, 고정 차원, 폐포가 실제로 필요한 질문만 골라 그 구조를 추가한다. [최소 공리](https://github.com/belorin/mathematical-theory-of-taste/blob/main/notes/000-minimal-axioms.md)는 이런 분리의 기존 정본이며, [전제 제거 연구 노트](https://github.com/belorin/mathematical-theory-of-taste/blob/main/notes/2026-12-28-assumption-elimination-and-transfer.md)는 후속 사고실험이다. 상태 변화와 반응 규칙 변화는 해석상 다르지만 규칙을 상태에 포함하는 표현도 가능하다. 면역, 신념, 학습, 규범, 언어의 변화와 유비를 시도하되 같은 구조가 검증된 것으로 간주하지 않는다. 상태기계나 동역학계의 기존 정리를 가져올 조건과 다시 다른 분야로 이전할 조건을 검토한다. [방법론 해설](./assumption-elimination.md)과 [동시 실현의 사례](./synthetic-arithmetic-cohomology.md)를 참조한다.
+
 ## 21. 연구 지도와 다음 명제의 후보
 
 취향판별론과 생성론을 우선 기초로 삼고, 기존의 구조론·기하학·역학·집단취향·계산기를 연결한다. 판별을 위한 동치관계와 분할, 함수의 합성과 단사성, 폐포와 생성계, 상태전이와 그래프를 먼저 정리한다. 이후 순서론·격자론, 선형대수, 체론과 초월차수, 위상수학·정보이론을 필요한 질문에 연결하고, 미분기하학·제어이론·대수기하학·범주론은 구체적 필요가 생길 때 확장한다.
