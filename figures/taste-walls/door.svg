@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 356" role="img" aria-labelledby="title desc">
+<title id="title">문이 있는 울타리</title>
+<desc id="desc">울타리 안에는 무심함과 흔들림이 있고 밖에는 팬이 있다. 서비스가 트는 추천곡은 무심함을 흔들림으로, 흔들림을 울타리의 문을 지나 팬으로 옮긴다. 서비스가 막지 못하는 친구의 노래는 흔들림을 무심함으로 돌려놓고, 무심한 사람은 그대로 무심하게 둔다. 규칙을 정해 만든 예이며 관측 자료가 아니다.</desc>
+<defs><marker id="b" markerWidth="12" markerHeight="12" viewBox="0 0 12 12" refX="11" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1 L11 6 L0 11 Z" fill="#28638a"/></marker><marker id="o" markerWidth="12" markerHeight="12" viewBox="0 0 12 12" refX="11" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1 L11 6 L0 11 Z" fill="#946021"/></marker><marker id="g" markerWidth="12" markerHeight="12" viewBox="0 0 12 12" refX="11" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1 L11 6 L0 11 Z" fill="#2f6759"/></marker></defs>
+<rect x="1" y="1" width="638" height="354" rx="18" fill="#faf8f1" stroke="#e3ded0"/>
+<g font-family="system-ui, 'Noto Sans KR', sans-serif">
+<text x="30" y="39" fill="#252d31" font-size="26" font-weight="720" text-anchor="start">문이 있는 울타리</text>
+<rect x="38" y="64" width="420" height="222" rx="28" fill="#edf2ea"/>
+<path d="M458 150 V92 Q458 64 430 64 H66 Q38 64 38 92 V258 Q38 286 66 286 H430 Q458 286 458 258 V202" fill="none" stroke="#2f6759" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="11 7"/>
+<path d="M449 150 H467 M449 202 H467" fill="none" stroke="#2f6759" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M143.2 169.3 Q236 114 328.8 169.3" fill="none" stroke="#946021" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#o)"/>
+<path d="M353 176 L545 176" fill="none" stroke="#946021" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#o)"/>
+<path d="M328.8 182.7 Q236 238 143.2 182.7" fill="none" stroke="#28638a" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#b)"/>
+<circle cx="132" cy="176" r="8" fill="#28638a"/>
+<circle cx="340" cy="176" r="8" fill="#28638a"/>
+<circle cx="558" cy="176" r="8" fill="#946021"/>
+<text x="116" y="183" fill="#252d31" font-size="21" font-weight="650" text-anchor="end">무심함</text>
+<text x="354" y="210" fill="#252d31" font-size="21" font-weight="650" text-anchor="start">흔들림</text>
+<text x="558" y="212" fill="#252d31" font-size="21" font-weight="650" text-anchor="middle">팬</text>
+<text x="236" y="126" fill="#946021" font-size="20" font-weight="600" text-anchor="middle">추천곡</text>
+<text x="402" y="162" fill="#946021" font-size="20" font-weight="600" text-anchor="middle">추천곡</text>
+<text x="236" y="242" fill="#28638a" font-size="20" font-weight="600" text-anchor="middle">친구의 노래</text>
+<text x="480" y="144" fill="#2f6759" font-size="20" font-weight="700" text-anchor="middle">문</text>
+<path d="M30 322 L74 322" fill="none" stroke="#946021" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#o)"/>
+<text x="86" y="329" fill="#555f62" font-size="19" font-weight="500" text-anchor="start">서비스가 트는 곡</text>
+<path d="M280 322 L324 322" fill="none" stroke="#28638a" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#b)"/>
+<text x="336" y="329" fill="#555f62" font-size="19" font-weight="500" text-anchor="start">서비스가 막지 못하는 노래</text>
+</g>
+</svg>

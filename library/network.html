@@ -1,0 +1,111 @@
+<!doctype html><html lang="ko" data-static><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>관계망 · 취향</title><link rel="stylesheet" href="site.css">
+<script src="vendor/d3.min.js"></script><script src="vendor/plot.umd.min.js"></script>
+<main class="show">
+<div class="hero"><span class="eyebrow" id="stamp">불러오는 중…</span>
+<h1>닮은 도서관, 닮은 독자</h1>
+<p class="lede"><b>소장</b>이 닮았다는 건 드문 책을 함께 가졌다는 뜻이고, <b>취향</b>이 닮았다는 건 흔한 책 가운데 무엇을 상대적으로 더 빌리는지가 같다는 뜻입니다. 둘은 생각보다 덜 겹칩니다.</p></div>
+<div class="stats" id="stats"></div>
+
+<section class="card"><h2>광주 관끼리 얼마나 닮았나</h2>
+<p class="sub">진할수록 닮았습니다. 칸에 마우스를 올리면 두 값을 함께 봅니다.</p>
+<div class="controls"><div class="seg" id="kind"></div></div><div class="chart" id="mat"></div></section>
+
+<section class="card"><h2>한 관의 이웃</h2>
+<p class="sub">전국과 광주 안에서 가장 닮은 관, 그리고 이 관에서 유독 많이 읽히는 책입니다.</p>
+<div class="controls"><select id="lib"></select></div>
+<div class="grid2" style="margin-top:4px">
+<div><h3 class="small">소장이 닮은 전국 관</h3><table class="t" id="hn"></table><h3 class="small">취향이 닮은 전국 관</h3><table class="t" id="tn"></table></div>
+<div><h3 class="small">이 관에서 유독 많이 읽히는 책</h3><div class="books" id="tb" style="grid-template-columns:1fr"></div></div></div></section>
+
+<div class="grid2">
+<section class="card"><h2>지역은 안에서 닮는가</h2>
+<p class="sub">관마다 소장이 가장 닮은 관이 같은 지역인 비율입니다.</p><div class="chart" id="near"></div></section>
+<section class="card"><h2>지역의 주제 색깔</h2>
+<p class="sub">전국 평균 대비 주제 비중. 빨강은 많고 파랑은 적습니다.</p><div class="chart" id="kdc"></div></section>
+</div>
+
+<section class="card"><h2>어긋나는 짝</h2>
+<p class="sub">소장은 아주 닮았는데(상위 1%) 읽는 건 다른 관 쌍, 그리고 그 반대입니다.</p>
+<div class="controls"><div class="seg" id="odd"></div></div><div class="scroll"><table class="t" id="oddt"></table></div></section>
+</main>
+<script type="module">
+import { shell, el, num, pct, short, esc, load, stats, table, plot, mount, responsive, width, bookCard, seg, color, KDC, ratioColor } from "./site.js";
+shell();
+const [n, a] = await Promise.all([load("network"), load("analysis")]);
+const T = a.taste;
+el("stamp").textContent = `전국 ${num(n.libs)}관 · 소장 ${n.built} · 취향 ${a.built}`;
+stats("stats", [
+  [num(n.libs), "관계망에 든 관"],
+  [num(T.stat.pairs), "취향을 잰 관 쌍"],
+  [T.stat.corr_hold.toFixed(2), "소장 유사도와 취향 유사도의 상관"],
+  [num(T.stat.dim), "취향을 잰 책(전국에서 가장 흔한 책)"],
+]);
+
+// 광주 행렬: 소장(관계망) 또는 취향
+let kind = "hold";
+function mat() {
+  const names = kind === "hold" ? n.matrix.names : T.matrix.names;
+  const m = kind === "hold" ? n.matrix.sim : T.matrix.taste;
+  const other = kind === "hold" ? null : T.matrix.hold;
+  const cells = [];
+  names.forEach((p, i) => names.forEach((q, j) => { if (i !== j) cells.push({ a: short(p), b: short(q), fa: p, fb: q, v: m[i][j], h: other ? other[i][j] : null, s: kind === "hold" ? n.matrix.only2[i][j] : null }); }));
+  const max = d3.quantile(cells.map((c) => c.v), 0.98);
+  const order = names.map(short);
+  const w = Math.min(width("mat"), 860);
+  mount("mat", plot({
+    width: w, height: w - 40, marginLeft: 120, marginBottom: 110, padding: 0.06,
+    x: { domain: order, tickRotate: -60, label: null }, y: { domain: order, label: null },
+    color: { type: "linear", domain: [kind === "hold" ? 0 : 0, max], range: [color("seq-1"), color("seq-9")], clamp: true, legend: true, label: kind === "hold" ? "소장 유사도" : "취향 유사도" },
+    marks: [
+      Plot.cell(cells, { x: "b", y: "a", fill: "v", rx: 2 }),
+      Plot.tip(cells, Plot.pointer({ x: "b", y: "a", title: (c) => `${c.fa}\n× ${c.fb}\n${kind === "hold" ? `소장 유사도 ${c.v.toFixed(3)} · 둘만 가진 책 ${num(c.s)}` : `취향 ${c.v.toFixed(3)} · 소장 ${c.h?.toFixed(3)}`}` })),
+    ],
+  }));
+}
+seg("kind", [["hold", "소장이 닮은 정도"], ["taste", "읽는 취향이 닮은 정도"]], kind, (k) => { kind = k; mat(); });
+
+// 한 관
+const libs = n.gwangju;
+el("lib").innerHTML = libs.map((l, i) => `<option value="${i}">${esc(l.name)}</option>`).join("");
+function lib() {
+  const l = libs[+el("lib").value];
+  const t = T.gwangju.find((x) => x.name === l.name);
+  table("hn", [["관", (r) => r.name], ["지역", (r) => r.region], ["함께 가진 드문 책", (r) => r.shared, 1], ["유사도", (r) => r.sim, 1, (v) => v.toFixed(3)]], l.national.slice(0, 6));
+  table("tn", [["관", (r) => r.name], ["지역", (r) => r.region], ["취향", (r) => r.taste, 1, (v) => v.toFixed(3)], ["소장", (r) => r.hold, 1, (v) => v.toFixed(3)]], (t?.national || []).slice(0, 6));
+  el("tb").innerHTML = (t?.books || []).slice(0, 6).map((b) => bookCard(b.title, b.author, [`권·연당 ${b.rate}회`, `평균보다 ${b.r.toFixed(1)}배 위`, b.kids > 0.5 ? "어린이" : ""])).join("") || '<p class="muted">자료 없음</p>';
+}
+el("lib").onchange = lib;
+lib();
+
+function regions() {
+  const rows = n.regions.nearest.map((d) => ({ ...d, share: d.same / d.libs }));
+  mount("near", plot({
+    width: width("near"), height: rows.length * 22 + 40, marginLeft: 50, marginRight: 40,
+    x: { label: "가장 닮은 관이 같은 지역인 비율 →", tickFormat: "%", domain: [0, 1], grid: true },
+    y: { label: null, domain: rows.sort((p, q) => q.share - p.share).map((d) => d.region) },
+    marks: [
+      Plot.barX(rows, { x: "share", y: "region", fill: color("series-1"), insetTop: 3, insetBottom: 3, rx: 2 }),
+      Plot.text(rows, { x: "share", y: "region", text: (d) => pct(d.share, 0), dx: 5, textAnchor: "start", fill: "currentColor" }),
+      Plot.tip(rows, Plot.pointerY({ x: "share", y: "region", title: (d) => `${d.region} ${d.libs}관 가운데 ${d.same}관` })),
+    ],
+  }));
+  const cells = n.kdc.regions.flatMap((r) => Object.keys(KDC).map((k) => ({ region: r.region, k: KDC[k], v: r.ratio[k], s: r.share[k] })));
+  mount("kdc", plot({
+    width: width("kdc"), height: n.kdc.regions.length * 22 + 70, marginLeft: 50, marginBottom: 50, padding: 0.06,
+    x: { domain: Object.values(KDC), tickRotate: -40, label: null }, y: { label: null },
+    color: ratioColor(),
+    marks: [
+      Plot.cell(cells, { x: "k", y: "region", fill: "v", rx: 2 }),
+      Plot.tip(cells, Plot.pointer({ x: "k", y: "region", title: (d) => `${d.region} · ${d.k}\n비중 ${pct(d.s)} · 전국 대비 ${d.v.toFixed(2)}배` })),
+    ],
+  }));
+}
+responsive(() => { mat(); regions(); });
+
+const odd = { hold_not_read: "소장은 닮았는데 읽는 건 다른 쌍", read_not_hold: "읽는 건 닮았는데 소장은 다른 쌍", gwangju_pairs: "광주가 낀 쌍" };
+const oddDraw = (k) => table("oddt", [["관 A", (r) => `${r.a} (${r.ra})`], ["관 B", (r) => `${r.b} (${r.rb})`],
+  ["취향", (r) => r.taste, 1, (v) => v.toFixed(3)], ["소장", (r) => r.hold, 1, (v) => v.toFixed(3)]], T[k]);
+seg("odd", Object.entries(odd), "hold_not_read", oddDraw);
+oddDraw("hold_not_read");
+</script>

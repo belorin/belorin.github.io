@@ -1,0 +1,54 @@
+<!doctype html><html lang="ko" data-static><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>규모와 개성</title><link rel="stylesheet" href="site.css">
+<script src="vendor/d3.min.js"></script><script src="vendor/plot.umd.min.js"></script>
+<main class="show">
+<div class="hero"><span class="eyebrow">실험실 · 로그 산점도 + 주석(annotated scatter)</span>
+<h1>큰 도서관일수록 남다른 책이 많을까</h1>
+<p class="lede">전국 1,183관을 장서 규모(가로, 로그 눈금)와 고른 지표(세로)에 찍었습니다. 회색 띠는 규모가 비슷한 관들의 가운데 절반입니다. 그 띠 위로 튀어나온 관이 '규모에 비해 남다른' 관입니다. 광주 관은 주황색입니다.</p></div>
+<div class="controls"><div class="seg" id="m"></div><label class="small"><input type="checkbox" id="lab"> 광주 관 이름 달기</label></div>
+<section class="card"><div class="legend" id="leg"></div><div class="chart" id="sc"></div></section>
+<section class="card"><h2>규모에 비해 가장 튀는 관</h2><p class="sub">같은 규모 구간의 중앙값과의 차이(배)가 큰 순.</p><div class="scroll"><table class="t" id="out"></table></div></section>
+</main>
+<script type="module">
+import { shell, el, num, pct, short, load, legend, table, plot, mount, responsive, width, color, series, seg } from "./site.js";
+shell();
+const nodes = (await load("gallery")).scatter.map((d) => ({ ...d, share: d.uniq / d.rows_ }));
+const M = {
+  share: ["유일 비율(장서 대비)", (d) => d.share, (v) => pct(v, 2), "log"],
+  lpc: ["권당 누적 대출", (d) => d.lpc, (v) => v?.toFixed(1), "log"],
+  never: ["한 번도 안 빌린 책 비율", (d) => d.never, (v) => pct(v, 0), "linear"],
+  kids: ["어린이 책 비율", (d) => d.kids, (v) => pct(v, 0), "linear"],
+};
+let m = "share";
+legend("leg", [[series(1), "전국 관"], [series(2), "광주 관"], [color("line"), "규모가 비슷한 관의 가운데 50%"]]);
+function band(data, f) {
+  const bins = d3.bin().value((d) => Math.log10(d.rows_)).thresholds(18)(data);
+  return bins.filter((b) => b.length >= 8).map((b) => { const v = b.map(f).filter((x) => x > 0).sort(d3.ascending);
+    return { x: 10 ** ((b.x0 + b.x1) / 2), lo: d3.quantile(v, 0.25), mid: d3.quantile(v, 0.5), hi: d3.quantile(v, 0.75) }; });
+}
+function draw() {
+  const [label, f, fmt, type] = M[m];
+  const data = nodes.filter((d) => f(d) != null && (type !== "log" || f(d) > 0));
+  const b = band(data, f);
+  const midAt = (rows) => { const i = d3.bisector((q) => q.x).center(b, rows); return b[i]?.mid; };
+  data.forEach((d) => (d.lift = f(d) / midAt(d.rows_)));
+  const gj = data.filter((d) => d.region === "광주");
+  mount("sc", plot({
+    width: width("sc"), height: Math.max(380, Math.min(620, width("sc") * 0.6)), marginLeft: 60, marginRight: 30,
+    x: { type: "log", label: "장서 행 수 →", grid: true, tickFormat: "~s" }, y: { type, label: `↑ ${label}`, grid: true, tickFormat: type === "log" ? "~g" : (v) => fmt(v) },
+    marks: [
+      Plot.areaY(b, { x: "x", y1: "lo", y2: "hi", fill: color("line"), fillOpacity: 0.7, curve: "monotone-x" }),
+      Plot.line(b, { x: "x", y: "mid", stroke: color("text-muted"), strokeDasharray: "4,3", curve: "monotone-x" }),
+      Plot.dot(data.filter((d) => d.region !== "광주"), { x: "rows_", y: f, r: 2.6, fill: series(1), fillOpacity: 0.45 }),
+      Plot.dot(gj, { x: "rows_", y: f, r: 4.5, fill: series(2), stroke: color("surface-1"), strokeWidth: 1 }),
+      el("lab").checked ? Plot.text(gj, { x: "rows_", y: f, text: (d) => short(d.name), dx: 6, textAnchor: "start", fontSize: 10.5, fill: "currentColor" }) : null,
+      Plot.tip(data, Plot.pointer({ x: "rows_", y: f, title: (d) => `${d.name} (${d.region} ${d.type})\n${num(d.rows_)}행 · ${label} ${fmt(f(d))}\n같은 규모 중앙값의 ${d.lift.toFixed(2)}배` })),
+    ],
+  }));
+  const out = [...data].filter((d) => d.lift > 0 && isFinite(d.lift)).sort((a, c) => c.lift - a.lift).slice(0, 25);
+  table("out", [["관", (d) => d.name], ["지역", (d) => d.region], ["유형", (d) => d.type], ["행", (d) => d.rows_, 1], [label, f, 1, fmt], ["중앙값 대비", (d) => d.lift, 1, (v) => v.toFixed(2) + "배"]], out);
+}
+seg("m", Object.entries(M).map(([k, v]) => [k, v[0]]), m, (k) => { m = k; draw(); });
+el("lab").onchange = draw;
+responsive(draw);
+</script>

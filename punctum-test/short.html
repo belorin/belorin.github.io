@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PUNCTUM TEST — 축약형</title>
+<style>
+:root {
+  color-scheme: light dark;
+  --paper: #fbfaf7;
+  --ink: #292723;
+  --muted: #a39d94;
+  --line: #ded9d0;
+  --accent: #963d3d;
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--paper); color: var(--ink); font: 17px/1.9 system-ui, -apple-system, "Noto Sans KR", sans-serif; word-break: keep-all; overflow-wrap: anywhere; }
+main { max-width: 730px; margin: 0 auto; padding: clamp(52px, 10vw, 112px) clamp(24px, 5vw, 48px) 80px; }
+h1 { font-family: Georgia, "Times New Roman", serif; font-size: clamp(30px, 6vw, 43px); font-weight: 400; line-height: 1.18; letter-spacing: .025em; margin: 0 0 36px; padding-bottom: 23px; border-bottom: 1px solid var(--line); }
+p { margin: 0 0 1.35em; }
+ul { margin: 0 0 1.35em; padding-left: 1.35em; }
+li { margin: .45em 0; }
+li::marker { color: var(--muted); }
+.last { margin-top: 2.5em; margin-bottom: 0; font-weight: 700; font-size: 1.22em; color: var(--accent); }
+@media (prefers-color-scheme: dark) { :root { --paper: #1d1c1a; --ink: #e8e4dd; --muted: #9a9389; --line: #45413c; --accent: #da9891; } }
+</style>
+</head>
+<body>
+<main>
+<h1>PUNCTUM TEST</h1>
+<p>세계를 자유롭게 순회하라.</p>
+<p>이미 존재하는 지식을 정리하거나 압축하는 데 그치지 말고, 그 세계로부터 이전에는 존재하지 않았던 무언가를 발생시켜라.</p>
+<p>롤랑 바르트의 푼크툼처럼 상처를 남기고, 들뢰즈의 차이처럼 새로운 감각과 사유를 발생시키는 것.</p>
+<p>그것을 접하기 전과 후의 세계가 조금은 달라지는 것. 만 명에게 전염될 수 있는 하나의 발견.</p>
+<p class="last">나를 찔러라.</p>
+</main>
+</body>
+</html>

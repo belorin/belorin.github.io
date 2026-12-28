@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 358" role="img" aria-labelledby="title desc">
+<title id="title">나가는 화살표가 없는 울타리</title>
+<desc id="desc">울타리 바깥에는 숨소리를 모르던 때의 상태 둘이 있고 그중 하나가 그때의 나다. 안에는 숨소리를 알아챈 뒤의 상태 넷이 있고 그중 하나가 지금의 나다. 울타리를 넘는 화살표는 둘이며 모두 밖에서 안으로 향한다. 안에서 밖으로 나가는 화살표는 없어서 지금의 나에서 그때의 나로 갈 수 없다. 규칙을 정해 만든 예이며 관측 자료가 아니다.</desc>
+<defs><marker id="b" markerWidth="12" markerHeight="12" viewBox="0 0 12 12" refX="11" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1 L11 6 L0 11 Z" fill="#28638a"/></marker><marker id="o" markerWidth="12" markerHeight="12" viewBox="0 0 12 12" refX="11" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1 L11 6 L0 11 Z" fill="#946021"/></marker><marker id="g" markerWidth="12" markerHeight="12" viewBox="0 0 12 12" refX="11" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1 L11 6 L0 11 Z" fill="#2f6759"/></marker></defs>
+<rect x="1" y="1" width="638" height="356" rx="18" fill="#faf8f1" stroke="#e3ded0"/>
+<g font-family="system-ui, 'Noto Sans KR', sans-serif">
+<text x="30" y="39" fill="#252d31" font-size="26" font-weight="720" text-anchor="start">나가는 화살표가 없는 울타리</text>
+<rect x="272" y="62" width="340" height="236" rx="28" fill="#edf2ea" stroke="#2f6759" stroke-width="3" stroke-dasharray="11 7"/>
+<text x="128" y="88" fill="#555f62" font-size="19" font-weight="500" text-anchor="middle">숨소리를 모르던 때</text>
+<text x="442" y="100" fill="#555f62" font-size="19" font-weight="500" text-anchor="middle">숨소리를 알아챈 뒤</text>
+<path d="M148 140.9 Q141.5 183.8 112.6 216.3" fill="none" stroke="#28638a" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#b)"/>
+<path d="M106 213.1 Q112.5 170.2 141.4 137.7" fill="none" stroke="#28638a" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#b)"/>
+<path d="M162.9 129.4 L343.1 148.6" fill="none" stroke="#946021" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#o)"/>
+<path d="M117 226.9 L375 245.1" fill="none" stroke="#946021" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#o)"/>
+<path d="M369 149.1 L507 138.9" fill="none" stroke="#28638a" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#b)"/>
+<path d="M523.3 150.6 L542.7 225.4" fill="none" stroke="#28638a" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#b)"/>
+<path d="M533 238.7 L401 245.3" fill="none" stroke="#28638a" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#b)"/>
+<path d="M383.9 233.7 L360.1 162.3" fill="none" stroke="#28638a" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#b)"/>
+<circle cx="150" cy="128" r="8" fill="#28638a"/>
+<circle cx="104" cy="226" r="8" fill="#28638a"/>
+<circle cx="356" cy="150" r="8" fill="#28638a"/>
+<circle cx="520" cy="138" r="8" fill="#28638a"/>
+<circle cx="546" cy="238" r="8" fill="#28638a"/>
+<circle cx="388" cy="246" r="8" fill="#28638a"/>
+<text x="546" y="276" fill="#252d31" font-size="21" font-weight="650" text-anchor="middle">지금의 나</text>
+<text x="104" y="264" fill="#252d31" font-size="21" font-weight="650" text-anchor="middle">그때의 나</text>
+<path d="M30 330 L92 330" fill="none" stroke="#946021" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#o)"/>
+<text x="106" y="337" fill="#555f62" font-size="19" font-weight="500" text-anchor="start">울타리를 넘는 화살표 · 둘 다 안으로 들어온다</text>
+</g>
+</svg>

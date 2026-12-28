@@ -1,0 +1,112 @@
+<!doctype html><html lang="ko" data-static><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>대출</title><link rel="stylesheet" href="site.css">
+<script src="vendor/d3.min.js"></script><script src="vendor/plot.umd.min.js"></script>
+<main class="show">
+<div class="hero"><span class="eyebrow" id="stamp">불러오는 중…</span>
+<h1>무엇이 읽히고, 무엇이 서가에 머무나</h1>
+<p class="lede">대출 수는 등록 이후 누적이라 오래 있었고 많이 산 책일수록 큽니다. 그래서 <b>권·연당 대출</b>(대출 ÷ 권수 × 등록 후 햇수)로 견줍니다. 여러 판은 대표 책 하나로 묶었습니다.</p></div>
+<div class="stats" id="stats"></div>
+
+<section class="card"><h2>가장 많이 읽힌 책</h2>
+<div class="controls"><div class="seg" id="mode"></div></div>
+<p class="sub" id="modenote"></p><div class="books" id="most"></div>
+<details class="more"><summary>50권 표로 보기</summary><div class="scroll"><table class="t" id="mostt"></table></div>
+<p><a class="dl" href="/lists/전국_많이_읽힌_책.csv">많이 읽힌 책 3,000 CSV</a></p></details></section>
+
+<section class="card"><h2>주제마다 얼마나 읽히나</h2>
+<p class="sub">권·연당 대출입니다. 어린이 책과 일반 책을 따로 봅니다. 점에 마우스를 올리면 안 빌린 책의 비율도 보입니다.</p>
+<div class="legend" id="subleg"></div><div class="chart" id="subject"></div></section>
+
+<div class="grid2">
+<section class="card"><h2>광주에서 유독 많이 읽히는 책</h2>
+<p class="sub">광주 권·연당 대출 ÷ 광주 밖. 광주 3관 이상이 실제로 빌려 줬고, 한 관이 광주 대출의 절반을 넘지 않는 책만 봅니다.</p>
+<div class="books" id="fav" style="grid-template-columns:1fr"></div>
+<details class="more"><summary>전국에선 많이 읽히는데 광주에선 덜 읽히는 책</summary><div class="scroll"><table class="t" id="less"></table></div></details></section>
+<section class="card"><h2>광주 관마다의 대출</h2>
+<p class="sub">권·연당 대출. 어린이 책과 일반 책을 따로 찍었습니다.</p>
+<div class="legend" id="gwleg"></div><div class="chart" id="gw"></div></section>
+</div>
+
+<section class="card"><h2>많이 소장됐는데 거의 안 읽힌 책</h2>
+<p class="sub">100관 이상이 가졌고, 등록 1년 넘은 소장의 80% 이상이 한 번도 안 빌린 책입니다. 사전·분류표처럼 원래 빌려 주지 않는 참고자료는 따로 거를 수 있습니다.</p>
+<div class="controls"><div class="seg" id="ref"></div></div>
+<div class="books" id="unread"></div>
+<details class="more"><summary>표로 보기 · 대출 기록 점검</summary><div class="scroll"><table class="t" id="unreadt"></table></div>
+<h3 class="small">대출을 내보내지 않는 관(종이책 97% 이상이 대출 0)</h3><table class="t" id="noloan"></table>
+<h3 class="small">권당 한 해 52회를 넘는 기록이 많은 관</h3><div class="scroll"><table class="t" id="hot"></table></div>
+<p><a class="dl" href="/lists/전국_소장은_많은데_안_읽힌_책.csv">안 읽힌 책 CSV</a></p></details></section>
+</main>
+<script type="module">
+import { shell, el, num, man, pct, short, load, stats, legend, table, plot, mount, responsive, width, bookCard, seg, series, color, KDC } from "./site.js";
+shell();
+const a = await load("analysis");
+const L = a.loans;
+el("stamp").textContent = `전국 ${num(L.stat.libs)}관 · 분석 ${a.built}`;
+stats("stats", [
+  [man(L.stat.loans), "누적 대출(종이책)"],
+  [num(L.stat.books), "대표 책으로 묶은 책"],
+  [num(L.stat.unread100), "100관 이상이 가졌지만 거의 안 읽힌 책"],
+  [num(L.stat.noloan_libs), "대출 기록을 내보내지 않는 관"],
+]);
+
+let mode = "most";
+const note = { most: "전국 누적 대출이 많은 순입니다.", rate: "100관 이상이 가진 책 가운데 권·연당 대출이 높은 순입니다. 적게 사도 늘 대출 중인 책이 위로 옵니다." };
+function most() {
+  el("modenote").textContent = note[mode];
+  const rows = L[mode];
+  el("most").innerHTML = rows.slice(0, 12).map((r) => bookCard(r.title, r.author,
+    [mode === "most" ? `대출 ${man(r.loans)}` : `권·연당 ${r.rate}회`, `${num(r.libs)}관`, r.kids > 0.5 ? "어린이" : ""])).join("");
+  table("mostt", [["서명", (r) => r.title], ["저자", (r) => r.author], ["관", (r) => r.libs, 1], ["권수", (r) => r.copies, 1],
+    ["대출", (r) => r.loans, 1], ["권·연당", (r) => r.rate, 1, (v) => v.toFixed(2)], ["안 빌린 비율", (r) => r.zero, 1, (v) => pct(v)]], rows);
+}
+seg("mode", [["most", "누적 대출"], ["rate", "권당 가장 바쁜 책"]], mode, (k) => { mode = k; most(); });
+most();
+
+const who = ["일반", "아동"];
+legend("subleg", who.map((w, i) => [series(i + 1), w === "아동" ? "어린이 책" : "일반 책"]));
+legend("gwleg", [[series(1), "일반 책"], [series(2), "어린이 책"]]);
+function subject() {
+  const rows = L.subject.map((d) => ({ ...d, name: d.k1 === "-" ? "분류 없음" : `${d.k1} ${KDC[d.k1] ?? ""}` }));
+  const order = [...new Set(rows.map((d) => d.name))];
+  mount("subject", plot({
+    width: width("subject"), height: order.length * 26 + 40, marginLeft: 90,
+    x: { label: "권·연당 대출 →", grid: true },
+    y: { label: null, domain: order },
+    color: { domain: who, range: [series(1), series(2)] },
+    marks: [
+      Plot.ruleY(order, { stroke: "currentColor", strokeOpacity: 0.12 }),
+      Plot.dot(rows, { x: "rate", y: "name", fill: "who", r: 6, stroke: color("surface-1"), strokeWidth: 2 }),
+      Plot.tip(rows, Plot.pointer({ x: "rate", y: "name", title: (d) => `${d.name} · ${d.who === "아동" ? "어린이" : "일반"}\n권·연당 ${d.rate}회 · 안 빌린 비율 ${pct(d.zero)}\n${num(d.rows_)}행` })),
+    ],
+  }));
+  const g = L.gwangju.flatMap((d) => [{ name: short(d.name), full: d.name, who: "일반", v: d.adult_rate, d }, { name: short(d.name), full: d.name, who: "아동", v: d.kid_rate, d }]);
+  const ord = [...L.gwangju].sort((p, q) => q.rate - p.rate).map((d) => short(d.name));
+  mount("gw", plot({
+    width: width("gw"), height: ord.length * 20 + 40, marginLeft: 120,
+    x: { label: "권·연당 대출 →", grid: true },
+    y: { label: null, domain: ord },
+    color: { domain: who, range: [series(1), series(2)] },
+    marks: [
+      Plot.ruleY(ord, { stroke: "currentColor", strokeOpacity: 0.12 }),
+      Plot.dot(g, { x: "v", y: "name", fill: "who", r: 5, stroke: color("surface-1"), strokeWidth: 1.5 }),
+      Plot.tip(g, Plot.pointer({ x: "v", y: "name", title: (x) => `${x.full}\n전체 ${x.d.rate} · 일반 ${x.d.adult_rate} · 어린이 ${x.d.kid_rate}\n안 빌린 비율 ${pct(x.d.zero)}` })),
+    ],
+  }));
+}
+responsive(subject);
+
+el("fav").innerHTML = L.favorites.slice(0, 8).map((r) => bookCard(r.title, r.author,
+  [`광주에서 ${r.lift >= 10 ? Math.round(r.lift) : r.lift.toFixed(1)}배`, `광주 ${r.readlibs}관이 빌려 줌`, `전국 ${num(r.libs)}관`])).join("");
+table("less", [["서명", (r) => r.title], ["저자", (r) => r.author], ["광주 관", (r) => r.glibs, 1], ["광주 권·연당", (r) => r.grate, 1], ["밖 권·연당", (r) => r.nrate, 1], ["배율", (r) => r.lift, 1, (v) => v.toFixed(2)]], L.less);
+
+let ref = "no";
+function unread() {
+  const rows = ref === "no" ? L.unread.filter((r) => !r.ref) : L.unread;
+  el("unread").innerHTML = rows.slice(0, 12).map((r) => bookCard(r.title, r.author, [`${num(r.libs)}관`, `안 빌림 ${pct(r.zero, 0)}`, r.publisher])).join("");
+  table("unreadt", [["서명", (r) => r.title], ["저자", (r) => r.author], ["관", (r) => r.libs, 1], ["권수", (r) => r.copies, 1], ["대출", (r) => r.loans, 1], ["안 빌린 비율", (r) => r.zero, 1, (v) => pct(v)], ["참고자료", (r) => (r.ref ? "예" : "")]], rows);
+}
+seg("ref", [["no", "참고자료 빼고"], ["all", "모두"]], ref, (k) => { ref = k; unread(); });
+unread();
+table("noloan", [["관", (r) => r.name], ["지역", (r) => r.region], ["행", (r) => r.rows_, 1], ["대출 0 비율", (r) => r.zero, 1, (v) => pct(v)]], L.noloan);
+table("hot", [["관", (r) => r.name], ["지역", (r) => r.region], ["행", (r) => r.rows_, 1], ["52회 초과", (r) => r.hot, 1, (v) => (v < 1 ? pct(v) : num(v))]], L.hot);
+</script>

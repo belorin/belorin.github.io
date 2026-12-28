@@ -1,0 +1,91 @@
+<!doctype html><html lang="ko" data-static><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>지역 책 지수</title><link rel="stylesheet" href="site.css">
+<script src="vendor/d3.min.js"></script><script src="vendor/plot.umd.min.js"></script>
+<main class="show">
+<div class="hero"><span class="eyebrow">실험실 · 표준 거리 + 무게중심 지도</span>
+<h1>지역 책 지수: 어떤 책은 전국에, 어떤 책은 한 고장에 모인다</h1>
+<p class="lede">책마다 그 책을 가진 도서관들의 위치가 얼마나 퍼져 있는지(표준 거리)와, 가장 많이 가진 시도가 몇 할을 차지하는지 쟀습니다. 많이 퍼진 책은 어느 관이든 비슷하게 사는 책입니다. 한 고장에 몰린 책은 향토사·지역 작가·지역 출판사·기관 발간물처럼 그 지역이 스스로 만들고 모으는 책입니다.</p></div>
+<div class="stats" id="stats"></div>
+
+<section class="card"><h2>가진 관이 많을수록 전국으로 퍼진다</h2>
+<p class="sub">소장관 수 구간별로 책들의 표준 거리 분포(가운데 선이 중앙값, 두꺼운 막대가 25~75%, 가는 선이 10~90%)입니다. 점선은 전국 도서관 전체의 표준 거리로, 아무 관이나 고르면 나올 값입니다. 이 선보다 한참 왼쪽에 있는 책이 지역에 모인 책입니다.</p>
+<div class="chart" id="dist"></div></section>
+
+<div class="grid2">
+<section class="card"><h2>시도별로 '몰린 책'이 얼마나</h2><p class="sub">소장관 5곳 이상인 책 가운데 한 시도가 7할 넘게 가진 책 수와, 그 시도 관 한 곳당 수.</p><div class="seg" id="norm"></div><div class="chart" id="byreg"></div></section>
+<section class="card"><h2>지역 책의 무게중심</h2><p class="sub">시도마다 가장 몰린 책 25권의 소장관 무게중심. 점이 클수록 소장관이 많습니다. 회색 점은 도서관입니다.</p><div class="chart" id="map"></div></section>
+</div>
+
+<section class="card"><h2 id="lt">그 고장에 몰린 책</h2>
+<p class="sub">소장관 6곳 이상, 한 시도가 8할 이상 가진 책을 그 시도 소장관 수 순으로. 같은 서명·같은 권의 다른 판은 하나로 보였습니다(권이 다르면 따로). '몫'은 그 시도 소장관 ÷ 전체 소장관, '배율'은 그 몫을 그 시도가 전국 관에서 차지하는 비중으로 나눈 값입니다.</p>
+<div class="controls"><select id="region"></select></div>
+<div class="scroll"><table class="t" id="local"></table></div></section>
+</main>
+<script type="module">
+import { shell, el, num, pct, esc, load, stats, table, plot, mount, responsive, width, color, series, seg, KDC } from "./site.js";
+shell();
+const S = await load("spatial");
+const R = S.regional, base = R.base;
+const libs = S.spread.libs;
+const total = d3.sum(R.dist, (d) => d.books), local70 = d3.sum(R.by_region, (d) => d.local70);
+const gw = R.by_region.find((d) => d.region === "광주");
+stats("stats", [[num(total), "소장관 5곳 이상인 책"], [R.national_sd + "km", "전국 도서관 전체의 표준 거리"],
+  [num(local70), "한 시도가 7할 넘게 가진 책"], [num(gw?.local70 ?? 0), "그중 광주에 몰린 책"]]);
+
+function distChart() {
+  const d = R.dist;
+  mount("dist", plot({
+    width: width("dist"), height: 260, marginLeft: 90, x: { label: "소장관들의 표준 거리(km) →", domain: [0, 170], grid: true }, y: { label: "소장관 수", domain: d.map((x) => x.nb) },
+    marks: [
+      Plot.ruleY(d, { x1: "p10", x2: "p90", y: "nb", stroke: color("text-muted") }),
+      Plot.barX(d, { x1: "p25", x2: "p75", y: "nb", fill: series(1), fillOpacity: 0.55, insetTop: 6, insetBottom: 6 }),
+      Plot.tickX(d, { x: "p50", y: "nb", stroke: color("text-primary"), strokeWidth: 2.5, insetTop: 4, insetBottom: 4 }),
+      Plot.ruleX([R.national_sd], { stroke: series(2), strokeDasharray: "4 3", strokeWidth: 1.5 }),
+      Plot.text([R.national_sd], { x: (v) => v, frameAnchor: "top", dy: -4, text: () => "전국 관 전체", fill: series(2), textAnchor: "end", dx: -4 }),
+      Plot.text(d, { x: "p90", y: "nb", text: (x) => `${num(x.books)}권`, dx: 6, textAnchor: "start", fill: color("text-muted") }),
+      Plot.tip(d, Plot.pointerY({ x: "p50", y: "nb", title: (x) => `소장관 ${x.nb}곳 · ${num(x.books)}권\n표준 거리 중앙값 ${x.p50}km\n하위 10% ${x.p10}km · 상위 10% ${x.p90}km` })),
+    ],
+  }));
+}
+let norm = "count";
+const nlib = d3.rollup(libs, (v) => v.length, (d) => d.region);
+function byReg() {
+  const d = R.by_region.map((r) => ({ ...r, v: norm === "count" ? r.local70 : r.local70 / (nlib.get(r.region) || 1) })).sort((a, b) => b.v - a.v);
+  mount("byreg", plot({
+    width: width("byreg"), height: 420, marginLeft: 40, x: { label: norm === "count" ? "책 수 →" : "관 한 곳당 →", grid: true }, y: { label: null, domain: d.map((x) => x.region) },
+    marks: [Plot.barX(d, { x: "v", y: "region", fill: (x) => (x.region === "광주" ? series(2) : series(1)) }),
+      Plot.text(d, { x: "v", y: "region", text: (x) => (norm === "count" ? num(x.v) : x.v.toFixed(1)), dx: 4, textAnchor: "start", fill: color("text-secondary") }),
+      Plot.tip(d, Plot.pointerY({ x: "v", y: "region", title: (x) => `${x.region}\n7할 넘게 몰린 책 ${num(x.local70)}권\n관 ${nlib.get(x.region)}곳 · 한 곳당 ${(x.local70 / (nlib.get(x.region) || 1)).toFixed(1)}권` }))],
+  }));
+}
+seg("norm", [["count", "책 수"], ["per", "관 한 곳당"]], norm, (k) => { norm = k; byReg(); });
+
+// 무게중심(평면 km → 위경도 근사)
+const toLL = (cx, cy) => [127.5 + cx / (111.32 * Math.cos((36 * Math.PI) / 180)), 36 + cy / 110.57];
+const dedup = (rows) => { const s = new Set(); return rows.filter((r) => { const k = r.title.replace(/\s|[:=(].*$/g, "") + "|" + (r.vol ?? ""); if (s.has(k)) return false; s.add(k); return true; }); };
+const local = d3.groups(R.local, (d) => d.region).flatMap(([, v]) => dedup(v));
+const regions = [...new Set(local.map((d) => d.region))].sort();
+const rcol = d3.scaleOrdinal(regions, d3.range(regions.length).map((i) => series((i % 8) + 1)));
+function mapChart() {
+  const W = width("map"), H = Math.round(W * 1.15);
+  const pts = local.map((d) => ({ ...d, ll: toLL(d.cx, d.cy) }));
+  const proj = d3.geoMercator().fitExtent([[10, 10], [W - 10, H - 10]], { type: "MultiPoint", coordinates: libs.map((d) => [d.lon, d.lat]) });
+  const svg = d3.create("svg").attr("viewBox", [0, 0, W, H]).attr("width", W).attr("height", H);
+  svg.append("g").selectAll("circle").data(libs).join("circle").attr("transform", (d) => `translate(${proj([d.lon, d.lat])})`).attr("r", 1.2).attr("fill", color("line"));
+  const g = svg.append("g").selectAll("circle").data(pts).join("circle").attr("transform", (d) => `translate(${proj(d.ll)})`)
+    .attr("r", (d) => 2 + Math.sqrt(d.n) * 0.8).attr("fill", (d) => rcol(d.region)).attr("fill-opacity", 0.7).attr("stroke", color("surface") || "#fff").attr("stroke-width", 0.6);
+  g.append("title").text((d) => `${d.title}\n${d.author ?? ""}\n${d.region}에 ${d.topn}/${d.n}관 · 표준 거리 ${d.sd}km`);
+  el("map").replaceChildren(svg.node());
+}
+responsive(() => { distChart(); byReg(); mapChart(); });
+
+el("region").innerHTML = regions.map((r) => `<option ${r === "광주" ? "selected" : ""}>${esc(r)}</option>`).join("");
+function localTable() {
+  const r = el("region").value, rows = local.filter((d) => d.region === r);
+  el("lt").textContent = `${r}에 몰린 책`;
+  table("local", [["서명", (d) => d.title], ["권", (d) => d.vol ?? ""], ["저자", (d) => d.author ?? ""], ["출판사", (d) => d.publisher ?? ""], ["발행", (d) => d.pubyear ?? ""],
+    ["주제", (d) => KDC[d.k1] ?? ""], [`${r} 소장`, (d) => d.topn, 1], ["전체 소장", (d) => d.n, 1], ["몫", (d) => d.share, 1, (v) => pct(v, 0)],
+    ["배율", (d) => d.lift, 1, (v) => v.toFixed(0) + "배"], ["표준 거리", (d) => d.sd, 1, (v) => v + "km"]], rows);
+}
+el("region").onchange = localTable; localTable();
+</script>

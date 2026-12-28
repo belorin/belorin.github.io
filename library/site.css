@@ -1,0 +1,98 @@
+/* 쇼케이스 공통 모양. 색은 역할(--series-*, --seq-*, --div-*)로만 쓴다(차트 색 팔레트는 dataviz 검증 팔레트). */
+:root{
+  color-scheme:light;
+  --bg:#f3f4ef;--surface-1:#ffffff;--surface-2:#f7f8f4;--line:#dfe4dc;--grid:#eceee8;
+  --text-primary:#172c2a;--text-secondary:#56685f;--text-muted:#7a8a84;
+  --brand:#153d37;--brand-ink:#ffffff;--brand-soft:#c6e6d4;--accent:#ffe6a2;--link:#14614f;
+  --series-1:#257de0;--series-2:#f47230;--series-3:#00b894;--series-4:#f2a600;--series-5:#ee7fac;--series-6:#008a17;--series-7:#6a4ce2;--series-8:#ec4647;
+  --seq-1:#cce3fd;--seq-3:#84b9f3;--seq-5:#338ced;--seq-7:#2370cd;--seq-9:#0e3d7e;
+  --div-neg:#2370cd;--div-mid:#efefef;--div-pos:#ec4647;
+  --radius:14px;--shadow:0 1px 2px rgba(23,44,42,.06),0 4px 16px rgba(23,44,42,.05);
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme=light]){
+    color-scheme:dark;
+    --bg:#121615;--surface-1:#191919;--surface-2:#202523;--line:#2f3633;--grid:#2a2f2d;
+    --text-primary:#efefef;--text-secondary:#a8b3ae;--text-muted:#85908b;
+    --brand:#0f2c28;--brand-ink:#f2f7f4;--brand-soft:#9cc9b3;--accent:#ffd978;--link:#7fd1b3;
+    --series-1:#338ced;--series-2:#e76624;--series-3:#00a888;--series-4:#d28e05;--series-5:#e24d8b;--series-6:#0aac23;--series-7:#9887ef;--series-8:#eb6263;
+    --seq-1:#0e3d7e;--seq-3:#1757ac;--seq-5:#2370cd;--seq-7:#519ced;--seq-9:#b6d5f8;
+    --div-mid:#383838;
+    --shadow:none;
+  }
+}
+:root[data-theme=dark]{
+    color-scheme:dark;
+    --bg:#121615;--surface-1:#191919;--surface-2:#202523;--line:#2f3633;--grid:#2a2f2d;
+    --text-primary:#efefef;--text-secondary:#a8b3ae;--text-muted:#85908b;
+    --brand:#0f2c28;--brand-ink:#f2f7f4;--brand-soft:#9cc9b3;--accent:#ffd978;--link:#7fd1b3;
+    --series-1:#338ced;--series-2:#e76624;--series-3:#00a888;--series-4:#d28e05;--series-5:#e24d8b;--series-6:#0aac23;--series-7:#9887ef;--series-8:#eb6263;
+    --seq-1:#0e3d7e;--seq-3:#1757ac;--seq-5:#2370cd;--seq-7:#519ced;--seq-9:#b6d5f8;
+    --div-mid:#383838;
+    --shadow:none;
+  }
+:root[data-theme=light]{color-scheme:light}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text-primary);font:15px/1.6 "Pretendard","Noto Sans KR","Malgun Gothic","Apple SD Gothic Neo",sans-serif;-webkit-font-smoothing:antialiased}
+a{color:var(--link)}
+.topbar{position:sticky;top:0;z-index:10;background:var(--brand);color:var(--brand-ink)}
+.topbar .in{max-width:1180px;margin:auto;display:flex;align-items:center;gap:18px;padding:0 22px;height:52px;overflow-x:auto;scrollbar-width:none}
+.topbar .logo{font-weight:700;white-space:nowrap;color:var(--brand-ink);text-decoration:none;letter-spacing:-.3px}
+.topbar nav{display:flex;gap:2px;margin:0;flex-wrap:nowrap}
+.topbar nav a{background:transparent;border:0;margin:0;color:var(--brand-soft);text-decoration:none;font-size:14px;padding:6px 11px;border-radius:8px;white-space:nowrap}
+.topbar nav a:hover{background:rgba(255,255,255,.08);color:var(--brand-ink)}
+.topbar nav a[aria-current=page]{background:rgba(255,255,255,.14);color:var(--brand-ink);font-weight:600}
+main.show{max-width:1180px;margin:auto;padding:34px 22px 80px}
+.hero{display:grid;grid-template-columns:minmax(0,1fr);gap:6px;margin-bottom:22px}
+.hero .eyebrow{font-size:13px;color:var(--text-secondary);letter-spacing:.2px}
+.hero h1{font-size:clamp(26px,4.2vw,40px);line-height:1.2;margin:0;letter-spacing:-1px}
+.hero p.lede{margin:4px 0 0;font-size:16px;color:var(--text-secondary);max-width:760px}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px;margin:18px 0 26px}
+.stat{background:var(--surface-1);border:1px solid var(--line);border-radius:var(--radius);padding:14px 16px;box-shadow:var(--shadow)}
+.stat b{display:block;font-size:28px;line-height:1.15;letter-spacing:-1px;font-variant-numeric:tabular-nums}
+.stat span{font-size:13px;color:var(--text-secondary)}
+.card{background:var(--surface-1);border:1px solid var(--line);border-radius:var(--radius);padding:20px 22px;box-shadow:var(--shadow);margin-top:18px}
+.card h2{font-size:19px;margin:0 0 2px;letter-spacing:-.3px}
+.card .sub{font-size:13.5px;color:var(--text-secondary);margin:0 0 12px;max-width:820px}
+.grid2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}.grid2>.card{margin-top:0}
+@media(max-width:860px){.grid2{grid-template-columns:1fr}.grid2>.card{margin-top:18px}}
+.controls{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:0 0 12px}
+.seg{display:inline-flex;border:1px solid var(--line);border-radius:10px;overflow:hidden;background:var(--surface-2)}
+.seg button{font:inherit;font-size:13px;border:0;background:transparent;color:var(--text-secondary);padding:5px 12px;cursor:pointer}
+.seg button[aria-pressed=true]{background:var(--brand);color:var(--brand-ink)}
+select,input[type=search]{font:inherit;font-size:13.5px;padding:5px 10px;border:1px solid var(--line);border-radius:10px;background:var(--surface-1);color:var(--text-primary)}
+.chart{width:100%;overflow-x:auto}
+.chart svg{max-width:100%;height:auto;font-family:inherit}
+.legend{display:flex;flex-wrap:wrap;gap:14px;font-size:13px;color:var(--text-secondary);margin:2px 0 8px}
+.legend i{display:inline-block;width:11px;height:11px;border-radius:3px;margin-right:5px;vertical-align:-1px}
+details.more{margin-top:12px;border-top:1px solid var(--grid);padding-top:10px}
+details.more summary{cursor:pointer;font-size:14px;color:var(--link);list-style:none}
+details.more summary::before{content:"▸ ";}details.more[open] summary::before{content:"▾ "}
+.scroll{overflow:auto;max-height:520px;margin-top:8px}
+table.t{border-collapse:collapse;font-size:13.5px;width:100%}
+table.t th,table.t td{border-bottom:1px solid var(--grid);padding:6px 8px;text-align:left;vertical-align:top}
+table.t th{position:sticky;top:0;background:var(--surface-1);color:var(--text-secondary);font-weight:500;cursor:pointer;white-space:nowrap;font-size:12.5px}
+table.t td.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.muted{color:var(--text-muted)}.small{font-size:12.5px}
+.pill{display:inline-block;font-size:12px;border-radius:999px;padding:1px 9px;background:var(--surface-2);border:1px solid var(--line);color:var(--text-secondary)}
+.books{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:12px}
+.book{border:1px solid var(--line);border-radius:12px;padding:12px 14px;background:var(--surface-2)}
+.book .ti{font-weight:600;line-height:1.35}.book .au{font-size:13px;color:var(--text-secondary);margin-top:2px}
+.book .meta{display:flex;gap:6px;flex-wrap:wrap;margin-top:8px}
+.foot{margin-top:40px;font-size:13px;color:var(--text-muted)}
+a.dl{font-size:13px}
+#tip{position:fixed;pointer-events:none;background:#172c2a;color:#fff;font-size:12.5px;line-height:1.45;padding:7px 10px;border-radius:8px;display:none;max-width:360px;z-index:50;white-space:pre-line;box-shadow:0 6px 20px rgba(0,0,0,.18)}
+[data-static] a.dl{display:none}
+/* 실험실 */
+.lab-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:16px}
+.lab-card{display:flex;flex-direction:column;gap:6px;text-decoration:none;color:inherit;background:var(--surface-1);border:1px solid var(--line);border-radius:var(--radius);padding:18px 20px;box-shadow:var(--shadow);transition:transform .15s,border-color .15s}
+.lab-card:hover{transform:translateY(-2px);border-color:var(--series-1)}
+.lab-card .form{font-size:12.5px;color:var(--text-secondary)}.lab-card b{font-size:18px;letter-spacing:-.3px}.lab-card p{margin:0;font-size:13.5px;color:var(--text-secondary)}
+.lab-card svg{width:100%;height:86px;margin-bottom:4px}
+.stage{position:relative;background:#0c1413;border-radius:var(--radius);overflow:hidden;height:min(78vh,760px)}
+.stage canvas{position:absolute;inset:0;width:100%;height:100%;cursor:grab}.stage canvas:active{cursor:grabbing}
+.stage .hud{position:absolute;left:14px;bottom:12px;font-size:12px;color:#9fb5ae;pointer-events:none}
+.petals{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px}
+.petal{background:var(--surface-2);border:1px solid var(--line);border-radius:12px;padding:6px 6px 8px;text-align:center;font-size:12.5px}
+.petal svg{width:100%;height:auto;display:block}
+@media (prefers-reduced-motion: reduce){.lab-card{transition:none}}

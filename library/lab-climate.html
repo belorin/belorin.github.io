@@ -1,0 +1,88 @@
+<!doctype html><html lang="ko" data-static><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>주제 기후도</title><link rel="stylesheet" href="site.css">
+<script src="vendor/d3.min.js"></script><script src="vendor/plot.umd.min.js"></script>
+<main class="show">
+<div class="hero"><span class="eyebrow">실험실 · 역거리 가중 보간 + 등치선</span>
+<h1>주제 기후도: 서가의 성향을 날씨 지도처럼</h1>
+<p class="lede">관마다 장서에서 주제(KDC 첫 자리)가 차지하는 비율을, 가까운 관일수록 크게 쳐서 지도 위의 연속된 면으로 폈습니다. 도서관이 없는 바다와 산간은 비워 두었습니다. 짙은 곳은 그 주제의 몫이 전국 중앙값보다 높은 고장, 옅은 곳은 낮은 고장입니다.</p></div>
+<div class="stats" id="stats"></div>
+<section class="card"><h2 id="title">주제 비율</h2>
+<p class="sub">한 칸의 값은 주변 관들의 비율을 거리 제곱에 반비례하게 섞은 것입니다(25km 밖 관은 쓰지 않음). 점이 도서관이고, 마우스를 올리면 그 관의 실제 비율이 나옵니다. 색은 전국 관 비율의 분위로 나눴습니다.</p>
+<div class="controls"><div class="seg" id="topic"></div><label class="small"><input type="checkbox" id="dots" checked> 도서관 점</label></div>
+<div class="legend" id="leg"></div>
+<div class="stage" id="stage" style="height:min(84vh,860px)"><canvas id="cv"></canvas><div class="hud" id="hud"></div></div>
+<p class="small muted">점의 위치는 도서관 정보나루 좌표입니다(시군구 중심으로 추정한 7관은 뺌). 비율은 종이책·전자책을 포함한 권수 기준입니다.</p></section>
+<section class="card"><h2>그 주제가 가장 두드러지는 관과 덜한 관</h2><div class="grid2"><div class="scroll"><table class="t" id="hi"></table></div><div class="scroll"><table class="t" id="lo"></table></div></div></section>
+</main>
+<script type="module">
+import { shell, el, num, pct, short, esc, load, stats, legend, table, color, seg, KDC } from "./site.js";
+shell();
+const S = await load("spatial");
+const libs = S.climate;
+const TOPICS = [["8", "문학"], ["3", "사회과학"], ["9", "역사"], ["4", "자연과학"], ["5", "기술과학"], ["1", "철학"], ["6", "예술"], ["7", "언어"], ["2", "종교"], ["0", "총류"], ["kids", "어린이"]];
+const val = (d, k) => (k === "kids" ? d.kids : d.k[k] ?? 0);
+let topic = "8";
+const cv = el("cv"), ctx = cv.getContext("2d");
+let W = 0, H = 0, proj, grid = null, hover = null;
+const R = 25, STEP = 5; // km, px
+function km(a, b) { const r = Math.PI / 180, h = Math.sin(((b[1] - a[1]) * r) / 2) ** 2 + Math.cos(a[1] * r) * Math.cos(b[1] * r) * Math.sin(((b[0] - a[0]) * r) / 2) ** 2; return 12742 * Math.asin(Math.min(1, Math.sqrt(h))); }
+function layout() {
+  const b = el("stage").getBoundingClientRect(), dpr = devicePixelRatio || 1;
+  W = b.width; H = b.height; cv.width = W * dpr; cv.height = H * dpr; ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+  proj = d3.geoMercator().fitExtent([[20, 20], [W - 20, H - 20]], { type: "MultiPoint", coordinates: libs.map((d) => [d.lon, d.lat]) });
+  for (const d of libs) d.p = proj([d.lon, d.lat]);
+  // 격자 칸마다 25km 안 관의 목록(거리 포함)을 한 번 만들어 두고 주제만 바꿔 다시 섞는다
+  const cols = Math.ceil(W / STEP), rows = Math.ceil(H / STEP), idx = d3.Delaunay.from(libs, (d) => d.p[0], (d) => d.p[1]);
+  const pxPerKm = (() => { const a = proj([127, 36]), c = proj([127, 37]); return Math.abs(a[1] - c[1]) / 111; })();
+  grid = { cols, rows, cells: new Array(cols * rows) };
+  for (let j = 0; j < rows; j++) for (let i = 0; i < cols; i++) {
+    const x = i * STEP + STEP / 2, y = j * STEP + STEP / 2, n = idx.find(x, y), d0 = Math.hypot(libs[n].p[0] - x, libs[n].p[1] - y) / pxPerKm;
+    if (d0 > R) continue;
+    const ll = proj.invert([x, y]), near = [];
+    for (const d of libs) { if (Math.abs(d.p[0] - x) > R * pxPerKm || Math.abs(d.p[1] - y) > R * pxPerKm) continue; const k = km(ll, [d.lon, d.lat]); if (k <= R) near.push([d, 1 / (k * k + 4)]); }
+    grid.cells[j * cols + i] = near;
+  }
+}
+let scale;
+function draw() {
+  ctx.clearRect(0, 0, W, H);
+  const vals = libs.map((d) => val(d, topic)).sort(d3.ascending);
+  const q = [0.1, 0.25, 0.5, 0.75, 0.9].map((p) => d3.quantileSorted(vals, p));
+  const ramp = d3.range(6).map((i) => d3.interpolateRgb(color("seq-1"), color("seq-9"))(i / 5));
+  scale = d3.scaleThreshold(q, ramp);
+  // 격자 해상도의 그림을 만든 뒤 부드럽게 늘려 그린다(칸 경계가 보이지 않게)
+  const off = document.createElement("canvas"); off.width = grid.cols; off.height = grid.rows;
+  const octx = off.getContext("2d"), img = octx.createImageData(grid.cols, grid.rows);
+  for (let j = 0; j < grid.rows; j++) for (let i = 0; i < grid.cols; i++) {
+    const near = grid.cells[j * grid.cols + i]; if (!near || !near.length) continue;
+    let s = 0, w = 0; for (const [d, k] of near) { s += val(d, topic) * k; w += k; }
+    const c = d3.rgb(scale(s / w)), o = (j * grid.cols + i) * 4;
+    img.data[o] = c.r; img.data[o + 1] = c.g; img.data[o + 2] = c.b; img.data[o + 3] = 255;
+  }
+  octx.putImageData(img, 0, 0);
+  ctx.imageSmoothingEnabled = true; ctx.imageSmoothingQuality = "high";
+  ctx.drawImage(off, 0, 0, grid.cols * STEP, grid.rows * STEP);
+  if (el("dots").checked) for (const d of libs) { ctx.beginPath(); ctx.arc(d.p[0], d.p[1], d === hover ? 4.5 : 1.6, 0, 7); ctx.fillStyle = d === hover ? "#fff" : "rgba(20,30,30,.55)"; ctx.fill(); }
+  const name = TOPICS.find((t) => t[0] === topic)[1];
+  el("title").textContent = `${name} 비율`;
+  legend("leg", ramp.map((c, i) => [c, i === 0 ? `${pct(q[0])} 미만` : i === 5 ? `${pct(q[4])} 이상` : `${pct(q[i - 1])}~${pct(q[i])}`]));
+  el("hud").textContent = hover ? `${hover.name} (${hover.region}) · ${name} ${pct(val(hover, topic))} · 전국 관 중앙값 ${pct(q[2])}` : `${name}: 관 ${num(libs.length)}곳의 비율을 보간`;
+  const ranked = libs.map((d) => ({ ...d, v: val(d, topic) })).sort((a, b) => b.v - a.v);
+  const cols = [["관", (d) => short(d.name)], ["시도", (d) => d.region], [name, (d) => d.v, 1, (v) => pct(v)]];
+  table("hi", cols, ranked.slice(0, 15)); table("lo", cols, ranked.slice(-15).reverse());
+  stats("stats", [[pct(q[2]), `전국 관 ${name} 비율 중앙값`], [pct(q[4]), "상위 10% 관의 경계"], [pct(q[0]), "하위 10% 관의 경계"],
+    [regionTop(), "관 중앙값이 가장 높은 시도"]]);
+}
+function regionTop() {
+  const g = d3.rollups(libs, (v) => d3.median(v, (d) => val(d, topic)), (d) => d.region).sort((a, b) => b[1] - a[1]);
+  return `${g[0][0]} ${pct(g[0][1])}`;
+}
+seg("topic", TOPICS, topic, (k) => { topic = k; draw(); });
+el("dots").onchange = draw;
+cv.addEventListener("mousemove", (e) => {
+  const b = cv.getBoundingClientRect(), mx = e.clientX - b.left, my = e.clientY - b.top;
+  let best = null, bd = 120; for (const d of libs) { const q = (d.p[0] - mx) ** 2 + (d.p[1] - my) ** 2; if (q < bd) { bd = q; best = d; } }
+  if (best !== hover) { hover = best; draw(); }
+});
+new ResizeObserver(() => { layout(); draw(); }).observe(el("stage"));
+</script>

@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>한국 일면 한 장</title>
+<meta name="claude:search" content="2026년 12월 20일(일) 아침 한국 매체 11곳의 웹 첫 화면을 한 장에 압축한 페이지입니다. 보수 일간지, 진보 매체, 경제지, 지역지, 방송 다섯 묶음에 같은 무게를 주고 대응분석으로 주목 지도를 그린 계산 층과, 같은 사건의 다른 제목과 한 묶음이 비워 둔 소식을 짚는 AI 판단 층을 나눠 보여 줍니다.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+:root{color-scheme:light dark;
+ --bg:light-dark(#e9edf0,#16191c);--panel:light-dark(#d5dbe0,#1f2428);--ink:light-dark(#16191c,#eef1f3);
+ --ink2:light-dark(#4b545c,#a6b0b8);--line:light-dark(#9aa3ab,#4a535b);--soft:light-dark(#c4ccd3,#2c3237);
+ --ev:light-dark(#1b64be,#5aa2f0);--evf:light-dark(#257de0,#338ced);--red:light-dark(#c81e12,#ff5a4c);--ring:light-dark(#e9edf0,#16191c)}
+:root[data-theme="light"]{color-scheme:light} :root[data-theme="dark"]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:13.5px/1.5 "Pretendard","Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic",system-ui,sans-serif;overflow-x:clip}
+.wrap{max-width:1400px;margin:0 auto;padding:14px 18px;display:grid;gap:12px;grid-template-columns:minmax(0,1.45fr) minmax(0,1fr)}
+header,footer,.full{grid-column:1/-1}
+header{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 22px;border-bottom:2px solid var(--ink);padding-bottom:8px}
+h1{font:700 26px/1.1 "Pretendard","Apple SD Gothic Neo","Noto Sans KR",sans-serif;margin:0;letter-spacing:-.01em}
+.pg{flex-basis:100%;display:flex;gap:4px;flex-wrap:wrap;order:-1;margin-bottom:2px;font-size:12.5px} .pg a,.pg .here{padding:2px 8px;border:1px solid var(--line);border-radius:3px;color:var(--ink);text-decoration:none} .pg .here{background:var(--ink);color:var(--bg)}
+.meta{color:var(--ink2)} .ver{font:600 11px/1 system-ui,sans-serif;color:var(--ink2);border:1px solid var(--line);border-radius:3px;padding:2px 5px;vertical-align:4px}
+.key{margin-left:auto;display:flex;gap:16px;flex-wrap:wrap} .key span{display:inline-flex;align-items:center;gap:6px}
+.k-c{width:14px;height:14px;background:var(--ink)} .k-a{width:14px;height:14px;border:2px dashed var(--red)}
+section{background:var(--panel);border-radius:6px;padding:12px 14px;position:relative}
+h2{font:700 15px/1.3 "Pretendard","Apple SD Gothic Neo","Noto Sans KR",sans-serif;margin:0 0 2px}
+.sub{color:var(--ink2);margin:0 0 8px;font-size:12.5px}
+.tag{display:inline-block;font-size:11px;font-weight:600;padding:1px 6px;border-radius:3px;margin-right:6px;vertical-align:1px}
+.tag.c{background:var(--ink);color:var(--bg)} .tag.a{border:1.5px dashed var(--red);color:var(--red)}
+.readout{position:absolute;right:14px;top:12px;text-align:right} .readout b{display:block;font:700 34px/1 "Inter",sans-serif} .readout span{color:var(--ink2);font-size:12px}
+.mapbox{overflow-x:auto} svg.map{width:100%;height:auto;display:block;min-width:600px}
+.axis{stroke:var(--line)} .axl{font-size:11px;fill:var(--ink2)} .lead{stroke:var(--line)}
+.o{fill:var(--ink);stroke:var(--ring);stroke-width:2} .o.weak{fill:var(--ring);stroke:var(--ink);stroke-width:1.5}
+.e{fill:var(--evf);stroke:var(--ring);stroke-width:2} .e.weak{fill:var(--ring);stroke:var(--evf);stroke-width:1.5}
+.lo{font-size:12.5px;font-weight:600;fill:var(--ink)} .le{font-size:12px;fill:var(--ev)}
+.legend{display:flex;flex-wrap:wrap;gap:4px 16px;color:var(--ink2);font-size:12px;margin:4px 0 8px}
+.legend i{display:inline-block;width:10px;height:10px;margin-right:5px;vertical-align:-1px}
+.li-o{border-radius:50%;background:var(--ink)} .li-e{background:var(--evf);border-radius:2px} .li-w{border-radius:50%;border:1.5px solid var(--ink)}
+.solo{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:4px 14px;border-top:1px solid var(--line);padding-top:8px}
+.solo h4{margin:0 0 3px;font-size:11.5px;color:var(--ink2);font-weight:600} .solo ul{list-style:none;margin:0;padding:0}
+.solo li{display:grid;grid-template-columns:minmax(0,1fr) 34px 20px;align-items:center;gap:4px;font-size:12px;line-height:1.6}
+.nm{white-space:nowrap;overflow:hidden;text-overflow:ellipsis} .sb{height:6px;background:var(--soft);border-radius:3px;overflow:hidden} .sb b{display:block;height:100%;background:var(--ink2)}
+.pc{text-align:right;color:var(--ink2);font-variant-numeric:tabular-nums}
+table.heat{width:100%;border-collapse:separate;border-spacing:3px;font-variant-numeric:tabular-nums}
+.heat th{font-size:12px;font-weight:600;text-align:left;color:var(--ink2)} .heat thead th{text-align:center}
+.heat tbody th{color:var(--ink);font-weight:500;white-space:nowrap}
+.heat td{text-align:center;padding:5px 0;border-radius:3px;font-size:12.5px;background:color-mix(in srgb,var(--evf) calc(var(--a)*85%),var(--soft));color:var(--ink)}
+.heat td.z{background:transparent;border:1.5px dashed var(--red);color:var(--red);font-weight:600}
+.ai{background:transparent;border:2px dashed var(--red)}
+.ai ol{margin:0;padding:0;list-style:none;display:grid;gap:11px} .ai h3{margin:0 0 3px;font-size:14px;font-weight:700} .ai p{margin:0 0 2px;font-size:13px}
+.ai .f::before,.ai .g::before{display:inline-block;font-size:10.5px;font-weight:600;padding:0 5px;border-radius:3px;margin-right:5px}
+.ai .f::before{content:"확인";background:var(--ink);color:var(--bg)} .ai .g::before{content:"추론";border:1px dashed var(--red);color:var(--red)}
+footer{display:grid;grid-template-columns:2fr 1fr 1fr;gap:16px;font-size:12px;color:var(--ink2);border-top:2px solid var(--ink);padding-top:8px}
+footer h4{margin:0 0 2px;color:var(--ink);font-size:12.5px} footer p{margin:0} footer b{color:var(--ink);font-weight:600} footer a{color:var(--ev)}
+@media (max-width:1000px){.wrap{grid-template-columns:minmax(0,1fr)} footer{grid-template-columns:minmax(0,1fr)} .readout{position:static;text-align:left;margin:4px 0}}
+@media (max-width:620px){.solo{grid-template-columns:repeat(2,minmax(0,1fr))} .key{margin-left:0} .heat tbody th{white-space:normal}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+ <nav class="pg"><span class="here">한국판</span><a href="../../frontpage-map/">세계판</a><!--days--><span class="dnav" style="margin-left:auto;display:flex;gap:4px"><a href="../2026-12-19/" title="전날 판">← 12월 19일</a><a href="../days.html" title="날짜별 판 달력" aria-label="날짜별 판 달력">📅</a></span><!--/days--></nav>
+ <h1>오늘 한국 일면, 한 장으로 <span class="ver">날짜별 판</span></h1>
+ <span class="meta">2026년 12월 20일(일) 아침 · 다섯 묶음 11곳 · 첫 화면 기사 62건 중 두 곳 이상이 함께 실은 사건 8건</span>
+ <span class="key"><span><i class="k-c"></i>계산: 기사를 세고 겹침을 잰 것</span><span><i class="k-a"></i>AI 판단: 근거와 함께 읽은 것</span></span>
+</header>
+
+<section>
+ <h2><span class="tag c">계산</span>누가 같은 이야기를 했나: 주목 지도</h2>
+ <p class="sub">가까운 매체끼리 첫 화면을 비슷하게 짰다는 뜻입니다. 다섯 묶음에 무게를 똑같이 줬습니다.</p>
+ <div class="readout"><b>63.9%</b><span>두 축이 담은 정보 (가로 41.8 + 세로 22.1)</span></div>
+ <div class="legend"><span><i class="li-o"></i>매체</span><span><i class="li-e"></i>두 곳 이상이 실은 사건</span><span><i class="li-w"></i>속 빈 표시: 이 평면에 30% 미만만 담김, 위치를 믿지 말 것</span></div>
+ <div class="mapbox"><svg class="map" viewBox="0 0 820 520" role="img" aria-label="한국 매체 11곳과 사건의 주목 지도"><line class="axis" x1="34" y1="218" x2="786" y2="218"/><line class="axis" x1="308" y1="34" x2="308" y2="486"/><text class="axl" x="786" y="212" text-anchor="end">탄핵 심판·한은 쪽 →</text><text class="axl" x="34" y="212">← 그 매체만의 기사 쪽</text><text class="axl" x="314" y="38">↑ 한은·증시 쪽</text><text class="axl" x="314" y="486">↓ 정상회담·행진 쪽</text><circle class="o weak" cx="247" cy="240" r="6"><title>세계일보 · 보수 일간지 · 웹 첫 화면 12/20 09시 · 평면에 담긴 정도 11%</title></circle><circle class="o" cx="426" cy="341" r="6"><title>매일신문 · 보수 일간지 · 웹 첫 화면 12/20 09시 · 평면에 담긴 정도 57%</title></circle><circle class="o" cx="413" cy="289" r="6"><title>경향신문 · 진보 매체 · 웹 첫 화면 12/20 09시 · 평면에 담긴 정도 57%</title></circle><circle class="o" cx="201" cy="316" r="6"><title>오마이뉴스 · 진보 매체 · 웹 첫 화면 12/20 09시 · 평면에 담긴 정도 61%</title></circle><circle class="o weak" cx="351" cy="211" r="6"><title>서울경제 · 경제지 · 웹 첫 화면 12/20 09시 · 평면에 담긴 정도 5%</title></circle><circle class="o" cx="105" cy="135" r="6"><title>머니투데이 · 경제지 · 웹 첫 화면 12/20 09시 · 평면에 담긴 정도 90%</title></circle><circle class="o" cx="674" cy="103" r="6"><title>파이낸셜뉴스 · 경제지 · 웹 주요 뉴스 12/20 09시 · 평면에 담긴 정도 86%</title></circle><circle class="o weak" cx="231" cy="269" r="6"><title>부산일보 · 지역지 · 웹 첫 화면 12/20 09시 · 평면에 담긴 정도 23%</title></circle><circle class="o" cx="98" cy="136" r="6"><title>전남일보 · 지역지 · 웹 첫 화면 12/20 09시 · 평면에 담긴 정도 87%</title></circle><circle class="o" cx="548" cy="146" r="6"><title>YTN · 방송 · 웹 첫 화면 12/20 08시 · 평면에 담긴 정도 73%</title></circle><circle class="o" cx="163" cy="144" r="6"><title>SBS · 방송 · 웹 첫 화면 12/20 09시 · 평면에 담긴 정도 84%</title></circle><rect class="e" x="499" y="208" width="10" height="10" rx="2"><title>조희대 탄핵 반발·심판 · 8곳</title></rect><rect class="e" x="291" y="350" width="10" height="10" rx="2"><title>한미정상회담 뒷이야기 · 6곳</title></rect><rect class="e" x="655" y="132" width="10" height="10" rx="2"><title>한은 지방 이전 반발 · 4곳</title></rect><rect class="e weak" x="320" y="359" width="10" height="10" rx="2"><title>강금실·홍익표 임명 · 3곳</title></rect><rect class="e weak" x="295" y="290" width="10" height="10" rx="2"><title>한준호 장관 논란 · 2곳</title></rect><rect class="e" x="394" y="449" width="10" height="10" rx="2"><title>대구→서울 탄핵 반대 행진 · 2곳</title></rect><rect class="e" x="665" y="61" width="10" height="10" rx="2"><title>코스피·연말 증시 · 2곳</title></rect><rect class="e weak" x="91" y="182" width="10" height="10" rx="2"><title>중국 메르스 발생 · 2곳</title></rect><rect class="e" x="165" y="172" width="10" height="10" rx="2"><title>한 매체만 실은 기사를 모두 한 점으로 묶음</title></rect><text class="le" x="179" y="181">그 매체만 실은 기사</text><text class="le" x="513" y="218">조희대 탄핵 반발·심판</text><text class="le" x="669" y="141">한은 지방 이전 반발</text><text class="le" x="163" y="359">한미정상회담 뒷이야기</text><text class="le" x="408" y="458">대구→서울 탄핵 반대 행진</text><text class="le" x="679" y="71">코스피·연말 증시</text><text class="le" x="334" y="369">강금실·홍익표 임명</text><text class="le" x="105" y="205">중국 메르스 발생</text><text class="le" x="309" y="300">한준호 장관 논란</text><text class="lo" x="114" y="126">머니투데이</text><text class="lo" x="41" y="141">전남일보</text><text class="lo" x="683" y="108">파이낸셜뉴스</text><text class="lo" x="172" y="148">SBS</text><text class="lo" x="557" y="150">YTN</text><text class="lo" x="210" y="320">오마이뉴스</text><text class="lo" x="435" y="345">매일신문</text><text class="lo" x="422" y="294">경향신문</text><text class="lo" x="240" y="273">부산일보</text><text class="lo" x="256" y="244">세계일보</text><text class="lo" x="360" y="215">서울경제</text></svg></div>
+ <div class="solo"><div><h4>보수 일간지</h4><ul><li title="웹 첫 화면 12/20 09시"><span class="nm">세계일보</span><span class="sb"><b style="width:53%"></b></span><span class="pc">53</span></li><li title="웹 첫 화면 12/20 09시"><span class="nm">매일신문</span><span class="sb"><b style="width:18%"></b></span><span class="pc">18</span></li></ul></div><div><h4>진보 매체</h4><ul><li title="웹 첫 화면 12/20 09시"><span class="nm">오마이뉴스</span><span class="sb"><b style="width:53%"></b></span><span class="pc">53</span></li><li title="웹 첫 화면 12/20 09시"><span class="nm">경향신문</span><span class="sb"><b style="width:18%"></b></span><span class="pc">18</span></li></ul></div><div><h4>경제지</h4><ul><li title="웹 첫 화면 12/20 09시"><span class="nm">머니투데이</span><span class="sb"><b style="width:100%"></b></span><span class="pc">100</span></li><li title="웹 첫 화면 12/20 09시"><span class="nm">서울경제</span><span class="sb"><b style="width:41%"></b></span><span class="pc">41</span></li><li title="웹 주요 뉴스 12/20 09시"><span class="nm">파이낸셜뉴스</span><span class="sb"><b style="width:7%"></b></span><span class="pc">7</span></li></ul></div><div><h4>지역지</h4><ul><li title="웹 첫 화면 12/20 09시"><span class="nm">전남일보</span><span class="sb"><b style="width:93%"></b></span><span class="pc">93</span></li><li title="웹 첫 화면 12/20 09시"><span class="nm">부산일보</span><span class="sb"><b style="width:47%"></b></span><span class="pc">47</span></li></ul></div><div><h4>방송</h4><ul><li title="웹 첫 화면 12/20 09시"><span class="nm">SBS</span><span class="sb"><b style="width:88%"></b></span><span class="pc">88</span></li><li title="웹 첫 화면 12/20 08시"><span class="nm">YTN</span><span class="sb"><b style="width:24%"></b></span><span class="pc">24</span></li></ul></div></div>
+ <p class="sub" style="margin:6px 0 0">막대: 그 매체만 실은 기사의 비중(%).</p>
+</section>
+
+<section>
+ <h2><span class="tag c">계산</span>묶음마다 일면을 어디에 썼나</h2>
+ <p class="sub">매체마다 일면 무게를 100으로 놓고 묶음 안에서 평균 낸 비중입니다. 빨간 점선 0은 그 묶음 매체가 모두 비운 칸입니다.</p>
+ <table class="heat"><thead><tr><th></th><th>보수</th><th>진보</th><th>경제</th><th>지역</th><th>방송</th></tr></thead><tbody><tr><th>조희대 탄핵 반발·심판</th><td style="--a:0.75">26</td><td style="--a:0.42">15</td><td style="--a:0.66">23</td><td style="--a:0.19">7</td><td style="--a:0.83">29</td></tr><tr><th>한미정상회담 뒷이야기</th><td style="--a:0.50">18</td><td style="--a:1.00">35</td><td style="--a:0.22">8</td><td style="--a:0.28">10</td><td class="z">0</td></tr><tr><th>한은 지방 이전 반발</th><td style="--a:0.08">3</td><td style="--a:0.17">6</td><td style="--a:0.25">9</td><td class="z">0</td><td style="--a:0.42">15</td></tr><tr><th>강금실·홍익표 임명</th><td style="--a:0.08">3</td><td style="--a:0.08">3</td><td class="z">0</td><td style="--a:0.19">7</td><td class="z">0</td></tr><tr><th>대구→서울 탄핵 반대 행진</th><td style="--a:0.25">9</td><td style="--a:0.08">3</td><td class="z">0</td><td class="z">0</td><td class="z">0</td></tr><tr><th>코스피·연말 증시</th><td class="z">0</td><td class="z">0</td><td style="--a:0.30">11</td><td class="z">0</td><td class="z">0</td></tr><tr><th>한준호 장관 논란</th><td style="--a:0.17">6</td><td style="--a:0.08">3</td><td class="z">0</td><td class="z">0</td><td class="z">0</td></tr><tr><th>중국 메르스 발생</th><td class="z">0</td><td class="z">0</td><td class="z">0</td><td style="--a:0.19">7</td><td class="z">0</td></tr></tbody></table>
+ <p class="sub" style="margin:8px 0 0">무게: 웹 첫 화면 첫 기사 3, 2~4번 2, 5~12번 1. 같은 사건 기사가 여러 건이면 더했습니다.</p>
+</section>
+
+<section class="ai">
+ <h2><span class="tag a">AI 판단</span>같은 사건, 다른 제목</h2>
+ <p class="sub">지도에서는 한 점이지만 제목으로는 갈라지는 곳입니다.</p>
+ <ol><li><h3>헌재소장의 한마디: 같은 장면, 세 가지 낱말</h3><p class="f">경향 머리 「김상환 헌재소장, &#x27;무분별한 탄핵소추 방지책&#x27; 묻는 고교생에 &#x27;답변할 수 없는 상황&#x27;」 · 매일신문 「&quot;탄핵 남용 어떻게 막나&quot; 고교생 물음에 헌재소장 &#x27;침묵&#x27;」 · YTN 「&#x27;탄핵소추&#x27; 질문에 말 아낀 김상환」.</p><p class="g">경향은 소장의 말을 그대로 옮겼고, 매일신문은 &#x27;침묵&#x27;으로, YTN은 &#x27;말 아낀&#x27;으로 줄였습니다. 같은 답을 두고 보수 쪽은 피한 것으로, 진보 쪽은 지켜야 할 선으로 읽게 만든 제목입니다.</p></li><li><h3>정상회담 다음 날: 무엇을 남겼나</h3><p class="f">경향 「&#x27;핵잠·원자력&#x27; 경주 합의 이행 꺼낸 이 대통령···트럼프는 &#x27;무역적자·주둔비&#x27; 압박하며 동맹 청구서」 · 세계 「트럼프 &#x27;주한미군 철수&#x27; 발언에 청와대 &quot;과도한 해석 삼가야&quot;」 · 오마이뉴스 「국힘 &#x27;사진 챙긴 대통령&#x27;... 민주 &#x27;외교성과 폄하 급급&#x27;」.</p><p class="g">하루 지나자 진보 쪽은 성과와 청구서를 함께 따졌고, 세계일보는 청와대의 진화를, 오마이뉴스는 여야 공방을 올렸습니다. 방송 두 곳 첫 화면에서는 이미 빠졌습니다.</p></li></ol>
+</section>
+
+<section class="ai">
+ <h2><span class="tag a">AI 판단</span>한 묶음만 뜨거운 곳, 한 묶음이 비운 곳</h2>
+ <p class="sub">왼쪽 표의 빈칸과 쏠림을 읽은 것입니다.</p>
+ <ol><li><h3>대구→서울 탄핵 반대 행진: 매일신문은 머리, 나머지는 거의 없음</h3><p class="f">매일신문 머리 「두 발로 눌러쓰는 &#x27;헌정 수호&#x27;…대구 청년들 여의도 향한다」. 오마이뉴스는 아래쪽 「깃발 든 장동혁... 보수정치인·시민들, 서울까지 걷는다」 한 건이고, 다른 아홉 곳 첫 화면에는 없습니다.</p><p class="g">대구 신문이 지역 사람들의 행진을 머리로 올린 것이라, 진영과 지역이 겹친 쏠림으로 봅니다.</p></li><li><h3>머니투데이 혼자 국회 &#x27;입법 절벽&#x27; 다섯 꼭지</h3><p class="f">머니투데이 첫 화면 1~5번이 모두 국회 파행으로 멈춘 법안 이야기입니다(「정쟁에 멈춰 선 국회…기업 경영계획도 &#x27;시계제로&#x27;」 등). 다른 열 곳에는 없습니다.</p><p class="g">탄핵 정국이 국회를 멈춰 세운 비용을 경제지 한 곳만 기획으로 묶었습니다. 정치 기사로는 잘 보이지 않는 결과라 눈여겨볼 만합니다.</p></li><li><h3>한은 이전 반발: 방송과 경제지가 계속 끌고 감</h3><p class="f">YTN 첫 화면 12꼭지 중 5꼭지, 파이낸셜뉴스 주요 뉴스 4꼭지가 한은 이전입니다. 23일 발표를 앞두고 있다고 파이낸셜뉴스가 썼습니다.</p><p class="g">정상회담이 지나가자 이틀째 커지는 소식입니다. 정치 신문들은 아직 단신 수준입니다.</p></li><li><h3>이 표를 믿을 때 조심할 점</h3><p class="g">오늘은 아무도 없는 아침에 만들어, 다른 브라우저가 필요한 조선·중앙·동아·한겨레·KBS·MBC·JTBC를 뺐습니다. 보수 묶음은 세계일보와 대구 매일신문, 방송 묶음은 YTN과 SBS 웹으로 대신해서 어제 판과 바로 비교하기 어렵습니다. 오마이뉴스 첫 화면은 아래쪽 일부가 전날 것 그대로였습니다.</p></li></ol>
+</section>
+
+<footer>
+ <div><h4>쓴 매체</h4><p><b>보수 일간지</b> 세계일보(웹 첫 화면, 12/20 09시), 매일신문(웹 첫 화면, 12/20 09시) · <b>진보 매체</b> 경향신문(웹 첫 화면, 12/20 09시), 오마이뉴스(웹 첫 화면, 12/20 09시) · <b>경제지</b> 서울경제(웹 첫 화면, 12/20 09시), 머니투데이(웹 첫 화면, 12/20 09시), 파이낸셜뉴스(웹 주요 뉴스, 12/20 09시) · <b>지역지</b> 부산일보(웹 첫 화면, 12/20 09시), 전남일보(웹 첫 화면, 12/20 09시) · <b>방송</b> YTN(웹 첫 화면, 12/20 08시), SBS(웹 첫 화면, 12/20 09시).</p></div>
+ <div><h4>못 연 곳</h4><p>조선·중앙·동아·한겨레·KBS·MBC·JTBC는 작업 환경에서 막혀 있고 오늘은 다른 브라우저를 쓸 수 없어 뺐습니다. 대신 보수 묶음에 세계일보(중도보수)와 매일신문(대구), 방송 묶음에 SBS 웹 첫 화면을 넣었습니다. 매경·문화일보·네이버 신문보기는 열지 못했습니다.</p></div>
+ <div><h4>섞인 시각</h4><p>모두 12월 20일 아침 8~9시 화면입니다. 기사를 사건으로 묶은 것은 AI가 제목을 읽고 한 일입니다. <a href="https://belorin.github.io/#korea-frontpage-map">방법과 한계 자세히</a></p></div>
+</footer>
+</div>
+</body>
+</html>

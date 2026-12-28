@@ -1,0 +1,44 @@
+<!doctype html><html lang="ko" data-static><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>대표 책</title><link rel="stylesheet" href="site.css">
+<script src="vendor/d3.min.js"></script><script src="vendor/plot.umd.min.js"></script>
+<main class="show">
+<div class="hero"><span class="eyebrow" id="stamp">불러오는 중…</span>
+<h1>한 작품, 수백 개의 ISBN</h1>
+<p class="lede">판·쇄·번역이 달라 ISBN이 여럿인 같은 작품을, ISBN과 정규화한 서명·저자로 이어 한 권의 '대표 책'으로 묶었습니다. 세트 ISBN을 낱권에 적은 기록이나 '혼합'·'기타' 같은 자리표시 서명은 잇지 않습니다.</p></div>
+<div class="stats" id="stats"></div>
+
+<section class="card"><h2>대표 책 하나에 ISBN이 몇 개인가</h2>
+<p class="sub">세로축은 로그 눈금입니다. 대부분은 ISBN이 하나이고, 고전·명작은 수백 개로 흩어져 있습니다.</p><div class="chart" id="dist"></div></section>
+
+<section class="card"><h2>ISBN이 가장 많은 책</h2>
+<div class="books" id="top"></div>
+<details class="more"><summary>60권 표로 보기</summary><div class="scroll"><table class="t" id="topt"></table></div></details></section>
+</main>
+<script type="module">
+import { shell, el, num, man, pct, load, stats, table, plot, mount, responsive, width, bookCard, color } from "./site.js";
+shell();
+const b = await load("books");
+el("stamp").textContent = `만든 때 ${b.built}`;
+stats("stats", [
+  [num(b.books), "대표 책"],
+  [num(b.multi_isbn), "ISBN이 둘 이상인 책"],
+  [num(b.no_isbn), "ISBN 없이 서명·저자로만 묶인 책"],
+  [num(b.max_isbns), "한 책에 이어진 ISBN 최대"],
+]);
+const rows = b.isbn_dist.map(([k, v]) => ({ k: k === "0" ? "없음" : k, v }));
+function dist() {
+  mount("dist", plot({
+    width: width("dist"), height: 300, marginLeft: 60,
+    x: { label: "ISBN 수", domain: rows.map((d) => d.k), padding: 0.25 },
+    y: { type: "log", label: "↑ 대표 책 수", grid: true, tickFormat: (d) => man(d) },
+    marks: [
+      Plot.barY(rows, { x: "k", y1: 1, y2: "v", fill: color("series-1"), rx: 4 }),
+      Plot.text(rows, { x: "k", y: "v", text: (d) => man(d.v), dy: -8, fill: "currentColor" }),
+      Plot.tip(rows, Plot.pointerX({ x: "k", y: "v", title: (d) => `ISBN ${d.k}개: ${num(d.v)}책 (${pct(d.v / b.books)})` })),
+    ],
+  }));
+}
+responsive(dist);
+el("top").innerHTML = b.top.slice(0, 12).map((r) => bookCard(r.title, r.author, [`ISBN ${num(r.isbns)}개`, `기록 ${num(r.works)}가지`])).join("");
+table("topt", [["서명", (r) => r.title], ["저자", (r) => r.author], ["ISBN", (r) => r.isbns, 1], ["서명·저자 표기", (r) => r.works, 1]], b.top);
+</script>

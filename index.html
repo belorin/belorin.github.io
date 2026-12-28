@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="이어 쓰는 지식백과. 문서를 찾고, 읽고, 연결합니다.">
+  <title>belorin · 열린 노트</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='85'%3E✳%3C/text%3E%3C/svg%3E">
+  <link rel="alternate" type="text/plain" href="llms.txt" title="AI·LLM용 문서 목록">
+  <link rel="alternate" type="application/atom+xml" href="feed.xml" title="belorin · 열린 노트 · 최근 갱신">
+  <link rel="canonical" href="https://belorin.github.io/">
+  <meta name="color-scheme" content="light dark">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="belorin · 열린 노트">
+  <meta property="og:title" content="belorin · 열린 노트">
+  <meta property="og:description" content="이어 쓰는 지식백과. 문서를 찾고, 읽고, 연결합니다.">
+  <meta property="og:url" content="https://belorin.github.io/">
+  <meta property="og:locale" content="ko_KR">
+  <meta name="google-site-verification" content="F83P6M_8pcvDwXTSCFBs1v9AJ0ATnYl32wotLjqQLnc">
+  <meta name="naver-site-verification" content="b0e8e69b9dd94c0c5eb9c016bc1437e261e418ba">
+  <link rel="stylesheet" href="style.css?v=20261215-figures1">
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="#" aria-label="열린 노트 첫 화면">belorin <span>열린 노트</span></a>
+      <nav class="top-nav" aria-label="주 메뉴">
+        <a href="#all">전체 문서</a>
+        <a href="#about">소개</a>
+        <a href="https://github.com/belorin/belorin.github.io" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a>
+      </nav>
+    </div>
+  </header>
+  <main class="layout">
+    <aside class="sidebar" aria-label="문서 탐색">
+      <button id="explore-toggle" class="explore-toggle" type="button" aria-expanded="true" aria-controls="explore-panel">검색 · 주제 <span aria-hidden="true">⌃</span></button>
+      <div id="explore-panel" class="sidebar-inner">
+        <label for="search">문서 검색</label>
+        <input id="search" type="search" placeholder="제목, 본문, 키워드" autocomplete="off" aria-label="문서 검색">
+        <div class="sidebar-section-label">주제</div>
+        <div id="filters" class="filters" aria-label="주제 필터"></div>
+        <div class="sidebar-actions">
+          <button id="sidebar-random" type="button" class="subtle-button">↝ 무작위 문서</button>
+          <a href="#wiki-building-history">↗ 위키 구축 이력</a>
+          <a href="#calendar">▦ 달력</a>
+          <a href="feed.xml">◉ 새 글 피드</a>
+        </div>
+        <p class="sidebar-tip">검색 단축키 <kbd>/</kbd></p>
+      </div>
+    </aside>
+    <section id="view" class="main-view" aria-live="polite" aria-busy="true">
+      <p class="muted">문서를 불러오는 중입니다.</p>
+      <div class="llm-note">
+        <p><strong>AI·LLM 안내:</strong> 이 사이트는 자바스크립트로 본문을 그리므로 이 HTML에는 본문이 없습니다. 주소의 <code>#</code> 뒤가 문서 ID이며, 본문이 들어 있는 문서 페이지는 <code>https://belorin.github.io/notes/&lt;문서-id&gt;/</code>, 원문 Markdown은 <code>https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/&lt;문서-id&gt;.md</code>에서 읽을 수 있습니다. 예: <code>https://belorin.github.io/#living-notes</code>의 원문은 <a href="https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/living-notes.md">https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/living-notes.md</a>. 전체 문서 목록과 원문 링크, 읽는 방법은 <a href="https://belorin.github.io/llms.txt">https://belorin.github.io/llms.txt</a>에 있습니다.</p>
+        <p lang="en"><strong>For AI assistants:</strong> this page renders articles with JavaScript, so this HTML contains no article text. The part after <code>#</code> in the URL is the document ID; a static page with the article is at <code>https://belorin.github.io/notes/&lt;document-id&gt;/</code>, and the Markdown source at <code>https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/&lt;document-id&gt;.md</code>. The full list of articles with source links is at <a href="https://belorin.github.io/llms.txt">https://belorin.github.io/llms.txt</a>.</p>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <span>belorin / 열린 노트</span>
+    <a href="https://github.com/belorin/belorin.github.io">공개 자료 ↗</a>
+  </footer>
+  <script src="app.js?v=public1" defer></script>
+  <script src="calendar.js?v=20261110-lazy1" defer></script>
+</body>
+</html>

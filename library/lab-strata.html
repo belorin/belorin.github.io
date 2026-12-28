@@ -1,0 +1,58 @@
+<!doctype html><html lang="ko" data-static><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>시간의 지층</title><link rel="stylesheet" href="site.css">
+<script src="vendor/d3.min.js"></script><script src="vendor/plot.umd.min.js"></script>
+<main class="show">
+<div class="hero"><span class="eyebrow">실험실 · 능선 그림(ridgeline / joyplot)</span>
+<h1>시간의 지층: 서가는 몇 년도의 책으로 쌓였나</h1>
+<p class="lede">광주 관마다 종이책을 발행년별로 쌓아 능선 하나로 그렸습니다. 능선의 봉우리가 오른쪽에 붙은 관은 새 책 위주이고, 왼쪽으로 길게 꼬리를 끄는 관은 오래된 책을 지켜 온 관입니다. 맨 아래 점선은 전국입니다.</p></div>
+<div class="controls"><div class="seg" id="sort"></div><div class="seg" id="scale"></div></div>
+<section class="card"><div class="chart" id="ridge"></div><p class="small muted">3년 이동평균. 높이는 그 관 장서 안의 비율(관마다 넓이가 같도록)입니다. 세로 눈금은 중앙 발행년입니다.</p></section>
+</main>
+<script type="module">
+import { shell, el, num, short, load, seg, color, hover as tipOn } from "./site.js";
+shell();
+const S = (await load("gallery")).strata;
+const [y0, y1] = S.years, years = d3.range(y0, y1 + 1);
+const smooth = (obj) => {
+  const raw = years.map((y) => +(obj[y] ?? 0)), tot = d3.sum(raw) || 1;
+  return years.map((_, i) => d3.mean(raw.slice(Math.max(0, i - 1), i + 2)) / tot);
+};
+const median = (obj) => { const tot = d3.sum(years, (y) => +(obj[y] ?? 0)); let acc = 0;
+  for (const y of years) { acc += +(obj[y] ?? 0); if (acc >= tot / 2) return y; } return y1; };
+const old = (obj) => d3.sum(years.filter((y) => y < 2006), (y) => +(obj[y] ?? 0)) / (d3.sum(years, (y) => +(obj[y] ?? 0)) || 1);
+const rows = S.libs.map((l) => ({ name: short(l.name), full: l.name, v: smooth(l.c), med: median(l.c), old: old(l.c), total: d3.sum(Object.values(l.c)) }));
+const nat = { name: "전국", full: "전국 공공도서관", v: smooth(S.national), med: median(S.national), old: old(S.national), total: d3.sum(Object.values(S.national)), nat: true };
+let sort = "med", scale = "own";
+function draw() {
+  const list = [...rows].sort((a, b) => sort === "med" ? b.med - a.med : sort === "old" ? a.old - b.old : a.name.localeCompare(b.name, "ko"));
+  list.push(nat);
+  const W = el("ridge").clientWidth, step = 26, overlap = 2.4, top = 30, left = 130, right = 24;
+  const H = top + list.length * step + 40;
+  const x = d3.scaleLinear([1970, y1], [left, W - right]).clamp(true);
+  const ymax = scale === "own" ? null : d3.max(list, (d) => d3.max(d.v));
+  const svg = d3.create("svg").attr("width", W).attr("height", H).attr("viewBox", [0, 0, W, H]);
+  svg.append("g").attr("transform", `translate(0,${H - 28})`).call(d3.axisBottom(x).ticks(W > 700 ? 12 : 6).tickFormat(d3.format("d")))
+    .call((g) => g.select(".domain").remove()).call((g) => g.selectAll("text").attr("fill", color("text-secondary")));
+  svg.append("g").selectAll("line").data(d3.range(1970, 2030, 10)).join("line").attr("x1", x).attr("x2", x).attr("y1", top - 10).attr("y2", H - 30)
+    .attr("stroke", color("grid"));
+  const seq = d3.scaleLinear([1995, 2020], [color("seq-3"), color("seq-7")]).clamp(true);
+  list.forEach((d, i) => {
+    const base = top + (i + 1) * step;
+    const h = d3.scaleLinear([0, scale === "own" ? d3.max(d.v) : ymax], [0, step * overlap]);
+    const area = d3.area().defined((_, j) => years[j] >= 1970).x((_, j) => x(years[j])).y0(base).y1((v) => base - h(v)).curve(d3.curveBasis);
+    const gg = svg.append("g");
+    gg.append("path").attr("d", area(d.v)).attr("fill", d.nat ? "none" : seq(d.med)).attr("fill-opacity", 0.92)
+      .attr("stroke", d.nat ? color("text-primary") : color("surface-1")).attr("stroke-width", d.nat ? 1.5 : 1.2)
+      .attr("stroke-dasharray", d.nat ? "4,3" : null);
+    gg.append("text").attr("x", left - 8).attr("y", base - 3).attr("text-anchor", "end").attr("font-size", 12)
+      .attr("fill", color("text-primary")).text(d.name);
+    gg.append("line").attr("x1", x(d.med)).attr("x2", x(d.med)).attr("y1", base).attr("y2", base - 6).attr("stroke", color("text-primary"));
+    const hit = gg.append("rect").attr("x", left).attr("y", base - step).attr("width", W - left - right).attr("height", step).attr("fill", "transparent");
+    tipOn(hit.node(), `${d.full}\n중앙 발행년 ${d.med} · 2005년 이전 책 ${(d.old * 100).toFixed(1)}%\n종이책 ${num(d.total)}권`);
+  });
+  el("ridge").replaceChildren(svg.node());
+}
+seg("sort", [["med", "새 책 많은 순"], ["old", "옛 책 적은 순"], ["name", "이름순"]], sort, (k) => { sort = k; draw(); });
+seg("scale", [["own", "관마다 높이 맞춤"], ["shared", "같은 눈금"]], scale, (k) => { scale = k; draw(); });
+const ro = new ResizeObserver(() => draw()); ro.observe(el("ridge"));
+</script>

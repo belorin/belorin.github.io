@@ -1,0 +1,52 @@
+<!doctype html><html lang="ko" data-static><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>유일본 4,135권</title><link rel="stylesheet" href="site.css">
+<script src="vendor/d3.min.js"></script><script src="vendor/plot.umd.min.js"></script>
+<main class="show">
+<div class="hero"><span class="eyebrow">실험실 · 벌떼 그림(beeswarm) · 단위 차트</span>
+<h1>점 하나가 책 한 권: 광주에만 있는 4,135권</h1>
+<p class="lede">전국에서 광주의 한 관만 가진 한국 책을 모두 점으로 찍었습니다. 가로는 발행년, 줄은 주제, 크기는 누적 대출입니다. 한 번이라도 빌린 책과 아직 아무도 빌리지 않은 책을 색으로 나눴습니다.</p></div>
+<div class="controls"><input type="search" id="q" placeholder="서명·저자·관 찾기" style="min-width:240px"><select id="lib"><option value="">모든 관</option></select><span class="small muted" id="cnt"></span></div>
+<section class="card"><div class="legend" id="leg"></div><div class="chart" id="sw"></div></section>
+<section class="card"><h2>찾은 책</h2><p class="sub">검색이나 관을 고르면 여기에 목록이 나옵니다. 대출 많은 순.</p><div class="books" id="hits"></div></section>
+</main>
+<script type="module">
+import { shell, el, num, esc, short, load, legend, plot, mount, responsive, width, color, series, bookCard, KDC } from "./site.js";
+shell();
+const all = (await load("gallery")).swarm.filter((d) => d.y && d.y >= 1960 && d.y <= 2026)
+  .map((d, i) => ({ ...d, jx: d.y + ((i * 0.6180339887) % 1) * 0.9 - 0.45, kn: d.k && KDC[d.k] ? `${d.k} ${KDC[d.k]}` : "분류 없음", read: d.loans > 0 ? "빌린 적 있음" : "아직 안 빌림" }));
+const rowsOrder = [...Object.keys(KDC).map((k) => `${k} ${KDC[k]}`), "분류 없음"].filter((k) => all.some((d) => d.kn === k));
+const libs = [...new Set(all.map((d) => d.lib))].sort((a, b) => a.localeCompare(b, "ko"));
+el("lib").innerHTML += libs.map((l) => `<option value="${esc(l)}">${esc(short(l))}</option>`).join("");
+legend("leg", [[series(1), "빌린 적 있음"], [color("text-muted"), "아직 안 빌림"], [series(2), "찾은 책"]]);
+function match() {
+  const q = el("q").value.trim().toLowerCase(), lib = el("lib").value;
+  if (!q && !lib) return null;
+  return (d) => (!lib || d.lib === lib) && (!q || `${d.title} ${d.author} ${d.lib}`.toLowerCase().includes(q));
+}
+function draw() {
+  const m = match(), W = width("sw");
+  const data = all.map((d) => ({ ...d, hit: m ? m(d) : false }));
+  const hits = data.filter((d) => d.hit);
+  el("cnt").textContent = m ? `${num(hits.length)}권 찾음` : `${num(all.length)}권`;
+  mount("sw", plot({
+    width: W, height: rowsOrder.length * 92 + 40, marginLeft: 92, marginTop: 10,
+    x: { label: "발행년 →", domain: [1960, 2027], grid: true, tickFormat: "d" },
+    fy: { domain: rowsOrder, label: null, padding: 0 },
+    r: { range: [1.6, 7], domain: [0, 200], clamp: true },
+    marks: [
+      Plot.dot(data, Plot.dodgeY("middle", { x: "jx", fy: "kn", r: (d) => d.loans, padding: 0.4,
+        fill: (d) => (d.hit ? series(2) : d.loans > 0 ? series(1) : color("text-muted")), fillOpacity: (d) => (m && !d.hit ? 0.25 : 0.9),
+        sort: (d) => (d.hit ? 1 : 0) })),
+      Plot.tip(data, Plot.pointer(Plot.dodgeY("middle", { x: "jx", fy: "kn", r: (d) => d.loans, padding: 0.4,
+        title: (d) => `${d.title}\n${d.author ?? ""}\n${d.lib} · ${d.y}년 · 대출 ${num(d.loans)}` }))),
+    ],
+  }));
+  const list = (m ? hits : []).sort((a, b) => b.loans - a.loans).slice(0, 24);
+  el("hits").innerHTML = list.map((d) => bookCard(d.title, d.author, [short(d.lib), `${d.y}년`, `대출 ${num(d.loans)}`])).join("")
+    || '<p class="muted small">위에서 서명·저자를 찾거나 관을 고르세요.</p>';
+}
+let timer;
+el("q").oninput = () => { clearTimeout(timer); timer = setTimeout(draw, 250); };
+el("lib").onchange = draw;
+responsive(draw);
+</script>

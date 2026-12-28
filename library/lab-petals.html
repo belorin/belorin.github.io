@@ -1,0 +1,55 @@
+<!doctype html><html lang="ko" data-static><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>서가의 지문</title><link rel="stylesheet" href="site.css">
+<script src="vendor/d3.min.js"></script><script src="vendor/plot.umd.min.js"></script>
+<main class="show">
+<div class="hero"><span class="eyebrow">실험실 · 방사형 작은 그림들(radial small multiples)</span>
+<h1>서가의 지문: 29관, 29개의 꽃</h1>
+<p class="lede">관마다 열 가지 주제(한국십진분류 첫 자리)를 꽃잎 열 장으로 그렸습니다. 꽃잎이 길고 붉으면 광주 평균보다 그 주제가 많고, 짧고 푸르면 적습니다. 평균과 같으면 점선 원에 닿습니다. 꽃 모양이 닮은 관은 장서 성격이 닮았습니다.</p></div>
+<div class="controls"><div class="seg" id="sort"></div></div>
+<section class="card"><div id="key" style="display:flex;gap:18px;align-items:center;flex-wrap:wrap"></div></section>
+<section class="card"><div class="petals" id="grid"></div></section>
+</main>
+<script type="module">
+import { shell, el, num, pct, short, esc, load, seg, color, KDC, hover as tipOn } from "./site.js";
+shell();
+const libs = (await load("analysis")).profile.libraries;
+const K = Object.keys(KDC);
+const div = d3.scaleDiverging([Math.log2(0.4), 0, Math.log2(2.5)], (t) => d3.interpolateRgb.gamma(1)(t < 0.5 ? color("div-neg") : color("div-mid"), t < 0.5 ? color("div-mid") : color("div-pos"))(t < 0.5 ? t * 2 : (t - 0.5) * 2)).clamp(true);
+function flower(l, size, labels = false) {
+  const c = size / 2, base = size * 0.2, unit = size * 0.13;
+  const len = (v) => Math.max(size * 0.05, base + unit * Math.log2(Math.max(v, 0.25)) + unit * 1.2);
+  const svg = d3.create("svg").attr("viewBox", [0, 0, size, size]);
+  svg.append("circle").attr("cx", c).attr("cy", c).attr("r", len(1)).attr("fill", "none").attr("stroke", color("text-muted")).attr("stroke-dasharray", "2,3");
+  K.forEach((k, i) => {
+    const a = (i / K.length) * 2 * Math.PI - Math.PI / 2, v = l.kdc_ratio[k] ?? 1, L = len(v), w = (Math.PI / K.length) * 0.82;
+    const pt = (r, t) => [c + r * Math.cos(t), c + r * Math.sin(t)];
+    const p = d3.path(); p.moveTo(c, c); p.quadraticCurveTo(...pt(L * 0.7, a - w), ...pt(L, a)); p.quadraticCurveTo(...pt(L * 0.7, a + w), c, c);
+    const node = svg.append("path").attr("d", p.toString()).attr("fill", div(Math.log2(v))).attr("stroke", color("surface-1")).attr("stroke-width", 0.8).node();
+    if (labels) svg.append("text").attr("x", pt(size * 0.47, a)[0]).attr("y", pt(size * 0.47, a)[1]).attr("text-anchor", "middle").attr("dy", "0.35em")
+      .attr("font-size", 11).attr("fill", color("text-secondary")).text(`${k} ${KDC[k]}`);
+    else tipOn(node, `${l.name} · ${k} ${KDC[k]}\n비중 ${pct(l.kdc_share[k])} · 광주 평균의 ${v.toFixed(2)}배`);
+  });
+  return svg.node();
+}
+// 읽는 법: 평균 관(모든 배율 1)과 주제 이름
+const key = el("key");
+const avg = { name: "광주 평균", kdc_ratio: Object.fromEntries(K.map((k) => [k, 1])), kdc_share: {} };
+const kf = flower(avg, 230, true); kf.style.width = "230px";
+key.append(kf);
+key.insertAdjacentHTML("beforeend", `<p class="sub" style="max-width:420px">꽃잎 순서는 12시부터 시계 방향으로 0 총류 → 9 역사입니다. 점선 원이 광주 평균입니다.<br>
+  <span style="color:${color("div-pos")}">■</span> 평균보다 많음 &nbsp; <span style="color:${color("div-neg")}">■</span> 평균보다 적음</p>`);
+const odd = (l) => d3.sum(K, (k) => Math.abs(Math.log2(l.kdc_ratio[k] ?? 1)));
+let sort = "odd";
+function draw() {
+  const list = [...libs].sort((a, b) => sort === "odd" ? odd(b) - odd(a) : sort === "kids" ? b.children - a.children : a.name.localeCompare(b.name, "ko"));
+  const grid = el("grid"); grid.replaceChildren();
+  for (const l of list) {
+    const card = document.createElement("div"); card.className = "petal";
+    card.append(flower(l, 150));
+    card.insertAdjacentHTML("beforeend", `<b>${esc(short(l.name))}</b><div class="muted small">${esc(l.type)} · ${num(l.titles)}종 · 어린이 ${pct(l.children, 0)}</div>`);
+    grid.append(card);
+  }
+}
+seg("sort", [["odd", "개성 강한 순"], ["kids", "어린이 책 많은 순"], ["name", "이름순"]], sort, (k) => { sort = k; draw(); });
+draw();
+</script>
