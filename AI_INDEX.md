@@ -193,7 +193,7 @@
 - **[AI 경제 이행기: 과업·수요·혁신·소유를 둘러싼 경제학의 질문](wiki/ai-economic-transition.md)** · 별칭: AI 경제 이행기, AI 경제학파 비교 · 수정: 2026-12-10 · 검토: 공개 연구 보완·조건부 분석
   - 과업의 대체·복원, 유효수요, 혁신의 병목, 소유와 분배를 여섯 분석 틀로 비교하고 이행 경로와 정량 모형의 조건을 구별한다.
   - [문서 페이지](https://belorin.github.io/notes/ai-economic-transition/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/ai-economic-transition.md)
-- **[AI 시대의 자본·노동·분배: 소유와 협상력은 어떻게 재편되는가](wiki/ai-capital-labor-distribution.md)** · 별칭: AI와 자본 노동, AI 시대의 분배 · 수정: 2026-11-28 · 검토: 개념 분석·일부 자료 확인
+- **[AI 시대의 자본·노동·분배: 소유와 협상력은 어떻게 재편되는가](wiki/ai-capital-labor-distribution.md)** · 별칭: AI와 자본 노동, AI 시대의 분배 · 수정: 2026-12-30 · 검토: 개념 분석·일부 자료 확인
   - 자본 유형별 이해관계와 경영 자동화·소유권의 차이를 설명하고, 직업의 노출·채용 수요·숙련·교섭력을 조건별로 검토한다.
   - [문서 페이지](https://belorin.github.io/notes/ai-capital-labor-distribution/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/ai-capital-labor-distribution.md)
 - **[AI 시대의 계급 서사: 자동화된 집과 들어갈 수 없는 삶](wiki/ai-class-fiction.md)** · 별칭: AI 계층 시나리오, AI 시대 기생충 사고실험 · 수정: 2026-10-23 · 검토: 허구적 사고실험·인과 검토
@@ -223,13 +223,13 @@
 - **[『AI는 인간을 먹고 자란다』 이후: 보이지 않는 노동은 사라졌는가, 분화했는가](wiki/ai-hidden-labor-feeding-machine-2026.md)** · 별칭: AI는 인간을 먹고 자란다 이후, Feeding the Machine 2026 · 수정: 2026-12-10 · 검토: 대화 기반 총합·일부 수치·계약 발표 시점의 외부 재검증 필요
   - 2024년 원서와 2025년 한국어판을 기준으로 LLM 데이터 평가·합성데이터·전문가·검수·물류·창작·데이터센터 노동 변화를 대조
   - [문서 페이지](https://belorin.github.io/notes/ai-hidden-labor-feeding-machine-2026/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/ai-hidden-labor-feeding-machine-2026.md)
-- **[AI 모델 기업과 클라우드 기업: 지분, 컴퓨트 계약, 지대의 세 층](wiki/ai-cloud-ownership-rent.md)** · 별칭: AI 모델 회사 클라우드 지분, AI 클라우드 지대경제 · 수정: 2026-10-30 · 검토: 대화 기반 총합·일부 수치·계약 발표 시점의 외부 재검증 필요
+- **[AI 모델 기업과 클라우드 기업: 지분, 컴퓨트 계약, 지대의 세 층](wiki/ai-cloud-ownership-rent.md)** · 별칭: AI 모델 회사 클라우드 지분, AI 클라우드 지대경제 · 수정: 2026-12-30 · 검토: 대화 기반 총합·일부 수치·계약 발표 시점의 외부 재검증 필요
   - OpenAI·Anthropic 등 모델사와 Azure·AWS·Google·Oracle·AI 클라우드의 지분·GPU 계약·수익 배분 및 인프라 병목
   - [문서 페이지](https://belorin.github.io/notes/ai-cloud-ownership-rent/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/ai-cloud-ownership-rent.md)
-- **[AI의 상한선과 사회적 활용 하한선: 호들갑 없이 이행기를 보는 법](wiki/ai-adoption-ceiling-floor.md)** · 별칭: AI 상한선 하한선, AI 활용 하한선, AI 노호들갑 · 수정: 2026-12-10 · 검토: 대화 기반 총합·외부 신규 조사 없음·수치와 사고실험의 경계 검토 필요
+- **[AI의 상한선과 사회적 활용 하한선: 호들갑 없이 이행기를 보는 법](wiki/ai-adoption-ceiling-floor.md)** · 별칭: AI 상한선 하한선, AI 활용 하한선, AI 노호들갑 · 수정: 2026-12-30 · 검토: 대화 기반 총합·외부 신규 조사 없음·수치와 사고실험의 경계 검토 필요
   - AI 능력의 미지의 천장과 낮은 사회적 채택을 분리해 기술·조직·노동·재정의 이행 속도를 분석하고 IMF의 노출도와 개인 대응의 한계를 구별한다.
   - [문서 페이지](https://belorin.github.io/notes/ai-adoption-ceiling-floor/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/ai-adoption-ceiling-floor.md)
-- **[소유자 중심 자동권력: 인간 다수 없이 지속되는 기계 체제의 성립 조건](wiki/owner-aligned-automated-power.md)** · 별칭: AI 독재의 최소조건, 소유자 정렬 기계문명, AI 민병단 · 수정: 2026-12-10 · 검토: 대화 기반 총합·외부 신규 조사 없음·수치와 사고실험의 경계 검토 필요
+- **[소유자 중심 자동권력: 인간 다수 없이 지속되는 기계 체제의 성립 조건](wiki/owner-aligned-automated-power.md)** · 별칭: AI 독재의 최소조건, 소유자 정렬 기계문명, AI 민병단 · 수정: 2026-12-30 · 검토: 대화 기반 총합·외부 신규 조사 없음·수치와 사고실험의 경계 검토 필요
   - 강제력의 탈인간화, 핵심 생존노동 자동화, 자율 정비와 교체, 전력·연산·부품 주권을 구별하고 소수 생존형 시나리오와 국가 위험 분류의 논리적 한계를 살핀다.
   - [문서 페이지](https://belorin.github.io/notes/owner-aligned-automated-power/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/owner-aligned-automated-power.md)
 - **[AI 이행기의 화폐와 소유권: BIS의 통합장부에서 두 층 경제까지](wiki/ai-transition-monetary-order.md)** · 별칭: AI 이중화폐, BIS 통합장부와 AI, AI 이행기 금융질서 · 수정: 2026-12-10 · 검토: 대화 기반 총합·외부 신규 조사 없음·수치와 사고실험의 경계 검토 필요
@@ -304,6 +304,9 @@
 - **['인간'이라는 레트로님: AI 비건, 비건 AI, 그리고 기록 약탈 이후](wiki/human-retronym-ai-vegan.md)** · 별칭: 인간 레트로님, AI 비건, 비건 AI, 인간 수학, 대해적 시대 AI, 흐름은 미리 훔칠 수 없다 · 수정: 2026-12-22 · 검토: 보도·공개 자료 기반 정리와 편집 해석 · 일부 역사 사례와 선행 개념 미검증
   - 2026년 올해의 단어들을 기존 개념에 대어 걷어 낸 뒤 남는 'AI'의 양식화와 레트로님 '인간'을 출발점으로, 인간수학협회와 AI 비건, 라이선스 데이터 모델, 데이터 윤리와 지능의 소유, 대해적 시대의 총평, 쌓인 기록 이후의 흐름 정보와 말단 취재를 검토한다.
   - [문서 페이지](https://belorin.github.io/notes/human-retronym-ai-vegan/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/human-retronym-ai-vegan.md)
+- **[복제 수렴론: AI의 시간적 해자와 지능 이후의 정치경제](wiki/ai-replication-convergence.md)** · 별칭: 복제 수렴론, AI 시간적 해자, 지능의 퇴적, AI 호들갑 검사기, 최소 복제 단위, 지능의 소유 다극화 · 수정: 2026-12-30 · 검토: 개념 가설·외부 자료 재검증 필요
+  - 금광·석유와 달리 복제 가능한 AI의 최소 구현 단위, 최초 도달의 비가역성, 자기 개선의 복제, 시간적 해자와 철도 투자 비유, 기업 게임과 지정학, 공포 시나리오의 성립 조건을 검토한다.
+  - [문서 페이지](https://belorin.github.io/notes/ai-replication-convergence/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/ai-replication-convergence.md)
 
 ## 철학
 
@@ -379,7 +382,7 @@
 - **[다음엔 어디로? 사용자 선호의 동적 모형](wiki/where-to-next-ko.md)** · 별칭: Where To Next?, 선호 전이 모형 · 수정: 2026-12-21 · 검토: 학술 논문 한국어 완역 · 비공식
   - Spotify 청취 이력에서 장르 사이 전이를 추정한 Sanna Passino 외의 2021년 논문을 초록부터 결론까지 옮겼다. 원문 그림 8장, 표 4개, 수식 14개와 참고문헌을 싣는다.
   - [문서 페이지](https://belorin.github.io/notes/where-to-next-ko/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/where-to-next-ko.md)
-- **[인문학의 Lean: 개념의 차이를 검증하고 생성하는 방법은 가능한가](wiki/humanities-lean.md)** · 별칭: 인문학 린, 인문학의 Lean, 개념체인, 사유의 순증분, 개념 치환 시험, 비평적 감산, 끓이기, 잔여 판정 · 수정: 2026-12-28 · 검토: 연구 구상 · 선행 연구 예비 대조 · 독창성 미확인
+- **[인문학의 Lean: 개념의 차이를 검증하고 생성하는 방법은 가능한가](wiki/humanities-lean.md)** · 별칭: 인문학 린, 인문학의 Lean, 개념체인, 사유의 순증분, 개념 치환 시험, 비평적 감산, 끓이기, 잔여 판정 · 수정: 2026-12-30 · 검토: 연구 구상 · 선행 연구 예비 대조 · 독창성 미확인
   - 인문학적 성취의 순증분, 개념체인, 구조 중첩과 교차 이식, 비평적 감산을 선행 연구와 대조하고 계산 형이상학·계산 해석학·개념 지도학의 구현 및 한계와 후속 실험을 정리한다. AI와 함께하는 무모한 도전에서 선행 연구 감산, 문제 중심 교육, 독립적 검증, 외부 전문가 검토 및 재조합을 반복하고 연구자 자신의 성장도 평가하는 절차를 제안한다. 인터넷 글과 위키 자체를 대상으로 이미 알려진 것을 걷어 내고 남는 잔여를 판정하는 '끓이기'의 순서, 두 축과 두 기준선, 판정 칸, 시험 사례와 교차 끓이기를 기록한다.
   - [문서 페이지](https://belorin.github.io/notes/humanities-lean/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/humanities-lean.md)
 - **[문서가 아니라 사유를 축적한다: 인문학적 압축과 재사용의 연구](wiki/humanities-thought-compression.md)** · 별칭: 인문학적 압축 연구소, 사유 보존 검사, 사유의 재사용 · 수정: 2026-12-28 · 검토: 연구 구상 · 예비 조사 · 검증 전

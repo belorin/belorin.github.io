@@ -15,7 +15,7 @@
     "wiki/manifest.json",
     "wiki/relations.json"
   ],
-  "edge_count": 1304,
+  "edge_count": 1318,
   "edges": [
     {
       "from": "living-notes",
@@ -1820,6 +1820,12 @@
     {
       "from": "ai-capital-labor-distribution",
       "to": "agent-micropayment-economy",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "ai-capital-labor-distribution",
+      "to": "ai-replication-convergence",
       "type": "related_to",
       "basis": "manifest.related"
     },
@@ -3738,6 +3744,12 @@
       "basis": "manifest.related"
     },
     {
+      "from": "ai-cloud-ownership-rent",
+      "to": "ai-replication-convergence",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
       "from": "us-labor-market-geography-2026",
       "to": "ai-economic-transition",
       "type": "related_to",
@@ -3948,6 +3960,12 @@
       "basis": "manifest.related"
     },
     {
+      "from": "ai-adoption-ceiling-floor",
+      "to": "ai-replication-convergence",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
       "from": "owner-aligned-automated-power",
       "to": "ai-adoption-ceiling-floor",
       "type": "related_to",
@@ -3986,6 +4004,12 @@
     {
       "from": "owner-aligned-automated-power",
       "to": "ai-compute-scaling-inference",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "owner-aligned-automated-power",
+      "to": "ai-replication-convergence",
       "type": "related_to",
       "basis": "manifest.related"
     },
@@ -7170,6 +7194,12 @@
       "basis": "manifest.related"
     },
     {
+      "from": "humanities-lean",
+      "to": "ai-replication-convergence",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
       "from": "humanities-thought-compression",
       "to": "humanities-lean",
       "type": "related_to",
@@ -7544,6 +7574,60 @@
     {
       "from": "assumption-elimination",
       "to": "ai-mediated-human-change",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "ai-replication-convergence",
+      "to": "ai-adoption-ceiling-floor",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "ai-replication-convergence",
+      "to": "ai-cloud-ownership-rent",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "ai-replication-convergence",
+      "to": "ai-capital-labor-distribution",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "ai-replication-convergence",
+      "to": "owner-aligned-automated-power",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "ai-replication-convergence",
+      "to": "humanities-lean",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "ai-replication-convergence",
+      "to": "ai-economic-transition",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "ai-replication-convergence",
+      "to": "ai-compute-scaling-inference",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "ai-replication-convergence",
+      "to": "data-center-world-capacity",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "ai-replication-convergence",
+      "to": "ai-doom-sincerity-2026",
       "type": "related_to",
       "basis": "manifest.related"
     },
