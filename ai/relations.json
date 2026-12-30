@@ -15,7 +15,7 @@
     "wiki/manifest.json",
     "wiki/relations.json"
   ],
-  "edge_count": 1318,
+  "edge_count": 1324,
   "edges": [
     {
       "from": "living-notes",
@@ -2024,6 +2024,12 @@
     {
       "from": "ai-domination-gradient",
       "to": "ai-doom-sincerity-2026",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "ai-domination-gradient",
+      "to": "ai-replication-convergence",
       "type": "related_to",
       "basis": "manifest.related"
     },
@@ -7500,6 +7506,18 @@
       "basis": "manifest.related"
     },
     {
+      "from": "langlands-structure-transfer",
+      "to": "synthetic-arithmetic-cohomology",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "langlands-structure-transfer",
+      "to": "ai-replication-convergence",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
       "from": "category-theory-relations",
       "to": "langlands-structure-transfer",
       "type": "related_to",
@@ -7544,6 +7562,12 @@
     {
       "from": "synthetic-arithmetic-cohomology",
       "to": "category-theory-relations",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "synthetic-arithmetic-cohomology",
+      "to": "langlands-structure-transfer",
       "type": "related_to",
       "basis": "manifest.related"
     },
@@ -7628,6 +7652,18 @@
     {
       "from": "ai-replication-convergence",
       "to": "ai-doom-sincerity-2026",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "ai-replication-convergence",
+      "to": "langlands-structure-transfer",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "ai-replication-convergence",
+      "to": "ai-domination-gradient",
       "type": "related_to",
       "basis": "manifest.related"
     },

@@ -199,8 +199,8 @@
 - **[AI 시대의 계급 서사: 자동화된 집과 들어갈 수 없는 삶](wiki/ai-class-fiction.md)** · 별칭: AI 계층 시나리오, AI 시대 기생충 사고실험 · 수정: 2026-10-23 · 검토: 허구적 사고실험·인과 검토
   - 자동화된 주택과 서비스 노동의 입구, 지하의 기술자와 보안 봉쇄를 허구적 사고실험으로 읽고, 계급 서사의 조건과 인과적 공백을 검토한다.
   - [문서 페이지](https://belorin.github.io/notes/ai-class-fiction/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/ai-class-fiction.md)
-- **[AI 지배는 이미 시작되었는가: 사건이 아니라 농도로 보는 통제](wiki/ai-domination-gradient.md)** · 별칭: AI 지배의 농도, 매끄러운 지배, AI 인지 인프라, AI 지배는 이미 시작되었다 · 수정: 2026-10-24 · 검토: 철학적 논증·대화 내 자료 기반·외부 재검증 필요
-  - AI 지배를 미래의 쿠데타가 아니라 현재부터 짙어질 수 있는 농도로 보고, 매개·의존·지배를 구분하며 맥락적 경사, 여덟 층, 사고 출처, p(doom), 카산드라식 조기 탐지를 검토한다.
+- **[AI 지배는 이미 시작되었는가: 사건이 아니라 농도로 보는 통제](wiki/ai-domination-gradient.md)** · 별칭: AI 지배의 농도, 매끄러운 지배, AI 인지 인프라, AI 지배는 이미 시작되었다 · 수정: 2026-12-30 · 검토: 철학적 논증·대화 내 자료 기반·외부 재검증 필요
+  - AI 지배를 현재의 농도 변화로 보고 매개·의존·지배, 사고 출처, 통제권과 지능 쿠데타의 사건형·점진형 경로를 구별한다.
   - [문서 페이지](https://belorin.github.io/notes/ai-domination-gradient/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/ai-domination-gradient.md)
 - **[행크 애셔에서 팔란티어까지: 데이터 융합이 AI의 판단 인프라가 되기까지](wiki/hank-asher-data-fusion-ai.md)** · 별칭: 행크 쇼와 AI, Hank Asher, 행크 애셔, 팔란티어와 데이터 융합 · 수정: 2026-10-25 · 검토: 대화 내 확인·기업사와 최근 기술 세부 재검증 필요
   - 행크 애셔의 DBT·Seisint·MATRIX에서 팔란티어와 에이전트형 AI까지, 검색·결합이 추정·서사화·행동 제안으로 확장되는 데이터 권력의 계보를 살핀다.
@@ -304,8 +304,8 @@
 - **['인간'이라는 레트로님: AI 비건, 비건 AI, 그리고 기록 약탈 이후](wiki/human-retronym-ai-vegan.md)** · 별칭: 인간 레트로님, AI 비건, 비건 AI, 인간 수학, 대해적 시대 AI, 흐름은 미리 훔칠 수 없다 · 수정: 2026-12-22 · 검토: 보도·공개 자료 기반 정리와 편집 해석 · 일부 역사 사례와 선행 개념 미검증
   - 2026년 올해의 단어들을 기존 개념에 대어 걷어 낸 뒤 남는 'AI'의 양식화와 레트로님 '인간'을 출발점으로, 인간수학협회와 AI 비건, 라이선스 데이터 모델, 데이터 윤리와 지능의 소유, 대해적 시대의 총평, 쌓인 기록 이후의 흐름 정보와 말단 취재를 검토한다.
   - [문서 페이지](https://belorin.github.io/notes/human-retronym-ai-vegan/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/human-retronym-ai-vegan.md)
-- **[복제 수렴론: AI의 시간적 해자와 지능 이후의 정치경제](wiki/ai-replication-convergence.md)** · 별칭: 복제 수렴론, AI 시간적 해자, 지능의 퇴적, AI 호들갑 검사기, 최소 복제 단위, 지능의 소유 다극화 · 수정: 2026-12-30 · 검토: 개념 가설·외부 자료 재검증 필요
-  - 금광·석유와 달리 복제 가능한 AI의 최소 구현 단위, 최초 도달의 비가역성, 자기 개선의 복제, 시간적 해자와 철도 투자 비유, 기업 게임과 지정학, 공포 시나리오의 성립 조건을 검토한다.
+- **[복제 수렴론: AI의 시간적 해자와 지능 이후의 정치경제](wiki/ai-replication-convergence.md)** · 별칭: 복제 수렴론, AI 시간적 해자, 지능의 퇴적, AI 호들갑 검사기, 최소 복제 단위, 지능의 소유 다극화, 지능 수렴, 지능 쿠데타 · 수정: 2026-12-30 · 검토: 개념 가설·외부 자료 재검증 필요
+  - 복제 가능한 지능의 시간적 해자, 철도 투자와 수렴, 수학적 발견·검증의 비대칭, 경제적 위기와 행동 역능, 지능 쿠데타 및 실제 세계와 예측 모형의 시뮬레이션을 검토한다.
   - [문서 페이지](https://belorin.github.io/notes/ai-replication-convergence/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/ai-replication-convergence.md)
 
 ## 철학
@@ -400,8 +400,8 @@
 - **[L-함수: 산술적 세계를 읽는 검측기](wiki/arithmetic-l-functions.md)** · 별칭:  · 수정: 2026-12-28 · 검토: 개념 해설·검토 필요
   - 소수별 점 개수, 오일러 곱과 BSD의 랭크·선도계수, 영점의 주파수 해석을 구분한다.
   - [문서 페이지](https://belorin.github.io/notes/arithmetic-l-functions/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/arithmetic-l-functions.md)
-- **[랭글랜즈 프로그램: 서로 다른 세계 사이로 지식을 옮기는 일](wiki/langlands-structure-transfer.md)** · 별칭:  · 수정: 2026-12-28 · 검토: 개념 해설·검토 필요
-  - 갈루아 대칭과 소수의 분해, 모듈러 형식과 타원곡선의 대응, 추론 이전의 의미를 설명한다.
+- **[랭글랜즈 프로그램: 서로 다른 세계 사이로 지식을 옮기는 일](wiki/langlands-structure-transfer.md)** · 별칭:  · 수정: 2026-12-30 · 검토: 개념 해설·검토 필요
+  - 갈루아 대칭과 보형 표현의 대응, 추론 이전의 의미, 2026년 12월 익명 증명 공개의 난제 지도와 형식 검증의 한계를 살핀다.
   - [문서 페이지](https://belorin.github.io/notes/langlands-structure-transfer/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/langlands-structure-transfer.md)
 - **[관계의 관계: 범주론에서 요네다 보조정리까지](wiki/category-theory-relations.md)** · 별칭:  · 수정: 2026-12-28 · 검토: 개념 해설·검토 필요
   - 대상, 사상, 함자, 자연 변환과 고차 범주를 통해 추상화의 층위를 설명한다.
