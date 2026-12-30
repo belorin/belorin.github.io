@@ -1,0 +1,441 @@
+{
+  "id": "ing-20261210-coding-agent-year",
+  "processed_on": "2026-12-10",
+  "coverage": "visible-complete",
+  "limit_note": "공유 링크 일부(소셜 게시물 1편, 영상)는 본문 미확인. 커뮤니티 참여자 이름 비수록.",
+  "withheld_count": 0,
+  "items": [
+    {
+      "id": "k01",
+      "kind": "fact",
+      "title": "2025~2026년 초 코딩 에이전트 도구 연대표와 이후 현황",
+      "status": "integrated",
+      "targets": [
+        {
+          "doc_id": "coding-agent-year-tools-and-principles",
+          "section": "연대표: 1년 사이에 바뀐 것들"
+        }
+      ]
+    },
+    {
+      "id": "k02",
+      "kind": "concept",
+      "title": "셸을 언어모델의 모국어로 보는 관점",
+      "status": "integrated",
+      "targets": [
+        {
+          "doc_id": "coding-agent-year-tools-and-principles",
+          "section": "셸은 언어모델의 모국어다"
+        }
+      ]
+    },
+    {
+      "id": "k03",
+      "kind": "argument",
+      "title": "널리 쓰이는 CLI가 MCP보다 맥락 비용이 낮다는 기준",
+      "status": "integrated",
+      "targets": [
+        {
+          "doc_id": "coding-agent-year-tools-and-principles",
+          "section": "CLI가 있으면 CLI, 없으면 MCP"
+        }
+      ]
+    },
+    {
+      "id": "k04",
+      "kind": "fact",
+      "title": "화면 조작형과 텍스트형 에이전트의 계보와 Playwright vision의 맥락 비용",
+      "status": "integrated",
+      "targets": [
+        {
+          "doc_id": "coding-agent-year-tools-and-principles",
+          "section": "화면을 보는 에이전트와 글자로 일하는 에이전트"
+        }
+      ]
+    },
+    {
+      "id": "k05",
+      "kind": "argument",
+      "title": "긴 대화의 맥락 비용과 60% 인계 기준",
+      "status": "integrated",
+      "targets": [
+        {
+          "doc_id": "coding-agent-year-tools-and-principles",
+          "section": "길어진 대화의 비용"
+        }
+      ]
+    },
+    {
+      "id": "k06",
+      "kind": "concept",
+      "title": "호빵맨 괴담과 로그라이크 비유로 본 세션의 일회성과 영구 기록",
+      "status": "integrated",
+      "targets": [
+        {
+          "doc_id": "coding-agent-year-tools-and-principles",
+          "section": "호빵맨 괴담과 로그라이크"
+        }
+      ]
+    },
+    {
+      "id": "k07",
+      "kind": "fact",
+      "title": "Claude Code 무한 스크롤 문제와 렌더링 개선의 경과",
+      "status": "integrated",
+      "targets": [
+        {
+          "doc_id": "coding-agent-year-tools-and-principles",
+          "section": "긴 세션의 물리적 문제"
+        }
+      ]
+    },
+    {
+      "id": "k08",
+      "kind": "fact",
+      "title": "5시간 한도와 주간 한도의 이중 구조",
+      "status": "integrated",
+      "targets": [
+        {
+          "doc_id": "coding-agent-year-tools-and-principles",
+          "section": "사용량 한도의 두 겹"
+        }
+      ]
+    },
+    {
+      "id": "k09",
+      "kind": "example",
+      "title": "도구 명령으로 설정 파일을 간접 수정하게 하는 규칙",
+      "status": "integrated",
+      "targets": [
+        {
+          "doc_id": "coding-agent-year-tools-and-principles",
+          "section": "규칙으로 막기"
+        }
+      ]
+    },
+    {
+      "id": "k10",
+      "kind": "fact",
+      "title": "Context7의 역할·방식과 웹 검색과의 관계",
+      "status": "integrated",
+      "targets": [
+        {
+          "doc_id": "coding-agent-year-tools-and-principles",
+          "section": "자료를 가져다주기"
+        }
+      ]
+    },
+    {
+      "id": "k11",
+      "kind": "fact",
+      "title": "ultrathink 키워드의 의미 변천",
+      "status": "integrated",
+      "targets": [
+        {
+          "doc_id": "coding-agent-year-tools-and-principles",
+          "section": "주문의 수명: ultrathink"
+        }
+      ]
+    },
+    {
+      "id": "k12",
+      "kind": "concept",
+      "title": "CLAUDE.md와 스킬의 역할 구분",
+      "status": "integrated",
+      "targets": [
+        {
+          "doc_id": "coding-agent-year-tools-and-principles",
+          "section": "두 그릇의 구분"
+        }
+      ]
+    },
+    {
+      "id": "k13",
+      "kind": "example",
+      "title": "개인 규칙 스킬을 git 저장소와 심볼릭 링크로 관리하는 방식",
+      "status": "integrated",
+      "targets": [
+        {
+          "doc_id": "coding-agent-year-tools-and-principles",
+          "section": "git 저장소와 심볼릭 링크"
+        }
+      ]
+    },
+    {
+      "id": "k14",
+      "kind": "other",
+      "title": "남의 스킬 저장소의 형태와 설치 전 확인",
+      "status": "integrated",
+      "targets": [
+        {
+          "doc_id": "coding-agent-year-tools-and-principles",
+          "section": "남의 스킬 저장소를 읽는 법"
+        }
+      ]
+    },
+    {
+      "id": "k15",
+      "kind": "concept",
+      "title": "일회용 샌드박스가 허락 없는 자율 실행의 조건이라는 원리",
+      "status": "integrated",
+      "targets": [
+        {
+          "doc_id": "coding-agent-year-tools-and-principles",
+          "section": "일회용 샌드박스와 \"vibe\""
+        }
+      ]
+    },
+    {
+      "id": "k16",
+      "kind": "fact",
+      "title": "구독 OAuth 포크에서 claude setup-token으로의 공식화",
+      "status": "integrated",
+      "targets": [
+        {
+          "doc_id": "coding-agent-year-tools-and-principles",
+          "section": "망가지는 것은 기계가 아니라 출입증이다"
+        }
+      ]
+    },
+    {
+      "id": "k17",
+      "kind": "fact",
+      "title": "비공식 앱스토어 래퍼 앱과 OpenAI 인증서 폐기로 인한 악성코드 경고",
+      "status": "integrated",
+      "targets": [
+        {
+          "doc_id": "coding-agent-year-tools-and-principles",
+          "section": "망가지는 것은 기계가 아니라 출입증이다"
+        }
+      ]
+    },
+    {
+      "id": "k18",
+      "kind": "fact",
+      "title": "Ralph 루프의 구조·원칙과 에이전트 외부 반복의 필요",
+      "status": "integrated",
+      "targets": [
+        {
+          "doc_id": "coding-agent-year-tools-and-principles",
+          "section": "Ralph: 같은 프롬프트를 영원히"
+        }
+      ]
+    },
+    {
+      "id": "k19",
+      "kind": "fact",
+      "title": "Gas Town의 역할 구조와 one pet many cattle 원칙",
+      "status": "integrated",
+      "targets": [
+        {
+          "doc_id": "coding-agent-year-tools-and-principles",
+          "section": "Gas Town: 마을을 운영하기"
+        }
+      ]
+    },
+    {
+      "id": "k20",
+      "kind": "fact",
+      "title": "swarm-tools의 파일 예약과 학습 감쇠 규칙",
+      "status": "integrated",
+      "targets": [
+        {
+          "doc_id": "coding-agent-year-tools-and-principles",
+          "section": "swarm-tools: 맥락이 죽어도 살아남는 협업"
+        }
+      ]
+    },
+    {
+      "id": "k21",
+      "kind": "concept",
+      "title": "여러 에이전트의 충돌을 피하는 세 원리",
+      "status": "integrated",
+      "targets": [
+        {
+          "doc_id": "coding-agent-year-tools-and-principles",
+          "section": "동시에 건드리지 않게 하는 세 가지 방법"
+        }
+      ]
+    },
+    {
+      "id": "k22",
+      "kind": "curation",
+      "title": "AI Evals 강의와 evals가 오래 유효한 이유, DSPy",
+      "status": "integrated",
+      "targets": [
+        {
+          "doc_id": "coding-agent-year-tools-and-principles",
+          "section": "evals"
+        }
+      ]
+    },
+    {
+      "id": "k23",
+      "kind": "argument",
+      "title": "재현 불가능한 개체의 품질을 변화 과정으로 재는 관점",
+      "status": "integrated",
+      "targets": [
+        {
+          "doc_id": "coding-agent-year-tools-and-principles",
+          "section": "evals"
+        }
+      ]
+    },
+    {
+      "id": "k24",
+      "kind": "argument",
+      "title": "스펙 문서 인계와 다른 모델 검토의 분업",
+      "status": "integrated",
+      "targets": [
+        {
+          "doc_id": "coding-agent-year-tools-and-principles",
+          "section": "다른 모델에게 검토시키기와 스펙 넘기기"
+        }
+      ]
+    },
+    {
+      "id": "k25",
+      "kind": "argument",
+      "title": "feature flag와 LLM 개발의 궁합에 대한 해석",
+      "status": "integrated",
+      "targets": [
+        {
+          "doc_id": "coding-agent-year-tools-and-principles",
+          "section": "feature flag와의 궁합"
+        }
+      ]
+    },
+    {
+      "id": "k26",
+      "kind": "argument",
+      "title": "퍼스트파티와 서드파티의 경쟁과 Antigravity·Cursor의 경과",
+      "status": "integrated",
+      "targets": [
+        {
+          "doc_id": "coding-agent-year-tools-and-principles",
+          "section": "퍼스트파티와 서드파티"
+        }
+      ]
+    },
+    {
+      "id": "k27",
+      "kind": "fact",
+      "title": "Antigravity 무료 등급의 2026년 12월 현황",
+      "status": "integrated",
+      "targets": [
+        {
+          "doc_id": "coding-agent-year-tools-and-principles",
+          "section": "퍼스트파티와 서드파티"
+        }
+      ]
+    },
+    {
+      "id": "k28",
+      "kind": "fact",
+      "title": "Astral·pyx의 사업 모델과 OpenAI 인수",
+      "status": "integrated",
+      "targets": [
+        {
+          "doc_id": "coding-agent-year-tools-and-principles",
+          "section": "스타트업이 길을 내고 큰 회사가 흡수한다"
+        }
+      ]
+    },
+    {
+      "id": "k29",
+      "kind": "concept",
+      "title": "에이전트 SDK의 부품 상자형과 엔진형 구분",
+      "status": "integrated",
+      "targets": [
+        {
+          "doc_id": "coding-agent-year-tools-and-principles",
+          "section": "스타트업이 길을 내고 큰 회사가 흡수한다"
+        }
+      ]
+    },
+    {
+      "id": "k30",
+      "kind": "fact",
+      "title": "gpt-oss의 위치와 공개 가중치 생태계 현황",
+      "status": "integrated",
+      "targets": [
+        {
+          "doc_id": "coding-agent-year-tools-and-principles",
+          "section": "공개 가중치 모델"
+        }
+      ]
+    },
+    {
+      "id": "k31",
+      "kind": "concept",
+      "title": "explore와 exploit의 균형을 모임으로 강제하는 제안",
+      "status": "integrated",
+      "targets": [
+        {
+          "doc_id": "coding-agent-year-tools-and-principles",
+          "section": "explore와 exploit"
+        }
+      ]
+    },
+    {
+      "id": "k32",
+      "kind": "argument",
+      "title": "로컬 코딩 에이전트의 병목은 맥락 길이라는 점과 VRAM 대 통합 메모리",
+      "status": "integrated",
+      "targets": [
+        {
+          "doc_id": "coding-agent-year-tools-and-principles",
+          "section": "로컬 모델과 하드웨어"
+        }
+      ]
+    },
+    {
+      "id": "k33",
+      "kind": "curation",
+      "title": "uv·ruff·MarkItDown·Slidev 등 도구 메모",
+      "status": "integrated",
+      "targets": [
+        {
+          "doc_id": "coding-agent-year-tools-and-principles",
+          "section": "그 밖의 도구 메모"
+        }
+      ]
+    },
+    {
+      "id": "k34",
+      "kind": "fact",
+      "title": "2025년 10월 20일 AWS 장애의 원인",
+      "status": "integrated",
+      "targets": [
+        {
+          "doc_id": "coding-agent-year-tools-and-principles",
+          "section": "그 밖의 도구 메모"
+        }
+      ]
+    },
+    {
+      "id": "k35",
+      "kind": "curation",
+      "title": "2025년 연말 코딩 에이전트 회고 글 세 편",
+      "status": "integrated",
+      "targets": [
+        {
+          "doc_id": "coding-agent-year-tools-and-principles",
+          "section": "글과 저자: 연말의 회고 세 편"
+        }
+      ]
+    },
+    {
+      "id": "k36",
+      "kind": "other",
+      "title": "위키·에이전트 실험·파이썬 입문에 옮길 실천 항목",
+      "status": "integrated",
+      "targets": [
+        {
+          "doc_id": "coding-agent-year-tools-and-principles",
+          "section": "써먹을 것"
+        }
+      ]
+    }
+  ]
+}

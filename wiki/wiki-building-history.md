@@ -110,7 +110,7 @@ llms.txt는 외부 AI가 접근할 수 있는 선택적 진입점이며, ai/rela
 
 원고와 메타데이터를 편집한 후 build-notes와 build-ai-index 생성기를 실행해 JSON·색인·llms.txt를 재생성하고, 편집 이력 및 교차 연결 검증을 거쳐 같은 커밋에 반영한다. 접근할 수 없는 대화 범위나 미처리 항목은 완료한 척하지 않고 보고한다.
 
-실제 작업 명령과 규칙의 정본은 [WIKI_PROTOCOL.md](https://belorin.github.io/#wiki-operations-pipeline) 및 [AGENTS.md](https://belorin.github.io/#wiki-operations-pipeline)에 있다.
+실제 작업 명령과 규칙의 정본은 [WIKI_PROTOCOL.md](https://github.com/belorin/belorin.github.io/blob/main/WIKI_PROTOCOL.md) 및 [AGENTS.md](https://github.com/belorin/belorin.github.io/blob/main/AGENTS.md)에 있다.
 
 ## 운영 한계와 향후 개선의 우선순위
 
@@ -209,11 +209,11 @@ llms.txt는 외부 AI가 접근할 수 있는 선택적 진입점이며, ai/rela
 - [GPT 위키 제0호기: 대화 내보내기에서 지속 집필의 기억 장치로](./gpt-wiki-zero-prototype.md)
 - [원고만 쓰고 나머지는 기계에게: 편집 지도·자동 배포·정비로 바꾼 위키 운영](./wiki-operations-pipeline.md)
 - [지식백과가 계속 검토할 질문](./open-questions.md)
-- [편집 프로토콜](https://belorin.github.io/#wiki-operations-pipeline)
+- [편집 프로토콜](https://github.com/belorin/belorin.github.io/blob/main/WIKI_PROTOCOL.md)
 - [문서·별칭·검토 상태를 담은 AI 색인](https://github.com/belorin/belorin.github.io/blob/main/AI_INDEX.md)
-- [공개되지 않은 원고까지 기록한 manifest](https://belorin.github.io/#wiki-operations-pipeline)
-- [원문 없는 증보 이력 설계](https://belorin.github.io/#wiki-operations-pipeline)
-- [교차 편집 제안 규칙](https://belorin.github.io/#wiki-operations-pipeline)
+- [공개되지 않은 원고까지 기록한 manifest](https://github.com/belorin/belorin.github.io/blob/main/wiki/manifest.json)
+- [원문 없는 증보 이력 설계](https://github.com/belorin/belorin.github.io/blob/main/editorial/README.md)
+- [교차 편집 제안 규칙](https://github.com/belorin/belorin.github.io/blob/main/editorial/crosslinks/README.md)
 - [GitHub의 실제 변경 기록](https://github.com/belorin/belorin.github.io/commits/main/)
 
 이 구축사의 01~04단계는 2026년 10월 23일 시점의 구현과 설계 판단을, 05절은 2026년 10월 26일에 기록한 누적 증보의 후속 설계를 구분해 기록한다. 이후 구성 요소가 변경되면 과거의 결정 이유를 지우지 않고 현재 상태를 별도로 증보한다. 05절 설계 가운데 같은 날 구현된 절 단위 탐색 자료(전체 지도·문서 카드·지식 표제 역색인), 실행 규칙의 개정, 일상 증보와 정비의 분리, 생성물의 자동 배포는 [위키 운영 개편](./wiki-operations-pipeline.md)에 따로 기록한다.

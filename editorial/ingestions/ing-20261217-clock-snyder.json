@@ -1,0 +1,57 @@
+{
+  "id": "ing-20261217-clock-snyder",
+  "processed_on": "2026-12-17",
+  "coverage": "visible-complete",
+  "limit_note": "시계 종류와 개별 음향 원인, 쉼터 전환 후 보호 성과를 확정할 자료는 확인되지 않았다.",
+  "withheld_count": 0,
+  "items": [
+    {
+      "id": "k01",
+      "kind": "fact",
+      "title": "진자 한 박마다 탈진기 접촉부가 번갈아 톱니를 멈추는 원리",
+      "status": "integrated",
+      "targets": [
+        {
+          "doc_id": "clock-tick-tock",
+          "section": "진자는 돌아오고, 바늘은 돌아오지 않는다"
+        }
+      ]
+    },
+    {
+      "id": "k02",
+      "kind": "concept",
+      "title": "소리 시작 사이의 규칙적인 간격과 두 음향 사건의 구별",
+      "status": "integrated",
+      "targets": [
+        {
+          "doc_id": "clock-tick-tock",
+          "section": "소리 사이의 시간과 소리의 모양"
+        }
+      ]
+    },
+    {
+      "id": "k03",
+      "kind": "fact",
+      "title": "알려진 시설 위치와 제한된 출입·거주자 보호를 구분하는 쉼터 운영 사례",
+      "status": "integrated",
+      "targets": [
+        {
+          "doc_id": "snyder-after-no-visible-bruises",
+          "section": "2024년: 쉼터가 알려져 있어도 보호는 필요하다"
+        }
+      ]
+    },
+    {
+      "id": "k04",
+      "kind": "argument",
+      "title": "폭력의 인식, 지원기관의 운영 변화, 실제 안전 효과를 가르는 증거",
+      "status": "integrated",
+      "targets": [
+        {
+          "doc_id": "snyder-after-no-visible-bruises",
+          "section": "바뀐 제도와 달라진 삶을 각각 확인하기"
+        }
+      ]
+    }
+  ]
+}

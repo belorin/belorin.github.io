@@ -1,0 +1,129 @@
+{
+  "id": "ing-20261213-source-grounded-principles",
+  "processed_on": "2026-12-13",
+  "coverage": "visible-complete",
+  "limit_note": "다른 AI 작업자의 측정은 청취자 전달 내용이며 독립 재현하지 못함.",
+  "withheld_count": 0,
+  "items": [
+    {
+      "id": "k01",
+      "kind": "fact",
+      "title": "BGM_0007 반복 주기 정정: 연속 녹음 8화에서 약 30.17초",
+      "status": "integrated",
+      "targets": [
+        {
+          "doc_id": "flying-house-bgm-restoration-log",
+          "section": "결말: 다른 작업자가 3분 만에 푼 문제"
+        }
+      ]
+    },
+    {
+      "id": "k02",
+      "kind": "concept",
+      "title": "결과물 위 측정에 의한 순환 검증",
+      "status": "integrated",
+      "targets": [
+        {
+          "doc_id": "flying-house-bgm-restoration-log",
+          "section": "결말: 다른 작업자가 3분 만에 푼 문제"
+        }
+      ]
+    },
+    {
+      "id": "k03",
+      "kind": "argument",
+      "title": "같은 구역 세 증상의 단일 원인 해석",
+      "status": "integrated",
+      "targets": [
+        {
+          "doc_id": "flying-house-bgm-restoration-log",
+          "section": "씹힌 두 음과 '원본'이라는 말"
+        }
+      ]
+    },
+    {
+      "id": "k04",
+      "kind": "concept",
+      "title": "원본이 기준이고 가공물은 가설이라는 바탕 원칙",
+      "status": "integrated",
+      "targets": [
+        {
+          "doc_id": "source-grounded-work-principles",
+          "section": "바탕: 원본이 기준이고, 내가 만든 것은 가설이다"
+        }
+      ]
+    },
+    {
+      "id": "k05",
+      "kind": "concept",
+      "title": "구조 수치의 독립 사례 측정",
+      "status": "integrated",
+      "targets": [
+        {
+          "doc_id": "source-grounded-work-principles",
+          "section": "원칙 2. 구조에 관한 주장은 원본의 독립 사례 여러 개에서 잰다"
+        }
+      ]
+    },
+    {
+      "id": "k06",
+      "kind": "concept",
+      "title": "잡은 버그의 불변식 검사화",
+      "status": "integrated",
+      "targets": [
+        {
+          "doc_id": "source-grounded-work-principles",
+          "section": "원칙 5. 한 번 잡은 버그는 불변식 검사로 바꾼다"
+        }
+      ]
+    },
+    {
+      "id": "k07",
+      "kind": "concept",
+      "title": "증상 군집 시 상위 전제 재측정",
+      "status": "integrated",
+      "targets": [
+        {
+          "doc_id": "source-grounded-work-principles",
+          "section": "원칙 6. 같은 구역에서 증상이 두 번이면, 위로 올라간다"
+        }
+      ]
+    },
+    {
+      "id": "k08",
+      "kind": "concept",
+      "title": "사람 판정의 증거화와 확인 부담 조절",
+      "status": "integrated",
+      "targets": [
+        {
+          "doc_id": "source-grounded-work-principles",
+          "section": "원칙 7. 사람의 판정은 요청이 아니라 증거다"
+        }
+      ]
+    },
+    {
+      "id": "k09",
+      "kind": "concept",
+      "title": "수치의 출처 구분 표시",
+      "status": "integrated",
+      "targets": [
+        {
+          "doc_id": "source-grounded-work-principles",
+          "section": "원칙 9. 모든 수치에 출처를 붙이고, 확인 안 된 것을 확신하지 않는다"
+        }
+      ]
+    },
+    {
+      "id": "k10",
+      "kind": "example",
+      "title": "전제부터 의심한 재측정 순서",
+      "status": "integrated",
+      "targets": [
+        {
+          "doc_id": "source-grounded-work-principles",
+          "section": "좋은 사례: 전제부터 의심한 순서"
+        }
+      ]
+    }
+  ]
+}

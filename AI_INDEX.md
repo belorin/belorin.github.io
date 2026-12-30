@@ -26,7 +26,7 @@
   - ChatGPT 내보내기와 Codex를 출발점으로, 원본·대화별 변환본·지식 정본의 분리, canon·결정 장부·문맥 묶음·미정 설정 관리, GPT 접근 경로와 집필-승인-증보 순환을 설계한 선행 구상.
   - [문서 페이지](https://belorin.github.io/notes/gpt-wiki-zero-prototype/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/gpt-wiki-zero-prototype.md)
 - **[공연예술 아카이브 — 다음 작업 메모](wiki/gwangju-performance-archive-memo.md)** · 별칭: 공연예술 작업 메모, 연극 아카이브 다음 작업 · 수정: 2026-12-02 · 검토: 갱신형 작업 메모
-  - 공연예술인 아카이브 공개 이용 안내.
+  - 공연예술인 아카이브의 공개 검색과 이용 안내.
   - [문서 페이지](https://belorin.github.io/notes/gwangju-performance-archive-memo/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/gwangju-performance-archive-memo.md)
 - **[푼크툼 테스트: 축적에서 창발로, 나를 찔러라](wiki/punctum-test.md)** · 별칭: Punctum Test, 푼크툼 테스트, 품크툰 테스트, 푼크툰 테스트 · 수정: 2026-12-16 · 검토: 창작 실험 · 평가 미확정
   - 지식 증보와 다른 문화적 창발 실험, 두 차례 순회의 창작품, 생성 이미지의 실패와 망각·어텐션, 상세형·선언형·최소형 지시문 비교.

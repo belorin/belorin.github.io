@@ -104,7 +104,7 @@ v2.0은 규칙을 하나도 빼지 않고 다시 배치했다. 증보에 필요�
 예전 프로토콜은 국소 갱신 뒤에 관련 항목과 중복 후보, 새 관계를 **전역적으로** 재검토하라고 했다. 문서가 적을 때는 가능했지만, 새 대화를 넣을 때마다 멀리 떨어진 모든 글의 관계까지 다시 읽으면 비용이 문서 수와 함께 커진다. 그래서 작업을 두 속도로 나누었다.
 
 - **일상 증보**는 새 지식과 직접 관련된 절과 그 연결만 검토한다. 고친 문서의 관련 문서, 고친 절을 참조하는 절까지다. 증보 중에 발견한 넓은 문제는 고치지 않아도 되며, 필요하면 보류 항목이나 교차 제안으로 남긴다.
-- **정비**는 가끔 위키 전체를 살피는 별도 작업이다. 절차는 [MAINTENANCE.md](https://belorin.github.io/#wiki-operations-pipeline)에 따로 두어, 일상 증보에서는 읽지 않는다.
+- **정비**는 가끔 위키 전체를 살피는 별도 작업이다. 절차는 [MAINTENANCE.md](https://github.com/belorin/belorin.github.io/blob/main/MAINTENANCE.md)에 따로 두어, 일상 증보에서는 읽지 않는다.
 
 정비의 원칙은 "컴퓨터는 전체를 검사하고, AI는 신호가 가리키는 곳을 읽고 판단한다"이다. 링크·ID·생성물 동기화 같은 형식 검사는 기계가 매 커밋마다 저장소 전체에 돌린다. 기계가 모든 파일을 검사하는 비용과 AI가 모든 논증을 다시 읽는 비용은 다르다. 앞의 것은 사실상 공짜이고, 뒤의 것은 문서 수에 비례해 커진다.
 
@@ -154,7 +154,7 @@ v2.0은 규칙을 하나도 빼지 않고 다시 배치했다. 증보에 필요�
 
 ## 셋째 작업: 종합
 
-증보가 지식을 넣고 정비가 정리한다면, 셋째 작업은 이미 쌓인 지식을 엮어 새로 생각하는 것이다. 이 작업을 위한 절차를 [SYNTHESIS.md](https://belorin.github.io/#wiki-operations-pipeline)에 따로 두었다. 유형은 셋이다.
+증보가 지식을 넣고 정비가 정리한다면, 셋째 작업은 이미 쌓인 지식을 엮어 새로 생각하는 것이다. 이 작업을 위한 절차를 [SYNTHESIS.md](https://github.com/belorin/belorin.github.io/blob/main/SYNTHESIS.md)에 따로 두었다. 유형은 셋이다.
 
 - **교차 종합:** 여러 문서를 가로질러 하나의 질문을 세우고 새 논점을 전개하는 장문이다. 재료가 이미 모여 있는 주제도 있다. 교차 제안 7건 가운데 3건이 무성영화 극장 음악가의 실직과 AI 시대의 능력·무력화 문서를 잇고 있어, "기술 전환은 인간 수행의 가치를 어떻게 재배치하는가" 같은 글을 쓸 수 있다.
 - **개념 길잡이:** 한 개념이 문서마다 어떻게 다르게 쓰이는지 보여 주는 대조 지도다. 개념을 한 줄로 정의해 원문을 대체하는 짧은 개념 페이지와는 다르다. 압축하지 않고 원문으로 안내한다.
@@ -180,9 +180,9 @@ v2.0은 규칙을 하나도 빼지 않고 다시 배치했다. 증보에 필요�
 - [누적형 지식백과 구축사: 총합·증보를 위한 설계와 구현](./wiki-building-history.md)
 - [사람과 AI가 함께 편집하는 규칙](./editing-principles.md)
 - [대화가 끝난 뒤에도 자라는 노트](./living-notes.md)
-- [총합·증보 프로토콜](https://belorin.github.io/#wiki-operations-pipeline)
-- [정비 절차](https://belorin.github.io/#wiki-operations-pipeline)
-- [종합 절차](https://belorin.github.io/#wiki-operations-pipeline)
-- [전체 지도](https://belorin.github.io/#wiki-operations-pipeline)
-- [정비 대기열](https://belorin.github.io/#wiki-operations-pipeline)
+- [총합·증보 프로토콜](https://github.com/belorin/belorin.github.io/blob/main/WIKI_PROTOCOL.md)
+- [정비 절차](https://github.com/belorin/belorin.github.io/blob/main/MAINTENANCE.md)
+- [종합 절차](https://github.com/belorin/belorin.github.io/blob/main/SYNTHESIS.md)
+- [전체 지도](https://github.com/belorin/belorin.github.io/blob/main/editorial/map/index.md)
+- [정비 대기열](https://github.com/belorin/belorin.github.io/blob/main/editorial/maintenance/queue.md)
 - [외부 AI용 문서 목록](https://belorin.github.io/llms.txt)

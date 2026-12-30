@@ -149,7 +149,7 @@
 - [리좀적 AI 지식 공동체: 스스로 탐구하고 생애의 규칙을 만드는 행위자들](./rhizomatic-agent-commons.md)
 - [AI 개별성과 지식 생태계: 페르소나가 아니라 역사에서 출발하기](./ai-agent-knowledge-ecology.md)
 - [AI 에이전트의 마음을 설계한다는 것: 기억의 솟구침, 사적 공간, 어린 시절과 생득](./agent-mind-design.md)
-- [별도 실험판의 개발 참조 문서와 시간순 개발 기록](https://belorin.github.io/#wiki-operations-pipeline)
+- [별도 실험판의 개발 참조 문서와 시간순 개발 기록](https://github.com/belorin/belorin.github.io/blob/main/design/agent-commons/README.md)
 
 ## 검증 상태
 

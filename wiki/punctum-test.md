@@ -53,7 +53,7 @@ AI가 처음으로 돈을 벌겠다고 했다.
 
 다시 구매하면 다른 아이가 온다고 합니다.
 
-원료: [ONE의 설계 명세](https://belorin.github.io/#wiki-operations-pipeline). 가상의 게임 리뷰다.
+원료: [ONE의 설계 명세](https://github.com/belorin/belorin.github.io/blob/main/design/one/README.md). 가상의 게임 리뷰다.
 
 ### 001-5. 졸업
 

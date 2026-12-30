@@ -1,0 +1,129 @@
+{
+  "id": "ing-20261212-kordle-architecture-kkwaodle-play",
+  "processed_on": "2026-12-12",
+  "coverage": "visible-complete",
+  "limit_note": "제공된 초기 소스와 설계 대화 범위. 실제 배포 상태 및 플레이 구현 미확인. 다른 생성기 원고와 통합.",
+  "withheld_count": 0,
+  "items": [
+    {
+      "id": "k01",
+      "kind": "fact",
+      "title": "초기 꼬들의 React 구조와 자모 분해·채점",
+      "status": "integrated",
+      "targets": [
+        {
+          "doc_id": "kkwaodle-jamo-crossword",
+          "section": "꼬들에서 꽈들로: 기존 구현의 구조"
+        }
+      ]
+    },
+    {
+      "id": "k02",
+      "kind": "concept",
+      "title": "단일 전역 정답에서 문제별 길이와 정답으로 일반화",
+      "status": "integrated",
+      "targets": [
+        {
+          "doc_id": "kkwaodle-jamo-crossword",
+          "section": "꼬들에서 꽈들로: 기존 구현의 구조"
+        }
+      ]
+    },
+    {
+      "id": "k03",
+      "kind": "fact",
+      "title": "7×7 최초 제품 구상과 9×9 후속 생성 실험의 구분",
+      "status": "integrated",
+      "targets": [
+        {
+          "doc_id": "kkwaodle-jamo-crossword",
+          "section": "검수 사전과 초기 격자"
+        }
+      ]
+    },
+    {
+      "id": "k04",
+      "kind": "question",
+      "title": "단어 간 단일 접점 및 교차 그래프 제약의 해석",
+      "status": "integrated",
+      "targets": [
+        {
+          "doc_id": "kkwaodle-jamo-crossword",
+          "section": "배치 모델과 유효성"
+        }
+      ]
+    },
+    {
+      "id": "k05",
+      "kind": "concept",
+      "title": "문제 선택 잠금과 완료·실패 상태 및 진행 복원",
+      "status": "integrated",
+      "targets": [
+        {
+          "doc_id": "kkwaodle-jamo-crossword",
+          "section": "플레이 방식: 선택하면 끝까지 푸는 꽈들"
+        }
+      ]
+    },
+    {
+      "id": "k06",
+      "kind": "question",
+      "title": "교차 힌트 고정과 실패 정답 공개 정책",
+      "status": "integrated",
+      "targets": [
+        {
+          "doc_id": "kkwaodle-jamo-crossword",
+          "section": "플레이 방식: 선택하면 끝까지 푸는 꽈들"
+        }
+      ]
+    },
+    {
+      "id": "k07",
+      "kind": "concept",
+      "title": "전적 JSON 복사와 붙여넣기 복구 및 일관성 검증",
+      "status": "integrated",
+      "targets": [
+        {
+          "doc_id": "kkwaodle-jamo-crossword",
+          "section": "꼬들의 전적 보존과 공유 코드"
+        }
+      ]
+    },
+    {
+      "id": "k08",
+      "kind": "concept",
+      "title": "문자 치환과 Base64의 가역성 및 보호 한계",
+      "status": "integrated",
+      "targets": [
+        {
+          "doc_id": "kkwaodle-jamo-crossword",
+          "section": "꼬들의 전적 보존과 공유 코드"
+        }
+      ]
+    },
+    {
+      "id": "k09",
+      "kind": "example",
+      "title": "연속 정답 기호의 3년 구간 확장",
+      "status": "integrated",
+      "targets": [
+        {
+          "doc_id": "kkwaodle-jamo-crossword",
+          "section": "꼬들의 전적 보존과 공유 코드"
+        }
+      ]
+    },
+    {
+      "id": "k10",
+      "kind": "fact",
+      "title": "구형 분석 이벤트의 중복 가능성과 자동 광고 빈 레이아웃",
+      "status": "integrated",
+      "targets": [
+        {
+          "doc_id": "kkwaodle-jamo-crossword",
+          "section": "구형 꼬들의 분석과 광고 배치"
+        }
+      ]
+    }
+  ]
+}

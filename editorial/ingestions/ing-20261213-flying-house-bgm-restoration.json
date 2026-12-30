@@ -1,0 +1,153 @@
+{
+  "id": "ing-20261213-flying-house-bgm-restoration",
+  "processed_on": "2026-12-13",
+  "coverage": "visible-partial",
+  "limit_note": "세션 앞부분은 요약으로만 접근 가능. 야간 예약 작업 결과 미확인.",
+  "withheld_count": 0,
+  "items": [
+    {
+      "id": "k01",
+      "kind": "fact",
+      "title": "녹화 webm의 타임스탬프 도약과 샘플 기준 자르기",
+      "status": "integrated",
+      "targets": [
+        {
+          "doc_id": "flying-house-bgm-restoration-log",
+          "section": "가장 큰 근본 원인: 녹화 파일의 시간 도약"
+        }
+      ]
+    },
+    {
+      "id": "k02",
+      "kind": "concept",
+      "title": "겹쳐 쌓기 복원의 한계와 청취 판정 유형",
+      "status": "integrated",
+      "targets": [
+        {
+          "doc_id": "flying-house-bgm-restoration-log",
+          "section": "기본 원리: 겹쳐 쌓기와 그 한계"
+        }
+      ]
+    },
+    {
+      "id": "k03",
+      "kind": "fact",
+      "title": "출연진 목소리 검출기의 구성과 시험 결과",
+      "status": "integrated",
+      "targets": [
+        {
+          "doc_id": "flying-house-bgm-restoration-log",
+          "section": "출연진 목소리 검출기"
+        }
+      ]
+    },
+    {
+      "id": "k04",
+      "kind": "fact",
+      "title": "후보 잇기와 크로마 일치도 사본 검증",
+      "status": "integrated",
+      "targets": [
+        {
+          "doc_id": "flying-house-bgm-restoration-log",
+          "section": "후보 잇기"
+        }
+      ]
+    },
+    {
+      "id": "k05",
+      "kind": "fact",
+      "title": "BGM_0007의 루프 구조와 편곡 관계",
+      "status": "integrated",
+      "targets": [
+        {
+          "doc_id": "flying-house-bgm-restoration-log",
+          "section": "BGM_0007: 한 곡에 집중하기"
+        }
+      ]
+    },
+    {
+      "id": "k06",
+      "kind": "concept",
+      "title": "깨끗한 사본 이어 붙이기 방법과 루프 정렬",
+      "status": "integrated",
+      "targets": [
+        {
+          "doc_id": "flying-house-bgm-restoration-log",
+          "section": "깨끗한 사본 이어 붙이기"
+        }
+      ]
+    },
+    {
+      "id": "k07",
+      "kind": "fact",
+      "title": "이어 붙이기 처리 시간의 원인과 개선",
+      "status": "integrated",
+      "targets": [
+        {
+          "doc_id": "flying-house-bgm-restoration-log",
+          "section": "속도: 잘라 붙이는 데 왜 6분이나 걸렸나"
+        }
+      ]
+    },
+    {
+      "id": "k08",
+      "kind": "argument",
+      "title": "가공 전 같은 재료를 양쪽에 주는 비교 도구 원칙",
+      "status": "integrated",
+      "targets": [
+        {
+          "doc_id": "flying-house-bgm-restoration-log",
+          "section": "씹힌 두 음과 '원본'이라는 말"
+        }
+      ]
+    },
+    {
+      "id": "k09",
+      "kind": "question",
+      "title": "7.8초 음 누락 원인 가설(미검증)",
+      "status": "integrated",
+      "targets": [
+        {
+          "doc_id": "flying-house-bgm-restoration-log",
+          "section": "씹힌 두 음과 '원본'이라는 말"
+        }
+      ]
+    },
+    {
+      "id": "k10",
+      "kind": "fact",
+      "title": "곡 앞부분 사본 시작점 분포와 앞 마디 후보",
+      "status": "integrated",
+      "targets": [
+        {
+          "doc_id": "flying-house-bgm-restoration-log",
+          "section": "앞부분 마디는 정말 빠졌나"
+        }
+      ]
+    },
+    {
+      "id": "k11",
+      "kind": "concept",
+      "title": "로컬 청취 도구의 사용성 원칙",
+      "status": "integrated",
+      "targets": [
+        {
+          "doc_id": "flying-house-bgm-restoration-log",
+          "section": "청취 도구가 진화한 경로"
+        }
+      ]
+    },
+    {
+      "id": "k12",
+      "kind": "other",
+      "title": "예약 작업을 위한 작업 공간 인계 구성",
+      "status": "integrated",
+      "targets": [
+        {
+          "doc_id": "flying-house-bgm-restoration-log",
+          "section": "야간 인계"
+        }
+      ]
+    }
+  ]
+}

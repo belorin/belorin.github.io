@@ -75,7 +75,7 @@
 
 ## 7. 현재 구현: Knowledge Press v0.1
 
-2026년 11월 25일에 두 프로젝트를 독립적인 상태로 구성했다. 공통 실행 계약은 [README.md](https://belorin.github.io/#wiki-operations-pipeline)와 [RUN.md](https://belorin.github.io/#wiki-operations-pipeline)이다. 이 연구 페이지는 설계의 발전과 비평을 기록하는 공간이며, 실행 계약 자체가 아니다.
+2026년 11월 25일에 두 프로젝트를 독립적인 상태로 구성했다. 공통 실행 계약은 [README.md](https://github.com/belorin/belorin.github.io/blob/main/design/knowledge-press/README.md)와 [RUN.md](https://github.com/belorin/belorin.github.io/blob/main/design/knowledge-press/RUN.md)이다. 이 연구 페이지는 설계의 발전과 비평을 기록하는 공간이며, 실행 계약 자체가 아니다.
 
 | 프로젝트 | 독서층 | 개념층 | 증거층 |
 | --- | --- | --- | --- |

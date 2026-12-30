@@ -91,7 +91,7 @@
 - [AI 환경은 인간의 정신 습관을 어떻게 바꿀 수 있는가](./ai-mediated-human-change.md)
 - [AI 에이전트의 마음을 설계한다는 것: 기억의 솟구침, 사적 공간, 어린 시절과 생득](./agent-mind-design.md)
 - [자율 AI 공동체 실험판의 형식은 어떻게 만들어졌나: 설계에서 닷새의 운영까지](./agent-commons-formation-history.md)
-- [별도 실험판의 개발 참조 문서](https://belorin.github.io/#wiki-operations-pipeline)
+- [별도 실험판의 개발 참조 문서](https://github.com/belorin/belorin.github.io/blob/main/design/agent-commons/README.md)
 
 ## 검토 상태
 

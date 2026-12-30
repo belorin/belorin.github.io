@@ -1,0 +1,121 @@
+{
+  "id": "ing-20261217-book-credits-picasso",
+  "processed_on": "2026-12-17",
+  "coverage": "visible-partial",
+  "limit_note": "직접 관련 절을 반영했다. 판본별 본문 및 삽화 지면은 대조하지 못했다.",
+  "withheld_count": 0,
+  "items": [
+    {
+      "id": "k01",
+      "kind": "fact",
+      "title": "1978년 파니 들뢰즈의 번역과 공동 서문",
+      "status": "integrated",
+      "targets": [
+        {
+          "doc_id": "fanny-deleuze-lawrence-credit",
+          "section": "한 권에서 번역과 서문을 맡다"
+        }
+      ]
+    },
+    {
+      "id": "k02",
+      "kind": "fact",
+      "title": "1986·1993·2002년 로런스 해석의 판본별 책임표시",
+      "status": "integrated",
+      "targets": [
+        {
+          "doc_id": "fanny-deleuze-lawrence-credit",
+          "section": "서문을 읽으러 책을 펼치면"
+        }
+      ]
+    },
+    {
+      "id": "k03",
+      "kind": "fact",
+      "title": "파니 들뢰즈의 루이스 캐럴 번역",
+      "status": "integrated",
+      "targets": [
+        {
+          "doc_id": "fanny-deleuze-lawrence-credit",
+          "section": "로런스 밖의 파니 들뢰즈"
+        }
+      ]
+    },
+    {
+      "id": "k04",
+      "kind": "fact",
+      "title": "『회복하는 가족』의 글·그림과 유카리의 기억",
+      "status": "integrated",
+      "targets": [
+        {
+          "doc_id": "oe-yukari-family-illustration",
+          "section": "한 가족의 기억이 책에 들어오는 두 경로"
+        }
+      ]
+    },
+    {
+      "id": "k05",
+      "kind": "argument",
+      "title": "『느슨한 유대』 후기의 그림에 의한 방증",
+      "status": "integrated",
+      "targets": [
+        {
+          "doc_id": "oe-yukari-family-illustration",
+          "section": "회복에서 느슨한 유대로"
+        }
+      ]
+    },
+    {
+      "id": "k06",
+      "kind": "concept",
+      "title": "1923년 피카소 성명의 회화 범위와 화면 구성",
+      "status": "integrated",
+      "targets": [
+        {
+          "doc_id": "picasso-1923-limits-of-painting",
+          "section": "‘넘어서다’보다 중요한 동사"
+        }
+      ]
+    },
+    {
+      "id": "k07",
+      "kind": "example",
+      "title": "지갑 비유와 두 펠리페 4세 초상",
+      "status": "integrated",
+      "targets": [
+        {
+          "doc_id": "picasso-1923-limits-of-painting",
+          "section": "고개를 숙인 사람과 지갑"
+        }
+      ]
+    },
+    {
+      "id": "k08",
+      "kind": "argument",
+      "title": "큐비즘의 제작 과정과 완성된 그림의 발견",
+      "status": "integrated",
+      "targets": [
+        {
+          "doc_id": "picasso-1923-limits-of-painting",
+          "section": "완성된 그림을 보는 기준과 그림이 생긴 역사"
+        }
+      ]
+    },
+    {
+      "id": "k09",
+      "kind": "question",
+      "title": "로런스 해석 원문 간 차이와 집필 분담",
+      "status": "pending",
+      "targets": [],
+      "reason": "판본별 본문 및 집필 자료 대조 필요"
+    },
+    {
+      "id": "k10",
+      "kind": "question",
+      "title": "오에 유카리 삽화의 구체적 장면과 배치",
+      "status": "pending",
+      "targets": [],
+      "reason": "삽화 지면 직접 확인 필요"
+    }
+  ]
+}

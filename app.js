@@ -10,7 +10,7 @@ const repo = 'https://github.com/belorin/belorin.github.io';
 const pageBase = 'https://belorin.github.io/notes/';
 // Comments are GitHub Discussions threads shown through giscus, one thread per
 // document id, so /#id and /notes/id/ share it. An empty categoryId keeps them off.
-const comments = {categoryId:''};
+const comments = {categoryId: ''};
 function giscusAttributes(term) {
   return {src: 'https://giscus.app/client.js', 'data-repo': comments.repo, 'data-repo-id': comments.repoId,
     'data-category': comments.category, 'data-category-id': comments.categoryId, 'data-mapping': 'specific',
@@ -399,7 +399,8 @@ function article(note) {
     encodeURIComponent(note.id) + '.md';
   // GitHub's editor: the owner commits straight to main (the deploy checks it);
   // anyone else is offered a fork and a pull request.
-  const edit = github;
+  const edit = 'https://github.com/belorin/belorin.github.io/edit/main/wiki/' +
+    encodeURIComponent(note.id) + '.md';
   const discussion = comments.categoryId
     ? '<section class="reader-bottom comments"><h2>댓글</h2><div class="giscus" data-term="' + esc(note.id) + '"></div></section>'
     : '';
@@ -443,8 +444,8 @@ function article(note) {
     '<p class="reader-lead">' + esc(note.summary) + '</p>' +
     '<div class="reader-tools"><a href="' + github + '" target="_blank" rel="noopener noreferrer">Markdown 원고 ↗</a>' +
     '<button type="button" data-copy="' + esc(pageBase + encodeURIComponent(note.id) + '/') + '">LLM용 링크 복사</button>' +
-    '<a href="' + commits + '" target="_blank" rel="noopener noreferrer">공개판 이력 ↗</a>' +
-    '<a href="' + edit + '" target="_blank" rel="noopener noreferrer">공개 원문 ↗</a>' +
+    '<a href="' + commits + '" target="_blank" rel="noopener noreferrer">개정 이력 ↗</a>' +
+    '<a href="' + edit + '" target="_blank" rel="noopener noreferrer">고치기 ✎</a>' +
     '<button type="button" data-random>무작위 글 ↝</button></div></header>' +
     synthesisNote + essayNote + fictionNote + chapterNav + toc + tasteLab + '<div class="prose">' + rendered.html + '</div>' + chapterNav +
     related +

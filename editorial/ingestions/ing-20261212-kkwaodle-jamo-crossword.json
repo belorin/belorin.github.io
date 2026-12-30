@@ -1,0 +1,105 @@
+{
+  "id": "ing-20261212-kkwaodle-jamo-crossword",
+  "processed_on": "2026-12-12",
+  "coverage": "visible-complete",
+  "limit_note": "꽈들 개발 관련 접근 가능한 범위만 처리. 실제 사전 파일과 혼합 길이 실행 결과 미확인.",
+  "withheld_count": 0,
+  "items": [
+    {
+      "id": "k01",
+      "kind": "concept",
+      "title": "자모 단위 교차와 음절 단위 교차의 구분",
+      "status": "integrated",
+      "targets": [
+        {
+          "doc_id": "kkwaodle-jamo-crossword",
+          "section": "한글 크로스워드의 교차 단위"
+        }
+      ]
+    },
+    {
+      "id": "k02",
+      "kind": "fact",
+      "title": "검수된 6자 사전의 재사용과 9×9 초기 실험",
+      "status": "integrated",
+      "targets": [
+        {
+          "doc_id": "kkwaodle-jamo-crossword",
+          "section": "검수 사전과 초기 격자"
+        }
+      ]
+    },
+    {
+      "id": "k03",
+      "kind": "concept",
+      "title": "격자와 배치 목록 및 방향별 점유 제약",
+      "status": "integrated",
+      "targets": [
+        {
+          "doc_id": "kkwaodle-jamo-crossword",
+          "section": "배치 모델과 유효성"
+        }
+      ]
+    },
+    {
+      "id": "k04",
+      "kind": "concept",
+      "title": "재귀 탐색과 후보 위치 색인 및 탐색 상한",
+      "status": "integrated",
+      "targets": [
+        {
+          "doc_id": "kkwaodle-jamo-crossword",
+          "section": "생성 알고리즘과 백트래킹"
+        }
+      ]
+    },
+    {
+      "id": "k05",
+      "kind": "example",
+      "title": "반복 자모와 사이드 접촉의 관찰 및 개선",
+      "status": "integrated",
+      "targets": [
+        {
+          "doc_id": "kkwaodle-jamo-crossword",
+          "section": "자모 다양성과 레이아웃 품질"
+        }
+      ]
+    },
+    {
+      "id": "k06",
+      "kind": "concept",
+      "title": "난수 시드 및 후보 선택 확률화",
+      "status": "integrated",
+      "targets": [
+        {
+          "doc_id": "kkwaodle-jamo-crossword",
+          "section": "실행마다 달라지는 문제"
+        }
+      ]
+    },
+    {
+      "id": "k07",
+      "kind": "counterargument",
+      "title": "혼합 길이의 빈 구간 제약 오류와 길이 편향",
+      "status": "integrated",
+      "targets": [
+        {
+          "doc_id": "kkwaodle-jamo-crossword",
+          "section": "5~9자 혼합 사전으로의 확장"
+        }
+      ]
+    },
+    {
+      "id": "k08",
+      "kind": "question",
+      "title": "Codex 구현 순서와 미검증 설계 변수",
+      "status": "integrated",
+      "targets": [
+        {
+          "doc_id": "kkwaodle-jamo-crossword",
+          "section": "다음 구현과 검증"
+        }
+      ]
+    }
+  ]
+}
