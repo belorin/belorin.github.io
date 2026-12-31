@@ -4,15 +4,15 @@
 
 마지막 정비: **M004** (2026-12-17) · [보고서](reports/M004.md) · 다음 정비 버전: **M005**
 
-원고 327개 · 변경 문서 76 · 고립 25 · 한쪽 연결 130 · 보류 63 · 열린 교차 제안 10
+원고 328개 · 변경 문서 77 · 고립 25 · 한쪽 연결 130 · 보류 63 · 열린 교차 제안 10
 
-## 1. 지난 정비 이후 변경된 문서 (76)
+## 1. 지난 정비 이후 변경된 문서 (77)
 
 manifest의 수정일이 2026-12-17 이후(당일 포함)이거나 수정일이 없는 문서. 분류별로 묶었으며, 양이 많으면 분류 단위로 나누어 처리한다.
 
 - **철학** (21): `deleuze-becoming-new`, `deleuze-negation-history`, `human-authorship-creator-preference`, `mathematical-theory-of-taste`, `philosophy-reading-ai-map`, `arendt-modern-world-space`, `artaud-deleuze-cruelty`, `world-care`, `world-care-manifesto`, `taste-paths`, `where-to-next-ko`, `humanities-lean`, `humanities-thought-compression`, `taste-walls`, `arithmetic-number-worlds`, `elliptic-curves-abelian-varieties`, `arithmetic-l-functions`, `langlands-structure-transfer`, `category-theory-relations`, `synthetic-arithmetic-cohomology`, `assumption-elimination`
 - **AI와 사회** (10): `ai-mediated-human-change`, `llm-disempowerment-patterns`, `ai-capital-labor-distribution`, `ai-domination-gradient`, `ai-cloud-ownership-rent`, `ai-adoption-ceiling-floor`, `owner-aligned-automated-power`, `ai-homo-ludens`, `human-retronym-ai-vegan`, `ai-replication-convergence`
-- **문화와 역사** (8): `louise-neuburger-bergson`, `caigentan-joseon-reading`, `fanny-deleuze-lawrence-credit`, `oe-yukari-family-illustration`, `dushu-1979-reading-without-forbidden-zones`, `japanese-sources-bibliography`, `jeonnam-reading-circles`, `gwangju-bakery-reading-room`
+- **문화와 역사** (9): `louise-neuburger-bergson`, `caigentan-joseon-reading`, `fanny-deleuze-lawrence-credit`, `oe-yukari-family-illustration`, `dushu-1979-reading-without-forbidden-zones`, `japanese-sources-bibliography`, `jeonnam-reading-circles`, `gwangju-bakery-reading-room`, `hundred-years-today`
 - **소설** (8): `asia-crossings`, `asia-crossings-01`, `asia-crossings-02`, `asia-crossings-03`, `asia-crossings-04`, `asia-crossings-05`, `asia-crossings-06`, `asia-crossings-07`
 - **문학** (7): `carson-autobiography-of-red`, `frankenstein-early-reception-stage`, `alharthi-celestial-bodies-omani-reception`, `proust-letters-dates`, `gherasim-luca-voice-and-camera`, `sapiro-reading-publishing-honoring`, `luise-rinser-mitte-des-lebens-1951-review`
 - **사회와 제도** (6): `gwangju-bus-transfer-guide`, `snyder-after-no-visible-bruises`, `ueno-women-and-imperial-succession`, `korea-regional-repeat-medical-travel`, `korea-new-technology-adoption`, `gwangju-urban-flow-observation`
@@ -335,5 +335,5 @@ manifest의 수정일이 2026-12-17 이후(당일 포함)이거나 수정일이 
 
 ## 9. 분류 참고
 
-분류 25개: AI와 사회 48, 음악 40, 문화와 역사 37, 사회와 제도 36, 철학 34, 정치경제 21, 과학과 기술 17, 문학 14, 기술·지식 아카이브 13, 소설 11, 운영 7, 자연과 과학 7, 게임 7, 정보와 미디어 6, 문화 5, 독서 문화 4, 영화 4, 생명과학 3, 철학·사상사 3, 종합 3, 창작 2, AI의 글 2, 질문 1, 언어 1, 철학·심리 1
+분류 25개: AI와 사회 48, 음악 40, 문화와 역사 38, 사회와 제도 36, 철학 34, 정치경제 21, 과학과 기술 17, 문학 14, 기술·지식 아카이브 13, 소설 11, 운영 7, 자연과 과학 7, 게임 7, 정보와 미디어 6, 문화 5, 독서 문화 4, 영화 4, 생명과학 3, 철학·사상사 3, 종합 3, 창작 2, AI의 글 2, 질문 1, 언어 1, 철학·심리 1
 문서가 하나뿐인 분류 3개: 질문, 언어, 철학·심리. 분류 체계 변경은 제안만 한다.

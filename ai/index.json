@@ -6,7 +6,7 @@
     "wiki/manifest.json",
     "wiki/relations.json"
   ],
-  "document_count": 327,
+  "document_count": 328,
   "documents": [
     {
       "id": "living-notes",
@@ -11259,7 +11259,8 @@
       "last_enriched_on": "2026-12-31",
       "last_enriched_note": "explicitly_recorded",
       "related_ids": [
-        "japanese-sources-bibliography"
+        "japanese-sources-bibliography",
+        "hundred-years-today"
       ],
       "kind": "fiction",
       "fiction_part": "work",
@@ -11470,7 +11471,8 @@
       "last_enriched_note": "explicitly_recorded",
       "related_ids": [
         "asia-crossings",
-        "jeonnam-reading-circles"
+        "jeonnam-reading-circles",
+        "hundred-years-today"
       ],
       "markdown_url": "https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/japanese-sources-bibliography.md",
       "github_url": "https://github.com/belorin/belorin.github.io/blob/main/wiki/japanese-sources-bibliography.md",
@@ -11574,6 +11576,38 @@
       "github_url": "https://github.com/belorin/belorin.github.io/blob/main/wiki/gwangju-bakery-reading-room.md",
       "page_url": "https://belorin.github.io/notes/gwangju-bakery-reading-room/",
       "app_url": "https://belorin.github.io/#gwangju-bakery-reading-room"
+    },
+    {
+      "id": "hundred-years-today",
+      "title": "백 년 전 오늘: 사라진 일상의 지면을 복원하다",
+      "aliases": [
+        "백년전 오늘",
+        "100년 전 오늘",
+        "조선신문 복원"
+      ],
+      "category": "문화와 역사",
+      "tags": [
+        "신문",
+        "번역",
+        "근대사",
+        "일제강점기",
+        "지면 복원"
+      ],
+      "summary": "백 년 전의 일본어 신문과 평범한 사람들의 기록을 원래 판형으로 한국어 복원하는 프로젝트.",
+      "published": true,
+      "review_state": "needs_review",
+      "review_label": "첫 호 1면 제목 일부 잠정 번역·전면 복원 미완",
+      "last_updated_on": "2026-12-31",
+      "last_enriched_on": "2026-12-31",
+      "last_enriched_note": "explicitly_recorded",
+      "related_ids": [
+        "japanese-sources-bibliography",
+        "asia-crossings"
+      ],
+      "markdown_url": "https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/hundred-years-today.md",
+      "github_url": "https://github.com/belorin/belorin.github.io/blob/main/wiki/hundred-years-today.md",
+      "page_url": "https://belorin.github.io/notes/hundred-years-today/",
+      "app_url": "https://belorin.github.io/#hundred-years-today"
     }
   ]
 }

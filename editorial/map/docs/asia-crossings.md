@@ -7,7 +7,7 @@
 - 요약: 조선을 중심으로, 아시아를 오간 사람들이 일본어로 남긴 글을 한국어로 옮기는 번역 연작.
 - 태그: 번역, 기행, 일본어 자료, 식민지기
 - 수정일: 2026-12-31 · 실제 증보일: 2026-12-31 · 검토: needs_review
-- 관련 문서: `japanese-sources-bibliography`
+- 관련 문서: `japanese-sources-bibliography`, `hundred-years-today`
 - **소설(작품)**: 창작 작품이다. 사실 근거로 인용하지 않으며 대화 지식을 증보할 대상이 아니다(FICTION.md).
 
 ## 절 목차

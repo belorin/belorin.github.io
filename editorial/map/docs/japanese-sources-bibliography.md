@@ -7,7 +7,7 @@
 - 요약: 조선을 다룬 옛 일본어 글과 논문, 잡지를 국내에서 얼마나 보기 어려운지에 따라 나눈 목록. 이미 번역된 책은 따로 적는다.
 - 태그: 서지, 일제강점기, 일본어 자료, 잡지, 번역, 근대사
 - 수정일: 2026-12-31 · 실제 증보일: 2026-12-31 · 검토: needs_review
-- 관련 문서: `asia-crossings`, `jeonnam-reading-circles`
+- 관련 문서: `asia-crossings`, `jeonnam-reading-circles`, `hundred-years-today`
 
 ## 절 목차
 
