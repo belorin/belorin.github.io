@@ -15,7 +15,7 @@
     "wiki/manifest.json",
     "wiki/relations.json"
   ],
-  "edge_count": 1329,
+  "edge_count": 1330,
   "edges": [
     {
       "from": "living-notes",
@@ -7694,6 +7694,12 @@
     {
       "from": "jeonnam-reading-circles",
       "to": "asia-crossings",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "asia-crossings-07",
+      "to": "jeonnam-reading-circles",
       "type": "related_to",
       "basis": "manifest.related"
     },
