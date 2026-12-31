@@ -25,6 +25,8 @@
 
 1929년 3월 무렵 장재성이 학생들을 집에 모아 "연구해야 할 서적"을 가르쳐 주었다는 진술도 있으나 제목은 적혀 있지 않다. 판결문에 적힌 그의 직업은 빵 장수다.
 
+1929년 12월 17일 경찰은 그의 빵집과 바로 옆 소비조합에서 無産者政治教程(무산자정치교정), 労働辞典(노동사전), 学生ト政治(학생과 정치)를 압수했다. 『학생과 정치』는 모임방으로 쓰던 2층 벽장에서 나왔다. 현장 조사 기록과 피고인들의 진정서는 [빵집 2층의 독서실](./gwangju-bakery-reading-room.md)에 옮겼다.
+
 근거: 대구복심법원 판결, 1931년 6월 13일. [원본](https://theme.archives.go.kr/viewer/common/archWebViewer.do?archiveEventId=0034985235) 69번째 장, [번역본](http://theme.archives.go.kr/viewer/common/archWebViewerPdf.do?pdf_path=/Q/indy-ebook/content/pdf/CJA0000839_0000009375.pdf). 광주지방법원 1심 판결, 1930년 10월 27일. [번역본](http://theme.archives.go.kr/viewer/common/archWebViewerPdf.do?pdf_path=/Q/indy-ebook/content/pdf/CJA0001990_0000008737.pdf)
 
 ## 1931년 광주: 학생에서 노동운동으로
@@ -94,7 +96,7 @@
 
 10전으로 살 수 있는 얇은 책을 염두에 둔 모임이었다. 팸플릿의 제목은 조각에 나오지 않는다. ([소장 정보](https://dl.ndl.go.jp/pid/12274082), 272번째 장면)
 
-회원들은 실제로 다달이 10전씩 내어 사회과학 잡지와 책을 샀다고 한다. ([한국민족문화대백과사전](https://encykorea.aks.ac.kr/Article/E0081111)) 제목은 신문조서나 한규무·정찬욱의 [2022년 논문](https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002818623)에서 더 찾아볼 수 있다. 둘 다 아직 읽지 못했다. 일본어 쪽에는 총독부 경무국의 비밀문서를 묶은 [『광주항일학생사건자료』](https://dl.ndl.go.jp/pid/11925180)(후바이샤, 1979), 무쿠게회의 [『식민지하 조선·광주학생운동의 연구』](https://dl.ndl.go.jp/pid/12751693)(1990), 고등법원 검사국의 『사상월보』 6호와 11호(1931~1932)가 있다. 앞의 두 책은 일본 국회도서관 안에서만 열리고, 『사상월보』는 아시아역사자료센터 목록에서 확인했으며 본문은 아직 읽지 않았다.
+회원들은 실제로 다달이 10전씩 내어 사회과학 잡지와 책을 샀다고 한다. ([한국민족문화대백과사전](https://encykorea.aks.ac.kr/Article/E0081111)) 제목은 신문조서나 한규무·정찬욱의 [2022년 논문](https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002818623)에서 더 찾아볼 수 있다. 둘 다 아직 읽지 못했다. 일본어 쪽에는 총독부 경무국의 비밀문서를 묶은 [『광주항일학생사건자료』](https://dl.ndl.go.jp/pid/11925180)(후바이샤, 1979), 무쿠게회의 [『식민지하 조선·광주학생운동의 연구』](https://dl.ndl.go.jp/pid/12751693)(1990), 고등법원 검사국의 『사상월보』 6호와 11호(1931~1932)가 있다. 앞의 두 책은 일본 국회도서관 안에서만 열리고, 『사상월보』 11호는 [아시아역사자료센터](https://www.jacar.archives.go.jp/das/image/B04012973500)에서 누구나 볼 수 있으며, 소녀회의 책은 나오지 않는다. 6호는 아직 찾지 못했다.
 
 근거: 광주지방법원 판결, 1930년 10월 6일. [번역본](http://theme.archives.go.kr/viewer/common/archWebViewerPdf.do?pdf_path=/Q/indy-ebook/content/pdf/CJA0001987_0000008728.pdf). 국가기록원 목록에는 장매성의 판결 날짜가 1931년으로 적혀 있으나, 같은 사건의 다른 피고인과 사전류는 모두 1930년이다.
 
