@@ -15,7 +15,7 @@
     "wiki/manifest.json",
     "wiki/relations.json"
   ],
-  "edge_count": 1324,
+  "edge_count": 1326,
   "edges": [
     {
       "from": "living-notes",
@@ -7664,6 +7664,18 @@
     {
       "from": "ai-replication-convergence",
       "to": "ai-domination-gradient",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "asia-crossings",
+      "to": "japanese-sources-bibliography",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "japanese-sources-bibliography",
+      "to": "asia-crossings",
       "type": "related_to",
       "basis": "manifest.related"
     },

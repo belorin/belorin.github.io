@@ -532,6 +532,9 @@
 - **[《독서》 창간호는 왜 ‘독서에는 금역이 없다’를 맨 앞에 놓았나](wiki/dushu-1979-reading-without-forbidden-zones.md)** · 별칭: 读书无禁区, 1979년 독서 창간호 · 수정: 2026-12-17 · 검토: 《독서》 창간호 기고문과 리훙린의 후일 인터뷰 대조
   - 1979년 중국 《독서》 창간호의 제목 수정과 본문을 통해 금서 해제가 어떻게 독자의 자유에 관한 논쟁이 됐는지 읽는다.
   - [문서 페이지](https://belorin.github.io/notes/dushu-1979-reading-without-forbidden-zones/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/dushu-1979-reading-without-forbidden-zones.md)
+- **[한국에서 보기 어려운 일본어 자료 서지](wiki/japanese-sources-bibliography.md)** · 별칭: 미번역 일본어 자료 서지, 일본 자료 서지 · 수정: 2026-12-31 · 검토: 서지 조사 중·국내 소장 추가 확인 필요
+  - 조선을 다룬 옛 일본어 글과 논문, 잡지를 국내에서 얼마나 보기 어려운지에 따라 나눈 목록. 이미 번역된 책은 따로 적는다.
+  - [문서 페이지](https://belorin.github.io/notes/japanese-sources-bibliography/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/japanese-sources-bibliography.md)
 
 ## 언어
 
