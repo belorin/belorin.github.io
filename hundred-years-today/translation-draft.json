@@ -1,0 +1,744 @@
+{
+  "schema": 1,
+  "issue": "chosun-shinbun-1926-12-31",
+  "source": "layout/p01.json–p08.json; 9974d5c346ca2f755cd6dcd1d3b3840f5c0930b3 기준",
+  "status": "draft",
+  "note": "클로드가 기록한 전사 40개 영역을 번역. 원본 스캔 독립 재판독은 하지 못했으므로 모두 검수 전. whole_region은 해당 작은 영역 전체의 전사 범위이지 기사 전체의 완역을 뜻하지 않음. 상위·하위 영역 중복은 parent 관계를 참고해 처리.",
+  "pages": [
+    {
+      "page": 1,
+      "regions": [
+        {
+          "id": "p01-r001",
+          "type": "header",
+          "parent": null,
+          "ja": [
+            "昭和元年十二月三十一日",
+            "第九千百四號",
+            "〔金曜日〕"
+          ],
+          "ko": [
+            "쇼와 원년 12월 31일",
+            "제9104호",
+            "〔금요일〕"
+          ],
+          "scope": "headline_only",
+          "status": "draft_from_transcription",
+          "uncertain": []
+        },
+        {
+          "id": "p01-r002",
+          "type": "masthead",
+          "parent": null,
+          "ja": [
+            "朝鮮新聞",
+            "十二月三十日",
+            "夕刊"
+          ],
+          "ko": [
+            "조선신문",
+            "12월 30일",
+            "석간"
+          ],
+          "scope": "headline_only",
+          "status": "draft_from_transcription",
+          "uncertain": []
+        },
+        {
+          "id": "p01-r005",
+          "type": "headline",
+          "parent": null,
+          "ja": [
+            "とわに眠りまします",
+            "淺川の御陵地域",
+            "昔ながらの靜寂を保ち",
+            "御陵としてはふさはしく",
+            "三十日確定發表"
+          ],
+          "ko": [
+            "영원히 잠드실",
+            "아사카와 능역",
+            "예로부터의 고요함을 간직하여",
+            "능묘로서 어울리는 곳",
+            "30일 확정 발표"
+          ],
+          "scope": "whole_region",
+          "status": "draft_from_transcription",
+          "uncertain": []
+        },
+        {
+          "id": "p01-r009",
+          "type": "caption",
+          "parent": null,
+          "ja": [
+            "◇御靈柩御歸還の鹵簿"
+          ],
+          "ko": [
+            "◇ 영구가 돌아오는 행렬"
+          ],
+          "scope": "whole_region",
+          "status": "draft_from_transcription",
+          "uncertain": []
+        },
+        {
+          "id": "p01-r011",
+          "type": "article",
+          "parent": null,
+          "ja": [
+            "大行天皇",
+            "御陵地御決定",
+            "東京府南多摩郡",
+            "橫山村十十里に"
+          ],
+          "ko": [
+            "선제",
+            "능지 결정",
+            "도쿄부 미나미타마군",
+            "요코야마촌 도도리(十十里)에"
+          ],
+          "scope": "headline_only",
+          "status": "draft_from_transcription",
+          "uncertain": [],
+          "note": "지명 十十里의 읽기는 잠정이며 원본과 지명 자료 대조 필요."
+        },
+        {
+          "id": "p01-r012",
+          "type": "article",
+          "parent": null,
+          "ja": [
+            "殯宮移御の儀",
+            "一月二日取行はせらる"
+          ],
+          "ko": [
+            "빈궁으로 옮기는 의식",
+            "1월 2일 거행"
+          ],
+          "scope": "headline_only",
+          "status": "draft_from_transcription",
+          "uncertain": []
+        },
+        {
+          "id": "p01-r013",
+          "type": "article",
+          "parent": null,
+          "ja": [
+            "秩父宮殿下",
+            "メツセージを",
+            "新聞記者團に賜はる"
+          ],
+          "ko": [
+            "지치부노미야 전하",
+            "메시지를",
+            "신문 기자단에 전하다"
+          ],
+          "scope": "headline_only",
+          "status": "draft_from_transcription",
+          "uncertain": []
+        },
+        {
+          "id": "p01-r014",
+          "type": "headline",
+          "parent": null,
+          "ja": [
+            "大行天皇の御陵",
+            "新皇室陵墓令を",
+            "初めて適用設計さる"
+          ],
+          "ko": [
+            "선제의 능",
+            "새 황실 능묘령을",
+            "처음 적용해 설계"
+          ],
+          "scope": "whole_region",
+          "status": "draft_from_transcription",
+          "uncertain": []
+        },
+        {
+          "id": "p01-r018",
+          "type": "caption",
+          "parent": null,
+          "ja": [
+            "◇淺川御陵地測量着手"
+          ],
+          "ko": [
+            "◇ 아사카와 능지 측량 착수"
+          ],
+          "scope": "whole_region",
+          "status": "draft_from_transcription",
+          "uncertain": []
+        },
+        {
+          "id": "p01-r019",
+          "type": "article",
+          "parent": null,
+          "ja": [
+            "大喪日は",
+            "二月九日頃か",
+            "部屬及日取を決定する",
+            "大喪使會議"
+          ],
+          "ko": [
+            "국장일은",
+            "2월 9일 무렵인가",
+            "부서와 일정을 결정하는",
+            "대상사 회의"
+          ],
+          "scope": "headline_only",
+          "status": "draft_from_transcription",
+          "uncertain": []
+        },
+        {
+          "id": "p01-r022",
+          "type": "article",
+          "parent": null,
+          "ja": [
+            "大喪費",
+            "裁可公布"
+          ],
+          "ko": [
+            "국장 비용",
+            "재가·공포"
+          ],
+          "scope": "headline_only",
+          "status": "draft_from_transcription",
+          "uncertain": []
+        },
+        {
+          "id": "p01-r041",
+          "type": "headline",
+          "parent": "p01-r005",
+          "ja": [
+            "とわに眠りまします",
+            "淺川の御陵地域"
+          ],
+          "ko": [
+            "영원히 잠드실",
+            "아사카와 능역"
+          ],
+          "scope": "whole_region",
+          "status": "draft_from_transcription",
+          "uncertain": []
+        },
+        {
+          "id": "p01-r042",
+          "type": "headline",
+          "parent": "p01-r005",
+          "ja": [
+            "三十日確定發表"
+          ],
+          "ko": [
+            "30일 확정 발표"
+          ],
+          "scope": "whole_region",
+          "status": "draft_from_transcription",
+          "uncertain": []
+        },
+        {
+          "id": "p01-r043",
+          "type": "headline",
+          "parent": "p01-r005",
+          "ja": [
+            "昔ながらの靜寂を保ち",
+            "御陵としてはふさはしく"
+          ],
+          "ko": [
+            "예로부터의 고요함을 간직하여",
+            "능묘로서 어울리는 곳"
+          ],
+          "scope": "whole_region",
+          "status": "draft_from_transcription",
+          "uncertain": []
+        },
+        {
+          "id": "p01-r044",
+          "type": "headline",
+          "parent": null,
+          "ja": [
+            "輿轜百五名",
+            "八瀨村に御下命"
+          ],
+          "ko": [
+            "영구를 메는 인원 105명",
+            "야세촌에 하명"
+          ],
+          "scope": "whole_region",
+          "status": "draft_from_transcription",
+          "uncertain": [
+            "轜"
+          ],
+          "note": "원 전사의 轜 자가 불확실함. 인원 표현도 원문 재확인 필요."
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "regions": [
+        {
+          "id": "p02-r001",
+          "type": "header",
+          "parent": null,
+          "ja": [
+            "昭和元年十二月三十一日",
+            "第九千百四號",
+            "〔金曜日〕"
+          ],
+          "ko": [
+            "쇼와 원년 12월 31일",
+            "제9104호",
+            "〔금요일〕"
+          ],
+          "scope": "headline_only",
+          "status": "draft_from_transcription",
+          "uncertain": []
+        },
+        {
+          "id": "p02-r002",
+          "type": "caption",
+          "parent": null,
+          "ja": [
+            "燒けた大伽藍",
+            "二十六日燒けた高野山の大伽藍金堂六角堂孔雀堂……(寫眞は燒失前)"
+          ],
+          "ko": [
+            "불탄 대가람",
+            "26일 불탄 고야산의 대가람 금당·육각당·공작당……(사진은 소실 전)"
+          ],
+          "scope": "whole_region",
+          "status": "draft_from_transcription",
+          "uncertain": []
+        },
+        {
+          "id": "p02-r004",
+          "type": "headline",
+          "parent": null,
+          "ja": [
+            "御大喪に伴ふ",
+            "恩赦と主なる事件",
+            "今村裁判長は不明",
+            "朴烈は不可能だ"
+          ],
+          "ko": [
+            "국장에 따른",
+            "은사와 주요 사건",
+            "이마무라 재판장은 알 수 없다고",
+            "박열은 불가능하다고"
+          ],
+          "scope": "whole_region",
+          "status": "draft_from_transcription",
+          "uncertain": [],
+          "note": "발언의 정확한 맥락은 본문 미판독으로 확정하지 않음."
+        },
+        {
+          "id": "p02-r017",
+          "type": "article",
+          "parent": null,
+          "ja": [
+            "阿蘇山麓に",
+            "眞黑の雪"
+          ],
+          "ko": [
+            "아소산 기슭에",
+            "새까만 눈"
+          ],
+          "scope": "headline_only",
+          "status": "draft_from_transcription",
+          "uncertain": []
+        },
+        {
+          "id": "p02-r037",
+          "type": "headline",
+          "parent": null,
+          "ja": [
+            "不名團の名を以つて",
+            "富豪に脅迫狀を送る",
+            "府內で既に十數名に達し",
+            "當局嚴重に搜索"
+          ],
+          "ko": [
+            "정체불명의 단체 이름으로",
+            "부호에게 협박장을 보내",
+            "부내에서 이미 십여 명에 달해",
+            "당국 엄중 수사"
+          ],
+          "scope": "whole_region",
+          "status": "draft_from_transcription",
+          "uncertain": [],
+          "note": "不名團의 구체적인 단체명·독법 미확인."
+        },
+        {
+          "id": "p02-r038",
+          "type": "headline",
+          "parent": null,
+          "ja": [
+            "殆んど無い賀狀",
+            "實に九割五分減る",
+            "增員も何も必要なく",
+            "寂しく暮れる郵便局"
+          ],
+          "ko": [
+            "거의 없는 연하장",
+            "무려 95퍼센트 감소",
+            "증원도 아무것도 필요 없어",
+            "쓸쓸하게 지내는 우편국"
+          ],
+          "scope": "whole_region",
+          "status": "draft_from_transcription",
+          "uncertain": []
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "regions": [
+        {
+          "id": "p03-r001",
+          "type": "header",
+          "parent": null,
+          "ja": [
+            "昭和元年十二月三十一日",
+            "第九千百四號",
+            "〔金曜日〕"
+          ],
+          "ko": [
+            "쇼와 원년 12월 31일",
+            "제9104호",
+            "〔금요일〕"
+          ],
+          "scope": "headline_only",
+          "status": "draft_from_transcription",
+          "uncertain": []
+        },
+        {
+          "id": "p03-r002",
+          "type": "fiction",
+          "parent": null,
+          "ja": [
+            "爲朝",
+            "瀨川昌山作",
+            "八幡白帆畫",
+            "〔百六十五〕"
+          ],
+          "ko": [
+            "다메토모(為朝)",
+            "세가와 쇼잔 작",
+            "야하타 하쿠한 그림",
+            "〔165〕"
+          ],
+          "scope": "whole_region",
+          "status": "draft_from_transcription",
+          "uncertain": [
+            "帆"
+          ],
+          "note": "작가와 삽화가 이름의 읽기 잠정. 원 전사에서 帆 자 불확실."
+        },
+        {
+          "id": "p03-r012",
+          "type": "section",
+          "parent": null,
+          "ja": [
+            "奉悼"
+          ],
+          "ko": [
+            "삼가 애도함"
+          ],
+          "scope": "whole_region",
+          "status": "draft_from_transcription",
+          "uncertain": []
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "regions": [
+        {
+          "id": "p04-r001",
+          "type": "header",
+          "parent": null,
+          "ja": [
+            "昭和元年十二月三十一日",
+            "第九千百四號",
+            "〔金曜日〕"
+          ],
+          "ko": [
+            "쇼와 원년 12월 31일",
+            "제9104호",
+            "〔금요일〕"
+          ],
+          "scope": "headline_only",
+          "status": "draft_from_transcription",
+          "uncertain": []
+        },
+        {
+          "id": "p04-r002",
+          "type": "section",
+          "parent": null,
+          "ja": [
+            "奉悼"
+          ],
+          "ko": [
+            "삼가 애도함"
+          ],
+          "scope": "whole_region",
+          "status": "draft_from_transcription",
+          "uncertain": []
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "regions": [
+        {
+          "id": "p05-r001",
+          "type": "header",
+          "parent": null,
+          "ja": [
+            "昭和元年十二月三十一日",
+            "第九千百四號",
+            "〔金曜日〕"
+          ],
+          "ko": [
+            "쇼와 원년 12월 31일",
+            "제9104호",
+            "〔금요일〕"
+          ],
+          "scope": "headline_only",
+          "status": "draft_from_transcription",
+          "uncertain": []
+        },
+        {
+          "id": "p05-r019",
+          "type": "headline",
+          "parent": null,
+          "ja": [
+            "大敷網漁業者と",
+            "巨濟島漁民の紛擾",
+            "遂に漁業者大會を開き",
+            "大敷網漁業の免許取消を當局へ請願",
+            "事態容易ならず"
+          ],
+          "ko": [
+            "대형 정치망 어업자와",
+            "거제도 어민의 분쟁",
+            "마침내 어업자 대회를 열어",
+            "대형 정치망 어업 면허 취소를 당국에 청원",
+            "사태 심상치 않아"
+          ],
+          "scope": "whole_region",
+          "status": "draft_from_transcription",
+          "uncertain": [],
+          "note": "大敷網는 대형 정치망으로 잠정 번역. 어업사 용어 검수 필요."
+        },
+        {
+          "id": "p05-r047",
+          "type": "headline",
+          "parent": null,
+          "ja": [
+            "白米を",
+            "極貧者へ配給",
+            "慶北孤兒救濟會が",
+            "婦人會醵出の金で"
+          ],
+          "ko": [
+            "백미를",
+            "극빈자에게 배급",
+            "경북 고아구제회가",
+            "부인회에서 모은 돈으로"
+          ],
+          "scope": "whole_region",
+          "status": "draft_from_transcription",
+          "uncertain": []
+        },
+        {
+          "id": "p05-r048",
+          "type": "headline",
+          "parent": null,
+          "ja": [
+            "仁川の火事"
+          ],
+          "ko": [
+            "인천의 화재"
+          ],
+          "scope": "headline_only",
+          "status": "draft_from_transcription",
+          "uncertain": []
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "regions": [
+        {
+          "id": "p06-r001",
+          "type": "header",
+          "parent": null,
+          "ja": [
+            "昭和元年十二月三十一日",
+            "第九千百四號",
+            "〔金曜日〕"
+          ],
+          "ko": [
+            "쇼와 원년 12월 31일",
+            "제9104호",
+            "〔금요일〕"
+          ],
+          "scope": "headline_only",
+          "status": "draft_from_transcription",
+          "uncertain": []
+        },
+        {
+          "id": "p06-r002",
+          "type": "section",
+          "parent": null,
+          "ja": [
+            "奉悼"
+          ],
+          "ko": [
+            "삼가 애도함"
+          ],
+          "scope": "whole_region",
+          "status": "draft_from_transcription",
+          "uncertain": []
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "regions": [
+        {
+          "id": "p07-r001",
+          "type": "header",
+          "parent": null,
+          "ja": [
+            "昭和元年十二月三十一日",
+            "第九千百四號",
+            "〔金曜日〕"
+          ],
+          "ko": [
+            "쇼와 원년 12월 31일",
+            "제9104호",
+            "〔금요일〕"
+          ],
+          "scope": "headline_only",
+          "status": "draft_from_transcription",
+          "uncertain": []
+        },
+        {
+          "id": "p07-r002",
+          "type": "advertisement",
+          "parent": null,
+          "ja": [
+            "朝鮮公論一月號"
+          ],
+          "ko": [
+            "조선공론 1월호"
+          ],
+          "scope": "whole_region",
+          "status": "draft_from_transcription",
+          "uncertain": []
+        },
+        {
+          "id": "p07-r015",
+          "type": "headline",
+          "parent": null,
+          "ja": [
+            "見よ實狀公開"
+          ],
+          "ko": [
+            "보라, 실상 공개"
+          ],
+          "scope": "headline_only",
+          "status": "draft_from_transcription",
+          "uncertain": []
+        },
+        {
+          "id": "p07-r029",
+          "type": "section",
+          "parent": null,
+          "ja": [
+            "大日本雄辯會講談社九大雜誌",
+            "大評判の新年號",
+            "何れも大奮發",
+            "大附錄つき"
+          ],
+          "ko": [
+            "대일본웅변회 강담사 9대 잡지",
+            "대호평의 신년호",
+            "하나같이 크게 알찬 구성",
+            "대형 부록 증정"
+          ],
+          "scope": "whole_region",
+          "status": "draft_from_transcription",
+          "uncertain": [],
+          "note": "大奮發은 광고 문구로 의미 중심 번역."
+        },
+        {
+          "id": "p07-r039",
+          "type": "headline",
+          "parent": null,
+          "ja": [
+            "◎大日本雄辯會講談社とは?"
+          ],
+          "ko": [
+            "◎ 대일본웅변회 강담사란?"
+          ],
+          "scope": "whole_region",
+          "status": "draft_from_transcription",
+          "uncertain": []
+        },
+        {
+          "id": "p07-r040",
+          "type": "headline",
+          "parent": null,
+          "ja": [
+            "滿天下の御同情に依り九雜誌",
+            "何れも大發展"
+          ],
+          "ko": [
+            "온 세상의 성원에 힘입어 아홉 잡지",
+            "모두 크게 발전"
+          ],
+          "scope": "whole_region",
+          "status": "draft_from_transcription",
+          "uncertain": []
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "regions": [
+        {
+          "id": "p08-r001",
+          "type": "header",
+          "parent": null,
+          "ja": [
+            "昭和元年十二月三十一日",
+            "第九千百四號",
+            "〔金曜日〕"
+          ],
+          "ko": [
+            "쇼와 원년 12월 31일",
+            "제9104호",
+            "〔금요일〕"
+          ],
+          "scope": "headline_only",
+          "status": "draft_from_transcription",
+          "uncertain": []
+        },
+        {
+          "id": "p08-r002",
+          "type": "section",
+          "parent": null,
+          "ja": [
+            "奉悼"
+          ],
+          "ko": [
+            "삼가 애도함"
+          ],
+          "scope": "whole_region",
+          "status": "draft_from_transcription",
+          "uncertain": []
+        }
+      ]
+    }
+  ]
+}
