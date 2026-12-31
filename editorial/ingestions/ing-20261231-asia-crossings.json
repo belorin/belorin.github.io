@@ -2,7 +2,7 @@
   "id": "ing-20261231-asia-crossings",
   "processed_on": "2026-12-31",
   "coverage": "visible-partial",
-  "limit_note": "번역 여섯 편의 보존만 처리하고 대화의 나머지 논의는 증보하지 않음",
+  "limit_note": "번역 여섯 편과 서지의 보존만 처리하고 대화의 나머지 논의는 증보하지 않음",
   "withheld_count": 0,
   "items": [
     {
@@ -14,6 +14,18 @@
         {
           "doc_id": "asia-crossings",
           "section": "작품 노트"
+        }
+      ]
+    },
+    {
+      "id": "k02",
+      "kind": "curation",
+      "title": "한국에서 보기 어려운 일본어 자료의 서지",
+      "status": "integrated",
+      "targets": [
+        {
+          "doc_id": "japanese-sources-bibliography",
+          "section": "판정 기준"
         }
       ]
     }
