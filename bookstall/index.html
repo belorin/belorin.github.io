@@ -4,53 +4,55 @@
 <meta name="claude:search" content="1928년 12월, 어느 책방의 매대 하나. 실제 표지 스캔으로 된 책 열두 권을 집어 들고, 펼치고 뒤집어 판권면의 값을 확인하고, 주머니 속 1원 50전으로 살 책을 고른다. 어두운 천 위에 책이 놓인 모습의 인터랙티브 페이지.">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@400;700&display=swap">
 <style>
-*{box-sizing:border-box;min-width:0}html,body{margin:0}
-body{color-scheme:dark;background:#16211f;color:#efe9da;font:17px/1.65 "Gowun Batang",serif;overflow-x:clip}
+*{box-sizing:border-box;min-width:0}html,body{margin:0;height:100%}
+body{color-scheme:dark;background:#16211f;color:#efe9da;font:17px/1.65 "Gowun Batang",serif;height:100dvh;display:flex;flex-direction:column;overflow:hidden}
 button{font:inherit;color:inherit;background:none;border:0;cursor:pointer;min-height:44px}
-button:focus-visible,a:focus-visible{outline:3px solid #f3d36b;outline-offset:3px}
+:focus-visible{outline:3px solid #f3d36b;outline-offset:3px}
 h1,h2,p{margin:0}a{color:#f3d36b}
-@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
-</style></head><body>
-<style>
-header{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:6px 24px;padding:26px max(4vw,16px) 14px}
-h1{font-size:clamp(30px,5vw,44px);line-height:1.1}
-#purse{font-size:19px}
-main{background:radial-gradient(ellipse 75% 60% at 50% 32%,#476059 0,#2c403b 45%,#16211f 100%);padding:34px max(3vw,12px) 60px}
-#table{display:flex;flex-wrap:wrap;justify-content:center;align-items:end;gap:38px clamp(14px,3vw,40px);max-width:1180px;margin:auto}
-.bk{padding:0;display:block;width:calc(var(--w)*clamp(7.6px,1.15vw,13.5px));transform:rotate(var(--r)) translateY(var(--y));transition:transform .18s}
-.bk img{display:block;width:100%;box-shadow:var(--st),calc(var(--n)*-1px - 7px) calc(var(--n)*1px + 12px) 22px #0009}
-.bk:hover{transform:rotate(0) translateY(calc(var(--y) - 7px))}
-.bk.gone{visibility:hidden}
-</style>
-<header><h1>1928년 12월의 매대</h1><p id="purse" aria-live="polite"></p></header>
-<main><div id="table"></div></main>
-<style>
-#foot{padding:26px max(4vw,16px) 60px;max-width:1180px;margin:auto;display:grid;gap:18px}
-#bag{display:flex;flex-wrap:wrap;gap:12px;align-items:end}#bag img{height:92px;display:block}
 .b{border:1px solid #efe9da88;padding:6px 18px}.b:hover{background:#efe9da;color:#16211f}.b[disabled]{opacity:.45;pointer-events:none}
 .go{background:#c3272b;border-color:#c3272b;color:#fff}
-small{font-size:14px;color:#b9c1b6;max-width:70ch}
-dialog{border:0;padding:0;margin:0;width:100vw;height:100dvh;max-width:none;max-height:none;background:#0a1110;color:inherit;overflow:hidden auto;opacity:0;transition:background .5s}
-dialog[open]{opacity:1}dialog.fly{background:#0a111000}dialog::backdrop{background:none}
-.in{min-height:100%;max-width:1160px;margin:auto;display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:24px;padding:20px max(3vw,16px);align-items:center}
-#stage{position:relative;z-index:1;pointer-events:none;height:min(84dvh,760px);display:grid;place-items:center;perspective:1900px;cursor:pointer}
-#bk,#bk *{transform-style:preserve-3d}
-#bk{pointer-events:auto;cursor:pointer;position:relative;width:var(--bw);height:var(--bh);transition:transform .75s cubic-bezier(.3,.7,.2,1);will-change:transform}
-#bk>*,#bk i{position:absolute;display:block}
-.pg,.cv,.lf{inset:0;transform-origin:100% 50%}
-.cv,.lf{transition:transform .8s cubic-bezier(.45,.05,.25,1)}
-.cv img,.pg img,.cv i,.lf i{position:absolute;inset:0;width:100%;height:100%;backface-visibility:hidden;-webkit-backface-visibility:hidden}
-.lf i{background:linear-gradient(90deg,#efe5cb 70%,#cfc3a3)}.lf .o{background:linear-gradient(270deg,#efe5cb 70%,#cfc3a3)}
-.sd{background:repeating-linear-gradient(var(--a),#e9dfc3 0 1px,#bdb08d 1px 2px)}
-#stage>*{grid-area:1/1}#sh{width:var(--bw);height:var(--bh);background:#000;filter:blur(26px);opacity:.75;transition:opacity .4s .3s,transform .75s}.fly #sh{opacity:0;transition-delay:0s}.still,.still *{transition:none!important}
-.tx{position:relative;z-index:2;display:grid;gap:14px;transition:opacity .35s .25s}.fly .tx{opacity:0;transition-delay:0s}
-.tx h2{font-size:clamp(24px,3.4vw,34px);line-height:1.25}.pr{font-size:22px;min-height:1.65em}
-.act{display:flex;flex-wrap:wrap;gap:10px}
-@media(max-width:700px){.in{grid-template-columns:minmax(0,1fr);gap:8px;padding:10px 16px 18px;align-content:start}#stage{height:52dvh}.tx{gap:8px;font-size:16px}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+/* 매대: 열두 권이 늘 한 화면에 들어온다 */
+header{display:flex;justify-content:space-between;align-items:baseline;gap:4px 20px;flex-wrap:wrap;padding:14px max(3vw,16px) 10px}
+h1{font-size:clamp(23px,3.6vw,38px);line-height:1.15}#purse{font-size:18px}
+main{flex:1;min-height:0;overflow:auto;display:grid;place-items:center;background:radial-gradient(ellipse 75% 70% at 50% 40%,#476059 0,#2c403b 50%,#16211f 100%)}
+#table{display:grid;grid-template-columns:repeat(var(--c),calc(var(--u)*17px));justify-items:center;align-items:center;row-gap:calc(var(--u)*1.6px);padding:calc(var(--u)*1px) 0}
+.bk{padding:0;display:block;width:calc(var(--w)*var(--u)*1px);transform:rotate(var(--r)) translateY(var(--y));transition:transform .18s}
+.bk img{display:block;width:100%;box-shadow:var(--st),calc(var(--n)*-1px - 7px) calc(var(--n)*1px + 12px) 22px #0009}
+@media(hover:hover){.bk:hover{transform:rotate(0) translateY(calc(var(--y) - 7px))}}
+.bk.gone{visibility:hidden}
+footer{display:flex;align-items:center;gap:6px 16px;flex-wrap:wrap;padding:8px max(3vw,16px) 12px;min-height:64px}
+#bag{display:flex;gap:6px}#bag img{height:44px;display:block}footer small{flex:1 1 260px;font-size:14px;line-height:1.4;color:#b9c1b6}
+@media(max-width:600px){footer{flex-wrap:nowrap}footer small{flex:1;font-size:13px}#bag img{height:36px}}
+</style></head><body>
+<header><h1>1928년 12월의 매대</h1><p id="purse" aria-live="polite"></p></header>
+<main><div id="table"></div></main>
+<footer><div id="bag"></div><small>책과 값은 실제이고, 가게와 돈은 지어낸 것이다. <a href="https://belorin.github.io/notes/bookstall-1928/">자세히</a></small><button class="b" id="leave">가게를 나선다</button></footer>
+<style>
+dialog{border:0;padding:0;margin:0;width:100vw;height:100dvh;max-width:none;max-height:none;color:inherit;background:#0a1110;overflow:hidden}
+dialog::backdrop{background:none}#d{transition:background-color .45s}#d.fly{background-color:#0a111000}
+.in{height:100%;max-width:1160px;margin:auto;display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:24px;padding:20px max(3vw,16px);align-items:center}
+.hold{height:100%;display:grid;grid-template-rows:minmax(0,1fr) auto;justify-items:center;gap:8px}
+#stage{width:100%;height:100%;display:grid;place-items:center;perspective:1900px}#stage>*{grid-area:1/1}
+#sh{width:var(--bw);height:var(--bh);background:#050908;box-shadow:0 14px 50px 26px #050908;transition:opacity .4s .25s,transform .7s}
+#bk{position:relative;width:var(--bw);height:var(--bh);cursor:pointer;touch-action:none;user-select:none;-webkit-user-select:none;transform-style:preserve-3d;transition:transform .7s cubic-bezier(.3,.7,.2,1)}
+#bk.drag{transition:none;cursor:grabbing}
+#bk>*{position:absolute}.cv,.lf,.pg{inset:0;transform-origin:100% 50%}
+.cv{transform-style:preserve-3d}.cv>*{position:absolute;inset:0;width:100%;height:100%;backface-visibility:hidden;-webkit-backface-visibility:hidden;pointer-events:none}
+.cv,.lf{transition:transform .75s cubic-bezier(.45,.05,.25,1)}
+.pg{background-size:100% 100%}.hid{visibility:hidden}
+.sd{background:#d8ccaa}
+#turn{display:flex;align-items:center;gap:10px;padding:6px 20px;border-radius:30px;background:#efe9da;color:#16211f}#turn:hover{background:#fff}#turn svg{width:22px;height:22px}
+.tx{display:grid;gap:12px;justify-items:start}.tx h2{font-size:clamp(23px,3.2vw,34px);line-height:1.25}.pr{font-size:21px}#hint{color:#b9c1b6;font-size:15px}
+.tx,#turn{transition:opacity .3s .2s}.fly .tx,.fly #turn,.fly #sh{opacity:0;transition-delay:0s}
+.still,.still *{transition:none!important}
+@media(max-width:700px){.in{grid-template-columns:minmax(0,1fr);grid-template-rows:minmax(0,1fr) auto;gap:12px;padding:12px 16px 18px}.tx{gap:5px;font-size:16px;line-height:1.55}.pr{font-size:18px}.hold{width:100%}}
+#e:not([open]){display:none}#e{display:grid;place-content:center;gap:20px;padding:24px max(6vw,20px);overflow:auto;background:#16211f;justify-items:start}
+#e>*{max-width:62ch}#got{display:flex;flex-wrap:wrap;gap:14px}#got img{height:min(26vh,200px);box-shadow:-4px 8px 18px #0009}#e small{font-size:14px;color:#b9c1b6}
 </style>
-<section id="foot"><div id="bag"></div><div class="act"><button class="b" id="leave">가게를 나선다</button><button class="b" id="again" hidden>다시 들어간다</button></div><p id="end" aria-live="polite"></p>
-<small>가게와 주머니 속 돈은 지어낸 것이다. 책과 표지, 발행일, 값은 실제이며 일본 국회도서관이 공개한 스캔에서 확인했다. 도장과 딱지, 낙서는 나중에 검열 기관과 도서관에서 붙거나 적힌 것이다. 뒤표지의 도서관 바코드만 지웠고, 책등은 표지 색에 맞춰 만들었다. <a href="https://belorin.github.io/notes/bookstall-1928/">책 열두 권의 서지와 만든 방식</a></small></section>
-<dialog id="d" class="fly" aria-labelledby="t"><div class="in"><div id="stage"></div><div class="tx"><h2 id="t"></h2><p id="by"></p><p class="pr" id="pr" aria-live="polite"></p><p id="no"></p><div class="act"><button class="b" id="open"></button><button class="b" id="turn"></button><button class="b go" id="buy"></button><button class="b" id="put">내려놓는다</button></div><p><a id="src">원본 스캔</a><span id="rd"></span></p></div></div></dialog>
+<dialog id="d" class="fly" aria-labelledby="t"><div class="in"><div class="hold"><div id="stage"></div><button id="turn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12c0-2.8 4-5 9-5s9 2.2 9 5-4 5-9 5"/><path d="m15 13-4 4 4 4"/></svg>뒤집기</button></div>
+<div class="tx"><h2 id="t"></h2><p id="by"></p><p class="pr" id="pr" aria-live="polite"></p><p id="no"></p><button class="b go" id="buy"></button><p><a id="src">원본 스캔</a><span id="rd"></span></p><p id="hint">책을 누르면 펼쳐진다. 옆으로 밀면 뒤집힌다. 빈 곳을 누르면 내려놓는다.</p></div></div></dialog>
+<dialog id="e" aria-label="가게를 나섰다"><div id="got"></div><p id="end"></p><small>도장과 딱지, 낙서는 나중에 검열 기관과 도서관에서 붙거나 적힌 것이다. 뒤표지의 도서관 바코드만 지웠고, 책등과 빈 종이는 만들었다. <a href="https://belorin.github.io/notes/bookstall-1928/">책 열두 권의 서지와 만든 방식</a></small><button class="b" id="again">다시 들어간다</button></dialog>
 <script>
 {
 const N='https://dl.ndl.go.jp/pid/';
@@ -68,56 +70,90 @@ const S=[
 ['russia','러시아 혁명운동사 4','야마노우치 호스케','1926년 7월 25일',70,150,18,'네 번째 권 하나만 놓여 있다. 부제는 "무산자의 혁명운동 시대".','10298728'],
 ['art','마르크스주의 예술론','루나차르스키. 노보리 쇼무 옮김','1928년 7월 30일',130,245,20,'여름에 나온 책이다. 이걸 사면 20전이 남는다.','10298587'],
 ['henkaku','마르크시즘의 변혁','기타우라 센타로','1927년 4월 18일',70,160,20,'부제는 "후쿠모토이즘". 당시 일본 좌파를 휩쓴 논쟁을 다룬 책이다.','10298570']];
-const $=i=>document.getElementById(i),won=n=>(n>=100?Math.floor(n/100)+'원 ':'')+(n%100?n%100+'전':'')||'0전';
-const ROT=[-1.6,.8,-.5,1.9,-1,.4,1.2,-2,.7,-.6,1.5,-1.2];
-let cash,bag,cur,back,out;
-const show=()=>{$('purse').textContent=out?'':'주머니에 '+won(cash).trim();$('bag').innerHTML=bag.map(b=>`<img src="img/${b[0]}.jpg" alt="${b[1]}">`).join('');
- document.querySelectorAll('.bk').forEach(e=>e.classList.toggle('gone',bag.some(b=>b[0]==e.dataset.k)))};
+const $=i=>document.getElementById(i),won=n=>((n>=100?Math.floor(n/100)+'원 ':'')+(n%100?n%100+'전':'')||'0전').trim();
+const ROT=[-1.6,.8,-.5,1.9,-1,.4,1.2,-2,.7,-.6,1.5,-1.2],DY=[0,4,-3,6,-2,3,-5,2,5,-4,1,-1];
+const COL={'karakuri': '#7e0b0f', 'student': '#deae7e', 'fuji': '#c09f5f', 'election': '#f1c354', 'song': '#c3a37f', 'strike': '#e5bc8b', 'lenin': '#e8c698', 'kicho': '#9b886f', 'world': '#895d2b', 'russia': '#933a2f', 'art': '#a88858', 'henkaku': '#bd4e46'};
+const still=matchMedia('(prefers-reduced-motion:reduce)'),wait=ms=>new Promise(r=>setTimeout(r,still.matches?0:ms)),frame=()=>new Promise(r=>requestAnimationFrame(()=>requestAnimationFrame(r)));
+let cash,bag;
+const url=(k,s='')=>`img/${k}${s}.jpg`,onTable=k=>$('table').querySelector(`[data-k=${k}]`);
+
+// ---- 매대
 $('table').innerHTML=S.map((b,i)=>{const n=Math.max(2,Math.round(b[5]/38)),st=Array.from({length:n},(_,j)=>`${-j-1}px ${j+1}px 0 ${j%2?'#b9ab8a':'#e4d9bb'}`).join();
- return `<button class="bk" data-k="${b[0]}" aria-label="${b[1]}, 집어 든다" style="--w:${b[6]*.72};--n:${n};--r:${ROT[i]}deg;--y:${[0,4,-3,6,-2,3,-5,2,5,-4,1,-1][i]}px;--st:${st}"><img src="img/${b[0]}.jpg" alt=""></button>`}).join('');
-const COL={'karakuri': '#7e0b0f', 'student': '#deae7e', 'fuji': '#c09f5f', 'election': '#f1c354', 'song': '#c3a37f', 'strike': '#e5bc8b', 'lenin': '#e8c698', 'kicho': '#9b886f', 'world': '#895d2b', 'russia': '#933a2f', 'art': '#a88858', 'henkaku': '#bd4e46'},R=matchMedia('(prefers-reduced-motion:reduce)').matches,wait=ms=>new Promise(r=>setTimeout(r,R?0:ms));
-let opened,seen,busy,W,H,D,el;
-const plain=()=>cur[0]=='karakuri'; // 이 책은 판권면이 뒤표지에 있다
-// 책을 두께가 있는 상자로 짓는다. 옛 일본 책이라 책등이 오른쪽이다.
-const build=()=>{const st=$('stage').getBoundingClientRect(),k=cur[0],im=$('table').querySelector(`[data-k=${k}] img`),q=im.naturalHeight/im.naturalWidth;
- H=Math.min(st.height*.88,st.width*.74*q);W=H/q;if(innerWidth>700&&W*2.02>st.width){W=st.width/2.02;H=W*q}D=Math.max(5,cur[5]*.1);const z=D/2,c=COL[k],s=n=>`img/${k}${n}.jpg`;
- const cv=(id,src,f)=>`<div class="cv" id="${id}" style="--z:${f*z}px"><img src="${src}" alt="" style="transform:${f>0?'':'rotateY(180deg)'}"><i style="background:linear-gradient(${f>0?90:270}deg,#0000,#0002),#e3d8ba;transform:${f>0?'rotateY(180deg)':''}"></i></div>`;
- const lf=f=>[0,1].map(n=>`<div class="lf ${f>0?'lF':'lB'}" style="--z:${f*(z-.8-n*.5)}px;transition-delay:${n*90+70}ms"><i class="${f>0?'':'o'}"></i><i class="${f>0?'o':''}" style="transform:rotateY(180deg)"></i></div>`).join('');
- $('stage').innerHTML=`<div id="sh" style="--bw:${W}px;--bh:${H}px"></div><div id="bk" class="still" style="--bw:${W}px;--bh:${H}px">
- <div class="pg" style="transform:translateZ(${z-2.2}px)"><img src="${s('-i')}" alt=""></div><div class="pg" style="transform:translateZ(${2.2-z}px)"><img src="${s(plain()?'-i':'-b')}" alt="" style="transform:rotateY(180deg)"></div>
- <i class="sd" style="--a:90deg;width:${D-2}px;height:100%;left:${-(D-2)/2}px;transform:rotateY(-90deg)"></i><i class="sd" style="--a:0deg;width:100%;height:${D-2}px;top:${-(D-2)/2}px;transform:rotateX(90deg)"></i><i class="sd" style="--a:0deg;width:100%;height:${D-2}px;bottom:${-(D-2)/2}px;transform:rotateX(-90deg)"></i>
- <i style="background:linear-gradient(90deg,#0003,#fff2,#0004),${c};width:${D}px;height:100%;right:${-D/2}px;transform:rotateY(90deg)"></i>
- ${lf(1)}${lf(-1)}${cv('cf',s(''),1)}${cv('cb',s('-k'),-1)}</div>`;el=$('bk')};
-const pose=()=>{const st=$('stage').clientWidth,room=Math.max(0,(st-W)/2-6),dx=opened?Math.min(W/2,room):0;
- el.style.transform=back?`translateX(${dx}px) rotateX(5deg) rotateY(${opened?183:196}deg)`:`translateX(${-dx}px) rotateX(5deg) rotateY(${opened?-3:16}deg)`;
- $('sh').style.transform=`translate(${back?dx:-dx}px,18px)`;
- const sw=(e,on,s,a)=>e.style.transform=`translateZ(${getComputedStyle(e).getPropertyValue('--z')}) rotateY(${on?s*a:0}deg)`;
- sw($('cf'),opened&&!back,1,168);sw($('cb'),opened&&back,-1,168);
- document.querySelectorAll('.lF').forEach((e,i)=>sw(e,opened&&!back,1,164-i*5));document.querySelectorAll('.lB').forEach((e,i)=>sw(e,opened&&back,-1,164-i*5))};
-const words=()=>{if(back&&(opened||plain()))seen=true;
- $('open').textContent=opened?'덮는다':back?'뒤표지를 연다':'펼친다';$('open').hidden=back&&plain();$('turn').textContent=back?'앞으로 뒤집는다':'뒤로 뒤집는다';
- $('pr').textContent=seen?(cur[4]?'정가 '+won(cur[4]).trim():'비매품')+', '+cur[3]+' 발행':'값은 책 뒤의 판권면에 있다.';
- const b=$('buy');b.hidden=!seen;b.disabled=!cur[4]||cur[4]>cash;b.textContent=!cur[4]?'팔지 않는 책':cur[4]>cash?'돈이 모자란다':'산다'};
-// 매대 위 책 자리에 겹치는 자세
-const at=k=>{const b=$('table').querySelector(`[data-k=${k}]`).querySelector('img').getBoundingClientRect(),s=$('stage').getBoundingClientRect(),i=S.indexOf(cur);
- return `translate(${b.left+b.width/2-s.left-s.width/2}px,${b.top+b.height/2-s.top-s.height/2}px) scale(${b.width/W*.97}) rotateZ(${ROT[i]}deg)`};
-const spot=on=>$('table').querySelector(`[data-k=${cur[0]}]`).style.visibility=on?'':'hidden';
-const open=async k=>{if(busy)return;busy=true;cur=S.find(b=>b[0]==k);back=opened=seen=false;$('t').textContent=cur[1];$('by').textContent=cur[2];$('no').textContent=cur[7];$('src').href=N+cur[8];
- $('rd').innerHTML=k=='karakuri'?', <a href="https://belorin.github.io/notes/capitalism-karakuri/">한국어로 읽기</a>':'';words();$('d').classList.add('fly');$('d').showModal();$('d').scrollTop=0;document.documentElement.style.overflow='hidden';
- build();pose();el.style.transform=at(k);await Promise.all([...el.querySelectorAll('img')].map(i=>i.decode().catch(()=>{})));el.offsetWidth;el.classList.remove('still');spot(false);$('d').classList.remove('fly');pose();await wait(750);busy=false};
-const close=async bought=>{if(busy)return;busy=true;if(opened){await (async()=>{opened=false;pose();await wait(620)})()}
- back=false;$('d').classList.add('fly');el.style.transform=bought?`translateY(${innerHeight*.75}px) scale(.14) rotateZ(-8deg)`:at(cur[0]);await wait(700);spot(true);$('d').close();document.documentElement.style.overflow='';busy=false;show()};
-const step=async f=>{if(busy)return;busy=true;await f();words();await wait(500);busy=false};
-$('open').onclick=()=>step(async()=>{opened=!opened;pose();if(opened)await wait(450)});
-$('turn').onclick=()=>step(async()=>{if(opened){opened=false;pose();await wait(650)}back=!back;pose();await wait(400)});
-$('stage').onclick=()=>back&&plain()?$('turn').click():$('open').click();
-$('table').onclick=e=>{const b=e.target.closest('.bk');if(b)open(b.dataset.k)};
-$('put').onclick=()=>close();$('d').oncancel=e=>{e.preventDefault();close()};
-$('buy').onclick=()=>{if(busy)return;cash-=cur[4];bag.push(cur);close(true)};
-addEventListener('resize',()=>{if($('d').open&&!busy){build();pose();el.offsetWidth;el.classList.remove('still')}});
-$('leave').onclick=()=>{out=true;$('leave').hidden=true;$('again').hidden=false;
- $('end').textContent=bag.length?`${bag.map(b=>'『'+b[1]+'』').join(', ')}. 모두 ${won(150-cash).trim()}을 썼고 ${won(cash).trim()}이 남았다. 이 매대의 책은 모두 훗날 일본 내무성의 발매 금지 도서 묶음에서 발견된다.`:'아무것도 사지 않았다. 주머니에는 그대로 1원 50전이 있다.';show()};
-const start=()=>{cash=150;bag=[];out=false;$('leave').hidden=false;$('again').hidden=true;$('end').textContent='';show()};
-$('again').onclick=()=>{start();scrollTo(0,0)};start();
+ return `<button class="bk" data-k="${b[0]}" aria-label="${b[1]}, 집어 든다" style="--w:${b[6]*.72};--n:${n};--r:${ROT[i]}deg;--y:${DY[i]}px;--st:${st}"><img src="${url(b[0])}" alt="" draggable="false"></button>`}).join('');
+// 화면에 맞는 줄 수와 책 크기를 고른다
+const fit=()=>{const m=document.querySelector('main'),w=m.clientWidth-16,h=m.clientHeight-22;let best=0,c=3;
+ for(const n of[2,3,4,6]){const r=12/n,u=Math.min(w/(n*17),h/(r*22.6+(r-1)*1.6+2));if(u>best){best=u;c=n}}
+ $('table').style.setProperty('--u',Math.max(4.6,Math.min(best,15)));$('table').style.setProperty('--c',c)};
+const show=()=>{$('purse').textContent='주머니에 '+won(cash);$('bag').innerHTML=bag.map(b=>`<img src="${url(b[0])}" alt="${b[1]}">`).join('');
+ document.querySelectorAll('.bk').forEach(e=>e.classList.toggle('gone',bag.some(b=>b[0]==e.dataset.k)));fit()};
+// 그림을 미리 풀어 두어 집을 때 기다리지 않게 한다
+const kept={},ready=k=>kept[k]||=['','-i','-k','-b'].map(s=>{const i=new Image();i.src=url(k,s);i.decode().catch(()=>{});return i});
+addEventListener('load',async()=>{for(const b of S)await Promise.all(ready(b[0]).map(i=>i.decode().catch(()=>{})))});
+$('table').onpointerover=e=>{const b=e.target.closest('.bk');if(b)ready(b.dataset.k)};
+
+// ---- 손에 든 책
+let cur,el,W,H,D,ang,opened,seen,held=false,turnId=0;
+const isBack=()=>Math.abs(Math.round(ang/180))%2==1,plain=()=>cur[0]=='karakuri'; // 판권면이 뒤표지에 있는 책
+const build=()=>{const s=$('stage'),sw=s.clientWidth,sh=s.clientHeight,k=cur[0],im=onTable(k).querySelector('img'),q=im.naturalHeight/im.naturalWidth;
+ H=Math.min(sh*.9,sw*.72*q);W=H/q;if(innerWidth>700&&W*2.02>sw){W=sw/2.02;H=W*q}W=Math.round(W);H=Math.round(H);D=Math.max(6,cur[5]*.1);const z=D/2,c=COL[k];
+ const cover=(id,s,back)=>`<div class="cv" id="${id}"><img src="${url(k,s)}" alt="" draggable="false" decoding="sync" style="transform:${back?'rotateY(180deg)':'none'}"><b style="background:#ddd1b0;transform:${back?'none':'rotateY(180deg)'}"></b></div>`;
+ const leaf=(g,n)=>`<div class="lf ${g} hid" style="background:${n?'#efe5cb':'#e5dabb'};transition-delay:${n?130:60}ms"></div>`;
+ const page=(g,s,back)=>`<div class="pg ${g} hid" style="transform:translateZ(${back?3-z:z-3}px)${back?' rotateY(180deg)':''};background-image:linear-gradient(${back?90:270}deg,#0004,#0000 9%),url(${url(k,s)})${back?';transform-origin:50% 50%':''}"></div>`;
+ s.innerHTML=`<div id="sh" style="--bw:${W}px;--bh:${H}px"></div><div id="bk" class="still" role="button" tabindex="0" aria-label="${cur[1]}, 펼치거나 덮는다" style="--bw:${W}px;--bh:${H}px;visibility:hidden">
+ ${page('F','-i')}${page('B',plain()?'-i':'-b',true)}
+ <i class="sd" style="width:${D-2}px;height:100%;left:${1-z}px;transform:rotateY(-90deg)"></i><i class="sd" style="width:100%;height:${D-2}px;top:${1-z}px;transform:rotateX(90deg)"></i><i class="sd" style="width:100%;height:${D-2}px;bottom:${1-z}px;transform:rotateX(-90deg)"></i>
+ <i style="background:linear-gradient(90deg,#0004,#fff2,#0005),${c};width:${D}px;height:100%;right:${-z}px;transform:rotateY(90deg)"></i>
+ ${leaf('F',0)}${leaf('F',1)}${leaf('B',0)}${leaf('B',1)}${cover('cf','')}${cover('cb','-k',true)}</div>`;el=$('bk');hands()};
+const put3=(x,y,s,rz,rx,ry)=>el.style.transform=`translate(${x}px,${y}px) scale(${s}) rotateZ(${rz}deg) rotateX(${rx}deg) rotateY(${ry}deg)`;
+let hideT;
+const pose=(extra=0)=>{const b=isBack(),room=Math.max(0,($('stage').clientWidth-W)/2-4),dx=(opened?Math.min(W/2,room):0)*(b?1:-1),z=D/2;
+ put3(dx,0,1,0,5,ang+extra+(opened?(b?3:-3):16));$('sh').style.transform=`translate(${dx}px,14px)`;
+ // 지금 펼치는 쪽의 속장만 그린다
+ clearTimeout(hideT);const side=b?'B':'F',vis=g=>el.querySelectorAll('.'+g).forEach(e=>e.classList.toggle('hid',!(opened&&g==side)));
+ if(opened){vis('F');vis('B')}else hideT=setTimeout(()=>{vis('F');vis('B')},still.matches?0:900);
+ const swing=(e,on,zz,d,a)=>e.style.transform=`translateZ(${zz}px) rotateY(${on?d*a:0}deg)`;
+ swing($('cf'),opened&&!b,z,1,170);swing($('cb'),opened&&b,-z,-1,170);
+ el.querySelectorAll('.lf.F').forEach((e,i)=>swing(e,opened&&!b,z-1-i,1,167-i*3));el.querySelectorAll('.lf.B').forEach((e,i)=>swing(e,opened&&b,1+i-z,-1,167-i*3))};
+const words=()=>{const b=isBack();if(b&&(opened||plain()))seen=true;
+ $('pr').textContent=seen?(cur[4]?'정가 '+won(cur[4]):'비매품')+', '+cur[3]+' 발행':'값은 책 뒤의 판권면에 있다.';
+ const x=$('buy');x.style.visibility=seen?'':'hidden';x.disabled=!cur[4]||cur[4]>cash;x.textContent=!cur[4]?'팔지 않는 책':cur[4]>cash?'돈이 모자란다':won(cur[4])+'에 산다'};
+// 매대에 놓인 자리와 똑같이 겹치는 자세
+const home=()=>{const i=onTable(cur[0]).querySelector('img'),r=i.getBoundingClientRect(),s=$('stage').getBoundingClientRect(),k=i.offsetWidth/W;
+ put3(r.left+r.width/2-s.left-s.width/2,r.top+r.height/2-s.top-s.height/2,k*(1-D/2*k/1900),ROT[S.indexOf(cur)],0,Math.round(ang/360)*360)};
+const pick=async k=>{if(held)return;held=true;cur=S.find(b=>b[0]==k);ang=0;opened=seen=false;turnId++;ready(k);
+ $('t').textContent=cur[1];$('by').textContent=cur[2];$('no').textContent=cur[7];$('src').href=N+cur[8];
+ $('rd').innerHTML=k=='karakuri'?', <a href="https://belorin.github.io/notes/capitalism-karakuri/">한국어로 읽기</a>':'';words();
+ $('d').classList.add('fly');$('d').showModal();build();pose();home();
+ await Promise.all([...el.querySelectorAll('.cv img')].map(i=>i.decode().catch(()=>{})));await frame();
+ // 같은 순간에 바꿔치기해 두 권으로 보이지 않게 한다
+ el.style.visibility='';onTable(k).style.visibility='hidden';await frame();
+ el.classList.remove('still');$('d').classList.remove('fly');pose();el.focus({preventScroll:true})};
+let leaving=false;
+const drop=async bought=>{if(!held||leaving)return;leaving=true;turnId++;opened=false;pose();$('d').classList.add('fly');
+ if(bought)put3(-innerWidth*.2,innerHeight*.8,.12,-10,0,Math.round(ang/360)*360);else home();await wait(720);
+ onTable(cur[0]).style.visibility='';show();$('d').close();$('stage').innerHTML='';held=leaving=false};
+const toggle=()=>{if(leaving)return;if(isBack()&&plain())return flip();turnId++;opened=!opened;pose();words();if(opened)$('hint').style.visibility='hidden'};
+const flip=async(dir=1)=>{if(leaving)return;const id=++turnId;if(opened){opened=false;pose();await wait(480);if(id!=turnId||leaving)return}ang+=180*dir;pose();words()};
+// 손가락이나 마우스로 옆으로 밀면 책이 따라 돈다. 거의 움직이지 않았으면 누른 것으로 본다.
+const hands=()=>{let x0=null,dx=0;
+ el.onpointerdown=e=>{if(leaving||e.button)return;x0=e.clientX;dx=0;el.setPointerCapture(e.pointerId)};
+ el.onpointermove=e=>{if(x0===null)return;dx=e.clientX-x0;if(!opened&&Math.abs(dx)>6){el.classList.add('drag');pose(Math.max(-170,Math.min(170,dx/W*150)))}};
+ el.onpointerup=()=>{if(x0===null)return;x0=null;el.classList.remove('drag');el.offsetWidth;if(Math.abs(dx)<=6)toggle();else if(Math.abs(dx)>W*.22)flip(Math.sign(dx));else pose()};
+ el.onpointercancel=()=>{x0=null;el.classList.remove('drag');if(!leaving)pose()};
+ el.onkeydown=e=>{if(e.key=='Enter'||e.key==' '){e.preventDefault();toggle()}}};
+let wheelAt=0;
+$('d').addEventListener('wheel',e=>{e.preventDefault();const n=Date.now(),gap=n-wheelAt;wheelAt=n;if(gap<220||Math.abs(e.deltaY)<4||!held)return;const b=isBack();if(e.deltaY>0&&!b)flip(1);else if(e.deltaY<0&&b)flip(-1)},{passive:false});
+$('d').addEventListener('keydown',e=>{if(e.key=='ArrowRight')flip(1);if(e.key=='ArrowLeft')flip(-1)});
+$('d').oncancel=e=>{e.preventDefault();drop()};
+$('d').onclick=e=>{if(!e.target.closest('#bk,.tx,#turn'))drop()};
+$('turn').onclick=()=>flip();
+$('buy').onclick=()=>{if(leaving)return;cash-=cur[4];bag.push(cur);drop(true)};
+$('table').onclick=e=>{const b=e.target.closest('.bk');if(b)pick(b.dataset.k)};
+$('leave').onclick=()=>{$('got').innerHTML=bag.map(b=>`<img src="${url(b[0])}" alt="${b[1]}">`).join('');
+ $('end').textContent=bag.length?`${bag.map(b=>'『'+b[1]+'』').join(', ')}. 모두 ${won(150-cash)}을 썼고 ${won(cash)}이 남았다. 이 매대의 책은 모두 훗날 일본 내무성의 발매 금지 도서 묶음에서 발견된다.`:'아무것도 사지 않았다. 주머니에는 그대로 1원 50전이 있다.';$('e').showModal()};
+const start=()=>{cash=150;bag=[];show()};
+$('e').onclose=start;$('again').onclick=()=>$('e').close();
+addEventListener('resize',()=>{fit();if(held&&!leaving&&el){build();pose();el.style.visibility='';el.offsetWidth;el.classList.remove('still')}});
+start();
 }
 </script></body></html>
