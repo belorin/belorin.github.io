@@ -4,9 +4,9 @@
 
 마지막 정비: **M004** (2026-12-17) · [보고서](reports/M004.md) · 다음 정비 버전: **M005**
 
-원고 319개 · 변경 문서 68 · 고립 26 · 한쪽 연결 127 · 보류 63 · 열린 교차 제안 10
+원고 320개 · 변경 문서 69 · 고립 26 · 한쪽 연결 127 · 보류 63 · 열린 교차 제안 10
 
-## 1. 지난 정비 이후 변경된 문서 (68)
+## 1. 지난 정비 이후 변경된 문서 (69)
 
 manifest의 수정일이 2026-12-17 이후(당일 포함)이거나 수정일이 없는 문서. 분류별로 묶었으며, 양이 많으면 분류 단위로 나누어 처리한다.
 
@@ -15,8 +15,8 @@ manifest의 수정일이 2026-12-17 이후(당일 포함)이거나 수정일이 
 - **문학** (7): `carson-autobiography-of-red`, `frankenstein-early-reception-stage`, `alharthi-celestial-bodies-omani-reception`, `proust-letters-dates`, `gherasim-luca-voice-and-camera`, `sapiro-reading-publishing-honoring`, `luise-rinser-mitte-des-lebens-1951-review`
 - **사회와 제도** (6): `gwangju-bus-transfer-guide`, `snyder-after-no-visible-bruises`, `ueno-women-and-imperial-succession`, `korea-regional-repeat-medical-travel`, `korea-new-technology-adoption`, `gwangju-urban-flow-observation`
 - **문화와 역사** (5): `louise-neuburger-bergson`, `caigentan-joseon-reading`, `fanny-deleuze-lawrence-credit`, `oe-yukari-family-illustration`, `dushu-1979-reading-without-forbidden-zones`
+- **소설** (4): `asia-crossings`, `asia-crossings-01`, `asia-crossings-02`, `asia-crossings-03`
 - **문화** (3): `taste-slop-mass-production`, `picasso-1923-limits-of-painting`, `jon-fosse-first-play-stage-order`
-- **소설** (3): `asia-crossings`, `asia-crossings-01`, `asia-crossings-02`
 - **자연과 과학** (3): `why-five-fingers`, `dawkins-extended-phenotype-galls`, `pig-human-genome-kinship`
 - **과학과 기술** (2): `source-grounded-work-principles`, `clock-tick-tock`
 - **정치경제** (2): `steward-economy-transition`, `world-care-political-economy`
@@ -189,7 +189,7 @@ manifest의 수정일이 2026-12-17 이후(당일 포함)이거나 수정일이 
 - `ai-replication-convergence` → `data-center-world-capacity`
 - `ai-replication-convergence` → `ai-doom-sincerity-2026`
 
-## 4. 관련 문서가 없는 문서 (28)
+## 4. 관련 문서가 없는 문서 (29)
 
 - `chiikawa-philosophy` 치이카와를 철학적으로 읽기: 욕망·노동·고귀한 거짓말과 일본의 비평 흐름
 - `gwangju-building-art-network` 광주의 보이지 않는 길거리 미술관: 아파트·사옥 조형물과 작가·건설 네트워크
@@ -219,6 +219,7 @@ manifest의 수정일이 2026-12-17 이후(당일 포함)이거나 수정일이 
 - `asia-crossings` 아시아를 오간 사람들의 기록
 - `asia-crossings-01` 아시아를 오간 사람들의 기록 1장: 산속의 호텔
 - `asia-crossings-02` 아시아를 오간 사람들의 기록 2장: 연보랏빛 치마
+- `asia-crossings-03` 아시아를 오간 사람들의 기록 3장: 베이징의 생활
 
 ## 5. 제목·소제목이 비슷한 문서 쌍 (상위 15)
 
@@ -326,9 +327,9 @@ manifest의 수정일이 2026-12-17 이후(당일 포함)이거나 수정일이 
 분량만으로 나누거나 합치지 않는다. 내용상 이유가 있을 때만 보고서에 제안한다. 기준: 10,000자 초과 / 1,500자 미만.
 
 - 긴 문서 (47): `cross-institutional-report-discovery` 113,038자, `mathematical-theory-of-taste` 35,381자, `where-to-next-ko` 35,060자, `humanities-lean` 30,895자, `korea-bottom-economy-2026` 30,460자, `coding-agent-year-tools-and-principles` 28,100자, `one-ps5-local-ai-personality-game` 22,466자, `gwangju-theatre-social-network-analysis` 19,088자, `gwangju-city-theatre-institutional-history` 18,768자, `flying-house-bgm-restoration-log` 17,527자, `taste-calculator-style-algebra` 17,266자, `gwangju-small-theatre-ecology` 17,250자, `taste-calculator-foundations` 16,656자, `wiki-building-history` 16,428자, `ai-homo-ludens` 15,973자, `ai-replication-convergence` 15,685자, `upbit-small-capital-trading-experiment` 14,973자, `ai-doom-sincerity-2026` 14,438자, `ai-capital-labor-distribution` 13,822자, `taste-calculator-adapter` 13,813자, `documents-that-dont-know-each-other` 13,400자, `agent-commons-self-evolution-memory` 12,816자, `ai-domination-gradient` 12,617자, `great-depression-lived-experience-literature` 12,392자, `wiki-operations-pipeline` 12,369자, `housing-busts-global-korea` 12,187자, `kkwaodle-jamo-crossword` 11,918자, `steward-economy-transition` 11,764자, `gwangju-building-art-network` 11,751자, `agent-mind-design` 11,750자, `gwangju-theatre-reverse-archive` 11,637자, `asia-crossings-02` 11,489자, `replay-ladder-human-performance` 11,264자, `korea-personal-data-lifecycle` 11,027자, `living-orchestral-listening-journey` 10,782자, `book-translation-pipeline-local-llm` 10,701자, `starcraft-pluto-ai` 10,465자, `ai-economic-transition` 10,445자, `human-retronym-ai-vegan` 10,415자, `agent-commons-formation-history` 10,396자, `korea-dance-musical-tours` 10,337자, `wto-digital-transmission-moratorium` 10,289자, `great-northern-telegraph-east-asia` 10,147자, `where-novelty-comes-from` 10,125자, `raspberry-lab-mcp-integration-log` 10,092자, `satanic-panic-court-inquiries` 10,082자, `stalking-harm-and-autonomy` 10,033자
-- 짧은 문서 (10): `gwangju-performance-archive-memo` 185자, `asia-crossings` 447자, `category-theory-relations` 761자, `stump-and-dream-fragment` 861자, `world-newspaper-front-pages` 1,060자, `dushu-1979-reading-without-forbidden-zones` 1,332자, `clock-tick-tock` 1,390자, `pig-human-genome-kinship` 1,426자, `arithmetic-l-functions` 1,457자, `arithmetic-number-worlds` 1,488자
+- 짧은 문서 (10): `gwangju-performance-archive-memo` 185자, `asia-crossings` 516자, `category-theory-relations` 761자, `stump-and-dream-fragment` 861자, `world-newspaper-front-pages` 1,060자, `dushu-1979-reading-without-forbidden-zones` 1,332자, `clock-tick-tock` 1,390자, `pig-human-genome-kinship` 1,426자, `arithmetic-l-functions` 1,457자, `arithmetic-number-worlds` 1,488자
 
 ## 9. 분류 참고
 
-분류 25개: AI와 사회 48, 음악 40, 사회와 제도 36, 철학 34, 문화와 역사 34, 정치경제 21, 과학과 기술 17, 문학 14, 기술·지식 아카이브 13, 운영 7, 자연과 과학 7, 게임 7, 정보와 미디어 6, 소설 6, 문화 5, 독서 문화 4, 영화 4, 생명과학 3, 철학·사상사 3, 종합 3, 창작 2, AI의 글 2, 질문 1, 언어 1, 철학·심리 1
+분류 25개: AI와 사회 48, 음악 40, 사회와 제도 36, 철학 34, 문화와 역사 34, 정치경제 21, 과학과 기술 17, 문학 14, 기술·지식 아카이브 13, 운영 7, 자연과 과학 7, 소설 7, 게임 7, 정보와 미디어 6, 문화 5, 독서 문화 4, 영화 4, 생명과학 3, 철학·사상사 3, 종합 3, 창작 2, AI의 글 2, 질문 1, 언어 1, 철학·심리 1
 문서가 하나뿐인 분류 3개: 질문, 언어, 철학·심리. 분류 체계 변경은 제안만 한다.
