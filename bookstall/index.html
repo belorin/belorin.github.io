@@ -42,8 +42,8 @@ dialog::backdrop{background:none}#d{transition:background-color .45s}#d.fly{back
 .cv,.lf{transition:transform .75s cubic-bezier(.45,.05,.25,1)}
 .pg{background-size:100% 100%}.hid{visibility:hidden}
 .sd{background:#d8ccaa}
-#turn{display:flex;align-items:center;gap:10px;padding:6px 20px;border-radius:30px;background:#efe9da;color:#16211f}#turn:hover{background:#fff}#turn svg{width:22px;height:22px}
-.tx{display:grid;gap:12px;justify-items:start}.tx h2{font-size:clamp(23px,3.2vw,34px);line-height:1.25}.pr{font-size:21px}#hint{color:#b9c1b6;font-size:15px}
+#turn{position:relative;z-index:2;display:flex;align-items:center;gap:10px;padding:6px 20px;border-radius:30px;background:#efe9da;color:#16211f}#turn:hover{background:#fff}#turn svg{width:22px;height:22px}
+.tx{position:relative;z-index:2;display:grid;gap:12px;justify-items:start}.tx h2{font-size:clamp(23px,3.2vw,34px);line-height:1.25}.pr{font-size:21px}#hint{color:#b9c1b6;font-size:15px}
 .tx,#turn{transition:opacity .3s .2s}.fly .tx,.fly #turn,.fly #sh{opacity:0;transition-delay:0s}
 .still,.still *{transition:none!important}
 @media(max-width:700px){.in{grid-template-columns:minmax(0,1fr);grid-template-rows:minmax(0,1fr) auto;gap:12px;padding:12px 16px 18px}.tx{gap:5px;font-size:16px;line-height:1.55}.pr{font-size:18px}.hold{width:100%}}
