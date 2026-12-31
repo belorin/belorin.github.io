@@ -1,0 +1,17 @@
+@import url('https://fonts.googleapis.com/css2?family=Nanum+Myeongjo:wght@400;700;800&family=Song+Myung&display=swap');
+*{box-sizing:border-box}[hidden]{display:none!important}
+:root{--paper:#e9dfc6;--ink:#231f18;--rule:#3b342a;--desk:#cfc6b2;--body:'Nanum Myeongjo','Batang','바탕',serif;--head:'Song Myung','Nanum Myeongjo','Batang',serif}
+body{margin:0;background:var(--desk);color:var(--ink);font-family:var(--body)}
+.bar{position:sticky;top:0;left:0;z-index:20;display:flex;flex-wrap:wrap;gap:.4rem .8rem;align-items:center;padding:.5rem .9rem;background:#2d2923;color:#f1e9d6;font:14px/1.5 system-ui,sans-serif}
+.bar a,.bar button{color:inherit;background:none;border:1px solid #7a705e;border-radius:3px;padding:.3rem .65rem;font:inherit;text-decoration:none;cursor:pointer}
+.bar [aria-current],.bar [aria-pressed=true]{background:#f1e9d6;color:#2d2923}
+.bar :focus-visible,article:focus-visible,.t:focus-visible{outline:3px solid #c2571a;outline-offset:2px}
+.bar label{display:flex;align-items:center;gap:.4rem}.bar .sp{flex:1}
+.panel{position:fixed;z-index:30;right:0;bottom:0;top:0;width:min(440px,100%);overflow:auto;background:#fbf7ec;padding:1rem 1.2rem 3rem;box-shadow:0 0 30px #0006;font:16px/1.75 var(--body)}
+.panel[hidden]{display:none}.panel h2{margin:.2rem 2.5rem .6rem 0;font:24px/1.35 var(--head)}.panel p{margin:0 0 .8rem;white-space:pre-line}
+.panel .ja{color:#6b604d}.panel .note{border-top:1px solid #b7ab92;padding-top:.7rem;font-size:14px}
+.panel .x{position:absolute;right:.8rem;top:.8rem;border:1px solid #8a7d65;background:none;font:16px system-ui;width:2.2rem;height:2.2rem;cursor:pointer}
+.panel .crop{position:relative;overflow:hidden;margin:.5rem 0;border:1px solid #8a7a60;max-width:100%}.panel .crop img{position:absolute;max-width:none}
+:lang(ja),.panel .ja{font-family:Batang,'바탕','Noto Serif CJK KR',serif}.bar .pg{display:flex;gap:.25rem}.bar .pg a{padding:.3rem .5rem}
+.ci p{margin:0;word-break:keep-all}.ci .n{font-family:var(--head);font-size:1.75em;line-height:1.2;text-align:center;margin-inline:.12em}.ci .e{text-align:end}
+@media(max-width:899px){.bar{font-size:13px;gap:.35rem .5rem;padding:.45rem .6rem}.bar .pg{order:9;width:100%}.bar .pg a{flex:1;text-align:center;padding:.35rem 0}}
