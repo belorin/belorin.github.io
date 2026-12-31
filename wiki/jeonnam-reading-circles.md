@@ -96,7 +96,11 @@
 
 10전으로 살 수 있는 얇은 책을 염두에 둔 모임이었다. 팸플릿의 제목은 조각에 나오지 않는다. ([소장 정보](https://dl.ndl.go.jp/pid/12274082), 272번째 장면)
 
-회원들은 실제로 다달이 10전씩 내어 사회과학 잡지와 책을 샀다고 한다. ([한국민족문화대백과사전](https://encykorea.aks.ac.kr/Article/E0081111)) 제목은 신문조서나 한규무·정찬욱의 [2022년 논문](https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002818623)에서 더 찾아볼 수 있다. 둘 다 아직 읽지 못했다. 일본어 쪽에는 총독부 경무국의 비밀문서를 묶은 [『광주항일학생사건자료』](https://dl.ndl.go.jp/pid/11925180)(후바이샤, 1979), 무쿠게회의 [『식민지하 조선·광주학생운동의 연구』](https://dl.ndl.go.jp/pid/12751693)(1990), 고등법원 검사국의 『사상월보』 6호와 11호(1931~1932)가 있다. 앞의 두 책은 일본 국회도서관 안에서만 열리고, 『사상월보』 11호는 [아시아역사자료센터](https://www.jacar.archives.go.jp/das/image/B04012973500)에서 누구나 볼 수 있으며, 소녀회의 책은 나오지 않는다. 6호는 아직 찾지 못했다.
+회원들은 실제로 다달이 10전씩 내어 사회과학 잡지와 책을 샀다고 한다. ([한국민족문화대백과사전](https://encykorea.aks.ac.kr/Article/E0081111)) 제목은 신문조서나 한규무·정찬욱의 [2022년 논문](https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002818623)에서 더 찾아볼 수 있다. 둘 다 아직 읽지 못했다. 일본어 쪽에는 총독부 경무국의 비밀문서를 묶은 [『광주항일학생사건자료』](https://dl.ndl.go.jp/pid/11925180)(후바이샤, 1979), 무쿠게회의 [『식민지하 조선·광주학생운동의 연구』](https://dl.ndl.go.jp/pid/12751693)(1990), 고등법원 검사국의 『사상월보』 6호와 11호(1931~1932)가 있다. 앞의 두 책은 일본 국회도서관 안에서만 열리고, 『사상월보』 11호는 [아시아역사자료센터](https://www.jacar.archives.go.jp/das/image/B04012973500)에서 누구나 볼 수 있으며, 소녀회의 책은 나오지 않는다. 6호(1931년 9월 15일)에는 「광주학생사건 범죄자 신원조」가 실렸으나 아시아역사자료센터가 공개한 묶음에는 5호 다음에 7호가 이어져 빠져 있다.
+
+총독부의 월보에도 이 기사의 제목이 압수 목록에 올라 있다. 남학생들을 붕대와 약품으로 간호하고 아홉 달 동안 갇혀 있던 소녀회의 공판이 29일에 열린다는 내용이다. ([국사편찬위원회 원문 이미지](https://db.history.go.kr/modern/level.do?levelId=had_025_0240))
+
+경성에서는 여성 독서회의 책 제목이 남아 있다. [경찰이 적은 여성들의 독서회](./colonial-women-reading-circles.md)에 정리했다.
 
 근거: 광주지방법원 판결, 1930년 10월 6일. [번역본](http://theme.archives.go.kr/viewer/common/archWebViewerPdf.do?pdf_path=/Q/indy-ebook/content/pdf/CJA0001987_0000008728.pdf). 국가기록원 목록에는 장매성의 판결 날짜가 1931년으로 적혀 있으나, 같은 사건의 다른 피고인과 사전류는 모두 1930년이다.
 
