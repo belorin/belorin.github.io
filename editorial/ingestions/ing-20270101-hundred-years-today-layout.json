@@ -1,0 +1,45 @@
+{
+  "id": "ing-20270101-hundred-years-today-layout",
+  "processed_on": "2027-01-01",
+  "coverage": "visible-complete",
+  "limit_note": "표제 일부만 확대 대조, 본문 미판독",
+  "withheld_count": 0,
+  "items": [
+    {
+      "id": "k01",
+      "kind": "fact",
+      "title": "조선신문 첫 호 8면의 조판 영역 좌표화",
+      "status": "integrated",
+      "targets": [
+        {
+          "doc_id": "hundred-years-today",
+          "section": "첫 호: 1926년 12월 31일 조선신문"
+        }
+      ]
+    },
+    {
+      "id": "k02",
+      "kind": "fact",
+      "title": "면주의 12월 31일과 제호의 12월 30일 석간 표기",
+      "status": "integrated",
+      "targets": [
+        {
+          "doc_id": "hundred-years-today",
+          "section": "첫 호: 1926년 12월 31일 조선신문"
+        }
+      ]
+    },
+    {
+      "id": "k03",
+      "kind": "fact",
+      "title": "2면과 5면의 주요 표제",
+      "status": "integrated",
+      "targets": [
+        {
+          "doc_id": "hundred-years-today",
+          "section": "첫 호: 1926년 12월 31일 조선신문"
+        }
+      ]
+    }
+  ]
+}
