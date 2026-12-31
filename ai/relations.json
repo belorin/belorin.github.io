@@ -15,7 +15,7 @@
     "wiki/manifest.json",
     "wiki/relations.json"
   ],
-  "edge_count": 1326,
+  "edge_count": 1329,
   "edges": [
     {
       "from": "living-notes",
@@ -7675,6 +7675,24 @@
     },
     {
       "from": "japanese-sources-bibliography",
+      "to": "asia-crossings",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "japanese-sources-bibliography",
+      "to": "jeonnam-reading-circles",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "jeonnam-reading-circles",
+      "to": "japanese-sources-bibliography",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "jeonnam-reading-circles",
       "to": "asia-crossings",
       "type": "related_to",
       "basis": "manifest.related"

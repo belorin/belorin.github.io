@@ -535,6 +535,9 @@
 - **[한국에서 보기 어려운 일본어 자료 서지](wiki/japanese-sources-bibliography.md)** · 별칭: 미번역 일본어 자료 서지, 일본 자료 서지 · 수정: 2026-12-31 · 검토: 서지 조사 중·국내 소장 추가 확인 필요
   - 조선을 다룬 옛 일본어 글과 논문, 잡지를 국내에서 얼마나 보기 어려운지에 따라 나눈 목록. 이미 번역된 책은 따로 적는다.
   - [문서 페이지](https://belorin.github.io/notes/japanese-sources-bibliography/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/japanese-sources-bibliography.md)
+- **[일제강점기 광주·전남의 독서회는 무엇을 읽었나](wiki/jeonnam-reading-circles.md)** · 별칭: 광주 독서회가 읽은 책, 전남 독서회 책 목록 · 수정: 2026-12-31 · 검토: 판결문 조사 중·일부 원본 미확인
+  - 국가기록원이 공개한 일본어 판결문에서 1928~1944년 광주와 전남 사람들이 읽은 책 제목을 찾아 모은 목록. 지금 원문을 볼 수 있는 곳도 적는다.
+  - [문서 페이지](https://belorin.github.io/notes/jeonnam-reading-circles/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/jeonnam-reading-circles.md)
 
 ## 언어
 
