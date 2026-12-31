@@ -137,6 +137,7 @@
 | 자료 | 내용 | 상태 |
 |---|---|---|
 | 光州日報 광주일보, 木浦新報 목포신보 | 광주와 목포에서 나온 일본어 신문. 『광주일보』는 1909년 발행 인가 ([국사편찬위원회 해제](https://db.history.go.kr/download.do?levelId=npjs&fileName=intro_npjs.pdf)) | 남아 있는 지면은 아직 찾아보지 않음 |
+| (광주) 향토독본 | 1937년 일본인 훈도 야스다 야스노리가 광주를 소개한 교육 보조 자료 ([연구 논문](https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002115896)) | 원문 소재는 아직 찾아보지 않음 |
 | [光州の記憶](https://yuzuriha-info.com/kousyuunokioku/) 광주의 기억 | 1933년 열네 살에 광주로 건너간 일본인 여성의 회상과 방직공장 여공 이야기 | 2017년 블로그 글. 번역하지 않고 링크만 둠 |
 | [全羅南道光州にて](https://yuzuriha-info.com/koushuu/) 전라남도 광주에서 | 같은 필자가 광주를 찾아가 쓴 글 | 링크만 둠 |
 
