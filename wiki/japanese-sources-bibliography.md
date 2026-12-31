@@ -113,6 +113,29 @@
 
 국립중앙박물관은 [이마니시 류의 논문과 원고](https://www.museum.go.kr/modern-history/view.do?seq=39546&aseq=537)를 스캔본으로 공개한다. 단군 전설, 진흥왕 순수비, 하멜 표류기에 관한 글이 있다.
 
+## 광주와 전남
+
+### 독서회가 읽은 책
+
+1926년 성진회에서 1929년 독서회로 이어진 광주 학생들의 모임은 "사회과학 서적"을 읽었다고만 적힌 자료가 대부분이다. 1920~30년대에 광주 학생들이 읽은 책 제목을 밝힌 자료는 아직 찾지 못했다. 아래 표의 앞 세 권은 전국 독서회의 교재이며, 광주에서 읽었다는 증거는 아니다.
+
+| 책 | 저자 | 누가 읽었나 | 원문을 볼 길 |
+|---|---|---|---|
+| [資本主義のからくり](https://ndlsearch.ndl.go.jp/books/R100000039-I980877) 자본주의의 계략 | 야마카와 히토시 (1958) | 노동자와 농민 독서회의 주교재 ([조형열 2025](https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003210312) 초록) | 일본 국회도서관 무료 공개. 1925년 12판, 70쪽 |
+| 社會主義大意 사회주의대의 | 사카이 도시히코 (1933) | 노동자와 농민 독서회의 주교재 (같은 초록) | 미확인 |
+| 無産者政治敎程 무산자정치교정 | 공산주의청년인터내셔널 | '선진청년' 중심의 독서회 (같은 초록) | 미확인 |
+| 퀴리 부인전, 간디전 | 판본 미확인 | 광주서중 비밀 독서회, 1938년 ([남도일보](https://www.namdonews.com/news/articleView.html?idxno=839535)) | 어느 언어, 어느 판인지 미확인 |
+
+더 찾아볼 자료는 「광주학생비밀결사 독서회사건 예심종결서 및 판결문」(1931), 『광주학생독립운동사』(1974), 조형열의 논문 본문(『역사비평』 151호, 44~74쪽)이다. 논문은 교재가 밝혀진 독서회 30곳을 다루는데, 광주가 들어 있는지는 확인하지 못했다. 강성호의 [『혁명을 꿈꾼 독서가들』](https://library.busan.go.kr/elib/module/elib/book/view.do?menu_idx=15&menu=BEST&type=EBK&book_idx=12209)(오월의봄, 2021) 9장도 성진회와 장재성을 다룬다.
+
+### 광주의 생활을 담은 자료
+
+| 자료 | 내용 | 상태 |
+|---|---|---|
+| 光州日報 광주일보, 木浦新報 목포신보 | 광주와 목포에서 나온 일본어 신문. 『광주일보』는 1909년 발행 인가 ([국사편찬위원회 해제](https://db.history.go.kr/download.do?levelId=npjs&fileName=intro_npjs.pdf)) | 남아 있는 지면은 아직 찾아보지 않음 |
+| [光州の記憶](https://yuzuriha-info.com/kousyuunokioku/) 광주의 기억 | 1933년 열네 살에 광주로 건너간 일본인 여성의 회상과 방직공장 여공 이야기 | 2017년 블로그 글. 번역하지 않고 링크만 둠 |
+| [全羅南道光州にて](https://yuzuriha-info.com/koushuu/) 전라남도 광주에서 | 같은 필자가 광주를 찾아가 쓴 글 | 링크만 둠 |
+
 ## 다른 지역을 다룬 글
 
 - **만주:** [満洲通信](https://www.aozora.gr.jp/cards/001569/card56728.html)(나카야 우키치로), [放浪の宿](https://www.aozora.gr.jp/cards/000219/card2932.html)(사토무라 긴조)
@@ -132,10 +155,24 @@
 | [재조일본인이 본 조선인의 심상 1](https://ndlsearch.ndl.go.jp/en/books/R100000002-I027572922) | 『조선(만한)지실업』과 『조선공론』에 실린 조선 문예물 | 역락, 2016년 |
 | [재조일본인이 본 조선인의 심상 2](https://ndlsearch.ndl.go.jp/en/books/R100000002-I027572923) | 『조선 및 만주』에 실린 조선 문예물 | 1권과 한 세트 |
 | [일제강점 초기 일본어 민간신문 문예물 번역집 2](https://product.kyobobook.co.kr/detail/S000001841701) | 인천과 기타 지역의 일본어 신문. 1권은 경성 편 | 보고사, 2020년 |
+| [일제강점기 광주문헌집](https://www.gjdream.com/news/articleView.html?idxno=332919) | 『광주지방사정』(1917), 『광주요람』(1931), 『광주군사』(1933) 세 권과 『전남지방사정지』(1930)의 광주 부분 | 광주시립민속박물관, 2004년 |
 | [조선과 그 예술](https://ebook-product.kyobobook.co.kr/dig/epd/ebook/E000003188062) | 야나기 무네요시 「전라기행」 | 판본은 링크 참고 |
 | [빛 속으로](https://product.kyobobook.co.kr/detail/S000001143979) | 김사량 「현해탄 밀항」 | 판본은 링크 참고 |
 | [김사량, 작품과 연구](https://kbookstore.com/product/9791156863014/) | 김사량 「고향을 생각한다」 | 판본은 링크 참고 |
 | [여행하는 여성, 나혜석과 후미코](https://dl.nanet.go.kr/newBookDetial.do?seq=10116) | 하야시 후미코 「삼등여행기」. 시베리아 횡단열차 편 포함 | 정은문고, 2023년 |
+
+## 길잡이 사이트
+
+일본의 연구자와 수집가가 운영하는 곳이다. 지금 사람이 쓴 글이라 옮기지 않고, 여기에 인용된 옛 원문을 찾아가는 데 쓴다.
+
+| 사이트 | 모아 둔 것 | 확인 정도 |
+|---|---|---|
+| [一松書院](https://ameblo.jp/onepine/) 일송서원 | 아키즈키 노조미 메이지가쿠인대학 명예교수의 블로그. 1924년 『동아일보』 「동네 명물」 해설, [경성의 가게](https://ameblo.jp/onepine/entry-12457229904.html), [경성 지도 목록](https://ameblo.jp/onepine/entry-12716779965.html), [옛 신문 찾는 법](https://ameblo.jp/onepine/entry-12719772815.html) | 지도 목록을 읽음 |
+| [昔の集印帖](https://www.shuincho.com/eki/kyuchosen/) 옛 집인첩 | 경성, 개성, 부산 등 조선의 역 기념 스탬프 | 검색 결과로만 확인 |
+| [站 站 Attar](https://eki-stamp.f5.si/area/gaichi/chosen/) | 조선의 역 스탬프 21건 | 검색 결과로만 확인 |
+| [時刻表歴史館](http://www.tt-museum.jp/kr1944.html) 시각표 역사관 | 1944년 등 조선 철도 시각표 | 검색 결과로만 확인 |
+| [歴史繚乱ブログ](https://ohishimayu.hateblo.jp/entry/2022/06/05/181602) 역사요란 블로그 | 경성 옛 번화가와 오늘의 서울 비교 | 검색 결과로만 확인 |
+| [私の履歴書](http://www.keiryou-keisoku.co.jp/today/kijistock/mori_rireki/mori07.htm) 나의 이력서 | 경성중학을 다닌 모리 고조의 회상 | 검색 결과로만 확인 |
 
 ## 판정 기준
 
