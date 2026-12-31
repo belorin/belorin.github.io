@@ -541,7 +541,7 @@
 - **[빵집 2층의 독서실: 1929년 광주 학생 비밀결사의 검증조서와 진정서](wiki/gwangju-bakery-reading-room.md)** · 별칭: 장재성 빵집, 광주 독서회 검증조서 · 수정: 2026-12-31 · 검토: 검증조서 전문·진정서 발췌 번역
   - 법원 건너편 빵집 2층에서 열린 광주 학생 독서회. 경찰의 현장 조사 기록과 피고인 세 사람이 재판장에게 보낸 글을 일본어 비밀 월보에서 옮겼다.
   - [문서 페이지](https://belorin.github.io/notes/gwangju-bakery-reading-room/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/gwangju-bakery-reading-room.md)
-- **[백 년 전 오늘: 사라진 일상의 지면을 복원하다](wiki/hundred-years-today.md)** · 별칭: 백년전 오늘, 100년 전 오늘, 조선신문 복원 · 수정: 2026-12-31 · 검토: 첫 호 1면 제목 일부 잠정 번역·전면 복원 미완
+- **[백 년 전 오늘: 사라진 일상의 지면을 복원하다](wiki/hundred-years-today.md)** · 별칭: 백년전 오늘, 100년 전 오늘, 조선신문 복원 · 수정: 2027-01-01 · 검토: 첫 호 8면 영역 좌표 기록·1면 제목 일부 잠정 번역·전면 복원 미완
   - 백 년 전의 일본어 신문과 평범한 사람들의 기록을 원래 판형으로 한국어 복원하는 프로젝트.
   - [문서 페이지](https://belorin.github.io/notes/hundred-years-today/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/hundred-years-today.md)
 - **[경찰이 적은 여성들의 독서회: 1925년 낙원동과 1931년 이화여고보](wiki/colonial-women-reading-circles.md)** · 별칭: 경성 여성 독서회, 이화여고보 독서회 · 수정: 2027-01-01 · 검토: 경찰 보고서 원문 확인·발췌 번역

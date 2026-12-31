@@ -3,7 +3,7 @@
 > 자동 생성(`scripts/build-wiki-map.mjs`). 직접 수정하지 않는다. 편집 장부(`editorial/ingestions/`)의 기록을 뒤집은 것이며 새 요약을 담지 않는다.
 > **통째로 읽지 말고 낱말로 검색한다.** 검색에 걸리지 않았다고 미반영이라고 단정하지 않는다. 장부 도입 이전 원고는 여기 없으므로 문서 카드의 절 목차로도 찾는다. 반영 여부의 최종 판정은 해당 절 본문을 읽고 한다.
 
-장부 지식 항목 2228개 · 형식: 표제 → `문서` § 절 · `처리 배치`
+장부 지식 항목 2231개 · 형식: 표제 → `문서` § 절 · `처리 배치`
 
 ## 보류 항목 (63)
 
@@ -754,7 +754,7 @@
 - 수학 난제 지도와 해결 주장 구분 → `langlands-structure-transfer` § 2026년 12월의 익명 증명 공개와 난제의 지도 · `ing-20261230-intelligence-coup`
 - 비아벨 기하학·p-곡률·첨점 형식의 새 탐구 질문 → `langlands-structure-transfer` § 기존 위키 이후에 살필 새로운 질문 · `ing-20261230-intelligence-coup`
 
-## 문화와 역사 (223)
+## 문화와 역사 (226)
 
 분류는 첫 반영 문서 기준이다. 여러 분야에 걸친 항목은 한 분류에만 실리므로 분류로 범위를 좁히지 말고 검색한다.
 
@@ -981,6 +981,9 @@
 - 한국에서 보기 어려운 일본어 자료의 서지 → `japanese-sources-bibliography` § 판정 기준 · `ing-20261231-asia-crossings`
 - 백 년 전 오늘 전면 지면 복원 프로젝트 → `hundred-years-today` § 전면 복원 원칙 · `ing-20261231-hundred-years-today`
 - 일본어 자료 발굴 경로 및 후보 → `hundred-years-today` § 일본어 자료 발굴 경로; `hundred-years-today` § 추가 발굴 후보 · `ing-20261231-hundred-years-today`
+- 조선신문 첫 호 8면의 조판 영역 좌표화 → `hundred-years-today` § 첫 호: 1926년 12월 31일 조선신문 · `ing-20270101-hundred-years-today-layout`
+- 면주의 12월 31일과 제호의 12월 30일 석간 표기 → `hundred-years-today` § 첫 호: 1926년 12월 31일 조선신문 · `ing-20270101-hundred-years-today-layout`
+- 2면과 5면의 주요 표제 → `hundred-years-today` § 첫 호: 1926년 12월 31일 조선신문 · `ing-20270101-hundred-years-today-layout`
 
 ## 사회와 제도 (179)
 
