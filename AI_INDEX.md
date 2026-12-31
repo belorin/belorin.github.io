@@ -532,10 +532,10 @@
 - **[《독서》 창간호는 왜 ‘독서에는 금역이 없다’를 맨 앞에 놓았나](wiki/dushu-1979-reading-without-forbidden-zones.md)** · 별칭: 读书无禁区, 1979년 독서 창간호 · 수정: 2026-12-17 · 검토: 《독서》 창간호 기고문과 리훙린의 후일 인터뷰 대조
   - 1979년 중국 《독서》 창간호의 제목 수정과 본문을 통해 금서 해제가 어떻게 독자의 자유에 관한 논쟁이 됐는지 읽는다.
   - [문서 페이지](https://belorin.github.io/notes/dushu-1979-reading-without-forbidden-zones/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/dushu-1979-reading-without-forbidden-zones.md)
-- **[한국에서 보기 어려운 일본어 자료 서지](wiki/japanese-sources-bibliography.md)** · 별칭: 미번역 일본어 자료 서지, 일본 자료 서지 · 수정: 2026-12-31 · 검토: 서지 조사 중·국내 소장 추가 확인 필요
+- **[한국에서 보기 어려운 일본어 자료 서지](wiki/japanese-sources-bibliography.md)** · 별칭: 미번역 일본어 자료 서지, 일본 자료 서지 · 수정: 2027-01-01 · 검토: 서지 조사 중·국내 소장 추가 확인 필요
   - 조선을 다룬 옛 일본어 글과 논문, 잡지를 국내에서 얼마나 보기 어려운지에 따라 나눈 목록. 이미 번역된 책은 따로 적는다.
   - [문서 페이지](https://belorin.github.io/notes/japanese-sources-bibliography/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/japanese-sources-bibliography.md)
-- **[일제강점기 광주·전남의 독서회는 무엇을 읽었나](wiki/jeonnam-reading-circles.md)** · 별칭: 광주 독서회가 읽은 책, 전남 독서회 책 목록 · 수정: 2026-12-31 · 검토: 판결문 조사 중·일부 원본 미확인
+- **[일제강점기 광주·전남의 독서회는 무엇을 읽었나](wiki/jeonnam-reading-circles.md)** · 별칭: 광주 독서회가 읽은 책, 전남 독서회 책 목록 · 수정: 2027-01-01 · 검토: 판결문 조사 중·일부 원본 미확인
   - 국가기록원이 공개한 일본어 판결문에서 1928~1944년 광주와 전남 사람들이 읽은 책 제목을 찾아 모은 목록. 지금 원문을 볼 수 있는 곳도 적는다.
   - [문서 페이지](https://belorin.github.io/notes/jeonnam-reading-circles/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/jeonnam-reading-circles.md)
 - **[빵집 2층의 독서실: 1929년 광주 학생 비밀결사의 검증조서와 진정서](wiki/gwangju-bakery-reading-room.md)** · 별칭: 장재성 빵집, 광주 독서회 검증조서 · 수정: 2026-12-31 · 검토: 검증조서 전문·진정서 발췌 번역
@@ -544,6 +544,9 @@
 - **[백 년 전 오늘: 사라진 일상의 지면을 복원하다](wiki/hundred-years-today.md)** · 별칭: 백년전 오늘, 100년 전 오늘, 조선신문 복원 · 수정: 2026-12-31 · 검토: 첫 호 1면 제목 일부 잠정 번역·전면 복원 미완
   - 백 년 전의 일본어 신문과 평범한 사람들의 기록을 원래 판형으로 한국어 복원하는 프로젝트.
   - [문서 페이지](https://belorin.github.io/notes/hundred-years-today/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/hundred-years-today.md)
+- **[경찰이 적은 여성들의 독서회: 1925년 낙원동과 1931년 이화여고보](wiki/colonial-women-reading-circles.md)** · 별칭: 경성 여성 독서회, 이화여고보 독서회 · 수정: 2027-01-01 · 검토: 경찰 보고서 원문 확인·발췌 번역
+  - 일본 경찰의 보고서에 남은 경성 여성 독서회 둘. 허정숙이 풀어 설명한 야마카와 히토시의 책과, 이화여고보 학생들이 빌려 읽은 게공선.
+  - [문서 페이지](https://belorin.github.io/notes/colonial-women-reading-circles/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/colonial-women-reading-circles.md)
 
 ## 언어
 
