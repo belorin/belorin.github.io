@@ -10840,7 +10840,8 @@
         "asia-crossings",
         "gwangju-bakery-reading-room",
         "colonial-women-reading-circles",
-        "capitalism-karakuri"
+        "capitalism-karakuri",
+        "bookstall-1928"
       ],
       "aliases": [
         "광주 독서회가 읽은 책",
@@ -10887,7 +10888,7 @@
       "title": "빵집 2층의 독서실: 1929년 광주 학생 비밀결사의 검증조서와 진정서",
       "category": "문화와 역사",
       "status": "검증조서 전문·진정서 발췌 번역",
-      "updated": "2026-12-31",
+      "updated": "2027-01-01",
       "summary": "법원 건너편 빵집 2층에서 열린 광주 학생 독서회. 경찰의 현장 조사 기록과 피고인 세 사람이 재판장에게 보낸 글을 일본어 비밀 월보에서 옮겼다.",
       "tags": [
         "광주",
@@ -10900,14 +10901,15 @@
       "source": "『사상월보』 11호, 아시아역사자료센터 B04012973500",
       "related": [
         "jeonnam-reading-circles",
-        "japanese-sources-bibliography"
+        "japanese-sources-bibliography",
+        "bookstall-1928"
       ],
       "aliases": [
         "장재성 빵집",
         "광주 독서회 검증조서"
       ],
       "review_state": "needs_review",
-      "last_enriched_on": "2026-12-31"
+      "last_enriched_on": "2027-01-01"
     },
     {
       "id": "hundred-years-today",
@@ -10961,7 +10963,8 @@
       "related": [
         "jeonnam-reading-circles",
         "gwangju-bakery-reading-room",
-        "capitalism-karakuri"
+        "capitalism-karakuri",
+        "bookstall-1928"
       ],
       "aliases": [
         "경성 여성 독서회",
@@ -10993,11 +10996,45 @@
         "jeonnam-reading-circles",
         "colonial-women-reading-circles",
         "asia-crossings-07",
-        "japanese-sources-bibliography"
+        "japanese-sources-bibliography",
+        "bookstall-1928"
       ],
       "aliases": [
         "資本主義のからくり",
         "자본주의의 계략"
+      ],
+      "review_state": "needs_review",
+      "last_enriched_on": "2027-01-01"
+    },
+    {
+      "id": "bookstall-1928",
+      "path": "wiki/bookstall-1928.md",
+      "publish": true,
+      "order": 332,
+      "title": "1928년 12월의 매대",
+      "category": "문화와 역사",
+      "status": "열두 권 서지 확인",
+      "updated": "2027-01-01",
+      "summary": "실제 표지 스캔으로 만든 책방 매대. 1920년대 책 열두 권을 펼치고 뒤집어 값을 확인하며 1원 50전으로 살 책을 고른다.",
+      "tags": [
+        "책방",
+        "독서회",
+        "금서",
+        "검열",
+        "일제강점기",
+        "인터랙티브"
+      ],
+      "source": "일본 국회도서관 디지털컬렉션, 내무성 검열 발금 도서",
+      "related": [
+        "capitalism-karakuri",
+        "gwangju-bakery-reading-room",
+        "jeonnam-reading-circles",
+        "colonial-women-reading-circles"
+      ],
+      "aliases": [
+        "bookstall",
+        "책방 매대",
+        "1928년 책방"
       ],
       "review_state": "needs_review",
       "last_enriched_on": "2027-01-01"
