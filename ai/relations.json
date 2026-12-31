@@ -15,7 +15,7 @@
     "wiki/manifest.json",
     "wiki/relations.json"
   ],
-  "edge_count": 1340,
+  "edge_count": 1346,
   "edges": [
     {
       "from": "living-notes",
@@ -7722,6 +7722,12 @@
       "basis": "manifest.related"
     },
     {
+      "from": "jeonnam-reading-circles",
+      "to": "capitalism-karakuri",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
       "from": "asia-crossings-07",
       "to": "jeonnam-reading-circles",
       "type": "related_to",
@@ -7760,6 +7766,36 @@
     {
       "from": "colonial-women-reading-circles",
       "to": "gwangju-bakery-reading-room",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "colonial-women-reading-circles",
+      "to": "capitalism-karakuri",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "capitalism-karakuri",
+      "to": "jeonnam-reading-circles",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "capitalism-karakuri",
+      "to": "colonial-women-reading-circles",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "capitalism-karakuri",
+      "to": "asia-crossings-07",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "capitalism-karakuri",
+      "to": "japanese-sources-bibliography",
       "type": "related_to",
       "basis": "manifest.related"
     },

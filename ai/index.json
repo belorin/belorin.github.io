@@ -6,7 +6,7 @@
     "wiki/manifest.json",
     "wiki/relations.json"
   ],
-  "document_count": 329,
+  "document_count": 330,
   "documents": [
     {
       "id": "living-notes",
@@ -11500,13 +11500,14 @@
       "review_state": "needs_review",
       "review_label": "판결문 조사 중·일부 원본 미확인",
       "last_updated_on": "2027-01-01",
-      "last_enriched_on": "2026-12-31",
+      "last_enriched_on": "2027-01-01",
       "last_enriched_note": "explicitly_recorded",
       "related_ids": [
         "japanese-sources-bibliography",
         "asia-crossings",
         "gwangju-bakery-reading-room",
-        "colonial-women-reading-circles"
+        "colonial-women-reading-circles",
+        "capitalism-karakuri"
       ],
       "markdown_url": "https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/jeonnam-reading-circles.md",
       "github_url": "https://github.com/belorin/belorin.github.io/blob/main/wiki/jeonnam-reading-circles.md",
@@ -11635,12 +11636,47 @@
       "last_enriched_note": "explicitly_recorded",
       "related_ids": [
         "jeonnam-reading-circles",
-        "gwangju-bakery-reading-room"
+        "gwangju-bakery-reading-room",
+        "capitalism-karakuri"
       ],
       "markdown_url": "https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/colonial-women-reading-circles.md",
       "github_url": "https://github.com/belorin/belorin.github.io/blob/main/wiki/colonial-women-reading-circles.md",
       "page_url": "https://belorin.github.io/notes/colonial-women-reading-circles/",
       "app_url": "https://belorin.github.io/#colonial-women-reading-circles"
+    },
+    {
+      "id": "capitalism-karakuri",
+      "title": "자본주의의 가라쿠리",
+      "aliases": [
+        "資本主義のからくり",
+        "자본주의의 계략"
+      ],
+      "category": "문화와 역사",
+      "tags": [
+        "번역",
+        "야마카와 히토시",
+        "독서회",
+        "사회주의",
+        "일제강점기",
+        "일본어 자료"
+      ],
+      "summary": "야마카와 히토시의 1920년대 소책자 완역. 숲속의 비밀 강연에서 나와 경성과 서귀포의 독서회에서 읽힌 책이다.",
+      "published": true,
+      "review_state": "needs_review",
+      "review_label": "원문 전체 번역",
+      "last_updated_on": "2027-01-01",
+      "last_enriched_on": "2027-01-01",
+      "last_enriched_note": "explicitly_recorded",
+      "related_ids": [
+        "jeonnam-reading-circles",
+        "colonial-women-reading-circles",
+        "asia-crossings-07",
+        "japanese-sources-bibliography"
+      ],
+      "markdown_url": "https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/capitalism-karakuri.md",
+      "github_url": "https://github.com/belorin/belorin.github.io/blob/main/wiki/capitalism-karakuri.md",
+      "page_url": "https://belorin.github.io/notes/capitalism-karakuri/",
+      "app_url": "https://belorin.github.io/#capitalism-karakuri"
     }
   ]
 }

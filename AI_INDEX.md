@@ -547,6 +547,9 @@
 - **[경찰이 적은 여성들의 독서회: 1925년 낙원동과 1931년 이화여고보](wiki/colonial-women-reading-circles.md)** · 별칭: 경성 여성 독서회, 이화여고보 독서회 · 수정: 2027-01-01 · 검토: 경찰 보고서 원문 확인·발췌 번역
   - 일본 경찰의 보고서에 남은 경성 여성 독서회 둘. 허정숙이 풀어 설명한 야마카와 히토시의 책과, 이화여고보 학생들이 빌려 읽은 게공선.
   - [문서 페이지](https://belorin.github.io/notes/colonial-women-reading-circles/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/colonial-women-reading-circles.md)
+- **[자본주의의 가라쿠리](wiki/capitalism-karakuri.md)** · 별칭: 資本主義のからくり, 자본주의의 계략 · 수정: 2027-01-01 · 검토: 원문 전체 번역
+  - 야마카와 히토시의 1920년대 소책자 완역. 숲속의 비밀 강연에서 나와 경성과 서귀포의 독서회에서 읽힌 책이다.
+  - [문서 페이지](https://belorin.github.io/notes/capitalism-karakuri/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/capitalism-karakuri.md)
 
 ## 언어
 
