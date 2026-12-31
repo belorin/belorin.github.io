@@ -117,23 +117,7 @@
 
 ### 독서회가 읽은 책
 
-국가기록원이 공개한 판결문에서 광주 학생들이 읽은 책 제목을 셋 찾았다. 일본어 원본 이미지와 한국어 번역본이 함께 있다.
-
-| 책 | 누가, 언제 | 판결문의 내용 | 근거 |
-|---|---|---|---|
-| 共産黨宣言 공산당선언 | 광주 독서회, 1929년 7월 무렵 | 장재성이 1928년 9월 무렵 경성의 헌책방에서 이 글이 실린 소책자를 샀다. 이듬해 "과학을 연구하는 데 가장 필요하다"며 등사하게 했다. 법원은 약 20부, 등사한 이신형은 24부라고 했다 | 대구복심법원 1931년 6월 13일. [원본](https://theme.archives.go.kr/viewer/common/archWebViewer.do?archiveEventId=0034985235) 69번째 장, [번역본](http://theme.archives.go.kr/viewer/common/archWebViewerPdf.do?pdf_path=/Q/indy-ebook/content/pdf/CJA0000839_0000009375.pdf) |
-| ヒットラー傳 히틀러전, ムツソリーニ傳 무솔리니전 | 광주서중 남정준, 3학년 무렵 (1936년 입학) | 탐독하고 감화를 받아 조선 독립을 바라게 되었다 | 광주지방법원 1944년 9월 18일. [원본](https://theme.archives.go.kr/viewer/common/archWebViewer.do?archiveEventId=0034992371) 4번째 장, [번역본](http://theme.archives.go.kr/viewer/common/archWebViewerPdf.do?pdf_path=/Q/indy-ebook/content/pdf/CJA0002022_0000002720.pdf) |
-
-판결문은 처벌하는 쪽이 신문조서를 바탕으로 쓴 글이다. 책을 읽은 까닭과 감상은 본인의 말 그대로가 아닐 수 있다. 복심 판결문에는 장재성이 1929년 3월 무렵 학생들에게 "연구해야 할 서적"을 가르쳐 주었다는 진술도 있으나 제목은 적혀 있지 않다. [1930년 1심 판결문](http://theme.archives.go.kr/viewer/common/archWebViewerPdf.do?pdf_path=/Q/indy-ebook/content/pdf/CJA0001990_0000008737.pdf)은 아직 읽지 않았다.
-
-그 밖에 단서가 되는 책이다.
-
-| 책 | 저자 (사망) | 누가 읽었나 | 원문을 볼 길 |
-|---|---|---|---|
-| 퀴리 부인전, 간디전 | 판본 미확인 | 광주서중 비밀 독서회, 1938년 ([남도일보](https://www.namdonews.com/news/articleView.html?idxno=839535)) | 미확인 |
-| [資本主義のからくり](https://ndlsearch.ndl.go.jp/books/R100000039-I980877) 자본주의의 계략 | 야마카와 히토시 (1958) | 조선 각지 노동자와 농민 독서회의 주교재 ([조형열 2025](https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003210312) 초록). 광주에서 읽었다는 증거는 없음 | 일본 국회도서관 무료 공개. 1925년 12판, 70쪽 |
-| 社會主義大意 사회주의대의 | 사카이 도시히코 (1933) | 위와 같음 | 미확인 |
-| 無産者政治敎程 무산자정치교정 | 공산주의청년인터내셔널 | '선진청년' 중심의 독서회 (같은 초록). 광주는 미확인 | 미확인 |
+국가기록원의 일본어 판결문에서 찾은 책 제목은 [일제강점기 광주·전남의 독서회는 무엇을 읽었나](./jeonnam-reading-circles.md)에 따로 모았다.
 
 ### 광주 독서회를 다룬 일본 책
 
