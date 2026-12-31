@@ -82,6 +82,14 @@
 
 근거: 광주지방법원 판결, 1944년 9월 18일. [원본](https://theme.archives.go.kr/viewer/common/archWebViewer.do?archiveEventId=0034992371) 4번째 장, [번역본](http://theme.archives.go.kr/viewer/common/archWebViewerPdf.do?pdf_path=/Q/indy-ebook/content/pdf/CJA0002022_0000002720.pdf)
 
+## 광주여고보 소녀회, 제목이 남지 않은 책장
+
+1928년 11월 광주여자고등보통학교 학생 장매성 등 6명이 만들고 이듬해 5월 5명이 더 들어온 모임이다. 1심 판결의 번역본 2쪽을 모두 읽었지만 책 제목은 하나도 나오지 않는다. 한 달에 한 번 모여 공산주의를 연구하기로 했다고만 적혀 있다. 조선 여성이 가정에서는 남성에게, 무산대중으로서는 자본가 계급에, 조선 민족으로서는 일본 제국주의에 눌린다는 "3중의 압박"이 모임의 이유로 나온다.
+
+회원들은 다달이 10전씩 내어 사회과학 잡지와 책을 샀다고 한다. ([한국민족문화대백과사전](https://encykorea.aks.ac.kr/Article/E0081111)) 제목은 신문조서나 한규무·정찬욱의 [2022년 논문](https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002818623)에서 더 찾아볼 수 있다. 둘 다 아직 읽지 못했다.
+
+근거: 광주지방법원 판결, 1930년 10월 6일. [번역본](http://theme.archives.go.kr/viewer/common/archWebViewerPdf.do?pdf_path=/Q/indy-ebook/content/pdf/CJA0001987_0000008728.pdf). 국가기록원 목록에는 장매성의 판결 날짜가 1931년으로 적혀 있으나, 같은 사건의 다른 피고인과 사전류는 모두 1930년이다.
+
 ## 사건이 되지 않은 책
 
 위의 목록은 처벌 문서에서 나왔으므로 보통의 독서를 보여 주지 않는다. 광주의 조사는 아직 찾지 못했고, 견주어 볼 만한 것은 경성의 조사다. 『동아일보』가 1931년 1월 26일 자 「독서 경향 제1차 여학생계」에 실은 조사다. 경성의 여자고보 세 곳 최상급반 44명에게 최근 일주일 사이 읽은 책을 물었고, 교과 참고서는 뺐다. 소설이 28명, 사상 관련 책이 10명, 잡지 등이 4명이었다. 2차 자료 두 곳에서 확인되는 책은 다음과 같다.
