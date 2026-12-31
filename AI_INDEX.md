@@ -538,6 +538,9 @@
 - **[일제강점기 광주·전남의 독서회는 무엇을 읽었나](wiki/jeonnam-reading-circles.md)** · 별칭: 광주 독서회가 읽은 책, 전남 독서회 책 목록 · 수정: 2026-12-31 · 검토: 판결문 조사 중·일부 원본 미확인
   - 국가기록원이 공개한 일본어 판결문에서 1928~1944년 광주와 전남 사람들이 읽은 책 제목을 찾아 모은 목록. 지금 원문을 볼 수 있는 곳도 적는다.
   - [문서 페이지](https://belorin.github.io/notes/jeonnam-reading-circles/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/jeonnam-reading-circles.md)
+- **[빵집 2층의 독서실: 1929년 광주 학생 비밀결사의 검증조서와 진정서](wiki/gwangju-bakery-reading-room.md)** · 별칭: 장재성 빵집, 광주 독서회 검증조서 · 수정: 2026-12-31 · 검토: 검증조서 전문·진정서 발췌 번역
+  - 법원 건너편 빵집 2층에서 열린 광주 학생 독서회. 경찰의 현장 조사 기록과 피고인 세 사람이 재판장에게 보낸 글을 일본어 비밀 월보에서 옮겼다.
+  - [문서 페이지](https://belorin.github.io/notes/gwangju-bakery-reading-room/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/gwangju-bakery-reading-room.md)
 
 ## 언어
 

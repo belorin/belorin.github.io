@@ -6,7 +6,7 @@
     "wiki/manifest.json",
     "wiki/relations.json"
   ],
-  "document_count": 326,
+  "document_count": 327,
   "documents": [
     {
       "id": "living-notes",
@@ -11502,7 +11502,8 @@
       "last_enriched_note": "explicitly_recorded",
       "related_ids": [
         "japanese-sources-bibliography",
-        "asia-crossings"
+        "asia-crossings",
+        "gwangju-bakery-reading-room"
       ],
       "markdown_url": "https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/jeonnam-reading-circles.md",
       "github_url": "https://github.com/belorin/belorin.github.io/blob/main/wiki/jeonnam-reading-circles.md",
@@ -11541,6 +11542,38 @@
       "github_url": "https://github.com/belorin/belorin.github.io/blob/main/wiki/asia-crossings-07.md",
       "page_url": "https://belorin.github.io/notes/asia-crossings-07/",
       "app_url": "https://belorin.github.io/#asia-crossings-07"
+    },
+    {
+      "id": "gwangju-bakery-reading-room",
+      "title": "빵집 2층의 독서실: 1929년 광주 학생 비밀결사의 검증조서와 진정서",
+      "aliases": [
+        "장재성 빵집",
+        "광주 독서회 검증조서"
+      ],
+      "category": "문화와 역사",
+      "tags": [
+        "광주",
+        "독서회",
+        "광주학생운동",
+        "장재성",
+        "일제강점기",
+        "번역"
+      ],
+      "summary": "법원 건너편 빵집 2층에서 열린 광주 학생 독서회. 경찰의 현장 조사 기록과 피고인 세 사람이 재판장에게 보낸 글을 일본어 비밀 월보에서 옮겼다.",
+      "published": true,
+      "review_state": "needs_review",
+      "review_label": "검증조서 전문·진정서 발췌 번역",
+      "last_updated_on": "2026-12-31",
+      "last_enriched_on": "2026-12-31",
+      "last_enriched_note": "explicitly_recorded",
+      "related_ids": [
+        "jeonnam-reading-circles",
+        "japanese-sources-bibliography"
+      ],
+      "markdown_url": "https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/gwangju-bakery-reading-room.md",
+      "github_url": "https://github.com/belorin/belorin.github.io/blob/main/wiki/gwangju-bakery-reading-room.md",
+      "page_url": "https://belorin.github.io/notes/gwangju-bakery-reading-room/",
+      "app_url": "https://belorin.github.io/#gwangju-bakery-reading-room"
     }
   ]
 }

@@ -15,7 +15,7 @@
     "wiki/manifest.json",
     "wiki/relations.json"
   ],
-  "edge_count": 1330,
+  "edge_count": 1333,
   "edges": [
     {
       "from": "living-notes",
@@ -7698,8 +7698,26 @@
       "basis": "manifest.related"
     },
     {
+      "from": "jeonnam-reading-circles",
+      "to": "gwangju-bakery-reading-room",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
       "from": "asia-crossings-07",
       "to": "jeonnam-reading-circles",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "gwangju-bakery-reading-room",
+      "to": "jeonnam-reading-circles",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "gwangju-bakery-reading-room",
+      "to": "japanese-sources-bibliography",
       "type": "related_to",
       "basis": "manifest.related"
     },
