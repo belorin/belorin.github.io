@@ -3,7 +3,7 @@
 > 자동 생성(`scripts/build-wiki-map.mjs`). 직접 수정하지 않는다. 편집 장부(`editorial/ingestions/`)의 기록을 뒤집은 것이며 새 요약을 담지 않는다.
 > **통째로 읽지 말고 낱말로 검색한다.** 검색에 걸리지 않았다고 미반영이라고 단정하지 않는다. 장부 도입 이전 원고는 여기 없으므로 문서 카드의 절 목차로도 찾는다. 반영 여부의 최종 판정은 해당 절 본문을 읽고 한다.
 
-장부 지식 항목 2224개 · 형식: 표제 → `문서` § 절 · `처리 배치`
+장부 지식 항목 2225개 · 형식: 표제 → `문서` § 절 · `처리 배치`
 
 ## 보류 항목 (63)
 
@@ -2339,10 +2339,11 @@
 - 악몽 치료와 정신역동적 꿈 작업 → `freud-dreams-modern-science` § 치료실의 꿈과 악몽 · `ing-20261026-dreams-lacan-philosophy-power`
 - 무의식·자아·초자아·원초아의 현대적 해석 → `freud-dreams-modern-science` § 이드·자아·초자아와 무의식은 지금 어디에 있는가 · `ing-20261026-dreams-lacan-philosophy-power`
 
-## 소설 (3)
+## 소설 (4)
 
 분류는 첫 반영 문서 기준이다. 여러 분야에 걸친 항목은 한 분류에만 실리므로 분류로 범위를 좁히지 말고 검색한다.
 
 - 기후 디스토피아 숨결 장면집 → `climate-breath-fiction` § 작품 노트 · `ing-20261026-climate-dystopia`
 - 그루터기와 꿈의 미완 소설 단편 원문 → `stump-and-dream-fragment` § 작품 노트 · `ing-20261102-local-novel-edge-portfolio`
 - 단편 세 개의 장부를 가진 여자 → `three-ledgers-maya` § 작품 노트 · `ing-20261210-myanmar-fragmented-governance`
+- 아시아를 오간 사람들의 기록 번역 연작 → `asia-crossings` § 작품 노트 · `ing-20261231-asia-crossings`
