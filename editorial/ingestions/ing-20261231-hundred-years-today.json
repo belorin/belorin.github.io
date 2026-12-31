@@ -1,0 +1,37 @@
+{
+  "id": "ing-20261231-hundred-years-today",
+  "processed_on": "2026-12-31",
+  "coverage": "visible-partial",
+  "limit_note": "프로젝트 구상·일본어 자료 발굴 경로·첫 호 1면 일부만 반영; 8면 완역은 원본 접근 제한으로 미완.",
+  "withheld_count": 0,
+  "items": [
+    {
+      "id": "k01",
+      "kind": "other",
+      "title": "백 년 전 오늘 전면 지면 복원 프로젝트",
+      "status": "integrated",
+      "targets": [
+        {
+          "doc_id": "hundred-years-today",
+          "section": "전면 복원 원칙"
+        }
+      ]
+    },
+    {
+      "id": "k02",
+      "kind": "curation",
+      "title": "일본어 자료 발굴 경로 및 후보",
+      "status": "integrated",
+      "targets": [
+        {
+          "doc_id": "hundred-years-today",
+          "section": "일본어 자료 발굴 경로"
+        },
+        {
+          "doc_id": "hundred-years-today",
+          "section": "추가 발굴 후보"
+        }
+      ]
+    }
+  ]
+}
