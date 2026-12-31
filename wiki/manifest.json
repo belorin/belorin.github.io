@@ -10839,14 +10839,15 @@
         "japanese-sources-bibliography",
         "asia-crossings",
         "gwangju-bakery-reading-room",
-        "colonial-women-reading-circles"
+        "colonial-women-reading-circles",
+        "capitalism-karakuri"
       ],
       "aliases": [
         "광주 독서회가 읽은 책",
         "전남 독서회 책 목록"
       ],
       "review_state": "needs_review",
-      "last_enriched_on": "2026-12-31"
+      "last_enriched_on": "2027-01-01"
     },
     {
       "id": "asia-crossings-07",
@@ -10959,11 +10960,44 @@
       "source": "국사편찬위원회 경성지방법원 검사국 문서, 『사상월보』 3호",
       "related": [
         "jeonnam-reading-circles",
-        "gwangju-bakery-reading-room"
+        "gwangju-bakery-reading-room",
+        "capitalism-karakuri"
       ],
       "aliases": [
         "경성 여성 독서회",
         "이화여고보 독서회"
+      ],
+      "review_state": "needs_review",
+      "last_enriched_on": "2027-01-01"
+    },
+    {
+      "id": "capitalism-karakuri",
+      "path": "wiki/capitalism-karakuri.md",
+      "publish": true,
+      "order": 331,
+      "title": "자본주의의 가라쿠리",
+      "category": "문화와 역사",
+      "status": "원문 전체 번역",
+      "updated": "2027-01-01",
+      "summary": "야마카와 히토시의 1920년대 소책자 완역. 숲속의 비밀 강연에서 나와 경성과 서귀포의 독서회에서 읽힌 책이다.",
+      "tags": [
+        "번역",
+        "야마카와 히토시",
+        "독서회",
+        "사회주의",
+        "일제강점기",
+        "일본어 자료"
+      ],
+      "source": "『資本主義のからくり』 12판, 일본 국회도서관 pid 980877",
+      "related": [
+        "jeonnam-reading-circles",
+        "colonial-women-reading-circles",
+        "asia-crossings-07",
+        "japanese-sources-bibliography"
+      ],
+      "aliases": [
+        "資本主義のからくり",
+        "자본주의의 계략"
       ],
       "review_state": "needs_review",
       "last_enriched_on": "2027-01-01"
