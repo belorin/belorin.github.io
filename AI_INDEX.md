@@ -538,7 +538,7 @@
 - **[일제강점기 광주·전남의 독서회는 무엇을 읽었나](wiki/jeonnam-reading-circles.md)** · 별칭: 광주 독서회가 읽은 책, 전남 독서회 책 목록 · 수정: 2027-01-01 · 검토: 판결문 조사 중·일부 원본 미확인
   - 국가기록원이 공개한 일본어 판결문에서 1928~1944년 광주와 전남 사람들이 읽은 책 제목을 찾아 모은 목록. 지금 원문을 볼 수 있는 곳도 적는다.
   - [문서 페이지](https://belorin.github.io/notes/jeonnam-reading-circles/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/jeonnam-reading-circles.md)
-- **[빵집 2층의 독서실: 1929년 광주 학생 비밀결사의 검증조서와 진정서](wiki/gwangju-bakery-reading-room.md)** · 별칭: 장재성 빵집, 광주 독서회 검증조서 · 수정: 2026-12-31 · 검토: 검증조서 전문·진정서 발췌 번역
+- **[빵집 2층의 독서실: 1929년 광주 학생 비밀결사의 검증조서와 진정서](wiki/gwangju-bakery-reading-room.md)** · 별칭: 장재성 빵집, 광주 독서회 검증조서 · 수정: 2027-01-01 · 검토: 검증조서 전문·진정서 발췌 번역
   - 법원 건너편 빵집 2층에서 열린 광주 학생 독서회. 경찰의 현장 조사 기록과 피고인 세 사람이 재판장에게 보낸 글을 일본어 비밀 월보에서 옮겼다.
   - [문서 페이지](https://belorin.github.io/notes/gwangju-bakery-reading-room/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/gwangju-bakery-reading-room.md)
 - **[백 년 전 오늘: 사라진 일상의 지면을 복원하다](wiki/hundred-years-today.md)** · 별칭: 백년전 오늘, 100년 전 오늘, 조선신문 복원 · 수정: 2027-01-01 · 검토: 첫 호 8면 영역 좌표 기록·1면 제목 일부 잠정 번역·전면 복원 미완
@@ -550,6 +550,9 @@
 - **[자본주의의 가라쿠리](wiki/capitalism-karakuri.md)** · 별칭: 資本主義のからくり, 자본주의의 계략 · 수정: 2027-01-01 · 검토: 원문 전체 번역
   - 야마카와 히토시의 1920년대 소책자 완역. 숲속의 비밀 강연에서 나와 경성과 서귀포의 독서회에서 읽힌 책이다.
   - [문서 페이지](https://belorin.github.io/notes/capitalism-karakuri/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/capitalism-karakuri.md)
+- **[1928년 12월의 매대](wiki/bookstall-1928.md)** · 별칭: bookstall, 책방 매대, 1928년 책방 · 수정: 2027-01-01 · 검토: 열두 권 서지 확인
+  - 실제 표지 스캔으로 만든 책방 매대. 1920년대 책 열두 권을 펼치고 뒤집어 값을 확인하며 1원 50전으로 살 책을 고른다.
+  - [문서 페이지](https://belorin.github.io/notes/bookstall-1928/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/bookstall-1928.md)
 
 ## 언어
 

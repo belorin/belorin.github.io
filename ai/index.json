@@ -6,7 +6,7 @@
     "wiki/manifest.json",
     "wiki/relations.json"
   ],
-  "document_count": 330,
+  "document_count": 331,
   "documents": [
     {
       "id": "living-notes",
@@ -11507,7 +11507,8 @@
         "asia-crossings",
         "gwangju-bakery-reading-room",
         "colonial-women-reading-circles",
-        "capitalism-karakuri"
+        "capitalism-karakuri",
+        "bookstall-1928"
       ],
       "markdown_url": "https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/jeonnam-reading-circles.md",
       "github_url": "https://github.com/belorin/belorin.github.io/blob/main/wiki/jeonnam-reading-circles.md",
@@ -11567,12 +11568,13 @@
       "published": true,
       "review_state": "needs_review",
       "review_label": "검증조서 전문·진정서 발췌 번역",
-      "last_updated_on": "2026-12-31",
-      "last_enriched_on": "2026-12-31",
+      "last_updated_on": "2027-01-01",
+      "last_enriched_on": "2027-01-01",
       "last_enriched_note": "explicitly_recorded",
       "related_ids": [
         "jeonnam-reading-circles",
-        "japanese-sources-bibliography"
+        "japanese-sources-bibliography",
+        "bookstall-1928"
       ],
       "markdown_url": "https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/gwangju-bakery-reading-room.md",
       "github_url": "https://github.com/belorin/belorin.github.io/blob/main/wiki/gwangju-bakery-reading-room.md",
@@ -11637,7 +11639,8 @@
       "related_ids": [
         "jeonnam-reading-circles",
         "gwangju-bakery-reading-room",
-        "capitalism-karakuri"
+        "capitalism-karakuri",
+        "bookstall-1928"
       ],
       "markdown_url": "https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/colonial-women-reading-circles.md",
       "github_url": "https://github.com/belorin/belorin.github.io/blob/main/wiki/colonial-women-reading-circles.md",
@@ -11671,12 +11674,48 @@
         "jeonnam-reading-circles",
         "colonial-women-reading-circles",
         "asia-crossings-07",
-        "japanese-sources-bibliography"
+        "japanese-sources-bibliography",
+        "bookstall-1928"
       ],
       "markdown_url": "https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/capitalism-karakuri.md",
       "github_url": "https://github.com/belorin/belorin.github.io/blob/main/wiki/capitalism-karakuri.md",
       "page_url": "https://belorin.github.io/notes/capitalism-karakuri/",
       "app_url": "https://belorin.github.io/#capitalism-karakuri"
+    },
+    {
+      "id": "bookstall-1928",
+      "title": "1928년 12월의 매대",
+      "aliases": [
+        "bookstall",
+        "책방 매대",
+        "1928년 책방"
+      ],
+      "category": "문화와 역사",
+      "tags": [
+        "책방",
+        "독서회",
+        "금서",
+        "검열",
+        "일제강점기",
+        "인터랙티브"
+      ],
+      "summary": "실제 표지 스캔으로 만든 책방 매대. 1920년대 책 열두 권을 펼치고 뒤집어 값을 확인하며 1원 50전으로 살 책을 고른다.",
+      "published": true,
+      "review_state": "needs_review",
+      "review_label": "열두 권 서지 확인",
+      "last_updated_on": "2027-01-01",
+      "last_enriched_on": "2027-01-01",
+      "last_enriched_note": "explicitly_recorded",
+      "related_ids": [
+        "capitalism-karakuri",
+        "gwangju-bakery-reading-room",
+        "jeonnam-reading-circles",
+        "colonial-women-reading-circles"
+      ],
+      "markdown_url": "https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/bookstall-1928.md",
+      "github_url": "https://github.com/belorin/belorin.github.io/blob/main/wiki/bookstall-1928.md",
+      "page_url": "https://belorin.github.io/notes/bookstall-1928/",
+      "app_url": "https://belorin.github.io/#bookstall-1928"
     }
   ]
 }

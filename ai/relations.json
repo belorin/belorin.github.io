@@ -15,7 +15,7 @@
     "wiki/manifest.json",
     "wiki/relations.json"
   ],
-  "edge_count": 1346,
+  "edge_count": 1354,
   "edges": [
     {
       "from": "living-notes",
@@ -7728,6 +7728,12 @@
       "basis": "manifest.related"
     },
     {
+      "from": "jeonnam-reading-circles",
+      "to": "bookstall-1928",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
       "from": "asia-crossings-07",
       "to": "jeonnam-reading-circles",
       "type": "related_to",
@@ -7742,6 +7748,12 @@
     {
       "from": "gwangju-bakery-reading-room",
       "to": "japanese-sources-bibliography",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "gwangju-bakery-reading-room",
+      "to": "bookstall-1928",
       "type": "related_to",
       "basis": "manifest.related"
     },
@@ -7776,6 +7788,12 @@
       "basis": "manifest.related"
     },
     {
+      "from": "colonial-women-reading-circles",
+      "to": "bookstall-1928",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
       "from": "capitalism-karakuri",
       "to": "jeonnam-reading-circles",
       "type": "related_to",
@@ -7796,6 +7814,36 @@
     {
       "from": "capitalism-karakuri",
       "to": "japanese-sources-bibliography",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "capitalism-karakuri",
+      "to": "bookstall-1928",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "bookstall-1928",
+      "to": "capitalism-karakuri",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "bookstall-1928",
+      "to": "gwangju-bakery-reading-room",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "bookstall-1928",
+      "to": "jeonnam-reading-circles",
+      "type": "related_to",
+      "basis": "manifest.related"
+    },
+    {
+      "from": "bookstall-1928",
+      "to": "colonial-women-reading-circles",
       "type": "related_to",
       "basis": "manifest.related"
     },
