@@ -144,7 +144,7 @@
 ## 다른 지역을 다룬 글
 
 - **만주:** [満洲通信](https://www.aozora.gr.jp/cards/001569/card56728.html)(나카야 우키치로, [전문 번역](./asia-crossings-14.md)), [放浪の宿](https://www.aozora.gr.jp/cards/000219/card2932.html)(사토무라 긴조)
-- **중국:** [北京の生活](https://www.aozora.gr.jp/cards/000726/card47660.html)(하세가와 시구레, [번역 완료](./asia-crossings-03.md)), [赤げっと　支那あちこち](https://www.aozora.gr.jp/cards/000255/card47242.html)(구니에다 시로), [余齢初旅](https://www.aozora.gr.jp/cards/000355/card47311.html)(우에무라 쇼엔), [陣中日誌](https://www.aozora.gr.jp/cards/000072/card408.html)(야마나카 사다오), [南京六月祭](https://www.aozora.gr.jp/cards/001543/card52218.html)(이누카이 다케루), [新疆所感](https://www.aozora.gr.jp/cards/001167/card43740.html)(히노 쓰토무)
+- **중국:** [北京の生活](https://www.aozora.gr.jp/cards/000726/card47660.html)(하세가와 시구레, [번역 완료](./asia-crossings-03.md)), [赤げっと　支那あちこち](https://www.aozora.gr.jp/cards/000255/card47242.html)(구니에다 시로), [余齢初旅](https://www.aozora.gr.jp/cards/000355/card47311.html)(우에무라 쇼엔, [번역](./asia-crossings-16.md)), [陣中日誌](https://www.aozora.gr.jp/cards/000072/card408.html)(야마나카 사다오), [南京六月祭](https://www.aozora.gr.jp/cards/001543/card52218.html)(이누카이 다케루), [新疆所感](https://www.aozora.gr.jp/cards/001167/card43740.html)(히노 쓰토무)
 - **대만과 남양:** [台湾の姿態](https://www.aozora.gr.jp/cards/000906/card42567.html)(도요시마 요시오), [河明り](https://www.aozora.gr.jp/cards/000076/card1284.html)(오카모토 가노코)
 - **항로와 유럽행:** [汽船が太平洋を横断するまで](https://www.aozora.gr.jp/cards/001263/card50359.html)(핫토리 시소), [巴里より](https://www.aozora.gr.jp/cards/000320/card2168.html)(요사노 부부)
 - **유학생:** [三保寮を訪ふ](https://www.aozora.gr.jp/cards/001154/card44615.html)(기시다 구니오, [전문 번역](./asia-crossings-12.md))
@@ -248,3 +248,21 @@
 - 하마다 고사쿠(호 청릉)의 [温泉雑記](https://www.aozora.gr.jp/cards/001054/card42150.html)(1924년 1월). 원제, 저자명의 한자와 한국어 표기 변형 및 국립중앙도서관·RISS·학술 사이트 검색엔진 색인을 조사했으나 해당 글의 기존 한국어판은 발견하지 못했다.
 - [일본 문학가의 온천 이야기](https://ebook-product.kyobobook.co.kr/dig/epd/ebook/E000012389809)에 실린 동명 「온천 잡기」는 목차상 오카모토 기도의 글이다. [일본 고고박물관 개론](https://m.yes24.com/goods/detail/145337581)은 하마다의 별개 저작이다.
 - 이미 번역한 11장과 작가는 같으나 온천 문화와 용강의 풍경이라는 새로운 소재를 담아 [15장에 여섯 절 전문](./asia-crossings-15.md)을 등록했다. 비색인 선집 및 도서관 내부 검색의 전수 조사는 미완료이다.
+
+## 와카야마 보쿠스이의 조선 여행 원문 발굴 (2027년 1월 1일)
+
+1927년 진도 체류와 금강산 여행을 다룬 와카야마 보쿠스이(若山牧水, 1885~1928)의 글. [한국과 국제사회 연구 논문](https://www.kci.go.kr/kciportal/mobile/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003374314)의 초록에서 세 작품을 확인했다. 한국어 전문 번역은 검색 범위에서 발견하지 못했으나 논문 본문 인용 및 기존 번역 선집은 추가 조사한다.
+
+| 원제 | 수록 위치 및 원문 경로 | 상태 |
+|---|---|---|
+| 葉書日記 엽서일기 | 개조사 1930년판 『牧水全集』 제5권 267~271쪽. [공개 스캔](https://commons.wikimedia.org/wiki/File:NDL1259649_牧水全集_第5巻_part2.pdf) | 목차·소재 확인, 판독 전 |
+| 朝鮮紀行 조선기행 | 같은 권 272~314쪽. [시작 페이지(PDF 46번째 이미지)](https://commons.wikimedia.org/w/index.php?page=46&title=File:NDL1259649_牧水全集_第5巻_part2.pdf) | 목차·소재 확인, 판독 전 |
+| 流るる水 흐르는 물 | 개조사판 『牧水全集』 제7권 132쪽부터. [일본 국회도서관 Next Digital Library](https://lab.ndl.go.jp/dl/book/1259699?page=1) | 목차 확인, 전문 판독 전 |
+
+제5권은 [국회도서관 원소장 기록](https://dl.ndl.go.jp/pid/1259649)과 [별도 스캔 사본](https://commons.wikimedia.org/wiki/File:NDL1883128_牧水全集_第五巻_part2.pdf)도 있다. 제5권 PDF는 공개되어 있으나 이번 도구로 원본 PDF를 열지 못해 아직 실제 본문을 전사하거나 번역하지 않았다. 스캔 목차의 다음 항목 시작 쪽수에 따라 범위를 추정했다. 1958년판 제8권에도 수록되어 있으나 [일본 국내 등록 이용자 전송 제한](https://ndlsearch.ndl.go.jp/books/R100000039-I1665168)이 있어 1930년 공개판을 우선한다.
+
+### 16장 한국어 번역 중복 조사
+
+- 우에무라 쇼엔의 [余齢初旅](https://www.aozora.gr.jp/cards/000355/card47311.html). 원제 및 저자명, 청미초 관련 한국어 검색에서 기존 한국어 번역을 발견하지 못했다. [16장 번역](./asia-crossings-16.md)은 모든 절을 옮겼으나 일부 군사 서술 생략을 명기했다.
+- [도쿄문화재연구소 연표](https://www.tobunken.go.jp/materials/nenshi/5353.html)에서 실제 여행 기간을 1941년 10월 29일~12월 1일로 확인했다.
+- 같은 저자의 [中支遊記](https://www.aozora.gr.jp/cards/000355/files/47324_33325.html)는 동일 여행을 다룬 별도 글이라 내용 중복으로 보류한다. 비색인 한국어 선집 전수 조사는 미완료이다.
