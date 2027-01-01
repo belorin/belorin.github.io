@@ -275,6 +275,16 @@
 
 ### 조선기행 판독 및 번역 진행
 
+#### 2027-01-01 재검수 및 원문 확보 경로
+
+- 저본 NDL PID 1259649 (1930년 개조사판), 별도 소장본 PID 1883128 (동판). Wikimedia Commons part2 PDF는 각각 100개 펼침면, 7,495×5,170px / 7,772×5,235px로 기재된다. 두 소장본의 46번째 펼침면(272~273쪽) 미리보기를 실제 열어 대조했다. 저본 3840px URL도 열렸으나 도구가 축소된 이미지만 전달했다. 51번째 펼침면(282~283쪽)은 두 사본 모두 이미지 요청 실패.
+- [NDL Lab 공식 API 사양](https://lab.ndl.go.jp/service/tsugidigi/apiinfo/): [저본 전체 OCR JSON](https://lab.ndl.go.jp/dl/api/book/fulltext-json/1259649), [저본 OCR ZIP](https://lab.ndl.go.jp/dl/api/book/fulltext/1259649), [별도 소장본 OCR JSON](https://lab.ndl.go.jp/dl/api/book/fulltext-json/1883128), [저본 구조화 XML ZIP](https://lab.ndl.go.jp/dl/api/book/layouttext/1259649). JSON에는 코마별 contents 및 좌표정보가 포함된다. 페이지 단위 API는 /dl/api/page/{PID}_{코마번호}, 구조화 XML은 /dl/api/page/layout/{PID}_{코마번호}. IIIF는 https://dl.ndl.go.jp/api/iiif/{PID}/R{7자리 코마번호}/full/full/0/default.jpg 형식이며 pct 영역 지정 가능. Commons PDF 번호를 NDL 코마번호와 동일하다고 가정하지 말고 실제 목차·이미지로 매핑할 것.
+- 현재 웹 도구는 두 PID의 OCR JSON 요청, 저본 메타데이터 및 IIIF manifest 요청, 105MB 저본 PDF 요청에 실패했다. 로컬 실행 환경 역시 외부 호스트 DNS 해석 실패. 해당 PID의 OCR 실제 존재 여부와 다운로드 성공 여부는 미확인이다. API 주소를 알아낸 것과 데이터 확보는 구별한다.
+- [구마모토대 소장 연구문헌](https://kumadai.repo.nii.ac.jp/record/24021/files/27-34.pdf#page=157)의 인쇄 152·154쪽(파일 157·159번째 페이지) 원문 인용과 첫 펼침면을 대조하여 福島勉, 福島二郎, 神戸 및 휘호회 문장의 오역, 단수 기선 표현을 수정했다. 독음은 잠정적이다. [번역 파일](./asia-crossings-17.md)에 검수 미완료 상태를 명시했다.
+- 이후 순서: 고해상도 이미지 또는 OCR 원자료 확보 → 인쇄 쪽수별 일본어 전사(판독 불가 표시, 원문 철자 보존) → 두 소장본 대조 → 기존 272~281쪽 문장별 재검수 → 282~314쪽 순차 번역. 논문 인용은 보조 증거로만 쓰며, 번역되지 않은 문장을 문맥으로 창작하지 않는다. 한국어 전문 번역은 추가 검색에서도 발견하지 못했으나 미번역 확정은 보류한다.
+
+
+
 - 1930년판 전집 제5권 272~275쪽의 [46번째](https://commons.wikimedia.org/w/index.php?page=46&title=File:NDL1259649_牧水全集_第5巻_part2.pdf) 및 [47번째](https://commons.wikimedia.org/w/index.php?page=47&title=File:NDL1259649_牧水全集_第5巻_part2.pdf) 펼침면 미리보기 이미지 판독 성공. [17장 부분 번역](./asia-crossings-17.md)에 5월 28일까지 등록. 5월 29일부터 이어야 한다. 인명과 지명 및 일부 문장은 고해상도 원본 재대조 필요. 전체 PDF 및 국회도서관 텍스트 API 접근은 이번 환경에서 실패했다.
 
 - 2차 판독: [47~50번째 펼침면](https://commons.wikimedia.org/w/index.php?page=47&title=File:NDL1259649_牧水全集_第5巻_part2.pdf)의 1280px 이미지를 확인하여 275쪽 5월 29일 항목부터 281쪽 끝까지 추가 번역. 282쪽 첫머리에서 계속한다. 고해상도 미리보기 접근 실패로 일부 글자·문장 재판독 표시를 유지한다.
