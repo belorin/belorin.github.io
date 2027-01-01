@@ -1,0 +1,74 @@
+<!doctype html><html lang="ko"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>새로 짠 판 · 조선신문 1927.1.3</title><link rel="stylesheet" href="editions.css">
+<style>
+.view{overflow:auto;height:calc(100vh - var(--bar,52px));padding:18px}
+.sheet{width:1760px;margin:auto;background:var(--paper);padding:26px 30px 34px;box-shadow:0 4px 24px #0005}
+.head{display:flex;justify-content:space-between;border-bottom:3px double var(--rule);padding:0 4px 7px;font-size:15px;letter-spacing:.06em}
+.row{display:flex;flex-direction:row-reverse;justify-content:space-between;border-bottom:1.5px solid var(--rule);padding:12px 0}
+.row:last-child{border-bottom:0;padding-bottom:0}
+.v{display:flex;flex-direction:column}
+article{writing-mode:vertical-rl;height:var(--h);flex:0 0 auto;padding:0 11px;border-left:1px solid #6d6350;cursor:pointer;position:relative}
+.row>article:last-child,.row>.stack:last-child{border-left:0}
+article:hover h2,article:hover figcaption{color:#9b3d0c}
+h2{margin:0;font-weight:400;font-family:var(--head);line-height:1.2;white-space:pre-line;display:block}
+h2.s1{font-size:18px;line-height:1.5}h2.s2{font-size:22px;padding-top:2.2em;line-height:1.32}h2.s3{font-size:32px;padding-top:.2em}h2.s4{font-size:45px;padding-top:.45em}
+.hs{display:block;padding:4px 0 0 12px}
+.b{font-size:15.5px;line-height:1.72;text-align:justify;word-break:break-all;margin:0}.b span{display:block;text-indent:1em}.b span.q{padding-top:1em;text-indent:0}
+.box{border:1.5px solid var(--rule)!important;margin:0 9px;padding:8px 10px}.rule{border-block:0;border-top:4px double var(--rule);border-bottom:4px double var(--rule);padding-block:0}
+figure{margin:0;height:100%;display:flex;flex-direction:column}figure img{height:100%;width:auto;display:block;object-fit:cover;filter:grayscale(1) brightness(1.32) contrast(1.15);mix-blend-mode:multiply}
+article.photo{writing-mode:horizontal-tb;display:flex;padding:0 10px}article.photo figcaption{writing-mode:vertical-rl;font:19px/1.4 var(--head);padding:0 0 0 8px}article.photo.cr figcaption{order:2;padding:0 8px 0 0;}
+.notice h2{font-size:25px;padding:.6em 0;line-height:1.5}
+#mast{writing-mode:horizontal-tb;width:212px;flex:none;display:flex;flex-direction:column;border-left:1.5px solid var(--rule);padding-left:12px}
+#mast .ttl{flex:1;min-height:340px;border:3px solid var(--ink);outline:1px solid var(--ink);outline-offset:3px;margin:4px 4px 12px;position:relative;overflow:hidden;display:flex;align-items:center;justify-content:center;background:repeating-radial-gradient(circle at 50% 120%,transparent 0 9px,#23201822 9px 10.5px)}
+#mast .ttl h1{writing-mode:vertical-rl;margin:0;font:400 112px/1 var(--head);letter-spacing:.06em;text-shadow:0 0 6px var(--paper),0 0 6px var(--paper),0 0 6px var(--paper)}
+#mast .pub{white-space:pre-line;text-align:center;font-size:13px;line-height:1.6;margin:0 0 12px}#mast .pub b{display:block;font:32px/1.3 var(--head);border-block:1px solid var(--rule);margin:3px 0;letter-spacing:.12em;text-indent:.12em}
+.stack{display:flex;flex-direction:column;flex:1;min-width:0}.stack .row:last-child{border-bottom:0;padding-bottom:0}.stack .row:first-child{padding-top:0}
+.colophon{font-size:13px;line-height:1.7;margin:14px 0 0;border-top:3px double var(--rule);padding-top:8px}
+/* 2~8면 공통 */
+article.band{writing-mode:horizontal-tb;width:100%;height:auto;border:0;text-align:center;padding:0}.band h2,.band h2.s4{font-size:64px;padding:.22em 0;letter-spacing:.08em}.band h2.s3{font-size:44px}.dk h2{background:#35302a;color:#f0e6cd;padding-block:.35em!important}article.dk:hover h2{color:#ffd9a8}.dk .hs{padding-left:14px}
+.multi{width:100%;display:flex;flex-direction:column}.multi .hs{flex:none}.multi .b{flex:none;column-gap:22px;column-rule:1px solid #6d6350;column-fill:balance}
+.row.cells{padding:0;gap:0}.cells>article{height:var(--h);flex:var(--w) 1 0;min-width:0;padding:8px 6px;display:flex;align-items:center;justify-content:center;writing-mode:horizontal-tb}.cells .ci{writing-mode:vertical-rl;height:100%;font-size:15px;line-height:1.5}article.cell:hover .n{color:#9b3d0c}
+.row.charts{padding:14px 0}.charts>article{writing-mode:horizontal-tb;height:auto;flex:1 1 0;min-width:0;padding:0 16px}.charts h2.s3{font-size:25px;padding:0 0 .4em}.charts figure{height:auto;display:block}.charts figure img{width:100%;height:auto}.charts .b{margin-top:8px}
+article.wide{writing-mode:horizontal-tb;width:100%;height:auto;border:0;padding:0 11px}.wide figure{height:auto;display:block}.wide figure img{width:100%;height:auto}.wide .hs{display:flex;flex-direction:row-reverse;justify-content:space-between;align-items:baseline;padding:10px 0}.wide h2{padding:0!important}
+article.pic{display:flex;flex-direction:column}article.photo .b{writing-mode:vertical-rl;height:100%;order:3;flex:none}.fit .b{font-size:calc(15.5px*var(--f,1))}article.pic figure{padding:0 10px}article.pic figure img{object-fit:contain}
+/* 가로 읽기: 휴대폰과 ‘가로로 읽기’ */
+.hz .sheet{width:auto;max-width:720px;padding:18px}.hz .row,.hz .stack{display:block;border:0;padding:0}.hz .head{flex-wrap:wrap;gap:.2rem 1rem;font-size:13px}
+.hz article{writing-mode:horizontal-tb!important;height:auto!important;width:auto!important;border:0;border-bottom:1px solid #6d6350;margin:0;padding:20px 0;display:block}.hz h2,.hz h2.s2,.hz h2.s3,.hz h2.s4{padding:0;margin:0 0 .15em;white-space:normal}.hz h2.s4{font-size:32px}.hz h2.s3{font-size:25px}.hz h2.s2{font-size:19px}.hz .hs{padding:0 0 8px}.hz .b{font-size:17px;line-height:1.85;word-break:keep-all;overflow-wrap:anywhere;text-align:left}
+.hz article.box{border:1.5px solid var(--rule);padding:16px;margin:16px 0}.hz .rule{border-top:4px double var(--rule);border-bottom:4px double var(--rule)}.hz figure img{width:100%;height:auto}.hz article.photo figcaption{writing-mode:horizontal-tb;padding:6px 0 0}
+.hz #mast{width:auto;border:0;padding:0}.hz #mast .ttl{min-height:120px}.hz #mast .ttl h1{writing-mode:horizontal-tb;font-size:clamp(48px,15vw,84px)}
+.hz .fit .b{font-size:17px}.hz .cells>article{min-width:0!important}.hz article.photo .b{writing-mode:horizontal-tb;height:auto;padding:0!important}.hz article.band{padding:14px 0}.hz .band h2.s4,.hz .band h2.s3{font-size:34px;padding:.3em .2em}.hz .multi .b{column-count:auto!important;column-width:auto!important;height:auto!important}.hz .row.cells{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:8px;margin:0 0 8px}.hz .cells>article{border:1px solid #6d6350;margin:0;padding:12px 8px}.hz .cells .ci{writing-mode:horizontal-tb;height:auto;text-align:center;font-size:14px;overflow-wrap:anywhere}.hz .cells .ci .e{text-align:center}.hz .cells .long{grid-column:1/-1}.hz .wide .hs{display:block}.hz article.pic figure{padding:0 0 10px}.hz .dk h2{padding-inline:.4em!important}
+#mast{cursor:pointer}#mast .pub{margin:auto 0 0}.todo{padding:80px 0;text-align:center;font-size:22px}
+</style>
+<div class="bar"><strong>백 년 전 오늘</strong><a class="ed" href="overlay.html">원본 위 번역판</a><a class="ed" href="frame.html" aria-current="page">새로 짠 판</a><nav class="pg" id="pg" aria-label="면 고르기"></nav><button id="hz" aria-pressed="false">가로로 읽기</button><label id="zl">크기 <input id="z" type="range" min="50" max="160" step="5" value="100"></label><span class="sp"></span><span>잠정 번역 · 기사를 누르면 역주와 원본</span></div>
+<div class="view"><main class="sheet" id="s">
+<div id="rows"><div class="head"><span>(1)</span><span>제9106호</span><span>[월요일]</span><span>The Chosen Shimbun</span><span>쇼와 2년 1월 3일</span></div>
+</div>
+<p class="colophon">1927년 1월 3일자 『<span lang="ja">朝鮮新聞</span>』 <span id="n">1</span>면의 기사와 광고를 한국어로 옮겨 원본의 배치를 본떠 다시 짠 판이다. 다른 단으로 이어지던 기사는 한자리에 모았다. AI가 원본을 확대해 읽고 옮긴 잠정 번역으로 사람의 검수를 거치지 않았으며, 당시 신문의 표현과 관점을 고치지 않았다.</p>
+</main></div>
+<script src="editions.js"></script><script>
+document.documentElement.style.setProperty('--bar',document.querySelector('.bar').offsetHeight+'px');
+const $=i=>document.getElementById(i),M=Object.fromEntries(P1.map(a=>[a.id,a])),S=$('s');
+const act=(e,a)=>{e.id=a.id;e.tabIndex=0;e.onclick=()=>openPanel(a,e);e.onkeydown=k=>{if(k.key==='Enter'&&k.target===e)openPanel(a,e)};return e};
+const pic=a=>{const f=el('figure'),i=el('img');i.src='art/'+a.img+'.jpg';i.width=a.size[0];i.height=a.size[1];i.alt=a.h[0].ko;f.append(i);return f};
+function story(id){const a=M[id],e=act(el('article',a.kind+(a.box?' box':'')+(a.rule?' rule':'')+(a.dark?' dk':'')),a);
+ if(a.kind==='cell'){{const L=a.body.split('\n'),q=L.filter(l=>l[0]==='*').length;e.style.setProperty('--w',a.w);e.style.minWidth=Math.min(620,(L.length-q)*23+q*34+14)+'px'}if(a.body.split('\n').length>7)e.classList.add('long');e.append(cellLines(a));return e}
+ if(a.band)e.classList.add('wide');if(a.kind==='chart'||a.band)e.append(pic(a));else if(a.img&&a.kind!=='photo'){e.classList.add('pic');e.append(pic(a))}
+ if(a.kind==='photo'){const f=el('figure'),i=el('img');i.src='art/'+a.img+'.jpg';i.width=a.size[0];i.height=a.size[1];i.alt=a.h[0].ko;f.append(i);e.append(el('figcaption','','◇'+a.h[0].ko),f);e.classList.add('cr');if(a.body){const b=el('div','b',a.body);b.style.paddingRight='8px';e.prepend(b)}return e}
+ const hs=el('div','hs');for(const h of a.h)hs.append(el('h2','s'+h.s,h.ko));e.append(hs);
+ if(a.body){const b=el('div','b');for(const l of a.body.split('\n')){const q=l.startsWith('　')||/^([一二三四五六七八九]、|[▲◇◆△○●■□※])/.test(l);b.append(el('span',q?'q':'',l.replace(/^　+/,'')))}if(a.extra)for(const l of a.extra.split('\n'))b.append(el('span','q',l.trim()));e.append(b)}return e}
+// 면의 줄 배치. ROWS의 한 줄은 '기사 기사 …'(오른쪽부터), 1면 첫 줄만 {mast:1,rows:[…]}로 제호 옆에 줄을 쌓는다
+{const R=$('rows'),hd=R.querySelector('.head');hd.firstChild.textContent='('+PG+')';if(PG>1)hd.children[3].textContent='조선신문';$('n').textContent=PG;
+ const row=r=>{const ids=r.split(' '),k=M[ids[0]],d=el('div','row '+(k.kind==='cell'?'cells':k.kind==='chart'?'charts':k.kind==='band'||k.band?'full':'fit'));d.dataset.a=r;for(const i of ids)d.append(story(i));return d};
+ for(const r of ROWS){if(r.mast){const t=el('div','row'),m=act(el('div'),M.masthead),k=el('div','stack');t.id='top';m.id='mast';for(const x of r.rows)k.append(row(x));const b=el('div','ttl'),p=el('p','pub'),L=M.masthead.body.split('\n');b.append(el('h1','','조선신문'));p.append(L[0],el('b','',L[1]),L.slice(2).join('\n'));m.append(b,p);t.append(m,k);R.append(t)}else R.append(row(r))}
+ if(!P1.length)R.append(el('p','todo','이 면은 아직 번역하지 않았다.'))}
+// 각 단의 높이를 조절해 기사들이 폭에 꼭 차게 한다
+function fit(){if(S.parentNode.classList.contains('hz'))return;for(const i of document.querySelectorAll('figure img')){const a=P1.find(a=>i.src.includes(a.img+'.jpg'));[i.width0,i.height0]=a.size}const lowest=210,sum=x=>x.reduce((a,b)=>a+b,0);window.HS=[];
+ for(const r of document.querySelectorAll('.cells')){let h=140;const ok=()=>[...r.children].every(e=>{const d=e.firstChild;return d.offsetWidth<=e.clientWidth-10&&d.scrollHeight<=d.clientHeight+1});do{h+=8;r.style.setProperty('--h',h+'px')}while(h<900&&!ok());HS.push(['칸',h])}
+ for(const r of document.querySelectorAll('.fit'))if(r.children.length===1&&!r.querySelector('figure')&&M[r.dataset.a].body.length>260){const e=r.firstChild,b=e.querySelector('.b'),hs=e.querySelector('.hs');e.classList.add('multi');r.dataset.multi=1;let best=[1e9];for(let t=230;t<=330;t+=6)for(let n=1;n<16;n++){const H=n*t+(n-1)*22;r.style.setProperty('--h',H+'px');b.style.cssText=`height:${H}px;width:${e.clientWidth-22-hs.offsetWidth}px;column-count:${n}`;const last=b.lastChild.getClientRects(),B=b.getBoundingClientRect();if([...last].some(q=>q.bottom>B.bottom+2||q.left<B.left-2))continue;let left=B.right;for(const s of b.children)for(const q of s.getClientRects())left=Math.min(left,q.left);const slack=left-B.left;if(slack<best[0])best=[slack,H,n];break}
+  const[s,H,n]=best;r.style.setProperty('--h',H+'px');b.style.height=H+'px';b.style.columnCount=n;HS.push(['단'+n,H,Math.round(s)])}
+ for(const r of document.querySelectorAll('.fit:not([data-multi])')){if(!r.children.length)continue;const pics=[...r.querySelectorAll('figure img')],pic=pics[0],rs=pics.map(i=>i.width0/i.height0);for(const i of pics)i.style.width='0px';const need=h=>{r.style.setProperty('--h',h+'px');let w=0;for(const e of r.children){const c=getComputedStyle(e);w+=e.offsetWidth+parseFloat(c.marginLeft)+parseFloat(c.marginRight)}return w};
+ let h=lowest;if(pic){let cap=640,fs=1;for(;;){r.style.setProperty('--f',fs);const g=k=>(r.clientWidth-need(k)-4)/k-sum(rs);if(g(640)<-.04){cap=900;break}if(g(300)<.04||g(420)<.04||g(560)<.04||fs>1.45)break;fs+=.05}let best=1e9,bh=h;for(let k=300;k<=cap;k+=4){const q=Math.abs((r.clientWidth-need(k)-4)/k-sum(rs));if(q<best-.02){best=q;bh=k}}h=bh;const free=Math.max(0,r.clientWidth-need(h)-4);pics.forEach((i,k)=>i.style.width=free*rs[k]/sum(rs)+'px')}else {while(h<1100&&need(h)>r.clientWidth)h+=4;for(let f=1.04;f<1.5&&r.clientWidth-need(h)>60;f+=.04){r.style.setProperty('--f',f);if(need(h)>r.clientWidth){r.style.setProperty('--f',f-.04);break}}}HS.push([h,Math.round(r.clientWidth-need(h)),pic?+(pic.offsetWidth/h/(pic.width0/pic.height0)).toFixed(2):0])}}
+const view=S.parentNode,B=$('hz'),Z=$('z');let manual=null;
+const mode=()=>{const h=manual??innerWidth<900;view.classList.toggle('hz',h);B.setAttribute('aria-pressed',String(h));$('zl').hidden=h;if(h){S.style.cssText='';for(const i of document.querySelectorAll('figure img'))i.style.width=''}else{S.style.cssText='';fit();scale();view.scrollLeft=1e6}};
+B.onclick=()=>{manual=!view.classList.contains('hz');mode()};const scale=()=>{if(view.classList.contains('hz'))return;const z=Z.value/100,w=1760,h=S.offsetHeight;S.style.cssText=`transform-origin:0 0;transform:scale(${z});margin:0 ${w*(z-1)}px ${h*(z-1)}px ${Math.max(0,(view.clientWidth-36-w*z)/2)}px`};Z.oninput=scale;let lw=innerWidth<900;addEventListener('resize',()=>{scale();if((innerWidth<900)!==lw){lw=!lw;manual=null;mode()}});
+Promise.all(['20px "Song Myung"','20px "Nanum Myeongjo"'].map(f=>document.fonts.load(f,allText()))).catch(()=>{}).then(()=>document.fonts.ready).then(()=>{Z.value=Math.max(60,Math.min(100,Math.floor((innerWidth-55)/1760*20)*5));mode();window.READY=1});
+</script></html>
