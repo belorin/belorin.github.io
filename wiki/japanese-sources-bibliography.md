@@ -147,7 +147,7 @@
 - **중국:** [北京の生活](https://www.aozora.gr.jp/cards/000726/card47660.html)(하세가와 시구레, [번역 완료](./asia-crossings-03.md)), [赤げっと　支那あちこち](https://www.aozora.gr.jp/cards/000255/card47242.html)(구니에다 시로), [余齢初旅](https://www.aozora.gr.jp/cards/000355/card47311.html)(우에무라 쇼엔), [陣中日誌](https://www.aozora.gr.jp/cards/000072/card408.html)(야마나카 사다오), [南京六月祭](https://www.aozora.gr.jp/cards/001543/card52218.html)(이누카이 다케루), [新疆所感](https://www.aozora.gr.jp/cards/001167/card43740.html)(히노 쓰토무)
 - **대만과 남양:** [台湾の姿態](https://www.aozora.gr.jp/cards/000906/card42567.html)(도요시마 요시오), [河明り](https://www.aozora.gr.jp/cards/000076/card1284.html)(오카모토 가노코)
 - **항로와 유럽행:** [汽船が太平洋を横断するまで](https://www.aozora.gr.jp/cards/001263/card50359.html)(핫토리 시소), [巴里より](https://www.aozora.gr.jp/cards/000320/card2168.html)(요사노 부부)
-- **유학생:** [三保寮を訪ふ](https://www.aozora.gr.jp/cards/001154/card44615.html)(기시다 구니오)
+- **유학생:** [三保寮を訪ふ](https://www.aozora.gr.jp/cards/001154/card44615.html)(기시다 구니오, [전문 번역](./asia-crossings-12.md))
 
 ## 이미 번역된 책
 
@@ -224,3 +224,15 @@
 | 장장추야 (1935) | 2017년 한국어판 확인, 신규 번역 제외 |
 
 추가 번역을 실행한 기록이 아니라 선정·검증 대장이다. 이번에는 한국어판이 확인된 장장추야를 제외하고 안중근을 보류했으며, 나머지 후보는 아직 번역하지 않았다.
+
+## 수필 우선 조사: 2027년 1월 1일
+
+| 원제 | 조사 결과와 판단 |
+|---|---|
+| [三保寮を訪ふ](https://www.aozora.gr.jp/cards/001154/card44615.html) | 기시다 구니오, 1938년. 한국어 제목 변형·저자명·원제 검색 및 RISS·KCI·국립중앙도서관·국회도서관 도메인 제한 검색에서 기존 한국어 번역 미발견. 2023년 『종이풍선 / 옥상 정원』은 다른 작품임을 [출간 보도](https://www.yna.co.kr/view/AKR20230622075600005)로 확인. [12장 전문 번역](./asia-crossings-12.md). |
+| [温泉雑記](https://www.aozora.gr.jp/cards/001054/card42150.html) | 하마다 고사쿠, 1924년. 전문 확인. 용강 온정리와 만주, 유럽, 일본의 온천을 비교하는 수필. 원제·저자명·한국어 제목 검색에서 번역 미발견이나 추가 확인 필요. 앞서 같은 작가를 번역했으므로 다른 작가 우선. |
+| [台湾の姿態](https://www.aozora.gr.jp/cards/000906/card42567.html) | 도요시마 요시오. 전문 확인. 대만 자연·시장·건축과 식민지 문화론. 한국어 선집 『계절의 순간』에는 다른 수필인 「가을의 기백」이 수록되어 있음을 [목차](https://www.yes24.com/product/goods/103454490)에서 확인. 이 글의 번역은 검색에서 미발견, 다만 아오조라 서지의 1939년 수록 정보와 본문 전쟁 관련 서술의 연대가 맞지 않아 판본 확인 전 보류. |
+| [放浪の宿](https://www.aozora.gr.jp/cards/000219/card2932.html) | 사토무라 긴조, 1927년. 만주 방랑 경험을 배경으로 한 소설 분류의 글. 기존 한국어판 추가 조사 및 수필과 장르 구분 필요. |
+| [海をわたる](https://www.aozora.gr.jp/cards/000214/card48830.html) | 다야마 가타이. 국내 저자별 출판 목록은 일부 확인했지만 단편 선집 수록 여부가 미확인. 소설풍 작품이며 보류. |
+
+웹 검색에서 발견되지 않은 것은 번역이 없다는 확정이 아니다. 개별 도서관의 내부 검색 및 비색인 선집 전수 대조는 아직 완료하지 않았다.
