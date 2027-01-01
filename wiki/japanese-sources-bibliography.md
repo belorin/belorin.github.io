@@ -22,9 +22,9 @@
 | [異国さかな雑談](https://www.aozora.gr.jp/cards/001054/card42149.html) 이국 물고기 잡담 | 하마다 고사쿠 (1938) | 1937 · 약 3,400자 | 부여, 성천, 만포진, 진남포 등 | 검색에서 확인 못함 | 고고학자의 음식 이야기. 가물치 회와 진남포 참치회. [번역 완료](./asia-crossings-11.md) |
 | [温泉雑記](https://www.aozora.gr.jp/cards/001054/card42150.html) 온천 잡기 | 하마다 고사쿠 (1938) | 1924 · 약 3,900자 | 평안남도 용강 | 개별 조회 전 | 그리스와 영국 온천에 이어 용강 온천이 한 절 |
 | [撥陵遠征隊](https://www.aozora.gr.jp/cards/001263/card50367.html) 능묘 도굴 원정대 | 핫토리 시소 (1956) | 1933 · 약 12,800자 | 충청도 | 확인 안 됨 | 오페르트 사건을 쓴 역사 수필 |
-| [安重根](https://www.aozora.gr.jp/cards/000272/card1805.html) 안중근: 열네 장면 | 다니 조지 (1935) | 1931 · 약 48,700자 | 블라디보스토크, 하얼빈 | 확인 안 됨 | 일본 작가가 쓴 안중근 희곡. [한국어 연구 논문](https://www.earticle.net/Article/A321188)이 있음 |
+| [安重根](https://www.aozora.gr.jp/cards/000272/card1805.html) 안중근: 열네 장면 | 다니 조지 (1935) | 1931 · 약 48,700자 | 블라디보스토크, 하얼빈 | 확인 안 됨 | 일본 작가가 쓴 안중근 희곡. [번역 연구](https://riss.kr/search/detail/DetailView.do?control_no=84a6030f51b4e94447de9c1710b0298d&p_mat_type=1a0202e37d52c72d)에서 기존 번역극 『하얼빈 역두의 총성』을 확인. 생략 없는 완역 존재는 미확인, 신규 번역 보류 |
 | [爆弾太平記](https://www.aozora.gr.jp/cards/000096/card2102.html) 폭탄 태평기 | 유메노 규사쿠 (1936) | 1935년 책 수록 · 약 49,400자 | 부산 영도 | 확인 안 됨 | 폭약 어업을 둘러싼 소설. 영도 외딴집의 독백 |
-| [長長秋夜](https://www.aozora.gr.jp/cards/000124/card56917.html) 장장추야 | 오구마 히데오 (1940) | 1935 · 약 3,100자 | 조선의 마을 | 개별 조회 전 | 다듬이질하는 노파와 흰옷 금지를 그린 장시 |
+| [長長秋夜](https://www.aozora.gr.jp/cards/000124/card56917.html) 장장추야 | 오구마 히데오 (1940) | 1935 · 약 3,100자 | 조선의 마을 | [2017년 한국어판 확인](https://library.ltikorea.or.kr/translatedbooks/25353) | 다듬이질하는 노파와 흰옷 금지를 그린 장시. 신규 번역 제외 |
 | [深憂大患](https://www.aozora.gr.jp/cards/000977/card45971.html) 심우대환 | 다케코시 산사 (1950) | 1895 · 약 3,700자 | 청일전쟁기 조선 | 개별 조회 전 | 조선을 얻은 것이 도리어 화근이 되리라는 논설 |
 
 ### 학술지 논문 3건
@@ -65,7 +65,7 @@
 | 1917 | [石戰風習に就きて思ひ出づるまにまに](https://www.jstage.jst.go.jp/article/ase1911/32/3/32_3_77/_article/-char/ja) 돌싸움 풍습에 관해 생각나는 대로 | 이노 가노리 | 인류학잡지 32권 3호, 77~80쪽. 조선의 사례가 얼마나 나오는지는 미확인 | 민속 |
 | 1917 | [新に發堀せる高勾麗時代の古墳](https://www.jstage.jst.go.jp/article/ase1911/32/3/32_3_63/_article/-char/ja) 새로 발굴한 고구려 시대의 고분 | 세키노 다다시 | 인류학잡지 32권 3호, 63~69쪽 | 고고 |
 | 1917 | [朝鮮の土器作り](https://dl.lib.ntu.edu.tw/s/tj/item?Search=&property%5B0%5D%5Bproperty%5D=2&property%5B0%5D%5Btext%5D=%E9%B3%A5%E5%B1%85%E9%BE%8D%E8%97%8F&property%5B0%5D%5Btype%5D=eq) 조선의 토기 만들기 | 도리이 류조 | 인류학잡지 1917년 8월 | 공예 |
-| 1922 | [朝鮮全羅南道順天立石里に於けるメンヒルに就て](https://dl.lib.ntu.edu.tw/s/tj/item?Search=&property%5B0%5D%5Bproperty%5D=2&property%5B0%5D%5Btext%5D=%E9%B3%A5%E5%B1%85%E9%BE%8D%E8%97%8F&property%5B0%5D%5Btype%5D=eq) 전남 순천 입석리의 선돌 | 도리이 류조 | 인류학잡지 1922년 10월 | 고고 |
+| 1922 | [朝鮮全羅南道順天立石里に於けるメンヒルに就て](https://dl.lib.ntu.edu.tw/s/tj/item?Search=&property%5B0%5D%5Bproperty%5D=2&property%5B0%5D%5Btext%5D=%E9%B3%A5%E5%B1%85%E9%BE%8D%E8%97%8F&property%5B0%5D%5Btype%5D=eq) 전남 순천 입석리의 선돌 | 도리이 류조 | 인류학잡지 1922년 10월. [J-STAGE 37권 10호 목차](https://www.jstage.jst.go.jp/browse/ase1911/37/10/_contents/-char/ja)에서 구두 발표 설명으로 확인, 전문 미확보 | 고고 |
 | 1935 | [濟州島の人口移動に關する地理學的研究](https://www.jstage.jst.go.jp/article/grj1925/11/1/11_1_78/_pdf/-char/en) 제주도의 인구 이동에 관한 지리학적 연구 | 미확인 | 지리학평론 11권 1호, 강연 요지 | 이동 |
 | 1936 | [朝鮮に於ける田畑の分布と洪水と地形發達史の關係](https://www.jstage.jst.go.jp/article/grj1925/12/6/12_6_584/_pdf/-char/en) 조선의 논밭 분포와 홍수, 지형 발달사 | 다다 후미오 | 지리학평론 12권, 385~387쪽 | 지리 |
 
@@ -102,7 +102,7 @@
 | [朝鮮及満洲](https://encykorea.aks.ac.kr/Article/E0066750) 조선급만주 (민간지 조선의 후신) | 1912~1941 | 경성 | [국립중앙도서관](https://www.nl.go.kr/NL/contents/search.do?pageNum=1&pageSize=10&srchTarget=total&kwd=%E6%9C%9D%E9%AE%AE%E5%8F%8A%E6%BB%BF%E6%B4%B2)에서 1923~1941년분 무료 공개 |
 | [朝鮮公論](https://encykorea.aks.ac.kr/Article/E0081219) 조선공론 | 1913~1944 | 도쿄, 1920년 11월부터 경성 | [일본 국회도서관](https://ndlsearch.ndl.go.jp/books/R100000002-I000000015228)은 일본 안에서만 열람 가능. [국립중앙도서관](https://www.nl.go.kr/NL/contents/search.do?pageNum=1&pageSize=10&srchTarget=total&kwd=%E6%9C%9D%E9%AE%AE%E5%85%AC%E8%AB%96)에서 1~3, 17~43, 36~54로 표시된 묶음 무료 공개 |
 | 観光朝鮮 관광조선 | 1939년 무렵~ | 추가 확인 필요 | [국립중앙도서관](https://www.nl.go.kr/NL/contents/search.do?pageNum=1&pageSize=10&srchTarget=total&kwd=%E8%A7%80%E5%85%89%E6%9C%9D%E9%AE%AE)에서 1939년분 무료 공개 |
-| [京城日報](https://archive.org/details/kjnp-1939-05-28) 경성일보 | ~1945 | 경성 | 국립중앙도서관 신문 아카이브와 인터넷 아카이브. 1939년 4월은 29일치 공개. [4월 11일자 번역 완료](./asia-crossings-06.md) |
+| [京城日報](https://archive.org/details/kjnp-1939-05-28) 경성일보 | ~1945 | 경성 | 국립중앙도서관 신문 아카이브와 인터넷 아카이브. 1939년 4월은 29일치 공개. [4월 11일자 기사·광고 선별 번역](./asia-crossings-06.md) |
 | [朝鮮消防](https://www.nl.go.kr/NL/contents/search.do?pageNum=1&pageSize=10&srchTarget=total&kwd=%E6%9C%9D%E9%AE%AE%E6%B6%88%E9%98%B2) 조선소방 | 1~13권, 1935~1942 | 조선소방협회 | 국립중앙도서관 무료 공개 |
 | [酒](https://www.nl.go.kr/NL/contents/search.do?pageNum=1&pageSize=10&srchTarget=total&kwd=%E6%9C%9D%E9%AE%AE%E9%85%92%E9%80%A0%E5%8D%94%E6%9C%83) 술 | 10권 1호~11권 2호, 1937~1939 | 조선주조협회 | 국립중앙도서관 무료 공개 |
 | [京城雑筆](https://www.nl.go.kr/NL/contents/search.do?pageNum=1&pageSize=10&srchTarget=total&kwd=%E4%BA%AC%E5%9F%8E%E9%9B%9C%E7%AD%86) 경성잡필 | 1~6권, 1936~1941 | 경성잡필사 | 국립중앙도서관 무료 공개 |
@@ -166,6 +166,8 @@
 | [김사량, 작품과 연구](https://kbookstore.com/product/9791156863014/) | 김사량 「고향을 생각한다」 | 판본은 링크 참고 |
 | [여행하는 여성, 나혜석과 후미코](https://dl.nanet.go.kr/newBookDetial.do?seq=10116) | 하야시 후미코 「삼등여행기」. 시베리아 횡단열차 편 포함 | 정은문고, 2023년 |
 
+| [장장추야](https://library.ltikorea.or.kr/translatedbooks/25353) | 오구마 히데오 장시, 권택명 번역 | 오성문화, 2017년, ISBN 9788989067818 |
+
 ## 길잡이 사이트
 
 앞의 두 곳은 옛 원문을 공개하는 기관이다. 나머지는 일본의 연구자와 수집가가 운영하며, 지금 사람이 쓴 글이라 옮기지 않고 여기에 인용된 옛 원문을 찾아가는 데 쓴다.
@@ -200,3 +202,23 @@
 | [전라기행](https://series.naver.com/ebook/detail.series?productNo=6139570) | 야나기 무네요시. 한국어 전자책이 확인되어 신규 번역 우선 대상에서 제외 |
 
 10·11장은 한국어 제목과 저자명으로 웹 검색했으나 독립 한국어판을 발견하지 못했다. 선집이나 학술지에 수록된 번역까지 조사한 것은 아니다.
+
+## 번역 후보 선정과 중복 점검 (2027년 1월 1일)
+
+연작 11장과 기존 서지를 대조했다. 조선 관련 글 14편 중 7편이 번역되었고, 그 가운데 미야기 미치오의 회고가 3편이다(4·9·10장). 실명과 수련, 인천 생활을 되풀이해 다루므로 서로 다른 작품이라도 내용의 중복도가 높다. 기존 번역은 보존하되 이 작가의 추가 회고와 이미 다룬 소재는 우선순위를 낮춘다. 학술지 논문 33건 가운데 연작에 수록된 것은 5장 한 편이다. 신문과 사상서 번역은 [백 년 전 오늘](./hundred-years-today.md), [광주·전남 독서회](./jeonnam-reading-circles.md), [자본주의의 가라쿠리](./capitalism-karakuri.md), [광주 빵집 검증조서](./gwangju-bakery-reading-room.md), [여성 독서회](./colonial-women-reading-circles.md)도 확인한다. 별도로 [1928년 12월의 매대](./bookstall-1928.md)에 책 12종의 서지가 있다.
+
+새 번역 전 (1) 이 서지와 관련 문서의 원제·저자·내용 대조, (2) 기존 한국어판·선집 수록·부분 번역 검색, (3) 원문 전체 접근과 저작권 확인, (4) 이미 번역한 글과 다른 지역·직업·일상·사건을 얼마나 보여 주는지 판단, (5) 번역 범위와 판독 불확실성 기록을 수행한다. 동일 작가의 다른 글은 금지하지 않되 실질적으로 새로운 내용이 있을 때 고른다. 번역 완료와 발췌 번역을 구별한다.
+
+| 우선 후보 | 이유 및 현재 상태 |
+|---|---|
+| 조선 이정표의 기원 (1914) | 길과 이동 문화. J-STAGE 서지 링크는 있으나 이번 열람 실패, 전문 확보 필요 |
+| 조선의 토기 만들기 (1917) | 생활 공예 및 제작 기술. [일본 국회도서관 텍스트 검색](https://lab.ndl.go.jp/dl-text/book?page=225&pid=955509)에서 관련 저자 서술 발견. 정확한 시작·끝과 원판 대조 필요 |
+| 전남 순천 입석리의 선돌 (1922) | 전남 지역 기록. J-STAGE 목차 확인, 구두 발표 설명이며 전문은 미확보 |
+| 조선의 화전민 (1926) | 농촌과 생업. 서지 수준, 원문 확보 필요 |
+| 거제도의 장대 세우기 민속 (1933) | 지역 풍습. 조선민속 1호의 글, 기존 번역·원문 언어·권리 확인 필요 |
+| 경성잡필·조선과 건축·조선철도협회회지 | 도시 생활과 주거·교통. 권호별 목차 및 개별 글의 권리·한국어판 확인 필요 |
+| 부산교육오십년사·부산 안내 | 기존 공개 스캔 후보. 생활사 관련 절부터 검토 |
+| 안중근: 열네 장면 (1931) | 기존 번역극의 존재 확인. 누락을 보완할 필요가 있는지 검토 후 결정 |
+| 장장추야 (1935) | 2017년 한국어판 확인, 신규 번역 제외 |
+
+추가 번역을 실행한 기록이 아니라 선정·검증 대장이다. 이번에는 한국어판이 확인된 장장추야를 제외하고 안중근을 보류했으며, 나머지 후보는 아직 번역하지 않았다.
