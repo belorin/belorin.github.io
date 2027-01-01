@@ -1032,7 +1032,7 @@
 - **[세 개의 장부를 가진 여자](wiki/three-ledgers-maya.md)** · 단편 · 수정: 2026-12-10
   - 카렌니의 가상 회계 담당자 마야가 여러 통치체계 속에서 살아가는 한 달.
   - [문서 페이지](https://belorin.github.io/notes/three-ledgers-maya/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/three-ledgers-maya.md)
-- **[아시아를 오간 사람들의 기록](wiki/asia-crossings.md)** · 16개 장 · 수정: 2027-01-01
+- **[아시아를 오간 사람들의 기록](wiki/asia-crossings.md)** · 17개 장 · 수정: 2027-01-01
   - 조선을 중심으로, 아시아를 오간 사람들이 일본어로 남긴 글을 한국어로 옮기는 번역 연작.
   - [문서 페이지](https://belorin.github.io/notes/asia-crossings/) · [직접 Markdown](https://raw.githubusercontent.com/belorin/belorin.github.io/main/wiki/asia-crossings.md)
 
