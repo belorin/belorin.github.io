@@ -143,7 +143,7 @@
 
 ## 다른 지역을 다룬 글
 
-- **만주:** [満洲通信](https://www.aozora.gr.jp/cards/001569/card56728.html)(나카야 우키치로), [放浪の宿](https://www.aozora.gr.jp/cards/000219/card2932.html)(사토무라 긴조)
+- **만주:** [満洲通信](https://www.aozora.gr.jp/cards/001569/card56728.html)(나카야 우키치로, [전문 번역](./asia-crossings-14.md)), [放浪の宿](https://www.aozora.gr.jp/cards/000219/card2932.html)(사토무라 긴조)
 - **중국:** [北京の生活](https://www.aozora.gr.jp/cards/000726/card47660.html)(하세가와 시구레, [번역 완료](./asia-crossings-03.md)), [赤げっと　支那あちこち](https://www.aozora.gr.jp/cards/000255/card47242.html)(구니에다 시로), [余齢初旅](https://www.aozora.gr.jp/cards/000355/card47311.html)(우에무라 쇼엔), [陣中日誌](https://www.aozora.gr.jp/cards/000072/card408.html)(야마나카 사다오), [南京六月祭](https://www.aozora.gr.jp/cards/001543/card52218.html)(이누카이 다케루), [新疆所感](https://www.aozora.gr.jp/cards/001167/card43740.html)(히노 쓰토무)
 - **대만과 남양:** [台湾の姿態](https://www.aozora.gr.jp/cards/000906/card42567.html)(도요시마 요시오), [河明り](https://www.aozora.gr.jp/cards/000076/card1284.html)(오카모토 가노코)
 - **항로와 유럽행:** [汽船が太平洋を横断するまで](https://www.aozora.gr.jp/cards/001263/card50359.html)(핫토리 시소), [巴里より](https://www.aozora.gr.jp/cards/000320/card2168.html)(요사노 부부)
@@ -236,3 +236,9 @@
 | [海をわたる](https://www.aozora.gr.jp/cards/000214/card48830.html) | 다야마 가타이. 기존 한국어 번역 검색에서 미발견. 국내 선집의 다른 수록작 「소녀병」과 구분. 선집 전수 확인 전이며 사용자가 선택하여 [13장 전문 번역](./asia-crossings-13.md)을 등록함. |
 
 웹 검색에서 발견되지 않은 것은 번역이 없다는 확정이 아니다. 개별 도서관의 내부 검색 및 비색인 선집 전수 대조는 아직 완료하지 않았다.
+
+### 14장 한국어 번역 중복 조사
+
+- [満洲通信](https://www.aozora.gr.jp/cards/001569/card56728.html), 나카야 우키치로, 1940년. 초출 표제 「大陸通信」. 원제·초출 표제·저자명 및 한국어 제목 변형으로 검색하여 기존 번역을 발견하지 못했다.
+- [과학 이전의 마음](https://www.yes24.com/product/goods/41851158)(2017), [눈은 하늘에서 보낸 편지](https://www.yes24.com/product/goods/116789066)(2023)의 공개 목차에서 해당 글이 없음을 확인했다. [슬픈 인간](https://m.yes24.com/Goods/Detail/58544631)의 나카야 수록작은 「눈을 만드는 이야기」로 확인했다. [과학의 방법](https://m.yes24.com/goods/detail/70834144)은 별도 저작이다.
+- 위 조사에 따라 [14장 전문 번역](./asia-crossings-14.md)을 등록했다. 비색인 자료 및 도서관 내부 검색은 전수 확인하지 못했다.
