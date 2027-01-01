@@ -276,3 +276,5 @@
 ### 조선기행 판독 및 번역 진행
 
 - 1930년판 전집 제5권 272~275쪽의 [46번째](https://commons.wikimedia.org/w/index.php?page=46&title=File:NDL1259649_牧水全集_第5巻_part2.pdf) 및 [47번째](https://commons.wikimedia.org/w/index.php?page=47&title=File:NDL1259649_牧水全集_第5巻_part2.pdf) 펼침면 미리보기 이미지 판독 성공. [17장 부분 번역](./asia-crossings-17.md)에 5월 28일까지 등록. 5월 29일부터 이어야 한다. 인명과 지명 및 일부 문장은 고해상도 원본 재대조 필요. 전체 PDF 및 국회도서관 텍스트 API 접근은 이번 환경에서 실패했다.
+
+- 2차 판독: [47~50번째 펼침면](https://commons.wikimedia.org/w/index.php?page=47&title=File:NDL1259649_牧水全集_第5巻_part2.pdf)의 1280px 이미지를 확인하여 275쪽 5월 29일 항목부터 281쪽 끝까지 추가 번역. 282쪽 첫머리에서 계속한다. 고해상도 미리보기 접근 실패로 일부 글자·문장 재판독 표시를 유지한다.
