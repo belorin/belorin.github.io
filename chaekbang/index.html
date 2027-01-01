@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="ko" data-v="64713a08">
+<html lang="ko" data-v="a0279a65">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
@@ -30,10 +30,11 @@ button:focus-visible{outline:2px solid var(--lamp);outline-offset:2px}
 #card p{margin:0 0 14px}
 #card .src{font-size:14px;line-height:1.55;border-top:1px solid rgba(42,32,24,.25);padding-top:10px;margin-bottom:12px}
 #card .src strong{display:block}
+#acts{display:flex;flex-wrap:wrap;gap:8px}#acts button{min-height:44px;padding:0 14px;border:1px solid rgba(42,32,24,.5)}#acts button[aria-pressed=true]{background:var(--sumi);color:var(--paper)}#acts button[hidden]{display:none}
 #close{min-height:44px;padding:0 16px;border:1px solid rgba(42,32,24,.5)}
 #msg{position:fixed;inset:0;display:grid;place-items:center;text-align:center;padding:24px;color:var(--dim);pointer-events:none;z-index:2;transition:opacity .6s}
 #msg.off{opacity:0}
-@media (max-width:600px){#card{right:16px;padding:18px 20px 16px}#card h2{font-size:20px}}
+@media (max-width:600px){#card{right:16px;padding:16px 18px 0;max-height:41vh}#card h2{font-size:20px}#acts{position:sticky;bottom:0;padding:10px 0 14px;background:var(--paper);flex-wrap:nowrap;gap:6px}#acts button{font-size:14px;padding:0 9px;white-space:nowrap}}
 </style>
 </head>
 <body>
@@ -41,7 +42,7 @@ button:focus-visible{outline:2px solid var(--lamp);outline-offset:2px}
 <div id="tag" aria-hidden="true"></div><div id="say" role="status"></div><ul id="list" aria-label="가게의 물건"></ul>
 <div id="msg" role="status">문을 여는 중…</div>
 <button id="back" type="button" hidden>← 길로 나가기</button>
-<aside id="card" aria-live="polite"><h2 tabindex="-1"></h2><p></p><div class="src"></div><button id="close" type="button">물러나기</button></aside>
+<aside id="card" aria-live="polite"><h2 tabindex="-1"></h2><p></p><div class="src"></div><div id="acts"><button id="b1" type="button" hidden>표지 넘기기</button><button id="b2" type="button" hidden>판권면 보기</button><button id="close" type="button">물러나기</button></div></aside>
 <script>const REC='기록에서 확인', GUESS='짐작으로 놓음';
 const TEXT={
  out:{title:'길에서 본 가게',
@@ -53,7 +54,7 @@ const TEXT={
  door:{title:'문을 연 모습',back:['out','길로 나가기'],
   enter:{label:'들어가기',go:'in'}},
  in:{title:'가게 안',back:['door','문간으로'],
-  books:{label:'책 놓을 자리',h:'비어 있는 목판',p:'책을 표지가 보이게 놓을 비스듬한 목판 두 개. 아직 책이 없습니다.',s:['일부러 비워 둠','실제로 남아 있는 표지만 한 권씩 놓으려고 비워 두었습니다. 비스듬한 진열판은 일본 요나고 이마이 서점의 창업기 그림에도 나옵니다.']},
+  books:{label:'책 목판',h:'표지가 보이게 놓은 책',p:'비스듬한 목판에 열여섯 권, 왼쪽 시렁에 잡지 두 권을 놓았습니다. 한 권씩 집어서 표지를 넘겨 볼 수 있습니다.',s:['실제 표지','모두 1920년대에 찍은 책의 스캔입니다. 이 책들이 한 가게에 함께 있었다는 기록은 없습니다. 비스듬한 진열판은 일본 요나고 이마이 서점의 창업기 그림에도 나옵니다.']},
   board:{label:'광고판',h:'學用品 · 事務用品',p:'천장에 매단 광고판. 학용품과 사무용품을 판다고 알립니다.',s:[REC,'이문당 내부 사진에 이 두 낱말을 쓴 광고판이 매달려 있습니다. 글씨와 그림은 새로 그렸습니다.']},
   bag:{label:'책가방',h:'매단 책가방',p:'들보 쪽에서 내린 끈에 가방 세 개를 걸어 두었습니다.',s:[REC,'이문당 내부 사진에 가방으로 보이는 물건이 끈에 한데 매달려 있습니다. 가방의 생김새는 짐작입니다.']},
   stock:{label:'널 선반',h:'종이를 쌓은 널 선반',p:'두루마리와 묶은 종이, 작은 갑을 천장 가까이까지 쌓았습니다.',s:[REC,'평양 기독서원 내부 사진에 까치발로 받친 널 선반과 가득 쌓인 종이 두루마리, 묶은 종이, 작은 상자가 보입니다.']},
@@ -76,6 +77,7 @@ const TEXT={
 };
 // 집어 드는 물건. v는 처음 보이는 각도(좌우, 위아래)
 const ITEM={
+ book:{},
  note:{h:'공책',p:'헝겊으로 등을 싼 것과 실로 꿰맨 것 두 가지가 있습니다.',s:[GUESS,'표지와 묶은 방식은 짐작입니다. 당시 학생이 쓰던 공책을 찾는 중입니다.'],v:[-.45,-.5]},
  pencil:{h:'연필',p:'여섯모로 깎은 나무 자루에 심을 넣었습니다.',s:[GUESS,'생김새는 짐작입니다. 한국민족문화대백과사전은 국산 연필이 1946년에 처음 나왔다고 적습니다. 그렇다면 이 무렵 연필은 들여온 것입니다. 1887년에 문을 연 마사키연필의 제품을 후보로 살피고 있습니다.'],v:[-.5,-.6]},
  ink:{h:'잉크병',p:'유리병에 코르크 마개를 막고 종이 띠를 둘렀습니다.',s:[REC,'배재학당 협동상점 사진에 유리 잉크병으로 보이는 작은 병이 있습니다. 이 병의 생김새는 짐작입니다. 1917년에 나온 마루젠의 아테나 잉크를 후보로 살피고 있습니다.'],v:[.4,.3]},
@@ -96,6 +98,27 @@ const ITEM={
  kettle:{h:'주전자',p:'화로 위에 올려 물을 데웁니다. 팔지 않습니다.',s:[GUESS,'주인 자리의 살림은 짐작입니다.'],v:[.3,.25]},
  pipe:{h:'긴 담뱃대',p:'화로와 서안에 걸쳐 둔 주인의 담뱃대입니다. 팔지 않습니다.',s:[REC,'쿠랑은 1890년대 초 서울의 책방 주인이 긴 담뱃대를 피웠다고 적었습니다. 1920년대에도 그랬는지는 짐작입니다.'],v:[.3,.2]},
  shoes:{h:'고무신',p:'누가 댓돌에 벗어 두고 올라갔습니다.',s:[GUESS,'댓돌과 고무신은 짐작입니다.'],v:[2.6,.7]}
+};
+// 책. 날짜와 값, 이름은 그 책의 판권면에서 읽었다. onBack은 판권면이 뒤표지에 있는 책
+const BOOK={
+ crusoe:{h:"그루소 표류긔",p:"무인도에 표류한 로빈슨 크루소 이야기. 표지에 영어 제목과 지은이 이름 디포도 적혀 있습니다.",s:['판권면에서 확인',"1925년 4월 23일 발행, 35전. 옮긴이 기일(제임스 게일)과 이원모, 펴낸 곳 조선야소교서회. 그림은 위키미디어 공용에 실린 국립중앙도서관 전자책입니다. 책의 실제 크기와 두께는 어림했습니다."]},
+ honggyewol:{h:"홍계월전",p:"표지에는 말을 탄 장수와 깃발 든 군사들이 성문 앞에 늘어섰습니다. 울긋불긋한 표지의 얇은 옛이야기 소설입니다.",s:['판권면에서 확인',"1926년 1월 25일 초판 발행, 20전. 펴낸 곳 대산서림. 판권면 위쪽에는 같은 집에서 파는 책의 값이 실려 있습니다. 그림은 위키미디어 공용에 실린 국립한글박물관 자료입니다. 책의 실제 크기와 두께는 어림했습니다."]},
+ firstlove:{h:"첫사랑",p:"러시아 작가 투르게네프의 소설을 우리말로 옮겼습니다. 표지를 넘기면 튤립 두 송이 사이에 한자 제목이 나옵니다.",s:['판권면에서 확인',"1921년 4월 20일 초판, 1922년 5월 30일 고친 판 발행, 60전. 옮긴이 홍영후(홍난파), 펴낸 곳 한일서점. 이 책은 고친 판입니다. 그림은 위키미디어 공용에 실린 국립중앙도서관 전자책입니다. 책의 실제 크기와 두께는 어림했습니다."]},
+ donghwa:{h:"세계명작 동화보옥집",p:"이름난 동화를 모은 책. 손을 잡고 꽃밭을 걷는 세 아이가 표지에 있습니다.",s:['판권면에서 확인',"1929년 5월 10일 초판 발행, 60전. 엮은이 연성흠, 펴낸 곳 이문당. 공용에는 펴낸이인 윤종덕의 책으로 올라와 있으나, 표지와 속표지에 연성흠 편이라고 적혀 있습니다. 그림은 위키미디어 공용에 실린 국립중앙도서관 전자책입니다. 책의 실제 크기와 두께는 어림했습니다."]},
+ dongjeong:{h:"동정추월",p:"달 뜬 호수에서 두 사람이 배를 타는 표지의 소설. 지은이는 첫 장에 ‘경제당’이라고만 적혀 있습니다.",s:['판권면에서 확인',"1925년 12월 20일 발행. 펴낸 곳 회동서관. 값이 적힌 자리는 뒤에 붙인 딱지에 가려 읽을 수 없습니다. 그림은 위키미디어 공용에 실린 국립중앙도서관 전자책입니다. 책의 실제 크기와 두께는 어림했습니다."]},
+ aesa:{h:"애사",p:"프랑스 소설 《레 미제라블》을 옮긴 책. 표지에는 ‘슬픈 역사’라는 뜻의 한자 두 자를 크게 썼습니다.",s:['판권면에서 확인',"1922년 6월 15일 발행, 60전. 옮긴이 홍영후(홍난파), 펴낸 곳 박문서관. 그림은 위키미디어 공용에 실린 국립중앙도서관 전자책입니다. 책의 실제 크기와 두께는 어림했습니다."]},
+ fauntleroy:{h:"쇼영웅",p:"《소공자》로 알려진 이야기. 표지에 영어 제목이 함께 있습니다. 표지를 넘기면 가게 안을 그린 삽화가 나옵니다.",s:['판권면에서 확인',"1925년 5월 15일 발행, 25전. 옮긴이 기일(제임스 게일)과 이원모, 펴낸 곳 조선야소교서회. 그림은 위키미디어 공용에 실린 국립중앙도서관 전자책입니다. 책의 실제 크기와 두께는 어림했습니다."]},
+ musoe:{h:"무쇠탈",p:"하트 안에 새 두 마리를 넣은 표지의 두꺼운 소설. 제목은 쇠로 만든 가면을 뜻합니다.",s:['판권면에서 확인',"1923년 9월 20일 발행, 같은 해 12월 15일 3판, 1원 30전. 옮긴이 민태원, 펴낸 곳 동아일보사 출판부. 석 달이 되기 전에 3판을 찍었습니다. 그림은 위키미디어 공용에 실린 국립중앙도서관 전자책입니다. 책의 실제 크기와 두께는 어림했습니다."]},
+ samkwae:{h:"삼쾌정",p:"소나무와 정자, 두루미를 여러 색으로 찍은 표지의 신소설입니다.",s:['판권면에서 확인',"1919년 6월 초판, 1921년 12월 재판, 25전. 펴낸 곳 회동서관. 판권면이 뒤표지에 있고, 그 안쪽 면까지 이 집에서 파는 책과 값을 빽빽하게 실었습니다. 그림은 위키미디어 공용에 실린 국립중앙도서관 전자책입니다. 책의 실제 크기와 두께는 어림했습니다."],onBack:1},
+ dongdo:{h:"동도",p:"눈보라 속에서 여자를 안고 선 남자를 그린 표지. 제목은 ‘동쪽 길’이라는 뜻입니다.",s:['판권면에서 확인',"1927년 11월 5일 발행, 80전. 옮긴이 김영환, 펴낸 곳 신명서림. 판권면은 이 책을 인정비활극(人情悲活劇)이라고 소개합니다. 그림은 위키미디어 공용에 실린 국립중앙도서관 전자책입니다. 책의 실제 크기와 두께는 어림했습니다."]},
+ rhein:{h:"라인미화",p:"라인강의 전설을 모은 책. 남색 한 가지로 달과 물결을 찍은 그림이 표지에 있습니다.",s:['판권면에서 확인',"1925년 7월 15일 발행, 70전. 지은이 고한승, 펴낸 곳 박문서관. 뒤표지는 소설 《무궁화》의 광고입니다. 그림은 위키미디어 공용에 실린 국립중앙도서관 전자책입니다. 책의 실제 크기와 두께는 어림했습니다."]},
+ sansong:{h:"산송장",p:"톨스토이의 희곡을 우리말로 옮겼습니다. 표지에는 붉은 제목만 있습니다.",s:['판권면에서 확인',"1924년 3월 10일 발행, 50전. 옮긴이 조명희, 펴낸 곳 평문관. 그림은 위키미디어 공용에 실린 국립중앙도서관 전자책입니다. 책의 실제 크기와 두께는 어림했습니다."]},
+ iliad:{h:"이리앳트 니야기",p:"트로이 전쟁 이야기 《일리아드》. 표지에는 ‘연애소설’이라고 적었습니다.",s:['판권면에서 확인',"1923년 8월 발행, 70전. 지은이 노자영, 펴낸 곳 신생활사. 발행일은 20일로 찍고 붓으로 29일이라 고쳤습니다. 판권면이 뒤표지에 있습니다. 그림은 위키미디어 공용에 실린 국립중앙도서관 전자책입니다. 책의 실제 크기와 두께는 어림했습니다."],onBack:1},
+ sarang:{h:"사랑의 한",p:"셰익스피어의 《로미오와 줄리엣》. 표지 그림 밑에 ‘로미오와 쥴늬엣’이라고 적혀 있습니다.",s:['판권면에서 확인',"1921년 9월 5일 초판, 1922년 12월 30일 3판 발행, 25전. 옮긴이 정순규, 펴낸 곳 박문서관. 그림은 위키미디어 공용에 실린 국립중앙도서관 전자책입니다. 책의 실제 크기와 두께는 어림했습니다."]},
+ chansong:{h:"찬숑가",p:"교회에서 부르는 노래책. 다른 책과 달리 실로 꿰매어 묶었습니다.",s:['판권면에서 확인',"1916년 8월 처음 펴내고 1920년 3월 20일에 4판을 찍었습니다. 지은이는 피득 목사, 펴낸 곳은 조선야소교서회입니다. 값은 적혀 있지 않습니다. 그림은 위키미디어 공용에 실린 스캔입니다. 책의 실제 크기와 두께는 어림했습니다."]},
+ jekyll:{h:"지킬과 하이드",p:"낮에는 의사, 밤에는 다른 사람이 되는 이야기. 표지에는 ‘쩨클과 하이드’라고 적혀 있습니다.",s:['판권면에서 확인',"1921년 8월 28일 발행. 옮긴이 원두우 부인(릴리어스 호턴 언더우드), 펴낸 곳 조선야소교서회. 요코하마에서 찍었습니다. 공용에는 1920년으로 올라와 있으나 판권면을 따랐습니다. 그림은 위키미디어 공용에 실린 국립중앙도서관 전자책입니다. 책의 실제 크기와 두께는 어림했습니다."]},
+ samcheolli:{h:"삼천리 창간호",p:"버드나무 아래에서 태극 부채를 든 여자를 그린 잡지의 첫 호. 표지를 넘기면 문이 셋 난 성문 사진과 ‘우리의 표어’ 일곱 줄이 나옵니다.",s:['판권면에서 확인',"1929년 6월 12일 발행, 15전. 엮고 펴낸 이 김동환, 펴낸 곳 삼천리사. 가게의 때를 가장 늦게 잡아 주는 물건입니다. 그림은 위키미디어 공용에 실린 국사편찬위원회 자료입니다. 책의 실제 크기와 두께는 어림했습니다."]},
+ jangmi:{h:"장미촌 창간호",p:"스스로 ‘자유시의 선구’라고 내세운 얇은 시 잡지. 그림 없이 붉은 제목과 선언문으로 표지를 채웠습니다.",s:['판권면에서 확인',"1921년 5월 24일 발행, 20전. 엮은이 황석우, 펴낸이 미국인 변영서, 펴낸 곳 장미촌사. 그림은 위키미디어 공용에 실린 국립중앙도서관 자료입니다. 책의 실제 크기와 두께는 어림했습니다."]},
 };
 </script>
 <script>
@@ -122,13 +145,14 @@ vec3 sky(vec3 d){float h=d.z;vec3 a=vec3(.80,.70,.58),b=vec3(.70,.72,.72),c=vec3
 const FS=`#version 300 es
 precision highp float;precision highp sampler2DArray;precision highp sampler2DShadow;precision highp int;
 in vec3 P,N,L,O;in vec2 U;in vec4 C;in vec4 S;in float R;flat in int lay;out vec4 o;
-uniform sampler2DArray T,TN;uniform sampler2DShadow SH;uniform vec3 eye,sun;uniform float ex,px,held,hl;uniform int nl;
+uniform sampler2DArray T,TN,BK,HI;uniform float hib;uniform sampler2DShadow SH;uniform vec3 eye,sun;uniform float ex,px,held,hl;uniform int nl;
 float h3(vec3 p){p=fract(p*.3183+.1);p*=17.;return fract(p.x*p.y*p.z*(p.x+p.y+p.z));}
 float vn(vec3 x){vec3 i=floor(x),f=fract(x);f=f*f*(3.-2.*f);vec2 e=vec2(0,1);return mix(mix(mix(h3(i),h3(i+e.yxx),f.x),mix(h3(i+e.xyx),h3(i+e.yyx),f.x),f.y),mix(mix(h3(i+e.xxy),h3(i+e.yxy),f.x),mix(h3(i+e.xyy),h3(i+e.yyy),f.x),f.y),f.z);}
 ${AGX}
 float shade(){vec3 s=S.xyz*.5+.5;if(any(lessThan(s,vec3(0)))||any(greaterThan(s,vec3(1))))return 1.;float r=0.;for(int i=-1;i<=1;i++)for(int j=-1;j<=1;j++)r+=texture(SH,vec3(s.xy+vec2(i,j)*px*1.1,s.z-.0006));return r/9.;}
 void main(){vec3 n=normalize(N),V=normalize(eye-P),al=C.rgb;
-if(lay>=0){vec2 dx=dFdx(U),dy=dFdy(U);vec3 t=textureGrad(T,vec3(U,lay),dx,dy).rgb;t=pow(t,vec3(2.2));al*=lay<nl&&texelFetch(TN,ivec3(0,0,lay),9).a>.5?t/.42:t;
+if(lay>=100){vec2 dx=dFdx(U),dy=dFdy(U);if(lay<200){vec3 t=textureGrad(BK,vec3(U,lay-100),dx,dy).rgb;if(hib>0.)t=mix(t,textureGrad(HI,vec3(U,0),dx,dy).rgb,hib);al=pow(t,vec3(2.2));}else if(hib>0.)al=mix(al,pow(textureGrad(HI,vec3(U,lay-199),dx,dy).rgb,vec3(2.2)),hib);}
+else if(lay>=0){vec2 dx=dFdx(U),dy=dFdy(U);vec3 t=textureGrad(T,vec3(U,lay),dx,dy).rgb;t=pow(t,vec3(2.2));al*=lay<nl&&texelFetch(TN,ivec3(0,0,lay),9).a>.5?t/.42:t;
  vec4 nn=textureGrad(TN,vec3(U,lay),dx,dy);if(nn.a>.5){vec3 m=nn.xyz*2.-1.;vec3 q=dFdx(P),w=dFdy(P),a=cross(w,n),b=cross(n,q);vec3 tt=a*dx.x+b*dy.x,bb=a*dx.y+b*dy.y;float k=inversesqrt(max(max(dot(tt,tt),dot(bb,bb)),1e-20));n=normalize(tt*k*m.x+bb*k*m.y+n*max(m.z,.3));}}
 if(hl>0.){float e=1.-max(dot(n,V),0.);o=vec4(vec3(1.,.66,.30)*(.10+.55*e*e)*hl,1.);return;}
 if(held>0.&&lay<0){float w=vn(O*55.)*.5+vn(O*240.)*.3+vn(O*1100.)*.2;al*=mix(1.,.62+.76*w,held);}
@@ -157,7 +181,7 @@ const inv=m=>{const a=m,o=new Float32Array(16),b=[];const M=[...Array(4)].map((_
 const small=Math.min(screen.width,screen.height)<700, SMR=small?2048:4096, TEXR=small?512:1024, I3=[1,0,0,0,1,0,0,0,1], O3=[0,0,0];
 let META,parts=[],P={},shadowFB,shTex,SM,ready=false,dirty=true,lastKey='';
 const ver=document.documentElement.dataset.v||'';let got=0,all=1;
-const get=async p=>{let b;for(let n=0;;n++)try{const r=await fetch(p+(ver&&'?v='+ver));if(!r.ok)throw Error(p+' '+r.status);b=await r.blob();break}catch(e){if(n>2)throw e;await new Promise(r=>setTimeout(r,400<<n))}got++;msg.textContent='가게 문을 여는 중… '+Math.round(got/all*100)+'%';return b};
+const get=async p=>{let b;for(let n=0;;n++)try{const r=await fetch(p+(ver&&'?v='+ver));if(!r.ok)throw Error(p+' '+r.status);b=await r.blob();break}catch(e){if(n>2)throw e;await new Promise(r=>setTimeout(r,400<<n))}got++;if(!ready)msg.textContent='가게 문을 여는 중… '+Math.round(got/all*100)+'%';return b};
 
 // ---------- 자료 풀기: 이웃과의 차이로 눌러 둔 것을 되돌린다 ----------
 function unpack(buf,at,q){const n=q.nv,V=new Uint8Array(n*24),W=new Uint16Array(V.buffer);let o=at;
@@ -167,8 +191,9 @@ function unpack(buf,at,q){const n=q.nv,V=new Uint8Array(n*24),W=new Uint16Array(
 async function init(){
  if(!gl)return fail('이 브라우저는 3D를 그리지 못합니다. 최신 크롬이나 사파리로 열어 주세요.');
  P={m:prog(VS,FS),g:prog(GV,GS),d:prog(DV.replace('uniform vec2 rot;','uniform vec2 rot;uniform mat3 Q;uniform vec3 qc,qt;').replace('gl_Position=VP*vec4(vec3(rot.x*v.x-rot.y*v.y,rot.y*v.x+rot.x*v.y,v.z)+piv,1.)','gl_Position=VP*vec4(Q*(vec3(rot.x*v.x-rot.y*v.y,rot.y*v.x+rot.x*v.y,v.z)+piv-qc)+qt,1.)'),DF),k:prog(KV,KF),s:prog(KV,DF)};
- META=JSON.parse(await(await get('scene.json')).text());const N=META.layers.length;all=2+N+META.layers.filter(l=>l.nor).length;
+ META=JSON.parse(await(await get('scene.json')).text());const N=META.layers.length;all=2+N+META.layers.filter(l=>l.nor).length+META.books.length;
  const img=p=>get(p).then(x=>createImageBitmap(x,{imageOrientation:'flipY',resizeWidth:TEXR,resizeHeight:TEXR,colorSpaceConversion:'none'})),nm=i=>'tex_'+String(i).padStart(2,'0');
+ const bk=Promise.all(META.books.map(k=>get(`book/${k}_s.webp`).then(x=>createImageBitmap(x,{imageOrientation:'flipY',colorSpaceConversion:'none'}))));
  const[bin,...im]=await Promise.all([get('scene.bin'),...META.layers.map((l,i)=>Promise.all([img(nm(i)+'c.jpg'),l.nor?img(nm(i)+'n.jpg'):null]))]);
  const buf=new Uint8Array(await new Response(bin.stream().pipeThrough(new DecompressionStream('gzip'))).arrayBuffer());let o=0;
  for(const q of META.parts){const u=unpack(buf,o,q);o=u.end;const vao=gl.createVertexArray(),dv=gl.createVertexArray(),vb=gl.createBuffer(),ib=gl.createBuffer();
@@ -178,6 +203,8 @@ async function init(){
   const gv=gl.createVertexArray();gl.bindVertexArray(gv);gl.bindBuffer(gl.ARRAY_BUFFER,gl.createBuffer());gl.bufferData(gl.ARRAY_BUFFER,u.G,gl.STATIC_DRAW);gl.enableVertexAttribArray(0);gl.vertexAttribPointer(0,3,gl.FLOAT,false,24,0);gl.enableVertexAttribArray(1);gl.vertexAttribPointer(1,3,gl.FLOAT,false,24,12);gl.bindVertexArray(null);parts.push({...q,vao,dv,gv})}
  const mk=u=>{const t=gl.createTexture();gl.activeTexture(gl.TEXTURE0+u);gl.bindTexture(gl.TEXTURE_2D_ARRAY,t);gl.texStorage3D(gl.TEXTURE_2D_ARRAY,Math.log2(TEXR)+1,gl.RGBA8,TEXR,TEXR,N);gl.texParameteri(gl.TEXTURE_2D_ARRAY,gl.TEXTURE_MIN_FILTER,gl.LINEAR_MIPMAP_LINEAR);const e=gl.getExtension('EXT_texture_filter_anisotropic');if(e)gl.texParameterf(gl.TEXTURE_2D_ARRAY,e.TEXTURE_MAX_ANISOTROPY_EXT,8)};
  const flat=new Uint8Array(TEXR*TEXR*4);for(const u of[0,1]){mk(u);im.forEach((a,i)=>gl.texSubImage3D(gl.TEXTURE_2D_ARRAY,0,0,0,i,TEXR,TEXR,1,gl.RGBA,gl.UNSIGNED_BYTE,a[u]||flat));gl.generateMipmap(gl.TEXTURE_2D_ARRAY)}
+ const arr=(u,w,h,n)=>{const t=gl.createTexture();gl.activeTexture(gl.TEXTURE0+u);gl.bindTexture(gl.TEXTURE_2D_ARRAY,t);gl.texStorage3D(gl.TEXTURE_2D_ARRAY,1+Math.floor(Math.log2(h)),gl.RGBA8,w,h,n);gl.texParameteri(gl.TEXTURE_2D_ARRAY,gl.TEXTURE_MIN_FILTER,gl.LINEAR_MIPMAP_LINEAR);for(const a of[gl.TEXTURE_WRAP_S,gl.TEXTURE_WRAP_T])gl.texParameteri(gl.TEXTURE_2D_ARRAY,a,gl.CLAMP_TO_EDGE);const e=gl.getExtension('EXT_texture_filter_anisotropic');if(e)gl.texParameterf(gl.TEXTURE_2D_ARRAY,e.TEXTURE_MAX_ANISOTROPY_EXT,8)};
+ arr(4,384,576,META.books.length);(await bk).forEach((b,i)=>gl.texSubImage3D(gl.TEXTURE_2D_ARRAY,0,0,0,i,384,576,1,gl.RGBA,gl.UNSIGNED_BYTE,b));gl.generateMipmap(gl.TEXTURE_2D_ARRAY);arr(5,1024,1536,4);
  shTex=gl.createTexture();gl.activeTexture(gl.TEXTURE2);gl.bindTexture(gl.TEXTURE_2D,shTex);gl.texStorage2D(gl.TEXTURE_2D,1,gl.DEPTH_COMPONENT24,SMR,SMR);for(const[a,b]of[[gl.TEXTURE_COMPARE_MODE,gl.COMPARE_REF_TO_TEXTURE],[gl.TEXTURE_COMPARE_FUNC,gl.LEQUAL],[gl.TEXTURE_MIN_FILTER,gl.LINEAR],[gl.TEXTURE_MAG_FILTER,gl.LINEAR],[gl.TEXTURE_WRAP_S,gl.CLAMP_TO_EDGE],[gl.TEXTURE_WRAP_T,gl.CLAMP_TO_EDGE]])gl.texParameteri(gl.TEXTURE_2D,a,b);
  shadowFB=gl.createFramebuffer();gl.bindFramebuffer(gl.FRAMEBUFFER,shadowFB);gl.framebufferTexture2D(gl.FRAMEBUFFER,gl.DEPTH_ATTACHMENT,gl.TEXTURE_2D,shTex,0);gl.drawBuffers([gl.NONE]);gl.readBuffer(gl.NONE);gl.bindFramebuffer(gl.FRAMEBUFFER,null);
  const ce=[0,-1.2,1.3],r=5.2,V=look(add(ce,SUN,12),SUN.map(v=>-v));SM=mul(new Float32Array([1/r,0,0,0,0,1/r,0,0,0,0,-2/24,0,0,0,-1,1]),V);
@@ -188,12 +215,14 @@ async function init(){
 const touch=small||matchMedia('(hover:none)').matches, OUT=new Set(['door','sign','school','mag','bike']);
 let KEYS=[null],ITEMS=[];
 function makeKeys(){
- META.items.forEach((q,i)=>{const k=q.k.split('#')[0],c=q.lo.map((v,a)=>(v+q.hi[a])/2);ITEMS.push({...q,i,kind:k,c,r:len(sub(q.hi,q.lo))/2});KEYS.push({kind:k,item:i,ranges:[[5,q.s,q.n]]})});
+ META.items.forEach((q,i)=>{const k=q.k.split('#')[0],c=q.lo.map((v,a)=>(v+q.hi[a])/2);ITEMS.push({...q,i,kind:k,c:q.c||c,r:(q.dim?len(q.dim):len(sub(q.hi,q.lo)))/2});KEYS.push({kind:k,item:i,ranges:[[5,q.s,q.n]]})});
  for(const z of META.zones){const j=META.items.findIndex(q=>q.k===z.k);KEYS.push({kind:z.k.split('#')[0],item:j<0?null:j,ranges:[[0,z.s,z.n]]})}
  KEYS.push({kind:'door',item:null,ranges:[[1,0,parts[1].ni],[2,0,parts[2].ni]]},{kind:'ondol',item:null,ranges:[[3,0,parts[3].ni],[4,0,parts[4].ni]]});
- const seen=new Set();KEYS.forEach((k,i)=>{if(!k||seen.has(k.kind))return;seen.add(k.kind);const b=document.createElement('button');b.type='button';b.textContent=name(k);b.dataset.out=OUT.has(k.kind)?1:'';b.onfocus=()=>setHover(i);b.onblur=()=>setHover(0);b.onclick=()=>press(i,b);const li=document.createElement('li');li.append(b);$('#list').append(li)})}
+ const seen=new Set();KEYS.forEach((k,i)=>{if(!k)return;const id=k.kind==='book'?'book'+k.item:k.kind;if(seen.has(id))return;seen.add(id);const b=document.createElement('button');b.type='button';b.textContent=name(k);b.dataset.out=OUT.has(k.kind)?1:'';b.onfocus=()=>setHover(i);b.onblur=()=>setHover(0);b.onclick=()=>press(i,b);const li=document.createElement('li');li.append(b);$('#list').append(li)})}
 const textOf=k=>TEXT.out[k]||TEXT.in[k];
-const name=k=>k.item!=null&&ITEM[k.kind]?ITEM[k.kind].h:k.kind==='lamp'?(lampGoal?'전등 끄기':'전등 켜기'):k.kind==='ondol'?(ondolGoal?'문 닫기':'문 열기'):textOf(k.kind)?.label||'';
+// 책은 한 권마다 글이 따로 있다
+const about=q=>q.kind==='book'?{v:[0,-.12],...BOOK[META.books[q.book]]}:ITEM[q.kind];
+const name=k=>k.item!=null&&ITEM[k.kind]?about(ITEMS[k.item]).h:k.kind==='lamp'?(lampGoal?'전등 끄기':'전등 켜기'):k.kind==='ondol'?(ondolGoal?'문 닫기':'문 열기'):textOf(k.kind)?.label||'';
 function usable(i){const k=KEYS[i];if(!k||held||focus||Math.abs(vel)>.05)return 0;if(t<.5)return OUT.has(k.kind)?i:KEYS.findIndex(q=>q?.kind==='door');return OUT.has(k.kind)?0:i}
 
 // ---------- 그리기 ----------
@@ -204,7 +233,7 @@ function box(u,a,b){if(u.lo){gl.uniform3fv(u.lo,a);gl.uniform3fv(u.hi,b)}}
 function range(u,key,i,s,n){const it=i===5?ITEMS.find(q=>q.s===s):null;partU(u,i);it?box(u,it.lo,it.hi):box(u,META.lo,META.hi);gl.bindVertexArray(parts[i][key]);gl.drawElements(gl.TRIANGLES,n,gl.UNSIGNED_INT,s*4)}
 function drawRoom(pr,VP,key,each){gl.useProgram(pr.p);const u=pr.u;gl.uniformMatrix4fv(u.VP,false,VP);setQ(u);for(let i=0;i<5;i++)range(u,key,i,0,parts[i].ni);partU(u,5);gl.bindVertexArray(parts[5][key]);for(const q of ITEMS){if(held&&held.q===q)continue;box(u,q.lo,q.hi);gl.drawElements(gl.TRIANGLES,q.n,gl.UNSIGNED_INT,q.s*4)}}
 function drawGlass(VP,only){const u=P.g.u;gl.uniformMatrix4fv(u.VP,false,VP);parts.forEach((q,i)=>{if(!q.ng||(only?i!==5:i===5&&held?.q.kind==='glasses'))return;partU(u,i);gl.bindVertexArray(q.gv);gl.drawArrays(gl.TRIANGLES,0,q.ng)})}
-function mainU(e,ev){gl.useProgram(P.m.p);const u=P.m.u;gl.uniformMatrix4fv(u.SM,false,SM);gl.uniform1i(u.T,0);gl.uniform1i(u.TN,1);gl.uniform1i(u.SH,2);gl.uniform3fv(u.eye,e);gl.uniform3fv(u.sun,SUN);gl.uniform1f(u.ex,ev);gl.uniform1f(u.px,1/SMR);gl.uniform1i(u.nl,META.layers.length);gl.uniform1f(u.held,0);gl.uniform1f(u.hl,0);gl.uniform1f(u.lamp,lampOn*LAMP);return u}
+function mainU(e,ev){gl.useProgram(P.m.p);const u=P.m.u;gl.uniformMatrix4fv(u.SM,false,SM);gl.uniform1i(u.T,0);gl.uniform1i(u.TN,1);gl.uniform1i(u.SH,2);gl.uniform1i(u.BK,4);gl.uniform1i(u.HI,5);gl.uniform1f(u.hib,0);gl.uniform3fv(u.eye,e);gl.uniform3fv(u.sun,SUN);gl.uniform1f(u.ex,ev);gl.uniform1f(u.px,1/SMR);gl.uniform1i(u.nl,META.layers.length);gl.uniform1f(u.held,0);gl.uniform1f(u.hl,0);gl.uniform1f(u.lamp,lampOn*LAMP);return u}
 
 // ---------- 걷기: t 0은 길, 1은 마루 앞 ----------
 const LAMP=5;
@@ -220,7 +249,7 @@ function tick(now){const dt=Math.min(.05,(now-last)/1000||.016);last=now;
  const pt=t,pv=vel,sp=.23;let want=clamp((goal-t)*3,-sp,sp);vel+=(want-vel)*Math.min(1,dt*5);if(Math.abs(goal-t)<.0008&&Math.abs(vel)<.01){t=goal;vel=0;if(pv){dirty=true;if(t===1&&!picked)say(touch?'물건을 누르면 집어 들 수 있습니다. 끌면 둘러봅니다':'물건을 누르면 집어 들 수 있습니다',7)}}else t=clamp(t+vel*dt,0,1);
  const old=[f,lampOn,ondol,hl].join();f=go(f,fgoal,dt*4.5);if(!f&&!fgoal)focus=null;
  lampOn=go(lampOn,lampGoal,dt*9);ondol=go(ondol,ondolGoal,dt*3.2);hl=go(hl,hover?1:0,dt*14);if(!hl)shown=0;
- if(held){const h=held;h.g=go(h.g,h.goal,dt*5);if(h.goal&&!h.touched&&h.turn<Math.PI*2){const a=dt*.9*h.g;h.turn+=a;h.U=m3(ry(a),h.U)}else if(!hold&&(Math.abs(h.vx)>.01||Math.abs(h.vy)>.01)){h.U=m3(m3(ry(h.vx*dt),rx(h.vy*dt)),h.U);h.vx*=1-Math.min(1,dt*3);h.vy*=1-Math.min(1,dt*3)}else if(h.g===h.goal&&!dirty)h.rest=true;else h.rest=false;if(!h.goal&&!h.g){held=null;dirty=true}if(!h.rest)dirty=true}
+ if(held){const h=held;h.g=go(h.g,h.goal,dt*5);if(h.q.sub)leaf(h,dt);if(h.goal&&!h.touched&&h.turn<Math.PI*2){const a=dt*.9*h.g;h.turn+=a;h.U=m3(ry(a),h.U)}else if(!hold&&(Math.abs(h.vx)>.01||Math.abs(h.vy)>.01)){h.U=m3(m3(ry(h.vx*dt),rx(h.vy*dt)),h.U);h.vx*=1-Math.min(1,dt*3);h.vy*=1-Math.min(1,dt*3)}else if(h.g===h.goal&&!dirty&&!h.move)h.rest=true;else h.rest=false;if(!h.goal&&!h.g){held=null;dirty=true}if(!h.rest)dirty=true}
  const a=smooth((t-.18)/.30)*1.42;ROT[1]=a;ROT[2]=-a;ROT[3]=ondol*1.25;ROT[4]=-.42-ondol*.83;
  if(t!==pt||dirty||old!==[f,lampOn,ondol,hl].join()){if(!document.hidden&&(t!==pt||held)){slow=slow*.9+dt*.1;if(slow>.034&&qual>.55){qual*=.85;slow=.016}}render()}
  const inside=t>.5;back.hidden=!!focus||!!held||t<.03||goal<.03;for(const b of $('#list').querySelectorAll('button'))b.disabled=!!focus||!!held||!!b.dataset.out===inside;requestAnimationFrame(tick)}
@@ -240,11 +269,25 @@ function render(){dirty=false;resize();idOld=true;
  glass();setQ(P.g.u);drawGlass(VP);done();
  if(held){const h=held,g=smooth(h.g),q=h.q,w=wide();
   gl.disable(gl.DEPTH_TEST);gl.enable(gl.BLEND);gl.blendFunc(gl.SRC_ALPHA,gl.ONE_MINUS_SRC_ALPHA);gl.useProgram(P.s.p);gl.uniform4f(P.s.u.id,.045,.03,.018,.74*g);gl.drawArrays(gl.TRIANGLES,0,3);gl.disable(gl.BLEND);gl.enable(gl.DEPTH_TEST);gl.clear(gl.DEPTH_BUFFER_BIT);
-  const F=.72,hv=Math.tan(F/2)*Math.min(w?.86:.52,asp*(w?.56:.88)),D=q.r/hv/h.zoom+q.r*.5,rt=nrm(cross(d,[0,0,1])),up=cross(rt,d),C=[...rt,...up,...d.map(v=>-v)],B=[...cross(q.u,q.f),...q.u,...q.f];
+  const F=.72,hv=Math.tan(F/2)*Math.min(w?.86:.52,asp*(w?.56:.88)),D=(q.r/hv/h.zoom+q.r*.5)*(1+.1*Math.max(h.a,h.c)),rt=nrm(cross(d,[0,0,1])),up=cross(rt,d),C=[...rt,...up,...d.map(v=>-v)],B=[...cross(q.u,q.f),...q.u,...q.f];
   const Q=q2m(slerp([0,0,0,1],m2q(m3(m3(C,h.U),tr(B))),g)),T=mix3(q.c,add(e,d,D),g);
-  const VH=mul(persp(mix(fov,F,g),asp,.008,20,w?-(.24+Math.max(0,1.6-asp)*.55)*g:0,w?0:.34*g),V),uu=mainU(e,mix(ev,.92,g));gl.uniformMatrix4fv(uu.VP,false,VH);gl.uniform3fv(uu.sun,nrm(add(add(d.map(v=>-v),up,.9),rt,-.8)));gl.uniform1f(uu.held,g);setQ(uu,Q,q.c,T);range(uu,'vao',5,q.s,q.n);
+  const VH=mul(persp(mix(fov,F,g),asp,.008,20,w?-(.24+Math.max(0,1.6-asp)*.55)*g:0,w?0:.34*g),V),uu=mainU(e,mix(ev,.92,g));gl.uniformMatrix4fv(uu.VP,false,VH);gl.uniform3fv(uu.sun,nrm(add(add(d.map(v=>-v),up,.9),rt,-.8)));gl.uniform1f(uu.held,g);setQ(uu,Q,q.c,T);if(q.sub)drawBook(uu,h,Q,T);else range(uu,'vao',5,q.s,q.n);
   if(q.kind==='glasses'){glass();setQ(P.g.u,Q,q.c,T);drawGlass(VH,true);done()}}
 }
+
+// ---------- 책: 등을 축으로 앞뒤 표지가 열린다. 펼친 만큼 등이 가운데로 온다 ----------
+const axis=(u,a)=>{const[x,y,z]=u,c=Math.cos(a),s=Math.sin(a),k=1-c;return[c+x*x*k,y*x*k+z*s,z*x*k-y*s,x*y*k-z*s,c+y*y*k,z*y*k+x*s,x*z*k+y*s,y*z*k-x*s,c+z*z*k]};
+const app=(m,v)=>[0,1,2].map(r=>m[r]*v[0]+m[3+r]*v[1]+m[6+r]*v[2]);
+function drawBook(u,h,Q,T){const q=h.q,sp=add(q.c,cross(q.u,q.f),q.dim[0]/2),qc=mix3(q.c,sp,.3*smooth(h.a));gl.uniform1f(u.hib,h.hi);box(u,q.lo,q.hi);partU(u,5);gl.bindVertexArray(parts[5].vao);
+ for(const k in q.sub){const[s,n]=q.sub[k],ang=k==='a'?smooth(h.a)*2.85:k==='c'?-smooth(h.c)*2.85:0,H=add(sp,q.f,(k==='a'?.5:k==='c'?-.5:0)*q.dim[2]);if(ang)setQ(u,m3(Q,axis(q.u,ang)),H,add(app(Q,sub(H,qc)),T));else setQ(u,Q,qc,T);gl.drawElements(gl.TRIANGLES,n,gl.UNSIGNED_INT,s*4)}}
+function leaf(h,dt){const o=[h.a,h.c,h.hi].join();h.a=go(h.a,h.goal&&h.page===1?1:0,dt*3.4);h.c=go(h.c,h.goal&&h.page===2&&!h.onBack?1:0,dt*3.4);h.hi=go(h.hi,h.big?1:0,dt*6);h.move=o!==[h.a,h.c,h.hi].join();
+ if(h.aim&&h.goal){const k=Math.min(1,dt*5),a=m2q(h.U),c=Math.abs(a.reduce((s,v,i)=>s+v*h.aim[i],0));if(c>.99999)h.aim=null;else{h.U=q2m(slerp(a,h.aim,k));h.move=true}}}
+function turn(n){const h=held;if(!h||!h.q.sub||!h.goal)return;h.page=n;h.rest=false;h.touched=true;h.vx=h.vy=0;h.zoom=1;h.aim=m2q(m3(rx(-.1),ry(n===2?Math.PI-.02:n?0:-.25)));pages();dirty=true}
+function pages(){const h=held,b=!!h?.q.sub;$('#b1').hidden=$('#b2').hidden=!b;if(!b)return;$('#b1').textContent=h.page===1?'표지 덮기':'표지 넘기기';$('#b2').textContent=h.page===2?'앞표지 보기':'판권면 보기'}
+async function big(h){const k=META.books[h.q.book];try{const im=await Promise.all([...'ftcb'].map(s=>get(`book/${k}_${s}.webp`).then(x=>createImageBitmap(x,{imageOrientation:'flipY',colorSpaceConversion:'none'}))));if(held!==h)return;gl.activeTexture(gl.TEXTURE5);im.forEach((b,i)=>gl.texSubImage3D(gl.TEXTURE_2D_ARRAY,0,0,0,i,1024,1536,1,gl.RGBA,gl.UNSIGNED_BYTE,b));gl.generateMipmap(gl.TEXTURE_2D_ARRAY);h.big=true;h.rest=false;dirty=true}catch(e){console.warn(e)}}
+$('#b1').onclick=()=>turn(held?.page===1?0:1);$('#b2').onclick=()=>turn(held?.page===2?0:2);
+// 든 물건을 눌렀나: 화면 가운데에서 물건 크기만큼
+const onHeld=(x,y)=>{const w=wide(),cx=w?(.5-(.24+Math.max(0,1.6-innerWidth/innerHeight)*.55)/2)*innerWidth:innerWidth/2,cy=(w?.5:.33)*innerHeight,R=(w?.40:.28)*innerHeight;return Math.abs(y-cy)<R&&Math.abs(x-cx)<R*(held.a||held.c?1.3:.72)};
 
 // ---------- 돌리기 셈(3x3은 세로줄 먼저) ----------
 const m3=(a,b)=>{const o=Array(9).fill(0);for(let c=0;c<3;c++)for(let r=0;r<3;r++)for(let k=0;k<3;k++)o[c*3+r]+=a[k*3+r]*b[c*3+k];return o},tr=a=>[a[0],a[3],a[6],a[1],a[4],a[7],a[2],a[5],a[8]];
@@ -274,8 +317,8 @@ function press(i,el=null){const k=KEYS[i];if(!k)return;setHover(0);opener=el;
  if(k.kind==='ondol'){ondolGoal=ondolGoal?0:1;return say('온돌방으로 난 문. 쿠랑은 작은 가게 주인이 살림집으로 통하는 문 가까이에 앉는다고 적었습니다. 온돌방인 것은 짐작입니다',8)}
  if(k.item!=null)return lift(ITEMS[k.item]);
  const x=textOf(k.kind),b=(META.hot.out[k.kind]||META.hot.in[k.kind]);if(x&&b)near(x,b[0].map((v,a)=>(v+b[1][a])/2),sub(b[1],b[0]).map(Math.abs))}
-function show(x,btn,ms){card.querySelector('h2').textContent=x.h;card.querySelector('p').textContent=x.p;card.querySelector('.src').replaceChildren(Object.assign(document.createElement('strong'),{textContent:x.s[0]}),x.s[1]);$('#close').textContent=btn;sayEl.classList.remove('on');setTimeout(()=>{if(fgoal||held?.goal){card.classList.add('on');card.querySelector('h2').focus({preventScroll:true})}},ms)}
-function lift(q){const x=ITEM[q.kind],v=x.v;picked=true;held={q,g:0,goal:1,U:m3(rx(v[1]),ry(v[0])),zoom:1,vx:0,vy:0,turn:0,touched:false};cv.classList.add('turn');show(x,'제자리에 놓기',350)}
+function show(x,btn,ms){card.scrollTop=0;card.querySelector('h2').textContent=x.h;card.querySelector('p').textContent=x.p;card.querySelector('.src').replaceChildren(Object.assign(document.createElement('strong'),{textContent:x.s[0]}),x.s[1]);$('#close').textContent=btn;sayEl.classList.remove('on');setTimeout(()=>{if(fgoal||held?.goal){card.classList.add('on');card.querySelector('h2').focus({preventScroll:true})}},ms)}
+function lift(q){const x=about(q),v=x.v;picked=true;held={q,a:0,c:0,hi:0,page:0,onBack:x.onBack,g:0,goal:1,U:m3(rx(v[1]),ry(v[0])),zoom:1,vx:0,vy:0,turn:0,touched:!!q.sub};if(q.sub)big(held);pages();cv.classList.add('turn');show(x,'제자리에 놓기',350)}
 function near(x,c,z){if(focus)return;const e0=path(t).e,to=sub(c,e0),L=len(to),s=Math.max(z[0],z[1]*.8,z[2],.10),D=clamp(s/(wide()?.55:.42),.38,L);focus={e:add(c,nrm(to),-D),d:nrm(to)};fgoal=1;show(x,'물러나기',500)}
 function far(){if(held){if(!held.goal)return;held.goal=0;held.rest=false;held.vx=held.vy=0;cv.classList.remove('turn')}else if(fgoal)fgoal=0;else return;card.classList.remove('on');const o=opener;setTimeout(()=>(o||cv).focus({preventScroll:true}),700)}
 function walk(g){if(focus||held)return;goal=g;ease()}
@@ -283,15 +326,15 @@ function ease(){const y=yaw,p=pitch,t0=performance.now();const s=n=>{const k=1-s
 $('#close').onclick=far;back.onclick=()=>walk(0);
 let hold=null,moved=false,pts=new Map(),pin=0;
 const span=()=>{const[a,b]=[...pts.values()];return Math.hypot(a.x-b.x,a.y-b.y)};
-cv.addEventListener('pointerdown',e=>{if(e.button)return;pts.set(e.pointerId,{x:e.clientX,y:e.clientY});cv.setPointerCapture(e.pointerId);if(pts.size===2){pin=span();moved=true;return}moved=false;hold={x:e.clientX,y:e.clientY,px:e.clientX,py:e.clientY,at:e.timeStamp,yaw,pitch};if(held)held.vx=held.vy=0;setHover(0)});
+cv.addEventListener('pointerdown',e=>{if(e.button)return;pts.set(e.pointerId,{x:e.clientX,y:e.clientY});cv.setPointerCapture(e.pointerId);if(pts.size===2){pin=span();moved=true;return}moved=false;hold={x:e.clientX,y:e.clientY,px:e.clientX,py:e.clientY,at:e.timeStamp,yaw,pitch};if(held){held.vx=held.vy=0}setHover(0)});
 cv.addEventListener('pointermove',e=>{
  if(!hold){if(e.pointerType==='mouse'){const i=pick(e.clientX,e.clientY,6);setHover(i,e.clientX,e.clientY)}return}
  if(pts.has(e.pointerId))pts.set(e.pointerId,{x:e.clientX,y:e.clientY});
  if(pts.size===2){const s=span();if(held){held.zoom=clamp(held.zoom*s/pin,.6,3.5);held.touched=true;held.rest=false;dirty=true}pin=s;return}
  const dx=e.clientX-hold.x,dy=e.clientY-hold.y;if(!moved&&Math.hypot(dx,dy)<6)return;moved=true;cv.classList.add('drag');
- if(held){const a=(e.clientX-hold.px)*.009,b=(e.clientY-hold.py)*.009,s=Math.max(.008,(e.timeStamp-hold.at)/1000);held.touched=true;held.rest=false;held.U=m3(m3(ry(a),rx(b)),held.U);held.vx=clamp(a/s,-6,6);held.vy=clamp(b/s,-6,6);Object.assign(hold,{px:e.clientX,py:e.clientY,at:e.timeStamp});dirty=true;return}
+ if(held){const a=(e.clientX-hold.px)*.009,b=(e.clientY-hold.py)*.009,s=Math.max(.008,(e.timeStamp-hold.at)/1000);held.touched=true;held.rest=false;held.aim=null;held.U=m3(m3(ry(a),rx(b)),held.U);held.vx=clamp(a/s,-6,6);held.vy=clamp(b/s,-6,6);Object.assign(hold,{px:e.clientX,py:e.clientY,at:e.timeStamp});dirty=true;return}
  if(focus)return;const k=.0024*900/Math.max(innerHeight,500),m=mix(.45,1.5,t);yaw=clamp(hold.yaw+dx*k,-m,m);pitch=clamp(hold.pitch+dy*k,-.75,.7);dirty=true});
-for(const n of['pointerup','pointercancel'])cv.addEventListener(n,e=>{pts.delete(e.pointerId);if(pts.size)return;if(hold&&!moved&&n==='pointerup'){if(held||focus)far();else{const i=pick(e.clientX,e.clientY,e.pointerType==='mouse'?6:18);if(i)press(i)}}if(held&&hold&&e.timeStamp-hold.at>80)held.vx=held.vy=0;hold=null;cv.classList.remove('drag')});
+for(const n of['pointerup','pointercancel'])cv.addEventListener(n,e=>{pts.delete(e.pointerId);if(pts.size)return;if(hold&&!moved&&n==='pointerup'){if(held?.q.sub&&held.goal&&onHeld(e.clientX,e.clientY))turn((held.page+1)%3);else if(held||focus)far();else{const i=pick(e.clientX,e.clientY,e.pointerType==='mouse'?6:18);if(i)press(i)}}if(held&&hold&&e.timeStamp-hold.at>80)held.vx=held.vy=0;hold=null;cv.classList.remove('drag')});
 cv.addEventListener('pointerleave',()=>{if(!hold)setHover(0)});
 cv.addEventListener('wheel',e=>{e.preventDefault();if(held){held.zoom=clamp(held.zoom*Math.exp(-e.deltaY*.0012),.6,3.5);held.touched=true;held.rest=false;dirty=true;return}if(focus)return far();setHover(0);goal=clamp(goal-e.deltaY*.0007,0,1);if(goal>.90&&e.deltaY<0)goal=1;if(goal<.06&&e.deltaY>0)goal=0},{passive:false});
 addEventListener('keydown',e=>{const a={ArrowLeft:[-.15,0],ArrowRight:[.15,0],ArrowUp:[0,-.15],ArrowDown:[0,.15]}[e.key];if(e.key==='Escape')return held||focus?far():walk(0);if(held){if(a){e.preventDefault();held.touched=true;held.rest=false;held.U=m3(m3(ry(a[0]),rx(a[1])),held.U);dirty=true}return}if(focus||!a)return;if(a[1])goal=clamp(goal-Math.sign(a[1])*.12,0,1);else{yaw=clamp(yaw-Math.sign(a[0])*.12,-1.5,1.5);dirty=true}});
