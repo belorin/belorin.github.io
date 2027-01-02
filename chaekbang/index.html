@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="ko" data-v="326578da">
+<html lang="ko" data-v="4c9c2932">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
@@ -159,6 +159,75 @@ const ITEM={
  ttakji:{h:'딱지',p:'둥글게 찍은 종이 딱지 석 장. 기차와 호랑이, 나비를 그렸습니다.',s:[GUESS,'학교 앞에서 팔았을 법한 놀잇감으로 놓았습니다. 1920년대 조선에서 팔았다는 기록은 찾지 못했고, 그림은 지어 그렸습니다.'],v:[-.3,-.5],b:['펼치기','모으기']},
  guseul:{h:'유리구슬',p:'나무 그릇에 담아 놓고 낱개로 파는 구슬입니다.',s:[GUESS,'1920년대 조선의 책방에서 팔았다는 기록은 찾지 못했습니다.'],v:[-.3,.6]},
  illyeok:{h:'일력',p:'하루에 한 장씩 뜯는 달력. 1929년 12월 28일 토요일입니다. 한 장을 넘기면 이튿날이 나옵니다.',s:[GUESS,'이 가게의 때를 가장 늦은 책(1929년 11월) 뒤로 잡아 고른 날입니다. 생김새는 짐작입니다.'],v:[-.3,.1],o:.1,b:['한 장 넘기기','되돌리기']},
+ malpan:{h:'조선 십삼도 고적탐승 말판',p:'남대문을 나서서 백두산에 먼저 오르면 이기는 말판. 선죽교, 평양, 석왕사, 금강산 장안사, 해인사, 부여, 경주를 돌아갑니다. 어린이잡지 『어린이』가 1929년 새해 선물로 끼워 준 부록입니다.',s:['실물 사진에서 확인','『어린이』 7권 1호(1929년 1월) 부록으로 방정환이 짜고 김규택이 그렸습니다. 국립한글박물관에 있는 실물 사진을 보고 칸의 차례와 그림을 다시 그렸습니다. 작은 글씨는 읽히지 않아 자국으로 남겼고, 종이의 실제 크기는 확인하지 못해 가로 48cm로 놓았습니다. 부록이라 따로 팔지는 않았을 것입니다.'],v:[-0.12,-0.15],f:.22},
+ geumgang:{h:'금강껨',p:'별의 여섯 꼭짓점에서 말을 건너편으로 먼저 옮기는 놀이. 한 사람이 말 열다섯 개를 씁니다.',s:['실물 사진에서 확인','『어린이』 1929년 2월호 부록입니다. 신문에 실린 실물 사진을 보고 다시 그렸습니다. 작은 글씨는 읽히지 않아 자국으로 남겼고, 크기는 짐작입니다.'],v:[-0.12,-0.15],f:.22},
+ yeon0:{h:'방패연',p:'한지 한가운데에 둥근 구멍을 내고 대살 다섯을 댄 연. 붉은 해와 검은 머리띠를 그리고 아래를 세 빛깔로 나누었습니다.',s:['놀이는 확인','가운데 구멍과 대살의 짜임은 전통 방패연을 따랐습니다. 무늬와 크기는 짐작입니다. 책방에서 연을 팔았다는 기록은 찾지 못했습니다.'],v:[-0.15,-0.3],f:.22},
+ yeon1:{h:'방패연',p:'한지 한가운데에 둥근 구멍을 내고 대살 다섯을 댄 연. 이마에 반달을, 양옆에 치마를 물들였습니다.',s:['놀이는 확인','가운데 구멍과 대살의 짜임은 전통 방패연을 따랐습니다. 무늬와 크기는 짐작입니다. 책방에서 연을 팔았다는 기록은 찾지 못했습니다.'],v:[-0.15,-0.3],f:.22},
+ eolle:{h:'얼레',p:'연줄을 감는 네모난 틀. 자루를 돌리면 실이 감깁니다.',s:['놀이는 확인','연날리기에 쓰는 네모얼레를 따랐습니다. 크기와 나무 빛깔은 짐작입니다.'],v:[-0.4,-0.4],b:['감기','멈추기'],w:5},
+ ilwol:{h:'일월볼',p:'공을 접시로 받거나 꼬챙이에 꽂는 놀잇감. 공은 해, 접시는 초승달을 닮았다고 붙인 이름입니다.',s:['제품은 확인','히로시마현 하쓰카이치에서 만들었고 1919년에 일본에서 실용신안으로 올린 꼴입니다. 지금의 겐다마와 거의 같습니다. 빛깔은 짐작입니다. 조선의 가게에서 팔았는지는 확인하지 못했습니다.'],v:[-0.5,-0.35],b:['공 꽂기','공 빼기']},
+ paengi:{h:'팽이와 채',p:'나무를 깎아 만든 팽이. 채로 쳐서 얼음판이나 마당에서 돌립니다.',s:[GUESS,'만든 곳을 정하지 않은 물건입니다. 줄무늬는 짐작입니다. 책방에서 팔았다는 기록은 찾지 못했습니다.'],v:[-0.5,-0.3],b:['돌리기','멈추기'],w:13},
+ julpaeng:{h:'줄팽이',p:'몸통에 줄을 감아 던져서 돌리는 작은 팽이입니다.',s:[GUESS,'만든 곳을 정하지 않은 물건입니다. 생김새와 빛깔은 짐작입니다.'],v:[-0.4,-0.5],b:['돌리기','멈추기'],w:15},
+ jegi:{h:'제기',p:'엽전을 종이로 싸고 남은 종이를 가늘게 갈라 술을 만들었습니다. 발로 차 올립니다.',s:[GUESS,'제기차기는 오래된 놀이입니다. 집에서 만들어 쓰는 것이 보통이었을 테고, 가게에 놓은 것은 짐작입니다.'],v:[-0.3,0.3]},
+ yut:{h:'윷',p:'둥근 쪽과 납작한 쪽이 있는 나무 네 가락. 던져서 나온 수만큼 말을 옮깁니다.',s:[GUESS,'윷놀이는 오래된 놀이입니다. 크기와 엑스 표시는 짐작입니다.'],v:[-0.5,-0.3],b:['던져 보기','모으기']},
+ hwatu:{h:'화투',p:'꽃과 새로 열두 달을 나타낸 마흔여덟 장짜리 딱지. 누르면 송학, 벚꽃, 공산, 흑싸리, 국화 다섯 장이 펼쳐집니다.',s:['놀이는 확인','일본의 하나후다가 19세기 말 무렵 들어와 퍼졌다고 한국민족문화대백과사전은 적습니다. 갑의 모양은 짐작이고, 그림은 널리 알려진 도안을 따라 새로 그렸습니다.'],v:[-0.25,-0.3],b:['펼치기','모으기'],o:0.2},
+ baram:{h:'바람개비',p:'색종이 네 모서리를 접어 대에 꽂은 바람개비입니다.',s:[GUESS,'만든 곳을 정하지 않은 물건입니다. 빛깔과 크기는 짐작입니다.'],v:[-0.1,0.4],b:['돌리기','멈추기'],w:6},
+ pungseon:{h:'종이풍선',p:'얇은 종이 여덟 쪽을 이어 붙인 공. 구멍으로 바람을 불어 넣고 손바닥으로 칩니다.',s:[GUESS,'만든 곳을 정하지 않은 물건입니다. 조선에서 팔았다는 기록은 찾지 못했고, 빛깔은 짐작입니다.'],v:[-0.4,0.3],b:['돌리기','멈추기'],w:2.5},
+ harmo:{h:'하모니카',p:'구멍이 스무 개 나란한 입으로 부는 악기. 남색 갑에 금빛 글자를 찍었습니다.',s:[GUESS,'일본 회사들이 1910년대부터 하모니카를 만들었습니다. 이 갑은 어느 회사의 것도 아니며, 남색과 금빛 짜임만 옛 일본제 갑에서 빌렸습니다.'],v:[-0.35,-0.4]},
+ napal:{h:'양철 나팔',p:'빛깔을 칠한 양철을 말아 만든 장난감 나팔입니다.',s:[GUESS,'만든 곳을 정하지 않은 물건입니다. 생김새와 빛깔은 짐작입니다.'],v:[-0.3,-0.6]},
+ manhwa:{h:'만화경',p:'통을 눈에 대고 돌리면 거울 세 장이 색 조각을 여섯 겹 무늬로 비춥니다. 마개를 빼면 무늬가 보입니다.',s:[GUESS,'만든 곳을 정하지 않은 물건입니다. 통에 바른 종이와 속의 무늬는 지어 그렸습니다.'],v:[-0.9,-0.25],b:['마개 빼기','마개 끼우기'],o:0.2,y:-1},
+ sogo:{h:'소고',p:'손잡이가 달린 작은 북. 가죽에 삼태극을 그렸습니다.',s:[GUESS,'농악에서 쓰는 소고의 꼴을 따랐습니다. 가게에 놓은 것은 짐작입니다.'],v:[-0.3,-0.4]},
+ gonggi:{h:'공깃돌',p:'작고 둥근 돌 다섯 개. 하나를 던져 올리고 나머지를 집습니다.',s:[GUESS,'냇가에서 주워 쓰던 것이라 사고팔 물건은 아니었을 것입니다. 놀잇감을 갖추어 보이려고 놓았습니다.'],v:[-0.5,-0.3],b:['흩기','모으기']},
+ horu:{h:'호루라기',p:'양철을 눌러 만든 호루라기. 운동회와 체조 시간에 붑니다.',s:[GUESS,'만든 곳을 정하지 않은 물건입니다. 생김새는 짐작입니다.'],v:[-0.4,-0.5]},
+ gomugong:{h:'고무공',p:'속이 빈 고무공. 이은 자리를 따라 줄을 둘렀습니다.',s:[GUESS,'만든 곳을 정하지 않은 물건입니다. 빛깔과 무늬는 짐작입니다.'],v:[-0.3,0.4]},
+ ottuk:{h:'오뚝이',p:'넘어뜨려도 일어나는 인형. 종이를 겹쳐 붙이고 바닥에 흙을 넣었습니다. 눌러서 기울여 보세요.',s:[GUESS,'만든 곳을 정하지 않은 물건입니다. 얼굴과 옷은 지어 그렸습니다.'],v:[-0.15,0.1],b:['기울이기','세우기'],o:0.1},
+ bakga:{h:'박가분',p:'1916년 무렵부터 판 얼굴 분. 박승직의 가게에서 옷감에 끼워 주던 것이 인기를 얻어 상품이 되었습니다.',s:['제품은 확인','국립민속박물관 소장품(4.8×4.8×1.7cm)의 그림과 글자를 보고 다시 그렸습니다. 윗면의 ‘신제무연’은 납을 넣지 않았다는 뜻이라, 납 이야기가 나온 뒤의 갑으로 보입니다. 책방에서 팔았다는 기록은 찾지 못했습니다.'],v:[-0.5,-0.5],b:['뚜껑 열기','뚜껑 덮기']},
+ seong0:{h:'조선표 성냥',p:'인천의 조선인촌주식회사가 만든 성냥. 노란 동그라미 안에 ‘조선’ 두 글자를 오른쪽부터 적었습니다.',s:['제품은 확인','회사는 1917년에 인천 금곡리에 섰습니다. 박물관에 남은 상표를 보고 다시 그렸습니다. 책방에서 팔았다는 기록은 찾지 못했습니다.'],v:[-0.5,-0.45],b:['갑 밀기','갑 닫기'],o:0.45},
+ seong1:{h:'쌍원표 성냥',p:'원숭이 두 마리가 복숭아를 든 상표. 역시 인천의 조선인촌주식회사 성냥입니다.',s:['제품은 확인','박물관에 남은 상표를 보고 다시 그렸습니다. 책방에서 팔았다는 기록은 찾지 못했습니다.'],v:[-0.5,-0.45],b:['갑 밀기','갑 닫기'],o:0.45},
+ glico:{h:'글리코',p:'굴에서 뽑은 글리코겐을 넣었다는 캐러멜. 1922년 2월 오사카 미쓰코시 백화점에서 처음 팔았습니다. ‘한 알에 삼백 미터’라고 적혀 있습니다.',s:['제품은 확인','회사가 공개한 1922년 첫 갑의 그림을 보고 다시 그렸습니다. 책방에서 팔았다는 기록은 찾지 못했습니다.'],v:[-0.3,0.35],b:['갑 열기','갑 닫기'],o:0.75},
+ mori:{h:'모리나가 밀크캐러멜',p:'1914년 도쿄 박람회에서 종이 갑에 스무 알을 담아 10전에 팔기 시작한 캐러멜입니다.',s:['제품은 확인','옛 갑의 사진을 보고 다시 그렸습니다. 책방에서 팔았다는 기록은 찾지 못했습니다.'],v:[-0.3,0.35],b:['갑 열기','갑 닫기'],o:0.75},
+ indan:{h:'인단',p:'입에 넣고 녹이는 작은 알약. 예모를 쓴 콧수염 신사가 상표입니다.',s:['제품은 확인','1905년에 나온 붉은 알은 1929년에 은빛 알로 바뀌었습니다. 이 봉지는 바뀌기 전의 것으로 놓았습니다. 봉지는 옛 실물 사진을 보고 다시 그렸으며 크기는 짐작입니다. 책방에서 팔았다는 기록은 찾지 못했습니다.'],v:[-0.35,-0.35],b:['속봉지 밀어 보기','되돌리기'],o:0.3},
+ lionT:{h:'라이온 치마분',p:'사자표 가루 치약. 봉지 열두 개가 든 도매용 갑입니다. 누르면 봉지가 보입니다.',s:['제품은 확인','경매에 나온 실물 갑의 사진을 보고 다시 그렸습니다. 크기는 사진 속 자를 보고 25×15cm쯤으로 잡았습니다. 갑을 만든 해는 확인하지 못했고, 봉지의 그림은 어림했습니다.'],v:[-0.3,-0.35],b:['뚜껑 열기','뚜껑 덮기']},
+ binu:{h:'비누',p:'종이 갑에 든 세숫비누 한 장입니다.',s:[GUESS,'만든 곳을 정하지 않은 물건입니다. 갑의 그림은 지어 그렸습니다.'],v:[-0.5,-0.45]},
+ yangcho:{h:'양초',p:'양초 여섯 자루가 든 갑. 전기가 끊기는 밤을 위한 물건입니다.',s:[GUESS,'만든 곳을 정하지 않은 물건입니다. 갑의 그림은 지어 그렸습니다.'],v:[-0.5,-0.4]},
+ silpae:{h:'실패',p:'무명실을 감은 나무 실패입니다.',s:[GUESS,'만든 곳을 정하지 않은 물건입니다. 네 가지 빛깔은 짐작입니다.'],v:[-0.35,-0.5]},
+ danchu:{h:'단추 판',p:'흰 조개 단추와 갈색 단추 열두 개를 종이에 꿰어 놓고 한 개씩 떼어 팝니다.',s:[GUESS,'만든 곳을 정하지 않은 물건입니다. 종이의 글자는 지어 썼습니다.'],v:[-0.25,-0.35]},
+ chambit:{h:'참빗',p:'대나무 살을 양쪽으로 촘촘히 박은 빗. 머리카락 사이의 때와 이를 훑어 냅니다.',s:[GUESS,'전해 오는 참빗의 꼴을 따랐습니다. 빛깔과 크기는 짐작입니다.'],v:[-0.35,-0.4]},
+ eolbit:{h:'얼레빗',p:'살이 성긴 반달 모양 나무빗. 엉킨 머리를 먼저 풀 때 씁니다.',s:[GUESS,'전해 오는 얼레빗의 꼴을 따랐습니다. 빛깔과 크기는 짐작입니다.'],v:[-0.35,-0.4]},
+ buchae:{h:'태극선',p:'둥근 부채에 세 빛깔 태극을 그렸습니다.',s:[GUESS,'전해 오는 태극선의 꼴을 따랐습니다. 겨울 가게에 남은 여름 물건으로 놓았습니다.'],v:[-0.15,-0.3]},
+ geoul:{h:'손거울',p:'붉은 칠을 한 작은 손거울입니다.',s:[GUESS,'만든 곳을 정하지 않은 물건입니다. 생김새는 짐작입니다.'],v:[-0.2,-0.35]},
+ hwal:{h:'활명수',p:'동화약방이 1897년부터 판 소화약. 부채표는 1910년에 상표로 올렸습니다.',s:['제품은 확인','이름표는 옛 병의 사진과 신문 광고를 보고 다시 그렸습니다. 사진 속 병을 만든 해는 확인하지 못했고, 병의 크기와 유리 빛깔은 짐작입니다. 이름표의 값 오십 전은 1910년대 기록을 따랐습니다. 책방에서 팔았다는 기록은 찾지 못했습니다.'],v:[-0.35,0.3],b:['마개 빼기','마개 막기']},
+ barikang:{h:'바리캉 연필깎이',p:'이발 기계처럼 손잡이를 쥐었다 놓으면 날이 움직여 연필을 깎습니다.',s:['제품은 확인','1920년에 ‘마쓰야마식 연필깎이’로 일본 특허를 받은 물건입니다. 수집가가 공개한 실물 사진을 보고 깎았습니다. 조선의 가게에서 팔았는지는 확인하지 못했습니다.'],v:[-0.45,-0.35],b:['손잡이 쥐기','놓기'],o:0.3},
+ aikko:{h:'아이 모양 연필깎이',p:'두 팔을 벌린 사내아이 모양의 ‘대정연필삭’. 밑의 깔때기에 연필을 넣고 돌립니다.',s:['제품은 확인','1913년 일본 실용신안으로 올린 깎이에서 나온 꼴이고, 1921년 문구 잡지에 광고가 있습니다. 수집가가 공개한 실물 사진을 보고 깎았습니다. 조선의 가게에서 팔았는지는 확인하지 못했습니다.'],v:[-0.3,-0.35]},
+ kkbox:{h:'연필깎이 갑',p:'로마자로 ‘엔피쓰 게즈리’, 곧 연필깎이라고 적은 오사카 이이다의 갑. 열면 깎이가 누워 있습니다.',s:['제품은 확인','수집가가 공개한 갑의 사진을 보고 다시 그렸습니다. 만든 해는 확인하지 못했고, 속에는 생김새가 비슷한 아이 모양 깎이를 넣었습니다. 조선의 가게에서 팔았는지는 확인하지 못했습니다.'],v:[-0.45,-0.4]},
+ kalkkak:{h:'칼 달린 연필깎이',p:'접으면 연필깎이, 펴면 작은 칼이 됩니다.',s:['제품은 확인','1893년에 일본에서 특허를 받았고 메이지 시대 문구 목록에도 실렸습니다. 수집가가 공개한 실물 사진을 보고 깎았습니다. 조선의 가게에서 팔았는지는 확인하지 못했습니다.'],v:[-0.4,-0.4],b:['칼 펴기','칼 접기'],o:0.25},
+ bandal:{h:'생도 연필깎이',p:'반달 모양 쇠집에서 날을 돌려 꺼냅니다. 날 겉면의 거친 자리로 심을 갑니다.',s:['제품은 확인','겉에 새긴 번호 26983은 일본 실용신안 번호로, 다이쇼 시대의 것입니다. 수집가가 공개한 실물 사진을 보고 깎았습니다. 조선의 가게에서 팔았는지는 확인하지 못했습니다.'],v:[-0.3,-0.35],b:['날 꺼내기','날 접기'],o:0.2},
+ kg0:{h:'부채 모양 연필깎이',p:'깔때기 위에 펼친 부채를 얹은 작은 쇠 깎이입니다.',s:['제품은 확인','서양 깎이를 본떠 일본에서 장식을 붙여 만든 것들입니다. 수집가가 공개한 실물 사진을 보고 깎았습니다. 만든 해는 확인하지 못했습니다. 조선의 가게에서 팔았는지는 확인하지 못했습니다.'],v:[-0.3,-0.4]},
+ kg1:{h:'화환 모양 연필깎이',p:'동그란 구슬을 둘러 화환처럼 만든 깎이입니다.',s:['제품은 확인','서양 깎이를 본떠 일본에서 장식을 붙여 만든 것들입니다. 수집가가 공개한 실물 사진을 보고 깎았습니다. 만든 해는 확인하지 못했습니다. 조선의 가게에서 팔았는지는 확인하지 못했습니다.'],v:[-0.3,-0.4]},
+ kg2:{h:'둥근 연필깎이',p:'초록 칠을 하고 격자무늬를 새긴 둥근 깎이입니다.',s:['제품은 확인','서양 깎이를 본떠 일본에서 장식을 붙여 만든 것들입니다. 수집가가 공개한 실물 사진을 보고 깎았습니다. 만든 해는 확인하지 못했습니다. 조선의 가게에서 팔았는지는 확인하지 못했습니다.'],v:[-0.3,-0.4]},
+ kg3:{h:'닻 모양 연필깎이',p:'닻에 밧줄을 감은 깎이. 놋쇠 빛입니다.',s:['제품은 확인','서양 깎이를 본떠 일본에서 장식을 붙여 만든 것들입니다. 수집가가 공개한 실물 사진을 보고 깎았습니다. 만든 해는 확인하지 못했습니다. 조선의 가게에서 팔았는지는 확인하지 못했습니다.'],v:[-0.3,-0.4]},
+ janggu:{h:'장구 모양 연필깎이',p:'허리가 잘록한 깎이. 위에서 연필을 꽂아 돌립니다. 실물에는 IDEAL이라는 글자가 희미하게 남아 있습니다.',s:['제품은 확인','수집가가 공개한 실물 사진을 보고 깎았습니다. 만든 해는 확인하지 못했습니다. 조선의 가게에서 팔았는지는 확인하지 못했습니다.'],v:[-0.4,-0.95]},
+ yupen:{h:'유리펜',p:'꼬인 유리 촉의 홈에 잉크를 머금어 쓰는 펜. 쇠 촉보다 오래 쓴다고 광고했습니다.',s:['제품은 확인','1925년 9월 일본 학용품 신문에 사사키 유리와 야다 제작소의 유리펜 광고가 있습니다. 수집가가 공개한 실물 사진을 보고 깎았습니다. 조선의 가게에서 팔았는지는 확인하지 못했습니다.'],v:[-0.3,-0.5]},
+ sharp:{h:'밀어내는 연필',p:'꽁무니를 돌려 심을 내보내는 쇠 연필. 하야카와 도쿠지가 1915년에 만들었고, 뒷날 회사 이름 ‘샤프’가 여기서 나왔습니다.',s:['제품은 확인','회사가 공개한 사진을 보고 깎았습니다. 몸통의 무늬는 어림했습니다. 조선의 가게에서 팔았는지는 확인하지 못했습니다.'],v:[-0.3,-0.5],b:['심 내밀기','심 넣기'],o:0.2},
+ boksa:{h:'복사 연필 한 판',p:'글씨에 물을 묻히면 보라색 잉크로 변해 다른 종이에 찍어 낼 수 있는 연필입니다.',s:['제품은 확인','판에 적힌 M&I 연필은 마사키 이치카와 연필, 지금의 미쓰비시 연필입니다. 다이쇼 무렵의 실물 사진을 보고 다시 그렸습니다. 실물은 연필이 열두 자루이지만 판 크기에 맞춰 열 자루를 달았습니다. 조선의 가게에서 팔았는지는 확인하지 못했습니다.'],v:[-0.25,-0.3],f:.22},
+ hochi:{h:'호치키스',p:'기둥을 누르면 지네처럼 이어진 침이 하나씩 잘려 종이에 박힙니다. ‘호치키스’라는 이름이 이 미국 회사에서 왔습니다.',s:['제품은 확인','1900년 무렵의 미국제 호치키스 1호 사진을 보고 깎았습니다. 도쿄 마루젠의 1902년 목록에 실렸습니다. 작은 책방에 있기에는 비싼 물건이었을 것입니다. 조선의 가게에서 팔았는지는 확인하지 못했습니다.'],v:[-0.3,0.5],b:['누르기','놓기'],o:0.3},
+ gyeon0:{h:'견출지',p:'장부 옆에 붙여 쪽을 찾는 작은 종이. 붉은 갑에 ‘견출지’라고 적었습니다.',s:['제품은 확인','수집가가 공개한 실물 사진을 보고 깎았습니다. 만든 해는 확인하지 못했고 1945년 이전으로 여겨집니다. 글자는 일부를 지어 썼습니다. 조선의 가게에서 팔았는지는 확인하지 못했습니다.'],v:[-0.5,-0.45]},
+ gyeon1:{h:'견출지',p:'영어로 INDEX라 적은 남색 갑입니다.',s:['제품은 확인','수집가가 공개한 실물 사진을 보고 깎았습니다. 만든 해는 확인하지 못했고, 빛살 무늬는 어림했습니다. 조선의 가게에서 팔았는지는 확인하지 못했습니다.'],v:[-0.5,-0.45]},
+ sdae0:{h:'사자표 스탬프대',p:'고무도장에 잉크를 묻히는 통. 오사카 후쿠이 상점의 사자표입니다.',s:['제품은 확인','다이쇼 무렵의 실물 사진을 보고 다시 그렸습니다. 후쿠이 상점은 지금의 라이온 사무기입니다. 쓰지 않은 새것이라 속의 헝겊은 하얗습니다. 조선의 가게에서 팔았는지는 확인하지 못했습니다.'],v:[-0.4,-0.4],o:0.4},
+ sdae1:{h:'스탬프대',p:'미국 엑셀시어 스탬프대의 비스듬한 글자를 본뜬 붉은 통입니다.',s:['제품은 확인','수집가의 글에 1900년 미국 광고와, 그 도안을 본뜬 일본 제품이 함께 나옵니다. 여기서는 엑셀시어의 글자를 그대로 넣어 다시 그렸습니다. 조선의 가게에서 팔았는지는 확인하지 못했습니다.'],v:[-0.4,-0.4],o:0.4},
+ inju:{h:'유리 인주합',p:'붉은 인주를 담은 유리 그릇입니다.',s:['제품은 확인','메이지에서 다이쇼까지의 일본 문구 목록에 유리 그릇 인주가 나옵니다. 수집가가 공개한 실물 사진을 보고 깎았습니다. 조선의 가게에서 팔았는지는 확인하지 못했습니다.'],v:[-0.35,0.45],o:.6},
+ tokki:{h:'토끼표 검은 인주',p:'검은 도장밥을 담은 양철통. 토끼가 상표입니다.',s:['제품은 확인','수집가가 공개한 실물 사진을 보고 깎았습니다. 만든 해는 확인하지 못했습니다. 조선의 가게에서 팔았는지는 확인하지 못했습니다.'],v:[-0.35,0.45],o:.6},
+ daneo:{h:'영어 외우개',p:'영어통신학교가 판 단어 외우는 기계. 꼭지를 돌리면 창에 단어가 하나씩 지나갑니다. 뚜껑을 열면 두루마리 종이가 보입니다.',s:['제품은 확인','1916년 5월 일본 잡지에 이 학교의 광고가 있습니다. 수집가가 공개한 실물 사진을 보고 깎았습니다. 창에 보이는 단어는 지어 넣었습니다. 조선의 가게에서 팔았는지는 확인하지 못했습니다.'],v:[-0.45,-0.4],o:0.35},
+ clip:{h:'클립 갑',p:'종이를 물리는 철사 클립이 든 작은 갑입니다.',s:[GUESS,'1910년 일본 문구 목록에 클립이 나옵니다. 갑의 그림은 지어 그렸습니다.'],v:[-0.5,-0.45]},
+ gyesan:{h:'헨미 계산자',p:'대나무에 셀룰로이드를 입힌 자. 가운데 자를 밀어 곱셈과 나눗셈을 합니다.',s:['제품은 확인','헨미 지로가 1912년에 일본 특허를 받고 1920년에 미국 특허를 받은 계산자입니다. 눈금 A, B, C, D 네 줄은 실제 로그 값대로 그었습니다. 크기와 글자 자리는 어림했습니다. 조선의 가게에서 팔았는지는 확인하지 못했습니다.'],v:[-0.45,-0.3],b:['가운데 자 밀기','되돌리기'],o:0.5},
+ dotbo:{h:'돋보기',p:'잔글씨를 키워 보는 둥근 유리입니다.',s:[GUESS,'만든 곳을 정하지 않은 물건입니다. 생김새는 짐작입니다.'],v:[-0.35,-0.4]},
+ nachim:{h:'나침반',p:'놋쇠 갑에 든 나침반. 바늘의 푸른 쪽이 북쪽을 가리킵니다.',s:[GUESS,'만든 곳을 정하지 않은 물건입니다. 글자판은 지어 그렸습니다.'],v:[-0.4,-0.3],b:['바늘 흔들기','멈추기'],w:2},
+ jaseok:{h:'말굽자석',p:'붉게 칠한 말굽 모양 자석. 끝에 붙인 쇠막대를 떼어 봅니다.',s:[GUESS,'이과 시간에 쓰던 꼴을 따랐습니다. 만든 곳은 정하지 않았습니다.'],v:[-0.4,-0.4],b:['쇠막대 떼기','쇠막대 붙이기']},
+ gakdo:{h:'각도기',p:'놋쇠로 만든 반달 모양 각도기입니다.',s:[GUESS,'만든 곳을 정하지 않은 물건입니다. 눈금은 한 도마다 그었습니다.'],v:[-0.3,-0.35]},
+ munjin:{h:'문진',p:'종이가 날리지 않게 누르는 놋쇠 막대입니다.',s:[GUESS,'만든 곳을 정하지 않은 물건입니다. 생김새는 짐작입니다.'],v:[-0.35,-0.4]},
+ meokjeup:{h:'개명 먹즙',p:'갈지 않고 바로 쓰는 먹물. 일본 다구치 상회가 만들었고 매화가 상표입니다.',s:['제품은 확인','‘먹의 근본’이라는 이름을 1902년에 상표로 올렸고, ‘개명묵즙’이라는 이름은 1905년 학용품 목록에 나옵니다. 옛 용기의 그림을 보고 다시 그렸으나 1920년대의 통인지는 확인하지 못했습니다. 조선의 가게에서 팔았는지는 확인하지 못했습니다.'],v:[-0.3,0.3],b:['마개 빼기','마개 막기']},
+ yeonjeok:{h:'연적',p:'벼루에 물을 따르는 흰 사기그릇. 푸른 매화 가지를 그렸습니다.',s:[GUESS,'전해 오는 네모 연적의 꼴을 따랐습니다. 그림은 지어 그렸습니다.'],v:[-0.3,0.4]},
+ heubmuk:{h:'흡묵지 굴림대',p:'젖은 잉크 위에 굴려 물기를 빨아들입니다. 둥근 바닥에 흡묵지를 감았습니다.',s:[GUESS,'만든 곳을 정하지 않은 물건입니다. 생김새는 짐작입니다.'],v:[-0.25,0.45],b:['굴려 보기','세우기'],o:0.1},
+ jangbu:{h:'금전출납부',p:'들고 나는 돈을 적는 장부. 붉은 가죽으로 등과 모서리를 쌌습니다.',s:[GUESS,'만든 곳을 정하지 않은 물건입니다. 생김새는 짐작입니다.'],v:[-0.35,-0.4],b:['표지 넘기기','표지 덮기']},
  gap0:{h:'봉투 갑',p:'누런 종이로 싼 갑에 봉투를 세워 담았습니다.',s:[GUESS,'평양 기독서원 내부 사진의 선반과 장 위에도 작은 상자가 보입니다. 다만 이 갑의 무늬와 이름표, 여는 방식과 속에 든 것은 모두 짐작입니다.'],v:[-.5,.35],o:.85},
  gap1:{h:'편지지 갑',p:'벚꽃 무늬 종이를 바르고 타원 이름표를 붙였습니다.',s:[GUESS,'평양 기독서원 내부 사진의 선반과 장 위에도 작은 상자가 보입니다. 다만 이 갑의 무늬와 이름표, 여는 방식과 속에 든 것은 모두 짐작입니다.'],v:[-.5,.35],o:.85},
  gap2:{h:'큰붓 갑',p:'헝겊 결을 흉내 낸 초록 종이 갑. 붓 네 자루가 누워 있습니다.',s:[GUESS,'평양 기독서원 내부 사진의 선반과 장 위에도 작은 상자가 보입니다. 다만 이 갑의 무늬와 이름표, 여는 방식과 속에 든 것은 모두 짐작입니다.'],v:[-.5,.35],o:.85},
@@ -295,7 +364,7 @@ async function init(){
  const flat=new Uint8Array(TEXR*TEXR*4);for(const u of[0,1]){mk(u);im.forEach((a,i)=>gl.texSubImage3D(gl.TEXTURE_2D_ARRAY,0,0,0,i,TEXR,TEXR,1,gl.RGBA,gl.UNSIGNED_BYTE,a[u]||flat));gl.generateMipmap(gl.TEXTURE_2D_ARRAY)}
  const arr=(u,w,h,n)=>{const t=gl.createTexture();gl.activeTexture(gl.TEXTURE0+u);gl.bindTexture(gl.TEXTURE_2D_ARRAY,t);gl.texStorage3D(gl.TEXTURE_2D_ARRAY,1+Math.floor(Math.log2(h)),gl.RGBA8,w,h,n);gl.texParameteri(gl.TEXTURE_2D_ARRAY,gl.TEXTURE_MIN_FILTER,gl.LINEAR_MIPMAP_LINEAR);for(const a of[gl.TEXTURE_WRAP_S,gl.TEXTURE_WRAP_T])gl.texParameteri(gl.TEXTURE_2D_ARRAY,a,gl.CLAMP_TO_EDGE);const e=gl.getExtension('EXT_texture_filter_anisotropic');if(e)gl.texParameterf(gl.TEXTURE_2D_ARRAY,e.TEXTURE_MAX_ANISOTROPY_EXT,8)};
  arr(4,384,576,META.books.length);(await bk).forEach((b,i)=>gl.texSubImage3D(gl.TEXTURE_2D_ARRAY,0,0,0,i,384,576,1,gl.RGBA,gl.UNSIGNED_BYTE,b));gl.generateMipmap(gl.TEXTURE_2D_ARRAY);arr(5,1024,1536,4);
- {const t=gl.createTexture();gl.activeTexture(gl.TEXTURE6);gl.bindTexture(gl.TEXTURE_2D,t);gl.texImage2D(gl.TEXTURE_2D,0,gl.RGBA8,gl.RGBA,gl.UNSIGNED_BYTE,await gd);gl.generateMipmap(gl.TEXTURE_2D);gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_MIN_FILTER,gl.LINEAR_MIPMAP_LINEAR);const e=gl.getExtension('EXT_texture_filter_anisotropic');if(e)gl.texParameterf(gl.TEXTURE_2D,e.TEXTURE_MAX_ANISOTROPY_EXT,8)}
+ {const t=gl.createTexture();gl.activeTexture(gl.TEXTURE6);gl.bindTexture(gl.TEXTURE_2D,t);{const b=await gd;gl.texImage2D(gl.TEXTURE_2D,0,small?gl.RGB565:gl.RGBA8,small?gl.RGB:gl.RGBA,gl.UNSIGNED_BYTE,b);b.close()}gl.generateMipmap(gl.TEXTURE_2D);gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_MIN_FILTER,gl.LINEAR_MIPMAP_LINEAR);const e=gl.getExtension('EXT_texture_filter_anisotropic');if(e)gl.texParameterf(gl.TEXTURE_2D,e.TEXTURE_MAX_ANISOTROPY_EXT,8)}
  shTex=gl.createTexture();gl.activeTexture(gl.TEXTURE2);gl.bindTexture(gl.TEXTURE_2D,shTex);gl.texStorage2D(gl.TEXTURE_2D,1,gl.DEPTH_COMPONENT24,SMR,SMR);for(const[a,b]of[[gl.TEXTURE_COMPARE_MODE,gl.COMPARE_REF_TO_TEXTURE],[gl.TEXTURE_COMPARE_FUNC,gl.LEQUAL],[gl.TEXTURE_MIN_FILTER,gl.LINEAR],[gl.TEXTURE_MAG_FILTER,gl.LINEAR],[gl.TEXTURE_WRAP_S,gl.CLAMP_TO_EDGE],[gl.TEXTURE_WRAP_T,gl.CLAMP_TO_EDGE]])gl.texParameteri(gl.TEXTURE_2D,a,b);
  shadowFB=gl.createFramebuffer();gl.bindFramebuffer(gl.FRAMEBUFFER,shadowFB);gl.framebufferTexture2D(gl.FRAMEBUFFER,gl.DEPTH_ATTACHMENT,gl.TEXTURE_2D,shTex,0);gl.drawBuffers([gl.NONE]);gl.readBuffer(gl.NONE);gl.bindFramebuffer(gl.FRAMEBUFFER,null);
  const ce=[0,-1.2,1.3],r=5.2,V=look(add(ce,SUN,12),SUN.map(v=>-v));SM=mul(new Float32Array([1/r,0,0,0,0,1/r,0,0,0,0,-2/24,0,0,0,-1,1]),V);
@@ -322,8 +391,11 @@ const away=k=>t>.5&&k.st>=0&&k.st!==sta,group=i=>{const k=KEYS[i];return away(k)
 
 // ---------- 가까이 보는 자리: [눈, 바라보는 곳, 세로 시야각]. w는 넓은 화면, n은 좁은 화면 ----------
 const ST=[
+ {id:'japhwa',g:1,h:'잡화',w:[[-.66,-.66,1.80],[-1.30,-.675,1.46],50],n:[[-.10,-.08,1.82],[-1.30,-.62,1.48],62]},
  {id:'yeonpil',g:1,h:'연필과 크레용',w:[[-.55,-.33,1.28],[-1.24,-.69,.90],66],n:[[-.50,-.28,1.36],[-1.24,-.68,.86],76]},
  {id:'gongchaek',g:1,h:'공책',w:[[-.30,.08,1.36],[-1.25,.165,.98],62],n:[[-.12,.02,1.44],[-1.25,.165,.94],78]},
+ {id:'nori',g:1,h:'놀잇감',w:[[-.46,.15,1.78],[-1.30,.15,1.45],42],n:[[.25,.12,1.80],[-1.30,.15,1.47],62]},
+ {id:'malpan',g:1,h:'말판과 연',w:[[-.05,.05,1.88],[-1.32,-.18,1.96],45],n:[[.70,.60,1.88],[-1.31,-.16,1.94],78]},
  {id:'sireong',h:'책 시렁',w:[[-.34,1.16,1.44],[-1.22,1.46,1.22],62],n:[[-.16,1.12,1.48],[-1.22,1.46,1.26],76]},
  {id:'mokpan',h:'책 목판',w:[[-.56,.46,1.20],[-.565,1.06,.57],60],n:[[-.56,.24,1.44],[-.565,1.05,.55],82]},
  {id:'jang',h:'유리장',w:[[-.24,2.20,1.52],[-1.15,2.44,1.42],66],n:[[-.10,2.18,1.52],[-1.15,2.44,1.40],80]},
@@ -332,9 +404,12 @@ const ST=[
  {id:'mungu',h:'문방구 목판',w:[[.45,.44,1.16],[.45,1.02,.57],60],n:[[.45,.28,1.34],[.45,1.00,.55],80]},
  {id:'chang',h:'창가',w:[[.36,1.22,1.42],[1.12,2.02,1.20],66],n:[[.24,1.12,1.44],[1.12,2.02,1.20],80]},
  {id:'pyeonji',g:1,h:'편지지와 엽서',w:[[.30,-.10,1.36],[1.25,-.075,.98],62],n:[[.12,-.10,1.44],[1.25,-.075,.94],78]},
+ {id:'samu',g:1,h:'사무용품',w:[[.46,-.14,1.78],[1.30,-.14,1.45],40],n:[[-.25,-.12,1.80],[1.30,-.14,1.47],60]},
+ {id:'gap',g:1,h:'갑 쌓은 널',w:[[.05,.10,1.86],[1.31,-.324,1.88],37],n:[[-.45,.35,1.86],[1.31,-.347,1.88],70]},
+ {id:'kkakgae',g:1,h:'깎개와 필기구',w:[[.60,-.79,1.82],[1.30,-.80,1.46],42],n:[[.15,-.10,1.84],[1.31,-.78,1.48],52]},
  {id:'wongo',g:1,h:'원고지와 일기',w:[[.55,-.35,1.28],[1.24,-.75,.90],66],n:[[.50,-.30,1.36],[1.24,-.74,.86],76]}];
 const SI=id=>ST.findIndex(q=>q.id===id),ZST=Object.fromEntries(Object.entries({books:'mokpan',case:'jang',stock:'byeok',desk:'juin',brazier:'juin',guest:'juin',sheets:'chang',paper:'chang',board:'chang'}).map(([k,v])=>[k,SI(v)]));
-function stOf(k,[x,y,z]){if(k==='shoes')return -1;return SI(x<-.95&&y<.62?(y<-.255?'yeonpil':'gongchaek'):x>.95&&y<.62?(y<-.41?'wongo':'pyeonji'):x<-1.02&&y>.9?(y<1.93?'sireong':'jang'):y<1.42&&z<.9&&x<.95?(x<.045?'mokpan':'mungu'):y>2.7?'byeok':x>.66&&y>1.2?'chang':'juin')}
+function stOf(k,[x,y,z]){if(k==='shoes')return -1;return SI(x<-.95&&y<.62?(z>1.7?'malpan':z>1.34?(y<-.265?'japhwa':'nori'):y<-.255?'yeonpil':'gongchaek'):x>.95&&y<.62?(z>1.7?'gap':z>1.34?(y<-.522?'kkakgae':'samu'):y<-.41?'wongo':'pyeonji'):x<-1.02&&y>.9?(y<1.93?'sireong':'jang'):y<1.42&&z<.9&&x<.95?(x<.045?'mokpan':'mungu'):y>2.7?'byeok':x>.66&&y>1.2?'chang':'juin')}
 let sta=-1,sk=1,sFrom=null,sAt=0;
 // 바라보는 쪽을 각도로 섞어, 왼쪽 벽에서 오른쪽 벽으로 갈 때도 가게 안을 지나며 돈다
 const ang=d=>{let a=Math.atan2(d[1],d[0]);if(a<-Math.PI/2)a+=Math.PI*2;return[a,Math.asin(clamp(d[2],-1,1))]},dirOf=(a,b)=>[Math.cos(a)*Math.cos(b),Math.sin(a)*Math.cos(b),Math.sin(b)];
@@ -366,7 +441,7 @@ function tick(now){const dt=Math.min(.05,(now-last)/1000||.016);last=now;
  const pt=t,pv=vel,sp=.23;let want=clamp((goal-t)*3,-sp,sp);vel+=(want-vel)*Math.min(1,dt*5);if(Math.abs(goal-t)<.0008&&Math.abs(vel)<.01){t=goal;vel=0;if(pv){dirty=true;if(t===1&&!picked&&sta<0)say(touch?'보고 싶은 쪽을 누르면 가까이 갑니다. 끌면 둘러봅니다':'보고 싶은 쪽을 누르면 가까이 갑니다',7)}}else t=clamp(t+vel*dt,0,1);
  const old=[f,lampOn,ondol,hl,sk].join();if(sk<1)sk=Math.min(1,sk+dt/(ST[sta]||sFrom?1.05:1));f=go(f,fgoal,dt*4.5);if(!f&&!fgoal)focus=null;
  lampOn=go(lampOn,lampGoal,dt*9);ondol=go(ondol,ondolGoal,dt*3.2);hl=go(hl,hover?1:0,dt*14);if(!hl)shown=0;
- if(held){const h=held;h.g=go(h.g,h.goal,dt*5);if(h.q.sub)leaf(h,dt);if(h.q.ax&&h.page===1&&h.goal){h.sp+=dt*.9;h.rest=false;dirty=true}if(h.goal&&!h.touched&&h.turn<Math.PI*2){const a=dt*.9*h.g;h.turn+=a;h.U=m3(h.U,ry(h.q.f[2]>.3||h.q.hg?a*.65*Math.cos(h.turn):a))}else if(!hold&&(Math.abs(h.vx)>.01||Math.abs(h.vy)>.01)){h.U=m3(m3(ry(h.vx*dt),rx(h.vy*dt)),h.U);h.vx*=1-Math.min(1,dt*3);h.vy*=1-Math.min(1,dt*3)}else if(h.g===h.goal&&!dirty&&!h.move)h.rest=true;else h.rest=false;if(!h.goal&&!h.g){held=null;dirty=true}if(!h.rest)dirty=true}
+ if(held){const h=held;h.g=go(h.g,h.goal,dt*5);if(h.q.sub)leaf(h,dt);if(h.q.ax&&h.page===1&&h.goal){h.sp+=dt*(ITEM[h.q.kind].w??.9);h.rest=false;dirty=true}if(h.goal&&!h.touched&&h.turn<Math.PI*2){const a=dt*.9*h.g;h.turn+=a;h.U=m3(h.U,ry(h.q.f[2]>.12||h.q.hg?a*(ITEM[h.q.kind]?.f??.65)*Math.cos(h.turn):a))}else if(!hold&&(Math.abs(h.vx)>.01||Math.abs(h.vy)>.01)){h.U=m3(m3(ry(h.vx*dt),rx(h.vy*dt)),h.U);h.vx*=1-Math.min(1,dt*3);h.vy*=1-Math.min(1,dt*3)}else if(h.g===h.goal&&!dirty&&!h.move)h.rest=true;else h.rest=false;if(!h.goal&&!h.g){held=null;dirty=true}if(!h.rest)dirty=true}
  const a=smooth((t-.18)/.30)*1.42;ROT[1]=a;ROT[2]=-a;ROT[3]=ondol*1.25;ROT[4]=-.42-ondol*.83;
  if(t!==pt||dirty||old!==[f,lampOn,ondol,hl,sk].join()){if(!document.hidden&&(t!==pt||held)){slow=slow*.9+dt*.1;if(slow>.034&&qual>.55){qual*=.85;slow=.016}}render()}
  const inside=t>.5;back.hidden=!!focus||!!held||t<.03||goal<.03;nav.hidden=!!focus||!!held||goal<1||t<.9;for(const b of $('#list').querySelectorAll('button'))b.disabled=!!focus||!!held||!!b.dataset.out===inside;requestAnimationFrame(tick)}
@@ -409,7 +484,7 @@ function drawGoods(u,h,Q,T){const q=h.q;box(u,q.lo,q.hi);partU(u,5);gl.bindVerte
   setQ(u,R,c,p);gl.drawElements(gl.TRIANGLES,n,gl.UNSIGNED_INT,s*4)}}
 function leaf(h,dt){const o=[h.a,h.c,h.hi].join();h.a=go(h.a,h.goal&&h.page===1?1:0,dt*3.4);h.c=go(h.c,h.goal&&h.page===2&&!h.onBack?1:0,dt*3.4);h.hi=go(h.hi,h.big?1:0,dt*6);h.move=o!==[h.a,h.c,h.hi].join();
  if(h.aim&&h.goal){const k=Math.min(1,dt*5),a=m2q(h.U),c=Math.abs(a.reduce((s,v,i)=>s+v*h.aim[i],0));if(c>.99999)h.aim=null;else{h.U=q2m(slerp(a,h.aim,k));h.move=true}}}
-function turn(n){const h=held;if(!h||!h.q.sub||!h.goal)return;if(!h.q.dim){h.page=h.page?0:1;h.rest=false;h.touched=true;h.vx=h.vy=0;const o=ITEM[h.q.kind].o;if(!h.q.ax)h.aim=m2q(h.page?m3(rx(o??(h.q.hg||spread(h.q)?.16:h.q.stand?.30:.62)),ry(h.q.kind.startsWith('gap')?-.35:0)):m3(rx(h.v[1]),ry(h.v[0])));pages();dirty=true;return}h.page=n;h.rest=false;h.touched=true;h.vx=h.vy=0;h.zoom=1;h.aim=m2q(m3(rx(-.1),ry(n===2?Math.PI-.02:n?0:-.25)));pages();dirty=true}
+function turn(n){const h=held;if(!h||!h.q.sub||!h.goal)return;if(!h.q.dim){h.page=h.page?0:1;h.rest=false;h.touched=true;h.vx=h.vy=0;const o=ITEM[h.q.kind].o;if(!h.q.ax)h.aim=m2q(h.page?m3(rx(o??(h.q.hg||spread(h.q)?.16:h.q.stand?.30:.62)),ry(ITEM[h.q.kind].y??(h.q.kind.startsWith('gap')?-.35:0))):m3(rx(h.v[1]),ry(h.v[0])));pages();dirty=true;return}h.page=n;h.rest=false;h.touched=true;h.vx=h.vy=0;h.zoom=1;h.aim=m2q(m3(rx(-.1),ry(n===2?Math.PI-.02:n?0:-.25)));pages();dirty=true}
 function pages(){const h=held,b=!!h?.q.sub;$('#b1').hidden=!b;$('#b2').hidden=!h?.q.dim;if(!b)return;if(!h.q.dim){$('#b1').textContent=(ITEM[h.q.kind].b||['뚜껑 열기','뚜껑 덮기'])[h.page?1:0];return}$('#b1').textContent=h.page===1?'표지 덮기':'표지 넘기기';$('#b2').textContent=h.page===2?'앞표지 보기':'판권면 보기'}
 async function big(h){const k=META.books[h.q.book];try{const im=await Promise.all([...'ftcb'].map(s=>get(`book/${k}_${s}.webp`).then(x=>createImageBitmap(x,{imageOrientation:'flipY',colorSpaceConversion:'none'}))));if(held!==h)return;gl.activeTexture(gl.TEXTURE5);im.forEach((b,i)=>gl.texSubImage3D(gl.TEXTURE_2D_ARRAY,0,0,0,i,1024,1536,1,gl.RGBA,gl.UNSIGNED_BYTE,b));gl.generateMipmap(gl.TEXTURE_2D_ARRAY);h.big=true;h.rest=false;dirty=true}catch(e){console.warn(e)}}
 $('#b1').onclick=()=>turn(held?.page===1?0:1);$('#b2').onclick=()=>turn(held?.page===2?0:2);
