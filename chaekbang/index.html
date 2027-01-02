@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="ko" data-v="57f9d50b">
+<html lang="ko" data-v="326578da">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
@@ -23,6 +23,13 @@ canvas.hand{cursor:pointer}canvas.turn{cursor:move}
 #list button:focus-visible{width:auto;height:auto;padding:10px 16px;clip-path:none;background:var(--paper);color:var(--sumi)}
 #back{position:fixed;left:max(16px,env(safe-area-inset-left));top:max(16px,env(safe-area-inset-top));min-height:44px;padding:0 16px;background:rgba(23,16,10,.72);border:1px solid rgba(244,234,214,.28);z-index:3}
 #back[hidden]{display:none}
+#nav{position:fixed;z-index:3;left:50%;bottom:max(16px,env(safe-area-inset-bottom));transform:translateX(-50%);display:flex;background:rgba(23,16,10,.78);border:1px solid rgba(244,234,214,.28)}
+#nav[hidden],#menu[hidden]{display:none}
+#nav>button{min-width:48px;min-height:48px;padding:0 14px}#nm{min-width:min(220px,52vw)!important;border:solid rgba(244,234,214,.28);border-width:0 1px}
+#nav>button:hover,#menu button:hover,#back:hover{background:rgba(244,234,214,.12)}
+#menu{position:absolute;left:0;right:0;bottom:calc(100% + 8px);display:grid;grid-template-columns:1fr 1fr;max-height:60vh;overflow:auto;background:rgba(23,16,10,.94);border:1px solid rgba(244,234,214,.28)}
+#menu button{min-height:44px;padding:0 14px;text-align:left}#menu button[aria-current]{background:var(--paper);color:var(--sumi)}
+#nav:not([hidden])~#say{bottom:calc(max(16px,env(safe-area-inset-bottom)) + 62px)}
 button:focus-visible{outline:2px solid var(--lamp);outline-offset:2px}
 #card{position:fixed;z-index:4;right:clamp(16px,4vw,56px);bottom:max(clamp(16px,5vh,56px),env(safe-area-inset-bottom));width:min(380px,calc(100vw - 32px));max-height:70vh;overflow:auto;background:var(--paper);color:var(--sumi);padding:22px 24px 20px;box-shadow:0 12px 40px rgba(0,0,0,.45);opacity:0;visibility:hidden;transform:translateY(12px);transition:opacity .3s,transform .3s,visibility .3s}
 #card.on{opacity:1;visibility:visible;transform:none}
@@ -38,7 +45,8 @@ button:focus-visible{outline:2px solid var(--lamp);outline-offset:2px}
 </style>
 </head>
 <body>
-<canvas id="c" tabindex="0" aria-label="1920년대 책방. 끌어서 둘러보고, 휠이나 위아래 화살표로 걷고, 물건을 누르면 집어 듭니다."></canvas>
+<canvas id="c" tabindex="0" aria-label="1920년대 책방. 끌어서 둘러보고, 휠이나 위아래 화살표로 걷고, 보고 싶은 쪽을 누르면 가까이 가고, 한 번 더 누르면 집어 듭니다."></canvas>
+<nav id="nav" aria-label="가까이 볼 곳" hidden><button id="pv" type="button" aria-label="이전 자리">‹</button><button id="nm" type="button" aria-expanded="false"></button><button id="nx" type="button" aria-label="다음 자리">›</button><div id="menu" hidden></div></nav>
 <div id="tag" aria-hidden="true"></div><div id="say" role="status"></div><ul id="list" aria-label="가게의 물건"></ul>
 <div id="msg" role="status">문을 여는 중…</div>
 <button id="back" type="button" hidden>← 길로 나가기</button>
@@ -79,13 +87,13 @@ const TEXT={
 const ITEM={
  book:{},
  note:{h:'공책',p:'필기장은 헝겊으로 등을 쌌고, 습자첩은 실로 꿰맸습니다. 이름표에는 학년과 성명을 적는 칸이 있습니다.',s:[GUESS,'1920년대 조선 학생의 공책을 찾지 못했습니다. 표지와 이름표, 묶은 방식은 모두 짐작입니다.'],v:[-.45,-.5]},
- ink:{h:'플라톤 잉크',p:'오사카의 화장품 회사 나카야마 타이요도가 만든 잉크. 아래가 넓은 원뿔 병이라 잘 넘어지지 않습니다. 빨간 잉크와 검푸른 잉크가 있습니다.',s:['제품은 확인','병과 마개, 이름표의 짜임은 1920년대 초 포스터를 보고 새로 만들었습니다. 포스터의 플라톤 얼굴 그림은 빼고, 글씨는 오른쪽에서 왼쪽으로 썼습니다. 검푸른 잉크의 이름표는 빨간 잉크를 보고 짐작했습니다. 조선의 가게에서 팔았는지는 확인하지 못했습니다.'],v:[-.5,.25]},
- pilot:{h:'파이롯트 잉크',p:'1918년에 문을 연 나미키제작소가 1926년 10월부터 판 잉크. 푸른 유리병에 넓적한 마개를 씌웠습니다.',s:['제품은 확인','판매를 시작한 때는 회사 연표에서, 병 모양과 이름표 색은 1930년 무렵의 광고 엽서에서 보았습니다. 1920년대 병이 엽서의 것과 같았는지는 모릅니다. 조선의 가게에서 팔았는지는 확인하지 못했습니다.'],v:[-.5,.25]},
+ ink:{h:'플라톤 잉크',p:'오사카의 화장품 회사 나카야마 타이요도가 만든 잉크. 아래가 넓은 원뿔 병이라 잘 넘어지지 않습니다. 빨간 잉크와 검푸른 잉크가 있습니다.',s:['제품은 확인','병과 마개, 검은 이름표와 플라톤 흉상은 1920년대 초 포스터를 보고 손으로 다시 그렸습니다. 검푸른 잉크의 이름표는 빨간 잉크를 보고 짐작했습니다. 조선의 가게에서 팔았는지는 확인하지 못했습니다.'],v:[-.5,.25],b:['마개 열기','마개 막기']},
+ pilot:{h:'파이롯트 잉크',p:'1918년에 문을 연 나미키제작소가 1926년 10월부터 판 잉크. 푸른 유리병에 넓적한 마개를 씌웠고, 이름표 가운데에 붉은 구명부표를 그렸습니다.',s:['제품은 확인','판매를 시작한 때는 회사 연표에서, 병 모양과 이름표 색은 1930년 무렵의 광고 엽서에서 보았습니다. 1920년대 병이 엽서의 것과 같았는지는 모릅니다. 조선의 가게에서 팔았는지는 확인하지 못했습니다.'],v:[-.5,.25],b:['마개 열기','마개 막기']},
  manpil:{h:'파이롯트 만년필',p:'검은 몸통에 금빛 클립과 띠를 두른 만년필. 잉크를 몸통에 담아 쓰므로 펜을 병에 자꾸 찍지 않아도 됩니다.',s:['제품은 확인','생김새는 1930년 무렵의 광고 엽서를 보고 만들었습니다. 갑은 짐작입니다. 조선의 가게에서 팔았는지는 확인하지 못했습니다.'],v:[-.35,-.55]},
- crayon:{h:'사쿠라 크레파스',p:'크레용처럼 단단하지 않고 파스텔처럼 가루가 날리지도 않게 만든 그림 도구. 1925년에 처음 나왔습니다. 뚜껑을 열면 열여섯 색이 들어 있습니다.',s:['제품은 확인','갑은 쇼와 초기(1920년대 말) 열여섯 색 갑의 복각판을 보고 새로 그렸습니다. 꽃 모양 상표는 뺐습니다. 처음에는 여름용과 겨울용이 따로 있었고, 철을 가리지 않는 것은 1928년에 나왔습니다. 막대의 색은 짐작입니다. 조선의 가게에서 팔았는지는 확인하지 못했습니다.'],v:[-.35,-.55]},
- pencil:{h:'미쓰비시 연필',p:'1887년에 문을 연 마사키연필이 만든 연필. 여섯모 자루에 상표 글자를 눌러 찍었습니다.',s:['제품은 확인','1903년에 상표를 등록했고, 1925년에 야마토연필과 합쳤습니다. 자루의 색과 찍은 글자는 짐작이고, 세 마름모 상표는 그리지 않았습니다. 한국민족문화대백과사전은 국산 연필이 1946년에 처음 나왔다고 적습니다. 그렇다면 이 무렵의 연필은 들여온 것입니다.'],v:[-.5,-.6]},
+ crayon:{h:'사쿠라 크레파스',p:'크레용처럼 단단하지 않고 파스텔처럼 가루가 날리지도 않게 만든 그림 도구. 1925년에 처음 나왔습니다. 뚜껑을 열면 열여섯 색이 들어 있습니다.',s:['제품은 확인','갑은 쇼와 초기(1920년대 말) 열여섯 색 갑의 복각판을 보고 손으로 다시 그렸습니다. 비스듬히 올라가는 붓글씨와 막대를 감은 청록색 종이도 그것을 따랐습니다. 처음에는 여름용과 겨울용이 따로 있었고, 철을 가리지 않는 것은 1928년에 나왔습니다. 조선의 가게에서 팔았는지는 확인하지 못했습니다.'],v:[-.35,-.55]},
+ pencil:{h:'미쓰비시 연필',p:'1887년에 문을 연 마사키연필이 만든 연필. 여섯모 자루에 상표 글자를 눌러 찍었습니다.',s:['제품은 확인','1903년에 상표를 등록했고, 1925년에 야마토연필과 합쳤습니다. 자루의 색과 찍은 글자의 자리는 짐작이고, 세 마름모는 등록한 상표를 따랐습니다. 한국민족문화대백과사전은 국산 연필이 1946년에 처음 나왔다고 적습니다. 그렇다면 이 무렵의 연필은 들여온 것입니다.'],v:[-.5,-.6]},
  dozen:{h:'연필 한 타',p:'연필 열두 자루를 담은 갑. 뚜껑을 열면 윗줄 여섯 자루가 보입니다.',s:['제품은 확인','마사키연필의 제품으로 놓았습니다. 갑의 색과 글자 배치는 짐작입니다. 조선의 가게에서 팔았는지는 확인하지 못했습니다.'],v:[-.35,-.55]},
- gross:{h:'연필 큰 갑',p:'연필 열두 타, 곧 백마흔네 자루를 담는 갑입니다.',s:['제품은 확인','이름표의 크기는 에도도쿄박물관에 있는 미쓰비시 연필 이름표(13×7.5cm)를 따랐습니다. 글자 배치는 짐작이고, 세 마름모 상표는 그리지 않았습니다. 조선의 가게에서 팔았는지는 확인하지 못했습니다.'],v:[-.6,.25]},
+ gross:{h:'연필 큰 갑',p:'연필 열두 타, 곧 백마흔네 자루를 담는 갑입니다.',s:['제품은 확인','이름표의 크기는 에도도쿄박물관에 있는 미쓰비시 연필 이름표(13×7.5cm)를 따랐습니다. 글자 배치는 짐작입니다. 조선의 가게에서 팔았는지는 확인하지 못했습니다.'],v:[-.6,.25]},
  nib:{h:'이시카와 펜촉',p:'1897년에 일본에서 처음으로 강철 펜촉을 만든 집의 제품. 뒷날의 제브라입니다. 펜대에 꽂아 잉크를 찍어 씁니다.',s:['제품은 확인','회사와 만든 해는 확인했으나, 1920년대의 갑은 찾지 못했습니다. 갑의 색과 이름표, 펜촉의 모양은 짐작입니다. 조선의 가게에서 팔았는지는 확인하지 못했습니다.'],v:[-.35,-.55]},
  pen:{h:'펜대',p:'나무 자루 끝의 쇠 물부리에 펜촉을 꽂았습니다. 촉이 닳으면 촉만 바꿉니다.',s:[GUESS,'만든 곳을 정하지 않은 물건입니다. 생김새는 짐작입니다.'],v:[-.4,-.6]},
  muk0:{h:'먹, 수양매월',p:'벼루에 물을 붓고 갈아서 먹물을 냅니다. 황해도 해주의 먹이 이름났습니다. 수양은 해주에 있는 산 이름입니다.',s:['이름은 확인','한국민족문화대백과사전이 이름난 먹으로 꼽은 이름입니다. 1920년대에도 만들었는지는 확인하지 못했고, 글자를 찍은 모양은 짐작입니다.'],v:[-.35,-.6]},
@@ -93,7 +101,7 @@ const ITEM={
  muk2:{h:'먹, 한림풍월',p:'그을음을 아교로 개어 틀에 넣고 찍어 말린 것입니다. 이름은 금빛으로 넣었습니다.',s:['이름은 확인','한국민족문화대백과사전이 이름난 먹으로 꼽은 이름입니다. 1920년대에도 만들었는지는 확인하지 못했고, 글자를 찍은 모양은 짐작입니다.'],v:[-.35,-.6]},
  byeoru:{h:'남포벼루',p:'충청남도 보령 남포에서 나는 검은 돌로 만든 벼루. 먹을 가는 바닥이 비스듬히 내려가 물이 고이는 못으로 이어집니다. 하나에는 매화를 새겼습니다.',s:['산지는 확인','한국민족문화대백과사전은 남포 돌을 으뜸으로 꼽고, 매화와 용, 봉황, 소나무와 대나무 무늬를 새긴다고 적습니다. 이 두 벼루의 모양은 짐작입니다.'],v:[-.45,-.7]},
  seokpil:{h:'석필',p:'석판에 글씨를 쓰는 돌 막대. 열 자루를 종이 띠로 묶었습니다.',s:['제품은 확인','묶음의 크기는 에도도쿄박물관에 있는 쇼와 시대 석필(6×18×0.8cm)을 따랐습니다. 이름표는 짐작입니다. 조선의 가게에서 팔았는지는 확인하지 못했습니다.'],v:[-.35,-.6]},
- globe:{h:'스카가와 지구본',p:'도쿄의 스카가와가 만든 3인치 지구본. 초록 바다에 나라마다 색을 달리 칠하고, 금빛 반원 테와 나무 받침을 달았습니다.',s:['제품은 확인','1914~1924년 무렵의 실물 사진과 치수를 보고 만들었습니다. 지도는 그 무렵 나라 모양을 어림해 새로 그렸으므로 실물과 다릅니다. 영어 지도라 수출품일 가능성이 있고, 조선의 가게에서 팔았는지는 확인하지 못했습니다.'],v:[-.3,.2]},
+ globe:{h:'스카가와 지구본',p:'도쿄의 스카가와가 만든 3인치 지구본. 초록 바다에 나라마다 색을 달리 칠하고, 금빛 반원 테와 나무 받침을 달았습니다.',s:['제품은 확인','1914~1924년 무렵의 실물 사진과 치수를 보고 만들었습니다. 지도는 그 무렵 나라 모양을 어림해 새로 그렸으므로 실물과 다릅니다. 영어 지도라 수출품일 가능성이 있고, 조선의 가게에서 팔았는지는 확인하지 못했습니다.'],v:[-.3,.2],b:['지구본 돌리기','멈추기']},
  gbox:{h:'지구본 갑',p:'스카가와 지구본을 담는 분홍 갑입니다.',s:['제품은 확인','실물의 크기(약 8×8×16cm)와 색, ‘Globe’라는 이름표를 따랐습니다. 글씨체는 짐작입니다. 조선의 가게에서 팔았는지는 확인하지 못했습니다.'],v:[-.6,.25]},
  brush:{h:'붓',p:'대나무 자루에 털을 묶었습니다. 선반 밑에 굵기가 다른 열한 자루가 걸려 있습니다.',s:[REC,'쿠랑은 1890년대 초 서울의 작은 가게에서 붓과 먹을 팔았다고 적었습니다. 거는 방식과 생김새는 짐작입니다.'],v:[.3,.1]},
  slate:{h:'석판',p:'나무틀을 두른 검은 판. 석필로 글씨를 쓰고 지웁니다.',s:['제품은 확인','일본 기후시역사박물관은 메이지부터 다이쇼까지 비싼 공책 대신 석판을 썼다고 설명합니다. 크기는 에도도쿄박물관에 있는 1897년 무렵의 종이 석판(20.1×14.8cm)을 따랐습니다. 조선의 가게에서 팔았는지는 확인하지 못했습니다.'],v:[-.4,.15]},
@@ -101,12 +109,72 @@ const ITEM={
  roll:{h:'종이 두루마리',p:'둥글게 만 종이입니다.',s:[REC,'평양 기독서원 내부 사진의 선반에 종이 두루마리가 가득합니다. 이 자리에 놓은 것은 짐작입니다.'],v:[.6,.3]},
  tube:{h:'종이 두루마리',p:'선반에 끝이 보이게 쌓은 두루마리입니다.',s:[REC,'평양 기독서원 내부 사진의 선반에 이런 두루마리가 가득합니다.'],v:[1.0,.25]},
  bundle:{h:'묶은 종이',p:'종이 한 뭉치를 짚끈으로 묶었습니다.',s:[REC,'평양 기독서원 내부 사진의 선반에 묶은 종이가 보입니다. 끈은 짐작입니다.'],v:[.5,.4]},
- carton:{h:'이름표 붙은 갑',p:'작은 물건을 담아 두는 종이 갑입니다.',s:[REC,'평양 기독서원 내부 사진의 선반과 장 위에 작은 상자가 보입니다. 이름표와 속에 든 것은 짐작입니다.'],v:[.5,.3]},
  abacus:{h:'주판',p:'주인이 셈할 때 쓰는 물건입니다. 팔지 않습니다.',s:[GUESS,'주인 자리의 살림은 짐작입니다.'],v:[-.4,-.6]},
  glasses:{h:'안경',p:'주인이 장부를 보다 벗어 둔 안경입니다. 팔지 않습니다.',s:[GUESS,'주인 자리의 살림은 짐작입니다.'],v:[.5,.3]},
  kettle:{h:'주전자',p:'화로 위에 올려 물을 데웁니다. 팔지 않습니다.',s:[GUESS,'주인 자리의 살림은 짐작입니다.'],v:[.3,.25]},
  pipe:{h:'긴 담뱃대',p:'화로와 서안에 걸쳐 둔 주인의 담뱃대입니다. 팔지 않습니다.',s:[REC,'쿠랑은 1890년대 초 서울의 책방 주인이 긴 담뱃대를 피웠다고 적었습니다. 1920년대에도 그랬는지는 짐작입니다.'],v:[.3,.2]},
- shoes:{h:'고무신',p:'누가 댓돌에 벗어 두고 올라갔습니다.',s:[GUESS,'댓돌과 고무신은 짐작입니다.'],v:[2.6,.7]}
+ shoes:{h:'고무신',p:'누가 댓돌에 벗어 두고 올라갔습니다.',s:[GUESS,'댓돌과 고무신은 짐작입니다.'],v:[2.6,.7]},
+ gn0:{h:'읽기 공책, 요미카타',p:'소학교 국어 읽기 공책. 누런 바탕에 벚꽃과 깃발을 붉은색 하나로 찍고, 등을 남색 헝겊으로 쌌습니다. 값은 5전이었습니다.',s:['제품은 확인','일본 문구 수집가가 공개한 실물 사진을 보고 손으로 다시 그렸습니다. 만든 곳은 분운도이고 다이쇼 때 것으로 보입니다. 속지의 줄과 크기는 짐작입니다. 조선의 가게에서 팔았는지는 확인하지 못했습니다.'],v:[-.5,-.4],b:['표지 넘기기','표지 덮기']},
+ gn1:{h:'교육적 잡기장',p:'어느 과목에나 쓰는 공책. 뒤표지에 군함 상표와 시간표가 있습니다.',s:['제품은 확인','일본 문구 수집가가 공개한 실물 사진을 보고 손으로 다시 그렸습니다. 쇼비도가 1909년에 낸 공책입니다. 속지의 줄과 크기는 짐작입니다. 조선의 가게에서 팔았는지는 확인하지 못했습니다.'],v:[-.5,-.4],b:['표지 넘기기','표지 덮기']},
+ gn2:{h:'국어 철방장',p:'글짓기 공책. 왼쪽 위에 제목, 오른쪽 아래에 이름을 쓰는 네모만 둔 수수한 표지입니다.',s:['제품은 확인','일본 문구 수집가가 공개한 실물 사진을 보고 손으로 다시 그렸습니다. 만든 때는 모릅니다. 뒤표지의 시간표는 짐작입니다. 속지의 줄과 크기는 짐작입니다. 조선의 가게에서 팔았는지는 확인하지 못했습니다.'],v:[-.5,-.4],b:['표지 넘기기','표지 덮기']},
+ gn3:{h:'학습장',p:'일본 효고현교육회가 엮은 공책. 검은 꽃무늬 테를 두르고 과목과 학년, 학교를 적게 했습니다.',s:['제품은 확인','일본 문구 수집가가 공개한 실물 사진을 보고 손으로 다시 그렸습니다. 1929년 것입니다. 뒤표지는 짐작입니다. 속지의 줄과 크기는 짐작입니다. 조선의 가게에서 팔았는지는 확인하지 못했습니다.'],v:[-.5,-.4],b:['표지 넘기기','표지 덮기']},
+ gn4:{h:'산술 학습장',p:'구름 사이로 비행선이 나는 산술 공책. 1929년 여름에 독일 비행선이 세계를 한 바퀴 돌며 일본에 들렀습니다.',s:['제품은 확인','일본 문구 수집가가 공개한 실물 사진을 보고 손으로 다시 그렸습니다. 1929년 이후의 것입니다. 이 그림이 바로 그 비행선인지는 확인하지 못했습니다. 속지의 줄과 크기는 짐작입니다. 조선의 가게에서 팔았는지는 확인하지 못했습니다.'],v:[-.5,-.4],b:['표지 넘기기','표지 덮기']},
+ gn5:{h:'노트, 비둘기',p:'갈색 표지에 비둘기를 붙인 그림처럼 찍은 공책. 영어로 Note Book이라 적었습니다.',s:['제품은 확인','일본 문구 수집가가 공개한 실물 사진을 보고 손으로 다시 그렸습니다. 만든 곳과 때는 확인하지 못했습니다. 속지의 줄과 크기는 짐작입니다. 조선의 가게에서 팔았는지는 확인하지 못했습니다.'],v:[-.5,-.4],b:['표지 넘기기','표지 덮기']},
+ gn6:{h:'노트, 돛단배',p:'꽃으로 두른 창 너머로 돛단배가 보이는 공책입니다.',s:['제품은 확인','일본 문구 수집가가 공개한 실물 사진을 보고 손으로 다시 그렸습니다. 만든 곳과 때는 확인하지 못했습니다. 속지의 줄과 크기는 짐작입니다. 조선의 가게에서 팔았는지는 확인하지 못했습니다.'],v:[-.5,-.4],b:['표지 넘기기','표지 덮기']},
+ gn8:{h:'노트, 기선',p:'둥근 달 모양 안에 기선을 넣은 공책. 연한 풀빛 바탕에 금빛 글씨를 얹었습니다.',s:['제품은 확인','일본 문구 수집가가 공개한 실물 사진을 보고 손으로 다시 그렸습니다. 만든 곳과 때는 확인하지 못했습니다. 속지의 줄과 크기는 짐작입니다. 조선의 가게에서 팔았는지는 확인하지 못했습니다.'],v:[-.5,-.4],b:['표지 넘기기','표지 덮기']},
+ gn7:{h:'수서초지',p:'물로 쓰는 습자 종이. 붓에 맹물을 찍어 쓰면 글씨가 검게 보이고, 마르면 사라져 다시 쓸 수 있습니다.',s:['제품은 확인','일본 문구 수집가가 공개한 실물 사진을 보고 손으로 다시 그렸습니다. 도쿄의 습자장려회가 1914년에 낸 것입니다. 속의 종이 빛깔은 짐작입니다. 조선의 가게에서 팔았는지는 확인하지 못했습니다.'],v:[-.4,-.4],b:['표지 넘기기','표지 덮기']},
+ pbd0:{h:'비행선 연필 한 묶음',p:'초록과 밤색 자루에 지우개를 단 연필 열두 자루. 띠지에 붉은 비행선을 크게 그렸습니다.',s:['제품은 확인','띠지는 일본연필제조의 것으로, 다이쇼 말에서 쇼와 초의 실물 사진을 보고 다시 그렸습니다. 조선의 가게에서 팔았는지는 확인하지 못했습니다.'],v:[-.4,-.6]},
+ pbd1:{h:'니코니코 연필 한 묶음',p:'니코니코는 방글방글 웃는 모양을 이르는 말입니다. 띠지 위에 웃는 얼굴이 있습니다.',s:['제품은 확인','띠지는 1919~1928년 일본 문구 업계지에 실린 광고를 보고 다시 그렸습니다. 자루의 색은 짐작입니다. 조선의 가게에서 팔았는지는 확인하지 못했습니다.'],v:[-.4,-.6]},
+ pbd2:{h:'휘파람새 연필 한 묶음',p:'산과 달을 배경으로 휘파람새가 앉은 그림입니다.',s:['제품은 확인','띠지는 1919~1928년 일본 문구 업계지에 실린 광고를 보고 다시 그렸습니다. 자루의 색은 짐작입니다. 조선의 가게에서 팔았는지는 확인하지 못했습니다.'],v:[-.4,-.6]},
+ pbd3:{h:'대포 연필 한 묶음',p:'바퀴 달린 대포를 상표로 삼았습니다. 띠지에는 참으로 우량한 물건이라고 적었습니다.',s:['제품은 확인','띠지는 1919~1928년 일본 문구 업계지에 실린 광고를 보고 다시 그렸습니다. 자루의 색은 짐작입니다. 조선의 가게에서 팔았는지는 확인하지 못했습니다.'],v:[-.4,-.6]},
+ pbd4:{h:'미쓰와 연필 한 묶음',p:'고리 세 개를 겹친 상표. 밤하늘에 커다란 연필이 서 있습니다.',s:['제품은 확인','띠지는 1919~1928년 일본 문구 업계지에 실린 광고를 보고 다시 그렸습니다. 자루의 색은 짐작입니다. 조선의 가게에서 팔았는지는 확인하지 못했습니다.'],v:[-.4,-.6]},
+ er0:{h:'고래표 지우개',p:'파버 회사가 미국 뉴어크에서 만든 지우개. 앞면에 고래를 찍었습니다.',s:['제품은 확인','일본 문구 수집가가 공개한 실물 사진을 보고 손으로 다시 그렸습니다. 크기(2.8×3.9×0.9cm)도 실물을 따랐습니다. 1910년 일본 문구점 목록에 이 지우개가 나옵니다. 조선의 가게에서 팔았는지는 확인하지 못했습니다.'],v:[-.4,-.45]},
+ er1:{h:'구지라 지우개',p:'구지라는 일본말로 고래입니다. 파버의 고래표를 본떠 일본에서 만든 지우개입니다.',s:['제품은 확인','일본 문구 수집가가 공개한 실물 사진을 보고 손으로 다시 그렸습니다. 만든 때는 확인하지 못했습니다. 조선의 가게에서 팔았는지는 확인하지 못했습니다.'],v:[-.4,-.45]},
+ er2:{h:'쓰바메 지우개',p:'쓰바메는 제비입니다. 이름만 세로로 찍은 작은 지우개입니다.',s:['제품은 확인','일본 문구 수집가가 공개한 실물 사진을 보고 손으로 다시 그렸습니다. 다이쇼 말에서 쇼와 초의 것입니다. 조선의 가게에서 팔았는지는 확인하지 못했습니다.'],v:[-.4,-.45]},
+ gumbox:{h:'쓰바메 지우개 갑',p:'지우개 여덟 개를 담은 갑. 가게에서는 갑째 두고 하나씩 팔았을 것입니다.',s:['제품은 확인','지우개와 상표는 실물 사진을 따랐습니다. 사진의 갑은 서랍처럼 빼는 것인데, 여기서는 뚜껑을 여는 갑으로 바꾸었습니다. 하나씩 팔았다는 것은 짐작입니다. 조선의 가게에서 팔았는지는 확인하지 못했습니다.'],v:[-.35,-.5]},
+ lion:{h:'사자표 크레용',p:'사자가 편지를 들고 있는 크레용. 겉에 열두 색의 이름을 영어로 모두 적었습니다.',s:['제품은 확인','일본 문구 수집가가 공개한 실물 사진을 보고 손으로 다시 그렸습니다. 오사카의 후쿠이상점 것입니다. 일본에서는 1921년 무렵부터 크레용을 많이 만들었습니다. 정확히 몇 년 것인지는 확인하지 못했습니다. 조선의 가게에서 팔았는지는 확인하지 못했습니다.'],v:[-.35,-.5],o:.35},
+ tower:{h:'탑표 크레용',p:'붉은 세모 안에 탑을 넣은 크레용 열두 색입니다.',s:['제품은 확인','일본 문구 수집가가 공개한 실물 사진을 보고 손으로 다시 그렸습니다. 만든 때는 확인하지 못했습니다. 조선의 가게에서 팔았는지는 확인하지 못했습니다.'],v:[-.35,-.5],o:.35},
+ pc0:{h:'꽃 그린 나무 필통',p:'나무 갑에 붉은 꽃 가지를 그렸습니다.',s:['제품은 확인','다이쇼 초부터 쓰던 나무 필통의 사진을 보고 만들었습니다. 꽃의 모양은 짐작입니다. 조선의 가게에서 팔았는지는 확인하지 못했습니다.'],v:[-.35,-.5]},
+ pc1:{h:'두 층 나무 필통',p:'위층을 옆으로 밀면 아래층이 나옵니다. 뚜껑에는 색이 다른 나무로 마름모를 박았습니다.',s:['제품은 확인','일본 문구 수집가가 공개한 실물 사진을 보고 손으로 다시 그렸습니다. 만든 때는 확인하지 못했습니다. 조선의 가게에서 팔았는지는 확인하지 못했습니다.'],v:[-.35,-.55],o:.5,b:['위층 밀기','위층 닫기']},
+ pc2:{h:'셀룰로이드 필통',p:'붉고 누런 물감이 섞인 무늬의 셀룰로이드 필통. 나무나 양철보다 가볍고, 불이 잘 붙습니다.',s:['제품은 확인','1925년 책에 셀룰로이드 필통이 나옵니다. 모양은 뒷날까지 남은 실물 사진을 보았고, 무늬는 지어 그렸습니다. 조선의 가게에서 팔았는지는 확인하지 못했습니다.'],v:[-.35,-.5]},
+ pc3:{h:'셀룰로이드 필통',p:'푸르고 흰 물감이 섞인 무늬의 셀룰로이드 필통. 나무나 양철보다 가볍고, 불이 잘 붙습니다.',s:['제품은 확인','1925년 책에 셀룰로이드 필통이 나옵니다. 모양은 뒷날까지 남은 실물 사진을 보았고, 무늬는 지어 그렸습니다. 조선의 가게에서 팔았는지는 확인하지 못했습니다.'],v:[-.35,-.5]},
+ pc4:{h:'연필 모양 필통',p:'커다란 연필처럼 깎은 나무통. 뒤쪽 마개를 돌려 빼고 연필을 넣습니다.',s:['제품은 확인','1918년 일본 백화점의 상품 목록에 이런 필통이 나옵니다. 글자는 실물 사진을 보고 다시 썼습니다. 조선의 가게에서 팔았는지는 확인하지 못했습니다.'],v:[-.35,-.5],o:.3,b:['마개 빼기','마개 끼우기']},
+ stick:{h:'돔보 지팡이 연필',p:'손잡이가 굽은 지팡이 모양의 가는 연필. 1915년에 나왔습니다.',s:['제품은 확인','일본 문구 수집가가 공개한 실물 사진을 보고 손으로 다시 그렸습니다. 자루의 색은 두 가지만 골랐습니다. 조선의 가게에서 팔았는지는 확인하지 못했습니다.'],v:[-.5,.15]},
+ funny:{h:'퍼니 페이스 연필',p:'꼭대기에 인형 머리를 단 연필. 1919년에 나왔습니다.',s:['제품은 확인','일본 문구 수집가가 공개한 실물 사진을 보고 손으로 다시 그렸습니다. 얼굴과 모자의 모양은 어림했습니다. 조선의 가게에서 팔았는지는 확인하지 못했습니다.'],v:[-.5,.15]},
+ knife:{h:'히고노카미 칼',p:'연필을 깎는 접는 칼. 칼등의 꼬리를 누르면 날이 펴집니다. 일본 미키의 대장간에서 만들었습니다.',s:['제품은 확인','1904년 무렵 이름을 등록했습니다. 놋쇠 자루와 꼬리는 지금도 만드는 것을 보고 깎았습니다. 1920년대의 글자 새김은 확인하지 못했습니다. 조선의 가게에서 팔았는지는 확인하지 못했습니다.'],v:[-.3,-.5],o:.35,b:['칼날 펴기','칼날 접기']},
+ paste:{h:'야마토 풀',p:'썩지 않게 만든 녹말 풀. 1899년에 나왔고, 화살이 과녁에 꽂힌 그림이 상표입니다.',s:['제품은 확인','처음부터 유리병에 담아 팔았다는 회사 이야기를 따랐습니다. 1920년대의 병은 찾지 못해 병과 이름표의 모양은 짐작입니다. 조선의 가게에서 팔았는지는 확인하지 못했습니다.'],v:[-.4,.3],b:['마개 열기','마개 막기']},
+ mulgam:{h:'그림물감',p:'접시처럼 굳힌 물감 열두 색과 붓 한 자루가 든 갑입니다.',s:[GUESS,'만든 곳을 정하지 않은 물건입니다. 갑과 물감의 생김새는 짐작입니다.'],v:[-.35,-.5]},
+ ja:{h:'대자',p:'대나무로 만든 한 자 길이의 자. 한 치마다 점을 찍었습니다.',s:[GUESS,'한 자(30.3cm)는 당시 쓰던 길이입니다. 생김새는 짐작입니다.'],v:[-.2,-.55]},
+ samgak:{h:'삼각자',p:'얇은 나무로 만든 삼각자 한 벌입니다.',s:[GUESS,'만든 곳을 정하지 않은 물건입니다. 생김새는 짐작입니다.'],v:[-.3,-.5]},
+ comp:{h:'컴퍼스',p:'놋쇠 다리 한쪽에 침, 한쪽에 연필심을 물렸습니다.',s:[GUESS,'만든 곳을 정하지 않은 물건입니다. 생김새는 짐작입니다.'],v:[-.3,-.45],o:.2,b:['다리 벌리기','다리 오므리기']},
+ let0:{h:'편지지',p:'난초를 그린 일본식 편지지. 세로줄에 붓이나 펜으로 씁니다.',s:[GUESS,'만든 곳을 정하지 않은 물건입니다. 표지 그림은 지어 그렸습니다.'],v:[-.4,-.4],b:['표지 넘기기','표지 덮기']},
+ let1:{h:'편지지',p:'영어로 Letter Paper라 적은 가로줄 편지지입니다.',s:[GUESS,'만든 곳을 정하지 않은 물건입니다. 표지 그림은 지어 그렸습니다.'],v:[-.4,-.4],b:['표지 넘기기','표지 덮기']},
+ bongtu:{h:'편지 봉투',p:'받는 사람을 적는 붉은 테를 두른 봉투 한 묶음입니다.',s:[GUESS,'붉은 테 봉투는 흔한 모양이지만 1920년대 조선의 실물을 보고 만든 것은 아닙니다.'],v:[-.35,-.5]},
+ yeop:{h:'조선 명소 그림엽서',p:'경성 본정 2정목의 히노데상행이 펴낸 그림엽서. 봉투를 밀면 남대문, 금강산, 한강 철교, 정자 그림 넉 장이 나옵니다.',s:['펴낸 곳은 확인','히노데상행은 일제강점기에 조선 풍경 엽서를 많이 펴낸 경성의 가게입니다. 봉투와 네 그림은 지어 그렸으며, 실제 엽서의 사진이 아닙니다.'],v:[-.3,-.5],b:['엽서 꺼내기','엽서 넣기']},
+ wongo:{h:'원고지',p:'스무 칸 열 줄짜리 붉은 원고지입니다.',s:[GUESS,'칸의 수와 색은 짐작입니다.'],v:[-.3,-.55]},
+ sucheop:{h:'수첩',p:'주머니에 넣는 작은 수첩. 검은 표지에 금빛 글씨를 눌러 찍었습니다.',s:[GUESS,'만든 곳을 정하지 않은 물건입니다. 생김새는 짐작입니다.'],v:[-.5,-.4],b:['표지 넘기기','표지 덮기']},
+ ilgi:{h:'당용일기',p:'도쿄 하쿠분칸이 해마다 낸 일기장. 새해를 앞둔 가게라 쇼와 5년(1930년)치를 놓았습니다.',s:['제품은 확인','일본 국립국회도서관에 1929년치(높이 19cm)가 있습니다. 표지는 찾지 못해 짐작으로 그렸습니다. 조선의 가게에서 팔았는지는 확인하지 못했습니다.'],v:[-.5,-.4],b:['표지 넘기기','표지 덮기']},
+ dohwa:{h:'도화첩',p:'그림 그리는 시간에 쓰는 도화지 묶음. 표지에 물감판과 붓을 그렸습니다.',s:[GUESS,'만든 곳을 정하지 않은 물건입니다. 생김새는 짐작입니다.'],v:[-.3,-.45],b:['표지 넘기기','표지 덮기']},
+ saekji:{h:'색종이',p:'접고 오려 붙이는 색종이 한 묶음입니다.',s:[GUESS,'만든 곳을 정하지 않은 물건입니다. 빛깔과 크기는 짐작입니다.'],v:[-.3,-.5],b:['펼치기','모으기']},
+ ttakji:{h:'딱지',p:'둥글게 찍은 종이 딱지 석 장. 기차와 호랑이, 나비를 그렸습니다.',s:[GUESS,'학교 앞에서 팔았을 법한 놀잇감으로 놓았습니다. 1920년대 조선에서 팔았다는 기록은 찾지 못했고, 그림은 지어 그렸습니다.'],v:[-.3,-.5],b:['펼치기','모으기']},
+ guseul:{h:'유리구슬',p:'나무 그릇에 담아 놓고 낱개로 파는 구슬입니다.',s:[GUESS,'1920년대 조선의 책방에서 팔았다는 기록은 찾지 못했습니다.'],v:[-.3,.6]},
+ illyeok:{h:'일력',p:'하루에 한 장씩 뜯는 달력. 1929년 12월 28일 토요일입니다. 한 장을 넘기면 이튿날이 나옵니다.',s:[GUESS,'이 가게의 때를 가장 늦은 책(1929년 11월) 뒤로 잡아 고른 날입니다. 생김새는 짐작입니다.'],v:[-.3,.1],o:.1,b:['한 장 넘기기','되돌리기']},
+ gap0:{h:'봉투 갑',p:'누런 종이로 싼 갑에 봉투를 세워 담았습니다.',s:[GUESS,'평양 기독서원 내부 사진의 선반과 장 위에도 작은 상자가 보입니다. 다만 이 갑의 무늬와 이름표, 여는 방식과 속에 든 것은 모두 짐작입니다.'],v:[-.5,.35],o:.85},
+ gap1:{h:'편지지 갑',p:'벚꽃 무늬 종이를 바르고 타원 이름표를 붙였습니다.',s:[GUESS,'평양 기독서원 내부 사진의 선반과 장 위에도 작은 상자가 보입니다. 다만 이 갑의 무늬와 이름표, 여는 방식과 속에 든 것은 모두 짐작입니다.'],v:[-.5,.35],o:.85},
+ gap2:{h:'큰붓 갑',p:'헝겊 결을 흉내 낸 초록 종이 갑. 붓 네 자루가 누워 있습니다.',s:[GUESS,'평양 기독서원 내부 사진의 선반과 장 위에도 작은 상자가 보입니다. 다만 이 갑의 무늬와 이름표, 여는 방식과 속에 든 것은 모두 짐작입니다.'],v:[-.5,.35],o:.85},
+ gap3:{h:'고급 연필 갑',p:'남색 갑에 금빛 테와 세 마름모를 찍었습니다. 연필이 두 층으로 들었습니다.',s:[GUESS,'평양 기독서원 내부 사진의 선반과 장 위에도 작은 상자가 보입니다. 다만 이 갑의 무늬와 이름표, 여는 방식과 속에 든 것은 모두 짐작입니다.'],v:[-.5,.35],o:.85},
+ gap4:{h:'분필 갑',p:'학교에 대는 흰 분필을 담았습니다.',s:[GUESS,'평양 기독서원 내부 사진의 선반과 장 위에도 작은 상자가 보입니다. 다만 이 갑의 무늬와 이름표, 여는 방식과 속에 든 것은 모두 짐작입니다.'],v:[-.5,.35],o:.85},
+ gap5:{h:'도화지 갑',p:'나뭇결 바탕에 초록 띠를 둘렀습니다.',s:[GUESS,'평양 기독서원 내부 사진의 선반과 장 위에도 작은 상자가 보입니다. 다만 이 갑의 무늬와 이름표, 여는 방식과 속에 든 것은 모두 짐작입니다.'],v:[-.5,.35],o:.85},
+ gap6:{h:'잉크 서랍갑',p:'위는 노랗고 아래는 푸른 갑. 서랍처럼 당기면 잉크병이 나옵니다.',s:[GUESS,'평양 기독서원 내부 사진의 선반과 장 위에도 작은 상자가 보입니다. 다만 이 갑의 무늬와 이름표, 여는 방식과 속에 든 것은 모두 짐작입니다.'],v:[-.5,.35],o:.5,b:['서랍 당기기','서랍 밀어 넣기']},
+ gap7:{h:'반지 갑',p:'삼잎 무늬 종이를 바른 갑. 반지는 붓글씨를 쓰는 얇은 종이입니다.',s:[GUESS,'평양 기독서원 내부 사진의 선반과 장 위에도 작은 상자가 보입니다. 다만 이 갑의 무늬와 이름표, 여는 방식과 속에 든 것은 모두 짐작입니다.'],v:[-.5,.35],o:.85},
+ gap8:{h:'지우개 갑',p:'쓰바메 지우개가 줄지어 들었습니다.',s:[GUESS,'평양 기독서원 내부 사진의 선반과 장 위에도 작은 상자가 보입니다. 다만 이 갑의 무늬와 이름표, 여는 방식과 속에 든 것은 모두 짐작입니다.'],v:[-.5,.35],o:.85},
+ gap9:{h:'석필 갑',p:'풀빛 줄무늬 갑에 석판용 석필을 두 층으로 담았습니다.',s:[GUESS,'평양 기독서원 내부 사진의 선반과 장 위에도 작은 상자가 보입니다. 다만 이 갑의 무늬와 이름표, 여는 방식과 속에 든 것은 모두 짐작입니다.'],v:[-.5,.35],o:.85},
+ gap10:{h:'압정 갑',p:'붉은 갑 속에 놋쇠 압정이 수북합니다.',s:[GUESS,'평양 기독서원 내부 사진의 선반과 장 위에도 작은 상자가 보입니다. 다만 이 갑의 무늬와 이름표, 여는 방식과 속에 든 것은 모두 짐작입니다.'],v:[-.5,.35],o:.85},
+ gap11:{h:'습자지 갑',p:'물감을 띄워 찍은 무늬의 종이를 발랐습니다.',s:[GUESS,'평양 기독서원 내부 사진의 선반과 장 위에도 작은 상자가 보입니다. 다만 이 갑의 무늬와 이름표, 여는 방식과 속에 든 것은 모두 짐작입니다.'],v:[-.5,.35],o:.85},
+ gap12:{h:'수첩 갑',p:'가죽처럼 오톨도톨한 검은 종이 갑. 수첩이 등을 위로 하고 꽂혀 있습니다.',s:[GUESS,'평양 기독서원 내부 사진의 선반과 장 위에도 작은 상자가 보입니다. 다만 이 갑의 무늬와 이름표, 여는 방식과 속에 든 것은 모두 짐작입니다.'],v:[-.5,.35],o:.85},
+ gap13:{h:'그림엽서 갑',p:'물결무늬 갑에 마름모 이름표를 붙였습니다.',s:[GUESS,'평양 기독서원 내부 사진의 선반과 장 위에도 작은 상자가 보입니다. 다만 이 갑의 무늬와 이름표, 여는 방식과 속에 든 것은 모두 짐작입니다.'],v:[-.5,.35],o:.85},
+ gap14:{h:'풀 갑',p:'야마토 풀 상표를 붙인 갑입니다.',s:[GUESS,'평양 기독서원 내부 사진의 선반과 장 위에도 작은 상자가 보입니다. 다만 이 갑의 무늬와 이름표, 여는 방식과 속에 든 것은 모두 짐작입니다.'],v:[-.5,.35],o:.85},
+ gap15:{h:'펜촉 서랍갑',p:'주황 갑을 서랍처럼 당기면 펜촉이 나옵니다.',s:[GUESS,'평양 기독서원 내부 사진의 선반과 장 위에도 작은 상자가 보입니다. 다만 이 갑의 무늬와 이름표, 여는 방식과 속에 든 것은 모두 짐작입니다.'],v:[-.5,.35],o:.5,b:['서랍 당기기','서랍 밀어 넣기']}
 };
 // 책. 날짜와 값, 이름은 그 책의 판권면에서 읽었다. onBack은 판권면이 뒤표지에 있는 책
 const BOOK={
@@ -156,7 +224,7 @@ layout(location=0)in vec3 p;layout(location=1)in vec2 lr;layout(location=2)in ve
 uniform mat4 VP,SM;uniform vec3 lo,hi,piv;uniform vec2 rot;uniform float lamp;uniform mat3 Q;uniform vec3 qc,qt;
 out vec3 P,N,L,O;out vec2 U;out vec4 C;out vec4 S;out float R;flat out int lay;
 vec3 rz(vec3 v){return vec3(rot.x*v.x-rot.y*v.y,rot.y*v.x+rot.x*v.y,v.z);}
-void main(){O=mix(lo,hi,p);P=Q*(rz(O-piv)+piv-qc)+qt;N=Q*rz(n.xyz);U=uv/2048.;C=vec4(pow(c.rgb,vec3(2.2)),c.a);L=li.rgb*li.rgb*8.+li.a*li.a*8.*lamp*vec3(1.,.66,.34);lay=int(lr.x+.5)-1;R=lr.y/255.;S=SM*vec4(P+normalize(N)*.008,1.);gl_Position=VP*vec4(P,1.);}`;
+void main(){O=mix(lo,hi,p);P=Q*(rz(O-piv)+piv-qc)+qt;N=Q*rz(n.xyz);U=uv/(lr.x>99.5&&lr.x<100.5?16384.:2048.);C=vec4(pow(c.rgb,vec3(2.2)),c.a);L=li.rgb*li.rgb*8.+li.a*li.a*8.*lamp*vec3(1.,.66,.34);lay=int(lr.x+.5)-1;R=lr.y/255.;S=SM*vec4(P+normalize(N)*.008,1.);gl_Position=VP*vec4(P,1.);}`;
 const AGX=`vec3 agx(vec3 v){v=mat3(.842479062253094,.0423282422610123,.0423756549057051,.0784335999999992,.878468636469772,.0784336,.0792237451477643,.0791661274605434,.879142973793104)*v;
 v=(clamp(log2(max(v,1e-6)),-12.47393,4.026069)+12.47393)/16.5;vec3 a=v*v,b=a*a;v=15.5*b*a-40.14*b*v+31.96*b-6.868*a*v+.4298*a+.1191*v-.00232;
 v=pow(max(v,0.),vec3(1.22));float l=dot(v,vec3(.2126,.7152,.0722));v=l+(v-l)*1.12;
@@ -237,16 +305,42 @@ async function init(){
 // ---------- 누를 수 있는 것: 번호 1부터 ----------
 const touch=small||matchMedia('(hover:none)').matches, OUT=new Set(['door','sign','school','mag','bike']);
 let KEYS=[null],ITEMS=[];
+// 열었을 때 얼마나 커지나: 그만큼 물러나서 보여 준다
+function openBy(q,c){const S=len(sub(q.hi,q.lo));if(q.hg)return Math.hypot(S,len(sub(hinge(q.hg,c,1),c))*1.732)/S-.92;if(spread(q))return Math.min(1.2,Math.max(...[q.mv,...Object.values(q.mvx)].map(v=>len(v[1])))/S*1.3);return q.mv?Math.min(.6,len(q.mv[1])/S*.75):0}
 function makeKeys(){
- META.items.forEach((q,i)=>{const k=q.k.split('#')[0],c=q.lo.map((v,a)=>(v+q.hi[a])/2);ITEMS.push({...q,i,kind:k,c:q.c||c,stand:q.mv&&Math.abs(q.f[2])<.2,wide:q.mv?Math.min(.6,len(q.mv[1])/len(sub(q.hi,q.lo))*.75):0,r:(q.dim?len(q.dim):len(sub(q.hi,q.lo)))/2});KEYS.push({kind:k,item:i,ranges:[[5,q.s,q.n]]})});
- for(const z of META.zones){const j=META.items.findIndex(q=>q.k===z.k);KEYS.push({kind:z.k.split('#')[0],item:j<0?null:j,ranges:[[0,z.s,z.n]]})}
+ META.items.forEach((q,i)=>{const k=q.k.split('#')[0],c=q.lo.map((v,a)=>(v+q.hi[a])/2);ITEMS.push({...q,i,n0:q.n-['i','j'].reduce((s,k)=>s+(q.sub?.[k]?.[1]||0),0),kind:k,c:q.c||c,stand:q.mv&&Math.abs(q.f[2])<.2,st:stOf(k,q.c||c),wide:openBy(q,c),r:(q.dim?len(q.dim):len(sub(q.hi,q.lo)))/2});KEYS.push({kind:k,item:i,st:ITEMS[i].st,ranges:[[5,q.s,ITEMS[i].n0]]})});
+ for(const z of META.zones){const j=META.items.findIndex(q=>q.k===z.k);const k=z.k.split('#')[0];KEYS.push({kind:k,item:j<0?null:j,st:j<0?(ZST[k]??-1):ITEMS[j].st,ranges:[[0,z.s,z.n]]})}
  KEYS.push({kind:'door',item:null,ranges:[[1,0,parts[1].ni],[2,0,parts[2].ni]]},{kind:'ondol',item:null,ranges:[[3,0,parts[3].ni],[4,0,parts[4].ni]]});
  const seen=new Set();KEYS.forEach((k,i)=>{if(!k)return;const id=k.kind==='book'?'book'+k.item:k.kind;if(seen.has(id))return;seen.add(id);const b=document.createElement('button');b.type='button';b.textContent=name(k);b.dataset.out=OUT.has(k.kind)?1:'';b.onfocus=()=>setHover(i);b.onblur=()=>setHover(0);b.onclick=()=>press(i,b);const li=document.createElement('li');li.append(b);$('#list').append(li)})}
 const textOf=k=>TEXT.out[k]||TEXT.in[k];
 // 책은 한 권마다 글이 따로 있다
 const about=q=>q.kind==='book'?{v:[0,-.12],...BOOK[META.books[q.book]]}:ITEM[q.kind];
 const name=k=>k.item!=null&&ITEM[k.kind]?about(ITEMS[k.item]).h:k.kind==='lamp'?(lampGoal?'전등 끄기':'전등 켜기'):k.kind==='ondol'?(ondolGoal?'문 닫기':'문 열기'):textOf(k.kind)?.label||'';
-function usable(i){const k=KEYS[i];if(!k||held||focus||Math.abs(vel)>.05)return 0;if(t<.5)return OUT.has(k.kind)?i:KEYS.findIndex(q=>q?.kind==='door');return OUT.has(k.kind)?0:i}
+function usable(i){const k=KEYS[i];if(!k||held||focus||Math.abs(vel)>.05)return 0;if(t<.5)return OUT.has(k.kind)?i:KEYS.findIndex(q=>q?.kind==='door');return OUT.has(k.kind)||sk<.85?0:i}
+// 다른 자리에 있는 것은 그 자리 전체가 한 덩어리로 반응한다
+const away=k=>t>.5&&k.st>=0&&k.st!==sta,group=i=>{const k=KEYS[i];return away(k)?KEYS.filter(q=>q&&q.st===k.st):[k]};
+
+// ---------- 가까이 보는 자리: [눈, 바라보는 곳, 세로 시야각]. w는 넓은 화면, n은 좁은 화면 ----------
+const ST=[
+ {id:'yeonpil',g:1,h:'연필과 크레용',w:[[-.55,-.33,1.28],[-1.24,-.69,.90],66],n:[[-.50,-.28,1.36],[-1.24,-.68,.86],76]},
+ {id:'gongchaek',g:1,h:'공책',w:[[-.30,.08,1.36],[-1.25,.165,.98],62],n:[[-.12,.02,1.44],[-1.25,.165,.94],78]},
+ {id:'sireong',h:'책 시렁',w:[[-.34,1.16,1.44],[-1.22,1.46,1.22],62],n:[[-.16,1.12,1.48],[-1.22,1.46,1.26],76]},
+ {id:'mokpan',h:'책 목판',w:[[-.56,.46,1.20],[-.565,1.06,.57],60],n:[[-.56,.24,1.44],[-.565,1.05,.55],82]},
+ {id:'jang',h:'유리장',w:[[-.24,2.20,1.52],[-1.15,2.44,1.42],66],n:[[-.10,2.18,1.52],[-1.15,2.44,1.40],80]},
+ {id:'byeok',h:'뒷벽 선반',w:[[-.50,2.00,1.52],[-.53,2.95,1.44],66],n:[[-.52,1.78,1.52],[-.55,2.95,1.42],80]},
+ {id:'juin',h:'주인 자리',w:[[.16,1.16,1.34],[.06,1.96,.66],64],n:[[.16,1.06,1.42],[.04,1.96,.64],80]},
+ {id:'mungu',h:'문방구 목판',w:[[.45,.44,1.16],[.45,1.02,.57],60],n:[[.45,.28,1.34],[.45,1.00,.55],80]},
+ {id:'chang',h:'창가',w:[[.36,1.22,1.42],[1.12,2.02,1.20],66],n:[[.24,1.12,1.44],[1.12,2.02,1.20],80]},
+ {id:'pyeonji',g:1,h:'편지지와 엽서',w:[[.30,-.10,1.36],[1.25,-.075,.98],62],n:[[.12,-.10,1.44],[1.25,-.075,.94],78]},
+ {id:'wongo',g:1,h:'원고지와 일기',w:[[.55,-.35,1.28],[1.24,-.75,.90],66],n:[[.50,-.30,1.36],[1.24,-.74,.86],76]}];
+const SI=id=>ST.findIndex(q=>q.id===id),ZST=Object.fromEntries(Object.entries({books:'mokpan',case:'jang',stock:'byeok',desk:'juin',brazier:'juin',guest:'juin',sheets:'chang',paper:'chang',board:'chang'}).map(([k,v])=>[k,SI(v)]));
+function stOf(k,[x,y,z]){if(k==='shoes')return -1;return SI(x<-.95&&y<.62?(y<-.255?'yeonpil':'gongchaek'):x>.95&&y<.62?(y<-.41?'wongo':'pyeonji'):x<-1.02&&y>.9?(y<1.93?'sireong':'jang'):y<1.42&&z<.9&&x<.95?(x<.045?'mokpan':'mungu'):y>2.7?'byeok':x>.66&&y>1.2?'chang':'juin')}
+let sta=-1,sk=1,sFrom=null,sAt=0;
+// 바라보는 쪽을 각도로 섞어, 왼쪽 벽에서 오른쪽 벽으로 갈 때도 가게 안을 지나며 돈다
+const ang=d=>{let a=Math.atan2(d[1],d[0]);if(a<-Math.PI/2)a+=Math.PI*2;return[a,Math.asin(clamp(d[2],-1,1))]},dirOf=(a,b)=>[Math.cos(a)*Math.cos(b),Math.sin(a)*Math.cos(b),Math.sin(b)];
+function pose(){let c=path(t),a=ang(nrm(c.d)),e=c.e,f=c.fov;if(sta>=0){const q=ST[sta][wide()?'w':'n'];e=q[0];a=ang(nrm(sub(q[1],q[0])));f=q[2]*Math.PI/180}if(sFrom&&sk<1){const k=smooth(sk);e=mix3(sFrom.e,e,k);a=mix3(sFrom.a,a,k);f=mix(sFrom.f,f,k)}return{e,a,fov:f}}
+function move(n){menu(false);if(n===sta||!cam)return;const p=pose();sFrom={e:p.e,a:[p.a[0]+yaw,clamp(p.a[1]+pitch,-1.35,1.2)],f:p.fov};yaw=pitch=0;if(hold){hold.yaw=hold.pitch=0}sk=0;sta=n;sAt=performance.now();if(n>=0)goal=1;setHover(0);navU();dirty=true;if(n>=0&&ST[n].g&&!ST[n].told){ST[n].told=1;say('벽 진열대는 1913년 일본 책방 도면을 따른 짐작입니다. 누르면 집어 듭니다',6)}else if(n>=0&&!picked)say(touch?'한 번 더 누르면 집어 듭니다. 끌면 둘러봅니다':'한 번 더 누르면 집어 듭니다',5)}
+const hinge=(g,p,k)=>add(app(axis(g[0],g[2]*k),sub(p,g[1])),g[1]);
 
 // ---------- 그리기 ----------
 const ROT=[0,0,0,0,0,0];
@@ -254,7 +348,7 @@ function setQ(u,Q=I3,c=O3,p=O3){gl.uniformMatrix3fv(u.Q,false,Q);gl.uniform3fv(u
 function partU(u,i){const q=parts[i],a=i&&i<5?ROT[i]-q.angle:0;gl.uniform3fv(u.piv,q.pivot);gl.uniform2f(u.rot,Math.cos(a),Math.sin(a))}
 function box(u,a,b){if(u.lo){gl.uniform3fv(u.lo,a);gl.uniform3fv(u.hi,b)}}
 function range(u,key,i,s,n){const it=i===5?ITEMS.find(q=>q.s===s):null;partU(u,i);it?box(u,it.lo,it.hi):box(u,META.lo,META.hi);gl.bindVertexArray(parts[i][key]);gl.drawElements(gl.TRIANGLES,n,gl.UNSIGNED_INT,s*4)}
-function drawRoom(pr,VP,key,each){gl.useProgram(pr.p);const u=pr.u;gl.uniformMatrix4fv(u.VP,false,VP);setQ(u);for(let i=0;i<5;i++)range(u,key,i,0,parts[i].ni);partU(u,5);gl.bindVertexArray(parts[5][key]);for(const q of ITEMS){if(held&&held.q===q)continue;box(u,q.lo,q.hi);gl.drawElements(gl.TRIANGLES,q.n,gl.UNSIGNED_INT,q.s*4)}}
+function drawRoom(pr,VP,key,each){gl.useProgram(pr.p);const u=pr.u;gl.uniformMatrix4fv(u.VP,false,VP);setQ(u);for(let i=0;i<5;i++)range(u,key,i,0,parts[i].ni);partU(u,5);gl.bindVertexArray(parts[5][key]);for(const q of ITEMS){if(held&&held.q===q)continue;box(u,q.lo,q.hi);gl.drawElements(gl.TRIANGLES,q.n0,gl.UNSIGNED_INT,q.s*4)}}
 function drawGlass(VP,only){const u=P.g.u;gl.uniformMatrix4fv(u.VP,false,VP);parts.forEach((q,i)=>{if(!q.ng||(only?i!==5:i===5&&held?.q.kind==='glasses'))return;partU(u,i);gl.bindVertexArray(q.gv);gl.drawArrays(gl.TRIANGLES,0,q.ng)})}
 function mainU(e,ev){gl.useProgram(P.m.p);const u=P.m.u;gl.uniformMatrix4fv(u.SM,false,SM);gl.uniform1i(u.T,0);gl.uniform1i(u.TN,1);gl.uniform1i(u.SH,2);gl.uniform1i(u.BK,4);gl.uniform1i(u.HI,5);gl.uniform1i(u.GD,6);gl.uniform1f(u.hib,0);gl.uniform3fv(u.eye,e);gl.uniform3fv(u.sun,SUN);gl.uniform1f(u.ex,ev);gl.uniform1f(u.px,1/SMR);gl.uniform1i(u.nl,META.layers.length);gl.uniform1f(u.held,0);gl.uniform1f(u.hl,0);gl.uniform1f(u.lamp,lampOn*LAMP);return u}
 
@@ -263,36 +357,36 @@ const LAMP=5;
 let t=0,goal=0,yaw=0,pitch=0,focus=null,f=0,fgoal=0,VPm=null,cam=null,last=0,vel=0,lampOn=1,lampGoal=1,ondol=0,ondolGoal=0,held=null,hover=0,hl=0;
 const wide=()=>innerWidth/innerHeight>=1.05;
 function path(t){const w=wide();
- const K=w?[[0,[-.45,-6.75,1.50],[.12,-1.25,1.80],53],[.5,[.05,-2.95,1.56],[0,2.2,1.05],56],[1,[.28,-.72,1.60],[-.02,2.2,.80],66]]:[[0,[-.30,-6.75,1.50],[.10,-1.25,1.88],62],[.5,[.05,-2.95,1.56],[0,2.2,1.02],66],[1,[.30,-.80,1.62],[.02,2.2,.82],74]];
+ const K=w?[[0,[-.45,-6.75,1.50],[.12,-1.25,1.80],53],[.5,[.05,-2.95,1.56],[0,2.2,1.05],56],[1,[.26,-.74,1.60],[.06,2.2,.78],71]]:[[0,[-.30,-6.75,1.50],[.10,-1.25,1.88],62],[.5,[.05,-2.95,1.56],[0,2.2,1.02],66],[1,[.30,-.80,1.62],[.02,2.2,.82],74]];
  const h=(a,b,c,s)=>{const q=(1-s)*(1-s),r=2*s*(1-s),v=s*s;return q*a+r*b+v*c}; // 가운데 점을 향해 휘는 길
  const e=K[0][1].map((_,i)=>h(K[0][1][i],K[1][1][i],K[2][1][i],t)),g=K[0][2].map((_,i)=>h(K[0][2][i],K[1][2][i],K[2][2][i],t));
  e[2]+=Math.sin(t*Math.PI*9)*.016*Math.min(1,Math.abs(vel)*6);return{e,d:sub(g,e),fov:h(K[0][3],K[1][3],K[2][3],t)*Math.PI/180}}
 const go=(v,g,k)=>Math.abs(g-v)<.002?g:v+(g-v)*Math.min(1,k);
 function tick(now){const dt=Math.min(.05,(now-last)/1000||.016);last=now;
- const pt=t,pv=vel,sp=.23;let want=clamp((goal-t)*3,-sp,sp);vel+=(want-vel)*Math.min(1,dt*5);if(Math.abs(goal-t)<.0008&&Math.abs(vel)<.01){t=goal;vel=0;if(pv){dirty=true;if(t===1&&!picked)say(touch?'물건을 누르면 집어 들 수 있습니다. 끌면 둘러봅니다':'물건을 누르면 집어 들 수 있습니다',7)}}else t=clamp(t+vel*dt,0,1);
- const old=[f,lampOn,ondol,hl].join();f=go(f,fgoal,dt*4.5);if(!f&&!fgoal)focus=null;
+ const pt=t,pv=vel,sp=.23;let want=clamp((goal-t)*3,-sp,sp);vel+=(want-vel)*Math.min(1,dt*5);if(Math.abs(goal-t)<.0008&&Math.abs(vel)<.01){t=goal;vel=0;if(pv){dirty=true;if(t===1&&!picked&&sta<0)say(touch?'보고 싶은 쪽을 누르면 가까이 갑니다. 끌면 둘러봅니다':'보고 싶은 쪽을 누르면 가까이 갑니다',7)}}else t=clamp(t+vel*dt,0,1);
+ const old=[f,lampOn,ondol,hl,sk].join();if(sk<1)sk=Math.min(1,sk+dt/(ST[sta]||sFrom?1.05:1));f=go(f,fgoal,dt*4.5);if(!f&&!fgoal)focus=null;
  lampOn=go(lampOn,lampGoal,dt*9);ondol=go(ondol,ondolGoal,dt*3.2);hl=go(hl,hover?1:0,dt*14);if(!hl)shown=0;
- if(held){const h=held;h.g=go(h.g,h.goal,dt*5);if(h.q.sub)leaf(h,dt);if(h.q.ax&&h.page===1&&h.goal){h.sp+=dt*.9;h.rest=false;dirty=true}if(h.goal&&!h.touched&&h.turn<Math.PI*2){const a=dt*.9*h.g;h.turn+=a;h.U=m3(h.U,ry(a))}else if(!hold&&(Math.abs(h.vx)>.01||Math.abs(h.vy)>.01)){h.U=m3(m3(ry(h.vx*dt),rx(h.vy*dt)),h.U);h.vx*=1-Math.min(1,dt*3);h.vy*=1-Math.min(1,dt*3)}else if(h.g===h.goal&&!dirty&&!h.move)h.rest=true;else h.rest=false;if(!h.goal&&!h.g){held=null;dirty=true}if(!h.rest)dirty=true}
+ if(held){const h=held;h.g=go(h.g,h.goal,dt*5);if(h.q.sub)leaf(h,dt);if(h.q.ax&&h.page===1&&h.goal){h.sp+=dt*.9;h.rest=false;dirty=true}if(h.goal&&!h.touched&&h.turn<Math.PI*2){const a=dt*.9*h.g;h.turn+=a;h.U=m3(h.U,ry(h.q.f[2]>.3||h.q.hg?a*.65*Math.cos(h.turn):a))}else if(!hold&&(Math.abs(h.vx)>.01||Math.abs(h.vy)>.01)){h.U=m3(m3(ry(h.vx*dt),rx(h.vy*dt)),h.U);h.vx*=1-Math.min(1,dt*3);h.vy*=1-Math.min(1,dt*3)}else if(h.g===h.goal&&!dirty&&!h.move)h.rest=true;else h.rest=false;if(!h.goal&&!h.g){held=null;dirty=true}if(!h.rest)dirty=true}
  const a=smooth((t-.18)/.30)*1.42;ROT[1]=a;ROT[2]=-a;ROT[3]=ondol*1.25;ROT[4]=-.42-ondol*.83;
- if(t!==pt||dirty||old!==[f,lampOn,ondol,hl].join()){if(!document.hidden&&(t!==pt||held)){slow=slow*.9+dt*.1;if(slow>.034&&qual>.55){qual*=.85;slow=.016}}render()}
- const inside=t>.5;back.hidden=!!focus||!!held||t<.03||goal<.03;for(const b of $('#list').querySelectorAll('button'))b.disabled=!!focus||!!held||!!b.dataset.out===inside;requestAnimationFrame(tick)}
+ if(t!==pt||dirty||old!==[f,lampOn,ondol,hl,sk].join()){if(!document.hidden&&(t!==pt||held)){slow=slow*.9+dt*.1;if(slow>.034&&qual>.55){qual*=.85;slow=.016}}render()}
+ const inside=t>.5;back.hidden=!!focus||!!held||t<.03||goal<.03;nav.hidden=!!focus||!!held||goal<1||t<.9;for(const b of $('#list').querySelectorAll('button'))b.disabled=!!focus||!!held||!!b.dataset.out===inside;requestAnimationFrame(tick)}
 let qual=1,slow=0,shown=0,picked=false;
 function resize(){const r=Math.min(devicePixelRatio||1,small?2:1.75)*qual,w=Math.round(innerWidth*r),h=Math.round(innerHeight*r);if(cv.width!==w||cv.height!==h){cv.width=w;cv.height=h}}
 function render(){dirty=false;resize();idOld=true;
  const key=ROT.map(v=>v.toFixed(3)).join()+(held?held.q.i:'');
  if(key!==lastKey){lastKey=key;gl.bindFramebuffer(gl.FRAMEBUFFER,shadowFB);gl.viewport(0,0,SMR,SMR);gl.clear(gl.DEPTH_BUFFER_BIT);gl.enable(gl.DEPTH_TEST);gl.enable(gl.POLYGON_OFFSET_FILL);gl.polygonOffset(1.5,2);drawRoom(P.d,SM,'dv');gl.disable(gl.POLYGON_OFFSET_FILL);gl.bindFramebuffer(gl.FRAMEBUFFER,null)}
- const c=path(t);let e=c.e,d=nrm(c.d);const y0=Math.atan2(d[1],d[0]),p0=Math.asin(d[2]);const ya=y0+yaw*(1-f),pa=clamp(p0+pitch*(1-f),-1.35,1.2);d=[Math.cos(ya)*Math.cos(pa),Math.sin(ya)*Math.cos(pa),Math.sin(pa)];let ox=0,oy=0,fov=c.fov;
+ const c=pose();let e=c.e,d=dirOf(c.a[0]+yaw*(1-f),clamp(c.a[1]+pitch*(1-f),-1.35,1.2));let ox=0,oy=0,fov=c.fov;
  if(focus){const g=smooth(f);d=nrm(mix3(d,focus.d,g));e=mix3(e,focus.e,g);fov=mix(fov,.82,g);if(wide())ox=-.24*g;else oy=.30*g}
  const asp=cv.width/cv.height,V=look(e,d),VP=mul(persp(fov,asp,.04,60,ox,oy),V);VPm=VP;cam={e,d,fov,asp,V};const ev=Math.pow(2,mix(-.05,.5,smooth((t-.35)/.6)));
  gl.viewport(0,0,cv.width,cv.height);gl.enable(gl.DEPTH_TEST);gl.depthFunc(gl.LEQUAL);gl.clear(gl.DEPTH_BUFFER_BIT|gl.COLOR_BUFFER_BIT);
  const u=mainU(e,ev);drawRoom(P.m,VP,'vao');
- if(shown&&hl){gl.enable(gl.BLEND);gl.blendFunc(gl.ONE,gl.ONE);gl.depthMask(false);gl.uniform1f(u.hl,hl);for(const[i,s,n]of KEYS[shown].ranges)range(u,'vao',i,s,n);gl.uniform1f(u.hl,0);gl.depthMask(true);gl.disable(gl.BLEND)}
+ if(shown&&hl){gl.enable(gl.BLEND);gl.blendFunc(gl.ONE,gl.ONE);gl.depthMask(false);gl.uniform1f(u.hl,hl);for(const k of group(shown))for(const[i,s,n]of k.ranges)range(u,'vao',i,s,n);gl.uniform1f(u.hl,0);gl.depthMask(true);gl.disable(gl.BLEND)}
  gl.useProgram(P.k.p);gl.uniformMatrix4fv(P.k.u.IV,false,inv(VP));gl.uniform1f(P.k.u.ex,ev);gl.drawArrays(gl.TRIANGLES,0,3);
  const glass=()=>{gl.enable(gl.BLEND);gl.blendFunc(gl.SRC_ALPHA,gl.ONE_MINUS_SRC_ALPHA);gl.depthMask(false);gl.useProgram(P.g.p);gl.uniform3fv(P.g.u.eye,e);gl.uniform1f(P.g.u.ex,ev)},done=()=>{gl.depthMask(true);gl.disable(gl.BLEND)};
  glass();setQ(P.g.u);drawGlass(VP);done();
  if(held){const h=held,g=smooth(h.g),q=h.q,w=wide();
   gl.disable(gl.DEPTH_TEST);gl.enable(gl.BLEND);gl.blendFunc(gl.SRC_ALPHA,gl.ONE_MINUS_SRC_ALPHA);gl.useProgram(P.s.p);gl.uniform4f(P.s.u.id,.045,.03,.018,.74*g);gl.drawArrays(gl.TRIANGLES,0,3);gl.disable(gl.BLEND);gl.enable(gl.DEPTH_TEST);gl.clear(gl.DEPTH_BUFFER_BIT);
-  const F=.72,hv=Math.tan(F/2)*Math.min(w?.86:.52,asp*(w?.56:.88)),D=(q.r/hv/h.zoom+q.r*.5)*(1+(q.mv?q.wide:.1)*Math.max(h.a,h.c)),rt=nrm(cross(d,[0,0,1])),up=cross(rt,d),C=[...rt,...up,...d.map(v=>-v)],B=[...cross(q.u,q.f),...q.u,...q.f];
+  const F=.72,hv=Math.tan(F/2)*Math.min(w?.86:.52,asp*(w?.56:.88)),D=(q.r/hv/h.zoom+q.r*.5)*(1+(q.wide||.1)*Math.max(h.a,h.c)),rt=nrm(cross(d,[0,0,1])),up=cross(rt,d),C=[...rt,...up,...d.map(v=>-v)],B=[...cross(q.u,q.f),...q.u,...q.f];
   const Q=q2m(slerp([0,0,0,1],m2q(m3(m3(C,h.U),tr(B))),g)),T=mix3(q.c,add(e,d,D),g);
   const VH=mul(persp(mix(fov,F,g),asp,.008,20,w?-(.24+Math.max(0,1.6-asp)*.55)*g:0,w?0:.34*g),V),uu=mainU(e,mix(ev,.92,g));gl.uniformMatrix4fv(uu.VP,false,VH);gl.uniform3fv(uu.sun,nrm(add(add(d.map(v=>-v),up,.9),rt,-.8)));gl.uniform1f(uu.held,g);setQ(uu,Q,q.c,T);if(q.dim)drawBook(uu,h,Q,T);else if(q.sub)drawGoods(uu,h,Q,T);else range(uu,'vao',5,q.s,q.n);
   if(q.kind==='glasses'){glass();setQ(P.g.u,Q,q.c,T);drawGlass(VH,true);done()}}
@@ -304,16 +398,19 @@ const app=(m,v)=>[0,1,2].map(r=>m[r]*v[0]+m[3+r]*v[1]+m[6+r]*v[2]);
 function drawBook(u,h,Q,T){const q=h.q,sp=add(q.c,cross(q.u,q.f),q.dim[0]/2),qc=mix3(q.c,sp,.3*smooth(h.a));gl.uniform1f(u.hib,h.hi);box(u,q.lo,q.hi);partU(u,5);gl.bindVertexArray(parts[5].vao);
  for(const k in q.sub){const[s,n]=q.sub[k],ang=k==='a'?smooth(h.a)*2.85:k==='c'?-smooth(h.c)*2.85:0,H=add(sp,q.f,(k==='a'?.5:k==='c'?-.5:0)*q.dim[2]);if(ang)setQ(u,m3(Q,axis(q.u,ang)),H,add(app(Q,sub(H,qc)),T));else setQ(u,Q,qc,T);gl.drawElements(gl.TRIANGLES,n,gl.UNSIGNED_INT,s*4)}}
 // 뚜껑: 먼저 들리고(mv 0) 그다음 비켜난다(mv 1). 지구본은 축을 따라 공만 돈다
+const spread=q=>q.mvx&&Object.values(q.mvx).some(v=>len(v[1])>.03);
 const wdir=(q,v)=>add(add(cross(q.u,q.f).map(x=>x*v[0]),q.u,v[1]),q.f,v[2]);
 function drawGoods(u,h,Q,T){const q=h.q;box(u,q.lo,q.hi);partU(u,5);gl.bindVertexArray(parts[5].vao);
- for(const k in q.sub){const[s,n]=q.sub[k];let R=Q,c=q.c,p=T;
-  if(q.mv){const a=smooth(h.a*1.9),b=smooth(h.a*1.9-.9),m=add(wdir(q,q.mv[0]).map(x=>x*a),wdir(q,q.mv[1]),b),mid=add(wdir(q,q.mv[0]),wdir(q,q.mv[1])).map(x=>x*.5*smooth(h.a));c=add(q.c,mid);if(k==='a')c=sub(c,m)}
+ for(const k0 in q.sub){const[s,n]=q.sub[k0],k=k0==='j'?'a':k0;let R=Q,c=q.c,p=T;
+  if(q.mv){const a=smooth(h.a*1.9),b=smooth(h.a*1.9-.9),m=add(wdir(q,q.mv[0]).map(x=>x*a),wdir(q,q.mv[1]),b),mid=add(wdir(q,q.mv[0]),wdir(q,q.mv[1])).map(x=>spread(q)?0:x*.5*smooth(h.a));c=add(q.c,mid);if(k==='a')c=sub(c,m)}
   else if(q.ax&&k==='a'){R=m3(Q,axis(q.ax,h.sp));c=q.ac;p=add(app(Q,sub(q.ac,q.c)),T)}
+  if(q.hg){const mid=sub(hinge(q.hg,q.c,1),q.c).map(x=>x*.5*smooth(h.a));if(k==='a'){R=m3(Q,axis(q.hg[0],q.hg[2]*smooth(h.a)));p=add(app(Q,sub(sub(q.hg[1],q.c),mid)),T);c=q.hg[1]}else c=add(q.c,mid)}
+  const z=k!=='a'&&q.mvx?.[k];if(z){const a=smooth(h.a*1.9),b=smooth(h.a*1.9-.9);const m=add(wdir(q,z[0]).map(x=>x*a),wdir(q,z[1]),b);c=q.c;p=add(T,app(Q,m));if(z[2])R=m3(Q,axis(q.f,z[2]*b))}
   setQ(u,R,c,p);gl.drawElements(gl.TRIANGLES,n,gl.UNSIGNED_INT,s*4)}}
 function leaf(h,dt){const o=[h.a,h.c,h.hi].join();h.a=go(h.a,h.goal&&h.page===1?1:0,dt*3.4);h.c=go(h.c,h.goal&&h.page===2&&!h.onBack?1:0,dt*3.4);h.hi=go(h.hi,h.big?1:0,dt*6);h.move=o!==[h.a,h.c,h.hi].join();
  if(h.aim&&h.goal){const k=Math.min(1,dt*5),a=m2q(h.U),c=Math.abs(a.reduce((s,v,i)=>s+v*h.aim[i],0));if(c>.99999)h.aim=null;else{h.U=q2m(slerp(a,h.aim,k));h.move=true}}}
-function turn(n){const h=held;if(!h||!h.q.sub||!h.goal)return;if(!h.q.dim){h.page=h.page?0:1;h.rest=false;h.touched=true;h.vx=h.vy=0;if(h.q.mv)h.aim=m2q(h.page?m3(rx(h.q.f[2]>.5?.62:.30),ry(0)):m3(rx(h.v[1]),ry(h.v[0])));pages();dirty=true;return}h.page=n;h.rest=false;h.touched=true;h.vx=h.vy=0;h.zoom=1;h.aim=m2q(m3(rx(-.1),ry(n===2?Math.PI-.02:n?0:-.25)));pages();dirty=true}
-function pages(){const h=held,b=!!h?.q.sub;$('#b1').hidden=!b;$('#b2').hidden=!h?.q.dim;if(!b)return;if(!h.q.dim){$('#b1').textContent=h.q.ax?(h.page?'멈추기':'지구본 돌리기'):h.q.stand?(h.page?'마개 막기':'마개 열기'):h.page?'뚜껑 덮기':'뚜껑 열기';return}$('#b1').textContent=h.page===1?'표지 덮기':'표지 넘기기';$('#b2').textContent=h.page===2?'앞표지 보기':'판권면 보기'}
+function turn(n){const h=held;if(!h||!h.q.sub||!h.goal)return;if(!h.q.dim){h.page=h.page?0:1;h.rest=false;h.touched=true;h.vx=h.vy=0;const o=ITEM[h.q.kind].o;if(!h.q.ax)h.aim=m2q(h.page?m3(rx(o??(h.q.hg||spread(h.q)?.16:h.q.stand?.30:.62)),ry(h.q.kind.startsWith('gap')?-.35:0)):m3(rx(h.v[1]),ry(h.v[0])));pages();dirty=true;return}h.page=n;h.rest=false;h.touched=true;h.vx=h.vy=0;h.zoom=1;h.aim=m2q(m3(rx(-.1),ry(n===2?Math.PI-.02:n?0:-.25)));pages();dirty=true}
+function pages(){const h=held,b=!!h?.q.sub;$('#b1').hidden=!b;$('#b2').hidden=!h?.q.dim;if(!b)return;if(!h.q.dim){$('#b1').textContent=(ITEM[h.q.kind].b||['뚜껑 열기','뚜껑 덮기'])[h.page?1:0];return}$('#b1').textContent=h.page===1?'표지 덮기':'표지 넘기기';$('#b2').textContent=h.page===2?'앞표지 보기':'판권면 보기'}
 async function big(h){const k=META.books[h.q.book];try{const im=await Promise.all([...'ftcb'].map(s=>get(`book/${k}_${s}.webp`).then(x=>createImageBitmap(x,{imageOrientation:'flipY',colorSpaceConversion:'none'}))));if(held!==h)return;gl.activeTexture(gl.TEXTURE5);im.forEach((b,i)=>gl.texSubImage3D(gl.TEXTURE_2D_ARRAY,0,0,0,i,1024,1536,1,gl.RGBA,gl.UNSIGNED_BYTE,b));gl.generateMipmap(gl.TEXTURE_2D_ARRAY);h.big=true;h.rest=false;dirty=true}catch(e){console.warn(e)}}
 $('#b1').onclick=()=>turn(held?.page===1?0:1);$('#b2').onclick=()=>turn(held?.page===2?0:2);
 // 든 물건을 눌렀나: 화면 가운데에서 물건 크기만큼
@@ -337,11 +434,11 @@ function ids(){if(!idOld&&idPx)return;idOld=false;const w=Math.ceil(innerWidth/2
 function pick(x,y,rad){if(!VPm)return 0;ids();const X=Math.floor(x/2),Y=idH-1-Math.floor(y/2),R=Math.ceil(rad/2);let best=0,bd=1e9;for(let j=-R;j<=R;j++)for(let i=-R;i<=R;i++){const a=X+i,b=Y+j,d=i*i+j*j;if(a<0||b<0||a>=idW||b>=idH||d>=bd||d>R*R)continue;const o=(b*idW+a)*4,k=usable(idPx[o]+idPx[o+1]*256);if(k){bd=d;best=k}}return best}
 const tag=$('#tag'),sayEl=$('#say');let sayT=0;
 function say(s,sec=5){sayEl.textContent=s;sayEl.classList.add('on');clearTimeout(sayT);sayT=setTimeout(()=>sayEl.classList.remove('on'),sec*1000)}
-function setHover(i,x,y){if(i&&i!==hover)hl*=.3;hover=i;if(i)shown=i;cv.classList.toggle('hand',!!i);tag.classList.toggle('on',!!i&&x!=null);if(i&&x!=null){tag.textContent=name(KEYS[i]);const w=tag.offsetWidth;tag.style.transform=`translate(${clamp(x+16,8,innerWidth-w-8)}px,${y>innerHeight-60?y-44:y+22}px)`}}
+function setHover(i,x,y){if(i&&i!==hover&&!(hover&&away(KEYS[i])&&KEYS[hover].st===KEYS[i].st))hl*=.3;hover=i;if(i)shown=i;cv.classList.toggle('hand',!!i);tag.classList.toggle('on',!!i&&x!=null);if(i&&x!=null){tag.textContent=away(KEYS[i])?ST[KEYS[i].st].h+' 쪽으로':name(KEYS[i]);const w=tag.offsetWidth;tag.style.transform=`translate(${clamp(x+16,8,innerWidth-w-8)}px,${y>innerHeight-60?y-44:y+22}px)`}}
 
 // ---------- 누르기 ----------
 let opener=null;
-function press(i,el=null){const k=KEYS[i];if(!k)return;setHover(0);opener=el;
+function press(i,el=null){const k=KEYS[i];if(!k)return;const far_=away(k);setHover(0);opener=el;if(far_){move(k.st);if(!el)return}
  if(k.kind==='door')return walk(1);
  if(k.kind==='lamp'){lampGoal=lampGoal?0:1;return say('갓등. 이문당 내부 사진에 이런 등이 보입니다')}
  if(k.kind==='ondol'){ondolGoal=ondolGoal?0:1;return say('온돌방으로 난 문. 쿠랑은 작은 가게 주인이 살림집으로 통하는 문 가까이에 앉는다고 적었습니다. 온돌방인 것은 짐작입니다',8)}
@@ -349,25 +446,33 @@ function press(i,el=null){const k=KEYS[i];if(!k)return;setHover(0);opener=el;
  const x=textOf(k.kind),b=(META.hot.out[k.kind]||META.hot.in[k.kind]);if(x&&b)near(x,b[0].map((v,a)=>(v+b[1][a])/2),sub(b[1],b[0]).map(Math.abs))}
 function show(x,btn,ms){card.scrollTop=0;card.querySelector('h2').textContent=x.h;card.querySelector('p').textContent=x.p;card.querySelector('.src').replaceChildren(Object.assign(document.createElement('strong'),{textContent:x.s[0]}),x.s[1]);$('#close').textContent=btn;sayEl.classList.remove('on');setTimeout(()=>{if(fgoal||held?.goal){card.classList.add('on');card.querySelector('h2').focus({preventScroll:true})}},ms)}
 function lift(q){const x=about(q),v=x.v;picked=true;held={q,v,sp:0,a:0,c:0,hi:0,page:0,onBack:x.onBack,g:0,goal:1,U:m3(rx(v[1]),ry(v[0])),zoom:1,vx:0,vy:0,turn:0,touched:!!q.dim};if(q.dim)big(held);pages();cv.classList.add('turn');show(x,'제자리에 놓기',350)}
-function near(x,c,z){if(focus)return;const e0=path(t).e,to=sub(c,e0),L=len(to),s=Math.max(z[0],z[1]*.8,z[2],.10),D=clamp(s/(wide()?.55:.42),.38,L);focus={e:add(c,nrm(to),-D),d:nrm(to)};fgoal=1;show(x,'물러나기',500)}
+function near(x,c,z){if(focus)return;const e0=pose().e,to=sub(c,e0),L=len(to),s=Math.max(z[0],z[1]*.8,z[2],.10),D=clamp(s/(wide()?.55:.42),.38,L);focus={e:add(c,nrm(to),-D),d:nrm(to)};fgoal=1;show(x,'물러나기',500)}
 function far(){if(held){if(!held.goal)return;held.goal=0;held.rest=false;held.vx=held.vy=0;cv.classList.remove('turn')}else if(fgoal)fgoal=0;else return;card.classList.remove('on');const o=opener;setTimeout(()=>(o||cv).focus({preventScroll:true}),700)}
 function walk(g){if(focus||held)return;goal=g;ease()}
 function ease(){const y=yaw,p=pitch,t0=performance.now();const s=n=>{const k=1-smooth((n-t0)/900);yaw=y*k;pitch=p*k;dirty=true;if(k>0&&!hold)requestAnimationFrame(s)};requestAnimationFrame(s)}
-$('#close').onclick=far;back.onclick=()=>walk(0);
+$('#close').onclick=far;const leave=()=>sta>=0?move(-1):walk(0);back.onclick=leave;
+// 아래 막대: 이전 자리, 자리 이름(누르면 목록), 다음 자리
+const nav=$('#nav'),nm=$('#nm'),mn=$('#menu'),step=n=>move(sta<0?(n>0?0:ST.length-1):(sta+n+ST.length)%ST.length);
+function navU(){nm.textContent=sta<0?'가까이 볼 곳 고르기':ST[sta].h;back.textContent=sta<0?'← 길로 나가기':'← 물러서기';[...mn.children].forEach((b,i)=>b.toggleAttribute('aria-current',i===sta))}
+function menu(o){if(o)sayEl.classList.remove('on');mn.hidden=!o;nm.setAttribute('aria-expanded',!!o)}
+ST.forEach((q,i)=>{const b=document.createElement('button');b.type='button';b.textContent=q.h;b.onclick=()=>{move(i);nm.focus({preventScroll:true})};mn.append(b)});
+$('#pv').onclick=()=>step(-1);$('#nx').onclick=()=>step(1);nm.onclick=()=>menu(mn.hidden);navU();let wq=0,wm=0;
 let hold=null,moved=false,pts=new Map(),pin=0;
 const span=()=>{const[a,b]=[...pts.values()];return Math.hypot(a.x-b.x,a.y-b.y)};
-cv.addEventListener('pointerdown',e=>{if(e.button)return;pts.set(e.pointerId,{x:e.clientX,y:e.clientY});cv.setPointerCapture(e.pointerId);if(pts.size===2){pin=span();moved=true;return}moved=false;hold={x:e.clientX,y:e.clientY,px:e.clientX,py:e.clientY,at:e.timeStamp,yaw,pitch};if(held){held.vx=held.vy=0}setHover(0)});
+cv.addEventListener('pointerdown',e=>{if(e.button)return;pts.set(e.pointerId,{x:e.clientX,y:e.clientY});cv.setPointerCapture(e.pointerId);if(pts.size===2){pin=span();moved=true;return}moved=false;hold={x:e.clientX,y:e.clientY,px:e.clientX,py:e.clientY,at:e.timeStamp,yaw,pitch};if(held){held.vx=held.vy=0}setHover(0);menu(false)});
 cv.addEventListener('pointermove',e=>{
  if(!hold){if(e.pointerType==='mouse'){const i=pick(e.clientX,e.clientY,6);setHover(i,e.clientX,e.clientY)}return}
  if(pts.has(e.pointerId))pts.set(e.pointerId,{x:e.clientX,y:e.clientY});
  if(pts.size===2){const s=span();if(held){held.zoom=clamp(held.zoom*s/pin,.6,3.5);held.touched=true;held.rest=false;dirty=true}pin=s;return}
  const dx=e.clientX-hold.x,dy=e.clientY-hold.y;if(!moved&&Math.hypot(dx,dy)<6)return;moved=true;cv.classList.add('drag');
  if(held){const a=(e.clientX-hold.px)*.009,b=(e.clientY-hold.py)*.009,s=Math.max(.008,(e.timeStamp-hold.at)/1000);held.touched=true;held.rest=false;held.aim=null;held.U=m3(m3(ry(a),rx(b)),held.U);held.vx=clamp(a/s,-6,6);held.vy=clamp(b/s,-6,6);Object.assign(hold,{px:e.clientX,py:e.clientY,at:e.timeStamp});dirty=true;return}
- if(focus)return;const k=.0024*900/Math.max(innerHeight,500),m=mix(.45,1.5,t);yaw=clamp(hold.yaw+dx*k,-m,m);pitch=clamp(hold.pitch+dy*k,-.75,.7);dirty=true});
+ if(focus)return;const k=.0024*900/Math.max(innerHeight,500),m=sta>=0?(wide()?.55:.85):mix(.45,1.5,t);yaw=clamp(hold.yaw+dx*k,-m,m);pitch=clamp(hold.pitch+dy*k,sta>=0?-.6:-.75,sta>=0?.5:.7);dirty=true});
 for(const n of['pointerup','pointercancel'])cv.addEventListener(n,e=>{pts.delete(e.pointerId);if(pts.size)return;if(hold&&!moved&&n==='pointerup'){if(held?.q.sub&&held.goal&&onHeld(e.clientX,e.clientY))turn(held.q.dim?(held.page+1)%3:1);else if(held||focus)far();else{const i=pick(e.clientX,e.clientY,e.pointerType==='mouse'?6:18);if(i)press(i)}}if(held&&hold&&e.timeStamp-hold.at>80)held.vx=held.vy=0;hold=null;cv.classList.remove('drag')});
 cv.addEventListener('pointerleave',()=>{if(!hold)setHover(0)});
-cv.addEventListener('wheel',e=>{e.preventDefault();if(held){held.zoom=clamp(held.zoom*Math.exp(-e.deltaY*.0012),.6,3.5);held.touched=true;held.rest=false;dirty=true;return}if(focus)return far();setHover(0);goal=clamp(goal-e.deltaY*.0007,0,1);if(goal>.90&&e.deltaY<0)goal=1;if(goal<.06&&e.deltaY>0)goal=0},{passive:false});
-addEventListener('keydown',e=>{const a={ArrowLeft:[-.15,0],ArrowRight:[.15,0],ArrowUp:[0,-.15],ArrowDown:[0,.15]}[e.key];if(e.key==='Escape')return held||focus?far():walk(0);if(held){if(a){e.preventDefault();held.touched=true;held.rest=false;held.U=m3(m3(ry(a[0]),rx(a[1])),held.U);dirty=true}return}if(focus||!a)return;if(a[1])goal=clamp(goal-Math.sign(a[1])*.12,0,1);else{yaw=clamp(yaw-Math.sign(a[0])*.12,-1.5,1.5);dirty=true}});
+cv.addEventListener('wheel',e=>{e.preventDefault();if(held){held.zoom=clamp(held.zoom*Math.exp(-e.deltaY*.0012),.6,3.5);held.touched=true;held.rest=false;dirty=true;return}if(focus)return far();const gap=e.timeStamp-wq>200;wq=e.timeStamp;if(gap)wm=0;if(wm||sk<1)return; // 한 번 굴린 휠이 이어지는 동안에는 자리를 한 번만 옮긴다
+ if(sta>=0){if(e.deltaY>0){wm=1;move(-1)}return}if(t===1&&e.deltaY<0){const k=KEYS[pick(e.clientX,e.clientY,40)];wm=1;move(k&&away(k)?k.st:SI('juin'));return}
+ setHover(0);goal=clamp(goal-e.deltaY*.0007,0,1);if(goal>.90&&e.deltaY<0)goal=1;if(goal<.06&&e.deltaY>0)goal=0},{passive:false});
+addEventListener('keydown',e=>{const a={ArrowLeft:[-.15,0],ArrowRight:[.15,0],ArrowUp:[0,-.15],ArrowDown:[0,.15]}[e.key];if(e.key==='Escape')return held||focus?far():mn.hidden?leave():menu(false);if(!held&&!focus&&a&&sta>=0&&e.target.tagName!=='BUTTON'){e.preventDefault();return a[0]?step(Math.sign(a[0])):a[1]>0&&move(-1)}if(held){if(a){e.preventDefault();held.touched=true;held.rest=false;held.U=m3(m3(ry(a[0]),rx(a[1])),held.U);dirty=true}return}if(focus||!a)return;if(a[1])goal=clamp(goal-Math.sign(a[1])*.12,0,1);else{yaw=clamp(yaw-Math.sign(a[0])*.12,-1.5,1.5);dirty=true}});
 addEventListener('resize',()=>dirty=true);
 cv.addEventListener('webglcontextlost',e=>{e.preventDefault();ready=false;fail('그림을 그리던 장치가 멈췄습니다. 새로 고쳐 주세요.')});
 init().catch(e=>{console.error(e);fail('가게를 불러오지 못했습니다: '+e.message)});
